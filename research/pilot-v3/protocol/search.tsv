@@ -1,0 +1,19 @@
+slot	aim	query
+F01a	Pragmatic randomized hospitalization trial	nirsevimab[ti] AND hospitalization[ti] AND (randomized[tiab] OR randomised[tiab]) AND HARMONIE[tiab]
+F01b	US test-negative hospitalization study	nirsevimab[ti] AND hospitalization[tiab] AND (United States[tiab] OR U.S.[tiab]) AND (test-negative[tiab] OR surveillance[tiab]) AND 2024[dp]
+F01c	Spanish population cohort	nirsevimab[ti] AND (cohort[tiab] OR population-based[tiab]) AND (Catalonia[tiab] OR Galicia[tiab]) AND hospitalization[tiab]
+F02a	Randomized support trial	(pegfilgrastim[ti] OR G-CSF[ti]) AND breast[ti] AND cyclophosphamide[tiab] AND placebo[tiab] AND docetaxel[tiab]
+F02b	Clinical cohort with initial pegfilgrastim	pegfilgrastim[ti] AND breast[ti] AND docetaxel[tiab] AND cyclophosphamide[tiab] AND (retrospective[tiab] OR cohort[tiab]) AND prophylaxis[tiab]
+F02c	Independent community series	docetaxel[ti] AND cyclophosphamide[ti] AND febrile[ti] AND (community[tiab] OR Canada[ad]) AND breast[tiab]
+F03a	Randomized booster comparison	methotrexate[ti] AND booster[ti] AND (randomised[tiab] OR randomized[tiab]) AND COVID-19[tiab]
+F03b	Comparative booster cohort	methotrexate[ti] AND (booster[tiab] OR third[tiab]) AND (pause[tiab] OR hold[tiab] OR interrupt*[tiab]) AND (SARS-CoV-2[tiab] OR COVID-19[tiab]) NOT VROOM[tiab]
+F03c	Alternate series or independent booster comparison	methotrexate[ti] AND (withholding[ti] OR pausing[ti] OR suspension[ti]) AND (SARS-CoV-2[tiab] OR COVID-19[tiab]) NOT VROOM[tiab]
+F04a	Nested risk-set analysis	(dialysis[ti] OR hemodialysis[ti]) AND breakthrough[ti] AND (nested[tiab] OR matched[tiab]) AND (antibody[tiab] OR antibodies[tiab])
+F04b	Dialysis provider cohort	(dialysis[ti] OR hemodialysis[ti]) AND (breakthrough[tiab] OR infection[ti]) AND (antibody[ti] OR antibodies[ti]) AND (COVID-19[tiab] OR SARS-CoV-2[tiab]) AND (hospitalization[tiab] OR hospitalization[ti]) AND (2022[dp] OR 2023[dp])
+F04c	Non-US prospective or retrospective cohort	(haemodialysis[ti] OR hemodialysis[ti]) AND breakthrough[ti] AND (Delta[tiab] OR 2021[tiab]) AND (antibody[tiab] OR antibodies[tiab]) AND (COVID-19[tiab] OR SARS-CoV-2[tiab])
+F05a	Randomized adult efficacy trial	influenza[ti] AND (HIV[ti] OR human immunodeficiency[ti]) AND placebo[tiab] AND (adults[tiab] OR adult[tiab]) AND (efficacy[tiab] OR prevention[tiab]) NOT pregnan*[ti]
+F05b	Nonrandomized outbreak or effectiveness study	influenza[ti] AND (HIV[ti] OR human immunodeficiency[ti]) AND (outbreak[tiab] OR effectiveness[ti] OR cohort[tiab]) AND (vaccine[ti] OR vaccination[ti]) AND ("1990"[dp] : "2010"[dp])
+F05c	Independent trial in another setting	influenza[ti] AND (HIV[ti] OR human immunodeficiency[ti]) AND placebo[tiab] AND (prevention[tiab] OR efficacy[tiab]) AND ("1990"[dp] : "2005"[dp])
+F06a	Multicenter prognostic cohort	QuantiFERON-CMV[tiab] AND prophylaxis[tiab] AND disease[ti] AND (solid organ[ti] OR solid-organ[ti] OR multicenter[tiab]) AND (predict*[tiab] OR risk[tiab])
+F06b	Organ-specific independent cohort	QuantiFERON-CMV[tiab] AND kidney[ti] AND prophylaxis[tiab] AND (predict*[tiab] OR prospective[tiab]) AND disease[tiab]
+F06c	Test-guided randomized policy	QuantiFERON-CMV[tiab] AND prophylaxis[ti] AND (randomized[tiab] OR randomised[tiab]) AND transplant*[ti]
