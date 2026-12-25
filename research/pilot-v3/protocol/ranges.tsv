@@ -1,0 +1,7 @@
+id	scale	low	high	basis	status	status_utc
+F01	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25
+F02	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25
+F03	ratio of geometric means	0.67	1.50	FDA influenza vaccine guidance on lot consistency, applied to COVID-19 antibody as a judgment	proposed	2026-12-25
+F04	direction only	na	na	Studies keep their own antibody categories, so no single range has one meaning	proposed	2026-12-25
+F05	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25
+F06	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25

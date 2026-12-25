@@ -1,0 +1,11 @@
+slot	removed	query
+F01a	AND HARMONIE[tiab]	nirsevimab[ti] AND hospitalization[ti] AND (randomized[tiab] OR randomised[tiab])
+F01b	AND (United States[tiab] OR U.S.[tiab]); AND 2024[dp]	nirsevimab[ti] AND hospitalization[tiab] AND (test-negative[tiab] OR surveillance[tiab])
+F01c	AND (Catalonia[tiab] OR Galicia[tiab])	nirsevimab[ti] AND (cohort[tiab] OR population-based[tiab]) AND hospitalization[tiab]
+F02c	AND (community[tiab] OR Canada[ad])	docetaxel[ti] AND cyclophosphamide[ti] AND febrile[ti] AND breast[tiab]
+F03b	NOT VROOM[tiab]	methotrexate[ti] AND (booster[tiab] OR third[tiab]) AND (pause[tiab] OR hold[tiab] OR interrupt*[tiab]) AND (SARS-CoV-2[tiab] OR COVID-19[tiab])
+F03c	NOT VROOM[tiab]	methotrexate[ti] AND (withholding[ti] OR pausing[ti] OR suspension[ti]) AND (SARS-CoV-2[tiab] OR COVID-19[tiab])
+F04b	AND (2022[dp] OR 2023[dp])	(dialysis[ti] OR hemodialysis[ti]) AND (breakthrough[tiab] OR infection[ti]) AND (antibody[ti] OR antibodies[ti]) AND (COVID-19[tiab] OR SARS-CoV-2[tiab]) AND (hospitalization[tiab] OR hospitalization[ti])
+F05a	NOT pregnan*[ti]	influenza[ti] AND (HIV[ti] OR human immunodeficiency[ti]) AND placebo[tiab] AND (adults[tiab] OR adult[tiab]) AND (efficacy[tiab] OR prevention[tiab])
+F05b	AND ("1990"[dp] : "2010"[dp])	influenza[ti] AND (HIV[ti] OR human immunodeficiency[ti]) AND (outbreak[tiab] OR effectiveness[ti] OR cohort[tiab]) AND (vaccine[ti] OR vaccination[ti])
+F05c	AND ("1990"[dp] : "2005"[dp])	influenza[ti] AND (HIV[ti] OR human immunodeficiency[ti]) AND placebo[tiab] AND (prevention[tiab] OR efficacy[tiab])
