@@ -1,14 +1,14 @@
 # IKHIS | Independent reading sheet
 
-**First collection · Questions 3–6 · 24 December 2026 UTC**
+**First collection · Questions 3–6 · Updated for method 2.1 · 25 December 2026 UTC**
 
-Use this sheet after the two calibration examples. Work from the primary reports before reading anyone else's interpretation. These cases were chosen to test the format. Your reading will help revise it.
+Use this sheet after the two calibration examples. Work from the primary reports before reading anyone else's interpretation. These cases were chosen to test the format. For each distinct claim, use a copy of the [claim sheet](triangulation/REVIEW.md). Record the target, rival and expected sources of error before comparing results. Identify any prior knowledge of these examples.
 
 ## How to use the sheet
 
 1. Start with the source in the middle column. Read the question, identify the population and write down the strongest claim the report supports. Record one other possible explanation. Save this first reading.
 2. Read the other sources. Record a new observation only when there is a distinct reported result. Link papers that describe the same people. If the texts are inaccessible, say how far you got.
-3. Reverse the question. Write what the other arm independently establishes, if anything. Note what the combined evidence changes. An unresolved connection is an acceptable result.
+3. Reverse the question. Write what the other arm establishes, if anything. Record the [individual comparison](pilot-v2/protocol/READING.md) and [triangulation](triangulation/README.md) separately. Examine independence, timing and likely bias even where the results agree. An unresolved connection is an acceptable result.
 4. Check for additional reports and evidence pointing in a different direction. When applicable, consult the [IDSA dashboard](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) for the specific agent and outcome after recording the primary results. Identify judgments you could verify and any outstanding checks.
 5. Save the dated reading before discussing it with the other reviewer. Report any prior familiarity with the studies. Use public aggregate results only.
 
@@ -30,6 +30,9 @@ Use this sheet after the two calibration examples. Work from the primary reports
 | First conclusion, degree of support and alternative explanation | |
 | Conclusion from the other arm and degree of support | |
 | Evidence of shared participants, time order and compatibility of comparisons | |
+| Individual analysis, eligible risk set and result, or precise gap | |
+| Claim IDs, distinct approaches, expected biases, shared errors and triangulation judgment | |
+| Conclusion after excluding each family, approach, proxy or disputed assumption | |
 | Expert assessment, date, scope or reason unavailable | |
 | Exact sentence that changed after reading both, or why none changed | |
 | Contrary results, biggest remaining uncertainty and what would resolve it | |

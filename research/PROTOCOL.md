@@ -1,6 +1,8 @@
 # How to review an immune function
 
-**Manual review protocol · 24 December 2026 UTC · Proposed, not registered**
+**Manual review protocol · 2.1 · 25 December 2026 UTC · Working draft, unregistered**
+
+[Triangulation method](triangulation/README.md) · [Independent claim review](triangulation/REVIEW.md) · [Worked examples](triangulation/PILOT.md)
 
 [Working plan](PLAN.md) · [Opening cases](FIRST_REVIEW.md) · [Connection rules](#how-to-judge-a-connection) · [Extraction record](#what-to-record) · [Blank entry](#a-blank-entry-for-manual-review) · [Quality checks](#quality-checks-before-a-software-decision) · [Optional study](#optional-vaccination-study)
 
@@ -8,7 +10,7 @@
 
 ## Before searching
 
-For each of the [six opening questions](FIRST_REVIEW.md), write one sentence about the function and one about the clinical event. Identify the starting arm, population, comparison, tissue or setting, time origin, observable outcome, proposed explanation and a competing explanation. State what a contrary finding would look like. Separate definitions from predictions.
+For each of the [six opening questions](FIRST_REVIEW.md), write one sentence about the function and one about the clinical event. Identify the starting arm, population, comparison, tissue or setting, time origin, observable outcome, proposed explanation and a competing explanation. State what a contrary finding would look like. Separate definitions from predictions. Give each distinct claim an ID. Before comparing results, record the anticipated approaches, likely biases and predictions under the proposed and rival explanations on the [claim sheet](triangulation/REVIEW.md). Date amendments and keep the previous wording.
 
 **The pilot is a targeted design exercise.** Start with the named studies. For each question check the original report, supplements and registration where available, look for companion analyses and at least one plausible source of conflicting evidence. Record how far the search reached and what was deferred. Do not select examples for significance or force a match between arms. For a later systematic review, prespecify complete searches, eligibility, stopping rules and independent screening before collecting results.
 
@@ -42,9 +44,16 @@ A clinic registry or a dataset snapshot supplies evidence only for what it docum
 | A study explicitly tests a mechanism | “The study estimated the contribution of…” Specify the method and assumptions. | Examine temporal order, mediator and outcome confounding, measurement, selection, competing explanations and sensitivity analyses. |
 | Comparable findings diverge | “The studies disagree about…” State the precise point of conflict. | Check whether a changed population, treatment era, event definition, timing or precision explains it. Retain unexplained differences. |
 
-These are types of evidence. They can coexist. A directly linked association can be badly biased. A separate randomized comparison can answer a treatment question well without measuring any mediator. Use [triangulation](https://pubmed.ncbi.nlm.nih.gov/28108528/) to assess distinct lines of evidence and [AGReMA](https://pubmed.ncbi.nlm.nih.gov/34546296/) to check how a mediation analysis was reported. Reporting quality alone does not establish causal validity.
+These are types of evidence. They can coexist. A directly linked association can be badly biased. A separate randomized comparison can answer a treatment question well without measuring any mediator. Use [AGReMA](https://pubmed.ncbi.nlm.nih.gov/34546296/) to check how a mediation analysis was reported. Reporting quality alone does not establish causal validity.
 
-**Record three judgments separately.** What supports the HOST statement? What supports the PATHOGEN statement? What is the strongest supported connection? Give a reason for each and identify what could change it. Avoid a single combined confidence score.
+### Two judgments about integration
+
+Keep the HOST and PATHOGEN conclusions separate. Add **both** of the following judgments for each claim, including when the evidence is insufficient.
+
+1. **Direct linkage.** Use the [2.0 reading rules](pilot-v2/protocol/READING.md) to identify the measurement–event comparison, design, timing, risk set and analysis. Show any individual estimate with uncertainty. Separate controlled symptoms from natural outcomes, and clinical measurements from measured experimental responses. Distinguish an association from a test of mediation.
+2. **Triangulation.** Apply the [2.1 comparison rules](triangulation/README.md) across designs within or between arms. Identify at least two approaches to the same target with independent data and plausibly unrelated major biases. State how each bias might move the estimate and whether a common error could explain agreement. Check population, comparator, units, outcome, exposure duration and time at risk before comparing effects. Keep related questions, replication, dependence and lack of precision explicit.
+
+Record the strongest contrary evidence. Remove each family and method in turn and repeat the assessment without proxies and disputed assumptions. Write the narrowest claim that survives. A convergence judgment cannot supply an unmeasured individual association, settle uncertain timing or establish mediation. Avoid a combined confidence score. The [six examples](triangulation/PILOT.md) illustrate the distinction using previously reviewed material.
 
 **Clinical authority.** For an immunomodulator, check the [IDSA dashboard](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) for the exact agent and outcome. Record the dated judgment and qualifications, or explicitly record unchecked, inaccessible or outside scope. Keep the panel's assessment prominent and distinct from primary observations and the new interpretation. An unchecked card has no inferred rating. Trace shared citations and flag unresolved disagreements for clinical review. Do not treat the guidance as independent replication of the studies it cites. See the [IDSA source notes](SOURCE_REVIEW.md#idsa-is-the-expert-authority-for-covered-immunomodulators).
 
@@ -63,6 +72,8 @@ Use a short written entry for the reader and an extraction record for every supp
 | Infection outcome | Syndrome, site, organism and identification method, case definition, detection schedule, incident or recurrent event, reactivation, severity, follow-up, competing events and censoring | Equating carriage with disease or a coded syndrome with a proven pathogen |
 | Result | Original statement, contrast order, numerator, denominator and unit, effect scale, point and interval, precision or unavailable reason, covariates, multiplicity, analysis subset, planned or exploratory | Applying an estimate to the wrong risk set |
 | Relationship | Same individuals, partial overlap, distinct populations or unknown, whether the measurement preceded the outcome, shared raw data, cited studies, shared analytic source, reason for or against comparison | Counting dependent evidence as replication |
+| Claim and approach | Claim ID, target contrast, rival, result IDs, design, applicability, main sources of bias, expected direction or reason unknown | Combining answers to different questions |
+| Triangulation | Pairwise fit, shared people and errors, predictions, precision, contradictory evidence, sensitivity to removing a family or method, conclusion and rationale | Treating parallel results or a second publication as independent support |
 | Expert judgment | Organization, version or check date, agent and clinical scope, wording or permitted short label, direct or theoretical basis, citations, limitations and conflict status | Replacing expert guidance with a report count or converting it into a numerical incidence |
 | Review | Extractor, second reading, unresolved disagreements, decision and rationale, review date, change history and reason for the next review | Silent promotion or overwrite |
 
@@ -81,6 +92,7 @@ Retain the original term whenever a mapping is approximate. Record whether the n
 | Correlate of risk | A marker associated with a later outcome in a defined population | A causal mediator, validated surrogate or individual decision threshold |
 | Inborn error of immunity | Disorder classified with its clinical and, when available, genetic basis | Secondary dysfunction, an acquired phenocopy or an isolated gene label |
 | Independent replication | A separate biological population addressing a compatible question without reuse of the original observations | Reanalysis, extra visits, additional assays or evidence synthesis |
+| Triangulation | Comparing distinct approaches to the same claim whose main biases are plausibly unrelated | Repeating one approach, reporting two outcomes or combining two arms by default |
 
 **Adaptive immunity.** Keep the donor and specimen context, tissue, time, repertoire type, bulk or single-cell basis, chain pairing status, repertoire definition, assay platform, evidence for antigen recognition and HLA context where reported. Clone expansion, experimentally measured binding, functional response and protection are four distinct observations. Tool output alone is insufficient for the next claim.
 
@@ -88,7 +100,7 @@ Retain the original term whenever a mapping is approximate. Record whether the n
 
 ### A blank entry for manual review
 
-The [printable plan](../output/pdf/IKHIS-plan.pdf) includes short fillable sheets on pages 7 and 8. They summarize the review. Retain the [evidence record](#what-to-record) and the original wording for every additional result. Use short answers and check line breaks before printing.
+The original [printable plan](../output/pdf/IKHIS-plan.pdf) includes short fillable sheets on pages 7 and 8. Supplement them with the [2.1 claim sheet](triangulation/REVIEW.md). Retain the [evidence record](#what-to-record) and the original wording for every additional result.
 
 > **Question and terms** — Which function in which population and setting? Which arm did we read first? Which outcome and competing explanation did we specify in advance?
 >
@@ -98,7 +110,9 @@ The [printable plan](../output/pdf/IKHIS-plan.pdf) includes short fillable sheet
 >
 > **Expert reading** — What does the dated IDSA card say for this exact pairing, if applicable? What is the source of the underlying judgment?
 >
-> **Connection** — How did participants and time periods overlap? What specific comparison connects the two observations, if any?
+> **Direct linkage** — How did participants and time periods overlap? What was estimated for individuals, with what risk set and time order?
+>
+> **Triangulation** — Which independent methods tested this exact claim? What could bias each estimate, could one error explain both, and what changes when each source is removed?
 >
 > **Conclusion and limits** — What can be said in one sentence after each arm alone? Which sentence changed after reading both? What other explanation remains? What evidence would change the answer?
 >
@@ -125,9 +139,9 @@ The [printable plan](../output/pdf/IKHIS-plan.pdf) includes short fillable sheet
 **Later evaluation.** The six pilot cases train the reviewers and test navigation. Use the following separate design to assess whether presenting both arms helps readers interpret evidence more accurately.
 
 1. **Set aside cases in advance.** For a descriptive reader exercise, reserve 12 unseen questions from distinct study families if available. Include host-only records, clinical-only records, linked cohorts and tempting mismatches. Choose questions by design, blind to the direction of the result. If the evidence pool is smaller, report the available number and the missing designs. Twelve gives room for several distinct failure modes. It is not a power calculation.
-2. **Create a reference reading.** A clinical and a methods reviewer independently read the source reports. Agree on defensible answers, including “insufficient information,” before either presentation is scored. Record ambiguity. Freeze the question set, review rubric, source versions and overlap groups.
+2. **Create a reference reading.** A clinical and a methods reviewer independently read the source reports. Agree on defensible answers, including “insufficient information,” before either presentation is scored. Freeze the target claims, both integration judgments, source versions, overlap groups, major biases and rubric. Include, where available, an individual association with no corroboration, a treatment effect supported without a joint analysis, a shared source, a replication and a mismatch. Keep artificial controls separate.
 3. **Compare equal evidence.** Counterbalance the two-arm entry and a publication-by-publication summary across readers and cases. Keep the sources, numbers, allowed time and questions identical. A reader should see only one format for a given case. Ask for the clinical endpoint, comparator, risk set, temporal order, independence, strongest defensible claim and exact supporting passage.
-4. **Count mistakes as well as successes.** Report exact counts and uncertainty for critical errors, complete answers, unresolved items and time to find the passage. Show results per question and reader. Examples of critical errors include a wrong denominator, an invented drug-specific rating, a proxy presented as a confirmed infection or a mediator inferred from group averages. Calibrate any later confirmatory sample at the study-family and reader levels.
+4. **Count mistakes as well as successes.** Separately score invented and missed individual links, false and missed convergence, and unsupported mediation. For each error show the number of eligible opportunities, readers, cases and uncertainty. Report unresolved answers, passage retrieval and time separately. Other critical errors include a wrong denominator, an invented drug-specific rating or a proxy presented as confirmed infection. Calibrate any later confirmatory sample at the study-family and reader levels.
 5. **Use the results.** Require every published quantitative claim to trace to its source and every unresolved critical error to be corrected or withheld. If the paired format repeatedly leads readers to overinterpret, revise it and retest with fresh families. If it only improves navigation, describe a retrieval resource. If linked evidence is scarce, publish that finding and keep one-arm entries available. A small pilot can guide a software decision without supporting a superiority claim.
 
 ## Keeping it current
@@ -177,6 +191,8 @@ Define the main follow-up origin as the first eligible immune measurement after 
 For treatment-effect questions, write down the hypothetical comparison before interpreting the estimate. Prefer comparable indications, aligned treatment start and follow-up, new users and a credible active comparator where appropriate. Record prior disease activity, comorbidity, previous treatment, concurrent steroids, vaccination, prophylaxis, exposure opportunity, calendar era, care access, testing and informative loss. Separate pretreatment confounders from post-treatment variables that might mediate the effect. [New-user designs](https://pubmed.ncbi.nlm.nih.gov/39586646/) and [target trial principles](https://pubmed.ncbi.nlm.nih.gov/34090982/) explain why alignment matters.
 
 ### Report two results
+
+Apply both [integration judgments](#two-judgments-about-integration) to the scientific findings. For a marker association, a study reporting only a treatment effect cannot serve as its second test. If treatment effects are also of interest, give that question a separate claim ID and consider all eligible designs, including studies with no marker. Keep the original coverage denominators.
 
 **Scientific findings.** Tabulate the direction, magnitude, units and uncertainty of each eligible association. Separate binding from functional assays, exposure groups, sampling intervals and clinical endpoints. A hazard ratio per tenfold higher marker cannot be combined directly with a risk ratio for crossing a threshold. Report precise nulls, imprecision and discordance. Establish a meaningful equivalence margin for a particular endpoint before asserting equivalence. No pooled estimate or predictive model is planned for this optional review.
 

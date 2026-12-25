@@ -1,6 +1,8 @@
 # IKHIS | A plan for a human immune function atlas
 
-**Working plan for NFB · 24 December 2026 UTC · Research before software**
+**Working plan for NFB · 25 December 2026 UTC · Method 2.1**
+
+**Current position.** The [six-question rerun](pilot-v2/README.md) is complete. Independent clinical and methods review is pending. The [triangulation protocol](triangulation/README.md) responds to the [executive review](EXECUTIVE_REVIEW_2026-12-25.md). The [worked examples](triangulation/PILOT.md) reuse the fixed evidence. The opening schedule and PDF below describe the original plan. Expansion remains on hold.
 
 [Function map](BLUEPRINT.md#the-first-function-map) · [Six opening questions](FIRST_REVIEW.md) · [Review method](PROTOCOL.md) · [Sources](SOURCE_REVIEW.md) · [Printable plan](../output/pdf/IKHIS-plan.pdf)
 
@@ -33,16 +35,17 @@ No entry has to pass all three tests. A direct human measurement, an uncertain c
 | Dictionary | One meaning of a term, with related terms and source wording | A distinction such as circulating neutrophil **count**, neutrophil **activity** and neutrophil **supply** |
 | Atlas | One function in a specified human setting | A short answer from each arm, what connects them, contrary findings and remaining uncertainty |
 | Evidence record | One reported comparison or descriptive result | Population, study design, stimulus or clinical setting, comparator, tissue, time, measurement, denominator, estimate, uncertainty and source location |
-| Interpretation | One proposed explanation, linked to named observations | What would have to be true, what else could explain the findings and what result would change the conclusion |
+| Interpretation | One claim, linked to named observations | Direct linkage and triangulation judgments, likely biases, competing explanations and what result would change the conclusion |
 | Indexes | Multiple paths to the same records | Search by function, cell, molecule, tissue, therapy, immune condition, organism, syndrome or outcome without counting a study again |
 
 A function can have many biological contributors. A clinical event can implicate several functions or remain unassigned. Keep an event findable while its explanation is open. This protects both directions of inquiry from circular reasoning.
 
-### Three questions for every entry
+### Four questions for every entry
 
 1. **HOST · What changed?** Compare a defined human challenge, intervention, tissue study or human cell assay with its actual reference. Describe the measured layer, biological unit, compartment, timing and variability. Label where a readout is only an indicator of the function.
 2. **PATHOGEN · What happened clinically?** Start with infections arising during immunomodulatory therapy, in an inborn error of immunity or with acquired dysfunction. Establish the pre-existing state, opportunity for exposure, surveillance, prevention, clinical definition and population at risk. Preserve organism specificity only to the extent supported by the source.
-3. **Integration · What connects them?** Establish who was studied, in what order, and which comparison was actually made. Separate a treatment effect on two outcomes from a test of whether one outcome explained the other. Record discordance and alternative explanations. State exactly why a connection remains open.
+3. **Direct linkage · What was tested in the same people?** Establish who was studied, in what order, and which comparison was actually made. Separate a treatment effect on two outcomes from a test of whether one outcome explained the other.
+4. **Triangulation · Do different approaches support the same claim?** State the claim before comparing results. Identify independent study families and genuinely different approaches. Predict the main errors in each, explain what could make them agree spuriously, and preserve conflicting or imprecise evidence. Report what changes when each method is removed. Use the [review sheet](triangulation/REVIEW.md) for each claim.
 
 Use **one arm per result**, even when both come from the same trial. I propose including the measured response to an assigned therapy as a distinct HOST design alongside controlled human challenges and cell or tissue assays. Track these designs separately so that drug studies cannot stand in for challenge or assay coverage. Naturally occurring infections during treatment enter PATHOGEN. In a deliberate human challenge, the response and illness after assigned exposure both enter HOST. Background studies help define terms and context. The [review rules](PROTOCOL.md#how-to-judge-a-connection) cover mixed and uncertain designs.
 
@@ -89,6 +92,7 @@ The week-five check tests navigation on familiar examples. The [independent comp
 | Question | Denominator and evidence | How it changes the next step |
 |---|---|---|
 | What did we learn? | For each of six questions, record the separate conclusions and the change after integration. Classify the change as added evidence, a narrower claim, a conflict or no change. Show the underlying sentence. | If added evidence comes only from one design, make that limitation explicit and select a different design next. |
+| Did the two judgments help? | Compare the individual analyses found and the claims supported across designs. Record the sources of dependence, possible shared errors and what survives each sensitivity check. | Retain complementary findings even when there is no second test of a claim. Review false convergence and missed evidence separately. |
 | Can the answer be checked? | For every factual or quantitative claim, show its source locator and review status. Compare independent readings before reconciliation. | Correct or withhold unsupported claims. Recurrent disagreements about the same term require a definition change and another reading. |
 | Where are the gaps? | For each question list distinct populations, actual same-person analyses and unresolved overlaps. For each arm record searched, accessible, eligible and reviewed sources. | Where the other arm is sparse, keep the useful description and specify the missing comparison. Preserve separately the studies with contrary findings. |
 | Is the format usable? | For each of the twelve navigation attempts record the endpoint, population, critical error, exact source reached and time required. | Revise the entry if starting from the other side changes the factual answer. A faster lookup alone supports a retrieval benefit. |
@@ -107,7 +111,7 @@ A critical error changes the meaning of a result. Examples include assigning a n
 | HOST | Physical barrier measurement after a defined intervention with a baseline or reference, specifying body site and time. Search without requiring an infection term. | How many also followed a defined population for later clinical skin infections? |
 | PATHOGEN | A defined clinical skin infection outcome during follow-up with an identifiable population at risk, including studies reporting zero events. Search without requiring a barrier term. | How many also measured a physical property of the skin before the clinical observation period? |
 
-Within the overlap, count separately the studies that confirm participant linkage and those that actually estimate the association. Check registrations, supplements and companion papers. Report indeterminate timing, access limits and missing measurements separately. The two fractions can differ even when every record is correct. They measure how often the literature can answer the joint question. A synthesis of clinical effects would require comparable questions, valid designs and a separate protocol. Keep the already known pilot papers labelled.
+Within the overlap, count separately the studies that confirm participant linkage and those that actually estimate the association. Check registrations, supplements and companion papers. Report indeterminate timing, access limits and missing measurements separately. The two fractions can differ even when every record is correct. They measure how often the literature can answer the joint question. For triangulation, return to the full set of eligible studies and assess each prespecified claim across methods, including studies outside the overlap. Keep this judgment separate from the linkage denominators. A quantitative synthesis would require its own protocol. Keep the already known pilot papers labelled.
 
 **Remainder of the first year.** Pair this deeper review with a survey of the six families without an opening question. For sensing, presentation, selection, extracellular clearance, cellular control and recovery, identify a narrow human question and record what each arm can contribute. Start with recovery to test whether the atlas captures patient function after illness as well as infection occurrence. Prefer underrepresented tissues, age groups and clinical settings when choices are otherwise comparable. Use actual review time from the first two cycles to budget further work. One question in each family is an orientation to the field, never evidence of complete coverage.
 
@@ -121,4 +125,4 @@ Within the overlap, count separately the studies that confirm participant linkag
 
 Reuse the [earlier atlas](../atlas/README.md) for source locations, molecular identities and previously documented caveats. Use the [study dictionary](../data_dictionary/DATA_MODEL.md) for cohort relationships and origins of measurements. Check each old claim against the new question and preserve its original review status. The earlier influenza restrictions, model scores and validation partitions do not define the new project.
 
-The [source review](SOURCE_REVIEW.md) and [worked examples](EXAMPLES.md) are starting material. This plan proposes a review of public human evidence. No prospective challenge, collection of individual clinical records, treatment advice or deployment is part of the pilot. The targeted source checks are complete for planning purposes. Formal screening, independent review and registration have not begun.
+The [source review](SOURCE_REVIEW.md) and [earlier examples](EXAMPLES.md) are starting material. This plan concerns public human evidence. No prospective challenge, collection of individual clinical records, treatment advice or deployment is part of the pilot. The pilots tested targeted screening and independent machine readings. The revised human evaluation remains unregistered.

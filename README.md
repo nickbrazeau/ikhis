@@ -6,7 +6,15 @@
 |---|---|
 | HOST · Artificial experiment | What changes in a person, tissue or human cell preparation after a defined perturbation? |
 | PATHOGEN · Natural experiment | Which clinical infections occur during immunomodulatory therapy or with an inborn or acquired alteration of immunity? |
-| Integration | How convincingly does the evidence for a function explain the clinical pattern? What remains open? |
+| Integration | Was a measurement linked to an outcome in the same people? Do independent methods with different sources of bias support the same claim? |
+
+## Current method · 2.1 · 25 December 2026 UTC
+
+**[Read the triangulation protocol](research/triangulation/README.md)** · [Use the independent review sheet](research/triangulation/REVIEW.md) · [Inspect the six examples](research/triangulation/PILOT.md) · [Executive review](research/EXECUTIVE_REVIEW_2026-12-25.md) ([PDF](output/pdf/IKHIS-executive-review-2026-12-25.pdf))
+
+Review each claim twice. First establish what the study tested in individuals. Then ask whether other approaches address the same question with different likely errors. Independent evidence for a treatment effect can be useful even when no study measures the proposed mediator. Evidence for the mediator requires a separate assessment.
+
+The examples revisit the fixed pilot material. They introduce no new clinical findings or independent readings. The original pilot results stand, human review remains pending and expansion is on hold.
 
 ## Revised six-question pilot · 25 December 2026 UTC
 
@@ -31,13 +39,13 @@ Five entries completed the original machine review, with 147 observations across
 
 These are research findings pending clinical review. The pilot offers no clinical recommendations. The [IDSA Immunomodulators Infection Risk Dashboard](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) remains the expert authority for covered agent–infection questions.
 
-## Original working plan · 24 December 2026 UTC
+## Working plan and original materials
 
 **[Read the working plan](research/PLAN.md)** · [Eight-page plan and fillable review sheets](output/pdf/IKHIS-plan.pdf) · [Start from an event or a measurement](research/FIRST_REVIEW.md#starting-from-an-event-or-a-measurement)
 
 The proposed first collection covers neutrophil supply, intestinal inflammation, skin barrier function, immune recall, antibody function and early inflammatory responses. It includes clinical definition checks for fungal, parasitic and mycobacterial disease. Respiratory studies are one part of that range.
 
-**Manual review.** The original plan PDF contains two examples on pages 4 and 5 and reading sheets on pages 7 and 8. The [review protocol](research/PROTOCOL.md#what-to-record) specifies what belongs in the full evidence record.
+**Manual review.** The original plan PDF contains two examples on pages 4 and 5 and reading sheets on pages 7 and 8. Use the [current protocol](research/PROTOCOL.md#what-to-record) and [claim review sheet](research/triangulation/REVIEW.md) for new readings.
 
 | Document | Use it to |
 |---|---|

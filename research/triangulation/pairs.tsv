@@ -1,0 +1,4 @@
+claim	left	right	fit	data	methods	bias	pattern	reason
+T02	P02-P1	P02-P3	different	na	na	na	na	A serious adverse-event code is narrower than incident clinical disease, follow-up differs and the class comparison changes to a single drug. The rare event tally cannot resolve the wide cohort interval.
+T04	P04-H6	P04-H7	different	na	na	na	na	Both analyses use serial measurements, but the assays, vaccines and selected populations differ. An imprecise titre estimate does not contradict an index association. Both could also reflect selection into monitoring.
+T05	P05-P9	P05-P7	different	na	na	na	na	Similar directions cannot align a paired dose contrast in one condition with replacement versus placebo in another. Episode totals and paired means have different denominators.
