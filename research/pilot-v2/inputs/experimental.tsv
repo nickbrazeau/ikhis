@@ -1,0 +1,5 @@
+id	record	level	test	natural	condition	shared	judgment
+P01c	P01-H6	dedicated	Ex vivo migration relative to reference samples	yes	partial	no	Comparable disease setting under the broad rule. The clinical trial is broader, the control differs and the measure is function rather than count.
+P04c	P04-H7	nested	Proliferation index measured relative to a control within each assay	yes	yes	yes	The clinical model uses this controlled response in both vaccine arms. A pre-event index need not be a change from the participant’s own baseline. Retain vaccine as the trial exposure.
+P06a	P06-H2	dedicated	Baseline mixed-cell response and symptoms after assigned exposure	no	yes	yes	The follow-up symptoms are an experimental outcome and the measured group is selected.
+P06b	P06-H2	dedicated	Same response beside routine surveillance	yes	no	no	Recipients and healthy volunteers differ. The registry does not measure the volunteer assay.

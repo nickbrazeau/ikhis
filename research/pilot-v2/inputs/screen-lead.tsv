@@ -1,0 +1,30 @@
+entry	pmid	decision	overlap	rationale
+P01	34580954	exclude	unknown	Dental pulp cells from one patient address a different tissue and cell function from circulating neutrophil supply or migration.
+P01	26710799	exclude	possible	The French registry report studies lymphocyte migration in GATA2 deficiency, a different cell type and clinical setting.
+P01	26732055	exclude	review	Oncology overview with no eligible primary comparison.
+P01	27943080	exclude	review	Review of a congenital subtype without an original comparison.
+P01	33259599	core	unknown	One treated child with congenital neutropenia had a blood count response and reduced cell migration. Prior infection history supplies no forward comparison.
+P01	15781337	exclude	unknown	The study uses a cell model of a distinct syndrome. No corresponding clinical cohort contrast.
+P01	30819232	exclude	unknown	The outcomes concern neurologic findings in another clinical population.
+P01	26195545	exclude	unknown	A neonatal lupus case describes diagnosis and recurrence, without a relevant functional comparison.
+P01	41141324	exclude	review	Overview of several disorders rather than an original response comparison.
+P01	1370419	core	possible	Treated congenital cases have a migration result. The report extends earlier work, so do not assume an independent group.
+P02	30131801	core	possible	The direct laboratory comparison in ulcerative colitis includes a null result. The separate adhesion experiment used healthy donors.
+P02	38352118	exclude	unknown	The laboratory donors were healthy. The clinical tissue datasets do not turn that experiment into a patient response contrast.
+P02	32293299	core	possible	Patient samples support an imposed adhesion response comparison. The paired clinical outcome is treatment response.
+P02	28221249	exclude	unknown	The functional comparison concerns Crohn’s disease and a different model system.
+P02	38564601	related	unknown	Baseline biopsy labeling and subsequent treatment response. Label binding alone is not an experimentally induced change in function.
+P02	35224015	exclude	review	Cancer prevention review outside the clinical endpoint.
+P02	36378498	related	unknown	Biopsy binding and response across inflammatory bowel disease treatments. No natural infection endpoint.
+P03	41611123	related	P03-H7	PELISTAD already contributes the pediatric treatment contrast. A measurement after physical stress is discussed but is grouped by therapy visit.
+P03	39855345	related	P03-H10	BALISTAD matches the existing study name and treatment question. No indexed abstract. The primary registry outcome is retained once.
+P03	40886838	exclude	comment	Correspondence on BALISTAD, no new patient series identified.
+P04	34190658	exclude	review	An overview reuses vaccine trial evidence.
+P04	13680325	related	unknown	A single series reports vaccination, proliferation and one zoster event, without a comparison linking the two outcomes.
+P04	32665955	related	P04-H6	The V212-001 time-varying correlate analysis is already in the fixed set.
+P04	34406911	related	P04-H2	The ZOE-HSCT immunogenicity report is already represented. A cellular readout after vaccination remains a vaccine contrast.
+P04	17850592	related	unknown	An antigen-specific assay tracks immune recovery over time. The abstract does not give a stimulus versus control effect or clinical zoster comparison.
+P04	12180110	related	unknown	Serial responses in breast cancer transplant recipients. Different underlying population and no event linkage in the abstract.
+P04	12097537	related	P04-H7	The Hata trial already contributes the measured correlate and clinical result. The randomized exposure is vaccination.
+P05	2423668	related	unknown	The childhood series reports in vitro antibody production and infections. No controlled stimulation contrast, time order or joint estimate available in the abstract.
+P06	26555352	related	unknown	Baseline serum markers predict serologic vaccine response in transplant recipients. Both the assay and event differ from the volunteer and clinical question.

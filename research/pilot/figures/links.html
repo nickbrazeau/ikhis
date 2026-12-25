@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IKHIS pilot: links between host measurements and clinical events</title>
+<style>
+  /* Opened on its own (no theme variables from a host app), the page supplies them. */
+  html.standalone {
+    --background: #fcfcfc; --foreground: #27272a; --muted-foreground: #585862; --chart-1: #1b4ed8;
+    --popover: #ffffff; --popover-foreground: #27272a; --primary-foreground: #ffffff; --ring: #1b4ed8;
+    background: var(--background);
+  }
+  @media (prefers-color-scheme: dark) {
+    html.standalone {
+      --background: #0a0a0a; --foreground: #f5f5f5; --muted-foreground: #b3b3be; --chart-1: #346bf1;
+      --popover: #111111; --popover-foreground: #f5f5f5; --ring: #346bf1;
+    }
+  }
+  html.standalone body { max-width: 760px; margin: 28px auto; padding: 0 16px; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  h1.title { font-size: 18px; line-height: 1.3; font-weight: 600; margin: 0 0 6px; }
+  /* Chrome and ink come from the viewer's theme variables. The tile ramp is one hue
+     (the theme's first chart colour) stepped against the theme background, so the
+     more certain tile stands further from the surface in light and in dark mode. */
+  .viz {
+    --ink: var(--foreground);
+    --ink-2: color-mix(in oklab, var(--muted-foreground) 78%, var(--foreground));
+    --line: color-mix(in oklab, var(--foreground) 12%, var(--background));
+    --line-strong: color-mix(in oklab, var(--foreground) 28%, var(--background));
+    --low-mix: 24%;
+    --tile-low: color-mix(in oklab, var(--chart-1) var(--low-mix), var(--background));
+    --tile-low-ink: var(--foreground);
+    --tile-mod: color-mix(in oklab, var(--chart-1) 48%, var(--foreground));
+    --tile-mod-ink: var(--background);
+    --tile-high: color-mix(in oklab, var(--chart-1) 62%, var(--foreground));
+    --tile-high-ink: var(--background);
+    --tile-none-ink: var(--foreground);
+    position: relative;
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  /* Keep low-certainty labels legible on dark surfaces. */
+  @media (prefers-color-scheme: dark) { .viz { --low-mix: 36%; } }
+  .sub { color: var(--ink-2); margin: 0; font-size: 13px; }
+  .filters { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 0; }
+  .filters label, .filters output { color: var(--ink-2); font-size: 12px; }
+  .filters button { margin-left: auto; }
+  .filters select { background: var(--background); }
+  button.toggle, select.toggle {
+    font: inherit; font-size: 12px; color: var(--ink);
+    background: transparent; border: 1px solid var(--line-strong); border-radius: 6px;
+    padding: 4px 10px; cursor: pointer; white-space: nowrap;
+  }
+  .toggle:focus-visible, .tile:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0 4px; font-size: 12px; color: var(--ink-2); }
+  .legend span.key { display: inline-flex; align-items: center; gap: 6px; }
+  .swatch { box-sizing: border-box; width: 14px; height: 14px; border-radius: 3px; display: inline-block; forced-color-adjust: none; }
+  .scroll { overflow-x: auto; }
+  .matrix { display: grid; grid-template-columns: minmax(150px, 1.3fr) repeat(4, minmax(122px, 1fr)); column-gap: 12px; margin-top: 6px; min-width: 690px; }
+  .matrix > div { padding: 9px 0; border-top: 1px solid var(--line); min-width: 0; }
+  .matrix > div.colhead { border-top: 0; padding: 4px 0 7px; font-size: 12px; color: var(--ink-2); }
+  .colhead b { color: var(--ink); font-weight: 600; }
+  .colhead .n { font-variant-numeric: tabular-nums; }
+  .rowhead .id { font-weight: 600; }
+  .rowhead .t { display: block; color: var(--ink-2); font-size: 12px; }
+  .cell { display: flex; flex-wrap: wrap; gap: 2px; align-content: flex-start; }
+  .tile {
+    box-sizing: border-box; width: 38px; height: 24px; border-radius: 4px; border: 0;
+    display: inline-flex; align-items: center; justify-content: center;
+    font: inherit; font-size: 11.5px; font-weight: 600; letter-spacing: 0.01em; cursor: default; padding: 0;
+    forced-color-adjust: none;
+  }
+  .tile.low, .swatch.low { background: var(--tile-low); color: var(--tile-low-ink); }
+  .tile.moderate, .swatch.moderate { background: var(--tile-mod); color: var(--tile-mod-ink); font-weight: 800; }
+  .tile.high, .swatch.high { background: var(--tile-high); color: var(--tile-high-ink); }
+  /* A link nobody analysed is a hollow tile: the difference from a filled tile does not rest on colour. */
+  .tile.none, .swatch.none { background: transparent; color: var(--tile-none-ink); border: 1.5px dashed var(--ink-2); }
+  .tile:hover, .tile:focus { box-shadow: 0 0 0 2px var(--background), 0 0 0 3.5px var(--ink); }
+  .empty { color: var(--ink-2); font-size: 12px; line-height: 24px; }
+  .kinds { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--ink-2); font-size: 12px; }
+  .kinds b { color: var(--ink); font-weight: 600; }
+  .note { margin: 6px 0 0; color: var(--ink-2); font-size: 12px; }
+  .tip {
+    position: absolute; z-index: 5; max-width: 330px; pointer-events: none;
+    background: var(--popover); color: var(--popover-foreground);
+    border: 1px solid var(--line-strong); border-radius: 6px; padding: 8px 10px; font-size: 12px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.16); display: none;
+  }
+  .tip .v { font-weight: 600; display: block; margin-bottom: 3px; }
+  .tip .review { display: block; border-top: 1px solid var(--line); padding-top: 5px; margin-top: 6px; }
+  .tip .s { color: var(--ink-2); display: block; margin-top: 3px; }
+  .tip { box-sizing: border-box; max-width: min(340px, 100%); overflow-wrap: anywhere; }
+  @media (max-width: 725px) {
+    .matrix { min-width: 0; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 6px; }
+    .matrix > .rowhead { grid-column: 1 / -1; display: flex; gap: 8px; align-items: baseline; padding-bottom: 4px; }
+    .matrix > .cell { border-top: 0; padding-top: 4px; }
+    .matrix > .colhead:first-child { display: none; }
+    .matrix > .colhead { font-size: 11px; overflow-wrap: anywhere; }
+    .colhead .n { display: block; }
+    .tile { width: calc(50% - 2px); max-width: 42px; min-height: 28px; }
+    .filters output { order: 1; flex-basis: 100%; }
+  }
+  table.view { border-collapse: collapse; width: 100%; min-width: 620px; margin-top: 10px; font-size: 13px; }
+  table.view th, table.view td { border-top: 1px solid var(--line); padding: 6px 8px; text-align: right; font-variant-numeric: tabular-nums; }
+  table.view th:first-child, table.view td:first-child { text-align: left; }
+  table.view thead th { border-top: 0; color: var(--ink-2); font-weight: 600; }
+  table.view tfoot td { font-weight: 600; border-top: 1px solid var(--line-strong); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="viz" id="fig">
+  <h1 class="title" id="title" aria-live="polite">Machine review found support for 11 of 39 proposed links</h1>
+  <p class="sub">5 reviewed entries. Each tile links a host measurement to a clinical event. Select a tile for sources and review questions.</p>
+  <div class="filters">
+    <label for="scope">Citations</label>
+    <select id="scope" class="toggle"><option value="">All links</option></select>
+    <output for="scope" id="counts" aria-live="polite"></output>
+    <button class="toggle" id="toggle" type="button" aria-pressed="false">Show as table</button>
+  </div>
+  <div id="chart">
+    <div class="legend" id="legend"></div>
+    <div class="scroll"><div class="matrix" id="matrix" role="group" aria-label="Links by entry and finding"></div></div>
+    <p class="kinds"><b>L1</b> separate populations · <b>L2</b> one study family, group level · <b>L3</b> same people, measurement before the event · <b>L4m</b> mediation or correlate model · <b>L4r</b> an intervention that restores or removes the function</p>
+  </div>
+  <div id="tableview" class="scroll" hidden></div>
+  <p class="note"><span id="missing"></span> Citations refer to the records listed for a link. They do not establish shared participants or causation. Ratings await human review. P06 was assessed separately.</p>
+  <div class="tip" id="tip" role="status"></div>
+</div>
+<script>
+(function () {
+  var DATA = {"entries": [{"id": "P01", "title": "Maintaining neutrophil supply"}, {"id": "P02", "title": "Regulating intestinal inflammation"}, {"id": "P03", "title": "Maintaining the skin barrier"}, {"id": "P04", "title": "Recalling an antigen after transplantation"}, {"id": "P05", "title": "Maintaining antibody function"}], "columns": [{"key": "supports", "label": "Supports"}, {"key": "inconclusive", "label": "Inconclusive"}, {"key": "against", "label": "Against"}, {"key": "never", "label": "No result"}], "kindOrder": ["L4r", "L4m", "L3", "L2", "L1"], "groups": ["Both arms", "HOST only", "PATHOGEN only", "Neither arm"], "links": [{"entry": "P01", "link": "1", "kind": "L4r", "finding": "supports", "column": "supports", "certainty": "low", "host": "Blood neutrophil count on filgrastim against observation", "event": "Infection-related events per month (5 treated vs 4 observed months)", "family": "DALE1993-SCN-RCT", "records": "P01-H2; P01-P1; P01-P2", "group": "Both arms", "review": ""}, {"entry": "P01", "link": "2", "kind": "L3", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Count response over months 6 to 18, combined with dose at month 6", "event": "Sepsis death", "family": "SCNIR", "records": "P01-P6", "group": "PATHOGEN only", "review": "Did the blood measurement come before the risk period? Could requiring treatment through month 18 exclude early deaths?"}, {"entry": "P01", "link": "3", "kind": "L4r", "finding": "against", "column": "against", "certainty": "low", "host": "Blood neutrophil count on filgrastim against observation", "event": "Upper respiratory tract infection; urinary tract infection", "family": "DALE1993-SCN-RCT", "records": "P01-H2; P01-P3", "group": "Both arms", "review": "Do adverse-event listings without counts or a clear comparison justify evidence against the proposed link?"}, {"entry": "P01", "link": "4", "kind": "L4r", "finding": "supports", "column": "supports", "certainty": "low", "host": "Count on long-term G-CSF (group medians, not analysed per person)", "event": "Severe infection in cyclic neutropenia; septic death", "family": "SCNIR; FRENCH-SCN-REGISTRY", "records": "P01-P5; P01-P8; P01-H5", "group": "Both arms", "review": ""}, {"entry": "P01", "link": "5", "kind": "L3", "finding": "supports", "column": "supports", "certainty": "low", "host": "ANC below 0.2 × 10^9/L at diagnosis", "event": "Severe bacterial infection in adults; infection in ELANE-related neutropenia", "family": "FRENCH-SCN-REGISTRY", "records": "P01-P10; P01-P4", "group": "PATHOGEN only", "review": "How was the reported odds ratio coded? The authors’ interpretation cannot be checked from the printed estimate alone."}, {"entry": "P01", "link": "6", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Normal ANC", "event": "Periodontal disease", "family": "SWEDEN-SCN", "records": "P01-P11; P01-P9", "group": "PATHOGEN only", "review": "Does the cited family actually show an intervention effect on periodontal disease?"}, {"entry": "P01", "link": "7", "kind": "L3", "finding": "not reported", "column": "never", "certainty": "low", "host": "Count achieved by each trial participant", "event": "Fever and infection-related events", "family": "DALE1993-SCN-RCT", "records": "", "group": "Neither arm", "review": "Was a person-level analysis published? The primary tables report group results and a later account describes an association."}, {"entry": "P01", "link": "8", "kind": "L4m", "finding": "not tested", "column": "never", "certainty": "low", "host": "Count as mediator of the treatment effect", "event": "Any infection outcome", "family": "None", "records": "", "group": "Neither arm", "review": ""}, {"entry": "P02", "link": "1", "kind": "L3", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Mayo activity category before vedolizumab", "event": "Later positive C. difficile test, mostly without symptoms", "family": "Li 2025 four-hospital vedolizumab cohort", "records": "P02-P10", "group": "PATHOGEN only", "review": "Do exclusions after treatment began compromise the population at risk? The adjusted comparison includes more than one diagnosis."}, {"entry": "P02", "link": "2", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Histologic remission and endoscopic improvement at week 52, by arm", "event": "Serious C. difficile adverse events", "family": "VARSITY", "records": "P02-H2; P02-H3; P02-P3", "group": "Both arms", "review": ""}, {"entry": "P02", "link": "3", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Histologic remission and endoscopic improvement at week 52, by arm", "event": "Infection of any kind", "family": "VARSITY", "records": "P02-H2; P02-H3; P02-P4; P02-P3", "group": "Both arms", "review": ""}, {"entry": "P02", "link": "4", "kind": "L1", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Histologic remission by arm in VARSITY", "event": "C. difficile infection in cohorts comparing vedolizumab with anti-TNF therapy", "family": "VARSITY; Huang J 2026 cohort; Dalal 2023 Boston cohort; Xu and Xie 2026 Shengjing cohort; Karlqvist 2024 Swedish registers", "records": "P02-H2; P02-P1; P02-P5; P02-P8; P02-P9", "group": "Both arms", "review": ""}, {"entry": "P02", "link": "5", "kind": "L3", "finding": "against", "column": "against", "certainty": "low", "host": "Baseline Mayo score", "event": "Later serious infection of any kind", "family": "GEMINI programme", "records": "P02-P12", "group": "PATHOGEN only", "review": "Does an interval spanning no association justify the “against” rating? Check the score unit and range."}, {"entry": "P02", "link": "6", "kind": "L1", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Response to an oral vaccine; naive B cells in mucosa", "event": "Clostridial infections vs placebo; gastrointestinal serious infection vs anti-TNF", "family": "NCT01981616 healthy-volunteer vaccine trial; Canales-Herrerias 2024 Mount Sinai cohorts; GEMINI programme; Singh S 2022 OptumLabs cohort", "records": "P02-H4; P02-H7; P02-P7; P02-P6", "group": "Both arms", "review": ""}, {"entry": "P02", "link": "7", "kind": "L3", "finding": "not reported", "column": "never", "certainty": "low", "host": "Histology at week 14, or faecal calprotectin after induction, per participant", "event": "Later C. difficile infection or positive test", "family": "VARSITY; GEMINI programme", "records": "P02-H1; P02-P3; P02-P7", "group": "Both arms", "review": ""}, {"entry": "P02", "link": "8", "kind": "L4r", "finding": "not tested", "column": "never", "certainty": "low", "host": "Intestinal inflammation, changed on its own", "event": "C. difficile infection", "family": "None", "records": "", "group": "Neither arm", "review": ""}, {"entry": "P03", "link": "1", "kind": "L1", "finding": "supports", "column": "supports", "certainty": "low", "host": "Basal TEWL, lesional skin, difference from placebo", "event": "Adjudicated non-herpetic skin infection", "family": "ADRN-09; Adult seven-trial pool; Paediatric two-trial pool", "records": "P03-H1; P03-P3; P03-P7", "group": "Both arms", "review": "How much support should a nominal water-loss finding give a clinical result from other trials?"}, {"entry": "P03", "link": "2", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Basal TEWL, lesional skin", "event": "Furuncle, adverse-event listing, same trial", "family": "ADRN-09", "records": "P03-P8; P03-H1", "group": "Both arms", "review": ""}, {"entry": "P03", "link": "3", "kind": "L3", "finding": "not reported", "column": "never", "certainty": "low", "host": "Early change in lesional TEWL", "event": "Later skin infection in the same people", "family": "ADRN-09", "records": "P03-H1; P03-P8", "group": "Both arms", "review": ""}, {"entry": "P03", "link": "4", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Barrier gene expression in lesional biopsies (proxy)", "event": "Infected dermatitis and folliculitis, adverse-event listing, same trial", "family": "AD-1307 EXPLORE", "records": "P03-H5; P03-P18", "group": "Both arms", "review": ""}, {"entry": "P03", "link": "5", "kind": "L1", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Basal TEWL and tape-strip TEWL, non-lesional skin", "event": "Adjudicated non-herpetic skin infection", "family": "ADRN-09; Adult seven-trial pool", "records": "P03-H2; P03-H3; P03-P3", "group": "Both arms", "review": ""}, {"entry": "P03", "link": "6", "kind": "L1", "finding": "against", "column": "against", "certainty": "low", "host": "Fall in non-lesional TEWL, abrocitinib vs dupilumab", "event": "Skin infection, JAK inhibitors vs dupilumab", "family": "Chang 2025 trial; BioDay registry", "records": "P03-H9; P03-P11", "group": "Both arms", "review": "Are the clinical definitions comparable? One estimate is unadjusted and includes herpes infections."}, {"entry": "P03", "link": "7", "kind": "L4m", "finding": "not tested", "column": "never", "certainty": "low", "host": "TEWL as mediator of the drug effect", "event": "Skin infection", "family": "None", "records": "", "group": "Neither arm", "review": ""}, {"entry": "P04", "link": "1", "kind": "L2", "finding": "supports", "column": "supports", "certainty": "moderate", "host": "gE-specific CD4[2+] T-cell response and anti-gE concentration, 1 month after dose 2", "event": "First confirmed zoster", "family": "ZOE-HSCT", "records": "P04-H2; P04-H1; P04-P1", "group": "Both arms", "review": ""}, {"entry": "P04", "link": "2", "kind": "L4m", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "VZV antibody titre by gpELISA, log scale, time-varying", "event": "Confirmed zoster", "family": "V212-001", "records": "P04-H6", "group": "HOST only", "review": ""}, {"entry": "P04", "link": "3", "kind": "L4m", "finding": "not reported", "column": "never", "certainty": "low", "host": "Anti-gE concentration 1 month after dose 2, sampled in all participants", "event": "Later confirmed zoster", "family": "ZOE-HSCT", "records": "P04-H3", "group": "HOST only", "review": ""}, {"entry": "P04", "link": "4", "kind": "L2", "finding": "against", "column": "against", "certainty": "low", "host": "Humoral vaccine response (4-fold rise in anti-gE), by underlying disease", "event": "First confirmed zoster", "family": "ZOE-HSCT", "records": "P04-H4; P04-P7", "group": "Both arms", "review": ""}, {"entry": "P04", "link": "5", "kind": "L3", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Interferon-γ ELISPOT count about 28 days after the last dose", "event": "Later confirmed zoster", "family": "V212-001", "records": "P04-H6", "group": "HOST only", "review": "Did every qualifying zoster case occur after the blood test? Individual case dates are unclear."}, {"entry": "P04", "link": "6", "kind": "L2", "finding": "supports", "column": "supports", "certainty": "moderate", "host": "ELISPOT count and gpELISA titre, fold rise from before dose 1", "event": "Confirmed zoster", "family": "V212-001", "records": "P04-H5; P04-P9", "group": "Both arms", "review": ""}, {"entry": "P04", "link": "7", "kind": "L3", "finding": "supports", "column": "supports", "certainty": "low", "host": "CD4 proliferation to VZV, stimulation index", "event": "Zoster within 12 months", "family": "Hata 2002", "records": "P04-H7; P04-P10", "group": "Both arms", "review": "Did measurement precede the event? The abstract lacks the model details and precision needed to judge support."}, {"entry": "P04", "link": "8", "kind": "L1", "finding": "against", "column": "against", "certainty": "low", "host": "gE-specific CD4[2+] response rate, transplant recipients vs immunocompetent adults", "event": "Vaccine efficacy against zoster", "family": "ZOE-HSCT; ZOE-50", "records": "P04-H2; P04-C2; P04-P1; P04-C1", "group": "Both arms", "review": "Can a cross-trial contrast distinguish evidence against the link from differences in age and follow-up?"}, {"entry": "P05", "link": "1", "kind": "L4r", "finding": "supports", "column": "supports", "certainty": "moderate", "host": "Donor IgG supplied by assignment; serum IgG by arm not in the abstract", "event": "Bacterial infection episodes, CLL, one year", "family": "CLL-IVIG-1988; pooled analyses COCHRANE-2026-HAEM-IG and RAANANI-2009-META", "records": "P05-P7; P05-P14; P05-P15", "group": "PATHOGEN only", "review": ""}, {"entry": "P05", "link": "2", "kind": "L4r", "finding": "supports", "column": "supports", "certainty": "moderate", "host": "Donor IgG supplied by assignment; pre-treatment pneumococcal IgG response in 54 of 82", "event": "Serious infection; septicaemia or pneumonia, myeloma, one year", "family": "MYELOMA-IVIG-1994", "records": "P05-P13", "group": "PATHOGEN only", "review": ""}, {"entry": "P05", "link": "3", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "IgG dose and trough IgG", "event": "Number of infections, inborn deficiency", "family": "DUTCH-IVIG-DOSE; TORONTO-CVID-DOSE", "records": "P05-H1; P05-P9; P05-P12", "group": "Both arms", "review": "Should the two trials receive separate ratings? Only one reports a trough measurement and the other reports little detail."}, {"entry": "P05", "link": "4", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Serum IgG before and after a first replacement dose in routine care", "event": "Infection by diagnosis code; infection-related hospitalization, CLL", "family": "MGB-RPDR-CLL-NHL; VICTORIA-CLL-IGRT", "records": "P05-H6; P05-P11; P05-P8", "group": "Both arms", "review": ""}, {"entry": "P05", "link": "5", "kind": "L3", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Own pneumococcal vaccine response before treatment", "event": "Later acceptance for replacement; benefit from assigned immunoglobulin", "family": "NZHS; VIENNA-HYPOGAMMA; MYELOMA-IVIG-1994", "records": "P05-H5; P05-P5; P05-H8; P05-P13", "group": "Both arms", "review": "Which comparisons establish time order? One outcome is a treatment decision and another comparison lacks temporal ordering."}, {"entry": "P05", "link": "6", "kind": "L3", "finding": "supports", "column": "supports", "certainty": "low", "host": "Own IgA and IgG near diagnosis", "event": "First blood culture drawn before treatment, CLL; pneumonia, CVID", "family": "DANISH-CLL-REGISTRY; IPINET-PAD", "records": "P05-P6; P05-P2", "group": "PATHOGEN only", "review": "Does support extend to both antibodies? The reported Danish model retained IgA alone."}, {"entry": "P05", "link": "7", "kind": "L2", "finding": "inconclusive", "column": "inconclusive", "certainty": "low", "host": "Trough IgG on replacement", "event": "Pneumonia, inborn deficiency", "family": "ORANGE-2010-META; IPINET-PAD", "records": "P05-P10; P05-P2", "group": "PATHOGEN only", "review": "Does either family estimate both outcomes after the same perturbation? A between-study relation cannot establish this."}, {"entry": "P05", "link": "8", "kind": "L1", "finding": "supports", "column": "supports", "certainty": "low", "host": "Antibody response to a new-antigen vaccine, XLA", "event": "Infection history by type", "family": "ROME-NAPLES-PAD-MRNA-VACCINE; USIDNET-XLA; US-XLA-REGISTRY-2006", "records": "P05-H2; P05-P1; P05-P16", "group": "Both arms", "review": ""}]};
+  var PROBE = false;
+  // Supply fallback colours outside a host app.
+  if (false || !getComputedStyle(document.getElementById('fig')).getPropertyValue('--background').trim()) {
+    document.documentElement.classList.add('standalone');
+  }
+  var cols = DATA.columns, entries = DATA.entries;
+  var scope = document.getElementById('scope');
+  var tv = document.getElementById('tableview'), matrix = document.getElementById('matrix');
+  var tip = document.getElementById('tip'), fig = document.getElementById('fig');
+  var legend = document.getElementById('legend');
+  function hideTip() { tip.style.display = 'none'; }
+  var kindRank = {}; DATA.kindOrder.forEach(function (k, i) { kindRank[k] = i; });
+  var certRank = { high: 0, moderate: 1, low: 2 };
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text !== undefined) n.textContent = text;
+    return n;
+  }
+  DATA.groups.forEach(function (group) {
+    var num = DATA.links.filter(function (l) { return l.group === group; }).length;
+    if (num) scope.add(new Option(group + ' (' + num + ')', group));
+  });
+  function render() {
+    hideTip();
+    [tv, legend, matrix].forEach(function (node) { node.replaceChildren(); });
+    var links = DATA.links.filter(function (l) { return !scope.value || l.group === scope.value; });
+    function count(pred) { return links.filter(pred).length; }
+    var total = links.length;
+    var supported = count(function (l) { return l.column === 'supports'; });
+    var both = count(function (l) { return l.group === 'Both arms' && l.column === 'supports'; });
+    document.getElementById('title').textContent = scope.value ?
+      scope.value + ' · ' + supported + ' of ' + total + ' links rated as supported' : 'Machine review found support for 11 of 39 proposed links';
+    document.getElementById('counts').textContent = scope.value ?
+      'Showing ' + total + ' of ' + DATA.links.length + ' links' :
+      both + ' of ' + supported + ' supported links cite both arms';
+    var nr = count(function (l) { return l.finding === 'not reported'; });
+    var nt = count(function (l) { return l.finding === 'not tested'; });
+    document.getElementById('missing').textContent = nr + nt ?
+      'No result includes ' + nr + ' marked “not reported” and ' + nt + ' marked “not tested”.' : '';
+
+    // Legend for the selected records.
+    var present = {}; links.forEach(function (l) { if (l.column !== 'never') present[l.certainty] = true; });
+    [['low', 'Low certainty'], ['moderate', 'Moderate certainty'], ['high', 'High certainty']].forEach(function (p) {
+      if (!present[p[0]]) return;
+      var k = el('span', 'key'); k.appendChild(el('span', 'swatch ' + p[0])); k.appendChild(el('span', null, p[1])); legend.appendChild(k);
+    });
+    if (nr + nt) {
+      var k = el('span', 'key'); k.appendChild(el('span', 'swatch none')); k.appendChild(el('span', null, 'Unreported or untested')); legend.appendChild(k);
+    }
+
+    // Matrix.
+    matrix.appendChild(el('div', 'colhead', ''));
+    cols.forEach(function (c) {
+      var h = el('div', 'colhead');
+      h.appendChild(el('b', null, c.label));
+      h.appendChild(el('span', 'n', ' · ' + count(function (l) { return l.column === c.key; })));
+      matrix.appendChild(h);
+    });
+    function showTip(target, l) {
+      tip.textContent = '';
+      tip.appendChild(el('span', 'v', l.entry + ' link ' + l.link + ' · ' + l.kind + ' · ' + l.finding +
+        (l.column === 'never' ? '' : ' · ' + l.certainty + ' certainty')));
+      tip.appendChild(el('span', null, l.host + ' → ' + l.event));
+      tip.appendChild(el('span', 's', l.family === 'None' ? 'No study identified' : l.family));
+      tip.appendChild(el('span', 's', l.group + ' · ' + (l.records || 'No observation cited')));
+      if (l.review) tip.appendChild(el('span', 'review', l.review));
+      tip.style.display = 'block';
+      var fr = fig.getBoundingClientRect(), tr = target.getBoundingClientRect();
+      var left = tr.left - fr.left, top = tr.bottom - fr.top + 6;
+      var maxLeft = fr.width - tip.offsetWidth - 4;
+      if (left > maxLeft) left = Math.max(0, maxLeft);
+      if (left < 0) left = 0;
+      if (top + tip.offsetHeight > fr.height - 2) top = tr.top - fr.top - tip.offsetHeight - 6;
+      if (top < 0) top = 0;
+      tip.style.left = left + 'px'; tip.style.top = top + 'px';
+    }
+    entries.forEach(function (e) {
+      var rh = el('div', 'rowhead');
+      rh.appendChild(el('span', 'id', e.id));
+      rh.appendChild(el('span', 't', e.title));
+      matrix.appendChild(rh);
+      cols.forEach(function (c) {
+        var cell = el('div', 'cell');
+        var here = links.filter(function (l) { return l.entry === e.id && l.column === c.key; });
+        here.sort(function (a, b) {
+          return (kindRank[a.kind] - kindRank[b.kind]) || (certRank[a.certainty] - certRank[b.certainty]) || (Number(a.link) - Number(b.link));
+        });
+        if (!here.length) cell.appendChild(el('span', 'empty', 'none'));
+        here.forEach(function (l) {
+          var t = el('button', 'tile ' + (c.key === 'never' ? 'none' : l.certainty), l.kind);
+          t.type = 'button';
+          t.setAttribute('aria-label', e.id + ' link ' + l.link + ', ' + l.kind + ', ' + l.finding +
+            (c.key === 'never' ? '' : ', ' + l.certainty + ' certainty') + ', ' + l.host + ' to ' + l.event + ', ' + l.group + ', ' + l.family + ', ' + (l.records || 'no citations') + '. ' + l.review);
+          t.addEventListener('pointerenter', function () { showTip(t, l); });
+          t.addEventListener('click', function () { t.focus(); showTip(t, l); });
+          t.addEventListener('keydown', function (e) { if (e.key === 'Escape') hideTip(); });
+          t.addEventListener('pointerleave', hideTip);
+          t.addEventListener('focus', function () { showTip(t, l); });
+          t.addEventListener('blur', hideTip);
+          cell.appendChild(t);
+        });
+        matrix.appendChild(cell);
+      });
+    });
+
+    // Table view: the same counts as plain numbers.
+    var table = el('table', 'view'), thead = el('thead'), tbody = el('tbody'), tfoot = el('tfoot');
+    var hr = el('tr'); hr.appendChild(el('th', null, 'Entry'));
+    cols.forEach(function (c) { hr.appendChild(el('th', null, c.label)); });
+    hr.appendChild(el('th', null, 'Links')); hr.appendChild(el('th', null, 'Highest kind supported'));
+    thead.appendChild(hr);
+    entries.forEach(function (e) {
+      var tr = el('tr'); tr.appendChild(el('td', null, e.id + ' · ' + e.title));
+      cols.forEach(function (c) { tr.appendChild(el('td', null, String(count(function (l) { return l.entry === e.id && l.column === c.key; })))); });
+      tr.appendChild(el('td', null, String(count(function (l) { return l.entry === e.id; }))));
+      var sup = links.filter(function (l) { return l.entry === e.id && l.column === 'supports'; });
+      sup.sort(function (a, b) { return (kindRank[a.kind] - kindRank[b.kind]) || (certRank[a.certainty] - certRank[b.certainty]); });
+      tr.appendChild(el('td', null, sup.length ? sup[0].kind + ', ' + sup[0].certainty : 'none'));
+      tbody.appendChild(tr);
+    });
+    var fr = el('tr'); fr.appendChild(el('td', null, 'All'));
+    cols.forEach(function (c) { fr.appendChild(el('td', null, String(count(function (l) { return l.column === c.key; })))); });
+    fr.appendChild(el('td', null, String(total))); fr.appendChild(el('td', null, ''));
+    tfoot.appendChild(fr);
+    table.appendChild(thead); table.appendChild(tbody); table.appendChild(tfoot); tv.appendChild(table);
+
+  }
+  scope.addEventListener('change', render);
+  render();
+  var toggle = document.getElementById('toggle'), chart = document.getElementById('chart');
+  toggle.addEventListener('click', function () {
+    var showTable = tv.hidden;
+    tv.hidden = !showTable; chart.hidden = showTable;
+    toggle.textContent = showTable ? 'Show as chart' : 'Show as table';
+    toggle.setAttribute('aria-pressed', String(showTable));
+    hideTip();
+  });
+
+  if (PROBE) {
+    // Report the colours the theme resolves to, as hex, so the ramp can be validated.
+    var cv = document.createElement('canvas'); cv.width = cv.height = 1;
+    var ctx = cv.getContext('2d', { willReadFrequently: true });
+    function hex(cssColor) {
+      ctx.clearRect(0, 0, 1, 1); ctx.fillStyle = '#000'; ctx.fillStyle = cssColor; ctx.fillRect(0, 0, 1, 1);
+      var d = ctx.getImageData(0, 0, 1, 1).data;
+      return '#' + [d[0], d[1], d[2]].map(function (v) { return ('0' + v.toString(16)).slice(-2); }).join('');
+    }
+    var out = {};
+    ['low', 'moderate', 'high', 'none'].forEach(function (k) {
+      var s = el('span', 'tile ' + k, 'x'); fig.appendChild(s);
+      var g = getComputedStyle(s);
+      out[k] = (k === 'none' ? 'outline ' + hex(g.borderTopColor) : hex(g.backgroundColor)) + ' ink ' + hex(g.color);
+      fig.removeChild(s);
+    });
+    var g2 = getComputedStyle(fig);
+    out.ink = hex(g2.color);
+    var b = el('span'); b.style.color = 'var(--background)'; fig.appendChild(b); out.background = hex(getComputedStyle(b).color); fig.removeChild(b);
+    var m = el('span'); m.style.color = 'var(--ink-2)'; fig.appendChild(m); out.ink2 = hex(getComputedStyle(m).color); fig.removeChild(m);
+    var ln = el('span'); ln.style.color = 'var(--line)'; fig.appendChild(ln); out.line = hex(getComputedStyle(ln).color); fig.removeChild(ln);
+    console.log('PROBE ' + JSON.stringify(out));
+  }
+})();
+</script>
+</body>
+</html>

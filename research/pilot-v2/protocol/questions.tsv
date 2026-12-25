@@ -1,0 +1,19 @@
+id	measurement	event	population	sources
+P01a	Median blood neutrophil count	Monthly infection-related events	Initial randomized filgrastim comparison	PMC4120868 Tables 2 and 4, PMID8490166
+P01b	Blood count response and dose subgroup	Sepsis death	Congenital neutropenia registry	PMC2906693
+P01c	Ex vivo migration relative to controls	Monthly infection-related events	Severe chronic neutropenia	PMID1704852, PMC4120868
+P02a	Week 52 Geboes histologic remission	Clinical C. difficile infection in the Huang cohort	Ulcerative colitis	PMID34144047, PMID42897030
+P02b	Week 52 Geboes histologic remission	Serious adverse event coded Clostridium difficile infection	VARSITY	PMID34144047, NCT02497469
+P02c	Baseline clinical activity score	Serious infection of any type	GEMINI ulcerative colitis	PMC5531223
+P03a	Day 42 lesional basal water loss	Adjudicated non-herpetic skin infection in adult trial pool	Atopic dermatitis	NCT03389893, PMC10716365, PMC6533236 Table 1
+P03b	Day 42 lesional basal water loss	Furuncle adverse event	ADRN-09	NCT03389893
+P03c	Early lesional water loss as individual predictor	Subsequent clinical skin infection in those individuals	ADRN-09	NCT03389893, PMC10716365
+P04a	Month 2 anti-gE concentration	First confirmed zoster in primary efficacy population	ZOE-HSCT	NCT01610414, PMC8828160, PMC6618796, JAMA 2737683
+P04b	Time-varying gpELISA titre	Confirmed zoster	V212-001	PMC7336559
+P04c	CD4 proliferation stimulation index	Zoster in monitored participants	Hata transplantation trial	PMID12097537
+P05a	Trough serum IgG	Infections per patient by period	Dutch randomized crossover	PMID11487483
+P05b	Measured post-assignment serum IgG by randomized arm	Bacterial infection episodes	1988 CLL replacement trial	PMID2901668
+P05c	Low baseline IgA	First blood culture before treatment	Danish CLL registry	URL_229a50abc046
+P06a	Baseline cell response	Symptom classification among infected volunteers	Controlled influenza study	PMC13375583 Fig 6
+P06b	Baseline cell response in volunteers	Registry-detected influenza in Finnish kidney recipients	Influenza reports	PMC13375583, PMID33252189
+P06c	Blood severity score at presentation	Clinical outcomes in hospitalized influenza patients	Severity score datasets and hospital comparison	PMC13109016, PMID21577178

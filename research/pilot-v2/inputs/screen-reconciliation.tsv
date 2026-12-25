@@ -1,0 +1,12 @@
+pmid	status	reason
+34580954	exclude	Dental pulp cells do not address the specified neutrophil function.
+26710799	exclude	A different deficiency and lymphocyte response fall outside the question.
+38352118	exclude	The imposed response is confined to healthy donors in this comparison.
+41611123	boundary	The primary article includes a physical stress comparison beyond sampling. Retain this nested descriptive result separately from its drug contrast.
+39855345	boundary	A stressed-skin comparison against healthy skin was reported. The published contrast compares groups. The available registry result compares treatment visits.
+40886838	unresolved	The reply lacks an indexed abstract. Independent patient data cannot be verified from its title. No new result is credited.
+17850592	boundary	Post-transplant cellular recovery includes antigen-specific responses. The abstract does not describe a matched control response within each assay.
+12180110	boundary	The report includes antigen-specific responses over time in a different underlying disease. No within-assay control contrast was verified from the abstract.
+12097537	linked	The pre-event score is itself a controlled functional response within a vaccine study. Retain the existing result with both attributes. Its classification as a nested experiment matters in sensitivity analysis.
+2423668	unresolved	The abstract describes in vitro antibody production. Eligibility remains unclear because the specific controlled comparison is missing.
+32665955	linked	Both screens used related for the vaccine contrast. The alternative eligibility route admits the existing individual titre analysis even without a core assay comparison.

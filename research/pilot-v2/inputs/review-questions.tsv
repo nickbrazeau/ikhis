@@ -1,0 +1,19 @@
+id	question	additional_sources
+P01a	What counted as an event in each randomized group, how long was each group observed, and what could be attributed to the measured count itself?	-
+P01b	When did each response subgroup enter follow-up in the update, and which deaths before classification could it include?	https://pmc.ncbi.nlm.nih.gov/articles/PMC1895804/
+P01c	Do the migration and clinical comparisons involve the same people, comparable diagnoses and equivalent controls? Check the congenital subgroups.	-
+P02a	Who contributed the biopsy and infection outcomes, which treatments were compared, and how did the clinical cohort distinguish infection from a positive test?	https://pubmed.ncbi.nlm.nih.gov/34144047/ https://pubmed.ncbi.nlm.nih.gov/42897030/
+P02b	Could the two serious-event terms refer to the same person? Can their occurrence be placed relative to that person’s biopsy?	-
+P02c	Which version and increment of the clinical score does the model use? Who contributed to the serious-infection risk set?	-
+P03a	Which trials and observation times contributed to the adjudicated rates? Distinguish affected people, episodes and exposure time, then check the day-42 analysis population.	https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/
+P03b	Which participants contribute to the water-loss and safety results? Can the furuncle events be dated relative to crossover?	-
+P03c	Does either report test an early water-loss measurement against later clinical infection in the same individuals? Identify the relevant analysis and dates.	https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/
+P04a	How do month-specific sampling, eligibility and follow-up for first zoster differ? Which report, if any, tests an individual antibody association?	https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/ https://pmc.ncbi.nlm.nih.gov/articles/PMC6618796/
+P04b	Who could enter the time-varying titre model? What hypotheses do the main coefficient and treatment interaction test?	-
+P04c	Could later cases serve as controls at earlier times? Verify which measurements and events relative to transplantation contributed to the marker model.	https://pubmed.ncbi.nlm.nih.gov/12097537/
+P05a	Can the period means and paired effect be reproduced from eligible episodes and follow-up? Check trough visit, missing periods and carry-over.	https://pubmed.ncbi.nlm.nih.gov/11487483/
+P05b	Does the trial report a measured serum level by group after assignment? Which population and time window supplied the bacterial episode totals?	-
+P05c	When did complete cases enter the adjusted analysis, how were first cultures counted and which came first on a shared date?	-
+P06a	How many people were infected, symptomatic and measured? Resolve the figure caption against the results and identify which comparison the measured subset supports.	-
+P06b	Which calendar windows and denominators apply to detections, standardized incidence and admissions? Who, if anyone, also contributed a baseline cell response?	-
+P06c	In which illness, population and phase was the score evaluated? Does the hospital study measure that score or test its relation to a later outcome?	-

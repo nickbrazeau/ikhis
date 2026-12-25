@@ -1,0 +1,7 @@
+entry	query
+P01	("severe congenital neutropenia"[Title/Abstract] OR "severe chronic neutropenia"[Title/Abstract]) AND (migration[Title/Abstract] OR chemotaxis[Title/Abstract]) AND (patients[Title/Abstract] OR patient[Title/Abstract])
+P02	"ulcerative colitis"[Title/Abstract] AND vedolizumab[Title/Abstract] AND ("ex vivo"[Title/Abstract] OR "in vitro"[Title/Abstract]) AND (biopsies[Title/Abstract] OR mucosal[Title/Abstract])
+P03	"atopic dermatitis"[Title/Abstract] AND dupilumab[Title/Abstract] AND ("tape stripping"[Title/Abstract] OR "tape-stripping"[Title/Abstract]) AND ("water loss"[Title/Abstract] OR TEWL[Title/Abstract])
+P04	("autologous transplant"[Title/Abstract] OR "autologous stem cell transplantation"[Title/Abstract] OR "autologous hematopoietic"[Title/Abstract]) AND zoster[Title/Abstract] AND (correlate[Title/Abstract] OR proliferation[Title/Abstract] OR "cell-mediated immunity"[Title/Abstract])
+P05	("common variable immunodeficiency"[Title/Abstract] OR "common variable immunodeficiency disorders"[Title/Abstract]) AND ("in vitro"[Title/Abstract] OR "ex vivo"[Title/Abstract]) AND (pneumonia[Title/Abstract] OR "respiratory infections"[Title/Abstract]) AND (antibody[Title/Abstract] OR antibodies[Title/Abstract])
+P06	influenza[Title/Abstract] AND ("solid organ transplant"[Title/Abstract] OR "kidney transplant"[Title/Abstract]) AND ("pre-infection"[Title/Abstract] OR "preinfection"[Title/Abstract] OR "baseline"[Title/Abstract]) AND ("cellular response"[Title/Abstract] OR cytokines[Title/Abstract] OR "cellular immunity"[Title/Abstract])

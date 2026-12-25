@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IKHIS · Reading agreement</title>
+<style>
+body{color:var(--foreground,CanvasText);font-family:var(--font-sans,system-ui);margin:0;line-height:1.45;font-size:14px}
+*{box-sizing:border-box}
+h2{font-size:15px;line-height:1.4;font-weight:650;letter-spacing:-.012em;margin:0 0 10px}
+h2:nth-of-type(2){margin-top:22px}
+.muted{color:var(--muted-foreground,GrayText);font-size:12px;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:1.32fr 1fr 1fr 1fr;gap:4px;align-items:stretch}
+.grid>div{overflow-wrap:anywhere;display:flex;align-items:center;line-height:1.15;min-height:32px}
+.grid .fn{font-size:13px;font-weight:550;padding-right:4px}
+.grid .top{color:var(--muted-foreground,GrayText);justify-content:center;text-align:center;font-size:12px;min-height:21px}
+.grid .label{justify-content:center;text-align:center;border-radius:5px;min-width:0;font-size:12px;padding:5px 2px}
+.label{background:color-mix(in srgb,var(--foreground,CanvasText) 6%,transparent)}
+.label.group{background:color-mix(in srgb,var(--chart-1,SteelBlue) 15%,transparent)}
+.label.linked{background:color-mix(in srgb,var(--chart-2,Teal) 23%,transparent);font-weight:650}
+.label.separate{background:color-mix(in srgb,var(--chart-4,Goldenrod) 13%,transparent)}
+.label.within{background:color-mix(in srgb,var(--chart-3,SlateBlue) 14%,transparent)}
+.series{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(142px,1fr) 1.6fr 52px;align-items:center;gap:12px;font-size:13px}
+.bar{height:10px;background:color-mix(in srgb,var(--foreground,CanvasText) 8%,transparent);overflow:hidden;border-radius:3px}
+.bar>div{height:10px;background-color:var(--chart-1,SteelBlue);border-radius:3px}
+.num{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:480px){
+.grid{grid-template-columns:1.18fr repeat(3,1fr);gap:3px}
+.grid .fn{font-size:11.5px}.grid .label,.grid .top{font-size:11px}
+.grid>div{min-height:39px}.row{grid-template-columns:130px 1fr 45px;gap:7px;font-size:12px}}
+</style>
+<h2>How the evidence connects each measurement to an outcome</h2>
+<div class="grid" aria-label="Designs for the 18 comparisons">
+<div class="top"></div><div class="top">Starting pair</div><div class="top">Alternative 1</div><div class="top">Alternative 2</div>
+__GRID__
+</div>
+<p class="muted">“Same people” includes selected and retrospective analyses. “By group” connects group summaries only. *The zoster study leaves unclear who was eligible as a control.</p>
+<h2>Agreement before reconciliation</h2>
+<div class="series">__BARS__</div>
+<p class="muted">The three exercises used different inputs and labels. Counts show exact matches among machine readers. None measures clinical accuracy.</p>
+</html>

@@ -1,0 +1,124 @@
+# IKHIS | A plan for a human immune function atlas
+
+**Working plan for NFB · 24 December 2026 UTC · Research before software**
+
+[Function map](BLUEPRINT.md#the-first-function-map) · [Six opening questions](FIRST_REVIEW.md) · [Review method](PROTOCOL.md) · [Sources](SOURCE_REVIEW.md) · [Printable plan](../output/pdf/IKHIS-plan.pdf)
+
+> **Start with the work the immune system does.** For each function, describe what changes under a defined perturbation, what people experience when immunity is altered and how convincingly the observations explain one another.
+>
+> **First deliverable.** Write six short entries by hand. Begin with the supply of neutrophils and the regulation of intestinal inflammation. The former starts from a measurable host change. The latter starts from a clinical diagnosis. Try reading each in reverse.
+
+## The scientific question
+
+**What does a particular immune function contribute to human health, in which setting, and how do we know?** An immune response can accompany protection, ordinary exposure, tissue damage or recovery. A change in a laboratory result can therefore be important even when its clinical meaning is uncertain.
+
+An entry should tell us which of several outcomes is at stake. Preventing a new infection, limiting the burden of an established infection, preventing symptoms, reducing injury and restoring function are different achievements. A person can experience one without the others. The distinction between control of infection and limitation of tissue damage draws on the [literature on disease tolerance](https://pubmed.ncbi.nlm.nih.gov/30673535/).
+
+**One practical test of the idea.** Read each arm on its own. Write the strongest warranted conclusion. Add the other arm and mark the exact sentence that changes. Did we learn about clinical consequences, narrow the explanation to a particular tissue or population, discover incompatible measurements, or learn nothing further? That change in understanding is the first scientific product to evaluate.
+
+### Three kinds of scientific progress
+
+| Question | What would advance the explanation? | What could weaken it? |
+|---|---|---|
+| What does this measurement represent? | Independent human measurements of the same capability agree in the relevant tissue and time window. | Changes in cell composition, timing or sample preparation explain the signal. |
+| What does this function contribute to health? | A well-defined change in function precedes a clinically meaningful difference among comparable people. The comparison addresses credible alternative explanations. | Only the laboratory result changes, or a difference in clinical events disappears when ascertainment and follow-up are comparable. Check precision in either case. |
+| Where does the explanation hold? | A second population or type of immune alteration supports the same limited claim despite different sources of bias. | The finding depends on one indication, concurrent treatment, definition of illness or calendar period. Narrow the claim to that setting if justified. |
+
+No entry has to pass all three tests. A direct human measurement, an uncertain clinical association and an unanswered mechanistic question can coexist. A causal explanation needs its own evidence and assumptions. The [review protocol](PROTOCOL.md#how-to-judge-a-connection) distinguishes those claims.
+
+## What we will build on paper
+
+| Part | Unit | What a reader gets |
+|---|---|---|
+| Dictionary | One meaning of a term, with related terms and source wording | A distinction such as circulating neutrophil **count**, neutrophil **activity** and neutrophil **supply** |
+| Atlas | One function in a specified human setting | A short answer from each arm, what connects them, contrary findings and remaining uncertainty |
+| Evidence record | One reported comparison or descriptive result | Population, study design, stimulus or clinical setting, comparator, tissue, time, measurement, denominator, estimate, uncertainty and source location |
+| Interpretation | One proposed explanation, linked to named observations | What would have to be true, what else could explain the findings and what result would change the conclusion |
+| Indexes | Multiple paths to the same records | Search by function, cell, molecule, tissue, therapy, immune condition, organism, syndrome or outcome without counting a study again |
+
+A function can have many biological contributors. A clinical event can implicate several functions or remain unassigned. Keep an event findable while its explanation is open. This protects both directions of inquiry from circular reasoning.
+
+### Three questions for every entry
+
+1. **HOST · What changed?** Compare a defined human challenge, intervention, tissue study or human cell assay with its actual reference. Describe the measured layer, biological unit, compartment, timing and variability. Label where a readout is only an indicator of the function.
+2. **PATHOGEN · What happened clinically?** Start with infections arising during immunomodulatory therapy, in an inborn error of immunity or with acquired dysfunction. Establish the pre-existing state, opportunity for exposure, surveillance, prevention, clinical definition and population at risk. Preserve organism specificity only to the extent supported by the source.
+3. **Integration · What connects them?** Establish who was studied, in what order, and which comparison was actually made. Separate a treatment effect on two outcomes from a test of whether one outcome explained the other. Record discordance and alternative explanations. State exactly why a connection remains open.
+
+Use **one arm per result**, even when both come from the same trial. I propose including the measured response to an assigned therapy as a distinct HOST design alongside controlled human challenges and cell or tissue assays. Track these designs separately so that drug studies cannot stand in for challenge or assay coverage. Naturally occurring infections during treatment enter PATHOGEN. In a deliberate human challenge, the response and illness after assigned exposure both enter HOST. Background studies help define terms and context. The [review rules](PROTOCOL.md#how-to-judge-a-connection) cover mixed and uncertain designs.
+
+## First round
+
+The [initial map](BLUEPRINT.md#the-first-function-map) proposes twelve broad families of functions. They are a way to check coverage and find gaps. The six opening questions sample different parts of that map and different forms of evidence. Selection is deliberate, so their results cannot estimate how often the entire literature supports a link.
+
+| Start from | Human function and question | What the case tests |
+|---|---|---|
+| HOST | [Neutrophil supply](FIRST_REVIEW.md#1-maintaining-neutrophil-supply) · What did restoring circulating counts establish? | A randomized contrast, a broad clinical endpoint and reuse of patients after crossover |
+| PATHOGEN | [Intestinal immune regulation](FIRST_REVIEW.md#2-regulating-intestinal-inflammation) · What did investigators count as an intestinal infection? | Organism detection, clinical disease, tissue inflammation and mismatched comparators |
+| HOST | [Skin barrier function](FIRST_REVIEW.md#3-maintaining-the-skin-barrier) · Does a direct physical measurement help explain a local outcome? | Tissue function, gene expression, carriage and clinical events |
+| PATHOGEN | [Adaptive recall](FIRST_REVIEW.md#4-recalling-an-antigen-after-transplantation) · What does a reduction in clinical reactivation tell us about immune memory? | Clinical efficacy and immune measurements in different subsets of one trial |
+| PATHOGEN | [Antibody function](FIRST_REVIEW.md#5-maintaining-antibody-function) · What do recurrent episodes and replacement studies tell us? | Inborn and acquired conditions, a person's own response and passive replacement |
+| HOST | [Early inflammatory coordination](FIRST_REVIEW.md#6-coordinating-an-early-inflammatory-response) · How do a response in isolated cells and illness in the donor relate? | Paired cellular and challenge observations with a legitimate clinical gap |
+
+Give each arm its own starting point. [Three HOST measurement checks](FIRST_REVIEW.md#host-measurements-to-test-in-the-same-round) cover primary cells, secreted proteins and a noninfectious human challenge. [Three clinical definition checks](FIRST_REVIEW.md#clinical-definitions-to-test-in-the-same-round) bring **fungal, parasitic and mycobacterial** evidence into the first round. These checks require no paired study. Only one opening question starts with a respiratory challenge. The prior COVID-19 vaccination review is available as an [optional later study](PROTOCOL.md#optional-vaccination-study).
+
+## How to proceed
+
+### First working session
+
+1. Copy the [blank entry](PROTOCOL.md#a-blank-entry-for-manual-review) twice or save two copies of the [fillable sheets on pages 7 and 8](../output/pdf/IKHIS-plan.pdf). Start one with the HOST question for neutrophil supply and the other with the PATHOGEN question for intestinal infection. Use the [study locations and worked examples](FIRST_REVIEW.md) to calibrate the format.
+2. Record the smallest claim that each starting source can defend. Mark which words would require a second source. Write down one competing interpretation before looking for a counterpart.
+3. Reverse the direction using the [event and measurement index](FIRST_REVIEW.md#starting-from-an-event-or-a-measurement). A second reader should reach the same underlying results. Compare the words each used for the population, endpoint and certainty.
+4. Revise ambiguous definitions immediately and record the change. Preserve the initial answers so an apparently stronger conclusion can be traced to new evidence or to a changed definition.
+
+### Six-week working schedule
+
+This is a planning estimate for a curator and two part-time reviewers with complementary immunology and clinical or epidemiological expertise. At two hours per week for coordination and four per reviewer, the working budget is 60 person-hours. Neither staffing nor dates are commitments. With one available reader, finish the drafts and mark the independent readings pending.
+
+| Window | Work and lead | Output and decision |
+|---|---|---|
+| Week 1 | Curator defines the six questions. Both reviewers calibrate on the first two. | Two annotated drafts, a short list of disputed terms and a dated rule for each. Split questions that conflate distinct functions. |
+| Weeks 2–3 | Curator traces sources. Reviewers use the [independent reading sheet](READER.md) for the other four cases and check three HOST measurements and three clinical definitions. | Six drafts, an inventory of study families, evidence tables and a list of exclusions and unresolved links. Start with one key result per available arm in each entry and one per definition check. Log other leads for later. |
+| Week 4 | Reviewers exchange conclusions, inspect the opposite arm, then reconcile against source locations. | Six paired readings, including explicit one-arm results. Record what changed and why. Hold disputed sentences for adjudication. |
+| Week 5 | A reader outside the original drafting team, if available, starts each entry from both indexes. Curator tests an update on one record. | Twelve navigation attempts across six entries, a log of critical mistakes and a before-and-after revision. Report any work still awaiting a reader. |
+| Week 6 | NFB and reviewers consider scientific yield, unresolved errors and work per entry. | A dated pilot collection for review, a coverage report and a choice of the next evidence review. Decide whether any part of curation needs software. |
+
+The week-five check tests navigation on familiar examples. The [independent comparison of presentation formats](PROTOCOL.md#a-practical-decision-test) would use fresh study families and separate readers. Keep these exercises separate.
+
+### What to report at the end
+
+| Question | Denominator and evidence | How it changes the next step |
+|---|---|---|
+| What did we learn? | For each of six questions, record the separate conclusions and the change after integration. Classify the change as added evidence, a narrower claim, a conflict or no change. Show the underlying sentence. | If added evidence comes only from one design, make that limitation explicit and select a different design next. |
+| Can the answer be checked? | For every factual or quantitative claim, show its source locator and review status. Compare independent readings before reconciliation. | Correct or withhold unsupported claims. Recurrent disagreements about the same term require a definition change and another reading. |
+| Where are the gaps? | For each question list distinct populations, actual same-person analyses and unresolved overlaps. For each arm record searched, accessible, eligible and reviewed sources. | Where the other arm is sparse, keep the useful description and specify the missing comparison. Preserve separately the studies with contrary findings. |
+| Is the format usable? | For each of the twelve navigation attempts record the endpoint, population, critical error, exact source reached and time required. | Revise the entry if starting from the other side changes the factual answer. A faster lookup alone supports a retrieval benefit. |
+| What will maintenance cost? | Record minutes for searching, extraction, review, reconciliation and one update, by entry. | Prioritize the repeated work that consumed time or introduced errors. Measure the cost of a second cycle before extrapolating to the full atlas. |
+
+A critical error changes the meaning of a result. Examples include assigning a named organism from fever, converting event counts into people, counting a secondary publication as a new trial, inventing an IDSA assessment or claiming a mechanism from two group averages. A missing counterpart is a finding about the reviewed material.
+
+## What follows the pilot
+
+**Months 2–3.** Select one bounded question for a reproducible evidence review. Give preference to an important clinical distinction with clear eligibility and enough accessible comparisons to assess disagreement. Register any confirmatory question and analysis before testing it.
+
+**Proposed first review question.** In prospective studies of immunomodulatory treatment for atopic dermatitis, how often did investigators measure skin barrier function and ascertain subsequent clinical skin infections in the same people? Start with the [skin case](FIRST_REVIEW.md#3-maintaining-the-skin-barrier). Draw up two study lists independently. Count each study family once per list.
+
+| Starting list | Inclusion for this review | Question to answer using that list as the denominator |
+|---|---|---|
+| HOST | Physical barrier measurement after a defined intervention with a baseline or reference, specifying body site and time. Search without requiring an infection term. | How many also followed a defined population for later clinical skin infections? |
+| PATHOGEN | A defined clinical skin infection outcome during follow-up with an identifiable population at risk, including studies reporting zero events. Search without requiring a barrier term. | How many also measured a physical property of the skin before the clinical observation period? |
+
+Within the overlap, count separately the studies that confirm participant linkage and those that actually estimate the association. Check registrations, supplements and companion papers. Report indeterminate timing, access limits and missing measurements separately. The two fractions can differ even when every record is correct. They measure how often the literature can answer the joint question. A synthesis of clinical effects would require comparable questions, valid designs and a separate protocol. Keep the already known pilot papers labelled.
+
+**Remainder of the first year.** Pair this deeper review with a survey of the six families without an opening question. For sensing, presentation, selection, extracellular clearance, cellular control and recovery, identify a narrow human question and record what each arm can contribute. Start with recovery to test whether the atlas captures patient function after illness as well as infection occurrence. Prefer underrepresented tissues, age groups and clinical settings when choices are otherwise comparable. Use actual review time from the first two cycles to budget further work. One question in each family is an orientation to the field, never evidence of complete coverage.
+
+**Further cycles.** Alternate a question prompted by a host study and one prompted by clinical evidence. Reconcile each with the full map. Track biology, clinical settings and reviewed sources against separately dated lists. Include age, geography, care access, tissue and surveillance gaps in the selection decision. Use the [coverage rules](BLUEPRINT.md#what-comprehensive-means-over-time) to distinguish open, searched and reviewed topics.
+
+**First software decision.** The manual collection should show which problem repeats. If the difficulty is duplicate cohorts, prioritize a study and citation register. If it is retrieval, prioritize the two indexes and term aliases. If it is disagreement over the meaning of an observation, resolve the definition first. A network, prediction model or simulation would require its own scientific case and independent evaluation.
+
+**Stewardship.** Each entry needs a named maintainer, sources and versions, last review date, next review trigger and visible amendment history. A corrected paper, new comparison or change to the [IDSA dashboard](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) should lead back to the affected statements. Retain prior readings with reasons for correction. Require an independent check before marking a clinical interpretation reviewed.
+
+## What carries forward
+
+Reuse the [earlier atlas](../atlas/README.md) for source locations, molecular identities and previously documented caveats. Use the [study dictionary](../data_dictionary/DATA_MODEL.md) for cohort relationships and origins of measurements. Check each old claim against the new question and preserve its original review status. The earlier influenza restrictions, model scores and validation partitions do not define the new project.
+
+The [source review](SOURCE_REVIEW.md) and [worked examples](EXAMPLES.md) are starting material. This plan proposes a review of public human evidence. No prospective challenge, collection of individual clinical records, treatment advice or deployment is part of the pilot. The targeted source checks are complete for planning purposes. Formal screening, independent review and registration have not begun.

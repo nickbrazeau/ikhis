@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-12-25T03:59:50+00:00",
+  "sha256": {
+    "protocol/METHOD.md": "4859f0fa0e12123a33084a6df5efd7300eea581e984a5722f2d038334f884010",
+    "protocol/READING.md": "af5037e37c4fce1b5d35fafdcba98af32fc0eaceb92ed080e631278a4fd60580",
+    "protocol/controls.tsv": "9399b85459782f8c4d2627042c4da263fd1a89ca2bcb6606762940b0b5ee8954",
+    "protocol/questions.tsv": "23b9ac1871646b819b0174da9eae5fccc8fc20e4bb5ee5ca87c69c817e810fc8",
+    "protocol/search.tsv": "b20bb286774b06ffefc0e7bb9ff5896c6fda2b6cf20b37bb5baceaaccfbbc02a",
+    "../pilot/data/observations.csv": "9775f0993e37c08a2cf539ff2484c55018c14c7201162289cb0af42ba6d9633f",
+    "../pilot/data/supplement/P06.observations.csv": "cd1653976ca8b67dfcca5262754190a45daaa243c100ce53903644a34ba90f4b",
+    "../pilot/data/links.csv": "7bc38f9c1873ab4c88ade0582e51005bba235f6c557af33c367a18c73a6a6360",
+    "../pilot/data/source_updates.csv": "ea367b0a46b5a20bd2e97bf8a229944faa38d2a19c018d81cac4bbf325abe2ff",
+    "../pilot/data/terms.csv": "1c2f695c592081ea5a692a4c0c46e881d381cfd10e3b457a14dc2516dc295ce2",
+    "../pilot/data/term_sources.csv": "2b5f4992d50d272802d0498e14da5233922222e99de6949529683c8b4d8aa255",
+    "../pilot/data/observation_tags.csv": "ffb7b78fbc421f07595d6809e3c002cbf0ccd80b012ae945a52c3dec1213633b",
+    "../pilot/data/link_questions.csv": "c85e7b6b97fc9fe4ef1a7629788708054c02fc71471dadba34a361c999aac718",
+    "../pilot/entries/supplement/P06-early-inflammatory-coordination.md": "ba1a3fd0d9a8371d5cd5989cf4e68519f48551c406cb7519880744461a31a650"
+  }
+}

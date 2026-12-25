@@ -1,0 +1,30 @@
+entry	pmid	scope	response	joint	reason
+P01	1370419	yes	possible	none	Neutrophil migration was impaired, but the abstract identifies no reference group or infection analysis.
+P01	15781337	no	na	na	The reported results concern model cells and healthy donors only.
+P01	26195545	yes	none	none	The case reports refractory congenital neutropenia without a separate functional comparison or infection analysis.
+P01	26710799	no	na	na	The registry study reports lymphocyte function without a neutrophil outcome.
+P01	26732055	no	na	na	The oncology overview gives no original results in the target population.
+P01	27943080	no	na	na	This review summarizes HAX1-related neutropenia.
+P01	30819232	no	na	na	The reported outcomes in WHIM syndrome concern neurological function.
+P01	33259599	yes	controlled	none	Neutrophil function has an explicit control comparison, and one infection history cannot establish an association.
+P01	34580954	no	na	na	The functional findings concern dental pulp cells.
+P01	41141324	no	na	na	This review covers multiple blood cell disorders.
+P02	28221249	no	na	na	The original patient results concern Crohn disease alone.
+P02	30131801	yes	unclear	none	The cellular analysis lacks enough detail to identify a functional contrast, and the outcome is remission.
+P02	32293299	yes	controlled	none	Adhesion differs between clinical response groups, with no intestinal infection analysis.
+P02	35224015	no	na	na	The review concerns cancer prevention in inflammatory bowel disease.
+P02	36378498	yes	none	none	Binding and imaging markers predict treatment response without a separate functional comparison or infection analysis.
+P02	38352118	yes	controlled	none	Human neutrophil function has a comparison with blockade, though donor linkage to the vedolizumab cohort is unspecified.
+P02	38564601	yes	none	none	The study relates staining and blood markers to remission without a distinct functional contrast.
+P03	39855345	unclear	unclear	unclear	No abstract is supplied.
+P03	40886838	unclear	unclear	unclear	The reply has no abstract.
+P03	41611123	yes	controlled	none	Barrier stress has a basal reference and healthy controls, with no skin infection analysis.
+P04	12097537	yes	possible	yes	The index denominator is missing, but the study relates index values to individual zoster risk.
+P04	12180110	yes	possible	none	Serial zoster-specific cellular responses lack an explicit assay control or clinical zoster analysis.
+P04	13680325	yes	possible	none	Proliferation lacks a stated reference, and the zoster event is reported separately.
+P04	17850592	yes	possible	none	The study tracks functional immune recovery without an explicit assay reference or zoster association.
+P04	32665955	yes	controlled	possible	The cellular response has a placebo comparison, but the reported null protection association has an uncertain unit of analysis.
+P04	34190658	no	na	na	This review summarizes vaccine responses across immunocompromised groups.
+P04	34406911	yes	possible	none	Antigen-specific polyfunctionality lacks explicit challenge details, and efficacy is summarized by subgroup.
+P05	2423668	yes	possible	none	Antibody production lacks a stated comparator, and respiratory infections are summarized separately.
+P06	26555352	yes	none	none	Serum cytokines relate to vaccine outcomes without a distinct functional contrast or natural influenza analysis.

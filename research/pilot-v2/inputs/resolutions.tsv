@@ -1,0 +1,7 @@
+proposal	resolution	judgment
+P01.4	retain	The registry name is shared. The published pretreatment and on-treatment count strata by age and the cyclic infection cohort do not establish corresponding analytic groups. The French series is distinct either way.
+P01.6	retain	Reader 2 counted co-occurrence in individual records. A normal-versus-low count comparison was not reported. Keep the descriptive exceptions visible without inferring an association or temporal order.
+P03.6	retain	The individual drug has an external clinical comparison. A class-wide response contrast is unavailable. Recording both prevents an inference about the entire class.
+P04.6	extend	The original pointers identified only arm averages. The additional reference P04-H6 supplies case-stratified fold rises for each assay in the same trial. Add them as selected analyses, retaining the two arm summaries.
+P04.8	retain	Both age and transplant populations are named in this comparison. Classify the cross-trial comparison as separate and treat it as contextual for attribution. It cannot establish a contradiction.
+P06.3	retain	Apply the context rule before considering measurement availability. The bacterial score and risk-factor datasets are outside hospitalized influenza. The clinical cohort also lacks this predictor.

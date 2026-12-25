@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IKHIS · Reading agreement</title>
+<style>
+body{color:var(--foreground,CanvasText);font-family:var(--font-sans,system-ui);margin:0;line-height:1.45;font-size:14px}
+*{box-sizing:border-box}
+h2{font-size:15px;line-height:1.4;font-weight:650;letter-spacing:-.012em;margin:0 0 10px}
+h2:nth-of-type(2){margin-top:22px}
+.muted{color:var(--muted-foreground,GrayText);font-size:12px;margin:8px 0 0}
+.grid{display:grid;grid-template-columns:1.32fr 1fr 1fr 1fr;gap:4px;align-items:stretch}
+.grid>div{overflow-wrap:anywhere;display:flex;align-items:center;line-height:1.15;min-height:32px}
+.grid .fn{font-size:13px;font-weight:550;padding-right:4px}
+.grid .top{color:var(--muted-foreground,GrayText);justify-content:center;text-align:center;font-size:12px;min-height:21px}
+.grid .label{justify-content:center;text-align:center;border-radius:5px;min-width:0;font-size:12px;padding:5px 2px}
+.label{background:color-mix(in srgb,var(--foreground,CanvasText) 6%,transparent)}
+.label.group{background:color-mix(in srgb,var(--chart-1,SteelBlue) 15%,transparent)}
+.label.linked{background:color-mix(in srgb,var(--chart-2,Teal) 23%,transparent);font-weight:650}
+.label.separate{background:color-mix(in srgb,var(--chart-4,Goldenrod) 13%,transparent)}
+.label.within{background:color-mix(in srgb,var(--chart-3,SlateBlue) 14%,transparent)}
+.series{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(142px,1fr) 1.6fr 52px;align-items:center;gap:12px;font-size:13px}
+.bar{height:10px;background:color-mix(in srgb,var(--foreground,CanvasText) 8%,transparent);overflow:hidden;border-radius:3px}
+.bar>div{height:10px;background-color:var(--chart-1,SteelBlue);border-radius:3px}
+.num{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+@media(max-width:480px){
+.grid{grid-template-columns:1.18fr repeat(3,1fr);gap:3px}
+.grid .fn{font-size:11.5px}.grid .label,.grid .top{font-size:11px}
+.grid>div{min-height:39px}.row{grid-template-columns:130px 1fr 45px;gap:7px;font-size:12px}}
+</style>
+<h2>How the evidence connects each measurement to an outcome</h2>
+<div class="grid" aria-label="Designs for the 18 comparisons">
+<div class="top"></div><div class="top">Starting pair</div><div class="top">Alternative 1</div><div class="top">Alternative 2</div>
+<div class="fn">Neutrophil supply</div>
+<div class="label group" title="P01a · Median blood neutrophil count · Monthly infection-related events">By group</div>
+<div class="label linked" title="P01b · Blood count response and dose subgroup · Sepsis death">Same people</div>
+<div class="label separate" title="P01c · Ex vivo migration relative to controls · Monthly infection-related events">Separate</div>
+<div class="fn">Intestinal inflammation</div>
+<div class="label separate" title="P02a · Week 52 Geboes histologic remission · Clinical C. difficile infection in the Huang cohort">Separate</div>
+<div class="label group" title="P02b · Week 52 Geboes histologic remission · Serious adverse event coded Clostridium difficile infection">By group</div>
+<div class="label linked" title="P02c · Baseline clinical activity score · Serious infection of any type">Same people</div>
+<div class="fn">Skin barrier</div>
+<div class="label separate" title="P03a · Day 42 lesional basal water loss · Adjudicated non-herpetic skin infection in adult trial pool">Separate</div>
+<div class="label group" title="P03b · Day 42 lesional basal water loss · Furuncle adverse event">By group</div>
+<div class="label gap" title="P03c · Early lesional water loss as individual predictor · Subsequent clinical skin infection in those individuals">Missing test</div>
+<div class="fn">Immune recall</div>
+<div class="label group" title="P04a · Month 2 anti-gE concentration · First confirmed zoster in primary efficacy population">By group</div>
+<div class="label linked" title="P04b · Time-varying gpELISA titre · Confirmed zoster">Same people</div>
+<div class="label linked" title="P04c · CD4 proliferation stimulation index · Zoster in monitored participants">Same people*</div>
+<div class="fn">Antibody function</div>
+<div class="label group" title="P05a · Trough serum IgG · Infections per patient by period">By group</div>
+<div class="label unpaired" title="P05b · Measured post-assignment serum IgG by randomized arm · Bacterial infection episodes">Unpaired</div>
+<div class="label linked" title="P05c · Low baseline IgA · First blood culture before treatment">Same people</div>
+<div class="fn">Early inflammation</div>
+<div class="label within" title="P06a · Baseline cell response · Symptom classification among infected volunteers">Within HOST</div>
+<div class="label separate" title="P06b · Baseline cell response in volunteers · Registry-detected influenza in Finnish kidney recipients">Separate</div>
+<div class="label context" title="P06c · Blood severity score at presentation · Clinical outcomes in hospitalized influenza patients">Context</div>
+</div>
+<p class="muted">“Same people” includes selected and retrospective analyses. “By group” connects group summaries only. *The zoster study leaves unclear who was eligible as a control.</p>
+<h2>Agreement before reconciliation</h2>
+<div class="series"><div class="row"><span>Comparison design</span><div class="bar"><div style="width:94.44%"></div></div><span class="num">17/18</span></div>
+<div class="row"><span>Earlier proposals</span><div class="bar"><div style="width:85.71%"></div></div><span class="num">36/42</span></div>
+<div class="row"><span>Search classification</span><div class="bar"><div style="width:65.52%"></div></div><span class="num">19/29</span></div></div>
+<p class="muted">The three exercises used different inputs and labels. Counts show exact matches among machine readers. None measures clinical accuracy.</p>
+</html>

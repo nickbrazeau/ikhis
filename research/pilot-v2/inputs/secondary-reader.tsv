@@ -1,0 +1,43 @@
+proposal	designs	reason
+P01.1	group	Immediate filgrastim raised median ANC and reduced mixed events per month versus observation over five versus four months, with crossover analysed separately.
+P01.2	linked	SCNIR patients with poor count response despite higher dose had more sepsis deaths, with month 18 follow-up explicit only in the earlier report.
+P01.3	group	The trial label reports more upper respiratory and urinary tract infections despite higher ANC and fewer composite events, with crossover exposure unclear.
+P01.4	group,separate	Cyclic SCNIR reports compare counts and severe infections by treatment status across overlapping cohorts, while French septic deaths come from a different registry.
+P01.5	linked	Both French series relate profound neutropenia to infections, though the adult estimate has ambiguous coding and the ELANE abstract leaves measurement timing unclear.
+P01.6	linked	Swedish patient records pair normal ANC with periodontal disease in some patients, without establishing whether counts preceded disease.
+P01.7	gap	I found no trial analysis relating individual achieved ANC to fever or infection events in the reports reviewed.
+P01.8	gap	No reviewed analysis estimated how much of the treatment effect on infection passed through ANC.
+P02.1	linked	All 23 later positives in the selected UC cohort followed active baseline disease, with 18 asymptomatic and some early discontinuations excluded.
+P02.2	group	Both week 52 measures favoured vedolizumab, yet each serious C. difficile term listed one versus zero patients over a longer window with possible overlap.
+P02.3	group	The same VARSITY arms showed more week 52 improvement and fewer infections per patient-year with vedolizumab, without individual sequencing.
+P02.4	separate	VARSITY supplied histology, while independent cohorts reported mixed CDI contrasts with different definitions, comparators and adjustment.
+P02.5	linked	GEMINI related baseline Mayo score to subsequent serious infections of any type in UC, with adjusted HR 0.96 and 95% CI 0.82–1.12.
+P02.6	separate	Lower oral vaccine responses and fewer mucosal naive B cells came from different populations than the clostridial and gastrointestinal infection comparisons.
+P02.7	gap	I found no participant analysis relating either post-induction marker to subsequent CDI or positivity in the reviewed reports.
+P02.8	gap	No reviewed contrast isolated a change in intestinal inflammation from other treatment effects on CDI.
+P03.1	separate	ADRN-09 measured lesional TEWL, while distinct adult and paediatric trial pools reported fewer adjudicated skin infections with dupilumab.
+P03.2	group	ADRN-09 lists zero versus two furuncles by initial arm through day 182 including crossover, beyond blinded TEWL measurements ending on day 42.
+P03.3	gap	I found no analysis linking individual early TEWL changes to dated subsequent skin infections in ADRN-09.
+P03.4	group	EXPLORE reported higher barrier gene expression as a proxy, fewer infected dermatitis cases and more folliculitis cases with dupilumab in sparse arm counts.
+P03.5	separate	Both non-lesional TEWL contrasts in ADRN-09 remained uncertain, while the separate adult trial pool found fewer adjudicated infections.
+P03.6	separate	Abrocitinib showed a larger TEWL fall in one trial and higher crude skin infection hazard in BioDay, with no individual linkage across populations.
+P03.7	gap	No reviewed analysis estimated an indirect drug effect on skin infection through TEWL.
+P04.1	group	ZOE-HSCT reported stronger cellular and antibody responses in nested subsets and less confirmed zoster in the broader vaccine arm.
+P04.2	linked	The V212-001 time-varying model gave an inconclusive log titre association with zoster (HR 1.037, 95% CI 0.90–1.20) and an exploratory treatment interaction.
+P04.3	gap	ZOE-HSCT collected samples for a correlate analysis, but I found no reported individual result for subsequent zoster in the materials reviewed.
+P04.4	group	Post hoc ZOE-HSCT disease strata showed efficacy even with low humoral response in B-cell lymphoma, without comparing subsequent risk by individual response.
+P04.5	linked	Among sampled V212-001 transplant recipients, later cases had lower day 28 counts in both arms, with no transplant-specific cellular hazard estimate.
+P04.6	group,linked	V212-001 compared longitudinal fold rises and efficacy by arm, while Tables 3–4 also relate both day 28 fold rises to later zoster in measured subsets.
+P04.7	linked	Hata used pre-event stimulation indices in a time-varying model and found lower subsequent zoster risk with higher indices across both arms.
+P04.8	context	The immunocompetent trial offers only external context because similar cellular response rates and differing efficacy arose in distinct populations.
+P05.1	unpaired	The CLL trial abstract reports fewer bacterial episodes after assigned immunoglobulin without achieved IgG by arm, and pooled reviews count different outcomes.
+P05.2	unpaired,linked	Donor assignment alone lacks a marker, while poor pretreatment vaccine response in the tested myeloma subset reportedly identified greater benefit without endpoint-specific estimates.
+P05.3	group,unpaired	Dutch crossover periods showed higher troughs and fewer infections at higher dose, while the Toronto abstract reports inconclusive dose comparisons without troughs.
+P05.4	group,separate	MGB reported higher IgG and fewer coded infections after initiation, while a separate Victorian cohort reported more admissions during continuation versus cessation without IgG data.
+P05.5	context,linked	Replacement acceptance was a clinical decision and Vienna measured pre-existing pneumococcal antibody, while the myeloma trial linked poor vaccine response to greater reported benefit.
+P05.6	linked	Low IgA in CLL predicted a blood culture draw as an infection proxy, while low IgA and IgG formed part of a CVID pneumonia risk phenotype.
+P05.7	group,linked	Orange found lower pneumonia incidence across higher aggregate trough levels, while individual IPINET comparisons showed little separation except at persistently low troughs.
+P05.8	separate	The six Italian XLA vaccine recipients showed no antibody rise, while potentially overlapping US registries recorded infection histories in other people.
+P06.1	within	Among those infected after controlled exposure, baseline IL-1β responses were higher in 14 later symptomatic volunteers than in four asymptomatic volunteers.
+P06.2	separate	Volunteer baseline responses and natural transplant surveillance or inpatient outcomes came from different people, with detection and admission distinct from symptom onset.
+P06.3	context,unpaired	The blood score assessed in bacterial illness provides context, while the hospitalized influenza cohort reports outcomes without this score and cannot establish prediction of later severity.

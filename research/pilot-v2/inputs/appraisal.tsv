@@ -1,0 +1,19 @@
+id	comparison	individual_result	status	cohort_relation	alternative
+P01a	Controlled drug comparison	Unestimated	arms	one trial	Filgrastim can change more than cell number. Observation intensity and window length differ.
+P01b	Registry stratification	Lower observed incidence in the higher-count, lower-dose stratum	direction only	joint classification	Underlying disease and remaining on therapy long enough to classify can affect both quantities.
+P01c	Functional assay vs broader clinical composite	Unestimated	different samples	shared condition, broader trial	A small treated congenital subset compared with healthy controls differs from the randomized clinical contrast. Migration and cell supply have different meanings.
+P02a	Exploratory biopsy vs cohort	Unestimated	different samples	separate studies	Treatment selection and diagnostic testing can affect the clinical comparison.
+P02b	Exploratory biopsy vs coded event	Unestimated	arms	one trial	Sparse safety reporting and uncertain chronology preclude a tissue explanation.
+P02c	Baseline score in pooled safety analysis	Both directions compatible	inconclusive	one clinical cohort	Score range and measurement differ from a tissue response. Serious infections include extraintestinal disease.
+P03a	Secondary trial visit vs other trial pool	Unestimated	different samples	separate studies	Disease control can affect clinical events apart from water loss. The visit was one of several.
+P03b	Secondary trial visit vs listed event	Unestimated	arms	one trial	Surveillance through crossover differs from the blinded visit window.
+P03c	Requested prediction	No analysis located	missing test	same trial, individual timing unavailable	Group summaries cannot exclude an association.
+P04a	Immune subset vs primary efficacy analysis	Unestimated	arms	nested subsets	Cellular immunity and other changes could accompany antibody responses.
+P04b	Exploratory correlate model	Both directions compatible	inconclusive	selected vaccine cohort	Post-randomization exclusions and an interaction complicate a pooled slope.
+P04c	Time-varying correlate model	Lower subsequent risk at higher index	directional estimate	one monitored cohort, risk set provisional	Recovery after transplant, vaccine assignment and other immune responses can vary with the index.
+P05a	Crossover period comparison	Unestimated	arms	same trial, different available periods	Replacement changes more than trough concentration. Infections could precede the month-nine measurement.
+P05b	Clinical trial with no achieved level in abstract	No measured comparison located	missing measurement	one trial	Episode counts cannot describe endogenous production or individual serum levels.
+P05c	Clinical registry model	Higher hazard with lower IgA	directional estimate	complete-case cohort	The underlying disease and clinicians’ testing decisions also predict a culture draw.
+P06a	Baseline assay among subsequently infected volunteers	Higher baseline response in those with later symptoms	direction only	selected exposure cohort	Conditioning on infection and availability can distort symptom associations.
+P06b	Volunteer response vs national registry	Unestimated	different samples	distinct settings	Health status, testing frequency and exposure differ. Detection and symptoms are separate outcomes.
+P06c	External score at presentation	Out of scope	other population	distinct settings	Conditioning on hospitalization and extrapolating between illnesses undermine prediction.

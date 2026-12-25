@@ -1,0 +1,161 @@
+obs_id	role	imposed	measure	unit	scope
+H1-O1	frame	ex-vivo	paired sampling	donor	Paired biological replicates
+H1-O2	frame	ex-vivo	single-cell yield	droplet	Technical units nested in donors
+H1-O3	response	ex-vivo	RNA abundance	donor by cell type	Transcript level
+H1-O4	response	ex-vivo	RNA variability	donor by cell type	Between-donor variation
+H2-O1	frame	ex-vivo	mixed-cell sampling	donor	Donor count
+H2-O2	response	ex-vivo	secreted protein	mixed culture	Protein concentration
+H2-O3	response	ex-vivo	secreted protein	mixed culture	Inferred cell source
+H2-O4	marker	none	cell abundance	donor	Composition measured alongside culture
+H3-O1	response	challenge	inflammatory course	person	Time profiles
+H3-O2	response	challenge	PMN count	blister	24 to 72 hours
+H3-O3	response	challenge	cell phenotype	fraction	16 to 40 hours
+H3-O4	response	challenge	leukocyte count	blister	16 to 40 hours
+C1-O1	definition	prophylaxis	case eligibility	person	Primary and secondary endpoints
+C1-O2	event	prophylaxis	invasive fungal disease	person	Proven or probable
+C1-O3	definition	none	evidence categories	category	Consensus criteria
+C1-O4	context	none	definition version	document	Date alone cannot identify criteria
+C2-O1	definition	prophylaxis	clinical malaria	episode and person	Event counting
+C2-O2	event	prophylaxis	clinical malaria	episodes per person-time	Repeat events
+C2-O3	response	prophylaxis	blood markers	participant	Nested substudy
+C2-O4	event	prophylaxis	malaria reports	case	Substudy case definition uncertain
+C2-O5	event	prophylaxis	clinical malaria	first affected person	Companion report
+C3-O1	definition	none	TB infection and disease	category	Separate state and case definition
+C3-O2	definition	none	TB infection and disease	category	Separate state and case definition
+C3-O3	context	none	expert judgment	category	Expert source only
+C3-O4	synthesis	none	TB outcomes	published summary	Preserve uncertainty about recurrence and exposure
+P01-H1	response	therapy	blood count response	person	Both periods or threshold definitions
+P01-H3	response	therapy	blood count response	person	Both periods or threshold definitions
+P01-H2	response	therapy	blood count	person	Initial randomized contrast
+P01-H4	response	therapy	marrow differential	paired specimen	Measure-specific denominators
+P01-H5	marker	none	circulating cell counts	person	Clinical registry before and during treatment
+P01-H8	marker	none	circulating cell counts	person	Clinical registry before and during treatment
+P01-H6	response	ex-vivo	directed migration	patient sample	Functional result distinct from supply
+P01-H7	marker	none	plasma protein	person	Diagnostic comparison
+P01-P1	event	therapy	mixed infection composite	events per month	Fever can qualify
+P01-P2	event	therapy	clinical endpoints	diagnostic stratum	Same trial subgroups
+P01-P3	event	therapy	listed adverse event	event term	Threshold for reporting
+P01-P4	event	none	graded infection	episode	Natural history with variable microbiological documentation
+P01-P5	event	none	severe infection	episode	Cyclic disease registry
+P01-P6	event	none	sepsis death	person	Competing outcomes and treatment selection
+P01-P8	event	none	sepsis death	person	Competing outcomes and treatment selection
+P01-P7	event	none	infection death	person	Registry attribution
+P01-P9	event	none	periodontal status	person	Cross-sectional or historical
+P01-P11	event	none	periodontal status	person	Cross-sectional or historical
+P01-P10	event	none	severe bacterial infection	person and episode	Adult clinical cohort
+P01-C1	context	none	other blood effects	label	Alternative pathways
+P01-C2	context	therapy	marrow kinetics	volunteer	Healthy volunteers
+P01-C3	context	therapy	infection score	person	Different disorder
+P02-H1	response	therapy	histologic remission	assigned participant	Tissue score at specified visit
+P02-H2	response	therapy	histologic remission	assigned participant	Tissue score at specified visit
+P02-H3	response	therapy	endoscopic improvement	assigned participant	Distinct from histology
+P02-H4	response	therapy+vaccine	antibody response	person	Drug contrast under a vaccine challenge in healthy adults
+P02-H5	response	therapy+vaccine	antibody response	person	Drug contrast under a vaccine challenge in healthy adults
+P02-H6	marker	none	mucosal cell phenotype	person	Clinical exposure cohort
+P02-H7	marker	none	mucosal cell phenotype	person	Clinical exposure cohort
+P02-P1	event	none	clinical infection	person-time	Cohort-specific criteria
+P02-P5	event	none	clinical infection	person-time	Cohort-specific criteria
+P02-P2	event	none	positive test	person	May be asymptomatic
+P02-P10	event	none	positive test	person	May be asymptomatic
+P02-P3	event	therapy	serious adverse event	people by term	Possible overlap across terms
+P02-P4	event	therapy	infection safety rates	events per person-time	Broad and serious events
+P02-P6	event	none	infection admission	person or exposure episode	Claims or registry definition
+P02-P9	event	none	infection admission	person or exposure episode	Claims or registry definition
+P02-P7	event	therapy	coded clostridial infection	people per person-time	Integrated trial safety programme
+P02-P8	event	none	positivity and clinical infection	person	Separate cases from positive tests
+P02-P11	event	none	serious infection	person-time	Claims cohort with limited definition
+P02-P12	event	therapy	serious infection	person	Predictor is observational baseline activity
+P02-C1	context	none	organism detection	person	Carriage or outpatient sampling
+P02-C3	context	none	organism detection	person	Carriage or outpatient sampling
+P02-C2	context	none	clinical infection	person	Crohn’s disease
+P03-H1	response	therapy	basal water loss	skin site by visit	Randomized group contrast
+P03-H2	response	therapy	basal water loss	skin site by visit	Randomized group contrast
+P03-H9	response	therapy	basal water loss	skin site by visit	Randomized group contrast
+P03-H3	response	therapy	post-strip water loss integral	skin site by visit	Drug contrast on stressed skin
+P03-H4	response	therapy	skin bacterial abundance	specimen	Abundance does not diagnose illness
+P03-H6	response	therapy	skin bacterial abundance	specimen	Abundance does not diagnose illness
+P03-H5	response	therapy	lesional RNA	biopsy	Barrier proxy
+P03-H7	response	therapy	basal and stressed water loss	skin site by visit	Open-label study with a nested physical challenge
+P03-H8	response	therapy	basal and stressed water loss	skin site by visit	Open-label study with a nested physical challenge
+P03-H10	response	therapy	basal and stressed water loss	skin site by visit	Open-label study with a nested physical challenge
+P03-H11	marker	none	skin water loss	person	Routine care
+P03-P1	event	therapy	grouped adverse events	person or event per time	Adult pooled trial endpoint with study-specific terms
+P03-P2	event	therapy	grouped adverse events	person or event per time	Adult pooled trial endpoint with study-specific terms
+P03-P4	event	therapy	grouped adverse events	person or event per time	Adult pooled trial endpoint with study-specific terms
+P03-P5	event	therapy	grouped adverse events	person or event per time	Adult pooled trial endpoint with study-specific terms
+P03-P6	event	therapy	grouped adverse events	person or event per time	Adult pooled trial endpoint with study-specific terms
+P03-P15	event	therapy	grouped adverse events	person or event per time	Adult pooled trial endpoint with study-specific terms
+P03-P3	event	therapy	adjudicated non-herpetic infection	affected person per time	Keep adult and paediatric pools apart
+P03-P7	event	therapy	adjudicated non-herpetic infection	affected person per time	Keep adult and paediatric pools apart
+P03-P8	event	therapy	listed adverse event	people by term	Reporting thresholds and windows vary
+P03-P16	event	therapy	listed adverse event	people by term	Reporting thresholds and windows vary
+P03-P17	event	therapy	listed adverse event	people by term	Reporting thresholds and windows vary
+P03-P18	event	therapy	listed adverse event	people by term	Reporting thresholds and windows vary
+P03-P9	event	none	eczema herpeticum	person	Genetic cohort
+P03-P10	event	none	recurrent skin infection	person	Clinical history threshold
+P03-P11	event	none	skin infection	person-time	Routine treatment selection
+P03-P12	event	none	coded infection	person	Electronic records
+P03-P13	synthesis	therapy	pooled infections	study summary	Possible overlap with clinical pools
+P03-P14	synthesis	therapy	pooled infections	study summary	Possible overlap with clinical pools
+P04-H1	response	vaccine	antibody concentration or response	participant by visit	Recombinant vaccine subset
+P04-H9	response	vaccine	antibody concentration or response	participant by visit	Recombinant vaccine subset
+P04-H2	response	vaccine	antigen-specific cellular response	participant by visit	Recombinant vaccine subset
+P04-H3	frame	vaccine	immune and efficacy cohorts	participant	Analysis sets and availability
+P04-H4	response	vaccine	antibody and cellular responses	disease subgroup	Exploratory subgroup
+P04-H5	response	vaccine	humoral and cellular response	participant by visit	Different products and schedules
+P04-H10	response	vaccine	humoral and cellular response	participant by visit	Different products and schedules
+P04-H6	response	vaccine	titre and cellular correlates	participant	V212-001 selected risk set
+P04-H7	response	vaccine	control-normalized proliferation	participant by interval	Includes a nested controlled functional assay
+P04-H8	response	vaccine	cellular correlate	participant	Other cancer populations
+P04-H11	marker	none	T-cell proliferation	patient sample	Transplant type and sampling order unresolved
+P04-P1	event	vaccine	confirmed zoster	person-time	First case with study-specific eligibility
+P04-P7	event	vaccine	confirmed zoster	person-time	First case with study-specific eligibility
+P04-P9	event	vaccine	confirmed zoster	person-time	First case with study-specific eligibility
+P04-P2	definition	vaccine	case confirmation	suspected case	Diagnostic routes
+P04-P3	frame	vaccine	analysis set	participant	Attrition and alternate risk window
+P04-P4	event	vaccine	zoster complications	person-time	Secondary endpoints
+P04-P5	event	vaccine	clinical zoster	placebo recipient	Post hoc descriptive analysis
+P04-P6	event	vaccine	zoster by antiviral duration	stratum	Post-randomization selection
+P04-P8	event	vaccine	serious adverse event	people by term	Safety reporting
+P04-P10	event	vaccine	clinical zoster	person	Hata trial
+P04-P11	event	none	confirmed zoster	person	Allogeneic population
+P04-C1	context	vaccine	confirmed zoster	person-time	Immunocompetent adults
+P04-C2	context	vaccine	immune response	participant	External population or assay
+P04-C3	context	vaccine	immune response	participant	External population or assay
+P05-H1	response	therapy	trough total IgG	period	Supplied plus endogenous antibody
+P05-H2	response	vaccine	antibody or cellular response	person	Vaccine cohorts
+P05-H7	response	vaccine	antibody or cellular response	person	Vaccine cohorts
+P05-H3	response	vaccine	circulating cell phenotype	person	Before and after vaccination
+P05-H4	response	vaccine	specific antibody response	person	Study thresholds differ
+P05-H5	response	vaccine	specific antibody response	person	Study thresholds differ
+P05-H8	response	vaccine	specific antibody response	person	Study thresholds differ
+P05-H6	marker	none	total serum IgG	person	Routine measurement near replacement
+P05-P1	event	none	infection history	person	Registry history without person-time
+P05-P16	event	none	infection history	person	Registry history without person-time
+P05-P2	event	none	pneumonia	person	Replacement adjusted in care
+P05-P3	event	none	symptomatic illness	episode	Diary or symptom definition
+P05-P4	event	none	symptomatic illness	episode	Diary or symptom definition
+P05-P5	decision	none	replacement decision	person	Clinical choice partly incorporates response
+P05-P6	proxy	none	first blood culture	person	Care use regardless of culture result
+P05-P7	event	therapy	bacterial infections	episode	CLL replacement trial
+P05-P8	event	none	infection admission	recurrent event per time	Time-varying replacement in care
+P05-P9	event	therapy	infections per period	person by period	Paired crossover
+P05-P10	synthesis	therapy	pneumonia incidence	observation period	Meta-regression within studies
+P05-P11	event	none	coded infection	person by period	Before and after in care
+P05-P12	event	therapy	infectious episodes	episode per infusion	Dose crossover
+P05-P13	event	therapy	serious infection	episode or patient-month	Myeloma and a baseline subgroup
+P05-P14	synthesis	therapy	clinical infections	study summary	Overlap with trials unresolved
+P05-P15	synthesis	therapy	clinical infections	study summary	Overlap with trials unresolved
+P06-H1	frame	challenge	assigned exposure outcomes	volunteer	Infection status and symptom groups
+P06-H2	response	challenge+ex-vivo	mixed-cell cytokine response	volunteer sample	Nested assay by symptom group
+P06-H5	response	challenge+ex-vivo	mixed-cell cytokine response	volunteer sample	Nested assay by symptom group
+P06-H3	response	challenge	soluble protein	compartment by visit	Blood and nasal samples
+P06-H4	response	challenge	cell activation	volunteer by visit	Longitudinal associations
+P06-H6	response	challenge	serum and mucosal antibody	volunteer	Different controlled exposure
+P06-H7	response	challenge	nasal transcript	sample	Different controlled exposure
+P06-P1	event	none	surveillance detection	episode and person	Finnish registry
+P06-P2	event	none	infection admission	admission and person	Shorter registry period
+P06-P3	event	none	inpatient outcome	hospitalized person	Already infected and admitted
+P06-P4	event	none	respiratory viral admission	recipient	Broader virus category
+P06-C1	context	none	blood signature	sample	Pre-illness or presentation populations
+P06-C2	context	none	blood signature	sample	Pre-illness or presentation populations

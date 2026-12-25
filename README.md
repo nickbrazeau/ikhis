@@ -1,14 +1,62 @@
 # IKHIS
 
-IKHIS contains two related projects:
+**An atlas and dictionary of human immune functions.** Start with a measured response or a clinical infection. Follow the evidence in either direction and see how much of the explanation holds up.
 
-| Project | Purpose | Start here |
-|---|---|---|
-| [atlas](atlas/) | Source-backed immune-system evidence atlas, including all cytokines and broader immune mechanisms. | [Atlas README](atlas/README.md) · [Current candidate](atlas/reports/CANDIDATE_0.3.0.md) |
-| [data_dictionary](data_dictionary/) | Data inventory, provenance and variable dictionary for atlas inputs and human influenza challenge studies. | [Dictionary README](data_dictionary/README.md) |
+| Perspective | Question |
+|---|---|
+| HOST · Artificial experiment | What changes in a person, tissue or human cell preparation after a defined perturbation? |
+| PATHOGEN · Natural experiment | Which clinical infections occur during immunomodulatory therapy or with an inborn or acquired alteration of immunity? |
+| Integration | How convincingly does the evidence for a function explain the clinical pattern? What remains open? |
 
-The atlas was nested under `atlas/` on September 14, 2026. Its frozen releases, candidate snapshots and existing working changes were preserved. Git history remains at the IKHIS root. The shared local Python environment remains in `.venv/`; `atlas/.venv` links to it for existing research commands. Run atlas commands from `atlas/` as described in [its instructions](atlas/RUNNING.md).
+## Revised six-question pilot · 25 December 2026 UTC
 
-The dictionary builds on the [HR-VILAGE paper](https://doi.org/10.48550/arXiv.2505.14725), [dataset](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M) and [author repository](https://github.com/XuejunSun98/HR-VILAGE-3K3M), tracing original repositories rather than equating harmonized expression matrices with instrument-level raw data.
+**[Read the rerun](research/pilot-v2/README.md)** · [Open the searchable atlas](research/pilot-v2/results/atlas.html) · [Read the six answers](research/pilot-v2/results/QUESTIONS.md) · [Inspect the evidence](research/pilot-v2/results/EVIDENCE.md)
 
-The atlas candidate's independent review remains pending; this organizational and data-inventory work does not constitute that review.
+**Hold expansion.** Two independent machine readers agreed on 17 of 18 specified comparison designs. Five comparisons relate a measurement to an outcome in the same people. One vaccine study links a controlled cell response to subsequent zoster, with an unresolved risk-set question. None established that changing the measured response explained the clinical outcome.
+
+The [revised method](research/pilot-v2/METHODS.md) distinguishes study exposure, laboratory comparison and outcome timing. The [sensitivity checks](research/pilot-v2/results/SENSITIVITY.md) show which conclusions change under stricter readings. The [clinical review guide](research/pilot-v2/REVIEW.md) records what remains open. All six questions received independent machine readings.
+
+## First pilot and supplement · Historical results
+
+**[Read the pilot](research/pilot/README.md)** · [Browse the index](research/pilot/INDEX.md) · [Look up a term](research/pilot/DICTIONARY.md) · [Explore the links](research/pilot/figures/links.html)
+
+Five entries completed the original machine review, with 147 observations across those entries and six checks. Reviewers labeled 11 of 39 proposed connections supportive under the earlier rules. Seven of those 11 cited a record from each arm. The separate [sixth assessment](research/pilot/entries/supplement/P06-early-inflammatory-coordination.md) added 13 records. The [comparison register](research/pilot-v2/results/CONTINUITY.md) traces all 42 proposals into the rerun.
+
+| Start here | Use it to |
+|---|---|
+| [Critical evaluation](research/pilot/CRITIQUE.md) | See which parts of the original approach held up and where it needs revision. |
+| [Primary source checks](research/pilot/verification/source-update.md) | Trace corrected trial denominators, time windows and remaining discrepancies. |
+| [Human review list](research/pilot/verification/review-list.md) | Review disputed judgments and the assumptions behind each proposed explanation. |
+| [Rebuild and tests](research/pilot/README.md#reproduce-the-pilot) | Regenerate the index, dictionary, tables and interactive figure locally. |
+
+These are research findings pending clinical review. The pilot offers no clinical recommendations. The [IDSA Immunomodulators Infection Risk Dashboard](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) remains the expert authority for covered agent–infection questions.
+
+## Original working plan · 24 December 2026 UTC
+
+**[Read the working plan](research/PLAN.md)** · [Eight-page plan and fillable review sheets](output/pdf/IKHIS-plan.pdf) · [Start from an event or a measurement](research/FIRST_REVIEW.md#starting-from-an-event-or-a-measurement)
+
+The proposed first collection covers neutrophil supply, intestinal inflammation, skin barrier function, immune recall, antibody function and early inflammatory responses. It includes clinical definition checks for fungal, parasitic and mycobacterial disease. Respiratory studies are one part of that range.
+
+**Manual review.** The original plan PDF contains two examples on pages 4 and 5 and reading sheets on pages 7 and 8. The [review protocol](research/PROTOCOL.md#what-to-record) specifies what belongs in the full evidence record.
+
+| Document | Use it to |
+|---|---|
+| [Scientific blueprint and function map](research/BLUEPRINT.md) | Define the atlas, navigate twelve proposed families and measure coverage. |
+| [Opening questions and study guide](research/FIRST_REVIEW.md) | Calibrate on two worked cases and plan four more, with primary sources and unresolved questions. |
+| [Independent reading sheet](research/READER.md) | Give reviewers the next four questions and source links without the draft interpretations. |
+| [Manual review protocol](research/PROTOCOL.md) | Record results, evaluate a connection, use the [blank entry](research/PROTOCOL.md#a-blank-entry-for-manual-review) and check quality. |
+| [Source review](research/SOURCE_REVIEW.md) | Choose a clinical, experimental or reference source and check where evidence overlaps. |
+| [Earlier worked examples](research/EXAMPLES.md) | Inspect published human studies and [sample dictionary entries](research/EXAMPLES.md#sample-dictionary-entries). |
+
+The [23 December research brief](output/pdf/IKHIS-research-brief.pdf) records the earlier vaccine-centered proposal. That study is now [optional](research/PROTOCOL.md#optional-vaccination-study).
+
+## Preserved work
+
+| Collection | Contents |
+|---|---|
+| [Earlier atlas](atlas/README.md) | [Release 0.2.0](atlas/reports/RELEASE_0.2.0.md), [candidate 0.3.0 awaiting independent review](atlas/reports/CANDIDATE_0.3.0.md) and [reproduction notes](atlas/RUNNING.md). |
+| [Earlier data dictionary](data_dictionary/README.md) | The [file and study catalog](data_dictionary/reports/DATA_DICTIONARY.md), including [HR-VILAGE](https://huggingface.co/datasets/xuejun72/HR-VILAGE-3K3M) and original study records. It distinguishes data products, access routes and variable definitions. |
+
+The new research plan leaves these historical records and their review status intact. The original [HR-VILAGE paper](https://doi.org/10.48550/arXiv.2505.14725) and [author repository](https://github.com/XuejunSun98/HR-VILAGE-3K3M) describe the harmonized resource.
+
+The atlas moved into its own directory on 14 September 2026. Its Git history remains at the IKHIS root. Run historical atlas commands from `atlas/` using the [original instructions](atlas/RUNNING.md).

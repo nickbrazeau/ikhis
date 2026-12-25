@@ -1,0 +1,7 @@
+entry,role,expected,why
+P01,positive control,L2,"One randomized trial reports both the count response and infection-related events at group level. No person-level or mediation analysis is expected."
+P02,open,"L1, possibly L2","The cohort and the trial are different populations. The trial family may report tissue outcomes and infection adverse events together, but not for C. difficile specifically."
+P03,open,L1,"The barrier measurement and the infection counts come from different trials."
+P04,open,L2,"One trial reports immune responses and clinical efficacy at group level. A published correlate analysis is not expected."
+P05,positive control,"L2 or higher","A randomized replacement trial plus inborn and acquired cohorts. Person-level trough analyses may reach L3."
+P06,open,L1,"The person-level association is inside the HOST arm. The clinical counterpart comes from other populations."

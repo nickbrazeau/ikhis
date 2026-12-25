@@ -1,0 +1,179 @@
+{
+  "access": {
+    "abstract": 3,
+    "article": 7,
+    "indexed": 4,
+    "online": 4,
+    "registry": 4,
+    "scan": 2
+  },
+  "agreement": {
+    "all": 17,
+    "analysis": 18,
+    "design": 17,
+    "order": 18,
+    "risk": 18
+  },
+  "audits": {
+    "confirmed": 12,
+    "material": 1,
+    "minor": 5
+  },
+  "binary_agreement": 24,
+  "causal": [],
+  "checks": {
+    "access": "passed",
+    "clinical": "unevaluated",
+    "experimental": "passed",
+    "integrity": "passed",
+    "repeatability": "passed"
+  },
+  "controls": 5,
+  "core_common": 4,
+  "core_screen": {
+    "independent": 9,
+    "lead": 4
+  },
+  "core_union": 9,
+  "decision": "hold expansion",
+  "dedicated_candidates": [
+    "P01c"
+  ],
+  "definition_checks": 6,
+  "design_counts": {
+    "context": 1,
+    "gap": 1,
+    "group": 5,
+    "linked": 5,
+    "separate": 4,
+    "unpaired": 1,
+    "within": 1
+  },
+  "empirical": 24,
+  "first_hits": 35,
+  "flagged": 16,
+  "followups": 11,
+  "formal_correlates": [
+    "P04b",
+    "P04c"
+  ],
+  "frozen_utc": "2026-12-25T03:59:50+00:00",
+  "limited": 11,
+  "linked": [
+    "P01b",
+    "P02c",
+    "P04b",
+    "P04c",
+    "P05c"
+  ],
+  "material": [
+    "P04c"
+  ],
+  "n": 18,
+  "omitted_design_agreement": {
+    "P01": 14,
+    "P02": 14,
+    "P03": 14,
+    "P04": 14,
+    "P05": 14,
+    "P06": 15
+  },
+  "original_hosts": {
+    "ex-vivo": 1,
+    "none": 8,
+    "therapy": 18,
+    "therapy+vaccine": 2,
+    "vaccine": 16
+  },
+  "parts": 87,
+  "previous_n": 39,
+  "previous_support": {
+    "group": 2,
+    "group linked": 1,
+    "linked": 3,
+    "linked unpaired": 1,
+    "separate": 3,
+    "unpaired": 1
+  },
+  "proposal_agreement": 36,
+  "proposals": 42,
+  "prospective": [
+    "P02c",
+    "P04c",
+    "P05c"
+  ],
+  "prospective_dedicated": [],
+  "prospective_including_nested": [
+    "P04c"
+  ],
+  "search_agreement": 19,
+  "search_counts": {
+    "boundary": 4,
+    "core": 4,
+    "exclude": 12,
+    "linked": 2,
+    "related": 5,
+    "unresolved": 2
+  },
+  "search_n": 29,
+  "sensitivity": {
+    "access_including_unarchived": "failed",
+    "additional_material_rows_to_fail": 3,
+    "annotated": [
+      "P01b",
+      "P04c",
+      "P05a",
+      "P05c",
+      "P06a",
+      "P06b"
+    ],
+    "both_challenges": [
+      "P02c"
+    ],
+    "dedicated_exact_condition": [],
+    "if_p04c_unclear": [
+      "P02c",
+      "P05c"
+    ],
+    "nested_with_verified_risk_sets": [],
+    "strict_date_separation": [
+      "P02c",
+      "P04c"
+    ]
+  },
+  "total_records": 160,
+  "triage": {
+    "binary": 28,
+    "both": 14,
+    "either": 15,
+    "fields": {
+      "action": 28,
+      "joint": 29,
+      "response": 28,
+      "scope": 29
+    },
+    "jointly_in_scope": 17,
+    "known": 6,
+    "missed": [],
+    "missed_if_both": [
+      "30131801"
+    ],
+    "n": 29,
+    "neither": 14,
+    "priority": [
+      6,
+      6
+    ],
+    "reader_misses": [
+      [],
+      [
+        "30131801"
+      ]
+    ],
+    "selected": [
+      15,
+      14
+    ],
+    "utc": "2026-12-25T04:52:01.298230+00:00"
+  }
+}

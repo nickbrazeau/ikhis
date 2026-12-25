@@ -1,0 +1,23 @@
+check,calculated,interpretation
+P01 treated across periods,120,Different from 62 vs 60 in the initial comparison.
+P02 crude difference in points,20.953,The reported stratified estimate is 20.9. Its CI belongs to the adjusted analysis.
+P03 day 42 water loss,-7.99,"Lesional site, drug minus placebo in g/m²/h."
+P04 immunogenicity subset,158,Month 2 concentration denominators.
+P04 vaccine risk set,870,Also 454 + 226 + 190 by prophylaxis duration.
+P04 placebo risk set,851,Also 426 + 262 + 163 by prophylaxis duration.
+P04 observed incidence ratio,0.32,Checks the rounded estimate only.
+P04 longer prophylaxis percentage,20.5,Printed as 20.0%. Keep the discrepancy.
+P05 subtraction of rounded means,1.0,Does not replace the paired estimate of 1.1.
+P05 standard period episodes per person,3.27,Unscaled totals do not reproduce the reported 3.5. The reason remains unresolved.
+P05 high period upper bound among completers,2.44,Even all 100 episodes among 41 paired participants could not round to 2.5 without further adjustment.
+P06 baseline sample,18,"Measured among 22 infected, with 4 symptomatic people missing."
+P06 Table 2 episodes,294,2003–2019. The standardized ratio uses 2009–2019.
+P06 Table 2 follow-up years,32437,"The paper also reports 37,175 years with functioning grafts. Comparability unresolved."
+P06 2009–2019 episodes,280,Derived window total only. This cannot supply the expected count for the standardized ratio.
+P06 2009–2019 follow up years,24019,Derived window total only. This cannot supply the expected count for the standardized ratio.
+C1 proven or probable percentage,7.6,The denominator excludes seven untreated participants.
+C2 episodes,453,Repeat episodes count.
+C2 affected people,362,One contribution per person.
+C2 placebo percentage,25.3,Companion report says 24%.
+C2 active percentage,7.9,Companion report says 9%.
+C2 crude placebo rate,13.9,Table 2 reports 14.1 after adjustment for clustering.

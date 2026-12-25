@@ -1,0 +1,67 @@
+# P02 recheck
+
+Rechecked 2026-12-24 (UTC), after adjudication. The adjudicator added 5 records and changed fields in 8 others. All 13 were reopened at the snapshots, with the 28 groups of changed or added text in the entry (41 items in all). The 5 added records are confirmed in every field, quotes included. Of the 8 changed records, 7 are confirmed and 1 is corrected (P02-P8, limits). Four items were wrong or overstated and are fixed: one statement that the source does not make (P02-P8, stool frequency in the "modified Mayo score"), one sentence in "Level and reason" that contradicted the Specificity signature, one universal negative in the Bottom line, and one description of a paper the adjudicator had not opened (Alghamdi 2024). Four smaller consistency fixes were made. The front-matter level (L3+D), every Kind and every Finding are unchanged. The validator shows no problem for P02: 22 of 22 quotes exact, 22 of 22 records cited. The "Independent reading said" column of the Reconciliation log could not be checked, because `readings/` was outside this pass.
+
+## Changes checked
+
+| What changed | Checked against | Verdict | Fix |
+|---|---|---|---|
+| P02-P10 added (Li 2025) | PMC11837063 fulltext.txt lines 65, 67, 72, 77, 113, 162, 164, 191; Tables 1 to 3 | Confirmed. 23 of 202, 18 without symptoms, 5 with CDI; 0 of 14 vs 23 of 188; three odds ratios and intervals; 6 of 16 with mucosal healing; exclusions; quote verbatim, 35 words | None |
+| P02-P11 added (Kirchgesner 2022) | PMID33387667 abstract.txt, Methods and Results | Confirmed. 0.68 (0.50 to 0.93); 0.59 (0.39 to 0.90); 1.10 (0.87 to 1.38); 0.95 (0.79 to 1.13); 8768 vs 26,656; 893 events, 37,725 person-years | None |
+| P02-P12 added (GEMINI Table 6) | PMC5531223 fulltext.txt lines 90, 256, 262, 267; Table 1 line 118; lines 382 and 402 | Confirmed. 0.96 (0.82 to 1.12), p = 0.56; 1114 people, 59 with an event; the other four factors; quote verbatim. "Partial Mayo score, a clinical score without endoscopy" is not defined in Colombel 2017; a cached snapshot (PMC6090141, table footnote) defines it that way | None |
+| P02-C2 added (companion Crohn's disease paper) | PMC12909749 fulltext.txt lines 67, 72, 77, 82, 222; author lists in both source.xml files | Confirmed. Both definitions, stool within 48 h of admission, follow-up to first positive test, 627 = 277 + 350; 8 of the 9 UC-paper surnames recur | None |
+| P02-C3 added (Allegretti 2026) | PMC13757683 fulltext.txt lines 23, 58, 132; Tables 1 and 2; author list | Confirmed. 13 of 121; 5 of 61; 8 of 60; 7 of 13; P = 0.741, 0.385, 0.340, 0.395; "underpowered" is the authors' word; Allegretti is an author of Dalal 2023 | None |
+| P02-H3 result, uncertainty | PMID31553834 abstract.txt; NCT02497469 record.txt lines 51 to 80 | Confirmed. 31.3% vs 22.5%, 8.8 points (2.5 to 15.0), P 0.006 and 0.0061; 12.6% vs 21.8%, -9.3 points (-18.9 to 0.4), 111 vs 119 people, P 0.0641 | None |
+| P02-P1, P02-P2 population, limits | PMID42897030 abstract.txt and source.xml affiliations; PMC12909749; PMC11837063 line 65 | Confirmed. The Foshan hospital of the UC paper (Nanhai District People's Hospital) is not the Foshan hospital of Li 2025 (First People's Hospital); the entry does not say they are the same | None |
+| P02-P3 result, limits | NCT02497469 record.txt lines 95, 98, 110, 111, 150 | Confirmed. Colitis ulcerative, serious 25/386 vs 19/383 and non-serious 42/386 vs 26/383; serious diarrhoea 0/386 vs 2/383 | None |
+| P02-P5 result, limits | PMC9898464 fulltext.txt lines 89, 91, 93, 118; Table 1 lines 169, 175 to 177; Table 2 line 185 | Confirmed. 17/43 (39.5%); no recurrence; testing rule; the four Table 1 rows fit about 215 and 694 by arithmetic | None |
+| P02-P7 timing, result, uncertainty, limits, locator | PMC5531223 fulltext.txt Table 2 lines 141, 146; Table 4 lines 190, 193, 195 | Confirmed in the record. The entry's table row gave "median exposure 378 vs 99 days" next to n = 1107, but 378 days is for the phase 3 safety population (1077 exposed of 1114) | Row now says "(phase 3 safety population, Table 2)" |
+| P02-P8 result, uncertainty | PMC13066211 fulltext.txt lines 76, 99, 100, 125, 138, 139, 148 | Confirmed. 88.5% vs 84.5%, P = 1.000; 76.9% vs 47.6%, P = 0.047; 5 of 26 recurrent; 26/110 against 7/26 and 18/84 | None |
+| P02-P8 limits: "The modified Mayo score contains stool frequency" | PMC13066211 fulltext.txt line 46 and reference list line 227 | Wrong as a statement of the source. The paper does not list the components of its "Modified Mayo Score", and the reference it cites (Lobatón 2015) is titled "The Modified Mayo Endoscopic Score" | Record limits rewritten as an inference. Verification set to "corrected (limits ...; recheck)". Same fix in alternative explanation 1, the dictionary row and Reconciliation log item 16 |
+| P02-P9 n | PMC11608631 fulltext.txt line 92 | Confirmed. 1,221 and 1,180 people behind 1,335 and 1,335 episodes | None |
+| Front matter: linkage L3+D, link_summary, status | METHOD sections 4 and 10; link table rows 1, 2 and 4 | Consistent. The summary restates rows 1, 2 and 4 word for word. Level is a judgement, see Remaining concerns | None |
+| Bottom line, HOST | Records H2, H3, H4, H5; PMID24763133 abstract line 13 ("single intravenous dose") | Confirmed | None |
+| Bottom line, PATHOGEN: "C. difficile infection has not been shown to differ" | P02-P5 record; PMC9898464 lines 91, 93 | Overstated. In the same cohort the unadjusted ratio (0.17, 0.04 to 0.71) and the weighted ratio for severe CDI (0.10, 0.01 to 0.76) exclude no difference, and the entry's own Specificity signature lists both as lower | Now "After adjustment, C. difficile infection of any severity has not been shown to differ", followed by one sentence with the two estimates [P02-P5] |
+| Bottom line, INTEGRATION | Records H2, P3, P4, P10, P5, P8 | Numbers confirmed. "both serious C. difficile reports" can be read as two patients | "possibly one person" added |
+| The function: stool-frequency sentence | NCT02497469 record.txt line 51 (four Mayo subscores) | Confirmed for the Mayo score | None |
+| HOST prose and table rows H3, H6 | As P02-H3 above; wording only for H6 | Confirmed | None |
+| PATHOGEN prose, five paragraphs | Records P1, P2, C2, P5, P8, P9, P3, P4, P10, P6, P11, P7, P12, C1, C3 and their snapshots | Confirmed. Removing "off immunomodulators" for C1 loses nothing the abstract requires | None |
+| PATHOGEN table: changed rows P1, P3, P5, P7, P8; new rows P10, P11, P12, C2, C3 | Records | Each row equals its record, apart from the P7 row above | See P02-P7 |
+| Specificity signature | PMC8384969 lines 86, 88, 161, 171; PMC9898464 lines 91, 93, 185; P8, P9, P11 records | Confirmed. Crude 0.70 (0.46 to 1.05) and 0.37 (0.16 to 0.74); adjusted 0.41 (0.15 to 1.12) and 1.20 (0.57 to 2.53); gastrointestinal 1.82 (1.08 to 3.07) in all IBD and 2.90 (1.21 to 6.94) in Crohn's disease | None |
+| Level and reason: "no adjusted interval excludes no difference" | P02-P5; PMC9898464 line 93 | Wrong as written. The weighted interval for severe CDI (0.01 to 0.76) excludes no difference | Now "no adjusted interval for CDI of any severity ...; the weighted interval for severe CDI does (0.10, 0.01 to 0.76; 11 events)". Same in Reconciliation log item 3 |
+| Link table, 8 rows | Records cited in each row; PMID35934286 abstract for row 7 | Numbers confirmed. Kinds fit their definitions. Row 5 was "against" with an interval that includes no relation and no reason | Row 5 now states why it is called against and that the unit of the ratio is not printed. Finding unchanged |
+| Each arm read alone; the sentence that changes | Bottom line | Carried the same universal negative as the Bottom line | "After adjustment," added to both quoted sentences |
+| Alternative explanations 1 to 5 | PMC13066211; PMC9898464; PMID19319128; PMC11837063; PMID35758181; PMID31765471; PMID42897030 | 2 to 5 confirmed. 1 carried the P02-P8 error | See P02-P8 |
+| What would move this up one level | Link table | Consistent | None |
+| Contrary evidence, bullets 1 to 5 | PMC11608631 line 167; records P9, P6, P11, P7, C3, P10 | Confirmed | None |
+| Expert assessment, closing paragraph | Unchanged quotes; IDSA introduction p.11 and viral p.8 for log item 21 | Confirmed | None |
+| Study families: changed and new rows | PMC8384969 line 97 (restates the vaccine trial); PMID35934286; PMID27802155; source.xml author lists | Confirmed | None |
+| Dictionary: changed and new rows | Sources named in each row | One row described the Mayo scores without a source and implied that the Xu and Xie score contains stool frequency | Row rewritten from the VARSITY registry description; Xu and Xie marked as not listing components |
+| Open questions: changed and new rows | Records P10, P12, P5, P11, P9 | Consistent | None |
+| Audit trail additions | Cache folders for the four abstracts and the four new sources | Confirmed | None |
+| Reconciliation log, items 1 to 21: "Entry said", "Resolution", "Evidence" | Post-audit entry; snapshots and line numbers named in each row | Confirmed, except items 3 and 16 above. The reader's column was not checked | Items 3 and 16 amended |
+| Not imported, 10 bullets | PMC12836947 lines 108, 114; PMC10448164 line 108; PMID27802155; PMID35934286; PMC11515399 line 227; NCT01981616 record.txt line 105; PMC11630484 | Confirmed, except Alghamdi 2024: called a "single-arm pooled proportion" although not opened. Its abstract gives a pooled "effect size = 0.03 [-0.02, 0.07]" and does not say what is compared | Bullet rewritten from the abstract |
+| For the human adjudicator, items 1 to 10 | Entry and records | Consistent with the entry. 130 of 144 in remission with Crohn's disease confirmed in Li 2025 Table 1 | None |
+
+## Consistency
+
+- **Bottom line numbers.** Every number carries an observation id and equals its record, including the two added at recheck (0.17, 0.04 to 0.71; 0.10, 0.01 to 0.76; 11 events; all P02-P5).
+- **Level.** Front matter, Bottom line and "Level and reason" all say L3+D.
+- **link_summary.** Its three clauses match link-table rows 1, 2 and 4 in kind, finding, measurement, event and family. Rows 3, 5, 6, 7 and 8 are not in the summary.
+- **Kinds.** Rows 1 and 5: same people, score before the event, risk set includes those who stayed well (L3). Rows 2 and 3: one trial family, by arm (L2). Rows 4 and 6: separate populations (L1). Row 7: a same-people analysis for which data were collected and nothing is published (L3, not reported). Row 8: no intervention isolates the function (L4r, not tested). None changed.
+- **Findings.** Rows 1 to 4 and 6 have intervals that include no difference, or no interval, and are "inconclusive". Row 5 is "against" with 0.96 (0.82 to 1.12); the row now gives the reason. Not changed, because the choice is a judgement that the adjudicator had already listed for the human adjudicator.
+- **Specificity signature.** Four lists, kept apart. Every item under "Not different" has a reported test or interval. Items without a test sit under "Not reported or not assessable".
+- **Structure.** Status is machine-verified. All sections of METHOD section 5 are present and in order. The Reconciliation log is the last section.
+- **Fixed for consistency.** Link row 5 reason; "After adjustment" in the two quoted sentences under INTEGRATION; "possibly one person" in the Bottom line; the dictionary row for the Mayo scores.
+
+## Remaining concerns
+
+1. **Base level L3.** The L3 measurement is a clinical activity score taken before the drug, not tissue healing on treatment. The event is a positive test, mostly without symptoms, in one cohort, and serious infection of any kind in the other. The drafter and the independent reader gave L2+D. Section 4 as written allows L3, so it is left. A reader who sees only "L3+D" may take the link to be stronger than it is.
+2. **Link 5, "against".** The interval includes no relation, the unit of the hazard ratio is not printed, and trial entry criteria narrow the range of scores. "Inconclusive" is defensible. Left as the adjudicator set it, with the reason now in the row.
+3. **+D.** The Bottom line says no difference has been shown after adjustment and also that results are discordant. The discordance rests on one unadjusted interval, one weighted interval for severe CDI from 11 events, and three raw listings that point the other way. Whether these are "comparable results" is undecided.
+4. **Li 2025 as a full risk set.** People who stopped vedolizumab within 14 weeks for insufficient efficacy were excluded, and the only UC-only contrast (0 of 14 vs 23 of 188) has no test. The printed odds ratios pool Crohn's disease.
+5. **Xu and Xie 2026, activity score.** The paper names a "Modified Mayo Score", cites a reference titled as an endoscopic score, and uses a threshold of 11 points. Which score was used needs the cited reference or the authors.
+6. **Alternative explanation 5.** The two rates are printed per 1000 and per 100 person-years. The reader must convert to compare them; the entry prints no derived figure.
+7. **Type of the sentence that changes.** "Added evidence" against two readers who typed it "narrower claim". Unchanged.
+8. **Swedish registers.** The PATHOGEN prose says the C. difficile episodes were "among hospital admissions"; the source lists them under serious infections but Open questions still asks whether all were admissions.
+9. **Not checked.** What the independent reading said (Reconciliation log, third column), and the body of Alghamdi 2024.

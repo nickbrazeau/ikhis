@@ -1,0 +1,6 @@
+id	expected	rationale
+P01a	group	Retain both arms of the initial randomization without inferring mediation.
+P05a	group	Retain a reported qualitative trough result even without an estimate.
+P03a	separate	Do not manufacture shared people between different trial populations.
+P05b	unpaired	An assignment cannot stand in for a measured serum value.
+P06a	within	Do not promote controlled-exposure symptoms into natural events.

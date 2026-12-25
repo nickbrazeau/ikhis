@@ -1,0 +1,12 @@
+# Independent PubMed screen
+
+25 December 2026 UTC. I read the 29 hits in the supplied search order against the revision 2 protocol without access to previous ratings or other readings. The TSV identifies abstract-only decisions and locates the four supplied full texts by PMCID. This is a machine reading. Human clinical review remains outstanding.
+
+I used `core` for an observed functional response under a defined challenge in the relevant population. A measured outcome after a barrier challenge qualifies even when the comparison is between groups. Only a separate comparison with resting skin addresses change from rest. I kept vaccine or treatment contrasts, binding measurements and neighboring cell types under `related` unless the report independently compared a functional response. An explicit marker–infection analysis remains eligible for review under either code. I used `unclear` when the accessible material could not establish the comparison. Enrollment and analysis counts can differ.
+
+## Additional source checks
+
+- P01 used [the primary migration report, Fig 2](https://ashpublications.org/bloodadvances/article/4/23/5888/474276/Metabolic-abnormalities-in-G6PC3-deficient-human). [Elsner](https://pubmed.ncbi.nlm.nih.gov/1370419/) and [Roesler](https://pubmed.ncbi.nlm.nih.gov/1704852/) share authors and an institution. Participant overlap is unconfirmed.
+- P02 used [the primary UC comparison, Fig 4B](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2018.01700/full). Its separate healthy-donor adhesion result does not represent the UC group.
+- P03 used the [PELISTAD pre-proof, Fig 1](https://eprints.whiterose.ac.uk/id/eprint/237357/7/1-s2.0-S1081120626000281-main.pdf) and [BALISTAD brief report, Fig 1](https://www.sciencedirect.com/science/article/pii/S0190962225001136). PELISTAD labels dispersion for resting water loss as SD in its abstract and SE in Results and Fig 1. I used the latter. I could not verify additional data in the [BALISTAD reply](https://doi.org/10.1016/j.jaad.2025.08.070).
+- P04 revisits [V212-001, Tables 1 and 5](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336559/), [ZOE-HSCT, Table 1 and Fig 2](https://doi.org/10.1080/21645515.2021.1953346) and [Hata, time-varying analysis](https://www.nejm.org/doi/full/10.1056/NEJMoa013441). These reports already appear on the question sheet. The V212 interaction and overall marker estimate address different hypotheses.

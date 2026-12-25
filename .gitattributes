@@ -1,0 +1,5 @@
+# The archived pilot inputs and regenerated views are checked byte for byte.
+research/pilot/** -text
+research/pilot/data/observations.csv -text whitespace=cr-at-eol
+research/pilot-v2/** -text
+output/pdf/*.pdf binary

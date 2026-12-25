@@ -1,0 +1,392 @@
+{
+ "observations": 147,
+ "quote_check": {
+  "exact": 147
+ },
+ "dictionary_quotes": 86,
+ "dictionary_sources": {
+  "is.healthy/1/1": [
+   "PMC5084084"
+  ],
+  "is.idiopathic-or-autoimmune-neutropenia/1/1": [
+   "PMID26261239"
+  ],
+  "is.hypogammaglobulinaemia/2/1": [
+   "URL_229a50abc046"
+  ],
+  "is.host-factor-for-ifd/1/1": [
+   "PMC7486838"
+  ],
+  "pt.cantharidin-blister-challenge/1/1": [
+   "PMC3945731"
+  ],
+  "pt.ex-vivo-microbial-stimulation/1/1": [
+   "PMC5084084"
+  ],
+  "pt.antimicrobial-chemoprophylaxis/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "hm.endoscopic-improvement/1/1": [
+   "PMID31553834"
+  ],
+  "hm.endoscopic-improvement/1/2": [
+   "NCT02497469"
+  ],
+  "hm.endoscopic-improvement/2/1": [
+   "PMC11837063"
+  ],
+  "hm.mucosal-healing-composite/1/1": [
+   "PMID34144047"
+  ],
+  "hm.mayo-score/2/1": [
+   "PMC13066211"
+  ],
+  "hm.mayo-score/3/1": [
+   "PMC5531223"
+  ],
+  "hm.mayo-score/3/2": [
+   "PMC5531223"
+  ],
+  "hm.tewl-basal/1/1": [
+   "NCT03389893"
+  ],
+  "hm.tewl-basal/2/1": [
+   "PMID40246083"
+  ],
+  "hm.humoral-vaccine-response/3/1": [
+   "PMC8287634"
+  ],
+  "hm.antibody-threshold-attainment/1/1": [
+   "PMC8287634"
+  ],
+  "hm.trough-igg/1/1": [
+   "PMC7185402"
+  ],
+  "hm.antigen-specific-cd4-t-cell-frequency/1/1": [
+   "PMC8828160"
+  ],
+  "hm.t-cell-activation-marker/1/1": [
+   "PMC7336573"
+  ],
+  "hm.pmn-clearance-difference/1/1": [
+   "PMC3945731"
+  ],
+  "ev.serious-or-severe-infection/1/1": [
+   "URL_bdcd3725b83d"
+  ],
+  "ev.serious-or-severe-infection/2/1": [
+   "PMID7909099"
+  ],
+  "ev.serious-or-severe-infection/2/2": [
+   "PMID19330654"
+  ],
+  "ev.serious-or-severe-infection/3/1": [
+   "PMID33387667"
+  ],
+  "ev.infection-requiring-hospitalization/1/1": [
+   "PMC5777346"
+  ],
+  "ev.infection-requiring-hospitalization/3/1": [
+   "PMC12597636"
+  ],
+  "ev.serious-infection-adverse-event/2/1": [
+   "PMC5531223",
+   "PMID31553834"
+  ],
+  "ev.bacterial-infection/1/1": [
+   "PMID2901668"
+  ],
+  "ev.non-bacterial-infection/1/1": [
+   "PMID2901668"
+  ],
+  "ev.blood-culture-drawn/1/1": [
+   "URL_229a50abc046"
+  ],
+  "ev.symptom-diary-respiratory-episode/1/1": [
+   "PMC7185402"
+  ],
+  "ev.sepsis-death/1/1": [
+   "PMC2906693"
+  ],
+  "ev.sepsis-death/2/1": [
+   "PMID15642668",
+   "URL_bdcd3725b83d"
+  ],
+  "ev.asymptomatic-parasitaemia/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "ev.submicroscopic-malaria-infection/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "ev.c-difficile-coded-term/1/1": [
+   "NCT02497469"
+  ],
+  "ev.c-difficile-coded-term/1/2": [
+   "NCT02497469"
+  ],
+  "ev.c-difficile-coded-term/2/1": [
+   "PMC11608631"
+  ],
+  "ev.herpesviral-infection-total/1/1": [
+   "PMC6533236-ESM-E2"
+  ],
+  "ev.herpes-zoster-confirmed/3/1": [
+   "PMID41167523"
+  ],
+  "ev.zoster-associated-pain/1/1": [
+   "NCT01610414",
+   "PMC6618796"
+  ],
+  "ev.reactivation/3/1": [
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "ev.recurrence/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "ev.invasive-fungal-disease/1/1": [
+   "PMID27394404"
+  ],
+  "ev.invasive-fungal-disease/2/1": [
+   "PMC2671227",
+   "PMC7486838"
+  ],
+  "ev.invasive-fungal-disease/2/2": [
+   "PMID27394404"
+  ],
+  "ev.malaria-case-who/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "ev.uncomplicated-malaria/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "ev.severe-malaria/2/1": [
+   "URL_add1b708dbb8"
+  ],
+  "ev.malaria-rebound/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "ev.tb-infection/2/1": [
+   "URL_41b03194eb08"
+  ],
+  "ev.tb-disease/1/1": [
+   "URL_41b03194eb08"
+  ],
+  "ev.tb-disease-confirmed/2/1": [
+   "URL_41b03194eb08"
+  ],
+  "ev.asymptomatic-tb-disease/1/1": [
+   "URL_b02ba6d15320"
+  ],
+  "ev.asymptomatic-tb-disease/2/1": [
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "ev.presumptive-tb/1/1": [
+   "URL_41b03194eb08"
+  ],
+  "ev.ntm-infection-or-disease/1/1": [
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "ev.ntm-infection-or-disease/1/2": [
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "da.incidence/1/1": [
+   "URL_add1b708dbb8"
+  ],
+  "da.incidence/2/1": [
+   "PMC4120868",
+   "PMID8490166"
+  ],
+  "da.incidence-proportion/1/1": [
+   "PMID27394404"
+  ],
+  "da.incidence-rate-people/1/1": [
+   "PMID42897030"
+  ],
+  "da.incidence-rate-episodes/1/1": [
+   "PMC4732005"
+  ],
+  "da.ever-treated-exposure/1/1": [
+   "PMC10354121"
+  ],
+  "da.infections-per-infusion/1/1": [
+   "PMID8872499"
+  ],
+  "da.symptoms-attributed-to-immune-state/1/1": [
+   "PMC6652801"
+  ],
+  "da.lineage-specific-perturbation/1/1": [
+   "URL_e22f803a1d43"
+  ],
+  "da.lesional-and-non-lesional-skin/1/1": [
+   "NCT03389893"
+  ],
+  "da.symptom-led-ascertainment/2/1": [
+   "URL_add1b708dbb8"
+  ],
+  "da.per-protocol-immunogenicity-cohort/1/1": [
+   "NCT01610414"
+  ],
+  "da.idsa-no-known-risk/1/1": [
+   "IDSA:idsa-immunomod-introduction-paper-12.22.2026",
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "da.idsa-no-known-risk/1/2": [
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "da.idsa-probable-definite-risk/1/1": [
+   "IDSA:idsa-immunomod-introduction-paper-12.22.2026",
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "da.idsa-probable-definite-risk/1/2": [
+   "IDSA:idsa-immunomod-introduction-paper-12.22.2026",
+   "IDSA:idsa-immunomod-mycobacterial-paper-12.23.26"
+  ],
+  "da.idsa-theoretical-risk/1/1": [
+   "URL_06b0deb2909a"
+  ],
+  "da.biological-replicate/1/1": [
+   "PMC5784859"
+  ],
+  "da.unstimulated-control-culture/1/1": [
+   "PMC5784859"
+  ],
+  "da.unstimulated-control-culture/2/1": [
+   "PMC5084084"
+  ],
+  "da.unstimulated-control-culture/2/2": [
+   "PMC5084084"
+  ],
+  "da.attributed-source-cell/1/1": [
+   "PMC5084084"
+  ],
+  "da.attributed-source-cell/1/2": [
+   "PMC5084084"
+  ],
+  "da.sampling-round/1/1": [
+   "PMC5084084"
+  ],
+  "da.resolution-phase-label/3/1": [
+   "PMC2889345",
+   "PMID20421472"
+  ],
+  "da.resolution-phase-label/3/2": [
+   "PMC2889345",
+   "PMID20421472"
+  ]
+ },
+ "dictionary_input_sha256": "795663c90d4818220357d2d5a7dcd9f6301305251f5f6f1291cfff9550a5639c",
+ "verification": {
+  "corrected": 60,
+  "confirmed": 81,
+  "disputed": 4,
+  "unverifiable": 2
+ },
+ "verification_by_file": {
+  "C": {
+   "corrected": 8,
+   "confirmed": 4,
+   "disputed": 1
+  },
+  "H": {
+   "confirmed": 7,
+   "corrected": 5
+  },
+  "P01": {
+   "confirmed": 16,
+   "disputed": 1,
+   "corrected": 5
+  },
+  "P02": {
+   "corrected": 15,
+   "confirmed": 7
+  },
+  "P03": {
+   "corrected": 8,
+   "disputed": 2,
+   "confirmed": 19
+  },
+  "P04": {
+   "corrected": 10,
+   "unverifiable": 2,
+   "confirmed": 13
+  },
+  "P05": {
+   "corrected": 9,
+   "confirmed": 15
+  }
+ },
+ "entries": [
+  {
+   "entry": "P01",
+   "file": "P01-neutrophil-supply.md",
+   "linkage": "L4",
+   "status": "machine-verified",
+   "observations": 22,
+   "cited": 22,
+   "prose_words": 2286,
+   "untraced": []
+  },
+  {
+   "entry": "P02",
+   "file": "P02-intestinal-immune-regulation.md",
+   "linkage": "L3+D",
+   "status": "machine-verified",
+   "observations": 22,
+   "cited": 22,
+   "prose_words": 3029,
+   "untraced": []
+  },
+  {
+   "entry": "P03",
+   "file": "P03-skin-barrier.md",
+   "linkage": "L2+D",
+   "status": "machine-verified",
+   "observations": 29,
+   "cited": 29,
+   "prose_words": 3182,
+   "untraced": []
+  },
+  {
+   "entry": "P04",
+   "file": "P04-immune-recall-after-transplant.md",
+   "linkage": "L4",
+   "status": "machine-verified",
+   "observations": 25,
+   "cited": 25,
+   "prose_words": 3212,
+   "untraced": []
+  },
+  {
+   "entry": "P05",
+   "file": "P05-antibody-function.md",
+   "linkage": "L4+D",
+   "status": "machine-verified",
+   "observations": 24,
+   "cited": 24,
+   "prose_words": 2224,
+   "untraced": []
+  },
+  {
+   "entry": "C",
+   "file": "clinical-definition-checks.md",
+   "linkage": "n/a",
+   "status": "check bundle",
+   "observations": 13,
+   "cited": 13,
+   "prose_words": 5784,
+   "untraced": []
+  },
+  {
+   "entry": "H",
+   "file": "host-measurement-checks.md",
+   "linkage": "n/a",
+   "status": "check bundle",
+   "observations": 12,
+   "cited": 12,
+   "prose_words": 3337,
+   "untraced": []
+  }
+ ],
+ "problems": [],
+ "weak_quotes": []
+}

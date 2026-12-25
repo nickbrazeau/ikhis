@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>IKHIS | Six questions about immune function</title>
+<style>
+:root{--paper:#fbfaf6;--card:#fffefa;--ink:#1e302d;--sub:#526561;--rule:#d1d9d4;--host:#056660;--event:#884418;--tint:#e9f3ef;--sand:#f6eae1;--selected:#123d39;--white:#fff;--sans:system-ui,-apple-system,sans-serif;--serif:ui-serif,Georgia,serif}
+@media(prefers-color-scheme:dark){:root{--paper:#151e1c;--card:#1a2724;--ink:#eef4ec;--sub:#b0c3bc;--rule:#3c504a;--host:#91d7cc;--event:#f4b588;--tint:#233e38;--sand:#453326;--selected:#96d7cb;--white:#102621}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.55 var(--sans);overflow-wrap:anywhere}
+main,header,footer{max-width:1140px;margin:auto;padding:0 clamp(16px,4vw,44px)}
+header{padding-top:27px}
+.top,.row,.tools,nav,.bar,.order{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.top,.bar{justify-content:space-between}
+.top{padding-bottom:13px;border-bottom:1px solid var(--rule)}
+.logo{font-weight:800;letter-spacing:.17em;color:var(--host);font-size:15px}
+.kicker,.code,.eyebrow,dt{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.095em}
+.code{font-family:ui-monospace,monospace;font-size:12px;letter-spacing:.03em}
+.kicker,.sub,dt{color:var(--sub)}
+h1,h2,h3,p,dl{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.023em;line-height:1.16;text-wrap:balance}
+h1{font-size:clamp(32px,4.5vw,49px);margin:26px 0 9px}
+h2{font-size:clamp(23px,3.2vw,30px);margin:8px 0}
+h3{font-size:22px}
+.intro{max-width:78ch;color:var(--sub);margin-bottom:22px}
+nav{gap:0;border-bottom:1px solid var(--rule);margin-bottom:18px}
+input,select,button{font:inherit;font-size:14px;line-height:1.45;border-radius:6px;border:1px solid var(--rule);color:var(--ink);background:var(--card);padding:9px 12px;min-width:0;max-width:100%}
+button,select,summary{cursor:pointer}
+button:hover,summary:hover,a:hover{color:var(--host);text-decoration:underline;text-underline-offset:3px}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--host);outline-offset:3px}
+nav button{font-size:14px;border:0;border-radius:0;border-bottom:3px solid transparent;background:none;padding:10px 14px;color:var(--sub);text-align:left}
+nav button[aria-pressed=true]{color:var(--host);font-weight:650;border-bottom-color:var(--host)}
+.tools input{flex:1 1 300px}
+.tools select{flex:0 1 auto}
+.bar{margin:16px 0;font-size:13px}
+.order{gap:0}
+.order button{border-radius:0;font-size:12px;font-weight:600;padding:7px 12px}
+.order button:first-of-type{border-radius:6px 0 0 6px}
+.order button:last-child{border-radius:0 6px 6px 0}
+.order button[aria-pressed=true]{background:var(--selected);color:var(--white);border-color:var(--selected)}
+#count{font-variant-numeric:tabular-nums;color:var(--sub)}
+.group{margin:25px 0 14px}
+.group p{font-size:14px;max-width:94ch}
+article,details.item{background:var(--card);border:1px solid var(--rule);border-radius:11px;margin:12px 0;padding:19px 21px}
+summary{font-weight:600;font-size:14px}
+.tag{padding:3px 8px;color:var(--sub);background:var(--paper);font-size:12px;border-radius:5px;display:inline-block}
+.tag.linked,.tag.within{color:var(--host);background:var(--tint)}
+.tag.group{margin:0}
+.metric,.event{flex:1 1 0;min-width:0}
+.pair{display:flex;margin:15px 0 11px;gap:22px}
+.pair>div{border-left:2px solid currentColor;padding-left:12px}
+.metric{color:var(--host)}
+.event{color:var(--event)}
+.pair strong{font-size:16px;display:block;line-height:1.36;margin-top:3px;color:var(--ink)}
+.statement{margin:8px 0 12px;max-width:99ch}
+.details{border-top:1px solid var(--rule);padding-top:12px}
+.details>summary{font-size:13px;color:var(--host)}
+.details[open]>summary,.item[open]>summary{margin-bottom:13px}
+.note,.tile{padding:15px 16px;background:var(--tint);border-radius:8px;margin:14px 0 4px;font-size:14px}
+.tile{background:var(--paper);border:1px solid var(--rule)}
+.tile p,.note p,.body p{margin:6px 0}
+.tnum{font-variant-numeric:tabular-nums;font-weight:650}
+dt{margin-top:5px}
+dl{display:grid;grid-template-columns:125px minmax(0,1fr);gap:6px 15px;font-size:14px;margin:10px 0}
+dd{margin:0;min-width:0}
+a,.link{color:var(--host);text-underline-offset:3px}
+.link{border:0;background:none;display:inline;padding:2px 0;margin:0 10px 0 0;font-size:13px;text-align:left;text-decoration:underline}
+summary .code{margin:0 8px;color:var(--sub)}
+summary .tag{margin-left:8px}
+details.item{padding:14px 18px;margin:7px 0}
+#more{display:block;margin:20px auto}
+[hidden]{display:none!important}
+footer{margin-top:32px;margin-bottom:48px;font-size:13px;color:var(--sub)}
+footer p{padding-top:16px;border-top:1px solid var(--rule)}
+@media(max-width:630px){body{font-size:14px}.pair{flex-direction:column;gap:13px}.pair strong{font-size:15px}.tools select{flex:1 1 128px}nav button{flex:1 1 48%;font-size:13px;padding:8px 6px}article,details.item{padding:15px}.bar{gap:12px}.tile{padding:12px}dl{display:block}dt{margin-top:9px}.top{gap:4px}.order button{padding:8px 10px}}
+@media print{nav,.tools,.order,#more{display:none}article,.tile{break-inside:avoid}}
+</style>
+<header>
+<div class="top"><span class="logo">IKHIS</span><span class="kicker">Six-question pilot · 25 Dec 2026 · Clinical review pending</span></div>
+<h1>Human immune functions</h1>
+<p class="intro">Start with a response or a clinical event. Open a comparison to check who was measured, when the event occurred and what the evidence can explain.</p>
+</header>
+<main>
+<nav aria-label="Collections">
+<button data-view="comparisons">Comparisons · 18</button><button data-view="inventory">Observations · 160</button>
+<button data-view="terms">Dictionary</button><button data-view="parents">Earlier proposals · 42</button>
+</nav>
+<div class="tools">
+<input type="search" id="query" placeholder="Search for IgA, zoster, a study or a record ID" aria-label="Search this collection" autocomplete="off">
+<select id="entry" aria-label="Filter by question or definition check"></select>
+<select id="kind" aria-label="Filter by design or category"></select>
+<button id="clear">Reset</button>
+</div>
+<div class="bar"><span id="count" role="status"></span>
+<div class="order" id="order" role="group" aria-label="Choose which result appears first"><button data-order="host">Measure first</button><button data-order="clinical">Outcome first</button></div></div>
+<div id="help" class="sub"></div>
+<section id="results" aria-label="Search results"></section>
+<button id="more" hidden>Show more</button>
+<noscript>Open QUESTIONS.md, EVIDENCE.md and inventory.csv in this folder for the static version.</noscript>
+</main>
+<footer><p>IKHIS research pilot · The displayed relationships describe study designs. No comparison established mediation. Original clinical definitions and judgments remain study specific. Clinical recommendations are outside this pilot.</p></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+__SCRIPT__
+</script>
+</html>

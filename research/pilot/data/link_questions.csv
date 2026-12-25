@@ -1,0 +1,17 @@
+Entry,Link,Question
+P01,2,Did the blood measurement come before the risk period? Could requiring treatment through month 18 exclude early deaths?
+P01,3,Do adverse-event listings without counts or a clear comparison justify evidence against the proposed link?
+P01,5,How was the reported odds ratio coded? The authors’ interpretation cannot be checked from the printed estimate alone.
+P01,6,Does the cited family actually show an intervention effect on periodontal disease?
+P01,7,Was a person-level analysis published? The primary tables report group results and a later account describes an association.
+P02,1,Do exclusions after treatment began compromise the population at risk? The adjusted comparison includes more than one diagnosis.
+P02,5,Does an interval spanning no association justify the “against” rating? Check the score unit and range.
+P03,1,How much support should a nominal water-loss finding give a clinical result from other trials?
+P03,6,Are the clinical definitions comparable? One estimate is unadjusted and includes herpes infections.
+P04,5,Did every qualifying zoster case occur after the blood test? Individual case dates are unclear.
+P04,7,Did measurement precede the event? The abstract lacks the model details and precision needed to judge support.
+P04,8,Can a cross-trial contrast distinguish evidence against the link from differences in age and follow-up?
+P05,3,Should the two trials receive separate ratings? Only one reports a trough measurement and the other reports little detail.
+P05,5,Which comparisons establish time order? One outcome is a treatment decision and another comparison lacks temporal ordering.
+P05,6,Does support extend to both antibodies? The reported Danish model retained IgA alone.
+P05,7,Does either family estimate both outcomes after the same perturbation? A between-study relation cannot establish this.
