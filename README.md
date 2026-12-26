@@ -16,11 +16,13 @@ Review each claim twice. First establish what the study tested in individuals. T
 
 The examples revisit the fixed pilot material. They introduce no new clinical findings or independent readings. The original pilot results stand, human review remains pending and expansion is on hold.
 
-## Third pilot, chosen for triangulation · Ready to start, no findings yet
+## Third pilot, chosen for triangulation · 26 December 2026 UTC
 
-**[See where it stands](research/pilot-v3/README.md)** · [Rules](research/pilot-v3/protocol/AMENDMENT-1.md) · [Reading guide](research/pilot-v3/protocol/READING.md)
+**[Read the six findings](research/pilot-v3/README.md)** · [Full report](research/pilot-v3/results/RESULTS.md) · [Search all 690 screening decisions](research/pilot-v3/results/evidence.html) · [Rules](research/pilot-v3/protocol/AMENDMENT-1.md)
 
-Six new questions, each with up to three studies that use different methods where possible. Agents settled the rules, and NFB hasn't checked the individual decisions. The rules and the program are locked. The studies haven't been searched for or read.
+Three of six questions had studies suitable for comparing methods. Different methods agreed on fewer RSV admissions in infants who received nirsevimab and fewer cases of febrile neutropenia with primary G-CSF support during docetaxel and cyclophosphamide treatment for breast cancer. The influenza vaccination question in adults with HIV remained unresolved.
+
+**Expansion stays on hold.** The two machine readers agreed on 17 of 18 pair labels, but 11 studies were available only as abstracts, above the limit of six. Neither finding retained enough comparable evidence after excluding those studies or after excluding studies the reviewers already knew. Clinical review is pending.
 
 ## Revised six-question pilot · 25 December 2026 UTC
 
