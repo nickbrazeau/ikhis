@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>IKHIS · Third pilot · Evidence and screening decisions</title>
+<style>
+:root{--ink:#132e33;--muted:#4b6265;--rule:#c9d5d3;--page:#faf9f5;--card:#fffefa;--accent:#03665e;--tint:#e4f1ec;--alert:#8b431b;--wash:#f8eadf;--mono:ui-monospace,Menlo,Consolas,monospace}
+@media(prefers-color-scheme:dark){:root{--ink:#f0f6f2;--muted:#b1c5c4;--rule:#3c5454;--page:#121e20;--card:#19292a;--accent:#8ce1cb;--tint:#193c39;--alert:#ffc698;--wash:#382b22}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.55 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main,footer{max-width:1090px;padding:0 clamp(17px,4vw,55px);margin:auto}
+header{padding-top:28px}
+.overline,.totals,.tools{display:flex;gap:10px 22px;align-items:baseline;flex-wrap:wrap}
+.overline{border-top:3px solid var(--accent);padding-top:12px;font:600 13px/1.5 var(--mono);color:var(--muted)}
+.brand{letter-spacing:.11em;color:var(--accent)}
+.review{margin-left:auto;color:var(--alert)}
+h1,h2,h3{font-family:ui-serif,Georgia,serif;font-weight:500;line-height:1.16;text-wrap:balance}
+h1{font-size:clamp(35px,5vw,59px);letter-spacing:-.035em;margin:32px 0 16px}
+h2{font-size:clamp(27px,4vw,34px);margin:38px 0 10px}
+h3{font-size:clamp(22px,3vw,28px);margin:8px 0 18px}
+h4{margin:24px 0 5px;font-size:17px}
+p{margin:7px 0 12px}p b{margin-right:.4em}
+a{color:var(--accent);text-underline-offset:.16em}
+a:hover{color:var(--alert)}
+:focus-visible{outline:3px solid var(--alert);outline-offset:3px}
+.totals{padding:12px 0 16px;border-bottom:1px solid var(--rule)}
+.totals b{font:600 18px var(--mono);color:var(--accent)}
+.totals a{margin-left:auto}
+.muted,small,footer,.totals,#count{font-size:14px;color:var(--muted)}
+details,section{scroll-margin-top:16px}
+summary{cursor:pointer;padding:14px 0;line-height:1.45;color:var(--accent);font-weight:600}
+summary:hover,.back:hover{color:var(--alert)}
+summary strong,summary small{display:block;margin:4px 0 0 1.22rem}
+summary strong{font-size:15px;color:var(--ink);font-weight:500}
+summary small{font-weight:450}
+.question{border-top:1px solid var(--rule)}
+.question>summary{font-size:18px}
+.question[open]{background:var(--card);box-shadow:inset 4px 0 var(--accent);padding:0 clamp(12px,3vw,26px)}
+.question[open]>summary{border-bottom:1px solid var(--rule)}
+.body{padding:12px 0 22px}
+.study,.pair{border-bottom:1px solid var(--rule);padding-left:12px}
+.study .body,.pair,.checks{font-size:15px}
+.study .body{padding:0 0 10px}
+.pair{padding-top:5px}
+aside{background:var(--wash);padding:9px 14px;margin:8px 0 15px;border-left:3px solid var(--alert)}
+aside p{margin:0}
+.checks{background:var(--tint);padding:0 14px;margin:12px 0}
+.checks[open]{padding-bottom:8px}
+.jump{display:inline-block;margin-top:5px}
+.scroll{overflow:auto}
+table{border-collapse:collapse;font-size:14px;text-align:left;width:100%}
+td,th{border-bottom:1px solid var(--rule);vertical-align:top;min-width:90px;padding:10px 12px 10px 0}
+td:first-child{min-width:185px}
+#records{padding-top:1px}
+.tools{gap:9px;align-items:stretch;margin-top:18px}
+input,select,button{font:inherit;background:var(--card);color:inherit;padding:10px;border:1px solid var(--rule);border-radius:6px;min-width:0;max-width:100%}
+button{cursor:pointer;font-weight:600;color:var(--accent)}
+button:hover{background:var(--tint)}
+input{flex:1 1 245px}
+select{flex:1 1 135px}
+#q{flex:1 1 190px}
+#count{margin:12px 0;font-variant-numeric:tabular-nums}
+article{display:grid;grid-template-columns:minmax(210px,27%) 1fr;gap:7px 18px;padding:17px 0;border-top:1px solid var(--rule);font-size:15px}
+article small{display:block;margin-top:4px;font-size:13px}
+article p{margin:0 0 5px}
+.back{font:600 13px var(--mono)}
+[hidden]{display:none!important}
+footer{margin:35px auto}
+footer p{border-top:1px solid var(--rule);padding-top:16px}
+@media(max-width:640px){body{font-size:15px}.overline{gap:6px 12px}.review,.totals a{margin-left:0}.totals{gap:8px 14px}.review{width:100%}.question>summary{font-size:16px}article{grid-template-columns:1fr}.study,.pair{padding-left:3px}input,#q{flex-basis:100%}}
+@media print{.tools,.jump,.back,.totals a{display:none}.study,.pair,article{break-inside:avoid}body{background:white;color:#111}.scroll{overflow:visible}}
+</style>
+</head>
+<body>
+<header id="top">
+<div class="overline"><span class="brand">IKHIS</span><span>03 / TRIANGULATION</span><span class="review">Clinical review pending</span></div>
+<h1>Do different methods agree?</h1>
+<p>{{headline}}</p>
+<div class="totals"><span><b>{{records}}</b> records</span><span><b>{{studies}}</b> studies</span><span><b>{{pairs}}</b> pairs</span><a href="#records">Search the screening decisions ↓</a></div>
+</header>
+<main>
+<section aria-labelledby="answers">
+<h2 id="answers">Clinical questions</h2>
+<p class="muted">Open a question to inspect the studies, both initial readings and the arbitrator’s decisions.
+“For” and “against” refer to the stated prediction. A direct link describes how a study related a measurement to an event in the same people. It does not establish that the measurement explains a treatment effect.</p>
+{{questions}}
+</section>
+<section aria-labelledby="quality">
+<h2 id="quality">How often did the readers agree?</h2>
+<p class="muted">The two readers worked independently and used the same model. Their agreement measures repeatability. The searches were targeted and some results were already familiar.</p>
+<div class="scroll" role="region" aria-label="Repeatability checks" tabindex="0">
+<table><thead><tr><th scope="col">Check</th><th scope="col">Observed</th><th scope="col">Rule</th><th scope="col">Outcome</th></tr></thead>
+<tbody>{{checks}}</tbody></table>
+</div>
+</section>
+<section id="records" aria-labelledby="sources">
+<h2 id="sources">Screening decisions</h2>
+<p class="muted">“Related” records share a study family with a selection. “Other eligible” reports fit a search slot but were not selected. The abstract check covers both groups. Screening counts can differ from the final analysis. Select a question or study code to return to the evidence.</p>
+<div class="tools" hidden>
+<input id="find" type="search" aria-label="Search screening notes, study families, slots and PubMed IDs" placeholder="Search by PMID, family, slot or reason" autocomplete="off">
+<select id="q" aria-label="Filter records by question"><option value="">All questions</option>{{options}}</select>
+<select id="role" aria-label="Filter records by decision"><option value="">All decisions</option><option>Selected</option><option>Related</option><option>Other eligible</option><option>Excluded</option></select>
+<button type="button" id="reset">Reset</button>
+</div>
+<p id="count" role="status">{{records}} records</p>
+<div id="list">
+{{rows}}
+</div>
+<div class="tools" id="pages" hidden>
+<button type="button" id="more">Show 25 more</button>
+<button type="button" id="all">Show all matches</button>
+<a href="#records">Return to filters ↑</a>
+</div>
+</section>
+</main>
+<footer><p>Research pilot for evidence review. Clinical decisions require separate assessment. The index works offline. PubMed links open external records. <a href="#top">Back to top ↑</a></p></footer>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const clean = s => s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/pmid\s*:?\s*(?=\d)/g,'').replace(/\s+/g,' ').trim();
+const entries = [...document.querySelectorAll('article')].map(r=>[r,clean(r.textContent)]);
+const search = el('find'), q = el('q'), role = el('role');
+let limit = 25;
+function filter(extend=false){
+  if (extend !== true) limit = 25;
+  const words = clean(search.value).split(' ');
+  let matches = 0, firstNew;
+  for (const [row, text] of entries) {
+    const fits = (!q.value || row.dataset.q === q.value) && (!role.value || row.dataset.role === role.value)
+      && words.every(w => text.includes(w));
+    const visible = fits && ++matches <= limit;
+    if (extend === true && row.hidden && visible && !firstNew) firstNew = row;
+    row.hidden = !visible;
+  }
+  el('count').textContent = matches + ' of ' + entries.length + ' records' +
+    (!matches ? ' · Try another term or reset the filters.' : matches > limit ? ' · Showing the first ' + limit : '');
+  el('pages').hidden = matches <= limit;
+  el('more').textContent = 'Show ' + Math.min(25, Math.max(0,matches-limit)) + ' more';
+  if (firstNew) firstNew.querySelector('a').focus({preventScroll:true});
+}
+function reset(question=''){
+  q.value=question; role.value=search.value=''; filter();
+}
+function reveal(id){
+  const target = el(id);
+  if (!target || target.tagName !== 'DETAILS') return;
+  const parent = target.parentElement.closest('details');
+  if (parent) parent.open = true;
+  target.open = true;
+  target.querySelector('summary').focus({preventScroll:true});
+  target.scrollIntoView({block:'start'});
+}
+document.querySelector('.tools').hidden = false;
+search.addEventListener('input',filter);
+for (const input of [q,role]) input.addEventListener('change',filter);
+el('reset').addEventListener('click',()=>{reset(); search.focus();});
+el('more').addEventListener('click',()=>{limit += 25; filter(true);});
+el('all').addEventListener('click',()=>{limit = entries.length; filter(true);});
+for (const link of document.querySelectorAll('[data-filter]')) link.addEventListener('click',()=>reset(link.dataset.filter));
+for (const link of document.querySelectorAll('.back')) link.addEventListener('click',()=>reveal(link.hash.slice(1)));
+window.addEventListener('hashchange',()=>reveal(location.hash.slice(1)));
+reveal(location.hash.slice(1));
+filter();
+</script>
+</body>
+</html>
