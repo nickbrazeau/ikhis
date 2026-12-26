@@ -7,10 +7,78 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import fetch_source
 from validate_pilot import check_quote, norm, numbers
 from rebuild import ROOT, check_followup
+
+
+class PubMedRecordTests(unittest.TestCase):
+    def render(self, record):
+        raw = f"<PubmedArticleSet>{record}</PubmedArticleSet>".encode()
+        with tempfile.TemporaryDirectory() as folder, \
+                mock.patch.object(fetch_source, "http_get", return_value=(200, raw)), \
+                mock.patch.object(fetch_source, "pmid_to_pmcid", return_value=""), \
+                mock.patch.object(fetch_source.time, "sleep"):
+            dest = Path(folder)
+            result = fetch_source.fetch_pubmed("12345", dest)
+            if not result["ok"]:
+                self.assertFalse((dest / "source.xml").exists())
+                return result, ""
+            self.assertEqual((dest / "source.xml").read_bytes(), raw)
+            return result, (dest / "abstract.txt").read_text(encoding="utf-8")
+
+    def test_report_indexed_as_book(self):
+        result, text = self.render("""
+          <PubmedBookArticle><BookDocument><PMID>12345</PMID>
+            <ArticleIdList><ArticleId IdType="doi">10.0/example</ArticleId></ArticleIdList>
+            <Book><BookTitle>Travel <i>survey</i></BookTitle><PubDate><Year>2020</Year></PubDate>
+              <CollectionTitle>Reports</CollectionTitle>
+              <AuthorList><Author><LastName>Lee</LastName><Initials>A</Initials></Author></AuthorList>
+            </Book><PublicationType>Book</PublicationType>
+            <Abstract><AbstractText Label="METHODS">Survey.</AbstractText>
+              <AbstractText Label="RESULTS">Short <i>trips</i>.</AbstractText></Abstract>
+          </BookDocument><PubmedBookData><ArticleIdList><ArticleId IdType="pubmed">12345</ArticleId>
+          </ArticleIdList></PubmedBookData></PubmedBookArticle>""")
+        self.assertEqual((result["title"], result["journal"], result["year"]), ("Travel survey", "Reports", "2020"))
+        self.assertEqual(result["doi"], "10.0/example")
+        self.assertFalse(result["has_body"])
+        for phrase in ("Authors: Lee A", "Publication types: Book", "pubmed=12345", "METHODS: Survey.", "RESULTS: Short trips."):
+            self.assertIn(phrase, text)
+
+    def test_chapter_keeps_its_own_title_and_byline(self):
+        result, text = self.render("""
+          <PubmedBookArticle><BookDocument><PMID>12345</PMID><Book><BookTitle>Travel</BookTitle>
+            <AuthorList><Author><LastName>Editor</LastName></Author></AuthorList></Book>
+            <ArticleTitle>Roads</ArticleTitle><AuthorList><Author><LastName>Writer</LastName></Author></AuthorList>
+          </BookDocument></PubmedBookArticle>""")
+        self.assertEqual(result["title"], "Roads")
+        self.assertIn("Authors: Writer", text)
+        self.assertNotIn("Editor", text)
+        self.assertIn("[no abstract in PubMed]", text)
+
+    def test_journal_identifiers_exclude_references(self):
+        result, text = self.render("""
+          <PubmedArticle><MedlineCitation><PMID>12345</PMID><Article>
+            <ArticleTitle>Delays</ArticleTitle><Abstract><AbstractText>Rail.</AbstractText></Abstract>
+            <PublicationTypeList><PublicationType>Journal Article</PublicationType></PublicationTypeList>
+          </Article></MedlineCitation><PubmedData>
+            <ArticleIdList><ArticleId IdType="pmc">PMC123</ArticleId></ArticleIdList>
+            <ReferenceList><Reference><ArticleIdList><ArticleId IdType="pmc">PMC999</ArticleId>
+            </ArticleIdList></Reference></ReferenceList>
+          </PubmedData></PubmedArticle>""")
+        self.assertEqual((result["title"], result["pmcid"]), ("Delays", "PMC123"))
+        self.assertIn("Publication types: Journal Article", text)
+        self.assertIn("Rail.", text)
+        self.assertNotIn("PMC999", text)
+
+    def test_missing_or_mismatched_record_is_not_cached(self):
+        for record in ("", "<PubmedBookArticle><BookDocument><PMID>54321</PMID></BookDocument></PubmedBookArticle>",
+                       "<PubmedArticle><MedlineCitation><PMID>54321</PMID></MedlineCitation></PubmedArticle>"):
+            result, _ = self.render(record)
+            self.assertFalse(result["ok"])
 
 
 class QuoteTests(unittest.TestCase):

@@ -301,22 +301,44 @@ def fetch_pubmed(pmid: str, dest: pathlib.Path) -> dict:
         rec.update({"ok": False, "note": f"HTTP {status}"})
         return rec
     root = ET.fromstring(raw)
-    art = root.find(".//PubmedArticle")
+    art = root.find("./PubmedArticle")
+    book = art is None
+    if book:
+        art = root.find("./PubmedBookArticle")
     if art is None:
-        rec.update({"ok": False, "note": "no PubmedArticle in response"})
+        rec.update({"ok": False, "note": "no PubMed article or book record in response"})
+        return rec
+    document = "BookDocument" if book else "MedlineCitation"
+    if art.findtext(f"./{document}/PMID") != pmid:
+        rec.update({"ok": False, "note": "returned PMID does not match the requested record"})
         return rec
     get = lambda path: squash("".join(art.find(path).itertext())) if art.find(path) is not None else ""
-    title = get(".//ArticleTitle")
-    journal = get(".//Journal/ISOAbbreviation") or get(".//Journal/Title")
-    year = get(".//JournalIssue/PubDate/Year") or get(".//JournalIssue/PubDate/MedlineDate")
-    volume, issue, pages = get(".//JournalIssue/Volume"), get(".//JournalIssue/Issue"), get(".//Pagination/MedlinePgn")
-    authors = [squash(f"{a.findtext('LastName') or ''} {a.findtext('Initials') or ''}") for a in art.findall(".//AuthorList/Author")]
-    collective = [squash(a.findtext("CollectiveName") or "") for a in art.findall(".//AuthorList/Author") if a.findtext("CollectiveName")]
-    # Only the article's own identifiers: reference lists carry ArticleIdLists too.
-    ids = {i.attrib.get("IdType"): (i.text or "").strip() for i in art.findall("./PubmedData/ArticleIdList/ArticleId")}
-    lines = [f"# {title}\n", f"{journal} {year};{volume}({issue}):{pages} | PMID {pmid} | " + ", ".join(f"{k}={v}" for k, v in ids.items())]
+    # Some primary reports are PubmedBookArticle records. A chapter may
+    # have its own title and authors in addition to those of the book.
+    if book:
+        title = get("./BookDocument/ArticleTitle") or get("./BookDocument/Book/BookTitle")
+        journal = get("./BookDocument/Book/CollectionTitle") or get("./BookDocument/Book/Publisher/PublisherName")
+        year = get("./BookDocument/Book/PubDate/Year") or get("./BookDocument/Book/PubDate/MedlineDate")
+        citation = f"{journal} {year}".strip()
+        byline = art.findall("./BookDocument/AuthorList/Author") or art.findall("./BookDocument/Book/AuthorList/Author")
+        types = art.findall("./BookDocument/PublicationType")
+        id_paths = ("./BookDocument/ArticleIdList/ArticleId", "./PubmedBookData/ArticleIdList/ArticleId")
+    else:
+        title = get("./MedlineCitation/Article/ArticleTitle")
+        journal = get(".//Journal/ISOAbbreviation") or get(".//Journal/Title")
+        year = get(".//JournalIssue/PubDate/Year") or get(".//JournalIssue/PubDate/MedlineDate")
+        volume, issue, pages = get(".//JournalIssue/Volume"), get(".//JournalIssue/Issue"), get(".//Pagination/MedlinePgn")
+        citation = f"{journal} {year};{volume}({issue}):{pages}"
+        byline = art.findall(".//AuthorList/Author")
+        types = art.findall(".//PublicationTypeList/PublicationType")
+        id_paths = ("./PubmedData/ArticleIdList/ArticleId",)
+    authors = [squash(f"{a.findtext('LastName') or ''} {a.findtext('Initials') or ''}") for a in byline]
+    collective = [squash(a.findtext("CollectiveName") or "") for a in byline if a.findtext("CollectiveName")]
+    # Only the record's own identifiers: reference lists carry ArticleIdLists too.
+    ids = {i.attrib.get("IdType"): (i.text or "").strip() for path in id_paths for i in art.findall(path)}
+    lines = [f"# {title}\n", f"{citation} | PMID {pmid} | " + ", ".join(f"{k}={v}" for k, v in ids.items())]
     lines.append("Authors: " + ", ".join([a for a in authors if a][:12] + collective) + (" et al." if len(authors) > 12 else ""))
-    lines.append("Publication types: " + "; ".join(squash("".join(p.itertext())) for p in art.findall(".//PublicationTypeList/PublicationType")))
+    lines.append("Publication types: " + "; ".join(squash("".join(p.itertext())) for p in types))
     registry = [squash("".join(a.itertext())) for a in art.findall(".//DataBankList/DataBank/AccessionNumberList/AccessionNumber")]
     if registry:
         lines.append("Registry/accession numbers: " + ", ".join(registry))
@@ -326,7 +348,7 @@ def fetch_pubmed(pmid: str, dest: pathlib.Path) -> dict:
     if notes:
         lines.append("Linked records (errata, comments, republications): " + " | ".join(notes[:20]))
     lines.append("\n## Abstract\n")
-    abstract = art.findall(".//Abstract/AbstractText")
+    abstract = art.findall("./BookDocument/Abstract/AbstractText" if book else "./MedlineCitation/Article/Abstract/AbstractText")
     if abstract:
         for part in abstract:
             label = part.attrib.get("Label")
@@ -334,8 +356,11 @@ def fetch_pubmed(pmid: str, dest: pathlib.Path) -> dict:
     else:
         lines.append("[no abstract in PubMed]\n")
     pmcid = ids.get("pmc") or pmid_to_pmcid(pmid)
-    lines.append("\n[ABSTRACT ONLY by this route. Full text is "
-                 + (f"in PMC as {pmcid}: fetch that ID." if pmcid else "not in PMC; publisher access is needed.") + "]\n")
+    if book and not pmcid:
+        lines.append("\n[ABSTRACT ONLY by this route. PubMed book record. No PMC identifier returned.]\n")
+    else:
+        lines.append("\n[ABSTRACT ONLY by this route. Full text is "
+                     + (f"in PMC as {pmcid}: fetch that ID." if pmcid else "not in PMC; publisher access is needed.") + "]\n")
     text = "\n".join(lines)
     (dest / "source.xml").write_bytes(raw)
     (dest / "abstract.txt").write_text(text, encoding="utf-8")
