@@ -17,5 +17,18 @@
         "to-read": "c10ebe66e16828f4456f04b15be1b02495b734e13210d9384cab05c4d314fc92"
       }
     }
+  ],
+  "reading": [
+    {
+      "utc": "2026-12-26T13:45:51+00:00",
+      "sha256": {
+        "reader-a/results": "22e9862948f2c2027e5260b37a8e9b907fd2321c1e303be40ba96f99a308c82e",
+        "reader-a/links": "c776d63bdc8e147f1e3bb3fa51ddb21da94876adcfd3116ffd87f4959d05e03c",
+        "reader-a/pairs": "ed66de24814e6ff3e189f4d5c0dd0219dd53a75891769c44a0e04b2f0395dea8",
+        "reader-b/results": "f134d19e388719bf8b041306bc629db2b8e65fcb1d81b1eba9e5a426ef57fc49",
+        "reader-b/links": "c791c06d96937893382ec5a28e6deb2383371672c003ce71812ce876a6e9a8d6",
+        "reader-b/pairs": "051f3bc713e0d9d82057b32fc61ce9e1bb80e3407bb21d69c560122667bd324e"
+      }
+    }
   ]
 }
