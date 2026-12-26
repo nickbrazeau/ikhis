@@ -1,0 +1,253 @@
+question	pmid	measure	flip	low	high	reason
+F01	32726528	VE	no	51.9	90.3	Preterm infants assigned nirsevimab had 78.4% fewer RSV lower respiratory admissions through 150 days than placebo recipients.
+F01	35235726	VE	no	-8.6	86.8	Among infants born at 35 weeks or later, the 150-day admission efficacy estimate was 62.1% with an interval spanning zero.
+F01	36634694	VE	no	50.3	89.7	Pooled phase 2b and MELODY data show 77.3% fewer RSV admissions with weight-based dosing, while MEDLEY assessed drug exposure.
+F01	38333937	na	na	na	na	Spanish screening and test-negative analyses report at least 70% protection against RSV-positive admissions without confidence limits.
+F01	38457312	VE	no	75	96	Early US surveillance estimated 90% effectiveness against RSV hospitalization in first-season infants.
+F01	38675765	VE	no	69.6	95.8	Navarre reported 88.7% effectiveness against PCR-confirmed RSV admissions among October–December births offered nirsevimab at birth.
+F01	38701823	VE	no	65.6	90.2	Galicia estimated 82.0% effectiveness against RSV admissions for seasonal and catch-up infants combined, excluding the older high-risk group.
+F01	38840301	na	na	na	na	The French test-negative study covered severe RSV bronchiolitis only in pediatric intensive care.
+F01	38857952	HR	no	0.086	0.179	In Catalonia, the adjusted hazard ratio for RSV bronchiolitis admission was 0.124 after immunization.
+F01	38899631	VE	no	60.9	90.7	Three hospitals estimated 81.0% effectiveness against first-season RSV admission, with the analytic subset unclear because ineligible infants also enrolled.
+F01	39220460	VE	no	67.7	95.3	Madrid estimated 87.6% adjusted effectiveness against RSV hospitalization at 150 days.
+F01	39314944	na	na	na	na	Yale reports hospitalization effectiveness in eligible infants overall without a separate first-season estimate.
+F01	39652359	VE	no	82	97	In the infant subset of the 2023–24 US surveillance population, nirsevimab effectiveness against RSV hospitalization was 93%.
+F01	39656748	na	na	na	na	MELODY assessed viral coinfections through day 511 and reported hospitalizations by infection type.
+F01	39726670	na	na	na	na	Lille measured newborn uptake and post-treatment adverse events without an RSV admission comparison.
+F01	39823640	HR	no	0.17	0.39	Catalonia reported an adjusted RSV bronchiolitis admission hazard ratio of 0.26 for seasonal births, with catch-up births discussed separately.
+F01	39893316	na	na	na	na	The French emergency department study gives confidence limits for visits but only describes hospitalization protection qualitatively.
+F01	39916606	VE	no	73	82	The Spanish at-birth study estimated 78% effectiveness against PCR-confirmed admission by intention to treat, versus 71% in the separate catch-up study.
+F01	40006722	na	na	na	na	Andalusia compared respiratory support, intensive care and other complications in infants already hospitalized with RSV.
+F01	40063022	na	na	na	na	The Yale analysis reports lower RSV admission odds among immunized eligible infants without separating first-season infants.
+F01	40074179	VE	no	73.5	94.7	Western Australia reports 88.2% effectiveness against confirmed admission overall, with high-risk second-season children eligible but their inclusion unspecified.
+F01	40379431	VE	no	67.8	91.5	HARMONIE reported 82.7% efficacy against RSV lower respiratory admissions through 180 days versus standard care.
+F01	40513593	na	na	na	na	Chile identified admissions by diagnostic codes chosen using RSV testing in previous seasons.
+F01	40872923	na	na	na	na	Salerno reports fewer RSV infections relative to earlier seasons without confidence limits for admission by immunization status.
+F01	40879409	VE	no	59.2	89.7	Navarre estimated 79.5% effectiveness against PCR-confirmed RSV admissions across two groups of newborns each followed through February.
+F01	40946115	na	na	na	na	Catalonia describes a first-season analysis but gives admission risk ratio limits only for the cumulative two-season outcome.
+F01	40991289	na	na	na	na	No PubMed abstract was available for the Epic Cosmos report.
+F01	41040536	VE	no	95	99	In the hospitalization subset from six US health systems, the test-negative estimate was 98% effectiveness against RSV admission.
+F01	41104899	na	na	na	na	The test-negative study in American Indian and Alaska Native children reports 86.0% first-season effectiveness without limits.
+F01	41104905	na	na	na	na	The Italian emergency department sample gives 78% effectiveness for RSV admission without confidence limits.
+F01	41165546	VE	no	42.1	87.0	Foggia estimated 72.5% effectiveness in the hospitalized test-negative subset, 81.6% in the cohort and 84.4% by screening.
+F01	41220615	VE	no	80.0	88.6	The French 2024–25 test-negative study estimated 84.9% adjusted effectiveness against RSV bronchiolitis admission.
+F01	41264267	HR	no	0.06	0.21	The Italian comparison by prophylaxis within birth month gave a hospitalization hazard ratio of 0.11, separate from the before-and-after estimate.
+F01	41320971	na	na	na	na	VigiRSV reports effectiveness against admission among eligible children under two without a distinct first-season analysis.
+F01	41348586	na	na	na	na	The US critical care study estimated protection against intensive care admission and respiratory failure only.
+F01	41362152	VE	no	45.2	78.3	Spanish surveillance estimated 65.5% adjusted effectiveness against PCR-confirmed RSV hospitalization in the 2024–25 season.
+F01	41428474	na	na	na	na	French registry data compare infant nirsevimab with maternal RSVpreF vaccination as the alternative protection.
+F01	41474100	na	na	na	na	Zurich recorded newborn immunization uptake before discharge without subsequent RSV admission outcomes.
+F01	41540305	na	na	na	na	The Italian emergency study compares seasons for RSV positivity and groups infected infants by prophylaxis for severity outcomes.
+F01	41540924	VE	no	67.4	91.3	Australian surveillance estimated 83.1% effectiveness in the subset under one year in two jurisdictions with universal programs.
+F01	41788029	VE	no	79	88	In healthy term infants, first-season effectiveness was 84% in the at-birth study and 78% in the separate catch-up study.
+F01	41820965	na	na	na	na	Lazio primary care records cover admissions for clinically diagnosed bronchiolitis of any cause.
+F01	41853777	na	na	na	na	Quebec gives hospital effectiveness intervals across ages and by clinical risk, with only impact and number needed to immunize for newborns.
+F01	41902182	na	na	na	na	The 19 Italian centers report admission odds by pathogen for children under two without a separate first-season estimate.
+F01	42022153	VE	no	33.3	97.5	The Beijing matched subset had estimated effectiveness of 83.3% against RSV admission with a Bayesian 95% credible interval.
+F01	42043258	na	na	na	na	The Italian emergency study reports odds of a positive RSV swab and compares admission numbers across seasons.
+F01	42087574	na	na	na	na	Liguria gives a test-negative hospitalization estimate for children under two without separating first-season infants.
+F01	42089248	na	na	na	na	The Australian study compares hospitalization patterns across program periods and reports breakthrough infections among recipients.
+F01	42096044	na	na	na	na	Berlin counted admissions across seasons and immunization among already hospitalized children.
+F01	42107385	na	na	na	na	The French six-month comparison of nirsevimab with maternal vaccination excludes infants who received neither intervention.
+F01	42149577	na	na	na	na	No PubMed abstract was available for this French national health data report.
+F01	42319655	na	na	na	na	The primary care study compares all lower respiratory admissions across eras without confirmed RSV outcomes by individual receipt.
+F01	42336142	na	na	na	na	Japanese follow-up records five RSV hospitalizations among nirsevimab recipients without an untreated group.
+F01	42396301	VE	no	60.4	87.6	Yale reports a 95% credible interval for 77.2% hospitalization effectiveness at six months, with first-season status unclear for that time-specific analysis.
+F01	42399582	na	na	na	na	Madrid’s cost-benefit analysis reports utilization and financial returns without a separate RSV admission estimate.
+F01	42480569	na	na	na	na	The French analysis measures hospitalization for invasive pneumococcal disease after infant immunization.
+F01	42488228	na	na	na	na	The preterm cohort reports RSV readmissions only in the untreated group without confidence limits.
+F01	42560328	na	na	na	na	This primary care study estimates reductions in antibiotic prescribing during RSV admissions.
+F01	42562126	VE	no	80.7	95.8	Admission effectiveness was 90.7% for the Republic of Ireland subset receiving the nirsevimab program, while Northern Ireland assessed maternal vaccination.
+F01	42573985	na	na	na	na	The French 2024 and 2023 cohorts both report full-year hospitalization outcomes, with additional second-year follow-up for 2023.
+F01	42654750	na	na	na	na	The four Italian hospitals observed one confirmed RSV bronchiolitis case in each group without an admission interval.
+F01	42666909	na	na	na	na	Thirty Italian hospitals compared all-cause bronchiolitis admissions by season and examined immunization within hospitalized cases.
+F01	42734914	VE	no	66	87	The Canadian test-negative study estimated 79% adjusted effectiveness in the hospitalization subset, with intensive care reported separately.
+F01	42794209	na	na	na	na	The Sicilian newborn study reports RSV detection among tested infants while the separate Palermo study assesses coinfections during hospitalization.
+F01	42797813	na	na	na	na	The 88-center Italian study reports 78.3% adjusted effectiveness against RSV admission without confidence limits.
+F01	42925481	VE	no	33.4	89.7	In the matched term infant subset in California, nirsevimab versus no protection showed 73.8% admission effectiveness alongside a separate maternal vaccine comparison.
+F01	43083805	na	na	na	na	Udine identified RSV admissions from discharge diagnoses and separately followed babies immunized in the preceding campaign.
+F01	43111486	na	na	na	na	The Galician study compares oxygen use and other clinical features among RSV admissions with and without breakthrough infection.
+F01	43142739	na	na	na	na	The French preterm study compares nirsevimab with palivizumab, both active treatments.
+F01	43147585	VE	no	62.4	88.5	Yale reports 78.2% admission effectiveness at six months with a 95% credible interval, without separating first-season infants in that estimate.
+F01	43194397	VE	no	52.98	99.17	Shanghai reported 93.76% seasonal hospitalization effectiveness in the matched subset without specifying first-season status.
+F02	19491086	na	na	na	na	The Okayama study reports febrile neutropenia and need for G-CSF by age without a primary prophylaxis comparison.
+F02	20232087	na	na	na	na	The reported risk ratio compares febrile neutropenia only in the first cycle of TC.
+F02	21565521	na	na	na	na	The French series in women over 70 reports overall toxicities and the percentage receiving prophylaxis separately.
+F02	21818673	na	na	na	na	All Roswell Park patients received pegfilgrastim on day three, with eight febrile neutropenia cases.
+F02	24342730	na	na	na	na	The dose-dense TC feasibility study used pegfilgrastim after every cycle in a single treatment group.
+F02	25330205	na	na	na	na	The Davidoff series reports 13 affected patients under planned day-eight and day-twelve support without a comparison group.
+F02	26939922	na	na	na	na	The prescribing study compares febrile neutropenia by era and pools antibiotic and growth factor prophylaxis.
+F02	27628549	na	na	na	na	All seven TC recipients received pegfilgrastim, as did the separate FEC group.
+F02	27646945	na	na	na	na	The claims analysis measures hospitalization for neutropenia, infection or fever within 21 days of starting TC.
+F02	28371190	na	na	na	na	The multinational TC analysis compares hematologic toxicity by ethnicity and reports G-CSF uptake in each group.
+F02	30099602	na	na	na	na	The feasibility trial pools first febrile events across the randomized ciprofloxacin and G-CSF groups.
+F02	32687266	na	na	na	na	The phase three trial compares eflapegrastim with pegfilgrastim for duration of severe neutropenia.
+F02	32761893	na	na	na	na	The review of secondary G-CSF reports only an overall TC febrile neutropenia rate across prophylaxis groups.
+F02	32827162	na	na	na	na	The single-arm pharmacokinetic study and two active-comparator trials examine neutrophil counts during supported TC.
+F02	33146835	na	na	na	na	Adjuvant TC patients had febrile neutropenia rates of 5.0% with G-CSF and 41.1% without prophylaxis, with no interval.
+F02	33268733	na	na	na	na	The series gives TC febrile neutropenia counts overall and after excluding patients on prophylaxis without confidence limits.
+F02	33585350	na	na	na	na	The three-group study reports no febrile events on primary pegfilgrastim versus 15.7% without prophylaxis, with no interval.
+F02	33977742	na	na	na	na	The Chinese TC study compares febrile neutropenia with two doses of primary pegfilgrastim.
+F02	34795128	na	na	na	na	The postoperative series compares neutropenia across TC and EC regimens without a febrile outcome by prophylaxis.
+F02	34870568	na	na	na	na	Korean claims identify factors associated with starting prophylactic G-CSF after the first TC cycle.
+F02	36261264	RR	no	0.25	0.81	Princess Margaret Hospital reported a febrile neutropenia risk ratio of 0.45 for primary G-CSF versus no primary support during adjuvant TC.
+F02	36701846	na	na	na	na	Pooled RECOVER and ADVANCE results compare the duration of severe neutropenia between two active growth factors.
+F02	38194162	na	na	na	na	The dose-finding trial assigns active growth factors to all TC and TAC recipients and reports four febrile events overall.
+F02	39187320	na	na	na	na	The Nagoya analysis compares suspected COVID-19 symptoms across supported and unsupported chemotherapy cycles.
+F02	40964460	na	na	na	na	The Aichi study reports a confidence interval for grade three or four neutrophil count decreases without a febrile neutropenia interval.
+F03	35288376	na	na	na	na	The methotrexate pause study reports neutralizing antibody responses after the second vaccine dose.
+F03	35772416	GMR	no	1.57	3.04	The VROOM interim subset showed a geometric mean ratio of 2.19 for four-week anti-RBD titers with a two-week pause versus continuation.
+F03	36320825	na	na	na	na	MIVAC I paused methotrexate after both primary doses and MIVAC II after the second alone, with both assessing response after dose two.
+F03	38291047	na	na	na	na	The arthritis trial reports anti-RBD responses after holding methotrexate for one or two weeks after each dose without separate booster estimates.
+F03	39527783	na	na	na	na	No PubMed abstract was available for the Isnardi report.
+F03	40327760	GMR	no	1.59	2.70	The 383-person VROOM report gives a four-week anti-RBD geometric mean ratio of 2.08 after a two-week interruption versus continuation.
+F04	33824157	na	na	na	na	The study links age and lymphocyte counts to low antibody levels about a month after dose two.
+F04	33918085	na	na	na	na	The 72-person dialysis sample shows lower antibody responses in older patients two weeks after dose two.
+F04	33999200	na	na	na	na	The 21-day assessment compares spike titers in dialysis patients and controls and examines prior hepatitis B vaccine responses.
+F04	34031181	na	na	na	na	Heidelberg compared anti-S1 and neutralizing antibodies in dialysis patients and healthy controls after each of two doses.
+F04	34112706	na	na	na	na	The investigators compared post-vaccination spike antibodies and T cells in dialysis and kidney transplant recipients.
+F04	34131023	na	na	na	na	B-cell profiles and delayed anti-S1 responses were assessed in dialysis, transplant and control groups.
+F04	34174364	na	na	na	na	Barcelona measured antibody and CD4 responses three weeks after vaccination in three dialysis units.
+F04	34284044	na	na	na	na	The study compares immune responses in dialysis patients with and without prior infection and in healthy volunteers.
+F04	34473256	na	na	na	na	Toronto reports two infections after dose two without comparing case risk across prior antibody levels.
+F04	34485347	na	na	na	na	The dual-center study compares antibody levels after infection alone, vaccination alone and both.
+F04	34569677	na	na	na	na	The Sinopharm study reports seroconversion and case fatality without an interval for breakthrough infection by antibody level.
+F04	34603700	na	na	na	na	The outpatient dialysis study relates prior infection and immunosuppression to spike levels three to six weeks after vaccination.
+F04	34603701	na	na	na	na	The 90-patient study compares neutralizing antibodies among early and late responders without subsequent infection results.
+F04	34610031	na	na	na	na	The vaccination campaign analysis identifies predictors of seroconversion and extreme RBD titers after two or three doses.
+F04	34666683	na	na	na	na	The 50-person study compares T-cell activity across spike antibody categories seven to fifteen weeks after vaccination.
+F04	34696238	na	na	na	na	The 12-week study compares S1 antibodies and neutralization across two dialysis modalities and healthy controls.
+F04	34741418	na	na	na	na	The study compares two vaccine types and describes protection after seroconversion without infection risks by antibody group.
+F04	34904856	IRR	yes	3.4	39.5	The abstract mentions odds but labels the first comparison a rate ratio of 11.6 for RBD below 10 versus at least 23, excluding the middle group.
+F04	34925359	na	na	na	na	The 39 patients on peritoneal dialysis had spike titers and side effects measured after each Moderna dose.
+F04	34978050	na	na	na	na	Five centers compared antibodies after two mRNA vaccines by prior infection and comorbidity.
+F04	34988942	na	na	na	na	Higher antibody levels predicted fewer infections in the mixed renal and staff study without a dialysis-specific interval.
+F04	34989097	na	na	na	na	The study reports seven post-vaccine cases among responders and nonresponders without a comparison interval.
+F04	34989454	na	na	na	na	The dialysis modality study reports no infections during three months of follow-up after inactivated vaccination.
+F04	35004771	na	na	na	na	The Portuguese cohort tracked antibody waning to day 180 and its relationship to early titers.
+F04	35011801	na	na	na	na	The investigators compare six-month antibody persistence after vaccination and infection in dialysis patients and staff.
+F04	35056015	na	na	na	na	Six-month antibody and cellular responses were compared in dialysis patients, transplant recipients and controls.
+F04	35056453	na	na	na	na	The retrospective analysis reports vaccine-specific seroconversion rates in dialysis and transplant recipients.
+F04	35099023	na	na	na	na	Spike levels after two Pfizer doses and a Moderna booster were compared with neutralization thresholds.
+F04	35104884	OR	yes	0.002	0.29	The printed infection OR of 0.046 is coded with <205 BAU/mL first, though cases had lower median titers and the reference group is unclear.
+F04	35133533	na	na	na	na	The dialysis serology study examines age and smoking, while a separate hospital sample compares the severity of breakthrough illness.
+F04	35143540	na	na	na	na	The study relates low antibody avidity to weaker neutralization and follows neutralization over time without an infection analysis.
+F04	35172312	na	na	na	na	The optional third-dose study relates earlier IgG levels to booster response and nutritional markers.
+F04	35175577	na	na	na	na	Lower spike levels accompanied Delta breakthrough infections, but the confidence interval addresses all-cause mortality.
+F04	35203113	na	na	na	na	The German follow-up compares serum, saliva and cellular responses at three and sixteen weeks after dose two.
+F04	35214797	na	na	na	na	The AstraZeneca cohort examines delayed RBD response, age and B-cell differences between responders and nonresponders.
+F04	35313586	na	na	na	na	December RBD measurements were linked to subsequent infection during the Omicron surge.
+F04	35318291	na	na	na	na	The study reports delayed IgG responses after two doses and higher seropositivity after a booster.
+F04	35327438	na	na	na	na	The Polish study reports predictors of vaccine response and mortality without an interval for infection by earlier antibody level.
+F04	35335065	na	na	na	na	One protocol tracks six-month spike antibody waning and another examines the response to a third dose.
+F04	35371449	na	na	na	na	No PubMed abstract was available for this Barcelona report.
+F04	35373105	na	na	na	na	The study compares IgG and neutralizing antibody levels after two doses across three kidney health groups.
+F04	35438849	na	na	na	na	Two vaccinated patients developed COVID-19 within five months without an infection comparison by earlier titer.
+F04	35455248	na	na	na	na	Salford reports Delta and Omicron infections separately as case counts without an earlier antibody comparison for Delta.
+F04	35455353	na	na	na	na	Six dialysis centers report spike antibody decline over six months and its association with earlier titers.
+F04	35582560	na	na	na	na	The study compares antibody responses to inactivated vaccines and reports no dialysis patient infections through week three.
+F04	35632450	na	na	na	na	A third-dose assessment compares antibody and T-cell responses according to response to the initial two doses.
+F04	35683580	na	na	na	na	The repeated-dose analysis reports predictors of vaccine nonresponse and separately describes Omicron breakthrough cases.
+F04	35746567	na	na	na	na	The investigators compare spike IgG after ChAdOx1 vaccination with levels after recovery over three months.
+F04	35746575	na	na	na	na	The study reports booster responses against Delta and Omicron and infection trends after a second booster.
+F04	35850101	na	na	na	na	The 106-patient study compares infections by receipt of three versus four doses without an antibody-based risk comparison.
+F04	35888612	na	na	na	na	In previously infected dialysis and transplant patients, peak antibody response occurred three months after dose two.
+F04	35962641	na	na	na	na	The Sinopharm cohort reports seroconversion by previous COVID-19 history in 90 hemodialysis patients.
+F04	35973733	na	na	na	na	The nationwide RBD analysis covers documented infections only during Omicron predominance.
+F04	35999964	na	na	na	na	The 851-patient hemodialysis study reports antibody threshold attainment after two different mRNA vaccines.
+F04	36011725	na	na	na	na	The Portuguese network compares spike antibody levels after vaccination with levels six months after recovery.
+F04	36016216	na	na	na	na	A fourth-dose study relates breakthrough cases to earlier Omicron neutralization capacity.
+F04	36147708	na	na	na	na	The analysis identifies prior breakthrough infection and booster timing as predictors of nine-month titers.
+F04	36152219	na	na	na	na	The Argentine schedule comparison assumes protection at an RBD threshold without reporting subsequent illness.
+F04	36210878	na	na	na	na	Virginia modeled monthly antibody decline and projected ten-month levels without an infection outcome.
+F04	36277581	na	na	na	na	The Indian third-wave study reports an interval for overall infection frequency only and no association with baseline seropositivity.
+F04	36298603	na	na	na	na	The SENCOVAC peritoneal dialysis analysis links prior titers to later titers and describes two mild COVID-19 cases.
+F04	36337280	na	na	na	na	The study follows 40 participants through dose three for spike antibodies and cellular reactivity.
+F04	36351730	na	na	na	na	Fukushima compared S1 titers and neutralization in dialysis patients and matched community residents.
+F04	36376790	na	na	na	na	The Japanese follow-up defines an event as falling below an assumed antibody threshold without measuring infections.
+F04	36603567	na	na	na	na	The vaccine comparison describes five breakthrough infections without separating them by earlier RBD response.
+F04	36711520	na	na	na	na	The Illinois study reports cellular predictors of post-vaccine spike IgG and its persistence at six months.
+F04	36809164	na	na	na	na	Taiwanese follow-up after two AstraZeneca doses compares RBD levels with neutralization of three virus variants.
+F04	36843062	na	na	na	na	The Covishield study examines antibody increases in patients with symptomatic, asymptomatic or no prior infection.
+F04	36846515	na	na	na	na	The Japanese study compares vaccinated dialysis patients with health workers and identifies factors associated with low antibody titers.
+F04	36851137	na	na	na	na	The 58-patient study tracks S1 antibody and neutralization peaks after two different third-dose products.
+F04	36993760	na	na	na	na	Monthly antibody rises identified possible undiagnosed infections in two-dose and three-dose groups.
+F04	37042666	na	na	na	na	The reported infection odds ratio compares hemodialysis with peritoneal dialysis despite similar antibody responses.
+F04	37111331	na	na	na	na	Antibody and cellular responses were compared with healthy volunteers three months after doses two and three.
+F04	37112627	na	na	na	na	The study compares day-28 seroconversion after three CoronaVac and AstraZeneca vaccine combinations.
+F04	37366653	na	na	na	na	The dialysis study reports infection odds by dialysis duration and survival by serologic response without a separate spike-binding risk estimate.
+F04	37376510	na	na	na	na	The peritoneal dialysis follow-up reports eight Omicron infections and predictors of post-booster antibody levels.
+F04	37427909	na	na	na	na	The 57-patient study describes milder infections after dose three without comparing infection risk by prior titers.
+F04	37514977	na	na	na	na	Age- and sex-matched vaccine groups were compared on RBD seroconversion at several thresholds.
+F04	37515030	na	na	na	na	Investigators measured antibodies three weeks after breakthrough infection or booster immunization.
+F04	37515067	na	na	na	na	Monthly RBD measurements tracked response by infection history and two incident cases were reported without earlier titer comparisons.
+F04	37568385	na	na	na	na	The 110-patient study compares earlier antibody levels in patients with and without Omicron-era infections.
+F04	37718617	na	na	na	na	CoviDial reports lower month-three titers among 15 subsequent cases with P values but no comparison interval.
+F04	37766105	na	na	na	na	After a bivalent booster, the study reports neutralization of Omicron BA.5 and eleven infections over six months.
+F04	37770324	na	na	na	na	The cohort reports Omicron-era infection by vaccination status and mortality by RBD antibody category.
+F04	37773791	na	na	na	na	The Korean study follows antibody persistence for a year after vaccination and examines the effect of a third dose.
+F04	37779449	na	na	na	na	The Portuguese study identifies comorbidity, sex and catheter use as predictors of weak vaccine response.
+F04	37786901	na	na	na	na	The national provider analysis uses antibody increases to identify missed infections after two and three doses.
+F04	37847518	na	na	na	na	The Toronto kidney trial reports infection hazards by randomized booster product across patients with and without dialysis.
+F04	37896987	na	na	na	na	The study compares three and four doses and describes lower prior antibody levels in four severe cases.
+F04	38035061	na	na	na	na	Taiwan’s extended-interval study measures seroconversion after a Moderna booster following two AstraZeneca doses.
+F04	38082556	na	na	na	na	The 42-person dialysis study examines the effects of infection history on responses to a fifth bivalent vaccine dose.
+F04	38326340	na	na	na	na	Dialysis and matched controls underwent immune testing before and shortly after an Omicron BA.4/5 vaccine.
+F04	38357484	na	na	na	na	Post-booster infection was examined as a cause of changing antibody levels in the monthly follow-up series.
+F04	38400119	na	na	na	na	The peritoneal dialysis study tracks serum and effluent IgG and describes reinfection among unvaccinated patients.
+F04	38497683	na	na	na	na	Five measurements compare antibody levels around the third vaccine dose with those in age- and sex-matched controls.
+F04	38543942	na	na	na	na	The fifth-dose analysis compares Omicron neutralization after adapted vaccination and breakthrough infection.
+F04	38656290	na	na	na	na	The investigators link cellular markers and early spike IgG to antibody responses six months later.
+F04	38681012	na	na	na	na	The Madras cohort reports seroconversion in initially antibody-negative patients after Covaxin or Covishield.
+F04	38700302	na	na	na	na	Among 50 patients receiving Covishield, prior infection predicted higher antibody levels after dose two.
+F04	38872127	na	na	na	na	The multicenter study compares antibodies following infection and vaccination in dialysis, transplant and control groups.
+F04	39048466	na	na	na	na	The study evaluates immunity after BA.5 infection and risk factors for later XBB reinfection.
+F04	39055736	na	na	na	na	The mixed kidney cohort links breakthrough illness to changes in antibodies between doses without a dialysis-specific risk estimate.
+F04	39066376	na	na	na	na	The bivalent vaccine follow-up describes 13 breakthrough cases among 40 recipients over a year.
+F04	39066439	na	na	na	na	Dia-Vacc relates prior infection to antibody decline from two to nine months after vaccination.
+F04	39238641	na	na	na	na	In 28 hemodialysis patients, the study tracked the rise and timing of peak IgG after dose four.
+F04	39397907	na	na	na	na	Hangzhou measured RBD antibody levels after infection in 2023 and grouped patients by prior vaccination.
+F04	39460317	na	na	na	na	The 117-patient study identifies three clinical profiles with differing anti-spike responses to vaccination.
+F04	39482652	na	na	na	na	The 88-person peritoneal dialysis cohort links dialysis dose to the likelihood of adequate antibody responses.
+F04	39608249	na	na	na	na	The study compares clinical predictors of vaccine response in dialysis recipients with and without prior infection.
+F04	39704990	na	na	na	na	No PubMed abstract was available for this Claude Galien Hospital report.
+F04	39771974	na	na	na	na	The Dominican study reports antibody patterns by vaccine, renal treatment and infection history.
+F04	39819737	na	na	na	na	The German dialysis study compares response to hepatitis B and COVID-19 vaccines in 64 participants.
+F04	39852786	na	na	na	na	The investigators assess spike antibody function by vaccine platform and prior infection in dialysis patients and controls.
+F04	39990910	na	na	na	na	The community dialysis cohort compares cellular and antibody responses during the Omicron period with healthy controls.
+F04	40654016	na	na	na	na	The Malaya study examines seroconversion, cellular responses and associated clinical factors in kidney patients.
+F04	40908164	na	na	na	na	The four-dose study compares RBD titers and variant neutralization according to the product used for dose three.
+F04	40955097	na	na	na	na	The 498-patient cohort tracks antibody persistence after repeated vaccination and breakthrough infection.
+F04	41012138	na	na	na	na	The study links earlier titers to infections after dose three through May 2022 without separating pre-Omicron risk.
+F04	41012168	na	na	na	na	The study models vaccine antibody responses in relation to prior SARS-CoV-2 and seasonal coronavirus exposure.
+F04	42819460	na	na	na	na	The bivalent vaccine study compares antibody and cellular responses through three months against those of matched healthy adults.
+F05	8940228	na	na	na	na	The 42-person saline-controlled trial reports HIV viral load and CD4 changes after vaccination.
+F05	9682356	na	na	na	na	The 47-person placebo trial follows HIV RNA and CD4 percentages for three months after influenza vaccination.
+F05	11360221	na	na	na	na	The residential outbreak report gives subgroup effectiveness for influenza-like illness without a separate laboratory-confirmed comparison.
+F05	15929703	na	na	na	na	The study reports influenza in 13.3% with both vaccines and 61.6% without vaccination, with no interval or confirmation method.
+F05	16104444	na	na	na	na	The 37-person trial compares seroconversion after conventional and MF59-adjuvanted subunit vaccines.
+F05	18003811	na	na	na	na	The 2005–06 trial measured antibody and cellular responses to Fluad and Agrippal without an unvaccinated group.
+F05	21795458	na	na	na	na	Young participants all received seasonal vaccine while the trial varied the number of pandemic vaccine doses.
+F05	21872629	na	na	na	na	This report gives the incidence of oculorespiratory syndrome after influenza vaccination.
+F05	22162988	na	na	na	na	The Canadian economic analysis models influenza-like illness for three dosing schedules and prior practice.
+F05	22180525	na	na	na	na	The 2008–09 trial analysis relates vitamin D supplementation to antibody responses in vaccine recipients.
+F05	22832261	na	na	na	na	The 54-person trial compares antibody responses to intradermal low-dose and intramuscular standard-dose vaccines.
+F05	23277897	na	na	na	na	The Philadelphia trial compared seroprotection after two trivalent dose levels without measuring clinical influenza.
+F05	26431466	na	na	na	na	The three-hospital trial reports one-month antibody and cellular responses to three influenza vaccine formulations.
+F05	26486702	na	na	na	na	The Bangkok trial measured seroconversion after standard-dose intradermal or intramuscular vaccine.
+F05	26810556	na	na	na	na	San Diego compared early with late vaccination across multiple seasons using a mixed influenza and influenza-like illness outcome.
+F05	27129426	na	na	na	na	The pediatric and young adult trial reports serologic responses to high versus standard doses in the HIV and cancer groups.
+F05	31911146	na	na	na	na	The Soweto pregnancy trial compares maternal seroconversion across three active seasonal schedules.
+F05	35514992	na	na	na	na	The MatFlu analysis assesses antibody functions in pregnant women with and without HIV, with clinical protection discussed as background.
+F05	38526550	na	na	na	na	The placebo-controlled crossover trial measured changes in HIV reservoirs after influenza and pneumococcal vaccination.
+F05	42753388	na	na	na	na	The quadrivalent vaccine trial gives odds ratios for seroprotection across dose levels without clinical influenza outcomes.
+F06	19422346	na	na	na	na	Symptomatic CMV occurred in 2 of 38 responders and 16 of 70 nonresponders, with a P value but no interval.
+F06	23196955	na	na	na	na	The D+/R− cohort reports 12-month disease by test result and gives intervals only for predictive values.
+F06	27496465	na	na	na	na	The kidney study compares indeterminate tests with pooled reactive and nonreactive results, largely after infection treatment.
+F06	29305542	na	na	na	na	The heart study reports infection after an indeterminate result and disease in patients with indeterminate tests.
+F06	29809312	na	na	na	na	The liver cohort reports a month-six association with late CMV including infection, without a separate end-of-prophylaxis disease comparison.
+F06	29945729	na	na	na	na	Both Western Australian transplant recipients with CMV disease tested negative, with no interval given and a separate validation in blood donors.
+F06	31889538	na	na	na	na	Kidney recipients underwent predictive testing at the onset of viremia after prophylaxis ended.
+F06	34228099	na	na	na	na	The kidney trial compares disease after immune-guided versus fixed-duration prophylaxis, without separate disease risks by test result.
+F06	37313314	na	na	na	na	The lung transplant study relates assay results to viral replication in blood and lung samples.
+F06	39160648	na	na	na	na	Seropositive recipients had no CMV disease, and the reported hazard ratio concerns viremia.

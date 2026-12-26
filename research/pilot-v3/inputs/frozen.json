@@ -41,5 +41,13 @@
         "final/changes": "44d60e288dd1b7ef3cd4a43c96e936836378d9768999c1c2d7a1eb034e806e57"
       }
     }
+  ],
+  "contrary evidence": [
+    {
+      "utc": "2026-12-26T14:04:30+00:00",
+      "sha256": {
+        "contrary": "0f61db93959ed63c73e4fc799af7a75f6a09c7e2d4ffe3fbe8e696817c7e0383"
+      }
+    }
   ]
 }
