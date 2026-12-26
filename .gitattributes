@@ -3,4 +3,5 @@ research/pilot/** -text
 research/pilot/data/observations.csv -text whitespace=cr-at-eol
 research/pilot-v2/** -text
 research/triangulation/** text eol=lf
+research/pilot-v3/** text eol=lf
 output/pdf/*.pdf binary

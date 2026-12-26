@@ -16,6 +16,12 @@ Review each claim twice. First establish what the study tested in individuals. T
 
 The examples revisit the fixed pilot material. They introduce no new clinical findings or independent readings. The original pilot results stand, human review remains pending and expansion is on hold.
 
+## Third pilot, chosen for triangulation · Ready to start, no findings yet
+
+**[See where it stands](research/pilot-v3/README.md)** · [Rules](research/pilot-v3/protocol/AMENDMENT-1.md) · [Reading guide](research/pilot-v3/protocol/READING.md)
+
+Six new questions, each with up to three studies that use different methods where possible. Agents settled the rules, and NFB hasn't checked the individual decisions. The rules and the program are locked. The studies haven't been searched for or read.
+
 ## Revised six-question pilot · 25 December 2026 UTC
 
 **[Read the rerun](research/pilot-v2/README.md)** · [Open the searchable atlas](research/pilot-v2/results/atlas.html) · [Read the six answers](research/pilot-v2/results/QUESTIONS.md) · [Inspect the evidence](research/pilot-v2/results/EVIDENCE.md)

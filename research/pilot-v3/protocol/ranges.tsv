@@ -1,7 +1,7 @@
-id	scale	low	high	basis	status	status_utc
-F01	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25
-F02	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25
-F03	ratio of geometric means	0.67	1.50	FDA influenza vaccine guidance on lot consistency, applied to COVID-19 antibody as a judgment	proposed	2026-12-25
-F04	direction only	na	na	Studies keep their own antibody categories, so no single range has one meaning	proposed	2026-12-25
-F05	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25
-F06	risk ratio	0.90	1.11	Event rule: 0.90 and its reciprocal, tighter than the GRADE 2011 rough guide of 0.75 to 1.25	proposed	2026-12-25
+id	scale	range	other_range	predicted	must_say
+F01	risk ratio	0.90 to 1.11	0.80 to 1.25	below 1	A trial or cohort with two equal groups needs roughly 70,000 infants at 20 admissions per 1,000, or 140,000 at 10, to fit this range, so it will rarely be met. A test-negative study needs far fewer.
+F02	risk ratio	0.90 to 1.11	na	below 1	A study needs at least 5,600 patients to fit this range at 200 cases per 1,000, so it will probably not be met.
+F03	ratio of geometric means	0.67 to 1.50	na	above 1	The range is about antibody level and says nothing about protection. A study that reports only medians cannot fit it.
+F04	direction only	na	na	below 1	Each study keeps its own antibody categories, so no single range would mean the same thing in all of them.
+F05	risk ratio	0.90 to 1.11	0.80 to 1.25	below 1	A trial or cohort with two equal groups needs about 27,000 people to fit this range at 50 cases per 1,000, so it will rarely be met.
+F06	risk ratio	0.80 to 1.25	na	below 1	No pair is expected to be able to earn a negligible label with these slots, because F06a and F06b use the same method and F06c asks a different question.

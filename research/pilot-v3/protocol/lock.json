@@ -1,0 +1,21 @@
+[
+  {
+    "utc": "2026-12-26T04:48:10+00:00",
+    "reason": "First lock, before any search was run",
+    "sha256": {
+      "protocol/AMENDMENT-1.md": "ec84a204254b92511ee436eb9b8e51d763965aa047857750fd612848fcc53302",
+      "protocol/READING.md": "2713d8be24f8126c85625aeb506ca4c5badae2cc7b3421db06b014c957c04b1e",
+      "protocol/RULINGS.md": "02d39f72327b8e8225f17548a6dbea714a194b488e052eb0d198762b2246ada7",
+      "protocol/claims.tsv": "5e808c098916796f7edc848a8d89f853e900d27819a6d945469f99201f715827",
+      "protocol/ranges.tsv": "03eca52e7b70eac394812b75ea9f7e460ba81de84aff412980cdd67ce25a1d95",
+      "protocol/search-amended.tsv": "dcf265ce0cbfa0f2ae5a18eafc71f37c5945754a9a19aabff804de362c6fa83c",
+      "protocol/search.tsv": "e1830b205d36df1abfe1c899bb9e3ec05459fae825d5cc4fec633ee81426973c",
+      "tools/pilot.py": "15b72fcffad5f2ba0d080bf6a03de37ae6334181f4fa9a71d6c0eecbd6ec4307",
+      "tools/search.py": "d425d82bf52c48bfa6601185afbdc11b60e1852a867cc39d9b6e3f75f84326d2",
+      "../triangulation/README.md": "8a2e79a07ba49760109e3e8d04602317cb1559b6b4ddbd9985d0f3799d008240",
+      "../triangulation/check.py": "e817ff4fcec8a93235f5c29c210d16bbb678619523cacd5cb11e6015550ec81c",
+      "../pilot-v2/protocol/READING.md": "af5037e37c4fce1b5d35fafdcba98af32fc0eaceb92ed080e631278a4fd60580",
+      "../pilot-v2/protocol/METHOD.md": "4859f0fa0e12123a33084a6df5efd7300eea581e984a5722f2d038334f884010"
+    }
+  }
+]
