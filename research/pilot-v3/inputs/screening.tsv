@@ -1,0 +1,691 @@
+question	pmid	found_by	slots	family	approach	people	reason
+F01	32726528	F01a	F01a	MELODY and phase 2b	random	1453	Preterm NCT02878330 enrolled 969 and 484, with first-season RSV admission defined in the pooled report.
+F01	35235726	F01a	F01a	MELODY and phase 2b	random	1490	MELODY randomized 994 and 496, with 150-day RSV admission as a secondary endpoint.
+F01	35968865	F01c	na	na	na	na	Modeled US reimbursement options.
+F01	35968866	F01c	na	na	na	na	Static simulation of a US birth cohort.
+F01	36634694	F01a	F01a	MELODY and phase 2b	random	2350	Prespecified pooled individual analysis of RSV admissions in 1564 and 786, overlapping both component reports.
+F01	37082704	F01a	na	na	na	na	Systematic review and meta-analysis.
+F01	38026446	F01c	na	na	na	na	Canadian cost-effectiveness simulation.
+F01	38157500	F01a	F01a	HARMONIE	random	8058	First-season randomized comparison of test-positive admission in 4037 and 4021 infants.
+F01	38333937	F01b	F01b	López-Lacort 2024	test-negative	148	Test-negative section compares 77 PCR-positive and 71 negative infants in Valencia and Murcia.
+F01	38457312	F01b	F01b	NVSN	test-negative	699	Four-site first-season hospital surveillance with 407 cases and 292 tested controls.
+F01	38599778	F01a	na	na	na	na	Summary of four prior trials.
+F01	38675765	F01c	F01c	Navarre 2023	nonrandom	1177	PCR-confirmed admission in 1083 immunized and 94 unimmunized newborns.
+F01	38701823	F01c	F01c	NIRSE-GAL	nonrandom	10259	Seasonal and catch-up infants only, 9408 treated and 851 untreated, excluding the older high-risk group.
+F01	38716791	F01b	na	na	na	na	Historical surveillance comparison without test-negative controls.
+F01	38738683	F01c	na	na	na	na	NIRSE-GAL protocol without results.
+F01	38780142	F01a	na	na	na	na	Rapid review per title, no abstract.
+F01	38840301	F01b	F01b	Paireau 2024	test-negative	0	Test-negative comparison restricted to pediatric intensive care admissions.
+F01	38857859	F01c	na	na	na	na	Parental knowledge survey before the program.
+F01	38857952	F01c	F01c	Catalonia	nonrandom	26525	Catch-up infants, hospital RSV diagnosis with routine testing of admitted suspected cases per Outcomes.
+F01	38899631	F01b	F01b	Agüera 2024	test-negative	234	Molecular testing in hospitalized infants, total only because the abstract includes ineligible infants.
+F01	38932369	F01a	na	na	na	na	Systematic review and meta-analysis.
+F01	38986058	F01b	na	na	na	na	Matched controls attended for unrelated conditions and were not selected by negative RSV tests.
+F01	39002465	F01c	na	na	na	na	Simulation of preventive strategies.
+F01	39150043	F01b	na	na	na	na	Review of prior trials and observational studies.
+F01	39208832	F01b	na	na	na	na	Controls were all other emergency attendees, not RSV-negative infants with the same illness.
+F01	39208833	F01b	na	na	na	na	Transmission model calibrated to surveillance data.
+F01	39220460	F01c	F01c	Madrid 2023	nonrandom	33859	Dynamic cohort with hospital admissions confirmed by PCR, antigen or isolation through 150 days.
+F01	39235703	F01c	na	na	na	na	Static UK decision model.
+F01	39242545	F01c	na	na	na	na	Spanish birth-cohort simulation.
+F01	39314944	F01b	F01b	Yale New Haven	test-negative	0	Preprint Methods allow high-risk older infants alongside first-season infants, without a first-season inpatient contrast.
+F01	39340677	F01b	na	na	na	na	Primary care time trends without a test-negative admission comparison.
+F01	39430977	F01b	na	na	na	na	Narrative review.
+F01	39460326	F01c	na	na	na	na	Four-season comparison of admission rates, uptake only described among those already admitted.
+F01	39582316	F01b F01c	na	na	na	na	Cost-effectiveness simulation.
+F01	39652359	F01b F01c	F01b	NVSN	test-negative	1616	First-season test-negative hospital subgroup of 765 cases and 851 controls across settings, total only as PMC withholds the body.
+F01	39656748	F01a	F01a	MELODY and phase 2b	random	0	MELODY severity and hospital admissions tabulated across 511 days, without a first-season breakdown.
+F01	39726670	F01c	F01c	Lille maternity	nonrandom	0	Newborn follow-up for acceptance and adverse events, without an RSV admission comparison.
+F01	39823640	F01c	F01c	Catalonia	nonrandom	15341	Seasonal births with the same regional follow-up as the catch-up report, confirmation method unspecified in abstract.
+F01	39893316	F01b	F01b	NCT04743609	test-negative	383	Abstract mentions admission prevention in a tested emergency sample, total only with no inpatient breakdown.
+F01	39916606	F01b F01c	F01c	Spain at birth	nonrandom	2697	Larger risk-set sample, 546 cases and 2151 controls after covariate exclusions before cloning (Results).
+F01	39984979	F01c	na	na	na	na	Canadian decision-tree simulation.
+F01	39998305	F01c	F01c	French national health data	nonrandom	82474	Matched registry groups of 41,237 each with RSV-LRTI admissions, testing unspecified in abstract.
+F01	40006722	F01c	F01c	NIRSEGRAND	nonrandom	0	Complications among infants already admitted with bronchiolitis.
+F01	40044918	F01a	na	na	na	na	Retrospective emergency department analysis without randomization for slot a.
+F01	40063022	F01b	F01b	Yale New Haven	test-negative	0	Hospital analysis pools eligible first-season and high-risk older infants, and Methods allow repeated test records.
+F01	40074179	F01b	F01b	Wadia 2024	test-negative	284	184 confirmed admissions and 100 controls, total only because older high-risk eligibility may include a second season.
+F01	40153134	F01c	na	na	na	na	Japanese decision model.
+F01	40293046	F01c	na	na	na	na	Only historical hospitalization comparisons in the full text.
+F01	40313952	F01a	na	na	na	na	Systematic review of preterm studies.
+F01	40319903	F01a F01b F01c	na	na	na	na	Systematic review and meta-analysis of program studies.
+F01	40379431	F01a	F01a	HARMONIE	random	8057	Same NCT05437510, 180-day admission analysis reports 4038 and 4019 assigned.
+F01	40513593	F01b F01c	F01c	NIRSE-CL	nonrandom	0	National admissions identified from ICD codes calibrated in other seasons, without individual test confirmation.
+F01	40580243	F01a	na	na	na	na	Expert consensus based on published studies.
+F01	40662491	F01b	na	na	na	na	Methods specify controls from same-day births without prior admission, not selected by negative testing.
+F01	40673296	F01c	na	na	na	na	Model of prevention in China.
+F01	40678647	F01c	na	na	na	na	Tuscany birth data used to model hypothetical nirsevimab strategies.
+F01	40699528	F01c	na	na	na	na	UK cost and burden simulation.
+F01	40727433	F01b	na	na	na	na	Single case report without test-negative controls.
+F01	40872923	F01c	F01c	Salerno 2024	nonrandom	582	Table 4 compares 490 to 92 in the same season, all confirmed cases were hospitalized per Results.
+F01	40879409	F01c	F01c	Navarre 2023	nonrandom	2699	PCR-confirmed admissions across two newborn seasons, including the 2023 births in PMID 38675765.
+F01	40930981	F01a	na	na	na	na	Living systematic review and meta-analysis.
+F01	40946115	F01c	F01c	Catalonia	nonrandom	51154	First-season RSV admission analysis specified separately, total only as births extend beyond the January cutoff.
+F01	40991289	F01c	F01c	Epic Cosmos	nonrandom	0	Methods cite an ICD-10 algorithm for admissions (reference 5) without patient-level laboratory confirmation.
+F01	41040536	F01b	F01b	VISION 2023	test-negative	1	No distinct patient count, only 1025 encounters after merging readmissions within 30 days.
+F01	41087125	F01c	na	na	na	na	Hospitalized recipients compared with the previous season, not concurrent cohorts.
+F01	41104899	F01b	F01b	Alaska and Southwest	test-negative	165	First-season subgroup per Results, excluding 126 second-season children.
+F01	41104905	F01b	F01b	Fusco 2025	test-negative	208	Test-negative emergency cohort reports hospitalization separately, total only without an inpatient denominator.
+F01	41105302	F01b	na	na	na	na	Seasonal age trends in confirmed cases, without test-negative admission controls.
+F01	41165546	F01b F01c	F01b F01c	Foggia 2024	test-negative	256	Earlier test-negative slot uses 256 hospitalized infants, while the population analysis covers 4820.
+F01	41182397	F01c	na	na	na	na	Post-rollout admissions compared only with the prior three seasons.
+F01	41211378	F01a	na	na	na	na	Systematic review and meta-analysis.
+F01	41220615	F01b	F01b	Furgier 2025	test-negative	1270	Twelve French hospitals compared 830 RSV-positive and 440 negative bronchiolitis admissions.
+F01	41239479	F01c	na	na	na	na	Debate piece comparing the rollout year with a preceding season.
+F01	41264267	F01a F01c	F01c	Romagna	nonrandom	13624	Individual receipt analysis of PCR-confirmed admissions by birth month alongside a separate epoch comparison.
+F01	41314935	F01a	na	na	na	na	Systematic review of prevention trials.
+F01	41320971	F01b	F01b	VigiRSV	test-negative	0	Mixed seasons of life, 98% in first per Results without a separate first-season estimate in Table 2.
+F01	41348586	F01b	F01b	Zambrano 2025	test-negative	0	Test-negative design restricted to ICU admission and respiratory failure.
+F01	41362152	F01b F01c	F01b	Campos Mena 2025	test-negative	559	Hospital surveillance with 199 PCR-positive and 360 negative infants.
+F01	41428293	F01a	na	na	na	na	Meta-analysis of observational reports.
+F01	41428474	F01c	F01c	French national health data	nonrandom	0	Maternal RSVpreF is the active comparator in the same national database. PMC body withheld.
+F01	41428480	F01b F01c	F01b	NVSN	test-negative	5029	First-season nirsevimab hospitalization analysis, total only for all medically attended ARI under age two as PMC withholds the body.
+F01	41441685	F01c	na	na	na	na	ICD-coded admission rates compared across seasons, without concurrent groups.
+F01	41469925	F01a F01c	na	na	na	na	Meta-analysis of randomized and observational studies.
+F01	41474100	F01c	F01c	Zurich nursery	other	0	Retrospective newborn follow-up to discharge for uptake only.
+F01	41539320	F01c	na	na	na	na	NIRSE-GAL program impact compared with historical seasons alone.
+F01	41540305	F01a F01c	F01c	Ferrari 2026	nonrandom	0	Concurrent treated and untreated RSV-positive infants compared for illness severity, otherwise a period comparison.
+F01	41540924	F01b	F01b	FluCAN-PAEDS	test-negative	416	WA and Queensland hospital sample aged under 12 months has 259 cases and 157 controls (Table 5), first-season status unspecified.
+F01	41690290	F01c	na	na	na	na	Ecological analysis with historical controls.
+F01	41746102	F01c	na	na	na	na	Regional admission rates compared before and after rollout.
+F01	41749624	F01c	na	na	na	na	Transport frequency compared between earlier and later eras.
+F01	41788029	F01b F01c	F01c	Spain at birth	nonrandom	1620	Larger first-season sample includes 334 cases and 1286 analyzed controls before cloning (Table 4), reusing earlier participants.
+F01	41807959	F01a F01b	na	na	na	na	Bronchiolitis coding accuracy in historical records, no prophylaxis study.
+F01	41820965	F01c	F01c	Lazio primary care	nonrandom	0	Clinical all-cause bronchiolitis admissions without laboratory confirmation.
+F01	41853777	F01b	F01b	Quebec NAAT	test-negative	1583	Results count distinct hospitalized children across ages, total only for the separate newborn analysis.
+F01	41896107	F01c	na	na	na	na	Intervention season compared only to the preceding control season.
+F01	41897044	F01a	na	na	na	na	Systematic review.
+F01	41902182	F01b	F01b	Manzoni 2024	test-negative	0	Hospital RT-PCR controls, but Results include 92 children aged 12–24 months without a separate first-season comparison.
+F01	41919667	F01a	na	na	na	na	Meta-analysis of prophylaxis trials.
+F01	41961498	F01b	na	na	na	na	Population controls selected by absence of admission, not a negative RSV test.
+F01	42022153	F01b F01c	F01c	Beijing 2024	nonrandom	2258	Primary matched analysis includes 1129 per arm with PCR or antigen-confirmed admissions per Outcome definition.
+F01	42043258	F01c	F01c	Castagno 2024	nonrandom	0	Concurrent receipt comparison in emergency patients under two, inpatient swab analysis without separation by season of life.
+F01	42058447	F01c	na	na	na	na	Historical synthetic control for national use and costs, no concurrent treatment comparison.
+F01	42087574	F01b F01c	F01b	Liguria 2024	test-negative	0	Test-negative hospitalization analysis under age two with no distinct first-season comparison in abstract, PMC body withheld.
+F01	42089248	F01c	F01c	Australian Capital Territory	before-after	0	Recipients followed for breakthrough illness, admission comparison by period only in abstract and PMC withholds the body.
+F01	42096044	F01c	F01c	Berlin 2024	nonrandom	0	Table 1 compares respiratory support by immunization status within the rollout season among existing RSV admissions.
+F01	42107385	F01c	F01c	French national health data	nonrandom	0	Active comparison with RSVpreF, explicitly excluding unprotected newborns.
+F01	42149577	F01c	F01c	French national health data	nonrandom	0	Dual prophylaxis only, grouped by maternal vaccination timing in the national database.
+F01	42163123	F01b	na	na	na	na	Two-season hospital surveillance without test-negative control selection.
+F01	42306882	F01b	na	na	na	na	Ecological comparison across seasons lacks individual immunization status.
+F01	42319655	F01c	F01c	Medina Muñoz 2026	nonrandom	0	In addition to historical comparison, models include individual receipt and all-cause LRTI, without confirmed RSV admission.
+F01	42331576	F01c	na	na	na	na	Cross-sectional program uptake analysis only.
+F01	42334170	F01c	na	na	na	na	Decision model of proposed prevention strategies.
+F01	42336142	F01c	F01c	Kimoto 2026	other	0	Treated infants followed without an untreated group.
+F01	42396301	F01b	F01b	Yale New Haven	test-negative	1	First-season hospital analysis with no distinct person count, Methods allow repeated tests within and across seasons.
+F01	42399582	F01b F01c	F01c	Madrid 2023	nonrandom	0	Same birth window and region, cost and aggregate utilization analysis without a separate test-confirmed admission comparison.
+F01	42480569	F01c	F01c	French national health data	nonrandom	0	National database analysis of invasive pneumococcal disease admissions.
+F01	42488228	F01c	F01c	Inner Mongolia	nonrandom	158	First-season readmissions by matched groups of 79, test confirmation unspecified in report.
+F01	42508817	F01b	na	na	na	na	Second-season admissions compared with community controls rather than tested controls.
+F01	42515025	F01b	na	na	na	na	Main comparison across seasons, test status described within recipients without a test-negative control analysis.
+F01	42560328	F01c	F01c	Ahmed 2026	nonrandom	0	Primary care cohort uses RSV admission with antibiotic prescribing as a joint endpoint.
+F01	42562126	F01b	F01b	Treston Republic of Ireland	test-negative	165	Republic of Ireland admissions only, excluding 89 Northern Ireland infants studied for maternal vaccination.
+F01	42573985	F01c	F01c	French national health data	nonrandom	0	Larger 2024 cohort in the same database reports one-year outcomes only in abstract, PMC body withheld.
+F01	42592280	F01b	na	na	na	na	Surveillance restricted to RSV-positive specimens with no nirsevimab exposure.
+F01	42618979	F01b	na	na	na	na	Seasonal epidemiology of virus-positive admissions without a test-negative treatment comparison.
+F01	42639599	F01b	na	na	na	na	Spontaneous adverse-event reports, no test-negative admission design.
+F01	42648733	F01b	na	na	na	na	Study of uptake predictors, no admission comparison by RSV test.
+F01	42654750	F01c	F01c	Campania 2025	nonrandom	1554	Newborns given nirsevimab or not in 2025–26, both confirmed RSV cases had inpatient stays per Results.
+F01	42666909	F01c	F01c	Spatuzzo 2024	nonrandom	0	Concurrent receipt and clinical characteristics compared among already hospitalized RSV cases, admission rates by era.
+F01	42690154	F01b	na	na	na	na	Product review.
+F01	42695189	F01b	na	na	na	na	Three selected cases with no test-negative controls.
+F01	42734717	F01b F01c	na	na	na	na	Adult case report.
+F01	42734914	F01b	F01b	SPRINT-KIDS	test-negative	843	Inpatient and ICU dispositions sum to 843 distinct infants, total only as complete-case exclusions are reported across settings.
+F01	42747001	F01b	na	na	na	na	Population time trends with age-group comparators, not test-negative controls.
+F01	42794209	F01c	F01c	Western Sicily newborns	nonrandom	0	Separate two-center birth study gives LRTI admissions and RSV detection separately (sections 3.8–9).
+F01	42797813	F01b	F01b	Auriti 2026	test-negative	737	Hospitalized infants in 88 neonatal centers, 398 positive and 339 negative.
+F01	42851207	F01b	na	na	na	na	Drug reaction surveillance without test-negative controls.
+F01	42869055	F01c	na	na	na	na	Interpretive review of NIRSE-GAL.
+F01	42896226	F01c	na	na	na	na	Historical infant cohorts and interrupted time series.
+F01	42925481	F01c	F01c	Kaiser Northern California	nonrandom	6920	Three-way match includes 3673 given nirsevimab and 3247 unprotected, with PCR-confirmed admission (Results).
+F01	42942389	F01a F01b	na	na	na	na	Narrative review of evidence.
+F01	42998875	F01c	na	na	na	na	Before-after program analysis plus screening method, no follow-up of concurrent exposure groups.
+F01	43073548	F01b F01c	na	na	na	na	European evidence review.
+F01	43083805	F01b F01c	F01c	Udine	nonrandom	0	2025 birth group, admission defined by ICD-9 discharge codes only.
+F01	43105045	F01c	na	na	na	na	Before-after comparison of three program seasons.
+F01	43111486	F01b F01c	F01c	NIRSE-GAL	nonrandom	0	Severity among infants already hospitalized for RSV in the same longitudinal program.
+F01	43142739	F01c	F01c	French national health data	nonrandom	0	French nationwide comparison against palivizumab, not an untreated group.
+F01	43147585	F01b	F01b	Yale New Haven	test-negative	1	Same primary eligible-infant sample as preprint, Methods allow repeat tests and give no distinct inpatient or overall person count.
+F01	43150153	F01b	na	na	na	na	RSV-positive specimens only, with no test-negative controls.
+F01	43194397	F01c	F01c	Shanghai	nonrandom	4824	Laboratory information linked for 2412 matched pairs over the season and 180 days, first-season status unspecified.
+F01	43194697	F01a F01b F01c	na	na	na	na	Systematic review and meta-analysis of high-risk groups.
+F01	43238743	F01c	na	na	na	na	Entirely before nirsevimab availability.
+F02	7521785	F02c	na	na	na	na	Metastatic breast cancer imaging case, not an adjuvant series.
+F02	9213323	F02c	na	na	na	na	Dose escalation for advanced solid tumors.
+F02	9213324	F02c	na	na	na	na	Three-drug TAC regimen in metastatic disease.
+F02	9364540	F02c	na	na	na	na	Advanced solid tumors and subsequent-cycle rescue support.
+F02	9364541	F02c	na	na	na	na	Metastatic TAC chemotherapy.
+F02	9486100	F02c	na	na	na	na	Docetaxel alternated with epirubicin and cyclophosphamide.
+F02	11100274	F02b	na	na	na	na	High-dose regimen including thiotepa for metastatic disease.
+F02	11110057	F02c	na	na	na	na	Alternating docetaxel and epirubicin-cyclophosphamide for refractory disease.
+F02	11177597	F02b	na	na	na	na	Stem cell mobilization with docetaxel alone followed by growth factor.
+F02	11208821	F02c	na	na	na	na	First-line metastatic TAC chemotherapy.
+F02	11454884	F02c	na	na	na	na	Metastatic sequential docetaxel and AC.
+F02	12181246	F02c	na	na	na	na	Metastatic sequential AC and docetaxel.
+F02	12402144	F02c	na	na	na	na	First-line metastatic breast cancer only.
+F02	12419756	F02c	na	na	na	na	Advanced tumors and concurrent epirubicin.
+F02	12425755	F02a F02b F02c	na	na	na	na	BCIRG 004 used the TAC triplet throughout, without a TC arm.
+F02	12425756	F02c	na	na	na	na	Dose-dense AT versus AC then docetaxel.
+F02	12533263	F02c	na	na	na	na	ATC with only secondary growth-factor prophylaxis for advanced disease.
+F02	12637459	F02c	na	na	na	na	Metastatic AT versus AC, with the two TC drugs in opposite arms.
+F02	12736567	F02c	na	na	na	na	Dose finding for advanced or recurrent disease.
+F02	12855614	F02c	na	na	na	na	Solid tumors followed by a metastatic breast cancer phase, no adjuvant group.
+F02	14651774	F02c	na	na	na	na	Docetaxel followed by AC in metastatic disease.
+F02	15381937	F02c	na	na	na	na	ET versus FEC in metastatic disease.
+F02	15668278	F02c	na	na	na	na	Sequential adjuvant AC-taxane regimens, no TC.
+F02	15837982	F02c	na	na	na	na	GeparDUO compared ADOC and AC-DOC.
+F02	15905305	F02c	na	na	na	na	Docetaxel before surgery and AC afterward.
+F02	16001995	F02c	na	na	na	na	Preoperative TAC regimen includes doxorubicin.
+F02	16192591	F02c	na	na	na	na	Metastatic breast cancer treated with AT or FAC.
+F02	16595034	F02c	na	na	na	na	Docetaxel with vinorelbine, followed by surgery and AC.
+F02	16766587	F02c	na	na	na	na	Prophylaxis studied during TAC including doxorubicin.
+F02	17047001	F02c	na	na	na	na	TEC triplet or separate EC and docetaxel courses.
+F02	17135639	F02c	na	na	na	na	TC versus AC trial reports toxicity without studying G-CSF support.
+F02	17296975	F02c	na	na	na	na	Docetaxel with vinorelbine and trastuzumab, AC separately.
+F02	17353630	F02c	na	na	na	na	TC cycle number trial with no study of G-CSF in abstract.
+F02	17369601	F02c	na	na	na	na	EC followed by docetaxel plus capecitabine.
+F02	17461902	F02c	na	na	na	na	Dose-dense TEC triplet including epirubicin.
+F02	17846019	F02c	na	na	na	na	GEPARTRIO compares supportive regimens during TAC including doxorubicin.
+F02	17919350	F02c	na	na	na	na	Docetaxel followed by AC in separate cycles.
+F02	18347397	F02c	na	na	na	na	Single salvage TAC case in metastatic disease.
+F02	18477581	F02c	na	na	na	na	Oblimersen with TAC triplet containing adriamycin.
+F02	18492416	F02c	na	na	na	na	Docetaxel and cyclophosphamide in opposite treatment groups.
+F02	18633230	F02c	na	na	na	na	Single TC case without group-level support data.
+F02	18650154	F02c	na	na	na	na	Sequential docetaxel then AC.
+F02	18678836	F02c	na	na	na	na	AT versus AC with the two drugs in separate groups.
+F02	18693211	F02b F02c	na	na	na	na	Filgrastim dosing during TAC with doxorubicin.
+F02	19192673	F02c	na	na	na	na	EC followed by docetaxel in separate cycles.
+F02	19204201	F02c	na	na	na	na	US Oncology 9735 follows TC versus AC and age groups without studying G-CSF.
+F02	19434371	F02c	na	na	na	na	ConTAC uses concurrent doxorubicin for advanced cancers.
+F02	19491086	F02c	F02c	Okayama 2007	other	0	TC safety series reports need for G-CSF by age without distinguishing primary support.
+F02	19552732	F02c	na	na	na	na	Epidoxorubicin included in the chemotherapy triplet.
+F02	19636702	F02c	na	na	na	na	Sequential docetaxel then EC versus FEC.
+F02	19652050	F02c	na	na	na	na	Indexed as comment with no abstract.
+F02	19838026	F02c	na	na	na	na	TC safety series mentions only that rescue G-CSF was unnecessary.
+F02	19854722	F02c	na	na	na	na	Docetaxel with capecitabine followed by FEC.
+F02	19906561	F02c	na	na	na	na	Docetaxel and cyclophosphamide given in separate phases.
+F02	20087033	F02c	na	na	na	na	JECBC04 evaluates TC feasibility without studying G-CSF in abstract.
+F02	20089562	F02c	na	na	na	na	Docetaxel and cyclophosphamide in opposite arms for metastatic disease.
+F02	20206789	F02b	na	na	na	na	Economic model of TAC and AC-T.
+F02	20232087	F02b F02c	F02b F02c	Chan 2006	nonrandom	0	Prophylaxis at oncologist discretion, with febrile neutropenia compared in cycle one only in abstract.
+F02	20404969	F02c	na	na	na	na	TC retrospective series, title does not identify G-CSF study and PMC supplies no abstract or body.
+F02	20495312	F02c	na	na	na	na	TC toxicity report discusses antibiotic prophylaxis without studying G-CSF.
+F02	20647707	F02c	na	na	na	na	TC tolerance series with no G-CSF support described.
+F02	20948255	F02c	na	na	na	na	TC feasibility with steroid and antiemetic premedication, no G-CSF study described.
+F02	21482493	F02c	na	na	na	na	Primary pegfilgrastim with docetaxel given after AC.
+F02	21565521	F02c	F02c	Freyer 2011	other	0	Adjuvant TC series reports G-CSF use but only overall febrile neutropenia in abstract.
+F02	21818673	F02b F02c	F02b F02c	Roswell Park	other	0	All women in the pharmacy cohort received prophylactic pegfilgrastim on day three.
+F02	21865141	F02c	na	na	na	na	Neoadjuvant docetaxel followed by AC.
+F02	21899649	F02c	na	na	na	na	Letter on TAC with concurrent doxorubicin, no abstract.
+F02	21911726	F02c	na	na	na	na	BCIRG-005 compares TAC with AC followed by docetaxel.
+F02	21967155	F02b	na	na	na	na	SEER-Medicare costs study identifies taxane classes without specifying a concurrent TC group.
+F02	22481980	F02c	na	na	na	na	Concurrent TEC triplet with epirubicin.
+F02	22484576	F02c	na	na	na	na	Docetaxel given separately before or after FEC.
+F02	22696251	F02c	na	na	na	na	TC administration order study without G-CSF intervention described.
+F02	23300360	F02c	na	na	na	na	Updated TC series, title does not identify G-CSF study and PMC supplies no abstract or body.
+F02	23677653	F02a	na	na	na	na	Randomized G-CSF products during TAC triplet.
+F02	23708859	F02b	na	na	na	na	TC among regimens studied explicitly without initial G-CSF support.
+F02	23833754	F02c	na	na	na	na	Adriamycin with docetaxel versus AC followed by paclitaxel.
+F02	23850450	F02c	na	na	na	na	TAC with support versus sequential AC and docetaxel.
+F02	24007746	F02c	na	na	na	na	TC with trastuzumab, no G-CSF support studied in abstract.
+F02	24083754	F02c	na	na	na	na	TC6 versus T-FEC toxicity comparison with no specified G-CSF study.
+F02	24187626	F02c	na	na	na	na	EC followed by docetaxel in separate cycles.
+F02	24292815	F02c	na	na	na	na	NATT compares TC with TEC, no G-CSF support studied in abstract.
+F02	24314307	F02c	na	na	na	na	S-1 and docetaxel follow AC.
+F02	24342730	F02c	F02c	Wisconsin Oncology Network	other	0	Single-arm adjuvant TC with pegfilgrastim after every cycle.
+F02	24652049	F02b	na	na	na	na	Breast regimens reported are dose-dense AC and TAC.
+F02	25168315	F02c	na	na	na	na	FEC alone or FEC followed by docetaxel.
+F02	25330205	F02b F02c	F02b F02c	Davidoff Center	other	0	Consecutive TC patients planned for day 8 and 12 G-CSF with no untreated comparison.
+F02	25442763	F02c	na	na	na	na	New South Wales TC audit, title only with no G-CSF study identified.
+F02	25548584	F02c	na	na	na	na	Only TC regimen includes concurrent trastuzumab, no separate doublet.
+F02	25576433	F02a F02c	F02a	Kosaka 2015	random	346	Randomized primary pegfilgrastim versus placebo in adjuvant or neoadjuvant TC, 173 treated per group.
+F02	25648092	F02c	na	na	na	na	Docetaxel follows AC or capecitabine plus vinorelbine.
+F02	25694355	F02b	na	na	na	na	Cost model of a hypothetical FEC-D population.
+F02	25733000	F02a F02c	na	na	na	na	Pegfilgrastim doses compared during TAC with doxorubicin.
+F02	25820754	F02a	na	na	na	na	Randomized growth factor doses in TAC triplet.
+F02	25975632	F02c	na	na	na	na	ARTemis evaluates docetaxel then FEC with or without bevacizumab.
+F02	26081595	F02c	na	na	na	na	Decision model of a hypothetical TC cohort.
+F02	26111956	F02b	na	na	na	na	TAC containing doxorubicin across all three periods.
+F02	26337685	F02c	na	na	na	na	Meta-analysis of published TC studies.
+F02	26387577	F02c	F02c	Yu 2008	nonrandom	265	TC chart series compares 192 on primary G-CSF alone with 73 receiving no primary prophylaxis.
+F02	26406541	F02b	na	na	na	na	FEC followed by docetaxel alone.
+F02	26416999	F02c	na	na	na	na	EC followed by docetaxel or epirubicin and docetaxel followed by capecitabine.
+F02	26423618	F02a	na	na	na	na	DA and TAC chemotherapy in KCSG PC10-09.
+F02	26939922	F02b F02c	F02b F02c	Sulpher 2006	before-after	0	Prescribing eras plus individual G-CSF use, but febrile outcomes pool G-CSF and antibiotic prophylaxis in abstract.
+F02	26940688	F02c	na	na	na	na	BCIRG-005 randomized TAC or sequential AC and docetaxel.
+F02	27064666	F02c	na	na	na	na	AC followed by docetaxel in separate phases.
+F02	27091420	F02a	na	na	na	na	PROTECT-2 used concurrent TAC including doxorubicin.
+F02	27187274	F02c	na	na	na	na	DECT gives docetaxel and cyclophosphamide in different phases.
+F02	27502729	F02c	na	na	na	na	HORG describes primary support in the sequential FEC-D arm only.
+F02	27628549	F02c	F02c	Yanai 2016	nonrandom	0	Seven TC recipients reported separately, all given pegfilgrastim alongside a comparison regimen.
+F02	27646945	F02b	F02b	Agiro 2008	nonrandom	0	Claims include primary G-CSF and untreated TC groups but outcome is admission in the first 21 days.
+F02	27709313	F02a	na	na	na	na	DA-3031 tested during TAC including doxorubicin.
+F02	27783280	F02c	na	na	na	na	Systematic review of febrile neutropenia prophylaxis.
+F02	28371190	F02c	F02c	Chow 2004	other	0	TC series reports G-CSF prophylaxis by ethnicity without outcome comparison by support.
+F02	28637287	F02a F02b	na	na	na	na	Both PROTECT studies gave TAC containing doxorubicin.
+F02	29091995	F02a	na	na	na	na	Alternating filgrastim during TAC chemotherapy.
+F02	29108332	F02c	na	na	na	na	Metastatic first-line setting.
+F02	29152672	F02b	na	na	na	na	Biosimilar and reference G-CSF during TAC.
+F02	29361623	F02b	na	na	na	na	Date determined treatment groups before or after January 2016, outside the cohort slot.
+F02	29512471	F02c	na	na	na	na	TC refers to time above a paclitaxel concentration.
+F02	29582557	F02c	na	na	na	na	FEC then docetaxel with capecitabine.
+F02	30099602	F02a F02c	F02a	REaCT-TC	random	0	Randomized active ciprofloxacin prophylaxis versus G-CSF, febrile events pooled in abstract.
+F02	30245148	F02c	na	na	na	na	Eribulin versus docetaxel with cyclophosphamide, no G-CSF study described.
+F02	30943501	F02c	na	na	na	na	Docetaxel follows pegylated doxorubicin and cyclophosphamide.
+F02	31728715	F02a F02c	na	na	na	na	Adjuvant TAC including doxorubicin.
+F02	31832822	F02b	F02b	Hong Kong 2014	nonrandom	3916	TC-specific patient febrile neutropenia compared by primary support duration versus none, total only across five regimens.
+F02	32275467	F02c	na	na	na	na	CBCSG010 gives docetaxel before cyclophosphamide-containing cycles.
+F02	32657611	F02c	na	na	na	na	Sequential EC and docetaxel versus docetaxel plus carboplatin.
+F02	32687266	F02a	F02a	RECOVER	random	0	Randomized active G-CSF agents throughout TC, no unsupported group.
+F02	32761893	F02b	F02b	Zardawi	nonrandom	0	Primary G-CSF recorded and TC included, only pooled TC rate in abstract and body unavailable.
+F02	32800493	F02a	na	na	na	na	ADEBAR uses FEC or EC then docetaxel, with rescue growth factor.
+F02	32827162	F02c	F02c	Barrett pharmacokinetics	other	0	Single-arm TC dose study reports neutrophil counts, no unsupported comparison. Phase III arms are trials.
+F02	33146835	F02c	F02c	Kimura 2020	nonrandom	205	TC including trastuzumab for HER2 positivity compares primary G-CSF against no prophylaxis, total only including antibiotics.
+F02	33154827	F02c	na	na	na	na	Concurrent TAC with doxorubicin.
+F02	33268733	F02c	F02c	Nohara 2014	nonrandom	22	TC febrile outcomes given overall and for 18 without primary G-CSF, identifying the other four by subtraction.
+F02	33585350	F02c	F02c	Jeon 2021	nonrandom	201	Patient-level TC febrile neutropenia in primary, secondary and no prophylaxis groups.
+F02	33901921	F02c	na	na	na	na	Expanded REaCT-TC randomized prophylaxis trial, found only by the clinical series search.
+F02	33977742	F02b F02c	F02b F02c	Zhang 2018	nonrandom	0	Retrospective TC comparison of two active pegfilgrastim doses.
+F02	34699004	F02c	na	na	na	na	Neoadjuvant TEC includes epirubicin.
+F02	34795128	F02c	F02c	Kakogawa	nonrandom	0	TC and EC toxicity series reports pegfilgrastim use with no febrile outcome comparison by support.
+F02	34870568	F02b F02c	F02b F02c	HIRA 2018	other	0	Claims follow TC initiation to uptake of prophylaxis only.
+F02	35804991	F02c	na	na	na	na	ELEGANT randomizes EC against TC without studying G-CSF in abstract.
+F02	36156473	F02c	na	na	na	na	TAC includes adriamycin.
+F02	36261264	F02b F02c	F02b F02c	Princess Margaret Hong Kong	nonrandom	231	TC patients at this hospital during 2007–13, comparing first-cycle and ongoing prophylaxis in 193 versus 38 without primary support.
+F02	36456134	F02b	na	na	na	na	Only secondary G-CSF following febrile neutropenia.
+F02	36660211	F02c	na	na	na	na	Neoadjuvant AC followed by docetaxel separately.
+F02	36701846	F02a	F02a	RECOVER	random	0	Pooled with ADVANCE and overlapping RECOVER, comparing two active G-CSF agents.
+F02	37365483	F02c	na	na	na	na	Sequential AC or FEC then docetaxel.
+F02	37909664	F02c	na	na	na	na	Alternating TC with epirubicin and cisplatin, no G-CSF study described.
+F02	38126660	F02c	na	na	na	na	TC patients explicitly selected without primary G-CSF, comparison is brand versus generic docetaxel.
+F02	38194162	F02a	F02a	NCT01648322	random	0	Random assignment to active G-CSF agents includes TC exposure but no unsupported arm.
+F02	39187320	F02b	F02b	Nagoya Tokushukai	nonrandom	0	Original chart analysis includes TC and PEG-GCSF, timing unclear and body unavailable, COVID symptoms only.
+F02	39851922	F02c	na	na	na	na	Regimen comparison, discussion explicitly says receipt of G-CSF prophylaxis was undetermined.
+F02	40964460	F02b F02c	F02c	Aichi Medical University	before-after	0	November 2014 change to prophylaxis, Table 3 reports fever and neutropenia separately despite the FN claim.
+F02	42423976	F02c	na	na	na	na	Odontogenic fever series without a study of G-CSF support.
+F02	43003936	F02c	na	na	na	na	Taxane given before epirubicin and cyclophosphamide.
+F03	33521669	F03c	na	na	na	na	Influenza vaccination, title only.
+F03	34013285	F03c	na	na	na	na	Background methotrexate exposure during primary vaccination, interruption proposed for future study.
+F03	34132881	F03c	na	na	na	na	Practice advice on pausing treatment, no new study reported.
+F03	34255596	F03b F03c	na	na	na	na	Osteosarcoma drug interaction report.
+F03	35193873	F03c	F03c	CoronavRheum	random	0	Two-dose primary CoronaVac schedule with interruption assigned after each dose.
+F03	35288376	F03c	F03c	VACCIMMUN	nonrandom	0	Primary two-dose vaccination, same named Berlin study as PMID 36216410 per Methods.
+F03	35429290	F03c	na	na	na	na	Methotrexate exposure versus no exposure, without a temporary hold.
+F03	35504634	F03a F03b F03c	na	na	na	na	VROOM protocol, planned analyses only.
+F03	35772415	F03c	na	na	na	na	Comment without primary data.
+F03	35772416	F03a F03b F03c	F03a F03c	VROOM	random	254	Interim four-week booster S1-RBD analysis of 127 per assigned group, ISRCTN11442263.
+F03	35869395	F03c	na	na	na	na	Commentary on interruption.
+F03	36057280	F03b F03c	na	na	na	na	Comment letter, no abstract.
+F03	36118533	F03c	na	na	na	na	Commentary on MIVAC, confirmed in the full text.
+F03	36180548	F03c	na	na	na	na	News summary of two earlier trials.
+F03	36216409	F03b F03c	na	na	na	na	Booster groups defined by concurrent drugs, with a temporary pause suggested only.
+F03	36216410	F03b F03c	F03b F03c	VACCIMMUN	nonrandom	0	Continuation of the Berlin study compares booster holds on neutralization alone.
+F03	36261277	F03a F03b F03c	na	na	na	na	Overview of the VROOM trial.
+F03	36320825	F03c	F03c	MIVAC I	random	0	Larger of two primary-series studies, with 158 versus 157 analyzed after dose two.
+F03	36447939	F03c	na	na	na	na	Author reply with no primary study identified.
+F03	36447942	F03c	na	na	na	na	Comment on the MIVAC trials, confirmed in text.
+F03	36560934	F03c	na	na	na	na	Blood-test monitoring intervals during the pandemic.
+F03	37015758	F03c	na	na	na	na	Editorial without an abstract.
+F03	37236514	F03b F03c	na	na	na	na	Systematic review of immunogenicity.
+F03	37542854	F03c	na	na	na	na	Narrative review of vaccine responses.
+F03	38267107	F03a F03b F03c	F03a F03c	VROOM	random	383	Four-week booster S1-RBD analysis includes all 191 and 192 assigned, ISRCTN11442263.
+F03	38291047	F03c	F03c	Martínez-Fleta 2024	random	0	Primary one- or two-dose schedules per Methods, no booster comparison.
+F03	38357278	F03c	na	na	na	na	Molecular binding experiment without a vaccination study in people.
+F03	38589944	F03c	na	na	na	na	DMARD safety monitoring during the pandemic.
+F03	38802670	F03c	na	na	na	na	Systematic review and meta-analysis of holds.
+F03	39340091	F03a	na	na	na	na	Observational treatment-exposure analysis, no randomized booster comparison.
+F03	39527783	F03c	F03c	Isnardi 2024	nonrandom	0	Title only, discontinuation and vaccination in arthritis with no booster-specific comparison identified.
+F03	40327760	F03a F03b F03c	F03a F03c	VROOM	random	383	Book synopsis directly reports the randomized VROOM four-week booster analysis despite its review indexing.
+F03	40350200	F03c	na	na	na	na	Switch to upadacitinib for arthritis management.
+F03	40837617	F03c	na	na	na	na	Methotrexate treatment after myocardial infarction.
+F03	42813242	F03c	na	na	na	na	Systematic review across vaccine types.
+F03	43214839	F03a F03b F03c	na	na	na	na	Systematic review of withdrawal intervals.
+F04	32512038	F04b F04c	na	na	na	na	Pre-vaccine response to natural infection in the title, no abstract.
+F04	32628990	F04b F04c	na	na	na	na	Cross-sectional antibody testing in Wuhan in March 2020.
+F04	32708750	F04b F04c	na	na	na	na	COVID-19 cases from March and April 2020, before vaccination.
+F04	32732391	F04b F04c	na	na	na	na	Pre-vaccine screening for previous asymptomatic infection.
+F04	32838083	F04b F04c	na	na	na	na	Pre-vaccine infection prevalence survey using diagnostic antibodies.
+F04	32923364	F04b F04c	na	na	na	na	Single pre-vaccine case report.
+F04	32943594	F04b F04c	na	na	na	na	February 2020 outbreak screening before vaccination.
+F04	33026199	F04b F04c	na	na	na	na	Crema first-wave serology in 2020 before vaccination.
+F04	33026203	F04b F04c	na	na	na	na	Single convalescent dialysis case.
+F04	33047493	F04b F04c	na	na	na	na	Postinfection responses in transplant patients and two dialysis patients.
+F04	33503627	F04b F04c	na	na	na	na	Antibodies used to diagnose prior infection without vaccination.
+F04	33521621	F04b F04c	na	na	na	na	Diagnostic antibody assay after infection with historical controls.
+F04	33564746	F04b F04c	na	na	na	na	Cross-sectional US serology in 2020.
+F04	33637518	F04b F04c	na	na	na	na	Six months of antibody kinetics following natural infection.
+F04	33720379	F04b F04c	na	na	na	na	Serologic persistence after infection in early 2020.
+F04	33752550	F04b F04c	na	na	na	na	Screening asymptomatic patients for past infection, no vaccination study.
+F04	33774082	F04b F04c	na	na	na	na	Reinfection after natural infection without vaccine serology.
+F04	33824157	F04b F04c	F04b F04c	Grupper	other	0	Two-dose groups assessed at about 30 days, no infection contrast. Further follow-up and overlap unclear, PMC body unavailable.
+F04	33902031	F04b F04c	na	na	na	na	Clearance and antibody persistence after natural infection.
+F04	33902482	F04b F04c	na	na	na	na	Salford follow-up from March to July 2020 infections.
+F04	33918085	F04b F04c	F04b F04c	Jahn	other	0	Two-dose titers against staff controls and 13-week infection surveillance in aggregate.
+F04	33980499	F04b F04c	na	na	na	na	Only one BNT162b2 dose, before completion of the primary series.
+F04	33999200	F04b F04c	F04b F04c	Simon 2021	other	0	Prospective dialysis and healthy groups compared on spike IgG after dose two without infection follow-up. PMC body withheld.
+F04	34000201	F04b F04c	na	na	na	na	RBD follow-up of the July 2020 naturally infected group.
+F04	34031181	F04b F04c	F04b F04c	Heidelberg 2021	other	0	Prospective dialysis and healthy groups followed to post-dose S1 response, no subsequent infection contrast. PMC body withheld.
+F04	34039299	F04b F04c	na	na	na	na	Abu Dhabi illness and serology during March to July 2020.
+F04	34050904	F04b F04c	na	na	na	na	Two weeks after a first dose only, before completion of either primary series.
+F04	34112706	F04b F04c	F04b F04c	Bertrand 2021	nonrandom	0	Vaccinated dialysis and transplant patients compared on post-dose antibody and cellular response only.
+F04	34131023	F04b F04c	F04b F04c	Rincon-Arevalo 2021	other	0	Post-vaccine S1 and B-cell response by patient group without later infection comparison.
+F04	34142152	F04b F04c	na	na	na	na	Narrative synthesis of reported response rates.
+F04	34174364	F04b F04c	F04b F04c	Hospital Clínic Barcelona	nonrandom	0	Prospective comparison of two mRNA vaccines with anti-RBD IgG as outcome, not a predictor.
+F04	34211708	F04b F04c	na	na	na	na	Madrid natural infection follow-up in spring 2020.
+F04	34215666	F04b F04c	na	na	na	na	Evaluates immunity acquired from infection without vaccination.
+F04	34231319	F04b F04c	na	na	na	na	Three patients after natural infection.
+F04	34251441	F04b F04c	na	na	na	na	Cross-sectional serosurvey explicitly excluding vaccinated patients.
+F04	34284044	F04b F04c	F04b F04c	ROMANOV	other	0	Dialysis and healthy participants assessed after dose two without a subsequent infection comparison.
+F04	34305020	F04b F04c	na	na	na	na	Narrative summary of dialysis and transplant response rates.
+F04	34341181	F04b F04c	na	na	na	na	First-wave infection antibodies and second-wave reinfection.
+F04	34351091	F04b F04c	na	na	na	na	Explicitly cross-sectional assessment after the second dose.
+F04	34377727	F04b F04c	na	na	na	na	Case series of two severe post-vaccine infections without a cohort.
+F04	34442432	F04b F04c	na	na	na	na	Review of published dialysis vaccination studies.
+F04	34473256	F04b F04c	F04b F04c	Sunnybrook	nonrandom	0	Vaccine-dose comparison, only two cases described individually by earlier titer without a risk analysis.
+F04	34485347	F04a F04b F04c	F04b F04c	Heidelberg 2021	nonrandom	0	Includes two-dose dialysis cohort on same Heidelberg protocol, comparing immune response by infection and vaccination.
+F04	34490411	F04b F04c	na	na	na	na	Published erratum to natural infection report.
+F04	34569677	F04b F04c	F04b F04c	SEHA Kidney Care	marker	270	Compares anti-spike by subsequent COVID, complete serology total only (270), 32 cases and no explicit analytic denominator.
+F04	34603700	F04b F04c	F04b F04c	LMU Munich	other	0	Early post-dose titers versus controls, no later infection comparison. Patient overlap explicit in follow-up.
+F04	34603701	F04b F04c	F04b F04c	Giot 2021	other	0	Serial anti-spike response after each dose, no subsequent illness analysis.
+F04	34610031	F04b F04c	F04b F04c	Bachelet 2021	other	0	Retrospective analysis of two- and three-dose seroconversion and predictors, not later infection.
+F04	34655276	F04b F04c	na	na	na	na	Response to natural infection in the title, no abstract.
+F04	34666683	F04b F04c	F04b F04c	Melin 2021	other	0	Follow-up to two-dose anti-spike and cellular response without prognosis of infection.
+F04	34671782	F04a F04b F04c	F04a F04b F04c	US Renal Care	marker	336	Incidence-density matching for pre-infection RBD. 56 cases and five controls each (total only, control reuse unstated).
+F04	34684237	F04b F04c	na	na	na	na	Antibody persistence after natural COVID-19 recovery.
+F04	34696238	F04a F04b F04c	F04b F04c	Heidelberg 2021	nonrandom	0	Same S-061/2021 study compares serial antibody levels by dialysis modality without infection risk analysis.
+F04	34741418	F04b F04c	F04b F04c	Murt hemodialysis	nonrandom	0	Two vaccine products compared on RBD levels. Abstract mentions symptomatic protection without a defined marker contrast, body unavailable.
+F04	34768356	F04b F04c	na	na	na	na	Convalescence after natural infection.
+F04	34789170	F04b F04c	na	na	na	na	Cross-sectional survey in Senegal in 2020.
+F04	34805494	F04b F04c	na	na	na	na	Recovery after infection without vaccine follow-up.
+F04	34868683	F04b F04c	na	na	na	na	Serology after infections in March and April 2020.
+F04	34904856	F04a F04b F04c	F04a F04b F04c	US Renal Care	marker	336	Same monthly sample and pre-event RBD analysis, 56 cases matched 1 to 5 (total only, control reuse unclear, body unavailable).
+F04	34925359	F04b F04c	F04b F04c	Vienna peritoneal	other	0	Two-dose antibody and safety follow-up without subsequent infection comparison.
+F04	34937042	F04b F04c	na	na	na	na	Pre-post infection prevention initiative, natural infection serology.
+F04	34978050	F04b F04c	F04b F04c	Ionita 2021	nonrandom	0	Two mRNA vaccine groups compared on anti-RBD responses, without subsequent infection by antibody.
+F04	34988942	F04b F04c	F04b F04c	COVIReD	marker	0	Figure 3 pools dialysis, transplant and staff for IgG prognosis. No post-series dialysis-only infection estimate identified.
+F04	34989097	F04b F04c	F04b F04c	Kuwait	marker	138	January–July 2021 follow-up for infections in 127 vaccine responders versus 11 nonresponders.
+F04	34989454	F04b F04c	F04b F04c	Murt peritoneal	nonrandom	0	Vaccine titers compared across dialysis modalities, three-month infection follow-up reported only in aggregate.
+F04	35004771	F04a F04b F04c	F04b F04c	Weigert 2021	other	0	Antibody decay with age-matched healthy controls, no nested breakthrough risk sets.
+F04	35011801	F04b F04c	F04b F04c	Berar-Yanay	nonrandom	0	Antibody durability after two doses versus natural infection without subsequent infection analysis.
+F04	35056015	F04b F04c	F04b F04c	Boedecker-Lips	other	0	Dialysis, transplant and healthy groups followed to immune response only.
+F04	35056453	F04b F04c	F04b F04c	Affeldt	nonrandom	0	Retrospective serology by vaccine product and renal status without later infection comparison.
+F04	35067905	F04b F04c	na	na	na	na	Postinfection serology in patients already hospitalized with COVID-19.
+F04	35068761	F04b F04c	na	na	na	na	Mumbai infection surveillance with later IgG testing, no vaccine analysis.
+F04	35099023	F04a F04b F04c	F04b F04c	Kohmer	other	0	Serial spike antibody testing after primary series and booster without infection risk sets. PMC body withheld.
+F04	35104884	F04b F04c	F04b F04c	Boudhabhay	marker	53	Anti-spike one month before Alpha outbreak in 14 cases and 39 noncases. PMC body unavailable to verify specimen coverage.
+F04	35108709	F04b F04c	na	na	na	na	Two cases receiving therapeutic antibodies during dialysis.
+F04	35123437	F04b F04c	na	na	na	na	Dutch cohort protocol in future tense, no results.
+F04	35133533	F04b F04c	F04b F04c	Shimoochiai Clinic	other	0	Larger post-vaccination sample compared with staff. Separate hospitalized sample mixes dates around infection.
+F04	35143540	F04a F04b F04c	F04b F04c	Bassi	nonrandom	0	Spike and neutralizing responses after two vaccine products, no nested infection analysis.
+F04	35172312	F04b F04c	F04b F04c	Meir Medical Center	nonrandom	0	Two-dose titers before optional booster, no subsequent infection contrast. Same unit and period as Wand.
+F04	35175577	F04b F04c	F04b F04c	Meir Medical Center	marker	98	Earlier spike results available in 7 of 24 cases and all 91 controls per baseline humoral response section.
+F04	35176326	F04b F04c	na	na	na	na	Review of dialysis care and prevention.
+F04	35182277	F04b F04c	na	na	na	na	Therapeutic antibodies after infection.
+F04	35198153	F04b F04c	na	na	na	na	Editorial discussing another study.
+F04	35203113	F04b F04c	F04b F04c	Hannover CoCo	other	0	Longitudinal anti-S1 response against staff controls, same Hannover study approval as Lürken, no subsequent infection contrast.
+F04	35214797	F04a F04b F04c	F04b F04c	Taipei N202106049	other	0	Repeated RBD measurements, responders matched for cell analysis without infection risk-set sampling.
+F04	35220855	F04b F04c	na	na	na	na	Follow-up after natural infection.
+F04	35244289	F04b F04c	na	na	na	na	Explicitly cross-sectional study of vaccine dose intervals.
+F04	35262832	F04b F04c	na	na	na	na	Erratum to Toda, no new primary study.
+F04	35264455	F04b F04c	na	na	na	na	Ontario compares vaccination status without measuring spike antibodies.
+F04	35266095	F04b F04c	na	na	na	na	Single patient with natural reinfection.
+F04	35313586	F04b F04c	F04b F04c	US Renal Care	marker	0	Monthly RBD assays in same provider network, prognosis confined to Omicron surge.
+F04	35318291	F04b F04c	F04b F04c	DiaCoVAb	other	0	Prospective IgG response after two doses and booster, no later infection comparison.
+F04	35327438	F04b F04c	F04b F04c	Kwiatkowska	marker	281	Results compare post-series spike IgG by six-month infection status in 8 versus 273 (Table 4), exact event dates unclear.
+F04	35335065	F04b F04c	F04b F04c	Biedunkiewicz	other	0	Anti-spike waning by prior infection and booster response without later infection contrast.
+F04	35361708	F04b F04c	na	na	na	na	Reinfection in vaccine-naive patients.
+F04	35371449	F04b F04c	F04b F04c	Hospital Clínic Barcelona	nonrandom	0	Follow-up cites original vaccine comparison, gives antibody status of cases without a risk comparison by earlier level.
+F04	35373027	F04b F04c	na	na	na	na	Infection prevalence by PCR or IgG without vaccine serology.
+F04	35373105	F04b F04c	F04b F04c	NCT04743947	other	0	Prospective two-dose immunogenicity by patient group without subsequent infection contrast.
+F04	35419540	F04b F04c	na	na	na	na	Natural infection follow-up from August to November 2020.
+F04	35438849	F04b F04c	F04b F04c	Aoun	other	0	Two vaccinated infections reported only in aggregate, no contrast by earlier anti-spike level in abstract.
+F04	35455248	F04b F04c	F04b F04c	Salford Royal	marker	0	Compares infections across the pooled Delta and Omicron period. Separate variant groups contain only cases.
+F04	35455353	F04b F04c	F04b F04c	LMU Munich	other	0	Shared patients per methods, titers by infection history without clear pre-event timing for four post-vaccine infections.
+F04	35471003	F04b F04c	na	na	na	na	Single natural reinfection case from 2020.
+F04	35582560	F04b F04c	F04b F04c	Bai	other	0	Called cross-sectional, but methods follow both groups across three blood draws. No infections compared by post-series titer.
+F04	35631093	F04b F04c	na	na	na	na	Seroprevalence during an outbreak without vaccination analysis.
+F04	35632450	F04b F04c	F04b F04c	Simon 2021	other	0	Same patients classified from the earlier two-dose report, measuring booster responses without later infection comparison.
+F04	35683580	F04b F04c	F04b F04c	Tillmann	other	0	Serial RBD IgG and neutralization measured after repeated doses. Infection series addresses Omicron.
+F04	35746567	F04b F04c	F04b F04c	Prasithsirikul	nonrandom	0	ChAdOx1 followed to two-dose titers compared with natural recovery, without later infection analysis.
+F04	35746575	F04a F04b F04c	F04b F04c	Herman-Edelstein	marker	0	Post-booster anti-S1 by later infection through March 2022, no separate pre-Omicron risk set.
+F04	35831388	F04b F04c	na	na	na	na	SeroCOVIDial ran from June through December 2020.
+F04	35850101	F04b F04c	F04b F04c	Meir and Shaare Zedek	nonrandom	0	Post-booster antibody and infection by dose with cases in January–February 2022 only.
+F04	35888612	F04b F04c	F04b F04c	Cappuccilli	other	0	Two-dose spike titers after prior infection in dialysis and transplant patients without infection follow-up.
+F04	35933611	F04b F04c	na	na	na	na	Madinah survey of infection seroprevalence without vaccine serology.
+F04	35962641	F04b F04c	F04b F04c	Alirezaei	other	0	Two-dose Sinopharm anti-RBD IgG by prior illness with no later infection analysis.
+F04	35973733	F04b F04c	F04b F04c	US Renal Care	marker	0	Same Omicron surge study using monthly RBD, no pre-Omicron comparison. PMC body withheld.
+F04	35999964	F04b F04c	F04b F04c	Dimitrov hemodialysis	nonrandom	0	Two mRNA products compared on titers without follow-up for infection, separate hemodialysis units.
+F04	36011725	F04b F04c	F04b F04c	NephroCare Portugal	nonrandom	0	Titers after full vaccination compared with recovery, no later breakthrough analysis.
+F04	36016216	F04b F04c	F04b F04c	COVIIMP	other	0	Fourth-dose RBD and neutralization in COVIIMP, no pre-Omicron infection contrast.
+F04	36016253	F04b F04c	na	na	na	na	Only one ChAdOx1 dose before completion of the primary series.
+F04	36098880	F04b F04c	na	na	na	na	Case series of sotrovimab administration.
+F04	36105885	F04b F04c	F04b F04c	Imperial College	marker	1021	Post-dose-two anti-S and subsequent PCR, 1021 tested and followed (total only). Figure 5b lacks an analysis count.
+F04	36106337	F04b F04c	na	na	na	na	Surrogate neutralization after booster or infection, no spike-binding antibody measure described.
+F04	36147708	F04b F04c	F04b F04c	SENCOVAC	nonrandom	0	Earlier versus later booster with infection as predictor of nine-month response, no clear reverse comparison.
+F04	36147709	F04b F04c	na	na	na	na	Review of immune responses in advanced kidney disease.
+F04	36152219	F04b F04c	F04b F04c	Laham	nonrandom	0	Two vaccination schedules compared on RBD IgG with protection assumed from a threshold.
+F04	36210878	F04b F04c	F04b F04c	Virginia Dialysis	other	0	Monthly post-series anti-S1 measurements with modeled decline only.
+F04	36211647	F04b F04c	na	na	na	na	Systematic review of dialysis vaccine studies.
+F04	36277581	F04b F04c	F04b F04c	Patnaik	marker	0	Post-series serology and later infection assessed during the Omicron wave.
+F04	36286655	F04b F04c	na	na	na	na	Hospitalized dialysis patients in 2020 before primary vaccination.
+F04	36298603	F04b F04c	F04b F04c	SENCOVAC	nonrandom	0	Peritoneal subgroup compares repeated doses. Two cases have individual serology without at-risk comparison.
+F04	36337280	F04b F04c	F04b F04c	Melin 2021	other	0	Continues Uppsala two-dose study after booster. PCR events reported without earlier marker contrast.
+F04	36343559	F04b F04c	na	na	na	na	Seroconversion measured after the first ChAdOx1 dose alone.
+F04	36351730	F04a F04b F04c	F04b F04c	Fukushima 2021-116	other	0	Matching balances dialysis and healthy groups for S1 titers, without nested infection sampling.
+F04	36376790	F04b F04c	F04b F04c	Wakai	marker	0	Early titers followed to a later antibody threshold, without observed breakthrough comparison.
+F04	36447586	F04b F04c	na	na	na	na	Serological screening for past infections without post-vaccination measurements.
+F04	36462570	F04b F04c	F04b F04c	Dialysis Clinic Inc	marker	3202	Pre-event IgG and 2021 diagnoses. Abstract subset 3202 (total only), body says 3152, Table 4 sums 12783 contributions.
+F04	36474652	F04b F04c	na	na	na	na	Compares illness by wave, neutralizing antibodies given as treatment.
+F04	36550899	F04b F04c	na	na	na	na	Single blood draw in already vaccinated dialysis and staff groups, no follow-up identified.
+F04	36560480	F04a F04b F04c	na	na	na	na	Three-dose immunogenicity systematic review.
+F04	36603567	F04b F04c	F04b F04c	Mirioglu	nonrandom	0	Vaccine products compared on RBD. Describes the five infections without comparison by prior antibody status.
+F04	36711520	F04a F04b F04c	F04b F04c	Chang Illinois	other	0	Serial immune profiling after vaccination against matched controls, without nested infection sampling.
+F04	36757979	F04b F04c	na	na	na	na	Meta-analysis of respiratory vaccination studies.
+F04	36809164	F04b F04c	F04b F04c	Ling	other	0	Serial post-dose RBD titers and neutralization only.
+F04	36820945	F04b F04c	na	na	na	na	Cases compared by wave and treatment with no personal serology.
+F04	36836831	F04b F04c	na	na	na	na	Review of vaccine immunogenicity in dialysis.
+F04	36843062	F04b F04c	F04b F04c	Bhadauria	other	0	Anti-spike response after two doses by prior infection, without subsequent infection comparison.
+F04	36846515	F04b F04c	F04b F04c	UMIN000047032	other	0	Post-dose serology followed from seronegative baseline against staff controls, no later infection analysis.
+F04	36851137	F04b F04c	F04b F04c	Fukushima 2021-116	nonrandom	0	Two booster products compared on serial titers, same Fukushima protocol as Zhao, no infection prognosis.
+F04	36881981	F04b F04c	na	na	na	na	Randomized thymalfasin trial with COVID-19 antibody results still pending.
+F04	36941528	F04b F04c	na	na	na	na	Detects prior asymptomatic infection, no post-vaccination assessment.
+F04	36993760	F04b F04c	F04b F04c	Dialysis Clinic Inc	other	0	Hsu preprint on serial titers and unrecognized infection, no earlier titer comparison. Body unavailable.
+F04	37004547	F04b F04c	na	na	na	na	Synthesis of 41 dialysis studies.
+F04	37042666	F04b F04c	F04b F04c	Bnaya	nonrandom	0	Infection by dialysis modality, no pre-Omicron titer contrast. Similar author list to Einbinder but no shared sample or site stated.
+F04	37111331	F04b F04c	F04b F04c	Gonzalez-Perez	other	0	Post-series and booster titers in dialysis versus healthy groups without later infection analysis.
+F04	37112627	F04b F04c	F04b F04c	Narongkiatikhun	nonrandom	0	Prospective prime-boost schedules compared on RBD IgG at day 28 only.
+F04	37112636	F04a F04b F04c	na	na	na	na	Systematic review of mRNA vaccine response.
+F04	37261514	F04a F04b F04c	na	na	na	na	Pediatric seroprevalence sampling.
+F04	37366653	F04b F04c	F04b F04c	Croatian centers	marker	0	Later infection by combined spike and nucleocapsid ELISA with neutralization confirmation, no separate spike-binding result.
+F04	37376510	F04b F04c	F04b F04c	Vienna peritoneal	marker	0	Continuation of Vienna follow-up. Prior titers predict booster response and infections occurred during Omicron.
+F04	37427909	F04b F04c	F04b F04c	Bonell	other	0	Serial response after two and three doses, later infections not compared by earlier titer in abstract.
+F04	37514977	F04a F04b F04c	F04b F04c	Taipei N202106049	nonrandom	0	Same Taipei protocol, vaccine groups matched for age and sex for immunogenicity, no infection risk-set sampling.
+F04	37515030	F04b F04c	F04b F04c	Toda booster	nonrandom	0	Post-infection versus post-booster sera without earlier antibody comparison.
+F04	37515067	F04b F04c	F04b F04c	He	other	0	Monthly RBD after vaccination by prior illness, infections before second dose and months after booster only.
+F04	37539406	F04b F04c	na	na	na	na	Administration of monoclonal antibodies without assessment of vaccine antibody levels.
+F04	37568385	F04b F04c	F04b F04c	Werzowa	marker	0	Repeated IgG assessments predict Omicron-era infections only.
+F04	37717960	F04b F04c	na	na	na	na	Virus IgG prevalence before primary vaccination in patients on antihypertensives.
+F04	37718617	F04b F04c	F04b F04c	CoviDial	marker	121	Month-three anti-spike levels by later diagnosed infection, dates unspecified and 121 enrolled (total only).
+F04	37766105	F04b F04c	F04b F04c	Ovcar	other	0	Binding and neutralization tracked with a bivalent Omicron booster and later infections.
+F04	37770324	F04b F04c	F04b F04c	Chen	nonrandom	0	Vaccine dose groups followed through Omicron, RBD tertiles assessed for mortality.
+F04	37773791	F04b F04c	F04b F04c	Choi	nonrandom	0	Post-series IgG after different vaccines and additional doses without later infection outcome.
+F04	37779449	F04b F04c	F04b F04c	Duarte	other	0	Patient predictors of anti-spike response after both doses, no later infection analysis.
+F04	37786901	F04b F04c	F04b F04c	Dialysis Clinic Inc	other	0	Same provider records, uses titer rises to detect infection with no risk comparison by earlier level.
+F04	37847518	F04b F04c	F04b F04c	BOOST KIDNEY	random	0	Within-trial anti-RBD mediation model after randomized booster, no dialysis-only pre-Omicron contrast.
+F04	37896987	F04b F04c	F04b F04c	Joo	nonrandom	0	Booster groups and infections during 2022 waves, no separate earlier risk comparison.
+F04	37906748	F04b F04c	na	na	na	na	Pre-vaccination outbreak surveillance with IgG and IgM for infection detection.
+F04	37997719	F04b F04c	na	na	na	na	Frailty and response to the first ChAdOx1 dose only.
+F04	38035061	F04b F04c	F04b F04c	Cheng Taiwan	other	0	Serial antibody responses after the second and third doses only.
+F04	38082556	F04b F04c	F04b F04c	Benning	other	0	Anti-S1 response to bivalent booster by prior infection, no subsequent infection comparison.
+F04	38138212	F04b F04c	na	na	na	na	Evusheld intervention trial measuring neutralization, without vaccine binding-antibody comparison.
+F04	38292817	F04b F04c	na	na	na	na	Only patients with nondialysis CKD.
+F04	38326340	F04a F04b F04c	F04b F04c	Bronder	other	0	Paired pre- and post-bivalent vaccine serology against matched controls, without nested infection sampling.
+F04	38357484	F04b F04c	F04b F04c	Virginia Dialysis	other	0	Follow-up of original monthly serology group, infection as a determinant of post-booster antibody levels.
+F04	38400119	F04b F04c	F04b F04c	Baralić	nonrandom	0	Combined spike and nucleocapsid IgG by vaccination, PCR infections confined to unvaccinated participants.
+F04	38497683	F04a F04b F04c	F04b F04c	Amari	other	0	Five anti-S1 measurements compared against matched healthy controls without risk-set sampling.
+F04	38507633	F04a F04b F04c	na	na	na	na	Cross-sectional sample, matched on vaccination rather than selected from a longitudinal risk set.
+F04	38543942	F04b F04c	F04b F04c	COVIIMP	nonrandom	0	With versus without fifth dose in the named COVIIMP population, antibody outcomes during Omicron only.
+F04	38590946	F04b F04c	na	na	na	na	Meta-analysis of vaccine immunogenicity in kidney disease.
+F04	38649863	F04b F04c	na	na	na	na	IgG with Omicron infection, no post-vaccine antibody cohort described.
+F04	38656290	F04a F04b F04c	F04b F04c	Chang Illinois	other	0	Same Illinois longitudinal transcriptome study, matched for immunogenicity without infection risk sampling.
+F04	38681012	F04b F04c	F04b F04c	Madras Medical College	other	0	Repeated spike assays ending after dose two without subsequent infection comparison.
+F04	38700302	F04b F04c	F04b F04c	Balwani	other	0	Anti-spike titers after two doses compared by prior infection, no later risk analysis in abstract.
+F04	38872127	F04b F04c	F04b F04c	De Bouver	nonrandom	0	Longitudinal serology after infection versus vaccination, without later infection comparison.
+F04	39048466	F04b F04c	F04b F04c	Mai	nonrandom	0	Binding titers by vaccine history after BA.5 infection with XBB reinfection follow-up.
+F04	39055736	F04b F04c	F04b F04c	Monash Health	marker	0	Interdose antibody changes and post-third-dose breakthrough in mixed kidney groups through 2022.
+F04	39066376	F04b F04c	F04b F04c	Benning	other	0	Extension of Benning bivalent study, serial titers and later variant outcomes.
+F04	39066439	F04b F04c	F04b F04c	Dia-Vacc	other	0	Post-series RBD waning by prior infection in dialysis, transplant and staff groups, no subsequent infection comparison.
+F04	39238641	F04b F04c	F04b F04c	Fukushima 2021-116	other	0	Fourth-dose serial spike measurements only under the same Fukushima protocol.
+F04	39334459	F04b F04c	na	na	na	na	Hepatitis B surface antibody was measured after COVID-19 vaccination.
+F04	39395903	F04b F04c	na	na	na	na	Bulk immunoglobulin glycosylation without a spike-binding assay in the abstract.
+F04	39397907	F04b F04c	F04b F04c	Hangzhou	nonrandom	0	RBD levels after 2023 infection by prior vaccine exposure.
+F04	39460317	F04b F04c	F04b F04c	Claude Galien Hospital	other	0	Retrospective two-dose anti-spike response by clinical phenotype during 2021 without later infection analysis.
+F04	39482652	F04b F04c	F04b F04c	Dimitrov peritoneal	nonrandom	0	Two mRNA products compared on post-dose titers only, distinct peritoneal units despite shared ethics approval.
+F04	39608249	F04b F04c	F04b F04c	Gemander	other	0	Post-series antibody responses in dialysis and healthy controls by infection history, no later risk.
+F04	39704990	F04b F04c	F04b F04c	Claude Galien Hospital	other	0	Letter reports original 2021 two-dose titers at same center versus staff, no infection comparison.
+F04	39771974	F04b F04c	F04b F04c	INCORT	nonrandom	0	Longitudinal binding titers by patient group and vaccine product, no later infection comparison.
+F04	39819737	F04b F04c	F04b F04c	Hannover CoCo	other	0	Shared Hannover protocol, concordance of anti-spike with hepatitis B response without later infection analysis.
+F04	39852786	F04b F04c	F04b F04c	Wall	nonrandom	0	Post-series binding and antibody function compared by vaccine platform only.
+F04	39990910	F04b F04c	F04b F04c	Karaba	other	0	Immune measures during and after the Omicron wave, compared with healthy controls.
+F04	40654016	F04b F04c	F04b F04c	Malaya Medical Centre	nonrandom	0	Prospective dialysis and transplant comparison of vaccine serology, infection follow-up absent in abstract.
+F04	40733700	F04b F04c	na	na	na	na	Review of SARS-CoV-2 and peritoneal dialysis.
+F04	40733727	F04b F04c	na	na	na	na	Nucleocapsid IgG for previous infection.
+F04	40908164	F04b F04c	F04b F04c	Ling	nonrandom	0	Later report identifies same participants. Post-booster RBD compared across third-dose products only.
+F04	40955097	F04b F04c	F04b F04c	Far Eastern Memorial	other	0	Longitudinal RBD measurements with breakthrough as exposure across booster periods, no earlier infection risk analysis.
+F04	41012138	F04a F04b F04c	F04b F04c	Colavita	marker	0	Cohort sample through May 2022. Controls remained uninfected throughout, without time-specific risk-set sampling.
+F04	41012168	F04b F04c	F04b F04c	INCORT	nonrandom	0	Shared Dominican data on anti-spike kinetics by vaccine type and prior exposure without infection prognosis.
+F04	41617520	F04b F04c	na	na	na	na	Neutralizing antibody assay only, no spike-binding analysis in abstract.
+F04	42079457	F04b F04c	na	na	na	na	Systematic review of CKD without dialysis.
+F04	42819460	F04a F04b F04c	F04b F04c	Ling	other	0	Methods link same Taiwan patients to earlier reports, bivalent response versus age-matched controls without risk sets.
+F05	1501307	F05c	na	na	na	na	False-positive HIV results in blood donors.
+F05	7793135	F05b	na	na	na	na	Clinic vaccine uptake study without outbreak or effectiveness assessment.
+F05	8094271	F05b	na	na	na	na	Policy model using a hypothetical cohort.
+F05	8566972	F05c	na	na	na	na	Prospective immune responses compared by HIV status, no vaccine trial assignment described. PMC front matter only.
+F05	8940228	F05c	F05c	Glesby	random	0	Vaccine versus saline trial measuring HIV load and CD4 counts only.
+F05	9682356	F05c	F05c	Tasker 1998	random	0	Placebo-controlled vaccination with HIV RNA and CD4 outcomes alone, no shared sample stated.
+F05	10498559	F05b F05c	F05c	Tasker military clinic	random	102	Vaccination versus saline, symptomatic influenza by culture among 55 and 47 recipients. Formulation unstated.
+F05	10669363	F05c	na	na	na	na	Live attenuated nasal vaccine only.
+F05	10753259	F05c	na	na	na	na	Pediatric vitamin A trial.
+F05	10825608	F05b	na	na	na	na	Three-year antibody response study without outbreak or clinical effectiveness assessment.
+F05	11360221	F05b	F05b	New York residential facility	nonrandom	0	Outbreak with vaccine effectiveness against influenza-like illness, no separate confirmed case contrast in abstract.
+F05	11740317	F05c	na	na	na	na	Pediatric live attenuated vaccine trial.
+F05	12637080	F05b	na	na	na	na	Viral load and CD4 changes after infection or vaccination without an outbreak or effectiveness analysis.
+F05	14600576	F05b	na	na	na	na	Medicaid comparison across antiretroviral treatment eras, no vaccine exposure analysis.
+F05	15458281	F05b	na	na	na	na	Children only.
+F05	15905732	F05b	F05b	Yamanaka	nonrandom	328	Influenza illness after seasonal subunit vaccine in 262 versus 66 unvaccinated, confirmation method unstated.
+F05	15929703	F05b	F05b	Ranieri	nonrandom	150	Influenza in 90 co-vaccinated for influenza and pneumococcus versus 60 unvaccinated, confirmation and season unstated.
+F05	16104444	F05c	F05c	Gabutti	random	0	Randomized subunit vaccine formulations without placebo or clinical cases.
+F05	16832008	F05b	na	na	na	na	Indexed randomized trial found only by nonrandomized search, no abstract.
+F05	16965629	F05b F05c	na	na	na	na	Meta-analysis of vaccine effectiveness.
+F05	17597447	F05b	na	na	na	na	Vaccine uptake trends and predictors only.
+F05	17612772	F05b	na	na	na	na	Pediatric immune responses.
+F05	18003811	F05c	F05c	Durando	random	0	Randomized subunit formulations in 2005–06 without clinical case comparison. PMC front matter only.
+F05	18199173	F05b F05c	na	na	na	na	Systematic review with pooled results.
+F05	18241960	F05b	na	na	na	na	Review of antiviral compounds.
+F05	18597900	F05c	na	na	na	na	Children younger than 18 years.
+F05	19125963	F05b	na	na	na	na	Comment on systematic review, no abstract.
+F05	19286280	F05b	na	na	na	na	Post-vaccination CD4 changes without effectiveness analysis.
+F05	19436572	F05b	na	na	na	na	Narrative evidence review.
+F05	20059397	F05c	na	na	na	na	Pediatric influenza vaccine responses.
+F05	20105427	F05b	na	na	na	na	Children and adolescents only.
+F05	20303362	F05b	na	na	na	na	Vaccination uptake study without clinical effectiveness assessment.
+F05	20581690	F05c	na	na	na	na	Pediatric mucosal and serum response trial.
+F05	20610332	F05b	na	na	na	na	Discussion of B-cell mechanisms without a primary vaccine study.
+F05	21185423	F05b	na	na	na	na	Pandemic H1N1 vaccine only.
+F05	21199699	F05c	na	na	na	na	Pediatric combination vaccine trial.
+F05	21255221	F05c	na	na	na	na	Randomly sampled controls compare HIV status in infected adults, no vaccination trial.
+F05	21304982	F05b	na	na	na	na	Cross-reactive antibody responses without an outbreak or clinical effectiveness study.
+F05	21512577	F05a F05b F05c	F05a F05c	NCT00764998	random	0	Randomized three seasonal dosing schedules, no unvaccinated group.
+F05	21628666	F05b F05c	na	na	na	na	Pandemic monovalent H1N1 vaccines.
+F05	21645196	F05b F05c	na	na	na	na	Inflammation after monovalent pandemic vaccination.
+F05	21689709	F05b	na	na	na	na	Monovalent pandemic H1N1 immunogenicity.
+F05	21699948	F05b	na	na	na	na	Pandemic H1N1 vaccine coverage only.
+F05	21710214	F05b	na	na	na	na	Narrative review of pandemic influenza.
+F05	21795458	F05c	F05c	Viganò	random	0	Includes young adults with seasonal vaccine response measured, pandemic dose randomized and everyone seasonally vaccinated.
+F05	21872629	F05c	F05c	Cooper ORS	other	0	Post-vaccination syndrome incidence in a randomized trial. Abstract gives no comparison or specific trial identifier.
+F05	21978767	F05b	na	na	na	na	Pandemic monovalent vaccine responses.
+F05	22162988	F05a F05b F05c	F05a F05c	NCT00764998	random	0	Economic analysis reports original trial participant outcomes across randomized active schedules, no unvaccinated arm.
+F05	22180525	F05c	F05c	NCT00764998	nonrandom	0	Same Canadian network 2008–09 trial, supplement use at baseline related to immune response only.
+F05	22183114	F05b	na	na	na	na	Pandemic H1N1 review.
+F05	22275399	F05c	na	na	na	na	Pandemic monovalent H1N1 dosing trial.
+F05	22296264	F05b	na	na	na	na	Pandemic monovalent H1N1 vaccine.
+F05	22439734	F05b	na	na	na	na	Pandemic vaccine administration with cross-reactive responses.
+F05	22459686	F05b	na	na	na	na	Hospitalized pandemic cases, seasonal vaccination a background characteristic only.
+F05	22832261	F05c	F05c	Ansaldi	random	0	Randomized intradermal versus intramuscular vaccination without unvaccinated controls. PMC front matter only.
+F05	23032417	F05b F05c	na	na	na	na	Johannesburg trial of young children.
+F05	23277897	F05b F05c	F05c	NCT01262846	random	0	Randomized seasonal vaccine dose levels without clinical case assessment.
+F05	23623859	F05b	na	na	na	na	Immune responses by HIV status without an outbreak or clinical effectiveness study.
+F05	23677211	F05c	na	na	na	na	Random selection of clinic records for a prescription study, no trial.
+F05	24259616	F05b	na	na	na	na	Review of antigen dose trials.
+F05	24333344	F05b	na	na	na	na	Serology and memory B cells in young people without clinical effectiveness assessment.
+F05	24355089	F05b	na	na	na	na	Modeled vaccination timing using trial titers, no observed outbreak or effectiveness comparison.
+F05	24396998	F05b	na	na	na	na	Review of influenza vaccine literature.
+F05	24662706	F05b	na	na	na	na	Experimental mouse model.
+F05	24824648	F05b	na	na	na	na	Pandemic H1N1 vaccine dosing study.
+F05	24951870	F05b	na	na	na	na	Cross-sectional vaccine coverage study.
+F05	25131742	F05a F05b F05c	na	na	na	na	Systematic review of vaccine evidence.
+F05	26267817	F05b	na	na	na	na	Seroprotection follow-up only without clinical effectiveness analysis.
+F05	26372386	F05c	na	na	na	na	Random donor selection for serum comparisons, no vaccination trial.
+F05	26431466	F05c	F05c	Seo	random	0	Randomly assigned vaccination routes and doses with immunogenicity outcomes only.
+F05	26486702	F05c	F05c	NCT01538940	random	0	Bangkok trial comparing vaccine routes without unvaccinated controls.
+F05	26810556	F05b	F05b	San Diego VA	nonrandom	0	Timing of vaccination assessed against mixed laboratory, clinical and influenza-like illness across eight seasons.
+F05	27129426	F05c	F05c	NCT01205581	random	0	Includes young adults with HIV in randomized active-dose comparison with serology outcomes.
+F05	27148262	F05b	na	na	na	na	Quadrivalent live attenuated vaccine only.
+F05	27220898	F05b	na	na	na	na	Serologic and memory B-cell measures without outbreak or clinical effectiveness assessment.
+F05	27577557	F05b	na	na	na	na	Monovalent H1N1 response in 2009–10.
+F05	28035738	F05b	na	na	na	na	Vaccination coverage survey.
+F05	28130496	F05b	na	na	na	na	Pediatric biomarker study.
+F05	28277090	F05b	na	na	na	na	Humoral responses only without clinical effectiveness assessment.
+F05	29045699	F05b	na	na	na	na	Influenza incidence and severity by HIV status without vaccine comparison.
+F05	29356205	F05b	na	na	na	na	Review of medicinal plants.
+F05	29800425	F05b	na	na	na	na	Shedding in confirmed cases by HIV status, no vaccination study.
+F05	29859802	F05a F05b F05c	na	na	na	na	Systematic review and network meta-analysis.
+F05	30596775	F05b	na	na	na	na	Antibody substudy in vaccine recipients, no nonrandomized outbreak or effectiveness comparison.
+F05	30871179	F05b	na	na	na	na	Review of animal models.
+F05	31567058	F05b F05c	na	na	na	na	Meta-analysis of adjuvanted vaccine studies.
+F05	31575494	F05b	na	na	na	na	Decision model simulating antenatal campaigns.
+F05	31911146	F05a F05c	F05a F05c	NCT01527825	random	0	Three randomized seasonal vaccine schedules during pregnancy, all groups vaccinated.
+F05	31913636	F05b	na	na	na	na	Laboratory analysis of glycans, no clinical vaccination population.
+F05	32412824	F05b	na	na	na	na	Immune profiling without outbreak or clinical effectiveness assessment.
+F05	33123133	F05b	na	na	na	na	Pediatric response prediction study.
+F05	33789991	F05b	na	na	na	na	Experimental mouse study.
+F05	33861034	F05b	na	na	na	na	Seasonal vaccine follow-up limited to children.
+F05	33868267	F05b	na	na	na	na	Pandemic H1N1 vaccine responses.
+F05	35514992	F05a F05c	F05a F05c	MatFlu HIV	random	0	Maternal randomized placebo trial subset reports antibody functions. Methods explicitly exclude PCR-confirmed illness.
+F05	35606234	F05b	na	na	na	na	Seroprotection by vaccination history without clinical effectiveness assessment.
+F05	35647374	F05b	na	na	na	na	Vaccine coverage and predictors, no outbreak or effectiveness analysis.
+F05	35655326	F05b	na	na	na	na	Review of bovine-derived antibodies.
+F05	35928688	F05c	na	na	na	na	Nutritional trial in children.
+F05	38526550	F05c	F05c	NCT02707692	random	0	Influenza vaccine and placebo crossover measuring HIV reservoirs, no clinical influenza outcome.
+F05	39079813	F05c	na	na	na	na	Animal trial in ferrets.
+F05	40872258	F05b F05c	na	na	na	na	Review of AI applications.
+F05	41785036	F05b	na	na	na	na	Sequential vaccination immune responses only, no clinical effectiveness assessment.
+F05	42374558	F05b	na	na	na	na	Antibody response by HIV status, no outbreak or clinical effectiveness analysis.
+F05	42479393	F05b	na	na	na	na	Questionnaire of vaccine uptake.
+F05	42594643	F05c	na	na	na	na	Random chart sampling for uptake trends, no intervention trial.
+F05	42753388	F05b F05c	F05c	TCTR20230501002	random	0	Randomized quadrivalent vaccine dose comparison with immune outcomes only.
+F05	42964244	F05b	na	na	na	na	Original study randomly allocated vaccine or no vaccine in adults with HIV, found only by the nonrandomized search.
+F06	19422346	F06a F06b	F06a	Kumar 2009	marker	108	End-of-prophylaxis test followed by six-month disease in 38 responders and 70 nonresponders across transplant types.
+F06	20829141	F06a F06b	na	na	na	na	Review of antiviral prevention and immune monitoring.
+F06	21171917	F06a	na	na	na	na	Assay review describing prior studies.
+F06	23196955	F06a F06b	F06a	NCT00817908	marker	112	Multiple organs, disease by month 12 in 31 positive and 81 negative recipients, excluding 12 indeterminate.
+F06	27496465	F06b	F06b	Tarasewicz 2016	other	0	Kidney series compares indeterminate with pooled results, mostly tested after treatment, with no separate prospective disease contrast.
+F06	28500691	F06b	na	na	na	na	No single-organ cohort identified for slot b, and the assay guided therapy after viremia.
+F06	29305542	F06b	F06b	Chiereghin 2018	marker	0	Heart cohort separates indeterminate results but no reactive versus nonreactive end-test disease comparison is verifiable from PMC front matter.
+F06	29542023	F06a F06b	na	na	na	na	Review of immune monitoring studies.
+F06	29809312	F06b	F06b	Sood 2018	marker	0	Month-six liver test included untreated recipients, with no separate end-of-prophylaxis disease comparison in the abstract.
+F06	29945729	F06a F06b	F06a	Western Australia	marker	54	Mixed grafts followed after prophylaxis with disease by test status, total only, first-year window unspecified in abstract.
+F06	30247316	F06c	F06c	Westall lung	random	0	Randomized lung prophylaxis duration, with test subgroups compared on viremia alone.
+F06	31420397	F06a F06b F06c	na	na	na	na	CYTOCOR protocol reports planned enrollment only.
+F06	31889538	F06b	F06b	Andreani 2020	marker	0	Kidney recipients grouped at viremia onset after prophylaxis, not at cessation.
+F06	32034973	F06b	na	na	na	na	Hematopoietic grafts and nonspecific QuantiFERON Monitor.
+F06	34228099	F06c	F06c	NCT03123627	random	0	Kidney trial compares test-guided withdrawal with a fixed course, without a test-result comparison in the abstract.
+F06	36963722	F06b	na	na	na	na	Hematopoietic rather than solid-organ transplantation.
+F06	37313314	F06b	F06b	Westall lung	marker	0	Viral replication, not clinical disease, in lung recipients from PMID 30247316 per Methods and reference 13.
+F06	37988247	F06b	F06b	Campos 2023	marker	38	Day-90 test and first-year disease defined by biopsy or pp65 antigenemia, total only as prophylaxis lasted three or six months.
+F06	39129511	F06b	na	na	na	na	Review of kidney transplant CMV management.
+F06	39160648	F06a F06b	F06a	Solera 2024	marker	50	First-year clinical disease reported for all R+ completers across the 33 reactive and 17 negative treatment groups.
+F06	40453082	F06a F06b	na	na	na	na	Cross-sectional assay agreement in kidney samples with no prognostic follow-up in the study design.
+F06	41321117	F06c	na	na	na	na	Hematopoietic transplant trial.
+F06	41321121	F06a F06b	F06a F06b	NCT03443869	marker	409	Within the kidney trial, week-28 test groups of 32 and 377 followed to week 52, excluding 51 indeterminate.
+F06	42017960	F06b	na	na	na	na	Comparison with a preintervention era only, not a concurrent kidney cohort by test status.
