@@ -30,5 +30,16 @@
         "reader-b/pairs": "051f3bc713e0d9d82057b32fc61ce9e1bb80e3407bb21d69c560122667bd324e"
       }
     }
+  ],
+  "arbitration": [
+    {
+      "utc": "2026-12-26T13:57:33+00:00",
+      "sha256": {
+        "final/results": "5cebc368be2211184446a108fe5ad4f141608c23dfd115d0d19bc107e3a8f205",
+        "final/links": "95fed965efe6bf5f15f10dec9ed1b74c080748d9f33aecc2d3bc1b34dde8de20",
+        "final/pairs": "14b4028b27ea0bbf0073aaf7f944209d022d93b28abb2c2c917cb1bc4e95bd2e",
+        "final/changes": "44d60e288dd1b7ef3cd4a43c96e936836378d9768999c1c2d7a1eb034e806e57"
+      }
+    }
   ]
 }
