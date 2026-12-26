@@ -174,7 +174,11 @@ def render_block(el: ET.Element, depth: int, out: list[str]) -> None:
 
 def jats_to_text(xml_bytes: bytes) -> tuple[str, dict]:
     root = ET.fromstring(xml_bytes)
-    article = next((el for el in root.iter() if local(el.tag) == "article"), root)
+    # An E-utilities error can itself be well-formed XML. Never treat that
+    # envelope as a paper with the body withheld.
+    article = next((el for el in root.iter() if local(el.tag) == "article"), None)
+    if article is None:
+        raise ET.ParseError("no article in response")
     for el in article.iter():  # strip namespaces so find() works
         el.tag = local(el.tag)
     info: dict = {}
@@ -259,13 +263,15 @@ def fetch_pmc(pmcid: str, dest: pathlib.Path) -> dict:
         if status2 == 200 and raw2:
             try:
                 text2, info2 = jats_to_text(raw2)
-                if info2.get("has_body"):
+                if info2.get("has_body") or not info:
                     url, raw, text, info = url2, raw2, text2, info2
+                    rec.pop("note", None)
             except ET.ParseError:
                 pass
-    if not raw:
-        rec.update({"ok": False, "note": f"HTTP {status}"})
-        return rec
+        if not info:
+            message = rec.get("note", f"efetch HTTP {status}")
+            rec.update({"ok": False, "note": f"{message}. No article returned by Europe PMC (HTTP {status2})."})
+            return rec
     (dest / "source.xml").write_bytes(raw)
     (dest / "fulltext.txt").write_text(text, encoding="utf-8")
     rec.update({

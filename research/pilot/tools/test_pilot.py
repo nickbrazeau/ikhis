@@ -81,6 +81,41 @@ class PubMedRecordTests(unittest.TestCase):
             self.assertFalse(result["ok"])
 
 
+class PMCRecordTests(unittest.TestCase):
+    error = b"<eFetchResult><ERROR>Status: Timeout</ERROR></eFetchResult>"
+    front = b"<pmc-articleset><article><front><article-title>Travel</article-title></front></article></pmc-articleset>"
+    body = b"<article><front><article-title>Road</article-title></front><body><p>Survey.</p></body></article>"
+
+    def fetch(self, replies):
+        with tempfile.TemporaryDirectory() as folder, \
+                mock.patch.object(fetch_source, "http_get", side_effect=replies), \
+                mock.patch.object(fetch_source.time, "sleep"):
+            dest = Path(folder)
+            rec = fetch_source.fetch_pmc("PMC123", dest)
+            files = {f.name: f.read_bytes() for f in dest.iterdir()}
+            return rec, files
+
+    def test_http_error_and_error_xml_are_not_papers(self):
+        for status in (200, 400, 502):
+            record, files = self.fetch([(status, self.error), (404, b"")])
+            self.assertFalse(record["ok"])
+            self.assertEqual(files, {})
+
+    def test_genuine_front_matter_is_preserved(self):
+        record, files = self.fetch([(200, self.front), (404, b"")])
+        self.assertTrue(record["ok"])
+        self.assertFalse(record["has_body"])
+        self.assertEqual(files["source.xml"], self.front)
+        self.assertIn(b"Travel", files["fulltext.txt"])
+
+    def test_only_valid_content_is_snapshot(self):
+        record, files = self.fetch([(200, self.error), (200, self.body)])
+        self.assertTrue(record["has_body"])
+        self.assertNotIn("note", record)
+        self.assertEqual(files["source.xml"], self.body)
+        self.assertIn(b"Survey.", files["fulltext.txt"])
+
+
 class QuoteTests(unittest.TestCase):
     def check(self, quote, texts, pmid="1"):
         snapshots = {"PMID1": {"texts": [norm(t) for t in texts],
