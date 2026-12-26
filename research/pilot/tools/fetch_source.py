@@ -36,7 +36,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
-UA = "ikhis-pilot-fetch/0.1 (research snapshot tool)"
+UA = "research-snapshot-tool/0.1"  # never name the project in a request
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 CTGOV = "https://clinicaltrials.gov/api/v2/studies"
@@ -244,7 +244,7 @@ def jats_to_text(xml_bytes: bytes) -> tuple[str, dict]:
 def fetch_pmc(pmcid: str, dest: pathlib.Path) -> dict:
     num = pmcid.upper().replace("PMC", "")
     rec = {"id": f"PMC{num}", "kind": "pmc"}
-    url = f"{EUTILS}/efetch.fcgi?db=pmc&id={num}&rettype=xml&tool=ikhis_pilot"
+    url = f"{EUTILS}/efetch.fcgi?db=pmc&id={num}&rettype=xml&tool=research-snapshot-tool"
     status, raw = http_get(url)
     time.sleep(0.4)
     text, info = "", {}
@@ -280,7 +280,7 @@ def fetch_pmc(pmcid: str, dest: pathlib.Path) -> dict:
 
 
 def pmid_to_pmcid(pmid: str) -> str:
-    status, raw = http_get(f"{IDCONV}?ids={pmid}&format=json&tool=ikhis_pilot")
+    status, raw = http_get(f"{IDCONV}?ids={pmid}&format=json&tool=research-snapshot-tool")
     time.sleep(0.4)
     if status == 200:
         try:
@@ -294,7 +294,7 @@ def pmid_to_pmcid(pmid: str) -> str:
 
 def fetch_pubmed(pmid: str, dest: pathlib.Path) -> dict:
     rec = {"id": f"PMID{pmid}", "kind": "pubmed"}
-    url = f"{EUTILS}/efetch.fcgi?db=pubmed&id={pmid}&retmode=xml&tool=ikhis_pilot"
+    url = f"{EUTILS}/efetch.fcgi?db=pubmed&id={pmid}&retmode=xml&tool=research-snapshot-tool"
     status, raw = http_get(url)
     time.sleep(0.4)
     if status != 200 or not raw:
