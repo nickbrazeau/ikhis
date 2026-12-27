@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-689 HOST · 593 PATHOGEN · 114 CONTEXT
+698 HOST · 597 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -14504,6 +14504,186 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-recovery)
 
+<a id="icos-tissue"></a>
+### icos-tissue · Germinal centers and switched memory B cells
+
+**The investigators described poorly formed germinal centers and few class-switched memory B cells. All nine had marked hypogammaglobulinemia.** Qualitative description without a common tissue measure.
+
+- Clinical and immunological series · Nine people with inherited ICOS deficiency · Lymphoid tissue and B-cell compartment
+- Index · Inborn disorder · Cell or tissue assay · Tissue structure · Human cells or tissue
+- Comparison — Features reported in the deficient group
+- Denominator — Nine people in the series. The summary does not give the tissue subset size.
+- Window — Clinical work-up
+- Limits — Do not count this series as independent of the later update that assembled previous cases.
+
+[Warnatz 2006](SOURCES.md#16384931) · ICOS-9 · [PMID 16384931](https://pubmed.ncbi.nlm.nih.gov/16384931/)
+
+Abstract · Abstract, germinal centers and B-cell subsets
+
+Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+
+[Measurement index and dictionary terms](MEASURES.md#icos-tissue)
+
+<a id="icos-subsets"></a>
+### icos-subsets · Circulating helper phenotype and switched memory B cells
+
+**The authors describe low circulating follicular helper and switched memory B-cell populations throughout the series despite normal absolute T-cell counts. Ten had IgG below 3 g/L at diagnosis.** Tests and timing varied. The authors give no common effect size for the two subsets.
+
+- Follow-up assembled from published cases and clinical reevaluation · Fifteen patients from seven families with ICOS deficiency · Peripheral blood
+- Index · Inborn disorder · Cell or tissue assay · Multiple readouts · Blood or serum
+- Comparison — Memory subsets in relation to total cell counts
+- Denominator — 15 people in the series, with nonuniform phenotyping across families
+- Window — Diagnostic and follow-up samples
+- Limits — A circulating phenotype is a proxy for events in a follicle. It does not measure how much help one cell can give.
+
+[Schepp 2017](SOURCES.md#28861081) · ICOS-15 · [PMID 28861081](https://pubmed.ncbi.nlm.nih.gov/28861081/)
+
+Article and tables · Immunological phenotype, T-cell and B-cell compartments and Table 1
+
+Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+
+[Measurement index and dictionary terms](MEASURES.md#icos-subsets)
+
+<a id="cd4-help"></a>
+### cd4-help · Antibody secretion with and without T-cell help
+
+**With control T cells the reported increases were 2.7-fold for IgA, 1.5-fold for IgG and 2-fold for IgM. T cells from participants lacking surface CD4 supported similar increases.** The fold changes refer to the healthy donor group. Similar responses do not establish equivalence.
+
+- Family series with functional studies and previously reported cases · Seven individuals from five families with inherited CD4 deficiency, aged 5 to 61 · Donor B cells with T cells from study participants
+- Index · Inborn disorder · Functional test on a sample · Cellular activity · Human cells or tissue
+- Comparison — B cells alone or with T cells from each group
+- Denominator — Seven affected individuals and eight healthy donors contributed T cells in the comparison
+- Window — Seven-day secretion endpoint
+- Limits — The B cells came from other people. The result addresses provision of help under assay conditions, not the patients’ own antibody repertoire.
+
+[Guérin 2024](SOURCES.md#38557723) · CD4-SEVEN · [PMID 38557723](https://pubmed.ncbi.nlm.nih.gov/38557723/)
+
+Article and tables · Figure 5E and accompanying results on helper capacity
+
+Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+
+[Measurement index and dictionary terms](MEASURES.md#cd4-help)
+
+<a id="aid-early"></a>
+### aid-early · Germinal centers, switching and variable-region change
+
+**The report described very large germinal centers alongside absent class switching and somatic hypermutation in the cases studied.** Qualitative human findings in the abstract.
+
+- Human genetic and immunologic report with separate animal work · People with the recessive form of hyper-IgM syndrome attributed to AID deficiency · Lymph node and B-cell compartment
+- Index · Inborn antibody deficiency · Cell or tissue assay · Multiple readouts · Human cells or tissue
+- Comparison — Findings in the reported recessive form
+- Denominator — Human cases in the report. The abstract gives no patient count by assay.
+- Window — Diagnostic characterization
+- Limits — The general description cannot be applied to every later genotype. Only the human observations are included here.
+
+[Revy 2000](SOURCES.md#11007475) · AID-ORIGINAL · [PMID 11007475](https://pubmed.ncbi.nlm.nih.gov/11007475/)
+
+Abstract · Abstract, three abnormalities in the human cases
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#aid-early)
+
+<a id="aid-centers"></a>
+### aid-centers · Size of germinal centers
+
+**The authors described germinal centers four to ten times as large as in control tissue.** Reported size range. The tissue profiles come from just two affected children.
+
+- Family investigation with tissue and blood studies · Two sisters with an inherited AICDA splice variant · Adenoid or tonsil tissue obtained at surgery
+- Index · Inborn antibody deficiency · Cell or tissue assay · Tissue structure · Human cells or tissue
+- Comparison — Surgical tissue compared with control sections
+- Denominator — Two siblings and comparison tissue from people without primary immunodeficiency
+- Window — At surgery for enlarged lymphoid tissue
+- Limits — The tissue was selected for enlargement. Size does not measure the output of class-switched cells.
+
+[Dirks 2022](SOURCES.md#35246784) · AID-SIBLINGS · [PMID 35246784](https://pubmed.ncbi.nlm.nih.gov/35246784/)
+
+Article results and figures · Figure 2A–B, supplementary Figure S2 and text on enhanced germinal center reactions
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#aid-centers)
+
+<a id="aid-switched"></a>
+### aid-switched · Switched memory B cells and serum antibody classes
+
+**Both children had almost no switched memory B cells. Serum IgM was high while IgG and IgA were undetectable.** Two related cases without independent population estimates.
+
+- Family investigation with tissue and blood studies · Two sisters with an inherited AICDA splice variant · Peripheral blood and serum
+- Index · Inborn antibody deficiency · Cell or tissue assay · Multiple readouts · Blood or serum
+- Comparison — Clinical immunophenotype
+- Denominator — The two sisters at diagnosis
+- Window — Diagnostic assessment before immunoglobulin replacement
+- Limits — Serum concentration and a cell proportion are different measurements. Neither directly counts switching events.
+
+[Dirks 2022](SOURCES.md#35246784) · AID-SIBLINGS · [PMID 35246784](https://pubmed.ncbi.nlm.nih.gov/35246784/)
+
+Article results and figures · Results describing Table 1, immunological features
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#aid-switched)
+
+<a id="aid-sequence"></a>
+### aid-sequence · Fraction of sequences with variable-region changes
+
+**58.0% of sequences from the sisters and 69.4% in the dominant group carried changes. Mutation frequency was lower in the sisters than in healthy controls.** P = 0.24 for the fraction of mutated sequences between the two affected groups. There were only five affected people.
+
+- Family investigation with tissue and blood studies · Two sisters with an inherited AICDA splice variant · Unswitched memory B cells from peripheral blood
+- Index · Inborn antibody deficiency · Cell or tissue assay · Clonal composition · Blood or serum
+- Comparison — Recessive splice variant versus dominant forms
+- Denominator — Two sisters and three people with dominant AID deficiency in the comparison
+- Window — Sequence analysis of sampled memory B cells
+- Limits — Sequences are nested in donors. The proportion with any change differs from the number of changes per base and from antibody affinity.
+
+[Dirks 2022](SOURCES.md#35246784) · AID-SIBLINGS · [PMID 35246784](https://pubmed.ncbi.nlm.nih.gov/35246784/)
+
+Article results and figures · Figure 3D and results comparing the affected groups, supplementary Tables S2–S3
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#aid-sequence)
+
+<a id="higm4-switch"></a>
+### higm4-switch · Induced release of IgE and IgG
+
+**The investigators could not detect induced IgE or IgG production in the patient samples. Controls showed induction.** The figure reports means with standard deviations. The two tests use different samples.
+
+- Case series with different subsets contributing to each assay · Fifteen patients from six countries with the antibody phenotype termed HIGM4 · Peripheral blood mononuclear cells
+- Index · Inborn antibody deficiency · Functional test on a sample · Antibody amount or binding · Blood or serum
+- Comparison — Antibody output after stimulation relative to unstimulated cells and controls
+- Denominator — IgE comparison in 13 patients and 20 controls. IgG comparison in 4 patients and 5 controls.
+- Window — Day 12 readout
+- Limits — An absent increase in secreted antibody does not by itself locate the defect. Serum IgG remained measurable in some patients.
+
+[Imai 2003](SOURCES.md#12840068) · HIGM4-SERIES · [PMID 12840068](https://pubmed.ncbi.nlm.nih.gov/12840068/)
+
+Article and tables · Figures 1 and 2B, induced immunoglobulin and serum findings
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#higm4-switch)
+
+<a id="higm4-sequences"></a>
+### higm4-sequences · Mutation frequency in an IgM variable region
+
+**In the HIGM4 subset, an average 3.4% of bases differed and 85.1% of clones contained changes. The authors described values within the normal range.** Ranges were 1.6–5.1% of bases and 71.4–100% of clones.
+
+- Case series with different subsets contributing to each assay · Fifteen patients from six countries with the antibody phenotype termed HIGM4 · Peripheral blood CD27-positive B cells
+- Index · Inborn antibody deficiency · Cell or tissue assay · Clonal composition · Blood or serum
+- Comparison — Sequence variation in one variable-region segment
+- Denominator — Six patients in the HIGM4 subset with seven controls and nine HIGM2 comparators in the figure
+- Window — Cross-sectional repertoire assessment
+- Limits — These denominators differ. The subset and segment do not describe the complete repertoire.
+
+[Imai 2003](SOURCES.md#12840068) · HIGM4-SERIES · [PMID 12840068](https://pubmed.ncbi.nlm.nih.gov/12840068/)
+
+Article and tables · Figure 5A, VH3-23 sequences and accompanying results
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#higm4-sequences)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -28281,6 +28461,94 @@ Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-recovery-event)
+
+<a id="icos-infections"></a>
+### icos-infections · Recurrent and respiratory infections
+
+**11/15 had recurrent infections and 9/15 had respiratory infections. Three had chronic lung damage.** Family members share background factors and durations of observation varied.
+
+- Follow-up assembled from published cases and clinical reevaluation · Fifteen patients from seven families with ICOS deficiency · Airways and other sites
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Descriptive follow-up
+- Comparison — History among affected family members
+- Denominator — 15 reviewed patients in seven families
+- Window — Variable lifetime observation at review
+- Limits — The respiratory count overlaps the other histories. A further relative who died as an infant was outside the reviewed set.
+
+[Schepp 2017](SOURCES.md#28861081) · ICOS-15 · [PMID 28861081](https://pubmed.ncbi.nlm.nih.gov/28861081/)
+
+Article and tables · Clinical phenotype, infections and Figure 1. See also patients and methods
+
+Clinical setting · [ICOS deficiency](SETTINGS.md#icos)
+
+Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+
+[Measurement index and dictionary terms](MEASURES.md#icos-infections)
+
+<a id="cd4-histories"></a>
+### cd4-histories · Different infection histories within one family
+
+**One child had three admissions for recurrent chest illness in infancy, with no organism assigned. The affected mother had no severe infection history at assessment.** These are two case descriptions with different ages and ascertainment.
+
+- Family series with functional studies and previously reported cases · Seven individuals from five families with inherited CD4 deficiency, aged 5 to 61 · Airway and other clinical sites
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Selected cases
+- Comparison — Affected child and affected parent
+- Denominator — Two relatives in kindred C within a seven-person series
+- Window — First year of life for the child and history to assessment for the parent
+- Limits — Admission and severe illness are different endpoints. The clinical descriptions are not paired estimates of helper activity.
+
+[Guérin 2024](SOURCES.md#38557723) · CD4-SEVEN · [PMID 38557723](https://pubmed.ncbi.nlm.nih.gov/38557723/)
+
+Article and tables · Table 1 and clinical descriptions of kindred C, P4 and P5
+
+Clinical setting · [Inherited CD4 deficiency](SETTINGS.md#cd4-inherited)
+
+Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+
+[Measurement index and dictionary terms](MEASURES.md#cd4-histories)
+
+<a id="aid-otitis"></a>
+### aid-otitis · Recurrent ear disease before and after starting replacement
+
+**Both children had recurrent ear disease. The authors reported no further pattern of recurrent or severe infection after starting replacement.** The comparison lacks a common duration, episode counts and a concurrent control.
+
+- Family investigation with tissue and blood studies · Two sisters with an inherited AICDA splice variant · Ear and respiratory tract
+- Index · Inborn antibody deficiency · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Selected cases
+- Comparison — Reported course before and during subcutaneous immunoglobulin replacement
+- Denominator — Two affected sisters
+- Window — Childhood through the last reported assessment
+- Limits — The family account does not exclude isolated infections. Surgery and other care also preceded follow-up.
+
+[Dirks 2022](SOURCES.md#35246784) · AID-SIBLINGS · [PMID 35246784](https://pubmed.ncbi.nlm.nih.gov/35246784/)
+
+Article results and figures · Results, clinical histories before Figure 1 and text introducing Table 1
+
+Clinical setting · [AID deficiency](SETTINGS.md#aid)
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#aid-otitis)
+
+<a id="higm4-history"></a>
+### higm4-history · Recurrent upper and lower respiratory infections
+
+**All 15 had recurrent upper respiratory infections and 14/15 had recurrent lower respiratory infections.** Overlapping histories from a selected series. Ages and time at observation varied.
+
+- Case series with different subsets contributing to each assay · Fifteen patients from six countries with the antibody phenotype termed HIGM4 · Respiratory tract
+- Index · Inborn antibody deficiency · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Descriptive follow-up
+- Comparison — Clinical history before intravenous immunoglobulin
+- Denominator — 15 people with the reported HIGM4 phenotype
+- Window — Before replacement, with age at diagnosis ranging from 0.3 to 23 years
+- Limits — These data describe the patients referred for study. No comparison of event rates on and off replacement was reported here.
+
+[Imai 2003](SOURCES.md#12840068) · HIGM4-SERIES · [PMID 12840068](https://pubmed.ncbi.nlm.nih.gov/12840068/)
+
+Article and tables · Table 1 and first results paragraph, history before replacement
+
+Clinical setting · [Class-switch defect reported as HIGM4](SETTINGS.md#higm4)
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+[Measurement index and dictionary terms](MEASURES.md#higm4-history)
 
 ## CONTEXT
 

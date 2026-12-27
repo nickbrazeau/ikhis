@@ -617,6 +617,15 @@
           "neo-clones",
           "neo-overlap"
         ]
+      },
+      {
+        "heading": "An enlarged follicle can have little switched output",
+        "text": "In two sisters, unusually large germinal centers coexisted with almost no switched memory B cells in blood. Many sequences in their unswitched cells still carried changes. Tissue size, antibody class and sequence diversity give different accounts of the same response.",
+        "observations": [
+          "aid-centers",
+          "aid-switched",
+          "aid-sequence"
+        ]
       }
     ]
   },

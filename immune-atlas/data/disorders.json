@@ -25,6 +25,13 @@
         "host": "mhc-recognition",
         "clinical": "mhc-pneumonia",
         "note": "Several molecular causes can give this phenotype. Recognition of stimulated endothelial cells from two brothers cannot describe every tissue or explain pneumonia histories in a separate series."
+      },
+      {
+        "term": "state.icos",
+        "relation": "Named condition",
+        "host": "icos-subsets",
+        "clinical": "icos-infections",
+        "note": "Circulating helper and memory phenotypes were reduced in a family series despite preserved total T-cell counts. Follow-up included cases already described in the earlier report."
       }
     ]
   },
@@ -97,6 +104,13 @@
         "host": "subclass-early",
         "clinical": "subclass-clinical",
         "note": "The table describes a specific diagnostic phenotype. A study of children with recurrent illness classified serologic and clinical response separately. An inadequate vaccine response alone does not establish the full diagnosis."
+      },
+      {
+        "term": "state.aid",
+        "relation": "Named condition",
+        "host": "aid-sequence",
+        "clinical": "aid-otitis",
+        "note": "The sisters retained some variable-region changes while showing little class switching. A different genotype can give a different pattern. The clinical comparison covers one family."
       }
     ]
   },

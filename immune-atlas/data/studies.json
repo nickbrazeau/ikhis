@@ -57,6 +57,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Activation-induced cytidine deaminase (AID) deficiency causes the autosomal recessive form of the Hyper-IgM syndrome (HIGM2).",
+    "author": "Revy",
+    "year": "2000",
+    "journal": "Cell",
+    "doi": "10.1016/s0092-8674(00)00079-9",
+    "pmc": "",
+    "id": "11007475",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11007475/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.",
     "author": "Storek",
     "year": "2001",
@@ -192,6 +203,18 @@
     "id": "12687534",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12687534/",
     "access": "Abstract"
+  },
+  {
+    "title": "Hyper-IgM syndrome type 4 with a B lymphocyte-intrinsic selective deficiency in Ig class-switch recombination.",
+    "author": "Imai",
+    "year": "2003",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci18161",
+    "pmc": "PMC162294",
+    "id": "12840068",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12840068/",
+    "access": "Article and tables",
+    "reading": "https://www.jci.org/articles/view/18161"
   },
   {
     "title": "Fungal load and candidiasis in Sjögren's syndrome.",
@@ -501,6 +524,17 @@
     "pmc": "",
     "id": "16221232",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16221232/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Human ICOS deficiency abrogates the germinal center reaction and provides a monogenic model for common variable immunodeficiency.",
+    "author": "Warnatz",
+    "year": "2006",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2005-07-2955",
+    "pmc": "",
+    "id": "16384931",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16384931/",
     "access": "Abstract"
   },
   {
@@ -3297,6 +3331,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "14 Years after Discovery: Clinical Follow-up on 15 Patients with Inducible Co-Stimulator Deficiency.",
+    "author": "Schepp",
+    "year": "2017",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2017.00964",
+    "pmc": "PMC5561331",
+    "id": "28861081",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28861081/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5561331/"
+  },
+  {
     "title": "Enhanced plasmacytoid dendritic cell antiviral responses after omalizumab.",
     "author": "Gill",
     "year": "2018",
@@ -5531,6 +5577,18 @@
     "catalog_note": "The report identifies a multicenter extension. The parent registration lists countries. The sites contributing to this vaccine substudy are not specified here."
   },
   {
+    "title": "A Novel AICDA Splice-Site Mutation in Two Siblings with HIGM2 Permits Somatic Hypermutation but Abrogates Mutational Targeting.",
+    "author": "Dirks",
+    "year": "2022",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-022-01233-5",
+    "pmc": "PMC9166864",
+    "id": "35246784",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35246784/",
+    "access": "Article results and figures",
+    "reading": "https://link.springer.com/article/10.1007/s10875-022-01233-5"
+  },
+  {
     "title": "Efficacy of BCG Vaccination Against Respiratory Tract Infections in Older Adults During the Coronavirus Disease 2019 Pandemic.",
     "author": "Moorlag",
     "year": "2022",
@@ -6705,6 +6763,18 @@
     "id": "38531691",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38531691/",
     "access": "Abstract"
+  },
+  {
+    "title": "Helper T cell immunity in humans with inherited CD4 deficiency.",
+    "author": "Guérin",
+    "year": "2024",
+    "journal": "J Exp Med",
+    "doi": "10.1084/jem.20231044",
+    "pmc": "PMC10983808",
+    "id": "38557723",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38557723/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10983808/"
   },
   {
     "title": "Targeting IL-13 with tralokinumab normalizes type 2 inflammation in atopic dermatitis both early and at 2 years.",

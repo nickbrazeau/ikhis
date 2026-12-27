@@ -1395,3 +1395,16 @@ cmv-central	Functional test on a sample	Cell state or expression	Blood or serum	
 cmv-central-event	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Viral	Care after immune reconstitution	Marker-defined groups
 cmv-recovery	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
 cmv-recovery-event	-	-	Clinical follow-up	Any infection	Defined study endpoint	Viral	Care after immune reconstitution	Observational groups
+icos-tissue	Cell or tissue assay	Tissue structure	Human cells or tissue	-	-	-	-	-
+icos-subsets	Cell or tissue assay	Multiple readouts	Blood or serum	-	-	-	-	-
+icos-infections	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Descriptive follow-up
+cd4-help	Functional test on a sample	Cellular activity	Human cells or tissue	-	-	-	-	-
+cd4-histories	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Selected cases
+aid-early	Cell or tissue assay	Multiple readouts	Human cells or tissue	-	-	-	-	-
+aid-centers	Cell or tissue assay	Tissue structure	Human cells or tissue	-	-	-	-	-
+aid-switched	Cell or tissue assay	Multiple readouts	Blood or serum	-	-	-	-	-
+aid-sequence	Cell or tissue assay	Clonal composition	Blood or serum	-	-	-	-	-
+aid-otitis	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Selected cases
+higm4-switch	Functional test on a sample	Antibody amount or binding	Blood or serum	-	-	-	-	-
+higm4-sequences	Cell or tissue assay	Clonal composition	Blood or serum	-	-	-	-	-
+higm4-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Descriptive follow-up

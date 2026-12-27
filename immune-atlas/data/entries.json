@@ -2711,7 +2711,42 @@
       "b-cell-selection",
       "b-cell-memory",
       "antibody-response",
-      "antibody-function"
+      "antibody-function",
+      "follicle-help"
+    ]
+  },
+  {
+    "id": "follicle-help",
+    "family": "F06",
+    "name": "Counting helper cells and testing their function",
+    "question": "Does a familiar helper-cell marker tell us what the cells can do for B cells?",
+    "link": "Related observations",
+    "observations": [
+      "icos-tissue",
+      "icos-subsets",
+      "icos-infections",
+      "cd4-help",
+      "cd4-histories"
+    ],
+    "terms": [
+      "fn.differentiate",
+      "fn.select-clones",
+      "mol.icos",
+      "state.icos",
+      "state.cd4",
+      "read.helper",
+      "cell.ctfh",
+      "cell.memory-b"
+    ],
+    "host": "In ICOS deficiency, normal total T-cell counts coexisted with fewer circulating cells of the follicular helper phenotype and few switched memory B cells. In a different disorder, cells lacking surface CD4 could still support antibody secretion by donor B cells.",
+    "clinical": "Recurrent infection affected 11 of the 15 people in the ICOS update. Two relatives with inherited CD4 deficiency had markedly different clinical histories.",
+    "reading": "Count, surface identity and measured help answer different questions. The secretion comparison tests one interaction directly. The blood and tissue observations describe how cell populations are organized in people.",
+    "boundary": "The two disorders affect different proteins. Neither study measured the same functional response before a common clinical outcome. Earlier ICOS cases contribute to the update.",
+    "related": [
+      "b-cell-selection",
+      "node-output",
+      "switch-selection",
+      "switch-diversity"
     ]
   },
   {
@@ -2822,7 +2857,44 @@
       "replacement",
       "antibody-response",
       "marrow-proliferation",
-      "cd19-selection"
+      "cd19-selection",
+      "switch-diversity"
+    ]
+  },
+  {
+    "id": "switch-diversity",
+    "family": "F06",
+    "name": "Antibody class and sequence diversity",
+    "question": "Can variable regions change when class switching is severely impaired?",
+    "link": "Related observations",
+    "observations": [
+      "aid-early",
+      "aid-centers",
+      "aid-switched",
+      "aid-sequence",
+      "aid-otitis",
+      "higm4-switch",
+      "higm4-sequences",
+      "higm4-history"
+    ],
+    "terms": [
+      "fn.switch-class",
+      "fn.select-clones",
+      "mol.aid",
+      "state.aid",
+      "state.higm4",
+      "cell.memory-b",
+      "read.somatic"
+    ],
+    "host": "Two sisters had enlarged germinal centers and almost no switched memory cells, yet many IgM sequences carried changes. A separate series also showed substantial sequence variation despite little induced production of other classes.",
+    "clinical": "The sisters had early ear disease. All 15 people in the other series had recurrent upper respiratory infections before replacement. Clinical histories do not distinguish these laboratory phenotypes.",
+    "reading": "Class switching changes the antibody constant region. A count of variable-region changes addresses a different process. The original AID series described loss of both. The later family limits how far that description travels.",
+    "boundary": "The reports differ in molecular diagnosis, sequencing denominator and cell selection. A changed sequence need not encode a better-binding antibody. None of these assays linked a mutation count to later protection.",
+    "related": [
+      "switch-selection",
+      "cd19-selection",
+      "follicle-help",
+      "replacement"
     ]
   },
   {

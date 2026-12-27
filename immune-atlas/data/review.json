@@ -9,5 +9,16 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32006516/",
     "reason": "The indexed 2020 correction could be identified but its scope was unresolved. This article contributed no numerical result. The registry, a country analysis and a separate analysis of the antibody association are identified individually.",
     "resolve": "Compare the corrected full report and the indexed correction against the original analysis sets and event totals."
+  },
+  {
+    "id": "aid-29",
+    "source": "14962793",
+    "entry": "switch-diversity",
+    "status": "Withheld",
+    "title": "Earlier clinical series of 29 people with recessive AID deficiency",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14962793/",
+    "notice_url": "https://doi.org/10.1016/j.clim.2004.06.010",
+    "reason": "The journal lists a corrigendum on page 220 of volume 113. Its scope could not be verified. No result from this paper enters the family comparison.",
+    "resolve": "Check the original article against the full corrigendum and identify any patients shared with the other series before adding counts."
   }
 ]

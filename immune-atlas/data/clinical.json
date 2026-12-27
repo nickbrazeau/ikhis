@@ -1042,5 +1042,30 @@
       "cmv-recovery-event",
       "cmv-recovery"
     ]
+  },
+  {
+    "id": "icos-history",
+    "name": "Respiratory infections and helper-cell populations",
+    "entry": "follicle-help",
+    "start": "What did the investigators actually measure in families with ICOS deficiency?",
+    "reading": "The update contrasts total T cells with selected populations. Earlier tissue records add anatomical context but include some of the same people.",
+    "observations": [
+      "icos-infections",
+      "icos-subsets",
+      "icos-tissue"
+    ]
+  },
+  {
+    "id": "recurrent-otitis",
+    "name": "Ear infections and changes in antibody class",
+    "entry": "switch-diversity",
+    "start": "Did a lack of switched memory B cells mean that all antibody sequences were unchanged?",
+    "reading": "The sisters retained changes in unswitched cells. The family history also spans surgery and replacement therapy, so the course does not isolate a single mechanism.",
+    "observations": [
+      "aid-otitis",
+      "aid-switched",
+      "aid-sequence",
+      "aid-centers"
+    ]
   }
 ]

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-251 questions across 12 families · 1396 observations · 726 source records · 1041 terms
+253 questions across 12 families · 1409 observations · 732 source records · 1048 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 726 source records, 229 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 732 source records, 231 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -19,7 +19,7 @@ Of the 726 source records, 229 rely on abstracts alone. Shared study populations
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
-| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
+| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Counting helper cells and testing their function](#follicle-help) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Antibody class and sequence diversity](#switch-diversity) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Dying cells in the alveolar space](#alveolar-uptake) · [Macrophage measurements across compartments](#airway-uptake) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Counting cells before and after a CMV episode](#nk-cmv-order) · [First detection, persistence and immune recovery](#cmv-central-memory) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [One cell therapy trial, three reports](#carnk-followup) · [Tracking treatment and patient response](#carnk-denominators) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Pretransplant function and later antigen binding](#liver-polyfunction) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
@@ -2464,6 +2464,12 @@ The same blood sample can become less diverse and more similar to a later tissue
 
 Read the comparisons · [Diversity of circulating T-cell receptor sequences over time](EVIDENCE.md#neo-clones) · [Overlap of receptor sequences in blood at three visits with the same later tissue specimen](EVIDENCE.md#neo-overlap)
 
+**An enlarged follicle can have little switched output**
+
+In two sisters, unusually large germinal centers coexisted with almost no switched memory B cells in blood. Many sequences in their unswitched cells still carried changes. Tissue size, antibody class and sequence diversity give different accounts of the same response.
+
+Read the comparisons · [Size of germinal centers](EVIDENCE.md#aid-centers) · [Switched memory B cells and serum antibody classes](EVIDENCE.md#aid-switched) · [Fraction of sequences with variable-region changes](EVIDENCE.md#aid-sequence)
+
 **Open question** — Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?
 
 Start here · [Selection in a lymph node](#b-cell-selection) · Across families · [Persistence in blood](#b-cell-memory)
@@ -2539,7 +2545,32 @@ Supporting context · [Variation among germinal centers in one lymph node](EVIDE
 
 Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Lymph node](DICTIONARY.md#site.lymph-node) · [Germinal center](DICTIONARY.md#site.gc) · [Peripheral blood](DICTIONARY.md#site.blood) · [Germinal center appearance](DICTIONARY.md#read.gc-appearance)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Counting helper cells and testing their function](#follicle-help)
+
+[Back to Selection](#f06) · [All questions](ATLAS.md)
+
+<a id="follicle-help"></a>
+### Counting helper cells and testing their function
+
+**Does a familiar helper-cell marker tell us what the cells can do for B cells?**
+
+**HOST** — In ICOS deficiency, normal total T-cell counts coexisted with fewer circulating cells of the follicular helper phenotype and few switched memory B cells. In a different disorder, cells lacking surface CD4 could still support antibody secretion by donor B cells.
+
+Evidence · [Germinal centers and switched memory B cells](EVIDENCE.md#icos-tissue) · [Circulating helper phenotype and switched memory B cells](EVIDENCE.md#icos-subsets) · [Antibody secretion with and without T-cell help](EVIDENCE.md#cd4-help)
+
+**PATHOGEN** — Recurrent infection affected 11 of the 15 people in the ICOS update. Two relatives with inherited CD4 deficiency had markedly different clinical histories.
+
+Evidence · [Recurrent and respiratory infections](EVIDENCE.md#icos-infections) · [Different infection histories within one family](EVIDENCE.md#cd4-histories)
+
+Shared study labels · CD4-SEVEN · ICOS-15
+
+**Related observations** — Count, surface identity and measured help answer different questions. The secretion comparison tests one interaction directly. The blood and tissue observations describe how cell populations are organized in people.
+
+**Limits** — The two disorders affect different proteins. Neither study measured the same functional response before a common clinical outcome. Earlier ICOS cases contribute to the update.
+
+Dictionary · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos) · [ICOS deficiency](DICTIONARY.md#state.icos) · [Inherited CD4 deficiency](DICTIONARY.md#state.cd4) · [T-cell help for B cells](DICTIONARY.md#read.helper) · [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) · [Memory B cell](DICTIONARY.md#cell.memory-b)
+
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Structure and output in antibody deficiency](#node-output) · [Class switching and selection](#switch-selection) · [Antibody class and sequence diversity](#switch-diversity)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
@@ -2614,7 +2645,32 @@ Supporting context · [Memory phenotype in activation-induced deaminase deficien
 
 Dictionary · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [CD19 deficiency](DICTIONARY.md#state.cd19)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Memory B cells and antibody maturation](#cd19-selection)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Memory B cells and antibody maturation](#cd19-selection) · [Antibody class and sequence diversity](#switch-diversity)
+
+[Back to Selection](#f06) · [All questions](ATLAS.md)
+
+<a id="switch-diversity"></a>
+### Antibody class and sequence diversity
+
+**Can variable regions change when class switching is severely impaired?**
+
+**HOST** — Two sisters had enlarged germinal centers and almost no switched memory cells, yet many IgM sequences carried changes. A separate series also showed substantial sequence variation despite little induced production of other classes.
+
+Evidence · [Germinal centers, switching and variable-region change](EVIDENCE.md#aid-early) · [Size of germinal centers](EVIDENCE.md#aid-centers) · [Switched memory B cells and serum antibody classes](EVIDENCE.md#aid-switched) · [Fraction of sequences with variable-region changes](EVIDENCE.md#aid-sequence) · [Induced release of IgE and IgG](EVIDENCE.md#higm4-switch) · [Mutation frequency in an IgM variable region](EVIDENCE.md#higm4-sequences)
+
+**PATHOGEN** — The sisters had early ear disease. All 15 people in the other series had recurrent upper respiratory infections before replacement. Clinical histories do not distinguish these laboratory phenotypes.
+
+Evidence · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · [Recurrent upper and lower respiratory infections](EVIDENCE.md#higm4-history)
+
+Shared study labels · AID-SIBLINGS · HIGM4-SERIES
+
+**Related observations** — Class switching changes the antibody constant region. A count of variable-region changes addresses a different process. The original AID series described loss of both. The later family limits how far that description travels.
+
+**Limits** — The reports differ in molecular diagnosis, sequencing denominator and cell selection. A changed sequence need not encode a better-binding antibody. None of these assays linked a mutation count to later protection.
+
+Dictionary · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Activation-induced cytidine deaminase](DICTIONARY.md#mol.aid) · [AID deficiency](DICTIONARY.md#state.aid) · [Hyper-IgM syndrome type 4](DICTIONARY.md#state.higm4) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Somatic hypermutation](DICTIONARY.md#read.somatic)
+
+Related questions · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Counting helper cells and testing their function](#follicle-help) · [Replacement antibodies](#replacement)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 

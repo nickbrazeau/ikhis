@@ -919,7 +919,7 @@ The same participants crossed between two replacement amounts. A measured trough
   - Primary hypogammaglobulinemia on immunoglobulin replacement · Standard vs higher replacement period, difference standard minus higher
 - Population · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
-[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 21 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 22 PATHOGEN · 1 context
 
 <a id="tx-drug.iptacopan"></a>
 ### Iptacopan

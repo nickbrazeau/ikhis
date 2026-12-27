@@ -6,13 +6,13 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 99 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 103 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[22q11.2 deletion and earlier illness](#deletion-22q) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [AID deficiency](#aid) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Class-switch defect reported as HIGM4](#higm4) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [ICOS deficiency](#icos) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited CD4 deficiency](#cd4-inherited) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
 
 ## Acquired immune changes
 
@@ -55,6 +55,21 @@ Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
 
 - NEWCASTLE-22Q · [Severe or recurrent infections in the clinical history](EVIDENCE.md#deletion-history)
 - GENEVA-22Q · [Repeated infections during childhood](EVIDENCE.md#deletion-repeated)
+
+<a id="aid"></a>
+### AID deficiency
+
+Two sisters with early ear infections and a recessive form of AID deficiency.
+
+**Comparison** — The report follows the children from presentation into replacement therapy.
+
+**Limits** — Surgery, age, treatment and observation time changed together.
+
+Dictionary · [AID deficiency](DICTIONARY.md#state.aid) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Otitis media](DICTIONARY.md#og.otitis-media)
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+- AID-SIBLINGS · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis)
 
 <a id="cd19"></a>
 ### CD19 deficiency in two families
@@ -104,6 +119,21 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 - CGD-IFNG · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious)
 - CGD-IFNG · [Total serious infections including repeat episodes](EVIDENCE.md#cgd-repeats)
 - CGD-MARCIANO · [Reported clinical sites of infection](EVIDENCE.md#cgd-sites)
+
+<a id="higm4"></a>
+### Class-switch defect reported as HIGM4
+
+Fifteen patients in a clinically defined antibody deficiency series.
+
+**Comparison** — Read the upper and lower airway histories in the same 15 patients, then check which samples entered each assay.
+
+**Limits** — These are overlapping histories before replacement. The phenotype did not specify a shared causal gene.
+
+Dictionary · [Hyper-IgM syndrome type 4](DICTIONARY.md#state.higm4)
+
+Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+- HIGM4-SERIES · [Recurrent upper and lower respiratory infections](EVIDENCE.md#higm4-history)
 
 <a id="congenital-asplenia"></a>
 ### Congenital absence of the spleen
@@ -214,6 +244,21 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 - NCT01912456 · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory)
 - NCT02247739 · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis)
 
+<a id="icos"></a>
+### ICOS deficiency
+
+Patients assembled from published family reports and clinician follow-up.
+
+**Comparison** — Distinguish the number with recurrent infections from the number with respiratory involvement.
+
+**Limits** — Some patients were described in earlier reports. Treat the update as one family series.
+
+Dictionary · [ICOS deficiency](DICTIONARY.md#state.icos)
+
+Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+
+- ICOS-15 · [Recurrent and respiratory infections](EVIDENCE.md#icos-infections)
+
 <a id="tolerance-disorders"></a>
 ### IPEX and APECED
 
@@ -264,6 +309,21 @@ Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement r
 
 - PMID-26119135 · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
 - C1Q-EBMT-18 · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory)
+
+<a id="cd4-inherited"></a>
+### Inherited CD4 deficiency
+
+Relatives with the same inherited condition in a series of five families.
+
+**Comparison** — Read the child and parent histories alongside the separate donor B-cell comparison.
+
+**Limits** — Individual histories differ in age and observation time. Neither supplies an incidence estimate.
+
+Dictionary · [Inherited CD4 deficiency](DICTIONARY.md#state.cd4)
+
+Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
+
+- CD4-SEVEN · [Different infection histories within one family](EVIDENCE.md#cd4-histories)
 
 <a id="periodic-fever"></a>
 ### Inherited autoinflammatory syndromes

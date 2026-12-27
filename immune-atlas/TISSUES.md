@@ -280,7 +280,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
 | [Epidermis](DICTIONARY.md#site.epidermis) | 14 | 0 | 1 |
 | [Femoral head marrow](DICTIONARY.md#site.femur) | 0 | 0 | 1 |
-| [Germinal center](DICTIONARY.md#site.gc) | 14 | 1 | 11 |
+| [Germinal center](DICTIONARY.md#site.gc) | 17 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
 | [Intestinal mucosa](DICTIONARY.md#site.intestine) | 14 | 18 | 12 |
@@ -288,16 +288,16 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |
 | [Lung](DICTIONARY.md#site.lung) | 6 | 11 | 4 |
-| [Lymph node](DICTIONARY.md#site.lymph-node) | 1 | 1 | 3 |
+| [Lymph node](DICTIONARY.md#site.lymph-node) | 2 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 177 | 19 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 182 | 19 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 55 | 8 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 58 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 70 | 24 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
@@ -307,7 +307,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
 | [Thymus](DICTIONARY.md#site.thymus) | 8 | 5 | 3 |
-| [Tonsil](DICTIONARY.md#site.tonsil) | 2 | 2 | 7 |
+| [Tonsil](DICTIONARY.md#site.tonsil) | 3 | 2 | 7 |
 | [Umbilical cord blood](DICTIONARY.md#site.cord) | 6 | 3 | 0 |
 | [Wound edge](DICTIONARY.md#site.edge) | 1 | 0 | 0 |
 
@@ -319,14 +319,14 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 2 | 2 | 2 |
-| [B cell](DICTIONARY.md#cell.b) | 34 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 38 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 53 | 9 | 8 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 20 | 3 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
-| [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |
+| [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
 | [Dendritic cell](DICTIONARY.md#cell.dc) | 14 | 1 | 3 |
@@ -349,7 +349,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 10 | 2 | 7 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 14 | 2 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 18 | 3 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
@@ -366,7 +366,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Red blood cell](DICTIONARY.md#cell.red) | 9 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 27 | 2 | 8 |
+| [T cell](DICTIONARY.md#cell.t) | 28 | 2 | 8 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 0 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 5 | 0 | 3 |

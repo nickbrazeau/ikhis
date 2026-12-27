@@ -16,6 +16,22 @@
     "limit": "Differences in referral, age and time since vaccination prevent treating the proportions as repeated measurements of one population."
   },
   {
+    "id": "aid",
+    "name": "AID deficiency",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "aid-otitis"
+    ],
+    "terms": [
+      "state.aid",
+      "pt.immunoglobulin-replacement",
+      "og.otitis-media"
+    ],
+    "who": "Two sisters with early ear infections and a recessive form of AID deficiency.",
+    "comparison": "The report follows the children from presentation into replacement therapy.",
+    "limit": "Surgery, age, treatment and observation time changed together."
+  },
+  {
     "id": "cd19",
     "name": "CD19 deficiency in two families",
     "group": "Primary immune disorders and related conditions",
@@ -62,6 +78,20 @@
     "who": "A randomized trial and a clinical cohort started with patients who already had chronic granulomatous disease.",
     "comparison": "The trial compared assigned therapy and counted serious infections. The cohort characterized sites of disease during clinical follow-up.",
     "limit": "The cohorts describe different care settings and periods. A change in the frequency of serious events does not establish mediation by an individual laboratory measurement."
+  },
+  {
+    "id": "higm4",
+    "name": "Class-switch defect reported as HIGM4",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "higm4-history"
+    ],
+    "terms": [
+      "state.higm4"
+    ],
+    "who": "Fifteen patients in a clinically defined antibody deficiency series.",
+    "comparison": "Read the upper and lower airway histories in the same 15 patients, then check which samples entered each assay.",
+    "limit": "These are overlapping histories before replacement. The phenotype did not specify a shared causal gene."
   },
   {
     "id": "congenital-asplenia",
@@ -178,6 +208,20 @@
     "limit": "A person can contribute to more than one period. An adverse-event label may not require a confirmed cause. The primary efficacy endpoint was angioedema."
   },
   {
+    "id": "icos",
+    "name": "ICOS deficiency",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "icos-infections"
+    ],
+    "terms": [
+      "state.icos"
+    ],
+    "who": "Patients assembled from published family reports and clinician follow-up.",
+    "comparison": "Distinguish the number with recurrent infections from the number with respiratory involvement.",
+    "limit": "Some patients were described in earlier reports. Treat the update as one family series."
+  },
+  {
     "id": "tolerance-disorders",
     "name": "IPEX and APECED",
     "group": "Primary immune disorders and related conditions",
@@ -227,6 +271,20 @@
     "who": "The international survey recorded diagnoses from treating clinicians. The transplant series selected people who also had inflammatory disease, often persistent despite treatment.",
     "comparison": "Read the survey by coexisting diagnoses. In transplant recipients the severe category is nested within the severe or recurrent history, before any later recovery assessment.",
     "limit": "Clinician reporting and selection for transplant can enrich different presentations. The same patient may appear in more than one source. A history cannot establish the subsequent incidence."
+  },
+  {
+    "id": "cd4-inherited",
+    "name": "Inherited CD4 deficiency",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "cd4-histories"
+    ],
+    "terms": [
+      "state.cd4"
+    ],
+    "who": "Relatives with the same inherited condition in a series of five families.",
+    "comparison": "Read the child and parent histories alongside the separate donor B-cell comparison.",
+    "limit": "Individual histories differ in age and observation time. Neither supplies an incidence estimate."
   },
   {
     "id": "periodic-fever",

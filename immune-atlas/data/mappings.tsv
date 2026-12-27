@@ -180,6 +180,8 @@ is.treated-hiv-infection	Broader category	MONDO:0005109	HIV infectious disease	2
 is.ulcerative-colitis	Concept	MONDO:0005101	ulcerative colitis	2026-12-01	2026-12-27	-	-
 is.whim-syndrome	Concept	MONDO:0023880	WHIM syndrome	2026-12-01	2026-12-27	-	-
 is.x-linked-agammaglobulinaemia	Concept	MONDO:0010421	Bruton-type agammaglobulinemia	2026-12-01	2026-12-27	-	-
+mol.aid	Encoding gene	HGNC:13203	AICDA	UniProtKB cross-reference	2026-12-27	-	UniProtKB:Q9GZX7
+mol.aid	Human protein	UniProtKB:Q9GZX7	Single-stranded DNA cytosine deaminase	Reviewed human record	2026-12-27	-	HGNC:13203
 mol.aire	Encoding gene	HGNC:360	AIRE	UniProtKB cross-reference	2026-12-27	-	UniProtKB:O43918
 mol.aire	Human protein	UniProtKB:O43918	Autoimmune regulator	Reviewed human record	2026-12-27	-	HGNC:360
 mol.antibody	Concept	GO:0019814	immunoglobulin complex	2026-07-26	2026-12-27	-	-
@@ -216,6 +218,8 @@ mol.cd28	Encoding gene	HGNC:1653	CD28	UniProtKB cross-reference	2026-12-27	-	Uni
 mol.cd28	Human protein	UniProtKB:P10747	T-cell-specific surface glycoprotein CD28	Reviewed human record	2026-12-27	-	HGNC:1653
 mol.cd38	Encoding gene	HGNC:1667	CD38	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P28907
 mol.cd38	Human protein	UniProtKB:P28907	ADP-ribosyl cyclase/cyclic ADP-ribose hydrolase 1	Reviewed human record	2026-12-27	-	HGNC:1667
+mol.cd4	Encoding gene	HGNC:1678	CD4	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P01730
+mol.cd4	Human protein	UniProtKB:P01730	T-cell surface glycoprotein CD4	Reviewed human record	2026-12-27	-	HGNC:1678
 mol.cd40l	Encoding gene	HGNC:11935	CD40LG	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P29965
 mol.cd40l	Human protein	UniProtKB:P29965	CD40 ligand	Reviewed human record	2026-12-27	-	HGNC:11935
 mol.cd56	Encoding gene	HGNC:7656	NCAM1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P13591
@@ -373,6 +377,7 @@ site.thymic-medulla	Concept	UBERON:0002124	medulla of thymus	2026-11-05	2026-12-
 site.thymus	Concept	UBERON:0002370	thymus	2026-11-05	2026-12-27	-	-
 site.tonsil	Concept	UBERON:0002372	tonsil	2026-11-05	2026-12-27	-	-
 state.22q	Concept	MONDO:0018923	22q11.2 deletion syndrome	2026-12-01	2026-12-27	Refers to the deletion syndrome in the named cohorts, not all causes of athymia.	-
+state.aid	Concept	MONDO:0011528	hyper-IgM syndrome type 2	2026-12-01	2026-12-27	The cited families describe recessive forms. Broader AICDA-related phenotypes can differ.	-
 state.airway-asthma	Concept	MONDO:0004979	asthma	2026-12-01	2026-12-27	-	-
 state.apeced	Concept	MONDO:0009411	autoimmune polyendocrine syndrome type 1	2026-12-01	2026-12-27	-	-
 state.ards	Concept	MONDO:0006502	acute respiratory distress syndrome	2026-12-01	2026-12-27	-	-
@@ -381,6 +386,7 @@ state.ball	Concept	MONDO:0004947	B-cell acute lymphoblastic leukemia	2026-12-01	
 state.c1q	Concept	MONDO:0013343	C1Q deficiency	2026-12-01	2026-12-27	-	-
 state.caps	Concept	MONDO:0016168	cryopyrin-associated periodic syndrome	2026-12-01	2026-12-27	-	-
 state.cd19	Concept	MONDO:0013283	immunodeficiency, common variable, 3	2026-12-01	2026-12-27	The external name uses CVID3 for the CD19 disorder. A general CVID diagnosis does not establish this subtype.	-
+state.cd4	Concept	MONDO:0030981	immunodeficiency 79	2026-12-01	2026-12-27	Inherited CD4 deficiency, distinct from acquired or idiopathic CD4 lymphocytopenia.	-
 state.cd40l	Concept	MONDO:0010626	hyper-IgM syndrome type 1	2026-12-01	2026-12-27	This is the X-linked form due to CD40 ligand deficiency.	-
 state.celiac	Concept	MONDO:0005130	celiac disease	2026-12-01	2026-12-27	-	-
 state.cf	Concept	MONDO:0009061	cystic fibrosis	2026-12-01	2026-12-27	-	-
@@ -400,8 +406,10 @@ state.good	Concept	MONDO:0015696	Good syndrome	2026-12-01	2026-12-27	The clinica
 state.gout	Concept	MONDO:0005393	gout	2026-12-01	2026-12-27	-	-
 state.gvhd	Concept	MONDO:0013730	graft versus host disease	2026-12-01	2026-12-27	-	-
 state.hae	Concept	MONDO:0033946	hereditary angioedema with C1Inh deficiency	2026-12-01	2026-12-27	-	-
+state.higm4	Concept	MONDO:0011985	hyper-IgM syndrome type 4	2026-12-01	2026-12-27	Retains the historical study designation without inferring a shared genetic cause.	-
 state.hiv	Concept	MONDO:0005109	HIV infectious disease	2026-12-01	2026-12-27	-	-
 state.hlh	Concept	MONDO:0015541	hereditary hemophagocytic lymphohistiocytosis	2026-12-01	2026-12-27	This term specifies an inherited disorder. The broader hemophagocytic syndrome has a separate entry.	-
+state.icos	Concept	MONDO:0011864	immunodeficiency, common variable, 1	2026-12-01	2026-12-27	This identifier denotes the inherited ICOS disorder. The broader clinical phenotype has other causes.	-
 state.ipex	Concept	MONDO:0010580	immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome	2026-12-01	2026-12-27	-	-
 state.lad	Concept	MONDO:0007293	leukocyte adhesion deficiency 1	2026-12-01	2026-12-27	-	-
 state.lad2	Concept	MONDO:0009953	leukocyte adhesion deficiency type II	2026-12-01	2026-12-27	-	-

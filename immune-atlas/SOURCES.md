@@ -2074,6 +2074,16 @@ Diabetes · [PMID 22688339](https://pubmed.ncbi.nlm.nih.gov/22688339/) · [DOI](
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="35246784"></a>
+### Dirks 2022 · 35246784
+
+**A Novel AICDA Splice-Site Mutation in Two Siblings with HIGM2 Permits Somatic Hypermutation but Abrogates Mutational Targeting.**
+
+J Clin Immunol · [PMID 35246784](https://pubmed.ncbi.nlm.nih.gov/35246784/) · [DOI](https://doi.org/10.1007/s10875-022-01233-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9166864/) · [Reviewed copy](https://link.springer.com/article/10.1007/s10875-022-01233-5) · Article results and figures
+
+- Study · AID-SIBLINGS · [Size of germinal centers](EVIDENCE.md#aid-centers) · [Switched memory B cells and serum antibody classes](EVIDENCE.md#aid-switched) · [Fraction of sequences with variable-region changes](EVIDENCE.md#aid-sequence) · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis)
+- Participant groups · Children and adolescents (study description)
+
 <a id="35549406"></a>
 ### Domínguez Conde 2022 · 35549406
 
@@ -3122,6 +3132,16 @@ Allergy · [PMID 38563683](https://pubmed.ncbi.nlm.nih.gov/38563683/) · [DOI](h
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT03131648](#reg-nct03131648) · [NCT03587805](#reg-nct03587805)
 
+<a id="38557723"></a>
+### Guérin 2024 · 38557723
+
+**Helper T cell immunity in humans with inherited CD4 deficiency.**
+
+J Exp Med · [PMID 38557723](https://pubmed.ncbi.nlm.nih.gov/38557723/) · [DOI](https://doi.org/10.1084/jem.20231044) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10983808/) · Article and tables
+
+- Study · CD4-SEVEN · [Antibody secretion with and without T-cell help](EVIDENCE.md#cd4-help) · [Different infection histories within one family](EVIDENCE.md#cd4-histories)
+- Participant groups · Children and adolescents, Adults (study description)
+
 <a id="20484539"></a>
 ### Gäddnäs 2010 · 20484539
 
@@ -3636,6 +3656,18 @@ Sci Transl Med · [PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/) · 
 - Study · NCT01078467 · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover)
 - Participant groups · Adults (study description)
 - Registered studies · [NCT01078467](#reg-nct01078467)
+
+<a id="12840068"></a>
+### Imai 2003 · 12840068
+
+**Hyper-IgM syndrome type 4 with a B lymphocyte-intrinsic selective deficiency in Ig class-switch recombination.**
+
+J Clin Invest · [PMID 12840068](https://pubmed.ncbi.nlm.nih.gov/12840068/) · [DOI](https://doi.org/10.1172/jci18161) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC162294/) · [Reviewed copy](https://www.jci.org/articles/view/18161) · Article and tables
+
+- Study · HIGM4-SERIES · [Induced release of IgE and IgG](EVIDENCE.md#higm4-switch) · [Mutation frequency in an IgM variable region](EVIDENCE.md#higm4-sequences) · [Recurrent upper and lower respiratory infections](EVIDENCE.md#higm4-history)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
 <a id="nct00065442"></a>
 ### IMPACT · NCT00065442
@@ -6589,6 +6621,16 @@ Clin Immunol · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [D
 - Study · PMID-33276124 · [Memory phenotype in activation-induced deaminase deficiency](EVIDENCE.md#switch-phenotype) · [Response to diagnostic immunization with a new antigen](EVIDENCE.md#switch-test)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
+<a id="11007475"></a>
+### Revy 2000 · 11007475
+
+**Activation-induced cytidine deaminase (AID) deficiency causes the autosomal recessive form of the Hyper-IgM syndrome (HIGM2).**
+
+Cell · [PMID 11007475](https://pubmed.ncbi.nlm.nih.gov/11007475/) · [DOI](https://doi.org/10.1016/s0092-8674%2800%2900079-9) · Abstract
+
+- Study · AID-ORIGINAL · [Germinal centers, switching and variable-region change](EVIDENCE.md#aid-early)
+- PubMed age headings · Adolescent · Child · Child, Preschool · Infant
+
 <a id="31127812"></a>
 ### Richard 2019 · 31127812
 
@@ -7059,6 +7101,17 @@ Nat Immunol · [PMID 39164477](https://pubmed.ncbi.nlm.nih.gov/39164477/) · [DO
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Middle Aged · Young Adult
+
+<a id="28861081"></a>
+### Schepp 2017 · 28861081
+
+**14 Years after Discovery: Clinical Follow-up on 15 Patients with Inducible Co-Stimulator Deficiency.**
+
+Front Immunol · [PMID 28861081](https://pubmed.ncbi.nlm.nih.gov/28861081/) · [DOI](https://doi.org/10.3389/fimmu.2017.00964) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5561331/) · Article and tables
+
+- Study · ICOS-15 · [Circulating helper phenotype and switched memory B cells](EVIDENCE.md#icos-subsets) · [Recurrent and respiratory infections](EVIDENCE.md#icos-infections)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
 
 <a id="23967126"></a>
 ### Schlaudecker 2013 · 23967126
@@ -8377,6 +8430,16 @@ JAMA · [PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/) · [DOI](http
 - Reported setting · United States
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [NCT04291508](#reg-nct04291508)
+
+<a id="16384931"></a>
+### Warnatz 2006 · 16384931
+
+**Human ICOS deficiency abrogates the germinal center reaction and provides a monogenic model for common variable immunodeficiency.**
+
+Blood · [PMID 16384931](https://pubmed.ncbi.nlm.nih.gov/16384931/) · [DOI](https://doi.org/10.1182/blood-2005-07-2955) · Abstract
+
+- Study · ICOS-9 · [Germinal centers and switched memory B cells](EVIDENCE.md#icos-tissue)
+- PubMed age headings · Adult · Middle Aged · Child, Preschool
 
 <a id="nct04851964"></a>
 ### WAYPOINT · NCT04851964
@@ -10578,3 +10641,11 @@ The indexed 2020 correction could be identified but its scope was unresolved. Th
 Compare the corrected full report and the indexed correction against the original analysis sets and event totals.
 
 [Notice](https://pubmed.ncbi.nlm.nih.gov/32006516/) · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+### [Earlier clinical series of 29 people with recessive AID deficiency](https://pubmed.ncbi.nlm.nih.gov/14962793/)
+
+The journal lists a corrigendum on page 220 of volume 113. Its scope could not be verified. No result from this paper enters the family comparison.
+
+Check the original article against the full corrigendum and identify any patients shared with the other series before adding counts.
+
+[Notice](https://doi.org/10.1016/j.clim.2004.06.010) · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 32 selected topics follow the 11 tables of the [2026 IUIS classification](https://doi.org/10.70962/jhi.20260225). Each pair gives two starting points. A shared condition does not imply that the same participants contributed both records. Open the dictionary term for every directly indexed result.
+These 34 selected topics follow the 11 tables of the [2026 IUIS classification](https://doi.org/10.70962/jhi.20260225). Each pair gives two starting points. A shared condition does not imply that the same participants contributed both records. Open the dictionary term for every directly indexed result.
 
 Table 10 now covers chromosomal anomalies. Phenocopies moved from table 10 in the 2024 classification to table 11. The atlas indexes 22q11.2 deletion once, under table 10. This is a reading guide, with no diagnostic criteria or risk scores.
 
@@ -16,9 +16,9 @@ Table 10 now covers chromosomal anomalies. Phenocopies moved from table 10 in th
 
 | IUIS table | Selected topics in this edition |
 |---|---|
-| 1 · [Combined immune deficiencies](#iuis-01) | [Severe combined immunodeficiency](#dx-state.scid) · [CD40 ligand deficiency](#dx-state.cd40l) · [MHC class II deficiency](#dx-state.mhc-def) |
+| 1 · [Combined immune deficiencies](#iuis-01) | [Severe combined immunodeficiency](#dx-state.scid) · [CD40 ligand deficiency](#dx-state.cd40l) · [MHC class II deficiency](#dx-state.mhc-def) · [ICOS deficiency](#dx-state.icos) |
 | 2 · [Combined deficiencies with other features](#iuis-02) | [Wiskott–Aldrich syndrome](#dx-state.was) · [Congenital athymia](#dx-state.athymia) |
-| 3 · [Predominantly antibody deficiencies](#iuis-03) | [X-linked agammaglobulinaemia](#dx-is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](#dx-is.common-variable-immunodeficiency) · [CD19 deficiency](#dx-state.cd19) · [IgG subclass deficiency](#dx-is.igg-subclass-deficiency) · [Selective IgA deficiency](#dx-state.siga) · [Specific antibody deficiency](#dx-state.sad) |
+| 3 · [Predominantly antibody deficiencies](#iuis-03) | [X-linked agammaglobulinaemia](#dx-is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](#dx-is.common-variable-immunodeficiency) · [CD19 deficiency](#dx-state.cd19) · [IgG subclass deficiency](#dx-is.igg-subclass-deficiency) · [Selective IgA deficiency](#dx-state.siga) · [Specific antibody deficiency](#dx-state.sad) · [AID deficiency](#dx-state.aid) |
 | 4 · [Immune dysregulation](#iuis-04) | [Familial hemophagocytic lymphohistiocytosis](#dx-state.hlh) · [IPEX syndrome](#dx-state.ipex) · [APECED](#dx-state.apeced) |
 | 5 · [Phagocyte number and function](#iuis-05) | [Severe congenital neutropenia](#dx-is.severe-congenital-neutropenia) · [ELANE-related neutropenia](#dx-is.elane-related-neutropenia) · [Leukocyte adhesion deficiency type I](#dx-state.lad) · [Leukocyte adhesion deficiency type II](#dx-state.lad2) · [Chronic granulomatous disease](#dx-state.cgd) |
 | 6 · [Intrinsic and innate immunity](#iuis-06) | [WHIM syndrome](#dx-is.whim-syndrome) · [Congenital asplenia](#dx-state.congenital-asplenia) |
@@ -65,6 +65,17 @@ Both T-cell and antibody responses can be affected. Compare the measured step in
 - Population · [Deficient expression of MHC class II](SETTINGS.md#presentation)
 
 [All indexed observations](DICTIONARY.md#state.mhc-def) · 3 HOST · 4 PATHOGEN · 1 context
+
+<a id="dx-state.icos"></a>
+### ICOS deficiency
+
+*Named condition* · Circulating helper and memory phenotypes were reduced in a family series despite preserved total T-cell counts. Follow-up included cases already described in the earlier report.
+
+- HOST · [Circulating helper phenotype and switched memory B cells](EVIDENCE.md#icos-subsets) · ICOS-15
+- PATHOGEN · [Recurrent and respiratory infections](EVIDENCE.md#icos-infections) · ICOS-15
+- Population · [ICOS deficiency](SETTINGS.md#icos)
+
+[All indexed observations](DICTIONARY.md#state.icos) · 2 HOST · 1 PATHOGEN · 0 context
 
 <a id="iuis-02"></a>
 ## 2 · Combined deficiencies with other features
@@ -163,6 +174,17 @@ A blood concentration, binding strength, response to a vaccine and illness recor
 - Population · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
 [All indexed observations](DICTIONARY.md#state.sad) · 3 HOST · 3 PATHOGEN · 0 context
+
+<a id="dx-state.aid"></a>
+### AID deficiency
+
+*Named condition* · The sisters retained some variable-region changes while showing little class switching. A different genotype can give a different pattern. The clinical comparison covers one family.
+
+- HOST · [Fraction of sequences with variable-region changes](EVIDENCE.md#aid-sequence) · AID-SIBLINGS
+- PATHOGEN · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · AID-SIBLINGS
+- Population · [AID deficiency](SETTINGS.md#aid)
+
+[All indexed observations](DICTIONARY.md#state.aid) · 4 HOST · 1 PATHOGEN · 0 context
 
 <a id="iuis-04"></a>
 ## 4 · Immune dysregulation

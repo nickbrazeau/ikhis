@@ -921,8 +921,12 @@ class Book:
                         b.line("q." + q, self.question_codes[q] + "   /   " + self.Q[q]["question"],
                                SANS, 9.5, GREEN, after=4)
                 rows.append(b)
-            p.distribute(rows, maximum=38, edge=True)
-            self.store(p)
+            for start, end in self.divide([r.h for r in rows], BODY - p.h, BODY - 48, 7):
+                if start:
+                    p = Page(section, f"IUIS 2026   /   Table {group['table']}   /   continued")
+                    p.heading("Immune disorders   /   continued", group["name"], size=19)
+                p.distribute(rows[start:end], minimum=7, maximum=38, edge=True)
+                self.store(p)
 
     def followup(self):
         rows = list(self.followups.values())
