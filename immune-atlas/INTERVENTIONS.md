@@ -1064,11 +1064,11 @@ Mucosal injury and febrile events came from different cancer treatment settings.
 
 - **HOST** · Direct comparison · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · PMID-15602019
   - Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Palifermin versus placebo
-- **PATHOGEN** · Direct comparison · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever) · PMID-23241739
-  - Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Palifermin before and after conditioning versus placebo
+- **PATHOGEN** · Direct comparison · [Febrile neutropenia](EVIDENCE.md#pal-fever) · PMID-23241739
+  - Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Before and after conditioning, before only and placebo, in order
 - Population · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
-[All indexed observations](DICTIONARY.md#drug.palifermin) · 6 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.palifermin) · 6 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-drug.pegcetacoplan"></a>
 ### Pegcetacoplan
@@ -1989,13 +1989,13 @@ The food challenge measured tolerance of a specified amount during treatment. Th
 
 Two Dhaka reports measured intestinal permeability and later diarrhea. Participant overlap is uncertain. A change in one urine probe did not translate directly into the ratio.
 
-- **HOST** · Direct comparison · [Changes in urinary lactulose, mannitol and the paired ratio](EVIDENCE.md#zinc-probes) · DHAKA-PERMEABILITY
-  - Children aged 3–24 months in Bangladesh with acute or persistent diarrhea · Zinc supplementation versus placebo
+- **HOST** · Direct comparison · [Urinary lactulose recovery during acute diarrhea](EVIDENCE.md#zinc-probes) · DHAKA-PERMEABILITY
+  - Children aged 3–24 months in Bangladesh with acute diarrhea · Zinc supplementation versus placebo
 - **PATHOGEN** · Direct comparison · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence) · DHAKA-MORBIDITY
   - Children aged 3–24 months in and around Dhaka following hospital care for persistent diarrhea · Prior zinc versus placebo assignment
 - Population · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
-[All indexed observations](DICTIONARY.md#pt.zinc) · 1 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.zinc) · 4 HOST · 2 PATHOGEN · 0 context
 
 
 ## Supportive care, activity and environment

@@ -306,8 +306,14 @@
     "pmc": "",
     "id": "1432467",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1432467/",
-    "access": "Abstract",
-    "catalog_note": "The indexed abstract is truncated. Its persistent-diarrhea population may overlap with that in the later morbidity report. Do not count them as necessarily independent trials."
+    "access": "Article and tables",
+    "catalog_note": "The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.",
+    "checks": [
+      {
+        "label": "Scanned article, pp. 291–293, Tables 1 and 3",
+        "url": "https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5"
+      }
+    ]
   },
   {
     "title": "Antibody response to a Haemophilus influenzae type b polysaccharide tetanus toxoid conjugate vaccine in splenectomized children and adolescents.",
@@ -2165,7 +2171,14 @@
     "pmc": "",
     "id": "23241739",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23241739/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Full analysis, Tables 2 and 3, p. 970",
+        "url": "https://www.academia.edu/65817036/In_a_high_dose_melphalan_setting_palifermin_compared_with_placebo_had_no_effect_on_oral_mucositis_or_related_patient_s_burden"
+      }
+    ],
+    "catalog_note": "Table 3 separates the infection composite from febrile neutropenia. The table contrasts are stratified differences. They can differ from subtraction of the rounded percentages."
   },
   {
     "title": "The effect of exclusive breast-feeding on respiratory illness in young infants in a maternal immunization trial in Bangladesh.",
@@ -2617,7 +2630,14 @@
     "pmc": "",
     "id": "24789743",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24789743/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Figure 1 and tissue results, pp. 619–622",
+        "url": "https://www.researchgate.net/publication/262019288_Ill-Defined_Germinal_Centers_and_Severely_Reduced_Plasma_Cells_are_Histological_Hallmarks_of_Lymphadenopathy_in_Patients_with_Common_Variable_Immunodeficiency"
+      }
+    ],
+    "catalog_note": "The abstract describes hyperplastic, ill-defined centers. The broader finding of any oddly shaped, ill-defined center in the Results uses a different criterion. The two counts refer to the same ten biopsies."
   },
   {
     "title": "The kinetics of human granulopoiesis following treatment with granulocyte colony-stimulating factor in vivo.",
@@ -3580,9 +3600,16 @@
     "pmc": "",
     "id": "27514616",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27514616/",
-    "access": "Abstract",
+    "access": "Article and table excerpts",
     "notice": "Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.",
-    "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660"
+    "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660",
+    "checks": [
+      {
+        "label": "Thesis, Table 15 and section 5.3.4, pp. 57–58",
+        "url": "https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57"
+      }
+    ],
+    "catalog_note": "The journal abstract and Study IV in the author’s thesis describe the same comparison. For nonsurvivors the thesis text gives 181.91 pg/mL and Table 15 prints 181.49. The rounded journal value agrees with the text."
   },
   {
     "title": "Comparison of Patient-Reported Outcomes in 5-Year Survivors Who Received Bone Marrow vs Peripheral Blood Unrelated Donor Transplantation: Long-term Follow-up of a Randomized Clinical Trial.",

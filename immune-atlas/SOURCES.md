@@ -876,9 +876,13 @@ Ann Rheum Dis · [PMID 24448345](https://pubmed.ncbi.nlm.nih.gov/24448345/) · [
 
 **In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.**
 
-Bone Marrow Transplant · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/) · [DOI](https://doi.org/10.1038/bmt.2012.257) · Abstract
+Bone Marrow Transplant · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/) · [DOI](https://doi.org/10.1038/bmt.2012.257) · Article and table excerpts
 
-- Study · PMID-23241739 · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever)
+> Catalog note · Table 3 separates the infection composite from febrile neutropenia. The table contrasts are stratified differences. They can differ from subtraction of the rounded percentages.
+
+> Checked against · [Full analysis, Tables 2 and 3, p. 970](https://www.academia.edu/65817036/In_a_high_dose_melphalan_setting_palifermin_compared_with_placebo_had_no_effect_on_oral_mucositis_or_related_patient_s_burden)
+
+- Study · PMID-23241739 · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · [Febrile neutropenia](EVIDENCE.md#pal-fever) · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite)
 - Participant groups · Adults (study description)
 - Reported setting · Europe
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
@@ -4929,9 +4933,13 @@ Acta Anaesthesiol Scand · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032
 
 **Blister fluid and serum cytokine levels in severe sepsis in humans reflect skin dysfunction.**
 
-Acta Anaesthesiol Scand · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/) · [DOI](https://doi.org/10.1111/aas.12771) · Abstract
+Acta Anaesthesiol Scand · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/) · [DOI](https://doi.org/10.1111/aas.12771) · Article and table excerpts
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
+
+> Catalog note · The journal abstract and Study IV in the author’s thesis describe the same comparison. For nonsurvivors the thesis text gives 181.91 pg/mL and Table 15 prints 181.49. The rounded journal value agrees with the text.
+
+> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57)
 
 - Study · OULU-SKIN · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals) · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
 - Reported setting · Finland
@@ -7891,11 +7899,13 @@ Br J Haematol · [PMID 34340247](https://pubmed.ncbi.nlm.nih.gov/34340247/) · [
 
 **Impact of zinc supplementation on intestinal permeability in Bangladeshi children with acute diarrhoea and persistent diarrhoea syndrome.**
 
-J Pediatr Gastroenterol Nutr · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/) · [DOI](https://doi.org/10.1097/00005176-199210000-00010) · Abstract
+J Pediatr Gastroenterol Nutr · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/) · [DOI](https://doi.org/10.1097/00005176-199210000-00010) · Article and tables
 
-> Catalog note · The indexed abstract is truncated. Its persistent-diarrhea population may overlap with that in the later morbidity report. Do not count them as necessarily independent trials.
+> Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
 
-- Study · DHAKA-PERMEABILITY · [Changes in urinary lactulose, mannitol and the paired ratio](EVIDENCE.md#zinc-probes)
+> Checked against · [Scanned article, pp. 291–293, Tables 1 and 3](https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5)
+
+- Study · DHAKA-PERMEABILITY · [Urinary lactulose recovery during acute diarrhea](EVIDENCE.md#zinc-probes) · [Urinary lactulose recovery during persistent diarrhea](EVIDENCE.md#zinc-persistent) · [Lactulose-to-mannitol ratio during acute diarrhea](EVIDENCE.md#zinc-ratio-acute) · [Lactulose-to-mannitol ratio during persistent diarrhea](EVIDENCE.md#zinc-ratio-persistent)
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · Bangladesh
 - PubMed age headings · Infant
@@ -9268,7 +9278,11 @@ Nature · [PMID 34182569](https://pubmed.ncbi.nlm.nih.gov/34182569/) · [DOI](ht
 
 **Ill-defined germinal centers and severely reduced plasma cells are histological hallmarks of lymphadenopathy in patients with common variable immunodeficiency.**
 
-J Clin Immunol · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/) · [DOI](https://doi.org/10.1007/s10875-014-0052-1) · Abstract
+J Clin Immunol · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/) · [DOI](https://doi.org/10.1007/s10875-014-0052-1) · Article and table excerpts
+
+> Catalog note · The abstract describes hyperplastic, ill-defined centers. The broader finding of any oddly shaped, ill-defined center in the Results uses a different criterion. The two counts refer to the same ten biopsies.
+
+> Checked against · [Figure 1 and tissue results, pp. 619–622](https://www.researchgate.net/publication/262019288_Ill-Defined_Germinal_Centers_and_Severely_Reduced_Plasma_Cells_are_Histological_Hallmarks_of_Lymphadenopathy_in_Patients_with_Common_Variable_Immunodeficiency)
 
 - Study · PMID-24789743 · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure) · [Class-switched plasma cells in the same biopsies](EVIDENCE.md#node-cvid-plasma) · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult

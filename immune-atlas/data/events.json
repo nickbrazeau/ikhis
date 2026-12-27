@@ -1614,6 +1614,7 @@
       "Reported finding": [
         "lenograstim-febrile",
         "marrow-fever",
+        "pal-fever",
         "surveys-adult-fever",
         "surveys-fever",
         "tc-charts",
@@ -1626,7 +1627,7 @@
         "adult-fever",
         "dhaka-feeding",
         "lad2-course",
-        "pal-fever"
+        "pal-composite"
       ],
       "Course during or after illness": [
         "tc-admit",
@@ -1953,6 +1954,7 @@
         "neonate-thymus-any",
         "neonate-thymus-illness",
         "p47-infections",
+        "pal-composite",
         "pawar-bacterial",
         "pidtc-cgd",
         "pmcc-mixture-events",
@@ -1977,7 +1979,6 @@
       ],
       "Part of a broader result": [
         "ad-records",
-        "pal-fever",
         "tac-composite",
         "whim-cross-sites",
         "xcgd-course"

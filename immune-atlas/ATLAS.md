@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1716 observations · 833 source records · 1122 terms
+285 questions across 12 families · 1720 observations · 833 source records · 1122 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 833 source records, 224 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 833 source records, 220 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -836,7 +836,7 @@ Read the comparisons · [Mucosal antibody after vaccination](EVIDENCE.md#communi
 
 In children with diarrhea, the zinc comparison differed for urinary recovery of lactulose, while the ratio to a second probe did not clearly differ. A follow-up report counted children with recurrent diarrhea. The reports leave open whether a child with a larger change in the probe also had fewer symptoms.
 
-Read the comparisons · [Changes in urinary lactulose, mannitol and the paired ratio](EVIDENCE.md#zinc-probes) · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence)
+Read the comparisons · [Urinary lactulose recovery during acute diarrhea](EVIDENCE.md#zinc-probes) · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence)
 
 **Same trials, different case definitions**
 
@@ -1292,9 +1292,9 @@ Related questions · [Airway clearance](#airway-clearance) · [Ciliary transport
 
 **If recovery of one intestinal probe changes, what can we conclude about the barrier and later illness?**
 
-**HOST** — In children with diarrhea, the zinc comparison showed a difference in urinary lactulose recovery. The authors reported similar changes between groups in the ratio to mannitol.
+**HOST** — In acute diarrhea, day-15 lactulose recovery was lower in the zinc group, while the two mean probe ratios were identical. In persistent diarrhea the early decline in lactulose did not persist to day 15.
 
-Evidence · [Changes in urinary lactulose, mannitol and the paired ratio](EVIDENCE.md#zinc-probes)
+Evidence · [Urinary lactulose recovery during acute diarrhea](EVIDENCE.md#zinc-probes) · [Urinary lactulose recovery during persistent diarrhea](EVIDENCE.md#zinc-persistent) · [Lactulose-to-mannitol ratio during acute diarrhea](EVIDENCE.md#zinc-ratio-acute) · [Lactulose-to-mannitol ratio during persistent diarrhea](EVIDENCE.md#zinc-ratio-persistent)
 
 **PATHOGEN** — During follow-up after persistent diarrhea, 26 of 78 and 33 of 76 children had a further reported episode. The investigators did not find a clear difference in respiratory illness.
 
@@ -1302,9 +1302,7 @@ Evidence · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recur
 
 Supporting context · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
 
-> HOST relies on abstracts alone for this question.
-
-**Related observations** — A single permeability measure does not establish that the barrier has recovered. A later symptom history adds a clinical outcome, with different opportunities for misclassification.
+**Related observations** — The ratio fell in both groups as mannitol recovery rose. A within-group change does not establish a difference between treatments. The urinary tests cannot directly establish tissue closure or explain subsequent symptoms.
 
 **Limits** — Both reports describe 190 children with persistent diarrhea in Bangladesh. Overlap is possible. The reports do not link an individual change in permeability to that child’s later illness. Follow-up was incomplete.
 
@@ -2080,7 +2078,7 @@ Evidence · [Skin fluid IL-10 in people who survived and those who died](EVIDENC
 
 Supporting context · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
 
-> PATHOGEN relies on abstracts alone for this question. Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 **Related observations** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
 
@@ -2796,13 +2794,11 @@ Start here · [Selection in a lymph node](#b-cell-selection) · Across families 
 
 Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.md#node-tfh) · [Detection of vaccine-binding germinal center B cells](EVIDENCE.md#node-binding) · [Shared clones between node B cells and early circulating plasmablasts](EVIDENCE.md#node-overlap) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence) · [Antibody binding within a persisting clonal lineage](EVIDENCE.md#node-affinity) · [Binding strength across lineages measured by half-maximal binding concentration](EVIDENCE.md#node-all-lineages) · [Lineages with measurable changes in antibody sequences over time](EVIDENCE.md#node-evolution) · [Germinal center helper T cells as a share of lymph node CD4 cells](EVIDENCE.md#node-two-years) · [Helper T-cell receptor groups shared across blood and node samples](EVIDENCE.md#node-t-overlap) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory)
 
-**PATHOGEN** — In common variable immunodeficiency a blood B-cell fraction tracked the fraction of poorly defined centers. Epstein–Barr virus was detected in two of ten nodes. No study here linked a sampled clone to subsequent illness.
+**PATHOGEN** — In common variable immunodeficiency the fraction of poorly defined centers tracked a blood B-cell fraction. Two of ten nodes had detectable Epstein–Barr viral RNA without evident clinical infection at excision. No study here links a sampled clone to subsequent illness.
 
 Evidence · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection)
 
 Supporting context · [Germinal center cells in a reference series](EVIDENCE.md#node-superficial) · [Variation among germinal centers in one lymph node](EVIDENCE.md#node-cvid-structure)
-
-> PATHOGEN relies on abstracts alone for this question.
 
 **Related observations** — Blood captured part of a node response. Neither sequence overlap nor a blood count can describe the whole tissue.
 
@@ -7941,11 +7937,9 @@ Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#
 
 Evidence · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days with severe mucositis across the treated population](EVIDENCE.md#pal-days) · [Days of severe illness among participants who developed severe mucositis](EVIDENCE.md#pal-among) · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · [Cumulative occurrence of moderate or worse oral mucositis](EVIDENCE.md#pal-sarcoma) · [Median maximum mouth pain score on a scale from 0 to 10, higher worse](EVIDENCE.md#pal-pain)
 
-**PATHOGEN** — The myeloma trial included a descriptive infection and fever signal. A separate transplant cohort classified bloodstream infection episodes according to mucosal injury.
+**PATHOGEN** — The myeloma trial counted more events with the longer regimen than with placebo on a measure that included unexplained fever. The separate estimate for febrile neutropenia was less precise. Another transplant cohort classified bloodstream infections by mucosal injury.
 
-Evidence · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
-
-> PATHOGEN relies on abstracts alone for this question.
+Evidence · [Febrile neutropenia](EVIDENCE.md#pal-fever) · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
 
 Shared study labels · PMID-23241739
 

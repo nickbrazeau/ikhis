@@ -1132,7 +1132,8 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limit
 
 - HERBERS-2008 · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream)
 - DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
-- PMID-23241739 · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever)
+- PMID-23241739 · [Febrile neutropenia](EVIDENCE.md#pal-fever)
+- PMID-23241739 · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite)
 
 <a id="organ"></a>
 ### Solid organ transplantation and respiratory illness

@@ -13,17 +13,17 @@ The denominator is this dated edition, a purposive selection of public human stu
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract only |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Renewal](ATLAS.md#f01) | 25 | 25 | 65 | 85 | 11 | 78 | 25 |
-| [Interfaces](ATLAS.md#f02) | 18 | 18 | 41 | 46 | 10 | 54 | 18 |
+| [Interfaces](ATLAS.md#f02) | 18 | 18 | 44 | 46 | 10 | 54 | 17 |
 | [Sensing](ATLAS.md#f03) | 14 | 14 | 47 | 34 | 6 | 42 | 10 |
-| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 20 |
+| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 19 |
 | [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 27 | 9 | 43 | 12 |
-| [Selection](ATLAS.md#f06) | 18 | 18 | 67 | 46 | 22 | 72 | 14 |
+| [Selection](ATLAS.md#f06) | 18 | 18 | 67 | 46 | 22 | 72 | 13 |
 | [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 65 | 50 | 7 | 64 | 19 |
 | [Cellular control](ATLAS.md#f08) | 20 | 20 | 51 | 63 | 5 | 60 | 14 |
 | [Antibody function](ATLAS.md#f09) | 40 | 40 | 109 | 136 | 8 | 122 | 35 |
 | [Memory](ATLAS.md#f10) | 37 | 37 | 108 | 103 | 15 | 99 | 20 |
 | [Regulation](ATLAS.md#f11) | 35 | 35 | 110 | 127 | 12 | 124 | 32 |
-| [Recovery](ATLAS.md#f12) | 25 | 25 | 75 | 88 | 12 | 85 | 20 |
+| [Recovery](ATLAS.md#f12) | 25 | 25 | 75 | 89 | 12 | 85 | 18 |
 
 <a id="clinical-scope"></a>
 ## What was observed clinically?
@@ -97,23 +97,19 @@ Clinical follow-up here starts with diagnosed cases. It cannot estimate who deve
 <a id="abstract-arms"></a>
 ## Questions relying on abstracts
 
-For 14 of 285 questions, at least one arm draws entirely on abstracts. Both arms draw entirely on abstracts in 0 questions. The count uses the access recorded for each observation. A result excerpt or a registry table can supply other evidence without providing a full article.
+For 10 of 285 questions, at least one arm draws entirely on abstracts. Both arms draw entirely on abstracts in 0 questions. The count uses the access recorded for each observation. A result excerpt or a registry table can supply other evidence without providing a full article.
 
 | Family | Question | Arm supported by abstracts alone |
 |---|---|---|
 | F01 | [Neutrophils and the mouth](ATLAS.md#neutrophil-oral) | HOST |
 | F01 | [From marrow to blood and skin](ATLAS.md#marrow-egress) | PATHOGEN |
 | F02 | [Airway clearance](ATLAS.md#airway-clearance) | PATHOGEN |
-| F02 | [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes) | HOST |
-| F04 | [Local signals and cell arrival](ATLAS.md#local-signals) | PATHOGEN |
 | F05 | [Monocyte class II expression](ATLAS.md#monocyte-expression) | HOST |
-| F06 | [Selection in a lymph node](ATLAS.md#b-cell-selection) | PATHOGEN |
 | F07 | [Coating and engulfment](ATLAS.md#coat-and-ingest) | PATHOGEN |
 | F07 | [Splenic filtration](ATLAS.md#splenic-filter) | PATHOGEN |
 | F07 | [Prevention at different ages](ATLAS.md#spleen-prevention) | PATHOGEN |
 | F10 | [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) | PATHOGEN |
 | F11 | [Which arthritis comparison is being made?](ATLAS.md#joint-targets) | HOST |
-| F12 | [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery) | PATHOGEN |
 | F12 | [Hearing after meningitis](ATLAS.md#meningitis-hearing) | HOST |
 
 ## Treatments, probes and other interventions
@@ -224,7 +220,7 @@ The main clinical or experimental setting.
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Acquired antibody deficiency | 1 | 11 | 1 |
-| Acquired dysfunction | 104 | 145 | 23 |
+| Acquired dysfunction | 104 | 146 | 23 |
 | Acquired immune change | 3 | 10 | 0 |
 | Adolescent vaccination | 8 | 2 | 0 |
 | Atopic dermatitis | 2 | 0 | 0 |
@@ -235,7 +231,7 @@ The main clinical or experimental setting.
 | Community cohort | 16 | 48 | 4 |
 | Community screening | 1 | 6 | 0 |
 | Course of infection | 0 | 1 | 0 |
-| Disease cohort | 81 | 68 | 12 |
+| Disease cohort | 84 | 68 | 12 |
 | HIV and childhood | 3 | 0 | 0 |
 | HIV and community screening | 1 | 5 | 0 |
 | HIV and inpatient care | 0 | 5 | 0 |
@@ -266,7 +262,7 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Assigned treatment or comparison | 216 | 0 | 0 |
+| Assigned treatment or comparison | 219 | 0 | 0 |
 | Cell or tissue assay | 85 | 0 | 0 |
 | Controlled human infection | 14 | 0 | 0 |
 | Functional test on a sample | 57 | 0 | 0 |
@@ -302,7 +298,7 @@ The level of the result, from a count to a functional response or a model estima
 | Model or inferred quantity | 19 | 0 | 3 |
 | Movement or uptake | 29 | 0 | 0 |
 | Multiple readouts | 53 | 0 | 1 |
-| Organ function | 22 | 0 | 1 |
+| Organ function | 25 | 0 | 1 |
 | Organism or burden | 2 | 0 | 1 |
 | Response classification | 132 | 0 | 1 |
 | Soluble marker | 33 | 0 | 8 |
@@ -320,12 +316,12 @@ Where the measurement or clinical observation took place. The original compartme
 | Blood with paired assessment | 53 | 25 | 9 |
 | Bone marrow | 13 | 0 | 1 |
 | Cerebrospinal fluid | 1 | 0 | 0 |
-| Clinical follow-up | 1 | 602 | 8 |
+| Clinical follow-up | 1 | 603 | 8 |
 | Decidua | 1 | 0 | 2 |
 | Fecal sample | 1 | 3 | 0 |
 | Human cells or tissue | 14 | 0 | 0 |
 | Human milk | 2 | 0 | 0 |
-| Intestine | 20 | 5 | 9 |
+| Intestine | 23 | 5 | 9 |
 | Joint | 13 | 0 | 0 |
 | Kidney | 0 | 4 | 0 |
 | Liver | 1 | 0 | 1 |
@@ -363,7 +359,7 @@ What counted as an event. A detected organism, a new illness and recovery after 
 | Recurrence or reinfection | 0 | 16 | 0 |
 | Response to treatment | 0 | 4 | 0 |
 | Serious or severe illness | 0 | 71 | 0 |
-| Symptomatic illness | 0 | 76 | 0 |
+| Symptomatic illness | 0 | 77 | 0 |
 
 ### Event ascertainment
 
@@ -374,7 +370,7 @@ The primary way the event was identified. Read the case definition for additiona
 | Adjudicated outcome | 0 | 26 | 0 |
 | Clinical and laboratory criteria | 0 | 134 | 0 |
 | Clinical assessment | 0 | 58 | 0 |
-| Defined study endpoint | 0 | 111 | 0 |
+| Defined study endpoint | 0 | 112 | 0 |
 | Laboratory detection | 0 | 68 | 0 |
 | Participant report of test | 0 | 6 | 0 |
 | Pooled or reviewed reports | 0 | 23 | 0 |
@@ -393,15 +389,15 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Bacterial | 0 | 57 | 0 |
-| Broad infection grouping | 0 | 255 | 0 |
+| Broad infection grouping | 0 | 254 | 0 |
 | Fungal | 0 | 12 | 0 |
-| Infectious and noninfectious conditions | 0 | 11 | 0 |
+| Infectious and noninfectious conditions | 0 | 12 | 0 |
 | Mixed or unspecified microbiology | 0 | 5 | 0 |
 | Mycobacterial | 0 | 43 | 0 |
 | No organism assigned | 0 | 23 | 0 |
 | Parasitic | 0 | 53 | 0 |
 | Several specified classes | 0 | 13 | 0 |
-| Syndrome without specified cause | 0 | 101 | 0 |
+| Syndrome without specified cause | 0 | 102 | 0 |
 | Viral | 0 | 218 | 0 |
 
 ### Clinical setting in time
@@ -419,7 +415,7 @@ How the immune state, intervention or preceding illness relates to clinical obse
 | Earlier immune marker | 0 | 65 | 0 |
 | Established immune alteration | 0 | 49 | 0 |
 | New event after illness | 0 | 14 | 0 |
-| Therapy or care strategy | 0 | 314 | 0 |
+| Therapy or care strategy | 0 | 315 | 0 |
 | Timing uncertain | 0 | 10 | 0 |
 
 ### Clinical comparison
@@ -436,7 +432,7 @@ The basis of comparison for this outcome. Randomization can assign a preventive 
 | Observational groups | 0 | 146 | 0 |
 | One series or uncontrolled exposure | 0 | 39 | 0 |
 | Pooled or mixed designs | 0 | 37 | 0 |
-| Randomized groups | 0 | 203 | 0 |
+| Randomized groups | 0 | 204 | 0 |
 | Randomized regimens or strategies | 0 | 49 | 0 |
 | Randomized start with extension | 0 | 9 | 0 |
 | Selected cases | 0 | 47 | 0 |
@@ -538,13 +534,13 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 224 | 332 |
+| Abstract | 220 | 325 |
 | Abstract and prior indexed extraction | 1 | 1 |
 | Abstract and registry results | 2 | 5 |
 | Abstract and regulatory review | 3 | 6 |
 | Article and figures | 4 | 5 |
-| Article and table excerpts | 23 | 57 |
-| Article and tables | 404 | 956 |
+| Article and table excerpts | 26 | 64 |
+| Article and tables | 405 | 960 |
 | Article result excerpt | 27 | 55 |
 | Article results | 5 | 8 |
 | Article results and abstract | 3 | 3 |

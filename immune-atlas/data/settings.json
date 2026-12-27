@@ -1138,7 +1138,8 @@
     "observations": [
       "gut-bloodstream",
       "bsi-class",
-      "pal-fever"
+      "pal-fever",
+      "pal-composite"
     ],
     "terms": [
       "is.after-autologous-hsct",

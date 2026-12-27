@@ -1389,6 +1389,9 @@
     "link": "Related observations",
     "observations": [
       "zinc-probes",
+      "zinc-persistent",
+      "zinc-ratio-acute",
+      "zinc-ratio-persistent",
       "zinc-recurrence",
       "zinc-respiratory",
       "bowel-epithelium",
@@ -1401,9 +1404,9 @@
       "read.lm",
       "event.diarrhea"
     ],
-    "host": "In children with diarrhea, the zinc comparison showed a difference in urinary lactulose recovery. The authors reported similar changes between groups in the ratio to mannitol.",
+    "host": "In acute diarrhea, day-15 lactulose recovery was lower in the zinc group, while the two mean probe ratios were identical. In persistent diarrhea the early decline in lactulose did not persist to day 15.",
     "clinical": "During follow-up after persistent diarrhea, 26 of 78 and 33 of 76 children had a further reported episode. The investigators did not find a clear difference in respiratory illness.",
-    "reading": "A single permeability measure does not establish that the barrier has recovered. A later symptom history adds a clinical outcome, with different opportunities for misclassification.",
+    "reading": "The ratio fell in both groups as mannitol recovery rose. A within-group change does not establish a difference between treatments. The urinary tests cannot directly establish tissue closure or explain subsequent symptoms.",
     "boundary": "Both reports describe 190 children with persistent diarrhea in Bangladesh. Overlap is possible. The reports do not link an individual change in permeability to that child’s later illness. Follow-up was incomplete.",
     "related": [
       "gut-injury",
@@ -2963,7 +2966,7 @@
       "fn.select-clones"
     ],
     "host": "In three volunteers, 12% to 88% of vaccine-binding B-cell sequences from nodes were related to early blood plasmablasts. The same research group found shared helper T-cell sequences in blood and node in one volunteer and none in two others.",
-    "clinical": "In common variable immunodeficiency a blood B-cell fraction tracked the fraction of poorly defined centers. Epstein–Barr virus was detected in two of ten nodes. No study here linked a sampled clone to subsequent illness.",
+    "clinical": "In common variable immunodeficiency the fraction of poorly defined centers tracked a blood B-cell fraction. Two of ten nodes had detectable Epstein–Barr viral RNA without evident clinical infection at excision. No study here links a sampled clone to subsequent illness.",
     "reading": "Blood captured part of a node response. Neither sequence overlap nor a blood count can describe the whole tissue.",
     "boundary": "Four reports reuse the eight-person WU321 cohort. Only two people contributed to longer B-cell lineage follow-up. The clinical biopsies came from a separate series.",
     "related": [
@@ -9054,6 +9057,7 @@
       "pal-among",
       "pal-myeloma",
       "pal-fever",
+      "pal-composite",
       "pal-sarcoma",
       "pal-pain",
       "bsi-class"
@@ -9066,7 +9070,7 @@
       "site.mouth"
     ],
     "host": "In one transplant trial, the duration contrast was larger across the 212 treated participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.",
-    "clinical": "The myeloma trial included a descriptive infection and fever signal. A separate transplant cohort classified bloodstream infection episodes according to mucosal injury.",
+    "clinical": "The myeloma trial counted more events with the longer regimen than with placebo on a measure that included unexplained fever. The separate estimate for febrile neutropenia was less precise. Another transplant cohort classified bloodstream infections by mucosal injury.",
     "reading": "The day count for everyone incorporates injury that never occurred. Time among observed cases answers a different question and selects groups after treatment.",
     "boundary": "Regimens and grading thresholds differ. The bloodstream classification is not specific to oral tissue. The trials did not establish that faster closure accounted for an infection difference.",
     "related": [

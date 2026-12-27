@@ -2656,7 +2656,7 @@ Definitions · [Fever](DICTIONARY.md#ev.fever) · [Febrile neutropenia](DICTIONA
 
 Related · [Bloodstream infection and vascular access](#bloodstream) · [Infection accompanying another illness](#concurrent) · [Testing, identification and carriage](#testing)
 
-### Reported finding · 9
+### Reported finding · 10
 
 - **PMID-7510813** · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile) · Defined study endpoint
   - Matched · [Febrile neutropenia](DICTIONARY.md#event.fn)
@@ -2664,6 +2664,9 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **PMID-19639030** · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · Defined study endpoint
   - Matched · [Fever](DICTIONARY.md#ev.fever) · [Febrile neutropenia](DICTIONARY.md#event.fn)
   - Both arms · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
+- **PMID-23241739** · [Febrile neutropenia](EVIDENCE.md#pal-fever) · Defined study endpoint
+  - Matched · [Febrile neutropenia](DICTIONARY.md#event.fn)
+  - Both arms · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 - **KATRAK2018-NAGONGERA** · [Fever by detection category in adults](EVIDENCE.md#surveys-adult-fever) · Clinical and laboratory criteria
   - Matched · [Fever](DICTIONARY.md#ev.fever)
   - Both arms · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
@@ -2697,8 +2700,8 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **LAD2-CLINICAL-REPORT** · [Clinical episodes during observation](EVIDENCE.md#lad2-course) · Recorded clinical history
   - Matched · [Fever](DICTIONARY.md#ev.fever)
   - Both arms · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
-- **PMID-23241739** · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever) · Defined study endpoint
-  - Matched · [Febrile neutropenia](DICTIONARY.md#event.fn)
+- **PMID-23241739** · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite) · Defined study endpoint
+  - Matched · [Fever](DICTIONARY.md#ev.fever)
   - Both arms · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 ### Course during or after illness · 2
@@ -3079,7 +3082,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 79
+### Reported finding · 80
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3255,6 +3258,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **PIDTC-CGD-P47** · [Frequency of infections classified as CGD-related](EVIDENCE.md#p47-infections) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
+- **PMID-23241739** · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite) · Defined study endpoint
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 - **PAWAR-US-RA** · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial) · Records, registry or codes
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
@@ -3319,14 +3325,11 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Antibody concentration and function](ATLAS.md#antibody-function) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-### Part of a broader result · 5
+### Part of a broader result · 4
 
 - **TRINETX-DUPILUMAB** · [Nonherpetic skin and herpesvirus infection diagnoses](EVIDENCE.md#ad-records) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Comparing eczema treatments](ATLAS.md#skin-comparators)
-- **PMID-23241739** · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever) · Defined study endpoint
-  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
-  - Both arms · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 - **ERASMUS-TAC** · [Reported combination of antibiotic use and CMV replication](EVIDENCE.md#tac-composite) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
   - Both arms · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)

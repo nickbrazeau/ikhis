@@ -462,7 +462,7 @@ pad-bacteria	-	-	Airway	Detection or carriage	Laboratory detection	Bacterial	Est
 pad-swabs	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
 pal-among	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
 pal-days	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
-pal-fever	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Broad infection grouping	Therapy or care strategy	Randomized groups
+pal-fever	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Syndrome without specified cause	Therapy or care strategy	Randomized groups
 pal-myeloma	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
 pal-pain	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
 pal-sarcoma	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
@@ -1715,3 +1715,7 @@ home-people	-	-	Clinical follow-up	Health care use	Records, registry or codes	Br
 home-rate	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Established immune alteration	Descriptive follow-up
 pertussis-members	-	-	Airway	New event	Clinical and laboratory criteria	Bacterial	Community or other follow-up	Observational groups
 pandemic-incidence	-	-	Blood with paired assessment	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Observational groups
+zinc-persistent	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
+zinc-ratio-acute	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
+zinc-ratio-persistent	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
+pal-composite	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Infectious and noninfectious conditions	Therapy or care strategy	Randomized groups

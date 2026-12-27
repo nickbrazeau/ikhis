@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-810 HOST · 791 PATHOGEN · 115 CONTEXT
+813 HOST · 792 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -5141,18 +5141,22 @@ Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 <a id="pal-myeloma"></a>
 ### pal-myeloma · Maximum mucositis severity and proportion with severe disease
 
-**Severe disease in 38%, 24% and 37%, respectively. The study did not detect a clear difference in maximum severity.** No contrast interval reported in the abstract.
+**Severe oral mucositis in 44/115 (38%), 26/109 (24%) and 21/57 (37%).** First regimen vs placebo, reported difference 4.2 percentage points (97.5% CI −13.5 to 21.9). Before only vs placebo, −9.9 points (−27.5 to 7.7).
 
 - Three-arm randomized comparison · Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Oral mucosa
 - Index · Acquired dysfunction · Assigned treatment or comparison · Symptoms or reactivity · Oral or salivary
-- Comparison — Two palifermin groups versus a common placebo group
-- Denominator — 115 treated before and after conditioning, 109 treated before only and 57 assigned placebo
+- Comparison — Before and after conditioning, before only and placebo, in order
+- Denominator — 115 assigned palifermin before and after conditioning, 109 before only and 57 placebo
 - Window — Peritransplant follow-up with mucositis grading
 - Limits — Maximum severity and the proportion crossing a cutoff are different outcomes. The three groups are unequal in size and share one placebo comparison.
 
 [Blijlevens 2013](SOURCES.md#23241739) · PMID-23241739 · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/)
 
-Abstract · Abstract, results
+Article and table excerpts · Table 2, severe oral mucositis and text on maximum severity.
+
+> Catalog note · Table 3 separates the infection composite from febrile neutropenia. The table contrasts are stratified differences. They can differ from subtraction of the rounded percentages.
+
+> Checked against · [Full analysis, Tables 2 and 3, p. 970](https://www.academia.edu/65817036/In_a_high_dose_melphalan_setting_palifermin_compared_with_placebo_had_no_effect_on_oral_mucositis_or_related_patient_s_burden)
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
@@ -6877,22 +6881,24 @@ Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood)
 [Measurement index and dictionary terms](MEASURES.md#cord-lymphocytes)
 
 <a id="zinc-probes"></a>
-### zinc-probes · Changes in urinary lactulose, mannitol and the paired ratio
+### zinc-probes · Urinary lactulose recovery during acute diarrhea
 
-**The authors found a greater decline in lactulose excretion with zinc in both illness groups. They reported similar changes in mannitol and in the lactulose-to-mannitol ratio.** No interval for this comparison in the abstract.
+**Geometric mean recovery as a percentage of dose was 0.48% vs 0.46% at day 1, 0.35% vs 0.36% at day 8 and 0.28% vs 0.36% at day 15.** Day 15 arm-specific 95% CIs 0.23% to 0.34% vs 0.27% to 0.47%.
 
-- Blinded randomized comparison during diarrheal illness · Children aged 3–24 months in Bangladesh with acute or persistent diarrhea · Urinary recovery of intestinal probes
+- Blinded randomized comparison during diarrheal illness · Children aged 3–24 months in Bangladesh with acute diarrhea · Urinary recovery of intestinal probes
 - Index · Disease cohort · Assigned treatment or comparison · Organ function · Intestine
 - Comparison — Zinc supplementation versus placebo
-- Denominator — 111 children with acute diarrhea and 190 with persistent diarrhea. Arm-specific sample sizes are unavailable in the indexed abstract.
-- Window — Two-week comparison
-- Limits — The numerator and denominator reflect different aspects of intestinal handling. The abstract gives no direct measure of tissue closure or passage of organisms.
+- Denominator — 111 enrolled, 57 vs 54. The table reports 35 vs 34 for lactulose.
+- Window — Days 1, 8 and 15
+- Limits — The table marks a fall from day 1 within the zinc group. It does not give a test comparing the two changes. Only a subset supplied serial measurements.
 
 [Roy 1992](SOURCES.md#1432467) · DHAKA-PERMEABILITY · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/)
 
-Abstract · Truncated abstract, two-week results
+Article and tables · Tables 1 and 3, lactulose, acute diarrhea and Results p. 292.
 
-> Catalog note · The indexed abstract is truncated. Its persistent-diarrhea population may overlap with that in the later morbidity report. Do not count them as necessarily independent trials.
+> Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
+
+> Checked against · [Scanned article, pp. 291–293, Tables 1 and 3](https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5)
 
 Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
 
@@ -17238,6 +17244,78 @@ Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
 [Measurement index and dictionary terms](MEASURES.md#four-season-profile)
 
+<a id="zinc-persistent"></a>
+### zinc-persistent · Urinary lactulose recovery during persistent diarrhea
+
+**Geometric means were 0.46% vs 0.42% of the dose on day 1, 0.25% vs 0.33% on day 8 and 0.41% vs 0.42% on day 15.** Day 15 arm-specific 95% CIs 0.32% to 0.52% vs 0.33% to 0.54%.
+
+- Blinded randomized comparison during diarrheal illness · Children aged 3–24 months in Bangladesh with persistent diarrhea · Urinary recovery of intestinal probes
+- Index · Disease cohort · Assigned treatment or comparison · Organ function · Intestine
+- Comparison — Zinc supplementation versus placebo
+- Denominator — 190 enrolled, 180 with serial assessments. Table 3 gives 79 vs 72 for lactulose.
+- Window — Days 1, 8 and 15
+- Limits — The authors describe loss of the early decline by day 15. The asterisk compares visits within a group. It cannot establish a treatment difference.
+
+[Roy 1992](SOURCES.md#1432467) · DHAKA-PERMEABILITY · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/)
+
+Article and tables · Tables 1 and 3, persistent diarrhea and Results p. 292.
+
+> Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
+
+> Checked against · [Scanned article, pp. 291–293, Tables 1 and 3](https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5)
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#zinc-persistent)
+
+<a id="zinc-ratio-acute"></a>
+### zinc-ratio-acute · Lactulose-to-mannitol ratio during acute diarrhea
+
+**The geometric mean ratio went from 0.41 vs 0.50 on day 1 to 0.13 in both groups on day 15.** Day 15 arm-specific 95% CIs 0.10 to 0.16 vs 0.10 to 0.18.
+
+- Blinded randomized comparison during diarrheal illness · Children aged 3–24 months in Bangladesh with acute diarrhea · Urinary recovery of intestinal probes
+- Index · Disease cohort · Assigned treatment or comparison · Organ function · Intestine
+- Comparison — Zinc supplementation versus placebo
+- Denominator — 35 vs 34 children with paired probe data
+- Window — Days 1 and 15
+- Limits — Mannitol recovery also changed. A ratio can fall even when little changes in lactulose alone. The paired ratio uses the children with both measurements.
+
+[Roy 1992](SOURCES.md#1432467) · DHAKA-PERMEABILITY · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/)
+
+Article and tables · Table 3, acute diarrhea, lactulose/mannitol.
+
+> Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
+
+> Checked against · [Scanned article, pp. 291–293, Tables 1 and 3](https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5)
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#zinc-ratio-acute)
+
+<a id="zinc-ratio-persistent"></a>
+### zinc-ratio-persistent · Lactulose-to-mannitol ratio during persistent diarrhea
+
+**The geometric mean ratio went from 0.39 vs 0.35 on day 1 to 0.18 vs 0.15 on day 15.** Day 15 arm-specific 95% CIs 0.14 to 0.23 vs 0.12 to 0.19.
+
+- Blinded randomized comparison during diarrheal illness · Children aged 3–24 months in Bangladesh with persistent diarrhea · Urinary recovery of intestinal probes
+- Index · Disease cohort · Assigned treatment or comparison · Organ function · Intestine
+- Comparison — Zinc supplementation versus placebo
+- Denominator — 74 vs 71 children with paired probe data
+- Window — Days 1 and 15
+- Limits — Mannitol recovery also changed. A ratio can fall even when little changes in lactulose alone. The paired ratio uses the children with both measurements.
+
+[Roy 1992](SOURCES.md#1432467) · DHAKA-PERMEABILITY · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/)
+
+Article and tables · Table 3, persistent diarrhea, lactulose/mannitol.
+
+> Catalog note · The journal abstract is truncated. Table 3 gives visit-specific geometric means. Its markers compare later visits with day 1 within groups. The persistent-diarrhea cohort may overlap with the later morbidity report.
+
+> Checked against · [Scanned article, pp. 291–293, Tables 1 and 3](https://bbf.org.bd/wp-content/uploads/2021/04/Impact-of-Zinc-Supplementation-on-Intestinal-Permeability-in-Bangladesh-Children-With-Acute-Diarrhoea-and-Persistent-Diarrhoea-Syndrome-1992-JPediatr-Gastroenterol-Nutr-289-RoySK.pdf#page=5)
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#zinc-ratio-persistent)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -21987,26 +22065,28 @@ Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint
 [Measurement index and dictionary terms](MEASURES.md#checkpoint-admissions)
 
 <a id="pal-fever"></a>
-### pal-fever · Infections and fever during neutropenia
+### pal-fever · Febrile neutropenia
 
-**The authors reported more of these events with palifermin before and after conditioning than with placebo.** No contrast interval reported in the abstract.
+**Febrile neutropenia in 39/115 (34%), 27/109 (25%) and 15/57 (26%).** First regimen vs placebo, difference 11.1 points (97.5% CI −5.6 to 27.9), P = .16. Before only vs placebo, 1.8 points (−15.0 to 18.6), P = .81.
 
-- Three-arm randomized comparison · Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Clinical follow-up during neutropenia
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized groups
-- Comparison — Palifermin before and after conditioning versus placebo
-- Denominator — 115 versus 57 in the selected comparison
+- Three-arm randomized comparison · Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Clinical follow-up during transplantation
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Before and after conditioning, before only and placebo, in order
+- Denominator — 115 assigned palifermin before and after conditioning, 109 before only and 57 placebo
 - Window — Peritransplant follow-up with mucositis grading
-- Limits — The abstract does not clearly assign its example percentages to a specific event. Fever during neutropenia can occur without microbiological confirmation.
+- Limits — This tertiary endpoint is separate from the broader infection composite. Fever during neutropenia can occur without a microbiological diagnosis.
 
 [Blijlevens 2013](SOURCES.md#23241739) · PMID-23241739 · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/)
 
-Abstract · Abstract, safety findings
+Article and table excerpts · Table 3, febrile neutropenia and footnote a.
+
+> Catalog note · Table 3 separates the infection composite from febrile neutropenia. The table contrasts are stratified differences. They can differ from subtraction of the rounded percentages.
+
+> Checked against · [Full analysis, Tables 2 and 3, p. 970](https://www.academia.edu/65817036/In_a_high_dose_melphalan_setting_palifermin_compared_with_placebo_had_no_effect_on_oral_mucositis_or_related_patient_s_burden)
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
-[Fever and febrile neutropenia](EVENTS.md#fever) · Part of a broader result
-
-[Broad groupings of infections](EVENTS.md#mixed) · Part of a broader result
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
@@ -27843,20 +27923,24 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 <a id="oulu-local-course"></a>
 ### oulu-local-course · Skin fluid IL-10 in people who survived and those who died
 
-**The reported local IL-10 values were 43.3 vs 181.9 pg/mL.** P = .024. No effect interval provided. Several mediators were compared.
+**Median local IL-10 was 43.3 pg/mL in survivors vs 181.9 in nonsurvivors.** P = .024. No effect interval provided. Several mediators were compared.
 
 - Prospective study of tissue and blood markers during illness · Participants with severe sepsis in the Oulu skin-fluid study, with healthy controls · Early blister fluid and subsequent clinical follow-up
 - Index · Acquired dysfunction · Skin · Death or survival · Clinical assessment · Broad infection grouping · Course in diagnosed cases · Observational groups
 - Comparison — Survivors vs nonsurvivors among people with sepsis
-- Denominator — 44 patients in the substudy. The abstract does not give the number in each survival group.
-- Window — Early samples after organ failure. Outcome horizon unspecified in the abstract.
-- Limits — Disease severity could affect both the measurement and outcome. This analysis conditions on illness and groups people by outcome. It cannot establish the source of the cytokine or a clinical cutoff.
+- Denominator — 11 deaths among 44 patients at 30 days, leaving 33 survivors. Exact assay coverage within groups unclear.
+- Window — Sample within 48 hours of first organ failure, with survival evaluated at 30 days
+- Limits — The thesis prose and table differ slightly for nonsurvivors. Severity could affect both IL-10 and survival. This comparison among patients does not identify the source of the cytokine or establish a cutoff.
 
 [Koskela 2017](SOURCES.md#27514616) · OULU-SKIN · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/)
 
-Abstract · Abstract, comparison by survival
+Article and table excerpts · Article abstract and thesis section 5.3.4, Table 15.
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
+
+> Catalog note · The journal abstract and Study IV in the author’s thesis describe the same comparison. For nonsurvivors the thesis text gives 181.91 pg/mL and Table 15 prints 181.49. The rounded journal value agrees with the text.
+
+> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57)
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
@@ -28141,18 +28225,22 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 <a id="node-cvid-detection"></a>
 ### node-cvid-detection · Evidence of viral infection in sampled lymph nodes
 
-**Epstein–Barr virus was detected in 2 of 10 lymph nodes and human herpesvirus 8 in none.** No interval or cross-tabulation with each histologic feature in the abstract.
+**Interfollicular cells in 2/10 were positive for EBV RNA. No HHV-8 antigen was detected in 10, and none of five interpretable tissue DNA tests was positive.** Descriptive. Tissue DNA was insufficient for the remaining five tests.
 
 - Selected clinical biopsy series with blood measurements · People with common variable immunodeficiency and benign lymphoid enlargement · Lymph node biopsy
 - Index · Inborn antibody deficiency · Lymph node · Detection or carriage · Laboratory detection · Viral · Clinical history or selected cases · Selected cases
 - Comparison — Detection reported separately for Epstein–Barr virus and human herpesvirus 8
-- Denominator — 10 biopsies from patients with lymphoid enlargement
+- Denominator — 10 excised nodes. All ten contributed staining results, five yielded evaluable tissue DNA for HHV-8.
 - Window — At biopsy
-- Limits — Tissue detection in this selected group gives no incidence of symptomatic illness and cannot explain an individual biopsy.
+- Limits — No clinical infection or EBV in blood was detected at excision. Local RNA does not date infection or account for the node architecture. An uninterpretable specimen cannot be counted as a negative.
 
 [Unger 2014](SOURCES.md#24789743) · PMID-24789743 · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/)
 
-Abstract · Abstract, viral findings in the examined nodes
+Article and table excerpts · Results, prevalence of EBV and HHV-8, pp. 620–622.
+
+> Catalog note · The abstract describes hyperplastic, ill-defined centers. The broader finding of any oddly shaped, ill-defined center in the Results uses a different criterion. The two counts refer to the same ten biopsies.
+
+> Checked against · [Figure 1 and tissue results, pp. 619–622](https://www.researchgate.net/publication/262019288_Ill-Defined_Germinal_Centers_and_Severely_Reduced_Plasma_Cells_are_Histological_Hallmarks_of_Lymphadenopathy_in_Patients_with_Common_Variable_Immunodeficiency)
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
@@ -38348,6 +38436,36 @@ Questions · [Blood-cell phenotype before illness and separate tracking of clone
 
 [Measurement index and dictionary terms](MEASURES.md#pandemic-incidence)
 
+<a id="pal-composite"></a>
+### pal-composite · Trial-defined significant infections including fever of unknown origin
+
+**59/115 (51%), 42/109 (39%) and 15/57 (26%) met the composite.** First regimen vs placebo, difference 24.1 points (97.5% CI 7.0 to 41.2), P = .003. Before only vs placebo, 11.9 points (−5.4 to 29.2), P = .13.
+
+- Three-arm randomized comparison · Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Clinical follow-up during transplantation
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Therapy or care strategy · Randomized groups
+- Comparison — Before and after conditioning, before only and placebo, in order
+- Denominator — 115 assigned palifermin before and after conditioning, 109 before only and 57 placebo
+- Window — Peritransplant follow-up with mucositis grading
+- Limits — The definition includes clinical diagnoses, microbiological diagnoses and unexplained fever. The same participants can contribute to the febrile neutropenia comparison. The totals cannot be added.
+
+[Blijlevens 2013](SOURCES.md#23241739) · PMID-23241739 · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/)
+
+Article and table excerpts · Table 3, incidence of significant infections and notes a and b.
+
+> Catalog note · Table 3 separates the infection composite from febrile neutropenia. The table contrasts are stratified differences. They can differ from subtraction of the rounded percentages.
+
+> Checked against · [Full analysis, Tables 2 and 3, p. 970](https://www.academia.edu/65817036/In_a_high_dose_melphalan_setting_palifermin_compared_with_placebo_had_no_effect_on_oral_mucositis_or_related_patient_s_burden)
+
+Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#pal-composite)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -40100,6 +40218,10 @@ Abstract · Abstract, Methods and Results, comparisons with controls
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
 
+> Catalog note · The journal abstract and Study IV in the author’s thesis describe the same comparison. For nonsurvivors the thesis text gives 181.91 pg/mL and Table 15 prints 181.49. The rounded journal value agrees with the text.
+
+> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57)
+
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#oulu-signals)
@@ -40189,18 +40311,22 @@ Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 <a id="node-cvid-structure"></a>
 ### node-cvid-structure · Variation among germinal centers in one lymph node
 
-**All 10 had some normal centers. In 9 of 10, enlarged centers with indistinct boundaries were also present. Their proportion correlated with the fraction of circulating B cells with low CD21 expression.** The abstract describes a significant correlation without the coefficient or interval.
+**All ten patients had some normal centers. Nine had the hyperplastic ill-defined pattern described in the abstract. Any ill-defined center occurred in 10/10 patients and 7/10 controls.** For the proportion of ill-defined centers and circulating CD21-low B cells the figure reports a positive association with R² = .52, P = .02.
 
 - Selected clinical biopsy series with blood measurements · People with common variable immunodeficiency and benign lymphoid enlargement · Lymph node biopsy and peripheral blood
 - Index · Inborn antibody deficiency · Tissue structure · Lymph node
 - Comparison — Normal and ill-defined areas in the same node, compared with a circulating B-cell subset
-- Denominator — Lymph node biopsies from 10 patients. The number with paired blood data is unspecified.
+- Denominator — 10 CVID lymph node samples and 10 inflamed comparison nodes. Not all measurements have separate paired counts.
 - Window — Clinical investigation of lymphoid enlargement
-- Limits — Biopsies were selected for enlargement. The blood fraction cannot show the architecture of each center.
+- Limits — Having any abnormal center differs from the fraction affected. A blood fraction cannot identify which individual centers have the abnormality.
 
 [Unger 2014](SOURCES.md#24789743) · PMID-24789743 · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/)
 
-Abstract · Abstract, histology and blood correlation results
+Article and table excerpts · Results, Figure 1b–e and Tables 2–3. Narrower description in the abstract.
+
+> Catalog note · The abstract describes hyperplastic, ill-defined centers. The broader finding of any oddly shaped, ill-defined center in the Results uses a different criterion. The two counts refer to the same ten biopsies.
+
+> Checked against · [Figure 1 and tissue results, pp. 619–622](https://www.researchgate.net/publication/262019288_Ill-Defined_Germinal_Centers_and_Severely_Reduced_Plasma_Cells_are_Histological_Hallmarks_of_Lymphadenopathy_in_Patients_with_Common_Variable_Immunodeficiency)
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output)
 
@@ -40209,7 +40335,7 @@ Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structur
 <a id="node-cvid-plasma"></a>
 ### node-cvid-plasma · Class-switched plasma cells in the same biopsies
 
-**Class-switched plasma cells were markedly reduced in 8 of 10 nodes despite the presence of germinal centers in all patients.** No quantitative threshold or interval appears in the abstract.
+**Class-switched plasma cells were markedly reduced in 8 of 10 nodes despite the presence of germinal centers in all patients.** Small biopsy series. No contrast interval extracted.
 
 - Selected clinical biopsy series with blood measurements · People with common variable immunodeficiency and benign lymphoid enlargement · Lymph node
 - Index · Inborn antibody deficiency · Cell abundance · Lymph node
@@ -40220,7 +40346,11 @@ Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structur
 
 [Unger 2014](SOURCES.md#24789743) · PMID-24789743 · [PMID 24789743](https://pubmed.ncbi.nlm.nih.gov/24789743/)
 
-Abstract · Abstract, plasma cell findings
+Article and table excerpts · Results, node histology and plasma cell staining. Aggregate count from abstract.
+
+> Catalog note · The abstract describes hyperplastic, ill-defined centers. The broader finding of any oddly shaped, ill-defined center in the Results uses a different criterion. The two counts refer to the same ten biopsies.
+
+> Checked against · [Figure 1 and tissue results, pp. 619–622](https://www.researchgate.net/publication/262019288_Ill-Defined_Germinal_Centers_and_Severely_Reduced_Plasma_Cells_are_Histological_Hallmarks_of_Lymphadenopathy_in_Patients_with_Common_Variable_Immunodeficiency)
 
 Questions · [Structure and output in antibody deficiency](ATLAS.md#node-output)
 

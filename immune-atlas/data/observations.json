@@ -11586,8 +11586,8 @@
     "population": "Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation",
     "design": "Three-arm randomized comparison",
     "compartment": "Oral mucosa",
-    "denominator": "115 treated before and after conditioning, 109 treated before only and 57 assigned placebo",
-    "contrast": "Two palifermin groups versus a common placebo group",
+    "denominator": "115 assigned palifermin before and after conditioning, 109 before only and 57 placebo",
+    "contrast": "Before and after conditioning, before only and placebo, in order",
     "window": "Peritransplant follow-up with mucositis grading",
     "terms": [
       "drug.palifermin",
@@ -11601,10 +11601,10 @@
     "arm": "HOST",
     "role": "Tissue injury",
     "outcome": "Maximum mucositis severity and proportion with severe disease",
-    "estimate": "Severe disease in 38%, 24% and 37%, respectively. The study did not detect a clear difference in maximum severity.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "estimate": "Severe oral mucositis in 44/115 (38%), 26/109 (24%) and 21/57 (37%).",
+    "uncertainty": "First regimen vs placebo, reported difference 4.2 percentage points (97.5% CI −13.5 to 21.9). Before only vs placebo, −9.9 points (−27.5 to 7.7).",
     "qualification": "Maximum severity and the proportion crossing a cutoff are different outcomes. The three groups are unequal in size and share one placebo comparison.",
-    "locator": "Abstract, results"
+    "locator": "Table 2, severe oral mucositis and text on maximum severity."
   },
   {
     "source": "23241739",
@@ -11612,25 +11612,24 @@
     "setting": "Acquired dysfunction",
     "population": "Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation",
     "design": "Three-arm randomized comparison",
-    "compartment": "Clinical follow-up during neutropenia",
-    "denominator": "115 versus 57 in the selected comparison",
-    "contrast": "Palifermin before and after conditioning versus placebo",
+    "compartment": "Clinical follow-up during transplantation",
+    "denominator": "115 assigned palifermin before and after conditioning, 109 before only and 57 placebo",
+    "contrast": "Before and after conditioning, before only and placebo, in order",
     "window": "Peritransplant follow-up with mucositis grading",
     "terms": [
       "drug.palifermin",
       "is.multiple-myeloma",
       "is.after-autologous-hsct",
-      "event.fn",
-      "ev.infection-any"
+      "event.fn"
     ],
     "id": "pal-fever",
     "arm": "PATHOGEN",
-    "role": "Safety signal",
-    "outcome": "Infections and fever during neutropenia",
-    "estimate": "The authors reported more of these events with palifermin before and after conditioning than with placebo.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The abstract does not clearly assign its example percentages to a specific event. Fever during neutropenia can occur without microbiological confirmation.",
-    "locator": "Abstract, safety findings"
+    "role": "Tertiary endpoint",
+    "outcome": "Febrile neutropenia",
+    "estimate": "Febrile neutropenia in 39/115 (34%), 27/109 (25%) and 15/57 (26%).",
+    "uncertainty": "First regimen vs placebo, difference 11.1 points (97.5% CI −5.6 to 27.9), P = .16. Before only vs placebo, 1.8 points (−15.0 to 18.6), P = .81.",
+    "qualification": "This tertiary endpoint is separate from the broader infection composite. Fever during neutropenia can occur without a microbiological diagnosis.",
+    "locator": "Table 3, febrile neutropenia and footnote a."
   },
   {
     "source": "20855800",
@@ -16611,27 +16610,26 @@
     "source": "1432467",
     "study": "DHAKA-PERMEABILITY",
     "setting": "Disease cohort",
-    "population": "Children aged 3–24 months in Bangladesh with acute or persistent diarrhea",
+    "population": "Children aged 3–24 months in Bangladesh with acute diarrhea",
     "design": "Blinded randomized comparison during diarrheal illness",
     "compartment": "Urinary recovery of intestinal probes",
-    "denominator": "111 children with acute diarrhea and 190 with persistent diarrhea. Arm-specific sample sizes are unavailable in the indexed abstract.",
+    "denominator": "111 enrolled, 57 vs 54. The table reports 35 vs 34 for lactulose.",
     "contrast": "Zinc supplementation versus placebo",
-    "window": "Two-week comparison",
+    "window": "Days 1, 8 and 15",
     "terms": [
       "pt.zinc",
       "site.intestine",
       "fn.maintain-intestinal-barrier",
-      "read.lm",
       "read.lactulose"
     ],
     "id": "zinc-probes",
     "arm": "HOST",
     "role": "Intestinal probe recovery",
-    "outcome": "Changes in urinary lactulose, mannitol and the paired ratio",
-    "estimate": "The authors found a greater decline in lactulose excretion with zinc in both illness groups. They reported similar changes in mannitol and in the lactulose-to-mannitol ratio.",
-    "uncertainty": "No interval for this comparison in the abstract.",
-    "qualification": "The numerator and denominator reflect different aspects of intestinal handling. The abstract gives no direct measure of tissue closure or passage of organisms.",
-    "locator": "Truncated abstract, two-week results"
+    "outcome": "Urinary lactulose recovery during acute diarrhea",
+    "estimate": "Geometric mean recovery as a percentage of dose was 0.48% vs 0.46% at day 1, 0.35% vs 0.36% at day 8 and 0.28% vs 0.36% at day 15.",
+    "uncertainty": "Day 15 arm-specific 95% CIs 0.23% to 0.34% vs 0.27% to 0.47%.",
+    "qualification": "The table marks a fall from day 1 within the zinc group. It does not give a test comparing the two changes. Only a subset supplied serial measurements.",
+    "locator": "Tables 1 and 3, lactulose, acute diarrhea and Results p. 292."
   },
   {
     "source": "17615905",
@@ -24432,7 +24430,8 @@
     "estimate": "IL-10 values were 65.9 vs 4.3 pg/mL in local fluid and 25.7 vs 4.5 in serum. IL-6 values were 41.9 vs 0.03 locally and 45.5 vs 2.1 in serum.",
     "uncertainty": "IL-10 P < .001 locally and P = .004 in serum. IL-6 P < .001 at both sites.",
     "qualification": "The comparison is between groups at each site. It does not measure transport between sites or identify a source cell. Concentrations need not have the same interpretation in both fluids.",
-    "locator": "Abstract, Methods and Results, comparisons with controls"
+    "locator": "Abstract, Methods and Results, comparisons with controls",
+    "access": "Abstract"
   },
   {
     "source": "27514616",
@@ -24441,9 +24440,9 @@
     "population": "Participants with severe sepsis in the Oulu skin-fluid study, with healthy controls",
     "design": "Prospective study of tissue and blood markers during illness",
     "compartment": "Early blister fluid and subsequent clinical follow-up",
-    "denominator": "44 patients in the substudy. The abstract does not give the number in each survival group.",
+    "denominator": "11 deaths among 44 patients at 30 days, leaving 33 survivors. Exact assay coverage within groups unclear.",
     "contrast": "Survivors vs nonsurvivors among people with sepsis",
-    "window": "Early samples after organ failure. Outcome horizon unspecified in the abstract.",
+    "window": "Sample within 48 hours of first organ failure, with survival evaluated at 30 days",
     "terms": [
       "site.skin",
       "mol.il10",
@@ -24455,10 +24454,10 @@
     "arm": "PATHOGEN",
     "role": "Local marker and later outcome",
     "outcome": "Skin fluid IL-10 in people who survived and those who died",
-    "estimate": "The reported local IL-10 values were 43.3 vs 181.9 pg/mL.",
+    "estimate": "Median local IL-10 was 43.3 pg/mL in survivors vs 181.9 in nonsurvivors.",
     "uncertainty": "P = .024. No effect interval provided. Several mediators were compared.",
-    "qualification": "Disease severity could affect both the measurement and outcome. This analysis conditions on illness and groups people by outcome. It cannot establish the source of the cytokine or a clinical cutoff.",
-    "locator": "Abstract, comparison by survival"
+    "qualification": "The thesis prose and table differ slightly for nonsurvivors. Severity could affect both IL-10 and survival. This comparison among patients does not identify the source of the cytokine or establish a cutoff.",
+    "locator": "Article abstract and thesis section 5.3.4, Table 15."
   },
   {
     "source": "20484539",
@@ -25082,7 +25081,7 @@
     "population": "People with common variable immunodeficiency and benign lymphoid enlargement",
     "design": "Selected clinical biopsy series with blood measurements",
     "compartment": "Lymph node biopsy and peripheral blood",
-    "denominator": "Lymph node biopsies from 10 patients. The number with paired blood data is unspecified.",
+    "denominator": "10 CVID lymph node samples and 10 inflamed comparison nodes. Not all measurements have separate paired counts.",
     "contrast": "Normal and ill-defined areas in the same node, compared with a circulating B-cell subset",
     "window": "Clinical investigation of lymphoid enlargement",
     "terms": [
@@ -25097,10 +25096,10 @@
     "arm": "CONTEXT",
     "role": "Tissue architecture",
     "outcome": "Variation among germinal centers in one lymph node",
-    "estimate": "All 10 had some normal centers. In 9 of 10, enlarged centers with indistinct boundaries were also present. Their proportion correlated with the fraction of circulating B cells with low CD21 expression.",
-    "uncertainty": "The abstract describes a significant correlation without the coefficient or interval.",
-    "qualification": "Biopsies were selected for enlargement. The blood fraction cannot show the architecture of each center.",
-    "locator": "Abstract, histology and blood correlation results"
+    "estimate": "All ten patients had some normal centers. Nine had the hyperplastic ill-defined pattern described in the abstract. Any ill-defined center occurred in 10/10 patients and 7/10 controls.",
+    "uncertainty": "For the proportion of ill-defined centers and circulating CD21-low B cells the figure reports a positive association with R² = .52, P = .02.",
+    "qualification": "Having any abnormal center differs from the fraction affected. A blood fraction cannot identify which individual centers have the abnormality.",
+    "locator": "Results, Figure 1b–e and Tables 2–3. Narrower description in the abstract."
   },
   {
     "source": "24789743",
@@ -25124,9 +25123,9 @@
     "role": "Tissue cell frequency",
     "outcome": "Class-switched plasma cells in the same biopsies",
     "estimate": "Class-switched plasma cells were markedly reduced in 8 of 10 nodes despite the presence of germinal centers in all patients.",
-    "uncertainty": "No quantitative threshold or interval appears in the abstract.",
+    "uncertainty": "Small biopsy series. No contrast interval extracted.",
     "qualification": "The pathology describes coexisting findings. It does not track a B cell from selection to antibody secretion.",
-    "locator": "Abstract, plasma cell findings"
+    "locator": "Results, node histology and plasma cell staining. Aggregate count from abstract."
   },
   {
     "source": "24789743",
@@ -25135,7 +25134,7 @@
     "population": "People with common variable immunodeficiency and benign lymphoid enlargement",
     "design": "Selected clinical biopsy series with blood measurements",
     "compartment": "Lymph node biopsy",
-    "denominator": "10 biopsies from patients with lymphoid enlargement",
+    "denominator": "10 excised nodes. All ten contributed staining results, five yielded evaluable tissue DNA for HHV-8.",
     "contrast": "Detection reported separately for Epstein–Barr virus and human herpesvirus 8",
     "window": "At biopsy",
     "terms": [
@@ -25149,10 +25148,10 @@
     "arm": "PATHOGEN",
     "role": "Viral detection",
     "outcome": "Evidence of viral infection in sampled lymph nodes",
-    "estimate": "Epstein–Barr virus was detected in 2 of 10 lymph nodes and human herpesvirus 8 in none.",
-    "uncertainty": "No interval or cross-tabulation with each histologic feature in the abstract.",
-    "qualification": "Tissue detection in this selected group gives no incidence of symptomatic illness and cannot explain an individual biopsy.",
-    "locator": "Abstract, viral findings in the examined nodes"
+    "estimate": "Interfollicular cells in 2/10 were positive for EBV RNA. No HHV-8 antigen was detected in 10, and none of five interpretable tissue DNA tests was positive.",
+    "uncertainty": "Descriptive. Tissue DNA was insufficient for the remaining five tests.",
+    "qualification": "No clinical infection or EBV in blood was detected at excision. Local RNA does not date infection or account for the node architecture. An uninterpretable specimen cannot be counted as a negative.",
+    "locator": "Results, prevalence of EBV and HHV-8, pp. 620–622."
   },
   {
     "source": "30728285",
@@ -45617,5 +45616,108 @@
     "uncertainty": "No interval recovered for this matched comparison. An absence of a clear difference does not establish equality.",
     "qualification": "The comparison concerns detected infection. Restricting attention to symptom scores among infected participants asks a separate question and uses fewer people.",
     "locator": "Results, pre-existing T cells and risk of subsequent infection, text referring to Supplementary Figure 2."
+  },
+  {
+    "source": "1432467",
+    "study": "DHAKA-PERMEABILITY",
+    "setting": "Disease cohort",
+    "population": "Children aged 3–24 months in Bangladesh with persistent diarrhea",
+    "design": "Blinded randomized comparison during diarrheal illness",
+    "compartment": "Urinary recovery of intestinal probes",
+    "denominator": "190 enrolled, 180 with serial assessments. Table 3 gives 79 vs 72 for lactulose.",
+    "contrast": "Zinc supplementation versus placebo",
+    "window": "Days 1, 8 and 15",
+    "terms": [
+      "pt.zinc",
+      "site.intestine",
+      "fn.maintain-intestinal-barrier",
+      "read.lactulose"
+    ],
+    "id": "zinc-persistent",
+    "arm": "HOST",
+    "role": "Intestinal probe recovery",
+    "outcome": "Urinary lactulose recovery during persistent diarrhea",
+    "estimate": "Geometric means were 0.46% vs 0.42% of the dose on day 1, 0.25% vs 0.33% on day 8 and 0.41% vs 0.42% on day 15.",
+    "uncertainty": "Day 15 arm-specific 95% CIs 0.32% to 0.52% vs 0.33% to 0.54%.",
+    "qualification": "The authors describe loss of the early decline by day 15. The asterisk compares visits within a group. It cannot establish a treatment difference.",
+    "locator": "Tables 1 and 3, persistent diarrhea and Results p. 292."
+  },
+  {
+    "source": "1432467",
+    "study": "DHAKA-PERMEABILITY",
+    "setting": "Disease cohort",
+    "population": "Children aged 3–24 months in Bangladesh with acute diarrhea",
+    "design": "Blinded randomized comparison during diarrheal illness",
+    "compartment": "Urinary recovery of intestinal probes",
+    "denominator": "35 vs 34 children with paired probe data",
+    "contrast": "Zinc supplementation versus placebo",
+    "window": "Days 1 and 15",
+    "terms": [
+      "pt.zinc",
+      "site.intestine",
+      "fn.maintain-intestinal-barrier",
+      "read.lactulose",
+      "read.lm"
+    ],
+    "id": "zinc-ratio-acute",
+    "arm": "HOST",
+    "role": "Paired probe ratio",
+    "outcome": "Lactulose-to-mannitol ratio during acute diarrhea",
+    "estimate": "The geometric mean ratio went from 0.41 vs 0.50 on day 1 to 0.13 in both groups on day 15.",
+    "uncertainty": "Day 15 arm-specific 95% CIs 0.10 to 0.16 vs 0.10 to 0.18.",
+    "qualification": "Mannitol recovery also changed. A ratio can fall even when little changes in lactulose alone. The paired ratio uses the children with both measurements.",
+    "locator": "Table 3, acute diarrhea, lactulose/mannitol."
+  },
+  {
+    "source": "1432467",
+    "study": "DHAKA-PERMEABILITY",
+    "setting": "Disease cohort",
+    "population": "Children aged 3–24 months in Bangladesh with persistent diarrhea",
+    "design": "Blinded randomized comparison during diarrheal illness",
+    "compartment": "Urinary recovery of intestinal probes",
+    "denominator": "74 vs 71 children with paired probe data",
+    "contrast": "Zinc supplementation versus placebo",
+    "window": "Days 1 and 15",
+    "terms": [
+      "pt.zinc",
+      "site.intestine",
+      "fn.maintain-intestinal-barrier",
+      "read.lactulose",
+      "read.lm"
+    ],
+    "id": "zinc-ratio-persistent",
+    "arm": "HOST",
+    "role": "Paired probe ratio",
+    "outcome": "Lactulose-to-mannitol ratio during persistent diarrhea",
+    "estimate": "The geometric mean ratio went from 0.39 vs 0.35 on day 1 to 0.18 vs 0.15 on day 15.",
+    "uncertainty": "Day 15 arm-specific 95% CIs 0.14 to 0.23 vs 0.12 to 0.19.",
+    "qualification": "Mannitol recovery also changed. A ratio can fall even when little changes in lactulose alone. The paired ratio uses the children with both measurements.",
+    "locator": "Table 3, persistent diarrhea, lactulose/mannitol."
+  },
+  {
+    "source": "23241739",
+    "study": "PMID-23241739",
+    "setting": "Acquired dysfunction",
+    "population": "Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation",
+    "design": "Three-arm randomized comparison",
+    "compartment": "Clinical follow-up during transplantation",
+    "denominator": "115 assigned palifermin before and after conditioning, 109 before only and 57 placebo",
+    "contrast": "Before and after conditioning, before only and placebo, in order",
+    "window": "Peritransplant follow-up with mucositis grading",
+    "terms": [
+      "drug.palifermin",
+      "is.multiple-myeloma",
+      "is.after-autologous-hsct",
+      "ev.infection-any",
+      "ev.fever"
+    ],
+    "id": "pal-composite",
+    "arm": "PATHOGEN",
+    "role": "Tertiary endpoint",
+    "outcome": "Trial-defined significant infections including fever of unknown origin",
+    "estimate": "59/115 (51%), 42/109 (39%) and 15/57 (26%) met the composite.",
+    "uncertainty": "First regimen vs placebo, difference 24.1 points (97.5% CI 7.0 to 41.2), P = .003. Before only vs placebo, 11.9 points (−5.4 to 29.2), P = .13.",
+    "qualification": "The definition includes clinical diagnoses, microbiological diagnoses and unexplained fever. The same participants can contribute to the febrile neutropenia comparison. The totals cannot be added.",
+    "locator": "Table 3, incidence of significant infections and notes a and b."
   }
 ]
