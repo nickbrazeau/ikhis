@@ -148,11 +148,13 @@ def dictionary():
     terms = []
     for row in table("pilot/data/terms.csv"):
         key = row["term_id"]
-        aliases = sorted({a for a in wording[key] if a.casefold() != row["label"].casefold()})
+        # Legacy prompts often name several distinctions side by side.
+        # Retain their provenance without turning every heading into synonyms.
+        headings = sorted(set(wording[key]))
         terms.append(dict(id=key, label=row["label"], type=row["type"],
                           definition=row["definition"], apart=row["keep_apart_from"],
                           parent=row["parent"], wording=row["source_wording"],
-                          aliases=aliases, origin="First dictionary"))
+                          aliases=[], source_headings=headings, origin="First dictionary"))
     require(not (set(wording) - set(index(terms))), "Unmatched source wording")
     for row in table("pilot-v2/inputs/glossary.tsv"):
         terms.append(dict(id=row["term_id"], label=row["label"], type="study distinction",
@@ -163,7 +165,12 @@ def dictionary():
     for key, words in curated("search_terms").items():
         require(key in by_key, f"Unknown search term {key}")
         t = by_key[key]
-        t["aliases"] = list(dict.fromkeys(t["aliases"] + words))
+        t["aliases"] = list(dict.fromkeys(t["aliases"] + [
+            a for a in words if a.casefold() != t["label"].casefold()]))
+    for t in terms:
+        if t.get("source_headings"):
+            common = {v.casefold() for v in [t["label"], *t["aliases"]]}
+            t["source_headings"] = [v for v in t["source_headings"] if v.casefold() not in common]
     add_mappings(terms)
     return sorted(terms, key=lambda row: (row["label"].casefold(), row["id"]))
 
@@ -1610,7 +1617,9 @@ def markdown(data):
     book = start(data, "IKHIS · Dictionary")
     book += ["An entry can have a definition before it has a study in this collection. "
              "Older record identifiers link to the [inventory review](INVENTORY.md). "
-             "Use the offline edition to search the source wording and inspect those records.", ""]
+             "Use the offline edition to search selected source wording and inspect those records. "
+             "Earlier review headings preserve the prompts used in the first dictionary. Some name "
+             "several concepts together. The reader indexes only the selected aliases as alternative names.", ""]
     book += ["## How to read the external references", "",
              "A concept link identifies the intended biological concept. A broader category "
              "includes other meanings. An example is one part of a wider term. Related processes "
@@ -1632,6 +1641,8 @@ def markdown(data):
             book += ["**Distinguish** — " + md(t["apart"]), ""]
         if t.get("aliases"):
             book += ["Also indexed under · " + md(" · ".join(t["aliases"])), ""]
+        if t.get("source_headings"):
+            book += ["Earlier review headings · " + md(" · ".join(t["source_headings"])), ""]
         if t.get("wording"):
             book += ["Source wording · " + md(t["wording"]), ""]
         if t.get("parent"):

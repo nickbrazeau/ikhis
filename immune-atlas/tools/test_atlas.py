@@ -244,6 +244,19 @@ class AtlasTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, error):
                     build.validate_settings(changed, self.obs, self.terms)
 
+    def test_review_headings_are_separate_from_search_terms(self):
+        tb = self.terms["ev.tb-disease"]
+        self.assertIn("presumptive", " ".join(tb["source_headings"]))
+        self.assertNotIn("presumptive", " ".join(tb["aliases"]))
+        self.assertIn("presumptive", " ".join(self.terms["ev.presumptive-tb"]["aliases"]))
+        self.assertNotIn("recrudescence", " ".join(self.terms["ev.reinfection"]["aliases"]))
+        self.assertNotIn("event.pneumococcus", self.obs["subclass-clinical"]["terms"])
+        self.assertNotIn("event.influenza", self.obs["mali-syndrome"]["terms"])
+        self.assertIn("event.ili", self.obs["mali-syndrome"]["terms"])
+        self.assertIn("event.invasive-disease", self.obs["sickle-ipd"]["terms"])
+        self.assertNotIn("event.invasive-disease", self.obs["capita-pneumonia"]["terms"])
+        self.assertIn("PROPS", self.sources["7472817"]["includes"])
+
     def test_worked_comparison_per_family(self):
         readings = self.data["synthesis"]
         self.assertEqual([r["id"] for r in readings], [f["id"] for f in self.data["families"]])
@@ -448,11 +461,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (283, 1628, 814, 1099))
+                         (283, 1629, 814, 1100))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 789, "PATHOGEN": 725, "CONTEXT": 114})
+                         {"HOST": 789, "PATHOGEN": 726, "CONTEXT": 114})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 250)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 369)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 370)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 322)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

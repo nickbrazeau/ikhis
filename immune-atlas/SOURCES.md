@@ -2802,7 +2802,12 @@ Diabetes · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/) · [DOI](
 
 J Pediatr · [PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/) · [DOI](https://doi.org/10.1016/s0022-3476%2895%2970154-0) · Abstract
 
-- Study · PROPS-II · [Children with systemic pneumococcal infection](EVIDENCE.md#props-later)
+> Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
+
+- Study · PROPS-II · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later)
+- Overlap identified with · PROPS
 - Participant groups · Children and adolescents (study description)
 - Reported setting · United States
 - PubMed age headings · Child, Preschool
@@ -3158,8 +3163,13 @@ J Allergy Clin Immunol · [PMID 19733298](https://pubmed.ncbi.nlm.nih.gov/197332
 
 N Engl J Med · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI](https://doi.org/10.1056/nejm198606193142501) · Abstract
 
-- Study · PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early)
+> Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
+
+- Study · PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths)
 - Participant groups · Children and adolescents (study description)
+- Reported setting · United States
 - PubMed age headings · Child, Preschool · Infant
 
 <a id="24846652"></a>

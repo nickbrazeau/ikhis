@@ -255,6 +255,7 @@ function termPage(t) {
     ${t.apart ? `<p class="notice"><b>Keep distinct</b> ${esc(t.apart)}</p>`:""}
     <dl class="term-info">
       ${t.aliases.length?`<dt>Also indexed as</dt><dd>${esc(t.aliases.join(" · "))}</dd>`:""}
+      ${t.source_headings?.length?`<dt>Earlier review headings</dt><dd>${esc(t.source_headings.join(" · "))}<small> These historical prompts may group distinct terms.</small></dd>`:""}
       ${t.wording?`<dt>Source wording</dt><dd>${esc(t.wording)}</dd>`:""}
       ${t.parent?`<dt>Broader concept</dt><dd>${family ? `<a href="#family/${family.id}">${esc(family.name)}</a>`:termChip(t.parent)}</dd>`:""}
       ${children.length?`<dt>Narrower terms</dt><dd>${chips(children.map(c=>c.id))}</dd>`:""}

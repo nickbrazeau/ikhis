@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-An entry can have a definition before it has a study in this collection. Older record identifiers link to the [inventory review](INVENTORY.md). Use the offline edition to search the source wording and inspect those records.
+An entry can have a definition before it has a study in this collection. Older record identifiers link to the [inventory review](INVENTORY.md). Use the offline edition to search selected source wording and inspect those records. Earlier review headings preserve the prompts used in the first dictionary. Some name several concepts together. The reader indexes only the selected aliases as alternative names.
 
 ## How to read the external references
 
@@ -867,7 +867,7 @@ Antigen-specific antibody at or above a fixed concentration or titre at one visi
 
 **Distinguish** — Humoral vaccine response (fold rise); clinical protection against infection
 
-Also indexed under · "Globally protected", "global responder"
+Earlier review headings · "Globally protected", "global responder"
 
 Source wording · REIMS-PID-PCV13: "globally protected": five or more tested serotypes at IgG of 1 µg/mL or more, or at a titre at or above the quantification limit \[P05-H4\] \| NCT01981616 healthy-volunteer vaccine trial: seroconversion: serum hepatitis B surface antibody (anti-HBs) ≥10 IU/L \[P02-H5\]
 
@@ -1107,7 +1107,7 @@ The number of CD4 T cells that express activation markers after stimulation with
 
 **Distinguish** — Blood leukocyte subset counts; Interferon gamma ELISPOT count; Lymphocyte proliferation stimulation index
 
-Also indexed under · CD4\[2+\] T cells; cell-mediated vaccine response
+Earlier review headings · CD4\[2+\] T cells; cell-mediated vaccine response
 
 Source wording · ZOE-HSCT: "CD4\[2+\]": gE-specific CD4 T cells expressing at least 2 of 4 activation markers per 10^6 CD4 T cells \[P04-H2\]
 
@@ -1165,7 +1165,7 @@ A medicine that acts on an organism, given at set intervals to people without th
 
 **Distinguish** — an intervention on the host immune system; treatment of an episode
 
-Also indexed under · Chemoprophylaxis (WHO)
+Earlier review headings · Chemoprophylaxis (WHO)
 
 Source wording · WHO malaria terminology: "Administration of a medicine, at predefined intervals, to prevent either the development of an infection or progression of an infection to manifest disease" \[page 10\]
 
@@ -1303,7 +1303,7 @@ A cell-type label given to a cell by computation, from how its gene expression m
 
 **Distinguish** — a population sorted or gated by surface markers
 
-Also indexed under · Cell type (assigned)
+Earlier review headings · Cell type (assigned)
 
 Source wording · KANG2018-SLE-PBMC-IFNB: the reference cell type with which a cell's marker-gene counts correlate most strongly \[H1-O3\]
 
@@ -1354,7 +1354,9 @@ Asexual malaria parasites present in blood in a person without symptoms of illne
 
 **Distinguish** — Episode as unit of count; Clinical malaria (fever plus parasitaemia); Submicroscopic malaria infection
 
-Also indexed under · Asymptomatic parasitaemia; submicroscopic infection (WHO)
+Also indexed under · asymptomatic parasitemia
+
+Earlier review headings · Asymptomatic parasitaemia; submicroscopic infection (WHO)
 
 Source wording · WHO malaria terminology: "The presence of asexual parasites in the blood without symptoms of illness" \[page 18\]
 
@@ -1375,7 +1377,7 @@ Tuberculosis disease in a person who did not report symptoms when screened.
 
 **Distinguish** — Tuberculosis infection without disease
 
-Also indexed under · Asymptomatic (two senses)
+Earlier review headings · Asymptomatic (two senses)
 
 Source wording · WHO web page on asymptomatic TB (Global tuberculosis report 2024): "asymptomatic TB": TB disease in a person who did not report symptoms during screening \[C3-O2, limits\] \| IDSA-2026-IMMUNOMODULATORS: uses "asymptomatic" in another sense, for infection without disease \[mycobacterial manuscript, page 9; C3-O1\]
 
@@ -1615,7 +1617,7 @@ An infection that the source classes as bacterial. The basis may be clinical jud
 
 **Distinguish** — Organism-confirmed infection; Non-bacterial infection
 
-Also indexed under · Bacterial and non-bacterial infection (CLL trial)
+Earlier review headings · Bacterial and non-bacterial infection (CLL trial)
 
 Source wording · CLL-IVIG-1988: "bacterial infections", not defined in the abstract \[P05-P7\]
 
@@ -1631,6 +1633,8 @@ Prior inventory · [P01-P10](INVENTORY.md#p01-p10), [P05-P7](INVENTORY.md#p05-p7
 *Organism or syndrome · First dictionary* · `og.bacteroides-fragilis`
 
 An anaerobic Gram-negative bacterium of the gut.
+
+Also indexed under · B. fragilis
 
 Prior inventory · [H2-O1](INVENTORY.md#h2-o1)
 
@@ -1677,7 +1681,9 @@ Water vapour passing outward through a fixed area of skin per unit time, measure
 
 **Distinguish** — Transepidermal water loss after tape stripping; Skin hydration; antimicrobial defence
 
-Also indexed under · Transepidermal water loss (TEWL), basal · TEWL
+Also indexed under · TEWL
+
+Earlier review headings · Transepidermal water loss (TEWL), basal
 
 Source wording · ADRN-09: measured before tape stripping, in g/m²/hour; "An increase in TEWL values shows damage to the skin barrier function" \[registry record, TEWL outcome description; P03-H1\] \| Chang 2025 trial: "transepidermal water loss", with no word on whether it was measured before tape stripping (abstract) \[P03-H9\]
 
@@ -1832,7 +1838,7 @@ The difference in an outcome between randomized arms at a given visit.
 
 **Distinguish** — Change from baseline (uncontrolled)
 
-Also indexed under · Controlled difference and change from baseline
+Earlier review headings · Controlled difference and change from baseline
 
 Source wording · ADRN-09: the difference between randomized arms at a visit \[P03-H1\]
 
@@ -1900,7 +1906,7 @@ One person as the unit of replication. Measurements from that person's cells are
 
 **Distinguish** — a cell or droplet; a pool of samples; Synthetic replicate
 
-Also indexed under · Biological replicate
+Earlier review headings · Biological replicate
 
 Source wording · KANG2018-SLE-PBMC-IFNB: one of "the 8 individuals within each pool"; counts are summed per individual before testing \[Results, paragraph beginning 'Demultiplexing individuals enables'; H1-O3\]
 
@@ -1962,7 +1968,7 @@ The fluid, and the cells suspended in it, drawn from the cavity of a skin bliste
 
 **Distinguish** — skin tissue (biopsy); blood leukocytes
 
-Also indexed under · Blister fluid; blister leukocytes
+Earlier review headings · Blister fluid; blister leukocytes
 
 Source wording · JENNER2014 and EVANS2013 cantharidin blister studies: fluid and cells aspirated from the blister cavity \[H3-O2, H3-O3\]
 
@@ -2005,7 +2011,9 @@ The number of leukocytes, in total or of one type, recovered from one skin blist
 
 **Distinguish** — Blister leukocyte proportion; cells per unit volume
 
-Also indexed under · Leukocyte number; leukocyte proportion
+Also indexed under · blister leukocyte count
+
+Earlier review headings · Leukocyte number; leukocyte proportion
 
 Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: number: cells per blister \[H3-O4\]
 
@@ -2022,7 +2030,7 @@ The share of all cells recovered from a skin blister raised by a challenge that 
 
 **Distinguish** — Blister leukocyte number; cells per unit volume
 
-Also indexed under · Leukocyte number; leukocyte proportion
+Earlier review headings · Leukocyte number; leukocyte proportion
 
 Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: proportion: share of all blister cells, as in Table 1 \[H3-O4\]
 
@@ -2101,7 +2109,7 @@ The drawing of a blood culture, counted as an infection event whether or not an 
 
 **Distinguish** — a positive blood culture; bacteraemia; Organism-confirmed infection
 
-Also indexed under · Infection (Danish cohort)
+Earlier review headings · Infection (Danish cohort)
 
 Source wording · DANISH-CLL-REGISTRY: first blood culture drawn before CLL therapy, "regardless of whether an infectious agent was identified" \[P05-P6\]
 
@@ -2146,7 +2154,7 @@ A host molecule measured in blood and read as a sign of the body's response to c
 
 **Distinguish** — Blood marker of microbial translocation; Blood marker of systemic inflammation; Blood marker of intestinal barrier damage
 
-Also indexed under · Marker of microbial translocation; of intestinal barrier damage
+Earlier review headings · Marker of microbial translocation; of intestinal barrier damage
 
 Source wording · COSTOP: soluble CD14 labelled a marker of monocyte activation or response to LPS; EndoCAb IgM a marker of control of circulating LPS \[C2-O3\]
 
@@ -2163,7 +2171,7 @@ A protein released from damaged intestinal epithelial cells, such as intestinal 
 
 **Distinguish** — a direct measure of gut permeability; Blood marker of microbial translocation
 
-Also indexed under · Marker of microbial translocation; of intestinal barrier damage
+Earlier review headings · Marker of microbial translocation; of intestinal barrier damage
 
 Source wording · COSTOP: the substudy's label for IFABP, measured in blood \[C2-O3\]
 
@@ -2182,7 +2190,7 @@ A microbial product, such as lipopolysaccharide, measured in blood and read as a
 
 **Distinguish** — a direct measure of gut permeability; Blood marker of intestinal barrier damage; Blood marker of host response to lipopolysaccharide; immunity to malaria
 
-Also indexed under · Marker of microbial translocation; of intestinal barrier damage
+Earlier review headings · Marker of microbial translocation; of intestinal barrier damage
 
 Source wording · COSTOP: the substudy's label for LPS \[C2-O3\]
 
@@ -2199,7 +2207,7 @@ A circulating protein, such as C-reactive protein or interleukin 6, whose concen
 
 **Distinguish** — a mediator of a clinical effect; a response to a named organism; T-cell activation marker expression
 
-Also indexed under · Marker of inflammation; of T-cell activation
+Earlier review headings · Marker of inflammation; of T-cell activation
 
 Source wording · COSTOP: the substudy's labels for IL-6, TNF-α and CRP \[C2-O3\]
 
@@ -2248,7 +2256,7 @@ Also indexed under · Bacteremia · Bacteraemia · BSI
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
-Evidence · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
+Evidence · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [props-deaths](EVIDENCE.md#props-deaths)
 
 <a id="site.marrow"></a>
 ### Bone marrow
@@ -2403,7 +2411,9 @@ A coded term for Clostridioides difficile colitis or infection, reported by an i
 
 **Distinguish** — Clostridioides difficile infection; Clostridial infections (coded high-level term)
 
-Also indexed under · "Clostridium difficile colitis", "Clostridium difficile infection"
+Also indexed under · Clostridium difficile colitis
+
+Earlier review headings · "Clostridium difficile colitis", "Clostridium difficile infection"
 
 Source wording · VARSITY: MedDRA 21.0 preferred terms "Clostridium difficile colitis" and "Clostridium difficile infection" reported by investigators, no microbiological definition \[P02-P3\] \| Karlqvist 2024 Swedish registers: "Infection with C. difficile": a count among discharge diagnoses of serious infection, with no test-based definition \[P02-P9\]
 
@@ -2420,7 +2430,9 @@ A stool test positive for toxigenic Clostridioides difficile or its toxin gene, 
 
 **Distinguish** — Clostridioides difficile infection; Colonization or carriage
 
-Also indexed under · C. difficile nucleic acid positivity · Colonization, carriage
+Also indexed under · C. difficile nucleic acid positivity
+
+Earlier review headings · Colonization, carriage
 
 Source wording · Huang J 2026 cohort: a positive test after a negative baseline test; companion paper: positive nucleic acid test for toxigenic C. difficile regardless of symptoms \[P02-P2, P02-C2\] \| Xu and Xie 2026 Shengjing cohort: nucleic acid amplification test and toxin B gene both positive \[P02-P8\] \| Li 2025 four-hospital vedolizumab cohort: any positive test after starting treatment, CDI included; the paper calls this colonization \[P02-P10\]
 
@@ -2567,7 +2579,7 @@ Which dated revision of a consensus case definition a study applied. Revisions c
 
 **Distinguish** — the publication year of the study
 
-Also indexed under · Definition version
+Earlier review headings · Definition version
 
 Source wording · EORTC-MSG-CONSENSUS: the 2002, 2008 or 2020 set; not named in the Park abstract \[C1-O1, C1-O4\]
 
@@ -3002,7 +3014,7 @@ A difference between stimulated and control samples computed within one assigned
 
 **Distinguish** — a response of isolated cells; a direct response of that cell type to the stimulus
 
-Also indexed under · Cell type-specific response
+Earlier review headings · Cell type-specific response
 
 Source wording · KANG2018-SLE-PBMC-IFNB: a stimulated versus control difference within an assigned cell type, in cells cultured together \[H1-O3\]
 
@@ -3030,7 +3042,7 @@ A droplet in a droplet-based single-cell assay whose reads carry a cell barcode.
 
 **Distinguish** — a verified single cell; a person; Singlet (genotype-assigned droplet)
 
-Also indexed under · Cell-containing droplet; singlet
+Earlier review headings · Cell-containing droplet; singlet
 
 Source wording · KANG2018-SLE-PBMC-IFNB: a droplet with a cell barcode \[H1-O2\]
 
@@ -3062,7 +3074,7 @@ A rise in antigen-specific T-cell frequency after vaccination that reaches a set
 
 **Distinguish** — Humoral vaccine response (fold rise); Antigen-specific CD4 T-cell frequency; Vaccine efficacy
 
-Also indexed under · CD4\[2+\] T cells; cell-mediated vaccine response
+Earlier review headings · CD4\[2+\] T cells; cell-mediated vaccine response
 
 Source wording · ZOE-HSCT: a rise of 2-fold or more in gE-specific CD4\[2+\] T cells \[P04-H2\]
 
@@ -3190,7 +3202,7 @@ A comparison of values in treated people at follow-up with their values before t
 
 **Distinguish** — Between-arm difference (controlled)
 
-Also indexed under · Controlled difference and change from baseline
+Earlier review headings · Controlled difference and change from baseline
 
 Source wording · PELISTAD: the change from baseline in treated patients (open-label study) \[P03-H7\]
 
@@ -3575,7 +3587,7 @@ An episode of fever, measured or reported, together with malaria parasites seen 
 
 **Distinguish** — Asymptomatic parasitaemia; a fever of another cause with incidental parasitaemia; Uncomplicated malaria
 
-Also indexed under · Clinical malaria (trial)
+Earlier review headings · Clinical malaria (trial)
 
 Source wording · COSTOP: fever, present or reported for the previous 2 weeks, plus parasites on microscopy; no density threshold \[C2-O1\]
 
@@ -3724,7 +3736,7 @@ A grouping in an adverse-event coding dictionary that gathers several preferred 
 
 **Distinguish** — Clostridioides difficile infection; C. difficile adverse-event or diagnosis code
 
-Also indexed under · "Clostridial infections"
+Earlier review headings · "Clostridial infections"
 
 Source wording · GEMINI programme: MedDRA high-level term grouping several adverse-event terms (Colombel 2017) \[P02-P7\]
 
@@ -3952,7 +3964,9 @@ An organism detected in a person who does not have the illness it can cause.
 
 **Distinguish** — Clostridioides difficile infection; C. difficile test positivity; Non-tuberculous mycobacterial infection or disease; Staphylococcus aureus abundance on skin
 
-Also indexed under · Colonization, carriage · NTM infection; NTM disease; colonization
+Also indexed under · colonisation · colonization · carriage
+
+Earlier review headings · Colonization, carriage · NTM infection; NTM disease; colonization
 
 Source wording · Xu and Xie 2026 Shengjing cohort: positive C. difficile test with diarrhoea fewer than 3 times a day \[P02-P8\] \| Clayton 2009 and Allegretti 2026 studies: toxigenic C. difficile in stool of people in remission (Clayton); detected in people without symptoms prompting a test (Allegretti) \[P02-C1, P02-C3\] \| IDSA-2026-IMMUNOMODULATORS: reports may not separate active NTM disease from colonization \[introduction manuscript, page 4\]
 
@@ -4296,7 +4310,7 @@ A tuberculin skin test or interferon gamma release assay that was negative at ba
 
 **Distinguish** — new infection; Tuberculosis disease
 
-Also indexed under · Conversion (IDSA)
+Earlier review headings · Conversion (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: a skin test or release assay negative at baseline and positive on follow-up during therapy (page 19) \[C3-O1\]
 
@@ -4330,7 +4344,7 @@ An analysis within an intervention study that relates an immune marker measured 
 
 **Distinguish** — immunogenicity (a group difference in a marker); a marker-to-risk association with no estimate of the effect explained, which is METHOD kind L3; an author statement that a response drives protection
 
-Also indexed under · Correlate of protection assessment
+Earlier review headings · Correlate of protection assessment
 
 Source wording · ZOE-HSCT: a separate analysis for which sera were taken from all participants, not reported (Stadtmauer 2021) \[P04-H3\] \| V212-001: a Cox model with the marker as covariate (Boeckh 2020) \[P04-H6\]
 
@@ -4636,7 +4650,7 @@ The concentration of a cytokine in the culture supernatant of a person's blood c
 
 **Distinguish** — circulating cytokine concentration; cytokine RNA; production per cell
 
-Also indexed under · Cytokine production; production capacity
+Earlier review headings · Cytokine production; production capacity
 
 Source wording · HFGP-200FG: concentration of a cytokine in the supernatant of stimulated PBMC, per person \[H2-O1\]
 
@@ -4670,7 +4684,7 @@ A label that assigns a cytokine measured in mixed-cell culture to one cell type 
 
 **Distinguish** — a cytokine measured in a sorted, depleted or stained population
 
-Also indexed under · Monocyte-derived cytokine; T cell-derived cytokine
+Earlier review headings · Monocyte-derived cytokine; T cell-derived cytokine
 
 Source wording · HFGP-200FG: "monocyte-derived", "T cell-derived": assigned by the authors from prior knowledge; the two groups were also cultured for different times \[H2-O3\]
 
@@ -4836,7 +4850,7 @@ A death that the source attributes to an infection.
 
 Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
 
-Evidence · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [wan-mortality](EVIDENCE.md#wan-mortality) · [tac-infection-deaths](EVIDENCE.md#tac-infection-deaths) · [improve-clinical](EVIDENCE.md#improve-clinical)
+Evidence · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [wan-mortality](EVIDENCE.md#wan-mortality) · [tac-infection-deaths](EVIDENCE.md#tac-infection-deaths) · [improve-clinical](EVIDENCE.md#improve-clinical) · [props-deaths](EVIDENCE.md#props-deaths)
 
 Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P01-P7](INVENTORY.md#p01-p7)
 
@@ -4849,7 +4863,9 @@ A death that the source attributes to sepsis, without stating the criteria for t
 
 **Distinguish** — infection deaths that complicated transplant or chemotherapy; Infection requiring hospital admission
 
-Also indexed under · Sepsis death, septic death
+Also indexed under · septic death
+
+Earlier review headings · Sepsis death, septic death
 
 Source wording · SCNIR: "sepsis death": registry outcome, not defined in the passages read \[P01-P6\] \| FRENCH-SCN-REGISTRY: "septic deaths": death related to sepsis; no case definition is given \[P01-P8\]
 
@@ -5069,7 +5085,7 @@ An episode of new respiratory symptoms that is defined from a symptom diary kept
 
 **Distinguish** — an exacerbation treated with antibiotics; Organism-confirmed infection; Respiratory virus detection during symptoms
 
-Also indexed under · Symptomatic exacerbation
+Earlier review headings · Symptomatic exacerbation
 
 Source wording · ROYAL-FREE-CVID: symptomatic exacerbation: "2 or more new symptoms lasting for 2 or more consecutive days" in a patient diary \[P05-P3\] \| TURKU-HYPOGAMMA: episode of acute respiratory tract infection from symptom diaries \[P05-P4\]
 
@@ -5322,7 +5338,9 @@ A grouping of people by when leukocytes accumulate and decline in skin blisters 
 
 **Distinguish** — an early and a late time point in one person
 
-Also indexed under · Early resolver; delayed resolver
+Also indexed under · early resolver · delayed resolver
+
+Earlier review headings · Early resolver; delayed resolver
 
 Source wording · MORRIS2010-UCL-CANTHARIDIN-BLISTER: two types of responders that differ in the timing of leukocyte accumulation and of resolution \[H3-O1\]
 
@@ -5516,7 +5534,7 @@ An endoscopic appearance of the colonic mucosa graded normal or mildly abnormal 
 
 **Distinguish** — Mucosal healing, histologic plus endoscopic composite; Histologic remission
 
-Also indexed under · Endoscopic improvement, "mucosal healing"
+Earlier review headings · Endoscopic improvement, "mucosal healing"
 
 Source wording · VARSITY: Mayo endoscopic subscore 0 to 1: "endoscopic improvement" in the Sands 2019 abstract, "Mucosal healing" in the registry \[P02-H3\] \| Li 2025 four-hospital vedolizumab cohort: "mucosal healing" used without a definition \[P02-P10\]
 
@@ -5550,7 +5568,7 @@ A disease endpoint counted in people who all receive an antimicrobial drug, so t
 
 **Distinguish** — disease frequency in a host state without antimicrobial cover
 
-Also indexed under · Prophylaxis endpoint
+Earlier review headings · Prophylaxis endpoint
 
 Source wording · PARK2016: proven or probable IFI on one antifungal drug, compared with another antifungal drug \[C1-O1\]
 
@@ -5644,7 +5662,7 @@ One occurrence of an illness. A person can have several, and a rule is needed to
 
 **Distinguish** — Person with at least one event; Treatment episode
 
-Also indexed under · Episode; participant; person-years
+Earlier review headings · Episode; participant; person-years
 
 Source wording · COSTOP: repeat episodes of clinical malaria counted after a not-at-risk window \[C2-O1\]
 
@@ -5706,6 +5724,8 @@ Evidence · [ana-esr](EVIDENCE.md#ana-esr) · [arthritis-indices](EVIDENCE.md#ar
 
 A Gram-negative bacterium of the gut that causes urinary, abdominal and bloodstream infections.
 
+Also indexed under · E. coli
+
 Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [P01-P4](INVENTORY.md#p01-p4)
 
 <a id="state.hiv"></a>
@@ -5755,7 +5775,7 @@ The number of events or episodes, repeat ones included, divided by the person-ti
 
 **Distinguish** — People with an event per person-time; Incidence proportion
 
-Also indexed under · Incidence
+Earlier review headings · Incidence
 
 Source wording · COSTOP: "incidence": all episodes per 100 person-years \[C2-O2\]
 
@@ -5776,7 +5796,7 @@ An exposure recorded as having received a treatment at some point, with no infor
 
 **Distinguish** — on treatment at the time of the event
 
-Also indexed under · IgG replacement, ever
+Earlier review headings · IgG replacement, ever
 
 Source wording · USIDNET-XLA: registry field: received IgG replacement "at some point" \[P05-P1\]
 
@@ -5823,7 +5843,7 @@ A bacterial, fungal or purified-ligand preparation added to human cells in an as
 
 **Distinguish** — infection; controlled human challenge with an organism; the cause of an illness; Ex vivo stimulation with interferon beta
 
-Also indexed under · Stimulus (bacterium, fungus or ligand)
+Earlier review headings · Stimulus (bacterium, fungus or ligand)
 
 Source wording · HFGP-200FG: "stimulus": a preparation added to cells in an assay \[H2-O1\]
 
@@ -5921,7 +5941,7 @@ A ratio of event risk between groups, estimated by a regression that takes each 
 
 **Distinguish** — a ratio of cumulative proportions
 
-Also indexed under · Risk ratio, in the two pooled analyses
+Earlier review headings · Risk ratio, in the two pooled analyses
 
 Source wording · Adult seven-trial pool: the estimate from a time-to-event exponential regression on exposure-adjusted data \[P03-P1\]
 
@@ -6464,7 +6484,7 @@ What serum antibody does in an assay of function, such as opsonization leading t
 
 **Distinguish** — Binding antibody concentration
 
-Also indexed under · Measured antibody activity
+Earlier review headings · Measured antibody activity
 
 Source wording · REIMS-PID-PCV13: opsonization titre from an opsonophagocytic killing assay \[P05-H4\]
 
@@ -6831,7 +6851,7 @@ A grouping of people by whether their presenting symptoms are attributed to the 
 
 **Distinguish** — Asymptomatic parasitaemia; Asymptomatic tuberculosis disease; infection without symptoms
 
-Also indexed under · Asymptomatic and symptomatic (New Zealand cohort)
+Earlier review headings · Asymptomatic and symptomatic (New Zealand cohort)
 
 Source wording · NZHS: "Patients were considered to be asymptomatic if their clinical presentation and reason for testing was unrelated to their hypogammaglobulinemia" \[Results, 'Patient Demographics and Definitions'; P05-P5\]
 
@@ -6961,7 +6981,7 @@ People the source describes as healthy or as a general-population sample, with n
 
 **Distinguish** — Immune state not specified; a control group that shares the disease under study
 
-Also indexed under · Healthy
+Earlier review headings · Healthy
 
 Source wording · HFGP-200FG: "good health reported by this general population"; no Borrelia infection \[H2-O1\] \| NCT01981616 healthy-volunteer vaccine trial: healthy adults aged 18 to 39 years enrolled in a phase 1 trial \[P02-H4\] \| ZOE-50: adults aged 50 years or older; the trial excluded immunocompromised people \[P04-C1\]
 
@@ -7094,6 +7114,8 @@ Evidence · [hae-protein](EVIDENCE.md#hae-protein) · [hae-attacks](EVIDENCE.md#
 A herpesvirus that causes oral and genital lesions, stays latent in nerve ganglia, and can spread across eczematous skin.
 
 **Distinguish** — Varicella-zoster virus
+
+Also indexed under · HSV
 
 Evidence · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history)
 
@@ -7303,7 +7325,7 @@ A characteristic of a person, such as recent neutropenia or receipt of a transpl
 
 **Distinguish** — risk factor; the immune function under study
 
-Also indexed under · Host factor
+Earlier review headings · Host factor
 
 Source wording · EORTC-MSG-CONSENSUS: "a characteristic of individuals clearly predisposed to, and not simply at risk of, an IFD" \[C1-O3\]
 
@@ -7382,7 +7404,9 @@ A rise in antigen-specific antibody after vaccination that reaches a set multipl
 
 **Distinguish** — Antibody at or above a set threshold; Geometric mean concentration (GMC); Vaccine efficacy; protection against infection
 
-Also indexed under · "Globally protected", "global responder" · Humoral vaccine response · Response to an oral vaccine
+Also indexed under · humoral vaccine response
+
+Earlier review headings · "Globally protected", "global responder" · Response to an oral vaccine
 
 Source wording · ZOE-HSCT: a rise of 4-fold or more in anti-gE over the pre-vaccination value or the 97 mIU/mL cut-off \[P04-H4\] \| NCT01981616 healthy-volunteer vaccine trial: more than 4-fold rise in serum cholera toxin antibodies (abstract); in IgM, IgG or IgA anticholera antibodies (registry) \[P02-H4\] \| REIMS-PID-PCV13: "global responders": a two-fold IgG rise or a four-fold titre rise \[P05-H4\]
 
@@ -7813,7 +7837,7 @@ New cases of a disease arising in a specified population during a defined period
 
 **Distinguish** — Person with at least one event; Proportion of tested people positive; prevalence (existing cases at one time)
 
-Also indexed under · Incidence
+Earlier review headings · Incidence
 
 Source wording · WHO malaria terminology: "Number of newly diagnosed malaria cases during a defined period in a specified population" \[page 13\] \| DALE1993-SCN-RCT: "incidence" of infection-related events; the unit is not defined in the abstract \[P01-P1\] \| Karlqvist 2024 Swedish registers: first serious infection per 100 person-years, counted per treatment episode \[P02-P9\]
 
@@ -7830,7 +7854,7 @@ The share of people at risk who have at least one event within a fixed period.
 
 **Distinguish** — People with an event per person-time; Events or episodes per person-time; Proportion of tested people positive; a count of episodes
 
-Also indexed under · Incidence (Park abstract)
+Earlier review headings · Incidence (Park abstract)
 
 Source wording · PARK2016: "incidence": percentage of patients with an event within 100 days of HSCT \[C1-O1, C1-O2\]
 
@@ -7983,7 +8007,7 @@ A type of infection entered in a patient registry as having occurred at some tim
 
 **Distinguish** — an incident episode with a date and a treatment status; Episode as unit of count
 
-Also indexed under · Reported infection (registry)
+Earlier review headings · Reported infection (registry)
 
 Source wording · USIDNET-XLA: an infection type entered in the registry at any time \[P05-P1\]
 
@@ -8088,7 +8112,7 @@ An infection for which a person was admitted to hospital, identified from a disc
 
 **Distinguish** — Serious or severe infection adverse event; Death from sepsis
 
-Also indexed under · Serious infection · Serious infection (Victorian cohort) · Severe infection (SCNIR, cyclic neutropenia)
+Earlier review headings · Serious infection · Serious infection (Victorian cohort) · Severe infection (SCNIR, cyclic neutropenia)
 
 Source wording · SCNIR: "hospitalization for infection requiring antibiotics (e.g., febrile neutropenia, pneumonia, bacteremia, and peritonitis)" \[P01-P5\] \| Singh S 2022 OptumLabs cohort: infection requiring hospitalization, by principal discharge diagnosis code \[P02-P6\] \| VICTORIA-CLL-IGRT: "multi-day infection-related hospitalizations" with an infection code \[P05-P8\]
 
@@ -8137,7 +8161,7 @@ A score formed by dividing the number of infections by the number of infusions g
 
 **Distinguish** — infections per patient; Events or episodes per person-time
 
-Also indexed under · Morbidity score (Toronto trial)
+Earlier review headings · Morbidity score (Toronto trial)
 
 Source wording · TORONTO-CVID-DOSE: "infection/infusion" \[P05-P12\]
 
@@ -8253,7 +8277,20 @@ Clinical settings · [Household and community influenza surveillance](SETTINGS.m
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [From effector to memory state](ATLAS.md#effector-memory) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine) · [Cellular memory and symptoms](ATLAS.md#influenza-recall) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
-Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [P06-P1](EVIDENCE.md#p06-p1) · [P06-P3](EVIDENCE.md#p06-p3) · [hiv-flu](EVIDENCE.md#hiv-flu) · [adcc-older](EVIDENCE.md#adcc-older) · [adcc-age](EVIDENCE.md#adcc-age) · [adcc-household-test](EVIDENCE.md#adcc-household-test) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [adcc-children](EVIDENCE.md#adcc-children) · [mali-titer](EVIDENCE.md#mali-titer) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-cord](EVIDENCE.md#nepal-cord) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-titers](EVIDENCE.md#sa-titers) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [pooled-flu-pair](EVIDENCE.md#pooled-flu-pair) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [flu-age-serum](EVIDENCE.md#flu-age-serum) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [influenza-secretion](EVIDENCE.md#influenza-secretion) · [influenza-surface](EVIDENCE.md#influenza-surface) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [mf-cases](EVIDENCE.md#mf-cases) · [mf-young](EVIDENCE.md#mf-young) · [mf-relative](EVIDENCE.md#mf-relative) · [pandemic-cells](EVIDENCE.md#pandemic-cells) · [pandemic-illness](EVIDENCE.md#pandemic-illness) · [granzyme-later](EVIDENCE.md#granzyme-later) · [four-season-illness](EVIDENCE.md#four-season-illness) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme) · [flu27-groups](EVIDENCE.md#flu27-groups) · [flu27-fluid](EVIDENCE.md#flu27-fluid) · [flu27-cell-markers](EVIDENCE.md#flu27-cell-markers) · [flu27-later](EVIDENCE.md#flu27-later) · [fi-kt-admission](EVIDENCE.md#fi-kt-admission) · [fi-kt-mortality](EVIDENCE.md#fi-kt-mortality) · [canada-influenza](EVIDENCE.md#canada-influenza) · [uptake-illness](EVIDENCE.md#uptake-illness) · [clinic-influenza](EVIDENCE.md#clinic-influenza) · [sot-flu-any](EVIDENCE.md#sot-flu-any) · [sot-flu-symptoms](EVIDENCE.md#sot-flu-symptoms) · [sot-flu-screen](EVIDENCE.md#sot-flu-screen) · [sot-flu-admit](EVIDENCE.md#sot-flu-admit) · [sot-boost-illness](EVIDENCE.md#sot-boost-illness) · [srl-flu-season](EVIDENCE.md#srl-flu-season) · [flu-age-h1](EVIDENCE.md#flu-age-h1) · [flu-age-h3](EVIDENCE.md#flu-age-h3) · [flu-age-protocol](EVIDENCE.md#flu-age-protocol)
+Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [P06-P1](EVIDENCE.md#p06-p1) · [P06-P3](EVIDENCE.md#p06-p3) · [hiv-flu](EVIDENCE.md#hiv-flu) · [adcc-older](EVIDENCE.md#adcc-older) · [adcc-age](EVIDENCE.md#adcc-age) · [adcc-household-test](EVIDENCE.md#adcc-household-test) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [adcc-children](EVIDENCE.md#adcc-children) · [mali-titer](EVIDENCE.md#mali-titer) · [mali-flu](EVIDENCE.md#mali-flu) · [nepal-cord](EVIDENCE.md#nepal-cord) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-titers](EVIDENCE.md#sa-titers) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [pooled-flu-pair](EVIDENCE.md#pooled-flu-pair) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [flu-age-serum](EVIDENCE.md#flu-age-serum) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [influenza-secretion](EVIDENCE.md#influenza-secretion) · [influenza-surface](EVIDENCE.md#influenza-surface) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [mf-cases](EVIDENCE.md#mf-cases) · [mf-young](EVIDENCE.md#mf-young) · [mf-relative](EVIDENCE.md#mf-relative) · [pandemic-cells](EVIDENCE.md#pandemic-cells) · [pandemic-illness](EVIDENCE.md#pandemic-illness) · [granzyme-later](EVIDENCE.md#granzyme-later) · [four-season-illness](EVIDENCE.md#four-season-illness) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme) · [flu27-groups](EVIDENCE.md#flu27-groups) · [flu27-fluid](EVIDENCE.md#flu27-fluid) · [flu27-cell-markers](EVIDENCE.md#flu27-cell-markers) · [flu27-later](EVIDENCE.md#flu27-later) · [fi-kt-admission](EVIDENCE.md#fi-kt-admission) · [fi-kt-mortality](EVIDENCE.md#fi-kt-mortality) · [canada-influenza](EVIDENCE.md#canada-influenza) · [uptake-illness](EVIDENCE.md#uptake-illness) · [clinic-influenza](EVIDENCE.md#clinic-influenza) · [sot-flu-any](EVIDENCE.md#sot-flu-any) · [sot-flu-symptoms](EVIDENCE.md#sot-flu-symptoms) · [sot-flu-screen](EVIDENCE.md#sot-flu-screen) · [sot-flu-admit](EVIDENCE.md#sot-flu-admit) · [sot-boost-illness](EVIDENCE.md#sot-boost-illness) · [srl-flu-season](EVIDENCE.md#srl-flu-season) · [flu-age-h1](EVIDENCE.md#flu-age-h1) · [flu-age-h3](EVIDENCE.md#flu-age-h3) · [flu-age-protocol](EVIDENCE.md#flu-age-protocol)
+
+<a id="event.ili"></a>
+### Influenza-like illness
+
+*Clinical event · Atlas draft* · `event.ili`
+
+A symptom-defined episode that meets an influenza-like illness definition. Studies differ in their requirements for fever, respiratory symptoms and timing.
+
+**Distinguish** — A syndromic episode can have several causes. Influenza confirmed by testing in someone who also meets the symptom definition is a narrower outcome.
+
+Also indexed under · ILI · Influenza-like syndrome
+
+Evidence · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [canada-influenza](EVIDENCE.md#canada-influenza) · [sot-boost-illness](EVIDENCE.md#sot-boost-illness)
 
 <a id="fn.engulf"></a>
 ### Ingest material into a cell
@@ -8863,7 +8900,9 @@ Disease in which a fungus invades deep tissue or blood. Also written invasive fu
 
 **Distinguish** — Colonization or carriage; superficial fungal infection
 
-Also indexed under · IFI; IFD
+Also indexed under · IFI · IFD
+
+Earlier review headings · IFI; IFD
 
 Source wording · PARK2016: "IFIs" in the trial abstract \[C1-O1\] \| EORTC-MSG-CONSENSUS: "invasive fungal disease" in the 2008 and 2020 papers; "IFIs" in the 2002 paper \[C1-O1, C1-O3, C1-O4\]
 
@@ -8901,7 +8940,7 @@ An episode in which the study documents pneumococcal involvement of a normally s
 
 Also indexed under · IPD
 
-Evidence · [capita-invasive](EVIDENCE.md#capita-invasive) · [hct-ipd](EVIDENCE.md#hct-ipd)
+Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [capita-invasive](EVIDENCE.md#capita-invasive) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [props-deaths](EVIDENCE.md#props-deaths)
 
 <a id="ev.herpes-zoster-investigator-reported"></a>
 ### Investigator-reported herpes zoster
@@ -9281,7 +9320,7 @@ Skin sites with and without active eczema in the same patient, sampled and analy
 
 **Distinguish** — skin of healthy volunteers
 
-Also indexed under · Lesional and non-lesional skin
+Earlier review headings · Lesional and non-lesional skin
 
 Source wording · ADRN-09: sites with and without active eczema in the same patient, analysed in "two linear mixed models", one for each \[registry record, TEWL outcome description; P03-H1, P03-H2\]
 
@@ -9389,7 +9428,7 @@ A statement that an agent acts on one blood cell lineage with little direct effe
 
 **Distinguish** — specific to the cell count as against cell function
 
-Also indexed under · Lineage-specific (label)
+Earlier review headings · Lineage-specific (label)
 
 Source wording · NEUPOGEN-LABEL-PHARMACOLOGY: "minimal direct in vivo or in vitro effects on the production or activity of hematopoietic cell types other than the neutrophil lineage" \[P01-C1\]
 
@@ -9831,7 +9870,7 @@ Malaria infection in a person whose blood parasites were confirmed by a diagnost
 
 **Distinguish** — Clinical malaria (fever plus parasitaemia); a suspected case
 
-Also indexed under · Malaria case (WHO)
+Earlier review headings · Malaria case (WHO)
 
 Source wording · WHO malaria terminology: "Occurrence of malaria infection in a person in whom the presence of malaria parasites in the blood has been confirmed by a diagnostic test" \[page 5; C2-O1\]
 
@@ -9846,7 +9885,7 @@ A period of malaria risk above that of comparable people who never had the inter
 
 **Distinguish** — loss or re-acquisition of immunity, which needs its own measurement
 
-Also indexed under · Malaria rebound (WHO)
+Earlier review headings · Malaria rebound (WHO)
 
 Source wording · WHO malaria terminology: infection "during a period of increased malaria risk after time-limited protection from malaria", relative to untreated people of the same age and population \[page 16\]
 
@@ -10106,7 +10145,7 @@ A clinical score of ulcerative colitis activity that sums subscores for rectal b
 
 **Distinguish** — Endoscopic improvement; Histologic remission; stool frequency as part of a definition of C. difficile infection
 
-Also indexed under · Mayo score, modified Mayo score, disease activity
+Earlier review headings · Mayo score, modified Mayo score, disease activity
 
 Source wording · VARSITY: four subscores (rectal bleeding, stool frequency, findings on endoscopy, physician's global assessment), total 0 to 12 \[registry\] \| Xu and Xie 2026 Shengjing cohort: "modified Mayo score" at admission; components not listed \[P02-P8\] \| GEMINI programme: "Mayo score" in Table 6 and "Partial Mayo score" in Table 1 (Colombel 2017) \[P02-P12\]
 
@@ -10470,7 +10509,7 @@ An infectious event that the source grades as mild, as against severe, without s
 
 **Distinguish** — Serious, severe or major infection; Oral infectious event; Person with at least one event
 
-Also indexed under · Severe, mild and oral infectious events
+Earlier review headings · Severe, mild and oral infectious events
 
 Source wording · FRENCH-SCN-REGISTRY: class used by the registry; definition not in the abstract \[P01-P4\]
 
@@ -10613,7 +10652,7 @@ A composite outcome met only when both the histologic and the endoscopic criteri
 
 **Distinguish** — Endoscopic improvement; Histologic remission
 
-Also indexed under · Endoscopic improvement, "mucosal healing"
+Earlier review headings · Endoscopic improvement, "mucosal healing"
 
 Source wording · VARSITY: "mucosal healing" as a composite of histologic plus endoscopic improvement (Peyrin-Biroulet 2021) \[P02-H2\]
 
@@ -10699,6 +10738,8 @@ Evidence · [marrow-antigen](EVIDENCE.md#marrow-antigen)
 The bacterium that causes tuberculosis. It can persist in the body for years without causing disease.
 
 **Distinguish** — Non-tuberculous mycobacteria
+
+Also indexed under · M. tuberculosis · Mtb
 
 Clinical settings · [Household contact and community screening](SETTINGS.md#tb-contact) · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
 
@@ -10939,7 +10980,7 @@ The neutrophil number in a later blister minus that in an earlier blister of the
 
 **Distinguish** — measured apoptosis or uptake of neutrophils by macrophages; change within one lesion
 
-Also indexed under · PMN clearance
+Earlier review headings · PMN clearance
 
 Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: "calculated as 72 h PMNs - 24 h PMNs", from two different blisters \[Results, 'Correlations in cells profiles from onset to resolution'; H3-O2\]
 
@@ -10956,7 +10997,9 @@ A classification of treated people as complete or partial responders, by whether
 
 **Distinguish** — a normal neutrophil count; recovery of cell function
 
-Also indexed under · ANC response, complete or partial
+Also indexed under · ANC response
+
+Earlier review headings · ANC response, complete or partial
 
 Source wording · DALE1993-SCN-RCT: G-CSF label: complete: median ANC above 1,500/mm3; partial: 500 to 1,500/mm3 with an increase of at least 100% \[P01-H3\]
 
@@ -11147,7 +11190,7 @@ An infection that the source classes as viral, fungal or otherwise not bacterial
 
 **Distinguish** — Bacterial infection; Organism-confirmed infection
 
-Also indexed under · Bacterial and non-bacterial infection (CLL trial)
+Earlier review headings · Bacterial and non-bacterial infection (CLL trial)
 
 Source wording · CLL-IVIG-1988: "nonbacterial infection", not defined in the abstract \[P05-P7\]
 
@@ -11166,7 +11209,7 @@ A chemical applied to a small area of skin to raise a blister, giving a local in
 
 **Distinguish** — controlled human challenge with an organism; antigen challenge
 
-Also indexed under · Non-infectious challenge
+Earlier review headings · Non-infectious challenge
 
 Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: topical cantharidin, a chemical that raises a blister; "not driven by a defined antigen" \[H3-O2\]
 
@@ -11200,7 +11243,7 @@ All infection adverse events other than those coded under the high-level term fo
 
 **Distinguish** — infections at sites other than the skin; Skin and soft tissue infections (coded high-level term)
 
-Also indexed under · "Non-skin infections"
+Earlier review headings · "Non-skin infections"
 
 Source wording · Adult seven-trial pool: all infections other than those under the high-level term skin structures and soft tissue infections (Table 1 footnote e) \[P03-P15\]
 
@@ -11217,6 +11260,8 @@ Mycobacteria other than the Mycobacterium tuberculosis complex and Mycobacterium
 
 **Distinguish** — Mycobacterium tuberculosis
 
+Also indexed under · NTM · nontuberculous mycobacteria
+
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 Evidence · [nhis-index-ntm](EVIDENCE.md#nhis-index-ntm) · [nhis-same-date](EVIDENCE.md#nhis-same-date) · [nhis-arthritis](EVIDENCE.md#nhis-arthritis) · [nhis-serology](EVIDENCE.md#nhis-serology) · [kp-ntm-validation](EVIDENCE.md#kp-ntm-validation) · [kp-ntm-culture](EVIDENCE.md#kp-ntm-culture) · [kp-rate-ntm](EVIDENCE.md#kp-rate-ntm) · [yoo-ntm](EVIDENCE.md#yoo-ntm) · [jun-ntm](EVIDENCE.md#jun-ntm)
@@ -11232,7 +11277,9 @@ Illness attributed to mycobacteria other than the Mycobacterium tuberculosis com
 
 **Distinguish** — Tuberculosis disease; Colonization or carriage
 
-Also indexed under · NTM infection; NTM disease; colonization
+Also indexed under · NTM infection · NTM disease
+
+Earlier review headings · NTM infection; NTM disease; colonization
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: "NTM infection" and "NTM disease" used without a stated distinction (pages 24 and 40) \[C3-O1\]
 
@@ -11415,7 +11462,7 @@ A study's name for its early sampling time after a challenge, taken to represent
 
 **Distinguish** — time of blister formation; first symptoms; Resolution (resolving) phase label
 
-Also indexed under · Onset; proinflammatory phase
+Earlier review headings · Onset; proinflammatory phase
 
 Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: the blister aspirated 24 hours after cantharidin application \[H3-O2\] \| EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: the blisters aspirated at 16 hours \[H3-O3\]
 
@@ -11556,7 +11603,7 @@ An infectious event in the mouth, counted as a class separate from severe and mi
 
 **Distinguish** — Serious, severe or major infection; Mild infectious event; Periodontitis; Oropharyngeal ulcers
 
-Also indexed under · Severe, mild and oral infectious events
+Earlier review headings · Severe, mild and oral infectious events
 
 Source wording · FRENCH-SCN-REGISTRY: class used by the registry; definition not in the abstract \[P01-P4\]
 
@@ -11736,7 +11783,7 @@ Antibody that a person makes, as distinct from donor antibody received by infusi
 
 **Distinguish** — donor IgG in serum; Trough IgG
 
-Also indexed under · Own production
+Earlier review headings · Own production
 
 Source wording · ROME-NAPLES-PAD-MRNA-VACCINE: response to a new-antigen vaccine \[P05-H2\] \| NZHS: immunoglobulin level before replacement \[P05-P5\] \| DANISH-CLL-REGISTRY: the person's own immunoglobulin levels near diagnosis, before any CLL treatment \[P05-P6\]
 
@@ -11951,7 +11998,7 @@ Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later)
+Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [props-deaths](EVIDENCE.md#props-deaths)
 
 <a id="da.incidence-rate-people"></a>
 ### People with an event per person-time
@@ -11962,7 +12009,7 @@ The number of people who had at least one event divided by the person-time of fo
 
 **Distinguish** — Events or episodes per person-time; Incidence proportion
 
-Also indexed under · Incidence density · Patients with at least one event per 100 patient-years
+Earlier review headings · Incidence density · Patients with at least one event per 100 patient-years
 
 Source wording · Huang J 2026 cohort: "incidence density": patients with the event per 100 person-years; not stated whether only first events count \[P02-P1\] \| Adult seven-trial pool: patients with at least one event per 100 patient-years; a patient is counted once; exposure-adjusted \[P03-P1\]
 
@@ -12072,7 +12119,7 @@ Chronic inflammatory disease of the tissues that support the teeth, with loss of
 
 **Distinguish** — gingivitis; edentulism
 
-Also indexed under · Periodontitis (Ye 2011)
+Earlier review headings · Periodontitis (Ye 2011)
 
 Source wording · SWEDEN-SCN: alveolar bone loss at more than three teeth with pockets over 4 mm at the same teeth (Ye 2011) \[P01-P9\]
 
@@ -12134,7 +12181,7 @@ A participant counted once if they had the event at all; the unit of a proportio
 
 **Distinguish** — Episode as unit of count
 
-Also indexed under · Episode; participant; person-years
+Earlier review headings · Episode; participant; person-years
 
 Source wording · COSTOP: participants with at least one episode, the unit of a time-to-first-event analysis \[C2-O5\]
 
@@ -12168,7 +12215,9 @@ The summed follow-up time during which participants could have a new event count
 
 **Distinguish** — the number of participants; Not-at-risk window
 
-Also indexed under · Episode; participant; person-years
+Also indexed under · person-years
+
+Earlier review headings · Episode; participant; person-years
 
 Source wording · COSTOP: rates per 100 person-years at risk \[C2-O2\]
 
@@ -12337,7 +12386,9 @@ The plasma concentration of hCAP-18, the propeptide from which the antimicrobial
 
 **Distinguish** — the LL-37 peptide; Neutrophil function ex vivo
 
-Also indexed under · hCAP-18 (pro-LL-37)
+Also indexed under · pro-LL-37
+
+Earlier review headings · hCAP-18 (pro-LL-37)
 
 Source wording · SWEDEN-SCN: plasma level of the propeptide of LL-37, as percent of a reference \[P01-H7\]
 
@@ -12475,11 +12526,11 @@ Disease attributed to Streptococcus pneumoniae. Studies can define endpoints by 
 
 **Distinguish** — Pneumonia from any cause has a broader denominator of events. Colonization alone does not establish disease.
 
-Also indexed under · pneumococcus · Streptococcus pneumoniae · invasive pneumococcal disease
+Also indexed under · pneumococcus · Streptococcus pneumoniae
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [subclass-early](EVIDENCE.md#subclass-early) · [subclass-clinical](EVIDENCE.md#subclass-clinical)
+Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [subclass-early](EVIDENCE.md#subclass-early) · [props-deaths](EVIDENCE.md#props-deaths)
 
 <a id="pt.pneumococcal-polysaccharide-vaccine"></a>
 ### Pneumococcal polysaccharide vaccine
@@ -12610,7 +12661,7 @@ Invasive fungal disease suspected on a host factor and a clinical feature when m
 
 **Distinguish** — Probable invasive fungal disease; empirical antifungal treatment
 
-Also indexed under · Possible IFD
+Also indexed under · possible IFD
 
 Source wording · EORTC-MSG-CONSENSUS: a host factor and a clinical feature, with mycologic evidence not found \[C1-O3\] \| PARK2016: counted in a secondary endpoint only \[C1-O1\]
 
@@ -12802,7 +12853,9 @@ A person with symptoms or signs that suggest tuberculosis disease, before a diag
 
 **Distinguish** — Tuberculosis infection without disease; Tuberculosis disease, clinically diagnosed; Tuberculosis disease, suspected
 
-Also indexed under · TB case; person with presumptive TB (WHO)
+Also indexed under · person with presumptive TB
+
+Earlier review headings · TB case; person with presumptive TB (WHO)
 
 Source wording · WHO-TB-SURVEILLANCE-2024: "A person with symptoms or signs suggestive of TB disease." (Table 3.2, page 13) \[C3-O2\]
 
@@ -12872,7 +12925,7 @@ Invasive fungal disease classed on three elements together: a host factor, a cli
 
 **Distinguish** — Proven invasive fungal disease; Possible invasive fungal disease; a diagnosis in a patient without a listed host factor
 
-Also indexed under · Probable IFD
+Also indexed under · probable IFD
 
 Source wording · EORTC-MSG-CONSENSUS: at least 1 host factor, a clinical feature and mycologic evidence; for immunocompromised patients only, except endemic mycoses \[C1-O3\]
 
@@ -13089,7 +13142,7 @@ Invasive fungal disease in which the fungus is shown in material from a normally
 
 **Distinguish** — Probable invasive fungal disease; a positive galactomannan or Aspergillus PCR test, which is mycologic evidence and does not make a case proven
 
-Also indexed under · Proven IFD
+Also indexed under · proven IFD
 
 Source wording · EORTC-MSG-CONSENSUS: fungus shown by microscopy or culture from a normally sterile site, blood culture, cryptococcal antigen, or tissue nucleic acid diagnosis \[C1-O3\]
 
@@ -13154,6 +13207,8 @@ Evidence · [xla-followup](EVIDENCE.md#xla-followup) · [subclass-igg](EVIDENCE.
 *Organism or syndrome · First dictionary* · `og.pseudomonas-aeruginosa`
 
 A Gram-negative environmental bacterium that causes infections mainly in people with lowered defences.
+
+Also indexed under · P. aeruginosa
 
 Evidence · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
@@ -13281,7 +13336,9 @@ Return to activity of an organism that had persisted in the body in a latent sta
 
 **Distinguish** — Subclinical reactivation (detection only); Reinfection; Recurrence after treatment; a mechanism that was shown
 
-Also indexed under · Reactivation · Reactivation (IDSA)
+Also indexed under · reactivation
+
+Earlier review headings · Reactivation (IDSA)
 
 Source wording · ZOE-HSCT: zoster as disease from latent VZV \[trial reports\] \| Wilson 1992: reactivation defined as herpes zoster and/or subclinical viraemia \[P04-H11\] \| IDSA-2026-IMMUNOMODULATORS: TB disease on therapy "due to reactivation of prior M.tb infection", as opposed to new infection; no criterion stated \[mycobacterial manuscript, page 19; C3-O1\]
 
@@ -13490,7 +13547,7 @@ Reappearance of malaria parasitaemia after treatment, with the same parasite gen
 
 **Distinguish** — Reinfection; Reactivation of a latent infection
 
-Also indexed under · Recurrence; recrudescence; reinfection (WHO)
+Earlier review headings · Recurrence; recrudescence; reinfection (WHO)
 
 Source wording · WHO malaria terminology: requires the same genotype as the original infection \[page 20\]
 
@@ -13562,7 +13619,7 @@ Reappearance of an infection or disease in a person after an earlier episode was
 
 **Distinguish** — Reactivation of a latent infection; a repeat episode that was not classified
 
-Also indexed under · Recurrence; recrudescence; reinfection (WHO) · Recurrent case; new episode (WHO)
+Earlier review headings · Recurrence; recrudescence; reinfection (WHO) · Recurrent case; new episode (WHO)
 
 Source wording · WHO malaria terminology: "Reappearance of asexual parasitaemia after treatment due to recrudescence, relapse (in P. vivax and P. ovale infections only) or a new infection" \[page 20\] \| WHO-TB-SURVEILLANCE-2024: recurrent case: previously treated, declared cured or treatment completed, and now diagnosed with a new episode (Table 3.6, page 14) \[C3-O2\]
 
@@ -13780,7 +13837,7 @@ A new infection acquired after an earlier one was treated, distinguished from re
 
 **Distinguish** — Recrudescence; Reactivation of a latent infection
 
-Also indexed under · Recurrence; recrudescence; reinfection (WHO)
+Earlier review headings · Recurrence; recrudescence; reinfection (WHO)
 
 Source wording · WHO malaria terminology: told from recrudescence by genotype \[page 20\]
 
@@ -13997,7 +14054,7 @@ A study's name for its later sampling time after a challenge, taken to represent
 
 **Distinguish** — a blister that has healed or disappeared; falling inflammatory markers in blood; clinical recovery; Onset (proinflammatory) phase label
 
-Also indexed under · Resolution; resolving phase
+Earlier review headings · Resolution; resolving phase
 
 Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: the blister aspirated at 72 hours, with fewer PMN than at 24 hours \[H3-O2\] \| EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: 40 hours, with CD163 on macrophages \[H3-O3\] \| MORRIS2010-UCL-CANTHARIDIN-BLISTER: "early" or "delayed", criteria not in the abstract \[H3-O1\]
 
@@ -14093,7 +14150,7 @@ A respiratory sample, taken while a person has symptoms, that tests positive for
 
 **Distinguish** — infection caused by that virus; a new infection, because a test can stay positive for weeks; Diary-defined respiratory episode or exacerbation
 
-Also indexed under · Detection of a virus
+Earlier review headings · Detection of a virus
 
 Source wording · ROYAL-FREE-CVID and TURKU-HYPOGAMMA: PCR-positive swab or sputum taken during symptoms \[P05-P3, P05-P4\]
 
@@ -14364,7 +14421,7 @@ A guidance category for an immunomodulator meaning that evidence is insufficient
 
 **Distinguish** — no risk; a measured low rate
 
-Also indexed under · No known risk (IDSA)
+Earlier review headings · No known risk (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: "Insufficient evidence to indicate an increased risk of infection"; page 19 calls the same group "low or no identified risk" \[C3-O3\]
 
@@ -14379,7 +14436,7 @@ A guidance category meaning that limited clinical reports or observational data 
 
 **Distinguish** — a rate between low and high
 
-Also indexed under · Possible risk (IDSA)
+Earlier review headings · Possible risk (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: limited clinical reports or observational data in which attribution to the drug is uncertain (introduction manuscript, page 16) \[C3-O3\]
 
@@ -14394,7 +14451,7 @@ A guidance category meaning a clinically meaningful increase in infection risk, 
 
 **Distinguish** — observed events; a high rate
 
-Also indexed under · Probable/definite risk (IDSA)
+Earlier review headings · Probable/definite risk (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: "Clinically meaningful increased risk" supported by trial data, population-based studies, FDA label and/or "strong mechanistic plausibility"; also covers severe infections with low incidence \[C3-O3\]
 
@@ -14409,7 +14466,7 @@ A designation for infection risk inferred from a drug's class, target or mechani
 
 **Distinguish** — Risk category: probable or definite risk
 
-Also indexed under · Theoretical risk (IDSA web page)
+Earlier review headings · Theoretical risk (IDSA web page)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: risk inferred from class, target or mechanism "when direct clinical evidence for the individual drug is absent or limited"; not in the manuscript tables \[IDSA web page; C3-O3, limits\]
 
@@ -14424,7 +14481,7 @@ A heading over a class-level conclusion whose individual agents receive differen
 
 **Distinguish** — a fourth category
 
-Also indexed under · "Mixed" (IDSA)
+Earlier review headings · "Mixed" (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: heading of two class-level conclusions whose agents receive different categories (pages 26 and 29) \[C3-O3\]
 
@@ -14537,7 +14594,7 @@ One round of sample collection from a cohort in a given year, with some of the s
 
 **Distinguish** — an independent population
 
-Also indexed under · Cohort (2009, 2011, 2013)
+Earlier review headings · Cohort (2009, 2011, 2013)
 
 Source wording · HFGP-200FG: "cohort" (2009, 2011, 2013): a sampling year of one cohort, with people in common across years \[H2-O1\]
 
@@ -14586,7 +14643,7 @@ Testing every participant at fixed times whether or not they have symptoms, so t
 
 **Distinguish** — Symptom-led (passive) case ascertainment; Testing at hospital admission
 
-Also indexed under · Scheduled and symptom-led testing
+Earlier review headings · Scheduled and symptom-led testing
 
 Source wording · Li 2025 four-hospital vedolizumab cohort: tests at fixed weeks and on suspicion \[P02-P10\]
 
@@ -14745,7 +14802,9 @@ An infection reported as an adverse event in a trial and classed as serious by r
 
 **Distinguish** — Infection requiring hospital admission; Infection reported as an adverse event
 
-Also indexed under · Serious infection · Serious or severe infection
+Also indexed under · serious infectious adverse event
+
+Earlier review headings · Serious infection · Serious or severe infection
 
 Source wording · Adult seven-trial pool: regulatory seriousness, or investigator-graded severity with significant impairment of functioning (ESM Table E2) \[P03-P4\] \| VARSITY and GEMINI programme: "serious infection": a serious adverse event \[P02-P4, P02-P7\]
 
@@ -14766,7 +14825,7 @@ An infection that the source grades as serious, severe or major. The criterion d
 
 **Distinguish** — Mild infectious event
 
-Also indexed under · Serious infection · Serious infection (myeloma trial); major infection (2009 meta-analysis) · Severe infection (French registry, 2005) · Severe, mild and oral infectious events
+Earlier review headings · Serious infection · Serious infection (myeloma trial); major infection (2009 meta-analysis) · Severe infection (French registry, 2005) · Severe, mild and oral infectious events
 
 Source wording · FRENCH-SCN-REGISTRY: "severe bacterial or fungal infections (septicemia, cellulitis, pneumonia, osteitis, and liver abscess)"; the two tagged registry abstracts give no definition \[quote: 2005 registry report, Design and Methods, held in the septic-death record P01-P8, which is not tagged here; abstracts: P01-P4, P01-P10\] \| MYELOMA-IVIG-1994 and RAANANI-2009-META: "serious infections" and "major infections", not defined in the abstracts \[P05-P13, P05-P15\] \| Kirchgesner 2022 claims cohorts: "serious infections", undefined in the abstract \[P02-P11\]
 
@@ -14983,7 +15042,9 @@ Malaria with signs of severe illness or evidence of vital organ dysfunction. Sou
 
 **Distinguish** — Uncomplicated malaria; hospital admission as a sign of organ dysfunction
 
-Also indexed under · Severe malaria (trial); severe falciparum malaria (WHO)
+Also indexed under · severe falciparum malaria
+
+Earlier review headings · Severe malaria (trial); severe falciparum malaria (WHO)
 
 Source wording · COSTOP: P. falciparum parasitaemia, no other obvious cause, and one or more listed criteria, one of which is hospital admission \[C2-O1\] \| WHO malaria terminology: "Acute falciparum malaria with signs of severe illness and/or evidence of vital organ dysfunction" \[page 21\]
 
@@ -15025,7 +15086,7 @@ Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Evidence · [baby-imaging](EVIDENCE.md#baby-imaging) · [baby-filtration](EVIDENCE.md#baby-filtration) · [baby-change](EVIDENCE.md#baby-change) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
+Evidence · [baby-imaging](EVIDENCE.md#baby-imaging) · [baby-filtration](EVIDENCE.md#baby-filtration) · [baby-change](EVIDENCE.md#baby-change) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [props-deaths](EVIDENCE.md#props-deaths)
 
 <a id="read.ses-cd"></a>
 ### Simple Endoscopic Score for Crohn’s Disease
@@ -15066,7 +15127,7 @@ A cell-containing droplet whose reads fit the genotype of a single donor, and wh
 
 **Distinguish** — a verified single cell; Cell-containing droplet
 
-Also indexed under · Cell-containing droplet; singlet
+Earlier review headings · Cell-containing droplet; singlet
 
 Source wording · KANG2018-SLE-PBMC-IFNB: a droplet whose reads fit one donor's genotype \[H1-O2\]
 
@@ -15176,7 +15237,7 @@ Any adverse event whose preferred term falls under the coding-dictionary high-le
 
 **Distinguish** — Adjudicated skin infection
 
-Also indexed under · Skin structures and soft tissue infections
+Earlier review headings · Skin structures and soft tissue infections
 
 Source wording · Adult seven-trial pool: any preferred term under that MedDRA high-level term (ESM Table E2) \[P03-P2\]
 
@@ -15493,6 +15554,8 @@ A Gram-positive bacterium that colonizes the skin and nose and causes skin, soft
 
 **Distinguish** — Staphylococcus aureus abundance on skin
 
+Also indexed under · S. aureus
+
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [iowa-detection](EVIDENCE.md#iowa-detection) · [explore-surface](EVIDENCE.md#explore-surface)
@@ -15508,7 +15571,7 @@ The amount of Staphylococcus aureus on a skin swab, measured by a quantitative m
 
 **Distinguish** — Skin infection; Organism-confirmed infection
 
-Also indexed under · \*S. aureus\* abundance
+Earlier review headings · \*S. aureus\* abundance
 
 Source wording · ADRN-09: femA qPCR signal on a skin swab, in relative colony-forming units per cm² \[P03-H4\]
 
@@ -15582,7 +15645,7 @@ The period after a person's blood-forming system has been rebuilt from infused s
 
 **Distinguish** — solid organ transplantation
 
-Also indexed under · HSCT · Hematopoietic stem cell transplantation
+Also indexed under · HSCT · Hematopoietic stem cell transplantation · haematopoietic stem cell transplantation
 
 Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -15702,7 +15765,7 @@ A latent organism found active again by a test on a sample, in a person without 
 
 **Distinguish** — Reactivation of a latent infection; Herpes zoster; Organism detection without clinical criteria; a newly acquired infection
 
-Also indexed under · Reactivation
+Earlier review headings · Reactivation
 
 Source wording · Wilson 1992: subclinical VZV viraemia by polymerase chain reaction on blood mononuclear cells \[P04-H11\]
 
@@ -15723,7 +15786,9 @@ A blood-stage malaria infection of such low density that conventional microscopy
 
 **Distinguish** — absence of infection when a slide is negative; Asymptomatic parasitaemia
 
-Also indexed under · Asymptomatic parasitaemia; submicroscopic infection (WHO)
+Also indexed under · submicroscopic infection
+
+Earlier review headings · Asymptomatic parasitaemia; submicroscopic infection (WHO)
 
 Source wording · WHO malaria terminology: "Low-density blood-stage malaria infections that are not detected by conventional microscopy" \[page 14\]
 
@@ -15875,7 +15940,9 @@ Finding cases only when a person's symptoms prompt a test or a visit to a health
 
 **Distinguish** — Scheduled testing; Testing at hospital admission; reports from other clinics
 
-Also indexed under · Passive case detection (WHO) · Scheduled and symptom-led testing
+Also indexed under · passive case detection
+
+Earlier review headings · Passive case detection (WHO) · Scheduled and symptom-led testing
 
 Source wording · Dalal 2023 Boston cohort: tests for acute or worsening symptoms \[P02-P5\] \| WHO malaria terminology: passive case detection: among patients who, "on their own initiative, visit health services for diagnosis and treatment, usually for a febrile illness" \[page 9\] \| COSTOP: the trial combined scheduled slides with sick visits \[C2-O1\]
 
@@ -16048,7 +16115,7 @@ The share of blood T cells that carry surface markers of activation, measured by
 
 **Distinguish** — Blood marker of systemic inflammation; Antigen-specific T-cell response ex vivo
 
-Also indexed under · Marker of inflammation; of T-cell activation
+Earlier review headings · Marker of inflammation; of T-cell activation
 
 Source wording · COSTOP: "markers of CD4 and CD8 T-cell activation": CD38 and HLA-DR on CD4 and CD8 T cells \[C2-O3\]
 
@@ -16249,7 +16316,7 @@ Testing people when they are admitted to hospital. Who is tested depends on who 
 
 **Distinguish** — Scheduled testing; Symptom-led (passive) case ascertainment
 
-Also indexed under · Scheduled and symptom-led testing
+Earlier review headings · Scheduled and symptom-led testing
 
 Source wording · Huang J 2026 Crohn's disease companion cohort: stool taken within 48 hours of an admission \[P02-C2\]
 
@@ -16854,7 +16921,7 @@ Transepidermal water loss measured after set numbers of adhesive tape strips, al
 
 **Distinguish** — Basal transepidermal water loss
 
-Also indexed under · TEWL area under the curve (stratum corneum integrity)
+Earlier review headings · TEWL area under the curve (stratum corneum integrity)
 
 Source wording · ADRN-09: TEWL before and after 5, 10 and 15 tape strips, summarized by the trapezoidal rule \[P03-H3\] \| PELISTAD: percent change from baseline in TEWL after 5 tape strips on lesional skin \[P03-H7\]
 
@@ -17102,7 +17169,9 @@ Illness caused by Mycobacterium tuberculosis, with clinical, radiologic or labor
 
 **Distinguish** — Tuberculosis infection without disease; Presumptive tuberculosis
 
-Also indexed under · TB case; person with presumptive TB (WHO)
+Also indexed under · TB case · TB disease
+
+Earlier review headings · TB case; person with presumptive TB (WHO)
 
 Source wording · WHO-TB-SURVEILLANCE-2024: TB case: "The occurrence of TB disease in a person." (Table 3.3, page 14) \[C3-O2\]
 
@@ -17123,7 +17192,9 @@ Tuberculosis disease in which the organism was shown by a laboratory test on a s
 
 **Distinguish** — Tuberculosis disease, suspected; Tuberculosis disease, clinically diagnosed
 
-Also indexed under · Bacteriologically confirmed (WHO) · TB disease, confirmed or suspected (IDSA)
+Also indexed under · bacteriologically confirmed TB
+
+Earlier review headings · Bacteriologically confirmed (WHO) · TB disease, confirmed or suspected (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: confirmed: M.tb identified by culture or molecular testing (page 9) \[C3-O1\] \| WHO-TB-SURVEILLANCE-2024: "A person from whom a biological specimen is positive by a WHO-recommended rapid diagnostic test, culture, or smear microscopy." \[Table 3.4, page 14; C3-O2\]
 
@@ -17146,7 +17217,9 @@ Tuberculosis disease that does not meet the criteria for bacteriological confirm
 
 **Distinguish** — Tuberculosis disease, suspected; a diagnosis without a treatment decision; Tuberculosis disease, bacteriologically confirmed
 
-Also indexed under · Clinically diagnosed (WHO)
+Also indexed under · clinically diagnosed TB
+
+Earlier review headings · Clinically diagnosed (WHO)
 
 Source wording · WHO-TB-SURVEILLANCE-2024: criteria for bacteriological confirmation not met; a practitioner has diagnosed TB disease and decided to give a full course of treatment \[C3-O2\]
 
@@ -17169,7 +17242,9 @@ Tuberculosis disease reported on compatible clinical or radiologic findings when
 
 **Distinguish** — Tuberculosis disease, bacteriologically confirmed; Tuberculosis disease, clinically diagnosed; Presumptive tuberculosis
 
-Also indexed under · TB disease, confirmed or suspected (IDSA)
+Also indexed under · suspected TB disease
+
+Earlier review headings · TB disease, confirmed or suspected (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: suspected: compatible clinical or radiologic findings, microbiology not positive (page 9) \[C3-O1\]
 
@@ -17186,7 +17261,9 @@ A state in which a person shows an immune response to Mycobacterium tuberculosis
 
 **Distinguish** — Tuberculosis disease; Conversion of a tuberculosis immune test; direct detection of the organism; a new infection; exposure; Asymptomatic tuberculosis disease
 
-Also indexed under · Asymptomatic (two senses) · M.tb infection; latent TB infection (IDSA) · TB infection (WHO)
+Also indexed under · latent TB infection · LTBI · M. tuberculosis infection
+
+Earlier review headings · Asymptomatic (two senses) · M.tb infection; latent TB infection (IDSA) · TB infection (WHO)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: asymptomatic, no radiologic or clinical findings of TB disease, positive tuberculin skin test or interferon gamma release assay (page 9) \[C3-O1\] \| WHO-TB-SURVEILLANCE-2024: "A state of persistent immune response to stimulation by M. tuberculosis antigens with no evidence of the clinical manifestations of TB disease." \[C3-O2\]
 
@@ -17329,7 +17406,7 @@ Symptomatic malaria parasitaemia without signs of severity or of vital organ dys
 
 **Distinguish** — Clinical malaria (fever plus parasitaemia); Severe malaria
 
-Also indexed under · Uncomplicated malaria (WHO)
+Earlier review headings · Uncomplicated malaria (WHO)
 
 Source wording · WHO malaria terminology: "Symptomatic malaria parasitaemia without signs of severity or evidence of vital organ dysfunction" \[page 23\]
 
@@ -17365,7 +17442,9 @@ A portion of the same person's cells cultured for the same time without the stim
 
 **Distinguish** — a healthy control person; a value measured in blood before culture
 
-Also indexed under · Control · Unstimulated; basal
+Also indexed under · basal control
+
+Earlier review headings · Control · Unstimulated; basal
 
 Source wording · KANG2018-SLE-PBMC-IFNB: "control": the untreated aliquot of the same donor's PBMC, cultured for the same time and pooled separately \[H1-O1\] \| HFGP-200FG: "unstimulated", "basal": the same person's PBMC cultured without a stimulus \[H2-O2\]
 
@@ -17414,6 +17493,8 @@ Infection of the nose, throat or sinuses, counted as a clinical syndrome or a co
 
 **Distinguish** — Pneumonia
 
+Also indexed under · URTI · URI
+
 Clinical settings · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
 
 Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [peli-events](EVIDENCE.md#peli-events) · [leap-uri](EVIDENCE.md#leap-uri) · [palisade-uri](EVIDENCE.md#palisade-uri) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-urti](EVIDENCE.md#tralo-urti) · [nav-illness](EVIDENCE.md#nav-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [neo-respiratory](EVIDENCE.md#neo-respiratory) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-airway](EVIDENCE.md#appoint-airway) · [gen501-airway](EVIDENCE.md#gen501-airway) · [sirius-airway](EVIDENCE.md#sirius-airway) · [elo-upper](EVIDENCE.md#elo-upper) · [higm4-history](EVIDENCE.md#higm4-history) · [cap-resolve](EVIDENCE.md#cap-resolve) · [whim-cross-sites](EVIDENCE.md#whim-cross-sites) · [xphactor-other](EVIDENCE.md#xphactor-other)
@@ -17454,6 +17535,8 @@ Evidence · [zinc-probes](EVIDENCE.md#zinc-probes)
 *Organism or syndrome · First dictionary* · `og.urinary-tract-infection`
 
 Infection of the bladder or kidneys, counted as a clinical syndrome or a coded adverse-event term.
+
+Also indexed under · UTI
 
 Evidence · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [sip-infections](EVIDENCE.md#sip-infections) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension)
 
@@ -17502,7 +17585,7 @@ A vaccine whose antigen the person has not met before, so that antibody measured
 
 **Distinguish** — booster response; antibody carried in donor IgG
 
-Also indexed under · New antigen
+Earlier review headings · New antigen
 
 Source wording · ROME-NAPLES-PAD-MRNA-VACCINE: Spike in an mRNA vaccine \[P05-H2\] \| VIENNA-HYPOGAMMA: tick-borne encephalitis virus vaccine, with the infused lots checked for low specific antibody \[P05-H8\]
 

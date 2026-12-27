@@ -3812,7 +3812,8 @@
       "baby-filtration",
       "baby-change",
       "props-early",
-      "props-later"
+      "props-later",
+      "props-deaths"
     ],
     "terms": [
       "state.sca",
@@ -3823,8 +3824,8 @@
       "fn.filter"
     ],
     "host": "Infant studies documented differences in splenic function and evaluated change over time during another treatment.",
-    "clinical": "One randomized study compared prevention with placebo in young children. Another compared continuation with stopping in older children after earlier prophylaxis and vaccination.",
-    "reading": "The starting population for a continuation study has already experienced preventive care. A low event count there does not undo evidence from the earlier population.",
+    "clinical": "One trial compared prevention with placebo in young children. Two versus 13 children had pneumococcal septicemia and zero versus three died from it. A later trial of continuing versus stopping prevention recorded two versus four systemic infections.",
+    "reading": "The continuation trial enrolled older children with previous prophylaxis and vaccination. Some participated in both trials. The different starting conditions and six later events limit inferences across ages.",
     "boundary": "The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.",
     "related": [
       "infant-spleen",

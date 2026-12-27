@@ -1723,7 +1723,7 @@ The studies include congenital or acquired loss of splenic function and children
 
 **Comparison** — Compare follow-up after loss of splenic function with trials of supportive treatment in children. Consider age and concurrent vaccination when reading later prevention periods.
 
-**Limits** — The cause of splenic dysfunction and prior care differ. The inherited hemoglobin disorder has effects beyond the spleen. The eligible children changed across the prevention trials.
+**Limits** — Sickle cell disease has effects beyond the spleen. Eligibility changed across the prevention trials and a small proportion of children participated in both. Keep the two age-specific comparisons separate.
 
 Dictionary · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin)
 
@@ -1733,7 +1733,8 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Size and function
 - PMID-30029846 · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children)
 - NCT00006400 · [Episodes of sepsis or bacteremia](EVIDENCE.md#baby-sepsis)
 - PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early)
-- PROPS-II · [Children with systemic pneumococcal infection](EVIDENCE.md#props-later)
+- PROPS-II · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later)
+- PROPS · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths)
 
 <a id="cirrhosis"></a>
 ### Acute deterioration of cirrhosis

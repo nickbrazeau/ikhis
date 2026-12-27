@@ -1797,7 +1797,8 @@
       "asplenia-children",
       "baby-sepsis",
       "props-early",
-      "props-later"
+      "props-later",
+      "props-deaths"
     ],
     "terms": [
       "state.asplenia",
@@ -1807,7 +1808,7 @@
     ],
     "who": "The studies include congenital or acquired loss of splenic function and children with sickle cell disease. A surgical history and a functional impairment do not identify the same population.",
     "comparison": "Compare follow-up after loss of splenic function with trials of supportive treatment in children. Consider age and concurrent vaccination when reading later prevention periods.",
-    "limit": "The cause of splenic dysfunction and prior care differ. The inherited hemoglobin disorder has effects beyond the spleen. The eligible children changed across the prevention trials."
+    "limit": "Sickle cell disease has effects beyond the spleen. Eligibility changed across the prevention trials and a small proportion of children participated in both. Keep the two age-specific comparisons separate."
   },
   {
     "id": "cirrhosis",

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-789 HOST · 725 PATHOGEN · 114 CONTEXT
+789 HOST · 726 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -18692,6 +18692,10 @@ Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
 
 Abstract · Abstract, documented septicemia and early stopping
 
+> Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
+
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
@@ -18699,20 +18703,24 @@ Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 [Measurement index and dictionary terms](MEASURES.md#props-early)
 
 <a id="props-later"></a>
-### props-later · Children with systemic pneumococcal infection
+### props-later · Systemic pneumococcal infection after earlier prophylaxis
 
-**2 (1.0%) versus 4 (2.0%). Relative risk 0.5.** 95% CI 0.1–2.7.
+**Two children (1.0%) continuing prevention and four (2.0%) receiving placebo had systemic infection. The clinical endpoint was pneumococcal bacteremia or meningitis. Relative risk 0.5.** Relative risk 95% CI 0.1–2.7. Group 95% intervals 0.1–3.6% and 0.5–5.0%, respectively.
 
 - Randomized double-blind continuation trial · Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Invasive clinical disease
 - Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
 - Comparison — Continued penicillin versus placebo after prior prophylaxis
-- Denominator — 400 randomized around their fifth birthday
+- Denominator — 400 randomized around their fifth birthday after previous prophylaxis and pneumococcal vaccination
 - Window — Mean 3.2 years
 - Limits — Only six events occurred. Earlier prevention and the older age of the children define a different population. The wide interval gives little precision.
 
 [Falletta 1995](SOURCES.md#7472817) · PROPS-II · [PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/)
 
 Abstract · Abstract, study eligibility and systemic infections
+
+> Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
@@ -21854,7 +21862,7 @@ Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver
 - Comparison — Antibody response in relation to the clinical course
 - Denominator — 72 participants. 45 previously received a conjugate vaccine.
 - Window — Approximately one, three and six months after immunization
-- Limits — There is no untreated group and the abstract does not state an episode threshold for improvement. A recurrent illness can improve over time regardless of intervention.
+- Limits — The vaccine targets pneumococcus. The reported improvement concerns upper respiratory illness of uncertain cause. There is no untreated comparison or reported episode threshold for improvement.
 
 [Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
@@ -33589,6 +33597,32 @@ Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
 [Measurement index and dictionary terms](MEASURES.md#caps-infection-code)
+
+<a id="props-deaths"></a>
+### props-deaths · Deaths attributed to pneumococcal septicemia
+
+**No deaths from pneumococcal septicemia were reported among 105 children in the penicillin group and three occurred among 110 on placebo.** Three attributed deaths in total. No effect interval reported in the abstract.
+
+- Double-blind randomized prevention trial · Children under three years with sickle cell anemia · Clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Defined study endpoint · Bacterial · Assigned prevention or vaccine · Randomized groups
+- Comparison — Penicillin versus placebo
+- Denominator — 105 children assigned prevention and 110 placebo
+- Window — Mean 15 months, stopped eight months early
+- Limits — The deaths occurred within the same trial that assessed septicemia. An observed zero in one group does not establish absence of risk. This result does not represent all-cause death.
+
+[Gaston 1986](SOURCES.md#3086721) · PROPS · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/)
+
+Abstract · Abstract, deaths by random assignment
+
+> Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+[Measurement index and dictionary terms](MEASURES.md#props-deaths)
 
 ## CONTEXT
 

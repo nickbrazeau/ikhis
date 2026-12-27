@@ -5747,7 +5747,8 @@
       "state.sca",
       "drug.penicillin",
       "event.pneumococcus",
-      "event.bsi"
+      "event.bsi",
+      "event.invasive-disease"
     ],
     "id": "props-early",
     "arm": "PATHOGEN",
@@ -5765,7 +5766,7 @@
     "population": "Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals",
     "design": "Randomized double-blind continuation trial",
     "compartment": "Invasive clinical disease",
-    "denominator": "400 randomized around their fifth birthday",
+    "denominator": "400 randomized around their fifth birthday after previous prophylaxis and pneumococcal vaccination",
     "contrast": "Continued penicillin versus placebo after prior prophylaxis",
     "window": "Mean 3.2 years",
     "terms": [
@@ -5773,14 +5774,15 @@
       "drug.penicillin",
       "event.pneumococcus",
       "pt.pneumococcal-polysaccharide-vaccine",
-      "ev.bacterial-infection"
+      "ev.bacterial-infection",
+      "event.invasive-disease"
     ],
     "id": "props-later",
     "arm": "PATHOGEN",
     "role": "Systemic infection",
-    "outcome": "Children with systemic pneumococcal infection",
-    "estimate": "2 (1.0%) versus 4 (2.0%). Relative risk 0.5.",
-    "uncertainty": "95% CI 0.1–2.7.",
+    "outcome": "Systemic pneumococcal infection after earlier prophylaxis",
+    "estimate": "Two children (1.0%) continuing prevention and four (2.0%) receiving placebo had systemic infection. The clinical endpoint was pneumococcal bacteremia or meningitis. Relative risk 0.5.",
+    "uncertainty": "Relative risk 95% CI 0.1–2.7. Group 95% intervals 0.1–3.6% and 0.5–5.0%, respectively.",
     "qualification": "Only six events occurred. Earlier prevention and the older age of the children define a different population. The wide interval gives little precision.",
     "locator": "Abstract, study eligibility and systemic infections"
   },
@@ -7084,8 +7086,8 @@
     "window": "Birth to six months",
     "terms": [
       "pt.maternal-flu",
-      "event.influenza",
-      "site.airway"
+      "site.airway",
+      "event.ili"
     ],
     "id": "mali-syndrome",
     "arm": "PATHOGEN",
@@ -9838,7 +9840,8 @@
       "state.sca",
       "event.bsi",
       "og.meningitis-or-encephalitis",
-      "og.sepsis"
+      "og.sepsis",
+      "event.invasive-disease"
     ],
     "id": "sickle-ipd",
     "arm": "PATHOGEN",
@@ -14453,7 +14456,6 @@
       "pt.pneumococcal-polysaccharide-vaccine",
       "state.sad",
       "fn.bind",
-      "event.pneumococcus",
       "og.upper-respiratory-tract-infection",
       "event.symptom-improvement"
     ],
@@ -14463,7 +14465,7 @@
     "outcome": "Improvement in a group with recurrent respiratory illness",
     "estimate": "69/72 had a favorable clinical response by the authors’ assessment, including 42/45 previously given a conjugate vaccine.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "There is no untreated group and the abstract does not state an episode threshold for improvement. A recurrent illness can improve over time regardless of intervention.",
+    "qualification": "The vaccine targets pneumococcus. The reported improvement concerns upper respiratory illness of uncertain cause. There is no untreated comparison or reported episode threshold for improvement.",
     "locator": "Abstract, results"
   },
   {
@@ -15031,7 +15033,8 @@
       "ev.organism-confirmed-infection",
       "design.person-season",
       "pt.enhanced-flu",
-      "design.analysis-set"
+      "design.analysis-set",
+      "event.ili"
     ],
     "id": "flu-age-illness",
     "arm": "PATHOGEN",
@@ -15946,7 +15949,8 @@
     "terms": [
       "event.influenza",
       "hm.binding-antibody-concentration",
-      "ev.respiratory-illness"
+      "ev.respiratory-illness",
+      "event.ili"
     ],
     "id": "influenza-illness-time",
     "arm": "PATHOGEN",
@@ -27394,7 +27398,8 @@
       "event.influenza",
       "da.symptom-led-ascertainment",
       "site.airway",
-      "pt.art"
+      "pt.art",
+      "event.ili"
     ],
     "id": "canada-influenza",
     "arm": "PATHOGEN",
@@ -30629,7 +30634,8 @@
       "pt.enhanced-flu",
       "event.influenza",
       "event.respiratory-symptoms",
-      "ev.respiratory-virus-detection"
+      "ev.respiratory-virus-detection",
+      "event.ili"
     ],
     "id": "sot-boost-illness",
     "arm": "PATHOGEN",
@@ -43246,5 +43252,32 @@
     "uncertainty": "No contrast interval extracted. Mean treatment exposure 169 vs 118 days.",
     "qualification": "This coding category and the investigator-suspected category use the same participants. A person can contribute to both. The group proportions do not account for the difference in time on study drug.",
     "locator": "Table 3, any infectious adverse event and definition in the footnote"
+  },
+  {
+    "source": "3086721",
+    "study": "PROPS",
+    "setting": "Inborn disorder",
+    "population": "Children under three years with sickle cell anemia",
+    "design": "Double-blind randomized prevention trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "105 children assigned prevention and 110 placebo",
+    "contrast": "Penicillin versus placebo",
+    "window": "Mean 15 months, stopped eight months early",
+    "terms": [
+      "state.sca",
+      "drug.penicillin",
+      "event.pneumococcus",
+      "event.invasive-disease",
+      "event.bsi",
+      "ev.death-from-infection"
+    ],
+    "id": "props-deaths",
+    "arm": "PATHOGEN",
+    "role": "Death from infection",
+    "outcome": "Deaths attributed to pneumococcal septicemia",
+    "estimate": "No deaths from pneumococcal septicemia were reported among 105 children in the penicillin group and three occurred among 110 on placebo.",
+    "uncertainty": "Three attributed deaths in total. No effect interval reported in the abstract.",
+    "qualification": "The deaths occurred within the same trial that assessed septicemia. An observed zero in one group does not establish absence of risk. This result does not represent all-cause death.",
+    "locator": "Abstract, deaths by random assignment"
   }
 ]

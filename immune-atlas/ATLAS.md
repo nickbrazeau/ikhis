@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-283 questions across 12 families · 1628 observations · 814 source records · 1099 terms
+283 questions across 12 families · 1629 observations · 814 source records · 1100 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
@@ -3510,15 +3510,15 @@ Related questions · [Splenic filtration](#splenic-filter) · [Prevention at dif
 
 Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change)
 
-**PATHOGEN** — One randomized study compared prevention with placebo in young children. Another compared continuation with stopping in older children after earlier prophylaxis and vaccination.
+**PATHOGEN** — One trial compared prevention with placebo in young children. Two versus 13 children had pneumococcal septicemia and zero versus three died from it. A later trial of continuing versus stopping prevention recorded two versus four systemic infections.
 
-Evidence · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · [Children with systemic pneumococcal infection](EVIDENCE.md#props-later)
+Evidence · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later) · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths)
 
 Supporting context · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration)
 
 > PATHOGEN relies on abstracts alone for this question.
 
-**Related observations** — The starting population for a continuation study has already experienced preventive care. A low event count there does not undo evidence from the earlier population.
+**Related observations** — The continuation trial enrolled older children with previous prophylaxis and vaccination. Some participated in both trials. The different starting conditions and six later events limit inferences across ages.
 
 **Limits** — The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.
 

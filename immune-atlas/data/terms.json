@@ -1809,8 +1809,7 @@
     "type": "organism or syndrome",
     "aliases": [
       "pneumococcus",
-      "Streptococcus pneumoniae",
-      "invasive pneumococcal disease"
+      "Streptococcus pneumoniae"
     ]
   },
   {
@@ -8189,6 +8188,17 @@
     "type": "host measurement",
     "aliases": [
       "Avoidance of transfusion"
+    ]
+  },
+  {
+    "id": "event.ili",
+    "label": "Influenza-like illness",
+    "definition": "A symptom-defined episode that meets an influenza-like illness definition. Studies differ in their requirements for fever, respiratory symptoms and timing.",
+    "apart": "A syndromic episode can have several causes. Influenza confirmed by testing in someone who also meets the symptom definition is a narrower outcome.",
+    "type": "clinical event",
+    "aliases": [
+      "ILI",
+      "Influenza-like syndrome"
     ]
   }
 ]

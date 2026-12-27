@@ -1400,7 +1400,7 @@ The pediatric trial counted documented bloodstream disease in young children wit
   - Children under three years with sickle cell anemia · Penicillin versus placebo
 - Population · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
-[All indexed observations](DICTIONARY.md#drug.penicillin) · 0 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.penicillin) · 0 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.preemptive"></a>
 ### Preemptive antiviral strategy

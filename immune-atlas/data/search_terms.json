@@ -1,6 +1,42 @@
 {
+  "da.cqtl": [
+    "cQTL"
+  ],
+  "da.geometric-mean-concentration": [
+    "GMC"
+  ],
+  "da.geometric-mean-count": [
+    "GMC"
+  ],
+  "da.person-time-at-risk": [
+    "person-years"
+  ],
+  "da.randomized-withdrawal": [
+    "Withdrawal study",
+    "read.withdrawal"
+  ],
+  "da.symptom-led-ascertainment": [
+    "passive case detection"
+  ],
+  "da.unstimulated-control-culture": [
+    "basal control"
+  ],
+  "ev.asymptomatic-parasitaemia": [
+    "asymptomatic parasitemia"
+  ],
+  "ev.c-difficile-coded-term": [
+    "Clostridium difficile colitis"
+  ],
   "ev.c-difficile-infection": [
     "CDI"
+  ],
+  "ev.c-difficile-test-positivity": [
+    "C. difficile nucleic acid positivity"
+  ],
+  "ev.colonization-or-carriage": [
+    "colonisation",
+    "colonization",
+    "carriage"
   ],
   "ev.herpes-zoster": [
     "Shingles"
@@ -8,8 +44,77 @@
   "ev.herpes-zoster-confirmed": [
     "Confirmed shingles"
   ],
+  "ev.ifd-possible": [
+    "possible IFD"
+  ],
+  "ev.ifd-probable": [
+    "probable IFD"
+  ],
+  "ev.ifd-proven": [
+    "proven IFD"
+  ],
+  "ev.invasive-fungal-disease": [
+    "IFI",
+    "IFD"
+  ],
+  "ev.ntm-infection-or-disease": [
+    "NTM infection",
+    "NTM disease"
+  ],
+  "ev.presumptive-tb": [
+    "person with presumptive TB"
+  ],
+  "ev.reactivation": [
+    "reactivation"
+  ],
+  "ev.sepsis-death": [
+    "septic death"
+  ],
+  "ev.serious-infection-adverse-event": [
+    "serious infectious adverse event"
+  ],
+  "ev.severe-malaria": [
+    "severe falciparum malaria"
+  ],
+  "ev.submicroscopic-malaria-infection": [
+    "submicroscopic infection"
+  ],
+  "ev.tb-disease": [
+    "TB case",
+    "TB disease"
+  ],
+  "ev.tb-disease-clinically-diagnosed": [
+    "clinically diagnosed TB"
+  ],
+  "ev.tb-disease-confirmed": [
+    "bacteriologically confirmed TB"
+  ],
+  "ev.tb-disease-suspected": [
+    "suspected TB disease"
+  ],
+  "ev.tb-infection": [
+    "latent TB infection",
+    "LTBI",
+    "M. tuberculosis infection"
+  ],
   "hm.absolute-neutrophil-count": [
     "ANC"
+  ],
+  "hm.anc-response": [
+    "ANC response"
+  ],
+  "hm.blister-leukocyte-number": [
+    "blister leukocyte count"
+  ],
+  "hm.hcap-18": [
+    "pro-LL-37"
+  ],
+  "hm.humoral-vaccine-response": [
+    "humoral vaccine response"
+  ],
+  "hm.resolver-type": [
+    "early resolver",
+    "delayed resolver"
   ],
   "hm.tewl-basal": [
     "TEWL"
@@ -24,7 +129,8 @@
   ],
   "is.after-hsct": [
     "HSCT",
-    "Hematopoietic stem cell transplantation"
+    "Hematopoietic stem cell transplantation",
+    "haematopoietic stem cell transplantation"
   ],
   "is.atopic-dermatitis": [
     "Atopic eczema"
@@ -56,6 +162,9 @@
   "is.ulcerative-colitis": [
     "UC"
   ],
+  "og.bacteroides-fragilis": [
+    "B. fragilis"
+  ],
   "og.clostridioides-difficile": [
     "C. difficile",
     "C diff",
@@ -64,8 +173,38 @@
   "og.cytomegalovirus": [
     "CMV"
   ],
+  "og.escherichia-coli": [
+    "E. coli"
+  ],
   "og.furuncle": [
     "Boil"
+  ],
+  "og.herpes-simplex-virus": [
+    "HSV"
+  ],
+  "og.mycobacterium-tuberculosis": [
+    "M. tuberculosis",
+    "Mtb"
+  ],
+  "og.non-tuberculous-mycobacteria": [
+    "NTM",
+    "nontuberculous mycobacteria"
+  ],
+  "og.pneumonia": [
+    "pneumonia"
+  ],
+  "og.pseudomonas-aeruginosa": [
+    "P. aeruginosa"
+  ],
+  "og.staphylococcus-aureus": [
+    "S. aureus"
+  ],
+  "og.upper-respiratory-tract-infection": [
+    "URTI",
+    "URI"
+  ],
+  "og.urinary-tract-infection": [
+    "UTI"
   ],
   "og.varicella-zoster-virus": [
     "VZV",
@@ -87,9 +226,5 @@
   ],
   "pt.vedolizumab": [
     "VDZ"
-  ],
-  "da.randomized-withdrawal": [
-    "Withdrawal study",
-    "read.withdrawal"
   ]
 }

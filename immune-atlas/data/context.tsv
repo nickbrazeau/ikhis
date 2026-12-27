@@ -1627,3 +1627,4 @@ community-joint	-	-	Blood with paired assessment	Detection or carriage	Laborator
 community-variant	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups
 capsil-late	-	-	Clinical follow-up	Symptomatic illness	Adjudicated outcome	Viral	Earlier immune marker	Descriptive follow-up
 caps-infection-code	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+props-deaths	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Bacterial	Assigned prevention or vaccine	Randomized groups

@@ -4572,7 +4572,14 @@
     "pmc": "",
     "id": "3086721",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3086721/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "notice": "The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.",
+    "checks": [
+      {
+        "label": "Cochrane review, Description of studies",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/"
+      }
+    ]
   },
   {
     "title": "Effects of Water, Sanitation, Handwashing, and Nutritional Interventions on Environmental Enteric Dysfunction in Young Children: A Cluster-randomized, Controlled Trial in Rural Bangladesh.",
@@ -8831,7 +8838,17 @@
     "pmc": "",
     "id": "7472817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7472817/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "notice": "The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.",
+    "checks": [
+      {
+        "label": "Cochrane review, Description of studies",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/"
+      }
+    ],
+    "includes": [
+      "PROPS"
+    ]
   },
   {
     "title": "Slowing of wound healing by psychological stress.",
