@@ -712,11 +712,16 @@
         "capita-invasive",
         "capita-noninvasive",
         "capita-pneumonia",
+        "freiburg-history",
         "hct-ipd",
+        "props-cases",
         "props-deaths",
         "props-early",
         "props-later",
         "sickle-ipd"
+      ],
+      "Part of a broader result": [
+        "paris-invasive"
       ]
     }
   },
@@ -1845,6 +1850,10 @@
         "asplenia-children",
         "asplenia-sepsis",
         "critical-sepsis",
+        "freiburg-health",
+        "freiburg-immune",
+        "freiburg-sepsis",
+        "freiburg-vaccine",
         "french-sepsis",
         "injury-late",
         "injury-timing",
@@ -1878,6 +1887,9 @@
         "sepsis-secondary",
         "sepsis-states",
         "sepsis-symptoms"
+      ],
+      "Defines comparison groups": [
+        "freiburg-history"
       ]
     }
   },
@@ -1961,11 +1973,14 @@
         "neonate-thymus-illness",
         "p47-infections",
         "pal-composite",
+        "paris-age",
+        "paris-invasive",
         "pawar-bacterial",
         "pidtc-cgd",
         "pmcc-mixture-events",
         "pmcc-panel-events",
         "pmcc-windows",
+        "props-cases",
         "props-later",
         "siga-registry",
         "spleen-ica-history",
@@ -2066,6 +2081,7 @@
         "clarity-admissions",
         "cll-periods",
         "fi-kt-admission",
+        "freiburg-admissions",
         "home-dialysis",
         "home-people",
         "home-rate",
@@ -2385,6 +2401,10 @@
         "fcas-registry-serious",
         "flu-age-pneumonia",
         "fmf-extension-infection",
+        "freiburg-health",
+        "freiburg-immune",
+        "freiburg-sepsis",
+        "freiburg-vaccine",
         "french-adults",
         "ft-events",
         "ig-meta-current-serious",
@@ -2429,6 +2449,7 @@
         "varsity-adverse"
       ],
       "Defines comparison groups": [
+        "freiburg-history",
         "was-mortality"
       ]
     }

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 153 interventions. 133 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 153 interventions. 134 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -1393,14 +1393,15 @@ Some participants reached the planned end of prophylaxis without a positive test
 <a id="tx-drug.penicillin"></a>
 ### Penicillin prophylaxis
 
-The pediatric trial counted documented bloodstream disease in young children with sickle cell anemia. A later trial tested continuation in older children with prior prophylaxis.
+These children had prior prophylaxis and vaccination. The later comparison of continued penicillin with placebo measured antibodies in a subset and systemic infections across all 400 children.
 
-- **HOST** · No directly indexed observation in this edition.
-- **PATHOGEN** · Direct comparison · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · PROPS
-  - Children under three years with sickle cell anemia · Penicillin versus placebo
+- **HOST** · Direct comparison · [At least a twofold rise in IgG against type 6B](EVIDENCE.md#props-igg) · PROPS-II
+  - Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Continued penicillin vs placebo, with pneumococcal revaccination at age five in both groups
+- **PATHOGEN** · Direct comparison · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later) · PROPS-II
+  - Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Continued penicillin versus placebo after prior prophylaxis
 - Population · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
-[All indexed observations](DICTIONARY.md#drug.penicillin) · 0 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.penicillin) · 3 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.preemptive"></a>
 ### Preemptive antiviral strategy
@@ -1621,7 +1622,7 @@ The trial tested sera in a substudy and counted first episodes of vaccine-type p
   - Community-dwelling adults aged at least 65 years in the Netherlands · 13-valent conjugate vaccine versus placebo
 - Population · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 8 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · 8 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-polysaccharide-vaccine"></a>
 ### Pneumococcal polysaccharide vaccine
@@ -1634,7 +1635,7 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
   - Patients with selective IgA deficiency or ataxia-telangiectasia · Inadequate versus adequate antibody response
 - Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 21 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 24 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine
@@ -1647,7 +1648,7 @@ In patients referred for low IgA, the study related vaccine responses to IgG2 an
   - Children and adults with low IgA referred to an immunology clinic · Clinical history in relation to antibody response
 - Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-vaccine) · 7 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-vaccine) · 7 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.tetanus"></a>
 ### Tetanus toxoid vaccination

@@ -934,8 +934,10 @@
   {
     "id": "drug.penicillin",
     "group": "Infection prevention and monitoring",
-    "note": "The pediatric trial counted documented bloodstream disease in young children with sickle cell anemia. A later trial tested continuation in older children with prior prophylaxis.",
-    "clinical": "props-early",
+    "note": "These children had prior prophylaxis and vaccination. The later comparison of continued penicillin with placebo measured antibodies in a subset and systemic infections across all 400 children.",
+    "host": "props-igg",
+    "host_role": "Direct comparison",
+    "clinical": "props-later",
     "clinical_role": "Direct comparison"
   },
   {

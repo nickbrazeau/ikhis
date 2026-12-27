@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 94 comparisons trace who was measured and who contributed an event. In 52, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 95 comparisons trace who was measured and who contributed an event. In 53, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -22,11 +22,11 @@ The analysis changes a person’s measurement or response status as new results 
 
 [Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
-## Among later cases · 7
+## Among later cases · 8
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [Clinical malaria around a later positive smear](#prism-condition) · [When a cellular signal precedes blood DNA](#essen-detection)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [Clinical malaria around a later positive smear](#prism-condition) · [When a cellular signal precedes blood DNA](#essen-detection) · [Antibody results in children with later bacteremia](#props-five)
 
 ## Illness before testing · 2
 
@@ -1549,3 +1549,19 @@ Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 - PATHOGEN · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people)
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+<a id="props-five"></a>
+### Antibody results in children with later bacteremia
+
+**Among later cases** · PROPS-II
+
+**Who and when** — Serum measurements preceded later illness. Table V describes five children with bacteremia from the six systemic infections reported in PROPS II.
+
+**Finding** — Four had less than a twofold rise in antibody to type 6B. Two of these four subsequently had disease from a different type. The fifth child had a twofold rise against 23F.
+
+**Limits** — The authors report individual responses among cases. The larger antibody comparison by randomized group does not supply follow-up denominators by response. Neither analysis measures splenic filtration.
+
+- HOST · [IgG change after vaccination in children with later bacteremia](EVIDENCE.md#props-five) · Association reported here
+- PATHOGEN · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases)
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)

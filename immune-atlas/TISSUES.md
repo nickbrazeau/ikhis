@@ -301,7 +301,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 72 | 27 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
-| [Spleen](DICTIONARY.md#site.spleen) | 10 | 3 | 7 |
+| [Spleen](DICTIONARY.md#site.spleen) | 10 | 11 | 7 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
 | [Splenic red pulp](DICTIONARY.md#site.red-pulp) | 0 | 0 | 1 |
 | [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 5 | 0 | 0 |

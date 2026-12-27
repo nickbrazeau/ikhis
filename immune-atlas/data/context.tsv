@@ -1723,3 +1723,15 @@ gm-people	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infe
 gm-episodes	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Randomized groups
 gm-devices	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Randomized groups
 c1q-ever	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Descriptive follow-up
+props-igg	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+props-wane	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+props-five	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+props-cases	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Bacterial	Assigned prevention or vaccine	Selected cases
+freiburg-admissions	-	-	Clinical follow-up	Health care use	Adjudicated outcome	Broad infection grouping	Established immune alteration	Descriptive follow-up
+freiburg-sepsis	-	-	Clinical follow-up	Serious or severe illness	Adjudicated outcome	Broad infection grouping	Established immune alteration	Descriptive follow-up
+freiburg-history	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Broad infection grouping	Established immune alteration	Selected cases
+freiburg-vaccine	-	-	Clinical follow-up	Serious or severe illness	Adjudicated outcome	Broad infection grouping	Established immune alteration	Observational groups
+freiburg-immune	-	-	Clinical follow-up	Serious or severe illness	Adjudicated outcome	Broad infection grouping	Established immune alteration	Observational groups
+freiburg-health	-	-	Clinical follow-up	Serious or severe illness	Adjudicated outcome	Broad infection grouping	Established immune alteration	Observational groups
+paris-invasive	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Bacterial	Established immune alteration	Descriptive follow-up
+paris-age	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Bacterial	Established immune alteration	Observational groups

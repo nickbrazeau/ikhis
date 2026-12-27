@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-813 HOST · 796 PATHOGEN · 115 CONTEXT
+816 HOST · 805 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -17326,6 +17326,80 @@ Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-pr
 
 [Measurement index and dictionary terms](MEASURES.md#zinc-ratio-persistent)
 
+<a id="props-igg"></a>
+### props-igg · At least a twofold rise in IgG against type 6B
+
+**44.6% vs 46.4% had at least a twofold rise.** No clear between-group difference reported. No interval for this contrast in Table II.
+
+- Antibody measurements in a randomized continuation trial · Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Continued penicillin vs placebo, with pneumococcal revaccination at age five in both groups
+- Denominator — 74 vs 84 children in the primary antibody cohort, drawn from the 400 randomized children
+- Window — From within four months before to 0.9–3 months after revaccination
+- Limits — This is one of eight types in the study, highlighted in the original report. Fold change depends on the starting level and does not measure antibody activity or splenic retention.
+
+[Bjornson 1996](SOURCES.md#8969724) · PROPS-II · [PMID 8969724](https://pubmed.ncbi.nlm.nih.gov/8969724/)
+
+Article and table excerpts · Tables I and II, primary cohort, 6B row.
+
+> Catalog note · Antibody study within PROPS II. The main comparison, the group with later samples and the review of children with bacteremia have different denominators. The five cases belong to the six clinical events in the parent trial.
+
+> Checked against · [Tables I–III and V](https://www.academia.edu/13562107/Serotype_specific_immunoglobulin_G_antibody_responses_to_pneumococcal_polysaccharide_vaccine_in_children_with_sickle_cell_anemia_Effects_of_continued_penicillin_prophylaxis)
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+[Measurement index and dictionary terms](MEASURES.md#props-igg)
+
+<a id="props-wane"></a>
+### props-wane · At least a twofold decline in IgG against type 6B
+
+**32.6% vs 25.6% had at least a twofold decrease.** No interval for the contrast in Table III.
+
+- Antibody measurements in a randomized continuation trial · Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Continued penicillin vs placebo, with pneumococcal revaccination at age five in both groups
+- Denominator — 43 vs 43 children with paired later samples from the primary cohort
+- Window — 0.9–3 months to 10–15 months after revaccination
+- Limits — These are children with repeat samples. No initial rise was required. The earlier percentages cannot be used as denominators for a probability of losing the response.
+
+[Bjornson 1996](SOURCES.md#8969724) · PROPS-II · [PMID 8969724](https://pubmed.ncbi.nlm.nih.gov/8969724/)
+
+Article and table excerpts · Table III, 6B row and footnotes.
+
+> Catalog note · Antibody study within PROPS II. The main comparison, the group with later samples and the review of children with bacteremia have different denominators. The five cases belong to the six clinical events in the parent trial.
+
+> Checked against · [Tables I–III and V](https://www.academia.edu/13562107/Serotype_specific_immunoglobulin_G_antibody_responses_to_pneumococcal_polysaccharide_vaccine_in_children_with_sickle_cell_anemia_Effects_of_continued_penicillin_prophylaxis)
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+[Measurement index and dictionary terms](MEASURES.md#props-wane)
+
+<a id="props-five"></a>
+### props-five · IgG change after vaccination in children with later bacteremia
+
+**Four children had less than a twofold rise in 6B IgG. The fifth had a twofold rise in antibody to 23F.** Five observations selected by outcome. No comparison interval.
+
+- Antibody measurements in a randomized continuation trial · Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Change in measured antibody among later cases, with both randomized groups represented
+- Denominator — Five of six children with systemic infection had antibody results
+- Window — Reimmunization at age five preceded the infections. Pre-illness specimens in Table V were collected 8–23 months before bacteremia.
+- Limits — Two of the four had illness due to type 6A. The authors discuss the measured 6B response in these children. The five results cannot all be read as exact matches to the subsequent type.
+
+[Bjornson 1996](SOURCES.md#8969724) · PROPS-II · [PMID 8969724](https://pubmed.ncbi.nlm.nih.gov/8969724/)
+
+Article and table excerpts · Table V and text on IgG among children with bacteremia.
+
+> Catalog note · Antibody study within PROPS II. The main comparison, the group with later samples and the review of children with bacteremia have different denominators. The five cases belong to the six clinical events in the parent trial.
+
+> Checked against · [Tables I–III and V](https://www.academia.edu/13562107/Serotype_specific_immunoglobulin_G_antibody_responses_to_pneumococcal_polysaccharide_vaccine_in_children_with_sickle_cell_anemia_Effects_of_continued_penicillin_prophylaxis)
+
+Follow-up · [Antibody results in children with later bacteremia](FOLLOWUP.md#props-five)
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+[Measurement index and dictionary terms](MEASURES.md#props-five)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -19643,22 +19717,22 @@ Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 <a id="props-later"></a>
 ### props-later · Systemic pneumococcal infection after earlier prophylaxis
 
-**Two children (1.0%) continuing prevention and four (2.0%) receiving placebo had systemic infection. The clinical endpoint was pneumococcal bacteremia or meningitis. Relative risk 0.5.** Relative risk 95% CI 0.1–2.7. Group 95% intervals 0.1–3.6% and 0.5–5.0%, respectively.
+**2/201 (1.0%) vs 4/199 (2.0%) had pneumococcal bacteremia or meningitis. All six survived. Relative risk 0.5.** Relative risk 95% CI 0.1–2.7. Group 95% intervals 0.1–3.6% and 0.5–5.0%, respectively.
 
 - Randomized double-blind continuation trial · Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Invasive clinical disease
 - Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
 - Comparison — Continued penicillin versus placebo after prior prophylaxis
-- Denominator — 400 randomized around their fifth birthday after previous prophylaxis and pneumococcal vaccination
-- Window — Mean 3.2 years
+- Denominator — 201 children continuing penicillin and 199 receiving placebo around age five after earlier prophylaxis and vaccination
+- Window — Mean 3.2 vs 3.1 years after assignment
 - Limits — Only six events occurred. Earlier prevention and the older age of the children define a different population. The wide interval gives little precision.
 
 [Falletta 1995](SOURCES.md#7472817) · PROPS-II · [PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/)
 
-Abstract · Abstract, study eligibility and systemic infections
+Article and table excerpts · Tables II and III, p. 688, systemic infections and duration of follow-up.
 
 > Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
 
-> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
+> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/) · [Tables II and III and antibody measurements in five cases](https://www.researchgate.net/publication/15725918_Discontinuing_penicillin_prophylaxis_in_children_with_sickle_cell_anemia_Prophylactic_Penicillin_Study_II) · [Assignment counts](https://www.ncbi.nlm.nih.gov/books/NBK622581/)
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
@@ -38599,6 +38673,256 @@ Clinical setting · [Inherited C1q deficiency](SETTINGS.md#c1q)
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
 [Measurement index and dictionary terms](MEASURES.md#c1q-ever)
+
+<a id="props-cases"></a>
+### props-cases · Pneumococcal bacteremia in the antibody case series
+
+**All five had bacteremia. Four were receiving placebo and one was assigned continued penicillin.** Case counts only. One of the six children with systemic disease lacks antibody results in this table.
+
+- Antibody measurements in a randomized continuation trial · Children with sickle cell anemia who had received earlier prophylaxis and vaccination at 18 US hospitals · Clinical and laboratory records
+- Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Selected cases
+- Comparison — Case descriptions after vaccination within the parent randomized comparison
+- Denominator — Five cases with measurements out of the six children with systemic infection in PROPS II
+- Window — 9–48 months after revaccination in these five children
+- Limits — Selecting cases first leaves the number at risk by antibody response unknown. The prevention comparison is in the 400 randomized children. These five are part of the six, not five additional events.
+
+[Bjornson 1996](SOURCES.md#8969724) · PROPS-II · [PMID 8969724](https://pubmed.ncbi.nlm.nih.gov/8969724/)
+
+Article and table excerpts · Table V and text describing time to illness.
+
+> Catalog note · Antibody study within PROPS II. The main comparison, the group with later samples and the review of children with bacteremia have different denominators. The five cases belong to the six clinical events in the parent trial.
+
+> Checked against · [Tables I–III and V](https://www.academia.edu/13562107/Serotype_specific_immunoglobulin_G_antibody_responses_to_pneumococcal_polysaccharide_vaccine_in_children_with_sickle_cell_anemia_Effects_of_continued_penicillin_prophylaxis)
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Follow-up · [Antibody results in children with later bacteremia](FOLLOWUP.md#props-five)
+
+Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+[Measurement index and dictionary terms](MEASURES.md#props-cases)
+
+<a id="freiburg-admissions"></a>
+### freiburg-admissions · People and hospital admissions for infection
+
+**100 people had 164 infection-related admissions. The reported rate was 113 admissions per 1,000 person-years.** No interval reported for all admissions.
+
+- Prospective single-center cohort with a retrospective history at entry · Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Adjudicated outcome · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — All followed participants, with repeat hospitalizations counted separately
+- Denominator — 426 of 459 participants with at least three months of prospective follow-up
+- Window — After clinic entry, median 2.9 years and 1,445 person-years reported
+- Limits — The study verified hospitalizations against records. Its definition of severe infection required admission for over 48 hours. An admission count is different from the number of affected people.
+
+[Rieg 2020](SOURCES.md#32158777) · FREIBURG-ASPLENIA · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/32158777/)
+
+Article and tables · Results on infection admissions and sepsis after study inclusion. Definitions in Methods.
+
+> Catalog note · The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Measurement index and dictionary terms](MEASURES.md#freiburg-admissions)
+
+<a id="freiburg-sepsis"></a>
+### freiburg-sepsis · First and recurrent severe sepsis or septic shock
+
+**19 patients had 22 episodes of severe sepsis or septic shock. The reported rate was 13 per 1,000 person-years.** Reported 95% CI 8–20 per 1,000 person-years.
+
+- Prospective single-center cohort with a retrospective history at entry · Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Adjudicated outcome · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — Participants affected and total episodes in the same cohort
+- Denominator — 426 of 459 participants with at least three months of prospective follow-up
+- Window — After clinic entry, median 2.9 years and 1,445 person-years reported
+- Limits — The rate agrees with 19 first events over 1,445 person-years. Counting all 22 episodes would give a different rate. Table 4 explicitly analyzes first events. Most participants had surgery but some had functional asplenia.
+
+[Rieg 2020](SOURCES.md#32158777) · FREIBURG-ASPLENIA · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/32158777/)
+
+Article and tables · Results on infection admissions and sepsis after study inclusion. Definitions in Methods.
+
+> Catalog note · The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Measurement index and dictionary terms](MEASURES.md#freiburg-sepsis)
+
+<a id="freiburg-history"></a>
+### freiburg-history · Pneumococcal attribution among documented severe sepsis episodes
+
+**Pneumococcus accounted for 1/22 prospective episodes and 8/22 retrospectively identified episodes.** These are fractions of episodes. The time at risk before enrollment is incompletely observed.
+
+- Prospective single-center cohort with a retrospective history at entry · Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Broad infection grouping · Established immune alteration · Selected cases
+- Comparison — Prospectively documented episodes vs retrospective histories in the late-entry group
+- Denominator — 22 episodes during prospective follow-up and 22 earlier episodes from the history of 191 late entrants
+- Window — After study entry vs after loss of splenic function but before late entry
+- Limits — The populations and detection methods differ. People had to survive to be enrolled. A change in this fraction cannot establish a change in incidence or a prevention effect.
+
+[Rieg 2020](SOURCES.md#32158777) · FREIBURG-ASPLENIA · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/32158777/)
+
+Article and tables · Sepsis before entry and Table 3, organisms recorded.
+
+> Catalog note · The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Defines comparison groups
+
+[Serious and severe infection](EVENTS.md#severe) · Defines comparison groups
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Measurement index and dictionary terms](MEASURES.md#freiburg-history)
+
+<a id="freiburg-vaccine"></a>
+### freiburg-vaccine · Previous pneumococcal vaccination and first severe sepsis or shock
+
+**16 vs three first events. Adjusted hazard ratio 0.61.** 95% CI 0.16–2.27.
+
+- Prospective single-center cohort with a retrospective history at entry · Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Adjudicated outcome · Broad infection grouping · Established immune alteration · Observational groups
+- Comparison — At least one recorded dose vs none
+- Denominator — 426 participants with 19 first events in one multivariable model
+- Window — Time from enrollment to the first recorded severe episode in prospective follow-up
+- Limits — The outcome includes all causes. Few events and differences in access to care prevent a precise estimate of vaccine benefit. The model contains several terms for 19 events.
+
+[Rieg 2020](SOURCES.md#32158777) · FREIBURG-ASPLENIA · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/32158777/)
+
+Article and tables · Methods, Statistical analysis. Table 4, adjusted model for first events.
+
+> Catalog note · The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Measurement index and dictionary terms](MEASURES.md#freiburg-vaccine)
+
+<a id="freiburg-immune"></a>
+### freiburg-immune · Immunosuppression at entry and first severe sepsis or shock
+
+**Five vs 14 first events. Adjusted hazard ratio 1.72.** 95% CI 0.65–4.54.
+
+- Prospective single-center cohort with a retrospective history at entry · Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Adjudicated outcome · Broad infection grouping · Established immune alteration · Observational groups
+- Comparison — Any immunosuppression, including chemotherapy, vs none recorded at baseline
+- Denominator — 426 participants with 19 first events in one multivariable model
+- Window — Time from enrollment to the first recorded severe episode in prospective follow-up
+- Limits — Treatment indication, type and later changes may differ. This mixed exposure cannot isolate any particular drug. The model contains several terms for 19 events.
+
+[Rieg 2020](SOURCES.md#32158777) · FREIBURG-ASPLENIA · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/32158777/)
+
+Article and tables · Methods, Statistical analysis. Table 4, adjusted model for first events.
+
+> Catalog note · The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Measurement index and dictionary terms](MEASURES.md#freiburg-immune)
+
+<a id="freiburg-health"></a>
+### freiburg-health · Comorbidity burden at entry and first severe sepsis or shock
+
+**Eight, seven and four first events across these strata. Adjusted hazard ratios 4.14 and 5.79 vs the lowest stratum.** 95% CIs 1.09–15.74 and 1.39–24.02, respectively.
+
+- Prospective single-center cohort with a retrospective history at entry · Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Adjudicated outcome · Broad infection grouping · Established immune alteration · Observational groups
+- Comparison — Charlson score 2–3 or above 3 vs below 2
+- Denominator — 426 participants with 19 first events in one multivariable model
+- Window — Time from enrollment to the first recorded severe episode in prospective follow-up
+- Limits — The index summarizes several illnesses. It is neither a measurement of filtration nor a direct measure of immune function. The model contains several terms for 19 events.
+
+[Rieg 2020](SOURCES.md#32158777) · FREIBURG-ASPLENIA · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/32158777/)
+
+Article and tables · Methods, Statistical analysis. Table 4, adjusted model for first events.
+
+> Catalog note · The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Measurement index and dictionary terms](MEASURES.md#freiburg-health)
+
+<a id="paris-invasive"></a>
+### paris-invasive · Invasive bacterial infections after surgery
+
+**Five children had six invasive bacterial episodes, five bloodstream infections and one involving a joint or bone. None was reported as pneumococcal.** Reported rate 0.005 episodes per person-year. The median time to an episode was 10.3 months.
+
+- Retrospective single-center cohort with longitudinal follow-up · Children with sickle cell anemia who underwent splenectomy at a French center in 2000–2018 · Clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Established immune alteration · Descriptive follow-up
+- Comparison — Infections observed under the prevailing prevention program
+- Denominator — 188 children, 1,192.6 person-years after surgery
+- Window — Median 5.9 years after surgery
+- Limits — All received penicillin prophylaxis at surgery. Among those eligible with data, 158/172 received at least one conjugate vaccine dose and 170/173 received the polysaccharide vaccine. No untreated comparison was reported for these events.
+
+[Mechraoui 2023](SOURCES.md#37226714) · PARIS-SCA-SPLENECTOMY · [PMID 37226714](https://pubmed.ncbi.nlm.nih.gov/37226714/)
+
+Article and tables · Results, anti-infective prophylaxis and post-splenectomy complications.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+[Measurement index and dictionary terms](MEASURES.md#paris-invasive)
+
+<a id="paris-age"></a>
+### paris-age · Age at surgery and later invasive bacterial infection
+
+**Each group had a reported incidence of 0.005 invasive bacterial episodes per person-year.** P = .96 with only six episodes across both groups.
+
+- Retrospective single-center cohort with longitudinal follow-up · Children with sickle cell anemia who underwent splenectomy at a French center in 2000–2018 · Clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Established immune alteration · Observational groups
+- Comparison — Younger vs older at splenectomy
+- Denominator — 65 children operated on before age three and 123 at or after age three
+- Window — Median follow-up 5.0 vs 6.4 years after surgery
+- Limits — The clinical reasons for surgery differed by age. Equal rounded rates do not establish equivalence. This comparison does not estimate the effect of removing the spleen.
+
+[Mechraoui 2023](SOURCES.md#37226714) · PARIS-SCA-SPLENECTOMY · [PMID 37226714](https://pubmed.ncbi.nlm.nih.gov/37226714/)
+
+Article and tables · Results, age comparison and complications after surgery.
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+[Measurement index and dictionary terms](MEASURES.md#paris-age)
 
 ## CONTEXT
 

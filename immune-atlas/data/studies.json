@@ -5330,6 +5330,19 @@
     ]
   },
   {
+    "title": "A Single-Center Prospective Cohort Study on Postsplenectomy Sepsis and its Prevention.",
+    "author": "Rieg",
+    "year": "2020",
+    "journal": "Open Forum Infect Dis",
+    "doi": "10.1093/ofid/ofaa050",
+    "pmc": "PMC7051034",
+    "id": "32158777",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32158777/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7051034/",
+    "catalog_note": "The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332."
+  },
+  {
     "title": "Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.",
     "author": "Tang",
     "year": "2020",
@@ -7494,6 +7507,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Early splenectomy in a large cohort of children with sickle cell anemia: risks and consequences.",
+    "author": "Mechraoui",
+    "year": "2023",
+    "journal": "Haematologica",
+    "doi": "10.3324/haematol.2022.282556",
+    "pmc": "PMC10690920",
+    "id": "37226714",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37226714/",
+    "access": "Article and tables",
+    "reading": "https://haematologica.org/article/view/11093"
+  },
+  {
     "title": "Granulocyte-macrophage colony-stimulating factor (GM-CSF) in patients presenting sepsis-induced immunosuppression: The GRID randomized controlled trial.",
     "author": "Vacheron",
     "year": "2023",
@@ -9335,12 +9360,20 @@
     "pmc": "",
     "id": "7472817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7472817/",
-    "access": "Abstract",
+    "access": "Article and table excerpts",
     "notice": "The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.",
     "checks": [
       {
         "label": "Cochrane review, Description of studies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/"
+      },
+      {
+        "label": "Tables II and III and antibody measurements in five cases",
+        "url": "https://www.researchgate.net/publication/15725918_Discontinuing_penicillin_prophylaxis_in_children_with_sickle_cell_anemia_Prophylactic_Penicillin_Study_II"
+      },
+      {
+        "label": "Assignment counts",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK622581/"
       }
     ],
     "includes": [
@@ -9512,6 +9545,24 @@
     "id": "8872499",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8872499/",
     "access": "Abstract"
+  },
+  {
+    "title": "Serotype-specific immunoglobulin G antibody responses to pneumococcal polysaccharide vaccine in children with sickle cell anemia: effects of continued penicillin prophylaxis.",
+    "author": "Bjornson",
+    "year": "1996",
+    "journal": "J Pediatr",
+    "doi": "10.1016/s0022-3476(96)70026-4",
+    "pmc": "",
+    "id": "8969724",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8969724/",
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Tables I–III and V",
+        "url": "https://www.academia.edu/13562107/Serotype_specific_immunoglobulin_G_antibody_responses_to_pneumococcal_polysaccharide_vaccine_in_children_with_sickle_cell_anemia_Effects_of_continued_penicillin_prophylaxis"
+      }
+    ],
+    "catalog_note": "Antibody study within PROPS II. The main comparison, the group with later samples and the review of children with bacteremia have different denominators. The five cases belong to the six clinical events in the parent trial."
   },
   {
     "title": "Cutaneous injection of RANTES causes eosinophil recruitment: comparison of nonallergic and allergic human subjects.",

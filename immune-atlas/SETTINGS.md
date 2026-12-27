@@ -1783,6 +1783,15 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Size and function
 - PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early)
 - PROPS-II · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later)
 - PROPS · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths)
+- PROPS-II · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases)
+- FREIBURG-ASPLENIA · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions)
+- FREIBURG-ASPLENIA · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis)
+- FREIBURG-ASPLENIA · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history)
+- FREIBURG-ASPLENIA · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine)
+- FREIBURG-ASPLENIA · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune)
+- FREIBURG-ASPLENIA · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health)
+- PARIS-SCA-SPLENECTOMY · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive)
+- PARIS-SCA-SPLENECTOMY · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
 
 <a id="cirrhosis"></a>
 ### Acute deterioration of cirrhosis

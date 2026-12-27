@@ -1156,7 +1156,7 @@ Definitions · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Inva
 
 Related · [Pneumonia](#pneumonia) · [Bloodstream infection and vascular access](#bloodstream) · [Meningitis and encephalitis](#meningitis)
 
-### Reported finding · 8
+### Reported finding · 10
 
 - **NCT00744263** · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive) · Clinical and laboratory criteria
   - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Invasive pneumococcal disease](DICTIONARY.md#event.invasive-disease)
@@ -1167,9 +1167,15 @@ Related · [Pneumonia](#pneumonia) · [Bloodstream infection and vascular access
 - **NCT00744263** · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia) · Clinical and laboratory criteria
   - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
   - Both arms · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
+- **FREIBURG-ASPLENIA** · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · Clinical and laboratory criteria
+  - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **PMID-33846960** · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd) · Records, registry or codes
   - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Invasive pneumococcal disease](DICTIONARY.md#event.invasive-disease)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+- **PROPS-II** · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases) · Clinical and laboratory criteria
+  - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Invasive pneumococcal disease](DICTIONARY.md#event.invasive-disease)
+  - Both arms · [Prevention at different ages](ATLAS.md#spleen-prevention)
 - **PROPS** · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths) · Defined study endpoint
   - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Invasive pneumococcal disease](DICTIONARY.md#event.invasive-disease)
   - Both arms · [Prevention at different ages](ATLAS.md#spleen-prevention)
@@ -1182,6 +1188,12 @@ Related · [Pneumonia](#pneumonia) · [Bloodstream infection and vascular access
 - **STAR-HCT** · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd) · Clinical and laboratory criteria
   - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Invasive pneumococcal disease](DICTIONARY.md#event.invasive-disease)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+### Part of a broader result · 1
+
+- **PARIS-SCA-SPLENECTOMY** · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive) · Clinical and laboratory criteria
+  - Matched · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 <a id="other-bacteria"></a>
 ## Staphylococcus aureus and Pseudomonas aeruginosa
@@ -2986,7 +2998,7 @@ Definitions · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock
 
 Related · [Bloodstream infection and vascular access](#bloodstream) · [Infection during or after an earlier illness or operation](#secondary) · [Organ support, discharge and clinical stability](#support) · [All-cause and attributed death](#mortality)
 
-### Reported finding · 8
+### Reported finding · 12
 
 - **PMID-30029846** · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children) · Records, registry or codes
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -2997,6 +3009,18 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **PMID-36696043** · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
   - Both arms · [Cell responses after injury](ATLAS.md#trauma-response)
+- **FREIBURG-ASPLENIA** · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health) · Adjudicated outcome
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
+- **FREIBURG-ASPLENIA** · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune) · Adjudicated outcome
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
+- **FREIBURG-ASPLENIA** · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) · Adjudicated outcome
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
+- **FREIBURG-ASPLENIA** · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine) · Adjudicated outcome
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **FRENCH-SCN-REGISTRY** · [Deaths attributed to sepsis](EVIDENCE.md#french-sepsis) · Records, registry or codes
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Neutropenia over time](ATLAS.md#neutropenia-course)
@@ -3091,6 +3115,12 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
+### Defines comparison groups · 1
+
+- **FREIBURG-ASPLENIA** · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · Clinical and laboratory criteria
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
+
 <a id="mixed"></a>
 ## Broad groupings of infections
 
@@ -3100,7 +3130,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 80
+### Reported finding · 83
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3279,6 +3309,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **PMID-23241739** · [Trial-defined significant infections including fever of unknown origin](EVIDENCE.md#pal-composite) · Defined study endpoint
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+- **PARIS-SCA-SPLENECTOMY** · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age) · Clinical and laboratory criteria
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter) · [Prevention at different ages](ATLAS.md#spleen-prevention)
+- **PARIS-SCA-SPLENECTOMY** · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive) · Clinical and laboratory criteria
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 - **PAWAR-US-RA** · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial) · Records, registry or codes
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
@@ -3294,6 +3330,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **PMCC-CLL** · [Clinical or microbiologically documented infections in the next interval](EVIDENCE.md#pmcc-windows) · Clinical and laboratory criteria
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows)
+- **PROPS-II** · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases) · Clinical and laboratory criteria
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Prevention at different ages](ATLAS.md#spleen-prevention)
 - **PROPS-II** · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later) · Clinical and laboratory criteria
   - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
   - Both arms · [Prevention at different ages](ATLAS.md#spleen-prevention)
@@ -3442,7 +3481,7 @@ Definitions · [Infection requiring hospital admission](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Organ support, discharge and clinical stability](#support)
 
-### Reported finding · 42
+### Reported finding · 43
 
 - **CHEN-MARKETSCAN** · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
@@ -3489,6 +3528,9 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **FI-KT** · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+- **FREIBURG-ASPLENIA** · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions) · Adjudicated outcome
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **PMID-26445218** · [Admissions attributable to infection](EVIDENCE.md#home-dialysis) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Complement during dialysis](ATLAS.md#complement-circulation)
@@ -4123,7 +4165,7 @@ Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 56
+### Reported finding · 60
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4215,6 +4257,18 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **NCT02059291** · [Investigator-reported serious infection events](EVIDENCE.md#fmf-extension-infection) · Trial adverse event
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+- **FREIBURG-ASPLENIA** · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health) · Adjudicated outcome
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
+- **FREIBURG-ASPLENIA** · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune) · Adjudicated outcome
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
+- **FREIBURG-ASPLENIA** · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) · Adjudicated outcome
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
+- **FREIBURG-ASPLENIA** · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine) · Adjudicated outcome
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **FRENCH-SCN-REGISTRY** · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults) · Records, registry or codes
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Neutropenia over time](ATLAS.md#neutropenia-course)
@@ -4339,8 +4393,11 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
-### Defines comparison groups · 1
+### Defines comparison groups · 2
 
+- **FREIBURG-ASPLENIA** · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · Clinical and laboratory criteria
+  - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **NCT02064933** · [All-cause mortality after transplantation by earlier severe infection](EVIDENCE.md#was-mortality) · Records, registry or codes
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)

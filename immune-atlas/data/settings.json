@@ -1847,7 +1847,16 @@
       "baby-sepsis",
       "props-early",
       "props-later",
-      "props-deaths"
+      "props-deaths",
+      "props-cases",
+      "freiburg-admissions",
+      "freiburg-sepsis",
+      "freiburg-history",
+      "freiburg-vaccine",
+      "freiburg-immune",
+      "freiburg-health",
+      "paris-invasive",
+      "paris-age"
     ],
     "terms": [
       "state.asplenia",

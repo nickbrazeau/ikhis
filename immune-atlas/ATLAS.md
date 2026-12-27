@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1724 observations · 834 source records · 1122 terms
+285 questions across 12 families · 1736 observations · 837 source records · 1122 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 834 source records, 218 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 837 source records, 217 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -3529,13 +3529,11 @@ Related questions · [Coating and engulfment](#coat-and-ingest) · [Immune compl
 
 Evidence · [Splenic retention of red cells with altered deformability](EVIDENCE.md#spleen-filter) · [Splenic uptake and retention of model complexes](EVIDENCE.md#complex-spleen)
 
-**PATHOGEN** — Admissions after removal of the spleen varied by indication in Sweden. A US pediatric series described timing as well as the number affected.
+**PATHOGEN** — In Freiburg, 100 of 426 people had 164 infection-related admissions. Nineteen had severe sepsis or shock. The association with other illnesses was substantial and imprecise. In a French pediatric series, five children had six invasive infections after surgery.
 
-Evidence · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis) · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children)
+Evidence · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis) · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children) · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions) · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine) · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune) · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health) · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive) · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
 
-> PATHOGEN relies on abstracts alone for this question.
-
-**Separate studies** — Removing an organ affects several capabilities together. Filtration in an isolated organ is direct evidence for one capability.
+**Separate studies** — The physical retention of red cells is one capability of the spleen. Clinical outcomes after splenectomy reflect multiple functions as well as other disease and the preventive care available.
 
 **Limits** — The clinical studies cannot attribute the admissions to mechanical filtration. Underlying disease, age, prophylaxis and follow-up vary.
 
@@ -3600,21 +3598,23 @@ Related questions · [Splenic filtration](#splenic-filter) · [Prevention at dif
 
 **Can prevention history change the clinical comparison used to interpret impaired splenic function?**
 
-**HOST** — Infant studies documented differences in splenic function and evaluated change over time during another treatment.
+**HOST** — Infant studies measured splenic function. Later, among 158 children in a prevention trial, a similar proportion in each group doubled one measured antibody after vaccination. Five children with later disease had individual results.
 
-Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change)
+Evidence · [Worsening of qualitative splenic tracer uptake](EVIDENCE.md#baby-change) · [At least a twofold rise in IgG against type 6B](EVIDENCE.md#props-igg) · [At least a twofold decline in IgG against type 6B](EVIDENCE.md#props-wane) · [IgG change after vaccination in children with later bacteremia](EVIDENCE.md#props-five)
 
-**PATHOGEN** — One trial compared prevention with placebo in young children. Two versus 13 children had pneumococcal septicemia and zero versus three died from it. A later trial of continuing versus stopping prevention recorded two versus four systemic infections.
+**PATHOGEN** — Two vs 13 young children developed pneumococcal septicemia in the early trial. In the later continuation trial, 2/201 vs 4/199 had systemic pneumococcal infection.
 
-Evidence · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later) · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths)
+Evidence · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later) · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths) · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases) · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive) · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
 
 Supporting context · [Association of red cell inclusions with splenic uptake](EVIDENCE.md#baby-filtration)
 
-> PATHOGEN relies on abstracts alone for this question.
+Shared study labels · PROPS-II
 
-**Related observations** — The continuation trial enrolled older children with previous prophylaxis and vaccination. Some participated in both trials. The different starting conditions and six later events limit inferences across ages.
+Follow-up · [Antibody results in children with later bacteremia](FOLLOWUP.md#props-five)
 
-**Limits** — The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.
+**Individual follow-up** — Some children participated in both trials. The later trial asked about continuing prevention after previous prophylaxis and vaccination. The five antibody histories illustrate events after revaccination within that trial.
+
+**Limits** — Those five children were selected because they developed disease. The reports cannot give infection rates by antibody response or link the earlier imaging findings to later disease in the same children.
 
 Dictionary · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Spleen](DICTIONARY.md#site.spleen) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter)
 

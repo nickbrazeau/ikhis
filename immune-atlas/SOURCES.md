@@ -106,6 +106,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04851964 | [NCT04851964](#nct04851964) · [41493192](#41493192) |
 | OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
 | PEGASUS-PNH | [33730455](#33730455) · [NCT03500549](#nct03500549) |
+| PROPS-II | [7472817](#7472817) · [8969724](#8969724) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) · [39164477](#39164477) |
 | REACH3 | [NCT03112603](#nct03112603) · [35363318](#35363318) · [34260836](#34260836) |
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
@@ -871,6 +872,22 @@ Ann Rheum Dis · [PMID 24448345](https://pubmed.ncbi.nlm.nih.gov/24448345/) · [
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 - Registered studies · [NCT01163747](#reg-nct01163747)
+
+<a id="8969724"></a>
+### Bjornson 1996 · 8969724
+
+**Serotype-specific immunoglobulin G antibody responses to pneumococcal polysaccharide vaccine in children with sickle cell anemia: effects of continued penicillin prophylaxis.**
+
+J Pediatr · [PMID 8969724](https://pubmed.ncbi.nlm.nih.gov/8969724/) · [DOI](https://doi.org/10.1016/s0022-3476%2896%2970026-4) · Article and table excerpts
+
+> Catalog note · Antibody study within PROPS II. The main comparison, the group with later samples and the review of children with bacteremia have different denominators. The five cases belong to the six clinical events in the parent trial.
+
+> Checked against · [Tables I–III and V](https://www.academia.edu/13562107/Serotype_specific_immunoglobulin_G_antibody_responses_to_pneumococcal_polysaccharide_vaccine_in_children_with_sickle_cell_anemia_Effects_of_continued_penicillin_prophylaxis)
+
+- Study · PROPS-II · [At least a twofold rise in IgG against type 6B](EVIDENCE.md#props-igg) · [At least a twofold decline in IgG against type 6B](EVIDENCE.md#props-wane) · [IgG change after vaccination in children with later bacteremia](EVIDENCE.md#props-five) · [Pneumococcal bacteremia in the antibody case series](EVIDENCE.md#props-cases)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Child, Preschool
 
 <a id="23241739"></a>
 ### Blijlevens 2013 · 23241739
@@ -2935,11 +2952,11 @@ Diabetes · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/) · [DOI](
 
 **Discontinuing penicillin prophylaxis in children with sickle cell anemia. Prophylactic Penicillin Study II.**
 
-J Pediatr · [PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/) · [DOI](https://doi.org/10.1016/s0022-3476%2895%2970154-0) · Abstract
+J Pediatr · [PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/) · [DOI](https://doi.org/10.1016/s0022-3476%2895%2970154-0) · Article and table excerpts
 
 > Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
 
-> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
+> Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/) · [Tables II and III and antibody measurements in five cases](https://www.researchgate.net/publication/15725918_Discontinuing_penicillin_prophylaxis_in_children_with_sickle_cell_anemia_Prophylactic_Penicillin_Study_II) · [Assignment counts](https://www.ncbi.nlm.nih.gov/books/NBK622581/)
 
 - Study · PROPS-II · [Systemic pneumococcal infection after earlier prophylaxis](EVIDENCE.md#props-later)
 - Overlap identified with · PROPS
@@ -6194,6 +6211,18 @@ J Rheumatol · [PMID 15229957](https://pubmed.ncbi.nlm.nih.gov/15229957/) · Abs
 - Study · MEASE-PSA · [Response to at least two of five measured pneumococcal antigens](EVIDENCE.md#psa-vaccine)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
+<a id="37226714"></a>
+### Mechraoui 2023 · 37226714
+
+**Early splenectomy in a large cohort of children with sickle cell anemia: risks and consequences.**
+
+Haematologica · [PMID 37226714](https://pubmed.ncbi.nlm.nih.gov/37226714/) · [DOI](https://doi.org/10.3324/haematol.2022.282556) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10690920/) · [Reviewed copy](https://haematologica.org/article/view/11093) · Article and tables
+
+- Study · PARIS-SCA-SPLENECTOMY · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive) · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · France
+- PubMed age headings · Child · Child, Preschool · Infant, Newborn
+
 <a id="nct00120523"></a>
 ### MEDA Pharma GmbH &amp; Co. KG · NCT00120523
 
@@ -7710,6 +7739,19 @@ Lancet · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](ht
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT02247739](#reg-nct02247739)
+
+<a id="32158777"></a>
+### Rieg 2020 · 32158777
+
+**A Single-Center Prospective Cohort Study on Postsplenectomy Sepsis and its Prevention.**
+
+Open Forum Infect Dis · [PMID 32158777](https://pubmed.ncbi.nlm.nih.gov/32158777/) · [DOI](https://doi.org/10.1093/ofid/ofaa050) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7051034/) · Article and tables
+
+> Catalog note · The prospective results and Table 4 footnote report 1,445 person-years. Several pairs of strata in Table 4 sum to 1,457 person-years. We retain the reported overall denominator and the published hazard ratios. The registry identifier reported in Methods is DRKS00004332.
+
+- Study · FREIBURG-ASPLENIA · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions) · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine) · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune) · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Germany
 
 <a id="19179465"></a>
 ### Risitano 2009 · 19179465

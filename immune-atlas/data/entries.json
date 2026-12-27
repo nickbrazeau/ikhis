@@ -3823,7 +3823,15 @@
       "spleen-filter",
       "complex-spleen",
       "asplenia-sepsis",
-      "asplenia-children"
+      "asplenia-children",
+      "freiburg-admissions",
+      "freiburg-sepsis",
+      "freiburg-history",
+      "freiburg-vaccine",
+      "freiburg-immune",
+      "freiburg-health",
+      "paris-invasive",
+      "paris-age"
     ],
     "terms": [
       "site.spleen",
@@ -3833,8 +3841,8 @@
       "og.sepsis"
     ],
     "host": "A human organ study demonstrated retention of red cells according to physical properties. An immune-complex study measured splenic retention of a different circulating material.",
-    "clinical": "Admissions after removal of the spleen varied by indication in Sweden. A US pediatric series described timing as well as the number affected.",
-    "reading": "Removing an organ affects several capabilities together. Filtration in an isolated organ is direct evidence for one capability.",
+    "clinical": "In Freiburg, 100 of 426 people had 164 infection-related admissions. Nineteen had severe sepsis or shock. The association with other illnesses was substantial and imprecise. In a French pediatric series, five children had six invasive infections after surgery.",
+    "reading": "The physical retention of red cells is one capability of the spleen. Clinical outcomes after splenectomy reflect multiple functions as well as other disease and the preventive care available.",
     "boundary": "The clinical studies cannot attribute the admissions to mechanical filtration. Underlying disease, age, prophylaxis and follow-up vary.",
     "related": [
       "complex-clearance",
@@ -3910,13 +3918,19 @@
     "family": "F07",
     "name": "Prevention at different ages",
     "question": "Can prevention history change the clinical comparison used to interpret impaired splenic function?",
-    "link": "Related observations",
+    "link": "Individual follow-up",
     "observations": [
       "baby-filtration",
       "baby-change",
       "props-early",
       "props-later",
-      "props-deaths"
+      "props-deaths",
+      "props-igg",
+      "props-wane",
+      "props-five",
+      "props-cases",
+      "paris-invasive",
+      "paris-age"
     ],
     "terms": [
       "state.sca",
@@ -3926,10 +3940,10 @@
       "event.pneumococcus",
       "fn.filter"
     ],
-    "host": "Infant studies documented differences in splenic function and evaluated change over time during another treatment.",
-    "clinical": "One trial compared prevention with placebo in young children. Two versus 13 children had pneumococcal septicemia and zero versus three died from it. A later trial of continuing versus stopping prevention recorded two versus four systemic infections.",
-    "reading": "The continuation trial enrolled older children with previous prophylaxis and vaccination. Some participated in both trials. The different starting conditions and six later events limit inferences across ages.",
-    "boundary": "The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.",
+    "host": "Infant studies measured splenic function. Later, among 158 children in a prevention trial, a similar proportion in each group doubled one measured antibody after vaccination. Five children with later disease had individual results.",
+    "clinical": "Two vs 13 young children developed pneumococcal septicemia in the early trial. In the later continuation trial, 2/201 vs 4/199 had systemic pneumococcal infection.",
+    "reading": "Some children participated in both trials. The later trial asked about continuing prevention after previous prophylaxis and vaccination. The five antibody histories illustrate events after revaccination within that trial.",
+    "boundary": "Those five children were selected because they developed disease. The reports cannot give infection rates by antibody response or link the earlier imaging findings to later disease in the same children.",
     "related": [
       "infant-spleen",
       "splenic-filter"

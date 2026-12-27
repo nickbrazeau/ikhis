@@ -1322,5 +1322,19 @@
     "sequence": "The primary report describes marker recovery during treatment. A later dissertation reviewed infections in both randomized groups starting at study entry, including time before a response could be classified.",
     "finding": "The intervention increased the proportion meeting the marker criterion. The chart review found a secondary infection in 13/19 vs 15/19.",
     "limit": "The report does not give subsequent infections by each participant’s marker response. Length of stay, clinical documentation and retrospective adjudication affect detection."
+  },
+  {
+    "id": "props-five",
+    "name": "Antibody results in children with later bacteremia",
+    "questions": [
+      "spleen-prevention"
+    ],
+    "measurement": "props-five",
+    "clinical": "props-cases",
+    "association": "props-five",
+    "timing": "Among later cases",
+    "sequence": "Serum measurements preceded later illness. Table V describes five children with bacteremia from the six systemic infections reported in PROPS II.",
+    "finding": "Four had less than a twofold rise in antibody to type 6B. Two of these four subsequently had disease from a different type. The fifth child had a twofold rise against 23F.",
+    "limit": "The authors report individual responses among cases. The larger antibody comparison by randomized group does not supply follow-up denominators by response. Neither analysis measures splenic filtration."
   }
 ]
