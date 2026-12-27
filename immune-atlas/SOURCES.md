@@ -201,6 +201,17 @@ Blood · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](htt
 - PubMed age headings · Adolescent · Adult · Child · Middle Aged · Young Adult
 - Registered studies · [NCT03995108](#reg-nct03995108)
 
+<a id="25977264"></a>
+### Bagga 2015 · 25977264
+
+**Effect of Preexisting Serum and Mucosal Antibody on Experimental Respiratory Syncytial Virus (RSV) Challenge and Infection of Adults.**
+
+J Infect Dis · [PMID 25977264](https://pubmed.ncbi.nlm.nih.gov/25977264/) · [DOI](https://doi.org/10.1093/infdis/jiv281) · Abstract
+
+- Study · RSV2015 · [Serum and nasal antibodies before RSV exposure](EVIDENCE.md#rsv-baseline-selection)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+
 <a id="nct04447417"></a>
 ### BALISTAD · NCT04447417
 
@@ -1895,7 +1906,7 @@ BMJ Open · [PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/) · [DOI](
 
 Immunity · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/) · [DOI](https://doi.org/10.1016/j.immuni.2025.05.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/) · Prior full-text extraction
 
-- Study · SOM · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2)
+- Study · SOM · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2) · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection)
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="19733298"></a>
@@ -2257,7 +2268,7 @@ Blood · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](htt
 
 Am J Transplant · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/) · [DOI](https://doi.org/10.1111/ajt.16421) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.16421) · Prior full-text extraction
 
-- Study · FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1)
+- Study · FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · [All-cause mortality after an influenza-coded admission](EVIDENCE.md#fi-kt-mortality)
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Finland
 
@@ -3827,6 +3838,16 @@ Arch Dis Child · [PMID 14670782](https://pubmed.ncbi.nlm.nih.gov/14670782/) · 
 - Reported setting · Malawi
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant
 
+<a id="33131188"></a>
+### Mombelli 2021 · 33131188
+
+**Burden, epidemiology, and outcomes of microbiologically confirmed respiratory viral infections in solid organ transplant recipients: a nationwide, multi-season prospective cohort study.**
+
+Am J Transplant · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/) · [DOI](https://doi.org/10.1111/ajt.16383) · Abstract
+
+- Study · CH-SOT · [Hospital admission rate for respiratory viral infections](EVIDENCE.md#ch-sot-burden) · [People with at least one diagnosed respiratory viral infection](EVIDENCE.md#ch-sot-people) · [Intensive care admission during a respiratory viral infection](EVIDENCE.md#ch-sot-icu) · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths)
+- Reported setting · Switzerland
+
 <a id="28878775"></a>
 ### Moncunill 2017 · 28878775
 
@@ -4194,7 +4215,7 @@ Clin Infect Dis · [PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/) ·
 
 Nat Med · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](https://doi.org/10.1038/s41591-026-04483-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/) · Prior full-text extraction
 
-- Study · FLU27 · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2)
+- Study · FLU27 · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Detection and symptoms after influenza exposure](EVIDENCE.md#flu27-groups) · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers) · [IL-1β secretion from blood cells at a later visit](EVIDENCE.md#flu27-later)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Young Adult
 - Registered studies · [NCT02755948](#reg-nct02755948) · [NCT04204993](#reg-nct04204993)
@@ -4417,6 +4438,16 @@ Blood · [PMID 8704192](https://pubmed.ncbi.nlm.nih.gov/8704192/) · [DOI](https
 - Study · PRICE1996-HEALTHY-GCSF · [Estimated transit after the last division](EVIDENCE.md#marrow-transit)
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over
+
+<a id="18658112"></a>
+### Proud 2008 · 18658112
+
+**Gene expression profiles during in vivo human rhinovirus infection: insights into the host response.**
+
+Am J Respir Crit Care Med · [PMID 18658112](https://pubmed.ncbi.nlm.nih.gov/18658112/) · [DOI](https://doi.org/10.1164/rccm.200805-670oc) · Abstract
+
+- Study · HRV2008 · [Changes in epithelial RNA after rhinovirus exposure](EVIDENCE.md#cold-nasal-time)
+- PubMed age headings · Adolescent · Young Adult
 
 <a id="8872499"></a>
 ### Pruzanski 1996 · 8872499

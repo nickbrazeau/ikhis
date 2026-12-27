@@ -1171,9 +1171,14 @@
     "question": "Does a blood-cell response before illness distinguish who later has symptoms?",
     "link": "Separate studies",
     "observations": [
+      "flu27-groups",
       "P06-H2",
+      "flu27-fluid",
+      "flu27-cell-markers",
+      "flu27-later",
       "P06-P1",
       "P06-P3",
+      "som-source-collection",
       "P06-C2",
       "adjuvant-signal"
     ],
@@ -1191,7 +1196,42 @@
       "cold-sensing",
       "transplant-response",
       "clinical-recovery",
-      "adjuvant-response"
+      "adjuvant-response",
+      "airway-timing",
+      "post-illness-selection"
+    ]
+  },
+  {
+    "id": "airway-timing",
+    "family": "F04",
+    "name": "Local and circulating responses",
+    "question": "When do changes in nasal samples and blood tell the same story?",
+    "link": "Separate studies",
+    "observations": [
+      "flu27-fluid",
+      "cold-nasal-time",
+      "rsv-baseline-selection",
+      "flu27-cell-markers",
+      "P06-P1",
+      "fi-kt-admission",
+      "som-source-collection"
+    ],
+    "terms": [
+      "fn.release-mediators",
+      "site.airway",
+      "site.blood",
+      "read.nasal-mediator",
+      "read.plasma-cytokine"
+    ],
+    "host": "In the influenza study, several proteins peaked later in the nose than in blood. A second study found extensive changes in nasal RNA at the later of two assessments after rhinovirus exposure. In an RSV study, nasal IgA and serum neutralization did not correlate.",
+    "clinical": "The Finnish registers track laboratory diagnoses and admissions after transplantation. They contain no parallel measurement of these local and circulating responses.",
+    "reading": "A negative early sample can coexist with a later signal. Where material was sampled matters as much as when. A blood score assembled from many cohorts does not establish what occurred at a particular mucosal surface.",
+    "boundary": "The studies differ in illness, measurement and symptom selection. The observed lags do not establish that one tissue drove the response in another.",
+    "related": [
+      "early-signals",
+      "airway-inflammation",
+      "respiratory-secretion",
+      "post-illness-selection"
     ]
   },
   {
@@ -3367,7 +3407,8 @@
     "related": [
       "secretion-persistence",
       "surface-antibodies",
-      "influenza-recall"
+      "influenza-recall",
+      "airway-timing"
     ]
   },
   {
@@ -4735,7 +4776,47 @@
       "early-signals",
       "transplant-response",
       "lung-after-tb",
-      "covid-rehabilitation"
+      "covid-rehabilitation",
+      "post-illness-selection"
+    ]
+  },
+  {
+    "id": "post-illness-selection",
+    "family": "F12",
+    "name": "Who returns for follow-up?",
+    "question": "What can a later immune measurement tell us about the original illness cohort?",
+    "link": "Shared cohort",
+    "observations": [
+      "flu27-groups",
+      "P06-H2",
+      "flu27-later",
+      "renal-recall",
+      "renal-survivors",
+      "P06-P1",
+      "fi-kt-admission",
+      "fi-kt-mortality",
+      "ch-sot-people",
+      "ch-sot-burden",
+      "ch-sot-icu",
+      "ch-sot-deaths",
+      "P06-P3"
+    ],
+    "terms": [
+      "fn.regain",
+      "state.sot",
+      "event.influenza",
+      "ev.infection-requiring-hospitalization",
+      "ev.death-any-cause"
+    ],
+    "host": "A follow-up assay in the influenza challenge retained the group difference in cell response among 13 volunteers. In a separate kidney transplant cohort, the survival count and convalescent T-cell result came from the same study. Testing required survival to the follow-up visit.",
+    "clinical": "Finnish registers counted admissions and deaths after admission. The Swiss cohort reported a rate over time at risk, intensive care among episodes and deaths within 30 days. These outcomes start from different populations.",
+    "reading": "Begin with the original cohort. Trace the subset with documented illness, the subset reaching hospital and the subset available for repeat measurement. A result among returning participants describes that subset.",
+    "boundary": "A group difference that persists over time does not show that the same people recovered or that a cell measurement explains survival. The transplant cohorts had different illnesses and surveillance.",
+    "related": [
+      "clinical-recovery",
+      "early-signals",
+      "airway-timing",
+      "transplant-response"
     ]
   },
   {

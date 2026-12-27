@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-420 HOST · 365 PATHOGEN · 81 CONTEXT
+426 HOST · 371 PATHOGEN · 82 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -192,7 +192,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people
 
 Prior full-text extraction · Results and Figure 6a–b
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals)
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-h2)
 
@@ -6480,7 +6480,7 @@ Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
 Article and tables · Results, T-cell responses and Figure 2
 
-Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#renal-recall)
 
@@ -8570,6 +8570,126 @@ Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 [Measurement index and dictionary terms](MEASURES.md#cll-serum)
 
+<a id="flu27-groups"></a>
+### flu27-groups · Detection and symptoms after influenza exposure
+
+**22 of 27 had confirmed infection. Of those 22, 18 met the symptom definition and four did not. Five of 27 had no confirmed infection.** Counts without intervals.
+
+- Human challenge and cell assay · Adults aged 18–55 in two combined influenza challenge studies · Whole person
+- Index · Healthy volunteers · Controlled human infection · Response classification · Whole person
+- Comparison — Participants grouped by laboratory confirmation and subsequent symptoms
+- Denominator — 30 enrolled, 27 analyzed after three exclusions
+- Window — Acute observation after exposure
+- Limits — The article excluded co-infection or a change in serology before challenge. The Results text resolves the symptom count differently from the caption for Figure 1c–d. The baseline cell comparison covers only 18 of 22.
+
+[Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
+
+Article results and figures · Results, opening paragraph and Figure 1
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#flu27-groups)
+
+<a id="flu27-fluid"></a>
+### flu27-fluid · Timing of inflammatory proteins in plasma and nasal secretions
+
+**The main inflammatory proteins did not distinguish groups at baseline. Several rose sooner in plasma in the symptomatic group. Four nasal protein peaks followed the corresponding blood peaks by one to two days.** Multiple time-specific comparisons. No single effect interval applies.
+
+- Human challenge and cell assay · Adults aged 18–55 in two combined influenza challenge studies · Plasma and nasal fluid
+- Index · Healthy volunteers · Controlled human infection · Soluble marker · Blood with paired assessment
+- Comparison — Symptoms vs no symptoms, with a separate group without confirmed infection
+- Denominator — 18 symptomatic, four asymptomatic and five without confirmed infection. Samples varied by visit.
+- Window — Baseline and acute follow-up
+- Limits — Differences by symptom status varied across proteins in the nose. Neither fluid measures the response of isolated cells to stimulation.
+
+[Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
+
+Article results and figures · Results, Figure 3a–d and Extended Data Figure 2
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#flu27-fluid)
+
+<a id="flu27-cell-markers"></a>
+### flu27-cell-markers · Early myeloid cell markers and later lymphocyte activation
+
+**The proportion of intermediate monocytes and several activation markers correlated with later lymphocyte measurements.** Exploratory two-sided rank correlations. No common coefficient or interval.
+
+- Human challenge and cell assay · Adults aged 18–55 in two combined influenza challenge studies · Blood cells
+- Index · Healthy volunteers · Controlled human infection · Cell state or expression · Blood or serum
+- Comparison — Earlier myeloid measurements against later proportions of activated or cycling NK and CD8 T cells
+- Denominator — 19 participants with infection contributed day 3 pairs and 16 contributed day 4 pairs
+- Window — Days 3 and 4 compared with day 7
+- Limits — Availability differed by visit. Both measurements may track the course of illness. Their order does not establish that one produced the other.
+
+[Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
+
+Article results and figures · Results and Figure 4e,j
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#flu27-cell-markers)
+
+<a id="flu27-later"></a>
+### flu27-later · IL-1β secretion from blood cells at a later visit
+
+**The symptomatic group had higher IL-1β secretion at both visits.** Authors report significant between-group tests. No interval extracted for the difference.
+
+- Human challenge and cell assay · Adults aged 18–55 in two combined influenza challenge studies · Blood cells
+- Index · Healthy volunteers · Controlled human infection · Cellular activity · Blood or serum
+- Comparison — Groups defined by symptoms among participants with infection
+- Denominator — 11 symptomatic vs three asymptomatic at baseline in this panel, 10 vs three at day 14
+- Window — Baseline and day 14
+- Limits — The day 14 measurement follows illness. Figure 6e uses fewer participants than the separate baseline comparison in Figure 6a.
+
+[Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
+
+Article results and figures · Results, Figure 6e and Extended Data Figure 9d
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#flu27-later)
+
+<a id="rsv-baseline-selection"></a>
+### rsv-baseline-selection · Serum and nasal antibodies before RSV exposure
+
+**Higher serum neutralizing titers and nasal IgA were associated with less infection. Among those with infection, the authors did not find significant protection.** No effect interval in the abstract.
+
+- Human challenge with baseline antibody assessment · Adults in an experimental RSV infection study · Serum and nasal fluid
+- Index · Healthy volunteers · Controlled human infection · Multiple readouts · Blood with paired assessment
+- Comparison — Baseline levels across all participants and outcomes conditional on infection
+- Denominator — Participant and subgroup counts absent from the abstract
+- Window — Before exposure through ensuing illness
+- Limits — Selection into the infected subset changes the comparison. The second analysis cannot establish absence of an effect. Serum and mucosal levels did not correlate in this report.
+
+[Bagga 2015](SOURCES.md#25977264) · RSV2015 · [PMID 25977264](https://pubmed.ncbi.nlm.nih.gov/25977264/)
+
+Abstract · Abstract, findings
+
+Questions · [Local and circulating responses](ATLAS.md#airway-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#rsv-baseline-selection)
+
+<a id="cold-nasal-time"></a>
+### cold-nasal-time · Changes in epithelial RNA after rhinovirus exposure
+
+**No change was detected at the early assessment. The later analysis identified 11,887 altered transcripts.** The abstract gives no transcript-level intervals or full testing rule.
+
+- Human challenge with sham comparison · Participants in the human nasal sampling component · Nasal epithelium
+- Index · Healthy volunteers · Controlled human infection · Gene expression · Airway
+- Comparison — Epithelial profiles before and after exposure in a study with sham controls
+- Denominator — Participant count absent from the abstract. The reported count is transcripts.
+- Window — Early and later nasal samples, 8 and 48 hours
+- Limits — An early test with no detected change cannot exclude a response. The number of transcripts provides no measure of clinical severity.
+
+[Proud 2008](SOURCES.md#18658112) · HRV2008 · [PMID 18658112](https://pubmed.ncbi.nlm.nih.gov/18658112/)
+
+Abstract · Abstract, Measurements and main results, human nasal samples
+
+Questions · [Local and circulating responses](ATLAS.md#airway-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#cold-nasal-time)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -8832,7 +8952,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 
 Prior full-text extraction · Results, Table 2 and Figure 2
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals)
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-p1)
 
@@ -8852,7 +8972,7 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
 Abstract · Abstract, Methods and Results
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals)
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-p3)
 
@@ -13582,7 +13702,7 @@ Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
 Article and tables · Results, first paragraph
 
-Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#renal-survivors)
 
@@ -16032,6 +16152,126 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 [Measurement index and dictionary terms](MEASURES.md#ig-meta-transplant)
 
+<a id="fi-kt-admission"></a>
+### fi-kt-admission · Admissions with a main or secondary diagnosis of influenza
+
+**Median stay was four days (IQR 2–7). The paper reports a standardized admission ratio of 4.4.** Reported 95% CI 3.4–4.7, P &lt; .001. The interval is reproduced as printed.
+
+- National register linkage · Kidney transplant recipients in Finland · Hospital register
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Records, registry or codes · Viral · Established immune alteration · Observational groups
+- Comparison — Kidney recipients vs the general population in Finland
+- Denominator — 166 admissions in 152 kidney recipients. The standardized comparison uses population rates.
+- Window — Counts for 2003–2018. Standardization begins in 2008 in Results and 2009 in Figure 4.
+- Limits — The text and figure disagree about the start year. Laboratory detections extend through 2019. Neither the calendar window nor the case definition permits division of admissions by detections.
+
+[Helanterä 2021](SOURCES.md#33252189) · FI-KT · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/)
+
+Article and tables · Results on hospitalization, Table 4 and Figure 4
+
+Questions · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#fi-kt-admission)
+
+<a id="fi-kt-mortality"></a>
+### fi-kt-mortality · All-cause mortality after an influenza-coded admission
+
+**13 of 152 people died (9%). Influenza was recorded as a cause in nine and as a probable contributor with renal disease in four.** Counts without an interval.
+
+- National register linkage · Kidney transplant recipients in Finland · Hospital and death records
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Records, registry or codes · Viral · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Descriptive follow-up of admitted recipients
+- Denominator — 152 recipients admitted at least once, accounting for 166 admissions
+- Window — Within three months of hospital admission, admissions in 2003–2018
+- Limits — The denominator counts people. Attribution of cause differs from death within the follow-up period. This group excludes recipients managed entirely outside hospital.
+
+[Helanterä 2021](SOURCES.md#33252189) · FI-KT · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/)
+
+Article and tables · Results, mortality after hospitalization beside Table 4
+
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#fi-kt-mortality)
+
+<a id="ch-sot-burden"></a>
+### ch-sot-burden · Hospital admission rate for respiratory viral infections
+
+**17.9 admissions per 1,000 patient-years for respiratory viral infections.** 95% CI 15.7–20.5.
+
+- Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Hospital records
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Established immune alteration · Descriptive follow-up
+- Comparison — Follow-up of the transplant cohort across respiratory virus seasons
+- Denominator — 3,294 recipients. The rate uses person-time across the cohort.
+- Window — Enrolled May 2008 to December 2015, median follow-up 3.4 years (IQR 1.61–5.56)
+- Limits — Several viruses contributed. The rate does not estimate the proportion of detected cases admitted or the rate for influenza alone.
+
+[Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
+
+Abstract · Abstract, Results on hospital admissions
+
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#ch-sot-burden)
+
+<a id="ch-sot-people"></a>
+### ch-sot-people · People with at least one diagnosed respiratory viral infection
+
+**The 696 diagnosed episodes occurred in 151 of 334 lung recipients and 265 of 2,960 other recipients.** Counts by group. The paper also reports separate cumulative incidence estimates.
+
+- Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Clinical and laboratory criteria · Viral · Established immune alteration · Observational groups
+- Comparison — Recipients recorded with infection by organ group
+- Denominator — 334 lung and 2,960 other organ recipients
+- Window — Median follow-up 3.4 years
+- Limits — People may contribute multiple episodes. Clinical testing varies between groups. These counts alone do not isolate an effect of organ type.
+
+[Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
+
+Abstract · Abstract, Results on episodes and recipients
+
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#ch-sot-people)
+
+<a id="ch-sot-icu"></a>
+### ch-sot-icu · Intensive care admission during a respiratory viral infection
+
+**27 of 691 episodes required intensive care (4%).** No interval reported in the abstract.
+
+- Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Hospital records
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Patients with a diagnosed episode evaluated for intensive care use
+- Denominator — 691 episodes in the intensive care analysis
+- Window — During the illness episode
+- Limits — The abstract does not explain the five-episode difference from the mortality denominator. A single person may have more than one episode.
+
+[Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
+
+Abstract · Abstract, Results on intensive care
+
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#ch-sot-icu)
+
+<a id="ch-sot-deaths"></a>
+### ch-sot-deaths · Death within 30 days of a respiratory viral infection
+
+**Six deaths in 696 episodes (0.9%).** No interval reported in the abstract.
+
+- Prospective cohort with routine clinical ascertainment · Consecutive solid organ transplant recipients in Switzerland · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Clinical and laboratory criteria · Viral · Course in diagnosed cases · Descriptive follow-up
+- Comparison — All-cause case fatality among episodes
+- Denominator — 696 diagnosed illness episodes across several respiratory viruses
+- Window — 30 days after diagnosis
+- Limits — This outcome includes deaths of any cause. It has a different time origin, follow-up period and denominator from mortality after hospital admission in Finland.
+
+[Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
+
+Abstract · Abstract, Results on case fatality
+
+Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#ch-sot-deaths)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -17677,3 +17917,23 @@ Article and tables · Treatment results, Figure 1 and Table 1
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 [Measurement index and dictionary terms](MEASURES.md#nz-decision)
+
+<a id="som-source-collection"></a>
+### som-source-collection · Pre-illness correlates of a blood expression score
+
+**The 42-gene score varied with several pre-existing characteristics, including age and smoking.** No common contrast or interval for all cohorts.
+
+- Integrated analysis of existing cohorts · Participants in multiple blood profiling cohorts · Blood
+- Index · Mixed populations · Model or inferred quantity · Blood or serum
+- Comparison — Score differences by baseline characteristics, including age and comorbidity
+- Denominator — 12,026 blood samples in 68 cohorts across the paper
+- Window — Several studies sampled participants before infection
+- Limits — The sample count does not identify unique people or a single group followed for incident illness. The analysis of severity at presentation uses another denominator within this report.
+
+[Ganesan 2025](SOURCES.md#40532705) · SOM · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/)
+
+Article results and figures · Abstract, Results on pre-existing risk factors and cohort descriptions
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#som-source-collection)

@@ -865,3 +865,16 @@ cvid-trough	-	-	Clinical follow-up	Burden or frequency	Pooled or reviewed report
 ig-meta-earlier	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
 ig-meta-current	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
 ig-meta-transplant	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+flu27-groups	Controlled human infection	Response classification	Whole person	-	-	-	-	-
+flu27-fluid	Controlled human infection	Soluble marker	Blood with paired assessment	-	-	-	-	-
+flu27-cell-markers	Controlled human infection	Cell state or expression	Blood or serum	-	-	-	-	-
+flu27-later	Controlled human infection	Cellular activity	Blood or serum	-	-	-	-	-
+rsv-baseline-selection	Controlled human infection	Multiple readouts	Blood with paired assessment	-	-	-	-	-
+cold-nasal-time	Controlled human infection	Gene expression	Airway	-	-	-	-	-
+som-source-collection	-	Model or inferred quantity	Blood or serum	-	-	-	-	-
+fi-kt-admission	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Established immune alteration	Observational groups
+fi-kt-mortality	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Viral	Course in diagnosed cases	Descriptive follow-up
+ch-sot-burden	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Viral	Established immune alteration	Descriptive follow-up
+ch-sot-people	-	-	Clinical follow-up	Any infection	Clinical and laboratory criteria	Viral	Established immune alteration	Observational groups
+ch-sot-icu	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Descriptive follow-up
+ch-sot-deaths	-	-	Clinical follow-up	Death or survival	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Descriptive follow-up

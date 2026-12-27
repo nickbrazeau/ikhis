@@ -6,18 +6,18 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-163 questions across 12 families · 866 observations · 513 source records · 847 terms
+165 questions across 12 families · 879 observations · 516 source records · 850 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 513 source records, 160 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 516 source records, 163 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
-| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
+| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
@@ -25,7 +25,7 @@ Of the 513 source records, 160 rely on abstracts alone. Shared study populations
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
-| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
+| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
 
@@ -1203,13 +1203,13 @@ Start here · [Recruitment into tissue](#cell-recruitment) · Across families ·
 
 **HOST** — Among infected influenza challenge volunteers with a baseline assay, the 14 who developed symptoms showed a stronger IL-1β response than the four without symptoms.
 
-Evidence · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Serum IL-6 and TNF-α fold changes](EVIDENCE.md#adjuvant-signal)
+Evidence · [Detection and symptoms after influenza exposure](EVIDENCE.md#flu27-groups) · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers) · [IL-1β secretion from blood cells at a later visit](EVIDENCE.md#flu27-later) · [Serum IL-6 and TNF-α fold changes](EVIDENCE.md#adjuvant-signal)
 
 **PATHOGEN** — Finnish surveillance counted laboratory-confirmed influenza after kidney transplantation. A separate study followed people already hospitalized with influenza. Neither report evaluated this pre-illness assay.
 
 Evidence · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3)
 
-Supporting context · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2)
+Supporting context · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection) · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2)
 
 **Separate studies** — The challenge compares symptoms conditional on infection. The registry counts detected episodes in a population at risk. The inpatient comparison begins after two additional events, illness and admission.
 
@@ -1217,7 +1217,32 @@ Supporting context · [Discrimination of bacterial illness severity at presentat
 
 Dictionary · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Influenza](DICTIONARY.md#event.influenza) · [Release mediators](DICTIONARY.md#fn.release-mediators)
 
-Related questions · [Sensing a change in temperature](#cold-sensing) · [Cell response and later disease](#transplant-response) · [Recovery after illness](#clinical-recovery) · [Early signals after vaccination](#adjuvant-response)
+Related questions · [Sensing a change in temperature](#cold-sensing) · [Cell response and later disease](#transplant-response) · [Recovery after illness](#clinical-recovery) · [Early signals after vaccination](#adjuvant-response) · [Local and circulating responses](#airway-timing) · [Who returns for follow-up?](#post-illness-selection)
+
+[Back to Coordination](#f04) · [All questions](ATLAS.md)
+
+<a id="airway-timing"></a>
+### Local and circulating responses
+
+**When do changes in nasal samples and blood tell the same story?**
+
+**HOST** — In the influenza study, several proteins peaked later in the nose than in blood. A second study found extensive changes in nasal RNA at the later of two assessments after rhinovirus exposure. In an RSV study, nasal IgA and serum neutralization did not correlate.
+
+Evidence · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Changes in epithelial RNA after rhinovirus exposure](EVIDENCE.md#cold-nasal-time) · [Serum and nasal antibodies before RSV exposure](EVIDENCE.md#rsv-baseline-selection) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers)
+
+**PATHOGEN** — The Finnish registers track laboratory diagnoses and admissions after transplantation. They contain no parallel measurement of these local and circulating responses.
+
+Evidence · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission)
+
+Supporting context · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection)
+
+**Separate studies** — A negative early sample can coexist with a later signal. Where material was sampled matters as much as when. A blood score assembled from many cohorts does not establish what occurred at a particular mucosal surface.
+
+**Limits** — The studies differ in illness, measurement and symptom selection. The observed lags do not establish that one tissue drove the response in another.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respiratory tract](DICTIONARY.md#site.airway) · [Peripheral blood](DICTIONARY.md#site.blood) · [Inflammatory protein in nasal fluid](DICTIONARY.md#read.nasal-mediator) · [Circulating cytokine concentration](DICTIONARY.md#read.plasma-cytokine)
+
+Related questions · [Early inflammatory signals](#early-signals) · [Inflammation in the bronchial wall](#airway-inflammation) · [Antibody timing during influenza](#respiratory-secretion) · [Who returns for follow-up?](#post-illness-selection)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -3152,7 +3177,7 @@ Supporting context · [Nasal secretory IgA and circulating IgG trajectories](EVI
 
 Dictionary · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Respiratory tract](DICTIONARY.md#site.airway) · [Influenza](DICTIONARY.md#event.influenza)
 
-Related questions · [Sustaining antibody production](#secretion-persistence) · [Antibodies at a mucosal surface](#surface-antibodies) · [Cellular memory and symptoms](#influenza-recall)
+Related questions · [Sustaining antibody production](#secretion-persistence) · [Antibodies at a mucosal surface](#surface-antibodies) · [Cellular memory and symptoms](#influenza-recall) · [Local and circulating responses](#airway-timing)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -4407,7 +4432,32 @@ Shared study labels · PMID-34805494
 
 Dictionary · [Functional recovery](DICTIONARY.md#read.recovery) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot)
 
-Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation)
+Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Who returns for follow-up?](#post-illness-selection)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="post-illness-selection"></a>
+### Who returns for follow-up?
+
+**What can a later immune measurement tell us about the original illness cohort?**
+
+**HOST** — A follow-up assay in the influenza challenge retained the group difference in cell response among 13 volunteers. In a separate kidney transplant cohort, the survival count and convalescent T-cell result came from the same study. Testing required survival to the follow-up visit.
+
+Evidence · [Detection and symptoms after influenza exposure](EVIDENCE.md#flu27-groups) · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [IL-1β secretion from blood cells at a later visit](EVIDENCE.md#flu27-later) · [Blood T-cell response in convalescence on a defined antigen panel](EVIDENCE.md#renal-recall)
+
+**PATHOGEN** — Finnish registers counted admissions and deaths after admission. The Swiss cohort reported a rate over time at risk, intensive care among episodes and deaths within 30 days. These outcomes start from different populations.
+
+Evidence · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors) · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · [All-cause mortality after an influenza-coded admission](EVIDENCE.md#fi-kt-mortality) · [People with at least one diagnosed respiratory viral infection](EVIDENCE.md#ch-sot-people) · [Hospital admission rate for respiratory viral infections](EVIDENCE.md#ch-sot-burden) · [Intensive care admission during a respiratory viral infection](EVIDENCE.md#ch-sot-icu) · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths) · [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3)
+
+Shared study labels · PMID-34805494
+
+**Shared cohort** — Begin with the original cohort. Trace the subset with documented illness, the subset reaching hospital and the subset available for repeat measurement. A result among returning participants describes that subset.
+
+**Limits** — A group difference that persists over time does not show that the same people recovered or that a cell measurement explains survival. The transplant cohorts had different illnesses and surveillance.
+
+Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Influenza](DICTIONARY.md#event.influenza) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+Related questions · [Recovery after illness](#clinical-recovery) · [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Cell response and later disease](#transplant-response)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 

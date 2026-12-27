@@ -5553,5 +5553,36 @@
     "aliases": [
       "Approval for immunoglobulin replacement"
     ]
+  },
+  {
+    "id": "read.nasal-mediator",
+    "label": "Inflammatory protein in nasal fluid",
+    "definition": "A concentration measured in fluid collected from the surface of the nose. The time and site of collection are part of the measurement.",
+    "apart": "Local concentration can depend on dilution and secretion. A change in plasma need not occur at the same time.",
+    "type": "host measurement",
+    "aliases": [
+      "Nasal lining fluid cytokine"
+    ]
+  },
+  {
+    "id": "state.sot",
+    "label": "Solid organ transplantation",
+    "definition": "Receipt of an organ such as a kidney, lung or liver. Studies may begin follow-up at transplant or later in care.",
+    "apart": "The organ, underlying disease, treatments and intensity of surveillance may all differ between groups.",
+    "type": "immune state",
+    "aliases": [
+      "Solid organ recipient",
+      "SOT"
+    ]
+  },
+  {
+    "id": "event.icu-use",
+    "label": "Admission to intensive care",
+    "definition": "Transfer or admission to an intensive care unit during a defined episode of illness.",
+    "apart": "Access, hospital policy and triage influence admission. Read the denominator to see whether it counts patients, episodes or admissions.",
+    "type": "clinical event",
+    "aliases": [
+      "ICU admission"
+    ]
   }
 ]
