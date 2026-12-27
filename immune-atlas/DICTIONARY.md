@@ -580,7 +580,7 @@ Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoproph
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [cmv-disease](EVIDENCE.md#cmv-disease) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease)
+Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [cmv-disease](EVIDENCE.md#cmv-disease) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
 Prior inventory · P04-P5, P04-P6, P04-P9, P04-P11, P04-H6
 
@@ -2145,7 +2145,7 @@ Broader concept · [Cytomegalovirus](#og.cytomegalovirus)
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Evidence · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [bela-surveillance](EVIDENCE.md#bela-surveillance)
+Evidence · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
 <a id="read.cmv-spot"></a>
 ### CMV-specific interferon ELISpot
@@ -2649,7 +2649,7 @@ Also indexed under · CMV
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
-Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [adult-fever](EVIDENCE.md#adult-fever) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity)
+Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [adult-fever](EVIDENCE.md#adult-fever) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
 Prior inventory · P02-P3, P04-P8
 
@@ -2668,7 +2668,7 @@ Broader concept · [Cytomegalovirus](#og.cytomegalovirus)
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
-Evidence · [cmv-disease](EVIDENCE.md#cmv-disease) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease)
+Evidence · [cmv-disease](EVIDENCE.md#cmv-disease) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
 <a id="cell.ctl"></a>
 ### Cytotoxic T lymphocyte
@@ -4079,7 +4079,7 @@ Also indexed under · Hypogammaglobulinemia
 
 Source wording · NZHS: IgG &lt; 7 g/l \[P05-P5\] \| DANISH-CLL-REGISTRY: "low" IgG, &lt;6.1 g/L; the cohort does not use the word \[P05-P6\] \| MGB-RPDR-CLL-NHL: IgG &lt;500 mg/dL \[P05-H6\]
 
-Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [P05-P6](EVIDENCE.md#p05-p6) · [ms-ig](EVIDENCE.md#ms-ig) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [rhino-duration](EVIDENCE.md#rhino-duration)
+Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [P05-P6](EVIDENCE.md#p05-p6) · [ms-ig](EVIDENCE.md#ms-ig) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [rhino-duration](EVIDENCE.md#rhino-duration) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
 
 Prior inventory · P05-P5, P05-P6, P05-P7, P05-P10, P05-H5, P05-H6, P05-H8
 
@@ -4167,7 +4167,7 @@ Use of a measured immune response as part of a prespecified decision in a clinic
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Evidence · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor)
+Evidence · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
 <a id="is.not-specified"></a>
 ### Immune state not specified
@@ -4227,7 +4227,7 @@ Also indexed under · IgA
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Antibody in human milk](ATLAS.md#milk-antibodies) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
-Evidence · [P05-P6](EVIDENCE.md#p05-p6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-residual](EVIDENCE.md#cart-residual) · [measles-total](EVIDENCE.md#measles-total) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b)
+Evidence · [P05-P6](EVIDENCE.md#p05-p6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-residual](EVIDENCE.md#cart-residual) · [measles-total](EVIDENCE.md#measles-total) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
 
 <a id="mol.ige"></a>
 ### Immunoglobulin E
@@ -4261,7 +4261,7 @@ Also indexed under · IgG
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Replacement antibodies](ATLAS.md#replacement) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
-Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7) · [gut-oral](EVIDENCE.md#gut-oral) · [community-serum](EVIDENCE.md#community-serum) · [tfr-igg](EVIDENCE.md#tfr-igg) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-residual](EVIDENCE.md#cart-residual) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [measles-total](EVIDENCE.md#measles-total) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [subclass-late](EVIDENCE.md#subclass-late) · [subclass-igg](EVIDENCE.md#subclass-igg) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [renal-binding](EVIDENCE.md#renal-binding) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b)
+Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7) · [gut-oral](EVIDENCE.md#gut-oral) · [community-serum](EVIDENCE.md#community-serum) · [tfr-igg](EVIDENCE.md#tfr-igg) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-residual](EVIDENCE.md#cart-residual) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [measles-total](EVIDENCE.md#measles-total) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [subclass-late](EVIDENCE.md#subclass-late) · [subclass-igg](EVIDENCE.md#subclass-igg) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [renal-binding](EVIDENCE.md#renal-binding) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
 
 <a id="mol.igg4"></a>
 ### Immunoglobulin G4
@@ -4295,7 +4295,7 @@ Also indexed under · IgM
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Evidence · [switch-phenotype](EVIDENCE.md#switch-phenotype) · [switch-test](EVIDENCE.md#switch-test) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [measles-total](EVIDENCE.md#measles-total)
+Evidence · [switch-phenotype](EVIDENCE.md#switch-phenotype) · [switch-test](EVIDENCE.md#switch-test) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [measles-total](EVIDENCE.md#measles-total) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
 
 <a id="og.impetigo"></a>
 ### Impetigo
@@ -4466,7 +4466,7 @@ Source wording · SCNIR: "hospitalization for infection requiring antibiotics (e
 
 Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
 
-Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital)
+Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe)
 
 Prior inventory · P01-P5, P02-P5, P02-P6, P02-P9, P04-P4, P04-P5, P05-P4, P05-P8
 
@@ -4723,7 +4723,7 @@ Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specif
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Evidence · [renal-recall](EVIDENCE.md#renal-recall)
+Evidence · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [renal-recall](EVIDENCE.md#renal-recall)
 
 Prior inventory · P04-H5, P04-H6, P04-H8, P05-H2, P05-H7
 
@@ -5075,7 +5075,7 @@ Also indexed under · Renal transplant · KTR · Kidney transplantation
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Cell response and later disease](ATLAS.md#transplant-response) · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Evidence · [P06-P1](EVIDENCE.md#p06-p1) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [graft-node](EVIDENCE.md#graft-node) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [graft-mild](EVIDENCE.md#graft-mild) · [graft-acute](EVIDENCE.md#graft-acute) · [graft-course](EVIDENCE.md#graft-course) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding)
+Evidence · [P06-P1](EVIDENCE.md#p06-p1) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [graft-node](EVIDENCE.md#graft-node) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [graft-mild](EVIDENCE.md#graft-mild) · [graft-acute](EVIDENCE.md#graft-acute) · [graft-course](EVIDENCE.md#graft-course) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
 <a id="read.detection"></a>
 ### Laboratory detection
@@ -6007,7 +6007,7 @@ Also indexed under · MS · Relapsing multiple sclerosis
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig) · [informs-count](EVIDENCE.md#informs-count) · [informs-all](EVIDENCE.md#informs-all) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [informs-steroids](EVIDENCE.md#informs-steroids) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-overlap](EVIDENCE.md#adult-overlap)
+Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig) · [informs-count](EVIDENCE.md#informs-count) · [informs-all](EVIDENCE.md#informs-all) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [informs-steroids](EVIDENCE.md#informs-steroids) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-overlap](EVIDENCE.md#adult-overlap) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
 
 <a id="og.mycobacterium-tuberculosis"></a>
 ### Mycobacterium tuberculosis
@@ -6192,7 +6192,7 @@ Also indexed under · RSV monoclonal antibody · Passive RSV immunization
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
-Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance)
+Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe)
 
 <a id="ev.non-bacterial-infection"></a>
 ### Non-bacterial infection
@@ -6293,7 +6293,7 @@ Also indexed under · non-inferiority margin
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Evidence · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor)
+Evidence · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
 <a id="da.not-at-risk-window"></a>
 ### Not-at-risk window
@@ -6321,7 +6321,7 @@ Also indexed under · Anti-CD20 therapy
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig)
+Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
 
 <a id="drug.omalizumab"></a>
 ### Omalizumab
@@ -8180,7 +8180,7 @@ Also indexed under · RSV · RSV-associated admission
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [matisse-transfer](EVIDENCE.md#matisse-transfer) · [matisse-maternal](EVIDENCE.md#matisse-maternal) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [kilifi-activity](EVIDENCE.md#kilifi-activity) · [kilifi-recall](EVIDENCE.md#kilifi-recall) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [kilifi-severe](EVIDENCE.md#kilifi-severe) · [rsv-serum-decay](EVIDENCE.md#rsv-serum-decay) · [rsv-older-cases](EVIDENCE.md#rsv-older-cases) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital)
+Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [matisse-transfer](EVIDENCE.md#matisse-transfer) · [matisse-maternal](EVIDENCE.md#matisse-maternal) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [kilifi-activity](EVIDENCE.md#kilifi-activity) · [kilifi-recall](EVIDENCE.md#kilifi-recall) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [kilifi-severe](EVIDENCE.md#kilifi-severe) · [rsv-serum-decay](EVIDENCE.md#rsv-serum-decay) · [rsv-older-cases](EVIDENCE.md#rsv-older-cases) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe)
 
 <a id="site.airway"></a>
 ### Respiratory tract
@@ -8719,7 +8719,7 @@ Source wording · FRENCH-SCN-REGISTRY: "severe bacterial or fungal infections (s
 
 Broader concept · [Any infection](#ev.infection-any)
 
-Evidence · [ms-ig](EVIDENCE.md#ms-ig) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [cgd-repeats](EVIDENCE.md#cgd-repeats) · [eliana-late](EVIDENCE.md#eliana-late) · [subclass-severe](EVIDENCE.md#subclass-severe)
+Evidence · [ms-ig](EVIDENCE.md#ms-ig) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [cgd-repeats](EVIDENCE.md#cgd-repeats) · [eliana-late](EVIDENCE.md#eliana-late) · [subclass-severe](EVIDENCE.md#subclass-severe) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
 
 Prior inventory · P01-P4, P01-P10, P02-P11, P05-P5, P05-P7, P05-P11, P05-P13, P05-P14, P05-P15
 

@@ -2089,6 +2089,7 @@
       "cmv-meaningful",
       "cmv-component",
       "cmv-kidney-monitor",
+      "cmv-kidney-replication",
       "cmv-reactivity",
       "cmv-disease"
     ],
@@ -2103,7 +2104,7 @@
       "read.cmv-spot"
     ],
     "host": "In the Swiss trial, a positive response accounted for 38 of 87 prophylaxis stops in the monitoring group. The monitoring strategy shortened drug exposure.",
-    "clinical": "The adjusted difference in the combined infection outcome was close to zero, but the upper confidence limit exceeded the trial margin. A separate kidney trial counted both clinical disease and replication.",
+    "clinical": "The Swiss trial’s adjusted difference in its combined infection outcome was close to zero, but the upper confidence limit exceeded the trial margin. The kidney trial found two cases of clinical disease. Both also counted among the 23 participants with detectable replication.",
     "reading": "Measuring an immune response and testing a strategy based on that response answer different questions. In the Swiss comparison, most first qualifying events were asymptomatic infections that were treated.",
     "boundary": "Differences in prior immune history, transplanted organ, assays and endpoint definitions preclude reading these studies as a single test-performance estimate. The studies do not establish a generally safe stopping rule.",
     "related": [
@@ -2218,6 +2219,7 @@
       "ms-toxoid",
       "ms-polysaccharide",
       "ms-ig",
+      "ms-ig-classes",
       "ms-serious"
     ],
     "terms": [
@@ -2229,7 +2231,7 @@
       "fn.bind"
     ],
     "host": "In VELOCE, a smaller fraction of participants receiving ocrelizumab met response criteria to tetanus toxoid and pneumococcal vaccination than in the comparison group. The criteria differed by vaccine.",
-    "clinical": "A separate clinic cohort recorded 21 serious infections and detected no association with developing low immunoglobulin levels. A pooled follow-up described both affected people and recurrent events.",
+    "clinical": "A separate clinic cohort recorded 21 serious infections in 17 people. The comparisons by immunoglobulin class used 259 of 266 people and detected no clear association. Only one serious event occurred among the 11 with a low IgG measurement. A pooled follow-up also distinguished people from events.",
     "reading": "The trial tested the capacity to respond to a particular antigen. Total immunoglobulin concentration, vaccine-specific changes and emergency care are different measurements.",
     "boundary": "The cohort comparison was imprecisely reported. The pooled treated group has no concurrent untreated comparator in this analysis. No individual vaccine response was linked to a later event here.",
     "related": [
@@ -2247,6 +2249,7 @@
     "observations": [
       "rsv-neutralization",
       "rsv-admissions",
+      "rsv-very-severe",
       "rsv-surveillance"
     ],
     "terms": [
@@ -2257,7 +2260,7 @@
       "fn.neutralize"
     ],
     "host": "After passive immunization, serum neutralizing activity against respiratory syncytial virus (RSV) remained above baseline at successive visits. This includes supplied antibody.",
-    "clinical": "A separate trial counted 11 versus 60 RSV-associated admissions. US clinical surveillance also estimated fewer admissions among immunized infants, using a different comparison.",
+    "clinical": "A separate trial counted 11 versus 60 RSV-associated admissions. Of these, 5 versus 19 also met its definition of very severe disease. US surveillance estimated fewer admissions among immunized infants using a different comparison.",
     "reading": "The experiments show that measurable activity persists. The clinical comparisons address hospital admission in the first season. The two sources do not define an individual protective threshold.",
     "boundary": "The serum series and admission trial used different populations. The trial publication and registry counts differ. Selection into testing affects surveillance. Both admission estimates here rely on abstracts.",
     "related": [
@@ -2969,7 +2972,7 @@
       "read.seroconversion"
     ],
     "host": "Controlled exposure linked pre-existing CD4 responses to milder illness in selected adults. The community study measured T-cell reactivity before the season.",
-    "clinical": "In community surveillance, paired antibody measurements defined infection. Among those with evidence of infection, pre-existing reactivity was associated with lower odds of symptomatic PCR-positive illness.",
+    "clinical": "Of 1,703 baseline observations, 1,431 had paired antibody tests and 205 met the infection criterion. Of these 205, 35 had a positive swab during illness. In the infected group, a preseason cellular response was associated with lower odds of this outcome.",
     "reading": "The household cohort connects the timing of a baseline functional assay and later illness in the same people. The experimental study provides a separate check on the relationship with symptoms.",
     "boundary": "The assays did not identify identical cell populations. Seroconversion and symptom-triggered testing select different groups. Neither design randomly assigned pre-existing immunity.",
     "related": [
@@ -3464,7 +3467,7 @@
       "fn.self-tolerance",
       "state.ra"
     ],
-    "host": "Short-term imaging changes and longer-term differences in arthritis-free time came from two distinct trials. An extension followed participants from one of them.",
+    "host": "Short-term imaging changes and longer-term differences in arthritis-free time came from two distinct trials. In the longer study, 143 of 213 participants enrolled in the extension. All 213 contributed to the analysis.",
     "clinical": "Comparative infection admissions were studied separately in people already receiving care for rheumatoid arthritis. The estimated differences depended on the active comparator.",
     "reading": "The trials distinguish a change in tissue inflammation from a delay in clinical onset. The clinical registry asks a different question in established disease.",
     "boundary": "The long-term trial definition added treatment initiation. Established disease, prior therapies and comparator choice prevent direct transfer of admission rates to people without clinical arthritis.",
@@ -3695,7 +3698,7 @@
       "read.mucositis",
       "site.mouth"
     ],
-    "host": "In one transplant trial, the duration contrast was larger across all randomized participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.",
+    "host": "In one transplant trial, the duration contrast was larger across the 212 treated participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.",
     "clinical": "The myeloma trial included a descriptive infection and fever signal. A separate transplant cohort classified bloodstream infection episodes according to mucosal injury.",
     "reading": "The day count for everyone incorporates injury that never occurred. Time among observed cases answers a different question and selects groups after treatment.",
     "boundary": "Regimens and grading thresholds differ. The bloodstream classification is not specific to oral tissue. The trials did not establish that faster closure accounted for an infection difference.",

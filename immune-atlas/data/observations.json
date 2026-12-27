@@ -92,12 +92,13 @@
     "role": "Transport assay",
     "outcome": "One-hour mucus clearance",
     "contrast": "Hypertonic saline after placebo vs after amiloride",
-    "denominator": "24 randomized. Group sizes absent from abstract.",
-    "window": "14-day baseline and treatment periods. One-hour clearance after sustained treatment.",
-    "estimate": "14.0% vs 7.0% cleared.",
-    "uncertainty": "P = .02. Reported variability ±2.0 and ±1.5 percentage points.",
-    "qualification": "Both groups received hypertonic saline. This comparison concerns two pretreatments. It measures transport, independent of the cause of any later illness.",
-    "locator": "Abstract, results"
+    "denominator": "24 randomized (12 per group). The modified intention-to-treat analysis excluded one in the placebo arm and two in the amiloride arm.",
+    "window": "Day 26, sustained effect measured at least eight hours after treatment",
+    "estimate": "Mean one-hour clearance was 14.0% versus 7.0%.",
+    "uncertainty": "Standard errors 2.0 and 1.5 percentage points. P = .02.",
+    "qualification": "Both groups received hypertonic saline. Three participants left the endpoint analysis because of adverse events. Tracer transport and clinical illness are separate outcomes.",
+    "locator": "Results, Demographic characteristics, Table 1 and Figure 2C",
+    "access": "Article and tables"
   },
   {
     "source": "16421364",
@@ -1233,15 +1234,16 @@
     ],
     "study": "PMID-38343112",
     "id": "ms-ig",
-    "role": "Marker–event association",
+    "role": "Serious infections during follow-up",
     "outcome": "Serious infection requiring emergency care or admission",
-    "contrast": "Development of hypogammaglobulinemia during treatment vs no such decline",
-    "denominator": "266 participants. Subgroup denominators absent from abstract.",
+    "contrast": "Descriptive follow-up during ocrelizumab treatment",
+    "denominator": "266 people aged 19–70 years at first infusion",
     "window": "January 2017 to August 2021, average follow-up 2.05 years",
-    "estimate": "There were 21 serious infections. The analysis detected no association with developing hypogammaglobulinemia.",
-    "uncertainty": "No association estimate or interval in the abstract.",
-    "qualification": "A small event count limits precision. Total immunoglobulin and response to a specified vaccine are distinct measurements.",
-    "locator": "Abstract, results"
+    "estimate": "The cohort recorded 21 serious infections in 17 people, a rate of 4.65 per 100 person-years.",
+    "uncertainty": "95% CI 3.03–7.13 per 100 person-years.",
+    "qualification": "The same person could have more than one infection. A count of events divided by people would overstate the fraction affected. The laboratory subgroup excludes seven participants.",
+    "locator": "Results, Serious infections and Tables 1 and 3",
+    "access": "Article and tables"
   },
   {
     "source": "30045979",
@@ -1588,12 +1590,13 @@
     "role": "Hospitalization",
     "outcome": "Hospital admission for RSV-associated lower respiratory tract infection",
     "contrast": "Nirsevimab vs standard care",
-    "denominator": "4,037 vs 4,021 in the publication",
-    "window": "First RSV season",
-    "estimate": "11 vs 60 infants were admitted. Reported efficacy was 83.2%.",
-    "uncertainty": "95% CI 67.8%–92.0%.",
-    "qualification": "The registry lists 11 vs 64 admissions and different allocation totals. This record uses the published comparison. The earlier review flagged the discrepancy.",
-    "locator": "Abstract, primary endpoint. Prior review F01a, including registry discrepancy."
+    "denominator": "4,037 versus 4,021 randomized infants in the publication",
+    "window": "First RSV season, 2022–23",
+    "estimate": "11 of 4,037 (0.3%) versus 60 of 4,021 (1.5%) were admitted. Reported efficacy was 83.2% using incidence rates.",
+    "uncertainty": "95% CI 67.8–92.0%. P < .001.",
+    "qualification": "The estimate accounts for person-time. The registry lists 11 versus 64 admissions and different allocation totals. This record retains the published comparison.",
+    "locator": "Efficacy, primary endpoint and Figure 2, all randomized infants",
+    "access": "Article and tables"
   },
   {
     "source": "41428480",
@@ -6798,7 +6801,7 @@
     "population": "Infants born to participants in the MATISSE pregnancy trial",
     "design": "Prespecified interim analysis of the same randomized trial",
     "compartment": "Infant lower respiratory tract",
-    "denominator": "3,495 versus 3,480 in the primary efficacy set as detailed in the final report, Figure 1. The interim report evaluated 7,128 infants overall.",
+    "denominator": "3,495 versus 3,480 in the evaluable population, from 7,128 enrolled infants",
     "contrast": "Maternal vaccine versus placebo",
     "window": "Birth through 90 days",
     "terms": [
@@ -6810,10 +6813,11 @@
     "arm": "PATHOGEN",
     "role": "Medically attended illness",
     "outcome": "Medically attended RSV lower respiratory illness of any severity",
-    "estimate": "24 versus 56 cases. Estimated efficacy 57.1%.",
-    "uncertainty": "99.5% CI 14.7–79.8%. The prespecified success criterion was not met for this endpoint.",
+    "estimate": "24 of 3,495 (0.7%) versus 56 of 3,480 (1.6%). Estimated efficacy 57.1%.",
+    "uncertainty": "99.5% CI 14.7–79.8%. The lower bound did not exceed the prespecified 20% threshold.",
     "qualification": "The broader outcome includes severe cases. Using the later 95% interval to revise the original interim decision would change the test.",
-    "locator": "Abstract, second primary endpoint. Denominator cross-checked against final report Figure 1."
+    "locator": "Interim analysis, Figure 2B, 90-day row and Statistical Analysis",
+    "access": "Article and tables"
   },
   {
     "source": "37018474",
@@ -6822,7 +6826,7 @@
     "population": "Infants born to participants in the MATISSE pregnancy trial",
     "design": "Prespecified interim analysis of the same randomized trial",
     "compartment": "Infant lower respiratory tract",
-    "denominator": "3,495 versus 3,480 in the primary efficacy set as detailed in the final report, Figure 1. The interim report evaluated 7,128 infants overall.",
+    "denominator": "3,495 versus 3,480 in the evaluable population, from 7,128 enrolled infants",
     "contrast": "Maternal vaccine versus placebo",
     "window": "Birth through 90 days",
     "terms": [
@@ -6834,10 +6838,11 @@
     "arm": "PATHOGEN",
     "role": "Severe illness",
     "outcome": "Severe medically attended RSV lower respiratory tract illness",
-    "estimate": "6 versus 33 cases. Estimated efficacy 81.8%.",
-    "uncertainty": "99.5% CI 40.6–96.3%. This endpoint met the prespecified criterion.",
+    "estimate": "6 of 3,495 (0.2%) versus 33 of 3,480 (0.9%). Estimated efficacy 81.8%.",
+    "uncertainty": "99.5% CI 40.6–96.3%. The lower bound exceeded the prespecified 20% threshold.",
     "qualification": "These cases form a subset of the broader interim endpoint. A later analysis provides additional follow-up from this trial.",
-    "locator": "Abstract, first primary endpoint"
+    "locator": "Interim analysis, Figure 2A, 90-day row and Statistical Analysis",
+    "access": "Article and tables"
   },
   {
     "source": "27261067",
@@ -9110,8 +9115,8 @@
   {
     "source": "25844934",
     "study": "FLU-WATCH",
-    "setting": "Healthy volunteers",
-    "population": "Unvaccinated participants in community surveillance during seasonal and pandemic influenza",
+    "setting": "Community cohort",
+    "population": "Community participants aged five years or older under influenza surveillance, including some with chronic illness",
     "design": "Prospective population cohort with baseline functional immune assessment",
     "compartment": "Blood",
     "denominator": "1,414 people contributing 1,703 baseline observation sets",
@@ -9121,25 +9126,27 @@
       "event.influenza",
       "cell.t",
       "fn.recall-t",
-      "site.blood"
+      "site.blood",
+      "hm.ifn-gamma-elispot"
     ],
     "id": "flu-watch-t",
     "arm": "HOST",
     "role": "Functional cellular readout",
-    "outcome": "Detectable influenza-specific T-cell response at baseline",
-    "estimate": "The study reported a response in 43%.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Repeated seasons can contribute multiple measurements for the same person. This baseline assay assessed pre-existing immunity.",
-    "locator": "Abstract, baseline immune measurement"
+    "outcome": "Preseason influenza nucleoprotein-specific T-cell response",
+    "estimate": "730 of 1,703 baseline observations (43%) met the nucleoprotein response criterion.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Participants could contribute at most one baseline response per season, including repeated participants across years.",
+    "locator": "Manuscript, Results and Figure 1D",
+    "access": "Author manuscript"
   },
   {
     "source": "25844934",
     "study": "FLU-WATCH",
-    "setting": "Healthy volunteers",
-    "population": "Unvaccinated participants in community surveillance during seasonal and pandemic influenza",
+    "setting": "Community cohort",
+    "population": "Community participants aged five years or older under influenza surveillance, including some with chronic illness",
     "design": "Prospective population cohort with baseline functional immune assessment",
     "compartment": "Blood",
-    "denominator": "1,431 pairs of pre- and post-season sera",
+    "denominator": "1,431 of 1,703 baseline observations had paired sera (84%)",
     "contrast": "End-of-season versus pre-season result",
     "window": "Across each observed influenza season",
     "terms": [
@@ -9152,19 +9159,20 @@
     "arm": "PATHOGEN",
     "role": "Serologic evidence of infection",
     "outcome": "Fourfold or greater increase in influenza antibody titer across a season",
-    "estimate": "205 of 1,431 paired observations (14%) met the infection criterion.",
+    "estimate": "205 of 1,431 paired observations (14%) met the fourfold-rise criterion for the dominant influenza A strain.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The antibody change definition can miss infections. Only symptomatic participants were tested by PCR during illness.",
-    "locator": "Abstract, paired serology"
+    "qualification": "This definition can miss infections without a sufficient antibody rise. The study found no clear difference in serologic infection rates by baseline cellular response.",
+    "locator": "Manuscript, Results, observation sets and Table 1",
+    "access": "Author manuscript"
   },
   {
     "source": "25844934",
     "study": "FLU-WATCH",
-    "setting": "Healthy volunteers",
-    "population": "Unvaccinated participants in community surveillance during seasonal and pandemic influenza",
+    "setting": "Community cohort",
+    "population": "Community participants aged five years or older under influenza surveillance, including some with chronic illness",
     "design": "Prospective population cohort with baseline functional immune assessment",
     "compartment": "Symptom follow-up and respiratory testing",
-    "denominator": "205 observations with serologic evidence of infection. Adjusted model count unavailable in abstract.",
+    "denominator": "205 observations with serologic evidence of infection. Participants returned illness reports for 1,877 of 2,289 person-weeks (82%).",
     "contrast": "Presence versus absence of the study’s baseline nucleoprotein-specific T-cell response",
     "window": "Follow-up during the corresponding influenza season",
     "terms": [
@@ -9177,10 +9185,11 @@
     "arm": "PATHOGEN",
     "role": "Symptomatic infection",
     "outcome": "Symptomatic PCR-positive influenza A among those with evidence of infection",
-    "estimate": "Adjusted odds ratio 0.27 for a pre-existing cellular response.",
-    "uncertainty": "95% CI 0.11–0.68.",
-    "qualification": "This association concerns illness among those classified as infected. It does not directly estimate the effect of memory on acquiring infection.",
-    "locator": "Abstract, adjusted analysis"
+    "estimate": "35 of 205 (17.1%) had virus detected on an illness swab. Adjusted odds ratio 0.27 with versus without the baseline cellular response.",
+    "uncertainty": "95% CI 0.11–0.68. P = .005.",
+    "qualification": "Swabs were collected during reported illness. The association combines symptom reporting and detection in a group defined by serology. It does not directly measure prevention of acquisition.",
+    "locator": "Manuscript, Results and Table 1, symptomatic nasal detection",
+    "access": "Author manuscript"
   },
   {
     "source": "32941801",
@@ -9960,10 +9969,10 @@
     "source": "16741580",
     "study": "PMID-16741580",
     "setting": "Inborn disorder",
-    "population": "People with genetically characterized IPEX syndrome and healthy donors",
+    "population": "Children with IPEX syndrome and healthy donors",
     "design": "Functional comparison of patient and donor cells",
     "compartment": "Blood-derived T cells",
-    "denominator": "Group sizes unavailable in the abstract",
+    "denominator": "Four children with IPEX. Three contributed fresh-cell results in Figure 4, including one pair of siblings.",
     "contrast": "Regulatory cell activity with donor or patient responder cells",
     "window": "At immune assessment",
     "terms": [
@@ -9977,10 +9986,11 @@
     "arm": "HOST",
     "role": "Functional suppression",
     "outcome": "Regulation of effector T-cell proliferation",
-    "estimate": "Cells from some participants retained suppressive activity with donor responder cells. Suppression of their own responder cells was abnormal across the patient groups.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Both interacting populations can influence a suppression test. The abstract describes heterogeneous findings despite comparable counts of marker-positive cells.",
-    "locator": "Abstract, paired cell comparisons"
+    "estimate": "Two siblings retained some suppression of donor responder cells. Neither suppressed their own responder cells. A third child showed no suppression with either source of responder cells.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "The investigators could examine only one condition in the third child. The fourth child contributed to a separate cell-line analysis. Cell counts alone do not establish suppressive function.",
+    "locator": "Results, suppression by freshly isolated cells and Figure 4A–B",
+    "access": "Article results and figures"
   },
   {
     "source": "22264504",
@@ -10574,19 +10584,20 @@
     "arm": "HOST",
     "role": "Disease progression",
     "outcome": "Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria",
-    "estimate": "7 of 110 versus 30 of 103 met the primary endpoint during treatment. The difference in restricted mean time free of arthritis at 24 months was 99 days.",
-    "uncertainty": "95% CI 38–161 days at 24 months.",
-    "qualification": "The primary event combined two related criteria. A difference in time free of arthritis does not establish permanent prevention.",
-    "locator": "Abstract, primary endpoint and restricted mean analysis"
+    "estimate": "By 12 months, 7 of 110 versus 30 of 103 met the primary endpoint. By 24 months, the totals were 27 versus 38. The difference in restricted mean time free of arthritis at 24 months was 99 days.",
+    "uncertainty": "95% CI 38–161 days at 24 months. P = .0016.",
+    "qualification": "The 24-month totals include events during the first year. The mean difference is restricted to the follow-up period. A longer average time before an event does not establish permanent prevention.",
+    "locator": "Results, intention-to-treat analysis and Figure 2",
+    "access": "Article results and figures"
   },
   {
     "source": "41576971",
     "study": "APIPPRA",
     "setting": "Immunomodulatory therapy",
-    "population": "People originally randomized in APIPPRA who entered the ALTO extension",
+    "population": "Participants in the original APIPPRA trial, with additional ALTO observations when available",
     "design": "Masked long-term follow-up of a randomized trial",
     "compartment": "Clinical joint assessments and treatment records",
-    "denominator": "143 of 213 joined the extension, 71 versus 72 from the original assignments",
+    "denominator": "110 versus 103 in the primary analysis. Of these, 71 and 72 participated in extended follow-up.",
     "contrast": "Prior abatacept versus prior placebo",
     "window": "Median 55 months from initial assignment, with an estimate at four years",
     "terms": [
@@ -10598,11 +10609,12 @@
     "id": "apippra-alto",
     "arm": "HOST",
     "role": "Disease progression",
-    "outcome": "Difference in restricted mean arthritis-free survival at four years",
-    "estimate": "4.9 additional months estimated for the prior abatacept group.",
-    "uncertainty": "95% CI 0.1–9.6 months.",
-    "qualification": "The extension also counted initiation of a disease-modifying drug as an endpoint. Only a subset re-enrolled. The two estimates should not be added.",
-    "locator": "Abstract, long-term outcome and endpoint definitions"
+    "outcome": "Difference in restricted mean time free of the expanded arthritis endpoint at four years",
+    "estimate": "Restricted mean time free of a primary event at four years was 34.0 versus 29.1 months. The reported difference was 4.9 months.",
+    "uncertainty": "95% CI 0.1–9.6 months. P = .044.",
+    "qualification": "The endpoint now also included starting a disease-modifying drug. Fifty people without an earlier event were censored after the original trial. The two reports overlap, and their time differences cannot be added.",
+    "locator": "Results, Figure 1B, Figure 2A and four-year restricted mean analysis",
+    "access": "Article results and figures"
   },
   {
     "source": "21319275",
@@ -11156,7 +11168,7 @@
     "population": "Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation",
     "design": "Double-blind randomized trial of epithelial growth factor therapy",
     "compartment": "Oral mucosa",
-    "denominator": "106 versus 106 randomized participants",
+    "denominator": "214 randomized (107 per arm). 106 per arm received at least one dose and entered the analysis.",
     "contrast": "Palifermin versus placebo",
     "window": "Daily assessment for 28 days after transplantation",
     "terms": [
@@ -11171,10 +11183,11 @@
     "arm": "HOST",
     "role": "Tissue injury",
     "outcome": "WHO grade 3 or 4 oral mucositis",
-    "estimate": "63% versus 98% developed severe mucositis.",
+    "estimate": "67 of 106 (63%) versus 104 of 106 (98%) developed severe oral mucositis.",
     "uncertainty": "P < 0.001.",
     "qualification": "This trial included irradiation and chemotherapy. The result need not extend to conditioning with chemotherapy alone.",
-    "locator": "Abstract, occurrence of severe mucositis"
+    "locator": "Results, Patients and Table 2, WHO grade 3 or 4",
+    "access": "Article and tables"
   },
   {
     "source": "15602019",
@@ -11183,7 +11196,7 @@
     "population": "Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation",
     "design": "Double-blind randomized trial of epithelial growth factor therapy",
     "compartment": "Oral mucosa",
-    "denominator": "106 versus 106 randomized participants",
+    "denominator": "214 randomized (107 per arm). 106 per arm received at least one dose and entered the analysis.",
     "contrast": "Palifermin versus placebo",
     "window": "Daily assessment for 28 days after transplantation",
     "terms": [
@@ -11197,11 +11210,12 @@
     "id": "pal-days",
     "arm": "HOST",
     "role": "Duration of injury",
-    "outcome": "Days with severe mucositis across all randomized participants",
+    "outcome": "Days with severe mucositis across the treated population",
     "estimate": "Median 3 versus 9 days.",
     "uncertainty": "Ranges 0–22 and 0–27 days, P < 0.001.",
-    "qualification": "People without severe mucositis contribute zero days. A shorter overall duration can reflect fewer cases, shorter episodes or both.",
-    "locator": "Abstract, all-participant duration"
+    "qualification": "Participants without severe mucositis contribute zero days. The study imputed missing scores and unresolved durations. Both the number of cases and their length affect this comparison.",
+    "locator": "Table 2, all patients and Statistical Analysis, missing assessments",
+    "access": "Article and tables"
   },
   {
     "source": "15602019",
@@ -11210,7 +11224,7 @@
     "population": "Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation",
     "design": "Double-blind randomized trial of epithelial growth factor therapy",
     "compartment": "Oral mucosa",
-    "denominator": "Only those meeting severe mucositis criteria in the trial of 212 participants",
+    "denominator": "67 versus 104 participants with severe injury among the 212 treated participants",
     "contrast": "Palifermin versus placebo",
     "window": "Daily assessment for 28 days after transplantation",
     "terms": [
@@ -11226,9 +11240,10 @@
     "role": "Duration among cases",
     "outcome": "Days of severe illness among participants who developed severe mucositis",
     "estimate": "Median 6 versus 9 days.",
-    "uncertainty": "Ranges 1–22 and 1–27 days.",
+    "uncertainty": "Ranges 1–22 and 1–27 days. P < .001.",
     "qualification": "Conditioning on a post-treatment event breaks the randomized comparison. These medians cannot establish how much faster the same patients would have healed.",
-    "locator": "Abstract, duration among affected participants"
+    "locator": "Table 2, patients with grade 3 or 4 mucositis and corresponding Results",
+    "access": "Article and tables"
   },
   {
     "source": "23241739",
@@ -13899,7 +13914,7 @@
     "population": "CMV-seropositive kidney transplant recipients receiving antithymocyte globulin induction",
     "design": "Open-label randomized noninferiority study",
     "compartment": "Transplant follow-up and viral surveillance",
-    "denominator": "150 randomized participants",
+    "denominator": "76 versus 74 in the intention-to-treat population. Of these, 69 and 67 completed planned follow-up.",
     "contrast": "Immune-guided versus fixed-duration prophylaxis",
     "window": "First 12 months after transplant",
     "terms": [
@@ -13908,17 +13923,17 @@
       "pt.monitoring",
       "pt.antiviral-prophylaxis",
       "design.noninferiority",
-      "event.cmv",
-      "ev.cmv-blood"
+      "event.cmv"
     ],
     "id": "cmv-kidney-monitor",
     "arm": "PATHOGEN",
-    "role": "Disease and detection",
-    "outcome": "CMV disease and replication as distinct endpoints",
-    "estimate": "Disease occurred in 0% versus 2.7% and replication in 17.1% versus 13.5%.",
-    "uncertainty": "P=0.149 for disease and P=0.422 for replication. No contrast interval in the abstract.",
-    "qualification": "The two endpoints have different frequencies. The disease comparison has few events. An observed zero does not imply zero underlying probability.",
-    "locator": "Abstract, results"
+    "role": "Clinical disease",
+    "outcome": "CMV disease in kidney transplant recipients",
+    "estimate": "CMV disease occurred in 0 of 76 (0%) versus 2 of 74 (2.7%).",
+    "uncertainty": "The text reports P = .149 for the phi coefficient. Table 3 lists P = .243.",
+    "qualification": "With two cases, the comparison is imprecise. The observed zero cannot establish the absence of disease in similar recipients.",
+    "locator": "Accepted manuscript, Figure 1, primary outcome and Table 3",
+    "access": "Author manuscript"
   },
   {
     "source": "39099206",
@@ -14002,9 +14017,10 @@
     "role": "Clinical disease",
     "outcome": "CMV disease within one year",
     "estimate": "9/100 (9%) versus 20/105 (19%). The reported difference of 10 percentage points subtracts the preemptive group from the prophylaxis group.",
-    "uncertainty": "95% CI 0.5 to 19.6 percentage points.",
+    "uncertainty": "95% CI 0.5 to 19.6 percentage points. P = .04. The reported group intervals were 3.3–14.7% and 14.4–26.7%.",
     "qualification": "The randomized outcome includes events before day 100. Only a subset was available for the later immune analyses.",
-    "locator": "Abstract, results"
+    "locator": "Results, primary outcome and trial abstract",
+    "access": "Article result excerpt"
   },
   {
     "source": "25498324",
@@ -15734,10 +15750,11 @@
     "arm": "PATHOGEN",
     "role": "Respiratory illness",
     "outcome": "Seasonal RSV illness by symptomatic PCR testing or seroconversion",
-    "estimate": "22 of 527 in the first season and 37 of 513 in the second met the broad definition. In 36 PCR-confirmed acute illnesses, mean symptom duration was 19 days.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "estimate": "22 of 527 (4.2%) and 37 of 513 (7.2%) met the seasonal definition. Of the 59, 20 were identified only by PCR, 23 only by serology and 16 by both. Symptoms lasted a mean of 19 days in the 36 PCR-confirmed episodes.",
+    "uncertainty": "Seasonal 95% CIs as printed in Table 2, 2.6–6.3% and 5.5–10.2%. These are separate incidence intervals.",
     "qualification": "The seasons involved separate people. The symptom duration pertains to the PCR-confirmed subgroup and cannot be assigned to everyone meeting the broader definition.",
-    "locator": "Abstract, results"
+    "locator": "Manuscript, Tables 2 and 4 and Results, lines 160–166 and 181–184",
+    "access": "Author manuscript"
   },
   {
     "source": "33060153",
@@ -15746,7 +15763,7 @@
     "population": "European adults aged 60–100, predominantly living independently",
     "design": "Prospective observational study with weekly contact, home assessment and serology (RESCEU)",
     "compartment": "Community follow-up",
-    "denominator": "1,040 participants in two seasonal cohorts of 527 and 513 people",
+    "denominator": "805 tested acute respiratory illness episodes, including 36 with RSV. Missed visits are counted separately.",
     "contrast": "Events during clinical follow-up without a treatment comparator",
     "window": "One season per participant in 2017–2018 or 2018–2019",
     "terms": [
@@ -15759,10 +15776,11 @@
     "arm": "PATHOGEN",
     "role": "Hospitalization",
     "outcome": "Admissions or deaths attributed to RSV in the observed seasons",
-    "estimate": "The authors reported no hospitalizations or deaths due to RSV in this cohort.",
+    "estimate": "Four admissions followed tested episodes. All four were PCR-negative for RSV. No respiratory deaths were observed.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "This observed zero comes from a community cohort with few cases. It cannot establish absence of severe disease in other settings.",
-    "locator": "Abstract, Results"
+    "qualification": "Four additional admissions occurred among 39 missed visits. Those four lacked molecular testing and only three had serology available, all negative. Severe RSV disease could have been missed.",
+    "locator": "Manuscript, Results, lines 178–187 and Table 4",
+    "access": "Author manuscript"
   },
   {
     "source": "37845149",
@@ -16002,5 +16020,88 @@
     "uncertainty": "Paired P < .0001 and P = 1.00 respectively. No contrast intervals in the abstract.",
     "qualification": "The predominant source changed from sputum (70.2% before) to the throat (66.1% after). A shift in sample type can change detection. There was no concurrent comparison group.",
     "locator": "Abstract, results"
+  },
+  {
+    "source": "34228099",
+    "study": "NCT03123627",
+    "setting": "Acquired dysfunction",
+    "population": "CMV-seropositive kidney transplant recipients receiving antithymocyte globulin induction",
+    "design": "Open-label randomized noninferiority study",
+    "compartment": "Blood",
+    "denominator": "76 versus 74 in the intention-to-treat population. Of these, 69 and 67 completed planned follow-up.",
+    "contrast": "Immune-guided versus fixed-duration prophylaxis",
+    "window": "First 12 months after transplant",
+    "terms": [
+      "state.kidney",
+      "og.cytomegalovirus",
+      "pt.monitoring",
+      "pt.antiviral-prophylaxis",
+      "design.noninferiority",
+      "event.cmv",
+      "ev.cmv-blood"
+    ],
+    "id": "cmv-kidney-replication",
+    "arm": "PATHOGEN",
+    "role": "Viral detection",
+    "outcome": "Documented CMV replication",
+    "estimate": "CMV replication occurred in 13 of 76 (17.1%) versus 10 of 74 (13.5%). Odds ratio 1.32.",
+    "uncertainty": "95% CI 0.54–3.23. Table 3 reports P = .542 for the counts. The abstract reports log-rank P = .422.",
+    "qualification": "Both clinical cases also had detectable replication. Adding their counts would count two people twice. A time-to-event comparison also incorporates timing and follow-up.",
+    "locator": "Accepted manuscript, secondary outcomes, Table 3 and Figure 2",
+    "access": "Author manuscript"
+  },
+  {
+    "source": "38157500",
+    "arm": "PATHOGEN",
+    "design": "Randomized clinical follow-up",
+    "setting": "Passive immunization",
+    "population": "Infants entering their first RSV season in France, Germany and the UK",
+    "compartment": "Hospital records and respiratory testing",
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv",
+      "ev.infection-requiring-hospitalization"
+    ],
+    "study": "NCT05437510",
+    "id": "rsv-very-severe",
+    "role": "Severe outcome",
+    "outcome": "Very severe RSV-associated lower respiratory tract infection",
+    "contrast": "Nirsevimab vs standard care",
+    "denominator": "4,037 versus 4,021 randomized infants in the publication",
+    "window": "First RSV season, 2022–23",
+    "estimate": "5 of 4,037 (0.1%) versus 19 of 4,021 (0.5%) met the study definition. Reported efficacy was 75.7%.",
+    "uncertainty": "95% CI 32.8–92.9%. P = .004.",
+    "qualification": "These infants are a subset of the hospital admissions. The study required both low oxygen saturation and a need for supplemental oxygen. The randomized denominator includes infants who were never admitted.",
+    "locator": "Efficacy, first secondary endpoint and Figure 3, outcome definition",
+    "access": "Article and tables"
+  },
+  {
+    "source": "38343112",
+    "arm": "PATHOGEN",
+    "design": "Single-center chart review",
+    "setting": "Immunomodulatory therapy",
+    "population": "People with multiple sclerosis receiving ocrelizumab in Québec City",
+    "compartment": "Serum and clinical records",
+    "terms": [
+      "drug.ocrelizumab",
+      "state.ms",
+      "is.hypogammaglobulinaemia",
+      "ev.serious-or-severe-infection",
+      "mol.igg",
+      "mol.igm",
+      "mol.iga"
+    ],
+    "study": "PMID-38343112",
+    "id": "ms-ig-classes",
+    "role": "Marker and event rates",
+    "outcome": "Rates of serious infection by immunoglobulin class",
+    "contrast": "At least one low value during therapy versus none for each immunoglobulin class",
+    "denominator": "259 of 266 participants with laboratory values. Low versus other groups included 11 versus 248 for IgG, 85 versus 174 for IgM and 9 versus 250 for IgA.",
+    "window": "January 2017 to August 2021, average follow-up 2.05 years",
+    "estimate": "For IgG the event rates per 100 person-years were 4.55 versus 4.52. For IgM the rates were 6.76 versus 3.39. The nine people with low IgA had no recorded serious infection.",
+    "uncertainty": "P = .9939 for IgG and .123 for IgM. Table 3 prints an interval inconsistent with the low-IgG rate, so that interval is omitted.",
+    "qualification": "Only one serious event fell in the low-IgG group. These are overlapping, class-specific comparisons during follow-up. Neither timing nor causality follows from grouping participants by any low measurement.",
+    "locator": "Results, Serious infections and Table 3, immunoglobulin subgroups",
+    "access": "Article and tables"
   }
 ]

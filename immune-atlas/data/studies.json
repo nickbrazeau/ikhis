@@ -189,7 +189,9 @@
     "pmc": "",
     "id": "15602019",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15602019/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://cdr.lib.unc.edu/downloads/nk322q071",
+    "catalog_note": "Table 1 describes the 212 treated participants. Two other randomized participants did not enter the safety and efficacy analysis."
   },
   {
     "title": "Age-dependent incidence, time course, and consequences of thymic renewal in adults.",
@@ -299,7 +301,8 @@
     "pmc": "",
     "id": "16421365",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16421365/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://cdr.lib.unc.edu/downloads/ht24wr37m"
   },
   {
     "title": "Defective regulatory and effector T cell functions in patients with FOXP3 mutations.",
@@ -310,7 +313,8 @@
     "pmc": "PMC1472239",
     "id": "16741580",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16741580/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.jci.org/articles/view/25112/files/pdf"
   },
   {
     "title": "Early determinants of long-term T-cell reconstitution after hematopoietic stem cell transplantation for severe combined immunodeficiency.",
@@ -1397,7 +1401,9 @@
     "pmc": "PMC4476562",
     "id": "25844934",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25844934/",
-    "access": "Abstract"
+    "access": "Author manuscript",
+    "reading": "https://discovery.ucl.ac.uk/id/eprint/1466815/",
+    "catalog_note": "The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season."
   },
   {
     "title": "Early physical rehabilitation in intensive care patients with sepsis syndromes: a pilot randomised controlled trial.",
@@ -2504,7 +2510,7 @@
     "pmc": "PMC7157180",
     "id": "32286644",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32286644/",
-    "access": "Abstract"
+    "access": "Article result excerpt"
   },
   {
     "title": "Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.",
@@ -2710,7 +2716,8 @@
     "pmc": "",
     "id": "33060153",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33060153/",
-    "access": "Abstract"
+    "access": "Author manuscript",
+    "reading": "https://ora.ox.ac.uk/objects/uuid:7060d684-6f91-4691-847f-8b7941c267cf/files/rn583xv34w"
   },
   {
     "title": "Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.",
@@ -2916,7 +2923,9 @@
     "pmc": "",
     "id": "34228099",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34228099/",
-    "access": "Abstract"
+    "access": "Author manuscript",
+    "reading": "https://repositori.upf.edu/bitstreams/8c50ad00-cc80-4fb5-aa2d-7ae5b038188a/download",
+    "catalog_note": "Table 3 and the text give the same disease and replication counts. A test of proportions and a comparison of time-to-event curves answer different questions. The two disease cases are included in the replication count."
   },
   {
     "title": "Pooled safety analysis of tisagenlecleucel in children and young adults with B cell acute lymphoblastic leukemia.",
@@ -3444,7 +3453,9 @@
     "pmc": "",
     "id": "37018474",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37018474/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://researchonline.lshtm.ac.uk/id/eprint/4669944/7/Kampmann-etal-2023-Bivalent-prefusion-f-vaccine-in.pdf",
+    "catalog_note": "The interim analysis enrolled 7,128 infants and evaluated 6,975 in Figure 2. The later trial report updates the same cohort. Severe cases also contribute to the broader endpoint."
   },
   {
     "title": "Durability of neutralizing RSV antibodies following nirsevimab administration and elicitation of the natural immune response to RSV infection in infants.",
@@ -3593,7 +3604,9 @@
     "pmc": "",
     "id": "38157500",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38157500/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://openaccess.sgul.ac.uk/id/eprint/115949/1/nejmoa2309189.pdf",
+    "catalog_note": "The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication."
   },
   {
     "title": "Infections in Children Aged 6 Months to 5 Years Treated with Dupilumab in a Placebo-Controlled Clinical Trial of Moderate-to-Severe Atopic Dermatitis.",
@@ -3639,7 +3652,9 @@
     "pmc": "",
     "id": "38343112",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38343112/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0F12ED5ACA7B5A36BAB7D5A0821C2A47/S0317167124000210a.pdf/div-class-title-hypogammaglobulinemia-and-infection-risk-in-an-ocrelizumab-treated-multiple-sclerosis-cohort-div.pdf",
+    "catalog_note": "The article reports 21 infections among 17 people. Table 3 uses 259 patients in its immunoglobulin comparisons and counts 20 events among them. Its printed confidence interval for the low-IgG rate excludes the reported rate itself. That interval is withheld pending clarification."
   },
   {
     "title": "Abatacept in individuals at high risk of rheumatoid arthritis (APIPPRA): a randomised, double-blind, multicentre, parallel, placebo-controlled, phase 2b clinical trial.",
@@ -3650,7 +3665,8 @@
     "pmc": "",
     "id": "38364839",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38364839/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://scholarlypublications.universiteitleiden.nl/download/1887/4266815/1?col=81522199330002711"
   },
   {
     "title": "Abatacept inhibits inflammation and onset of rheumatoid arthritis in individuals at high risk (ARIAA): a randomised, international, multicentre, double-blind, placebo-controlled trial.",
@@ -3986,11 +4002,13 @@
     "pmc": "",
     "id": "41576971",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41576971/",
-    "access": "Abstract",
+    "access": "Article results and figures",
     "kind": "Follow-up",
     "includes": [
       "APIPPRA"
-    ]
+    ],
+    "reading": "https://scholarlypublications.universiteitleiden.nl/download/1887/4300364/1?col=81522199330002711",
+    "catalog_note": "All 213 original participants contributed to the primary analysis. Of 70 people who did not re-enroll, 20 had already met the endpoint and 50 were censored after their original follow-up."
   },
   {
     "title": "Randomized dose-finding study of anti-KIT barzolvolimab in patients with chronic spontaneous urticaria.",

@@ -144,9 +144,10 @@ J Infect Dis · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [D
 
 **Defective regulatory and effector T cell functions in patients with FOXP3 mutations.**
 
-J Clin Invest · [PMID 16741580](https://pubmed.ncbi.nlm.nih.gov/16741580/) · [DOI](https://doi.org/10.1172/jci25112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1472239/) · Abstract
+J Clin Invest · [PMID 16741580](https://pubmed.ncbi.nlm.nih.gov/16741580/) · [DOI](https://doi.org/10.1172/jci25112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1472239/) · [Reviewed copy](https://www.jci.org/articles/view/25112/files/pdf) · Article results and figures
 
 - Study · PMID-16741580 · [Regulation of effector T-cell proliferation](EVIDENCE.md#ipex-suppression)
+- Participant groups · Children and adolescents (study description)
 - PubMed age headings · Child, Preschool · Infant
 
 <a id="38643510"></a>
@@ -683,7 +684,7 @@ N Engl J Med · [PMID 2901668](https://pubmed.ncbi.nlm.nih.gov/2901668/) · [DOI
 
 **Abatacept in individuals at high risk of rheumatoid arthritis (APIPPRA): a randomised, double-blind, multicentre, parallel, placebo-controlled, phase 2b clinical trial.**
 
-Lancet · [PMID 38364839](https://pubmed.ncbi.nlm.nih.gov/38364839/) · [DOI](https://doi.org/10.1016/s0140-6736%2823%2902649-1) · Abstract
+Lancet · [PMID 38364839](https://pubmed.ncbi.nlm.nih.gov/38364839/) · [DOI](https://doi.org/10.1016/s0140-6736%2823%2902649-1) · [Reviewed copy](https://scholarlypublications.universiteitleiden.nl/download/1887/4266815/1?col=81522199330002711) · Article results and figures
 
 - Study · APIPPRA · [Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria](EVIDENCE.md#apippra-primary)
 - Participant groups · Adults (study description)
@@ -695,9 +696,11 @@ Lancet · [PMID 38364839](https://pubmed.ncbi.nlm.nih.gov/38364839/) · [DOI](ht
 
 **Long-term outcomes of abatacept in individuals at risk of developing rheumatoid arthritis (ALTO): a randomised, double-blind, placebo-controlled trial.**
 
-Lancet Rheumatol · [PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/) · [DOI](https://doi.org/10.1016/s2665-9913%2825%2900371-6) · Abstract
+Lancet Rheumatol · [PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/) · [DOI](https://doi.org/10.1016/s2665-9913%2825%2900371-6) · [Reviewed copy](https://scholarlypublications.universiteitleiden.nl/download/1887/4300364/1?col=81522199330002711) · Article results and figures
 
-- Study · APIPPRA · [Difference in restricted mean arthritis-free survival at four years](EVIDENCE.md#apippra-alto)
+> Catalog note · All 213 original participants contributed to the primary analysis. Of 70 people who did not re-enroll, 20 had already met the endpoint and 50 were censored after their original follow-up.
+
+- Study · APIPPRA · [Difference in restricted mean time free of the expanded arthritis endpoint at four years](EVIDENCE.md#apippra-alto)
 - Overlap identified with · APIPPRA
 - Participant groups · Adults (study description)
 - Reported setting · United Kingdom and the Netherlands
@@ -995,9 +998,10 @@ Vaccine · [PMID 26212007](https://pubmed.ncbi.nlm.nih.gov/26212007/) · [DOI](h
 
 **Mucus clearance and lung function in cystic fibrosis with hypertonic saline.**
 
-N Engl J Med · [PMID 16421365](https://pubmed.ncbi.nlm.nih.gov/16421365/) · [DOI](https://doi.org/10.1056/nejmoa043891) · Abstract
+N Engl J Med · [PMID 16421365](https://pubmed.ncbi.nlm.nih.gov/16421365/) · [DOI](https://doi.org/10.1056/nejmoa043891) · [Reviewed copy](https://cdr.lib.unc.edu/downloads/ht24wr37m) · Article and tables
 
 - Study · PMID-16421365 · [One-hour mucus clearance](EVIDENCE.md#airway-transport)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult
 
 <a id="37845149"></a>
@@ -1030,9 +1034,11 @@ Crit Care · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI]
 
 **Nirsevimab for Prevention of Hospitalizations Due to RSV in Infants.**
 
-N Engl J Med · [PMID 38157500](https://pubmed.ncbi.nlm.nih.gov/38157500/) · [DOI](https://doi.org/10.1056/nejmoa2309189) · Abstract
+N Engl J Med · [PMID 38157500](https://pubmed.ncbi.nlm.nih.gov/38157500/) · [DOI](https://doi.org/10.1056/nejmoa2309189) · [Reviewed copy](https://openaccess.sgul.ac.uk/id/eprint/115949/1/nejmoa2309189.pdf) · Article and tables
 
-- Study · NCT05437510 · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions)
+> Catalog note · The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication.
+
+- Study · NCT05437510 · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [Very severe RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-very-severe)
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · France, Germany and the United Kingdom
 - PubMed age headings · Infant
@@ -1614,9 +1620,12 @@ N Engl J Med · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [D
 
 **Natural T Cell-mediated Protection against Seasonal and Pandemic Influenza. Results of the Flu Watch Cohort Study.**
 
-Am J Respir Crit Care Med · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/) · Abstract
+Am J Respir Crit Care Med · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/) · [Reviewed copy](https://discovery.ucl.ac.uk/id/eprint/1466815/) · Author manuscript
 
-- Study · FLU-WATCH · [Detectable influenza-specific T-cell response at baseline](EVIDENCE.md#flu-watch-t) · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology) · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
+> Catalog note · The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season.
+
+- Study · FLU-WATCH · [Preseason influenza nucleoprotein-specific T-cell response](EVIDENCE.md#flu-watch-t) · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology) · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged · Young Adult
 
 <a id="20678148"></a>
@@ -1976,11 +1985,13 @@ Front Immunol · [PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/) · [
 
 **Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants.**
 
-N Engl J Med · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [DOI](https://doi.org/10.1056/nejmoa2216480) · Abstract
+N Engl J Med · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [DOI](https://doi.org/10.1056/nejmoa2216480) · [Reviewed copy](https://researchonline.lshtm.ac.uk/id/eprint/4669944/7/Kampmann-etal-2023-Bivalent-prefusion-f-vaccine-in.pdf) · Article and tables
+
+> Catalog note · The interim analysis enrolled 7,128 infants and evaluated 6,975 in Figure 2. The later trial report updates the same cohort. Severe cases also contribute to the broader endpoint.
 
 - Study · NCT04424316 · [Medically attended RSV lower respiratory illness of any severity](EVIDENCE.md#matisse-primary) · [Severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-primary-severe)
-- Participant groups · Pregnancy or postpartum, Infants and toddlers (study description)
-- Reported setting · Multi-country
+- Participant groups · Pregnancy or postpartum, Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · 18 countries
 - PubMed age headings · Infant · Infant, Newborn · Pregnancy
 - Registered studies · [NCT04424316](#reg-nct04424316)
 
@@ -2145,10 +2156,10 @@ Int J Hematol · [PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/) · [
 
 **Burden of respiratory syncytial virus infection in community-dwelling older adults in Europe (RESCEU): an international prospective cohort study.**
 
-Eur Respir J · [PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/) · [DOI](https://doi.org/10.1183/13993003.02688-2020) · Abstract
+Eur Respir J · [PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/) · [DOI](https://doi.org/10.1183/13993003.02688-2020) · [Reviewed copy](https://ora.ox.ac.uk/objects/uuid:7060d684-6f91-4691-847f-8b7941c267cf/files/rn583xv34w) · Author manuscript
 
 - Study · NCT03621930 · [Seasonal RSV illness by symptomatic PCR testing or seroconversion](EVIDENCE.md#rsv-older-cases) · [Admissions or deaths attributed to RSV in the observed seasons](EVIDENCE.md#rsv-older-hospital)
-- Participant groups · Older adults (study description)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Europe
 - PubMed age headings · Aged · Aged, 80 and over · Infant · Middle Aged
 - Registered studies · [NCT03621930](#reg-nct03621930)
@@ -3016,9 +3027,12 @@ Thorax · [PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/) · [DOI](ht
 
 **Hypogammaglobulinemia and Infection Risk in an Ocrelizumab-treated Multiple Sclerosis Cohort.**
 
-Can J Neurol Sci · [PMID 38343112](https://pubmed.ncbi.nlm.nih.gov/38343112/) · [DOI](https://doi.org/10.1017/cjn.2024.21) · Abstract
+Can J Neurol Sci · [PMID 38343112](https://pubmed.ncbi.nlm.nih.gov/38343112/) · [DOI](https://doi.org/10.1017/cjn.2024.21) · [Reviewed copy](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/0F12ED5ACA7B5A36BAB7D5A0821C2A47/S0317167124000210a.pdf/div-class-title-hypogammaglobulinemia-and-infection-risk-in-an-ocrelizumab-treated-multiple-sclerosis-cohort-div.pdf) · Article and tables
 
-- Study · PMID-38343112 · [Serious infection requiring emergency care or admission](EVIDENCE.md#ms-ig)
+> Catalog note · The article reports 21 infections among 17 people. Table 3 uses 259 patients in its immunoglobulin comparisons and counts 20 events among them. Its printed confidence interval for the low-IgG rate excludes the reported rate itself. That interval is withheld pending clarification.
+
+- Study · PMID-38343112 · [Serious infection requiring emergency care or admission](EVIDENCE.md#ms-ig) · [Rates of serious infection by immunoglobulin class](EVIDENCE.md#ms-ig-classes)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Canada
 
 <a id="23059788"></a>
@@ -3371,9 +3385,13 @@ Nat Commun · [PMID 33262343](https://pubmed.ncbi.nlm.nih.gov/33262343/) · [DOI
 
 **Immunoguided Discontinuation of Prophylaxis for Cytomegalovirus Disease in Kidney Transplant Recipients Treated With Antithymocyte Globulin: A Randomized Clinical Trial.**
 
-Clin Infect Dis · [PMID 34228099](https://pubmed.ncbi.nlm.nih.gov/34228099/) · [DOI](https://doi.org/10.1093/cid/ciab574) · Abstract
+Clin Infect Dis · [PMID 34228099](https://pubmed.ncbi.nlm.nih.gov/34228099/) · [DOI](https://doi.org/10.1093/cid/ciab574) · [Reviewed copy](https://repositori.upf.edu/bitstreams/8c50ad00-cc80-4fb5-aa2d-7ae5b038188a/download) · Author manuscript
 
-- Study · NCT03123627 · [CMV disease and replication as distinct endpoints](EVIDENCE.md#cmv-kidney-monitor)
+> Catalog note · Table 3 and the text give the same disease and replication counts. A test of proportions and a comparison of time-to-event curves answer different questions. The two disease cases are included in the replication count.
+
+- Study · NCT03123627 · [CMV disease in kidney transplant recipients](EVIDENCE.md#cmv-kidney-monitor) · [Documented CMV replication](EVIDENCE.md#cmv-kidney-replication)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Spain
 - Registered studies · [NCT03123627](#reg-nct03123627)
 
 <a id="27030598"></a>
@@ -3932,7 +3950,7 @@ Obstet Gynecol · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · 
 
 **Effect of Preemptive Therapy vs Antiviral Prophylaxis on Cytomegalovirus Disease in Seronegative Liver Transplant Recipients With Seropositive Donors: A Randomized Clinical Trial.**
 
-JAMA · [PMID 32286644](https://pubmed.ncbi.nlm.nih.gov/32286644/) · [DOI](https://doi.org/10.1001/jama.2020.3138) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7157180/) · Abstract
+JAMA · [PMID 32286644](https://pubmed.ncbi.nlm.nih.gov/32286644/) · [DOI](https://doi.org/10.1001/jama.2020.3138) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7157180/) · Article result excerpt
 
 - Study · NCT01552369 · [CMV disease within one year](EVIDENCE.md#capsil-disease)
 - Participant groups · Adults (study description)
@@ -3992,9 +4010,12 @@ J Allergy Clin Immunol Pract · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/
 
 **Palifermin for oral mucositis after intensive therapy for hematologic cancers.**
 
-N Engl J Med · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125) · Abstract
+N Engl J Med · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125) · [Reviewed copy](https://cdr.lib.unc.edu/downloads/nk322q071) · Article and tables
 
-- Study · PMID-15602019 · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days with severe mucositis across all randomized participants](EVIDENCE.md#pal-days) · [Days of severe illness among participants who developed severe mucositis](EVIDENCE.md#pal-among)
+> Catalog note · Table 1 describes the 212 treated participants. Two other randomized participants did not enter the safety and efficacy analysis.
+
+- Study · PMID-15602019 · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days with severe mucositis across the treated population](EVIDENCE.md#pal-days) · [Days of severe illness among participants who developed severe mucositis](EVIDENCE.md#pal-among)
+- Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
 <a id="42319091"></a>

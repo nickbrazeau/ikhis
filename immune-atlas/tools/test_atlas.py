@@ -105,14 +105,33 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (131, 642, 390, 694))
+                         (131, 645, 390, 694))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 329, "PATHOGEN": 263, "CONTEXT": 50})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 192)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 272)
+                         {"HOST": 329, "PATHOGEN": 266, "CONTEXT": 50})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 180)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 254)
         self.assertEqual(len(self.data["registrations"]), 97)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 114)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 13)
+
+    def test_population_and_outcome_reconciliation(self):
+        for oid, field, text in [
+            ("pal-days", "denominator", "214 randomized"),
+            ("pal-among", "denominator", "67 versus 104"),
+            ("airway-transport", "denominator", "excluded one"),
+            ("ms-ig", "estimate", "17 people"),
+            ("ms-ig-classes", "qualification", "one serious"),
+            ("apippra-alto", "denominator", "110 versus 103"),
+            ("rsv-older-hospital", "qualification", "missed visits"),
+            ("flu-watch-serology", "denominator", "1,431 of 1,703"),
+        ]:
+            self.assertIn(text, self.obs[oid][field])
+        for one, two in [("rsv-admissions", "rsv-very-severe"),
+                         ("cmv-kidney-monitor", "cmv-kidney-replication")]:
+            self.assertEqual(self.obs[one]["denominator"], self.obs[two]["denominator"])
+            self.assertEqual(self.obs[one]["source"], self.obs[two]["source"])
+            self.assertNotEqual(self.obs[one]["context"]["endpoint"],
+                                self.obs[two]["context"]["endpoint"])
 
     def test_clinical_ascertainment_and_registry_scope(self):
         for key in ("cilia-exacerbations", "cftr-flares", "cvid-diary"):

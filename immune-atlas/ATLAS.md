@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-131 questions across 12 families · 642 observations · 390 source records · 694 terms
+131 questions across 12 families · 645 observations · 390 source records · 694 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 390 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 390 source records, 180 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -2001,9 +2001,9 @@ Related questions · [Cell response and later disease](#transplant-response) · 
 
 Evidence · [Positive cellular response as the recorded reason for stopping prophylaxis](EVIDENCE.md#cmv-action) · [Positive CMV-specific blood assay over time](EVIDENCE.md#cmv-reactivity)
 
-**PATHOGEN** — The adjusted difference in the combined infection outcome was close to zero, but the upper confidence limit exceeded the trial margin. A separate kidney trial counted both clinical disease and replication.
+**PATHOGEN** — The Swiss trial’s adjusted difference in its combined infection outcome was close to zero, but the upper confidence limit exceeded the trial margin. The kidney trial found two cases of clinical disease. Both also counted among the 23 participants with detectable replication.
 
-Evidence · [At least one episode of CMV disease or treated asymptomatic infection](EVIDENCE.md#cmv-meaningful) · [First events classified as treated asymptomatic replication, viral syndrome or tissue-invasive disease](EVIDENCE.md#cmv-component) · [CMV disease and replication as distinct endpoints](EVIDENCE.md#cmv-kidney-monitor) · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
+Evidence · [At least one episode of CMV disease or treated asymptomatic infection](EVIDENCE.md#cmv-meaningful) · [First events classified as treated asymptomatic replication, viral syndrome or tissue-invasive disease](EVIDENCE.md#cmv-component) · [CMV disease in kidney transplant recipients](EVIDENCE.md#cmv-kidney-monitor) · [Documented CMV replication](EVIDENCE.md#cmv-kidney-replication) · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
 
 Supporting context · [Duration of antiviral prophylaxis](EVIDENCE.md#cmv-days)
 
@@ -2143,9 +2143,9 @@ Related questions · [Replacement antibodies](#replacement) · [Selection in a l
 
 Evidence · [Response to tetanus toxoid vaccination](EVIDENCE.md#ms-toxoid) · [Response to at least five pneumococcal vaccine serotypes](EVIDENCE.md#ms-polysaccharide)
 
-**PATHOGEN** — A separate clinic cohort recorded 21 serious infections and detected no association with developing low immunoglobulin levels. A pooled follow-up described both affected people and recurrent events.
+**PATHOGEN** — A separate clinic cohort recorded 21 serious infections in 17 people. The comparisons by immunoglobulin class used 259 of 266 people and detected no clear association. Only one serious event occurred among the 11 with a low IgG measurement. A pooled follow-up also distinguished people from events.
 
-Evidence · [Serious infection requiring emergency care or admission](EVIDENCE.md#ms-ig) · [Participants and episodes of serious infection excluding COVID-19](EVIDENCE.md#ms-serious)
+Evidence · [Serious infection requiring emergency care or admission](EVIDENCE.md#ms-ig) · [Rates of serious infection by immunoglobulin class](EVIDENCE.md#ms-ig-classes) · [Participants and episodes of serious infection excluding COVID-19](EVIDENCE.md#ms-serious)
 
 **Separate studies** — The trial tested the capacity to respond to a particular antigen. Total immunoglobulin concentration, vaccine-specific changes and emergency care are different measurements.
 
@@ -2166,9 +2166,9 @@ Related questions · [Replacement antibodies](#replacement) · [Responses in ant
 
 Evidence · [Serum RSV neutralizing antibody relative to baseline](EVIDENCE.md#rsv-neutralization)
 
-**PATHOGEN** — A separate trial counted 11 versus 60 RSV-associated admissions. US clinical surveillance also estimated fewer admissions among immunized infants, using a different comparison.
+**PATHOGEN** — A separate trial counted 11 versus 60 RSV-associated admissions. Of these, 5 versus 19 also met its definition of very severe disease. US surveillance estimated fewer admissions among immunized infants using a different comparison.
 
-Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance)
+Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [Very severe RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-very-severe) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance)
 
 **Separate studies** — The experiments show that measurable activity persists. The clinical comparisons address hospital admission in the first season. The two sources do not define an individual protective threshold.
 
@@ -2483,9 +2483,9 @@ Read the comparisons · [Previously recognized targets no longer detected after 
 
 **Who enters the symptom comparison?**
 
-In Flu Watch, participants with evidence of infection were the denominator for the symptom analysis. A baseline cellular response was associated with lower odds of symptomatic, PCR-positive influenza A in that group. The result does not tell us whether the same response prevented acquisition in everyone under surveillance.
+Flu Watch recorded 1,703 baseline observations across seasons. Paired blood tests were available for 1,431. Of 205 meeting the infection definition, 35 had a positive swab during illness. A preseason cellular response was associated with lower odds of that last outcome among those infected. It did not clearly distinguish who met the serologic definition of infection.
 
-Read the comparisons · [Detectable influenza-specific T-cell response at baseline](EVIDENCE.md#flu-watch-t) · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology) · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
+Read the comparisons · [Preseason influenza nucleoprotein-specific T-cell response](EVIDENCE.md#flu-watch-t) · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology) · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
 
 **A sample taken after follow-up**
 
@@ -2781,9 +2781,9 @@ Related questions · [Persistence in skin](#resident-cells) · [Cellular memory 
 
 **HOST** — Controlled exposure linked pre-existing CD4 responses to milder illness in selected adults. The community study measured T-cell reactivity before the season.
 
-Evidence · [Influenza-responsive T cells in relation to symptoms after controlled exposure](EVIDENCE.md#flu-challenge-memory) · [Detectable influenza-specific T-cell response at baseline](EVIDENCE.md#flu-watch-t)
+Evidence · [Influenza-responsive T cells in relation to symptoms after controlled exposure](EVIDENCE.md#flu-challenge-memory) · [Preseason influenza nucleoprotein-specific T-cell response](EVIDENCE.md#flu-watch-t)
 
-**PATHOGEN** — In community surveillance, paired antibody measurements defined infection. Among those with evidence of infection, pre-existing reactivity was associated with lower odds of symptomatic PCR-positive illness.
+**PATHOGEN** — Of 1,703 baseline observations, 1,431 had paired antibody tests and 205 met the infection criterion. Of these 205, 35 had a positive swab during illness. In the infected group, a preseason cellular response was associated with lower odds of this outcome.
 
 Evidence · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology) · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
 
@@ -3207,9 +3207,9 @@ Related questions · [Costimulation and downstream response](#costimulation) · 
 
 **Can the effect of immune modulation be distinguished from permanent prevention of disease?**
 
-**HOST** — Short-term imaging changes and longer-term differences in arthritis-free time came from two distinct trials. An extension followed participants from one of them.
+**HOST** — Short-term imaging changes and longer-term differences in arthritis-free time came from two distinct trials. In the longer study, 143 of 213 participants enrolled in the extension. All 213 contributed to the analysis.
 
-Evidence · [Improvement in MRI findings before clinical arthritis](EVIDENCE.md#ariaa-mri) · [Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria](EVIDENCE.md#apippra-primary) · [Difference in restricted mean arthritis-free survival at four years](EVIDENCE.md#apippra-alto)
+Evidence · [Improvement in MRI findings before clinical arthritis](EVIDENCE.md#ariaa-mri) · [Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria](EVIDENCE.md#apippra-primary) · [Difference in restricted mean time free of the expanded arthritis endpoint at four years](EVIDENCE.md#apippra-alto)
 
 **PATHOGEN** — Comparative infection admissions were studied separately in people already receiving care for rheumatoid arthritis. The estimated differences depended on the active comparator.
 
@@ -3422,9 +3422,9 @@ Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#
 
 **When severe mouth injury lasts fewer days, how much reflects prevention versus healing?**
 
-**HOST** — In one transplant trial, the duration contrast was larger across all randomized participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.
+**HOST** — In one transplant trial, the duration contrast was larger across the 212 treated participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.
 
-Evidence · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days with severe mucositis across all randomized participants](EVIDENCE.md#pal-days) · [Days of severe illness among participants who developed severe mucositis](EVIDENCE.md#pal-among) · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · [Cumulative occurrence of moderate or worse oral mucositis](EVIDENCE.md#pal-sarcoma) · [Median maximum mouth pain score on a scale from 0 to 10, higher worse](EVIDENCE.md#pal-pain)
+Evidence · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days with severe mucositis across the treated population](EVIDENCE.md#pal-days) · [Days of severe illness among participants who developed severe mucositis](EVIDENCE.md#pal-among) · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · [Cumulative occurrence of moderate or worse oral mucositis](EVIDENCE.md#pal-sarcoma) · [Median maximum mouth pain score on a scale from 0 to 10, higher worse](EVIDENCE.md#pal-pain)
 
 **PATHOGEN** — The myeloma trial included a descriptive infection and fever signal. A separate transplant cohort classified bloodstream infection episodes according to mucosal injury.
 

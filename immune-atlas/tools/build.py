@@ -446,10 +446,12 @@ def joinlinks(path, ids, items, label):
     return " · ".join(link(path, k, items[k][label]) for k in ids)
 
 
-def article_address(src):
+def article_address(src, *, compact=False):
     key = src["id"]
     text = f"PMID {key}" if key.isdigit() else key
     parts = [f"[{text}]({src['url']})"]
+    if compact:
+        return parts[0]  # DOI and reviewed copies are one click away in the source index.
     if src.get("doi"):
         parts.append(f"[DOI](https://doi.org/{quote(src['doi'], safe='/.:_-')})")
     if src.get("pmc"):
@@ -789,7 +791,7 @@ def markdown(data):
                        f"- Comparison — {md(o['contrast'])}", f"- Denominator — {md(o['denominator'])}",
                        f"- Window — {md(o['window'])}", f"- Limits — {md(o['qualification'])}", "",
                        link("SOURCES.md", src["id"], f"{src['author']} {src['year']}".strip()) +
-                       " · " + md(o["study"]) + " · " + article_address(src), "",
+                       " · " + md(o["study"]) + " · " + article_address(src, compact=True), "",
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             ledger += source_notice(src)
             ledger += ["Questions · " + joinlinks("ATLAS.md", obs_entries[k], questions, "name"), "",

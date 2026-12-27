@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-329 HOST · 263 PATHOGEN · 50 CONTEXT
+329 HOST · 266 PATHOGEN · 50 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -26,7 +26,7 @@ The clinical context, event definition and denominator belong to the result. An 
 - Window — 5 vs 4 months
 - Limits — Weekly medians contribute. One post-assignment exclusion. Subsequent treatment in 58 controls is a repeat period.
 
-[Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https://doi.org/10.1182/blood.v81.10.2496.2496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4120868/)
+[Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
 Prior full-text extraction · Table 2, A and B, Methods
 
@@ -46,7 +46,7 @@ Terms · [Severe chronic neutropenia](DICTIONARY.md#is.severe-chronic-neutropeni
 - Window — After treatment, visit time unclear
 - Limits — The experimental outcome is cell function. It cannot substitute for the blood count or a clinical event.
 
-[Roesler 1991](SOURCES.md#1704852) · ROESLER1991-SCN-FUNCTION · [PMID 1704852](https://pubmed.ncbi.nlm.nih.gov/1704852/) · [DOI](https://doi.org/10.1111/j.1600-0609.1991.tb00531.x)
+[Roesler 1991](SOURCES.md#1704852) · ROESLER1991-SCN-FUNCTION · [PMID 1704852](https://pubmed.ncbi.nlm.nih.gov/1704852/)
 
 Abstract · Abstract, migration comparison
 
@@ -66,7 +66,7 @@ Terms · [Severe congenital neutropenia](DICTIONARY.md#is.severe-congenital-neut
 - Window — Week 52
 - Limits — Prespecified exploratory outcome. Cochran–Mantel–Haenszel analysis adjusts for prior anti-TNF and concurrent oral corticosteroids. Missing status counted as nonresponse. Crude subtraction gives 20.953 points.
 
-[Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.015) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508521031267/pdf#page=15)
+[Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/)
 
 Prior indexed extraction · Statistical analysis, histologic remission and Figure 1B
 
@@ -126,7 +126,7 @@ Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Time-varying measurements before events
 - Limits — Separate treatment interaction P = .049. Completion and medication exclusions restrict the cohort. The analysis is exploratory. The vaccine differs from ZOE-HSCT.
 
-[Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/) · [DOI](https://doi.org/10.1093/ofid/ofaa172) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336559/)
+[Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
 
 Prior full-text extraction · Statistical analyses and Table 5, auto-HSCT, notes b and d
 
@@ -146,7 +146,7 @@ Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Serial pre-event observations through 12 months
 - Limits — Post-event values excluded. Whether later cases entered earlier risk sets is unclear. Thresholds were exploratory. Two cases preceded transplantation. A post-transplant-only estimate is unverified. The index was not randomized.
 
-[Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/) · [DOI](https://doi.org/10.1056/nejmoa013441) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa013441)
+[Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/)
 
 Prior indexed extraction · Statistical Analysis, p 27, proliferation and zoster results, pp 30–31
 
@@ -166,7 +166,7 @@ Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Month 9 of each period
 - Limits — The printed month 9 row resolves the visit. The discussion cites 6.5 without designating the same visit.
 
-[Eijkhout 2001](SOURCES.md#11487483) · DUTCH-IVIG-DOSE · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/) · [DOI](https://doi.org/10.7326/0003-4819-135-3-200108070-00008) · [Reviewed copy](https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=111)
+[Eijkhout 2001](SOURCES.md#11487483) · DUTCH-IVIG-DOSE · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/)
 
 Prior full-text extraction · Eijkhout Table 4, p 170, month 9, total IgG
 
@@ -186,7 +186,7 @@ Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficienc
 - Window — Baseline, symptoms during the first six days
 - Limits — Several other readouts did not separate groups. The Fig 1c–d caption labels 22 symptomatic. Results give 22 infected, 18 symptomatic and 4 asymptomatic. Use the measured 14 plus 4 in Fig 6a. No digitized values.
 
-[Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](https://doi.org/10.1038/s41591-026-04483-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/)
+[Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
 
 Prior full-text extraction · Results and Figure 6a–b
 
@@ -206,7 +206,7 @@ Terms · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-resp
 - Window — Steady state. Observation schedule absent from abstract.
 - Limits — The authors report an average lifespan. A half-life has a different definition. Later work revisited the model assumptions.
 
-[Pillay 2010](SOURCES.md#20410504) · PMID-20410504 · [PMID 20410504](https://pubmed.ncbi.nlm.nih.gov/20410504/) · [DOI](https://doi.org/10.1182/blood-2010-01-259028)
+[Pillay 2010](SOURCES.md#20410504) · PMID-20410504 · [PMID 20410504](https://pubmed.ncbi.nlm.nih.gov/20410504/)
 
 Abstract · Abstract, in vivo estimate
 
@@ -226,7 +226,7 @@ Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTI
 - Window — Steady state. Individual visit schedule absent from abstract.
 - Limits — Assumptions about the relative blood and marrow pools affect inference. Analysis of the earlier data is a reanalysis, so the estimates cannot be pooled as independent replications.
 
-[Lahoz-Beneytez 2016](SOURCES.md#27136946) · PMID-27136946 · [PMID 27136946](https://pubmed.ncbi.nlm.nih.gov/27136946/) · [DOI](https://doi.org/10.1182/blood-2016-03-700336) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929930/)
+[Lahoz-Beneytez 2016](SOURCES.md#27136946) · PMID-27136946 · [PMID 27136946](https://pubmed.ncbi.nlm.nih.gov/27136946/)
 
 Abstract · Abstract, glucose-labeling estimates
 
@@ -246,7 +246,7 @@ Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTI
 - Window — Acute response with serial counts beginning within hours.
 - Limits — Movement and maturation both affect counts. The separate animal lineage experiment is outside this record.
 
-[Patel 2017](SOURCES.md#28606987) · PMID-28606987 · [PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/) · [DOI](https://doi.org/10.1084/jem.20170355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5502436/)
+[Patel 2017](SOURCES.md#28606987) · PMID-28606987 · [PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/)
 
 Article and tables · Figure 2B–D and human results on sequential repopulation.
 
@@ -257,18 +257,18 @@ Terms · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONAR
 <a id="airway-transport"></a>
 ### airway-transport · One-hour mucus clearance
 
-**14.0% vs 7.0% cleared.** P = .02. Reported variability ±2.0 and ±1.5 percentage points.
+**Mean one-hour clearance was 14.0% versus 7.0%.** Standard errors 2.0 and 1.5 percentage points. P = .02.
 
 - Randomized physiological study · People with cystic fibrosis · Lower airways
 - Index · Inborn disorder · Assigned treatment or comparison · Organ function · Lung
 - Comparison — Hypertonic saline after placebo vs after amiloride
-- Denominator — 24 randomized. Group sizes absent from abstract.
-- Window — 14-day baseline and treatment periods. One-hour clearance after sustained treatment.
-- Limits — Both groups received hypertonic saline. This comparison concerns two pretreatments. It measures transport, independent of the cause of any later illness.
+- Denominator — 24 randomized (12 per group). The modified intention-to-treat analysis excluded one in the placebo arm and two in the amiloride arm.
+- Window — Day 26, sustained effect measured at least eight hours after treatment
+- Limits — Both groups received hypertonic saline. Three participants left the endpoint analysis because of adverse events. Tracer transport and clinical illness are separate outcomes.
 
-[Donaldson 2006](SOURCES.md#16421365) · PMID-16421365 · [PMID 16421365](https://pubmed.ncbi.nlm.nih.gov/16421365/) · [DOI](https://doi.org/10.1056/nejmoa043891)
+[Donaldson 2006](SOURCES.md#16421365) · PMID-16421365 · [PMID 16421365](https://pubmed.ncbi.nlm.nih.gov/16421365/)
 
-Abstract · Abstract, results
+Article and tables · Results, Demographic characteristics, Table 1 and Figure 2C
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance)
 
@@ -286,7 +286,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIO
 - Window — First four hours
 - Limits — Symptoms followed a defined environmental trigger. They cannot serve as an infection case definition.
 
-[Hoffman 2004](SOURCES.md#15541451) · PMID-15541451 · [PMID 15541451](https://pubmed.ncbi.nlm.nih.gov/15541451/) · [DOI](https://doi.org/10.1016/s0140-6736%2804%2917401-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4321997/)
+[Hoffman 2004](SOURCES.md#15541451) · PMID-15541451 · [PMID 15541451](https://pubmed.ncbi.nlm.nih.gov/15541451/)
 
 Abstract · Abstract, findings
 
@@ -306,7 +306,7 @@ Terms · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · 
 - Window — Acute response. Matched specimen times unavailable in the abstract.
 - Limits — Tissue staining, transcript abundance and circulating protein measure different things. The summary does not provide a paired effect size.
 
-[Hoffman 2004](SOURCES.md#15541451) · PMID-15541451 · [PMID 15541451](https://pubmed.ncbi.nlm.nih.gov/15541451/) · [DOI](https://doi.org/10.1016/s0140-6736%2804%2917401-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4321997/)
+[Hoffman 2004](SOURCES.md#15541451) · PMID-15541451 · [PMID 15541451](https://pubmed.ncbi.nlm.nih.gov/15541451/)
 
 Abstract · Abstract, findings on tissue and serum
 
@@ -326,7 +326,7 @@ Terms · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · 
 - Window — Four-hour readout
 - Limits — A difference in significance between groups is insufficient to establish an interaction. The assay isolates one cellular response.
 
-[Rosengren 2007](SOURCES.md#17320940) · PMID-17320940 · [PMID 17320940](https://pubmed.ncbi.nlm.nih.gov/17320940/) · [DOI](https://doi.org/10.1016/j.jaci.2006.12.649) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4322003/)
+[Rosengren 2007](SOURCES.md#17320940) · PMID-17320940 · [PMID 17320940](https://pubmed.ncbi.nlm.nih.gov/17320940/)
 
 Abstract · Abstract, results
 
@@ -346,7 +346,7 @@ Terms · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · 
 - Window — Part 2, up to 24 weeks
 - Limits — This is a withdrawal comparison among responders. The study distinguished return of autoinflammation from suspected infection.
 
-[Lachmann 2009](SOURCES.md#19494217) · PMID-19494217 · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/) · [DOI](https://doi.org/10.1056/nejmoa0810787)
+[Lachmann 2009](SOURCES.md#19494217) · PMID-19494217 · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/)
 
 Abstract · Abstract, part 2 disease flares
 
@@ -366,7 +366,7 @@ Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · 
 - Window — 24 to 72 hours
 - Limits — Cell numbers reflect arrival and loss. The paired samples come from two sites. This reuses the study previously indexed as H3-O2.
 
-[Jenner 2014](SOURCES.md#24603711) · JENNER2014-UCL-CANTHARIDIN-BLISTER · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/) · [DOI](https://doi.org/10.1371/journal.pone.0089375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3945731/)
+[Jenner 2014](SOURCES.md#24603711) · JENNER2014-UCL-CANTHARIDIN-BLISTER · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/)
 
 Article and tables · Results, resolution phase and figures 7–8. Earlier extraction H3-O2.
 
@@ -386,7 +386,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Neutrophil](DICTIONARY.md#cell.neut
 - Window — 24 to 72 hours
 - Limits — Stable abundance can coexist with changes in cell state. The two cell populations were reported together.
 
-[Jenner 2014](SOURCES.md#24603711) · JENNER2014-UCL-CANTHARIDIN-BLISTER · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/) · [DOI](https://doi.org/10.1371/journal.pone.0089375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3945731/)
+[Jenner 2014](SOURCES.md#24603711) · JENNER2014-UCL-CANTHARIDIN-BLISTER · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/)
 
 Article and tables · Abstract, resolution phase and earlier H3-O2 extraction
 
@@ -406,7 +406,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Blister leukocyte number](DICTIONAR
 - Window — Ex vivo functional assessment after the biopsy challenge. A single final readout time was not extracted.
 - Limits — The cell fractions were enriched and still contained other cells. The assay cannot rank every cell type displaying a peptide in intact tissue.
 
-[Ráki 2006](SOURCES.md#16890596) · PMID-16890596 · [PMID 16890596](https://pubmed.ncbi.nlm.nih.gov/16890596/) · [DOI](https://doi.org/10.1053/j.gastro.2006.06.002) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508506012315/pdf#page=8)
+[Ráki 2006](SOURCES.md#16890596) · PMID-16890596 · [PMID 16890596](https://pubmed.ncbi.nlm.nih.gov/16890596/)
 
 Article and figures · Figure 6B and accompanying results, with cell composition in Figure 5B.
 
@@ -428,7 +428,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DIC
 - Window — Five days after vaccination
 - Limits — These are local marker measurements. A blood sample could miss a local response, and markers alone do not measure delivery of help to individual B cells.
 
-[Law 2022](SOURCES.md#35028536) · PMID-35028536 · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/)
+[Law 2022](SOURCES.md#35028536) · PMID-35028536 · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/)
 
 Article and tables · Figure 3A and Results, CD38 expression
 
@@ -448,7 +448,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Follicular helper T 
 - Window — From week 1 through week 9
 - Limits — Sampling a small portion of a lymph node can miss a response. Non-detection cannot establish absence of the cells.
 
-[Turner 2020](SOURCES.md#32866963) · QIV-2018-NODE · [PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/) · [DOI](https://doi.org/10.1038/s41586-020-2711-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7566073/)
+[Turner 2020](SOURCES.md#32866963) · QIV-2018-NODE · [PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/)
 
 Article and tables · Results, Figure 2 and extended data on aspirate quality
 
@@ -470,7 +470,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Early blood samples and serial node samples after vaccination
 - Limits — Incomplete sampling of either compartment changes the observed overlap. A shared lineage does not establish where a particular cell traveled.
 
-[Turner 2020](SOURCES.md#32866963) · QIV-2018-NODE · [PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/) · [DOI](https://doi.org/10.1038/s41586-020-2711-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7566073/)
+[Turner 2020](SOURCES.md#32866963) · QIV-2018-NODE · [PMID 32866963](https://pubmed.ncbi.nlm.nih.gov/32866963/)
 
 Article and tables · Figure 3B and Extended Data Figure 3D
 
@@ -492,7 +492,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — At least 13 weeks after vaccination
 - Limits — This extends follow-up of the earlier cohort. The same person can contribute multiple sampled visits, and a negative aspirate has limited sensitivity.
 
-[McIntire 2024](SOURCES.md#38935072) · QIV-2018-NODE · [PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/)
+[McIntire 2024](SOURCES.md#38935072) · QIV-2018-NODE · [PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/)
 
 Article and tables · Figures 1D–E and 2A–B, participant follow-up
 
@@ -512,7 +512,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Week 1 blood, week 2 and week 13 node samples
 - Limits — A lineage chosen for characterization cannot estimate the frequency of affinity gains across the whole response.
 
-[McIntire 2024](SOURCES.md#38935072) · QIV-2018-NODE · [PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/)
+[McIntire 2024](SOURCES.md#38935072) · QIV-2018-NODE · [PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/)
 
 Article and tables · Figure 3A–C
 
@@ -532,7 +532,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Ex vivo readout. Clinical follow-up was outside the assay.
 - Limits — The absence of a detectable difference does not establish equivalence. Cell preparation and serum conditions matter.
 
-[Bijl 2006](SOURCES.md#15919679) · PMID-15919679 · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/) · [DOI](https://doi.org/10.1136/ard.2005.035733) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1797975/)
+[Bijl 2006](SOURCES.md#15919679) · PMID-15919679 · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/)
 
 Abstract · Abstract, results
 
@@ -552,7 +552,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Ex vivo readout with serum from active or inactive disease
 - Limits — Serum contains many factors. An association with complement concentrations cannot establish which component accounts for the difference.
 
-[Bijl 2006](SOURCES.md#15919679) · PMID-15919679 · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/) · [DOI](https://doi.org/10.1136/ard.2005.035733) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1797975/)
+[Bijl 2006](SOURCES.md#15919679) · PMID-15919679 · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/)
 
 Abstract · Abstract, serum comparison
 
@@ -572,7 +572,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Cross-sectional specimen collection. Assay duration absent from abstract.
 - Limits — The population, cell preparation and target material differ from the earlier serum experiment. The comparison does not establish a fixed defect across all lupus states.
 
-[Huang 2016](SOURCES.md#26692544) · PMID-26692544 · [PMID 26692544](https://pubmed.ncbi.nlm.nih.gov/26692544/) · [DOI](https://doi.org/10.1111/1756-185x.12826)
+[Huang 2016](SOURCES.md#26692544) · PMID-26692544 · [PMID 26692544](https://pubmed.ncbi.nlm.nih.gov/26692544/)
 
 Abstract · Abstract, results
 
@@ -592,7 +592,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — First minutes after the tracer
 - Limits — An early decrease in circulating tracer can reflect transfer to an organ. It cannot by itself demonstrate degradation.
 
-[Davies 1992](SOURCES.md#1430231) · PMID-1430231 · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/) · [DOI](https://doi.org/10.1172/jci116090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC443274/)
+[Davies 1992](SOURCES.md#1430231) · PMID-1430231 · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/)
 
 Abstract · Abstract, results
 
@@ -612,7 +612,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Imaging after tracer administration. Splenic assessment time absent from abstract.
 - Limits — This is a different endpoint from blood disappearance in the same participants. It gives no measure of total-body degradation.
 
-[Davies 1992](SOURCES.md#1430231) · PMID-1430231 · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/) · [DOI](https://doi.org/10.1172/jci116090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC443274/)
+[Davies 1992](SOURCES.md#1430231) · PMID-1430231 · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/)
 
 Abstract · Abstract, scintigraphy observations
 
@@ -632,7 +632,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — At one hour
 - Limits — This study used a different model complex with limited complement fixation. Overlap of participants with the earlier tracer report is unknown.
 
-[Davies 2002](SOURCES.md#11953981) · PMID-11953981 · [PMID 11953981](https://pubmed.ncbi.nlm.nih.gov/11953981/) · [DOI](https://doi.org/10.1002/art.10189)
+[Davies 2002](SOURCES.md#11953981) · PMID-11953981 · [PMID 11953981](https://pubmed.ncbi.nlm.nih.gov/11953981/)
 
 Abstract · Abstract, results
 
@@ -652,7 +652,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Weeks 2–14 after transplant
 - Limits — The course depended on the target used. A small historical transplant series has limited relevance to contemporary regimens.
 
-[Rooney 1986](SOURCES.md#3513817) · PMID-3513817 · [PMID 3513817](https://pubmed.ncbi.nlm.nih.gov/3513817/) · [DOI](https://doi.org/10.1111/j.1365-2141.1986.tb02952.x)
+[Rooney 1986](SOURCES.md#3513817) · PMID-3513817 · [PMID 3513817](https://pubmed.ncbi.nlm.nih.gov/3513817/)
 
 Abstract · Abstract, results
 
@@ -672,7 +672,7 @@ Terms · [Natural killer cell](DICTIONARY.md#cell.nk) · [State after allogeneic
 - Window — During immune reconstitution. No single time point given in abstract.
 - Limits — Graft characteristics and accompanying therapy varied together. Granule release is an intermediate measure of cell activity.
 
-[Foley 2011](SOURCES.md#21757615) · PMID-21757615 · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/) · [DOI](https://doi.org/10.1182/blood-2011-04-347070) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3172795/)
+[Foley 2011](SOURCES.md#21757615) · PMID-21757615 · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/)
 
 Abstract · Abstract, results
 
@@ -692,7 +692,7 @@ Terms · [Natural killer cell](DICTIONARY.md#cell.nk) · [State after allogeneic
 - Window — During immune reconstitution. No single time point given in abstract.
 - Limits — This second measurement used the same study population. It cannot substitute for a direct target lysis assay.
 
-[Foley 2011](SOURCES.md#21757615) · PMID-21757615 · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/) · [DOI](https://doi.org/10.1182/blood-2011-04-347070) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3172795/)
+[Foley 2011](SOURCES.md#21757615) · PMID-21757615 · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/)
 
 Abstract · Abstract, results
 
@@ -712,7 +712,7 @@ Terms · [Natural killer cell](DICTIONARY.md#cell.nk) · [State after allogeneic
 - Window — Transplant, weeks 12, 28 and 52
 - Limits — These are visit-specific proportions. They cannot establish individual transitions. The week 28 population eligible for later disease analysis is smaller.
 
-[Limaye 2026](SOURCES.md#41321121) · NCT03443869 · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/) · [DOI](https://doi.org/10.1093/cid/ciaf632) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13016965/)
+[Limaye 2026](SOURCES.md#41321121) · NCT03443869 · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/)
 
 Prior full-text extraction · Abstract, serial QFT-CMV results
 
@@ -732,7 +732,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegal
 - Window — Before vaccination and three weeks later, 2013–14 season
 - Limits — This is a multi-antigen laboratory criterion in small groups. It does not count clinical influenza.
 
-[Hanitsch 2016](SOURCES.md#27055021) · PMID-27055021 · [PMID 27055021](https://pubmed.ncbi.nlm.nih.gov/27055021/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.03.091)
+[Hanitsch 2016](SOURCES.md#27055021) · PMID-27055021 · [PMID 27055021](https://pubmed.ncbi.nlm.nih.gov/27055021/)
 
 Abstract · Abstract, results
 
@@ -752,7 +752,7 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 - Window — Seasonal vaccination study, three-week assessment
 - Limits — The report gives group summaries. A cellular response alone cannot establish clinical protection or replace the serum assay.
 
-[Hanitsch 2016](SOURCES.md#27055021) · PMID-27055021 · [PMID 27055021](https://pubmed.ncbi.nlm.nih.gov/27055021/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.03.091)
+[Hanitsch 2016](SOURCES.md#27055021) · PMID-27055021 · [PMID 27055021](https://pubmed.ncbi.nlm.nih.gov/27055021/)
 
 Abstract · Abstract, results
 
@@ -772,7 +772,7 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 - Window — One week after vaccination, 2018–19 season
 - Limits — The positive response criterion here is a change in cell numbers. It cannot be pooled with a serum antibody threshold.
 
-[Friedmann 2020](SOURCES.md#32330665) · PMID-32330665 · [PMID 32330665](https://pubmed.ncbi.nlm.nih.gov/32330665/) · [DOI](https://doi.org/10.1016/j.jaip.2020.04.019)
+[Friedmann 2020](SOURCES.md#32330665) · PMID-32330665 · [PMID 32330665](https://pubmed.ncbi.nlm.nih.gov/32330665/)
 
 Abstract · Abstract, results
 
@@ -792,7 +792,7 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 - Window — Baseline and weeks 8 and 16
 - Limits — A zero group median can coexist with individual positive tests. The test measures a response after stimulation and does not count all memory cells in tissue.
 
-[Zhan 2021](SOURCES.md#34988341) · PMID-34988341 · [PMID 34988341](https://pubmed.ncbi.nlm.nih.gov/34988341/) · [DOI](https://doi.org/10.20411/pai.v6i2.405) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8714177/)
+[Zhan 2021](SOURCES.md#34988341) · PMID-34988341 · [PMID 34988341](https://pubmed.ncbi.nlm.nih.gov/34988341/)
 
 Article and tables · Figure 4B, caption and accompanying results
 
@@ -812,7 +812,7 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 - Window — Eight weeks after vaccination
 - Limits — Vaccination began at different times relative to treatment assignment. The endpoint measures an antibody response, independent of any infection during follow-up.
 
-[Bar-Or 2020](SOURCES.md#32727835) · NCT02545868 · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/) · [DOI](https://doi.org/10.1212/wnl.0000000000010380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7843152/)
+[Bar-Or 2020](SOURCES.md#32727835) · NCT02545868 · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/)
 
 Abstract · Abstract, results
 
@@ -832,7 +832,7 @@ Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](D
 - Window — Four weeks after polysaccharide vaccination
 - Limits — The antigen, timing and definition differ from the tetanus result. Comparing percentages directly across the two probes would be misleading.
 
-[Bar-Or 2020](SOURCES.md#32727835) · NCT02545868 · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/) · [DOI](https://doi.org/10.1212/wnl.0000000000010380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7843152/)
+[Bar-Or 2020](SOURCES.md#32727835) · NCT02545868 · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/)
 
 Abstract · Abstract, results
 
@@ -852,7 +852,7 @@ Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](D
 - Window — Baseline on day 1 with day 3 and day 6 follow-up biopsies in different groups
 - Limits — Gene counts depend on the threshold for detectable change and on tissue composition. Zero genes meeting the cutoff does not mean that the tissue had finished healing.
 
-[Iglesias-Bartolome 2018](SOURCES.md#30045979) · NCT01078467 · [PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/) · [DOI](https://doi.org/10.1126/scitranslmed.aap8798) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598699/)
+[Iglesias-Bartolome 2018](SOURCES.md#30045979) · NCT01078467 · [PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/)
 
 Article and tables · Figures 1–2 and human paired biopsy study design
 
@@ -874,7 +874,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mou
 - Window — From biopsy until the study healing criterion was reached
 - Limits — The wound was standardized. Caregiving was observational, and unmeasured differences could contribute. The endpoint used photographic and local assessments.
 
-[Kiecolt-Glaser 1995](SOURCES.md#7475659) · PMID-7475659 · [PMID 7475659](https://pubmed.ncbi.nlm.nih.gov/7475659/) · [DOI](https://doi.org/10.1016/s0140-6736%2895%2992899-5)
+[Kiecolt-Glaser 1995](SOURCES.md#7475659) · PMID-7475659 · [PMID 7475659](https://pubmed.ncbi.nlm.nih.gov/7475659/)
 
 Abstract · Abstract, results
 
@@ -894,7 +894,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Wound repair](DICTIONARY.md#read.re
 - Window — Day 74
 - Limits — This secondary endpoint measures serum antibody after an oral probe. A response in the intestinal lumen was not the endpoint.
 
-[Wyant 2015](SOURCES.md#24763133) · NCT01981616 · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/) · [DOI](https://doi.org/10.1136/gutjnl-2014-307127)
+[Wyant 2015](SOURCES.md#24763133) · NCT01981616 · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/)
 
 Abstract and prior registry extraction · Abstract, secondary outcome. Denominators from earlier P02-H4 review.
 
@@ -914,7 +914,7 @@ Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [
 - Window — Day 74
 - Limits — A prespecified concentration threshold differs from the fold-change definition for the oral probe in this trial.
 
-[Wyant 2015](SOURCES.md#24763133) · NCT01981616 · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/) · [DOI](https://doi.org/10.1136/gutjnl-2014-307127)
+[Wyant 2015](SOURCES.md#24763133) · NCT01981616 · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/)
 
 Abstract and prior registry extraction · Abstract, primary outcome. Denominators from earlier P02-H5 review.
 
@@ -934,7 +934,7 @@ Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [
 - Window — 12 months
 - Limits — A circulating marker is an indirect measure of intestinal passage. The result does not establish equivalence or measure malaria-specific immunity.
 
-[Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/) · [DOI](https://doi.org/10.1093/infdis/jiz494) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336573/)
+[Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
 
 Prior full-text extraction · Table 2, primary outcome. Earlier extraction C2-O3.
 
@@ -954,7 +954,7 @@ Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-
 - Window — Baseline and months 3, 6 and 12
 - Limits — The model with a time interaction gives a different interpretation. The text and table disagree on visit-specific P values. This secondary result needs review.
 
-[Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/) · [DOI](https://doi.org/10.1093/infdis/jiz494) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336573/)
+[Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
 
 Prior full-text extraction · Table 3, model without time interaction. Earlier extraction C2-O3.
 
@@ -974,7 +974,7 @@ Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-
 - Window — Post-vaccination visit. Exact day absent from abstract.
 - Limits — The proportions are strain-specific, ordered H1N1, H3N2 and influenza B. Participants can contribute to multiple results.
 
-[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/) · [DOI](https://doi.org/10.1093/cid/ciq004)
+[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
 Abstract · Abstract, results
 
@@ -994,7 +994,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influ
 - Window — Days 31, 151 and 361 in MELODY. The phase 2b first visit was day 91.
 - Limits — These overall series include infants with intervening infections. The assay reads activity from both supplied antibody and any infant response. The first visits differ by two months.
 
-[Wilkins 2023](SOURCES.md#37095249) · RSV-2B-MELODY · [PMID 37095249](https://pubmed.ncbi.nlm.nih.gov/37095249/) · [DOI](https://doi.org/10.1038/s41591-023-02316-5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10202809/)
+[Wilkins 2023](SOURCES.md#37095249) · RSV-2B-MELODY · [PMID 37095249](https://pubmed.ncbi.nlm.nih.gov/37095249/)
 
 Article and tables · Results, comparison of antibody profiles by RSV status, and Extended Data Figure 1
 
@@ -1016,7 +1016,7 @@ Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial v
 - Window — One six-hour time point
 - Limits — A cell contributes a measurement nested in its donor. Pooling was linked to condition. A shared RNA response cannot establish secretion of a protein.
 
-[Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/)
+[Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
 Prior full-text extraction · Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.
 
@@ -1036,7 +1036,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — One six-hour time point
 - Limits — The clusters come from one set of donors. Computational cell labels and unequal detection across cell types affect the apparent restriction.
 
-[Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/)
+[Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
 Prior full-text extraction · Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.
 
@@ -1056,7 +1056,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Median follow-up 7.6 years
 - Limits — The mean difference across follow-up is distinct from a change at a single visit.
 
-[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/)
+[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
 Article and tables · Results, CD4 cell count and Figure 1, SILCAAT
 
@@ -1076,7 +1076,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 - Window — Median follow-up 7.0 years
 - Limits — The mean difference across follow-up is distinct from a change at a single visit.
 
-[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/)
+[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
 Article and tables · Results, CD4 cell count and Figure 1, ESPRIT
 
@@ -1096,7 +1096,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 - Window — Repeated 24-hour assessments over 52 weeks
 - Limits — The threshold was 500 neutrophils/µL. Duration above it cannot isolate the rate of new cell production.
 
-[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/)
+[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/)
 
 Article and tables · Table 2, overall TATANC, and methods
 
@@ -1116,7 +1116,7 @@ Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 
 - Window — Repeated 24-hour assessments over 52 weeks
 - Limits — This measure uses a different threshold, 1,000 lymphocytes/µL. Both cell types changed with the same treatment.
 
-[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/)
+[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/)
 
 Article and tables · Table 2, overall TATALC
 
@@ -1136,7 +1136,7 @@ Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 
 - Window — All observed chemotherapy cycles
 - Limits — People are counted once across cycles. This laboratory endpoint also enters the clinical definition of febrile neutropenia.
 
-[Kosaka 2015](SOURCES.md#25576433) · KOSAKA-TC · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/) · [DOI](https://doi.org/10.1007/s00520-014-2597-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4381099/)
+[Kosaka 2015](SOURCES.md#25576433) · KOSAKA-TC · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/)
 
 Article and tables · Efficacy results immediately before Table 2 and Figure 2
 
@@ -1156,7 +1156,7 @@ Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemoth
 - Window — One year after transplants performed in 2010–2014
 - Limits — Treatment selection was observational. The report describes other recovery measures that did not show the same pattern.
 
-[Heimall 2017](SOURCES.md#29021228) · NCT01186913 · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/)
+[Heimall 2017](SOURCES.md#29021228) · NCT01186913 · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/)
 
 Abstract · Abstract, results
 
@@ -1176,7 +1176,7 @@ Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State 
 - Window — Serial sampling from before treatment through discharge
 - Limits — The abstract’s concentration units require verification. The direction and timing are retained without transcribing a potentially misleading scale.
 
-[Herbers 2008](SOURCES.md#18587437) · HERBERS-2008 · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/) · [DOI](https://doi.org/10.1038/bmt.2008.170)
+[Herbers 2008](SOURCES.md#18587437) · HERBERS-2008 · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/)
 
 Abstract · Abstract, serial measurements
 
@@ -1196,7 +1196,7 @@ Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Diagnostic assessment
 - Limits — The first category includes primary or secondary dysfunction. A diagnostic referral series does not estimate disease prevalence.
 
-[Munkholm 2015](SOURCES.md#26179226) · MUNKHOLM-PRMC · [PMID 26179226](https://pubmed.ncbi.nlm.nih.gov/26179226/) · [DOI](https://doi.org/10.1186/s13550-015-0118-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4503709/)
+[Munkholm 2015](SOURCES.md#26179226) · MUNKHOLM-PRMC · [PMID 26179226](https://pubmed.ncbi.nlm.nih.gov/26179226/)
 
 Article and tables · Table 1, all age groups
 
@@ -1236,7 +1236,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Atopic dermatitis](DICTIONARY.md#is
 - Window — Before vaccination and at weeks 1, 2 and 4, March–April 2021
 - Limits — The IgA result depended on the antigen used. The same pattern was not seen with the S1 component alone.
 
-[Ota 2024](SOURCES.md#38056502) · OTA-SALIVA · [PMID 38056502](https://pubmed.ncbi.nlm.nih.gov/38056502/) · [DOI](https://doi.org/10.1016/j.virusres.2023.199294) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10749273/)
+[Ota 2024](SOURCES.md#38056502) · OTA-SALIVA · [PMID 38056502](https://pubmed.ncbi.nlm.nih.gov/38056502/)
 
 Article and tables · Figure 1A–C and accompanying text
 
@@ -1256,7 +1256,7 @@ Terms · [Saliva](DICTIONARY.md#site.saliva) · [Immunoglobulin A](DICTIONARY.md
 - Window — January–February 2022, baseline and four weeks of screening
 - Limits — No unvaccinated group. Post-vaccine measurements reflect several previous exposures. The assay cannot isolate the contribution of the most recent dose.
 
-[Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [DOI](https://doi.org/10.1056/nejmc2209651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9511632/)
+[Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/)
 
 Article and tables · Figure 1B and text on baseline detection
 
@@ -1276,7 +1276,7 @@ Terms · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [COVID-19](DICTIONARY.md#e
 - Window — Days 1–2 after diagnosis
 - Limits — The wide distributions overlap. Later measurements are available for fewer people and can follow the start of an infection.
 
-[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/)
+[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/)
 
 Article and tables · Table 3, TNF-α, sample A
 
@@ -1296,7 +1296,7 @@ Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](
 - Window — First morning after admission
 - Limits — Between-population differences do not establish discrimination between people with the same acute illness.
 
-[van Vught 2015](SOURCES.md#25895151) · VAN-VUGHT-ICU · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/) · [DOI](https://doi.org/10.1097/shk.0000000000000391)
+[van Vught 2015](SOURCES.md#25895151) · VAN-VUGHT-ICU · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/)
 
 Abstract · Abstract, cohort and response comparison
 
@@ -1316,7 +1316,7 @@ Terms · [Critical illness](DICTIONARY.md#state.icu) · [Peripheral blood](DICTI
 - Window — Preoperative visit to 48 hours after resection
 - Limits — The reported trend spans four samples. Surgery combines tissue injury, anesthesia, medication and changes in circulating cells.
 
-[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/)
+[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/)
 
 Article and tables · Table 2, TNF row and footnote
 
@@ -1336,7 +1336,7 @@ Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.m
 - Window — Preoperative visit to 48 hours after resection
 - Limits — The authors did not find evidence that uptake distinguished pneumonia groups. Ingestion leaves the fate of material inside cells unresolved.
 
-[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/)
+[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/)
 
 Article and tables · Results, phagocytosis and pneumonia associations
 
@@ -1356,7 +1356,7 @@ Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTI
 - Window — 24 hours after resection
 - Limits — An exploratory comparison among many markers. Lung changes might already have been underway at sampling.
 
-[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/)
+[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/)
 
 Article and tables · Table 4A, monocyte IL-6 at 24 hours
 
@@ -1376,7 +1376,7 @@ Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.m
 - Window — Early response over hours
 - Limits — IL-1β varied widely. This short whole-blood comparison does not test the effect of prolonged exposure on a later response.
 
-[Brovold 2019](SOURCES.md#31324844) · PMID-31324844 · [PMID 31324844](https://pubmed.ncbi.nlm.nih.gov/31324844/) · [DOI](https://doi.org/10.1038/s41598-019-46935-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6642259/)
+[Brovold 2019](SOURCES.md#31324844) · PMID-31324844 · [PMID 31324844](https://pubmed.ncbi.nlm.nih.gov/31324844/)
 
 Article and tables · Figure 4A–E and accompanying results
 
@@ -1396,7 +1396,7 @@ Terms · [Urate](DICTIONARY.md#mol.urate) · [Respond to a sterile tissue signal
 - Window — A later response after prior exposure
 - Limits — The study asks about a later response in separated cells. Differences in the physical state of urate across studies remain possible.
 
-[Crișan 2016](SOURCES.md#25649144) · PMID-25649144 · [PMID 25649144](https://pubmed.ncbi.nlm.nih.gov/25649144/) · [DOI](https://doi.org/10.1136/annrheumdis-2014-206564)
+[Crișan 2016](SOURCES.md#25649144) · PMID-25649144 · [PMID 25649144](https://pubmed.ncbi.nlm.nih.gov/25649144/)
 
 Abstract · Abstract, ex vivo comparison
 
@@ -1416,7 +1416,7 @@ Terms · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) ·
 - Window — At sampling and following ex vivo exposure
 - Limits — The patient denominator does not specify how many donors contributed to each experimental contrast. The study also found no priming effect of prolonged soluble exposure.
 
-[Alberts 2019](SOURCES.md#30824640) · PMID-30824640 · [PMID 30824640](https://pubmed.ncbi.nlm.nih.gov/30824640/) · [DOI](https://doi.org/10.3899/jrheum.180855)
+[Alberts 2019](SOURCES.md#30824640) · PMID-30824640 · [PMID 30824640](https://pubmed.ncbi.nlm.nih.gov/30824640/)
 
 Abstract · Abstract, patient and experimental results
 
@@ -1436,7 +1436,7 @@ Terms · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) ·
 - Window — First 16 weeks
 - Limits — The range describes different groups. The trial studied inflammatory flares during treatment initiation and did not measure a change in crystal sensing.
 
-[Schlesinger 2011](SOURCES.md#21540198) · NCT00819585 · [PMID 21540198](https://pubmed.ncbi.nlm.nih.gov/21540198/) · [DOI](https://doi.org/10.1136/ard.2010.144063) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3103669/)
+[Schlesinger 2011](SOURCES.md#21540198) · NCT00819585 · [PMID 21540198](https://pubmed.ncbi.nlm.nih.gov/21540198/)
 
 Article and tables · Table 2 and Results, secondary clinical outcomes
 
@@ -1516,7 +1516,7 @@ Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICT
 - Window — 72-week extension following week 40
 - Limits — Treatment changed over time. Absence of flares in this period is a different endpoint from the randomized definition.
 
-[Ozen 2020](SOURCES.md#32571870) · NCT02059291 · [PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/) · [DOI](https://doi.org/10.1136/annrheumdis-2020-217419) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7509527/)
+[Ozen 2020](SOURCES.md#32571870) · NCT02059291 · [PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/)
 
 Article and tables · Results, efficacy in Epoch 4
 
@@ -1536,7 +1536,7 @@ Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial Mediterranea
 - Window — One day after first vaccination relative to baseline
 - Limits — These transient systemic changes cannot identify which cells or receptors initiated the response.
 
-[Burny 2017](SOURCES.md#28855902) · NCT00805389 · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/) · [DOI](https://doi.org/10.3389/fimmu.2017.00943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557780/)
+[Burny 2017](SOURCES.md#28855902) · NCT00805389 · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/)
 
 Article and tables · Table 1, Figure 3 and cytokine response text citing Figure S1B
 
@@ -1556,7 +1556,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Periphe
 - Window — Day 14 CD4 response, day 30 antibody, early signals after dose two and day 44 responses
 - Limits — The analysis used multiple correlated markers. Adjustment for an intermediate response changes the question and cannot establish how an adjuvant works.
 
-[Burny 2017](SOURCES.md#28855902) · NCT00805389 · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/) · [DOI](https://doi.org/10.3389/fimmu.2017.00943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557780/)
+[Burny 2017](SOURCES.md#28855902) · NCT00805389 · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/)
 
 Article and tables · Figure 4B and following paragraph on Table S2
 
@@ -1576,7 +1576,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Periphe
 - Window — Skin recruitment assessment
 - Limits — This single-patient demonstration concerns type II. It cannot quantify migration in the type I clinical series.
 
-[Price 1994](SOURCES.md#8068953) · PMID-8068953 · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/) · [DOI](https://doi.org/10.1182/blood.v84.5.1635.1635)
+[Price 1994](SOURCES.md#8068953) · PMID-8068953 · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/)
 
 Abstract · Abstract, skin measurements
 
@@ -1596,7 +1596,7 @@ Terms · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [N
 - Window — Blood kinetic follow-up
 - Limits — Disappearance of labeled cells is a kinetic observation. Compensation, distribution and survival may each contribute to the result.
 
-[Price 1994](SOURCES.md#8068953) · PMID-8068953 · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/) · [DOI](https://doi.org/10.1182/blood.v84.5.1635.1635)
+[Price 1994](SOURCES.md#8068953) · PMID-8068953 · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/)
 
 Abstract · Abstract, kinetic study
 
@@ -1616,7 +1616,7 @@ Terms · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [N
 - Window — Early and later skin response through 24 hours
 - Limits — The mixed infiltrate can include indirectly recruited cells. The study did not measure infection.
 
-[Menzies-Gow 2002](SOURCES.md#12193745) · PMID-12193745 · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI](https://doi.org/10.4049/jimmunol.169.5.2712)
+[Menzies-Gow 2002](SOURCES.md#12193745) · PMID-12193745 · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/)
 
 Abstract · Abstract, biopsies
 
@@ -1636,7 +1636,7 @@ Terms · [Chemokine](DICTIONARY.md#mol.chemokine) · [Skin](DICTIONARY.md#site.s
 - Window — Cell assessment separate from the biopsy series
 - Limits — The cell test lacks much of the tissue environment. A negative readout cannot rule out all direct effects in tissue.
 
-[Menzies-Gow 2002](SOURCES.md#12193745) · PMID-12193745 · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI](https://doi.org/10.4049/jimmunol.169.5.2712)
+[Menzies-Gow 2002](SOURCES.md#12193745) · PMID-12193745 · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/)
 
 Abstract · Abstract, functional comparison
 
@@ -1656,7 +1656,7 @@ Terms · [Chemokine](DICTIONARY.md#mol.chemokine) · [Skin](DICTIONARY.md#site.s
 - Window — 30 minutes, 6 hours and 24 hours
 - Limits — Similar late measurements obscure differences in onset. The response to one chemokine cannot be assigned to all such signals.
 
-[Beck 1997](SOURCES.md#9300720) · PMID-9300720 · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/) · [DOI](https://doi.org/10.4049/jimmunol.159.6.2962)
+[Beck 1997](SOURCES.md#9300720) · PMID-9300720 · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/)
 
 Abstract · Abstract, timing and peak counts
 
@@ -1676,7 +1676,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Chemokine](DICTIONARY.md#mol.chemok
 - Window — First two weeks and during treatment
 - Limits — This is a blood count under monitoring and treatment interruption rules. The study did not count the total lymphocyte pool.
 
-[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/)
+[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/)
 
 Article and tables · Figure 1A and accompanying text
 
@@ -1698,7 +1698,7 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 - Window — Six to eight weeks and three months after discontinuation
 - Limits — The follow-up group came from a different analysis. Crossing the reference limit and returning to personal baseline are distinct.
 
-[Francis 2014](SOURCES.md#23950550) · FINGOLIMOD-FOLLOWUP · [PMID 23950550](https://pubmed.ncbi.nlm.nih.gov/23950550/) · [DOI](https://doi.org/10.1177/1352458513500551)
+[Francis 2014](SOURCES.md#23950550) · FINGOLIMOD-FOLLOWUP · [PMID 23950550](https://pubmed.ncbi.nlm.nih.gov/23950550/)
 
 Abstract · Abstract, group C and recovery
 
@@ -1718,7 +1718,7 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 - Window — Before, immediately after exercise and 90 minutes into recovery
 - Limits — Percent changes are within the exercise visit. Variation was large and no tissue sampling located the cells before exercise.
 
-[Jackson 2022](SOURCES.md#36158229) · PMID-36158229 · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) · [DOI](https://doi.org/10.70252/ypev5212) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9458291/)
+[Jackson 2022](SOURCES.md#36158229) · PMID-36158229 · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/)
 
 Abstract · Abstract, crossover results
 
@@ -1738,7 +1738,7 @@ Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blo
 - Window — End of exercise to 90 minutes later
 - Limits — The comparison starts at the end of exercise. A fall from that time point need not mean a value below baseline.
 
-[Jackson 2022](SOURCES.md#36158229) · PMID-36158229 · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) · [DOI](https://doi.org/10.70252/ypev5212) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9458291/)
+[Jackson 2022](SOURCES.md#36158229) · PMID-36158229 · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/)
 
 Abstract · Abstract, recovery period
 
@@ -1758,7 +1758,7 @@ Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blo
 - Window — After treatment, response-dependent treatment length
 - Limits — Some skin cells expressed markers of regulatory T cells. Phenotype and survival in the sampled sites establish neither long-term behavior nor protection.
 
-[Clark 2012](SOURCES.md#22261031) · CLARK-CTCL · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/)
+[Clark 2012](SOURCES.md#22261031) · CLARK-CTCL · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/)
 
 Article and figures · Figure 2A–C and results on remaining skin T cells
 
@@ -1778,7 +1778,7 @@ Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](
 - Window — Long-term follow-up after transplantation
 - Limits — The abstract supplies no fraction with persistence. Some cells showed potential to exit tissue. Origin is a different criterion from a marker profile.
 
-[de Almeida 2022](SOURCES.md#35089814) · PMID-35089814 · [PMID 35089814](https://pubmed.ncbi.nlm.nih.gov/35089814/) · [DOI](https://doi.org/10.1126/sciimmunol.abe2634)
+[de Almeida 2022](SOURCES.md#35089814) · PMID-35089814 · [PMID 35089814](https://pubmed.ncbi.nlm.nih.gov/35089814/)
 
 Abstract · Abstract, chimerism and persistence
 
@@ -1798,7 +1798,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Baseline and weeks 14 and 46
 - Limits — A percentage within a cell population can change because the numerator or the denominator changed. It cannot locate cells that left the tissue.
 
-[Veny 2021](SOURCES.md#32926095) · PMID-32926095 · [PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/) · [DOI](https://doi.org/10.1093/ecco-jcc/jjaa178) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7944518/)
+[Veny 2021](SOURCES.md#32926095) · PMID-32926095 · [PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/)
 
 Article and tables · Figure 4A–B and preceding results
 
@@ -1818,7 +1818,7 @@ Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [
 - Window — Baseline and weeks 14 and 46
 - Limits — Receptor occupancy and the number of cells entering the tissue are different quantities. Absence of a detectable change does not establish equivalence.
 
-[Veny 2021](SOURCES.md#32926095) · PMID-32926095 · [PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/) · [DOI](https://doi.org/10.1093/ecco-jcc/jjaa178) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7944518/)
+[Veny 2021](SOURCES.md#32926095) · PMID-32926095 · [PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/)
 
 Article and tables · Figures 1 and 4 and accompanying results
 
@@ -1838,7 +1838,7 @@ Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [
 - Window — One biopsy period per case-control comparison
 - Limits — Response classification depended on clinical course. Different P values across subgroups do not establish an interaction or explain the mechanism.
 
-[Boden 2024](SOURCES.md#37837660) · PMID-37837660 · [PMID 37837660](https://pubmed.ncbi.nlm.nih.gov/37837660/) · [DOI](https://doi.org/10.1093/ibd/izad224) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063563/)
+[Boden 2024](SOURCES.md#37837660) · PMID-37837660 · [PMID 37837660](https://pubmed.ncbi.nlm.nih.gov/37837660/)
 
 Article and tables · Figure 3A and cohort 1 response definitions
 
@@ -1858,7 +1858,7 @@ Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [
 - Window — Four hours after the first exposure
 - Limits — Circulating cytokine cannot identify the presenting cell, and its timing differs from the cellular readout.
 
-[Leonard 2021](SOURCES.md#33130104) · LEONARD-GLUTEN · [PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/) · [DOI](https://doi.org/10.1053/j.gastro.2020.10.040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878429/)
+[Leonard 2021](SOURCES.md#33130104) · LEONARD-GLUTEN · [PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/)
 
 Article and tables · Figure 5 and Results, IL-2
 
@@ -1878,7 +1878,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#
 - Window — Day 6 compared with baseline
 - Limits — The two higher-group participants without increases had HLA backgrounds that complicate interpretation of this particular reagent. This is a receptor-binding result.
 
-[Leonard 2021](SOURCES.md#33130104) · LEONARD-GLUTEN · [PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/) · [DOI](https://doi.org/10.1053/j.gastro.2020.10.040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878429/)
+[Leonard 2021](SOURCES.md#33130104) · LEONARD-GLUTEN · [PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/)
 
 Article and tables · Figure 3B and Table 1
 
@@ -1898,7 +1898,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#
 - Window — Baseline to day 15
 - Limits — A biopsy samples local structure at one time. The clinical trial did not measure subsequent rates of infection.
 
-[Leonard 2021](SOURCES.md#33130104) · LEONARD-GLUTEN · [PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/) · [DOI](https://doi.org/10.1053/j.gastro.2020.10.040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7878429/)
+[Leonard 2021](SOURCES.md#33130104) · LEONARD-GLUTEN · [PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/)
 
 Article and tables · Results, histology, and Supplementary Table 4 as summarized in text
 
@@ -1918,7 +1918,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#
 - Window — T-cell proliferation at six days
 - Limits — A response to intact protein supports processing and presentation together. This design does not identify which processing step explains differences.
 
-[Cohen 1992](SOURCES.md#1512470) · PMID-1512470 · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/) · [DOI](https://doi.org/10.1111/1523-1747.ep12616663)
+[Cohen 1992](SOURCES.md#1512470) · PMID-1512470 · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/)
 
 Abstract · Abstract, recall response comparison
 
@@ -1938,7 +1938,7 @@ Terms · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Skin](DICTIONARY.m
 - Window — At the functional assessment of sampled cells
 - Limits — The comparison supports cross-presentation in the tested setting. Its readout integrates peptide display and T-cell response. Only the human cells contribute here.
 
-[Haniffa 2012](SOURCES.md#22795876) · PMID-22795876 · [PMID 22795876](https://pubmed.ncbi.nlm.nih.gov/22795876/) · [DOI](https://doi.org/10.1016/j.immuni.2012.04.012) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3476529/)
+[Haniffa 2012](SOURCES.md#22795876) · PMID-22795876 · [PMID 22795876](https://pubmed.ncbi.nlm.nih.gov/22795876/)
 
 Article and tables · Figure 5A–C and accompanying results
 
@@ -1958,7 +1958,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Dendritic cell](DICTIONARY.md#cell.
 - Window — Post-vaccination immune assessment
 - Limits — The paper also studied processing in experimental systems. This patient result alone does not identify the presenting cell, establish cross-presentation in a particular person or measure tumor control.
 
-[Speiser 2010](SOURCES.md#20842051) · PMID-20842051 · [PMID 20842051](https://pubmed.ncbi.nlm.nih.gov/20842051/) · [DOI](https://doi.org/10.1097/cji.0b013e3181f1d614)
+[Speiser 2010](SOURCES.md#20842051) · PMID-20842051 · [PMID 20842051](https://pubmed.ncbi.nlm.nih.gov/20842051/)
 
 Abstract · Abstract, human phase I/II results
 
@@ -1978,7 +1978,7 @@ Terms · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility mol
 - Window — At sampling and cell response assessment
 - Limits — Recognition across donors cannot establish the patients’ own responses to a particular microbial antigen or predict their clinical course.
 
-[Wolf 2001](SOURCES.md#11703350) · PMID-11703350 · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/) · [DOI](https://doi.org/10.1046/j.1365-2141.2001.03105.x)
+[Wolf 2001](SOURCES.md#11703350) · PMID-11703350 · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/)
 
 Abstract · Abstract, endothelial cell comparison
 
@@ -1998,7 +1998,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [HLA-DR](DICT
 - Window — Early engraftment
 - Limits — The report monitored lymphocytes and, where available, monocytes. Surface expression does not establish control of an ongoing infection.
 
-[Haskologlu 2026](SOURCES.md#42099591) · HASKOGLU-MHCII · [PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/) · [DOI](https://doi.org/10.3389/fimmu.2026.1811502) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13143760/)
+[Haskologlu 2026](SOURCES.md#42099591) · HASKOGLU-MHCII · [PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/)
 
 Article and tables · Results following Table 4, engraftment and HLA-DR
 
@@ -2018,7 +2018,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hemato
 - Window — Transplants from 1995–2018, median follow-up 2.9 years
 - Limits — Survivors contribute the later measurements. The antibody criteria do not specify how other aspects of cellular immunity recovered.
 
-[Lum 2020](SOURCES.md#31932845) · LUM-MHCII · [PMID 31932845](https://pubmed.ncbi.nlm.nih.gov/31932845/) · [DOI](https://doi.org/10.1182/blood.2019002690)
+[Lum 2020](SOURCES.md#31932845) · LUM-MHCII · [PMID 31932845](https://pubmed.ncbi.nlm.nih.gov/31932845/)
 
 Abstract · Abstract, long-term immune outcomes
 
@@ -2038,7 +2038,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hemato
 - Window — After an eight-day treatment period within 28 days of follow-up
 - Limits — This was the marker selected for enrollment and follow-up. Normalization does not establish antigen-specific recognition or infection prevention.
 
-[Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc)
+[Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
 Abstract · Abstract, primary outcome
 
@@ -2058,7 +2058,7 @@ Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.g
 - Window — 28-day clinical follow-up
 - Limits — Small trial and a secondary outcome. Ventilator duration depends on many aspects of critical care and survival.
 
-[Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc)
+[Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
 Abstract · Abstract, clinical outcomes
 
@@ -2078,7 +2078,7 @@ Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.g
 - Window — 28 days after vaccination
 - Limits — The fourth study group received vaccine before treatment. This downstream antibody measurement integrates recall and secretion and has substantial between-person variation.
 
-[Tay 2007](SOURCES.md#17425783) · TAY-ABATACEPT · [PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/) · [DOI](https://doi.org/10.1186/ar2174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1906816/)
+[Tay 2007](SOURCES.md#17425783) · TAY-ABATACEPT · [PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/)
 
 Article and tables · Table 3, groups C, D and A
 
@@ -2098,7 +2098,7 @@ Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.c
 - Window — 28 days after vaccination
 - Limits — The threshold depends on baseline. Individual response proportions add different information from group mean concentrations.
 
-[Tay 2007](SOURCES.md#17425783) · TAY-ABATACEPT · [PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/) · [DOI](https://doi.org/10.1186/ar2174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1906816/)
+[Tay 2007](SOURCES.md#17425783) · TAY-ABATACEPT · [PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/)
 
 Article and tables · Figure 2 and preceding text
 
@@ -2118,7 +2118,7 @@ Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.c
 - Window — Five days after vaccination
 - Limits — Biopsy yield varies and cannot be interpreted as a count of all cells in a lymph node. Percentages and recovered cell numbers use different denominators.
 
-[Law 2022](SOURCES.md#35028536) · PMID-35028536 · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/)
+[Law 2022](SOURCES.md#35028536) · PMID-35028536 · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/)
 
 Article and tables · Figure 2A–B and results on helper cell counts
 
@@ -2138,7 +2138,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Five days after vaccination
 - Limits — Comparing sides at one visit is different from comparing visits on one side. The separate cell counts cannot show contact.
 
-[Law 2022](SOURCES.md#35028536) · PMID-35028536 · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/) · [DOI](https://doi.org/10.1016/j.isci.2021.103656) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741621/)
+[Law 2022](SOURCES.md#35028536) · PMID-35028536 · [PMID 35028536](https://pubmed.ncbi.nlm.nih.gov/35028536/)
 
 Article and tables · Figure 2F–G and accompanying text
 
@@ -2158,7 +2158,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Weeks 1–4 versus 9–17
 - Limits — These 13 lineages are nested within two people. Relative binding in this assay and a direct affinity measurement in a single lineage are distinct.
 
-[McIntire 2024](SOURCES.md#38935072) · QIV-2018-NODE · [PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/) · [DOI](https://doi.org/10.1084/jem.20240668) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11211068/)
+[McIntire 2024](SOURCES.md#38935072) · QIV-2018-NODE · [PMID 38935072](https://pubmed.ncbi.nlm.nih.gov/38935072/)
 
 Article and tables · Results accompanying Figure S3E
 
@@ -2178,7 +2178,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Before and 10–14 days after seasonal influenza vaccination
 - Limits — The timing differs from the healthy day-five study. Neither comparison alone identifies cell death, exit or entry.
 
-[Moysi 2018](SOURCES.md#29911996) · PMID-29911996 · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [DOI](https://doi.org/10.1172/jci99884) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025971/)
+[Moysi 2018](SOURCES.md#29911996) · PMID-29911996 · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/)
 
 Abstract · Abstract, vaccination follow-up
 
@@ -2198,7 +2198,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Seasonal influenza v
 - Window — At sampling and in cellular assays
 - Limits — This measures the net response in a cell mixture. It cannot identify where regulation occurs in a patient.
 
-[Mahlobo 2022](SOURCES.md#35778692) · PMID-35778692 · [PMID 35778692](https://pubmed.ncbi.nlm.nih.gov/35778692/) · [DOI](https://doi.org/10.1186/s12865-022-00508-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250173/)
+[Mahlobo 2022](SOURCES.md#35778692) · PMID-35778692 · [PMID 35778692](https://pubmed.ncbi.nlm.nih.gov/35778692/)
 
 Article and tables · Figure 2A–B
 
@@ -2218,7 +2218,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Predose sampling to day 15
 - Limits — The definition selects large changes in relative abundance. The number detected depends on sequencing depth, background changes and the expansion rule.
 
-[Pogorelyy 2018](SOURCES.md#30459272) · PMID-30459272 · [PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/) · [DOI](https://doi.org/10.1073/pnas.1809642115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6294963/)
+[Pogorelyy 2018](SOURCES.md#30459272) · PMID-30459272 · [PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/)
 
 Article and tables · Figure 1B and Results, expanded clonotypes
 
@@ -2238,7 +2238,7 @@ Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor
 - Window — Expansion to day 15 and independent assay comparison
 - Limits — Lower-abundance sequences were less often validated. Unconfirmed sequences are an unresolved mixture. The counts cannot be treated as independent patients.
 
-[Pogorelyy 2018](SOURCES.md#30459272) · PMID-30459272 · [PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/) · [DOI](https://doi.org/10.1073/pnas.1809642115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6294963/)
+[Pogorelyy 2018](SOURCES.md#30459272) · PMID-30459272 · [PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/)
 
 Article and tables · Results, comparison of expanded and validated clonotypes
 
@@ -2258,7 +2258,7 @@ Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor
 - Window — Expansion to day 15 and contraction from day 15 to 45
 - Limits — The numerator is an intersection, but the two reference sets have different sizes. Contraction does not establish loss of immune memory.
 
-[Pogorelyy 2018](SOURCES.md#30459272) · PMID-30459272 · [PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/) · [DOI](https://doi.org/10.1073/pnas.1809642115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6294963/)
+[Pogorelyy 2018](SOURCES.md#30459272) · PMID-30459272 · [PMID 30459272](https://pubmed.ncbi.nlm.nih.gov/30459272/)
 
 Article and tables · Results, contraction analysis referring to Figure S11
 
@@ -2278,7 +2278,7 @@ Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor
 - Window — First month after vaccination
 - Limits — This is a recall setting with pre-existing immunity. More diversity does not give the absolute number of responding cells or directly measure subsequent disease.
 
-[Qi 2016](SOURCES.md#27030598) · PMID-27030598 · [PMID 27030598](https://pubmed.ncbi.nlm.nih.gov/27030598/) · [DOI](https://doi.org/10.1126/scitranslmed.aaf1725) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4878824/)
+[Qi 2016](SOURCES.md#27030598) · PMID-27030598 · [PMID 27030598](https://pubmed.ncbi.nlm.nih.gov/27030598/)
 
 Article and tables · Figure 5 and discussion of repertoire diversity
 
@@ -2298,7 +2298,7 @@ Terms · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [L
 - Window — Primary and repeat responses
 - Limits — The AID phenotype result concerns a different group. Denominators for the immunization comparison are unavailable in the abstract.
 
-[Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638)
+[Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/)
 
 Abstract · Abstract, immunized groups
 
@@ -2318,7 +2318,7 @@ Terms · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-cl
 - Window — Six months to three years after surgery
 - Limits — Surgical indication and extent are related. Counts cannot show which receptor specificities were selected.
 
-[Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015)
+[Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/)
 
 Abstract · Abstract, cellular follow-up
 
@@ -2338,7 +2338,7 @@ Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICT
 - Window — Six months to three years after surgery
 - Limits — A broad proliferation test and an antigen-specific response can diverge. The abstract gives no individual-level linkage.
 
-[Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015)
+[Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/)
 
 Abstract · Abstract, vaccine and cellular testing
 
@@ -2358,7 +2358,7 @@ Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICT
 - Window — Recovery at six months
 - Limits — The abstract does not specify how many had paired blood counts. Total lymphocytes include several cell types.
 
-[Rojas 2026](SOURCES.md#42999988) · PMID-42999988 · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/) · [DOI](https://doi.org/10.1161/jaha.126.055490)
+[Rojas 2026](SOURCES.md#42999988) · PMID-42999988 · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/)
 
 Abstract · Abstract, recovery at six months
 
@@ -2378,7 +2378,7 @@ Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICT
 - Window — Mean age 29.6 years in operated adults and 10.7 years in operated children
 - Limits — These are separate age strata and different summary statistics. The design cannot show a trajectory from childhood to adulthood in one person.
 
-[Pegler 2026](SOURCES.md#42842170) · PMID-42842170 · [PMID 42842170](https://pubmed.ncbi.nlm.nih.gov/42842170/) · [DOI](https://doi.org/10.1007/s12026-026-09858-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13645957/)
+[Pegler 2026](SOURCES.md#42842170) · PMID-42842170 · [PMID 42842170](https://pubmed.ncbi.nlm.nih.gov/42842170/)
 
 Article and tables · Table 1 and Results on TREC concentrations
 
@@ -2398,7 +2398,7 @@ Terms · [Thymus](DICTIONARY.md#site.thymus) · [T-cell receptor excision circle
 - Window — Early follow-up including one month after transplantation
 - Limits — Early expansion may include mature donor cells. The detailed clonal observation is from one person.
 
-[Okamoto 2007](SOURCES.md#17374134) · PMID-17374134 · [PMID 17374134](https://pubmed.ncbi.nlm.nih.gov/17374134/) · [DOI](https://doi.org/10.1111/j.1365-2249.2007.03378.x)
+[Okamoto 2007](SOURCES.md#17374134) · PMID-17374134 · [PMID 17374134](https://pubmed.ncbi.nlm.nih.gov/17374134/)
 
 Abstract · Abstract, serial and clonal analyses
 
@@ -2418,7 +2418,7 @@ Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [After 
 - Window — Years 1–4 compared with years 5–32 after transplantation
 - Limits — This long-term sample selects survivors. It does not validate a prospective threshold for prediction.
 
-[Borghans 2006](SOURCES.md#16822903) · PMID-16822903 · [PMID 16822903](https://pubmed.ncbi.nlm.nih.gov/16822903/) · [DOI](https://doi.org/10.1182/blood-2006-01-009241)
+[Borghans 2006](SOURCES.md#16822903) · PMID-16822903 · [PMID 16822903](https://pubmed.ncbi.nlm.nih.gov/16822903/)
 
 Abstract · Abstract, follow-up groups and TRECs
 
@@ -2438,7 +2438,7 @@ Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [After 
 - Window — Serial samples after seasonal vaccination
 - Limits — The subset of eight is nested in the larger group. Sampling affects both the chance of classifying a lineage and the chance of detecting a change. The test does not measure binding strength.
 
-[Hoehn 2021](SOURCES.md#34787567) · QIV-2018-NODE · [PMID 34787567](https://pubmed.ncbi.nlm.nih.gov/34787567/) · [DOI](https://doi.org/10.7554/elife.70873) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8741214/)
+[Hoehn 2021](SOURCES.md#34787567) · QIV-2018-NODE · [PMID 34787567](https://pubmed.ncbi.nlm.nih.gov/34787567/)
 
 Article and tables · Figure 3A and Results, influenza reanalysis
 
@@ -2458,7 +2458,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Through three months after vaccination
 - Limits — Early expansion was associated with later detection. Sparse sampling may miss small persistent populations. The percentage concerns clones, not the fraction of all cells that survived.
 
-[DeWitt 2015](SOURCES.md#25653453) · PMID-25653453 · [PMID 25653453](https://pubmed.ncbi.nlm.nih.gov/25653453/) · [DOI](https://doi.org/10.1128/jvi.03474-14) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4442358/)
+[DeWitt 2015](SOURCES.md#25653453) · PMID-25653453 · [PMID 25653453](https://pubmed.ncbi.nlm.nih.gov/25653453/)
 
 Abstract · Abstract, repertoire results
 
@@ -2478,7 +2478,7 @@ Terms · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine) · [C
 - Window — Early, memory and secondary responses
 - Limits — A favored state need not be an irreversible fate. Other tissue compartments may retain different clones.
 
-[Mold 2021](SOURCES.md#34038736) · PMID-34038736 · [PMID 34038736](https://pubmed.ncbi.nlm.nih.gov/34038736/) · [DOI](https://doi.org/10.1016/j.celrep.2021.109174)
+[Mold 2021](SOURCES.md#34038736) · PMID-34038736 · [PMID 34038736](https://pubmed.ncbi.nlm.nih.gov/34038736/)
 
 Abstract · Abstract, longitudinal and secondary responses
 
@@ -2498,7 +2498,7 @@ Terms · [CD8 T cell](DICTIONARY.md#cell.cd8) · [T-cell receptor](DICTIONARY.md
 - Window — Weeks 3–15 after the initial vaccination
 - Limits — The final denominator is the subset with a late aspirate. Antigen binding in a draining node does not measure the rate of subsequent infection.
 
-[Turner 2021](SOURCES.md#34182569) · TURNER-MRNA-NODE · [PMID 34182569](https://pubmed.ncbi.nlm.nih.gov/34182569/) · [DOI](https://doi.org/10.1038/s41586-021-03738-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8935394/)
+[Turner 2021](SOURCES.md#34182569) · TURNER-MRNA-NODE · [PMID 34182569](https://pubmed.ncbi.nlm.nih.gov/34182569/)
 
 Article and tables · Results, draining lymph node responses and Figure 2
 
@@ -2518,7 +2518,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — Visits after the first and second immunizations
 - Limits — Cells were harder to recover in recipients. The small subsets differ by visit, and one recipient had evidence of earlier infection.
 
-[Lederer 2022](SOURCES.md#35202565) · LEDERER-NODE · [PMID 35202565](https://pubmed.ncbi.nlm.nih.gov/35202565/) · [DOI](https://doi.org/10.1016/j.cell.2022.01.027) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8808747/)
+[Lederer 2022](SOURCES.md#35202565) · LEDERER-NODE · [PMID 35202565](https://pubmed.ncbi.nlm.nih.gov/35202565/)
 
 Article and tables · Figure 4C–D and sample counts in its legend
 
@@ -2538,7 +2538,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Draining 
 - Window — Serial visits before and after vaccination, including follow-up through three months in a subset
 - Limits — Group size and selection preclude a vaccine comparison. A serum response can be observed even when a particular node sample lacks a measurable response.
 
-[Quinn 2023](SOURCES.md#36779802) · QUINN-NODE · [PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/) · [DOI](https://doi.org/10.4049/jimmunol.2200920) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/)
+[Quinn 2023](SOURCES.md#36779802) · QUINN-NODE · [PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/)
 
 Article and figures · Figures 1 and 4, paired blood and draining node results, and abstract for the nine blood responses
 
@@ -2558,7 +2558,7 @@ Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-
 - Window — February 2020 to November 2022. Median 44 days after the initial series for the first response assessment.
 - Limits — The percentages use all vaccinated recipients, including some without a post-vaccination sample. The higher threshold identifies a nested group. Neither is a validated protective cut point here.
 
-[Hovd 2023](SOURCES.md#37362086) · NORWAY-KTR-COVID · [PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/) · [DOI](https://doi.org/10.1016/j.eclinm.2023.102035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10242148/)
+[Hovd 2023](SOURCES.md#37362086) · NORWAY-KTR-COVID · [PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/)
 
 Article and tables · Results, vaccination program and Figure 2
 
@@ -2580,7 +2580,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-
 - Window — At the cellular assessment
 - Limits — The highly stained cells are a subset of the larger denominator. This panel does not give a donor prevalence or a frequency of successful uptake.
 
-[Mevorach 1998](SOURCES.md#9858517) · PMID-9858517 · [PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/) · [DOI](https://doi.org/10.1084/jem.188.12.2313) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2212421/)
+[Mevorach 1998](SOURCES.md#9858517) · PMID-9858517 · [PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/)
 
 Article and tables · Figure 3E and text on C3 fragment deposition
 
@@ -2600,7 +2600,7 @@ Terms · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Neutrophil](DI
 - Window — At the cellular assessment
 - Limits — The index describes uptake in this cell system. Some other experiments in the paper used nonhuman cells and are excluded from this record.
 
-[Mevorach 1998](SOURCES.md#9858517) · PMID-9858517 · [PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/) · [DOI](https://doi.org/10.1084/jem.188.12.2313) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2212421/)
+[Mevorach 1998](SOURCES.md#9858517) · PMID-9858517 · [PMID 9858517](https://pubmed.ncbi.nlm.nih.gov/9858517/)
 
 Article and tables · Figure 2 and paragraph describing neutrophils and T lymphocytes
 
@@ -2620,7 +2620,7 @@ Terms · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Neutrophil](DI
 - Window — At the ex vivo assessment
 - Limits — This comparison uses serum and a cell model. It cannot localize clinical manifestations to one pathway or account for all functions of C1q.
 
-[Gullstrand 2009](SOURCES.md#19302245) · PMID-19302245 · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) · [DOI](https://doi.org/10.1111/j.1365-2249.2009.03896.x)
+[Gullstrand 2009](SOURCES.md#19302245) · PMID-19302245 · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/)
 
 Abstract · Abstract, phagocytosis comparisons
 
@@ -2640,7 +2640,7 @@ Terms · [Complement](DICTIONARY.md#mol.complement) · [Remove dying cells](DICT
 - Window — First hour of the observed session
 - Limits — This reports the study scale. Soluble material in plasma does not show which surfaces participate or whether a membrane was damaged.
 
-[Inoshita 2012](SOURCES.md#26019815) · PMID-26019815 · [PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/) · [DOI](https://doi.org/10.1093/ckj/sfs089) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4432408/)
+[Inoshita 2012](SOURCES.md#26019815) · PMID-26019815 · [PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/)
 
 Article and tables · Figure 1A and results, complex formation
 
@@ -2660,7 +2660,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — First hour of the observed session
 - Limits — The activity remaining in a serum sample can differ from the amount of a product already released in the circulation.
 
-[Inoshita 2012](SOURCES.md#26019815) · PMID-26019815 · [PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/) · [DOI](https://doi.org/10.1093/ckj/sfs089) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4432408/)
+[Inoshita 2012](SOURCES.md#26019815) · PMID-26019815 · [PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/)
 
 Article and tables · Figure 1B
 
@@ -2680,7 +2680,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — Retention during passage through the organ
 - Limits — This human organ analysis addresses mechanical selection. It does not measure the fate of immune complexes or clinical resistance to disease.
 
-[Safeukui 2012](SOURCES.md#22510876) · PMID-22510876 · [PMID 22510876](https://pubmed.ncbi.nlm.nih.gov/22510876/) · [DOI](https://doi.org/10.1182/blood-2012-01-404103) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3398764/)
+[Safeukui 2012](SOURCES.md#22510876) · PMID-22510876 · [PMID 22510876](https://pubmed.ncbi.nlm.nih.gov/22510876/)
 
 Abstract · Abstract, splenic retention
 
@@ -2700,7 +2700,7 @@ Terms · [Spleen](DICTIONARY.md#site.spleen) · [Red blood cell](DICTIONARY.md#c
 - Window — Two years of treatment
 - Limits — The interval includes both little difference and appreciable benefit. Secondary blood and imaging metrics had different findings.
 
-[Wang 2011](SOURCES.md#21571150) · NCT00006400 · [PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/) · [DOI](https://doi.org/10.1016/s0140-6736%2811%2960355-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3133619/)
+[Wang 2011](SOURCES.md#21571150) · NCT00006400 · [PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/)
 
 Article and tables · Table 2 and Results, primary endpoints
 
@@ -2720,7 +2720,7 @@ Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONA
 - Window — Post-vaccination sampling, interval unavailable in abstract
 - Limits — The binding comparison covered several types, while the functional comparison highlighted one type. Individual concordance cannot be computed from the margins.
 
-[Johansen 1982](SOURCES.md#7180463) · PMID-7180463 · [PMID 7180463](https://pubmed.ncbi.nlm.nih.gov/7180463/) · [DOI](https://doi.org/10.1111/j.1699-0463.1982.tb01448.x)
+[Johansen 1982](SOURCES.md#7180463) · PMID-7180463 · [PMID 7180463](https://pubmed.ncbi.nlm.nih.gov/7180463/)
 
 Abstract · Abstract, antibody measurement
 
@@ -2740,7 +2740,7 @@ Terms · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococc
 - Window — Post-vaccination sampling, interval unavailable in abstract
 - Limits — These historical assays use different endpoints and have limited precision within each subgroup.
 
-[Johansen 1982](SOURCES.md#7180463) · PMID-7180463 · [PMID 7180463](https://pubmed.ncbi.nlm.nih.gov/7180463/) · [DOI](https://doi.org/10.1111/j.1699-0463.1982.tb01448.x)
+[Johansen 1982](SOURCES.md#7180463) · PMID-7180463 · [PMID 7180463](https://pubmed.ncbi.nlm.nih.gov/7180463/)
 
 Abstract · Abstract, functional comparisons
 
@@ -2760,7 +2760,7 @@ Terms · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococc
 - Window — Before and 1, 12 and 24 months after vaccination
 - Limits — The study was not powered for differences between age or comorbidity subgroups. These are group comparisons in a nested sample.
 
-[van Deursen 2017](SOURCES.md#29017280) · NCT00744263 · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/) · [DOI](https://doi.org/10.1093/cid/cix419)
+[van Deursen 2017](SOURCES.md#29017280) · NCT00744263 · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/)
 
 Abstract · Abstract, age groups and serotype-specific outcomes
 
@@ -2780,7 +2780,7 @@ Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugat
 - Window — Repeated visits from 2010 through 2012
 - Limits — The denominator is serial samples. One person may contribute observations in both groups. The clinical consequence assessed was hemolysis.
 
-[Peffault de Latour 2015](SOURCES.md#25477495) · PMID-25477495 · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](https://doi.org/10.1182/blood-2014-03-560540)
+[Peffault de Latour 2015](SOURCES.md#25477495) · PMID-25477495 · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/)
 
 Abstract · Abstract, serial functional results
 
@@ -2800,7 +2800,7 @@ Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Ecul
 - Window — 26 weeks
 - Limits — The observed zero refers to this endpoint in a finite placebo group. Stability and transfusion decisions also depend on the trial definition.
 
-[Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [DOI](https://doi.org/10.1056/nejmoa061648)
+[Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
 
 Abstract · Abstract, primary outcomes
 
@@ -2820,7 +2820,7 @@ Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Ecul
 - Window — 26 weeks
 - Limits — A continuous marker of red cell damage and a transfusion-free response were measured in the same people. They are correlated outcomes.
 
-[Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [DOI](https://doi.org/10.1056/nejmoa061648)
+[Hillmen 2006](SOURCES.md#16990386) · TRIUMPH-PNH · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/)
 
 Abstract · Abstract, intravascular hemolysis
 
@@ -2840,7 +2840,7 @@ Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Ecul
 - Window — Up to one year
 - Limits — The trial did not establish equivalence. A particular laboratory readout may miss other treatment effects.
 
-[International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/) · [DOI](https://doi.org/10.1056/nejm199102213240801)
+[International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/)
 
 Abstract · Abstract, functional result
 
@@ -2860,7 +2860,7 @@ Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon
 - Window — Survival from birth to death or end of follow-up
 - Limits — This observational analysis concerns a difference among people. It does not estimate the effect of changing the measurement through a treatment. Survival includes all causes.
 
-[Kuhns 2010](SOURCES.md#21190454) · CGD-KUHNS · [PMID 21190454](https://pubmed.ncbi.nlm.nih.gov/21190454/) · [DOI](https://doi.org/10.1056/nejmoa1007097) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3069846/)
+[Kuhns 2010](SOURCES.md#21190454) · CGD-KUHNS · [PMID 21190454](https://pubmed.ncbi.nlm.nih.gov/21190454/)
 
 Article and tables · Results, exploratory survival models and Figure 2A
 
@@ -2880,7 +2880,7 @@ Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Oxidative 
 - Window — At diagnostic evaluation
 - Limits — Groups differ in the cellular step affected. These selected referrals cannot establish the prevalence of an abnormal test in the general population.
 
-[Bryceson 2012](SOURCES.md#22294731) · PMID-22294731 · [PMID 22294731](https://pubmed.ncbi.nlm.nih.gov/22294731/) · [DOI](https://doi.org/10.1182/blood-2011-08-374199)
+[Bryceson 2012](SOURCES.md#22294731) · PMID-22294731 · [PMID 22294731](https://pubmed.ncbi.nlm.nih.gov/22294731/)
 
 Abstract · Abstract, familial subgroups
 
@@ -2900,7 +2900,7 @@ Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) 
 - Window — At diagnostic assessment
 - Limits — The genetic targets and the biology of the assays differ. Discrimination in referred patients does not measure prevention of clinical illness.
 
-[Rubin 2017](SOURCES.md#28270454) · PMID-28270454 · [PMID 28270454](https://pubmed.ncbi.nlm.nih.gov/28270454/) · [DOI](https://doi.org/10.1182/blood-2016-12-753830) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5766842/)
+[Rubin 2017](SOURCES.md#28270454) · PMID-28270454 · [PMID 28270454](https://pubmed.ncbi.nlm.nih.gov/28270454/)
 
 Abstract · Abstract, receptor and function study results
 
@@ -2920,7 +2920,7 @@ Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) 
 - Window — 2008–2009 influenza vaccination
 - Limits — The groups were selected by the later inhibition response. Concordance of changes across assays is different from the value of a baseline predictor.
 
-[Vanderven 2017](SOURCES.md#29106590) · PMID-29106590 · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/) · [DOI](https://doi.org/10.1093/infdis/jix554)
+[Vanderven 2017](SOURCES.md#29106590) · PMID-29106590 · [PMID 29106590](https://pubmed.ncbi.nlm.nih.gov/29106590/)
 
 Abstract · Abstract, response groups
 
@@ -2940,7 +2940,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Seasonal influenza vacci
 - Window — Before the 2009 pandemic
 - Limits — Age is also a marker of earlier exposures. Functional activity in stored sera alone provides no infection follow-up.
 
-[Jegaskanda 2013](SOURCES.md#23812238) · PMID-23812238 · [PMID 23812238](https://pubmed.ncbi.nlm.nih.gov/23812238/) · [DOI](https://doi.org/10.1093/infdis/jit294)
+[Jegaskanda 2013](SOURCES.md#23812238) · PMID-23812238 · [PMID 23812238](https://pubmed.ncbi.nlm.nih.gov/23812238/)
 
 Abstract · Abstract, pre-pandemic groups
 
@@ -2960,7 +2960,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellu
 - Window — Enrollment at household case detection and follow-up
 - Limits — This readout is activation of an effector cell. It does not directly observe target loss in the respiratory tract. The study also used additional archived sera for some comparisons.
 
-[Valkenburg 2019](SOURCES.md#31763042) · HK-HOUSEHOLDS · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/) · [DOI](https://doi.org/10.1002/cti2.1092) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6864499/)
+[Valkenburg 2019](SOURCES.md#31763042) · HK-HOUSEHOLDS · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/)
 
 Article and tables · Table 1 and Figure 2, baseline responses
 
@@ -2982,7 +2982,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellu
 - Window — During the tissue assessment
 - Limits — The assay supports a local capacity for injury. The two tissue states can differ in several ways. It does not identify the mechanism of repigmentation during therapy.
 
-[van den Boorn 2009](SOURCES.md#19242513) · PMID-19242513 · [PMID 19242513](https://pubmed.ncbi.nlm.nih.gov/19242513/) · [DOI](https://doi.org/10.1038/jid.2009.32)
+[van den Boorn 2009](SOURCES.md#19242513) · PMID-19242513 · [PMID 19242513](https://pubmed.ncbi.nlm.nih.gov/19242513/)
 
 Abstract · Abstract, autologous tissue results
 
@@ -3002,7 +3002,7 @@ Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Melanocyte](DICTIONARY.md#
 - Window — Week 24
 - Limits — This is a clinical pigment score. It does not specify how many melanocytes survived or which effector cells changed.
 
-[Rosmarin 2022](SOURCES.md#36260792) · NCT04052425 · [PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/) · [DOI](https://doi.org/10.1056/nejmoa2118828)
+[Rosmarin 2022](SOURCES.md#36260792) · NCT04052425 · [PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/)
 
 Abstract · Abstract, V1 primary endpoint
 
@@ -3022,7 +3022,7 @@ Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Skin](DICTIONARY.md#site.s
 - Window — Week 24
 - Limits — This is a clinical pigment score. It does not specify how many melanocytes survived or which effector cells changed.
 
-[Rosmarin 2022](SOURCES.md#36260792) · NCT04057573 · [PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/) · [DOI](https://doi.org/10.1056/nejmoa2118828)
+[Rosmarin 2022](SOURCES.md#36260792) · NCT04057573 · [PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/)
 
 Abstract · Abstract, V2 primary endpoint
 
@@ -3042,7 +3042,7 @@ Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Skin](DICTIONARY.md#site.s
 - Window — Within three months of infusion
 - Limits — The two percentages use overlapping denominators. Missing infusion can reflect clinical deterioration. A negative assay does not exclude later relapse.
 
-[Maude 2018](SOURCES.md#29385370) · NCT02435849 · [PMID 29385370](https://pubmed.ncbi.nlm.nih.gov/29385370/) · [DOI](https://doi.org/10.1056/nejmoa1709866) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5996391/)
+[Maude 2018](SOURCES.md#29385370) · NCT02435849 · [PMID 29385370](https://pubmed.ncbi.nlm.nih.gov/29385370/)
 
 Article and tables · Results, efficacy, updated analysis and Table S3 as summarized
 
@@ -3062,7 +3062,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tis
 - Window — 12 and 24 months after infusion
 - Limits — These estimates are conditional on response. Return of circulating normal B cells and recurrence of leukemia are distinct events.
 
-[Laetsch 2023](SOURCES.md#36399695) · NCT02435849 · [PMID 36399695](https://pubmed.ncbi.nlm.nih.gov/36399695/) · [DOI](https://doi.org/10.1200/jco.22.00642) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10022844/)
+[Laetsch 2023](SOURCES.md#36399695) · NCT02435849 · [PMID 36399695](https://pubmed.ncbi.nlm.nih.gov/36399695/)
 
 Article and tables · Results, B-cell recovery and Figure 2
 
@@ -3082,7 +3082,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tis
 - Window — Median reported follow-up 79.4 months
 - Limits — The later cutoff includes additional participants and selectively continued follow-up. This count is not a time-specific relapse probability.
 
-[Grupp 2026](SOURCES.md#42525896) · NCT02435849 · [PMID 42525896](https://pubmed.ncbi.nlm.nih.gov/42525896/) · [DOI](https://doi.org/10.1200/jco-25-01471) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13718899/)
+[Grupp 2026](SOURCES.md#42525896) · NCT02435849 · [PMID 42525896](https://pubmed.ncbi.nlm.nih.gov/42525896/)
 
 Article and tables · Results, patient disposition and efficacy
 
@@ -3102,7 +3102,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tis
 - Window — First six weeks of response assessment
 - Limits — An increase in measured cells does not necessarily represent persistence of the transferred population. The paper includes three clinical indications.
 
-[Leen 2013](SOURCES.md#23610374) · NCT00711035 · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](https://doi.org/10.1182/blood-2013-02-486324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3695359/)
+[Leen 2013](SOURCES.md#23610374) · NCT00711035 · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/)
 
 Abstract · Abstract, post-treatment cellular response
 
@@ -3122,7 +3122,7 @@ Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · 
 - Window — At delivery and birth
 - Limits — Time to delivery was not randomized. The subgroup comparison does not identify a clinical threshold or a scheduling rule.
 
-[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/)
+[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/)
 
 Article and tables · Figure 4 and Results, transfer ratios
 
@@ -3142,7 +3142,7 @@ Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respirato
 - Window — Before vaccination and at delivery
 - Limits — A large maternal response alone does not specify how much antibody reached the infant.
 
-[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/)
+[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/)
 
 Article and tables · Figure 2 and subgroup results
 
@@ -3162,7 +3162,7 @@ Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respirato
 - Window — Birth to three and six months
 - Limits — Part of the laboratory subset was selected by illness. Infant exposure or infection can itself contribute to a later antibody measurement.
 
-[Tapia 2016](SOURCES.md#27261067) · NCT01430689 · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) · [DOI](https://doi.org/10.1016/s1473-3099%2816%2930054-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4985566/)
+[Tapia 2016](SOURCES.md#27261067) · NCT01430689 · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/)
 
 Article and tables · Figure 2 and accompanying results
 
@@ -3182,7 +3182,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Gestational weeks 17–25 versus 26–34, with samples around birth
 - Limits — Maternal samples and cord blood were obtained at different times. The two cohorts differed in how timing was allocated, and vaccine formulations changed.
 
-[Katz 2018](SOURCES.md#29452372) · NCT01034254 · [PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/) · [DOI](https://doi.org/10.1093/cid/ciy090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6051462/)
+[Katz 2018](SOURCES.md#29452372) · NCT01034254 · [PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/)
 
 Article and tables · Table 2 and timing analysis
 
@@ -3202,7 +3202,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — One month after vaccination and at birth
 - Limits — The report includes a second trial for participants with HIV. The infant outcome comparison here relates to the group without HIV.
 
-[Madhi 2014](SOURCES.md#25184864) · NCT01306669 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480)
+[Madhi 2014](SOURCES.md#25184864) · NCT01306669 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/)
 
 Abstract · Abstract, immunogenicity results
 
@@ -3222,7 +3222,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Maternal vaccination to birth
 - Limits — A higher starting concentration can yield a higher infant value without a greater ratio. These are subsets of the two trials above and exclude the separate HIV trial.
 
-[Amin 2020](SOURCES.md#32868130) · MALI-SA-PAIRS · [PMID 32868130](https://pubmed.ncbi.nlm.nih.gov/32868130/) · [DOI](https://doi.org/10.1016/j.vaccine.2020.07.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7505225/)
+[Amin 2020](SOURCES.md#32868130) · MALI-SA-PAIRS · [PMID 32868130](https://pubmed.ncbi.nlm.nih.gov/32868130/)
 
 Article and tables · Results, immunogenicity and placental transfer, Figure 3
 
@@ -3242,7 +3242,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Six months postpartum
 - Limits — Total IgA was similar between groups. Milk availability selected a small subset and the units are assay-specific.
 
-[Schlaudecker 2013](SOURCES.md#23967126) · NCT00142389 · [PMID 23967126](https://pubmed.ncbi.nlm.nih.gov/23967126/) · [DOI](https://doi.org/10.1371/journal.pone.0070867) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3743877/)
+[Schlaudecker 2013](SOURCES.md#23967126) · NCT00142389 · [PMID 23967126](https://pubmed.ncbi.nlm.nih.gov/23967126/)
 
 Article and tables · Table 2 and Figure 2
 
@@ -3262,7 +3262,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Hum
 - Window — Six months postpartum
 - Limits — A difference in binding does not require a detectable difference in this functional test. Precision is limited.
 
-[Schlaudecker 2013](SOURCES.md#23967126) · NCT00142389 · [PMID 23967126](https://pubmed.ncbi.nlm.nih.gov/23967126/) · [DOI](https://doi.org/10.1371/journal.pone.0070867) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3743877/)
+[Schlaudecker 2013](SOURCES.md#23967126) · NCT00142389 · [PMID 23967126](https://pubmed.ncbi.nlm.nih.gov/23967126/)
 
 Article and tables · Table 2, neutralization rows
 
@@ -3282,7 +3282,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Hum
 - Window — Baseline and one month after vaccination
 - Limits — Grouping by subsequent disease is observational even in a trial. The assays address two functions of the same antibody population.
 
-[Motsoeneng 2024](SOURCES.md#38743692) · SA-MATERNAL-FC · [PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/) · [DOI](https://doi.org/10.1093/infdis/jiae241) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12102481/)
+[Motsoeneng 2024](SOURCES.md#38743692) · SA-MATERNAL-FC · [PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/)
 
 Abstract · Abstract, functional measurements
 
@@ -3302,7 +3302,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Baseline, day 28 and later marrow sampling
 - Limits — The late sample was a subset. Repeated seasons from the same person and a relative cell frequency require care when interpreting the change.
 
-[Davis 2020](SOURCES.md#32792465) · EMORY-MARROW-FLU · [PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/) · [DOI](https://doi.org/10.1126/science.aaz8432) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10155619/)
+[Davis 2020](SOURCES.md#32792465) · EMORY-MARROW-FLU · [PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/)
 
 Article and tables · Figures 1B, 2A and 3A–B
 
@@ -3322,7 +3322,7 @@ Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Pl
 - Window — Day 7 blood response and marrow at baseline, day 28 and approximately one year
 - Limits — The clonotypes were selected for an early response. They are nested within four donors and do not constitute 15 independent participants.
 
-[Davis 2020](SOURCES.md#32792465) · EMORY-MARROW-FLU · [PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/) · [DOI](https://doi.org/10.1126/science.aaz8432) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10155619/)
+[Davis 2020](SOURCES.md#32792465) · EMORY-MARROW-FLU · [PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/)
 
 Article and tables · Figure 4A and clonal results
 
@@ -3342,7 +3342,7 @@ Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Pl
 - Window — Up to 20 years after childhood vaccination
 - Limits — A sample many years later does not date the individual cells or exclude immune boosting during intervening exposures.
 
-[Eberhardt 2020](SOURCES.md#32321817) · PMID-32321817 · [PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/) · [DOI](https://doi.org/10.1128/jvi.02127-19) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7307153/)
+[Eberhardt 2020](SOURCES.md#32321817) · PMID-32321817 · [PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/)
 
 Abstract · Abstract and importance statement
 
@@ -3362,7 +3362,7 @@ Terms · [Childhood varicella vaccination](DICTIONARY.md#pt.varicella) · [Bone 
 - Window — Median follow-up 7.1 months, range 0.5–42 months
 - Limits — Only participants with follow-up contributed. Blood counts do not enumerate tissue plasma cells.
 
-[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/)
+[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/)
 
 Article and tables · Table 1 and Figure 2a
 
@@ -3384,7 +3384,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD1
 - Window — Median follow-up 7.1 months, range 0.5–42 months
 - Limits — Both isotypes could be below age norms while still detectable. Treatment duration, prior transplantation and replacement immunoglobulin complicate interpretation.
 
-[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/)
+[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/)
 
 Article and tables · Table 1, immunoglobulin rows and Figure 2
 
@@ -3406,7 +3406,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD1
 - Window — Saliva substudy during B-cell aplasia
 - Limits — The table reports detectability while the abstract describes three as reaching its protection criterion. Neither count is a measured clinical outcome.
 
-[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/)
+[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/)
 
 Article and tables · Table 1, salivary IgA
 
@@ -3428,7 +3428,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD1
 - Window — Serial visits following treatment, extending to at least 25 months for the marrow observation
 - Limits — The serum and biopsy analyses may have different denominators. Remaining antibody against familiar antigens cannot establish a new immune response.
 
-[Bhoj 2016](SOURCES.md#27166358) · PMID-27166358 · [PMID 27166358](https://pubmed.ncbi.nlm.nih.gov/27166358/) · [DOI](https://doi.org/10.1182/blood-2016-01-694356) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4957161/)
+[Bhoj 2016](SOURCES.md#27166358) · PMID-27166358 · [PMID 27166358](https://pubmed.ncbi.nlm.nih.gov/27166358/)
 
 Abstract · Abstract, serial serology and biopsy findings
 
@@ -3448,7 +3448,7 @@ Terms · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [Plasma
 - Window — Before assignment to one year of replacement or placebo
 - Limits — This is a secondary analysis of the immunized subset. The report does not establish a treatment selection rule.
 
-[Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2990180-5)
+[Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/)
 
 Abstract · Abstract, pretrial immunization results
 
@@ -3468,7 +3468,7 @@ Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobuli
 - Window — Before and four weeks after each immunization
 - Limits — A similar group percentage does not establish equivalent responses. Prior immunization and baseline antibody affect fold change.
 
-[Bingham 2010](SOURCES.md#20039397) · PMID-20039397 · [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) · [DOI](https://doi.org/10.1002/art.25034)
+[Bingham 2010](SOURCES.md#20039397) · PMID-20039397 · [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/)
 
 Abstract · Abstract, primary endpoint
 
@@ -3488,7 +3488,7 @@ Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DIC
 - Window — Before and four weeks after each immunization
 - Limits — Response to at least one type does not measure the breadth of antibody coverage. A different threshold was used for tetanus.
 
-[Bingham 2010](SOURCES.md#20039397) · PMID-20039397 · [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) · [DOI](https://doi.org/10.1002/art.25034)
+[Bingham 2010](SOURCES.md#20039397) · PMID-20039397 · [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/)
 
 Abstract · Abstract, pneumococcal results
 
@@ -3508,7 +3508,7 @@ Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DIC
 - Window — Before and four weeks after each immunization
 - Limits — The criterion here was detection, rather than a specified fold increase. The antigen is a research probe.
 
-[Bingham 2010](SOURCES.md#20039397) · PMID-20039397 · [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/) · [DOI](https://doi.org/10.1002/art.25034)
+[Bingham 2010](SOURCES.md#20039397) · PMID-20039397 · [PMID 20039397](https://pubmed.ncbi.nlm.nih.gov/20039397/)
 
 Abstract · Abstract, KLH response
 
@@ -3528,7 +3528,7 @@ Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DIC
 - Window — After vaccination during clinical follow-up
 - Limits — The indication for testing selected this subset. The publication abstract does not link individual results to later serious events.
 
-[Md Yusof 2019](SOURCES.md#31131994) · LEEDS-RTX · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/) · [DOI](https://doi.org/10.1002/art.40937)
+[Md Yusof 2019](SOURCES.md#31131994) · LEEDS-RTX · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/)
 
 Abstract · Abstract, vaccination challenge
 
@@ -3548,7 +3548,7 @@ Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DIC
 - Window — Before and three weeks after vaccination
 - Limits — Both groups had clinical diagnoses. The percentages apply to referral samples and to this response definition.
 
-[Khanmohammadi 2022](SOURCES.md#35135457) · PMID-35135457 · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837)
+[Khanmohammadi 2022](SOURCES.md#35135457) · PMID-35135457 · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/)
 
 Abstract · Abstract, results
 
@@ -3568,7 +3568,7 @@ Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal p
 - Window — After immunization, interval unspecified in abstract
 - Limits — A subclass concentration does not describe the entire response to individual antigens.
 
-[Edwards 2004](SOURCES.md#15093556) · PMID-15093556 · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [DOI](https://doi.org/10.1016/j.clim.2003.12.005)
+[Edwards 2004](SOURCES.md#15093556) · PMID-15093556 · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/)
 
 Abstract · Abstract, results
 
@@ -3588,7 +3588,7 @@ Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal v
 - Window — Pre-vaccine, one week and months 1, 3 and 6
 - Limits — The small study was not an equivalence trial. A response in circulating cells cannot establish prevention of influenza.
 
-[Liu 2012](SOURCES.md#22289994) · PMID-22289994 · [PMID 22289994](https://pubmed.ncbi.nlm.nih.gov/22289994/) · [DOI](https://doi.org/10.1007/s10875-011-9639-y) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3350625/)
+[Liu 2012](SOURCES.md#22289994) · PMID-22289994 · [PMID 22289994](https://pubmed.ncbi.nlm.nih.gov/22289994/)
 
 Article and tables · Figure 4b–c and accompanying text
 
@@ -3608,7 +3608,7 @@ Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulin
 - Window — Immunization during clinical observation, interval unavailable in abstract
 - Limits — The abstract gives no response percentages or common threshold across antigens. The population may overlap with the UK trial.
 
-[Hargreaves 1995](SOURCES.md#7730490) · UK-MYELOMA-COHORT · [PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/) · [DOI](https://doi.org/10.1136/jcp.48.3.260) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC502468/)
+[Hargreaves 1995](SOURCES.md#7730490) · UK-MYELOMA-COHORT · [PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/)
 
 Abstract · Abstract, immunization substudy
 
@@ -3628,7 +3628,7 @@ Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobuli
 - Window — 35 years after primary immunization in 1981–1982
 - Limits — The denominator excludes people who took part in either of two earlier follow-ups. A later paper modeled the whole responder cohort.
 
-[Bruce 2022](SOURCES.md#35320592) · ALASKA-HEPB · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI](https://doi.org/10.1002/hep.32474) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9790192/)
+[Bruce 2022](SOURCES.md#35320592) · ALASKA-HEPB · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/)
 
 Article and tables · Table 2, group 1
 
@@ -3650,7 +3650,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibod
 - Window — Approximately 30 days after boosting at year 35
 - Limits — Only 38 of the 59 below the threshold contributed to this booster comparison. Extrapolating to all 59 assumes that the nonparticipants would respond similarly.
 
-[Bruce 2022](SOURCES.md#35320592) · ALASKA-HEPB · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI](https://doi.org/10.1002/hep.32474) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9790192/)
+[Bruce 2022](SOURCES.md#35320592) · ALASKA-HEPB · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/)
 
 Article and tables · Table 3 and group 1 projection
 
@@ -3672,7 +3672,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibod
 - Window — 41 years after vaccination
 - Limits — The 91% is a population projection. It is neither a measured fraction of the 180 attendees nor a randomized vaccine efficacy estimate.
 
-[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/)
+[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/)
 
 Article and tables · Figures 2–3 and Methods, analysis of immune memory
 
@@ -3692,7 +3692,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibod
 - Window — Four weeks after the booster
 - Limits — This small subset contributes to the composite estimate. Counting the estimate and these participants as independent information would duplicate evidence.
 
-[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/)
+[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/)
 
 Article and tables · Figure 3 and year 41 booster results
 
@@ -3712,7 +3712,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibod
 - Window — After infant immunization, at 13–16 months and age four
 - Limits — The abstract discusses two formulations and separate booster ages. The age-four comparison cannot determine what happened between visits.
 
-[Borrow 2002](SOURCES.md#12402208) · PMID-12402208 · [PMID 12402208](https://pubmed.ncbi.nlm.nih.gov/12402208/) · [DOI](https://doi.org/10.1086/344324)
+[Borrow 2002](SOURCES.md#12402208) · PMID-12402208 · [PMID 12402208](https://pubmed.ncbi.nlm.nih.gov/12402208/)
 
 Abstract · Abstract, childhood persistence and boosting
 
@@ -3732,7 +3732,7 @@ Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Ser
 - Window — Baseline, two visits during days 2–7 and day 28
 - Limits — Early sampling days varied among participants. The observation describes a group change and does not give a time of protection for an individual.
 
-[Snape 2006](SOURCES.md#17083009) · PMID-17083009 · [PMID 17083009](https://pubmed.ncbi.nlm.nih.gov/17083009/) · [DOI](https://doi.org/10.1086/508776)
+[Snape 2006](SOURCES.md#17083009) · PMID-17083009 · [PMID 17083009](https://pubmed.ncbi.nlm.nih.gov/17083009/)
 
 Abstract · Abstract, results
 
@@ -3752,7 +3752,7 @@ Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Ser
 - Window — Week 12 for the first group and week 28 for both three-dose groups
 - Limits — The primary visits occurred at different times. The trial assessed antibody in people with a previous nonresponse and cannot establish clinical efficacy against incident disease.
 
-[Marks 2025](SOURCES.md#39616603) · NCT04193189 · [PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/) · [DOI](https://doi.org/10.1001/jama.2024.24490) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11610526/)
+[Marks 2025](SOURCES.md#39616603) · NCT04193189 · [PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/)
 
 Article and figures · Figure 2A and primary efficacy analysis
 
@@ -3772,7 +3772,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B va
 - Window — Week 72, corresponding to 68 or 48 weeks after the final dose
 - Limits — The publication and registry give different analysis counts. Their populations cannot be assumed identical.
 
-[Marks 2025](SOURCES.md#40601334) · NCT04193189 · [PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/) · [DOI](https://doi.org/10.1001/jama.2025.9894) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12224048/)
+[Marks 2025](SOURCES.md#40601334) · NCT04193189 · [PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/)
 
 Article results and figure legend · End-of-study report, results and Figure B
 
@@ -3814,7 +3814,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B va
 - Window — Three to nine months after last recorded vaccination
 - Limits — This older cohort used available vaccination records and specimens, with incomplete courses possible. Calendar period and HIV treatment differ from the later randomized trial.
 
-[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/)
+[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/)
 
 Article and tables · Methods, vaccine response and Table 1 panel C
 
@@ -3834,7 +3834,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B va
 - Window — Paired visits in early childhood
 - Limits — Antibody breadth normally increases during early childhood. This comparison cannot separate maturation and intervening exposures from the vaccine contribution.
 
-[Mina 2019](SOURCES.md#31672891) · MMR-SERIES · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](https://doi.org/10.1126/science.aay6485) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590458/)
+[Mina 2019](SOURCES.md#31672891) · MMR-SERIES · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/)
 
 Article and tables · Figure 1 and section on the MMR vaccine cohort
 
@@ -3854,7 +3854,7 @@ Terms · [Measles, mumps and rubella vaccination](DICTIONARY.md#pt.mmr) · [Brea
 - Window — Before vaccination and about one month after the primary series
 - Limits — The investigators selected children without detected malaria episodes during 18 months after the primary series. The immune subset cannot compare cases with children without malaria.
 
-[Moncunill 2017](SOURCES.md#28878775) · NCT00866619 · [PMID 28878775](https://pubmed.ncbi.nlm.nih.gov/28878775/) · [DOI](https://doi.org/10.3389/fimmu.2017.01008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5572329/)
+[Moncunill 2017](SOURCES.md#28878775) · NCT00866619 · [PMID 28878775](https://pubmed.ncbi.nlm.nih.gov/28878775/)
 
 Article and tables · Study population and Figure 2A
 
@@ -3874,7 +3874,7 @@ Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [CD4 T cell](DICT
 - Window — March 2016 before seasonal follow-up
 - Limits — Six samples were excluded and two antigens could be evaluated in only 62 children. An unobserved response is not proof that no memory cells are present.
 
-[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/)
+[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/)
 
 Article and tables · Figure 3D and Results, proportions responding by breadth
 
@@ -3894,7 +3894,7 @@ Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memor
 - Window — Baseline, six weeks and years 1, 2 and 3
 - Limits — The report describes parallel age patterns in trial efficacy and immune response. That does not assign individual protection to a particular marker.
 
-[Levin 2008](SOURCES.md#18419349) · SHINGLES-PREVENTION · [PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/) · [DOI](https://doi.org/10.1086/528696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014857/)
+[Levin 2008](SOURCES.md#18419349) · SHINGLES-PREVENTION · [PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/)
 
 Abstract · Abstract, immune substudy
 
@@ -3914,7 +3914,7 @@ Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) 
 - Window — Adult tissue sampling long after childhood vaccination
 - Limits — The tissue comparison and the historical vaccine contrast have different designs. Tissue sampling at surgery selects a clinical population.
 
-[McCarthy 2024](SOURCES.md#38290045) · PERTUSSIS-TONSIL · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/) · [DOI](https://doi.org/10.1093/infdis/jiae034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11420794/)
+[McCarthy 2024](SOURCES.md#38290045) · PERTUSSIS-TONSIL · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/)
 
 Article and tables · Figure 2A–B and tonsil results
 
@@ -3934,7 +3934,7 @@ Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Maint
 - Window — 20–30 years after childhood vaccination
 - Limits — This is a separate sample of healthy donors. Intervening exposures and age could affect results. No subsequent illness was ascertained here.
 
-[McCarthy 2024](SOURCES.md#38290045) · PERTUSSIS-NASAL · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/) · [DOI](https://doi.org/10.1093/infdis/jiae034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11420794/)
+[McCarthy 2024](SOURCES.md#38290045) · PERTUSSIS-NASAL · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/)
 
 Article and tables · Figure 2C–D and nasal tissue results
 
@@ -3954,7 +3954,7 @@ Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Maint
 - Window — Before exposure and through the first week
 - Limits — Exposure was controlled but baseline immunity was not assigned. Participants were selected on their serum antibody status. This is an experimental illness outcome.
 
-[Wilkinson 2012](SOURCES.md#22286307) · PMID-22286307 · [PMID 22286307](https://pubmed.ncbi.nlm.nih.gov/22286307/) · [DOI](https://doi.org/10.1038/nm.2612)
+[Wilkinson 2012](SOURCES.md#22286307) · PMID-22286307 · [PMID 22286307](https://pubmed.ncbi.nlm.nih.gov/22286307/)
 
 Abstract · Abstract, controlled exposure findings
 
@@ -3963,24 +3963,26 @@ Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 Terms · [Influenza](DICTIONARY.md#event.influenza) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood) · [Controlled human exposure study](DICTIONARY.md#da.human-exposure)
 
 <a id="flu-watch-t"></a>
-### flu-watch-t · Detectable influenza-specific T-cell response at baseline
+### flu-watch-t · Preseason influenza nucleoprotein-specific T-cell response
 
-**The study reported a response in 43%.** No contrast interval reported in the abstract.
+**730 of 1,703 baseline observations (43%) met the nucleoprotein response criterion.** Descriptive result. No interval was extracted.
 
-- Prospective population cohort with baseline functional immune assessment · Unvaccinated participants in community surveillance during seasonal and pandemic influenza · Blood
-- Index · Healthy volunteers · Cell or tissue assay · Cellular activity · Blood or serum
+- Prospective population cohort with baseline functional immune assessment · Community participants aged five years or older under influenza surveillance, including some with chronic illness · Blood
+- Index · Community cohort · Cell or tissue assay · Cellular activity · Blood or serum
 - Comparison — Presence versus absence of an influenza-reactive response at baseline
 - Denominator — 1,414 people contributing 1,703 baseline observation sets
 - Window — Before seasonal surveillance, 2006–2010
-- Limits — Repeated seasons can contribute multiple measurements for the same person. This baseline assay assessed pre-existing immunity.
+- Limits — Participants could contribute at most one baseline response per season, including repeated participants across years.
 
-[Hayward 2015](SOURCES.md#25844934) · FLU-WATCH · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/)
+[Hayward 2015](SOURCES.md#25844934) · FLU-WATCH · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/)
 
-Abstract · Abstract, baseline immune measurement
+Author manuscript · Manuscript, Results and Figure 1D
+
+> Catalog note · The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season.
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood)
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot)
 
 <a id="activate-immune"></a>
 ### activate-immune · Change in cytokine production after unrelated stimulation
@@ -3994,7 +3996,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#ce
 - Window — Before vaccination and three months later
 - Limits — Follow-up samples were missing for reasons including illness and death. The authors state that the subgroup was too small to evaluate a clinical correlate.
 
-[Giamarellos-Bourboulis 2020](SOURCES.md#32941801) · NCT03296423 · [PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/) · [DOI](https://doi.org/10.1016/j.cell.2020.08.051) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7462457/)
+[Giamarellos-Bourboulis 2020](SOURCES.md#32941801) · NCT03296423 · [PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/)
 
 Article and tables · Figure 3A–E and cytokine analysis
 
@@ -4014,7 +4016,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate r
 - Window — Month 12, at the end of clinical follow-up
 - Limits — One of several responses in a subgroup. A measurement at the end of follow-up cannot serve as a prospective marker for the preceding year.
 
-[Moorlag 2022](SOURCES.md#35247264) · NCT04417335 · [PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/)
+[Moorlag 2022](SOURCES.md#35247264) · NCT04417335 · [PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/)
 
 Article and tables · Figure 3A and results, cytokine responses at month 12
 
@@ -4034,7 +4036,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate r
 - Window — Baseline to month 12
 - Limits — The measurements precede the recall immunization. Persistence of already secreted antibody is distinct from a response to a new exposure.
 
-[Pescovitz 2011](SOURCES.md#21908031) · TRIALNET-RTX · [PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/) · [DOI](https://doi.org/10.1016/j.jaci.2011.08.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659395/)
+[Pescovitz 2011](SOURCES.md#21908031) · TRIALNET-RTX · [PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/)
 
 Article and tables · Figure 1A–E and preceding results
 
@@ -4054,7 +4056,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md
 - Window — One month after the month 12 immunization
 - Limits — These differences are imprecise. The trial did not establish equivalence of antibody concentrations or clinical outcomes.
 
-[Pescovitz 2011](SOURCES.md#21908031) · TRIALNET-RTX · [PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/) · [DOI](https://doi.org/10.1016/j.jaci.2011.08.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659395/)
+[Pescovitz 2011](SOURCES.md#21908031) · TRIALNET-RTX · [PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/)
 
 Article and tables · Figure 1D–E and results, recall response
 
@@ -4074,7 +4076,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md
 - Window — Month 12 counts and week 56 response
 - Limits — Absence of a detected correlation in a small substudy cannot rule out an association with particular subsets.
 
-[Pescovitz 2011](SOURCES.md#21908031) · TRIALNET-RTX · [PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/) · [DOI](https://doi.org/10.1016/j.jaci.2011.08.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659395/)
+[Pescovitz 2011](SOURCES.md#21908031) · TRIALNET-RTX · [PMID 21908031](https://pubmed.ncbi.nlm.nih.gov/21908031/)
 
 Article and tables · Results on B-lymphocyte subpopulations at 12 months
 
@@ -4094,7 +4096,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md
 - Window — Day 7 after the first immunization
 - Limits — Assay availability differed by antigen. Cells present after transplantation need not originate from the recipient’s earlier immune memory.
 
-[Winkler 2020](SOURCES.md#32519092) · ERLANGEN-HCT · [PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/) · [DOI](https://doi.org/10.1007/s00277-020-04072-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340644/)
+[Winkler 2020](SOURCES.md#32519092) · ERLANGEN-HCT · [PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/)
 
 Article and tables · Figure 4C–D and preceding results
 
@@ -4114,7 +4116,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Four and 52 weeks after starting revaccination
 - Limits — Missing visits mean these proportions are not a paired trajectory. Repeated immunizations occurred during follow-up.
 
-[Winkler 2020](SOURCES.md#32519092) · ERLANGEN-HCT · [PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/) · [DOI](https://doi.org/10.1007/s00277-020-04072-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340644/)
+[Winkler 2020](SOURCES.md#32519092) · ERLANGEN-HCT · [PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/)
 
 Article and tables · Table 2, tetanus responder row
 
@@ -4134,7 +4136,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Week 52
 - Limits — A person with a high pre-existing level might meet the titer criterion without a large rise. The study tested selected serotypes.
 
-[Winkler 2020](SOURCES.md#32519092) · ERLANGEN-HCT · [PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/) · [DOI](https://doi.org/10.1007/s00277-020-04072-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7340644/)
+[Winkler 2020](SOURCES.md#32519092) · ERLANGEN-HCT · [PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/)
 
 Article and tables · Table 2, pneumococcus serotype 1 rows
 
@@ -4154,7 +4156,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Infancy to 60 months of age
 - Limits — The ratio combines two changing quantities. The group-level antibody pattern cannot identify whether a particular child was clinically tolerant.
 
-[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/)
+[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/)
 
 Article and tables · Figure 3B and longitudinal immunoglobulin results. See the corrected legend for units and ratio.
 
@@ -4176,7 +4178,7 @@ Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-e
 - Window — Age 60 months
 - Limits — The protocol used supervised food challenges for most participants and an algorithm for others. The analysis concerns infants meeting trial eligibility criteria.
 
-[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/)
+[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/)
 
 Article and tables · Figure 2 and Results, negative stratum. Counts checked against NCT00329784 outcome 1.
 
@@ -4198,7 +4200,7 @@ Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-e
 - Window — Age 60 months
 - Limits — This smaller subgroup included limited initial skin reactivity. The trial excluded infants with stronger baseline reactivity. The two strata do not constitute a formal test for interaction.
 
-[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/)
+[Du Toit 2015](SOURCES.md#25705822) · NCT00329784 · [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/)
 
 Article and tables · Figure 2 and Results, positive stratum. Counts checked against NCT00329784 outcome 1.
 
@@ -4220,7 +4222,7 @@ Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-e
 - Window — Four time points through age five
 - Limits — A selected epitope panel and total peanut-specific IgG4 measure different properties. This analysis reuses a subset with adherence and sample requirements.
 
-[Suarez-Farinas 2021](SOURCES.md#33592205) · NCT00329784 · [PMID 33592205](https://pubmed.ncbi.nlm.nih.gov/33592205/) · [DOI](https://doi.org/10.1016/j.jaci.2021.01.030) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8480440/)
+[Suarez-Farinas 2021](SOURCES.md#33592205) · NCT00329784 · [PMID 33592205](https://pubmed.ncbi.nlm.nih.gov/33592205/)
 
 Article and tables · Figure 1, Figure E5 and accompanying analysis of selected epitopes
 
@@ -4240,7 +4242,7 @@ Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-e
 - Window — Age 72 months after a year of planned avoidance
 - Limits — The two groups differed in adherence to avoidance. This is follow-up of the original trial with a new protocol, not a second independent randomization.
 
-[Du Toit 2016](SOURCES.md#26942922) · NCT01366846 · [PMID 26942922](https://pubmed.ncbi.nlm.nih.gov/26942922/) · [DOI](https://doi.org/10.1056/nejmoa1514209) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12333932/)
+[Du Toit 2016](SOURCES.md#26942922) · NCT01366846 · [PMID 26942922](https://pubmed.ncbi.nlm.nih.gov/26942922/)
 
 Article and tables · Figure 1 and outcome ascertainment. Counts checked against NCT01366846 outcome 2.
 
@@ -4260,7 +4262,7 @@ Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-e
 - Window — Target visit at age 144 months
 - Limits — Diet after the trial was chosen by families. Some participants were lost and 97 classifications came from other evidence. The additional family members in the registry are excluded.
 
-[Du Toit 2024](SOURCES.md#38804779) · NCT03546413 · [PMID 38804779](https://pubmed.ncbi.nlm.nih.gov/38804779/) · [DOI](https://doi.org/10.1056/evidoa2300311) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12875682/)
+[Du Toit 2024](SOURCES.md#38804779) · NCT03546413 · [PMID 38804779](https://pubmed.ncbi.nlm.nih.gov/38804779/)
 
 Article and tables · Figure 1 and outcome ascertainment. Proportions checked against NCT03546413 outcome 1.
 
@@ -4280,7 +4282,7 @@ Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-e
 - Window — Assessments at 30, 60 and 72 months
 - Limits — A secondary comparison with multiple outcomes. These data do not establish equivalence. The outcome definitions differ from the peanut challenge.
 
-[du Toit 2018](SOURCES.md#29097103) · NCT00329784 · [PMID 29097103](https://pubmed.ncbi.nlm.nih.gov/29097103/) · [DOI](https://doi.org/10.1016/j.jaci.2017.09.034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5889963/)
+[du Toit 2018](SOURCES.md#29097103) · NCT00329784 · [PMID 29097103](https://pubmed.ncbi.nlm.nih.gov/29097103/)
 
 Article and tables · Figures 1 and 7 and Table E1
 
@@ -4300,7 +4302,7 @@ Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-e
 - Window — Trial exit after the treatment period
 - Limits — The primary result applies to the pediatric age range during treatment. Efficacy was not demonstrated in the older participants. The endpoint cannot establish durable tolerance after stopping.
 
-[PALISADE 2018](SOURCES.md#30449234) · NCT02635776 · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [DOI](https://doi.org/10.1056/nejmoa1812856)
+[PALISADE 2018](SOURCES.md#30449234) · NCT02635776 · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/)
 
 Abstract · Abstract, primary efficacy endpoint
 
@@ -4320,7 +4322,7 @@ Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut all
 - Window — During treatment
 - Limits — Severity grading differs from classification as a serious adverse event. Treatment-period adverse events differ from symptoms during the exit challenge.
 
-[PALISADE 2018](SOURCES.md#30449234) · NCT02635776 · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [DOI](https://doi.org/10.1056/nejmoa1812856)
+[PALISADE 2018](SOURCES.md#30449234) · NCT02635776 · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/)
 
 Abstract · Abstract, intervention-period adverse events
 
@@ -4340,7 +4342,7 @@ Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut all
 - Window — At the end of initial treatment and 13 weeks after stopping
 - Limits — The primary endpoint required success at both assessments. A single placebo success yields a very wide interval. The threshold differs from PALISADE.
 
-[Chinthrajah 2019](SOURCES.md#31522849) · NCT02103270 · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](https://doi.org/10.1016/s0140-6736%2819%2931793-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6903389/)
+[Chinthrajah 2019](SOURCES.md#31522849) · NCT02103270 · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/)
 
 Article and tables · Table 2, weeks 104 and 117. Week 117 counts checked against NCT02103270 outcome 1.
 
@@ -4362,7 +4364,7 @@ Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut all
 - Window — Week 156, a year after treatment changed
 - Limits — The comparator here changes to a second active-treatment group. Participants had periodic study challenges. One year of follow-up cannot establish lifelong tolerance.
 
-[Chinthrajah 2019](SOURCES.md#31522849) · NCT02103270 · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](https://doi.org/10.1016/s0140-6736%2819%2931793-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6903389/)
+[Chinthrajah 2019](SOURCES.md#31522849) · NCT02103270 · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/)
 
 Article and tables · Figure 2 and Table 2, week 156
 
@@ -4384,7 +4386,7 @@ Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut all
 - Window — Pretreatment testing to week 117
 - Limits — The analysis included participants who reached the assessment. It has no external validation in this comparison.
 
-[Chinthrajah 2019](SOURCES.md#31522849) · NCT02103270 · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](https://doi.org/10.1016/s0140-6736%2819%2931793-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6903389/)
+[Chinthrajah 2019](SOURCES.md#31522849) · NCT02103270 · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/)
 
 Article and tables · Figure 4 and accompanying biomarker analysis
 
@@ -4406,7 +4408,7 @@ Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut all
 - Window — Year 3 after two years of treatment and one year off treatment
 - Limits — The score improved during treatment in year two. A nonsignificant year-three comparison does not establish equivalence or address longer courses.
 
-[Scadding 2017](SOURCES.md#28196255) · NCT01335139 · [PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/) · [DOI](https://doi.org/10.1001/jama.2016.21040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5479315/)
+[Scadding 2017](SOURCES.md#28196255) · NCT01335139 · [PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/)
 
 Article and tables · Table 2 and Figure 2
 
@@ -4426,7 +4428,7 @@ Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immu
 - Window — Year 3 after two years of treatment and one year off treatment
 - Limits — These secondary outcomes and the prespecified nasal endpoint involve different tissues. The same participants contribute multiple readouts.
 
-[Scadding 2017](SOURCES.md#28196255) · NCT01335139 · [PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/) · [DOI](https://doi.org/10.1001/jama.2016.21040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5479315/)
+[Scadding 2017](SOURCES.md#28196255) · NCT01335139 · [PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/)
 
 Article and tables · Figure 4 and supplementary Tables 4 and 5
 
@@ -4446,7 +4448,7 @@ Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immu
 - Window — Baseline and years 2 and 4
 - Limits — Only six participants discontinued. This selected group and a natural pollen season differ from a standardized nasal challenge in GRASS.
 
-[James 2011](SOURCES.md#21281875) · PMID-21281875 · [PMID 21281875](https://pubmed.ncbi.nlm.nih.gov/21281875/) · [DOI](https://doi.org/10.1016/j.jaci.2010.12.1080)
+[James 2011](SOURCES.md#21281875) · PMID-21281875 · [PMID 21281875](https://pubmed.ncbi.nlm.nih.gov/21281875/)
 
 Abstract · Abstract, immunologic and seasonal outcomes
 
@@ -4457,18 +4459,18 @@ Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immu
 <a id="ipex-suppression"></a>
 ### ipex-suppression · Regulation of effector T-cell proliferation
 
-**Cells from some participants retained suppressive activity with donor responder cells. Suppression of their own responder cells was abnormal across the patient groups.** No contrast interval reported in the abstract.
+**Two siblings retained some suppression of donor responder cells. Neither suppressed their own responder cells. A third child showed no suppression with either source of responder cells.** Descriptive result. No interval was extracted.
 
-- Functional comparison of patient and donor cells · People with genetically characterized IPEX syndrome and healthy donors · Blood-derived T cells
+- Functional comparison of patient and donor cells · Children with IPEX syndrome and healthy donors · Blood-derived T cells
 - Index · Inborn disorder · Cell or tissue assay · Cellular activity · Blood or serum
 - Comparison — Regulatory cell activity with donor or patient responder cells
-- Denominator — Group sizes unavailable in the abstract
+- Denominator — Four children with IPEX. Three contributed fresh-cell results in Figure 4, including one pair of siblings.
 - Window — At immune assessment
-- Limits — Both interacting populations can influence a suppression test. The abstract describes heterogeneous findings despite comparable counts of marker-positive cells.
+- Limits — The investigators could examine only one condition in the third child. The fourth child contributed to a separate cell-line analysis. Cell counts alone do not establish suppressive function.
 
-[Bacchetta 2006](SOURCES.md#16741580) · PMID-16741580 · [PMID 16741580](https://pubmed.ncbi.nlm.nih.gov/16741580/) · [DOI](https://doi.org/10.1172/jci25112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1472239/)
+[Bacchetta 2006](SOURCES.md#16741580) · PMID-16741580 · [PMID 16741580](https://pubmed.ncbi.nlm.nih.gov/16741580/)
 
-Abstract · Abstract, paired cell comparisons
+Article results and figures · Results, suppression by freshly isolated cells and Figure 4A–B
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
@@ -4486,7 +4488,7 @@ Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIO
 - Window — During follow-up on treatment, interval unavailable in abstract
 - Limits — There was no randomized treatment control. Multiple cell types and other care may have contributed to the clinical course.
 
-[Passerini 2020](SOURCES.md#31874182) · PMID-31874182 · [PMID 31874182](https://pubmed.ncbi.nlm.nih.gov/31874182/) · [DOI](https://doi.org/10.1016/j.jaci.2019.11.043)
+[Passerini 2020](SOURCES.md#31874182) · PMID-31874182 · [PMID 31874182](https://pubmed.ncbi.nlm.nih.gov/31874182/)
 
 Abstract · Abstract, clinical and histological associations
 
@@ -4506,7 +4508,7 @@ Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIO
 - Window — At serum collection with clinical histories spanning multiple ages
 - Limits — The assay is a property of serum at sampling. Its result cannot establish what occurred in a mucosal tissue at the onset of illness.
 
-[Kisand 2010](SOURCES.md#20123959) · APECED-MULTICENTER · [PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/) · [DOI](https://doi.org/10.1084/jem.20091669) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822605/)
+[Kisand 2010](SOURCES.md#20123959) · APECED-MULTICENTER · [PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/)
 
 Article and tables · Figure 2F and serum autoantibody results
 
@@ -4526,7 +4528,7 @@ Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoantibody](DICTIONARY.md#mo
 - Window — Baseline to week eight, before the randomized treatment schedules diverged
 - Limits — Percent improvement is across expression features, not people with cleared skin. Whole skin includes keratinocytes and infiltrating leukocytes. Both future groups had active therapy at this point.
 
-[Oliver 2022](SOURCES.md#34687214) · NCT03025542 · [PMID 34687214](https://pubmed.ncbi.nlm.nih.gov/34687214/) · [DOI](https://doi.org/10.1111/bjd.20827) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9303624/)
+[Oliver 2022](SOURCES.md#34687214) · NCT03025542 · [PMID 34687214](https://pubmed.ncbi.nlm.nih.gov/34687214/)
 
 Article and tables · Figure 5 and results on lesional expression
 
@@ -4546,7 +4548,7 @@ Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICT
 - Window — Week 16
 - Limits — This is a clinical skin endpoint. The expression study involved a different population. Both groups received active treatment.
 
-[Reich 2021](SOURCES.md#33891380) · NCT03536884 · [PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/) · [DOI](https://doi.org/10.1056/nejmoa2102383)
+[Reich 2021](SOURCES.md#33891380) · NCT03536884 · [PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/)
 
 Abstract · Abstract, PASI 100 and registry NCT03536884 primary outcome
 
@@ -4566,7 +4568,7 @@ Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICT
 - Window — During one year of therapy and one year after withdrawal
 - Limits — The paper gives different subset counts in the methods and discussion. Fractions do not establish cell loss or the net effect on regulation within pancreatic tissue.
 
-[Russell 2023](SOURCES.md#36920087) · TRIALNET-STAGE1 · [PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/) · [DOI](https://doi.org/10.2337/dc22-2200) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10154649/)
+[Russell 2023](SOURCES.md#36920087) · TRIALNET-STAGE1 · [PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/)
 
 Article and tables · Figure 3, immune analyses and limitations
 
@@ -4588,7 +4590,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md
 - Window — Median follow-up 36.9 months for glucose tolerance and 47.6 months for clinical diabetes
 - Limits — The primary endpoint did not show a clear difference. Most events were abnormal glucose tolerance rather than a clinical diabetes diagnosis.
 
-[Russell 2023](SOURCES.md#36920087) · TRIALNET-STAGE1 · [PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/) · [DOI](https://doi.org/10.2337/dc22-2200) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10154649/)
+[Russell 2023](SOURCES.md#36920087) · TRIALNET-STAGE1 · [PMID 36920087](https://pubmed.ncbi.nlm.nih.gov/36920087/)
 
 Article and tables · Figure 2A and primary endpoint results
 
@@ -4610,7 +4612,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md
 - Window — Two years after treatment assignment
 - Limits — This is residual secretion after diagnosis. It does not demonstrate prevention of diabetes or recovery to normal beta-cell function.
 
-[Orban 2011](SOURCES.md#21719096) · NCT00505375 · [PMID 21719096](https://pubmed.ncbi.nlm.nih.gov/21719096/) · [DOI](https://doi.org/10.1016/s0140-6736%2811%2960886-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3462593/)
+[Orban 2011](SOURCES.md#21719096) · NCT00505375 · [PMID 21719096](https://pubmed.ncbi.nlm.nih.gov/21719096/)
 
 Article and tables · Primary analysis at two years and abstract denominators
 
@@ -4630,7 +4632,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md
 - Window — Before and four weeks after vaccination
 - Limits — The magnitude and the threshold analyses estimate different quantities. These tests did not establish the incidence of clinical influenza.
 
-[Weinberg 2013](SOURCES.md#23962535) · NCT00505375 · [PMID 23962535](https://pubmed.ncbi.nlm.nih.gov/23962535/) · [DOI](https://doi.org/10.1016/j.vaccine.2013.07.086) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3803163/)
+[Weinberg 2013](SOURCES.md#23962535) · NCT00505375 · [PMID 23962535](https://pubmed.ncbi.nlm.nih.gov/23962535/)
 
 Article and tables · Tables 2–3 and corresponding results
 
@@ -4650,7 +4652,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md
 - Window — Before and four weeks after a booster at the end of two years
 - Limits — High starting values leave little room for improvement in the percentage above the cutoff. The test was given later than seasonal influenza immunization.
 
-[Weinberg 2013](SOURCES.md#23962535) · NCT00505375 · [PMID 23962535](https://pubmed.ncbi.nlm.nih.gov/23962535/) · [DOI](https://doi.org/10.1016/j.vaccine.2013.07.086) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3803163/)
+[Weinberg 2013](SOURCES.md#23962535) · NCT00505375 · [PMID 23962535](https://pubmed.ncbi.nlm.nih.gov/23962535/)
 
 Article and tables · Table 4 and tetanus results
 
@@ -4670,7 +4672,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md
 - Window — Six months
 - Limits — The trial selected people with subclinical imaging changes. Reduced inflammation on imaging differs from clinical disease prevention.
 
-[Rech 2024](SOURCES.md#38364841) · ARIAA · [PMID 38364841](https://pubmed.ncbi.nlm.nih.gov/38364841/) · [DOI](https://doi.org/10.1016/s0140-6736%2823%2902650-8)
+[Rech 2024](SOURCES.md#38364841) · ARIAA · [PMID 38364841](https://pubmed.ncbi.nlm.nih.gov/38364841/)
 
 Abstract · Abstract, six-month primary outcome
 
@@ -4681,38 +4683,40 @@ Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DIC
 <a id="apippra-primary"></a>
 ### apippra-primary · Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria
 
-**7 of 110 versus 30 of 103 met the primary endpoint during treatment. The difference in restricted mean time free of arthritis at 24 months was 99 days.** 95% CI 38–161 days at 24 months.
+**By 12 months, 7 of 110 versus 30 of 103 met the primary endpoint. By 24 months, the totals were 27 versus 38. The difference in restricted mean time free of arthritis at 24 months was 99 days.** 95% CI 38–161 days at 24 months. P = .0016.
 
 - Randomized double-blind multicenter trial · Adults with inflammatory joint pain and rheumatoid autoantibodies without prior clinical synovitis · Joint examination and disease assessment
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical course · Joint
 - Comparison — Abatacept versus placebo
 - Denominator — 110 versus 103 randomized participants
 - Window — Treatment for twelve months with follow-up to two years
-- Limits — The primary event combined two related criteria. A difference in time free of arthritis does not establish permanent prevention.
+- Limits — The 24-month totals include events during the first year. The mean difference is restricted to the follow-up period. A longer average time before an event does not establish permanent prevention.
 
-[Cope 2024](SOURCES.md#38364839) · APIPPRA · [PMID 38364839](https://pubmed.ncbi.nlm.nih.gov/38364839/) · [DOI](https://doi.org/10.1016/s0140-6736%2823%2902649-1)
+[Cope 2024](SOURCES.md#38364839) · APIPPRA · [PMID 38364839](https://pubmed.ncbi.nlm.nih.gov/38364839/)
 
-Abstract · Abstract, primary endpoint and restricted mean analysis
+Article results and figures · Results, intention-to-treat analysis and Figure 2
 
 Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
 Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
 
 <a id="apippra-alto"></a>
-### apippra-alto · Difference in restricted mean arthritis-free survival at four years
+### apippra-alto · Difference in restricted mean time free of the expanded arthritis endpoint at four years
 
-**4.9 additional months estimated for the prior abatacept group.** 95% CI 0.1–9.6 months.
+**Restricted mean time free of a primary event at four years was 34.0 versus 29.1 months. The reported difference was 4.9 months.** 95% CI 0.1–9.6 months. P = .044.
 
-- Masked long-term follow-up of a randomized trial · People originally randomized in APIPPRA who entered the ALTO extension · Clinical joint assessments and treatment records
+- Masked long-term follow-up of a randomized trial · Participants in the original APIPPRA trial, with additional ALTO observations when available · Clinical joint assessments and treatment records
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Model or inferred quantity · Joint
 - Comparison — Prior abatacept versus prior placebo
-- Denominator — 143 of 213 joined the extension, 71 versus 72 from the original assignments
+- Denominator — 110 versus 103 in the primary analysis. Of these, 71 and 72 participated in extended follow-up.
 - Window — Median 55 months from initial assignment, with an estimate at four years
-- Limits — The extension also counted initiation of a disease-modifying drug as an endpoint. Only a subset re-enrolled. The two estimates should not be added.
+- Limits — The endpoint now also included starting a disease-modifying drug. Fifty people without an earlier event were censored after the original trial. The two reports overlap, and their time differences cannot be added.
 
-[Cope 2026](SOURCES.md#41576971) · APIPPRA · [PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/) · [DOI](https://doi.org/10.1016/s2665-9913%2825%2900371-6)
+[Cope 2026](SOURCES.md#41576971) · APIPPRA · [PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/)
 
-Abstract · Abstract, long-term outcome and endpoint definitions
+Article results and figures · Results, Figure 1B, Figure 2A and four-year restricted mean analysis
+
+> Catalog note · All 213 original participants contributed to the primary analysis. Of 70 people who did not re-enroll, 20 had already met the endpoint and 50 were censored after their original follow-up.
 
 Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
@@ -4730,7 +4734,7 @@ Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DIC
 - Window — Baseline assessment before biological treatment
 - Limits — Few indeterminate tests produced a wide interval. Treatment was not randomized and could track disease activity. The outcome is an uninterpretable test.
 
-[Bélard 2011](SOURCES.md#21319275) · PMID-21319275 · [PMID 21319275](https://pubmed.ncbi.nlm.nih.gov/21319275/) · [DOI](https://doi.org/10.1002/ibd.21605)
+[Bélard 2011](SOURCES.md#21319275) · PMID-21319275 · [PMID 21319275](https://pubmed.ncbi.nlm.nih.gov/21319275/)
 
 Abstract · Abstract, control and indeterminate results
 
@@ -4750,7 +4754,7 @@ Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) ·
 - Window — Baseline assessment before biological treatment
 - Limits — The marginal totals do not give the paired discordance table, test sensitivity or prevalence of active disease.
 
-[Bélard 2011](SOURCES.md#21319275) · PMID-21319275 · [PMID 21319275](https://pubmed.ncbi.nlm.nih.gov/21319275/) · [DOI](https://doi.org/10.1002/ibd.21605)
+[Bélard 2011](SOURCES.md#21319275) · PMID-21319275 · [PMID 21319275](https://pubmed.ncbi.nlm.nih.gov/21319275/)
 
 Abstract · Abstract, test yields
 
@@ -4770,7 +4774,7 @@ Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) ·
 - Window — Before targeted therapy
 - Limits — Neither test is a reference standard for subsequent disease. Agreement also depends on the prevalence of positive tests.
 
-[Tang 2020](SOURCES.md#32245912) · RHEUM-SCREEN · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/) · [DOI](https://doi.org/10.12809/hkmj198165)
+[Tang 2020](SOURCES.md#32245912) · RHEUM-SCREEN · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/)
 
 Abstract · Abstract, paired result
 
@@ -4790,7 +4794,7 @@ Terms · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculi
 - Window — Preoperative treatment and surgery
 - Limits — The two small cohorts differed in exposure. The separate retrospective melanoma analysis in the paper is excluded here. This study did not examine the gut immune response.
 
-[Carthon 2010](SOURCES.md#20460488) · PMID-20460488 · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) · [DOI](https://doi.org/10.1158/1078-0432.ccr-10-0569) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2919850/)
+[Carthon 2010](SOURCES.md#20460488) · PMID-20460488 · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/)
 
 Article and tables · Figures 1–3, presurgical population
 
@@ -4810,7 +4814,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — Day 3, about 48 hours after the initial biopsy
 - Limits — Surface contraction, epithelial coverage and repair of deeper tissue are distinct. The descriptive comparison does not establish a generalized rate for all mucosa.
 
-[Iglesias-Bartolome 2018](SOURCES.md#30045979) · NCT01078467 · [PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/) · [DOI](https://doi.org/10.1126/scitranslmed.aap8798) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598699/)
+[Iglesias-Bartolome 2018](SOURCES.md#30045979) · NCT01078467 · [PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/)
 
 Article and tables · Figure 1C–E, paired human histology
 
@@ -4832,7 +4836,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mou
 - Window — Daily observations for seven days
 - Limits — Age and sex are observed characteristics. The study addressed a particular mucosal site, and the first week does not capture all late repair.
 
-[Engeland 2006](SOURCES.md#17178961) · PMID-17178961 · [PMID 17178961](https://pubmed.ncbi.nlm.nih.gov/17178961/) · [DOI](https://doi.org/10.1001/archsurg.141.12.1193)
+[Engeland 2006](SOURCES.md#17178961) · PMID-17178961 · [PMID 17178961](https://pubmed.ncbi.nlm.nih.gov/17178961/)
 
 Abstract · Abstract, results
 
@@ -4872,7 +4876,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Re-epithelialization](DICTIONARY.md
 - Window — Serial visits after sterile local injury
 - Limits — Groups were defined from observed patterns. Different peak times can give different apparent effects at one visit and do not establish stable patient categories.
 
-[Morris 2010](SOURCES.md#20421472) · PMID-20421472 · [PMID 20421472](https://pubmed.ncbi.nlm.nih.gov/20421472/) · [DOI](https://doi.org/10.1073/pnas.1000373107) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2889345/)
+[Morris 2010](SOURCES.md#20421472) · PMID-20421472 · [PMID 20421472](https://pubmed.ncbi.nlm.nih.gov/20421472/)
 
 Abstract · Abstract, volunteer response patterns
 
@@ -4892,7 +4896,7 @@ Terms · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Skin]
 - Window — During the acute local response
 - Limits — Reduced accumulation can reflect altered recruitment or faster clearance. Only the human response is described. Recruitment overlap with related skin studies is possible.
 
-[Morris 2009](SOURCES.md#19597002) · PMID-19597002 · [PMID 19597002](https://pubmed.ncbi.nlm.nih.gov/19597002/) · [DOI](https://doi.org/10.4049/jimmunol.0900477)
+[Morris 2009](SOURCES.md#19597002) · PMID-19597002 · [PMID 19597002](https://pubmed.ncbi.nlm.nih.gov/19597002/)
 
 Abstract · Abstract, human skin observations
 
@@ -4912,7 +4916,7 @@ Terms · [Aspirin](DICTIONARY.md#pt.aspirin) · [Skin](DICTIONARY.md#site.skin) 
 - Window — 24 to 72 hours
 - Limits — A difference in statistical significance is not a direct test of different correlations. A change in neutrophil number cannot specify the route of clearance.
 
-[De Maeyer 2020](SOURCES.md#32251403) · AGE-RESOLUTION · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/) · [DOI](https://doi.org/10.1038/s41590-020-0646-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7983074/)
+[De Maeyer 2020](SOURCES.md#32251403) · AGE-RESOLUTION · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/)
 
 Article and tables · Figure 3A–B and reported correlations
 
@@ -4934,7 +4938,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Phagocyte](DICTIONARY.md#cell.phago
 - Window — Ex vivo analysis of the 24-hour sample
 - Limits — The 80% refers to the cells that already interacted with a target. The assay separates attachment from ingestion and cannot quantify clearance in the intact tissue.
 
-[De Maeyer 2020](SOURCES.md#32251403) · AGE-RESOLUTION · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/) · [DOI](https://doi.org/10.1038/s41590-020-0646-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7983074/)
+[De Maeyer 2020](SOURCES.md#32251403) · AGE-RESOLUTION · [PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/)
 
 Article and tables · Figure 3C–G and accompanying results
 
@@ -4947,38 +4951,42 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Phagocyte](DICTIONARY.md#cell.phago
 <a id="pal-severe"></a>
 ### pal-severe · WHO grade 3 or 4 oral mucositis
 
-**63% versus 98% developed severe mucositis.** P &lt; 0.001.
+**67 of 106 (63%) versus 104 of 106 (98%) developed severe oral mucositis.** P &lt; 0.001.
 
 - Double-blind randomized trial of epithelial growth factor therapy · Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Oral mucosa
 - Index · Acquired dysfunction · Assigned treatment or comparison · Symptoms or reactivity · Oral or salivary
 - Comparison — Palifermin versus placebo
-- Denominator — 106 versus 106 randomized participants
+- Denominator — 214 randomized (107 per arm). 106 per arm received at least one dose and entered the analysis.
 - Window — Daily assessment for 28 days after transplantation
 - Limits — This trial included irradiation and chemotherapy. The result need not extend to conditioning with chemotherapy alone.
 
-[Spielberger 2004](SOURCES.md#15602019) · PMID-15602019 · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125)
+[Spielberger 2004](SOURCES.md#15602019) · PMID-15602019 · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/)
 
-Abstract · Abstract, occurrence of severe mucositis
+Article and tables · Results, Patients and Table 2, WHO grade 3 or 4
+
+> Catalog note · Table 1 describes the 212 treated participants. Two other randomized participants did not enter the safety and efficacy analysis.
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Epithelial cell](DICTIONARY.md#cell.epithelium)
 
 <a id="pal-days"></a>
-### pal-days · Days with severe mucositis across all randomized participants
+### pal-days · Days with severe mucositis across the treated population
 
 **Median 3 versus 9 days.** Ranges 0–22 and 0–27 days, P &lt; 0.001.
 
 - Double-blind randomized trial of epithelial growth factor therapy · Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Oral mucosa
 - Index · Acquired dysfunction · Assigned treatment or comparison · Symptoms or reactivity · Oral or salivary
 - Comparison — Palifermin versus placebo
-- Denominator — 106 versus 106 randomized participants
+- Denominator — 214 randomized (107 per arm). 106 per arm received at least one dose and entered the analysis.
 - Window — Daily assessment for 28 days after transplantation
-- Limits — People without severe mucositis contribute zero days. A shorter overall duration can reflect fewer cases, shorter episodes or both.
+- Limits — Participants without severe mucositis contribute zero days. The study imputed missing scores and unresolved durations. Both the number of cases and their length affect this comparison.
 
-[Spielberger 2004](SOURCES.md#15602019) · PMID-15602019 · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125)
+[Spielberger 2004](SOURCES.md#15602019) · PMID-15602019 · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/)
 
-Abstract · Abstract, all-participant duration
+Article and tables · Table 2, all patients and Statistical Analysis, missing assessments
+
+> Catalog note · Table 1 describes the 212 treated participants. Two other randomized participants did not enter the safety and efficacy analysis.
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
@@ -4987,18 +4995,20 @@ Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTION
 <a id="pal-among"></a>
 ### pal-among · Days of severe illness among participants who developed severe mucositis
 
-**Median 6 versus 9 days.** Ranges 1–22 and 1–27 days.
+**Median 6 versus 9 days.** Ranges 1–22 and 1–27 days. P &lt; .001.
 
 - Double-blind randomized trial of epithelial growth factor therapy · Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Oral mucosa
 - Index · Acquired dysfunction · Assigned treatment or comparison · Symptoms or reactivity · Oral or salivary
 - Comparison — Palifermin versus placebo
-- Denominator — Only those meeting severe mucositis criteria in the trial of 212 participants
+- Denominator — 67 versus 104 participants with severe injury among the 212 treated participants
 - Window — Daily assessment for 28 days after transplantation
 - Limits — Conditioning on a post-treatment event breaks the randomized comparison. These medians cannot establish how much faster the same patients would have healed.
 
-[Spielberger 2004](SOURCES.md#15602019) · PMID-15602019 · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125)
+[Spielberger 2004](SOURCES.md#15602019) · PMID-15602019 · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/)
 
-Abstract · Abstract, duration among affected participants
+Article and tables · Table 2, patients with grade 3 or 4 mucositis and corresponding Results
+
+> Catalog note · Table 1 describes the 212 treated participants. Two other randomized participants did not enter the safety and efficacy analysis.
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
@@ -5016,7 +5026,7 @@ Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTION
 - Window — Peritransplant follow-up with mucositis grading
 - Limits — Maximum severity and the proportion crossing a cutoff are different outcomes. The three groups are unequal in size and share one placebo comparison.
 
-[Blijlevens 2013](SOURCES.md#23241739) · PMID-23241739 · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/) · [DOI](https://doi.org/10.1038/bmt.2012.257)
+[Blijlevens 2013](SOURCES.md#23241739) · PMID-23241739 · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/)
 
 Abstract · Abstract, results
 
@@ -5036,7 +5046,7 @@ Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTION
 - Window — Up to six blinded cycles
 - Limits — The median number of blinded cycles differed, six versus two. Later open treatment and recognizable effects may compromise masking. The threshold includes moderate disease.
 
-[Vadhan-Raj 2010](SOURCES.md#20855800) · NCT00267046 · [PMID 20855800](https://pubmed.ncbi.nlm.nih.gov/20855800/) · [DOI](https://doi.org/10.7326/0003-4819-153-6-201009210-00003)
+[Vadhan-Raj 2010](SOURCES.md#20855800) · NCT00267046 · [PMID 20855800](https://pubmed.ncbi.nlm.nih.gov/20855800/)
 
 Abstract · Abstract, primary efficacy results and registry outcome 1
 
@@ -5076,7 +5086,7 @@ Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTION
 - Window — At baseline and six weeks
 - Limits — The adjusted model differs from simple subtraction of the two changes. The test measures whole-person capacity and follow-up was short.
 
-[Katagira 2026](SOURCES.md#41796938) · ISRCTN18256843 · [PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/) · [DOI](https://doi.org/10.1016/j.chest.2025.12.057) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13494459/)
+[Katagira 2026](SOURCES.md#41796938) · ISRCTN18256843 · [PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/)
 
 Article and tables · Figure 2 and primary outcome table
 
@@ -5096,7 +5106,7 @@ Terms · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Mycob
 - Window — At baseline and six weeks
 - Limits — Lower scores indicate less impact. This modified intention-to-treat secondary analysis differs from the primary walk test and includes a questionnaire originally developed for another respiratory disease.
 
-[Katagira 2026](SOURCES.md#41796938) · ISRCTN18256843 · [PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/) · [DOI](https://doi.org/10.1016/j.chest.2025.12.057) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13494459/)
+[Katagira 2026](SOURCES.md#41796938) · ISRCTN18256843 · [PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/)
 
 Article and tables · Secondary outcome table, CAT row
 
@@ -5116,7 +5126,7 @@ Terms · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Mycob
 - Window — Three months after randomization
 - Limits — The size of an important difference in this setting is uncertain. The intervention combined physical and mental health support.
 
-[McGregor 2024](SOURCES.md#38325873) · ISRCTN11466448 · [PMID 38325873](https://pubmed.ncbi.nlm.nih.gov/38325873/) · [DOI](https://doi.org/10.1136/bmj-2023-076506) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11134408/)
+[McGregor 2024](SOURCES.md#38325873) · ISRCTN11466448 · [PMID 38325873](https://pubmed.ncbi.nlm.nih.gov/38325873/)
 
 Article and tables · Table 2, primary analysis at three months
 
@@ -5138,7 +5148,7 @@ Terms · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain every
 - Window — Six and twelve months after randomization
 - Limits — Different people could respond at each visit. The six-month interval includes zero.
 
-[McGregor 2024](SOURCES.md#38325873) · ISRCTN11466448 · [PMID 38325873](https://pubmed.ncbi.nlm.nih.gov/38325873/) · [DOI](https://doi.org/10.1136/bmj-2023-076506) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11134408/)
+[McGregor 2024](SOURCES.md#38325873) · ISRCTN11466448 · [PMID 38325873](https://pubmed.ncbi.nlm.nih.gov/38325873/)
 
 Article and tables · Table 2, six and twelve months
 
@@ -5160,7 +5170,7 @@ Terms · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain every
 - Window — Day 7 with a day 14 comparison
 - Limits — Multiple signals were measured in selected participants. Loss of a detectable contrast at day 14 does not establish normalization.
 
-[Mwangi 2023](SOURCES.md#37662953) · NCT04343729 · [PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/) · [DOI](https://doi.org/10.3389/fimmu.2023.1229611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468998/)
+[Mwangi 2023](SOURCES.md#37662953) · NCT04343729 · [PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/)
 
 Article and tables · Section 3.3, between-group chemokine comparisons
 
@@ -5180,7 +5190,7 @@ Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid thera
 - Window — Day 7
 - Limits — A small subset remained available. A circulating damage-associated protein does not localize tissue damage. Several markers were compared.
 
-[Mwangi 2023](SOURCES.md#37662953) · NCT04343729 · [PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/) · [DOI](https://doi.org/10.3389/fimmu.2023.1229611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468998/)
+[Mwangi 2023](SOURCES.md#37662953) · NCT04343729 · [PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/)
 
 Article and tables · Table 4, HMGB1 on day 7
 
@@ -5200,7 +5210,7 @@ Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid thera
 - Window — Days 3, 5 and 7 and at discharge
 - Limits — The day 7 procalcitonin comparison depended on the statistical test. The two proteins have different responses to treatment.
 
-[Raess 2021](SOURCES.md#34031890) · NCT00973154 · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) · [DOI](https://doi.org/10.1002/jcph.1914) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8242868/)
+[Raess 2021](SOURCES.md#34031890) · NCT00973154 · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/)
 
 Article and tables · Table 2 and Figure 2A,D
 
@@ -5220,7 +5230,7 @@ Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) ·
 - Window — Days 3, 5 and 7 and at discharge
 - Limits — An increase in circulating counts does not determine how many cells entered lung tissue or how well they functioned.
 
-[Raess 2021](SOURCES.md#34031890) · NCT00973154 · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) · [DOI](https://doi.org/10.1002/jcph.1914) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8242868/)
+[Raess 2021](SOURCES.md#34031890) · NCT00973154 · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/)
 
 Article and tables · Table 2 and Figure 2C
 
@@ -5240,7 +5250,7 @@ Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) ·
 - Window — During acute care and at discharge
 - Limits — Several secondary outcomes were examined in a small trial. The abstract does not give the exact biomarker sampling interval.
 
-[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8)
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 
 Abstract · Abstract, secondary measures and main results
 
@@ -5260,7 +5270,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation aft
 - Window — Intensive care discharge
 - Limits — Physical function and strength were distinct outcomes. Low precision is possible.
 
-[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8)
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 
 Abstract · Abstract, results
 
@@ -5280,7 +5290,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation aft
 - Window — Six months after hospital discharge
 - Limits — Later self-reports and earlier performance tests differ in both timing and construct. The trial did not establish cytokine mediation.
 
-[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8)
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 
 Abstract · Abstract, results
 
@@ -5300,7 +5310,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation aft
 - Window — Baseline to six months after intensive care discharge
 - Limits — The interval includes zero and the prespecified clinically meaningful difference of five points. The authors describe narrowing the primary outcome from physical and mental to mental health.
 
-[Schmidt 2016](SOURCES.md#27367877) · ISRCTN61744782 · [PMID 27367877](https://pubmed.ncbi.nlm.nih.gov/27367877/) · [DOI](https://doi.org/10.1001/jama.2016.7207) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5122319/)
+[Schmidt 2016](SOURCES.md#27367877) · ISRCTN61744782 · [PMID 27367877](https://pubmed.ncbi.nlm.nih.gov/27367877/)
 
 Article and tables · Methods on primary outcome and results on paired scores
 
@@ -5320,7 +5330,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Structured post-di
 - Window — 24 months after intensive care discharge
 - Limits — This was one of several outcomes in the surviving respondents from the same trial. A secondary symptom score cannot replace the original primary outcome.
 
-[Schmidt 2020](SOURCES.md#31521666) · ISRCTN61744782 · [PMID 31521666](https://pubmed.ncbi.nlm.nih.gov/31521666/) · [DOI](https://doi.org/10.1016/j.amjmed.2019.08.033)
+[Schmidt 2020](SOURCES.md#31521666) · ISRCTN61744782 · [PMID 31521666](https://pubmed.ncbi.nlm.nih.gov/31521666/)
 
 Abstract · Abstract, results
 
@@ -5340,7 +5350,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Structured post-di
 - Window — After 24 hours
 - Limits — One indirect indicator differed among several measures. No hearing outcome can be read from the fluid measurement alone.
 
-[Schaad 1993](SOURCES.md#8102428) · SWISS-MENINGITIS · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](https://doi.org/10.1016/0140-6736%2893%2991592-a)
+[Schaad 1993](SOURCES.md#8102428) · SWISS-MENINGITIS · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/)
 
 Abstract · Abstract, results
 
@@ -5360,7 +5370,7 @@ Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexame
 - Window — Day 28
 - Limits — Group estimates span malaria and community strata. Acute inflammation affects both measurements. Neither is a direct measure of red cell production.
 
-[Cusick 2016](SOURCES.md#26843153) · NCT01093989 · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · [DOI](https://doi.org/10.3945/ajcn.115.117820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4763490/)
+[Cusick 2016](SOURCES.md#26843153) · NCT01093989 · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/)
 
 Abstract · Abstract, results
 
@@ -5380,7 +5390,7 @@ Terms · [Iron supplementation](DICTIONARY.md#pt.iron) · [Replace tissue or blo
 - Window — Day 28
 - Limits — No clear difference at this visit. The size of any difference within the severe anemia subgroup remains uncertain.
 
-[Cusick 2016](SOURCES.md#26843153) · NCT01093989 · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · [DOI](https://doi.org/10.3945/ajcn.115.117820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4763490/)
+[Cusick 2016](SOURCES.md#26843153) · NCT01093989 · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/)
 
 Abstract · Abstract, results
 
@@ -5400,7 +5410,7 @@ Terms · [Iron supplementation](DICTIONARY.md#pt.iron) · [Replace tissue or blo
 - Window — Week 26
 - Limits — Rounding can conceal small differences. A measurement at the end of follow-up cannot describe intervening anemia or people who died.
 
-[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/)
+[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/)
 
 Article and tables · Results on nonsevere outcomes, citing Table S5
 
@@ -5420,7 +5430,7 @@ Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace 
 - Window — Median ages 3 and 14 months
 - Limits — This marker was one of several measured in a subset. Household assignment does not isolate a direct immune effect of a nutrient.
 
-[Lin 2020](SOURCES.md#30963177) · NCT01590095 · [PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/) · [DOI](https://doi.org/10.1093/cid/ciz291)
+[Lin 2020](SOURCES.md#30963177) · NCT01590095 · [PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/)
 
 Abstract · Abstract, results
 
@@ -5440,7 +5450,7 @@ Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental ent
 - Window — Median age 28 months
 - Limits — The hygiene package here includes water and sanitation. The earlier comparison concerned a different marker. A higher lactulose value alone does not determine the paired sugar ratio.
 
-[Lin 2020](SOURCES.md#30963177) · NCT01590095 · [PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/) · [DOI](https://doi.org/10.1093/cid/ciz291)
+[Lin 2020](SOURCES.md#30963177) · NCT01590095 · [PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/)
 
 Abstract · Abstract, results
 
@@ -5460,7 +5470,7 @@ Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental ent
 - Window — Year two, median age 22 months
 - Limits — Length was measured in the index children. The diarrhea surveys also included other eligible children. The comparison with control does not test differences between all active arms.
 
-[Luby 2018](SOURCES.md#29396217) · NCT01590095 · [PMID 29396217](https://pubmed.ncbi.nlm.nih.gov/29396217/) · [DOI](https://doi.org/10.1016/s2214-109x%2817%2930490-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5809718/)
+[Luby 2018](SOURCES.md#29396217) · NCT01590095 · [PMID 29396217](https://pubmed.ncbi.nlm.nih.gov/29396217/)
 
 Article and tables · Figure 3 and results on length for age
 
@@ -5480,7 +5490,7 @@ Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Child nutrition s
 - Window — Through two years
 - Limits — Later samples are available only for children who survived to those visits. A blood count does not measure all aspects of selection in the thymus.
 
-[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/)
+[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/)
 
 Article and tables · Figure 3E–F and results on T-cell development
 
@@ -5500,7 +5510,7 @@ Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue imp
 - Window — 12 and 24 months after implantation
 - Limits — Few children were observed and the ranges overlap. An increasing cell count does not establish age-normal function.
 
-[Davies 2017](SOURCES.md#28400115) · EUROPE-ATHYMIA · [PMID 28400115](https://pubmed.ncbi.nlm.nih.gov/28400115/) · [DOI](https://doi.org/10.1016/j.jaci.2017.03.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5716670/)
+[Davies 2017](SOURCES.md#28400115) · EUROPE-ATHYMIA · [PMID 28400115](https://pubmed.ncbi.nlm.nih.gov/28400115/)
 
 Article and tables · Figures 2–3, results on immune development and abstract for medians
 
@@ -5520,7 +5530,7 @@ Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue imp
 - Window — First year after transplantation
 - Limits — Total CD4 numbers remained below baseline. The same phenotype can look restored sooner if expressed as a share of a smaller pool.
 
-[Cull 2017](SOURCES.md#28607754) · MS-CULL-AUTO · [PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/28607754/) · [DOI](https://doi.org/10.1177/2055217317700167) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5415040/)
+[Cull 2017](SOURCES.md#28607754) · MS-CULL-AUTO · [PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/28607754/)
 
 Article and tables · Figures 1–2 and accompanying text on relative frequencies
 
@@ -5540,7 +5550,7 @@ Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autogr
 - Window — Around treatment completion and during recovery
 - Limits — Age groups were not assigned. Cancer, therapy and follow-up can differ. Structural enlargement alone cannot quantify thymic export.
 
-[Sfikakis 2005](SOURCES.md#15948899) · PMID-15948899 · [PMID 15948899](https://pubmed.ncbi.nlm.nih.gov/15948899/) · [DOI](https://doi.org/10.1111/j.1365-2362.2005.01499.x)
+[Sfikakis 2005](SOURCES.md#15948899) · PMID-15948899 · [PMID 15948899](https://pubmed.ncbi.nlm.nih.gov/15948899/)
 
 Abstract · Abstract, results
 
@@ -5560,7 +5570,7 @@ Terms · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DI
 - Window — Serial post-transplant follow-up
 - Limits — Several measures of renewal moved together. The study does not determine protection against infection from any single measurement.
 
-[Hakim 2005](SOURCES.md#15776111) · PMID-15776111 · [PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/) · [DOI](https://doi.org/10.1172/jci22492) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1064981/)
+[Hakim 2005](SOURCES.md#15776111) · PMID-15776111 · [PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/)
 
 Abstract · Abstract, results
 
@@ -5580,7 +5590,7 @@ Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autogr
 - Window — Early follow-up and month 12
 - Limits — Sampling depth, the definition of overlap and redistribution affect the detectable fraction. A shared receptor sequence does not identify a specific surviving cell.
 
-[Ruder 2022](SOURCES.md#36322629) · MS-RUDER-AUTO · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/) · [DOI](https://doi.org/10.1126/scitranslmed.abq1693)
+[Ruder 2022](SOURCES.md#36322629) · MS-RUDER-AUTO · [PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/)
 
 Abstract · Abstract, results
 
@@ -5600,7 +5610,7 @@ Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autogr
 - Window — Initial measurement through 12 weeks
 - Limits — Fold change in secretion is distinct from the between-group symptom comparison. The result describes gland output during treatment.
 
-[Vivino 1999](SOURCES.md#9927101) · PMID-9927101 · [PMID 9927101](https://pubmed.ncbi.nlm.nih.gov/9927101/) · [DOI](https://doi.org/10.1001/archinte.159.2.174)
+[Vivino 1999](SOURCES.md#9927101) · PMID-9927101 · [PMID 9927101](https://pubmed.ncbi.nlm.nih.gov/9927101/)
 
 Abstract · Abstract, results
 
@@ -5620,7 +5630,7 @@ Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Pilocarpine](DICTIO
 - Window — Twelve weeks
 - Limits — Artificial saliva is a symptomatic comparator. The trial does not establish changes in oral infection rates.
 
-[Cifuentes 2018](SOURCES.md#29432648) · PMID-29432648 · [PMID 29432648](https://pubmed.ncbi.nlm.nih.gov/29432648/) · [DOI](https://doi.org/10.1111/bjd.16442)
+[Cifuentes 2018](SOURCES.md#29432648) · PMID-29432648 · [PMID 29432648](https://pubmed.ncbi.nlm.nih.gov/29432648/)
 
 Abstract · Abstract, results
 
@@ -5640,7 +5650,7 @@ Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Pilocarpine](DICTIO
 - Window — Through week 24
 - Limits — The measurement reflects channel function in sweat ducts. It does not directly measure airway surface hydration.
 
-[Middleton 2019](SOURCES.md#31697873) · NCT03525444 · [PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/)
+[Middleton 2019](SOURCES.md#31697873) · NCT03525444 · [PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/)
 
 Article and tables · Table 2 and Figure 2A
 
@@ -5660,7 +5670,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.c
 - Window — Through week 24
 - Limits — The primary comparison was made at week four. Airflow reflects several tissue and airway processes.
 
-[Middleton 2019](SOURCES.md#31697873) · NCT03525444 · [PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/)
+[Middleton 2019](SOURCES.md#31697873) · NCT03525444 · [PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/)
 
 Article and tables · Table 2 and Figure 1A
 
@@ -5680,7 +5690,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.c
 - Window — One month
 - Limits — There was no concurrent control group. People unable to provide sputum afterward had better baseline lung function than continuing providers. Other physical properties changed less clearly.
 
-[Donaldson 2024](SOURCES.md#37845149) · NCT04038047 · [PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/) · [DOI](https://doi.org/10.1016/j.jcf.2023.10.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948316/)
+[Donaldson 2024](SOURCES.md#37845149) · NCT04038047 · [PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/)
 
 Article and tables · Abstract, sections 3.1 and 3.3–3.4, Figure 1 and Table 3
 
@@ -5702,7 +5712,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONA
 - Window — Baseline to within three months of treatment
 - Limits — The study combined modulator settings. Agreement with a composite of several physiological outcomes cannot be transferred to the symptom score or to an infection endpoint.
 
-[Ratjen 2025](SOURCES.md#40210411) · PMID-40210411 · [PMID 40210411](https://pubmed.ncbi.nlm.nih.gov/40210411/) · [DOI](https://doi.org/10.1183/13993003.01855-2024)
+[Ratjen 2025](SOURCES.md#40210411) · PMID-40210411 · [PMID 40210411](https://pubmed.ncbi.nlm.nih.gov/40210411/)
 
 Abstract · Abstract, results
 
@@ -5722,7 +5732,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.c
 - Window — Days 70 and 196 relative to baseline
 - Limits — The small comparison distinguishes expression per tissue sample from a change in the number of recognizable mast cells. It cannot quantify an average clinical benefit.
 
-[Beck 2004](SOURCES.md#15356552) · PMID-15356552 · [PMID 15356552](https://pubmed.ncbi.nlm.nih.gov/15356552/) · [DOI](https://doi.org/10.1016/j.jaci.2004.06.032)
+[Beck 2004](SOURCES.md#15356552) · PMID-15356552 · [PMID 15356552](https://pubmed.ncbi.nlm.nih.gov/15356552/)
 
 Abstract · Abstract, results
 
@@ -5742,7 +5752,7 @@ Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Omalizumab](DICTI
 - Window — Days 98, 322 and 378
 - Limits — A reversible change during therapy does not establish durable tolerance. The endpoint here is an immediate skin test.
 
-[Corren 2008](SOURCES.md#18269927) · PMID-18269927 · [PMID 18269927](https://pubmed.ncbi.nlm.nih.gov/18269927/) · [DOI](https://doi.org/10.1016/j.jaci.2007.11.026)
+[Corren 2008](SOURCES.md#18269927) · PMID-18269927 · [PMID 18269927](https://pubmed.ncbi.nlm.nih.gov/18269927/)
 
 Abstract · Abstract, results
 
@@ -5762,7 +5772,7 @@ Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Omalizumab](DICTI
 - Window — 16 weeks
 - Limits — A small study has limited precision. Eczema activity and a short-lived local reaction reflect different processes.
 
-[Heil 2010](SOURCES.md#20678148) · PMID-20678148 · [PMID 20678148](https://pubmed.ncbi.nlm.nih.gov/20678148/) · [DOI](https://doi.org/10.1111/j.1610-0387.2010.07497.x)
+[Heil 2010](SOURCES.md#20678148) · PMID-20678148 · [PMID 20678148](https://pubmed.ncbi.nlm.nih.gov/20678148/)
 
 Abstract · Abstract, results
 
@@ -5782,7 +5792,7 @@ Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Atopic dermatitis](DICT
 - Window — Twelve-week follow-up
 - Limits — The assessments were secondary to safety in a small open-label study. Reproducible physical triggers distinguish this setting from spontaneous urticaria.
 
-[Terhorst-Molawi 2023](SOURCES.md#36385701) · PMID-36385701 · [PMID 36385701](https://pubmed.ncbi.nlm.nih.gov/36385701/) · [DOI](https://doi.org/10.1111/all.15585)
+[Terhorst-Molawi 2023](SOURCES.md#36385701) · PMID-36385701 · [PMID 36385701](https://pubmed.ncbi.nlm.nih.gov/36385701/)
 
 Abstract · Abstract, results
 
@@ -5802,7 +5812,7 @@ Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria
 - Window — Through week 12
 - Limits — Response proportions pool treatment schedules in a small early trial. A serum result alone cannot distinguish a change in cell abundance from activation.
 
-[Maurer 2025](SOURCES.md#40415544) · NCT04538794 · [PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/) · [DOI](https://doi.org/10.1111/all.16598) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368744/)
+[Maurer 2025](SOURCES.md#40415544) · NCT04538794 · [PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/)
 
 Article and tables · Figures 1C–D and 2B
 
@@ -5822,7 +5832,7 @@ Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria
 - Window — Baseline to week 12
 - Limits — The three comparisons reuse one control group. Different schedules prevent a simple biological gradient from being inferred.
 
-[Metz 2026](SOURCES.md#41747871) · NCT05368285 · [PMID 41747871](https://pubmed.ncbi.nlm.nih.gov/41747871/) · [DOI](https://doi.org/10.1016/j.jaci.2026.02.018)
+[Metz 2026](SOURCES.md#41747871) · NCT05368285 · [PMID 41747871](https://pubmed.ncbi.nlm.nih.gov/41747871/)
 
 Abstract · Abstract, results
 
@@ -5842,7 +5852,7 @@ Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria
 - Window — Before treatment and 12–16 weeks after initiation
 - Limits — These are different biological layers. RNA abundance alone would not have captured the surface response.
 
-[Gill 2018](SOURCES.md#28870461) · NCT01430403 · [PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/28870461/) · [DOI](https://doi.org/10.1016/j.jaci.2017.07.035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013066/)
+[Gill 2018](SOURCES.md#28870461) · NCT01430403 · [PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/28870461/)
 
 Article and tables · Figure 2A and Table IV
 
@@ -5862,7 +5872,7 @@ Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIO
 - Window — After a single administration, serial follow-up
 - Limits — The skin comparison comes from a small group. Tissues contain several potential sources and recipients of a cytokine signal.
 
-[Furie 2019](SOURCES.md#30645203) · NCT02106897 · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [DOI](https://doi.org/10.1172/jci124466) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391094/)
+[Furie 2019](SOURCES.md#30645203) · NCT02106897 · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/)
 
 Abstract · Abstract, results
 
@@ -5882,7 +5892,7 @@ Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#
 - Window — Week 24
 - Limits — These two ratios characterize different quantities. Results apply to the selected high-signature group. The article includes other biomarkers and a separate cutaneous lupus group.
 
-[Furie 2025](SOURCES.md#40488251) · NCT02847598-A · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/) · [DOI](https://doi.org/10.1002/art.43271) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12750138/)
+[Furie 2025](SOURCES.md#40488251) · NCT02847598-A · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/)
 
 Article and tables · Table 1, part A, week 24
 
@@ -5902,7 +5912,7 @@ Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#
 - Window — Baseline through week 24
 - Limits — Most secondary endpoints did not corroborate the primary result. Eligibility for this comparison differs from eligibility for the biomarker analysis.
 
-[Furie 2022](SOURCES.md#36069871) · NCT02847598-A · [PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/) · [DOI](https://doi.org/10.1056/nejmoa2118025)
+[Furie 2022](SOURCES.md#36069871) · NCT02847598-A · [PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/)
 
 Abstract · Abstract, results
 
@@ -5922,7 +5932,7 @@ Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythe
 - Window — First year after transplantation
 - Limits — This post hoc count records how often the result affected management. It is not the proportion of all participants capable of mounting a response.
 
-[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/)
+[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/)
 
 Article and tables · Results preceding Figure 4 and assay results by serostatus
 
@@ -5942,7 +5952,7 @@ Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitori
 - Window — Day 100 and months 6 and 12
 - Limits — Prior antigen exposure can differ between strategies. Cell counts in a subset cannot establish which aspect of the strategy affected disease.
 
-[Zamora 2024](SOURCES.md#39099206) · NCT01552369 · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DOI](https://doi.org/10.1172/jci.insight.180115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11457861/)
+[Zamora 2024](SOURCES.md#39099206) · NCT01552369 · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/)
 
 Article and tables · Figure 2 and results on polyfunctional T cells
 
@@ -5962,7 +5972,7 @@ Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cyto
 - Window — Day 100 to 12 months
 - Limits — Investigators selected the cutoff using the outcome data. The prognostic contrast is observational, imprecise and in need of independent validation.
 
-[Zamora 2024](SOURCES.md#39099206) · NCT01552369 · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DOI](https://doi.org/10.1172/jci.insight.180115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11457861/)
+[Zamora 2024](SOURCES.md#39099206) · NCT01552369 · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/)
 
 Article and tables · Table 2, multivariable analysis of late disease
 
@@ -5982,7 +5992,7 @@ Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cyto
 - Window — Day 45 and one year after immunization
 - Limits — The two visit totals alone do not give every transition. The authors use age-specific criteria, which limit comparisons across studies.
 
-[Quezada 2015](SOURCES.md#25498324) · PMID-25498324 · [PMID 25498324](https://pubmed.ncbi.nlm.nih.gov/25498324/) · [DOI](https://doi.org/10.1016/j.aller.2014.07.009)
+[Quezada 2015](SOURCES.md#25498324) · PMID-25498324 · [PMID 25498324](https://pubmed.ncbi.nlm.nih.gov/25498324/)
 
 Abstract · Abstract, results
 
@@ -6002,7 +6012,7 @@ Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-pol
 - Window — Approximately one, three and six months after immunization
 - Limits — The abstract does not give the complete cross-tabulation or the assay criteria. This overlap cannot yield a test-performance estimate.
 
-[Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/) · [DOI](https://doi.org/10.1097/inf.0000000000000964)
+[Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
 Abstract · Abstract, results
 
@@ -6022,7 +6032,7 @@ Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-pol
 - Window — Two twelve-month periods with a three-month interval
 - Limits — A pooled trough level during replacement cannot distinguish infused from endogenous antibodies. It is not a comparison of infection frequency.
 
-[Smits 2021](SOURCES.md#33206257) · SMITS-CROSSOVER · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · [DOI](https://doi.org/10.1007/s10875-020-00841-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7858555/)
+[Smits 2021](SOURCES.md#33206257) · SMITS-CROSSOVER · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/)
 
 Article and tables · Results, baseline characteristics and serum immunoglobulins
 
@@ -6044,7 +6054,7 @@ Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · 
 - Window — Following the vaccination series
 - Limits — These are two classifications of the treated population, not separate randomized groups. Products and transfusion practices have changed since this trial.
 
-[Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI](https://doi.org/10.1056/nejm198408233110803)
+[Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/)
 
 Abstract · Abstract, immunogenicity results
 
@@ -6064,7 +6074,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — Month 3, series completion and month 36
 - Limits — The formulations and antigen amounts differed. This is a serum criterion. Incident disease was not the endpoint reported here.
 
-[Tong 2005](SOURCES.md#16221232) · PMID-16221232 · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/) · [DOI](https://doi.org/10.1111/j.1523-1755.2005.00689.x)
+[Tong 2005](SOURCES.md#16221232) · PMID-16221232 · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/)
 
 Abstract · Abstract, results
 
@@ -6084,7 +6094,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — Month 36
 - Limits — The choice of cutoff alters the separation between groups. Less than half of the original participants contributed to the specified analysis.
 
-[Surquin 2011](SOURCES.md#21892006) · PMID-21892006 · [PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/) · [DOI](https://doi.org/10.4161/hv.7.9.16225)
+[Surquin 2011](SOURCES.md#21892006) · PMID-21892006 · [PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/)
 
 Abstract · Abstract, results
 
@@ -6104,7 +6114,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — Up to 72 months
 - Limits — The final observation describes nine people. It cannot estimate six-year persistence in everyone who originally responded.
 
-[Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/) · [DOI](https://doi.org/10.1016/j.clinre.2020.01.010)
+[Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/)
 
 Abstract · Abstract, results
 
@@ -6124,7 +6134,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — About three months after transplantation
 - Limits — The cells were obtained after combined immunosuppression. The paper also tested adding drugs to the assay, which is a different contrast.
 
-[de Graav 2017](SOURCES.md#28620390) · EUDRACT-2012-003169-16 · [PMID 28620390](https://pubmed.ncbi.nlm.nih.gov/28620390/) · [DOI](https://doi.org/10.3389/fimmu.2017.00641) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5450507/)
+[de Graav 2017](SOURCES.md#28620390) · EUDRACT-2012-003169-16 · [PMID 28620390](https://pubmed.ncbi.nlm.nih.gov/28620390/)
 
 Article and tables · Figure 4B, donor response by assigned regimen
 
@@ -6144,7 +6154,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacep
 - Window — Baseline to day 10
 - Limits — Total plasmablasts include cells with other specificities. Two within-group tests do not test the difference in change between groups.
 
-[Pernin 2022](SOURCES.md#35967428) · BELATACEPT-FLU · [PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/) · [DOI](https://doi.org/10.3389/fimmu.2022.918887) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9374104/)
+[Pernin 2022](SOURCES.md#35967428) · BELATACEPT-FLU · [PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/)
 
 Article and tables · Figure 3A and results on total plasmablasts
 
@@ -6166,7 +6176,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacep
 - Window — Before immunization and at day 10, one month and three months
 - Limits — The proportion does not measure total antigen-specific cell number. Multiple times and subsets were examined in a small cohort.
 
-[Pernin 2022](SOURCES.md#35967428) · BELATACEPT-FLU · [PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/) · [DOI](https://doi.org/10.3389/fimmu.2022.918887) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9374104/)
+[Pernin 2022](SOURCES.md#35967428) · BELATACEPT-FLU · [PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/)
 
 Article and tables · Figure 3B and results on antigen-specific memory cells
 
@@ -6188,7 +6198,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacep
 - Window — Before immunization and at day 10, one month and three months
 - Limits — The groups differed in the proportion above the seroprotection threshold before vaccination, 44.4% versus 84.6%. Recipients were not assigned to their regimen for this study.
 
-[Pernin 2022](SOURCES.md#35967428) · BELATACEPT-FLU · [PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/) · [DOI](https://doi.org/10.3389/fimmu.2022.918887) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9374104/)
+[Pernin 2022](SOURCES.md#35967428) · BELATACEPT-FLU · [PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/)
 
 Article and tables · Figure 4A–C and text identifying the group order
 
@@ -6210,7 +6220,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacep
 - Window — Baseline to day seven
 - Limits — The activated fraction can change within a population of similar overall size. Blood cells do not directly demonstrate activity in a follicle.
 
-[Pilkinton 2017](SOURCES.md#27919633) · NASHVILLE-2010-IIV · [PMID 27919633](https://pubmed.ncbi.nlm.nih.gov/27919633/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.11.059) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5191956/)
+[Pilkinton 2017](SOURCES.md#27919633) · NASHVILLE-2010-IIV · [PMID 27919633](https://pubmed.ncbi.nlm.nih.gov/27919633/)
 
 Article and tables · Figure 2A and results on ICOS expression
 
@@ -6232,7 +6242,7 @@ Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Pe
 - Window — Days 7 and 28, with later antibody follow-up
 - Limits — Different subsets contributed at each time. The day 28 memory assessment does not establish long-term maintenance.
 
-[Kim 2016](SOURCES.md#27473306) · NASHVILLE-2010-IIV · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.07.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4996724/)
+[Kim 2016](SOURCES.md#27473306) · NASHVILLE-2010-IIV · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/)
 
 Article and tables · Table 1, Figure 2A and results on memory cells
 
@@ -6252,7 +6262,7 @@ Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Pe
 - Window — Days 28 and 365
 - Limits — Later responses may also reflect intervening exposures. A failure to detect separation in this study is not a test of equivalence.
 
-[Kim 2016](SOURCES.md#27473306) · NASHVILLE-2010-IIV · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.07.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4996724/)
+[Kim 2016](SOURCES.md#27473306) · NASHVILLE-2010-IIV · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/)
 
 Article and tables · Figure 1B and results on serum titers
 
@@ -6272,7 +6282,7 @@ Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Pe
 - Window — Before immunization and day seven
 - Limits — Sequence sharing supports lineage continuity. It does not track an individual cell. Absence from a baseline sample can reflect incomplete sampling.
 
-[Hill 2021](SOURCES.md#34726156) · UK-FLU-TFH · [PMID 34726156](https://pubmed.ncbi.nlm.nih.gov/34726156/) · [DOI](https://doi.org/10.7554/elife.70554) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8562996/)
+[Hill 2021](SOURCES.md#34726156) · UK-FLU-TFH · [PMID 34726156](https://pubmed.ncbi.nlm.nih.gov/34726156/)
 
 Article and tables · Figure 3E–G and results on repertoire overlap
 
@@ -6292,7 +6302,7 @@ Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Circulating follicular
 - Window — After immunization in each study season
 - Limits — The immune analysis does not establish a person-level pathway from the earlier cellular observations to clinical protection.
 
-[DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/) · [DOI](https://doi.org/10.1056/nejmoa1315727)
+[DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/)
 
 Abstract · Abstract, results
 
@@ -6312,7 +6322,7 @@ Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [In
 - Window — Two 17-day periods in the prevention comparison
 - Limits — The abstract reports biochemical findings across the study report and symptoms for the prevention comparison. The small study cannot establish mediation by a measured protein.
 
-[Waytes 1996](SOURCES.md#8628358) · PMID-8628358 · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/) · [DOI](https://doi.org/10.1056/nejm199606203342503)
+[Waytes 1996](SOURCES.md#8628358) · PMID-8628358 · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/)
 
 Abstract · Abstract, results
 
@@ -6332,7 +6342,7 @@ Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#stat
 - Window — Two treatment periods of 16 weeks
 - Limits — Participants crossed between active and placebo periods. Treatment periods are dependent observations. The outcome is swelling.
 
-[Longhurst 2017](SOURCES.md#28328347) · NCT01912456 · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/) · [DOI](https://doi.org/10.1056/nejmoa1613627)
+[Longhurst 2017](SOURCES.md#28328347) · NCT01912456 · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/)
 
 Abstract · Abstract, results
 
@@ -6352,7 +6362,7 @@ Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#stat
 - Window — Four-week periods
 - Limits — The two contrasts share participants. A four-week count should not be combined with a monthly rate across different trial designs.
 
-[Riedl 2017](SOURCES.md#28754491) · NCT02247739 · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](https://doi.org/10.1016/s0140-6736%2817%2931963-3)
+[Riedl 2017](SOURCES.md#28754491) · NCT02247739 · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/)
 
 Abstract · Abstract, results
 
@@ -6372,7 +6382,7 @@ Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#stat
 - Window — Admission to 72 hours
 - Limits — Deaths accounted for many missing values at 72 hours. A serum marker can change without demonstrating preserved tissue.
 
-[Plewes 2018](SOURCES.md#29538635) · NCT01641289 · [PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/) · [DOI](https://doi.org/10.1093/cid/ciy213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6137116/)
+[Plewes 2018](SOURCES.md#29538635) · NCT01641289 · [PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/)
 
 Article and tables · Results, Outcomes, initial paragraph and statistical analysis
 
@@ -6392,7 +6402,7 @@ Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONA
 - Window — Enrollment to 72 hours
 - Limits — The cohort included milder illness. Estimates restricted to subgroups with hemolysis address a different question.
 
-[Cooper 2022](SOURCES.md#35180298) · NCT03056391 · [PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/) · [DOI](https://doi.org/10.1093/cid/ciac152) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9555834/)
+[Cooper 2022](SOURCES.md#35180298) · NCT03056391 · [PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/)
 
 Article and tables · Figure 1, Results, primary outcome and Table 3, entire cohort
 
@@ -6412,7 +6422,7 @@ Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONA
 - Window — Study day 3
 - Limits — An earlier contrast on day 2 had P = 0.047. The time points had different sample availability.
 
-[Janz 2015](SOURCES.md#25474535) · NCT01739361 · [PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/) · [DOI](https://doi.org/10.1097/ccm.0000000000000718) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336619/)
+[Janz 2015](SOURCES.md#25474535) · NCT01739361 · [PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/)
 
 Article and tables · Results, Efficacy of Acetaminophen on Oxidative Injury and Figure 2
 
@@ -6432,7 +6442,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Acetaminophen](DIC
 - Window — Study day 3
 - Limits — The placebo group had higher baseline creatinine. This secondary comparison in a selected pilot does not isolate the proposed oxidation pathway.
 
-[Janz 2015](SOURCES.md#25474535) · NCT01739361 · [PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/) · [DOI](https://doi.org/10.1097/ccm.0000000000000718) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336619/)
+[Janz 2015](SOURCES.md#25474535) · NCT01739361 · [PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/)
 
 Article and tables · Results, serum creatinine paragraph and Figure 3
 
@@ -6452,7 +6462,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Acetaminophen](DIC
 - Window — Mean 83 versus 97 days after symptom onset
 - Limits — This measures reactivity in survivors after illness. A response cannot retrospectively explain survival or establish restored kidney function.
 
-[Bertrand 2021](SOURCES.md#34805494) · PMID-34805494 · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) · [DOI](https://doi.org/10.1097/txd.0000000000001230) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8601300/)
+[Bertrand 2021](SOURCES.md#34805494) · PMID-34805494 · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/)
 
 Article and tables · Results, T-cell responses and Figure 2
 
@@ -6472,7 +6482,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney fa
 - Window — Across acute illness and early convalescence
 - Limits — The upper extreme is not the group mean. A plateau can suggest a change in marrow output but cannot directly show the production rate.
 
-[Hansen 1978](SOURCES.md#717062) · PMID-717062 · [PMID 717062](https://pubmed.ncbi.nlm.nih.gov/717062/) · [DOI](https://doi.org/10.1111/j.0954-6820.1978.tb08463.x)
+[Hansen 1978](SOURCES.md#717062) · PMID-717062 · [PMID 717062](https://pubmed.ncbi.nlm.nih.gov/717062/)
 
 Abstract · Abstract, acute phase and convalescence
 
@@ -6492,7 +6502,7 @@ Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Cell turnover](DICTIONA
 - Window — Baseline, day 7 and week 6
 - Limits — Follow-up at six weeks involved a smaller group. A count reflects retention and loss as well as entry.
 
-[Zhu 2020](SOURCES.md#32283204) · PMID-32283204 · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/) · [DOI](https://doi.org/10.1016/j.jaci.2020.03.021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173046/)
+[Zhu 2020](SOURCES.md#32283204) · PMID-32283204 · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/)
 
 Article and tables · Table II, epithelial neutrophils and Figure 3A
 
@@ -6512,7 +6522,7 @@ Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [
 - Window — Baseline, day 7 and week 6
 - Limits — The counted area and cell type differ from the epithelial neutrophil result. A fall in the group median need not mark resolution in each participant.
 
-[Zhu 2020](SOURCES.md#32283204) · PMID-32283204 · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/) · [DOI](https://doi.org/10.1016/j.jaci.2020.03.021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173046/)
+[Zhu 2020](SOURCES.md#32283204) · PMID-32283204 · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/)
 
 Article and tables · Table II, subepithelial EG2 positive cells and Figure 2A
 
@@ -6532,7 +6542,7 @@ Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [
 - Window — Day 7 tissue sample and peak symptom score during the observation period
 - Limits — Symptoms followed a defined study exposure. Joint changes in cell density and symptoms cannot establish which one produced the other.
 
-[Zhu 2020](SOURCES.md#32283204) · PMID-32283204 · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/) · [DOI](https://doi.org/10.1016/j.jaci.2020.03.021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173046/)
+[Zhu 2020](SOURCES.md#32283204) · PMID-32283204 · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/)
 
 Article and tables · Figure 5B and corresponding paragraph
 
@@ -6552,7 +6562,7 @@ Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [
 - Window — First month of follow-up
 - Limits — These are different measurements with different limits of detection. Finding a circulating cell population cannot establish its eventual marrow residence.
 
-[Huang 2014](SOURCES.md#24415790) · PMID-24415790 · [PMID 24415790](https://pubmed.ncbi.nlm.nih.gov/24415790/) · [DOI](https://doi.org/10.1093/infdis/jit650)
+[Huang 2014](SOURCES.md#24415790) · PMID-24415790 · [PMID 24415790](https://pubmed.ncbi.nlm.nih.gov/24415790/)
 
 Abstract · Abstract, results
 
@@ -6572,7 +6582,7 @@ Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [
 - Window — Study follow-up and convalescence
 - Limits — These are different denominators. Both observations followed assigned exposure and belong to the experimental arm.
 
-[Habibi 2015](SOURCES.md#25730467) · PMID-25730467 · [PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/) · [DOI](https://doi.org/10.1164/rccm.201412-2256oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435460/)
+[Habibi 2015](SOURCES.md#25730467) · PMID-25730467 · [PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/)
 
 Abstract · Abstract, main results
 
@@ -6592,7 +6602,7 @@ Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [
 - Window — Study follow-up and convalescence
 - Limits — A negative finding in circulating cells does not cover tissue-resident cells or all later visits. The abstract does not give assay-specific counts.
 
-[Habibi 2015](SOURCES.md#25730467) · PMID-25730467 · [PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/) · [DOI](https://doi.org/10.1164/rccm.201412-2256oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435460/)
+[Habibi 2015](SOURCES.md#25730467) · PMID-25730467 · [PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/)
 
 Abstract · Abstract, main results
 
@@ -6612,7 +6622,7 @@ Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [
 - Window — First four months after primary infection
 - Limits — The defined functional assay is the experiment. Infection occurred naturally. The reference used samples from children older than five months, and the later comparison cannot prove a return to baseline.
 
-[Sande 2013](SOURCES.md#23983183) · KILIFI-RSV · [PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/) · [DOI](https://doi.org/10.1002/jmv.23696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3798117/)
+[Sande 2013](SOURCES.md#23983183) · KILIFI-RSV · [PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/)
 
 Article and tables · Study population, Results and Figure 1
 
@@ -6632,7 +6642,7 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutra
 - Window — First ten days after identification of an episode
 - Limits — The participants were older by the second episode and had already been exposed. Samples were obtained after detection. The size of a future response cannot be inferred for an individual.
 
-[Sande 2013](SOURCES.md#23983183) · KILIFI-RSV · [PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/) · [DOI](https://doi.org/10.1002/jmv.23696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3798117/)
+[Sande 2013](SOURCES.md#23983183) · KILIFI-RSV · [PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/)
 
 Article and tables · Results and Figure 2
 
@@ -6652,7 +6662,7 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutra
 - Window — One month
 - Limits — Increases in the average values of two measures need not occur in parallel in each person. Small correlations with imprecise estimates do not establish independence.
 
-[Donaldson 2024](SOURCES.md#37845149) · NCT04038047 · [PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/) · [DOI](https://doi.org/10.1016/j.jcf.2023.10.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948316/)
+[Donaldson 2024](SOURCES.md#37845149) · NCT04038047 · [PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/)
 
 Article and tables · Section 3.3, change in whole-lung clearance
 
@@ -6676,7 +6686,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONA
 - Window — 5 vs 4 months
 - Limits — Secondary trial outcome. Diaries and records include fever. A ratio of these medians would not estimate an individual risk ratio.
 
-[Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https://doi.org/10.1182/blood.v81.10.2496.2496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4120868/)
+[Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
 Prior full-text extraction · Clinical measurements and Table 4, A and B
 
@@ -6696,7 +6706,7 @@ Terms · [Severe chronic neutropenia](DICTIONARY.md#is.severe-chronic-neutropeni
 - Window — Count over months 6–18, dose at month 6, cumulative incidence at 15 years
 - Limits — The dose model starts at month 6. The updated subgroup time origin is uncertain and the text and legend differ on the boundary. Competing events and transplant censoring matter.
 
-[Rosenberg 2010](SOURCES.md#20456363) · SCNIR · [PMID 20456363](https://pubmed.ncbi.nlm.nih.gov/20456363/) · [DOI](https://doi.org/10.1111/j.1365-2141.2010.08216.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2906693/)
+[Rosenberg 2010](SOURCES.md#20456363) · SCNIR · [PMID 20456363](https://pubmed.ncbi.nlm.nih.gov/20456363/)
 
 Prior full-text extraction · Statistical methods, Results and Figure 2
 
@@ -6716,7 +6726,7 @@ Terms · [Severe congenital neutropenia](DICTIONARY.md#is.severe-congenital-neut
 - Window — Treatment initiated November 2020 to October 2024, follow-up through 1 February 2025
 - Limits — Positive toxigenic NAAT plus ≥3 loose stools in 24 hours, with laxative use and other enteric infections excluded. Primary model weighted for baseline covariates. Positivity regardless of symptoms was secondary. Unequal follow-up and sparse events.
 
-[Huang 2026](SOURCES.md#42897030) · Huang J 2026 cohort · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/) · [DOI](https://doi.org/10.1016/j.dld.2026.10.007) · [Reviewed copy](https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext)
+[Huang 2026](SOURCES.md#42897030) · Huang J 2026 cohort · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/)
 
 Prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 and Fig 3A
 
@@ -6756,7 +6766,7 @@ Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizum
 - Window — Phase 3 safety follow-up after baseline
 - Limits — Table 1 identifies partial Mayo. Table 6 says Mayo and does not specify the increment. This is a baseline clinical proxy, distinct from tissue response.
 
-[Colombel 2017](SOURCES.md#26893500) · GEMINI programme · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/) · [DOI](https://doi.org/10.1136/gutjnl-2015-311079) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5531223/)
+[Colombel 2017](SOURCES.md#26893500) · GEMINI programme · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/)
 
 Prior full-text extraction · Statistical analysis, Tables 1 and 6, ulcerative colitis
 
@@ -6776,7 +6786,7 @@ Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizum
 - Window — Trial treatment periods, 12–52 weeks
 - Limits — Table 1 note d excludes R668-AD-1117. The ratio of 0.44 concerns a separate coded group. Keep recurrent episodes separate.
 
-[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/) · [DOI](https://doi.org/10.1007/s40257-019-00445-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/)
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
 Prior full-text extraction · Table 1, adjudicated row, note d
 
@@ -6816,7 +6826,7 @@ Terms · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (
 - Window — Median 21 months at risk from one month after dose two
 - Limits — The registry confirms the case counts. The primary analysis excludes early cases and some randomized participants. The broader vaccinated analysis is separate.
 
-[Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/) · [DOI](https://doi.org/10.1001/jama.2019.9053) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618796/) · [Reviewed copy](https://jamanetwork.com/journals/jama/fullarticle/2737683)
+[Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
 
 Prior full-text extraction · Primary endpoint and Table 2, modified vaccinated cohort
 
@@ -6838,7 +6848,7 @@ Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Through 12 months including events before transplantation
 - Limits — Two control cases occurred before transplantation. Excluding both gives 7/53 vs 17/56 (13% vs 30%, P = .02). The comparison by immunologic index is a different estimate.
 
-[Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/) · [DOI](https://doi.org/10.1056/nejmoa013441) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa013441)
+[Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/)
 
 Prior indexed extraction · Results, clinical zoster and exclusions
 
@@ -6858,7 +6868,7 @@ Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Two planned nine-month periods with intervening washout
 - Limits — The article lists 134 vs 100 eligible episodes and 37/41 vs 36/43 people affected. Even 134/41 gives 3.27, not the published 3.5. Derivation unresolved. Retain the reported paired difference and flag it for review.
 
-[Eijkhout 2001](SOURCES.md#11487483) · DUTCH-IVIG-DOSE · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/) · [DOI](https://doi.org/10.7326/0003-4819-135-3-200108070-00008) · [Reviewed copy](https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=111)
+[Eijkhout 2001](SOURCES.md#11487483) · DUTCH-IVIG-DOSE · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/)
 
 Prior full-text extraction · Eijkhout Table 1 including paired footnote, p 169
 
@@ -6878,7 +6888,7 @@ Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficienc
 - Window — One year
 - Limits — Completers have different totals. No post-assignment arm-specific serum result in the accessible abstract.
 
-[Cooperative 1988](SOURCES.md#2901668) · CLL-IVIG-1988 · [PMID 2901668](https://pubmed.ncbi.nlm.nih.gov/2901668/) · [DOI](https://doi.org/10.1056/nejm198810063191403)
+[Cooperative 1988](SOURCES.md#2901668) · CLL-IVIG-1988 · [PMID 2901668](https://pubmed.ncbi.nlm.nih.gov/2901668/)
 
 Abstract · Abstract, full study period
 
@@ -6898,7 +6908,7 @@ Terms · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-le
 - Window — Start at later of diagnosis and immunoglobulin measurement, through first event or censoring
 - Limits — A culture draw is a care-use proxy regardless of positivity. The complete cases differ from those with missing data. Same-day ordering is unknown.
 
-[Andersen 2018](SOURCES.md#29519862) · DANISH-CLL-REGISTRY · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [DOI](https://doi.org/10.3324/haematol.2017.182006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029543/) · [Reviewed copy](https://haematologica.org/article/view/8535)
+[Andersen 2018](SOURCES.md#29519862) · DANISH-CLL-REGISTRY · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/)
 
 Prior full-text extraction · Methods, Tables 1 and 2A
 
@@ -6920,7 +6930,7 @@ Terms · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-le
 - Window — Standardized comparison 2009–2019. Episode total 2003–2019.
 - Limits — The paper describes 3,904 as recipients and as transplants in different sections. Annual follow-up in Table 2 sums to 32,437 years vs 37,175 reported overall. Ascertainment can affect detection.
 
-[Helanterä 2021](SOURCES.md#33252189) · FI-KT · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/) · [DOI](https://doi.org/10.1111/ajt.16421) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.16421)
+[Helanterä 2021](SOURCES.md#33252189) · FI-KT · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/)
 
 Prior full-text extraction · Results, Table 2 and Figure 2
 
@@ -6940,7 +6950,7 @@ Terms · [Registry-recorded influenza episode](DICTIONARY.md#v2.detection) · [T
 - Window — Hospital episode, exact follow-up unavailable
 - Limits — People were already hospitalized. The abstract reports no corresponding blood score. No equivalence conclusion.
 
-[Minnema 2011](SOURCES.md#21577178) · INPATIENT2011 · [PMID 21577178](https://pubmed.ncbi.nlm.nih.gov/21577178/) · [DOI](https://doi.org/10.1097/tp.0b013e3182200e5c)
+[Minnema 2011](SOURCES.md#21577178) · INPATIENT2011 · [PMID 21577178](https://pubmed.ncbi.nlm.nih.gov/21577178/)
 
 Abstract · Abstract, Methods and Results
 
@@ -6960,7 +6970,7 @@ Terms · [Inpatient outcome](DICTIONARY.md#v2.inpatient) · [Transplant recipien
 - Window — July 2019 to August 2020
 - Limits — The unit is a sample. Repeat detections can occur in one child. The investigators found no correlation with respiratory symptoms or lung function in this small series.
 
-[Cömert 2025](SOURCES.md#39739363) · PMID-39739363 · [PMID 39739363](https://pubmed.ncbi.nlm.nih.gov/39739363/) · [DOI](https://doi.org/10.1111/apa.17544)
+[Cömert 2025](SOURCES.md#39739363) · PMID-39739363 · [PMID 39739363](https://pubmed.ncbi.nlm.nih.gov/39739363/)
 
 Abstract · Abstract, results
 
@@ -6980,7 +6990,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIO
 - Window — Up to two years, median treatment duration 414 days
 - Limits — The cohort spans several phenotypes and may include people from earlier studies. A treated proportion does not estimate excess incidence.
 
-[Kuemmerle-Deschner 2011](SOURCES.md#21859692) · PMID-21859692 · [PMID 21859692](https://pubmed.ncbi.nlm.nih.gov/21859692/) · [DOI](https://doi.org/10.1136/ard.2011.152728)
+[Kuemmerle-Deschner 2011](SOURCES.md#21859692) · PMID-21859692 · [PMID 21859692](https://pubmed.ncbi.nlm.nih.gov/21859692/)
 
 Abstract · Abstract, results
 
@@ -7000,7 +7010,7 @@ Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · 
 - Window — Part 2, up to 24 weeks or relapse
 - Limits — Confirmation criteria and group-specific observation time are unavailable here. Earlier relapse could shorten the time under observation.
 
-[Lachmann 2009](SOURCES.md#19494217) · PMID-19494217 · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/) · [DOI](https://doi.org/10.1056/nejmoa0810787)
+[Lachmann 2009](SOURCES.md#19494217) · PMID-19494217 · [PMID 19494217](https://pubmed.ncbi.nlm.nih.gov/19494217/)
 
 Abstract · Abstract, part 2 safety findings
 
@@ -7020,7 +7030,7 @@ Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · 
 - Window — History at presentation and clinical follow-up
 - Limits — The history includes skin infection and poor healing. Treating every lesion in the category as an infection would overcount events.
 
-[Saad 2024](SOURCES.md#38578558) · PMID-38578558 · [PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/)
+[Saad 2024](SOURCES.md#38578558) · PMID-38578558 · [PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/)
 
 Article and tables · Results preceding Table 1 and its clinical categories
 
@@ -7040,7 +7050,7 @@ Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Ski
 - Window — Retrospective history with variable observation time
 - Limits — The history does not provide organisms, person-time at risk or the contribution of a specific type of antigen-presenting cell.
 
-[Gulec Koksal 2024](SOURCES.md#38996837) · PMID-38996837 · [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/38996837/) · [DOI](https://doi.org/10.1016/j.jaip.2024.06.046)
+[Gulec Koksal 2024](SOURCES.md#38996837) · PMID-38996837 · [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/38996837/)
 
 Abstract · Abstract, results
 
@@ -7060,7 +7070,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [MHC class II
 - Window — Median follow-up 6.2 versus 6.5 years, through 2016
 - Limits — These are proportions during variable follow-up. Treatment, disease activity and healthcare contact can all differ between groups. No macrophage assay was linked.
 
-[Simard 2021](SOURCES.md#34526357) · PMID-34526357 · [PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/)
+[Simard 2021](SOURCES.md#34526357) · PMID-34526357 · [PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/)
 
 Article and tables · Table 2, overall serious infection and rate difference
 
@@ -7080,7 +7090,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Median follow-up 6.2 versus 6.5 years, through 2016
 - Limits — A gap of at least 31 days between admissions defined a new event. A single individual can contribute many events. The same cohort contributed the first-event estimate.
 
-[Simard 2021](SOURCES.md#34526357) · PMID-34526357 · [PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/)
+[Simard 2021](SOURCES.md#34526357) · PMID-34526357 · [PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/)
 
 Article and tables · Methods, outcomes, and Results, recurrent infections
 
@@ -7100,7 +7110,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Enrollment 2006–2011. Median follow-up 413 days.
 - Limits — Some people contributed more than one procedure. Preventive strategies varied across centers. This cohort did not pair these events with the above natural killer cell assays.
 
-[Schuster 2017](SOURCES.md#28491889) · PMID-28491889 · [PMID 28491889](https://pubmed.ncbi.nlm.nih.gov/28491889/) · [DOI](https://doi.org/10.1093/ofid/ofx050) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5419070/)
+[Schuster 2017](SOURCES.md#28491889) · PMID-28491889 · [PMID 28491889](https://pubmed.ncbi.nlm.nih.gov/28491889/)
 
 Article and tables · Results, enrollment, Table 1 note a and infection incidence
 
@@ -7120,7 +7130,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — After week 28 through week 52
 - Limits — The assay result was not randomized. Preventive therapy, prior viral detection and follow-up influence interpretation. The wide interval and indeterminate group preclude a reliable clinical rule.
 
-[Limaye 2026](SOURCES.md#41321121) · NCT03443869 · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/) · [DOI](https://doi.org/10.1093/cid/ciaf632) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13016965/)
+[Limaye 2026](SOURCES.md#41321121) · NCT03443869 · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/)
 
 Prior full-text extraction · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
 
@@ -7140,7 +7150,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegal
 - Window — Fortnightly sampling over 12 months
 - Limits — The table uses a specimen-level comparison. Repeat measurements within people and shared households can make these more alike than independent samples. A positive swab need not imply illness.
 
-[Ponsford 2021](SOURCES.md#32841749) · PMID-32841749 · [PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/32841749/) · [DOI](https://doi.org/10.1016/j.jaip.2020.08.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442926/)
+[Ponsford 2021](SOURCES.md#32841749) · PMID-32841749 · [PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/32841749/)
 
 Article and tables · Table III, viral detection
 
@@ -7160,7 +7170,7 @@ Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficienc
 - Window — Median treatment 3.7 years, maximum 13.9 years
 - Limits — People and episodes have different denominators. The pooled studies may overlap with other ocrelizumab reports. No link to a specific vaccine test is shown.
 
-[Derfuss 2024](SOURCES.md#39399100) · PMID-39399100 · [PMID 39399100](https://pubmed.ncbi.nlm.nih.gov/39399100/) · [DOI](https://doi.org/10.1177/17562864241277736) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11470513/)
+[Derfuss 2024](SOURCES.md#39399100) · PMID-39399100 · [PMID 39399100](https://pubmed.ncbi.nlm.nih.gov/39399100/)
 
 Article and tables · Results on serious infections, Figures 2 and 3
 
@@ -7171,18 +7181,20 @@ Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](D
 <a id="ms-ig"></a>
 ### ms-ig · Serious infection requiring emergency care or admission
 
-**There were 21 serious infections. The analysis detected no association with developing hypogammaglobulinemia.** No association estimate or interval in the abstract.
+**The cohort recorded 21 serious infections in 17 people, a rate of 4.65 per 100 person-years.** 95% CI 3.03–7.13 per 100 person-years.
 
 - Single-center chart review · People with multiple sclerosis receiving ocrelizumab in Québec City · Serum and clinical records
-- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Earlier immune marker · Marker-defined groups
-- Comparison — Development of hypogammaglobulinemia during treatment vs no such decline
-- Denominator — 266 participants. Subgroup denominators absent from abstract.
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Descriptive follow-up during ocrelizumab treatment
+- Denominator — 266 people aged 19–70 years at first infusion
 - Window — January 2017 to August 2021, average follow-up 2.05 years
-- Limits — A small event count limits precision. Total immunoglobulin and response to a specified vaccine are distinct measurements.
+- Limits — The same person could have more than one infection. A count of events divided by people would overstate the fraction affected. The laboratory subgroup excludes seven participants.
 
-[Nobile 2024](SOURCES.md#38343112) · PMID-38343112 · [PMID 38343112](https://pubmed.ncbi.nlm.nih.gov/38343112/) · [DOI](https://doi.org/10.1017/cjn.2024.21)
+[Nobile 2024](SOURCES.md#38343112) · PMID-38343112 · [PMID 38343112](https://pubmed.ncbi.nlm.nih.gov/38343112/)
 
-Abstract · Abstract, results
+Article and tables · Results, Serious infections and Tables 1 and 3
+
+> Catalog note · The article reports 21 infections among 17 people. Table 3 uses 259 patients in its immunoglobulin comparisons and counts 20 events among them. Its printed confidence interval for the low-IgG rate excludes the reported rate itself. That interval is withheld pending clarification.
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
@@ -7200,7 +7212,7 @@ Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](D
 - Window — Diagnosed February 2020 through January 2021, assessed at three months
 - Limits — This result includes all disease severities represented in the registry. The subsequent recovery assessments concern survivors.
 
-[Duivenvoorden 2022](SOURCES.md#35320154) · PMID-35320154 · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/) · [DOI](https://doi.org/10.1097/tp.0000000000004075) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9038249/)
+[Duivenvoorden 2022](SOURCES.md#35320154) · PMID-35320154 · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/)
 
 Abstract · Abstract, results
 
@@ -7220,7 +7232,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19]
 - Window — Within three months after COVID-19
 - Limits — The estimate is conditional on survival and assessment. The report distinguishes physical function from mental health and organ function.
 
-[Duivenvoorden 2022](SOURCES.md#35320154) · PMID-35320154 · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/) · [DOI](https://doi.org/10.1097/tp.0000000000004075) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9038249/)
+[Duivenvoorden 2022](SOURCES.md#35320154) · PMID-35320154 · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/)
 
 Abstract · Abstract, results
 
@@ -7240,7 +7252,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19]
 - Window — Three-month assessment
 - Limits — The comparison concerns survivors of the acute period. The primary mortality result was inconclusive. Persistent symptoms alone cannot establish persistent infection.
 
-[Oto 2022](SOURCES.md#35498893) · PMID-35498893 · [PMID 35498893](https://pubmed.ncbi.nlm.nih.gov/35498893/) · [DOI](https://doi.org/10.1093/ckj/sfac045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903384/)
+[Oto 2022](SOURCES.md#35498893) · PMID-35498893 · [PMID 35498893](https://pubmed.ncbi.nlm.nih.gov/35498893/)
 
 Article and tables · Figure 1, results and Table 2, ongoing respiratory symptoms
 
@@ -7260,7 +7272,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19]
 - Window — Median follow-up 2.5 years
 - Limits — Repeat episodes contribute to a rate. The case definition allowed recently reported fever. The trial evaluated prevention, and the intervention could alter episodes independently of measured host markers.
 
-[Kasirye 2016](SOURCES.md#26558729) · COSTOP · [PMID 26558729](https://pubmed.ncbi.nlm.nih.gov/26558729/) · [DOI](https://doi.org/10.1097/qad.0000000000000956) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732005/)
+[Kasirye 2016](SOURCES.md#26558729) · COSTOP · [PMID 26558729](https://pubmed.ncbi.nlm.nih.gov/26558729/)
 
 Prior full-text extraction · Methods, clinical malaria and recurrent events, and results. Earlier extraction C2-O1.
 
@@ -7280,7 +7292,7 @@ Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-
 - Window — Illness visits during the influenza season
 - Limits — Surveillance depended on illness visits. The study mixed people with and without prior treatment. The wide interval and eligibility criteria limit generalization.
 
-[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/) · [DOI](https://doi.org/10.1093/cid/ciq004)
+[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
 Abstract · Abstract, results
 
@@ -7291,18 +7303,20 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Influenza](DIC
 <a id="rsv-admissions"></a>
 ### rsv-admissions · Hospital admission for RSV-associated lower respiratory tract infection
 
-**11 vs 60 infants were admitted. Reported efficacy was 83.2%.** 95% CI 67.8%–92.0%.
+**11 of 4,037 (0.3%) versus 60 of 4,021 (1.5%) were admitted. Reported efficacy was 83.2% using incidence rates.** 95% CI 67.8–92.0%. P &lt; .001.
 
 - Randomized clinical follow-up · Infants entering their first RSV season in France, Germany and the UK · Hospital records and respiratory testing
 - Index · Passive immunization · Clinical follow-up · Health care use · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Nirsevimab vs standard care
-- Denominator — 4,037 vs 4,021 in the publication
-- Window — First RSV season
-- Limits — The registry lists 11 vs 64 admissions and different allocation totals. This record uses the published comparison. The earlier review flagged the discrepancy.
+- Denominator — 4,037 versus 4,021 randomized infants in the publication
+- Window — First RSV season, 2022–23
+- Limits — The estimate accounts for person-time. The registry lists 11 versus 64 admissions and different allocation totals. This record retains the published comparison.
 
-[Drysdale 2023](SOURCES.md#38157500) · NCT05437510 · [PMID 38157500](https://pubmed.ncbi.nlm.nih.gov/38157500/) · [DOI](https://doi.org/10.1056/nejmoa2309189)
+[Drysdale 2023](SOURCES.md#38157500) · NCT05437510 · [PMID 38157500](https://pubmed.ncbi.nlm.nih.gov/38157500/)
 
-Abstract · Abstract, primary endpoint. Prior review F01a, including registry discrepancy.
+Article and tables · Efficacy, primary endpoint and Figure 2, all randomized infants
+
+> Catalog note · The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication.
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
@@ -7320,7 +7334,7 @@ Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial v
 - Window — October 2024 through April 2025
 - Limits — This adjusted test-negative comparison depends on care seeking, eligibility, testing and exposure ascertainment. The full enrollment count includes other analyses.
 
-[Moline 2026](SOURCES.md#41428480) · PMID-41428480 · [PMID 41428480](https://pubmed.ncbi.nlm.nih.gov/41428480/) · [DOI](https://doi.org/10.1001/jamapediatrics.2025.5778) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12723591/)
+[Moline 2026](SOURCES.md#41428480) · PMID-41428480 · [PMID 41428480](https://pubmed.ncbi.nlm.nih.gov/41428480/)
 
 Abstract · Abstract, age-specific nirsevimab comparison. Prior review F01b.
 
@@ -7342,7 +7356,7 @@ Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial v
 - Window — Therapy initiated November 2020 to October 2024
 - Limits — The same cohort supplied the clinical infection comparison. The outcomes can overlap. Treating them as independent groups or counting every positive test as symptomatic disease would misstate the findings.
 
-[Huang 2026](SOURCES.md#42897030) · Huang J 2026 cohort · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/) · [DOI](https://doi.org/10.1016/j.dld.2026.10.007) · [Reviewed copy](https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext)
+[Huang 2026](SOURCES.md#42897030) · Huang J 2026 cohort · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/)
 
 Abstract · Abstract, results for nucleic acid positivity, secondary endpoint
 
@@ -7362,7 +7376,7 @@ Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizum
 - Window — Median follow-up 7.6 years
 - Limits — Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.
 
-[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/)
+[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
 Article and tables · Table 2, primary endpoint, SILCAAT
 
@@ -7382,7 +7396,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 - Window — Median follow-up 7.6 years
 - Limits — These illnesses already contribute to the composite. They do not form another independent trial.
 
-[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/)
+[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
 Article and tables · Table 2 and results for opportunistic disease, SILCAAT
 
@@ -7402,7 +7416,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 - Window — Median follow-up 7.0 years
 - Limits — Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.
 
-[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/)
+[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
 Article and tables · Table 2, primary endpoint, ESPRIT
 
@@ -7422,7 +7436,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 - Window — Median follow-up 7.0 years
 - Limits — These illnesses already contribute to the composite. They do not form another independent trial.
 
-[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/)
+[INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
 Article and tables · Table 2 and results for opportunistic disease, ESPRIT
 
@@ -7442,7 +7456,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 - Window — 52-week randomized period
 - Limits — Testing of an earlier endpoint in the prespecified sequence was inconclusive. The nominal P value does not control the full set of comparisons.
 
-[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/)
+[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/)
 
 Article and tables · Table 2, annualized infection rate and notes
 
@@ -7462,7 +7476,7 @@ Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 
 - Window — 52-week randomized period
 - Limits — The score weights events differently from an episode count. It includes events from the same participants.
 
-[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](https://doi.org/10.1182/blood.2023022658) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11251404/)
+[Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/)
 
 Article and tables · Table 2, total infection score
 
@@ -7482,7 +7496,7 @@ Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 
 - Window — All observed chemotherapy cycles
 - Limits — The study required a low count with fever the same or next day. No microbiological confirmation was required. The analysis excluded five assigned patients.
 
-[Kosaka 2015](SOURCES.md#25576433) · KOSAKA-TC · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/) · [DOI](https://doi.org/10.1007/s00520-014-2597-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4381099/)
+[Kosaka 2015](SOURCES.md#25576433) · KOSAKA-TC · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/)
 
 Article and tables · Methods, case definition, and Table 2, full analysis set
 
@@ -7502,7 +7516,7 @@ Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemoth
 - Window — All observed chemotherapy cycles
 - Limits — Admission depends on local practice and illness severity. These people were included in the previous endpoint.
 
-[Kosaka 2015](SOURCES.md#25576433) · KOSAKA-TC · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/) · [DOI](https://doi.org/10.1007/s00520-014-2597-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4381099/)
+[Kosaka 2015](SOURCES.md#25576433) · KOSAKA-TC · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/)
 
 Article and tables · Table 2, hospitalizations
 
@@ -7522,7 +7536,7 @@ Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemoth
 - Window — Two years from transplantation
 - Limits — Infection was present before the subsequent immune recovery measurement. Clinical selection and underlying illness can influence both.
 
-[Heimall 2017](SOURCES.md#29021228) · NCT01186913 · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/)
+[Heimall 2017](SOURCES.md#29021228) · NCT01186913 · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/)
 
 Abstract · Abstract, survival comparison
 
@@ -7542,7 +7556,7 @@ Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State 
 - Window — During the treatment admission, near fever onset
 - Limits — The marker was compared around fever. The blood result does not establish that the infection originated in the intestine or that injury preceded the event.
 
-[Herbers 2008](SOURCES.md#18587437) · HERBERS-2008 · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/) · [DOI](https://doi.org/10.1038/bmt.2008.170)
+[Herbers 2008](SOURCES.md#18587437) · HERBERS-2008 · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/18587437/)
 
 Abstract · Abstract, fever and bacteremia comparison
 
@@ -7562,7 +7576,7 @@ Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.aft
 - Window — During treatment-associated catheter episodes
 - Limits — Catheter episodes can recur in one person. The infection classifications may overlap. Their names are surveillance categories and do not prove anatomical origin.
 
-[de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/) · [DOI](https://doi.org/10.1038/s41409-022-01719-1)
+[de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
 
 Abstract · Abstract, results
 
@@ -7582,7 +7596,7 @@ Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline]
 - Window — 16 weeks
 - Limits — The adjusted rate uses time to the first qualifying event. A crude fraction and a rate have different denominators.
 
-[Paller 2024](SOURCES.md#38267692) · NCT03346434-B · [PMID 38267692](https://pubmed.ncbi.nlm.nih.gov/38267692/) · [DOI](https://doi.org/10.1007/s40272-023-00611-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10890978/)
+[Paller 2024](SOURCES.md#38267692) · NCT03346434-B · [PMID 38267692](https://pubmed.ncbi.nlm.nih.gov/38267692/)
 
 Article and tables · Table 1, total infections, treatment order reversed for consistency
 
@@ -7602,7 +7616,7 @@ Terms · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Top
 - Window — 16 weeks
 - Limits — This is one of several infection categories and is contained within total infections. It does not distinguish organisms on the skin at baseline.
 
-[Paller 2024](SOURCES.md#38267692) · NCT03346434-B · [PMID 38267692](https://pubmed.ncbi.nlm.nih.gov/38267692/) · [DOI](https://doi.org/10.1007/s40272-023-00611-9) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10890978/)
+[Paller 2024](SOURCES.md#38267692) · NCT03346434-B · [PMID 38267692](https://pubmed.ncbi.nlm.nih.gov/38267692/)
 
 Article and tables · Table 1, adjudicated skin infections excluding herpes infections
 
@@ -7622,7 +7636,7 @@ Terms · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Top
 - Window — Four weeks after the enrollment sample
 - Limits — The threshold was a cohort percentile. Prior infection, exposure and sampling can affect the association. This is a test outcome, distinct from symptomatic disease.
 
-[Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [DOI](https://doi.org/10.1056/nejmc2209651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9511632/)
+[Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/)
 
 Article and tables · Figure 1C and accompanying text
 
@@ -7642,7 +7656,7 @@ Terms · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [COVID-19](DICTIONARY.md#e
 - Window — Four weeks of screening, early 2022
 - Limits — This serum analysis and the mucosal report share the screening program and use different denominators. The same point estimate does not make them independent confirmations.
 
-[Marking 2023](SOURCES.md#36949041) · COMMUNITY-2022 · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/) · [DOI](https://doi.org/10.1038/s41467-023-36984-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10031702/)
+[Marking 2023](SOURCES.md#36949041) · COMMUNITY-2022 · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/)
 
 Article and tables · Figure 1, flow of participants and Figure 3D, serum IgG comparison
 
@@ -7662,7 +7676,7 @@ Terms · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.
 - Window — Days 3–30 after sepsis diagnosis
 - Limits — Treatment and documentation contribute to the definition. Clinical follow-up includes people missing one of the early tests.
 
-[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/)
+[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/)
 
 Article and tables · Methods, secondary outcome, and Results before Table 3
 
@@ -7682,7 +7696,7 @@ Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](
 - Window — During intensive care after admission
 - Limits — The abstract supplies no event-specific follow-up length or effect interval for the early test.
 
-[van Vught 2015](SOURCES.md#25895151) · VAN-VUGHT-ICU · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/) · [DOI](https://doi.org/10.1097/shk.0000000000000391)
+[van Vught 2015](SOURCES.md#25895151) · VAN-VUGHT-ICU · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/)
 
 Abstract · Abstract, acquisition during intensive care
 
@@ -7702,7 +7716,7 @@ Terms · [Critical illness](DICTIONARY.md#state.icu) · [Peripheral blood](DICTI
 - Window — Chest imaging at 72 hours
 - Limits — A positive culture was optional. Postoperative changes could also produce some of the findings.
 
-[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/) · [DOI](https://doi.org/10.1136/bmjresp-2014-000045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4212786/)
+[Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/)
 
 Article and tables · Methods, definition of postoperative pneumonia, and Results preceding Table 4
 
@@ -7722,7 +7736,7 @@ Terms · [Pneumonia](DICTIONARY.md#og.pneumonia)
 - Window — 24 weeks
 - Limits — The broad event category pools doses and diagnoses. Small counts and an active comparator limit safety inference.
 
-[Schlesinger 2011](SOURCES.md#21540198) · NCT00819585 · [PMID 21540198](https://pubmed.ncbi.nlm.nih.gov/21540198/) · [DOI](https://doi.org/10.1136/ard.2010.144063) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3103669/)
+[Schlesinger 2011](SOURCES.md#21540198) · NCT00819585 · [PMID 21540198](https://pubmed.ncbi.nlm.nih.gov/21540198/)
 
 Article and tables · Safety results and Table 3
 
@@ -7742,7 +7756,7 @@ Terms · [Gout](DICTIONARY.md#state.gout) · [Canakinumab](DICTIONARY.md#drug.ca
 - Window — Published follow-up including treatment after initial assignment
 - Limits — Recurrent events are possible. These are exposure rates without a matching placebo rate in this report. They do not estimate a treatment effect.
 
-[De Benedetti 2018](SOURCES.md#29768139) · NCT02059291 · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314)
+[De Benedetti 2018](SOURCES.md#29768139) · NCT02059291 · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/)
 
 Abstract · Abstract, adverse events by diagnosis
 
@@ -7762,7 +7776,7 @@ Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICT
 - Window — Published follow-up including treatment after initial assignment
 - Limits — Recurrent events are possible. These are exposure rates without a matching placebo rate in this report. They do not estimate a treatment effect.
 
-[De Benedetti 2018](SOURCES.md#29768139) · NCT02059291 · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314)
+[De Benedetti 2018](SOURCES.md#29768139) · NCT02059291 · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/)
 
 Abstract · Abstract, adverse events by diagnosis
 
@@ -7782,7 +7796,7 @@ Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICT
 - Window — Published follow-up including treatment after initial assignment
 - Limits — Recurrent events are possible. These are exposure rates without a matching placebo rate in this report. They do not estimate a treatment effect. The observed zero for serious infections has no reported precision bound.
 
-[De Benedetti 2018](SOURCES.md#29768139) · NCT02059291 · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314)
+[De Benedetti 2018](SOURCES.md#29768139) · NCT02059291 · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/)
 
 Abstract · Abstract, adverse events by diagnosis
 
@@ -7802,7 +7816,7 @@ Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICT
 - Window — 72-week extension following week 40
 - Limits — The count refers to events. The same trial contributed the initial safety analysis, and there was no concurrent placebo comparison here.
 
-[Ozen 2020](SOURCES.md#32571870) · NCT02059291 · [PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/) · [DOI](https://doi.org/10.1136/annrheumdis-2020-217419) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7509527/)
+[Ozen 2020](SOURCES.md#32571870) · NCT02059291 · [PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/)
 
 Article and tables · Table 2 and safety narrative
 
@@ -7822,7 +7836,7 @@ Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial Mediterranea
 - Window — Clinical history among those assessed in 2009–2023
 - Limits — The combined category cannot separate new episodes from continuing illness or specify an organism.
 
-[Saad 2024](SOURCES.md#38578558) · PMID-38578558 · [PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/)
+[Saad 2024](SOURCES.md#38578558) · PMID-38578558 · [PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/)
 
 Article and tables · Clinical findings preceding Table 1
 
@@ -7842,7 +7856,7 @@ Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Pne
 - Window — Records from 1990–2020
 - Limits — The higher-expression group is small. Age at referral and time available to develop skin disease differed. A proportion among referrals cannot estimate population incidence.
 
-[Kambli 2020](SOURCES.md#33391282) · PMID-33391282 · [PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/) · [DOI](https://doi.org/10.3389/fimmu.2020.612703) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7772426/)
+[Kambli 2020](SOURCES.md#33391282) · PMID-33391282 · [PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/)
 
 Article and tables · Methods, classification, and Table 1, skin infections
 
@@ -7862,7 +7876,7 @@ Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Int
 - Window — Records from 1990–2020
 - Limits — This category is broader than recurrent or unresolved pneumonia. The same person can appear under more than one clinical site.
 
-[Kambli 2020](SOURCES.md#33391282) · PMID-33391282 · [PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/) · [DOI](https://doi.org/10.3389/fimmu.2020.612703) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7772426/)
+[Kambli 2020](SOURCES.md#33391282) · PMID-33391282 · [PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/)
 
 Article and tables · Table 1, LRTI
 
@@ -7882,7 +7896,7 @@ Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Int
 - Window — Median follow-up 6.2 versus 6.5 years
 - Limits — Adjustment for earlier treatment and prior illness changes the question. The attenuation cannot establish the fraction of risk attributable to medication.
 
-[Simard 2021](SOURCES.md#34526357) · PMID-34526357 · [PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/) · [DOI](https://doi.org/10.1136/lupus-2021-000510) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8444249/)
+[Simard 2021](SOURCES.md#34526357) · PMID-34526357 · [PMID 34526357](https://pubmed.ncbi.nlm.nih.gov/34526357/)
 
 Article and tables · Table 2, crude and models 2 and 3
 
@@ -7902,7 +7916,7 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 - Window — Median follow-up 3.1 versus 3.2 years
 - Limits — Sustained very low counts led to interruptions. Exposure and ascertainment can differ over follow-up.
 
-[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/)
+[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/)
 
 Article and tables · Figure 3 and accompanying results
 
@@ -7924,7 +7938,7 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 - Window — Median follow-up 3.1 versus 3.2 years
 - Limits — This subset of the all-infection endpoint may include multiple events in one person. Rates do not represent the percentage affected.
 
-[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/)
+[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/)
 
 Article and tables · Figure 3 and accompanying results
 
@@ -7946,7 +7960,7 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 - Window — During trial follow-up
 - Limits — Steroid use was not randomized. Indication, timing and other treatment differences may account for the association.
 
-[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/) · [DOI](https://doi.org/10.1212/nxi.0000000000000614) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6745722/)
+[Fox 2019](SOURCES.md#31511330) · NCT00731692 · [PMID 31511330](https://pubmed.ncbi.nlm.nih.gov/31511330/)
 
 Article and tables · Results, logistic regression after Figure 3
 
@@ -7968,7 +7982,7 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 - Window — Trial-specific follow-up
 - Limits — The paper includes INFORMS and other trials, different exposure groups and active comparators. Infection totals differ between the enrollment description and outcome section. Do not add these counts to the trial.
 
-[Zhao 2021](SOURCES.md#33763062) · SYNTHESIS-FINGOLIMOD-2021 · [PMID 33763062](https://pubmed.ncbi.nlm.nih.gov/33763062/) · [DOI](https://doi.org/10.3389/fimmu.2021.611711) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7982402/)
+[Zhao 2021](SOURCES.md#33763062) · SYNTHESIS-FINGOLIMOD-2021 · [PMID 33763062](https://pubmed.ncbi.nlm.nih.gov/33763062/)
 
 Article and tables · Table 1 and Figure 2, overall and serious infections
 
@@ -7990,7 +8004,7 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 - Window — Treatment and subsequent observation, without a common surveillance duration
 - Limits — This patient had substantial prior lung disease. Participants received prophylaxis, and observation was neither randomized nor designed to measure protection by residual skin cells.
 
-[Clark 2012](SOURCES.md#22261031) · CLARK-CTCL · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/)
+[Clark 2012](SOURCES.md#22261031) · CLARK-CTCL · [PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/)
 
 Article and figures · Clinical response and infections surrounding Table I
 
@@ -8010,7 +8024,7 @@ Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](
 - Window — Diagnoses from 2002–2017, follow-up through 2019
 - Limits — Outpatient diagnoses contribute to the primary outcome. The national pathology and patient registers overlap the sampling frame of the earlier biopsy study.
 
-[Röckert Tjernberg 2022](SOURCES.md#35973180) · SWEDEN-CELIAC-ESPRESSO · [PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/) · [DOI](https://doi.org/10.14309/ajg.0000000000001877)
+[Röckert Tjernberg 2022](SOURCES.md#35973180) · SWEDEN-CELIAC-ESPRESSO · [PMID 35973180](https://pubmed.ncbi.nlm.nih.gov/35973180/)
 
 Abstract · Abstract, methods and results
 
@@ -8030,7 +8044,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DIC
 - Window — Initial biopsies from 1969–2008, subsequent diagnoses through 2009
 - Limits — Unequal observation periods can produce different cumulative proportions at similar rates. Repeat biopsy and absence of prior infection select a subgroup.
 
-[Emilsson 2018](SOURCES.md#29435314) · SWEDEN-CELIAC-REBIOPSY · [PMID 29435314](https://pubmed.ncbi.nlm.nih.gov/29435314/) · [DOI](https://doi.org/10.1177/2050640617707868) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5802675/)
+[Emilsson 2018](SOURCES.md#29435314) · SWEDEN-CELIAC-REBIOPSY · [PMID 29435314](https://pubmed.ncbi.nlm.nih.gov/29435314/)
 
 Abstract · Abstract, repeat-biopsy analysis
 
@@ -8050,7 +8064,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Villus height to crypt
 - Window — Diagnosed from 2000–2019 with records through 2025
 - Limits — The center may also have contributed to a national multicenter report. Do not sum the series. Presenting illness is a different outcome from post-transplant surveillance.
 
-[Haskologlu 2026](SOURCES.md#42099591) · HASKOGLU-MHCII · [PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/) · [DOI](https://doi.org/10.3389/fimmu.2026.1811502) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13143760/)
+[Haskologlu 2026](SOURCES.md#42099591) · HASKOGLU-MHCII · [PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/)
 
 Article and tables · Table 1 and paragraph on initial manifestations
 
@@ -8070,7 +8084,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [Pneumonia](D
 - Window — Follow-up after transplantation
 - Limits — The report does not align every event with the date of HLA-DR recovery. Viremia and disease in an organ require different evidence.
 
-[Haskologlu 2026](SOURCES.md#42099591) · HASKOGLU-MHCII · [PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/) · [DOI](https://doi.org/10.3389/fimmu.2026.1811502) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13143760/)
+[Haskologlu 2026](SOURCES.md#42099591) · HASKOGLU-MHCII · [PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/)
 
 Article and tables · Table 4 and postoperative infection narrative
 
@@ -8090,7 +8104,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hemato
 - Window — Transplants from 1995–2018, median follow-up 2.9 years
 - Limits — This describes a selected later population. An absence at survivor review does not imply absence of infections during engraftment or among those who died.
 
-[Lum 2020](SOURCES.md#31932845) · LUM-MHCII · [PMID 31932845](https://pubmed.ncbi.nlm.nih.gov/31932845/) · [DOI](https://doi.org/10.1182/blood.2019002690)
+[Lum 2020](SOURCES.md#31932845) · LUM-MHCII · [PMID 31932845](https://pubmed.ncbi.nlm.nih.gov/31932845/)
 
 Abstract · Abstract, survivor follow-up
 
@@ -8110,7 +8124,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hemato
 - Window — At day 28 or intensive care discharge
 - Limits — Slow recruitment led to early termination. Equal rounded percentages in a small trial leave considerable uncertainty about the effect.
 
-[Vacheron 2023](SOURCES.md#37267804) · GRID · [PMID 37267804](https://pubmed.ncbi.nlm.nih.gov/37267804/) · [DOI](https://doi.org/10.1016/j.jcrc.2023.154330)
+[Vacheron 2023](SOURCES.md#37267804) · GRID · [PMID 37267804](https://pubmed.ncbi.nlm.nih.gov/37267804/)
 
 Abstract · Abstract, primary outcome and stopping reason
 
@@ -8130,7 +8144,7 @@ Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.g
 - Window — 2006–2015, mean on-treatment follow-up 0.46 versus 0.41 years
 - Limits — The estimate moved toward one with more permissive treatment-gap rules. Prior drug exposure and disease severity can differ even after matching.
 
-[Chen 2020](SOURCES.md#30570833) · CHEN-MARKETSCAN · [PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/) · [DOI](https://doi.org/10.1002/acr.23824) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6586544/)
+[Chen 2020](SOURCES.md#30570833) · CHEN-MARKETSCAN · [PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/)
 
 Article and tables · Table 3, primary as-treated analysis
 
@@ -8150,7 +8164,7 @@ Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTION
 - Window — On treatment in the 2006–2015 database
 - Limits — The individual drug matches draw from a common database. Uncertainty intervals overlap and no randomized ranking is available.
 
-[Chen 2020](SOURCES.md#30570833) · CHEN-MARKETSCAN · [PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/) · [DOI](https://doi.org/10.1002/acr.23824) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6586544/)
+[Chen 2020](SOURCES.md#30570833) · CHEN-MARKETSCAN · [PMID 30570833](https://pubmed.ncbi.nlm.nih.gov/30570833/)
 
 Article and tables · Table 4, matched sensitivity comparisons
 
@@ -8170,7 +8184,7 @@ Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTION
 - Window — Presentation and subsequent recorded clinical history
 - Limits — The same percentage does not establish that these were the same people or episodes. The two features can overlap.
 
-[Du 2019](SOURCES.md#31179555) · PMID-31179555 · [PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/) · [DOI](https://doi.org/10.1111/sji.12798)
+[Du 2019](SOURCES.md#31179555) · PMID-31179555 · [PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/)
 
 Abstract · Abstract, clinical features
 
@@ -8190,7 +8204,7 @@ Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DI
 - Window — Diagnoses between 1964 and 2013
 - Limits — The percentage may refer to people with a documented infection. Retain the reported count and overall cohort size without assigning that percentage to the full cohort.
 
-[de la Morena 2017](SOURCES.md#27697500) · XHIGM-176 · [PMID 27697500](https://pubmed.ncbi.nlm.nih.gov/27697500/) · [DOI](https://doi.org/10.1016/j.jaci.2016.07.039) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5374029/)
+[de la Morena 2017](SOURCES.md#27697500) · XHIGM-176 · [PMID 27697500](https://pubmed.ncbi.nlm.nih.gov/27697500/)
 
 Article and tables · Results, organ involvement at diagnosis
 
@@ -8212,7 +8226,7 @@ Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Pneumocystis pn
 - Window — Diagnoses between 1964 and 2013
 - Limits — The subgroup is contained in the full cohort. Detection methods and opportunities differed across calendar periods and the data do not attribute all liver disease to infection.
 
-[de la Morena 2017](SOURCES.md#27697500) · XHIGM-176 · [PMID 27697500](https://pubmed.ncbi.nlm.nih.gov/27697500/) · [DOI](https://doi.org/10.1016/j.jaci.2016.07.039) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5374029/)
+[de la Morena 2017](SOURCES.md#27697500) · XHIGM-176 · [PMID 27697500](https://pubmed.ncbi.nlm.nih.gov/27697500/)
 
 Article and tables · Results, associated liver disease
 
@@ -8234,7 +8248,7 @@ Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Cryptosporidium
 - Window — Up to three years after surgery
 - Limits — Event counts and group-specific person-time are unavailable in the abstract. Clinical care after surgery could influence hospitalization.
 
-[Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/) · [DOI](https://doi.org/10.1016/j.jtcvs.2012.12.015)
+[Kurobe 2013](SOURCES.md#23312343) · PMID-23312343 · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/23312343/)
 
 Abstract · Abstract, hospitalization comparison
 
@@ -8254,7 +8268,7 @@ Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICT
 - Window — Postoperative records. Exact infection observation period unspecified in the abstract.
 - Limits — The comparator had two events. Surgical complexity and follow-up remain important, and the adjusted interval includes a wide range of effects.
 
-[Rojas 2026](SOURCES.md#42999988) · PMID-42999988 · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/) · [DOI](https://doi.org/10.1161/jaha.126.055490)
+[Rojas 2026](SOURCES.md#42999988) · PMID-42999988 · [PMID 42999988](https://pubmed.ncbi.nlm.nih.gov/42999988/)
 
 Abstract · Abstract, adjusted infection analysis
 
@@ -8274,7 +8288,7 @@ Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICT
 - Window — Through 11 November 2022 with changing vaccine coverage
 - Limits — The paper gives 1,094 total infections in Results and 1,090 in the abstract. Both give 1,005 after two or more doses. Testing policy and exposure changed during follow-up.
 
-[Hovd 2023](SOURCES.md#37362086) · NORWAY-KTR-COVID · [PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/) · [DOI](https://doi.org/10.1016/j.eclinm.2023.102035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10242148/)
+[Hovd 2023](SOURCES.md#37362086) · NORWAY-KTR-COVID · [PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/)
 
 Article and tables · Results, infections, and Figure 2B
 
@@ -8296,7 +8310,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-
 - Window — 40 days after infection
 - Limits — The comparison uses models with changing definitions of response. It is not a direct comparison of two exclusive antibody concentration bins. Conditioning on infection also changes the population.
 
-[Hovd 2023](SOURCES.md#37362086) · NORWAY-KTR-COVID · [PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/) · [DOI](https://doi.org/10.1016/j.eclinm.2023.102035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10242148/)
+[Hovd 2023](SOURCES.md#37362086) · NORWAY-KTR-COVID · [PMID 37362086](https://pubmed.ncbi.nlm.nih.gov/37362086/)
 
 Article and tables · Figure 3, accompanying Results and interval in the abstract
 
@@ -8318,7 +8332,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-
 - Window — Median 11 years of follow-up after diagnosis
 - Limits — This clinician survey includes relatives and previously published cases. Case selection and ascertainment preclude population estimates.
 
-[van Schaarenburg 2015](SOURCES.md#26119135) · PMID-26119135 · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/) · [DOI](https://doi.org/10.1016/j.jaut.2015.06.002)
+[van Schaarenburg 2015](SOURCES.md#26119135) · PMID-26119135 · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/)
 
 Abstract · Abstract, case categories
 
@@ -8338,7 +8352,7 @@ Terms · [Inherited C1q deficiency](DICTIONARY.md#state.c1q) · [Complement C1q]
 - Window — July 2005 to August 2010, median follow-up five years
 - Limits — This is a share of admissions in a home dialysis cohort. Underlying illness, route of access and care setting all matter.
 
-[Bi 2015](SOURCES.md#26445218) · PMID-26445218 · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/) · [DOI](https://doi.org/10.1159/000433517)
+[Bi 2015](SOURCES.md#26445218) · PMID-26445218 · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/)
 
 Abstract · Abstract, hospitalizations and access-related infections
 
@@ -8358,7 +8372,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — Splenectomies in 1970–2009 with subsequent follow-up
 - Limits — Indication affects prognosis, co-treatment and comparison with the population. The between-indication difference cannot be assigned solely to splenectomy.
 
-[Edgren 2014](SOURCES.md#24374533) · PMID-24374533 · [PMID 24374533](https://pubmed.ncbi.nlm.nih.gov/24374533/) · [DOI](https://doi.org/10.1097/sla.0000000000000439)
+[Edgren 2014](SOURCES.md#24374533) · PMID-24374533 · [PMID 24374533](https://pubmed.ncbi.nlm.nih.gov/24374533/)
 
 Abstract · Abstract, indication-specific estimates
 
@@ -8378,7 +8392,7 @@ Terms · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Sp
 - Window — Database years 2005–2014
 - Limits — No unoperated comparison group. An event fraction in a selected claims cohort differs from a standardized incidence ratio.
 
-[Madenci 2019](SOURCES.md#30029846) · PMID-30029846 · [PMID 30029846](https://pubmed.ncbi.nlm.nih.gov/30029846/) · [DOI](https://doi.org/10.1016/j.jpedsurg.2018.06.024)
+[Madenci 2019](SOURCES.md#30029846) · PMID-30029846 · [PMID 30029846](https://pubmed.ncbi.nlm.nih.gov/30029846/)
 
 Abstract · Abstract, sepsis events and timing
 
@@ -8398,7 +8412,7 @@ Terms · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Sp
 - Window — Two years of treatment
 - Limits — Episodes can recur in an infant. The trial was designed around organ outcomes and has few such events. This count does not establish equivalent infection rates.
 
-[Wang 2011](SOURCES.md#21571150) · NCT00006400 · [PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/) · [DOI](https://doi.org/10.1016/s0140-6736%2811%2960355-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3133619/)
+[Wang 2011](SOURCES.md#21571150) · NCT00006400 · [PMID 21571150](https://pubmed.ncbi.nlm.nih.gov/21571150/)
 
 Article and tables · Results, adverse events and Table 4
 
@@ -8418,7 +8432,7 @@ Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONA
 - Window — Mean 15 months, stopped eight months early
 - Limits — Early termination, age and historical background care matter. The study did not link individual spleen scans to benefit.
 
-[Gaston 1986](SOURCES.md#3086721) · PROPS · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI](https://doi.org/10.1056/nejm198606193142501)
+[Gaston 1986](SOURCES.md#3086721) · PROPS · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/)
 
 Abstract · Abstract, documented septicemia and early stopping
 
@@ -8438,7 +8452,7 @@ Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Penicillin prophylaxi
 - Window — Mean 3.2 years
 - Limits — Only six events occurred. Earlier prevention and the older age of the children define a different population. The wide interval gives little precision.
 
-[Falletta 1995](SOURCES.md#7472817) · PROPS-II · [PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/) · [DOI](https://doi.org/10.1016/s0022-3476%2895%2970154-0)
+[Falletta 1995](SOURCES.md#7472817) · PROPS-II · [PMID 7472817](https://pubmed.ncbi.nlm.nih.gov/7472817/)
 
 Abstract · Abstract, study eligibility and systemic infections
 
@@ -8458,7 +8472,7 @@ Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Penicillin prophylaxi
 - Window — Mean 3.97 years
 - Limits — This is a serotype-specific endpoint. The published confidence level differs from the invasive-disease comparison.
 
-[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544)
+[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
 Abstract · Abstract, per-protocol results
 
@@ -8478,7 +8492,7 @@ Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugat
 - Window — Mean 3.97 years
 - Limits — A vaccine-type invasive case may also meet a respiratory definition. The outcomes cannot be added.
 
-[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544)
+[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
 Abstract · Abstract, invasive disease
 
@@ -8498,7 +8512,7 @@ Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugat
 - Window — Mean 3.97 years
 - Limits — Both case definition and analysis population differ from the primary per-protocol comparison. The interval includes zero.
 
-[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/) · [DOI](https://doi.org/10.1056/nejmoa1408544)
+[Bonten 2015](SOURCES.md#25785969) · NCT00744263 · [PMID 25785969](https://pubmed.ncbi.nlm.nih.gov/25785969/)
 
 Abstract · Abstract, modified intention-to-treat results
 
@@ -8518,7 +8532,7 @@ Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugat
 - Window — 2008–2016
 - Limits — The review included 10 people treated for PNH, five for atypical hemolytic uremic syndrome and one for another condition. It cannot estimate vaccine effectiveness.
 
-[McNamara 2017](SOURCES.md#28704351) · US-C5-CASES · [PMID 28704351](https://pubmed.ncbi.nlm.nih.gov/28704351/) · [DOI](https://doi.org/10.15585/mmwr.mm6627e1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5687588/)
+[McNamara 2017](SOURCES.md#28704351) · US-C5-CASES · [PMID 28704351](https://pubmed.ncbi.nlm.nih.gov/28704351/)
 
 Article and tables · Case investigation results, first table and vaccination history
 
@@ -8538,7 +8552,7 @@ Terms · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Meningococcal disease](
 - Window — March 2007 to October 2024 for this product
 - Limits — These are reporting rates. Reporting completeness and exposure estimates differ. Some cases may overlap national surveillance. No untreated or contemporaneous comparison is available here.
 
-[Carrillo Infante 2025](SOURCES.md#40938812) · C5-GLOBAL-SAFETY · [PMID 40938812](https://pubmed.ncbi.nlm.nih.gov/40938812/) · [DOI](https://doi.org/10.1371/journal.pone.0332073) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12431217/)
+[Carrillo Infante 2025](SOURCES.md#40938812) · C5-GLOBAL-SAFETY · [PMID 40938812](https://pubmed.ncbi.nlm.nih.gov/40938812/)
 
 Article and tables · Results, eculizumab exposure and cumulative rates before Table 1
 
@@ -8558,7 +8572,7 @@ Terms · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Meningococcal disease](
 - Window — Up to one year
 - Limits — Hospital care and use of antibiotics contributed to the definition. The trial did not link individual assay changes to this benefit.
 
-[International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/) · [DOI](https://doi.org/10.1056/nejm199102213240801)
+[International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/)
 
 Abstract · Abstract, primary endpoint and participant counts
 
@@ -8578,7 +8592,7 @@ Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon
 - Window — Up to one year
 - Limits — Episodes within one person can be correlated. These are the same trial groups as the first-event analysis.
 
-[International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/) · [DOI](https://doi.org/10.1056/nejm199102213240801)
+[International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/)
 
 Abstract · Abstract, total episodes
 
@@ -8598,7 +8612,7 @@ Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon
 - Window — Four decades of clinical records
 - Limits — Individuals may contribute to both categories. The series restricted detailed microbiologic review. Overlap with the residual-function cohort is possible.
 
-[Marciano 2015](SOURCES.md#25537876) · CGD-MARCIANO · [PMID 25537876](https://pubmed.ncbi.nlm.nih.gov/25537876/) · [DOI](https://doi.org/10.1093/cid/ciu1154) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4400412/)
+[Marciano 2015](SOURCES.md#25537876) · CGD-MARCIANO · [PMID 25537876](https://pubmed.ncbi.nlm.nih.gov/25537876/)
 
 Abstract · Abstract, clinical sites
 
@@ -8618,7 +8632,7 @@ Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Liver](DIC
 - Window — At clinical presentation
 - Limits — Family history was central to classification in this older series. Infection at presentation cannot distinguish inherited from acquired disease.
 
-[Henter 1993](SOURCES.md#8391350) · PMID-8391350 · [PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/) · [DOI](https://doi.org/10.1111/j.1651-2227.1993.tb12699.x)
+[Henter 1993](SOURCES.md#8391350) · PMID-8391350 · [PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/)
 
 Abstract · Abstract, family history and concurrent infections
 
@@ -8638,7 +8652,7 @@ Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) 
 - Window — 15-year series
 - Limits — The two groups may overlap. Detection at presentation and clinically significant illness under treatment use different criteria and exposure times.
 
-[Sung 2001](SOURCES.md#11595993) · PMID-11595993 · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/) · [DOI](https://doi.org/10.1086/323675)
+[Sung 2001](SOURCES.md#11595993) · PMID-11595993 · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/)
 
 Abstract · Abstract, timing of infection
 
@@ -8658,7 +8672,7 @@ Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) 
 - Window — Terminal illness and autopsy records
 - Limits — This fraction among deaths must not be applied to all children with HLH. Treatment and ascertainment changed over the period.
 
-[Sung 2001](SOURCES.md#11595993) · PMID-11595993 · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/) · [DOI](https://doi.org/10.1086/323675)
+[Sung 2001](SOURCES.md#11595993) · PMID-11595993 · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/)
 
 Abstract · Abstract, cause of death
 
@@ -8678,7 +8692,7 @@ Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) 
 - Window — Enrollment at household case detection and follow-up
 - Limits — This is a small exploratory comparison conditional on infection. Peak symptoms are distinct from the probability of acquisition.
 
-[Valkenburg 2019](SOURCES.md#31763042) · HK-HOUSEHOLDS · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/) · [DOI](https://doi.org/10.1002/cti2.1092) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6864499/)
+[Valkenburg 2019](SOURCES.md#31763042) · HK-HOUSEHOLDS · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/)
 
 Article and tables · Figure 4A–D and accompanying text
 
@@ -8700,7 +8714,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellu
 - Window — Pre-existing activity and subsequent pandemic influenza
 - Limits — The groups were selected by outcome. Group counts cannot yield incidence in the original cohort. Activity also varied with age, and assay and exposure history differ from the adult study.
 
-[Co 2014](SOURCES.md#25141276) · PMID-25141276 · [PMID 25141276](https://pubmed.ncbi.nlm.nih.gov/25141276/) · [DOI](https://doi.org/10.1089/vim.2014.0061) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4183906/)
+[Co 2014](SOURCES.md#25141276) · PMID-25141276 · [PMID 25141276](https://pubmed.ncbi.nlm.nih.gov/25141276/)
 
 Article results and abstract · Results, surveillance groups and serum selection, and abstract for the clinical association
 
@@ -8720,7 +8734,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellu
 - Window — Up to 104 weeks including extension
 - Limits — A person can contribute to both exposure groups after switching. Clinical coding does not establish etiology. Unequal exposure times change the crude comparison.
 
-[Rosmarin 2025](SOURCES.md#41125994) · TRUE-V-POOLED · [PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125994/) · [DOI](https://doi.org/10.1007/s13555-025-01555-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12619853/)
+[Rosmarin 2025](SOURCES.md#41125994) · TRUE-V-POOLED · [PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125994/)
 
 Article and tables · Table 1, nasopharyngitis
 
@@ -8740,7 +8754,7 @@ Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Topical ruxolitinib](DICTI
 - Window — Up to 104 weeks including extension
 - Limits — Sparse events and unequal observation times limit precision. A zero in the shorter exposure group is not proof of a difference.
 
-[Rosmarin 2025](SOURCES.md#41125994) · TRUE-V-POOLED · [PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125994/) · [DOI](https://doi.org/10.1007/s13555-025-01555-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12619853/)
+[Rosmarin 2025](SOURCES.md#41125994) · TRUE-V-POOLED · [PMID 41125994](https://pubmed.ncbi.nlm.nih.gov/41125994/)
 
 Article and tables · Table 3, serious infection
 
@@ -8760,7 +8774,7 @@ Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Topical ruxolitinib](DICTI
 - Window — First four weeks and subsequent four weeks after infusion
 - Limits — People can appear in both intervals. Treatment before infusion, prolonged cytopenias and relapse care also affect ascertainment.
 
-[Levine 2021](SOURCES.md#34353848) · ELIANA-ENSIGN · [PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/) · [DOI](https://doi.org/10.1136/jitc-2020-002287) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344270/)
+[Levine 2021](SOURCES.md#34353848) · ELIANA-ENSIGN · [PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/)
 
 Article and tables · Table 3 and Results on infections
 
@@ -8780,7 +8794,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tis
 - Window — At least one year after infusion
 - Limits — Only those under longer observation contribute. The proportion is not directly comparable with that of all early recipients.
 
-[Levine 2021](SOURCES.md#34353848) · ELIANA-ENSIGN · [PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/) · [DOI](https://doi.org/10.1136/jitc-2020-002287) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8344270/)
+[Levine 2021](SOURCES.md#34353848) · ELIANA-ENSIGN · [PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/)
 
 Article and tables · Results, infections after one year
 
@@ -8800,7 +8814,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tis
 - Window — First six weeks of response assessment
 - Limits — Response includes partial improvement. The study has no concurrent untreated group, and other treatments or host recovery can influence the outcome.
 
-[Leen 2013](SOURCES.md#23610374) · NCT00711035 · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](https://doi.org/10.1182/blood-2013-02-486324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3695359/)
+[Leen 2013](SOURCES.md#23610374) · NCT00711035 · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/)
 
 Abstract · Abstract, six-week response estimate
 
@@ -8820,7 +8834,7 @@ Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · 
 - Window — After transplantation, with cell transfer starting later in follow-up
 - Limits — Comparison groups were not randomized. Treatment use includes clinical decisions, and the clock for reactivation begins before the cellular intervention.
 
-[Blyth 2013](SOURCES.md#23435462) · BLYTH-CMV · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/) · [DOI](https://doi.org/10.1182/blood-2012-08-448977)
+[Blyth 2013](SOURCES.md#23435462) · BLYTH-CMV · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/)
 
 Abstract · Abstract, comparison with contemporaneous controls
 
@@ -8840,7 +8854,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — After transplantation, with cell transfer starting later in follow-up
 - Limits — Counting all events after transplantation as post-treatment failures would put some events before treatment. Comparing these periods ignores selection and unequal time at risk.
 
-[Blyth 2013](SOURCES.md#23435462) · BLYTH-CMV · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/) · [DOI](https://doi.org/10.1182/blood-2012-08-448977)
+[Blyth 2013](SOURCES.md#23435462) · BLYTH-CMV · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/)
 
 Abstract · Abstract, phase II cohort
 
@@ -8860,7 +8874,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Primary endpoint at week 8
 - Limits — This trial studied a first asymptomatic infection with antiviral treatment. It is not a comparison with cellular therapy.
 
-[Papanicolaou 2024](SOURCES.md#38036487) · NCT02927067 · [PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/) · [DOI](https://doi.org/10.1093/cid/ciad709) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954327/)
+[Papanicolaou 2024](SOURCES.md#38036487) · NCT02927067 · [PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/)
 
 Article and tables · Figure 3 and primary efficacy analysis
 
@@ -8882,7 +8896,7 @@ Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · 
 - Window — Week 8 with maintenance through week 16
 - Limits — The endpoint adds time and an organ disease criterion. It does not reverse the trial decision on the primary endpoint.
 
-[Papanicolaou 2024](SOURCES.md#38036487) · NCT02927067 · [PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/) · [DOI](https://doi.org/10.1093/cid/ciad709) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10954327/)
+[Papanicolaou 2024](SOURCES.md#38036487) · NCT02927067 · [PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/)
 
 Article and tables · Figure 4 and key secondary endpoint
 
@@ -8904,7 +8918,7 @@ Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · 
 - Window — Birth through 90 days
 - Limits — The 90-day observations are nested in the 180-day period. The final analysis uses different intervals from the prespecified primary analysis.
 
-[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/)
+[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/)
 
 Article and tables · Figure 1A, final analysis and legend
 
@@ -8924,7 +8938,7 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Maternal RSV
 - Window — Birth through 180 days
 - Limits — The 90-day observations are nested in the 180-day period. The final analysis uses different intervals from the prespecified primary analysis.
 
-[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/) · [DOI](https://doi.org/10.1097/aog.0000000000005816) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11731064/)
+[Simões 2025](SOURCES.md#39746212) · NCT04424316 · [PMID 39746212](https://pubmed.ncbi.nlm.nih.gov/39746212/)
 
 Article and tables · Figure 1A, final analysis and legend
 
@@ -8935,18 +8949,20 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Maternal RSV
 <a id="matisse-primary"></a>
 ### matisse-primary · Medically attended RSV lower respiratory illness of any severity
 
-**24 versus 56 cases. Estimated efficacy 57.1%.** 99.5% CI 14.7–79.8%. The prespecified success criterion was not met for this endpoint.
+**24 of 3,495 (0.7%) versus 56 of 3,480 (1.6%). Estimated efficacy 57.1%.** 99.5% CI 14.7–79.8%. The lower bound did not exceed the prespecified 20% threshold.
 
 - Prespecified interim analysis of the same randomized trial · Infants born to participants in the MATISSE pregnancy trial · Infant lower respiratory tract
 - Index · Passive immunization · Lung · Health care use · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Maternal vaccine versus placebo
-- Denominator — 3,495 versus 3,480 in the primary efficacy set as detailed in the final report, Figure 1. The interim report evaluated 7,128 infants overall.
+- Denominator — 3,495 versus 3,480 in the evaluable population, from 7,128 enrolled infants
 - Window — Birth through 90 days
 - Limits — The broader outcome includes severe cases. Using the later 95% interval to revise the original interim decision would change the test.
 
-[Kampmann 2023](SOURCES.md#37018474) · NCT04424316 · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [DOI](https://doi.org/10.1056/nejmoa2216480)
+[Kampmann 2023](SOURCES.md#37018474) · NCT04424316 · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/)
 
-Abstract · Abstract, second primary endpoint. Denominator cross-checked against final report Figure 1.
+Article and tables · Interim analysis, Figure 2B, 90-day row and Statistical Analysis
+
+> Catalog note · The interim analysis enrolled 7,128 infants and evaluated 6,975 in Figure 2. The later trial report updates the same cohort. Severe cases also contribute to the broader endpoint.
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
@@ -8955,18 +8971,20 @@ Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respirato
 <a id="matisse-primary-severe"></a>
 ### matisse-primary-severe · Severe medically attended RSV lower respiratory tract illness
 
-**6 versus 33 cases. Estimated efficacy 81.8%.** 99.5% CI 40.6–96.3%. This endpoint met the prespecified criterion.
+**6 of 3,495 (0.2%) versus 33 of 3,480 (0.9%). Estimated efficacy 81.8%.** 99.5% CI 40.6–96.3%. The lower bound exceeded the prespecified 20% threshold.
 
 - Prespecified interim analysis of the same randomized trial · Infants born to participants in the MATISSE pregnancy trial · Infant lower respiratory tract
 - Index · Passive immunization · Lung · Serious or severe illness · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Maternal vaccine versus placebo
-- Denominator — 3,495 versus 3,480 in the primary efficacy set as detailed in the final report, Figure 1. The interim report evaluated 7,128 infants overall.
+- Denominator — 3,495 versus 3,480 in the evaluable population, from 7,128 enrolled infants
 - Window — Birth through 90 days
 - Limits — These cases form a subset of the broader interim endpoint. A later analysis provides additional follow-up from this trial.
 
-[Kampmann 2023](SOURCES.md#37018474) · NCT04424316 · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [DOI](https://doi.org/10.1056/nejmoa2216480)
+[Kampmann 2023](SOURCES.md#37018474) · NCT04424316 · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/)
 
-Abstract · Abstract, first primary endpoint
+Article and tables · Interim analysis, Figure 2A, 90-day row and Statistical Analysis
+
+> Catalog note · The interim analysis enrolled 7,128 infants and evaluated 6,975 in Figure 2. The later trial report updates the same cohort. Severe cases also contribute to the broader endpoint.
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
@@ -8984,7 +9002,7 @@ Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respirato
 - Window — Birth to six months
 - Limits — This estimate is for first episodes. Across the trial 131 of 5,279 influenza-like episodes were laboratory confirmed, including repeat episodes.
 
-[Tapia 2016](SOURCES.md#27261067) · NCT01430689 · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) · [DOI](https://doi.org/10.1016/s1473-3099%2816%2930054-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4985566/)
+[Tapia 2016](SOURCES.md#27261067) · NCT01430689 · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/)
 
 Article and tables · Table 2 and preceding results
 
@@ -9004,7 +9022,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Birth to six months
 - Limits — The syndrome includes many potential causes. Failure to see an effect here cannot rule out the pathogen-specific result.
 
-[Tapia 2016](SOURCES.md#27261067) · NCT01430689 · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) · [DOI](https://doi.org/10.1016/s1473-3099%2816%2930054-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4985566/)
+[Tapia 2016](SOURCES.md#27261067) · NCT01430689 · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/)
 
 Article and tables · Results following Table 2
 
@@ -9024,7 +9042,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Birth through 180 days
 - Limits — Both comparisons use placebo within a stratum. The two ratios alone cannot establish a difference between timings.
 
-[Katz 2018](SOURCES.md#29452372) · NCT01034254 · [PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/) · [DOI](https://doi.org/10.1093/cid/ciy090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6051462/)
+[Katz 2018](SOURCES.md#29452372) · NCT01034254 · [PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/)
 
 Article and tables · Table 1 and Results, combined cohorts
 
@@ -9044,7 +9062,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Birth to 24 weeks
 - Limits — The attack rates describe a particular population and exposure period. They cannot establish the relative contribution of placental transfer and reduced exposure at home.
 
-[Madhi 2014](SOURCES.md#25184864) · NCT01306669 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480)
+[Madhi 2014](SOURCES.md#25184864) · NCT01306669 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/)
 
 Abstract · Abstract, infant attack rates
 
@@ -9064,7 +9082,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Following vaccination through 24 weeks after delivery
 - Limits — The outcome occurred in the vaccinated adults. It cannot be used as an estimate for their infants.
 
-[Madhi 2014](SOURCES.md#25184864) · NCT01306682 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480)
+[Madhi 2014](SOURCES.md#25184864) · NCT01306682 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/)
 
 Abstract · Abstract, maternal attack rates in the second trial
 
@@ -9084,7 +9102,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Sampling at acute presentation, with repeat episodes allowed
 - Limits — The microbiological series has its own denominator. More than one virus could be detected, and some people contributed more than one episode.
 
-[Sperlich 2018](SOURCES.md#28734862) · ROYAL-FREE-CVID · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/)
+[Sperlich 2018](SOURCES.md#28734862) · ROYAL-FREE-CVID · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/)
 
 Article and tables · Figure 5 and virology results
 
@@ -9104,7 +9122,7 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 - Window — Sampling at acute presentation, with repeat episodes allowed
 - Limits — The ability to produce a sample selects participants. Colonization may explain a positive culture. This denominator differs from the swab series.
 
-[Sperlich 2018](SOURCES.md#28734862) · ROYAL-FREE-CVID · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/)
+[Sperlich 2018](SOURCES.md#28734862) · ROYAL-FREE-CVID · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/)
 
 Article and tables · Figure 5 and bacteriology results
 
@@ -9124,7 +9142,7 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 - Window — Fortnightly for 52 weeks
 - Limits — 109 and 30 samples, respectively, were positive for both virus and bacteria. A specimen can count toward both endpoints. Repeated detections may represent carriage.
 
-[Ponsford 2021](SOURCES.md#32841749) · PMID-32841749 · [PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/32841749/) · [DOI](https://doi.org/10.1016/j.jaip.2020.08.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7442926/)
+[Ponsford 2021](SOURCES.md#32841749) · PMID-32841749 · [PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/32841749/)
 
 Article and tables · Table III, bacterial and dual detection
 
@@ -9144,7 +9162,7 @@ Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficienc
 - Window — Birth through 24 weeks
 - Limits — The trial compared maternal vaccine assignments. It did not separately assign maternal antibody transfer, breastfeeding or infant exposure.
 
-[Zaman 2008](SOURCES.md#18799552) · NCT00142389 · [PMID 18799552](https://pubmed.ncbi.nlm.nih.gov/18799552/) · [DOI](https://doi.org/10.1056/nejmoa0708630)
+[Zaman 2008](SOURCES.md#18799552) · NCT00142389 · [PMID 18799552](https://pubmed.ncbi.nlm.nih.gov/18799552/)
 
 Abstract · Abstract, laboratory-confirmed illness
 
@@ -9166,7 +9184,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — Birth through 24 weeks
 - Limits — Feeding was observed and can vary with health and circumstances. This syndrome includes non-influenza illness. The association cannot be attributed to a single component of milk.
 
-[Henkle 2013](SOURCES.md#23249922) · NCT00142389 · [PMID 23249922](https://pubmed.ncbi.nlm.nih.gov/23249922/) · [DOI](https://doi.org/10.1097/inf.0b013e318281e34f)
+[Henkle 2013](SOURCES.md#23249922) · NCT00142389 · [PMID 23249922](https://pubmed.ncbi.nlm.nih.gov/23249922/)
 
 Abstract · Abstract, results
 
@@ -9186,7 +9204,7 @@ Terms · [Human milk](DICTIONARY.md#site.milk) · [Respiratory tract](DICTIONARY
 - Window — Surveillance through six months postpartum
 - Limits — The subtype result uses fewer cases. The score is assay-specific and its threshold has no demonstrated validity for a new population.
 
-[Motsoeneng 2024](SOURCES.md#38743692) · SA-MATERNAL-FC · [PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/) · [DOI](https://doi.org/10.1093/infdis/jiae241) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12102481/)
+[Motsoeneng 2024](SOURCES.md#38743692) · SA-MATERNAL-FC · [PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/)
 
 Abstract · Abstract, confirmed cases and subtype analysis
 
@@ -9206,7 +9224,7 @@ Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Inf
 - Window — First 28 days after infusion
 - Limits — Table 1 and the text disagree about the respiratory virus. The early period also includes intensive medical care and other treatment effects.
 
-[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/)
+[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/)
 
 Article and tables · Table 1 note f and infection results
 
@@ -9228,7 +9246,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD1
 - Window — After day 28 during persistent cell activity without relapse
 - Limits — Risk time differs across patients. The later interval only includes time with functional treatment and no relapse. The same person could contribute to both intervals.
 
-[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/) · [DOI](https://doi.org/10.1038/s41409-020-01027-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7870804/)
+[Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/)
 
 Article and tables · Table 1 note g and infection results
 
@@ -9250,7 +9268,7 @@ Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD1
 - Window — One year
 - Limits — Episodes can recur. Only 60 of the 82 participants completed the year. Background myeloma care has changed since this trial.
 
-[Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2990180-5)
+[Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/)
 
 Abstract · Abstract, serious infection results
 
@@ -9270,7 +9288,7 @@ Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobuli
 - Window — One year
 - Limits — These events can also contribute to the serious infection outcome. The abstract does not provide an organism-level breakdown.
 
-[Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2990180-5)
+[Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/)
 
 Abstract · Abstract, septicemia and pneumonia results
 
@@ -9290,7 +9308,7 @@ Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobuli
 - Window — Mean 1.2 years, SD 0.8
 - Limits — The rate and the odds ratio have different denominators. Chronic illness and disease manifestations were also associated with the outcome. The registry lacks a randomized unexposed group.
 
-[Gottenberg 2010](SOURCES.md#20506353) · AIR-RA · [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/) · [DOI](https://doi.org/10.1002/art.27555)
+[Gottenberg 2010](SOURCES.md#20506353) · AIR-RA · [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/)
 
 Abstract · Abstract, results
 
@@ -9310,7 +9328,7 @@ Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DIC
 - Window — During treatment and subsequent clinical follow-up
 - Limits — Groups are defined partly by measurements made after treatment started. Prior infection, steroid use and underlying disease may contribute.
 
-[Md Yusof 2019](SOURCES.md#31131994) · LEEDS-RTX · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/) · [DOI](https://doi.org/10.1002/art.40937)
+[Md Yusof 2019](SOURCES.md#31131994) · LEEDS-RTX · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/)
 
 Abstract · Abstract, serious infection rates
 
@@ -9330,7 +9348,7 @@ Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DIC
 - Window — Clinical history reviewed in a cross-sectional study
 - Limits — The infections may have prompted testing. Cross-sectional association does not establish prospective discrimination.
 
-[Khanmohammadi 2022](SOURCES.md#35135457) · PMID-35135457 · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837)
+[Khanmohammadi 2022](SOURCES.md#35135457) · PMID-35135457 · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/)
 
 Abstract · Abstract, clinical histories
 
@@ -9350,7 +9368,7 @@ Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal p
 - Window — Prior clinical history at referral
 - Limits — Selection for testing, the historical outcome definition and the size of the tested subset matter for comparison with the other survey.
 
-[Edwards 2004](SOURCES.md#15093556) · PMID-15093556 · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [DOI](https://doi.org/10.1016/j.clim.2003.12.005)
+[Edwards 2004](SOURCES.md#15093556) · PMID-15093556 · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/)
 
 Abstract · Abstract, clinical correlates
 
@@ -9370,7 +9388,7 @@ Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal v
 - Window — At biopsy and clinical examination
 - Limits — The abstract does not give subgroup counts or establish the order of illness and sampling.
 
-[Brandtzaeg 1987](SOURCES.md#3570518) · PMID-3570518 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/) · [DOI](https://doi.org/10.1159/000234260)
+[Brandtzaeg 1987](SOURCES.md#3570518) · PMID-3570518 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
 
 Abstract · Abstract, clinical examination
 
@@ -9390,7 +9408,7 @@ Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Respiratory tr
 - Window — Hospital infection records in 2001–2010
 - Limits — Care outside hospital is missing. People who were tested for IgA may differ in referral patterns. Neither mucosal histology nor vaccine responses were measured here.
 
-[Ludvigsson 2016](SOURCES.md#26739713) · SWEDEN-IGA · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/) · [DOI](https://doi.org/10.1007/s10875-015-0230-9)
+[Ludvigsson 2016](SOURCES.md#26739713) · SWEDEN-IGA · [PMID 26739713](https://pubmed.ncbi.nlm.nih.gov/26739713/)
 
 Abstract · Abstract, unadjusted proportions
 
@@ -9410,7 +9428,7 @@ Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Any infection]
 - Window — Five years
 - Limits — The observation combines infection types and does not measure an effect of influenza vaccination. Disease history and replacement treatment differ across participants.
 
-[Quinti 2011](SOURCES.md#21365217) · ITALY-IG · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · [DOI](https://doi.org/10.1007/s10875-011-9511-0)
+[Quinti 2011](SOURCES.md#21365217) · ITALY-IG · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/)
 
 Abstract · Abstract, overall infection burden
 
@@ -9430,7 +9448,7 @@ Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulin
 - Window — Five years
 - Limits — This accounts for the same cohort as the overall infection summary. Before-and-after comparisons are affected by changes in clinical care.
 
-[Quinti 2011](SOURCES.md#21365217) · ITALY-IG · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · [DOI](https://doi.org/10.1007/s10875-011-9511-0)
+[Quinti 2011](SOURCES.md#21365217) · ITALY-IG · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/)
 
 Abstract · Abstract, pneumonia incidence
 
@@ -9450,7 +9468,7 @@ Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulin
 - Window — Observation program spanning 22 years
 - Limits — Treatment was explicitly changed in response to infections. These observed ranges do not establish clinical targets or isolate a protective threshold.
 
-[Lucas 2010](SOURCES.md#20471071) · OXFORD-IG · [PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/20471071/) · [DOI](https://doi.org/10.1016/j.jaci.2010.02.040)
+[Lucas 2010](SOURCES.md#20471071) · OXFORD-IG · [PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/20471071/)
 
 Abstract · Abstract, follow-up results
 
@@ -9470,7 +9488,7 @@ Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulin
 - Window — Time observed in each disease phase
 - Limits — Periods of active disease differ in treatment intensity and other clinical features. An immunization subset cannot account for the entire rate difference.
 
-[Hargreaves 1995](SOURCES.md#7730490) · UK-MYELOMA-COHORT · [PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/) · [DOI](https://doi.org/10.1136/jcp.48.3.260) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC502468/)
+[Hargreaves 1995](SOURCES.md#7730490) · UK-MYELOMA-COHORT · [PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/)
 
 Abstract · Abstract, disease-stage analysis
 
@@ -9490,7 +9508,7 @@ Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobuli
 - Window — Up to 41 years following primary vaccination
 - Limits — Incomplete and intermittent sampling may miss infections. The serologic endpoint includes transient results and differs from symptomatic disease.
 
-[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/)
+[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/)
 
 Article and tables · Table 3 and accompanying clinical review
 
@@ -9510,7 +9528,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibod
 - Window — Cohort follow-up through year 41
 - Limits — The finding is conditional on detection and review of the small group of converters. It does not establish zero risk in other populations.
 
-[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/) · [DOI](https://doi.org/10.1097/hc9.0000000000000978) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13286331/)
+[Steinberg 2026](SOURCES.md#42319091) · ALASKA-HEPB · [PMID 42319091](https://pubmed.ncbi.nlm.nih.gov/42319091/)
 
 Article and tables · Table 3, clinical review and abstract results
 
@@ -9530,7 +9548,7 @@ Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibod
 - Window — January 2000 through December 2003
 - Limits — This fraction is among people with disease. It cannot be used as a risk among vaccinated people or to estimate efficacy without population denominators.
 
-[Auckland 2006](SOURCES.md#17109348) · MEN-C-ENGLAND-WALES · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [DOI](https://doi.org/10.1086/509619)
+[Auckland 2006](SOURCES.md#17109348) · MEN-C-ENGLAND-WALES · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/)
 
 Abstract · Abstract, case definition and count
 
@@ -9550,7 +9568,7 @@ Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Men
 - Window — Median 3.0 years of follow-up, IQR 1.2–5.4
 - Limits — The comparison conditions on a post-vaccine marker. Differences in prior health, exposure, follow-up and HIV treatment can remain. All 57 observed events were in men.
 
-[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/)
+[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/)
 
 Article and tables · Table 3 panel C and Figure 2
 
@@ -9570,7 +9588,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B va
 - Window — Repeated assessment following infection
 - Limits — This analysis selects participants with an incident infection. The small denominator precludes a conclusion of complete protection.
 
-[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/)
+[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/)
 
 Article and tables · Results, chronic HBV infection
 
@@ -9590,7 +9608,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B va
 - Window — Follow-up censored by April 2007
 - Limits — The observational exposure includes partial courses. A comparison by recorded vaccination and a comparison restricted to serologic responders estimate different associations.
 
-[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/) · [DOI](https://doi.org/10.1097/qad.0b013e32832cd99e) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2831117/)
+[Landrum 2010](SOURCES.md#19487908) · US-NHS-HBV · [PMID 19487908](https://pubmed.ncbi.nlm.nih.gov/19487908/)
 
 Article and tables · Table 2 panel A, stratified estimate
 
@@ -9610,7 +9628,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B va
 - Window — Days 32–365 after the index date
 - Limits — The study relied on clinical codes. Health care contact, vaccination history and household exposure may differ between groups.
 
-[Gadroen 2018](SOURCES.md#30413497) · UK-THIN-MEASLES · [PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/) · [DOI](https://doi.org/10.1136/bmjopen-2017-021465) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231568/)
+[Gadroen 2018](SOURCES.md#30413497) · UK-THIN-MEASLES · [PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/)
 
 Article and tables · Table 3, primary analysis for days 32–365
 
@@ -9630,7 +9648,7 @@ Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during a
 - Window — Days 32–365 after the index date
 - Limits — This is all-cause hospital use. The interval includes appreciable increases and little change. It should not be read as a confirmed infection admission rate.
 
-[Gadroen 2018](SOURCES.md#30413497) · UK-THIN-MEASLES · [PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/) · [DOI](https://doi.org/10.1136/bmjopen-2017-021465) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6231568/)
+[Gadroen 2018](SOURCES.md#30413497) · UK-THIN-MEASLES · [PMID 30413497](https://pubmed.ncbi.nlm.nih.gov/30413497/)
 
 Article and tables · Table 3, primary analysis for days 32–365
 
@@ -9650,7 +9668,7 @@ Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during a
 - Window — Three years after the first visit
 - Limits — The outcome depends on returning to participating hospitals. Several visits can come from one child. Only 182 of the 250 index cases were laboratory confirmed.
 
-[Bühl 2022](SOURCES.md#35813375) · BERLIN-MEASLES · [PMID 35813375](https://pubmed.ncbi.nlm.nih.gov/35813375/) · [DOI](https://doi.org/10.3389/fped.2022.896086) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9261986/)
+[Bühl 2022](SOURCES.md#35813375) · BERLIN-MEASLES · [PMID 35813375](https://pubmed.ncbi.nlm.nih.gov/35813375/)
 
 Article and tables · Tables 1–3 and comparison of diagnoses on repeat visits
 
@@ -9672,7 +9690,7 @@ Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during a
 - Window — Median 48.2 months from first vaccination, IQR 39.4–50.1
 - Limits — Multiple episodes can come from one child. The comparisons share controls and do not estimate a direct contrast between the two vaccination schedules.
 
-[RTS,S 2015](SOURCES.md#25913272) · NCT00866619 · [PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/) · [DOI](https://doi.org/10.1016/s0140-6736%2815%2960721-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626001/)
+[RTS,S 2015](SOURCES.md#25913272) · NCT00866619 · [PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/)
 
 Article and tables · Table 1 and Methods, primary case definition
 
@@ -9694,7 +9712,7 @@ Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Plasmodium (mala
 - Window — Median 48.2 months from first vaccination, IQR 39.4–50.1
 - Limits — This analysis counts affected children. Severe episodes may also enter the overall clinical malaria outcome. A separate younger infant stratum is excluded here.
 
-[RTS,S 2015](SOURCES.md#25913272) · NCT00866619 · [PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/) · [DOI](https://doi.org/10.1016/s0140-6736%2815%2960721-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5626001/)
+[RTS,S 2015](SOURCES.md#25913272) · NCT00866619 · [PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/)
 
 Article and tables · Table 2, children aged 5–17 months
 
@@ -9716,7 +9734,7 @@ Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Plasmodium (mala
 - Window — Weekly surveillance during the next transmission season
 - Limits — The estimate is sensitive to adjustment. Baseline parasitemia may be related to recent exposure, the measurement and subsequent disease. Multiple immune measures were tested.
 
-[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/)
+[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/)
 
 Article and tables · Table 3, memory B-cell breadth and Figure 5
 
@@ -9736,7 +9754,7 @@ Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memor
 - Window — Weekly surveillance during the next transmission season
 - Limits — This model reuses the same cohort and outcome as the memory cell analysis. Comparing significance across models cannot demonstrate superiority of one marker.
 
-[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/)
+[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/)
 
 Article and tables · Table 3, antibody breadth and Figure 5
 
@@ -9756,7 +9774,7 @@ Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memor
 - Window — Median surveillance 3.12 years
 - Limits — The efficacy analysis and the analysis of immune responses during zoster used different case sets. This is a historical study of a live formulation.
 
-[Oxman 2005](SOURCES.md#15930418) · SHINGLES-PREVENTION · [PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/) · [DOI](https://doi.org/10.1056/nejmoa051016)
+[Oxman 2005](SOURCES.md#15930418) · SHINGLES-PREVENTION · [PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/)
 
 Abstract · Abstract, efficacy outcomes
 
@@ -9776,7 +9794,7 @@ Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) 
 - Window — Median surveillance 3.12 years
 - Limits — The comparison uses the trial population, so preventing zoster itself can contribute to the difference. It does not isolate pain prevention conditional on an episode.
 
-[Oxman 2005](SOURCES.md#15930418) · SHINGLES-PREVENTION · [PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/) · [DOI](https://doi.org/10.1056/nejmoa051016)
+[Oxman 2005](SOURCES.md#15930418) · SHINGLES-PREVENTION · [PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/)
 
 Abstract · Abstract, efficacy outcomes
 
@@ -9796,7 +9814,7 @@ Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) 
 - Window — 2010–2011 outbreak in adolescents born in 1994–1999
 - Limits — The abstract describes two control sets without reporting both estimates separately. Birth year, testing practice and later vaccination remain important when interpreting this historical contrast.
 
-[Klein 2013](SOURCES.md#23690518) · KPNC-PERTUSSIS · [PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/) · [DOI](https://doi.org/10.1542/peds.2012-3836)
+[Klein 2013](SOURCES.md#23690518) · KPNC-PERTUSSIS · [PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/)
 
 Abstract · Abstract, results
 
@@ -9807,18 +9825,20 @@ Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Pertu
 <a id="flu-watch-serology"></a>
 ### flu-watch-serology · Fourfold or greater increase in influenza antibody titer across a season
 
-**205 of 1,431 paired observations (14%) met the infection criterion.** Descriptive result. No interval was extracted.
+**205 of 1,431 paired observations (14%) met the fourfold-rise criterion for the dominant influenza A strain.** Descriptive result. No interval was extracted.
 
-- Prospective population cohort with baseline functional immune assessment · Unvaccinated participants in community surveillance during seasonal and pandemic influenza · Blood
-- Index · Healthy volunteers · Blood or serum · Detection or carriage · Laboratory detection · Viral · Community or other follow-up · Within-person change
+- Prospective population cohort with baseline functional immune assessment · Community participants aged five years or older under influenza surveillance, including some with chronic illness · Blood
+- Index · Community cohort · Blood or serum · Detection or carriage · Laboratory detection · Viral · Community or other follow-up · Within-person change
 - Comparison — End-of-season versus pre-season result
-- Denominator — 1,431 pairs of pre- and post-season sera
+- Denominator — 1,431 of 1,703 baseline observations had paired sera (84%)
 - Window — Across each observed influenza season
-- Limits — The antibody change definition can miss infections. Only symptomatic participants were tested by PCR during illness.
+- Limits — This definition can miss infections without a sufficient antibody rise. The study found no clear difference in serologic infection rates by baseline cellular response.
 
-[Hayward 2015](SOURCES.md#25844934) · FLU-WATCH · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/)
+[Hayward 2015](SOURCES.md#25844934) · FLU-WATCH · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/)
 
-Abstract · Abstract, paired serology
+Author manuscript · Manuscript, Results, observation sets and Table 1
+
+> Catalog note · The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season.
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
@@ -9827,18 +9847,20 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#ce
 <a id="flu-watch-illness"></a>
 ### flu-watch-illness · Symptomatic PCR-positive influenza A among those with evidence of infection
 
-**Adjusted odds ratio 0.27 for a pre-existing cellular response.** 95% CI 0.11–0.68.
+**35 of 205 (17.1%) had virus detected on an illness swab. Adjusted odds ratio 0.27 with versus without the baseline cellular response.** 95% CI 0.11–0.68. P = .005.
 
-- Prospective population cohort with baseline functional immune assessment · Unvaccinated participants in community surveillance during seasonal and pandemic influenza · Symptom follow-up and respiratory testing
-- Index · Healthy volunteers · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
+- Prospective population cohort with baseline functional immune assessment · Community participants aged five years or older under influenza surveillance, including some with chronic illness · Symptom follow-up and respiratory testing
+- Index · Community cohort · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Presence versus absence of the study’s baseline nucleoprotein-specific T-cell response
-- Denominator — 205 observations with serologic evidence of infection. Adjusted model count unavailable in abstract.
+- Denominator — 205 observations with serologic evidence of infection. Participants returned illness reports for 1,877 of 2,289 person-weeks (82%).
 - Window — Follow-up during the corresponding influenza season
-- Limits — This association concerns illness among those classified as infected. It does not directly estimate the effect of memory on acquiring infection.
+- Limits — Swabs were collected during reported illness. The association combines symptom reporting and detection in a group defined by serology. It does not directly measure prevention of acquisition.
 
-[Hayward 2015](SOURCES.md#25844934) · FLU-WATCH · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/) · [DOI](https://doi.org/10.1164/rccm.201411-1988oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4476562/)
+[Hayward 2015](SOURCES.md#25844934) · FLU-WATCH · [PMID 25844934](https://pubmed.ncbi.nlm.nih.gov/25844934/)
 
-Abstract · Abstract, adjusted analysis
+Author manuscript · Manuscript, Results and Table 1, symptomatic nasal detection
+
+> Catalog note · The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season.
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
@@ -9856,7 +9878,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#ce
 - Window — Within twelve months of discharge
 - Limits — This interim analysis comprised 150 of 198 participants in the intention-to-treat population. Forty-eight had not completed follow-up. The outcome combined several clinical syndromes.
 
-[Giamarellos-Bourboulis 2020](SOURCES.md#32941801) · NCT03296423 · [PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/) · [DOI](https://doi.org/10.1016/j.cell.2020.08.051) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7462457/)
+[Giamarellos-Bourboulis 2020](SOURCES.md#32941801) · NCT03296423 · [PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/)
 
 Article and tables · Table 2, first row and Figure 2
 
@@ -9876,7 +9898,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate r
 - Window — Within twelve months of discharge
 - Limits — This counts people reaching a second event in the original groups. The analysis is small and conditional on surviving long enough for recurrence.
 
-[Giamarellos-Bourboulis 2020](SOURCES.md#32941801) · NCT03296423 · [PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/) · [DOI](https://doi.org/10.1016/j.cell.2020.08.051) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7462457/)
+[Giamarellos-Bourboulis 2020](SOURCES.md#32941801) · NCT03296423 · [PMID 32941801](https://pubmed.ncbi.nlm.nih.gov/32941801/)
 
 Article and tables · Table 2, second infection
 
@@ -9896,7 +9918,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate r
 - Window — Twelve months
 - Limits — The low incidence limits precision. This endpoint requires care and can miss milder illness. The competing-risk analysis estimates the cumulative incidence over time.
 
-[Moorlag 2022](SOURCES.md#35247264) · NCT04417335 · [PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/)
+[Moorlag 2022](SOURCES.md#35247264) · NCT04417335 · [PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/)
 
 Article and tables · Figure 2A and results, clinically relevant respiratory tract infections
 
@@ -9916,7 +9938,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate r
 - Window — 182 days
 - Limits — The trial separately counted asymptomatic infections. The primary endpoint and follow-up period differ from the post-discharge trial.
 
-[Koekenbier 2023](SOURCES.md#36736662) · NCT04537663 · [PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/36736662/) · [DOI](https://doi.org/10.1016/j.cmi.2023.01.019) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9892323/)
+[Koekenbier 2023](SOURCES.md#36736662) · NCT04537663 · [PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/36736662/)
 
 Article and tables · Table 2, COVID-19 row
 
@@ -9936,7 +9958,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [COVID-19](DICTIONARY.md#eve
 - Window — 182 days
 - Limits — Few admissions occurred and the interval spans sizeable effects in both directions. These events can also enter the primary outcome.
 
-[Koekenbier 2023](SOURCES.md#36736662) · NCT04537663 · [PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/36736662/) · [DOI](https://doi.org/10.1016/j.cmi.2023.01.019) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9892323/)
+[Koekenbier 2023](SOURCES.md#36736662) · NCT04537663 · [PMID 36736662](https://pubmed.ncbi.nlm.nih.gov/36736662/)
 
 Article and tables · Table 2, admission row
 
@@ -9956,7 +9978,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [COVID-19](DICTIONARY.md#eve
 - Window — April 2005 through December 2018
 - Limits — Vaccination eligibility varied over time. The case series does not provide comparable observed time in vaccinated and unvaccinated states.
 
-[Konishi 2021](SOURCES.md#33846960) · PMID-33846960 · [PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/) · [DOI](https://doi.org/10.1007/s12185-021-03146-2)
+[Konishi 2021](SOURCES.md#33846960) · PMID-33846960 · [PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/)
 
 Abstract · Abstract, results
 
@@ -9976,7 +9998,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — First 365 days
 - Limits — Only three events were reported. The role of pre-existing splenic dysfunction, transplant history and time to vaccination cannot be separated. Serotypes were unavailable.
 
-[Hijano 2026](SOURCES.md#42411720) · STAR-HCT · [PMID 42411720](https://pubmed.ncbi.nlm.nih.gov/42411720/) · [DOI](https://doi.org/10.1111/tid.70271)
+[Hijano 2026](SOURCES.md#42411720) · STAR-HCT · [PMID 42411720](https://pubmed.ncbi.nlm.nih.gov/42411720/)
 
 Abstract · Abstract, first-year events
 
@@ -9996,7 +10018,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — Median follow-up four years, range one month to 25 years
 - Limits — Follow-up and treatment varied widely. Hospitalizations also included disease complications, so the combined hospitalization count cannot serve as an infection rate.
 
-[Barzaghi 2018](SOURCES.md#29241729) · IPEX-INTERNATIONAL · [PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/) · [DOI](https://doi.org/10.1016/j.jaci.2017.10.041) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050203/)
+[Barzaghi 2018](SOURCES.md#29241729) · IPEX-INTERNATIONAL · [PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/)
 
 Article and tables · Figure 3C and results among nontransplanted patients
 
@@ -10016,7 +10038,7 @@ Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIO
 - Window — Early cause-of-death review and survival estimated to year 15
 - Limits — Overall survival includes all causes of death. Disease severity before transplant and selection for transplantation preclude an unadjusted treatment comparison.
 
-[Barzaghi 2018](SOURCES.md#29241729) · IPEX-INTERNATIONAL · [PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/) · [DOI](https://doi.org/10.1016/j.jaci.2017.10.041) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050203/)
+[Barzaghi 2018](SOURCES.md#29241729) · IPEX-INTERNATIONAL · [PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/)
 
 Article and tables · Figure 4 and survival analysis
 
@@ -10036,7 +10058,7 @@ Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIO
 - Window — History available at sampling
 - Limits — The paper gives a subgroup of 15 in the clinical comparison. This cannot be reconstructed simply by subtracting the 136 positive functional tests from 150. Sampling may have followed the last episode by years.
 
-[Kisand 2010](SOURCES.md#20123959) · APECED-MULTICENTER · [PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/) · [DOI](https://doi.org/10.1084/jem.20091669) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822605/)
+[Kisand 2010](SOURCES.md#20123959) · APECED-MULTICENTER · [PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/)
 
 Article and tables · Figure 3A and text on exceptions to the association
 
@@ -10056,7 +10078,7 @@ Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoantibody](DICTIONARY.md#mo
 - Window — Clinical history up to evaluation
 - Limits — Clinical referral and ascertainment affect the proportion. Multiple sites can be affected in the same person. This gives neither an annual incidence nor a comparison with a matched population.
 
-[Ferre 2016](SOURCES.md#27588307) · APECED-AMERICAS · [PMID 27588307](https://pubmed.ncbi.nlm.nih.gov/27588307/) · [DOI](https://doi.org/10.1172/jci.insight.88782) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5004733/)
+[Ferre 2016](SOURCES.md#27588307) · APECED-AMERICAS · [PMID 27588307](https://pubmed.ncbi.nlm.nih.gov/27588307/)
 
 Article and tables · Figure 1, Table 1 and nonendocrine manifestations
 
@@ -10076,7 +10098,7 @@ Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoimmune regulator](DICTIONA
 - Window — Reported during the trial through week 48
 - Limits — The safety report spans a longer interval than the primary skin endpoint. Bimekizumab recipients underwent a second assignment at week 16. The abstract does not describe confirmation of each episode.
 
-[Reich 2021](SOURCES.md#33891380) · NCT03536884 · [PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/) · [DOI](https://doi.org/10.1056/nejmoa2102383)
+[Reich 2021](SOURCES.md#33891380) · NCT03536884 · [PMID 33891380](https://pubmed.ncbi.nlm.nih.gov/33891380/)
 
 Abstract · Abstract, oral candidiasis safety comparison
 
@@ -10096,7 +10118,7 @@ Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICT
 - Window — Up to three years
 - Limits — A rate using exposure time differs from the proportion affected in a fixed trial. Continuation into an extension can select participants whose treatment was tolerable.
 
-[Gordon 2024](SOURCES.md#37950894) · BE-BRIGHT-POOL · [PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/) · [DOI](https://doi.org/10.1093/bjd/ljad429)
+[Gordon 2024](SOURCES.md#37950894) · BE-BRIGHT-POOL · [PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/)
 
 Abstract · Abstract, pooled safety outcomes
 
@@ -10116,7 +10138,7 @@ Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICT
 - Window — Up to three years
 - Limits — This is a broad safety classification. The pooled analysis gives no concurrent treatment comparison for this rate.
 
-[Gordon 2024](SOURCES.md#37950894) · BE-BRIGHT-POOL · [PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/) · [DOI](https://doi.org/10.1093/bjd/ljad429)
+[Gordon 2024](SOURCES.md#37950894) · BE-BRIGHT-POOL · [PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/)
 
 Abstract · Abstract, events of special interest
 
@@ -10136,7 +10158,7 @@ Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICT
 - Window — Recorded treatment histories
 - Limits — A person may contribute more than once. Clinical history, prescribing data and spontaneous reports use different definitions. Only the clinic cohort is counted here.
 
-[Davidson 2022](SOURCES.md#34950923) · PSORIASIS-CLINIC · [PMID 34950923](https://pubmed.ncbi.nlm.nih.gov/34950923/) · [DOI](https://doi.org/10.1016/j.lanepe.2021.100266) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8671639/)
+[Davidson 2022](SOURCES.md#34950923) · PSORIASIS-CLINIC · [PMID 34950923](https://pubmed.ncbi.nlm.nih.gov/34950923/)
 
 Article and tables · Table 4, oropharyngeal candidiasis
 
@@ -10156,7 +10178,7 @@ Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Candida](DICTIONA
 - Window — Two-year treatment period
 - Limits — A similar proportion in this small trial cannot rule out differences in serious or uncommon infections. No individual link with the vaccine substudy was established.
 
-[Orban 2011](SOURCES.md#21719096) · NCT00505375 · [PMID 21719096](https://pubmed.ncbi.nlm.nih.gov/21719096/) · [DOI](https://doi.org/10.1016/s0140-6736%2811%2960886-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3462593/)
+[Orban 2011](SOURCES.md#21719096) · NCT00505375 · [PMID 21719096](https://pubmed.ncbi.nlm.nih.gov/21719096/)
 
 Article and tables · Abstract, safety outcomes and article safety discussion
 
@@ -10176,7 +10198,7 @@ Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md
 - Window — At least six months of follow-up
 - Limits — Testing was associated with preventive treatment. Clinical selection, time under observation and choice of subsequent therapy limit attribution to testing.
 
-[Tang 2020](SOURCES.md#32245912) · RHEUM-SCREEN · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/) · [DOI](https://doi.org/10.12809/hkmj198165)
+[Tang 2020](SOURCES.md#32245912) · RHEUM-SCREEN · [PMID 32245912](https://pubmed.ncbi.nlm.nih.gov/32245912/)
 
 Abstract · Abstract, incident tuberculosis and time-to-event comparison
 
@@ -10196,7 +10218,7 @@ Terms · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculi
 - Window — Calendar periods around the national policy change
 - Limits — This is a calendar-period comparison of a prevention program. Exposure, case detection, preventive therapy and prescribing can change together. Case counts alone do not reproduce a person-time rate ratio.
 
-[Carmona 2005](SOURCES.md#15934089) · BIOBADASER · [PMID 15934089](https://pubmed.ncbi.nlm.nih.gov/15934089/) · [DOI](https://doi.org/10.1002/art.21043)
+[Carmona 2005](SOURCES.md#15934089) · BIOBADASER · [PMID 15934089](https://pubmed.ncbi.nlm.nih.gov/15934089/)
 
 Abstract · Abstract, results
 
@@ -10216,7 +10238,7 @@ Terms · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Mycobacterium
 - Window — July 2015 through July 2021
 - Limits — This is a selected group with diarrhea, without an all-treated denominator. Nucleic acid detection can reflect carriage and does not exclude concurrent immune inflammation.
 
-[Magahis 2025](SOURCES.md#40341188) · MSK-CHECKPOINT-DIARRHEA · [PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/) · [DOI](https://doi.org/10.6004/jnccn.2024.7355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476593/)
+[Magahis 2025](SOURCES.md#40341188) · MSK-CHECKPOINT-DIARRHEA · [PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/)
 
 Article and tables · Figure 1 and Table 1
 
@@ -10236,7 +10258,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — Care during the diarrheal episode
 - Limits — The overlap is clinically assessed and may reflect disease severity and treatment decisions. It cannot identify the relative contribution of each process.
 
-[Magahis 2025](SOURCES.md#40341188) · MSK-CHECKPOINT-DIARRHEA · [PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/) · [DOI](https://doi.org/10.6004/jnccn.2024.7355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476593/)
+[Magahis 2025](SOURCES.md#40341188) · MSK-CHECKPOINT-DIARRHEA · [PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/)
 
 Article and tables · Table 3 and concurrent enterocolitis analysis
 
@@ -10256,7 +10278,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — Follow-up after the index episode, planned assessment for at least six months
 - Limits — Repeat evaluation depends on symptoms, follow-up and testing. These are outcomes of the same positive patients.
 
-[Magahis 2025](SOURCES.md#40341188) · MSK-CHECKPOINT-DIARRHEA · [PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/) · [DOI](https://doi.org/10.6004/jnccn.2024.7355) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12476593/)
+[Magahis 2025](SOURCES.md#40341188) · MSK-CHECKPOINT-DIARRHEA · [PMID 40341188](https://pubmed.ncbi.nlm.nih.gov/40341188/)
 
 Article and tables · Results, recurrence analysis
 
@@ -10276,7 +10298,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — During clinical follow-up, interval unavailable in abstract
 - Limits — Patients with more severe treatment toxicity are more likely to receive additional therapy. The summary cannot separate the effect of toxicity from its management.
 
-[Del Castillo 2016](SOURCES.md#27501841) · MELANOMA-SAFETY · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/) · [DOI](https://doi.org/10.1093/cid/ciw539) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5106605/)
+[Del Castillo 2016](SOURCES.md#27501841) · MELANOMA-SAFETY · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/)
 
 Abstract · Abstract, serious infection results
 
@@ -10296,7 +10318,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — Up to one year after starting checkpoint therapy
 - Limits — The clinical indication for steroids, cancer severity and concurrent treatment may confound this association. Filled prescriptions do not guarantee ingestion.
 
-[Sørup 2021](SOURCES.md#34105315) · DENMARK-ICI · [PMID 34105315](https://pubmed.ncbi.nlm.nih.gov/34105315/) · [DOI](https://doi.org/10.1002/cam4.4040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8290247/)
+[Sørup 2021](SOURCES.md#34105315) · DENMARK-ICI · [PMID 34105315](https://pubmed.ncbi.nlm.nih.gov/34105315/)
 
 Article and tables · Table 2 and associated results
 
@@ -10316,7 +10338,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — Peritransplant follow-up with mucositis grading
 - Limits — The abstract does not clearly assign its example percentages to a specific event. Fever during neutropenia can occur without microbiological confirmation.
 
-[Blijlevens 2013](SOURCES.md#23241739) · PMID-23241739 · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/) · [DOI](https://doi.org/10.1038/bmt.2012.257)
+[Blijlevens 2013](SOURCES.md#23241739) · PMID-23241739 · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/)
 
 Abstract · Abstract, safety findings
 
@@ -10336,7 +10358,7 @@ Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTION
 - Window — Baseline through one year
 - Limits — The denominators differ by visit. Symptoms can reflect prior lung disease or subsequent illness and do not by themselves establish recurrent tuberculosis.
 
-[Meghji 2020](SOURCES.md#32102951) · BLANTYRE-PTB · [PMID 32102951](https://pubmed.ncbi.nlm.nih.gov/32102951/) · [DOI](https://doi.org/10.1136/thoraxjnl-2019-213808) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7063395/)
+[Meghji 2020](SOURCES.md#32102951) · BLANTYRE-PTB · [PMID 32102951](https://pubmed.ncbi.nlm.nih.gov/32102951/)
 
 Article and tables · Table 2 and follow-up results
 
@@ -10356,7 +10378,7 @@ Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosi
 - Window — Completion of treatment
 - Limits — No pre-tuberculosis scan is available for attribution in this comparison. Anatomical abnormalities need not correspond to symptoms.
 
-[Meghji 2020](SOURCES.md#32102951) · BLANTYRE-PTB · [PMID 32102951](https://pubmed.ncbi.nlm.nih.gov/32102951/) · [DOI](https://doi.org/10.1136/thoraxjnl-2019-213808) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7063395/)
+[Meghji 2020](SOURCES.md#32102951) · BLANTYRE-PTB · [PMID 32102951](https://pubmed.ncbi.nlm.nih.gov/32102951/)
 
 Article and tables · Chest imaging results
 
@@ -10376,7 +10398,7 @@ Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosi
 - Window — Baseline to three years
 - Limits — The mean was still below the reference mean. Test quality, return for visits and survival affect eligibility.
 
-[Nightingale 2022](SOURCES.md#34937802) · BLANTYRE-PTB · [PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/) · [DOI](https://doi.org/10.1136/thoraxjnl-2021-217190) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9606518/)
+[Nightingale 2022](SOURCES.md#34937802) · BLANTYRE-PTB · [PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/)
 
 Article and tables · Table 3 and spirometry results
 
@@ -10396,7 +10418,7 @@ Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosi
 - Window — Baseline to three years
 - Limits — The two categories can overlap. Results use paired volumes in liters, unlike the average standardized score in the larger visit samples.
 
-[Nightingale 2022](SOURCES.md#34937802) · BLANTYRE-PTB · [PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/) · [DOI](https://doi.org/10.1136/thoraxjnl-2021-217190) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9606518/)
+[Nightingale 2022](SOURCES.md#34937802) · BLANTYRE-PTB · [PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/)
 
 Article and tables · Table 4 and preceding paired analysis
 
@@ -10416,7 +10438,7 @@ Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosi
 - Window — Within three months before infection and at six-month follow-up
 - Limits — This comparison selects people with paired measurements. Little change in a group median does not establish equivalence or recovery in every person.
 
-[Malinowska 2022](SOURCES.md#35501173) · PMID-35501173 · [PMID 35501173](https://pubmed.ncbi.nlm.nih.gov/35501173/) · [DOI](https://doi.org/10.1016/j.transproceed.2022.03.003) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8923994/)
+[Malinowska 2022](SOURCES.md#35501173) · PMID-35501173 · [PMID 35501173](https://pubmed.ncbi.nlm.nih.gov/35501173/)
 
 Article and tables · Figure 1 and Table 2, convalescent group
 
@@ -10436,7 +10458,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](D
 - Window — During admission
 - Limits — Three of the four who died also had recorded acute kidney injury. Conditioning on survivors changes the population represented by the 9 of 14.
 
-[Defelice 2022](SOURCES.md#36523681) · PMID-36523681 · [PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/) · [DOI](https://doi.org/10.7759/cureus.31375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9744398/)
+[Defelice 2022](SOURCES.md#36523681) · PMID-36523681 · [PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/)
 
 Article and tables · Inpatient results preceding Table 4
 
@@ -10458,7 +10480,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](D
 - Window — Admission through the first year of follow-up
 - Limits — Table 4 gives 1.89 for the final visit and the prose gives 1.88. The group changed with follow-up and one graft was lost. The mean cannot demonstrate recovery of each graft.
 
-[Defelice 2022](SOURCES.md#36523681) · PMID-36523681 · [PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/) · [DOI](https://doi.org/10.7759/cureus.31375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9744398/)
+[Defelice 2022](SOURCES.md#36523681) · PMID-36523681 · [PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/)
 
 Article and tables · Table 4, serum creatinine row
 
@@ -10480,7 +10502,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](D
 - Window — Five months and one year after discharge
 - Limits — The sets of respondents differ. Subtracting these proportions does not estimate within-person improvement.
 
-[PHOSP-COVID 2022](SOURCES.md#35472304) · ISRCTN10980107 · [PMID 35472304](https://pubmed.ncbi.nlm.nih.gov/35472304/) · [DOI](https://doi.org/10.1016/s2213-2600%2822%2900127-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9034855/)
+[PHOSP-COVID 2022](SOURCES.md#35472304) · ISRCTN10980107 · [PMID 35472304](https://pubmed.ncbi.nlm.nih.gov/35472304/)
 
 Article and tables · Figure 2A and results on patient-perceived recovery
 
@@ -10502,7 +10524,7 @@ Terms · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICT
 - Window — 28 days after randomization
 - Limits — An average across hospitalized patients combines people with different levels of organ support. Survival does not measure residual disability.
 
-[RECOVERY 2021](SOURCES.md#32678530) · NCT04381936 · [PMID 32678530](https://pubmed.ncbi.nlm.nih.gov/32678530/) · [DOI](https://doi.org/10.1056/nejmoa2021436) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7383595/)
+[RECOVERY 2021](SOURCES.md#32678530) · NCT04381936 · [PMID 32678530](https://pubmed.ncbi.nlm.nih.gov/32678530/)
 
 Article and tables · Figure 2A and primary outcome
 
@@ -10522,7 +10544,7 @@ Terms · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Systemic glucocor
 - Window — 28 days after randomization
 - Limits — A prespecified subgroup analysis of one trial. The last interval includes possible benefit and harm. Receipt of oxygen was not itself randomized.
 
-[RECOVERY 2021](SOURCES.md#32678530) · NCT04381936 · [PMID 32678530](https://pubmed.ncbi.nlm.nih.gov/32678530/) · [DOI](https://doi.org/10.1056/nejmoa2021436) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7383595/)
+[RECOVERY 2021](SOURCES.md#32678530) · NCT04381936 · [PMID 32678530](https://pubmed.ncbi.nlm.nih.gov/32678530/)
 
 Article and tables · Figures 2B–D and 3
 
@@ -10542,7 +10564,7 @@ Terms · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Systemic glucocor
 - Window — One year after discharge
 - Limits — This comparison conditions on hospital survival and participation. Differences in severity, calendar period and care can persist after adjustment. It shares a cohort with the recovery profiles.
 
-[Leavy 2024](SOURCES.md#39351379) · ISRCTN10980107 · [PMID 39351379](https://pubmed.ncbi.nlm.nih.gov/39351379/) · [DOI](https://doi.org/10.1183/23120541.00474-2024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440406/)
+[Leavy 2024](SOURCES.md#39351379) · ISRCTN10980107 · [PMID 39351379](https://pubmed.ncbi.nlm.nih.gov/39351379/)
 
 Article and tables · Table 2 and results on health-related quality of life
 
@@ -10562,7 +10584,7 @@ Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) ·
 - Window — Day 28
 - Limits — The primary analysis excluded some randomized participants. A null test does not establish equivalence. The biomarker report sampled a subset.
 
-[Jeronimo 2021](SOURCES.md#32785710) · NCT04343729 · [PMID 32785710](https://pubmed.ncbi.nlm.nih.gov/32785710/) · [DOI](https://doi.org/10.1093/cid/ciaa1177) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454320/)
+[Jeronimo 2021](SOURCES.md#32785710) · NCT04343729 · [PMID 32785710](https://pubmed.ncbi.nlm.nih.gov/32785710/)
 
 Abstract · Abstract, results
 
@@ -10582,7 +10604,7 @@ Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid thera
 - Window — Day 120
 - Limits — The size-adjusted measure and the absolute volume give different impressions. The sample excludes deaths, non-attendees and unsuccessful tests. Lung volume alone cannot diagnose fibrosis.
 
-[Barros 2021](SOURCES.md#34917633) · NCT04343729 · [PMID 34917633](https://pubmed.ncbi.nlm.nih.gov/34917633/) · [DOI](https://doi.org/10.3389/fmed.2021.758405) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669506/)
+[Barros 2021](SOURCES.md#34917633) · NCT04343729 · [PMID 34917633](https://pubmed.ncbi.nlm.nih.gov/34917633/)
 
 Article and tables · Figure 1 and Table 2, FVC rows
 
@@ -10602,7 +10624,7 @@ Terms · [COVID-19](DICTIONARY.md#event.covid) · [Methylprednisolone](DICTIONAR
 - Window — During hospitalization
 - Limits — The event is attainment of clinical stability. A higher hazard here means that a favorable event occurred earlier. It does not capture later illness.
 
-[Blum 2015](SOURCES.md#25608756) · NCT00973154 · [PMID 25608756](https://pubmed.ncbi.nlm.nih.gov/25608756/) · [DOI](https://doi.org/10.1016/s0140-6736%2814%2962447-8)
+[Blum 2015](SOURCES.md#25608756) · NCT00973154 · [PMID 25608756](https://pubmed.ncbi.nlm.nih.gov/25608756/)
 
 Abstract · Abstract, results
 
@@ -10624,7 +10646,7 @@ Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#d
 - Window — Through day 180
 - Limits — A secondary outcome. A subsequent episode can have a different cause. Recurrence does not establish persistence of the initial infection.
 
-[Blum 2023](SOURCES.md#38082273) · NCT00973154 · [PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/) · [DOI](https://doi.org/10.1186/s12890-023-02794-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10712075/)
+[Blum 2023](SOURCES.md#38082273) · NCT00973154 · [PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/)
 
 Article and tables · Table 2, recurrent pneumonia across the follow-up population
 
@@ -10644,7 +10666,7 @@ Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#d
 - Window — Through day 180
 - Limits — A secondary endpoint combining several sites, with potential recall error. Do not add the counts to recurrent pneumonia.
 
-[Blum 2023](SOURCES.md#38082273) · NCT00973154 · [PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/) · [DOI](https://doi.org/10.1186/s12890-023-02794-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10712075/)
+[Blum 2023](SOURCES.md#38082273) · NCT00973154 · [PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/)
 
 Article and tables · Table 2, secondary infections
 
@@ -10664,7 +10686,7 @@ Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#d
 - Window — Through day 180
 - Limits — The interval spans appreciable differences in either direction. The adjusted time-to-event estimate is distinct from a ratio of raw proportions.
 
-[Blum 2023](SOURCES.md#38082273) · NCT00973154 · [PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/) · [DOI](https://doi.org/10.1186/s12890-023-02794-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10712075/)
+[Blum 2023](SOURCES.md#38082273) · NCT00973154 · [PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/)
 
 Article and tables · Table 2, primary endpoint
 
@@ -10684,7 +10706,7 @@ Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#d
 - Window — Survey before hospitalization to first surviving follow-up and later interviews
 - Limits — The admission may include multiple insults. Prevalence in survivors excludes patients who died before reassessment.
 
-[Iwashyna 2010](SOURCES.md#20978258) · HRS-SEPSIS · [PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/) · [DOI](https://doi.org/10.1001/jama.2010.1553) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3345288/)
+[Iwashyna 2010](SOURCES.md#20978258) · HRS-SEPSIS · [PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/)
 
 Article and tables · Figure 2 and results on cognition
 
@@ -10704,7 +10726,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday fu
 - Window — Survey before hospitalization to first surviving follow-up and later interviews
 - Limits — Strata refer to function before hospitalization. The estimated changes are counts of additional limitations, not percentages of people.
 
-[Iwashyna 2010](SOURCES.md#20978258) · HRS-SEPSIS · [PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/) · [DOI](https://doi.org/10.1001/jama.2010.1553) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3345288/)
+[Iwashyna 2010](SOURCES.md#20978258) · HRS-SEPSIS · [PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/)
 
 Article and tables · Table 3 and results on functional limitations
 
@@ -10724,7 +10746,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday fu
 - Window — Three years after discharge
 - Limits — These are model-based state probabilities. Other analysis sets in the report have different denominators and conditioning.
 
-[Fleischmann-Struzek 2024](SOURCES.md#39308983) · DRKS00010050 · [PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/39308983/) · [DOI](https://doi.org/10.1016/j.lanepe.2024.101066) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415812/)
+[Fleischmann-Struzek 2024](SOURCES.md#39308983) · DRKS00010050 · [PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/39308983/)
 
 Article and tables · Figure 2 and multistate analysis, set 1
 
@@ -10744,7 +10766,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday fu
 - Window — Three years after discharge
 - Limits — A single person can report impairments in several domains. Reports among survivors cannot be interpreted as the proportion among the original admissions.
 
-[Fleischmann-Struzek 2024](SOURCES.md#39308983) · DRKS00010050 · [PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/39308983/) · [DOI](https://doi.org/10.1016/j.lanepe.2024.101066) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415812/)
+[Fleischmann-Struzek 2024](SOURCES.md#39308983) · DRKS00010050 · [PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/39308983/)
 
 Article and tables · Table 2 and results on prevalent and new symptoms
 
@@ -10764,7 +10786,7 @@ Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday fu
 - Window — Visits at 3, 9 and 15 months after discharge
 - Limits — Only 12 children met this combined outcome. The interval is wide and includes no difference. The published ratio reverses the order of the displayed groups.
 
-[Schaad 1993](SOURCES.md#8102428) · SWISS-MENINGITIS · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](https://doi.org/10.1016/0140-6736%2893%2991592-a)
+[Schaad 1993](SOURCES.md#8102428) · SWISS-MENINGITIS · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/)
 
 Abstract · Abstract, results
 
@@ -10784,7 +10806,7 @@ Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexame
 - Window — Within 24 hours of admission and through one year
 - Limits — Early impairment was measured after illness began. The finding among ten children cannot estimate an individual probability of recovery.
 
-[Wald 1995](SOURCES.md#7770303) · US-MENINGITIS · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](https://doi.org/10.1542/peds.95.1.21)
+[Wald 1995](SOURCES.md#7770303) · US-MENINGITIS · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/)
 
 Abstract · Abstract, results
 
@@ -10804,7 +10826,7 @@ Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexame
 - Window — During illness and assessments at one and six months after discharge
 - Limits — The report’s ratios are retained without reconstructing group denominators from the inconsistent abstract. The combined outcome differs from a hearing test alone.
 
-[Molyneux 2002](SOURCES.md#12133656) · BLANTYRE-MENINGITIS · [PMID 12133656](https://pubmed.ncbi.nlm.nih.gov/12133656/) · [DOI](https://doi.org/10.1016/s0140-6736%2802%2909458-8)
+[Molyneux 2002](SOURCES.md#12133656) · BLANTYRE-MENINGITIS · [PMID 12133656](https://pubmed.ncbi.nlm.nih.gov/12133656/)
 
 Abstract · Abstract, results
 
@@ -10826,7 +10848,7 @@ Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexame
 - Window — Acute illness and follow-up in the parent trial
 - Limits — HIV status was not assigned. Seropositivity, especially in young infants, differs from confirmed infection. Differential survival and testing make the hearing comparison difficult to interpret. The abstract lacks exact audiometry denominators.
 
-[Molyneux 2003](SOURCES.md#14670782) · BLANTYRE-MENINGITIS · [PMID 14670782](https://pubmed.ncbi.nlm.nih.gov/14670782/) · [DOI](https://doi.org/10.1136/adc.88.12.1112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1719398/)
+[Molyneux 2003](SOURCES.md#14670782) · BLANTYRE-MENINGITIS · [PMID 14670782](https://pubmed.ncbi.nlm.nih.gov/14670782/)
 
 Abstract · Abstract, results
 
@@ -10848,7 +10870,7 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Acute bacteria
 - Window — Week 26
 - Limits — This measurement at a visit can miss infections that resolved earlier. The interval includes no difference.
 
-[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/)
+[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/)
 
 Article and tables · Results on nonsevere outcomes, citing Table S5
 
@@ -10868,7 +10890,7 @@ Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace 
 - Window — Weeks 3–26 after discharge
 - Limits — Death is a terminal event. The hazard ratio for repeated events cannot be calculated by dividing the two proportions of children affected.
 
-[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/)
+[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/)
 
 Article and tables · Results on the primary outcome and Figure 2
 
@@ -10888,7 +10910,7 @@ Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace 
 - Window — Weeks 3–14 and 15–26 after discharge
 - Limits — The second interval spans both sides of one. A waning difference is distinct from evidence of excess events later.
 
-[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/)
+[Kwambai 2020](SOURCES.md#33264546) · NCT02671175 · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/)
 
 Article and tables · Figure 2 and results by period
 
@@ -10908,7 +10930,7 @@ Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace 
 - Window — Months 1–6 following enrollment
 - Limits — The endpoint restricts the reasons for readmission, unlike the all-cause comparison in Kenya and Uganda. The months 1–6 comparison excludes the first month.
 
-[Phiri 2012](SOURCES.md#22172305) · ISRCTN89727873 · [PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/) · [DOI](https://doi.org/10.1016/s1473-3099%2811%2970320-6)
+[Phiri 2012](SOURCES.md#22172305) · ISRCTN89727873 · [PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/)
 
 Abstract · Abstract, results
 
@@ -10928,7 +10950,7 @@ Terms · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-
 - Window — Previous seven days at year one and year two surveys, combined
 - Limits — Caregivers knew their allocation. Repeated reports at two surveys are not unique children or a count of all episodes between visits.
 
-[Luby 2018](SOURCES.md#29396217) · NCT01590095 · [PMID 29396217](https://pubmed.ncbi.nlm.nih.gov/29396217/) · [DOI](https://doi.org/10.1016/s2214-109x%2817%2930490-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5809718/)
+[Luby 2018](SOURCES.md#29396217) · NCT01590095 · [PMID 29396217](https://pubmed.ncbi.nlm.nih.gov/29396217/)
 
 Article and tables · Table 4, control versus intervention
 
@@ -10948,7 +10970,7 @@ Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Child nutrition s
 - Window — Stool follow-up through age two and length at two years
 - Limits — The estimate compares modeled exposure percentiles. Nutrition, living conditions and baseline health can influence detection and growth. A positive sample is not an episode of illness.
 
-[Rogawski 2018](SOURCES.md#30287125) · MAL-ED · [PMID 30287125](https://pubmed.ncbi.nlm.nih.gov/30287125/) · [DOI](https://doi.org/10.1016/s2214-109x%2818%2930351-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6227248/)
+[Rogawski 2018](SOURCES.md#30287125) · MAL-ED · [PMID 30287125](https://pubmed.ncbi.nlm.nih.gov/30287125/)
 
 Article and tables · Figure 3, height attainment analysis for subclinical infections
 
@@ -10968,7 +10990,7 @@ Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Laboratory detect
 - Window — Through two years
 - Limits — Both comparisons require survival through the end of the later period. The early deaths are excluded by design. Care and exposure may change with age.
 
-[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/)
+[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/)
 
 Article and tables · Table III and results on infection over time
 
@@ -10988,7 +11010,7 @@ Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue imp
 - Window — Through two years
 - Limits — The full treated group and the efficacy group differ. This survival curve lacks a concurrent untreated comparison.
 
-[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/)
+[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/)
 
 Article and tables · Figure 2 and abstract for intervals
 
@@ -11008,7 +11030,7 @@ Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue imp
 - Window — First year and subsequent observed follow-up
 - Limits — This summarizes attributed causes among deaths in the full series. It cannot establish how many deaths a specific immune measurement would have prevented.
 
-[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/)
+[Markert 2022](SOURCES.md#34362576) · DUKE-ATHYMIA · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/)
 
 Article and tables · Table IV and results on deaths
 
@@ -11028,7 +11050,7 @@ Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue imp
 - Window — Median reported follow-up 49 months in those alive
 - Limits — Pre-existing infection differs from new illness after treatment. Mortality reflects both immune and nonimmune complications.
 
-[Davies 2017](SOURCES.md#28400115) · EUROPE-ATHYMIA · [PMID 28400115](https://pubmed.ncbi.nlm.nih.gov/28400115/) · [DOI](https://doi.org/10.1016/j.jaci.2017.03.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5716670/)
+[Davies 2017](SOURCES.md#28400115) · EUROPE-ATHYMIA · [PMID 28400115](https://pubmed.ncbi.nlm.nih.gov/28400115/)
 
 Article and tables · Clinical outcomes and Table II
 
@@ -11048,7 +11070,7 @@ Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue imp
 - Window — Transplantation and follow-up
 - Limits — Fever under a low-count criterion is distinct from organism-confirmed disease. The report does not link each event to an individual’s later thymic measurements.
 
-[Cull 2017](SOURCES.md#28607754) · MS-CULL-AUTO · [PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/28607754/) · [DOI](https://doi.org/10.1177/2055217317700167) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5415040/)
+[Cull 2017](SOURCES.md#28607754) · MS-CULL-AUTO · [PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/28607754/)
 
 Article and tables · Results on transplantation complications
 
@@ -11068,7 +11090,7 @@ Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autogr
 - Window — Cross-sectional oral assessment
 - Limits — The proportions detected depended on the method. Carriage is common and does not establish symptomatic disease.
 
-[Radfar 2003](SOURCES.md#12973284) · PMID-12973284 · [PMID 12973284](https://pubmed.ncbi.nlm.nih.gov/12973284/) · [DOI](https://doi.org/10.1016/s1079-2104%2803%2900224-5)
+[Radfar 2003](SOURCES.md#12973284) · PMID-12973284 · [PMID 12973284](https://pubmed.ncbi.nlm.nih.gov/12973284/)
 
 Abstract · Abstract, results
 
@@ -11088,7 +11110,7 @@ Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Oral mucosa](DICTIO
 - Window — Examination visit
 - Limits — The odds ratio of 3.95 in this report covers all oral lesions, including those unrelated to infection. It cannot be applied to candidiasis alone.
 
-[Serrano 2020](SOURCES.md#31880282) · PMID-31880282 · [PMID 31880282](https://pubmed.ncbi.nlm.nih.gov/31880282/) · [DOI](https://doi.org/10.4317/medoral.23254) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6982992/)
+[Serrano 2020](SOURCES.md#31880282) · PMID-31880282 · [PMID 31880282](https://pubmed.ncbi.nlm.nih.gov/31880282/)
 
 Article and tables · Table 3 and results on individual oral lesions
 
@@ -11108,7 +11130,7 @@ Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Oral mucosa](DICTIO
 - Window — Through week 24
 - Limits — A broad adverse-event category with only ten controls. Sparse counts cannot support an agent-specific risk estimate or show that any event was mediated by mast cells.
 
-[Maurer 2025](SOURCES.md#40415544) · NCT04538794 · [PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/) · [DOI](https://doi.org/10.1111/all.16598) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368744/)
+[Maurer 2025](SOURCES.md#40415544) · NCT04538794 · [PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/)
 
 Article and tables · Table 2, system organ class
 
@@ -11128,7 +11150,7 @@ Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria
 - Window — 90 days during the fall season
 - Limits — The analysis used illnesses per sample. It does not provide a risk per child or per contact. Not all contributors had a paired cellular assay.
 
-[Esquivel 2017](SOURCES.md#28608756) · NCT01430403 · [PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/28608756/) · [DOI](https://doi.org/10.1164/rccm.201701-0120oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5649984/)
+[Esquivel 2017](SOURCES.md#28608756) · NCT01430403 · [PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/28608756/)
 
 Abstract · Abstract, results
 
@@ -11148,7 +11170,7 @@ Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIO
 - Window — Trial safety follow-up
 - Limits — The abstract gives no matched event count for placebo in this description. A case listing cannot estimate a relative frequency.
 
-[Furie 2022](SOURCES.md#36069871) · NCT02847598-A · [PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/) · [DOI](https://doi.org/10.1056/nejmoa2118025)
+[Furie 2022](SOURCES.md#36069871) · NCT02847598-A · [PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/)
 
 Abstract · Abstract, selected adverse events
 
@@ -11188,7 +11210,7 @@ Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythe
 - Window — First year after transplantation
 - Limits — The upper limit exceeded the 12-point margin. Similar estimates do not establish noninferiority. The definition includes treatment decisions as well as overt illness.
 
-[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/)
+[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/)
 
 Article and tables · Table 2 and Figure 2A
 
@@ -11208,7 +11230,7 @@ Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitori
 - Window — First year after transplantation
 - Limits — Small event counts limit component estimates. Table 2 also counts repeat episodes in a different analysis.
 
-[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/)
+[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/)
 
 Article and tables · Table 2, patients with an event, above the incidence-rate rows
 
@@ -11217,29 +11239,31 @@ Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
 
 <a id="cmv-kidney-monitor"></a>
-### cmv-kidney-monitor · CMV disease and replication as distinct endpoints
+### cmv-kidney-monitor · CMV disease in kidney transplant recipients
 
-**Disease occurred in 0% versus 2.7% and replication in 17.1% versus 13.5%.** P=0.149 for disease and P=0.422 for replication. No contrast interval in the abstract.
+**CMV disease occurred in 0 of 76 (0%) versus 2 of 74 (2.7%).** The text reports P = .149 for the phi coefficient. Table 3 lists P = .243.
 
 - Open-label randomized noninferiority study · CMV-seropositive kidney transplant recipients receiving antithymocyte globulin induction · Transplant follow-up and viral surveillance
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
 - Comparison — Immune-guided versus fixed-duration prophylaxis
-- Denominator — 150 randomized participants
+- Denominator — 76 versus 74 in the intention-to-treat population. Of these, 69 and 67 completed planned follow-up.
 - Window — First 12 months after transplant
-- Limits — The two endpoints have different frequencies. The disease comparison has few events. An observed zero does not imply zero underlying probability.
+- Limits — With two cases, the comparison is imprecise. The observed zero cannot establish the absence of disease in similar recipients.
 
-[Páez-Vega 2022](SOURCES.md#34228099) · NCT03123627 · [PMID 34228099](https://pubmed.ncbi.nlm.nih.gov/34228099/) · [DOI](https://doi.org/10.1093/cid/ciab574)
+[Páez-Vega 2022](SOURCES.md#34228099) · NCT03123627 · [PMID 34228099](https://pubmed.ncbi.nlm.nih.gov/34228099/)
 
-Abstract · Abstract, results
+Author manuscript · Accepted manuscript, Figure 1, primary outcome and Table 3
+
+> Catalog note · Table 3 and the text give the same disease and replication counts. A test of proportions and a comparison of time-to-event curves answer different questions. The two disease cases are included in the replication count.
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
 
 <a id="capsil-disease"></a>
 ### capsil-disease · CMV disease within one year
 
-**9/100 (9%) versus 20/105 (19%). The reported difference of 10 percentage points subtracts the preemptive group from the prophylaxis group.** 95% CI 0.5 to 19.6 percentage points.
+**9/100 (9%) versus 20/105 (19%). The reported difference of 10 percentage points subtracts the preemptive group from the prophylaxis group.** 95% CI 0.5 to 19.6 percentage points. P = .04. The reported group intervals were 3.3–14.7% and 14.4–26.7%.
 
 - CAPSIL multicenter randomized trial · Adult CMV-seronegative liver recipients with a seropositive donor at six US centers · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
@@ -11248,9 +11272,9 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegal
 - Window — Through 12 months after transplant
 - Limits — The randomized outcome includes events before day 100. Only a subset was available for the later immune analyses.
 
-[Singh 2020](SOURCES.md#32286644) · NCT01552369 · [PMID 32286644](https://pubmed.ncbi.nlm.nih.gov/32286644/) · [DOI](https://doi.org/10.1001/jama.2020.3138) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7157180/)
+[Singh 2020](SOURCES.md#32286644) · NCT01552369 · [PMID 32286644](https://pubmed.ncbi.nlm.nih.gov/32286644/)
 
-Abstract · Abstract, results
+Article result excerpt · Results, primary outcome and trial abstract
 
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
@@ -11268,7 +11292,7 @@ Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cyto
 - Window — Approximately one, three and six months after immunization
 - Limits — There is no untreated group and the abstract does not state an episode threshold for improvement. A recurrent illness can improve over time regardless of intervention.
 
-[Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/) · [DOI](https://doi.org/10.1097/inf.0000000000000964)
+[Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
 Abstract · Abstract, results
 
@@ -11288,7 +11312,7 @@ Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-pol
 - Window — Two twelve-month periods with a three-month interval
 - Limits — The same people can contribute to each period. Missing periods and censoring matter. A nonsignificant test does not establish equal effectiveness.
 
-[Smits 2021](SOURCES.md#33206257) · SMITS-CROSSOVER · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · [DOI](https://doi.org/10.1007/s10875-020-00841-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7858555/)
+[Smits 2021](SOURCES.md#33206257) · SMITS-CROSSOVER · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/)
 
 Article and tables · Table 2, infections per patient per year
 
@@ -11310,7 +11334,7 @@ Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · 
 - Window — Two twelve-month periods with a three-month interval
 - Limits — Few severe events contribute, so precision is limited. These events are a subset of all infections.
 
-[Smits 2021](SOURCES.md#33206257) · SMITS-CROSSOVER · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · [DOI](https://doi.org/10.1007/s10875-020-00841-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7858555/)
+[Smits 2021](SOURCES.md#33206257) · SMITS-CROSSOVER · [PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/)
 
 Article and tables · Table 2, severe infections per patient per year
 
@@ -11332,7 +11356,7 @@ Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · 
 - Window — 25 months
 - Limits — The incidence was much lower than anticipated. The small observed difference is insufficient to establish equivalence or infer performance of later vaccines.
 
-[Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI](https://doi.org/10.1056/nejm198408233110803)
+[Stevens 1984](SOURCES.md#6235453) · PMID-6235453 · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/)
 
 Abstract · Abstract, infection follow-up
 
@@ -11352,7 +11376,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — Up to 72 months
 - Limits — Observation times differed, person-time was not given in the abstract and few reached the final visit. A zero event report cannot establish complete protection.
 
-[Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/) · [DOI](https://doi.org/10.1016/j.clinre.2020.01.010)
+[Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/)
 
 Abstract · Abstract, results
 
@@ -11372,7 +11396,7 @@ Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [
 - Window — Post-transplant follow-up, exact interval not stated in the abstract
 - Limits — Drug choice, follow-up testing, prior management and co-therapy may differ. The endpoint is detection in blood.
 
-[Karadkhele 2021](SOURCES.md#32519434) · PMID-32519434 · [PMID 32519434](https://pubmed.ncbi.nlm.nih.gov/32519434/) · [DOI](https://doi.org/10.1111/ajt.16132)
+[Karadkhele 2021](SOURCES.md#32519434) · PMID-32519434 · [PMID 32519434](https://pubmed.ncbi.nlm.nih.gov/32519434/)
 
 Abstract · Abstract, results
 
@@ -11392,7 +11416,7 @@ Terms · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.
 - Window — Within two years and at three to five years
 - Limits — The review includes repeat reports of trials, different comparators and broader populations than the seronegative cohort. Both intervals permit differences. Count this as a synthesis.
 
-[Abad 2026](SOURCES.md#42732395) · BELATACEPT-REVIEW · [PMID 42732395](https://pubmed.ncbi.nlm.nih.gov/42732395/) · [DOI](https://doi.org/10.1155/joot/3256272) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13570610/)
+[Abad 2026](SOURCES.md#42732395) · BELATACEPT-REVIEW · [PMID 42732395](https://pubmed.ncbi.nlm.nih.gov/42732395/)
 
 Article and tables · Figure 2, analyses A1.1.1 and A1.1.2
 
@@ -11412,7 +11436,7 @@ Terms · [Belatacept](DICTIONARY.md#drug.belatacept) · [Kidney transplant recip
 - Window — Surveillance during the 2011–12 and 2012–13 seasons
 - Limits — The reference group received an active vaccine. Relative efficacy is a proportional change, not a 24-point absolute difference.
 
-[DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/) · [DOI](https://doi.org/10.1056/nejmoa1315727)
+[DiazGranados 2014](SOURCES.md#25119609) · NCT01427309 · [PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/)
 
 Abstract · Abstract, results
 
@@ -11432,7 +11456,7 @@ Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [In
 - Window — Six to eight months after vaccination
 - Limits — Serious pneumonia does not require laboratory confirmation of influenza. This secondary report reuses the trial participants.
 
-[DiazGranados 2015](SOURCES.md#26212007) · NCT01427309 · [PMID 26212007](https://pubmed.ncbi.nlm.nih.gov/26212007/) · [DOI](https://doi.org/10.1016/j.vaccine.2015.07.006)
+[DiazGranados 2015](SOURCES.md#26212007) · NCT01427309 · [PMID 26212007](https://pubmed.ncbi.nlm.nih.gov/26212007/)
 
 Abstract · Abstract, results
 
@@ -11492,7 +11516,7 @@ Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#stat
 - Window — During admission
 - Limits — The hazard contrast uses the reverse group order to the marker summary. The figure caption has inconsistent group fractions. This record uses the total and the reported model.
 
-[Plewes 2018](SOURCES.md#29538635) · NCT01641289 · [PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/) · [DOI](https://doi.org/10.1093/cid/ciy213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6137116/)
+[Plewes 2018](SOURCES.md#29538635) · NCT01641289 · [PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/)
 
 Article and tables · Results, Outcomes, paragraph before Figure 3 and Figure 3 caption
 
@@ -11512,7 +11536,7 @@ Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONA
 - Window — After enrollment during acute illness
 - Limits — The percentages are reported against allocated groups. Persistent injury among those affected at baseline is analyzed separately.
 
-[Cooper 2022](SOURCES.md#35180298) · NCT03056391 · [PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/) · [DOI](https://doi.org/10.1093/cid/ciac152) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9555834/)
+[Cooper 2022](SOURCES.md#35180298) · NCT03056391 · [PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/)
 
 Article and tables · Results, paragraph reporting acute kidney injury after enrollment
 
@@ -11532,7 +11556,7 @@ Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONA
 - Window — Through day 28
 - Limits — The composite can mask differences in individual organs. The trial did not require detectable cell-free hemoglobin. This interval allows both shorter and longer support-free survival.
 
-[Ware 2024](SOURCES.md#38762798) · NCT04291508 · [PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/) · [DOI](https://doi.org/10.1001/jama.2024.8772) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11304120/)
+[Ware 2024](SOURCES.md#38762798) · NCT04291508 · [PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/)
 
 Abstract · Abstract, primary outcome and results
 
@@ -11552,7 +11576,7 @@ Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Sepsis or septica
 - Window — Visits with detected falciparum infection during 2011–2014
 - Limits — This model is conditional on detection. It cannot estimate the probability of remaining uninfected. Associations varied with the exposure setting.
 
-[Rodriguez-Barraquer 2018](SOURCES.md#30044224) · PMID-30044224 · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](https://doi.org/10.7554/elife.35832) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6103767/)
+[Rodriguez-Barraquer 2018](SOURCES.md#30044224) · PMID-30044224 · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/)
 
 Article and tables · Table 2, all data, parasite density and Statistical analyses
 
@@ -11572,7 +11596,7 @@ Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)]
 - Window — Visits with detected falciparum infection during 2011–2014
 - Limits — The analysis conditions on a variable that age and prior exposure may both influence. A temperature measurement gives no direct estimate of tissue injury.
 
-[Rodriguez-Barraquer 2018](SOURCES.md#30044224) · PMID-30044224 · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](https://doi.org/10.7554/elife.35832) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6103767/)
+[Rodriguez-Barraquer 2018](SOURCES.md#30044224) · PMID-30044224 · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/)
 
 Article and tables · Table 2, all data, objective temperature and footnote
 
@@ -11592,7 +11616,7 @@ Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)]
 - Window — Visits with detected falciparum infection during 2011–2014
 - Limits — The same point estimate as the density ratio has a different meaning here. This model concerns symptoms among positive visits.
 
-[Rodriguez-Barraquer 2018](SOURCES.md#30044224) · PMID-30044224 · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](https://doi.org/10.7554/elife.35832) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6103767/)
+[Rodriguez-Barraquer 2018](SOURCES.md#30044224) · PMID-30044224 · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/)
 
 Article and tables · Table 2, all data, symptomatic disease and Statistical analyses
 
@@ -11612,7 +11636,7 @@ Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)]
 - Window — Six-month season with repeat blood sampling over seven months
 - Limits — Testing at intervals can miss brief infections. Similar observed times alone cannot establish equal rates or exposure.
 
-[Tran 2013](SOURCES.md#23487390) · PMID-23487390 · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) · [DOI](https://doi.org/10.1093/cid/cit174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3669526/)
+[Tran 2013](SOURCES.md#23487390) · PMID-23487390 · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/)
 
 Abstract · Abstract, Methods and Results
 
@@ -11632,7 +11656,7 @@ Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Organ
 - Window — Six-month season with repeat blood sampling over seven months
 - Limits — A difference in illness can reflect lower burden, less illness at a given burden, or both. Comparing two P values does not distinguish those explanations.
 
-[Tran 2013](SOURCES.md#23487390) · PMID-23487390 · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) · [DOI](https://doi.org/10.1093/cid/cit174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3669526/)
+[Tran 2013](SOURCES.md#23487390) · PMID-23487390 · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/)
 
 Abstract · Abstract, Methods and Results
 
@@ -11652,7 +11676,7 @@ Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Malar
 - Window — From diagnosis through acute follow-up
 - Limits — The compared groups were selected by kidney disease and treatment. The tested group further conditions on survival and attendance.
 
-[Bertrand 2021](SOURCES.md#34805494) · PMID-34805494 · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) · [DOI](https://doi.org/10.1097/txd.0000000000001230) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8601300/)
+[Bertrand 2021](SOURCES.md#34805494) · PMID-34805494 · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/)
 
 Article and tables · Results, first paragraph
 
@@ -11672,7 +11696,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney fa
 - Window — First year after transplantation
 - Limits — Reactivation can occur before the later immune sample. The classification does not require organ disease.
 
-[Schäfer 2024](SOURCES.md#39047210) · PMID-39047210 · [PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/) · [DOI](https://doi.org/10.1182/bloodadvances.2024013117) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11550366/)
+[Schäfer 2024](SOURCES.md#39047210) · PMID-39047210 · [PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/)
 
 Article and tables · Results, group definitions preceding Figure 2
 
@@ -11692,7 +11716,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — During follow-up including recovery from exacerbations
 - Limits — Participants could contribute several specimens. Testing during an episode does not identify the cause of each exacerbation.
 
-[George 2014](SOURCES.md#24627537) · PMID-24627537 · [PMID 24627537](https://pubmed.ncbi.nlm.nih.gov/24627537/) · [DOI](https://doi.org/10.1183/09031936.00223113)
+[George 2014](SOURCES.md#24627537) · PMID-24627537 · [PMID 24627537](https://pubmed.ncbi.nlm.nih.gov/24627537/)
 
 Abstract · Abstract, visit comparison
 
@@ -11712,7 +11736,7 @@ Terms · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [R
 - Window — Serial follow-up including first detected episodes
 - Limits — The confidence interval allows differences in either direction. The specimens are repeated measures. Sharing a household does not equalize all exposures.
 
-[Corne 2002](SOURCES.md#11897281) · PMID-11897281 · [PMID 11897281](https://pubmed.ncbi.nlm.nih.gov/11897281/) · [DOI](https://doi.org/10.1016/s0140-6736%2802%2907953-9)
+[Corne 2002](SOURCES.md#11897281) · PMID-11897281 · [PMID 11897281](https://pubmed.ncbi.nlm.nih.gov/11897281/)
 
 Abstract · Abstract, Findings
 
@@ -11732,7 +11756,7 @@ Terms · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONAR
 - Window — Serial follow-up including first detected episodes
 - Limits — The three comparisons use different endpoints. A severity difference observed among detected cases cannot estimate infection incidence.
 
-[Corne 2002](SOURCES.md#11897281) · PMID-11897281 · [PMID 11897281](https://pubmed.ncbi.nlm.nih.gov/11897281/) · [DOI](https://doi.org/10.1016/s0140-6736%2802%2907953-9)
+[Corne 2002](SOURCES.md#11897281) · PMID-11897281 · [PMID 11897281](https://pubmed.ncbi.nlm.nih.gov/11897281/)
 
 Abstract · Abstract, Findings
 
@@ -11752,7 +11776,7 @@ Terms · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONAR
 - Window — From detection until a negative test or different type was detected
 - Limits — The endpoint is repeated detection. It gives no estimate of infectiousness and does not directly measure symptoms or inflammation in bronchial tissue.
 
-[Peltola 2013](SOURCES.md#23490188) · PMID-23490188 · [PMID 23490188](https://pubmed.ncbi.nlm.nih.gov/23490188/) · [DOI](https://doi.org/10.1111/1469-0691.12193)
+[Peltola 2013](SOURCES.md#23490188) · PMID-23490188 · [PMID 23490188](https://pubmed.ncbi.nlm.nih.gov/23490188/)
 
 Abstract · Abstract, episode follow-up
 
@@ -11772,7 +11796,7 @@ Terms · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [R
 - Window — Symptom onset to resolution, 2013 and 2015 seasons
 - Limits — The model assigned half a day to cases without symptoms. Many cutoffs and symptoms were examined. Enrollment can follow illness onset in index cases, and the corresponding association was unclear in children.
 
-[Maier 2020](SOURCES.md#31300819) · HITS-NICARAGUA · [PMID 31300819](https://pubmed.ncbi.nlm.nih.gov/31300819/) · [DOI](https://doi.org/10.1093/cid/ciz639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7245146/)
+[Maier 2020](SOURCES.md#31300819) · HITS-NICARAGUA · [PMID 31300819](https://pubmed.ncbi.nlm.nih.gov/31300819/)
 
 Article and tables · Table 1 totals, Results on symptom duration and Figure 5D
 
@@ -11792,7 +11816,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Binding antibody concent
 - Window — Birth cohort followed from 2002 to 2005
 - Limits — The comparison changes with elapsed time. The cohort used both clinical testing and serology, which can miss some episodes and assign dates imprecisely.
 
-[Ohuma 2012](SOURCES.md#23059788) · KILIFI-RSV · [PMID 23059788](https://pubmed.ncbi.nlm.nih.gov/23059788/) · [DOI](https://doi.org/10.1093/aje/kws257) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3481264/)
+[Ohuma 2012](SOURCES.md#23059788) · KILIFI-RSV · [PMID 23059788](https://pubmed.ncbi.nlm.nih.gov/23059788/)
 
 Article and tables · Table 3, first six months after primary infection
 
@@ -11812,7 +11836,7 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV i
 - Window — Birth cohort followed from 2002 to 2005
 - Limits — The denominators count episodes. Restricting to detected infections changes the clinical question. The adjusted estimate remains compatible with little difference.
 
-[Ohuma 2012](SOURCES.md#23059788) · KILIFI-RSV · [PMID 23059788](https://pubmed.ncbi.nlm.nih.gov/23059788/) · [DOI](https://doi.org/10.1093/aje/kws257) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3481264/)
+[Ohuma 2012](SOURCES.md#23059788) · KILIFI-RSV · [PMID 23059788](https://pubmed.ncbi.nlm.nih.gov/23059788/)
 
 Article and tables · Table 5, severe lower respiratory illness
 
@@ -11823,7 +11847,7 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV i
 <a id="rsv-older-cases"></a>
 ### rsv-older-cases · Seasonal RSV illness by symptomatic PCR testing or seroconversion
 
-**22 of 527 in the first season and 37 of 513 in the second met the broad definition. In 36 PCR-confirmed acute illnesses, mean symptom duration was 19 days.** No contrast interval reported in the abstract.
+**22 of 527 (4.2%) and 37 of 513 (7.2%) met the seasonal definition. Of the 59, 20 were identified only by PCR, 23 only by serology and 16 by both. Symptoms lasted a mean of 19 days in the 36 PCR-confirmed episodes.** Seasonal 95% CIs as printed in Table 2, 2.6–6.3% and 5.5–10.2%. These are separate incidence intervals.
 
 - Prospective observational study with weekly contact, home assessment and serology (RESCEU) · European adults aged 60–100, predominantly living independently · Community follow-up
 - Index · Community cohort · Airway · Composite or mixed endpoints · Surveillance · Viral · Community or other follow-up · Descriptive follow-up
@@ -11832,9 +11856,9 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV i
 - Window — One season per participant in 2017–2018 or 2018–2019
 - Limits — The seasons involved separate people. The symptom duration pertains to the PCR-confirmed subgroup and cannot be assigned to everyone meeting the broader definition.
 
-[Korsten 2021](SOURCES.md#33060153) · NCT03621930 · [PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/) · [DOI](https://doi.org/10.1183/13993003.02688-2020)
+[Korsten 2021](SOURCES.md#33060153) · NCT03621930 · [PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/)
 
-Abstract · Abstract, results
+Author manuscript · Manuscript, Tables 2 and 4 and Results, lines 160–166 and 181–184
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
@@ -11843,18 +11867,18 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory 
 <a id="rsv-older-hospital"></a>
 ### rsv-older-hospital · Admissions or deaths attributed to RSV in the observed seasons
 
-**The authors reported no hospitalizations or deaths due to RSV in this cohort.** Descriptive result. No interval was extracted.
+**Four admissions followed tested episodes. All four were PCR-negative for RSV. No respiratory deaths were observed.** Descriptive result. No interval was extracted.
 
 - Prospective observational study with weekly contact, home assessment and serology (RESCEU) · European adults aged 60–100, predominantly living independently · Community follow-up
 - Index · Community cohort · Clinical follow-up · Health care use · Clinical assessment · Viral · Community or other follow-up · Descriptive follow-up
 - Comparison — Events during clinical follow-up without a treatment comparator
-- Denominator — 1,040 participants in two seasonal cohorts of 527 and 513 people
+- Denominator — 805 tested acute respiratory illness episodes, including 36 with RSV. Missed visits are counted separately.
 - Window — One season per participant in 2017–2018 or 2018–2019
-- Limits — This observed zero comes from a community cohort with few cases. It cannot establish absence of severe disease in other settings.
+- Limits — Four additional admissions occurred among 39 missed visits. Those four lacked molecular testing and only three had serology available, all negative. Severe RSV disease could have been missed.
 
-[Korsten 2021](SOURCES.md#33060153) · NCT03621930 · [PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/) · [DOI](https://doi.org/10.1183/13993003.02688-2020)
+[Korsten 2021](SOURCES.md#33060153) · NCT03621930 · [PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/)
 
-Abstract · Abstract, Results
+Author manuscript · Manuscript, Results, lines 178–187 and Table 4
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
@@ -11872,7 +11896,7 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory 
 - Window — Entry assessment
 - Limits — The categories reflect study definitions at entry. The sample included people already in specialty care.
 
-[Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/) · [DOI](https://doi.org/10.1002/ppul.71875)
+[Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/)
 
 Abstract · Abstract, results
 
@@ -11892,7 +11916,7 @@ Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory t
 - Window — Quarterly assessments through month 12
 - Limits — The organism could change within the same category. Percentages are as reported. Final counts in each initial group are unavailable in the abstract.
 
-[Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/) · [DOI](https://doi.org/10.1002/ppul.71875)
+[Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/)
 
 Abstract · Abstract, results
 
@@ -11912,7 +11936,7 @@ Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory t
 - Window — Follow-up analyzed in blocks of two, four and six years
 - Limits — The chronic group is a subset of those ever positive. Observation time and sampling frequency matter. The abstract gives no estimate for the spirometry association.
 
-[Maglione 2014](SOURCES.md#24420929) · PMID-24420929 · [PMID 24420929](https://pubmed.ncbi.nlm.nih.gov/24420929/) · [DOI](https://doi.org/10.1002/ppul.22984)
+[Maglione 2014](SOURCES.md#24420929) · PMID-24420929 · [PMID 24420929](https://pubmed.ncbi.nlm.nih.gov/24420929/)
 
 Abstract · Abstract, results
 
@@ -11932,7 +11956,7 @@ Terms · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [P
 - Window — June 2020 to May 2022
 - Limits — Results were self-reported. Who provided a sample and how frequently depended on care and symptoms. Detection does not establish the cause of a flare.
 
-[Schreck 2026](SOURCES.md#41561100) · LIVING-WITH-PCD · [PMID 41561100](https://pubmed.ncbi.nlm.nih.gov/41561100/) · [DOI](https://doi.org/10.1183/23120541.00686-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12813679/)
+[Schreck 2026](SOURCES.md#41561100) · LIVING-WITH-PCD · [PMID 41561100](https://pubmed.ncbi.nlm.nih.gov/41561100/)
 
 Article and tables · Table 5, samples by age group and exacerbation status
 
@@ -11952,7 +11976,7 @@ Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory t
 - Window — First six months after treatment started
 - Limits — The analysis requires follow-up samples. Negative cultures over this period cannot demonstrate lasting clearance. Participants in the transport and microbiology substudies may differ.
 
-[Nichols 2023](SOURCES.md#36976651) · NCT04038047 · [PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/) · [DOI](https://doi.org/10.1172/jci167957) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10178839/)
+[Nichols 2023](SOURCES.md#36976651) · NCT04038047 · [PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/)
 
 Article and tables · Figure 3A–C and results, repeated negative cultures
 
@@ -11972,13 +11996,79 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONA
 - Window — At least 12 months of treatment required for inclusion
 - Limits — The predominant source changed from sputum (70.2% before) to the throat (66.1% after). A shift in sample type can change detection. There was no concurrent comparison group.
 
-[Beck 2023](SOURCES.md#36807558) · PMID-36807558 · [PMID 36807558](https://pubmed.ncbi.nlm.nih.gov/36807558/) · [DOI](https://doi.org/10.1002/ppul.26362)
+[Beck 2023](SOURCES.md#36807558) · PMID-36807558 · [PMID 36807558](https://pubmed.ncbi.nlm.nih.gov/36807558/)
 
 Abstract · Abstract, results
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
 Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+
+<a id="cmv-kidney-replication"></a>
+### cmv-kidney-replication · Documented CMV replication
+
+**CMV replication occurred in 13 of 76 (17.1%) versus 10 of 74 (13.5%). Odds ratio 1.32.** 95% CI 0.54–3.23. Table 3 reports P = .542 for the counts. The abstract reports log-rank P = .422.
+
+- Open-label randomized noninferiority study · CMV-seropositive kidney transplant recipients receiving antithymocyte globulin induction · Blood
+- Index · Acquired dysfunction · Blood or serum · Detection or carriage · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Immune-guided versus fixed-duration prophylaxis
+- Denominator — 76 versus 74 in the intention-to-treat population. Of these, 69 and 67 completed planned follow-up.
+- Window — First 12 months after transplant
+- Limits — Both clinical cases also had detectable replication. Adding their counts would count two people twice. A time-to-event comparison also incorporates timing and follow-up.
+
+[Páez-Vega 2022](SOURCES.md#34228099) · NCT03123627 · [PMID 34228099](https://pubmed.ncbi.nlm.nih.gov/34228099/)
+
+Author manuscript · Accepted manuscript, secondary outcomes, Table 3 and Figure 2
+
+> Catalog note · Table 3 and the text give the same disease and replication counts. A test of proportions and a comparison of time-to-event curves answer different questions. The two disease cases are included in the replication count.
+
+Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+
+<a id="rsv-very-severe"></a>
+### rsv-very-severe · Very severe RSV-associated lower respiratory tract infection
+
+**5 of 4,037 (0.1%) versus 19 of 4,021 (0.5%) met the study definition. Reported efficacy was 75.7%.** 95% CI 32.8–92.9%. P = .004.
+
+- Randomized clinical follow-up · Infants entering their first RSV season in France, Germany and the UK · Hospital records and respiratory testing
+- Index · Passive immunization · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Nirsevimab vs standard care
+- Denominator — 4,037 versus 4,021 randomized infants in the publication
+- Window — First RSV season, 2022–23
+- Limits — These infants are a subset of the hospital admissions. The study required both low oxygen saturation and a need for supplemental oxygen. The randomized denominator includes infants who were never admitted.
+
+[Drysdale 2023](SOURCES.md#38157500) · NCT05437510 · [PMID 38157500](https://pubmed.ncbi.nlm.nih.gov/38157500/)
+
+Article and tables · Efficacy, first secondary endpoint and Figure 3, outcome definition
+
+> Catalog note · The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication.
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
+
+Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+<a id="ms-ig-classes"></a>
+### ms-ig-classes · Rates of serious infection by immunoglobulin class
+
+**For IgG the event rates per 100 person-years were 4.55 versus 4.52. For IgM the rates were 6.76 versus 3.39. The nine people with low IgA had no recorded serious infection.** P = .9939 for IgG and .123 for IgM. Table 3 prints an interval inconsistent with the low-IgG rate, so that interval is omitted.
+
+- Single-center chart review · People with multiple sclerosis receiving ocrelizumab in Québec City · Serum and clinical records
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — At least one low value during therapy versus none for each immunoglobulin class
+- Denominator — 259 of 266 participants with laboratory values. Low versus other groups included 11 versus 248 for IgG, 85 versus 174 for IgM and 9 versus 250 for IgA.
+- Window — January 2017 to August 2021, average follow-up 2.05 years
+- Limits — Only one serious event fell in the low-IgG group. These are overlapping, class-specific comparisons during follow-up. Neither timing nor causality follows from grouping participants by any low measurement.
+
+[Nobile 2024](SOURCES.md#38343112) · PMID-38343112 · [PMID 38343112](https://pubmed.ncbi.nlm.nih.gov/38343112/)
+
+Article and tables · Results, Serious infections and Table 3, immunoglobulin subgroups
+
+> Catalog note · The article reports 21 infections among 17 people. Table 3 uses 259 patients in its immunoglobulin comparisons and counts 20 events among them. Its printed confidence interval for the low-IgG rate excludes the reported rate itself. That interval is withheld pending clarification.
+
+Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
+
+Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
 
 ## CONTEXT
 
@@ -11994,7 +12084,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONA
 - Window — Clinical presentation
 - Limits — The healthy controls are not the non-severe group. The full collection size is not a single prospective risk set.
 
-[Ganesan 2025](SOURCES.md#40532705) · SOM · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/) · [DOI](https://doi.org/10.1016/j.immuni.2025.05.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/)
+[Ganesan 2025](SOURCES.md#40532705) · SOM · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/)
 
 Prior full-text extraction · Results, Figure 1A–C
 
@@ -12014,7 +12104,7 @@ Terms · [Severity score at presentation](DICTIONARY.md#v2.presentation) · [Per
 - Window — 48 weeks
 - Limits — This secondary clinical outcome does not specify an infection. The primary comparison of lung function slopes was inconclusive (P = .79).
 
-[Elkins 2006](SOURCES.md#16421364) · PMID-16421364 · [PMID 16421364](https://pubmed.ncbi.nlm.nih.gov/16421364/) · [DOI](https://doi.org/10.1056/nejmoa043900)
+[Elkins 2006](SOURCES.md#16421364) · PMID-16421364 · [PMID 16421364](https://pubmed.ncbi.nlm.nih.gov/16421364/)
 
 Abstract · Abstract, results
 
@@ -12034,7 +12124,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIO
 - Window — Patients assessed between 2009 and 2023
 - Limits — A high circulating count cannot determine the number or activity of cells at an affected tissue site.
 
-[Saad 2024](SOURCES.md#38578558) · PMID-38578558 · [PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · [DOI](https://doi.org/10.1007/s10875-024-01693-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10997710/)
+[Saad 2024](SOURCES.md#38578558) · PMID-38578558 · [PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/)
 
 Article and tables · Methods, patients, and Results, blood counts
 
@@ -12054,7 +12144,7 @@ Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Neu
 - Window — At biopsy
 - Limits — This was a cross-sectional diet comparison with a small treated group. The probe detects one peptide–HLA combination. Recognition by a T cell is a different endpoint.
 
-[Høydahl 2019](SOURCES.md#30593798) · PMID-30593798 · [PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/) · [DOI](https://doi.org/10.1053/j.gastro.2018.12.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6441630/)
+[Høydahl 2019](SOURCES.md#30593798) · PMID-30593798 · [PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/)
 
 Article and tables · Figure 4B–D, CD19-positive, CD45-positive and CD45-negative plasma cell subsets in that order
 
@@ -12074,7 +12164,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DIC
 - Window — At biopsy
 - Limits — A fraction of cells expressing the machinery is different from a fraction displaying a given peptide.
 
-[Høydahl 2019](SOURCES.md#30593798) · PMID-30593798 · [PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/) · [DOI](https://doi.org/10.1053/j.gastro.2018.12.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6441630/)
+[Høydahl 2019](SOURCES.md#30593798) · PMID-30593798 · [PMID 30593798](https://pubmed.ncbi.nlm.nih.gov/30593798/)
 
 Article and tables · Figure 6A–D and results on class II expression
 
@@ -12094,7 +12184,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DIC
 - Window — 90 winter days from December 2014 through February 2015
 - Limits — These are episode counts. Treatment decisions and symptoms define different endpoints. An exacerbation alone does not establish a particular infection. Previously indexed as P05-P3.
 
-[Sperlich 2018](SOURCES.md#28734862) · ROYAL-FREE-CVID · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/)
+[Sperlich 2018](SOURCES.md#28734862) · ROYAL-FREE-CVID · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/)
 
 Article and tables · Figure 1 and Results, symptomatic and treated exacerbations
 
@@ -12114,7 +12204,7 @@ Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-imm
 - Window — First 6.5 years of the program beginning in 2010
 - Limits — Two later-onset cases had normal newborn screens. Screening yield differs from sensitivity for all causes of impaired immunity.
 
-[Amatuni 2019](SOURCES.md#30683812) · CA-TREC · [PMID 30683812](https://pubmed.ncbi.nlm.nih.gov/30683812/) · [DOI](https://doi.org/10.1542/peds.2018-2300) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6361357/)
+[Amatuni 2019](SOURCES.md#30683812) · CA-TREC · [PMID 30683812](https://pubmed.ncbi.nlm.nih.gov/30683812/)
 
 Article results · Results, California screening from August 2010 through March 2017, and abstract
 
@@ -12134,7 +12224,7 @@ Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [T-cell
 - Window — Day 100 measurement and subsequent follow-up
 - Limits — The landmark analysis is restricted to evaluable recipients of T-cell-replete grafts. The composite is different from later infection.
 
-[Heimall 2017](SOURCES.md#29021228) · NCT01186913 · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/)
+[Heimall 2017](SOURCES.md#29021228) · NCT01186913 · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/)
 
 Abstract · Abstract, day 100 landmark analysis
 
@@ -12154,7 +12244,7 @@ Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State 
 - Window — During treatment-associated catheter episodes
 - Limits — A relationship across regimens need not hold within a regimen or for an individual. The number of points in the correlation is unclear in the abstract.
 
-[de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/) · [DOI](https://doi.org/10.1038/s41409-022-01719-1)
+[de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
 
 Abstract · Abstract, comparison across regimens
 
@@ -12174,7 +12264,7 @@ Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline]
 - Window — Six months
 - Limits — Recruitment stopped short of the target. A change in exacerbation frequency does not demonstrate restoration of ciliary movement.
 
-[Kobbernagel 2020](SOURCES.md#32380069) · BESTCILIA · [PMID 32380069](https://pubmed.ncbi.nlm.nih.gov/32380069/) · [DOI](https://doi.org/10.1016/s2213-2600%2820%2930058-8)
+[Kobbernagel 2020](SOURCES.md#32380069) · BESTCILIA · [PMID 32380069](https://pubmed.ncbi.nlm.nih.gov/32380069/)
 
 Abstract · Abstract, findings
 
@@ -12194,7 +12284,7 @@ Terms · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Primary ciliary dys
 - Window — Baseline, before randomized treatment
 - Limits — This selected baseline sample and the registered day-28 result come from the same study. Detection alone does not assign a clinical diagnosis.
 
-[Simpson 2023](SOURCES.md#37315812) · ADRN-09 · [PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/) · [DOI](https://doi.org/10.1016/j.jaci.2023.05.026) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/)
+[Simpson 2023](SOURCES.md#37315812) · ADRN-09 · [PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/)
 
 Article and tables · Results, study population and Table 1, with baseline colonization in the abstract
 
@@ -12214,7 +12304,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Atopic dermatitis](DICTIONARY.md#is
 - Window — Days 1–2 after diagnosis
 - Limits — A cell-surface count is a proxy for the presentation machinery. It says nothing about which antigen is being displayed.
 
-[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/)
+[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/)
 
 Article and tables · Table 3, HLA-DR, sample A
 
@@ -12234,7 +12324,7 @@ Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](
 - Window — Days 1–2 to days 3–4 after diagnosis
 - Limits — The second visit overlaps the event window. These groups can also differ in who remained available for sampling.
 
-[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/) · [DOI](https://doi.org/10.1186/s13054-016-1505-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5072304/)
+[Drewry 2016](SOURCES.md#27760554) · DREWRY-SEPSIS · [PMID 27760554](https://pubmed.ncbi.nlm.nih.gov/27760554/)
 
 Article and tables · Table 3, HLA-DR change A to B
 
@@ -12254,7 +12344,7 @@ Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](
 - Window — Paired surgical specimens
 - Limits — The finding is consistent with several histories of priming and migration. It cannot establish where an individual T cell first encountered the antigen.
 
-[Straten 2006](SOURCES.md#16001163) · PMID-16001163 · [PMID 16001163](https://pubmed.ncbi.nlm.nih.gov/16001163/) · [DOI](https://doi.org/10.1007/s00262-005-0023-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11030910/)
+[Straten 2006](SOURCES.md#16001163) · PMID-16001163 · [PMID 16001163](https://pubmed.ncbi.nlm.nih.gov/16001163/)
 
 Abstract · Abstract, paired lesion and node
 
@@ -12274,7 +12364,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [T cell](DICTIONARY.m
 - Window — At sampling and cell response assessment
 - Limits — Two relatives may share additional determinants of expression. The presence of the molecule alone does not establish function.
 
-[Wolf 2001](SOURCES.md#11703350) · PMID-11703350 · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/) · [DOI](https://doi.org/10.1046/j.1365-2141.2001.03105.x)
+[Wolf 2001](SOURCES.md#11703350) · PMID-11703350 · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/)
 
 Abstract · Abstract, lineage comparison
 
@@ -12294,7 +12384,7 @@ Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [HLA-DR](DICT
 - Window — Before and 10–14 days after seasonal influenza vaccination
 - Limits — The structural comparison precedes immunization and is observational. Location can support interaction without demonstrating it.
 
-[Moysi 2018](SOURCES.md#29911996) · PMID-29911996 · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [DOI](https://doi.org/10.1172/jci99884) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025971/)
+[Moysi 2018](SOURCES.md#29911996) · PMID-29911996 · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/)
 
 Abstract · Abstract, baseline imaging
 
@@ -12314,7 +12404,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Seasonal influenza v
 - Window — At sampling and in cellular assays
 - Limits — Imaging markers and the cell-isolation definition are different. Location does not demonstrate suppression in the intact node.
 
-[Mahlobo 2022](SOURCES.md#35778692) · PMID-35778692 · [PMID 35778692](https://pubmed.ncbi.nlm.nih.gov/35778692/) · [DOI](https://doi.org/10.1186/s12865-022-00508-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9250173/)
+[Mahlobo 2022](SOURCES.md#35778692) · PMID-35778692 · [PMID 35778692](https://pubmed.ncbi.nlm.nih.gov/35778692/)
 
 Article and tables · Figure 1G–H
 
@@ -12334,7 +12424,7 @@ Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DIC
 - Window — At immune assessment
 - Limits — Normal frequency by a broad marker can coexist with a marked deficit of a narrower cell population. Group size limits generalization.
 
-[Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/) · [DOI](https://doi.org/10.1016/j.clim.2020.108638)
+[Renner 2021](SOURCES.md#33276124) · PMID-33276124 · [PMID 33276124](https://pubmed.ncbi.nlm.nih.gov/33276124/)
 
 Abstract · Abstract, AID group
 
@@ -12354,7 +12444,7 @@ Terms · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-cl
 - Window — At study sampling
 - Limits — Sequence-based evidence for selection does not replace direct affinity measurements. The observation applies to the sampled cells.
 
-[van Zelm 2014](SOURCES.md#24418477) · PMID-24418477 · [PMID 24418477](https://pubmed.ncbi.nlm.nih.gov/24418477/) · [DOI](https://doi.org/10.1016/j.jaci.2013.11.015)
+[van Zelm 2014](SOURCES.md#24418477) · PMID-24418477 · [PMID 24418477](https://pubmed.ncbi.nlm.nih.gov/24418477/)
 
 Abstract · Abstract, sequencing and cell phenotypes
 
@@ -12374,7 +12464,7 @@ Terms · [CD19 deficiency](DICTIONARY.md#state.cd19) · [CD40 ligand deficiency]
 - Window — At immunologic assessment
 - Limits — The authors also describe changes in several T-cell subsets. A single cell population cannot account for the clinical histories.
 
-[Du 2019](SOURCES.md#31179555) · PMID-31179555 · [PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/) · [DOI](https://doi.org/10.1111/sji.12798)
+[Du 2019](SOURCES.md#31179555) · PMID-31179555 · [PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/)
 
 Abstract · Abstract, immunophenotyping
 
@@ -12394,7 +12484,7 @@ Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DI
 - Window — Screening at 7.5–18 months of age
 - Limits — The reference volumes came from a separate source. Screening began before allocation and included more infants than the randomized trial.
 
-[McCarville 2011](SOURCES.md#21606305) · NCT00006400 · [PMID 21606305](https://pubmed.ncbi.nlm.nih.gov/21606305/) · [DOI](https://doi.org/10.2214/ajr.10.4664) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4699671/)
+[McCarville 2011](SOURCES.md#21606305) · NCT00006400 · [PMID 21606305](https://pubmed.ncbi.nlm.nih.gov/21606305/)
 
 Article and tables · Results, splenic sonography and Figure 3
 
@@ -12414,7 +12504,7 @@ Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md
 - Window — At trial entry
 - Limits — The proposed classification cutoffs were developed in this population. A cross-sectional marker comparison does not establish infection risk.
 
-[Rogers 2011](SOURCES.md#21217080) · NCT00006400 · [PMID 21217080](https://pubmed.ncbi.nlm.nih.gov/21217080/) · [DOI](https://doi.org/10.1182/blood-2010-04-278747) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3062353/)
+[Rogers 2011](SOURCES.md#21217080) · NCT00006400 · [PMID 21217080](https://pubmed.ncbi.nlm.nih.gov/21217080/)
 
 Article and tables · Table 1, scan categories and blood biomarkers
 
@@ -12434,7 +12524,7 @@ Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md
 - Window — At biopsy and clinical examination
 - Limits — This small descriptive series measures tissue composition. It cannot show whether one antibody class functionally replaces another.
 
-[Brandtzaeg 1987](SOURCES.md#3570518) · PMID-3570518 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/) · [DOI](https://doi.org/10.1159/000234260)
+[Brandtzaeg 1987](SOURCES.md#3570518) · PMID-3570518 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
 
 Abstract · Abstract, results
 
@@ -12454,7 +12544,7 @@ Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Respiratory tr
 - Window — Acute illness and convalescence
 - Limits — Both samples were obtained after disease began. Pre-illness antibody levels were not observed in this comparison.
 
-[Auckland 2006](SOURCES.md#17109348) · MEN-C-ENGLAND-WALES · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [DOI](https://doi.org/10.1086/509619)
+[Auckland 2006](SOURCES.md#17109348) · MEN-C-ENGLAND-WALES · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/)
 
 Abstract · Abstract, immune comparisons
 
@@ -12474,7 +12564,7 @@ Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Men
 - Window — Average ten weeks between samples, second sample about seven weeks after infection
 - Limits — These are changes in assay recognition. They do not measure the fraction of prior diseases to which protection was lost. The severity groups were not randomized.
 
-[Mina 2019](SOURCES.md#31672891) · NETHERLANDS-MEASLES · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](https://doi.org/10.1126/science.aay6485) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590458/)
+[Mina 2019](SOURCES.md#31672891) · NETHERLANDS-MEASLES · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/)
 
 Article and tables · Figure 2A and Figure S3
 
@@ -12494,7 +12584,7 @@ Terms · [Measles](DICTIONARY.md#event.measles) · [Breadth of antibody recognit
 - Window — Average ten weeks between samples, second sample about seven weeks after infection
 - Limits — The aggregate concentration can remain similar despite a change in what those antibodies recognize.
 
-[Mina 2019](SOURCES.md#31672891) · NETHERLANDS-MEASLES · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](https://doi.org/10.1126/science.aay6485) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590458/)
+[Mina 2019](SOURCES.md#31672891) · NETHERLANDS-MEASLES · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/)
 
 Article and tables · Results accompanying Figure 1
 
@@ -12514,7 +12604,7 @@ Terms · [Measles](DICTIONARY.md#event.measles) · [Breadth of antibody recognit
 - Window — Following clinical recovery
 - Limits — The human findings concern cells and cannot establish later disease risk. Participants may overlap with the antibody study. Only human observations are included.
 
-[Petrova 2019](SOURCES.md#31672862) · DUTCH-REPERTOIRE · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/) · [DOI](https://doi.org/10.1126/sciimmunol.aay6125)
+[Petrova 2019](SOURCES.md#31672862) · DUTCH-REPERTOIRE · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/)
 
 Abstract · Abstract, human longitudinal findings
 
@@ -12534,7 +12624,7 @@ Terms · [Measles](DICTIONARY.md#event.measles) · [Preserve the breadth of prio
 - Window — March 2016 before seasonal follow-up
 - Limits — Age is related to prior opportunities for exposure. The antibody assay and the memory cell readout use different positivity criteria.
 
-[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/) · [DOI](https://doi.org/10.3389/fimmu.2022.799306) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8959630/)
+[Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/)
 
 Article and tables · Figure 3D and Table 2
 
@@ -12554,7 +12644,7 @@ Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memor
 - Window — At onset of zoster and three weeks later
 - Limits — The measurements occurred during disease. More severe illness may itself provoke a larger antibody response. The 981 cases in this study differ from the 957 in the efficacy analysis.
 
-[Weinberg 2009](SOURCES.md#19712037) · SHINGLES-PREVENTION · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/) · [DOI](https://doi.org/10.1086/605611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014851/)
+[Weinberg 2009](SOURCES.md#19712037) · SHINGLES-PREVENTION · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/)
 
 Abstract · Abstract, illness severity comparison
 
@@ -12574,7 +12664,7 @@ Terms · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [H
 - Window — Cross-sectional assessment
 - Limits — These were clinically similar disorders. They must not be counted as additional genetically confirmed IPEX cases. Neither method directly measures suppression.
 
-[Barzaghi 2012](SOURCES.md#22264504) · PMID-22264504 · [PMID 22264504](https://pubmed.ncbi.nlm.nih.gov/22264504/) · [DOI](https://doi.org/10.1016/j.jaut.2011.12.009) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3314976/)
+[Barzaghi 2012](SOURCES.md#22264504) · PMID-22264504 · [PMID 22264504](https://pubmed.ncbi.nlm.nih.gov/22264504/)
 
 Article and tables · Figures 1–2 and Table 2
 
@@ -12594,7 +12684,7 @@ Terms · [Regulatory T cell](DICTIONARY.md#cell.treg) · [FOXP3](DICTIONARY.md#m
 - Window — Median follow-up four years, range one month to 25 years
 - Limits — Clinical improvement in one organ could coexist with other manifestations. Different therapies were pooled and clinical care was not assigned randomly.
 
-[Barzaghi 2018](SOURCES.md#29241729) · IPEX-INTERNATIONAL · [PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/) · [DOI](https://doi.org/10.1016/j.jaci.2017.10.041) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050203/)
+[Barzaghi 2018](SOURCES.md#29241729) · IPEX-INTERNATIONAL · [PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/29241729/)
 
 Article and tables · Figure 3C and results among nontransplanted patients
 
@@ -12614,7 +12704,7 @@ Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIO
 - Window — At immune assessment
 - Limits — These findings concern cells circulating after thymic selection. They do not directly observe deletion of individual autoreactive cells in the thymus.
 
-[Laakso 2010](SOURCES.md#20805020) · PMID-20805020 · [PMID 20805020](https://pubmed.ncbi.nlm.nih.gov/20805020/) · [DOI](https://doi.org/10.1016/j.jaut.2010.07.008)
+[Laakso 2010](SOURCES.md#20805020) · PMID-20805020 · [PMID 20805020](https://pubmed.ncbi.nlm.nih.gov/20805020/)
 
 Abstract · Abstract, regulatory cell subsets
 
@@ -12634,7 +12724,7 @@ Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoimmune regulator](DICTIONA
 - Window — At endoscopy for colitis
 - Limits — Choice of biopsy site matters. Microscopic changes may persist in tissue that appears unaffected. The samples were obtained after symptoms began.
 
-[Nahar 2022](SOURCES.md#36173679) · MELANOMA-COLON · [PMID 36173679](https://pubmed.ncbi.nlm.nih.gov/36173679/) · [DOI](https://doi.org/10.1172/jci.insight.157839) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9675442/)
+[Nahar 2022](SOURCES.md#36173679) · MELANOMA-COLON · [PMID 36173679](https://pubmed.ncbi.nlm.nih.gov/36173679/)
 
 Article and tables · Figures 4–5 and Methods, paired mucosal biopsies
 
@@ -12654,7 +12744,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — During assessment of mucosal inflammation
 - Limits — The fraction concerns a gated cell population, not all tissue cells. The comparison cannot establish whether activation preceded the colitis.
 
-[Sasson 2021](SOURCES.md#34147519) · CHECKPOINT-MUCOSA · [PMID 34147519](https://pubmed.ncbi.nlm.nih.gov/34147519/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8527886/)
+[Sasson 2021](SOURCES.md#34147519) · CHECKPOINT-MUCOSA · [PMID 34147519](https://pubmed.ncbi.nlm.nih.gov/34147519/)
 
 Article and tables · Figure 2A, panel vi
 
@@ -12674,7 +12764,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — During treatment and follow-up
 - Limits — Treatment assignment was observational. Defining colitis by the treatment given can miss milder illness and couples the outcome to prescribing practice.
 
-[Wang 2019](SOURCES.md#30546965) · MELANOMA-EIGHT-SITES · [PMID 30546965](https://pubmed.ncbi.nlm.nih.gov/30546965/) · [DOI](https://doi.org/10.1080/2162402x.2018.1524695) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6287774/)
+[Wang 2019](SOURCES.md#30546965) · MELANOMA-EIGHT-SITES · [PMID 30546965](https://pubmed.ncbi.nlm.nih.gov/30546965/)
 
 Article results and abstract · Results, incidence in the screened cohort, and abstract for the systemic steroid criterion
 
@@ -12694,7 +12784,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 - Window — Five months after discharge
 - Limits — Inflammation and symptoms were assessed together. Neither their temporal order nor a cause of persistent illness follows from the comparison.
 
-[PHOSP-COVID 2022](SOURCES.md#35472304) · ISRCTN10980107 · [PMID 35472304](https://pubmed.ncbi.nlm.nih.gov/35472304/) · [DOI](https://doi.org/10.1016/s2213-2600%2822%2900127-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9034855/)
+[PHOSP-COVID 2022](SOURCES.md#35472304) · ISRCTN10980107 · [PMID 35472304](https://pubmed.ncbi.nlm.nih.gov/35472304/)
 
 Article and tables · Figure 3 and results on plasma proteomics
 
@@ -12716,7 +12806,7 @@ Terms · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICT
 - Window — At least three early measurements between ages 3 and 15 months, then height at age five
 - Limits — Completeness of measurements selects a subset. The analysis does not test whether infection caused this change through altered absorption.
 
-[Richard 2019](SOURCES.md#31127812) · MAL-ED · [PMID 31127812](https://pubmed.ncbi.nlm.nih.gov/31127812/) · [DOI](https://doi.org/10.1093/ajcn/nqz004) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6599740/)
+[Richard 2019](SOURCES.md#31127812) · MAL-ED · [PMID 31127812](https://pubmed.ncbi.nlm.nih.gov/31127812/)
 
 Article and tables · Table 3, lactulose to mannitol z score, and abstract interval
 
@@ -12736,7 +12826,7 @@ Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental ent
 - Window — One year after implantation
 - Limits — Age was not assigned. The model is restricted to survivors with available data. This later analysis substantially overlaps the original program.
 
-[Cresoe-Ortiz 2026](SOURCES.md#42205539) · DUKE-ATHYMIA · [PMID 42205539](https://pubmed.ncbi.nlm.nih.gov/42205539/) · [DOI](https://doi.org/10.70962/jhi.20260016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13205136/)
+[Cresoe-Ortiz 2026](SOURCES.md#42205539) · DUKE-ATHYMIA · [PMID 42205539](https://pubmed.ncbi.nlm.nih.gov/42205539/)
 
 Article and tables · Table 3 and results defining naive CD4 reconstitution
 
@@ -12758,7 +12848,7 @@ Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue imp
 - Window — Through week 24
 - Limits — An annualized rate over 24 weeks does not imply a full year of observation. A pulmonary flare need not have an organism-confirmed cause.
 
-[Middleton 2019](SOURCES.md#31697873) · NCT03525444 · [PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/)
+[Middleton 2019](SOURCES.md#31697873) · NCT03525444 · [PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/)
 
 Article and tables · Table 2, pulmonary exacerbations
 
@@ -12778,7 +12868,7 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.c
 - Window — Study outcome period relative to paired measurements
 - Limits — The change was split at its median and was not itself assigned. An asthma flare need not represent an infection. The sampling and outcome periods can overlap.
 
-[Gill 2018](SOURCES.md#28870461) · NCT01430403 · [PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/28870461/) · [DOI](https://doi.org/10.1016/j.jaci.2017.07.035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013066/)
+[Gill 2018](SOURCES.md#28870461) · NCT01430403 · [PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/28870461/)
 
 Article and tables · Figure 2C, results on surface expression and statistical methods
 
@@ -12798,7 +12888,7 @@ Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIO
 - Window — Week 24
 - Limits — Changes were measured over the same interval. These correlations among treated participants do not establish mediation.
 
-[Furie 2025](SOURCES.md#40488251) · NCT02847598-A · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/) · [DOI](https://doi.org/10.1002/art.43271) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12750138/)
+[Furie 2025](SOURCES.md#40488251) · NCT02847598-A · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/)
 
 Article and tables · Table 2, part A, final column
 
@@ -12818,7 +12908,7 @@ Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#
 - Window — At biopsy
 - Limits — Expression in epidermis supplies another possible source of local interferon signaling. This does not quantify the contribution of each cell type to circulating protein.
 
-[Psarras 2020](SOURCES.md#33262343) · PMID-33262343 · [PMID 33262343](https://pubmed.ncbi.nlm.nih.gov/33262343/) · [DOI](https://doi.org/10.1038/s41467-020-19918-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7708979/)
+[Psarras 2020](SOURCES.md#33262343) · PMID-33262343 · [PMID 33262343](https://pubmed.ncbi.nlm.nih.gov/33262343/)
 
 Article and tables · Figure 7F–H and results on RNA localization
 
@@ -12838,7 +12928,7 @@ Terms · [Skin](DICTIONARY.md#site.skin) · [Keratinocyte](DICTIONARY.md#cell.ke
 - Window — First year after transplantation
 - Limits — The adjusted contrast takes account of serostatus and differs from subtraction of the unadjusted means. Time on medication was a separate primary endpoint.
 
-[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/)
+[Manuel 2024](SOURCES.md#37738676) · NCT02538172 · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/)
 
 Article and tables · Table 2, days of prophylaxis
 
@@ -12858,7 +12948,7 @@ Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitori
 - Window — Mean 83 versus 97 days after symptom onset
 - Limits — The binding assay and cellular panel cover different sets of targets and use different thresholds. This serology was measured after natural illness.
 
-[Bertrand 2021](SOURCES.md#34805494) · PMID-34805494 · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) · [DOI](https://doi.org/10.1097/txd.0000000000001230) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8601300/)
+[Bertrand 2021](SOURCES.md#34805494) · PMID-34805494 · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/)
 
 Article and tables · Results, humoral response and Figure 1
 
@@ -12878,7 +12968,7 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney fa
 - Window — Months 3 and 12 after transplant
 - Limits — Status and event history differ together in this comparison. The association may reflect a response to reactivation. These data do not show that baseline diversity predicts a later event.
 
-[Schäfer 2024](SOURCES.md#39047210) · PMID-39047210 · [PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/) · [DOI](https://doi.org/10.1182/bloodadvances.2024013117) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11550366/)
+[Schäfer 2024](SOURCES.md#39047210) · PMID-39047210 · [PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/)
 
 Article and tables · Figures 1A and 2C and accompanying results
 
@@ -12898,7 +12988,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — At one year, with earlier donor comparison
 - Limits — The abstract provides no prospective threshold or effect size. A different sampling year or paper alone cannot establish independence between transplant cohorts.
 
-[Buhler 2020](SOURCES.md#31772297) · PMID-31772297 · [PMID 31772297](https://pubmed.ncbi.nlm.nih.gov/31772297/) · [DOI](https://doi.org/10.1038/s41375-019-0654-y)
+[Buhler 2020](SOURCES.md#31772297) · PMID-31772297 · [PMID 31772297](https://pubmed.ncbi.nlm.nih.gov/31772297/)
 
 Abstract · Abstract, results
 
@@ -12918,7 +13008,7 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 - Window — First year after infection
 - Limits — The first sample was taken during illness. The group mean is sensitive to intervening events and cannot measure the life of an individual secreting cell.
 
-[Fujimoto 2012](SOURCES.md#22226319) · PMID-22226319 · [PMID 22226319](https://pubmed.ncbi.nlm.nih.gov/22226319/) · [DOI](https://doi.org/10.1111/j.1750-2659.2011.00330.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4941696/)
+[Fujimoto 2012](SOURCES.md#22226319) · PMID-22226319 · [PMID 22226319](https://pubmed.ncbi.nlm.nih.gov/22226319/)
 
 Abstract · Abstract, results
 
@@ -12938,7 +13028,7 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTI
 - Window — 16–25 months of observation
 - Limits — The abstract does not give a separate one-year denominator. An individual clinical endpoint was not linked to the decline in this analysis.
 
-[Falsey 2006](SOURCES.md#16998887) · PMID-16998887 · [PMID 16998887](https://pubmed.ncbi.nlm.nih.gov/16998887/) · [DOI](https://doi.org/10.1002/jmv.20724)
+[Falsey 2006](SOURCES.md#16998887) · PMID-16998887 · [PMID 16998887](https://pubmed.ncbi.nlm.nih.gov/16998887/)
 
 Abstract · Abstract, results
 
@@ -12958,7 +13048,7 @@ Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
 - Window — June 2020 to May 2022
 - Limits — Consecutive weeks can belong to the same episode. Contact types may overlap. These are symptom-defined events during the pandemic.
 
-[Schreck 2026](SOURCES.md#41561100) · LIVING-WITH-PCD · [PMID 41561100](https://pubmed.ncbi.nlm.nih.gov/41561100/) · [DOI](https://doi.org/10.1183/23120541.00686-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12813679/)
+[Schreck 2026](SOURCES.md#41561100) · LIVING-WITH-PCD · [PMID 41561100](https://pubmed.ncbi.nlm.nih.gov/41561100/)
 
 Article and tables · Results, incidence and Table 4
 
@@ -12978,7 +13068,7 @@ Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory t
 - Window — First six months after treatment started
 - Limits — Visit availability and the ability to provide sputum changed. Absence of a sample gives no test result.
 
-[Nichols 2023](SOURCES.md#36976651) · NCT04038047 · [PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/) · [DOI](https://doi.org/10.1172/jci167957) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10178839/)
+[Nichols 2023](SOURCES.md#36976651) · NCT04038047 · [PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/)
 
 Article and tables · Results, sputum collection and reference to Supplemental Table 3
 

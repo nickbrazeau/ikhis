@@ -456,7 +456,7 @@
       },
       {
         "heading": "Who enters the symptom comparison?",
-        "text": "In Flu Watch, participants with evidence of infection were the denominator for the symptom analysis. A baseline cellular response was associated with lower odds of symptomatic, PCR-positive influenza A in that group. The result does not tell us whether the same response prevented acquisition in everyone under surveillance.",
+        "text": "Flu Watch recorded 1,703 baseline observations across seasons. Paired blood tests were available for 1,431. Of 205 meeting the infection definition, 35 had a positive swab during illness. A preseason cellular response was associated with lower odds of that last outcome among those infected. It did not clearly distinguish who met the serologic definition of infection.",
         "observations": [
           "flu-watch-t",
           "flu-watch-serology",
