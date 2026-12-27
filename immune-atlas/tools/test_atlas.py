@@ -64,6 +64,31 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("og.cytomegalovirus", self.obs["P02-P3"]["terms"])
         self.assertNotIn("ev.respiratory-virus-detection", self.obs["pad-swabs"]["terms"])
 
+    def test_historical_pilot_labels_and_sources(self):
+        pilot = build.index(self.data["pilot"])
+        self.assertEqual(len(pilot), 18)
+        for row in build.table("pilot-v3/inputs/final/links.tsv"):
+            current = pilot[row["slot"]]
+            for field in ("measurement", "event", "order", "risk", "design", "reason"):
+                self.assertEqual(current[field], row[field])
+            self.assertIn("(EVIDENCE.md#" + current["observation"] + ")", self.markdown["PILOT.md"])
+            self.assertIn("(PILOT.md#" + current["id"].lower() + ")", self.markdown["EVIDENCE.md"])
+        self.assertEqual(pilot["F03a"]["design"], "unpaired")
+        self.assertEqual(self.entries["methotrexate-response"]["link"], "Shared trial")
+        self.assertEqual(pilot["F06b"]["order"], "unclear")
+        self.assertEqual(pilot["F04a"]["pmid"], "34671782")
+        self.assertEqual(self.obs[pilot["F04a"]["observation"]]["source"], "34904856")
+
+    def test_pilot_rejects_wrong_source_or_missing_history(self):
+        with self.assertRaisesRegex(ValueError, "Earlier pilot"):
+            build.validate_pilot(self.data["pilot"][:-1], self.obs, self.sources)
+        for key, source, issue in (("vroom-binding", "35772416", "wrong pilot source"),
+                                   ("renal-care-matched", "36462570", "journal update")):
+            changed = dict(self.obs)
+            changed[key] = dict(changed[key], source=source)
+            with self.assertRaisesRegex(ValueError, issue):
+                build.validate_pilot(self.data["pilot"], changed, self.sources)
+
     def test_allergy_trial_results_cross_two_registers(self):
         s = self.sources["EUDRACT-2009-011235-12"]
         self.assertEqual(s["url"], build.registry_results(s["id"]))

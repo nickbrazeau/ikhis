@@ -14,7 +14,8 @@ const includesWord = (text,word) => (word.length<4 || /^(il|cd|igg)\d/.test(word
 const searchText = new Map();
 const addSearch = (record,fields) => searchText.set(record,fold(fields.join(" ")));
 for (const o of observations) {
-  addSearch(o,[o.id,o.study,o.setting,o.design,o.role,o.outcome,o.population,o.compartment,
+  const pilotLink=pilotByObs.get(o.id);
+  addSearch(o,[o.id,pilotLink?.id,pilotLink?.pmid,o.study,o.setting,o.design,o.role,o.outcome,o.population,o.compartment,
     o.contrast,o.estimate,o.window,o.qualification,o.denominator,o.uncertainty,o.locator,termIndex(o.terms),...Object.values(o.context),address(S.get(o.source)),
     ...relatedTo(o).map(q=>q.name)]);
 }

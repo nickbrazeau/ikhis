@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -9956,6 +9956,8 @@ Article and tables · Table 2, S1-RBD at four weeks, and model footnote. Figure 
 
 > [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
 
+[Triangulation pilot · F03a](PILOT.md#f03a)
+
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
 
 [Measurement index and dictionary terms](MEASURES.md#vroom-binding)
@@ -10042,6 +10044,8 @@ Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-
 
 Article and tables · Tables 1–2, treatment history. Results on discontinuation, Figure 3, week four.
 
+[Triangulation pilot · F03b](PILOT.md#f03b)
+
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
 
 [Measurement index and dictionary terms](MEASURES.md#berlin-activity)
@@ -10061,6 +10065,8 @@ Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-
 [Araujo 2022](SOURCES.md#35193873) · CoronavRheum · arthritis comparison · [PMID 35193873](https://pubmed.ncbi.nlm.nih.gov/35193873/)
 
 Abstract · Abstract, Methods and Results, exclusions and S1/S2 IgG seroconversion.
+
+[Triangulation pilot · F03c](PILOT.md#f03c)
 
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
 
@@ -10103,6 +10109,8 @@ Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-
 Article and tables · Methods, dosing and statistical analysis. Table 1. Results, Booster Dosing and Figure 1B.
 
 > [Source notice](https://clinicaltrials.gov/study/NCT00764998) · Table 1 and the dosing section describe 298 assignments to three active schedules. NCT00764998 lists 285 participants and mentions placebo. The extraction follows the publication and retains the registration for comparison.
+
+[Triangulation pilot · F05a](PILOT.md#f05a)
 
 Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
@@ -10680,6 +10688,8 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 Prior full-text extraction · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
 
+[Triangulation pilot · F06a](PILOT.md#f06a)
+
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-disease)
@@ -10866,6 +10876,8 @@ Article and tables · Efficacy, primary endpoint and Figure 2, all randomized in
 
 > Catalog note · The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication.
 
+[Triangulation pilot · F01a](PILOT.md#f01a)
+
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Measurement index and dictionary terms](MEASURES.md#rsv-admissions)
@@ -10887,6 +10899,8 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy
 Article and tables · Results, same-season nirsevimab effectiveness, Table 2 and Figure 1
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/41770556/) · A correction addresses shading and an axis label in figure 2B. The estimate here comes from the abstract.
+
+[Triangulation pilot · F01b](PILOT.md#f01b)
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
 
@@ -11053,6 +11067,8 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 [Kosaka 2015](SOURCES.md#25576433) · KOSAKA-TC · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/)
 
 Article and tables · Methods, case definition, and Table 2, full analysis set
+
+[Triangulation pilot · F02a](PILOT.md#f02a)
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
@@ -19182,6 +19198,8 @@ Article results · Statistical analysis on incidence density sampling, results o
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/34671782/) · Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.
 
+[Triangulation pilot · F04a](PILOT.md#f04a)
+
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 [Measurement index and dictionary terms](MEASURES.md#renal-care-matched)
@@ -19225,6 +19243,8 @@ Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 Article and tables · Table 4, diagnoses, first and reference rows
 
 > Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
+
+[Triangulation pilot · F04b](PILOT.md#f04b)
 
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 
@@ -19292,6 +19312,8 @@ Article and tables · Methods on first PCR positivity, binary comparison and Fig
 
 > Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
 
+[Triangulation pilot · F04c](PILOT.md#f04c)
+
 Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 [Measurement index and dictionary terms](MEASURES.md#imperial-levels)
@@ -19311,6 +19333,8 @@ Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 [Jabagi 2025](SOURCES.md#39998305) · FR-SNDS-RSV-2023 · [PMID 39998305](https://pubmed.ncbi.nlm.nih.gov/39998305/)
 
 Abstract · Abstract, matched study methods and hospitalization results
+
+[Triangulation pilot · F01c](PILOT.md#f01c)
 
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
@@ -19440,6 +19464,8 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 Abstract · Abstract, methods and docetaxel with cyclophosphamide results
 
+[Triangulation pilot · F02b](PILOT.md#f02b)
+
 Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#tc-hk-fever)
@@ -19479,6 +19505,8 @@ Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 [Yu 2015](SOURCES.md#26387577) · PMID-26387577 · [PMID 26387577](https://pubmed.ncbi.nlm.nih.gov/26387577/)
 
 Abstract · Abstract, chart review population and three prophylaxis groups
+
+[Triangulation pilot · F02c](PILOT.md#f02c)
 
 Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
@@ -19566,6 +19594,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 Abstract · Abstract, vaccination dates, influenza illness and relative risk.
 
+[Triangulation pilot · F05b](PILOT.md#f05b)
+
 Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#uptake-illness)
@@ -19606,6 +19636,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 Abstract · Abstract, Intervention, viral cultures in Measurements and confirmed illness in Results.
 
+[Triangulation pilot · F05c](PILOT.md#f05c)
+
 Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#clinic-influenza)
@@ -19625,6 +19657,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 [Campos 2024](SOURCES.md#37988247) · Campos lung cohort · [PMID 37988247](https://pubmed.ncbi.nlm.nih.gov/37988247/)
 
 Abstract · Abstract, disease definition and Results, day-90 analysis.
+
+[Triangulation pilot · F06b](PILOT.md#f06b)
 
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
@@ -19647,6 +19681,8 @@ Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 Abstract · Abstract, Methods and Results, primary endpoint.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/37313314/) · The 32 recipients analyzed by Li and colleagues (37313314) came from this randomized trial. Their assay comparison is a selected substudy.
+
+[Triangulation pilot · F06c](PILOT.md#f06c)
 
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 

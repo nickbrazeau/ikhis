@@ -5,7 +5,8 @@ const {edition, families, entries, terms, observations, studies, history: invent
 const byId = rows => new Map(rows.map(row => [row.id, row]));
 const F = byId(families), Q = byId(entries), T = byId(terms), O = byId(observations);
 const S = byId(studies), H = byId(inventory);
-const {chapters,clinical,registrations}=data;
+const {chapters,clinical,registrations,pilot}=data;
+const Pilot=byId(pilot), pilotByObs=new Map(pilot.map(r=>[r.observation,r]));
 const C=byId(chapters), Cases=byId(clinical), R=byId(registrations);
 function grouped(list, keys) {
   const out=new Map();
@@ -143,6 +144,7 @@ function sourceNote(s, access=s.access) {
 
 function observation(o, standalone=false) {
   const src = S.get(o.source);
+  const priorPilot = pilotByObs.get(o.id);
   const fields = [
     ["Population",o.population],["Setting",o.setting],["Design",o.design],["Compartment",o.compartment],
     ["Comparison",o.contrast],["Denominator",o.denominator],["Time window",o.window],
@@ -155,6 +157,7 @@ function observation(o, standalone=false) {
     ${sourceNote(src,o.access)}
     <div class="identifiers"><a href="#o/${o.id}">Record · ${o.id}</a>
     ${o.prior ? `<a href="#archive/${o.prior}">Prior record · ${o.prior}</a>` : ""}
+    ${priorPilot ? `<a href="#pilot/${priorPilot.id}">Pilot comparison · ${priorPilot.id}</a>` : ""}
     <span>Study · ${esc(o.study)}</span>${pick(o)}</div>
     ${chips(o.terms)}
     <div class="backlinks"><span>Read in</span> ${join(relatedTo(o), q =>
@@ -212,6 +215,32 @@ function termRow(t) {
 }
 
 const historyRow = h => rowLink("archive/"+h.id,h.id+" · "+h.measure,h.study+" · "+(h.reference?.role||h.use));
+function pilotPage(item) {
+  if (!item) return `<div class="page narrow">
+    <a class="return" href="#coverage">${icon("left")} Coverage and limits</a>
+    ${sectionHead("Earlier work","Six pilot questions","Each comparison leads to a current observation. The pilot used its own F codes, independent of the twelve atlas family numbers.")}
+    <div class="notice">Fit describes the earlier question. Linkage describes how a measurement was connected to an event. A shared trial can have separate, unpaired results. Individual data still need clear timing and an appropriate group at risk.</div>
+    ${join(unique(pilot.map(r=>r.topic)), topic=>{
+      const rows=pilot.filter(r=>r.topic===topic);
+      return `<h2>${esc(topic)}</h2><p>${esc(rows[0].target)}</p>
+        ${join(rows, r=>rowLink("pilot/"+r.id, r.id+" · "+O.get(r.observation).outcome,
+          "Fit · "+r.fits+" · "+r.linkage+" · PMID "+r.pmid))}`;
+    })}
+  </div>`;
+  const o=O.get(item.observation);
+  return `<div class="page narrow">
+    <a class="return" href="#pilot">${icon("left")} Six pilot questions</a>
+    ${sectionHead("Pilot comparison · "+item.id,item.topic,item.target)}
+    <h2>Earlier decision</h2>
+    <dl>${join([["Measurement",item.measurement],["Event",item.event],["Fit to question",item.fits],["Linkage",item.linkage],
+      ["Earlier access",item.access]],([label,v])=>`<dt>${label}</dt><dd>${esc(v)}</dd>`)}</dl>
+    <p>${esc(item.reason)}</p>${ext("https://pubmed.ncbi.nlm.nih.gov/"+item.pmid+"/","Earlier source · PMID "+item.pmid)}
+    <h2>Current reading</h2><p>${esc(item.note)}</p>
+    ${rowLink("o/"+o.id,o.outcome,sourceLabel(S.get(o.source))+" · "+o.access)}
+    ${join(relatedTo(o),questionLink)}
+  </div>`;
+}
+
 function archivePage(h) {
   const current = getObs(h.current);
   return `<div class="page narrow"><a class="return" href="#inventory">${icon("left")} Earlier inventory</a>
@@ -296,6 +325,7 @@ function coverage() {
     <p>${linked.size} of ${terms.length} terms have a direct observation in this edition. Older records include definition exercises, source corrections and measurements outside these questions. Their presence does not add clinical evidence.</p>
     ${rowLink("inventory?mapped=no","Definitions, guidance and product labels · "+(inventory.length-mapped.size))}
     ${rowLink("inventory","All earlier inventory records · "+inventory.length)}
+    ${rowLink("pilot","Six pilot questions · "+pilot.length+" comparisons","Trace the original decisions and any subsequent readings.")}
     ${rowLink("context","Supporting context · "+count(observations,"CONTEXT"))}
     ${rowLink("questions?link=Related+observations","Where the evidence leaves a gap","Compare settings and outcomes that cannot support a joint estimate.")}
     <h2>Withheld reports</h2>

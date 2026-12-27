@@ -270,6 +270,47 @@ def validate_context(data, entries, obs, sources, terms):
                 safe_url(r[k])
 
 
+def earlier_pilot():
+    """Keep the six historical questions in their own identifier namespace."""
+    claims = index(table("pilot-v3/protocol/claims.tsv"))
+    results = index(table("pilot-v3/inputs/final/results.tsv"), "slot")
+    links = index(table("pilot-v3/inputs/final/links.tsv"), "slot")
+    reviewed = index(curated("pilot_review"))
+    expected = {f"F{n:02}{suffix}" for n in range(1, 7) for suffix in "abc"}
+    require(claims.keys() == {k[:-1] for k in expected} and
+            results.keys() == links.keys() == reviewed.keys() == expected,
+            "Pilot must cover six questions with three comparisons each")
+    labels = {"unpaired": "Unpaired", "group": "Group comparison", "linked": "Individual data"}
+    rows = []
+    for k in sorted(expected):
+        claim, result, evidence = claims[k[:-1]], results[k], links[k]
+        require(result["pmid"] == reviewed[k]["pmid"], f"{k} pilot source changed")
+        rows.append(dict(**reviewed[k], topic=claim["function"], target=claim["target"],
+                         fits=result["fits"], access=result["access"], design=evidence["design"],
+                         linkage=labels[evidence["design"]], order=evidence["order"],
+                         risk=evidence["risk"], analysis=evidence["analysis"],
+                         measurement=evidence["measurement"], event=evidence["event"],
+                         reason=evidence["reason"]))
+    return rows
+
+
+def validate_pilot(rows, obs, sources):
+    require(rows == earlier_pilot(), "Earlier pilot decisions or mappings changed")
+    require(len({r["observation"] for r in rows}) == len(rows), "Duplicate pilot destination")
+    for item in rows:
+        nonempty(item, ("pmid", "note", "observation", "reason", "target"))
+        oid = item["observation"]
+        require(oid in obs, f"{item['id']} missing pilot destination")
+        source = sources[obs[oid]["source"]]
+        # Exactly one slot moves from its preprint to the published analysis.
+        if item["id"] == "F04a":
+            require(item["pmid"] == "34671782" and source["id"] == "34904856" and
+                    source.get("notice_url") == "https://pubmed.ncbi.nlm.nih.gov/34671782/",
+                    "Preprint must point to its journal update and back")
+        else:
+            require(source["id"] == item["pmid"], f"{item['id']} wrong pilot source")
+
+
 def collection():
     inventory = index(table("pilot-v2/results/inventory.csv"), "obs_id")
     evidence = index(table("pilot-v2/results/evidence.csv"), "obs_id")
@@ -322,7 +363,7 @@ def collection():
                 registrations=regs, review=curated("review"),
                 edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
-                terms=dictionary(), history=history, plots=curated("plots"))
+                terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
 
 
 def nonempty(row, fields):
@@ -443,6 +484,7 @@ def validate(data):
             require(not overlap, f"{k} has overlapping studies")
     require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
     validate_context(data, entries, obs, sources, terms)
+    validate_pilot(data["pilot"], obs, sources)
     for route in index(data["clinical"]).values():
         nonempty(route, ("name", "entry", "start", "reading"))
         require(route["entry"] in entries, f"{route['id']} unknown clinical question")
@@ -512,7 +554,8 @@ def start(data, title):
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
-            "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Offline edition](index.html)", "",
+            "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · "
+            "[Six-question pilot](PILOT.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
             "This edition is for research and education.", ""]
 
@@ -930,6 +973,32 @@ def shared_labels(q, obs, studies):
     return sorted(shared), sorted((members & direct["HOST"]) - shared)
 
 
+def pilot_md(data, questions, obs, obs_entries):
+    out = start(data, "IKHIS · Six earlier research questions")
+    out += ["The [triangulation pilot](../research/pilot-v3/results/RESULTS.md) compared three "
+            "reports for each of six prespecified questions. Its F codes identify pilot questions "
+            "and do not correspond to the twelve atlas family numbers. These are links to current "
+            "evidence, with no additional observations counted.", "",
+            "Fit concerns the pilot’s specific comparison. Linkage concerns whether the measurement "
+            "and event could be related in the original analysis. Individual data may still lack "
+            "clear timing or follow-up. An unpaired report can still answer a different atlas question. "
+            "See the [pilot rules](../research/pilot-v3/protocol/READING.md), "
+            "[earlier extractions](../research/pilot-v3/inputs/final/results.tsv) and "
+            "[original linkage decisions](../research/pilot-v3/inputs/final/links.tsv).", ""]
+    for r in data["pilot"]:
+        key, pmid, oid = r["id"], r["pmid"], r["observation"]
+        if key.endswith("a"):
+            out += [f"## Pilot {key[:-1]} · {md(r['topic'])}", "", md(r["target"]), ""]
+        out += [anchor(key), f"### Pilot {key} · {md(obs[oid]['outcome'])}", "",
+                f"[Original PMID {pmid}](https://pubmed.ncbi.nlm.nih.gov/{pmid}/) · "
+                f"Earlier access · {r['access']} · Fit · {r['fits']} · {r['linkage']}", "",
+                f"**Earlier decision** · {md(r['reason'])}", "",
+                f"**Current reading** · {md(r['note'])}", "",
+                link("EVIDENCE.md", oid, oid) + " · " +
+                joinlinks("ATLAS.md", obs_entries[oid], questions, "name"), ""]
+    return out
+
+
 def inventory_md(data, questions, obs):
     rows = data["history"]
     current = [h for h in rows if h["current"]]
@@ -1034,6 +1103,7 @@ def markdown(data):
                       "Dictionary · " + joinlinks("DICTIONARY.md", q["terms"], terms, "label"), "",
                       "Related questions · " + joinlinks("", q["related"], questions, "name"), "",
                       link("", f["id"], "Back to " + f["name"]) + " · [All questions](ATLAS.md)", ""]
+    pilot = {r["observation"]: r for r in data["pilot"]}
     ledger = start(data, "IKHIS · Observation ledger")
     ledger += [" · ".join(f"{counts[a]} {a}" for a in ARMS), "",
                "The clinical context, event definition and denominator belong to the result. "
@@ -1057,6 +1127,9 @@ def markdown(data):
                        " · " + md(o["study"]) + " · " + article_address(src, compact=True), "",
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             ledger += source_notice(src)
+            if k in pilot:
+                slot = pilot[k]["id"]
+                ledger += [link("PILOT.md", slot, "Triangulation pilot · " + slot), ""]
             if o.get("prior"):
                 ledger += [link("INVENTORY.md", o["prior"], "Earlier record · " + o["prior"]), ""]
             ledger += ["Questions · " + joinlinks("ATLAS.md", obs_entries[k], questions, "name"), "",
@@ -1109,6 +1182,7 @@ def markdown(data):
         "TISSUES.md": tissues_md(data, questions, obs, studies, terms, term_obs),
         "SOURCES.md": sources_md(data, obs, studies),
         "INVENTORY.md": inventory_md(data, questions, obs),
+        "PILOT.md": pilot_md(data, questions, obs, obs_entries),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),
     }

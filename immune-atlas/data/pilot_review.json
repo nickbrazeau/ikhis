@@ -1,0 +1,110 @@
+[
+  {
+    "id": "F01a",
+    "pmid": "38157500",
+    "observation": "rsv-admissions",
+    "note": "Keep first-season admissions separate from the smaller set of very severe cases and the second-season report. The assigned exposure was passive antibody."
+  },
+  {
+    "id": "F01b",
+    "pmid": "41428480",
+    "observation": "rsv-surveillance",
+    "note": "The surveillance comparison selects infants who were tested. Its effectiveness estimate uses a different sampling frame from a randomized admission risk."
+  },
+  {
+    "id": "F01c",
+    "pmid": "39998305",
+    "observation": "snds-rsv",
+    "note": "The record linkage analysis reports admissions in a matched national cohort. Its case identification differs from the trial’s requirement for a positive laboratory test."
+  },
+  {
+    "id": "F02a",
+    "pmid": "25576433",
+    "observation": "tc-febrile",
+    "note": "Compare the fever endpoint with the neutrophil result from the same trial. Treatment assignment links the two group summaries. Individual mediation was not tested."
+  },
+  {
+    "id": "F02b",
+    "pmid": "31832822",
+    "observation": "tc-hk-fever",
+    "note": "The clinical series used two forms of support. Its separate admission measure describes patients who already developed fever."
+  },
+  {
+    "id": "F02c",
+    "pmid": "26387577",
+    "observation": "tc-charts",
+    "note": "The chart review compares recorded support strategies. Selection of patients for preventive care differs from random assignment in the trial."
+  },
+  {
+    "id": "F03a",
+    "pmid": "38267107",
+    "observation": "vroom-binding",
+    "note": "The final paper separates randomized groups from available specimens. The atlas also records infection surveillance from the same trial. There is no analysis here of illness by individual four-week titer."
+  },
+  {
+    "id": "F03b",
+    "pmid": "36216410",
+    "observation": "berlin-activity",
+    "note": "Neutralization and retrospective reporting of treatment interruption differ from a randomized contrast of binding levels."
+  },
+  {
+    "id": "F03c",
+    "pmid": "35193873",
+    "observation": "rheum-conversion",
+    "note": "Primary vaccination, a binding threshold and post-assignment exclusions distinguish this trial from the booster trial. The neutralization endpoint uses the same selected subset."
+  },
+  {
+    "id": "F04a",
+    "pmid": "34671782",
+    "observation": "renal-care-matched",
+    "note": "The pilot used the preprint. The published analysis revisits the same 56 cases, separates the two lower antibody categories and changes adjustment. Keep the earlier odds ratio with the preprint."
+  },
+  {
+    "id": "F04b",
+    "pmid": "36462570",
+    "observation": "dci-diagnoses",
+    "note": "The clinical record distinguishes a diagnosis from a severe composite. The event rate and the model comparison have different units."
+  },
+  {
+    "id": "F04c",
+    "pmid": "36105885",
+    "observation": "imperial-levels",
+    "note": "Repeated surveillance adds clinical context. The timing of individual blood samples relative to detection remains a limit on interpretation."
+  },
+  {
+    "id": "F05a",
+    "pmid": "21512577",
+    "observation": "canada-hai",
+    "note": "The paper describes three active schedules. It reports six confirmed cases across schedules. The trial registration differs from the article on the comparison and enrollment."
+  },
+  {
+    "id": "F05b",
+    "pmid": "15905732",
+    "observation": "uptake-illness",
+    "note": "The illness comparison uses observed vaccination status. The antibody results use baseline strata within vaccinees. Confirmation and follow-up details remain unclear."
+  },
+  {
+    "id": "F05c",
+    "pmid": "10498559",
+    "observation": "clinic-influenza",
+    "note": "The paper reports zero confirmed cases in the vaccine arm. The atlas preserves the published efficacy interval. The pilot calculated a separate corrected estimate."
+  },
+  {
+    "id": "F06a",
+    "pmid": "41321121",
+    "observation": "cmv-disease",
+    "note": "Reactivity preceded the later disease assessment. Retain the indeterminate group and distinguish investigator reports from committee-confirmed events."
+  },
+  {
+    "id": "F06b",
+    "pmid": "37988247",
+    "observation": "lung-mixed-cmv",
+    "note": "A blood antigen criterion alone could satisfy this outcome. The abstract gives no order of test and event, no contrast direction and no clinical-only estimate."
+  },
+  {
+    "id": "F06c",
+    "pmid": "30247316",
+    "observation": "lung-strategy",
+    "note": "The allocation concerned a prevention strategy. The trial and its 32-person substudy distinguish blood and lung detection. Neither supplies the prespecified comparison of clinical disease."
+  }
+]
