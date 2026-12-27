@@ -393,9 +393,9 @@ Bone Marrow Transplant · [PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/232417
 
 **Adjunct prednisone therapy for patients with community-acquired pneumonia: a multicentre, double-blind, randomised, placebo-controlled trial.**
 
-Lancet · [PMID 25608756](https://pubmed.ncbi.nlm.nih.gov/25608756/) · [DOI](https://doi.org/10.1016/s0140-6736%2814%2962447-8) · Abstract
+Lancet · [PMID 25608756](https://pubmed.ncbi.nlm.nih.gov/25608756/) · [DOI](https://doi.org/10.1016/s0140-6736%2814%2962447-8) · Article and tables
 
-> [Source notice](https://clinicaltrials.gov/study/NCT00973154) · The registry lists enrollment of 800. The primary report describes 785 randomized participants. The count used here comes from the report.
+> [Source notice](https://clinicaltrials.gov/study/NCT00973154) · The Results and trial profile show 802 randomized and 17 excluded in a blinded eligibility review. The abstract describes the 785 participants retained for analysis.
 
 - Study · NCT00973154 · [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable)
 - Participant groups · Adults (study description)
@@ -532,9 +532,12 @@ PLoS One · [PMID 31613876](https://pubmed.ncbi.nlm.nih.gov/31613876/) · [DOI](
 
 **A prospective evaluation of degranulation assays in the rapid diagnosis of familial hemophagocytic syndromes.**
 
-Blood · [PMID 22294731](https://pubmed.ncbi.nlm.nih.gov/22294731/) · [DOI](https://doi.org/10.1182/blood-2011-08-374199) · Abstract
+Blood · [PMID 22294731](https://pubmed.ncbi.nlm.nih.gov/22294731/) · [DOI](https://doi.org/10.1182/blood-2011-08-374199) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S0006497120492079) · Article results and figures
+
+> Source note · For familial type 2 the Results give 6 of 14 abnormal alongside 57%. Discussion gives 6 of 14 (43%), consistent with 8 normal in the abstract. Counts are retained.
 
 - Study · PMID-22294731 · [Granule release in different familial forms](EVIDENCE.md#hlh-release)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 
 <a id="31772297"></a>
 ### Buhler 2020 · 31772297
@@ -585,7 +588,7 @@ Front Pediatr · [PMID 35813375](https://pubmed.ncbi.nlm.nih.gov/35813375/) · [
 
 **Effectiveness of recommendations to prevent reactivation of latent tuberculosis infection in patients treated with tumor necrosis factor antagonists.**
 
-Arthritis Rheum · [PMID 15934089](https://pubmed.ncbi.nlm.nih.gov/15934089/) · [DOI](https://doi.org/10.1002/art.21043) · Abstract
+Arthritis Rheum · [PMID 15934089](https://pubmed.ncbi.nlm.nih.gov/15934089/) · [DOI](https://doi.org/10.1002/art.21043) · [Reviewed copy](https://biobadaser.ser.es/docs/5.pdf) · Article and tables
 
 - Study · BIOBADASER · [Active tuberculosis rate across prevention eras](EVIDENCE.md#tb-era)
 - Reported setting · Spain
@@ -955,9 +958,10 @@ Sci Immunol · [PMID 35089814](https://pubmed.ncbi.nlm.nih.gov/35089814/) · [DO
 
 **Canakinumab for the Treatment of Autoinflammatory Recurrent Fever Syndromes.**
 
-N Engl J Med · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314) · Abstract
+N Engl J Med · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [DOI](https://doi.org/10.1056/nejmoa1706314) · [Reviewed copy](https://orbi.uliege.be/bitstream/2268/233446/1/nejmoa1706314.pdf) · Article and tables
 
 - Study · NCT02059291 · [Infections and serious infections during active treatment](EVIDENCE.md#fmf-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#mkd-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections)
+- Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
 - Registered studies · [NCT02059291](#reg-nct02059291)
 
@@ -1049,7 +1053,7 @@ Clin Infect Dis · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/) ·
 
 **A Single-Cell Atlas of the Human Healthy Airways.**
 
-Am J Respir Crit Care Med · [PMID 32726565](https://pubmed.ncbi.nlm.nih.gov/32726565/) · [DOI](https://doi.org/10.1164/rccm.201911-2199oc) · Abstract
+Am J Respir Crit Care Med · [PMID 32726565](https://pubmed.ncbi.nlm.nih.gov/32726565/) · [DOI](https://doi.org/10.1164/rccm.201911-2199oc) · Article results and figures
 
 - Study · PMID-32726565 · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
@@ -1208,9 +1212,10 @@ N Engl J Med · [PMID 38157500](https://pubmed.ncbi.nlm.nih.gov/38157500/) · [D
 
 **Clinical, genetic and immunological characteristics of 40 Chinese patients with CD40 ligand deficiency.**
 
-Scand J Immunol · [PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/) · [DOI](https://doi.org/10.1111/sji.12798) · Abstract
+Scand J Immunol · [PMID 31179555](https://pubmed.ncbi.nlm.nih.gov/31179555/) · [DOI](https://doi.org/10.1111/sji.12798) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/10.1111/sji.12798) · Article and tables
 
 - Study · PMID-31179555 · [Memory B-cell distribution](EVIDENCE.md#cd40-memory) · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · China
 - PubMed age headings · Young Adult
 
@@ -1371,10 +1376,11 @@ United European Gastroenterol J · [PMID 29435314](https://pubmed.ncbi.nlm.nih.g
 
 **Mucosal wound healing: the roles of age and sex.**
 
-Arch Surg · [PMID 17178961](https://pubmed.ncbi.nlm.nih.gov/17178961/) · [DOI](https://doi.org/10.1001/archsurg.141.12.1193) · Abstract
+Arch Surg · [PMID 17178961](https://pubmed.ncbi.nlm.nih.gov/17178961/) · [DOI](https://doi.org/10.1001/archsurg.141.12.1193) · [Reviewed copy](https://cdn.jamanetwork.com/article-minimal/399475) · Article results and figures
 
 - Study · PMID-17178961 · [Change in oral wound area by age and sex](EVIDENCE.md#wound-age-mouth)
 - Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged
 
 <a id="28608756"></a>
@@ -1406,13 +1412,13 @@ Pediatr Infect Dis J · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331
 
 **Functional activity of maternal and cord antibodies elicited by an investigational group B Streptococcus trivalent glycoconjugate vaccine in pregnant women.**
 
-J Infect · [PMID 29374589](https://pubmed.ncbi.nlm.nih.gov/29374589/) · [DOI](https://doi.org/10.1016/j.jinf.2018.01.006) · Abstract
+J Infect · [PMID 29374589](https://pubmed.ncbi.nlm.nih.gov/29374589/) · [DOI](https://doi.org/10.1016/j.jinf.2018.01.006) · [Reviewed copy](https://www.journalofinfection.com/article/S0163445318300264/pdf) · Article and tables
 
 > Catalog note · The human serum observations come from the trivalent trial. A separate animal experiment reported in the same article contributes no clinical evidence here.
 
 - Study · NCT01446289 · [Antibody-supported phagocyte activity in maternal and cord serum](EVIDENCE.md#gbs-activity)
 - Participant groups · Pregnancy or postpartum, Infants and toddlers (study description)
-- Reported setting · Belgium and Canada
+- Reported setting · Belgium (assay subset of a Belgian and Canadian trial)
 - PubMed age headings · Adolescent · Adult · Pregnancy · Young Adult
 - Registered studies · [NCT01446289](#reg-nct01446289)
 
@@ -1742,7 +1748,7 @@ Clin Exp Immunol · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) �
 
 **Correlation of protection against varicella in a randomized Phase III varicella-containing vaccine efficacy trial in healthy infants.**
 
-Vaccine · [PMID 33736915](https://pubmed.ncbi.nlm.nih.gov/33736915/) · [DOI](https://doi.org/10.1016/j.vaccine.2021.02.074) · Abstract
+Vaccine · [PMID 33736915](https://pubmed.ncbi.nlm.nih.gov/33736915/) · [DOI](https://doi.org/10.1016/j.vaccine.2021.02.074) · [Reviewed copy](https://epublications.vu.lt/object/elaba%3A124929197/124929197.pdf) · Article and tables
 
 > Catalog note · The modeled relationships concern the same trial as the registry. The efficacy and immunogenicity cohorts differ. The models were fitted after the original trial analysis.
 
@@ -2315,9 +2321,11 @@ Nat Biotechnol · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · 
 
 **CMV high-risk status and posttransplant outcomes in kidney transplant recipients treated with belatacept.**
 
-Am J Transplant · [PMID 32519434](https://pubmed.ncbi.nlm.nih.gov/32519434/) · [DOI](https://doi.org/10.1111/ajt.16132) · Abstract
+Am J Transplant · [PMID 32519434](https://pubmed.ncbi.nlm.nih.gov/32519434/) · [DOI](https://doi.org/10.1111/ajt.16132) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/10.1111/ajt.16132) · Article and tables
 
 - Study · PMID-32519434 · [CMV in blood during follow-up](EVIDENCE.md#bela-surveillance)
+- Participant groups · Adults (study description)
+- Reported setting · United States
 
 <a id="26558729"></a>
 ### Kasirye 2016 · 26558729
@@ -2437,7 +2445,7 @@ Pediatrics · [PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/) · [DOI
 
 **Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia (BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial.**
 
-Lancet Respir Med · [PMID 32380069](https://pubmed.ncbi.nlm.nih.gov/32380069/) · [DOI](https://doi.org/10.1016/s2213-2600%2820%2930058-8) · Abstract
+Lancet Respir Med · [PMID 32380069](https://pubmed.ncbi.nlm.nih.gov/32380069/) · [DOI](https://doi.org/10.1016/s2213-2600%2820%2930058-8) · Article results and figures
 
 - Study · BESTCILIA · [Respiratory exacerbations in confirmed ciliary disease](EVIDENCE.md#cilia-exacerbations)
 - Participant groups · Children and adolescents, Adults (study description)
@@ -2688,6 +2696,7 @@ J Infect Dis · [PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/) · [D
 - Study · SHINGLES-PREVENTION · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall)
 - Participant groups · Older adults (study description)
 - PubMed age headings · Aged
+- Registered studies · [NCT00007501](#reg-nct00007501)
 
 <a id="34353848"></a>
 ### Levine 2021 · 34353848
@@ -3187,9 +3196,13 @@ ClinicalTrials.gov · [NCT00267046](https://clinicaltrials.gov/study/NCT00267046
 
 **Predicting Severe Infection and Effects of Hypogammaglobulinemia During Therapy With Rituximab in Rheumatic and Musculoskeletal Diseases.**
 
-Arthritis Rheumatol · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/) · [DOI](https://doi.org/10.1002/art.40937) · Abstract
+Arthritis Rheumatol · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/) · [DOI](https://doi.org/10.1002/art.40937) · [Reviewed copy](https://eprints.whiterose.ac.uk/id/eprint/146972/9/Yusof_et_al-2019-Arthritis_%26_Rheumatology.pdf) · Article and tables
+
+> Source note · The text gives 281 serious infections. The four IgG columns of Table 4 do not sum to that total. Each rate is shown as published. No overall rate is reconstructed from the columns.
 
 - Study · LEEDS-RTX · [Serious infection events per 100 person-years](EVIDENCE.md#rheum-igg) · [Post-vaccination response in the small tested subset](EVIDENCE.md#rheum-challenge)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="nct00120523"></a>
@@ -3301,7 +3314,7 @@ Transplantation · [PMID 21577178](https://pubmed.ncbi.nlm.nih.gov/21577178/) ·
 
 **Divergent clonal differentiation trajectories establish CD8 + memory T cell heterogeneity during acute viral infections in humans.**
 
-Cell Rep · [PMID 34038736](https://pubmed.ncbi.nlm.nih.gov/34038736/) · [DOI](https://doi.org/10.1016/j.celrep.2021.109174) · Abstract
+Cell Rep · [PMID 34038736](https://pubmed.ncbi.nlm.nih.gov/34038736/) · [DOI](https://doi.org/10.1016/j.celrep.2021.109174) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S2211124721005192) · Article and tables
 
 - Study · PMID-34038736 · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state)
 
@@ -3611,11 +3624,13 @@ Clin Kidney J · [PMID 35498893](https://pubmed.ncbi.nlm.nih.gov/35498893/) · [
 
 **A vaccine to prevent herpes zoster and postherpetic neuralgia in older adults.**
 
-N Engl J Med · [PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/) · [DOI](https://doi.org/10.1056/nejmoa051016) · Abstract
+N Engl J Med · [PMID 15930418](https://pubmed.ncbi.nlm.nih.gov/15930418/) · [DOI](https://doi.org/10.1056/nejmoa051016) · [Reviewed copy](https://teams.semel.ucla.edu/sites/default/files/publications/June%202005%20-%20A%20Vaccine%20to%20Prevent%20Herpes%20Zoster.pdf) · Article and tables
 
 - Study · SHINGLES-PREVENTION · [Confirmed herpes zoster in the efficacy analysis](EVIDENCE.md#sps-zoster) · [Postherpetic neuralgia in the trial efficacy analysis](EVIDENCE.md#sps-neuralgia)
 - Participant groups · Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT00007501](#reg-nct00007501)
 
 <a id="32571870"></a>
 ### Ozen 2020 · 32571870
@@ -3686,7 +3701,7 @@ Nat Med · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](h
 
 **Treatment with rapamycin can restore regulatory T-cell function in IPEX patients.**
 
-J Allergy Clin Immunol · [PMID 31874182](https://pubmed.ncbi.nlm.nih.gov/31874182/) · [DOI](https://doi.org/10.1016/j.jaci.2019.11.043) · Abstract
+J Allergy Clin Immunol · [PMID 31874182](https://pubmed.ncbi.nlm.nih.gov/31874182/) · [DOI](https://doi.org/10.1016/j.jaci.2019.11.043) · [Reviewed copy](https://iris.uniupo.it/retrieve/dcd208cb-2d2a-4176-8dc5-b325fd111478/Rabbone-IPEX.pdf) · Article results and figures
 
 - Study · PMID-31874182 · [Change in suppressive function during therapy](EVIDENCE.md#ipex-treatment)
 - PubMed age headings · Child
@@ -3727,10 +3742,11 @@ Immunol Res · [PMID 42842170](https://pubmed.ncbi.nlm.nih.gov/42842170/) · [DO
 
 **Virus shedding after human rhinovirus infection in children, adults and patients with hypogammaglobulinaemia.**
 
-Clin Microbiol Infect · [PMID 23490188](https://pubmed.ncbi.nlm.nih.gov/23490188/) · [DOI](https://doi.org/10.1111/1469-0691.12193) · Abstract
+Clin Microbiol Infect · [PMID 23490188](https://pubmed.ncbi.nlm.nih.gov/23490188/) · [DOI](https://doi.org/10.1111/1469-0691.12193) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/1469-0691.12193) · Article and tables
 
 - Study · PMID-23490188 · [Duration of laboratory detection during a naturally acquired episode](EVIDENCE.md#rhino-duration)
-- Participant groups · Children and adolescents, Adults (study description)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Finland
 - PubMed age headings · Adult · Child · Child, Preschool · Infant · Middle Aged
 
 <a id="35967428"></a>
@@ -3824,9 +3840,9 @@ Vaccine · [PMID 27919633](https://pubmed.ncbi.nlm.nih.gov/27919633/) · [DOI](h
 
 **In vivo labeling with 2H2O reveals a human neutrophil lifespan of 5.4 days.**
 
-Blood · [PMID 20410504](https://pubmed.ncbi.nlm.nih.gov/20410504/) · [DOI](https://doi.org/10.1182/blood-2010-01-259028) · Abstract
+Blood · [PMID 20410504](https://pubmed.ncbi.nlm.nih.gov/20410504/) · [DOI](https://doi.org/10.1182/blood-2010-01-259028) · Article and tables
 
-- Study · PMID-20410504 · [Mean time in circulation](EVIDENCE.md#turnover-mean)
+- Study · PMID-20410504 · [Estimated mean time in circulation for each volunteer](EVIDENCE.md#turnover-mean)
 
 <a id="29538635"></a>
 ### Plewes 2018 · 29538635
@@ -3966,9 +3982,12 @@ J Clin Pharmacol · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) �
 
 **Relationship between theratyping in nasal epithelial cells and clinical outcomes in people with cystic fibrosis.**
 
-Eur Respir J · [PMID 40210411](https://pubmed.ncbi.nlm.nih.gov/40210411/) · [DOI](https://doi.org/10.1183/13993003.01855-2024) · Abstract
+Eur Respir J · [PMID 40210411](https://pubmed.ncbi.nlm.nih.gov/40210411/) · [DOI](https://doi.org/10.1183/13993003.01855-2024) · [Reviewed copy](https://publications.ersnet.org/content/erj/65/6/2401855.full.pdf) · Article and tables
+
+> Source note · Methods specify Spearman correlation. Table 3 is labeled Pearson. The atlas transcribes the table and leaves the estimator unresolved.
 
 - Study · PMID-40210411 · [Association with lung measurements, sweat chloride and respiratory quality of life](EVIDENCE.md#cftr-nasal)
+- Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Young Adult
 
 <a id="38364841"></a>
@@ -4046,9 +4065,10 @@ Am J Clin Nutr · [PMID 31127812](https://pubmed.ncbi.nlm.nih.gov/31127812/) · 
 
 **Recombinant human C1 esterase inhibitor for prophylaxis of hereditary angio-oedema: a phase 2, multicentre, randomised, double-blind, placebo-controlled crossover trial.**
 
-Lancet · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](https://doi.org/10.1016/s0140-6736%2817%2931963-3) · Abstract
+Lancet · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](https://doi.org/10.1016/s0140-6736%2817%2931963-3) · Article results
 
 - Study · NCT02247739 · [Mean attack count over four weeks](EVIDENCE.md#hae-recombinant)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT02247739](#reg-nct02247739)
@@ -4145,7 +4165,7 @@ J Allergy Clin Immunol · [PMID 17320940](https://pubmed.ncbi.nlm.nih.gov/173209
 
 **Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo.**
 
-N Engl J Med · [PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/) · [DOI](https://doi.org/10.1056/nejmoa2118828) · Abstract
+N Engl J Med · [PMID 36260792](https://pubmed.ncbi.nlm.nih.gov/36260792/) · [DOI](https://doi.org/10.1056/nejmoa2118828) · Article and tables
 
 - Study · NCT04052425 · [At least 75% improvement in the facial vitiligo score](EVIDENCE.md#vitiligo-v1)
 - Study · NCT04057573 · [At least 75% improvement in the facial vitiligo score](EVIDENCE.md#vitiligo-v2)
@@ -4788,9 +4808,12 @@ Arthritis Res Ther · [PMID 17425783](https://pubmed.ncbi.nlm.nih.gov/17425783/)
 
 **Anti-KIT antibody, barzolvolimab, reduces skin mast cells and disease activity in chronic inducible urticaria.**
 
-Allergy · [PMID 36385701](https://pubmed.ncbi.nlm.nih.gov/36385701/) · [DOI](https://doi.org/10.1111/all.15585) · Abstract
+Allergy · [PMID 36385701](https://pubmed.ncbi.nlm.nih.gov/36385701/) · [DOI](https://doi.org/10.1111/all.15585) · [Reviewed copy](https://refubium.fu-berlin.de/bitstream/handle/fub188/47227/2022_Terhorst%E2%80%90Molawi_etal.pdf?isAllowed=y&sequence=1) · Article results and figures
 
 - Study · PMID-36385701 · [Skin mast cells, circulating tryptase and loss of an inducible skin response](EVIDENCE.md#mast-inducible)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Germany
+- Registered studies · [NCT04548869](#reg-nct04548869)
 
 <a id="26657141"></a>
 ### Thome 2016 · 26657141
@@ -4856,11 +4879,13 @@ Nature · [PMID 34182569](https://pubmed.ncbi.nlm.nih.gov/34182569/) · [DOI](ht
 
 **Granulocyte-macrophage colony-stimulating factor (GM-CSF) in patients presenting sepsis-induced immunosuppression: The GRID randomized controlled trial.**
 
-J Crit Care · [PMID 37267804](https://pubmed.ncbi.nlm.nih.gov/37267804/) · [DOI](https://doi.org/10.1016/j.jcrc.2023.154330) · Abstract
+J Crit Care · [PMID 37267804](https://pubmed.ncbi.nlm.nih.gov/37267804/) · [DOI](https://doi.org/10.1016/j.jcrc.2023.154330) · [Reviewed copy](https://www.sciencedirect.com/science/article/pii/S0883944123000795) · Article results and abstract
 
 - Study · GRID · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition)
 - Participant groups · Adults (study description)
+- Reported setting · France
 - PubMed age headings · Adult
+- Registered studies · [NCT02361528](#reg-nct02361528)
 
 <a id="20855800"></a>
 ### Vadhan-Raj 2010 · 20855800
@@ -4925,10 +4950,13 @@ J Autoimmun · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/) · [DO
 
 **Reduced Responsiveness of Blood Leukocytes to Lipopolysaccharide Does not Predict Nosocomial Infections in Critically Ill Patients.**
 
-Shock · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/) · [DOI](https://doi.org/10.1097/shk.0000000000000391) · Abstract
+Shock · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/) · [DOI](https://doi.org/10.1097/shk.0000000000000391) · [Reviewed copy](https://pure.uva.nl/ws/files/2797615/177019_Vught_Thesis_complete_.pdf#page=115) · Article and tables
 
 - Study · VAN-VUGHT-ICU · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
 - PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT01905033](#reg-nct01905033)
 
 <a id="24418477"></a>
 ### van Zelm 2014 · 24418477
@@ -5021,9 +5049,10 @@ Lancet Respir Med · [PMID 29631857](https://pubmed.ncbi.nlm.nih.gov/29631857/) 
 
 **Pilocarpine tablets for the treatment of dry mouth and dry eye symptoms in patients with Sjögren syndrome: a randomized, placebo-controlled, fixed-dose, multicenter trial. P92-01 Study Group.**
 
-Arch Intern Med · [PMID 9927101](https://pubmed.ncbi.nlm.nih.gov/9927101/) · [DOI](https://doi.org/10.1001/archinte.159.2.174) · Abstract
+Arch Intern Med · [PMID 9927101](https://pubmed.ncbi.nlm.nih.gov/9927101/) · [DOI](https://doi.org/10.1001/archinte.159.2.174) · [Reviewed copy](https://cdn.jamanetwork.com/article-minimal/414409) · Article results and figures
 
 - Study · PMID-9927101 · [Salivary flow and reported mouth dryness](EVIDENCE.md#saliva-flow)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="25354103"></a>
@@ -5117,6 +5146,7 @@ J Infect Dis · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/) · [D
 - Study · SHINGLES-PREVENTION · [Cellular responses and antibody in relation to zoster morbidity](EVIDENCE.md#sps-course)
 - Participant groups · Older adults (study description)
 - PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT00007501](#reg-nct00007501)
 
 <a id="23962535"></a>
 ### Weinberg 2013 · 23962535
@@ -5216,7 +5246,7 @@ Nature · [PMID 39567784](https://pubmed.ncbi.nlm.nih.gov/39567784/) · [DOI](ht
 
 **Effectiveness of maternal influenza immunization in mothers and infants.**
 
-N Engl J Med · [PMID 18799552](https://pubmed.ncbi.nlm.nih.gov/18799552/) · [DOI](https://doi.org/10.1056/nejmoa0708630) · Abstract
+N Engl J Med · [PMID 18799552](https://pubmed.ncbi.nlm.nih.gov/18799552/) · [DOI](https://doi.org/10.1056/nejmoa0708630) · Article and tables
 
 > Source note · PubMed records a correction to the middle initial of an author in 2009 (N Engl J Med 360, p. 648).
 
@@ -5302,6 +5332,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 9 Months – 18 Months
 - Registry location summary · United States
 - Linked reports · [21217080](#21217080) · [21571150](#21571150) · [21606305](#21606305)
+
+<a id="reg-nct00007501"></a>
+### [NCT00007501](https://clinicaltrials.gov/study/NCT00007501) · Shingles Prevention Study
+
+- Age eligibility · From 60 Years
+- Registry location summary · United States
+- Linked reports · [15930418](#15930418) · [18419349](#18419349) · [19712037](#19712037)
 
 <a id="reg-nct00013611"></a>
 ### [NCT00013611](https://clinicaltrials.gov/study/NCT00013611) · Interleukin-2 Plus Antiretroviral Therapy for HIV-Infected Patients With Low CD4+ Counts (SILCAAT Study)
@@ -5634,6 +5671,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [31066001](#31066001)
 
+<a id="reg-nct01905033"></a>
+### [NCT01905033](https://clinicaltrials.gov/study/NCT01905033) · Molecular Diagnosis and Risk Stratification of Sepsis
+
+- Age eligibility · From 18 Years
+- Registry location summary · Netherlands
+- Linked reports · [25895151](#25895151)
+
 <a id="reg-nct01912456"></a>
 ### [NCT01912456](https://clinicaltrials.gov/study/NCT01912456) · A Study to Evaluate the Clinical Efficacy and Safety of Subcutaneously Administered C1-esterase Inhibitor in the Prevention of Hereditary Angioedema
 
@@ -5731,6 +5775,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 20 Years
 - Registry location summary · Multi-country
 - Linked reports · [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156)
+
+<a id="reg-nct02361528"></a>
+### [NCT02361528](https://clinicaltrials.gov/study/NCT02361528) · GM-CSF to Decrease ICU Acquired Infections
+
+- Age eligibility · From 18 Years
+- Registry location summary · France
+- Linked reports · [37267804](#37267804)
 
 <a id="reg-nct02435849"></a>
 ### [NCT02435849](https://clinicaltrials.gov/study/NCT02435849) · Study of Efficacy and Safety of CTL019 in Pediatric ALL Patients
@@ -6017,6 +6068,13 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 75 Years
 - Registry location summary · Multi-country
 - Linked reports · [40415544](#40415544)
+
+<a id="reg-nct04548869"></a>
+### [NCT04548869](https://clinicaltrials.gov/study/NCT04548869) · A Single Dose Study of the Safety, Pharmacokinetics and Pharmacodynamics of CDX-0159 in Patients With Cold Contact Urticaria, Symptomatic Dermographism, or Cholinergic Urticaria
+
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · Germany
+- Linked reports · [36385701](#36385701)
 
 <a id="reg-nct05368285"></a>
 ### [NCT05368285](https://clinicaltrials.gov/study/NCT05368285) · A Phase 2 Study of CDX-0159 in Patients With Chronic Spontaneous Urticaria

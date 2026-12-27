@@ -261,7 +261,8 @@
     "pmc": "",
     "id": "15930418",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15930418/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://teams.semel.ucla.edu/sites/default/files/publications/June%202005%20-%20A%20Vaccine%20to%20Prevent%20Herpes%20Zoster.pdf"
   },
   {
     "title": "Inflammatory cell numbers and cytokine expression in atopic dermatitis after topical pimecrolimus treatment.",
@@ -283,7 +284,8 @@
     "pmc": "",
     "id": "15934089",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15934089/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://biobadaser.ser.es/docs/5.pdf"
   },
   {
     "title": "In vivo expansion of CD4CD45RO-CD25 T cells expressing foxP3 in IL-2-treated HIV-infected patients.",
@@ -477,7 +479,8 @@
     "pmc": "",
     "id": "17178961",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17178961/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://cdn.jamanetwork.com/article-minimal/399475"
   },
   {
     "title": "Monocytes from familial cold autoinflammatory syndrome patients are activated by mild hypothermia.",
@@ -577,7 +580,7 @@
     "pmc": "",
     "id": "18799552",
     "url": "https://pubmed.ncbi.nlm.nih.gov/18799552/",
-    "access": "Abstract",
+    "access": "Article and tables",
     "notice": "PubMed records a correction to the middle initial of an author in 2009 (N Engl J Med 360, p. 648)."
   },
   {
@@ -711,7 +714,7 @@
     "pmc": "",
     "id": "20410504",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20410504/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Dichotomy in duration and severity of acute inflammatory responses in humans arising from differentially expressed proresolution pathways.",
@@ -1098,7 +1101,9 @@
     "pmc": "",
     "id": "22294731",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22294731/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.sciencedirect.com/science/article/pii/S0006497120492079",
+    "notice": "For familial type 2 the Results give 6 of 14 abnormal alongside 57%. Discussion gives 6 of 14 (43%), consistent with 8 normal in the abstract. Counts are retained."
   },
   {
     "title": "Measles antibody: reevaluation of protective titers.",
@@ -1253,7 +1258,8 @@
     "pmc": "",
     "id": "23490188",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23490188/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/1469-0691.12193"
   },
   {
     "title": "Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.",
@@ -1564,8 +1570,8 @@
     "pmc": "",
     "id": "25608756",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25608756/",
-    "access": "Abstract",
-    "notice": "The registry lists enrollment of 800. The primary report describes 785 randomized participants. The count used here comes from the report.",
+    "access": "Article and tables",
+    "notice": "The Results and trial profile show 802 randomized and 17 excluded in a blinded eligibility review. The abstract describes the 785 participants retained for analysis.",
     "notice_url": "https://clinicaltrials.gov/study/NCT00973154"
   },
   {
@@ -1671,7 +1677,8 @@
     "pmc": "",
     "id": "25895151",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25895151/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://pure.uva.nl/ws/files/2797615/177019_Vught_Thesis_complete_.pdf#page=115"
   },
   {
     "title": "Efficacy and safety of RTS,S/AS01 malaria vaccine with or without a booster dose in infants and children in Africa: final results of a phase 3, individually randomised, controlled trial.",
@@ -2149,7 +2156,7 @@
     "pmc": "",
     "id": "28754491",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28754491/",
-    "access": "Abstract"
+    "access": "Article results"
   },
   {
     "title": "Different Adjuvants Induce Common Innate Pathways That Are Associated with Enhanced Adaptive Responses against a Model Antigen in Humans.",
@@ -2298,8 +2305,9 @@
     "pmc": "",
     "id": "29374589",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29374589/",
-    "access": "Abstract",
-    "catalog_note": "The human serum observations come from the trivalent trial. A separate animal experiment reported in the same article contributes no clinical evidence here."
+    "access": "Article and tables",
+    "catalog_note": "The human serum observations come from the trivalent trial. A separate animal experiment reported in the same article contributes no clinical evidence here.",
+    "reading": "https://www.journalofinfection.com/article/S0163445318300264/pdf"
   },
   {
     "title": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia.",
@@ -2402,7 +2410,8 @@
     "pmc": "",
     "id": "29768139",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29768139/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://orbi.uliege.be/bitstream/2268/233446/1/nejmoa1706314.pdf"
   },
   {
     "title": "Altered immune cell follicular dynamics in HIV infection following influenza vaccination.",
@@ -2626,7 +2635,9 @@
     "pmc": "",
     "id": "31131994",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31131994/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://eprints.whiterose.ac.uk/id/eprint/146972/9/Yusof_et_al-2019-Arthritis_%26_Rheumatology.pdf",
+    "notice": "The text gives 281 serious infections. The four IgG columns of Table 4 do not sum to that total. Each rate is shown as published. No overall rate is reconstructed from the columns."
   },
   {
     "title": "Clinical, genetic and immunological characteristics of 40 Chinese patients with CD40 ligand deficiency.",
@@ -2637,7 +2648,8 @@
     "pmc": "",
     "id": "31179555",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31179555/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://onlinelibrary.wiley.com/doi/10.1111/sji.12798"
   },
   {
     "title": "Effect of Recombinant Zoster Vaccine on Incidence of Herpes Zoster After Autologous Stem Cell Transplantation: A Randomized Clinical Trial.",
@@ -2798,7 +2810,8 @@
     "pmc": "",
     "id": "31874182",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31874182/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://iris.uniupo.it/retrieve/dcd208cb-2d2a-4176-8dc5-b325fd111478/Rabbone-IPEX.pdf"
   },
   {
     "title": "Oral lesions in patients with primary Sjögren's syndrome. A case-control cross-sectional study.",
@@ -2943,7 +2956,7 @@
     "pmc": "",
     "id": "32380069",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32380069/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Frailty Is Associated With Increased Hemagglutination-Inhibition Titers in a 4-Year Randomized Trial Comparing Standard- and High-Dose Influenza Vaccination.",
@@ -2977,7 +2990,8 @@
     "pmc": "",
     "id": "32519434",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32519434/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://onlinelibrary.wiley.com/doi/10.1111/ajt.16132"
   },
   {
     "title": "Long-term efficacy and safety of canakinumab in patients with colchicine-resistant familial Mediterranean fever: results from the randomised phase III CLUSTER trial.",
@@ -3022,7 +3036,7 @@
     "pmc": "",
     "id": "32726565",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32726565/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Effect of ocrelizumab on vaccine responses in patients with multiple sclerosis: The VELOCE study.",
@@ -3279,9 +3293,10 @@
     "pmc": "",
     "id": "33736915",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33736915/",
-    "access": "Abstract",
+    "access": "Article and tables",
     "kind": "Secondary analysis",
-    "catalog_note": "The modeled relationships concern the same trial as the registry. The efficacy and immunogenicity cohorts differ. The models were fitted after the original trial analysis."
+    "catalog_note": "The modeled relationships concern the same trial as the registry. The efficacy and immunogenicity cohorts differ. The models were fitted after the original trial analysis.",
+    "reading": "https://epublications.vu.lt/object/elaba%3A124929197/124929197.pdf"
   },
   {
     "title": "Incidence and Risk of Infection Associated With Fingolimod in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis of 8,448 Patients From 12 Randomized Controlled Trials.",
@@ -3341,7 +3356,8 @@
     "pmc": "",
     "id": "34038736",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34038736/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.sciencedirect.com/science/article/pii/S2211124721005192"
   },
   {
     "title": "High-dose corticosteroid use and risk of hospitalization for infection in patients treated with immune checkpoint inhibitors--A nationwide register-based cohort study.",
@@ -3877,7 +3893,7 @@
     "pmc": "",
     "id": "36260792",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36260792/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Dynamics of T cell repertoire renewal following autologous hematopoietic stem cell transplantation in multiple sclerosis.",
@@ -3899,7 +3915,8 @@
     "pmc": "",
     "id": "36385701",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36385701/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://refubium.fu-berlin.de/bitstream/handle/fub188/47227/2022_Terhorst%E2%80%90Molawi_etal.pdf?isAllowed=y&sequence=1"
   },
   {
     "title": "Three-Year Update of Tisagenlecleucel in Pediatric and Young Adult Patients With Relapsed/Refractory Acute Lymphoblastic Leukemia in the ELIANA Trial.",
@@ -4026,7 +4043,8 @@
     "pmc": "",
     "id": "37267804",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37267804/",
-    "access": "Abstract"
+    "access": "Article results and abstract",
+    "reading": "https://www.sciencedirect.com/science/article/pii/S0883944123000795"
   },
   {
     "title": "Rapid reduction in Staphylococcus aureus in atopic dermatitis subjects following dupilumab treatment.",
@@ -4523,7 +4541,9 @@
     "pmc": "",
     "id": "40210411",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40210411/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://publications.ersnet.org/content/erj/65/6/2401855.full.pdf",
+    "notice": "Methods specify Spearman correlation. Table 3 is labeled Pearson. The atlas transcribes the table and leaves the estimator unresolved."
   },
   {
     "title": "Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.",
@@ -4984,7 +5004,8 @@
     "pmc": "",
     "id": "9927101",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9927101/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://cdn.jamanetwork.com/article-minimal/414409"
   },
   {
     "id": "NCT00120523",

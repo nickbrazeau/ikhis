@@ -57,7 +57,7 @@ In the same bowel series, the researchers counted goblet cells among epithelial 
 |---|---|---|---|
 | CONTEXT · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) | Small bowel and colon · Regional differences within epithelial and immune compartments | Eight donors in the expanded imaging comparison. A separate sample was used for initial method development. | [Hickey 2023](SOURCES.md#37468586) |
 | CONTEXT · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune) | Small bowel and colon · Regional differences within epithelial and immune compartments | Eight donors in the expanded imaging comparison. A separate sample was used for initial method development. | [Hickey 2023](SOURCES.md#37468586) |
-| CONTEXT · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map) | Nasal and lower airway samples · Proportions among recovered cells and regional expression profiles | 10 volunteers, 77,969 recovered cells across 35 locations | [Deprez 2020](SOURCES.md#32726565) |
+| CONTEXT · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map) | Nasal and lower airway samples · Proportions among recovered cells and regional expression profiles | 10 nonsmoking volunteers, 77,969 recovered cells across 35 airway positions | [Deprez 2020](SOURCES.md#32726565) |
 
 Proportions among sampled cells cannot be converted to organ-wide cell counts or rates of passage across the surface.
 

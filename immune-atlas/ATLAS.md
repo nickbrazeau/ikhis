@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 448 source records, 159 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 448 source records, 134 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -123,9 +123,9 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turno
 
 **How long do cells stay in the circulation?**
 
-**HOST** — Human tracer analyses reported a 5.4-day average neutrophil lifespan and, in a later model, a half-life of about 19 hours. An eight-person series also found different kinetics in acute illness and convalescence. A separate experiment tracked returning monocytes.
+**HOST** — One model put median expected neutrophil lifespan across five volunteers at 5.41 days and median half-life at 3.75 days. A later model gave a half-life of about 19 hours. A separate eight-person series compared acute illness with convalescence. Another experiment tracked returning monocytes.
 
-Evidence · [Mean time in circulation](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
+Evidence · [Estimated mean time in circulation for each volunteer](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
 
 **PATHOGEN** — The infection series started after illness began. None of these comparisons tests whether a prior measure of residence time predicts a subsequent clinical event.
 
@@ -1445,7 +1445,7 @@ Related questions · [Responses to oral and injected antigens](#gut-vaccines) ·
 
 Evidence · [Plasmablast formation in response to donor antigen](EVIDENCE.md#bela-donor) · [Frequency of total circulating plasmablasts](EVIDENCE.md#bela-blasts) · [Influenza hemagglutinin-binding memory B cells as a share of CD19-positive cells](EVIDENCE.md#bela-memory) · [Seroconversion to the H1N1 component](EVIDENCE.md#bela-serum)
 
-**PATHOGEN** — A selected observational cohort reported more CMV detection with belatacept. A synthesis of randomized comparisons had broad intervals spanning no difference.
+**PATHOGEN** — In an observational subgroup, two-year cumulative incidence of CMV viremia was 50.0% vs 34.4%. A synthesis of randomized comparisons had broad intervals spanning no difference.
 
 Evidence · [CMV in blood during follow-up](EVIDENCE.md#bela-surveillance) · [Reported CMV infection across trial definitions](EVIDENCE.md#bela-pooled)
 
@@ -2674,7 +2674,7 @@ Related questions · [Replacement antibodies](#replacement) · [Responses in ant
 
 **Do recall, new antibody responses and clinical events tell the same story during rituximab treatment?**
 
-**HOST** — In a controlled study, the difference between treatment groups was small for a tetanus recall criterion and larger for a new protein. Eight people underwent vaccine testing in a separate rheumatology cohort.
+**HOST** — In a controlled study, the difference between treatment groups was small for a tetanus recall criterion and larger for a new protein. In a separate rheumatology cohort, 29 people had antibody testing and eight returned for retesting after vaccination.
 
 Evidence · [At least a fourfold rise in tetanus IgG](EVIDENCE.md#ra-tetanus) · [At least a twofold rise to one or more pneumococcal serotypes](EVIDENCE.md#ra-capsule) · [Detectable antibody to an unfamiliar protein antigen](EVIDENCE.md#ra-new) · [Post-vaccination response in the small tested subset](EVIDENCE.md#rheum-challenge)
 
