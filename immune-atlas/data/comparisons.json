@@ -3,7 +3,7 @@
     "id": "neutrophil-supply",
     "host": "P01-H2",
     "clinical": "P01-P1",
-    "reading": "Filgrastim changed both the counts and the number of illnesses. Effects on other cell properties could contribute to the clinical result.",
+    "reading": "The immediate filgrastim group had higher neutrophil counts and fewer infection-related reports per month. Diaries and records included fever. Changes in other cell properties could also contribute.",
     "change": "Fewer subsequent events among participants with larger early count gains within each arm would strengthen the link, although severity could still affect both."
   },
   {

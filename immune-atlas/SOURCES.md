@@ -1975,7 +1975,7 @@ Mult Scler J Exp Transl Clin · [PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/
 
 **Efficacy of the Herpes Zoster Subunit Vaccine in Adults 70 Years of Age or Older.**
 
-N Engl J Med · [PMID 27626517](https://pubmed.ncbi.nlm.nih.gov/27626517/) · [DOI](https://doi.org/10.1056/nejmoa1603800) · Abstract
+N Engl J Med · [PMID 27626517](https://pubmed.ncbi.nlm.nih.gov/27626517/) · [DOI](https://doi.org/10.1056/nejmoa1603800) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1603800) · Article and tables
 
 - Study · ZOE-70 · [First zoster episode in the trial enrolling adults aged 70 or older](EVIDENCE.md#zoe-seventy)
 - Participant groups · Older adults (study description)
@@ -2819,10 +2819,11 @@ Ann Intern Med · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/) · 
 
 **A controlled trial of long-term inhaled hypertonic saline in patients with cystic fibrosis.**
 
-N Engl J Med · [PMID 16421364](https://pubmed.ncbi.nlm.nih.gov/16421364/) · [DOI](https://doi.org/10.1056/nejmoa043900) · Abstract
+N Engl J Med · [PMID 16421364](https://pubmed.ncbi.nlm.nih.gov/16421364/) · [DOI](https://doi.org/10.1056/nejmoa043900) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/nejmoa043900) · Article results and figures
 
-- Study · PMID-16421364 · [Proportion free of pulmonary exacerbation](EVIDENCE.md#airway-flare)
+- Study · PMID-16421364 · [Freedom from pulmonary exacerbation by two definitions](EVIDENCE.md#airway-flare)
 - Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Australia
 - PubMed age headings · Adolescent · Adult · Child
 - Registered studies · [NCT00271310](#reg-nct00271310)
 
@@ -5249,7 +5250,7 @@ J Clin Invest · [PMID 37788096](https://pubmed.ncbi.nlm.nih.gov/37788096/) · [
 
 **Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults.**
 
-N Engl J Med · [PMID 25916341](https://pubmed.ncbi.nlm.nih.gov/25916341/) · [DOI](https://doi.org/10.1056/nejmoa1501184) · Abstract
+N Engl J Med · [PMID 25916341](https://pubmed.ncbi.nlm.nih.gov/25916341/) · [DOI](https://doi.org/10.1056/nejmoa1501184) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1501184) · Article and tables
 
 - Study · ZOE-50 · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.md#zoe-fifty)
 - Participant groups · Adults, Older adults (study description)
@@ -5650,12 +5651,15 @@ MedComm (2020) · [PMID 42928785](https://pubmed.ncbi.nlm.nih.gov/42928785/) · 
 
 **Emapalumab in Children with Primary Hemophagocytic Lymphohistiocytosis.**
 
-N Engl J Med · [PMID 32374962](https://pubmed.ncbi.nlm.nih.gov/32374962/) · [DOI](https://doi.org/10.1056/nejmoa1911326) · Abstract
+N Engl J Med · [PMID 32374962](https://pubmed.ncbi.nlm.nih.gov/32374962/) · [DOI](https://doi.org/10.1056/nejmoa1911326) · [Reviewed copy](https://iris.uniroma1.it/retrieve/e3835326-fb32-15e8-e053-a505fe0a3de9/Locatelli_Emapalumab_2020.pdf) · Article and tables
 
 > [Source notice](https://clinicaltrials.gov/study/NCT01818492?tab=results) · The trial paper and initial NCT01818492 response results use the same July 2017 cutoff. P values in the abstract and the one-sided exact tests posted in the register differ. Use the registered intervals with the corresponding analysis sets.
 
-- Study · NCT01818492 · [Children with severe infections](EVIDENCE.md#ema-safety)
-- Participant groups · Infants and toddlers, Children and adolescents (registry baseline)
+> Catalog note · The summary counts children with severe infections. Table 2 counts people with events coded as serious, separately before and from the start of transplant conditioning. The safety text also counts episodes.
+
+- Study · NCT01818492 · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant
 - Registered studies · [NCT01818492](#reg-nct01818492) · [NCT02069899](#reg-nct02069899)
 
@@ -5688,9 +5692,10 @@ Open Forum Infect Dis · [PMID 32500087](https://pubmed.ncbi.nlm.nih.gov/3250008
 
 **Prevention of Hereditary Angioedema Attacks with a Subcutaneous C1 Inhibitor.**
 
-N Engl J Med · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/) · [DOI](https://doi.org/10.1056/nejmoa1613627) · Abstract
+N Engl J Med · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/) · [DOI](https://doi.org/10.1056/nejmoa1613627) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627) · Article and tables
 
 - Study · NCT01912456 · [Change in attack frequency relative to placebo periods](EVIDENCE.md#hae-attacks)
+- Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adult
 - Registered studies · [NCT01912456](#reg-nct01912456)
@@ -5805,7 +5810,7 @@ Clin Infect Dis · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/) ·
 
 **Influenza vaccination of pregnant women and protection of their infants.**
 
-N Engl J Med · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480) · Abstract
+N Engl J Med · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/) · [DOI](https://doi.org/10.1056/nejmoa1401480) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1401480) · Article and tables
 
 - Study · NCT01306669 · [Maternal response and newborn antibody titer](EVIDENCE.md#sa-titers) · [Laboratory-confirmed influenza in infants of mothers without HIV](EVIDENCE.md#sa-infant)
 - Study · NCT01306682 · [Laboratory-confirmed influenza during maternal follow-up](EVIDENCE.md#sa-mothers-hiv)
@@ -7148,10 +7153,11 @@ Ann Rheum Dis · [PMID 32571870](https://pubmed.ncbi.nlm.nih.gov/32571870/) · [
 
 **AR101 Oral Immunotherapy for Peanut Allergy.**
 
-N Engl J Med · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [DOI](https://doi.org/10.1056/nejmoa1812856) · Abstract
+N Engl J Med · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [DOI](https://doi.org/10.1056/nejmoa1812856) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1812856) · Article and tables
 
 - Study · NCT02635776 · [Participants tolerating the prespecified challenge threshold without dose-limiting symptoms](EVIDENCE.md#palisade-challenge) · [Participants whose maximum adverse event severity was severe during treatment](EVIDENCE.md#palisade-events)
-- Participant groups · Children and adolescents (study description)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged · Young Adult
 - Registered studies · [NCT02635776](#reg-nct02635776)
 
@@ -8249,9 +8255,11 @@ J Allergy Clin Immunol · [PMID 17321581](https://pubmed.ncbi.nlm.nih.gov/173215
 
 **Sutimlimab in Cold Agglutinin Disease.**
 
-N Engl J Med · [PMID 33826820](https://pubmed.ncbi.nlm.nih.gov/33826820/) · [DOI](https://doi.org/10.1056/nejmoa2027760) · Abstract
+N Engl J Med · [PMID 33826820](https://pubmed.ncbi.nlm.nih.gov/33826820/) · [DOI](https://doi.org/10.1056/nejmoa2027760) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2027760) · Article and tables
 
 - Study · CARDINAL-CAD · [Hemoglobin normalization or gain without transfusion or prohibited treatment](EVIDENCE.md#cardinal-hgb) · [Reported meningococcal infection](EVIDENCE.md#cardinal-events)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Aged · Aged, 80 and over · Middle Aged
 - Registered studies · [NCT03347396](#reg-nct03347396)
 
@@ -10015,9 +10023,10 @@ ClinicalTrials.gov · [NCT04851964](https://clinicaltrials.gov/study/NCT04851964
 
 **Treatment of hereditary angioedema with a vapor-heated C1 inhibitor concentrate.**
 
-N Engl J Med · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/) · [DOI](https://doi.org/10.1056/nejm199606203342503) · Abstract
+N Engl J Med · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/) · [DOI](https://doi.org/10.1056/nejm199606203342503) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/nejm199606203342503) · Article and tables
 
 - Study · PMID-8628358 · [Functional C1 inhibitor, C4 and swelling scores](EVIDENCE.md#hae-protein)
+- Reported setting · United States
 
 <a id="19712037"></a>
 ### Weinberg 2009 · 19712037

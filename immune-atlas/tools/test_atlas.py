@@ -576,8 +576,8 @@ class AtlasTests(unittest.TestCase):
                          (285, 1770, 850, 1134))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 828, "PATHOGEN": 827, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 203)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 303)
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 194)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 292)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 324)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -873,6 +873,19 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("25, 24, 22 and 22 for CD4", early["denominator"])
         self.assertIn("17.78–58.71", early["uncertainty"])
         self.assertIn("preemptive treatment or disease", self.obs["liver-poly-event"]["qualification"])
+
+    def test_clinical_denominators_and_outcomes_are_specific(self):
+        self.assertIn("95 and 103 infants", self.obs["sa-titers"]["denominator"])
+        self.assertIn("19/1,026 (1.9%) vs 37/1,023", self.obs["sa-infant"]["estimate"])
+        self.assertIn("0.2–82.1%", self.obs["sa-mothers-hiv"]["uncertainty"])
+        self.assertIn("76% vs 62%", self.obs["airway-flare"]["estimate"])
+        self.assertIn("41% vs 16%", self.obs["airway-flare"]["estimate"])
+        self.assertIn("90 daily observations", self.obs["hae-protein"]["denominator"])
+        self.assertIn("week 3", self.obs["hae-attacks"]["window"])
+        self.assertIn("11/34", self.obs["ema-safety"]["estimate"])
+        self.assertIn("8/23", self.obs["ema-safety"]["estimate"])
+        self.assertIn("13/24 had 23", self.obs["cardinal-events"]["estimate"])
+        self.assertIn("exit food challenge", self.obs["palisade-events"]["window"])
 
     def test_full_text_error_labels_follow_figures(self):
         self.assertIn("SD", self.sources["41611123"]["catalog_note"])

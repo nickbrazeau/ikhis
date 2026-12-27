@@ -929,7 +929,7 @@ Return to function · [When are the relevant groups patients, samples or courses
 
 Was infection present at diagnosis, or recorded during follow-up?
 
-**Clinical observation** · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial) · [Children with severe infections](EVIDENCE.md#ema-safety)
+**Clinical observation** · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial) · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety)
 
 **Host measurement** · [Overall response in the initial treated group](EVIDENCE.md#ema-all) · [Ferritin normalization under two definitions](EVIDENCE.md#real-hlh-ferritin)
 
@@ -2673,7 +2673,6 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [At least one serious infection](EVIDENCE.md#baff-phase2-events) | Two New York centers in the phase 2 lupus trial | Trial adverse event | [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) |
 | [Children with at least one episode meeting the primary severe malaria definition](EVIDENCE.md#rtss-severe) | Children aged 5–17 months at enrollment in the African phase 3 trial | Clinical and laboratory criteria | [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) |
 | [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) | Children under three years with sickle cell anemia | Clinical and laboratory criteria | [Prevention at different ages](ATLAS.md#spleen-prevention) |
-| [Children with severe infections](EVIDENCE.md#ema-safety) | Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. | Trial adverse event | [Measures of response in primary HLH](ATLAS.md#hlh-activation) |
 | [CMV infection or reactivation of grade 3 or higher](EVIDENCE.md#reach2-cmv-grade) | Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease | Trial adverse event | [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) |
 | [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health) | Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function | Adjudicated outcome | [Splenic filtration](ATLAS.md#splenic-filter) |
 | [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) | Patients in a Freiburg clinic after splenectomy or with reduced or absent splenic function | Adjudicated outcome | [Splenic filtration](ATLAS.md#splenic-filter) |
@@ -2737,6 +2736,7 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [Serious reports under selected zoster terms](EVIDENCE.md#zoe-serious) | Adults receiving their own blood-forming cells after treatment | Trial adverse event | [Who counts as a case?](ATLAS.md#zoster-populations) |
 | [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults) | Adults with severe chronic primary neutropenia | Records, registry or codes | [Neutropenia over time](ATLAS.md#neutropenia-course) |
 | [Severe infections and their relation to pretreatment IgG](EVIDENCE.md#ra-air) | French registry participants with rheumatoid arthritis exposed to rituximab | Defined study endpoint | [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) |
+| [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety) | Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. | Trial adverse event | [Measures of response in primary HLH](ATLAS.md#hlh-activation) |
 | [Severe infections per participant-year](EVIDENCE.md#subclass-severe) | Dutch participants with IgG subclass deficiency, impaired specific polysaccharide response or both and recurrent infection | Defined study endpoint | [Specific antibody response and recurrent illness](ATLAS.md#subclass-response) |
 | [Severe lower respiratory illness among identified infections](EVIDENCE.md#kilifi-severe) | Children in the Kilifi birth cohort in Kenya | Clinical and laboratory criteria | [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory) |
 | [Severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-primary-severe) | Infants born to participants in the MATISSE pregnancy trial | Adjudicated outcome | [Antibody transfer before birth](ATLAS.md#placental-rsv) |
@@ -2790,7 +2790,7 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [Laboratory-confirmed influenza during maternal follow-up](EVIDENCE.md#sa-mothers-hiv) | Pregnant South African participants living with HIV | Clinical and laboratory criteria | [Influenza antibody in early life](ATLAS.md#placental-influenza) |
 | [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) | Adults living with HIV in the Johannesburg vaccine trial | Clinical and laboratory criteria | [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) |
 | [Laboratory-confirmed influenza in infants](EVIDENCE.md#dhaka-infant) | Infants of pregnant trial participants in Bangladesh | Clinical and laboratory criteria | [Antibody in human milk](ATLAS.md#milk-antibodies) |
-| [Laboratory-confirmed influenza in infants of mothers without HIV](EVIDENCE.md#sa-infant) | South African participants without HIV in a maternal influenza vaccination trial | Clinical and laboratory criteria | [Influenza antibody in early life](ATLAS.md#placental-influenza) |
+| [Laboratory-confirmed influenza in infants of mothers without HIV](EVIDENCE.md#sa-infant) | Infants born to South African trial participants without HIV | Clinical and laboratory criteria | [Influenza antibody in early life](ATLAS.md#placental-influenza) |
 | [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower) | Cohabiting pairs including one partner with atopic asthma and one healthy partner | Symptoms or diary | [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) |
 | [Modeled antibody level and clinical malaria](EVIDENCE.md#kilifi-four-link) | Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial | Clinical and laboratory criteria | [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer) |
 | [Nasopharyngitis reported during treatment](EVIDENCE.md#vitiligo-nose) | Treated participants from TRuE-V1, TRuE-V2 and the extension | Trial adverse event | [Cell loss and visible recovery](ATLAS.md#skin-targets) |

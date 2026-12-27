@@ -21,7 +21,7 @@
       "hm.absolute-neutrophil-count"
     ],
     "host": "In severe chronic neutropenia, immediate filgrastim raised the circulating neutrophil count relative to observation. A separate study measured how well the cells moved.",
-    "clinical": "The same randomized trial recorded fewer infection-related events with filgrastim. Its definition included fever. A longer registry study asked about death from sepsis in congenital disease.",
+    "clinical": "In the same randomized trial the median was 0.20 vs 0.50 infection-related events per month over five vs four months. The definition included fever. A longer registry study asked about death from sepsis in congenital disease.",
     "reading": "Randomization links the treatment to changes in both the blood count and the burden of illness. The migration assay asks whether the recovered cells can perform a particular task.",
     "boundary": "The trial did not isolate how much of the clinical difference was explained by the count. The later registry grouped people by treatment response, which can also reflect disease severity.",
     "related": [
@@ -7915,7 +7915,7 @@
       "mol.ferritin"
     ],
     "host": "A trial combined examination and laboratory results. Its 27 previously treated children are included in the full group of 34. In a separate clinical series two definitions of a ferritin response classified 20 and 39 of the same 45 people.",
-    "clinical": "In the hospital series 25 of 46 had infection recorded at diagnosis. The trial documented severe infections during treatment in ten children. The counts describe different people at different stages of illness.",
+    "clinical": "In the hospital series 25 of 46 had infection recorded at diagnosis. In the trial ten children had severe infections during treatment. The table of serious infections counts different reporting periods before and after conditioning begins.",
     "reading": "Normalization depends on the initial value, threshold and sampling schedule. A change in a marker of inflammation cannot distinguish concurrent illness from successful recovery in every person.",
     "boundary": "There was no untreated comparison. Concurrent medication, severity, timing of transplant and missing measurements limit interpretation. Clinical classification as primary HLH does not identify a single molecular cause.",
     "related": [

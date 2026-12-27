@@ -3323,18 +3323,18 @@ Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 <a id="sa-titers"></a>
 ### sa-titers · Maternal response and newborn antibody titer
 
-**The vaccinated group had higher maternal seroconversion and higher newborn inhibition titers.** No contrast interval reported in the abstract.
+**Maternal seroconversion was 103/142 vs 12/148 for H1N1, 92/142 vs 4/148 for H3N2 and 131/142 vs 3/148 for B/Victoria. Newborn geometric mean titers in that order were 93.3 vs 17.2, 41.8 vs 12.7 and 80.6 vs 21.4.** P &lt; .001 for each listed comparison. For H1N1 the 95% CIs for newborn mean titers were 71.1–122.4 and 13.8–22.7.
 
 - Randomized double-blind comparison · South African participants without HIV in a maternal influenza vaccination trial · Maternal and newborn serum
 - Index · Passive immunization · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — Maternal influenza vaccination versus placebo
-- Denominator — 2,116 pregnant participants without HIV. Immune subgroup size unavailable in the abstract.
-- Window — One month after vaccination and at birth
-- Limits — The report includes a second trial for participants with HIV. The infant outcome comparison here relates to the group without HIV.
+- Denominator — Of 2,116 mothers, the immunogenicity analysis included 142 vaccine and 148 placebo recipients. Newborn samples came from 95 and 103 infants respectively.
+- Window — Mothers one month after vaccination and newborns within seven days of birth
+- Limits — The immune samples represent a subset. The trial reports the infant clinical comparison in a larger population. A group difference does not link each newborn titer to subsequent illness.
 
 [Madhi 2014](SOURCES.md#25184864) · NCT01306669 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/)
 
-Abstract · Abstract, immunogenicity results
+Article and tables · Table 3, maternal seroconversion and newborn hemagglutination inhibition titers in the cohort without HIV
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
@@ -4433,18 +4433,18 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 <a id="palisade-challenge"></a>
 ### palisade-challenge · Participants tolerating the prespecified challenge threshold without dose-limiting symptoms
 
-**250 of 372 (67.2%) versus 5 of 124 (4.0%). Difference 63.2 percentage points.** 95% CI 53.0–73.3 percentage points.
+**250/372 (67.2%) vs 5/124 (4.0%) met the prespecified 600 mg peanut protein threshold with at most mild symptoms. The difference was 63.2 percentage points.** 95% CI 53.0–73.3 percentage points, P &lt; .001.
 
 - Randomized placebo-controlled oral immunotherapy trial · Children and adolescents aged 4–17 years with established peanut allergy in PALISADE · Supervised food challenge
 - Index · Disease cohort · Noninfectious challenge · Functional challenge outcome · Whole person
 - Comparison — Active treatment versus placebo
-- Denominator — 496 participants aged 4–17 among 551 participants who received a study intervention
+- Denominator — 496 treated children aged 4–17 (372 active and 124 placebo) among 499 randomized in that age range. The trial also treated 55 older participants.
 - Window — Trial exit after the treatment period
 - Limits — The primary result applies to the pediatric age range during treatment. Efficacy was not demonstrated in the older participants. The endpoint cannot establish durable tolerance after stopping.
 
 [PALISADE 2018](SOURCES.md#30449234) · NCT02635776 · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/)
 
-Abstract · Abstract, primary efficacy endpoint
+Article and tables · Statistical Analysis, participant flow in Figure 1 and primary outcome in Figure 2
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -4453,18 +4453,18 @@ Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 <a id="palisade-events"></a>
 ### palisade-events · Participants whose maximum adverse event severity was severe during treatment
 
-**4.3% versus 0.8%.** No contrast interval reported in the abstract.
+**4.3% vs 0.8% had a maximum adverse event intensity graded severe.** The report gives no interval for this difference. The separate serious event count was nine events in eight active participants vs one event in one placebo participant.
 
 - Randomized placebo-controlled oral immunotherapy trial · Children and adolescents aged 4–17 years with established peanut allergy in PALISADE · Trial safety follow-up
 - Index · Disease cohort · Assigned treatment or comparison · Clinical course · Whole person
 - Comparison — Active treatment versus placebo
-- Denominator — 496 participants aged 4–17 among 551 participants who received a study intervention
-- Window — During treatment
-- Limits — Severity grading differs from classification as a serious adverse event. Treatment-period adverse events differ from symptoms during the exit challenge.
+- Denominator — 496 treated children aged 4–17 (372 active and 124 placebo) among 499 randomized in that age range. The trial also treated 55 older participants.
+- Window — Intervention period excluding the exit food challenge
+- Limits — A serious adverse event and a severe symptom use different classification rules. The severity percentages exclude the exit food challenge.
 
 [PALISADE 2018](SOURCES.md#30449234) · NCT02635776 · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/)
 
-Abstract · Abstract, intervention-period adverse events
+Article and tables · Safety results, intervention period, severity distribution and paragraph on serious adverse events
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -6499,18 +6499,18 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 <a id="hae-protein"></a>
 ### hae-protein · Functional C1 inhibitor, C4 and swelling scores
 
-**The investigators reported near-normal functional C1 inhibitor and C4 after replacement. Several site-specific daily swelling scores were lower during prevention.** No contrast interval reported in the abstract.
+**Functional C1 inhibitor rose promptly after replacement. C4 reached the normal range by 24 hours. Mean total daily swelling scores were 0.191 during replacement vs 0.500 during placebo.** Standard errors for the daily scores were 0.044 and 0.089, P &lt; .001 by analysis of variance.
 
 - Placebo-controlled studies of prevention and acute attacks · Patients with hereditary angioedema and reduced functional C1 inhibitor · Plasma and swelling symptoms
 - Index · Inborn disorder · Reconstitution or replacement · Multiple readouts · Blood with paired assessment
 - Comparison — C1 inhibitor replacement versus placebo
-- Denominator — Six people in the prevention crossover study. The separate attack study counted infusions.
-- Window — Two 17-day periods in the prevention comparison
-- Limits — The abstract reports biochemical findings across the study report and symptoms for the prevention comparison. The small study cannot establish mediation by a measured protein.
+- Denominator — Six participants in a crossover comparison, with 90 daily observations per period. Four participants continued androgen therapy.
+- Window — Two 17-day prevention periods separated by at least three weeks
+- Limits — The 90 measurements per period came from six people. Separate analyses of acute attacks counted individual treatments. The crossover comparison does not establish mediation by the measured proteins.
 
 [Waytes 1996](SOURCES.md#8628358) · PMID-8628358 · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/)
 
-Abstract · Abstract, results
+Article and tables · Prophylaxis study, Figure 1 and Table 1, total daily symptom score
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -6519,18 +6519,18 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 <a id="hae-attacks"></a>
 ### hae-attacks · Change in attack frequency relative to placebo periods
 
-**Mean differences of −2.42 and −3.51 attacks per month in the two study comparisons.** 95% CIs −3.38 to −1.46 and −4.21 to −2.81, respectively.
+**Estimated monthly attacks averaged 1.19 vs 3.61 and 0.52 vs 4.03. The respective within-person differences were −2.42 and −3.51 attacks per month.** 95% CIs −3.38 to −1.46 and −4.21 to −2.81 respectively, each P &lt; .001.
 
 - COMPACT randomized double-blind crossover trial · People with type I or II hereditary angioedema and frequent recent attacks · Clinical attack surveillance
 - Index · Inborn disorder · Reconstitution or replacement · Symptoms or reactivity · Whole person
 - Comparison — Two active replacement groups compared with their matched placebo periods
-- Denominator — 90 randomized, 79 completed
-- Window — Two treatment periods of 16 weeks
-- Limits — Participants crossed between active and placebo periods. Treatment periods are dependent observations. The outcome is swelling.
+- Denominator — 90 randomized, 79 completed. Available treatment periods came from 43 vs 44 patients for the lower-dose comparison and 43 vs 42 for the higher-dose comparison.
+- Window — Two 16-week periods. The efficacy analysis started at week 3 of each period.
+- Limits — Each participant crossed between an active and a placebo period. The analysis used available observations without imputing missing periods. The endpoint was swelling.
 
 [Longhurst 2017](SOURCES.md#28328347) · NCT01912456 · [PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/)
 
-Abstract · Abstract, results
+Article and tables · COMPACT, Statistical Analysis and Table 2, time-normalized attacks per month in each treatment sequence
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -13797,18 +13797,18 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 <a id="cardinal-hgb"></a>
 ### cardinal-hgb · Hemoglobin normalization or gain without transfusion or prohibited treatment
 
-**13 of 24 (54%) met the composite. Separately, 17 of 24 avoided transfusion from weeks 5 through 26.** No concurrent control.
+**13/24 (54%) met the composite. Separately, 17/24 avoided transfusion from weeks 5 through 26.** 95% CI 33–74% for the composite response. The study had no concurrent control.
 
 - Open-label, single-group study · People with cold agglutinin disease and a recent history of transfusion · Blood and treatment records
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
-- Comparison — Hemoglobin at least 12 g/dL or increase of at least 2 g/dL with additional response rules
-- Denominator — 24 treated participants
-- Window — 26 weeks, hemoglobin assessment at weeks 23, 25 and 26
+- Comparison — Mean hemoglobin at least 12 g/dL or a gain of at least 2 g/dL, with no transfusion in weeks 5–26 and no prohibited medication
+- Denominator — 24 treated participants aged 55–85 at 16 centers in eight countries
+- Window — First 26 weeks. The hemoglobin assessment used the mean of weeks 23, 25 and 26.
 - Limits — Thresholds and transfusion history differ from CADENZA. Comparing raw percentages would mix the patient and endpoint differences.
 
 [Röth 2021](SOURCES.md#33826820) · CARDINAL-CAD · [PMID 33826820](https://pubmed.ncbi.nlm.nih.gov/33826820/)
 
-Abstract · Abstract, composite criterion and transfusion results
+Article and tables · Part A, primary efficacy endpoint definition and Results on response and transfusions
 
 Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
@@ -20815,18 +20815,18 @@ Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 <a id="sa-infant"></a>
 ### sa-infant · Laboratory-confirmed influenza in infants of mothers without HIV
 
-**1.9% versus 3.6%. Estimated efficacy 48.8%.** 95% CI 11.6–70.4%.
+**19/1,026 (1.9%) vs 37/1,023 (3.6%) had confirmed influenza. Estimated efficacy was 48.8%.** 95% CI 11.6–70.4% for vaccine efficacy, P = .01.
 
-- Randomized double-blind comparison · South African participants without HIV in a maternal influenza vaccination trial · Infant respiratory follow-up
+- Randomized double-blind comparison · Infants born to South African trial participants without HIV · Infant respiratory follow-up
 - Index · Passive immunization · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Maternal influenza vaccination versus placebo
-- Denominator — Infants of the 2,116 participating women without HIV. Infant analysis count unavailable in abstract.
+- Denominator — 1,026 infants in the maternal vaccination group vs 1,023 in the placebo group
 - Window — Birth to 24 weeks
 - Limits — The attack rates describe a particular population and exposure period. They cannot establish the relative contribution of placental transfer and reduced exposure at home.
 
 [Madhi 2014](SOURCES.md#25184864) · NCT01306669 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/)
 
-Abstract · Abstract, infant attack rates
+Article and tables · Table 4, intention-to-treat infant cohort without maternal HIV, all influenza strains
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
@@ -20839,18 +20839,18 @@ Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 <a id="sa-mothers-hiv"></a>
 ### sa-mothers-hiv · Laboratory-confirmed influenza during maternal follow-up
 
-**7.0% versus 17.0%. Estimated efficacy 57.7%.** 95% CI 0.2–82.1%.
+**Confirmed influenza occurred in 7/100 (7.0%) vs 16/94 (17.0%). Estimated efficacy was 57.7%.** 95% CI 0.2–82.1% for vaccine efficacy. The table reports P = .05.
 
 - Randomized double-blind comparison · Pregnant South African participants living with HIV · Maternal respiratory follow-up
 - Index · Acquired dysfunction · Airway · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Maternal influenza vaccination versus placebo
-- Denominator — 194 pregnant participants with HIV
+- Denominator — 100 vaccine and 94 placebo recipients in the separate trial of pregnant women with HIV
 - Window — Following vaccination through 24 weeks after delivery
-- Limits — The outcome occurred in the vaccinated adults. It cannot be used as an estimate for their infants.
+- Limits — The interval is wide and baseline HIV characteristics differed between groups. These cases occurred in the adults. The infants had separate surveillance and denominators.
 
 [Madhi 2014](SOURCES.md#25184864) · NCT01306682 · [PMID 25184864](https://pubmed.ncbi.nlm.nih.gov/25184864/)
 
-Abstract · Abstract, maternal attack rates in the second trial
+Article and tables · Table 4, intention-to-treat women with HIV, all influenza strains and Results on maternal efficacy
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
@@ -27041,18 +27041,18 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 <a id="zoe-fifty"></a>
 ### zoe-fifty · First confirmed zoster in the modified vaccinated cohort
 
-**6 vs 210 confirmed cases, 0.3 vs 9.1 per 1,000 person-years. Efficacy 97.2%.** 95% CI 93.7–99.0%. P &lt; .001.
+**6 vs 210 confirmed cases over 23,297.0 vs 23,170.5 person-years, or 0.3 vs 9.1 per 1,000 person-years. Efficacy was 97.2%.** 95% CI 93.7–99.0%. P &lt; .001.
 
 - Randomized placebo-controlled trial · Adults aged at least 50 in the main ZOE-50 clinical analysis · Clinical follow-up
 - Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Recombinant vaccine vs placebo
-- Denominator — 7,344 vs 7,415 in the primary analysis. The report also describes 7,698 vs 7,713 in the broader population.
-- Window — Mean follow-up 3.2 years
-- Limits — The posted efficacy denominator is smaller than the total evaluable population in the abstract. Immune measurements were made in selected subsets.
+- Denominator — 7,344 vs 7,415 in the primary analysis, compared with 7,698 vs 7,713 in the total vaccinated cohort with efficacy data.
+- Window — Starting one month after the second dose, mean follow-up 3.2 years
+- Limits — The analysis excluded participants missing the second dose and those with confirmed disease within a month after it. Immune measurements came from selected subsets.
 
 [Lal 2015](SOURCES.md#25916341) · ZOE-50 · [PMID 25916341](https://pubmed.ncbi.nlm.nih.gov/25916341/)
 
-Abstract and registry results · Abstract, results. NCT01165177, first outcome, overall age groups.
+Article and tables · ZOE-50, Table 2, modified vaccinated cohort, all ages and footnote. NCT01165177, first outcome.
 
 Clinical setting · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
@@ -27067,18 +27067,18 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 <a id="zoe-seventy"></a>
 ### zoe-seventy · First zoster episode in the trial enrolling adults aged 70 or older
 
-**23 vs 223 confirmed cases, 0.9 vs 9.2 per 1,000 person-years. Efficacy 89.8%.** 95% CI 84.2–93.7%. P &lt; .001.
+**23 vs 223 confirmed cases over 24,405.1 vs 24,167.8 person-years, or 0.9 vs 9.2 per 1,000 person-years. Efficacy was 89.8%.** 95% CI 84.2–93.7%. P &lt; .001.
 
 - Randomized placebo-controlled trial · Adults aged at least 70 in the ZOE-70 trial · Clinical follow-up
 - Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Recombinant vaccine vs placebo
-- Denominator — 6,541 vs 6,622 in the primary analysis. The broader population included 6,950 per group.
-- Window — Mean follow-up 3.7 years
+- Denominator — 6,541 vs 6,622 after excluding those without a second dose or with disease within the first month after it. The broader cohort included 6,950 per group.
+- Window — Starting one month after the second dose, mean follow-up 3.7 years
 - Limits — The article also pools people aged 70 or older from both trials. This row uses ZOE-70 alone. Comparing it with ZOE-50 does not isolate an age effect.
 
 [Cunningham 2016](SOURCES.md#27626517) · ZOE-70 · [PMID 27626517](https://pubmed.ncbi.nlm.nih.gov/27626517/)
 
-Abstract and registry results · Abstract, ZOE-70 results. NCT01165229, first outcome, overall age groups.
+Article and tables · ZOE-70, Table 1, overall herpes zoster row in the modified vaccinated cohort and footnote. NCT01165229, first outcome.
 
 Clinical setting · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
@@ -30973,22 +30973,24 @@ Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course
 [Measurement index and dictionary terms](MEASURES.md#vexas-azacitidine)
 
 <a id="ema-safety"></a>
-### ema-safety · Children with severe infections
+### ema-safety · Severe infections during treatment and serious infection reports around transplant conditioning
 
-**Ten patients developed severe infections during treatment.** The abstract does not give a rate per unit of time or a confidence interval.
+**Ten children developed severe infections during treatment. Before conditioning, 11/34 had a serious infection (13 episodes, eight severe). From conditioning onward, 8/23 had a serious infection (15 episodes, four severe).** The two periods overlap in participants. Their counts cannot be added to estimate how many children were affected. The report gives no comparison interval for this uncontrolled series.
 
 - Single-group open-label trial · Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Reported during treatment without a concurrent comparison group
-- Denominator — 34 treated children by the initial cutoff, 26 of whom completed the study
-- Window — Treatment period, planned for eight weeks but variable with timing of transplantation
-- Limits — The trial combined therapies in children with active disease. No table relating an individual biomarker response to infection is available in the abstract.
+- Denominator — 34 children received treatment by the initial cutoff. Before transplant conditioning 34 contributed safety data. From the start of conditioning 23 contributed data.
+- Window — During treatment for the severe infection count. Table 2 separates follow-up before conditioning from the period starting at conditioning and ending at the last observation.
+- Limits — Severity grades intensity. Seriousness is an adverse event classification. At entry 35% had an ongoing infection or positive microbiologic test. Illness, concomitant therapy and transplant care limit attribution.
 
 [Locatelli 2020](SOURCES.md#32374962) · NCT01818492 · [PMID 32374962](https://pubmed.ncbi.nlm.nih.gov/32374962/)
 
-Abstract · Abstract, Methods and Results, safety paragraph
+Article and tables · Summary, Results on infections, Table 2 and its note defining the conditioning periods
 
 > [Source notice](https://clinicaltrials.gov/study/NCT01818492?tab=results) · The trial paper and initial NCT01818492 response results use the same July 2017 cutoff. P values in the abstract and the one-sided exact tests posted in the register differ. Use the registered intervals with the corresponding analysis sets.
+
+> Catalog note · The summary counts children with severe infections. Table 2 counts people with events coded as serious, separately before and from the start of transplant conditioning. The safety text also counts episodes.
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
@@ -32773,18 +32775,18 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 <a id="cardinal-events"></a>
 ### cardinal-events · Reported meningococcal infection
 
-**No cases reported among 24 participants.** A short series with zero observed events gives limited information about uncommon events.
+**No meningococcal infections occurred. Overall 13/24 had 23 infections, and 2/24 had at least one serious infection.** A series of 24 people followed for 26 weeks provides limited information about uncommon outcomes.
 
 - Open-label, single-group study · People with cold agglutinin disease and a recent history of transfusion · Trial safety follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Bacterial · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — One treated group
-- Denominator — 24 treated participants
+- Denominator — 24 treated participants aged 55–85
 - Window — 26 weeks
-- Limits — This observation is specific to one event category. It cannot be used to infer absence of other infections.
+- Limits — The study included vaccination during screening for participants without recent coverage. Zero cases in one category cannot establish zero risk or the absence of other infections.
 
 [Röth 2021](SOURCES.md#33826820) · CARDINAL-CAD · [PMID 33826820](https://pubmed.ncbi.nlm.nih.gov/33826820/)
 
-Abstract · Abstract, final safety results
+Article and tables · Part A, Methods on vaccination, Safety results and Table 2
 
 Clinical setting · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
 
@@ -39839,20 +39841,20 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 [Measurement index and dictionary terms](MEASURES.md#p06-c2)
 
 <a id="airway-flare"></a>
-### airway-flare · Proportion free of pulmonary exacerbation
+### airway-flare · Freedom from pulmonary exacerbation by two definitions
 
-**76% vs 62% remained free of exacerbations.** P = .03. No contrast interval in abstract.
+**At week 48, 76% vs 62% remained free of exacerbations requiring intravenous antibiotics. With symptoms alone defining exacerbation, the corresponding estimates were 41% vs 16%.** Time to first exacerbation differed with P = .03 for the antibiotic definition and P &lt; .001 for the symptom definition.
 
 - Randomized trial follow-up · Stable cystic fibrosis, age six years or older · Clinical follow-up
 - Index · Inborn disorder · Clinical course · Clinical follow-up
 - Comparison — Hypertonic saline vs control saline
-- Denominator — 164 randomized. Outcome-specific denominators absent from abstract.
+- Denominator — 83 allocated hypertonic saline and 81 control. The figure estimates time free of a first exacerbation.
 - Window — 48 weeks
-- Limits — This secondary clinical outcome does not specify an infection. The primary comparison of lung function slopes was inconclusive (P = .79).
+- Limits — Neither definition requires a confirmed infection. The primary comparison of lung function slopes was inconclusive (P = .79). A survival estimate is not a crude fraction of all randomized patients.
 
 [Elkins 2006](SOURCES.md#16421364) · PMID-16421364 · [PMID 16421364](https://pubmed.ncbi.nlm.nih.gov/16421364/)
 
-Abstract · Abstract, results
+Article results and figures · Table 1 and Results on pulmonary exacerbations, Figure 3A and 3B
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance)
 

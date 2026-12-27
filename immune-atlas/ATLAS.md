@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 850 source records, 203 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 850 source records, 194 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -140,7 +140,7 @@ Start here · [Circulating neutrophils](#neutrophil-supply) · Across families �
 
 Evidence · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Median neutrophil count at least 1.5 ×10⁹/L](EVIDENCE.md#dale-response) · [Maturing neutrophils in marrow aspirates](EVIDENCE.md#dale-marrow) · [Directed cell migration](EVIDENCE.md#p01-h6)
 
-**PATHOGEN** — The same randomized trial recorded fewer infection-related events with filgrastim. Its definition included fever. A longer registry study asked about death from sepsis in congenital disease.
+**PATHOGEN** — In the same randomized trial the median was 0.20 vs 0.50 infection-related events per month over five vs four months. The definition included fever. A longer registry study asked about death from sepsis in congenital disease.
 
 Evidence · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6)
 
@@ -151,7 +151,7 @@ Supporting context · [Relative abundance of myeloid progenitors](EVIDENCE.md#pr
 - **HOST** · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Dale 1993](SOURCES.md#8490166) · Article and tables
 - **PATHOGEN** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · [Dale 1993](SOURCES.md#8490166) · Article and tables
 
-Filgrastim changed both the counts and the number of illnesses. Effects on other cell properties could contribute to the clinical result.
+The immediate filgrastim group had higher neutrophil counts and fewer infection-related reports per month. Diaries and records included fever. Changes in other cell properties could also contribute.
 
 **What would change this reading?** Fewer subsequent events among participants with larger early count gains within each arm would strengthen the link, although severity could still affect both.
 
@@ -1200,7 +1200,7 @@ Evidence · [One-hour mucus clearance](EVIDENCE.md#airway-transport)
 
 Evidence · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs) · [Respiratory virus detection by reason for testing](EVIDENCE.md#cf-prompt) · [Change in detection as symptoms resolve](EVIDENCE.md#cf-paired) · [Participants and visits with any respiratory virus detected](EVIDENCE.md#cf-detected) · [Rhinovirus detection during respiratory illness requiring antibiotics](EVIDENCE.md#cf-treated-visits) · [Increased cough and concurrent rhinovirus detection](EVIDENCE.md#cf-cough)
 
-Supporting context · [Proportion free of pulmonary exacerbation](EVIDENCE.md#airway-flare) · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
+Supporting context · [Freedom from pulmonary exacerbation by two definitions](EVIDENCE.md#airway-flare) · [Cellular composition of airway samples](EVIDENCE.md#airway-cell-map)
 
 **Two results in detail** · Different study labels
 
@@ -8259,7 +8259,7 @@ Evidence · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.
 **Two results in detail** · Same study
 
 - **HOST** · [Response of antigen-specific CD4 cells over time](EVIDENCE.md#zoe-older-cells) · [Cunningham 2018](SOURCES.md#29529222) · Article and tables
-- **PATHOGEN** · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.md#zoe-fifty) · [Lal 2015](SOURCES.md#25916341) · Abstract and registry results
+- **PATHOGEN** · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.md#zoe-fifty) · [Lal 2015](SOURCES.md#25916341) · Article and tables
 
 Cellular testing selected 466 people from ZOE-50, with 212 and 218 in the protocol groups. The six versus 210 confirmed cases concern the larger efficacy population. A high response fraction cannot identify which individuals went on to develop shingles.
 
@@ -9076,9 +9076,9 @@ Related questions · [When the observation period begins](#inflammation-interval
 
 Evidence · [Overall response after prior treatment](EVIDENCE.md#ema-previous) · [Overall response in the initial treated group](EVIDENCE.md#ema-all) · [Change in circulating CXCL9 during treatment](EVIDENCE.md#ema-marker) · [Ferritin normalization under two definitions](EVIDENCE.md#real-hlh-ferritin) · [Recorded return of CXCL9 to the study reference range](EVIDENCE.md#real-hlh-chemokine)
 
-**PATHOGEN** — In the hospital series 25 of 46 had infection recorded at diagnosis. The trial documented severe infections during treatment in ten children. The counts describe different people at different stages of illness.
+**PATHOGEN** — In the hospital series 25 of 46 had infection recorded at diagnosis. In the trial ten children had severe infections during treatment. The table of serious infections counts different reporting periods before and after conditioning begins.
 
-Evidence · [Children with severe infections](EVIDENCE.md#ema-safety) · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial)
+Evidence · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety) · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial)
 
 **Two results in detail** · Same study
 

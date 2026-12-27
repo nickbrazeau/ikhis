@@ -4323,7 +4323,7 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **ELIANA-ENSIGN** · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late) · Trial adverse event
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
-- **NCT01818492** · [Children with severe infections](EVIDENCE.md#ema-safety) · Trial adverse event
+- **NCT01818492** · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety) · Trial adverse event
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 - **BETA-CONFIDENT** · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious) · Spontaneous or safety reports

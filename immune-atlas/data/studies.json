@@ -669,7 +669,8 @@
     "pmc": "",
     "id": "16421364",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16421364/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/nejmoa043900"
   },
   {
     "title": "Mucus clearance and lung function in cystic fibrosis with hypertonic saline.",
@@ -2825,7 +2826,8 @@
     "pmc": "",
     "id": "25184864",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25184864/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1401480"
   },
   {
     "title": "A phase 1/2 study of an adjuvanted varicella-zoster virus subunit vaccine in autologous hematopoietic cell transplant recipients.",
@@ -3132,7 +3134,8 @@
     "pmc": "",
     "id": "25916341",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25916341/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1501184"
   },
   {
     "title": "Immune status of patients with inherited bone marrow failure syndromes.",
@@ -3770,7 +3773,8 @@
     "pmc": "",
     "id": "27626517",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27626517/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1603800"
   },
   {
     "title": "Characterizing microscopic and submicroscopic malaria parasitaemia at three sites with varied transmission intensity in Uganda.",
@@ -3890,7 +3894,8 @@
     "pmc": "",
     "id": "28328347",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28328347/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1613627"
   },
   {
     "title": "Two Doses of Inactivated Influenza Vaccine Improve Immune Response in Solid Organ Transplant Recipients: Results of TRANSGRIPE 1-2, a Randomized Controlled Clinical Trial.",
@@ -4765,7 +4770,8 @@
     "pmc": "",
     "id": "30449234",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30449234/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa1812856"
   },
   {
     "title": "Precise tracking of vaccine-responding T cell clones reveals convergent and personalized response in identical twins.",
@@ -5599,9 +5605,11 @@
     "pmc": "",
     "id": "32374962",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32374962/",
-    "access": "Abstract",
+    "access": "Article and tables",
     "notice": "The trial paper and initial NCT01818492 response results use the same July 2017 cutoff. P values in the abstract and the one-sided exact tests posted in the register differ. Use the registered intervals with the corresponding analysis sets.",
-    "notice_url": "https://clinicaltrials.gov/study/NCT01818492?tab=results"
+    "notice_url": "https://clinicaltrials.gov/study/NCT01818492?tab=results",
+    "reading": "https://iris.uniroma1.it/retrieve/e3835326-fb32-15e8-e053-a505fe0a3de9/Locatelli_Emapalumab_2020.pdf",
+    "catalog_note": "The summary counts children with severe infections. Table 2 counts people with events coded as serious, separately before and from the start of transplant conditioning. The safety text also counts episodes."
   },
   {
     "title": "Human Term Pregnancy Decidual NK Cells Generate Distinct Cytotoxic Responses.",
@@ -6242,7 +6250,8 @@
     "pmc": "",
     "id": "33826820",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33826820/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2027760"
   },
   {
     "title": "Changes in vaccination strategies contribute to the development of invasive pneumococcal disease in allogeneic hematopoietic stem cell transplantation recipients: a retrospective study for promoting vaccination.",
@@ -9729,7 +9738,8 @@
     "pmc": "",
     "id": "8628358",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8628358/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/nejm199606203342503"
   },
   {
     "title": "Effect of recombinant granulocyte colony-stimulating factor on neutrophil kinetics in normal young and elderly humans.",

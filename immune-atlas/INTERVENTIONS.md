@@ -147,7 +147,7 @@ The response analysis focused on previously treated children. The safety cohort 
 
 - **HOST** · Treated series · [Overall response after prior treatment](EVIDENCE.md#ema-previous) · NCT01818492
   - Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Complete response, partial response or protocol-defined improvement versus a prespecified 40% reference
-- **PATHOGEN** · Treated series · [Children with severe infections](EVIDENCE.md#ema-safety) · NCT01818492
+- **PATHOGEN** · Treated series · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety) · NCT01818492
   - Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Reported during treatment without a concurrent comparison group
 - Population · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 - IDSA · Supplementary Table 2, row 11 (ingredient name)
@@ -202,7 +202,7 @@ A chart review used two definitions of ferritin normalization. A separate pediat
 
 - **HOST** · Treated series · [Ferritin normalization under two definitions](EVIDENCE.md#real-hlh-ferritin) · REAL-HLH
   - US hospital records from the REAL-HLH study. The investigators classified 46 people with primary HLH, ranging in age from infancy to young adulthood. · Recorded normalization versus the authors’ alternative rule using a value below 2000 ng/mL or at least an 80% fall from initial concentration. The Results section specifies the lower target.
-- **PATHOGEN** · Treated series · [Children with severe infections](EVIDENCE.md#ema-safety) · NCT01818492
+- **PATHOGEN** · Treated series · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety) · NCT01818492
   - Children diagnosed with primary hemophagocytic lymphohistiocytosis (HLH) and treated with emapalumab plus dexamethasone. · Reported during treatment without a concurrent comparison group
 - Population · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 

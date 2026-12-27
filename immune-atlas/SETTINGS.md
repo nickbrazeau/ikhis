@@ -209,7 +209,7 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release) · [Measures o
 - PMID-8391350 · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent)
 - PMID-11595993 · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing)
 - PMID-11595993 · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
-- NCT01818492 · [Children with severe infections](EVIDENCE.md#ema-safety)
+- NCT01818492 · [Severe infections during treatment and serious infection reports around transplant conditioning](EVIDENCE.md#ema-safety)
 - REAL-HLH · [Infection documented when primary HLH was diagnosed](EVIDENCE.md#real-hlh-initial)
 
 <a id="fanconi"></a>
