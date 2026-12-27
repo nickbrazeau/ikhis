@@ -7753,6 +7753,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Canakinumab treatment real world evidence in 3 monogenic periodic fever syndromes in 2009-2022: an interim analysis using the French JIR cohort database.",
+    "author": "Koné-Paut",
+    "year": "2024",
+    "journal": "Arthritis Res Ther",
+    "doi": "10.1186/s13075-024-03316-7",
+    "pmc": "PMC11000371",
+    "id": "38589954",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38589954/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11000371/"
+  },
+  {
     "title": "Phase 1 study combining elotuzumab with autologous stem cell transplant and lenalidomide for multiple myeloma.",
     "author": "Coffey",
     "year": "2024",
@@ -8374,6 +8386,19 @@
     "notice_url": "https://clinicaltrials.gov/study/NCT04193189?tab=results"
   },
   {
+    "title": "Real-world outcomes of infections following tisagenlecleucel in patients with B-cell ALL: a CIBMTR analysis.",
+    "author": "Rangarajan",
+    "year": "2025",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2025016149",
+    "pmc": "PMC12607035",
+    "id": "40737539",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40737539/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12607035/",
+    "catalog_note": "Figure 2 estimates cumulative incidence in the presence of competing events. The participant count and the infection density in Figure 1 answer different questions. The paper names 72 centers. Their locations were not derived from registry headquarters."
+  },
+  {
     "title": "Immunoglobulin use, survival, and infection outcomes in patients with chronic lymphocytic leukemia.",
     "author": "Carrillo de Albornoz",
     "year": "2025",
@@ -8646,6 +8671,17 @@
     "id": "42099591",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42099591/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Lymphopenia predicts infectious complications after alemtuzumab therapy in multiple sclerosis: Real-world experience from a Brazilian cohort.",
+    "author": "Tejo",
+    "year": "2026",
+    "journal": "Clin Neurol Neurosurg",
+    "doi": "10.1016/j.clineuro.2026.109497",
+    "pmc": "",
+    "id": "42173025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42173025/",
+    "access": "Abstract"
   },
   {
     "title": "Rebooting immunity in congenital athymia: Factors impacting reconstitution with thymus implantation.",

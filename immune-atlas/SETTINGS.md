@@ -332,7 +332,7 @@ The reports concern cryopyrin-associated syndromes or inherited recurrent fevers
 
 **Comparison** — Compare diagnosed infections with suspected events and with inflammatory attacks. Separate time receiving canakinumab from the initial randomized window.
 
-**Limits** — Several reports count events during exposure without a concurrent untreated period. Do not infer one effect across diagnoses or classify every fever as infection.
+**Limits** — Several reports count events during exposure without a concurrent untreated period. Do not infer one effect across diagnoses or classify every fever as infection. The French JIR analysis counts reports of adverse events.
 
 Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas)
 
@@ -347,6 +347,9 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Contro
 - BETA-CONFIDENT · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
 - BETA-CONFIDENT · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious)
 - PMID-19494217 · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code)
+- JIR-FRANCE · [Infection among adverse event reports for familial Mediterranean fever](EVIDENCE.md#jir-fmf)
+- JIR-FRANCE · [Infection among adverse event reports for mevalonate kinase deficiency](EVIDENCE.md#jir-mkd)
+- JIR-FRANCE · [Infection among adverse event reports for TNF receptor-associated periodic syndrome](EVIDENCE.md#jir-traps)
 
 <a id="adhesion"></a>
 ### Leukocyte adhesion disorders
@@ -866,7 +869,7 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Reco
 
 Children and young adults with acute lymphoblastic leukemia received CD19-directed therapy. The studies report events during early and later follow-up.
 
-**Comparison** — Compare the early period with later observations only after checking who remained under observation. Read antibody replacement and B-cell findings as features of subsequent care.
+**Comparison** — Compare the early period with later observations only after checking who remained under observation. Read antibody replacement and B-cell findings as features of subsequent care. In the registry, compare the crude count with the probability of infection before a competing event.
 
 **Limits** — The series have no contemporaneous untreated group. Prior chemotherapy, disease status, intensive care and supportive interventions can also affect recorded illness.
 
@@ -878,6 +881,9 @@ Questions · [Early remission and later follow-up](ATLAS.md#target-remission) ·
 - ELIANA-ENSIGN · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late)
 - BARCELONA-CART19 · [Participants with an infection early after treatment](EVIDENCE.md#cart-infections-early)
 - BARCELONA-CART19 · [Participants with subsequent infection during ongoing response](EVIDENCE.md#cart-infections-late)
+- CIBMTR-TISA · [People with a documented infection requiring treatment](EVIDENCE.md#cibmtr-tisa-events)
+- CIBMTR-TISA · [Cumulative incidence of a first treated infection with competing events](EVIDENCE.md#cibmtr-tisa-time)
+- CIBMTR-TISA · [Deaths attributed to infection in the presence of competing events](EVIDENCE.md#cibmtr-tisa-death)
 
 <a id="car-nk"></a>
 ### CD19-directed natural killer cell therapy
@@ -1406,9 +1412,9 @@ Questions · [Persistence in skin](ATLAS.md#resident-cells) · [Vaccine effect a
 <a id="ms-courses"></a>
 ### Lymphocyte depletion and follow-up in multiple sclerosis
 
-The first-line and previously treated CARE-MS trials, CAMMS223 and overlapping pooled or extension studies.
+CARE-MS enrolled people starting therapy and those previously treated. Pooled trials, CAMMS223 and extensions overlap. A separate Brazilian cohort followed 44 people after their first course.
 
-**Comparison** — Start with the separate two-year trials. In the pooled analysis examine any and serious events by year. Later studies follow selected participants.
+**Comparison** — Start with the separate two-year trials. In the pooled analysis examine any and serious events by year. Later studies follow selected participants. The Brazilian analysis paired a total lymphocyte count with infection during the same month.
 
 **Limits** — For CARE-MS II the 435 in the safety group include nine originally assigned a different dose. Only nine people in total contribute to the late year 13 column. Those are separate counts.
 
@@ -1422,6 +1428,8 @@ Questions · [Populations that return at different times](ATLAS.md#care-recovery
 - CAMMS-POOL · [People with at least one serious infection by year](EVIDENCE.md#care-serious)
 - CARE-MS-II · [Annual percentage with infection during extended follow-up](EVIDENCE.md#care2-extension)
 - CAMMS223-LONG · [Infections among participants with long-term follow-up](EVIDENCE.md#camms-late)
+- MS-BRAZIL-FIRST · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events)
+- MS-BRAZIL-FIRST · [Odds of infection during the same month as a blood count](EVIDENCE.md#brazil-ms-count)
 
 <a id="ms-treatment"></a>
 ### Maintenance treatment for multiple sclerosis

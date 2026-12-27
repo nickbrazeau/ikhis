@@ -1549,7 +1549,10 @@
       "traps-control",
       "traps-infections",
       "fmf-extension",
-      "fmf-extension-infection"
+      "fmf-extension-infection",
+      "jir-fmf",
+      "jir-mkd",
+      "jir-traps"
     ],
     "terms": [
       "state.fmf",
@@ -1561,9 +1564,9 @@
       "fn.trigger-inflammation"
     ],
     "host": "Three genetically defined groups had higher complete-response proportions with IL-1β blockade than with placebo. The endpoint combined clinical control, a protein measurement and time without another flare.",
-    "clinical": "The publication reported infections per treated patient-year. The familial Mediterranean fever extension adds later observation of many of the same people.",
+    "clinical": "The trial reported infections per treated patient-year. A selected extension followed participants with familial Mediterranean fever. In routine care in France, 9 of 18 reported adverse events across the three syndromes were infections.",
     "reading": "An inherited tendency to recurrent inflammation can be studied separately from infection episodes. A downstream response to treatment does not identify the initiating signal.",
-    "boundary": "The registry and publication describe one trial. Their P values differ slightly. Randomized efficacy, safety during exposure and a selected extension cannot be substituted for one another.",
+    "boundary": "The CLUSTER registration and publication refer to one trial. The separate French registry excluded four trial recipients. A fraction of adverse event reports does not estimate the rate per patient-year or the fraction of people affected.",
     "related": [
       "cold-sensing",
       "urate-form",
@@ -3088,7 +3091,9 @@
       "care1-events",
       "care2-events",
       "care-subgroup",
-      "care-years"
+      "care-years",
+      "brazil-ms-events",
+      "brazil-ms-count"
     ],
     "terms": [
       "fn.differentiate",
@@ -3100,9 +3105,9 @@
       "cell.cd4"
     ],
     "host": "In both CARE-MS trials the mean B-cell count regained its starting level by month six while CD4 counts were still low. A smaller study found a higher naive fraction alongside a persistent reduction in the memory fraction.",
-    "clinical": "More alemtuzumab recipients reported infections over two years in each trial. In pooled analyses the total cell counts looked similar for participants with and without infection within a sampling window.",
+    "clinical": "More alemtuzumab recipients reported infections over two years in each trial. In pooled analyses the total cell counts looked similar for participants with and without infection within a sampling window. In a Brazilian cohort, a lower total lymphocyte category was associated with infection in the same month.",
     "reading": "Group recovery and individual discrimination ask different questions. A mean count can recover while the distribution of cell states differs markedly from baseline.",
-    "boundary": "The subset study included selected samples from several cohorts. Overlapping windows do not establish whether a change preceded illness. The clinical contrasts compare treatment strategies, not assigned cell counts.",
+    "boundary": "The subset study included selected samples from several cohorts. Overlapping windows do not establish whether a change preceded illness. The clinical contrasts compare treatment strategies, not assigned cell counts. The Brazilian study examined total lymphocytes. The pooled analysis compared individual subsets. They did not test the same contrast.",
     "related": [
       "baff-subsets",
       "care-vaccine",
@@ -3124,7 +3129,9 @@
       "care-years",
       "care-serious",
       "care2-extension",
-      "camms-late"
+      "camms-late",
+      "brazil-ms-events",
+      "brazil-ms-count"
     ],
     "terms": [
       "fn.differentiate",
@@ -3134,9 +3141,9 @@
       "design.risk-set"
     ],
     "host": "The cytometry series illustrates selection at each visit. Up to 23 samples contributed to baseline subset testing and only four remained available at month 48.",
-    "clinical": "In CARE-MS II, 435 patients contributed to the initial safety group. The final year included nine. The 12-year CAMMS223 analysis selected 60 of 108 initial recipients even for its early estimates.",
+    "clinical": "In CARE-MS II, 435 patients contributed to the initial safety group. The final year included nine. The 12-year CAMMS223 analysis selected 60 of 108 initial recipients even for its early estimates. A separate 44-person cohort analyzed infection during each month with a lymphocyte measurement.",
     "reading": "Follow-up can describe what occurred among those still observed. A decline in annual percentages can reflect who returned, how long observation continued, changes in care or changes in disease.",
-    "boundary": "The pooled publication, parent trials and extensions share participants. There is no sustained randomized comparison over the full interval or person-by-person link between the cytometry subset and late infection.",
+    "boundary": "The pooled publication, parent trials and extensions share participants. There is no sustained randomized comparison over the full interval or person-by-person link between the cytometry subset and late infection. The monthly analysis gives no evidence that the first count predicts events years later.",
     "related": [
       "care-recovery",
       "care-vaccine"
@@ -4612,7 +4619,10 @@
       "eliana-aplasia",
       "eliana-relapse",
       "eliana-early",
-      "eliana-late"
+      "eliana-late",
+      "cibmtr-tisa-events",
+      "cibmtr-tisa-time",
+      "cibmtr-tisa-death"
     ],
     "terms": [
       "state.ball",
@@ -4623,9 +4633,9 @@
       "read.aplasia"
     ],
     "host": "Many infused participants entered remission. The fraction was smaller using everyone enrolled. A later analysis followed normal B-cell recovery, and extended follow-up found relapse in some early responders.",
-    "clinical": "A safety analysis including ELIANA and ENSIGN described infections soon after infusion and among patients followed for a year or longer.",
+    "clinical": "A safety analysis including ELIANA and ENSIGN described infections soon after infusion and among patients followed for a year or longer. In 471 registry patients, 29.1% had a treated infection by day 100. The estimated cumulative incidence before a competing event was 21.8%.",
     "reading": "The trial asks three questions with different denominators. Was leukemia detectable, did normal B cells return, and who remained under observation for complications?",
-    "boundary": "The two reports of later efficacy extend the original trial. The pooled safety report adds another trial. No individual relationship between the early response and a later infection can be inferred from these margins.",
+    "boundary": "The two reports of later efficacy extend the original trial. The pooled safety report adds another trial. No individual relationship between the early response and a later infection can be inferred from these margins. The registry required treatment for a reported infection, used different windows and did not compare infection by B-cell recovery. Participant overlap with prior reports is unverified.",
     "related": [
       "granule-release",
       "class-ii-recovery",
@@ -5219,7 +5229,8 @@
       "care-ifn-spike",
       "care1-events",
       "care2-events",
-      "care-serious"
+      "care-serious",
+      "brazil-ms-count"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -5230,9 +5241,9 @@
       "hm.antibody-threshold-attainment"
     ],
     "host": "The alemtuzumab pilot found retained viral antibody and new responses to conjugate vaccination. Separate studies during interferon treatment used an influenza titer cutoff and a post-vaccination spike-binding concentration.",
-    "clinical": "The randomized trials found between-group differences in the broad infection outcome. Serious infections were much less common in the pooled annual tables.",
+    "clinical": "The randomized trials found between-group differences in the broad infection outcome. Serious infections were much less common in the pooled annual tables. Separate monthly follow-up associated a lower total lymphocyte count with concurrent infection.",
     "reading": "A detectable antibody can persist through changes in circulating cells. Demonstrating a response to one vaccine adds a functional observation, but each antigen, time and threshold matters.",
-    "boundary": "The clinical comparisons do not follow the individual vaccine responders. Healthy controls, historical controls and people with the same diagnosis on other treatments are different reference groups.",
+    "boundary": "The clinical comparisons do not follow the individual vaccine responders. Healthy controls, historical controls and people with the same diagnosis on other treatments are different reference groups. The cohort did not relate a vaccine response to infection.",
     "related": [
       "care-recovery",
       "treatment-antibodies",

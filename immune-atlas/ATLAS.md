@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-284 questions across 12 families · 1653 observations · 815 source records · 1108 terms
+284 questions across 12 families · 1661 observations · 818 source records · 1111 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 815 source records, 236 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 818 source records, 237 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -1483,15 +1483,15 @@ Related questions · [Sensing a change in temperature](#cold-sensing) · [Contro
 
 Evidence · [Resolution of the initial flare without a new flare during the randomized period](EVIDENCE.md#fmf-control) · [Resolution of the initial flare without a new flare during the randomized period](EVIDENCE.md#mkd-control) · [Resolution of the initial flare without a new flare during the randomized period](EVIDENCE.md#traps-control) · [Flare counts during longer observation](EVIDENCE.md#fmf-extension)
 
-**PATHOGEN** — The publication reported infections per treated patient-year. The familial Mediterranean fever extension adds later observation of many of the same people.
+**PATHOGEN** — The trial reported infections per treated patient-year. A selected extension followed participants with familial Mediterranean fever. In routine care in France, 9 of 18 reported adverse events across the three syndromes were infections.
 
-Evidence · [Infections and serious infections during active treatment](EVIDENCE.md#fmf-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#mkd-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · [Investigator-reported serious infection events](EVIDENCE.md#fmf-extension-infection)
+Evidence · [Infections and serious infections during active treatment](EVIDENCE.md#fmf-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#mkd-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · [Investigator-reported serious infection events](EVIDENCE.md#fmf-extension-infection) · [Infection among adverse event reports for familial Mediterranean fever](EVIDENCE.md#jir-fmf) · [Infection among adverse event reports for mevalonate kinase deficiency](EVIDENCE.md#jir-mkd) · [Infection among adverse event reports for TNF receptor-associated periodic syndrome](EVIDENCE.md#jir-traps)
 
 Shared study labels · NCT02059291
 
 **Shared trial** — An inherited tendency to recurrent inflammation can be studied separately from infection episodes. A downstream response to treatment does not identify the initiating signal.
 
-**Limits** — The registry and publication describe one trial. Their P values differ slightly. Randomized efficacy, safety during exposure and a selected extension cannot be substituted for one another.
+**Limits** — The CLUSTER registration and publication refer to one trial. The separate French registry excluded four trial recipients. A fraction of adverse event reports does not estimate the rate per patient-year or the fraction of people affected.
 
 Dictionary · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation)
 
@@ -2860,9 +2860,9 @@ Related questions · [Counting helper cells and testing their function](#follicl
 
 Evidence · [B-cell and helper T-cell counts after treatment](EVIDENCE.md#care1-blood) · [B-cell and helper T-cell counts after treatment](EVIDENCE.md#care2-blood) · [Proportions of memory and naive B cells](EVIDENCE.md#care-b-subsets) · [Circulating lymphocytes by occurrence of infection](EVIDENCE.md#care-subgroup)
 
-**PATHOGEN** — More alemtuzumab recipients reported infections over two years in each trial. In pooled analyses the total cell counts looked similar for participants with and without infection within a sampling window.
+**PATHOGEN** — More alemtuzumab recipients reported infections over two years in each trial. In pooled analyses the total cell counts looked similar for participants with and without infection within a sampling window. In a Brazilian cohort, a lower total lymphocyte category was associated with infection in the same month.
 
-Evidence · [People with an infection in the first-line trial](EVIDENCE.md#care1-events) · [People with an infection after prior therapy](EVIDENCE.md#care2-events) · [Any infection by trial year](EVIDENCE.md#care-years)
+Evidence · [People with an infection in the first-line trial](EVIDENCE.md#care1-events) · [People with an infection after prior therapy](EVIDENCE.md#care2-events) · [Any infection by trial year](EVIDENCE.md#care-years) · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · [Odds of infection during the same month as a blood count](EVIDENCE.md#brazil-ms-count)
 
 Shared study labels · CAMMS-POOL · CARE-MS-I · CARE-MS-II
 
@@ -2870,7 +2870,7 @@ Follow-up · [Infection within the lymphocyte sampling window](FOLLOWUP.md#care-
 
 **Shared trial** — Group recovery and individual discrimination ask different questions. A mean count can recover while the distribution of cell states differs markedly from baseline.
 
-**Limits** — The subset study included selected samples from several cohorts. Overlapping windows do not establish whether a change preceded illness. The clinical contrasts compare treatment strategies, not assigned cell counts.
+**Limits** — The subset study included selected samples from several cohorts. Overlapping windows do not establish whether a change preceded illness. The clinical contrasts compare treatment strategies, not assigned cell counts. The Brazilian study examined total lymphocytes. The pooled analysis compared individual subsets. They did not test the same contrast.
 
 Dictionary · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [CD52](DICTIONARY.md#mol.cd52) · [Naive B cell](DICTIONARY.md#cell.naive-b) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [CD4 T cell](DICTIONARY.md#cell.cd4)
 
@@ -2887,15 +2887,15 @@ Related questions · [Which B cells change during BAFF inhibition?](#baff-subset
 
 Evidence · [B-cell and helper T-cell counts after treatment](EVIDENCE.md#care2-blood) · [Proportions of memory and naive B cells](EVIDENCE.md#care-b-subsets)
 
-**PATHOGEN** — In CARE-MS II, 435 patients contributed to the initial safety group. The final year included nine. The 12-year CAMMS223 analysis selected 60 of 108 initial recipients even for its early estimates.
+**PATHOGEN** — In CARE-MS II, 435 patients contributed to the initial safety group. The final year included nine. The 12-year CAMMS223 analysis selected 60 of 108 initial recipients even for its early estimates. A separate 44-person cohort analyzed infection during each month with a lymphocyte measurement.
 
-Evidence · [People with an infection after prior therapy](EVIDENCE.md#care2-events) · [Any infection by trial year](EVIDENCE.md#care-years) · [People with at least one serious infection by year](EVIDENCE.md#care-serious) · [Annual percentage with infection during extended follow-up](EVIDENCE.md#care2-extension) · [Infections among participants with long-term follow-up](EVIDENCE.md#camms-late)
+Evidence · [People with an infection after prior therapy](EVIDENCE.md#care2-events) · [Any infection by trial year](EVIDENCE.md#care-years) · [People with at least one serious infection by year](EVIDENCE.md#care-serious) · [Annual percentage with infection during extended follow-up](EVIDENCE.md#care2-extension) · [Infections among participants with long-term follow-up](EVIDENCE.md#camms-late) · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · [Odds of infection during the same month as a blood count](EVIDENCE.md#brazil-ms-count)
 
 Shared study labels · CARE-MS-II
 
 **Related observations** — Follow-up can describe what occurred among those still observed. A decline in annual percentages can reflect who returned, how long observation continued, changes in care or changes in disease.
 
-**Limits** — The pooled publication, parent trials and extensions share participants. There is no sustained randomized comparison over the full interval or person-by-person link between the cytometry subset and late infection.
+**Limits** — The pooled publication, parent trials and extensions share participants. There is no sustained randomized comparison over the full interval or person-by-person link between the cytometry subset and late infection. The monthly analysis gives no evidence that the first count predicts events years later.
 
 Dictionary · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Overlapping reports from a trial](DICTIONARY.md#design.repeat-report) · [Risk set at the time of an event](DICTIONARY.md#design.risk-set)
 
@@ -4216,15 +4216,15 @@ Related questions · [Delivery and target loss](#granule-release) · [Wound repa
 
 Evidence · [Complete remission with or without full blood count recovery](EVIDENCE.md#eliana-response) · [Estimated persistence of B-cell aplasia among responders](EVIDENCE.md#eliana-aplasia) · [Leukemia relapse during longer follow-up](EVIDENCE.md#eliana-relapse)
 
-**PATHOGEN** — A safety analysis including ELIANA and ENSIGN described infections soon after infusion and among patients followed for a year or longer.
+**PATHOGEN** — A safety analysis including ELIANA and ENSIGN described infections soon after infusion and among patients followed for a year or longer. In 471 registry patients, 29.1% had a treated infection by day 100. The estimated cumulative incidence before a competing event was 21.8%.
 
-Evidence · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early) · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late)
+Evidence · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early) · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late) · [People with a documented infection requiring treatment](EVIDENCE.md#cibmtr-tisa-events) · [Cumulative incidence of a first treated infection with competing events](EVIDENCE.md#cibmtr-tisa-time) · [Deaths attributed to infection in the presence of competing events](EVIDENCE.md#cibmtr-tisa-death)
 
 Study overlap · NCT02435849
 
 **Overlapping trials** — The trial asks three questions with different denominators. Was leukemia detectable, did normal B cells return, and who remained under observation for complications?
 
-**Limits** — The two reports of later efficacy extend the original trial. The pooled safety report adds another trial. No individual relationship between the early response and a later infection can be inferred from these margins.
+**Limits** — The two reports of later efficacy extend the original trial. The pooled safety report adds another trial. No individual relationship between the early response and a later infection can be inferred from these margins. The registry required treatment for a reported infection, used different windows and did not compare infection by B-cell recovery. Participant overlap with prior reports is unverified.
 
 Dictionary · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CAR T cell](DICTIONARY.md#cell.cart) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell) · [Measurable residual disease](DICTIONARY.md#read.mrd) · [B-cell aplasia](DICTIONARY.md#read.aplasia)
 
@@ -4760,13 +4760,13 @@ Related questions · [Replacement antibodies](#replacement) · [Responses in ant
 
 Evidence · [Detectable IgG during treatment follow-up](EVIDENCE.md#care-prior-igg) · [Meningococcal group C and Hib responses](EVIDENCE.md#care-men) · [Proportion reaching a hemagglutination inhibition threshold](EVIDENCE.md#care-ifn-flu) · [Spike-binding IgG after mRNA vaccination](EVIDENCE.md#care-ifn-spike)
 
-**PATHOGEN** — The randomized trials found between-group differences in the broad infection outcome. Serious infections were much less common in the pooled annual tables.
+**PATHOGEN** — The randomized trials found between-group differences in the broad infection outcome. Serious infections were much less common in the pooled annual tables. Separate monthly follow-up associated a lower total lymphocyte count with concurrent infection.
 
-Evidence · [People with an infection in the first-line trial](EVIDENCE.md#care1-events) · [People with an infection after prior therapy](EVIDENCE.md#care2-events) · [People with at least one serious infection by year](EVIDENCE.md#care-serious)
+Evidence · [People with an infection in the first-line trial](EVIDENCE.md#care1-events) · [People with an infection after prior therapy](EVIDENCE.md#care2-events) · [People with at least one serious infection by year](EVIDENCE.md#care-serious) · [Odds of infection during the same month as a blood count](EVIDENCE.md#brazil-ms-count)
 
 **Related observations** — A detectable antibody can persist through changes in circulating cells. Demonstrating a response to one vaccine adds a functional observation, but each antigen, time and threshold matters.
 
-**Limits** — The clinical comparisons do not follow the individual vaccine responders. Healthy controls, historical controls and people with the same diagnosis on other treatments are different reference groups.
+**Limits** — The clinical comparisons do not follow the individual vaccine responders. Healthy controls, historical controls and people with the same diagnosis on other treatments are different reference groups. The cohort did not relate a vaccine response to infection.
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Interferon beta-1a](DICTIONARY.md#drug.ifnb1a) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody) · [Antibody at or above a set threshold](DICTIONARY.md#hm.antibody-threshold-attainment)
 

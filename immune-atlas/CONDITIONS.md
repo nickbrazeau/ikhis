@@ -325,7 +325,7 @@ Read the definitions of inflammatory attacks and suspected infections side by si
 - PATHOGEN · [Infections and serious infections during active treatment](EVIDENCE.md#fmf-infections) · NCT02059291
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
-[All indexed observations](DICTIONARY.md#state.fmf) · 2 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.fmf) · 2 HOST · 3 PATHOGEN · 0 context
 
 <a id="dx-state.mkd"></a>
 ### Mevalonate kinase deficiency
@@ -336,7 +336,7 @@ Read the definitions of inflammatory attacks and suspected infections side by si
 - PATHOGEN · [Infections and serious infections during active treatment](EVIDENCE.md#mkd-infections) · NCT02059291
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
-[All indexed observations](DICTIONARY.md#state.mkd) · 1 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.mkd) · 1 HOST · 2 PATHOGEN · 0 context
 
 <a id="dx-state.caps"></a>
 ### Cryopyrin-associated periodic syndromes
@@ -369,7 +369,7 @@ Read the definitions of inflammatory attacks and suspected infections side by si
 - PATHOGEN · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · NCT02059291
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
-[All indexed observations](DICTIONARY.md#state.traps) · 1 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.traps) · 1 HOST · 2 PATHOGEN · 0 context
 
 <a id="iuis-08"></a>
 ## 8 · Complement deficiencies

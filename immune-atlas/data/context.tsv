@@ -1652,3 +1652,11 @@ aiid-cell-groups	-	-	Blood with paired assessment	Detection or carriage	Particip
 aiid-entry	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups
 aiid-later	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups
 aiid-late-rbd	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups
+brazil-ms-events	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+brazil-ms-count	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Timing uncertain	Marker-defined groups
+cibmtr-tisa-events	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+cibmtr-tisa-time	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+cibmtr-tisa-death	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+jir-fmf	-	-	Clinical follow-up	Burden or frequency	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+jir-mkd	-	-	Clinical follow-up	Burden or frequency	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+jir-traps	-	-	Clinical follow-up	Burden or frequency	Spontaneous or safety reports	Broad infection grouping	Therapy or care strategy	Descriptive follow-up

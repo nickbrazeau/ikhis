@@ -1255,5 +1255,17 @@
       "aiid-rbd",
       "aiid-entry"
     ]
+  },
+  {
+    "id": "cart100",
+    "name": "Infection by day 100 after cell therapy",
+    "entry": "target-remission",
+    "start": "The same registry reports a count affecting 29.1% and a cumulative incidence of 21.8%.",
+    "reading": "One result counts recipients with a treated infection during follow-up. The other counts first infections ahead of competing events such as relapse, transplantation or death. The records of B-cell recovery in a separate trial cannot explain the difference.",
+    "observations": [
+      "cibmtr-tisa-events",
+      "cibmtr-tisa-time",
+      "eliana-aplasia"
+    ]
   }
 ]

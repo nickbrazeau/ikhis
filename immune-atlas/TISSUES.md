@@ -294,7 +294,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 13 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 254 | 28 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 254 | 29 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 60 | 8 |
@@ -324,7 +324,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [B cell](DICTIONARY.md#cell.b) | 48 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
-| [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
+| [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 7 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 65 | 11 | 8 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 21 | 3 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |

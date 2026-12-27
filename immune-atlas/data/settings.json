@@ -299,7 +299,10 @@
       "caps-suspected",
       "caps-registry-serious",
       "fcas-registry-serious",
-      "caps-infection-code"
+      "caps-infection-code",
+      "jir-fmf",
+      "jir-mkd",
+      "jir-traps"
     ],
     "terms": [
       "state.caps",
@@ -311,7 +314,7 @@
     ],
     "who": "The reports concern cryopyrin-associated syndromes or inherited recurrent fevers, with observations during anti-inflammatory treatment.",
     "comparison": "Compare diagnosed infections with suspected events and with inflammatory attacks. Separate time receiving canakinumab from the initial randomized window.",
-    "limit": "Several reports count events during exposure without a concurrent untreated period. Do not infer one effect across diagnoses or classify every fever as infection."
+    "limit": "Several reports count events during exposure without a concurrent untreated period. Do not infer one effect across diagnoses or classify every fever as infection. The French JIR analysis counts reports of adverse events."
   },
   {
     "id": "adhesion",
@@ -857,7 +860,10 @@
       "eliana-early",
       "eliana-late",
       "cart-infections-early",
-      "cart-infections-late"
+      "cart-infections-late",
+      "cibmtr-tisa-events",
+      "cibmtr-tisa-time",
+      "cibmtr-tisa-death"
     ],
     "terms": [
       "state.ball",
@@ -865,7 +871,7 @@
       "pt.cd19-care"
     ],
     "who": "Children and young adults with acute lymphoblastic leukemia received CD19-directed therapy. The studies report events during early and later follow-up.",
-    "comparison": "Compare the early period with later observations only after checking who remained under observation. Read antibody replacement and B-cell findings as features of subsequent care.",
+    "comparison": "Compare the early period with later observations only after checking who remained under observation. Read antibody replacement and B-cell findings as features of subsequent care. In the registry, compare the crude count with the probability of infection before a competing event.",
     "limit": "The series have no contemporaneous untreated group. Prior chemotherapy, disease status, intensive care and supportive interventions can also affect recorded illness."
   },
   {
@@ -1460,15 +1466,17 @@
       "care-years",
       "care-serious",
       "care2-extension",
-      "camms-late"
+      "camms-late",
+      "brazil-ms-events",
+      "brazil-ms-count"
     ],
     "terms": [
       "state.ms",
       "drug.alemtuzumab",
       "drug.ifnb1a"
     ],
-    "who": "The first-line and previously treated CARE-MS trials, CAMMS223 and overlapping pooled or extension studies.",
-    "comparison": "Start with the separate two-year trials. In the pooled analysis examine any and serious events by year. Later studies follow selected participants.",
+    "who": "CARE-MS enrolled people starting therapy and those previously treated. Pooled trials, CAMMS223 and extensions overlap. A separate Brazilian cohort followed 44 people after their first course.",
+    "comparison": "Start with the separate two-year trials. In the pooled analysis examine any and serious events by year. Later studies follow selected participants. The Brazilian analysis paired a total lymphocyte count with infection during the same month.",
     "limit": "For CARE-MS II the 435 in the safety group include nine originally assigned a different dose. Only nine people in total contribute to the late year 13 column. Those are separate counts."
   },
   {

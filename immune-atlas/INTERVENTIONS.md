@@ -124,7 +124,7 @@ The trial randomized initial responders to continue or withdraw therapy. The saf
 - Population · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 - IDSA · Supplementary Table 2, row 15 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.canakinumab) · 7 HOST · 10 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.canakinumab) · 7 HOST · 13 PATHOGEN · 0 context
 
 <a id="tx-pt.dupilumab"></a>
 ### Dupilumab (anti-IL-4 receptor α)
@@ -345,7 +345,7 @@ CARE-MS I compared two treatments. The blood trajectory is from the alemtuzumab 
 - Population · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 - IDSA · Supplementary Table 2, row 131 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.alemtuzumab) · 7 HOST · 7 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.alemtuzumab) · 7 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-drug.barzolvolimab"></a>
 ### Barzolvolimab
@@ -1282,7 +1282,7 @@ The ELIANA report shows how remission depends on the enrolled or infused denomin
   - Children and young adults treated in the ELIANA and ENSIGN trials · Patients with any infection by interval
 - Population · [CD19-directed cellular therapy](SETTINGS.md#cart)
 
-[All indexed observations](DICTIONARY.md#drug.tisa) · 3 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tisa) · 3 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.transfer-tcells"></a>
 ### Transfer of antigen-specific T cells

@@ -656,6 +656,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 38557723	Children and adolescents|Adults	Study description	-	-	-
 38563683	Adults	Study description	-	Adult|Middle Aged	NCT03131648 NCT03587805
 38578558	Children and adolescents	Study description	Egypt	Child	-
+38589954	Children and adolescents|Adults	Study description	France	-	-
 38609316	Adults|Older adults	Study description	United States	-	NCT02655458
 38640252	-	-	Multi-country	-	-
 38643510	Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Child|Middle Aged|Young Adult	NCT03995108
@@ -706,6 +707,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 40532705	-	-	-	Adult|Aged|Middle Aged	-
 40547444	Infants and toddlers|Children and adolescents|Adults	Study description	Italy	-	-
 40601334	Adults	Study description	Multi-country	-	NCT04193189
+40737539	Children and adolescents|Adults	Study description	-	Adolescent|Adult|Child|Child, Preschool|Young Adult	-
 40742276	-	-	Australia	Aged|Aged, 80 and over|Middle Aged	-
 40938812	Children and adolescents|Adults|Older adults	Study description	Multi-country	Adolescent|Adult|Child|Middle Aged|Young Adult	-
 41072729	Adults	Study description	Multi-country	Adult|Aged|Middle Aged	NCT02054130 NCT03347279
@@ -727,6 +729,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 41796938	Adults	Study description	Uganda	Adult|Middle Aged	ISRCTN18256843
 41969661	-	-	China	Adult|Middle Aged	-
 42099591	Infants and toddlers|Children and adolescents	Study description	Türkiye	Child, Preschool|Infant	-
+42173025	-	-	Brazil	Adult|Middle Aged	-
 42205539	Children and adolescents	Study description	United States	-	-
 42292484	Adults	Study description	China	Adult|Aged|Middle Aged	-
 42319091	Infants and toddlers|Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Child|Child, Preschool|Infant|Middle Aged|Young Adult	-

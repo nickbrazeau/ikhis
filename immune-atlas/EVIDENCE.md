@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-796 HOST · 743 PATHOGEN · 114 CONTEXT
+796 HOST · 751 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -36593,6 +36593,214 @@ Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.
 Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 
 [Measurement index and dictionary terms](MEASURES.md#aiid-late-rbd)
+
+<a id="brazil-ms-events"></a>
+### brazil-ms-events · People with infection and total episodes during monthly follow-up
+
+**29 of 44 (65.9%) experienced 47 episodes. The report describes three hospitalizations and no deaths.** Descriptive counts. No interval extracted.
+
+- Retrospective analysis of a prospectively maintained monthly clinical database · 44 people with multiple sclerosis receiving a first course of alemtuzumab at a Brazilian public hospital · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — People reporting at least one episode and the total number of episodes
+- Denominator — 44 first-course recipients
+- Window — First courses from February 2023 to August 2024. Individual lengths of follow-up were not given in the abstract.
+- Limits — Several illnesses can occur in the same person. The abstract gives no person-time denominator or concurrent comparator.
+
+[Tejo 2026](SOURCES.md#42173025) · MS-BRAZIL-FIRST · [PMID 42173025](https://pubmed.ncbi.nlm.nih.gov/42173025/)
+
+Abstract · Abstract, Methods and Results
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late)
+
+[Measurement index and dictionary terms](MEASURES.md#brazil-ms-events)
+
+<a id="brazil-ms-count"></a>
+### brazil-ms-count · Odds of infection during the same month as a blood count
+
+**Month-adjusted odds ratio 3.69 for infection in the same interval. The authors reported no clear association for total leukocyte or neutrophil counts.** 95% CI 1.70–7.98. P = .0009. Repeated measurements were analyzed with generalized estimating equations.
+
+- Retrospective analysis of a prospectively maintained monthly clinical database · 44 people with multiple sclerosis receiving a first course of alemtuzumab at a Brazilian public hospital · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Timing uncertain · Marker-defined groups
+- Comparison — Lower absolute lymphocyte category vs the remaining monthly counts in the study model
+- Denominator — 44 recipients in the cohort. The number of paired person-months is missing from the abstract.
+- Window — Monthly assessments after the first treatment course
+- Limits — This analysis uses an absolute lymphocyte category. The count may follow symptom onset. It does not isolate B-cell memory, test a vaccine response or compare treatment strategies.
+
+[Tejo 2026](SOURCES.md#42173025) · MS-BRAZIL-FIRST · [PMID 42173025](https://pubmed.ncbi.nlm.nih.gov/42173025/)
+
+Abstract · Abstract, Methods and Results
+
+Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#brazil-ms-count)
+
+<a id="cibmtr-tisa-events"></a>
+### cibmtr-tisa-events · People with a documented infection requiring treatment
+
+**137 of 471 (29.1%) experienced at least one infection. Of these, 92 had an infection by day 30. Multiple infections were reported in 11.4% of the cohort.** The reported infection density was 0.542 per 100 person-days. No interval for the crude proportion extracted.
+
+- Registry analysis of commercial tisagenlecleucel, September 2017 through June 2022 · Children and young adults with relapsed or refractory B-cell acute lymphoblastic leukemia at 72 participating centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Recipients with at least one infection and those with more than one
+- Denominator — 471 people with complete follow-up data. The investigators excluded 61 participants in a post-authorization safety study.
+- Window — First 100 days after infusion, with an early count through day 30
+- Limits — A treatment requirement can vary between centers. This person count and the density use different denominators. The 92 people with an early episode are part of the 137.
+
+[Rangarajan 2025](SOURCES.md#40737539) · CIBMTR-TISA · [PMID 40737539](https://pubmed.ncbi.nlm.nih.gov/40737539/)
+
+Article and tables · Methods on data and outcomes, Results on infection through day 100
+
+> Catalog note · Figure 2 estimates cumulative incidence in the presence of competing events. The participant count and the infection density in Figure 1 answer different questions. The paper names 72 centers. Their locations were not derived from registry headquarters.
+
+Clinical setting · [CD19-directed cellular therapy](SETTINGS.md#cart)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+[Measurement index and dictionary terms](MEASURES.md#cibmtr-tisa-events)
+
+<a id="cibmtr-tisa-time"></a>
+### cibmtr-tisa-time · Cumulative incidence of a first treated infection with competing events
+
+**Estimated cumulative incidence 21.8%.** 95% CI 18.2–25.7%, Aalen–Johansen estimator.
+
+- Registry analysis of commercial tisagenlecleucel, September 2017 through June 2022 · Children and young adults with relapsed or refractory B-cell acute lymphoblastic leukemia at 72 participating centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Time to infection with relapse or progression, transplantation, a second infusion and death as competing events
+- Denominator — 471 people with complete follow-up data. The investigators excluded 61 participants in a post-authorization safety study.
+- Window — Through day 100 after infusion
+- Limits — The separate 29.1% result counts people with an infection during the entire window. The time-to-event analysis asks whether infection occurs before a competing event. The estimates are not independent.
+
+[Rangarajan 2025](SOURCES.md#40737539) · CIBMTR-TISA · [PMID 40737539](https://pubmed.ncbi.nlm.nih.gov/40737539/)
+
+Article and tables · Methods on statistical analysis, Figure 2A and associated Results
+
+> Catalog note · Figure 2 estimates cumulative incidence in the presence of competing events. The participant count and the infection density in Figure 1 answer different questions. The paper names 72 centers. Their locations were not derived from registry headquarters.
+
+Clinical setting · [CD19-directed cellular therapy](SETTINGS.md#cart)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+[Measurement index and dictionary terms](MEASURES.md#cibmtr-tisa-time)
+
+<a id="cibmtr-tisa-death"></a>
+### cibmtr-tisa-death · Deaths attributed to infection in the presence of competing events
+
+**Cumulative incidence of infection-related death 0.2%.** 95% CI 0–0.8%.
+
+- Registry analysis of commercial tisagenlecleucel, September 2017 through June 2022 · Children and young adults with relapsed or refractory B-cell acute lymphoblastic leukemia at 72 participating centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Death with infection as a primary or contributing cause, accounting for relapse and deaths from other causes
+- Denominator — 471 people with complete follow-up data. The investigators excluded 61 participants in a post-authorization safety study.
+- Window — Through day 100 after infusion
+- Limits — Death due to infection differs from overall death among people who had an infection. The estimate is for the full registry cohort.
+
+[Rangarajan 2025](SOURCES.md#40737539) · CIBMTR-TISA · [PMID 40737539](https://pubmed.ncbi.nlm.nih.gov/40737539/)
+
+Article and tables · Methods, definition of infection-related mortality and Results on survival
+
+> Catalog note · Figure 2 estimates cumulative incidence in the presence of competing events. The participant count and the infection density in Figure 1 answer different questions. The paper names 72 centers. Their locations were not derived from registry headquarters.
+
+Clinical setting · [CD19-directed cellular therapy](SETTINGS.md#cart)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Course during or after illness
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
+
+[Measurement index and dictionary terms](MEASURES.md#cibmtr-tisa-death)
+
+<a id="jir-fmf"></a>
+### jir-fmf · Infection among adverse event reports for familial Mediterranean fever
+
+**Infections accounted for 5 of 9 adverse event reports.** Descriptive count. No contrast interval.
+
+- Multicenter JIR cohort. The study excluded four recipients treated in trials. · Children and adults with inherited recurrent fever syndromes receiving canakinumab at 11 French centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Spontaneous or safety reports · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Reports classified as infection among all adverse event reports in this group
+- Denominator — 31 treated people. 7 people contributed 9 adverse event reports.
+- Window — Median follow-up 3.1 years. The registry analysis ran through June 2022.
+- Limits — The denominator consists of reports. Reporting practices and observation time can differ across centers. This does not estimate the proportion of recipients who had an infection.
+
+[Koné-Paut 2024](SOURCES.md#38589954) · JIR-FRANCE · [PMID 38589954](https://pubmed.ncbi.nlm.nih.gov/38589954/)
+
+Article and tables · Study population, safety results and Table 2
+
+Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+[Measurement index and dictionary terms](MEASURES.md#jir-fmf)
+
+<a id="jir-mkd"></a>
+### jir-mkd · Infection among adverse event reports for mevalonate kinase deficiency
+
+**Infections accounted for 3 of 8 adverse event reports.** Descriptive count. No contrast interval.
+
+- Multicenter JIR cohort. The study excluded four recipients treated in trials. · Children and adults with inherited recurrent fever syndromes receiving canakinumab at 11 French centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Spontaneous or safety reports · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Reports classified as infection among all adverse event reports in this group
+- Denominator — 26 treated people. 6 people contributed 8 adverse event reports.
+- Window — Median follow-up 4.6 years. The registry analysis ran through June 2022.
+- Limits — The denominator consists of reports. Reporting practices and observation time can differ across centers. This does not estimate the proportion of recipients who had an infection.
+
+[Koné-Paut 2024](SOURCES.md#38589954) · JIR-FRANCE · [PMID 38589954](https://pubmed.ncbi.nlm.nih.gov/38589954/)
+
+Article and tables · Study population, safety results and Table 2
+
+Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+[Measurement index and dictionary terms](MEASURES.md#jir-mkd)
+
+<a id="jir-traps"></a>
+### jir-traps · Infection among adverse event reports for TNF receptor-associated periodic syndrome
+
+**The only adverse event reported was an infection.** Descriptive count. No contrast interval.
+
+- Multicenter JIR cohort. The study excluded four recipients treated in trials. · Children and adults with inherited recurrent fever syndromes receiving canakinumab at 11 French centers · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Spontaneous or safety reports · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Reports classified as infection among all adverse event reports in this group
+- Denominator — 7 treated people. One person contributed one report.
+- Window — Median follow-up 2.7 years. The registry analysis ran through June 2022.
+- Limits — The denominator consists of reports. Reporting practices and observation time can differ across centers. This does not estimate the proportion of recipients who had an infection.
+
+[Koné-Paut 2024](SOURCES.md#38589954) · JIR-FRANCE · [PMID 38589954](https://pubmed.ncbi.nlm.nih.gov/38589954/)
+
+Article and tables · Study population, safety results and Table 2
+
+Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+[Measurement index and dictionary terms](MEASURES.md#jir-traps)
 
 ## CONTEXT
 

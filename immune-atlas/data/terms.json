@@ -8278,5 +8278,37 @@
     "aliases": [
       "Self-reported test-confirmed infection"
     ]
+  },
+  {
+    "id": "event.treated-infection",
+    "label": "Documented infection requiring treatment",
+    "definition": "A clinically or microbiologically documented infection that was treated under a study’s reporting rule. The threshold can differ across sites.",
+    "apart": "Clinical or laboratory evidence alone may not reach this reporting threshold. Treatment can be delivered outside the hospital.",
+    "type": "clinical event",
+    "aliases": [
+      "Treated infection"
+    ]
+  },
+  {
+    "id": "read.absolute-lymphocytes",
+    "label": "Absolute lymphocyte count",
+    "definition": "Number of circulating lymphocytes per unit volume of blood. The total includes different lymphocyte lineages.",
+    "apart": "The total can recover while the subset distribution remains altered. A repeated count taken in the month of an illness need not have been measured before onset.",
+    "type": "host measurement",
+    "aliases": [
+      "ALC",
+      "Total lymphocyte count"
+    ]
+  },
+  {
+    "id": "design.interval-pair",
+    "label": "Measurement and outcome in the same interval",
+    "definition": "A measurement and a clinical record enter a comparison because both fall in the same reporting window for one person.",
+    "apart": "Repeated observations of one person are correlated. Adjustment for follow-up month does not establish which event came first.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Same-interval association",
+      "Concurrent measurement and outcome"
+    ]
   }
 ]

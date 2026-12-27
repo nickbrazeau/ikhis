@@ -1503,6 +1503,7 @@
         "P01-P6",
         "am-survival",
         "ch-sot-deaths",
+        "cibmtr-tisa-death",
         "elane-graft-course",
         "fi-kt-mortality",
         "french-sepsis",
@@ -1540,6 +1541,7 @@
         "was-mortality"
       ],
       "Part of a broader result": [
+        "brazil-ms-events",
         "carrier-hct",
         "dci-severe",
         "esprit-events",
@@ -1863,6 +1865,8 @@
         "bmt0201-density",
         "bmt0201-episodes",
         "bmt0201-first",
+        "brazil-ms-count",
+        "brazil-ms-events",
         "btk-association",
         "c5-global",
         "c5-us-history",
@@ -1872,6 +1876,8 @@
         "cardinal-events",
         "cart-infections-early",
         "child-all-infections",
+        "cibmtr-tisa-events",
+        "cibmtr-tisa-time",
         "cll-before-after",
         "cll-nonbacterial",
         "cord-expanded-events",
@@ -2027,6 +2033,7 @@
         "zoe-admissions"
       ],
       "Part of a broader result": [
+        "brazil-ms-events",
         "cart-infections-late",
         "cd4-histories",
         "graft-early-illness",
@@ -2127,6 +2134,9 @@
         "hae-respiratory",
         "hae-rhinitis",
         "ipi-urinary",
+        "jir-fmf",
+        "jir-mkd",
+        "jir-traps",
         "leap-ge",
         "leap-lri",
         "leap-uri",
@@ -2537,7 +2547,8 @@
       "ev.antibiotic-use",
       "event.drug-change",
       "event.antiviral-use",
-      "event.infection-response"
+      "event.infection-response",
+      "event.treated-infection"
     ],
     "reading": "A prescription can reflect prevention or treatment. A change in therapy can be triggered by surveillance alone. Clinical response after diagnosis concerns people already being treated.",
     "related": [
@@ -2546,6 +2557,8 @@
     ],
     "uses": {
       "Reported finding": [
+        "cibmtr-tisa-events",
+        "cibmtr-tisa-time",
         "cmv-treatment-use",
         "marrow-antibiotics",
         "park-switch",
@@ -2555,6 +2568,9 @@
       ],
       "Part of a broader result": [
         "tac-composite"
+      ],
+      "Course during or after illness": [
+        "cibmtr-tisa-death"
       ],
       "Case or testing criterion": [
         "ad-flg-recurrence"

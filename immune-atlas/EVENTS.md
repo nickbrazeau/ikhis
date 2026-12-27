@@ -2377,7 +2377,7 @@ Definitions · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Deat
 
 Related · [Organ support, discharge and clinical stability](#support) · [Sepsis and shock](#sepsis) · [Serious and severe infection](#severe)
 
-### Reported finding · 38
+### Reported finding · 39
 
 - **SCNIR** · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6) · Records, registry or codes
   - Matched · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
@@ -2388,6 +2388,9 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
 - **CH-SOT** · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths) · Clinical and laboratory criteria
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+- **CIBMTR-TISA** · [Deaths attributed to infection in the presence of competing events](EVIDENCE.md#cibmtr-tisa-death) · Records, registry or codes
+  - Matched · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+  - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
 - **FRENCH-SCN-REGISTRY** · [Deaths after transplantation](EVIDENCE.md#elane-graft-course) · Records, registry or codes
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
   - Both arms · [Neutropenia over time](ATLAS.md#neutropenia-course)
@@ -2494,8 +2497,11 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
-### Part of a broader result · 14
+### Part of a broader result · 15
 
+- **MS-BRAZIL-FIRST** · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · Records, registry or codes
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late)
 - **CARRIER-HCT** · [Infection histories and deaths after transplant](EVIDENCE.md#carrier-hct) · Records, registry or codes
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
@@ -2959,7 +2965,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 70
+### Reported finding · 74
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -2991,6 +2997,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **BMT-CTN-0201** · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · Defined study endpoint
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+- **MS-BRAZIL-FIRST** · [Odds of infection during the same month as a blood count](EVIDENCE.md#brazil-ms-count) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+- **MS-BRAZIL-FIRST** · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late)
 - **NIH-BTK-EXT** · [Infections classified by change in serum IgA](EVIDENCE.md#btk-association) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
@@ -3018,6 +3030,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **NCT03346434-B** · [Children with treatment-emergent infections of any type](EVIDENCE.md#child-all-infections) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+- **CIBMTR-TISA** · [People with a documented infection requiring treatment](EVIDENCE.md#cibmtr-tisa-events) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
+- **CIBMTR-TISA** · [Cumulative incidence of a first treated infection with competing events](EVIDENCE.md#cibmtr-tisa-time) · Records, registry or codes
+  - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
+  - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
 - **MGB-RPDR-CLL-NHL** · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · Records, registry or codes
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Starting and continuing replacement](ATLAS.md#cll-cycles)
@@ -3373,8 +3391,11 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Who counts as a case?](ATLAS.md#zoster-populations)
 
-### Part of a broader result · 9
+### Part of a broader result · 10
 
+- **MS-BRAZIL-FIRST** · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late)
 - **BARCELONA-CART19** · [Participants with subsequent infection during ongoing response](EVIDENCE.md#cart-infections-late) · Clinical assessment
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
@@ -3448,7 +3469,7 @@ Definitions · [Infection reported as an adverse event](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Severity scales and lower-grade events](#clinical-score)
 
-### Reported finding · 97
+### Reported finding · 100
 
 - **VARSITY** · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
@@ -3588,6 +3609,15 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT02731729** · [Urinary tract infection in the table of treatment-related events](EVIDENCE.md#ipi-urinary) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
+- **JIR-FRANCE** · [Infection among adverse event reports for familial Mediterranean fever](EVIDENCE.md#jir-fmf) · Spontaneous or safety reports
+  - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
+  - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+- **JIR-FRANCE** · [Infection among adverse event reports for mevalonate kinase deficiency](EVIDENCE.md#jir-mkd) · Spontaneous or safety reports
+  - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
+  - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+- **JIR-FRANCE** · [Infection among adverse event reports for TNF receptor-associated periodic syndrome](EVIDENCE.md#jir-traps) · Spontaneous or safety reports
+  - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
+  - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 - **NCT00329784** · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
@@ -4488,12 +4518,18 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Susp
 
 A prescription can reflect prevention or treatment. A change in therapy can be triggered by surveillance alone. Clinical response after diagnosis concerns people already being treated.
 
-Definitions · [Antibiotic use](DICTIONARY.md#ev.antibiotic-use) · [Change of anti-infective treatment](DICTIONARY.md#event.drug-change) · [Use of infection-directed therapy](DICTIONARY.md#event.antiviral-use) · [Response during treatment of established infection](DICTIONARY.md#event.infection-response)
+Definitions · [Antibiotic use](DICTIONARY.md#ev.antibiotic-use) · [Change of anti-infective treatment](DICTIONARY.md#event.drug-change) · [Use of infection-directed therapy](DICTIONARY.md#event.antiviral-use) · [Response during treatment of established infection](DICTIONARY.md#event.infection-response) · [Documented infection requiring treatment](DICTIONARY.md#event.treated-infection)
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Cytomegalovirus](#cmv)
 
-### Reported finding · 6
+### Reported finding · 8
 
+- **CIBMTR-TISA** · [People with a documented infection requiring treatment](EVIDENCE.md#cibmtr-tisa-events) · Records, registry or codes
+  - Matched · [Documented infection requiring treatment](DICTIONARY.md#event.treated-infection)
+  - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
+- **CIBMTR-TISA** · [Cumulative incidence of a first treated infection with competing events](EVIDENCE.md#cibmtr-tisa-time) · Records, registry or codes
+  - Matched · [Documented infection requiring treatment](DICTIONARY.md#event.treated-infection)
+  - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
 - **BLYTH-CMV** · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · Clinical assessment
   - Matched · [Use of infection-directed therapy](DICTIONARY.md#event.antiviral-use)
   - Both arms · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
@@ -4518,6 +4554,12 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Cy
 - **ERASMUS-TAC** · [Reported combination of antibiotic use and CMV replication](EVIDENCE.md#tac-composite) · Defined study endpoint
   - Matched · [Antibiotic use](DICTIONARY.md#ev.antibiotic-use)
   - Both arms · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
+
+### Course during or after illness · 1
+
+- **CIBMTR-TISA** · [Deaths attributed to infection in the presence of competing events](EVIDENCE.md#cibmtr-tisa-death) · Records, registry or codes
+  - Matched · [Documented infection requiring treatment](DICTIONARY.md#event.treated-infection)
+  - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
 
 ### Case or testing criterion · 1
 

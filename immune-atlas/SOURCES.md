@@ -4716,6 +4716,17 @@ Int J Hematol · [PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/) · [
 - Reported setting · Japan
 - PubMed age headings · Adult · Middle Aged · Young Adult
 
+<a id="38589954"></a>
+### Koné-Paut 2024 · 38589954
+
+**Canakinumab treatment real world evidence in 3 monogenic periodic fever syndromes in 2009-2022: an interim analysis using the French JIR cohort database.**
+
+Arthritis Res Ther · [PMID 38589954](https://pubmed.ncbi.nlm.nih.gov/38589954/) · [DOI](https://doi.org/10.1186/s13075-024-03316-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11000371/) · Article and tables
+
+- Study · JIR-FRANCE · [Infection among adverse event reports for familial Mediterranean fever](EVIDENCE.md#jir-fmf) · [Infection among adverse event reports for mevalonate kinase deficiency](EVIDENCE.md#jir-mkd) · [Infection among adverse event reports for TNF receptor-associated periodic syndrome](EVIDENCE.md#jir-traps)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · France
+
 <a id="33060153"></a>
 ### Korsten 2021 · 33060153
 
@@ -7375,6 +7386,19 @@ EBioMedicine · [PMID 30593436](https://pubmed.ncbi.nlm.nih.gov/30593436/) · [D
 - Reported setting · Sweden
 - PubMed age headings · Adult · Middle Aged
 
+<a id="40737539"></a>
+### Rangarajan 2025 · 40737539
+
+**Real-world outcomes of infections following tisagenlecleucel in patients with B-cell ALL: a CIBMTR analysis.**
+
+Blood Adv · [PMID 40737539](https://pubmed.ncbi.nlm.nih.gov/40737539/) · [DOI](https://doi.org/10.1182/bloodadvances.2025016149) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12607035/) · Article and tables
+
+> Catalog note · Figure 2 estimates cumulative incidence in the presence of competing events. The participant count and the infection density in Figure 1 answer different questions. The paper names 72 centers. Their locations were not derived from registry headquarters.
+
+- Study · CIBMTR-TISA · [People with a documented infection requiring treatment](EVIDENCE.md#cibmtr-tisa-events) · [Cumulative incidence of a first treated infection with competing events](EVIDENCE.md#cibmtr-tisa-time) · [Deaths attributed to infection in the presence of competing events](EVIDENCE.md#cibmtr-tisa-death)
+- Participant groups · Children and adolescents, Adults (study description)
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
+
 <a id="40210411"></a>
 ### Ratjen 2025 · 40210411
 
@@ -8874,6 +8898,17 @@ Transplantation · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/) ·
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01950819](#reg-nct01950819)
+
+<a id="42173025"></a>
+### Tejo 2026 · 42173025
+
+**Lymphopenia predicts infectious complications after alemtuzumab therapy in multiple sclerosis: Real-world experience from a Brazilian cohort.**
+
+Clin Neurol Neurosurg · [PMID 42173025](https://pubmed.ncbi.nlm.nih.gov/42173025/) · [DOI](https://doi.org/10.1016/j.clineuro.2026.109497) · Abstract
+
+- Study · MS-BRAZIL-FIRST · [People with infection and total episodes during monthly follow-up](EVIDENCE.md#brazil-ms-events) · [Odds of infection during the same month as a blood count](EVIDENCE.md#brazil-ms-count)
+- Reported setting · Brazil
+- PubMed age headings · Adult · Middle Aged
 
 <a id="36385701"></a>
 ### Terhorst-Molawi 2023 · 36385701
