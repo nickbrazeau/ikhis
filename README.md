@@ -2,15 +2,26 @@
 
 **An atlas and dictionary of human immune functions.** Start with a measured response or a clinical infection. Follow the evidence in either direction and see how much of the explanation holds up.
 
-## Working atlas · 26 December 2026
+## Human immune atlas · 0.2.0 · 27 December 2026
 
-**[Read the atlas](immune-atlas/ATLAS.md)** · [Open the offline browser](immune-atlas/index.html) · [Dictionary](immune-atlas/DICTIONARY.md) · [Observation ledger](immune-atlas/EVIDENCE.md) · [Scope and rebuild](immune-atlas/README.md)
+**[Read the atlas](immune-atlas/ATLAS.md)** · **[Download the print edition](output/pdf/IKHIS-human-immune-atlas.pdf)** · [Offline reader](immune-atlas/index.html) · [Dictionary](immune-atlas/DICTIONARY.md) · [Scope and rebuild](immune-atlas/README.md)
 
-The first research draft covers 27 questions across the [12 function families](research/BLUEPRINT.md#the-first-function-map). It links 91 observations to 67 source records and indexes 356 dictionary terms. To search locally, open `immune-atlas/index.html` in a browser. It works without a server.
+The [12 function families](research/BLUEPRINT.md#the-first-function-map) cover **285 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
-Try [neutrophil supply](immune-atlas/ATLAS.md#neutrophil-supply) for two outcomes in a single trial, [intestinal inflammation](immune-atlas/ATLAS.md#gut-regulation) for the distinction between a positive test and clinical illness, or [recovery](immune-atlas/ATLAS.md#clinical-recovery) for a question with clinical evidence and an open HOST side.
+The [coverage report](immune-atlas/COVERAGE.md) accounts for 1,770 distinct observations, 850 source records and 1,134 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
 
-**Review status** · The selection is illustrative. Independent clinical review is pending and 42 source records rely on abstracts alone. Earlier pilot decisions remain attached to their original analyses. New descriptive entries carry no presumption of validation.
+Download [index.html](immune-atlas/index.html) and open it locally to search, compare observations, inspect the source behind a number or export a selected set. The file includes its data and works without a server. The PDF has a linked contents page. Use its bookmarks to move between family chapters, clinical readings, evidence and sources.
+
+| Start with | Example |
+|---|---|
+| [An immune function](immune-atlas/ATLAS.md) | [Circulating neutrophils](immune-atlas/ATLAS.md#neutrophil-supply) connects two outcomes from the same trial. |
+| [A tissue or cell](immune-atlas/TISSUES.md) | [Liver and marrow](immune-atlas/TISSUES.md#f01) separates developmental observations from adult anatomy. |
+| [A clinical observation](immune-atlas/CLINICAL.md) | [Diarrhea during treatment](immune-atlas/ATLAS.md#gut-regulation) distinguishes a positive test from clinical illness. |
+| [A clinical setting](immune-atlas/SETTINGS.md) | Browse [immune disorders](immune-atlas/CONDITIONS.md), [interventions](immune-atlas/INTERVENTIONS.md) or [infections and outcomes](immune-atlas/EVENTS.md) and follow each observation back to its population. |
+| [A measurement](immune-atlas/MEASURES.md) | [Immune memory and functional recovery](immune-atlas/ATLAS.md#clinical-recovery) have different denominators among people who survive illness. |
+| [A report](immune-atlas/SOURCES.md) | Check the [observation ledger](immune-atlas/EVIDENCE.md) for the comparison, time window, uncertainty and qualifications. |
+
+**Review status** · The collection summarizes selected public human studies. Some observations rely on abstracts alone. The [source register](immune-atlas/SOURCES.md) records the depth of reading, corrections and reports withheld pending clarification. Independent clinical and methods review remains open. The earlier pilots keep their own review decisions.
 
 | Perspective | Question |
 |---|---|

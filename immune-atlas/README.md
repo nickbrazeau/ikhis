@@ -1,77 +1,80 @@
 # IKHIS · Human immune atlas
 
-**Research draft 0.1.0 · 26 December 2026**
-[Read the questions](ATLAS.md) · [Dictionary](DICTIONARY.md) · [Evidence ledger](EVIDENCE.md) · [Offline browser](index.html) · [Blueprint](../research/BLUEPRINT.md)
+**Research edition 0.2.0 · 27 December 2026**
+[Offline reader](index.html) · [Print edition](../output/pdf/IKHIS-human-immune-atlas.pdf) · [Atlas](ATLAS.md) · [Dictionary](DICTIONARY.md) · [Coverage](COVERAGE.md) · [Blueprint](../research/BLUEPRINT.md)
 
-What does a human immune function contribute in a particular setting? Each question places a measured response beside clinical observations and explains how far those records can be read together.
+**What does an immune function contribute in a particular human setting?** Start with an experimental measurement or a clinical observation. Each of the 285 questions brings the two together, explains where the comparison breaks down and identifies evidence that could change the interpretation.
 
-Open [index.html](index.html) locally for the searchable edition. If viewing the repository on GitHub, download the HTML file first. The file contains the data, styles and code. Only the external source links require internet access. Choose **Coverage** to see open questions or download the joined catalog as JSON or the observations as CSV.
+Download [index.html](index.html) and open the file locally. It contains the data, search, filters, charts and side-by-side comparisons. Only the links to outside sources require internet access. Export a filtered set of observations as CSV, or use **Coverage** for the complete CSV and JSON catalog. The [PDF](../output/pdf/IKHIS-human-immune-atlas.pdf) includes bookmarks and internal links. The Markdown guides below open directly on GitHub.
 
-## Ways in
+## Try a question
 
-| Start with | Follow the evidence |
+In [severe chronic neutropenia](ATLAS.md#neutrophil-supply), the trial measured blood counts and recorded infection-related events. The event definition included fever. The groups contributed different lengths of follow-up. A treatment comparison can show a shift in both outcomes while leaving open whether the people with the largest early count gains experienced the fewest events. Compare that design with an [earlier measurement followed by an outcome in the same people](ATLAS.md#cd4-landmark).
+
+| Start with | What to look for |
 |---|---|
-| A function | [Circulating neutrophils](ATLAS.md#neutrophil-supply) connects a trial’s count and event outcomes. Follow [recruitment](ATLAS.md#cell-recruitment) to see what the blood count misses. |
-| A clinical event | [C. difficile test positivity](DICTIONARY.md#ev.c-difficile-test-positivity) and [clinical infection](DICTIONARY.md#ev.c-difficile-infection) lead to two analyses of the same cohort. |
-| An immune alteration | [Antibody deficiency](ATLAS.md#antibody-response) brings together a vaccine probe, a symptom diary and surveillance. [Antibody responses during therapy](ATLAS.md#treatment-antibodies) raises a related question in a different population. |
-| A measurement | [CMV-specific assay](ATLAS.md#transplant-response) follows a test forward to disease in the same people. [Lymph-node selection](ATLAS.md#b-cell-selection) has no matching clinical follow-up in this collection. |
-| A clinical course | [Recovery after illness](ATLAS.md#clinical-recovery) begins with diagnosed cases. The denominator changes when the question shifts from survival to return of function. |
+| [12 function families and 285 questions](ATLAS.md) | Read the family chapter, then the two selected results. Check how the proposed explanation could change. |
+| [12 worked comparisons](SYNTHESIS.md) | Compare study designs, shared sources of error, competing explanations and what remains when one source of evidence is removed. |
+| [Measurements](MEASURES.md) and [tissues](TISSUES.md) | Distinguish a circulating cell count, a response in sampled tissue and a functional test. |
+| [96 clinical readings](CLINICAL.md) and [63 outcome topics](EVENTS.md) | Start with an infection, test result, complication or recovery. Identify whether the finding was measured directly or included in a broader outcome. |
+| [128 clinical settings](SETTINGS.md) and [34 immune disorders](CONDITIONS.md) | Look up the population at risk, clinical definition and method of finding cases. The disorder guide contains selected examples in each of the 11 IUIS groups. |
+| [153 interventions](INTERVENTIONS.md) | Distinguish treatments being compared from background therapy and interventions used to measure a response. |
+| [102 follow-up comparisons](FOLLOWUP.md) | Trace who was measured, when an event occurred and whether the study linked those records within individuals. |
+| [Dictionary](DICTIONARY.md) and [observation ledger](EVIDENCE.md) | Check the definition and original wording. Open the result for its actual denominator, units, time window, estimate, uncertainty and source location. |
+| [Source register](SOURCES.md) and [coverage](COVERAGE.md) | Check reading depth, overlapping reports, registrations, correction notices and remaining gaps. |
 
-**HOST** records defined experimental changes or probes in people, tissues and human cell preparations. **PATHOGEN** records events occurring during a documented immune state or intervention, including detection, illness, complications and recovery. A drug can be assigned at random while infection exposure occurs naturally. **Context** holds supporting observations such as a biopsy comparison without an imposed perturbation or a flare without an infection definition.
+## How the evidence fits together
 
-## What the first edition covers
+The [blueprint](../research/BLUEPRINT.md) organizes the atlas by immune function. Each observation has one role. A single study can contribute to both arms.
 
-| Unit | Count | Interpretation |
-|---|---:|---|
-| Function families | 12 | The original [physiology index](../research/BLUEPRINT.md#the-first-function-map). Coverage within each family is selective. |
-| Questions | 27 | 24 have observations in both arms, two have HOST evidence only and one has clinical evidence only. |
-| Distinct observations | 91 | 51 HOST, 35 PATHOGEN and five context records. A record can appear under multiple questions. |
-| Source records | 67 | 64 indexed publications and three trial registry records. Several reports can describe the same people. |
-| Dictionary terms | 356 | 282 earlier terms, 10 second-pilot distinctions and 64 additions. Search labels and source wording do not create additional terms. |
-| Historical index | 160 | Prior measurements, case definitions and exercises retained for lookup. These add no observations to the count above. |
+- **HOST** records responses to defined experimental changes or probes in people, tissues and human cell preparations. Assigned therapy, controlled challenge and laboratory assays have different interpretations.
+- **PATHOGEN** records naturally occurring events during treatment or in people with inborn or acquired changes in immunity. Exposure can be natural even in a randomized treatment trial. Detection, illness, complications and recovery require different denominators.
+- **Context** includes supporting findings such as an unperturbed tissue comparison or a flare without a defined infection.
 
-One principal comparison uses individual follow-up. Eight use outcomes from a shared trial, eight compare separate studies and seven describe a more limited connection. Three questions have a missing arm. These categories describe the main question in each entry. They are not grades of evidence. Additional observations inside an entry can have other relationships.
+The edition contains **1,770 distinct observations** (828 HOST, 827 PATHOGEN, 115 context), **850 source records** and **1,134 terms**. A result can appear in several questions. Several reports can describe one study, and study labels alone cannot establish independent cohorts. The 111 charts illustrate selected comparisons. Compare values within a chart and read the accompanying uncertainty.
 
-**Reading limits.** The collection is a curated starting set. It has no systematic-search denominator. Independent human clinical review is pending. Forty-two source records rely on abstracts alone. At the individual observation level, 57 readings rely on abstracts, including a secondary outcome from a paper with another result previously read in more detail. Corrections and unresolved discrepancies are displayed alongside the relevant evidence. For example, the correction to the [intestinal cell study](EVIDENCE.md#gut-activation) replaced two images of tissue staining. Its functional comparison came from a separate figure. A missing field in an abstract says nothing about what the full article contains.
+All 285 questions include both arms. The main connection is a shared trial in 115 questions, a shared cohort in 47, separate studies in 44, related observations in 39, individual follow-up in 33 and overlapping trials in seven. A question can include additional comparisons. The highlighted pair has its own description of how the results relate. Across the [timing records](FOLLOWUP.md), 54 comparisons relate an earlier measurement to a later outcome in the same people. Timing alone cannot establish a causal mechanism.
 
-The browser displays 14 selected two-group comparisons. Bars start at zero. Percentages use a 0–100 scale. Other charts use the larger observed value as the local maximum. Compare groups within a chart. Open the observation for units, time, denominators, uncertainty and study limitations.
+## What this edition can support
 
-For agent-specific clinical guidance, use the [IDSA immunomodulator infection risk dashboard](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) where it covers the question. The study summaries are for research and education. They do not supply treatment or prevention recommendations.
+This is a **descriptive collection of selected public human research**. It has no systematic-search denominator. The [coverage report](COVERAGE.md) gives family and question counts and identifies evidence drawn from trial safety reporting, cohorts of diagnosed cases and abstracts. An abstract may omit information available in the paper. A paper with detailed results for one endpoint can still have an abstract-only reading for another. Check the reading basis on the individual observation.
 
-## Sources and continuity
+Five included reports have unresolved correction notices. The [source register](SOURCES.md) also lists three reports withheld pending clarification. Independent human clinical and methods review remains pending. The worked comparisons are retrospective. The edition provides no individual risk predictions or treatment recommendations. See [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) for the agents it covers.
 
-The six earlier topics return as working entries. The [crosswalk](data/crosswalk.json) assigns study context and narrower term references to each of the 24 [previously extracted comparisons](../research/pilot-v2/results/evidence.csv). The builder preserves their estimates, uncertainty, qualifications and source locations. In particular, the later extraction corrects the original source for P01-H2. Historical tags can cover multiple findings from one article. The current term links are specific to each measured outcome.
+## Continuity with the pilots
 
-The other 67 observation records include new readings and narrower readings of some previously indexed material. Study identifiers connect reports from the same trial where known. Distinct identifiers never guarantee independent participants. The source index gives the citation and reading basis. The reviewed material varies by record, including registry tables, earlier extractions and indexed abstracts. Original articles and participant data are not distributed here.
-
-The [first dictionary](../research/pilot/data/terms.csv), [source wording](../research/pilot/data/term_sources.csv), [second glossary](../research/pilot-v2/inputs/glossary.tsv) and [earlier inventory](../research/pilot-v2/results/inventory.csv) remain intact. The [third pilot](../research/pilot-v3/README.md) remains a separate review. Its findings and holds stand. This edition reuses selected observations for description and does not change the status of earlier claims.
+The [historical index](INVENTORY.md) accounts for all 160 earlier records, including definitions, exercises and records mapped to current observations. The [crosswalk](data/crosswalk.json) supplies context and specific terms for the 24 [previously extracted comparisons](../research/pilot-v2/results/evidence.csv). The builder retains their estimates, uncertainty, qualifications and source locations. The [third pilot index](PILOT.md) traces the 18 prespecified evidence slots. The [second](../research/pilot-v2/README.md) and [third](../research/pilot-v3/README.md) pilots keep their original review decisions.
 
 ## Editing the atlas
 
-Edit the inputs below. The builder regenerates the three Markdown views and the standalone HTML.
+Edit the inputs and regenerate the reader, guides and PDF together. Check for an existing result before adding a record. Reuse its identifier when only the interpretation changes. Give a distinct endpoint or time window its own record. Preserve uncertainty, discrepancies and study overlap.
 
-| File | Contents |
+| Inputs | Contents |
 |---|---|
-| [entries.json](data/entries.json) | One question, family, relationship, observation identifiers, term identifiers, interpretation, limitations and related entries. |
-| [observations.json](data/observations.json) | Study, arm, setting, population, tissue, readout, comparison, denominator, window, result, uncertainty, limitation and locator. Use `prior` where a record revisits a historical observation. |
-| [studies.json](data/studies.json) | Primary source metadata. Use a PMID or a registry identifier. Set `access` on a specific observation if its reading differs from the source default. |
-| [terms.json](data/terms.json) · [search_terms.json](data/search_terms.json) | Added definitions and distinctions, plus search expressions for inherited terms. Search expressions include narrower examples and are not ontology equivalences. |
-| [plots.json](data/plots.json) | Optional values and labels in the order of the recorded comparison. Keep the uncertainty and full comparison in the underlying observation. |
-| [edition.json](data/edition.json) | Version, review status, external guidance and relationship descriptions. |
-
-To add a result, check for an existing study and observation first. Reuse the observation identifier if only its interpretation changes. Give a different endpoint or time window its own record. Link it to the relevant question and describe what the reader can and cannot infer. Where a comparison is unavailable, state why and keep the missing side visible. Add a new dictionary term only when an existing definition would blur a meaningful distinction.
+| [Edition](data/edition.json), [chapters](data/chapters.json), [questions](data/entries.json), [selected comparisons](data/comparisons.json), [synthesis](data/synthesis.json) | Scope, family chapters, results linked to each question, paired readings and interpretation. |
+| [Observations](data/observations.json), [study details](data/studies.json), [registrations](data/registrations.tsv), [source context](data/source_context.tsv), [held reports](data/review.json) | Study, population, result, provenance and limitations. An observation can override its source’s default reading basis. |
+| [Observation context](data/context.tsv), [fields](data/context_fields.json), [clinical guide](data/clinical.json), [topics](data/events.json), [timing](data/followup.json) | Observation-level filters, clinical routes and comparisons over time. |
+| [Settings](data/settings.json), [disorders](data/disorders.json), [interventions](data/interventions.json) | The clinical population and the role of each diagnosis or intervention. |
+| [Definitions](data/terms.json), [search terms](data/search_terms.json), [mappings](data/mappings.tsv) | Local terms, alternative wording and qualified links to reference vocabularies. Search expressions can include narrower examples. |
+| [Prior observations](data/crosswalk.json), [inventory readings](data/inventory_review.json), [third pilot readings](data/pilot_review.json), [plots](data/plots.json) | Links to earlier records and values for selected charts. |
 
 ## Rebuild offline
 
-From the repository root, with Python 3.10 or newer and no third-party packages, run
+Run from the repository root with Python 3.10 or newer. The reader, Markdown checks and tests use the standard library.
 
 ```sh
-python3 -I immune-atlas/tools/build.py --write
 python3 -I immune-atlas/tools/build.py
 python3 -I immune-atlas/tools/test_atlas.py
+python3 -I immune-atlas/tools/lock.py
 ```
 
-The default build checks for stale files without changing them. To write the same joined data as the HTML catalog, use `python3 -I immune-atlas/tools/build.py --export /tmp/ikhis-catalog.json` with a new destination. The [builder](tools/build.py) checks identifiers, nonempty fields, source links, group values, arm availability, shared study identifiers and cross-references. These checks establish internal consistency. Scientific interpretation still requires review.
+The default [build](tools/build.py) compares generated files with the checkout. Use `python3 -I immune-atlas/tools/build.py --write` to regenerate them. Use `--export` followed by a new file path to save the joined catalog as JSON. For browser diagnostics, run `python3 -I immune-atlas/tools/reader_check.py /tmp/ikhis-check.html` with an unused path, then open that file locally. The first line reports the result.
+
+The [print builder](tools/print_atlas.py) also needs ReportLab and DejaVu Sans and Serif in regular and bold. The reference build used Python 3.12 and ReportLab 4.4.10. Supply `--font-dir` if needed. Use `python3 -I immune-atlas/tools/print_atlas.py` to write the PDF, or add `--check` to compare it byte for byte. A change in fonts or rendering dependencies can change those bytes.
+
+The [checksum manifest](SHA256SUMS) covers edition inputs, inherited source tables, tools, documentation, generated views and the PDF. Verify it with the [lock checker](tools/lock.py) or `shasum -a 256 -c immune-atlas/SHA256SUMS`. Only regenerate the manifest with `--write` after reviewing changes and rebuilding all views. Checks establish reproducibility and internal consistency. Clinical interpretation requires separate review.
+
+The optional [agent name check](tools/check_agents.py) takes the original [IDSA Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) as a local workbook. [Edition metadata](data/edition.json) records the expected checksum. The comparison checks ingredient names and does not transfer a clinical judgment.
 
 <a id="reference-vocabularies"></a>
 ## Reference vocabularies
@@ -79,3 +82,5 @@ The default build checks for stale files without changing them. To write the sam
 The [terminology links](data/mappings.tsv) contain source identifiers and labels with IKHIS scope notes. **Concept** means that the external record names the intended biological concept. **Broader category** leaves out at least one distinction. **Example** names a more specific case. **Related process** and **Related structure** point to a useful part of the biology. A gene identifier names the encoding gene, while a protein accession identifies a reviewed human protein record. Neither determines the assay result. Relationships reflect this edition’s interpretation.
 
 Labels and identifiers are credited to the [Cell Ontology](https://obofoundry.org/ontology/cl.html) (22 December 2026), [Uberon](https://obofoundry.org/ontology/uberon.html) (5 November 2026), [Gene Ontology Consortium](https://geneontology.org/docs/go-citation-policy/) (26 July 2026, checked in [QuickGO](https://www.ebi.ac.uk/QuickGO/)), [UniProt Consortium](https://www.uniprot.org/help/license) and [HGNC](https://www.genenames.org/) via UniProtKB cross-references. The mapping table records the source release or basis and the date checked. See each source for terms of reuse, including [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) where applicable. Local definitions and qualifications are separate from external labels.
+
+Mondo identifiers and labels come from the [Mondo Disease Ontology](https://mondo.monarchinitiative.org/pages/download/) (1 December 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). [RxNorm](https://www.nlm.nih.gov/research/umls/rxnorm/docs/termsofservice.html) data (7 December 2026) come from the US National Library of Medicine, part of the National Institutes of Health, Department of Health and Human Services. NLM bears no responsibility for IKHIS and does not endorse or recommend it or any other product.
