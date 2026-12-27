@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-383 HOST · 323 PATHOGEN · 78 CONTEXT
+399 HOST · 341 PATHOGEN · 78 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -90,7 +90,7 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions 
 
 Registry results · Secondary basal water loss, Day 42 Lesional, mixed model
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#p03-h1)
 
@@ -7828,6 +7828,326 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Carriage 
 
 [Measurement index and dictionary terms](MEASURES.md#bowel-b-cells)
 
+<a id="peds-easi"></a>
+### peds-easi · Improvement of at least 75% in the eczema score
+
+**69.7% and 67.2% vs 26.8% achieved EASI-75. Reported differences were 42.8 and 40.4 percentage points.** 95% CI 31.54–54.15 and 28.95–51.82 points.
+
+- Randomized placebo-controlled trial · Children aged 6–11 with severe atopic dermatitis on background topical corticosteroids · Skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Skin
+- Comparison — Monthly or fortnightly dupilumab vs placebo, all with topical therapy
+- Denominator — 122 and 122 assigned dupilumab, 123 placebo. All 367 randomized enter this analysis.
+- Window — Week 16
+- Limits — The registry outcome is the source here. The safety analysis included 362 children. A separate pooled report includes those children and adolescents.
+
+[LIBERTY AD PEDS](SOURCES.md#nct03345914) · NCT03345914 · [NCT03345914](https://clinicaltrials.gov/study/NCT03345914?tab=results)
+
+Registry results · Posted outcome 2, EASI-75 at week 16, analysis groups and differences
+
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
+
+[Measurement index and dictionary terms](MEASURES.md#peds-easi)
+
+<a id="adol-easi"></a>
+### adol-easi · Improvement of at least 75% in the eczema score
+
+**32/84 (38.1%) and 34/82 (41.5%) vs 7/85 (8.2%) achieved EASI-75.** Differences 29.9 points (95% CI 17.9–41.8) and 33.2 points (21.1–45.4).
+
+- Randomized placebo-controlled monotherapy trial · Adolescents aged 12–17 with moderate to severe atopic dermatitis · Skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Skin
+- Comparison — Monthly or fortnightly dupilumab vs placebo
+- Denominator — 84 and 82 assigned dupilumab, 85 placebo. All 251 randomized.
+- Window — Week 16
+- Limits — A relative change in severity does not require complete clearance. One assigned participant in the monthly group did not enter the safety analysis.
+
+[Simpson 2020](SOURCES.md#31693077) · NCT03054428 · [PMID 31693077](https://pubmed.ncbi.nlm.nih.gov/31693077/)
+
+Article and tables · Table 2, EASI-75 and differences from placebo
+
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
+
+[Measurement index and dictionary terms](MEASURES.md#adol-easi)
+
+<a id="adol-ige"></a>
+### adol-ige · Difference in median change in total IgE
+
+**The difference in median change in serum IgE was −2,524 kU/L.** 95% CI −3,579.0 to −1,783.6 kU/L.
+
+- Randomized placebo-controlled monotherapy trial · Adolescents aged 12–17 with moderate to severe atopic dermatitis · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Fortnightly dupilumab vs placebo
+- Denominator — 82 vs 85 randomized to these arms. The result paragraph gives no paired assay count.
+- Window — Baseline to week 16
+- Limits — This absolute concentration contrast is distinct from percentage changes for allergen-specific IgE. The trial does not establish that it mediates a clinical effect.
+
+[Simpson 2020](SOURCES.md#31693077) · NCT03054428 · [PMID 31693077](https://pubmed.ncbi.nlm.nih.gov/31693077/)
+
+Article and tables · Results, biomarker paragraph referring to eFigure 8 and eTable 2
+
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
+
+[Measurement index and dictionary terms](MEASURES.md#adol-ige)
+
+<a id="peli-basal"></a>
+### peli-basal · Mean basal water loss, affected and unaffected sites
+
+**Means were 55.1 and 28.0 at baseline, 30.3 and 22.0 at week 16 and 29.7 and 18.3 g/m²/h at week 28. The healthy reference was 14.0.** Week 28 SD 4.3 and 2.1, respectively, as labeled in the abstract.
+
+- Open-label study with a healthy reference group · Children aged 6–11 with atopic dermatitis and matched healthy volunteers · Epidermis
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
+- Comparison — Lesional and nonlesional skin during and after treatment
+- Denominator — 23 patients and 18 healthy volunteers enrolled. Numbers measured at each visit are absent from the abstract.
+- Window — Baseline, week 16 and week 28
+- Limits — A comparison with healthy volunteers cannot separate drug effects from spontaneous change. A nonsignificant comparison with healthy skin does not establish normalization.
+
+[Cork 2026](SOURCES.md#41611123) · NCT04718870 · [PMID 41611123](https://pubmed.ncbi.nlm.nih.gov/41611123/)
+
+Abstract · Abstract, basal water loss at three visits
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+[Measurement index and dictionary terms](MEASURES.md#peli-basal)
+
+<a id="peli-structure"></a>
+### peli-structure · Thickness measured by optical coherence tomography
+
+**Mean thickness was 251.1 and 166.1 µm at baseline, 196.8 and 141.9 µm at week 16 and 160.4 and 142.7 µm at week 28. Healthy reference 118.2 µm.** Reported SD at week 28 was 12.9 and 15.6 µm.
+
+- Open-label study with a healthy reference group · Children aged 6–11 with atopic dermatitis and matched healthy volunteers · Epidermis
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Skin
+- Comparison — Lesional and nonlesional skin during and after treatment
+- Denominator — 23 patients and 18 healthy volunteers enrolled. Numbers measured at each visit are absent from the abstract.
+- Window — Baseline, week 16 and week 28
+- Limits — These are the same children as in the water-loss analysis. The different trajectories of thickness and water loss were not compared in a mediation analysis.
+
+[Cork 2026](SOURCES.md#41611123) · NCT04718870 · [PMID 41611123](https://pubmed.ncbi.nlm.nih.gov/41611123/)
+
+Abstract · Abstract, epidermal thickness at three visits
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+[Measurement index and dictionary terms](MEASURES.md#peli-structure)
+
+<a id="peli-challenge"></a>
+### peli-challenge · Relative change in water loss after a standardized surface challenge
+
+**Mean change in challenged water loss was −38.56%.** SD 27.12 percentage points. No concurrent placebo group.
+
+- Open-label study with a healthy reference group · Children aged 6–11 with atopic dermatitis and matched healthy volunteers · Lesional skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Functional challenge outcome · Skin
+- Comparison — Change during dupilumab treatment relative to baseline
+- Denominator — 18 analyzed of 23 children starting treatment
+- Window — Week 16
+- Limits — A smaller subset contributed than enrolled. This is a percentage after mechanical challenge. The article also reports unchallenged absolute values.
+
+[PELISTAD](SOURCES.md#nct04718870) · NCT04718870 · [NCT04718870](https://clinicaltrials.gov/study/NCT04718870?tab=results)
+
+Registry results · Registry primary outcome, percentage change in challenged lesional skin
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+[Measurement index and dictionary terms](MEASURES.md#peli-challenge)
+
+<a id="bali-basal"></a>
+### bali-basal · Absolute change in basal water loss at two types of site
+
+**Mean changes were −24.3 g/m²/h in involved skin and −0.7 g/m²/h in apparently uninvolved skin.** SD 16.3 and 12.3 g/m²/h. No interval for the difference in changes.
+
+- Open-label barrier study with repeated assessments · Atopic dermatitis with active lesions and a healthy reference group · Lesional and nonlesional skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
+- Comparison — Change from baseline in the treated group
+- Denominator — 26 patients in the outcome. The 26 healthy volunteers are a separate reference group.
+- Window — Week 16
+- Limits — These are repeated sites within patients. Baseline water loss differs by site. A comparison of two changes cannot isolate the effect of treatment.
+
+[BALISTAD](SOURCES.md#nct04447417) · NCT04447417 · [NCT04447417](https://clinicaltrials.gov/study/NCT04447417?tab=results)
+
+Registry results · Registry, absolute change in TEWL before challenge through week 16, both sites
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+[Measurement index and dictionary terms](MEASURES.md#bali-basal)
+
+<a id="bali-challenge"></a>
+### bali-challenge · Relative change in water loss after a surface challenge
+
+**Mean change after the challenge was −54.6%.** SD 18.0 percentage points. No controlled comparison.
+
+- Open-label barrier study with repeated assessments · Atopic dermatitis with active lesions and a healthy reference group · Lesional skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Functional challenge outcome · Skin
+- Comparison — Change from baseline in the treated group
+- Denominator — 21 participants analyzed of 26 starting therapy
+- Window — Week 16
+- Limits — The challenge outcome excludes five participants from the enrollment denominator and uses a different unit from basal water loss.
+
+[BALISTAD](SOURCES.md#nct04447417) · NCT04447417 · [NCT04447417](https://clinicaltrials.gov/study/NCT04447417?tab=results)
+
+Registry results · Registered primary outcome, percentage change after challenge
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+[Measurement index and dictionary terms](MEASURES.md#bali-challenge)
+
+<a id="adrn-intact"></a>
+### adrn-intact · Basal water loss on skin without a visible lesion
+
+**Model means were 16.95 vs 19.12 g/m²/h. Difference −2.17 g/m²/h.** 95% CI −5.81 to 1.47. P = .234.
+
+- Randomized placebo-controlled trial · Adults in the blinded phase of the eczema trial · Nonlesional epidermis
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
+- Comparison — Dupilumab vs placebo
+- Denominator — 44 vs 26 in the analysis. The observed number at each visit is not posted.
+- Window — Day 42, blinded follow-up
+- Limits — The interval includes no difference. The comparison of affected skin in the same trial answers a separate question. Neither contrast tests a difference between sites.
+
+[ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
+
+Registry results · Registered water-loss outcome, nonlesional day 42 and corresponding analysis
+
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#adrn-intact)
+
+<a id="adrn-curve"></a>
+### adrn-curve · Area under the water-loss curve during a surface challenge
+
+**Model means for the area were 397.22 vs 445.98. Difference −48.76 on the registry scale.** 95% CI −131.52 to 34.00. P = .242.
+
+- Randomized placebo-controlled trial · Adults in the blinded phase of the eczema trial · Nonlesional epidermis
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Functional challenge outcome · Skin
+- Comparison — Dupilumab vs placebo
+- Denominator — 43 vs 26 in this analysis
+- Window — Day 42, blinded follow-up
+- Limits — A summary across the challenge cannot be compared numerically with an unchallenged water-loss reading. The intervals at the blinded visits included zero.
+
+[ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
+
+Registry results · Registry, area under the TEWL curve at day 42, estimate and analysis
+
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#adrn-curve)
+
+<a id="explore-easi"></a>
+### explore-easi · At least a 75% reduction in eczema severity
+
+**66.7% vs 14.8% achieved EASI-75. Difference 51.9 percentage points.** 95% CI 29.59–74.12 percentage points.
+
+- Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Skin
+- Comparison — Dupilumab vs placebo
+- Denominator — 27 vs 27 randomized
+- Window — Week 16
+- Limits — The 50%, 75% and 90% thresholds classify the same participants. This response definition concerns visible signs.
+
+[EXPLORE](SOURCES.md#nct01979016) · NCT01979016 · [NCT01979016](https://clinicaltrials.gov/study/NCT01979016?tab=results)
+
+Registry results · Registry, percentage meeting EASI thresholds at week 16, EASI-75 row and analysis
+
+Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Viral events in eczema](ATLAS.md#skin-viral)
+
+[Measurement index and dictionary terms](MEASURES.md#explore-easi)
+
+<a id="explore-rna"></a>
+### explore-rna · Average improvement on a composite lesional gene expression scale
+
+**The average change toward a nonlesional pattern was 68.8% vs −10.5% at week 4 and 110.8% vs 55.0% at week 16. Expression of FLG and other epidermal genes increased.** P &lt; .001 as reported for the expression result. No gene-specific interval in the abstract.
+
+- Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin biopsies
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Gene expression · Skin
+- Comparison — Dupilumab vs placebo
+- Denominator — 54 randomized participants. The abstract gives no visit-specific biopsy counts.
+- Window — Weeks 4 and 16
+- Limits — This scale summarizes a pattern of transcripts. A value above 100% can occur and does not describe the fraction of participants with healed skin.
+
+[Guttman-Yassky 2019](SOURCES.md#30194992) · NCT01979016 · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/30194992/)
+
+Abstract · Abstract, lesional transcriptome and epidermal markers
+
+Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+[Measurement index and dictionary terms](MEASURES.md#explore-rna)
+
+<a id="explore-surface"></a>
+### explore-surface · Abundance of S. aureus in lesional skin over time
+
+**Abundance fell from week 4 through week 16 in the dupilumab arm and returned to baseline by week 32. The placebo arm showed no consistent trend.** Within-group P &lt; .001 during treatment. Values are plotted in the article.
+
+- Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin surface
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organism or burden · Skin
+- Comparison — During treatment vs baseline, with a placebo comparison
+- Denominator — 26 vs 27 participants with swabs of 54 randomized
+- Window — Weeks 4–16 on treatment and week 32 after stopping
+- Limits — The comparison with baseline is distinct from the randomized contrast. A surface signal does not by itself count episodes of clinical infection.
+
+[Callewaert 2020](SOURCES.md#31252032) · NCT01979016 · [PMID 31252032](https://pubmed.ncbi.nlm.nih.gov/31252032/)
+
+Article results and figures · Results, absolute abundance and Figure 4. Supplementary Figure S5 for group comparisons.
+
+Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
+
+[Measurement index and dictionary terms](MEASURES.md#explore-surface)
+
+<a id="bali-china"></a>
+### bali-china · Median basal water loss in lesional skin
+
+**Medians were 52.1, 39.2 and 28.3 g/m²/h. The reported mean decrease at week 16 was 23.7 g/m²/h.** IQR 38.3–59.7, 34.5–53.6 and 19.5–32.9. Mean decrease 95% CI 14.3–33.1.
+
+- Open-label study at one center · Atopic dermatitis patients and healthy volunteers in Guangzhou · Epidermis
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
+- Comparison — Before and during dupilumab
+- Denominator — 24 patients and 20 reference volunteers. One patient withdrew at week 3.
+- Window — Baseline, week 2 and week 16
+- Limits — The mean change uses a different statistic from the visit medians. Healthy volunteers give a reference, with no untreated eczema group.
+
+[Liu 2026](SOURCES.md#42928785) · NCT05624112 · [PMID 42928785](https://pubmed.ncbi.nlm.nih.gov/42928785/)
+
+Article results and figures · Results, water loss and Figure 2
+
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#bali-china)
+
+<a id="barrier-active"></a>
+### barrier-active · Water loss on nonlesional skin during two treatments
+
+**Both groups improved on barrier assessments. The fall in water loss at nonlesional sites was larger with abrocitinib.** P = .0168. The abstract supplies neither effect size nor interval.
+
+- Randomized active comparator trial · People with moderate to severe atopic dermatitis · Nonlesional epidermis
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
+- Comparison — Abrocitinib vs dupilumab
+- Denominator — 17 vs 16 randomized
+- Window — Visits at 4 and 12 weeks. The abstract does not assign its P value to one visit.
+- Limits — The relative result concerns an apparently unaffected site. The clinical magnitude and any relationship to infection remain unclear.
+
+[Chang 2025](SOURCES.md#40246083) · PMID-40246083 · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/)
+
+Abstract · Abstract, randomized groups and barrier results
+
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#barrier-active)
+
+<a id="barrier-granada"></a>
+### barrier-granada · Mean basal water loss over an eczematous lesion
+
+**Water loss fell from 31.02 to 12.10 with dupilumab and from 25.30 to 14.88 g/m²/h with topical corticosteroids. The authors found no significant change with cyclosporine.** Within-group P &lt; .001 and .047, respectively.
+
+- Prospective clinical cohort with physician choice of therapy · Adults with eczema involving the forearm in routine care in Spain · Forearm
+- Index · Immunomodulatory therapy · Treatment in clinical care · Organ function · Skin
+- Comparison — Before and after treatment in three clinical groups
+- Denominator — 22 on dupilumab, 14 cyclosporine and 10 topical corticosteroids. Four of 46 did not complete follow-up.
+- Window — Baseline to week 16
+- Limits — The groups differed before treatment and were selected by their clinicians. Separate within-group tests do not compare the treatment effects.
+
+[Montero-Vilchez 2022](SOURCES.md#35743415) · GRANADA-AD · [PMID 35743415](https://pubmed.ncbi.nlm.nih.gov/35743415/)
+
+Article and tables · Results 3.3, skin barrier function
+
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#barrier-granada)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -7946,7 +8266,7 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
 Prior full-text extraction · Table 1, adjudicated row, note d
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#p03-p3)
 
@@ -14439,6 +14759,366 @@ Article results and figures · Ulcerative colitis results, Figure 1b and explora
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 [Measurement index and dictionary terms](MEASURES.md#bowel-sweden)
+
+<a id="adol-infections"></a>
+### adol-infections · Adjudicated skin infection excluding herpetic disease
+
+**8/83 (9.6%) and 8/82 (9.8%) vs 16/85 (18.8%) had an event.** Descriptive proportions. No interval in the table for this comparison.
+
+- Randomized placebo-controlled monotherapy trial · Adolescents aged 12–17 with moderate to severe atopic dermatitis · Skin
+- Index · Immunomodulatory therapy · Skin · Any infection · Adjudicated outcome · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Monthly or fortnightly dupilumab vs placebo
+- Denominator — 83 and 82 treated with dupilumab, 85 placebo. Safety population of 250.
+- Window — 16-week treatment period
+- Limits — Treatment groups and safety denominators differ from the efficacy analysis. The same adolescents enter the two-trial pooled safety report.
+
+[Simpson 2020](SOURCES.md#31693077) · NCT03054428 · [PMID 31693077](https://pubmed.ncbi.nlm.nih.gov/31693077/)
+
+Article and tables · Table 3, adjudicated infections excluding herpes
+
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
+
+[Measurement index and dictionary terms](MEASURES.md#adol-infections)
+
+<a id="peds-pooled"></a>
+### peds-pooled · Nonherpetic skin infection in children and adolescents
+
+**33 vs 32 people were affected. Rates were 27.8 vs 56.9 affected people per 100 patient-years. Reported ratio 0.49.** 95% CI 0.30–0.80. P = .004.
+
+- Pooled safety analysis of two randomized trials by treatment received · Children aged 6–11 with severe eczema and adolescents aged 12–17 with moderate to severe eczema · Skin
+- Index · Immunomodulatory therapy · Skin · Any infection · Adjudicated outcome · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — All dupilumab groups vs placebo
+- Denominator — 407 receiving dupilumab and 205 placebo. 612 safety participants from 618 randomized.
+- Window — 16 weeks in each trial
+- Limits — The younger trial used background topical corticosteroids. These are the same adolescents as in the single-trial table. Pooled counts cannot be added to its counts.
+
+[Paller 2022](SOURCES.md#35083774) · LIBERTY-AD-PEDS-ADOL · [PMID 35083774](https://pubmed.ncbi.nlm.nih.gov/35083774/)
+
+Article and tables · Table 2, adjudicated nonherpetic skin infections and footnotes
+
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
+
+[Measurement index and dictionary terms](MEASURES.md#peds-pooled)
+
+<a id="peds-terms"></a>
+### peds-terms · Selected skin infection terms in the two trials
+
+**8 vs 1 people had molluscum contagiosum, 7 vs 9 impetigo, 1 vs 6 infected dermatitis and 5 vs 5 folliculitis.** Nominal P = .191, .056, .020 and .267, respectively. No intervals for the individual terms.
+
+- Pooled safety analysis of two randomized trials by treatment received · Children aged 6–11 with severe eczema and adolescents aged 12–17 with moderate to severe eczema · Skin
+- Index · Immunomodulatory therapy · Skin · Any infection · Trial adverse event · Several specified classes · Therapy or care strategy · Pooled or mixed designs
+- Comparison — All dupilumab groups vs placebo
+- Denominator — 407 receiving dupilumab and 205 placebo
+- Window — 16 weeks in each trial
+- Limits — Counts are small and the terms were examined separately. An individual can appear under several terms. The adjudicated endpoint uses a different rule.
+
+[Paller 2022](SOURCES.md#35083774) · LIBERTY-AD-PEDS-ADOL · [PMID 35083774](https://pubmed.ncbi.nlm.nih.gov/35083774/)
+
+Article and tables · Table 3, preferred terms by treatment
+
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
+
+[Measurement index and dictionary terms](MEASURES.md#peds-terms)
+
+<a id="peli-events"></a>
+### peli-events · Nonserious infectious adverse events during observation
+
+**1 of 23 had an infected dermatitis event and 4 of 23 an upper respiratory tract infection.** Small numbers. No comparative interval.
+
+- Open-label study with a healthy reference group · Children aged 6–11 with atopic dermatitis and matched healthy volunteers · Skin and upper airway
+- Index · Immunomodulatory therapy · Multiple sites · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Events in the treated group
+- Denominator — 23 treated children. Healthy volunteers had a separate observation window.
+- Window — First treatment to day 113
+- Limits — Healthy volunteers were followed to a different visit. The registry does not identify which of the 18 children with barrier measurements experienced an infection.
+
+[PELISTAD](SOURCES.md#nct04718870) · NCT04718870 · [NCT04718870](https://clinicaltrials.gov/study/NCT04718870?tab=results)
+
+Registry results · Registry, other adverse events by term and time frame
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+[Measurement index and dictionary terms](MEASURES.md#peli-events)
+
+<a id="explore-terms"></a>
+### explore-terms · Selected reported infections by adverse-event term
+
+**Infected dermatitis affected 0 vs 2 people, folliculitis 2 vs 0, and postprocedural infection 2 vs 0.** Counts only. The threshold for listing other adverse events was 5% in a group.
+
+- Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin and procedural events
+- Index · Immunomodulatory therapy · Multiple sites · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Dupilumab vs placebo
+- Denominator — 27 per group in the registry safety table
+- Window — Reporting through the final week 32 visit, including time off study treatment
+- Limits — A person can contribute to several terms. The very small counts and longer reporting period preclude attributing an event to the week 16 skin response.
+
+[EXPLORE](SOURCES.md#nct01979016) · NCT01979016 · [NCT01979016](https://clinicaltrials.gov/study/NCT01979016?tab=results)
+
+Registry results · Registry adverse events, time frame, threshold and three nonserious terms
+
+Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
+
+[Measurement index and dictionary terms](MEASURES.md#explore-terms)
+
+<a id="ad-pool-overall"></a>
+### ad-pool-overall · People with any infection reported during treatment
+
+**739 vs 453 affected. Rates were 129.149 vs 129.317 people per 100 patient-years. Reported ratio 1.00.** 95% CI 0.89–1.12. P = .98.
+
+- Pooled randomized safety analysis · Adults with moderate to severe atopic dermatitis in seven trials · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Combined dupilumab arms vs placebo
+- Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
+- Window — Treatment periods of 12, 16 or 52 weeks
+- Limits — The measure is a rate with time to the first event. A value above 100 per 100 patient-years is possible. No common microbiologic criterion was required.
+
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
+
+Prior full-text extraction · Table 1, overall infections
+
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-pool-overall)
+
+<a id="ad-pool-coded"></a>
+### ad-pool-coded · Nonherpetic skin and soft-tissue infections by coding hierarchy
+
+**40 vs 55 affected. Rates were 4.963 vs 11.255 people per 100 patient-years. Reported ratio 0.44.** 95% CI 0.29–0.66. P &lt; .001.
+
+- Pooled randomized safety analysis · Adults with moderate to severe atopic dermatitis in seven trials · Skin
+- Index · Immunomodulatory therapy · Skin · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Combined dupilumab arms vs placebo
+- Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
+- Window — Treatment periods of 12, 16 or 52 weeks
+- Limits — Using a coded category captured fewer people than the adjudicated definition in these same trials. They are alternative ways to classify overlapping reports.
+
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
+
+Prior full-text extraction · Table 1, skin structures and soft tissue infections and footnote c
+
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-pool-coded)
+
+<a id="ad-pool-severe"></a>
+### ad-pool-severe · Patients with a serious or severe infection at any site
+
+**14 vs 20 affected. Rates were 1.718 vs 3.978 people per 100 patient-years. Reported ratio 0.43.** 95% CI 0.22–0.85. P = .02.
+
+- Pooled randomized safety analysis · Adults with moderate to severe atopic dermatitis in seven trials · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Combined dupilumab arms vs placebo
+- Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
+- Window — Treatment periods of 12, 16 or 52 weeks
+- Limits — Seriousness relates to consequences such as hospital admission. Severity describes intensity. The combined category does not give separate estimates for each.
+
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
+
+Prior full-text extraction · Table 1, serious or severe infections
+
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-pool-severe)
+
+<a id="ad-pool-herpes"></a>
+### ad-pool-herpes · People and events in the broad herpesvirus category
+
+**100 vs 51 affected people, ratio 1.22. With recurrent events counted, 141 vs 63 events, ratio 1.39.** 95% CI 0.87–1.71 for people and 1.03–1.87 for events.
+
+- Pooled randomized safety analysis · Adults with moderate to severe atopic dermatitis in seven trials · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Pooled or reviewed reports · Viral · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Combined dupilumab arms vs placebo
+- Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
+- Window — Treatment periods of 12, 16 or 52 weeks
+- Limits — A person can experience more than one event. Testing both summaries and several subgroups calls for caution in interpreting a single interval.
+
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
+
+Prior full-text extraction · Table 1, herpesviral total, and supplementary Table E3, events
+
+Questions · [Viral events in eczema](ATLAS.md#skin-viral)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-pool-herpes)
+
+<a id="ad-pool-composite"></a>
+### ad-pool-composite · Eczema herpeticum or herpes zoster
+
+**9 vs 18 affected. Reported ratio 0.31. Eczema herpeticum accounted for 6 vs 12 people and zoster for 3 vs 7.** Composite 95% CI 0.14–0.68. Component ratios 0.31 (0.12–0.82) and 0.27 (0.07–1.03).
+
+- Pooled randomized safety analysis · Adults with moderate to severe atopic dermatitis in seven trials · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Composite or mixed endpoints · Pooled or reviewed reports · Viral · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Combined dupilumab arms vs placebo
+- Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
+- Window — Treatment periods of 12, 16 or 52 weeks
+- Limits — An individual may have contributed to both components. Zoster and eczema herpeticum are different clinical syndromes, and the composite excludes oral herpes.
+
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
+
+Prior full-text extraction · Table 1, clinically important herpesviral infections and the component rows
+
+Questions · [Viral events in eczema](ATLAS.md#skin-viral)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-pool-composite)
+
+<a id="ad-pool-other"></a>
+### ad-pool-other · Events outside the coded skin and soft-tissue category
+
+**724 vs 424 people were affected. Rates were 125.141 vs 117.862 per 100 patient-years. Reported ratio 1.06.** 95% CI 0.94–1.20. P = .33.
+
+- Pooled randomized safety analysis · Adults with moderate to severe atopic dermatitis in seven trials · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Combined dupilumab arms vs placebo
+- Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
+- Window — Treatment periods of 12, 16 or 52 weeks
+- Limits — Excluding one coding group leaves events that a clinician might still consider cutaneous. A participant can have an event in each category.
+
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
+
+Prior full-text extraction · Table 1, non-skin infections and footnote e
+
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-pool-other)
+
+<a id="ad-pool-terms"></a>
+### ad-pool-terms · Examples of separately coded adverse events
+
+**Oral herpes was reported in 63 vs 17 people, molluscum in 11 vs 3, cellulitis in 10 vs 13 and bacterial skin infection in 2 vs 12.** The table gives no interval or comparative test for these individual terms.
+
+- Pooled randomized safety analysis · Adults with moderate to severe atopic dermatitis in seven trials · Multiple sites
+- Index · Immunomodulatory therapy · Multiple sites · Any infection · Pooled or reviewed reports · Several specified classes · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Combined dupilumab arms vs placebo
+- Denominator — 1,841 receiving dupilumab and 1,091 placebo, 2,932 total
+- Window — Treatment periods of 12, 16 or 52 weeks
+- Limits — These are selected, infrequent terms with different denominators by arm. Do not sum them into distinct people or interpret each count as a confirmed treatment effect.
+
+[Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
+
+Prior full-text extraction · Table 2, preferred terms for oral herpes, molluscum contagiosum, cellulitis and bacterial skin infection
+
+Questions · [Viral events in eczema](ATLAS.md#skin-viral)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-pool-terms)
+
+<a id="ad-flg-history"></a>
+### ad-flg-history · History of eczema herpeticum and filaggrin variation
+
+**For the two null variants considered together, the reported odds ratio was 2.2. The estimates for the individual variants were 3.4 and 1.3.** 95% CI 1.3–3.8 combined, 1.7–6.8 and 0.7–2.5 separately.
+
+- Case-control comparison by history of eczema herpeticum · US study participants of European ancestry with atopic dermatitis · Skin
+- Index · Inherited barrier variation · Skin · Clinical history · Recorded clinical history · Viral · Clinical history or selected cases · Observational groups
+- Comparison — Carriers vs noncarriers, with controls also affected by eczema
+- Denominator — 112 cases and 166 eczema controls. Results for the first variant covered 110 and 166, respectively.
+- Window — Lifetime clinical history before enrollment
+- Limits — The groups differed in age and eczema severity. This selected comparison estimates an association with clinical history, with no prospective absolute risk.
+
+[Gao 2009](SOURCES.md#19733298) · ADVN-EH · [PMID 19733298](https://pubmed.ncbi.nlm.nih.gov/19733298/)
+
+Article and tables · Table II, European American eczema groups and combined genotype contrast
+
+Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-flg-history)
+
+<a id="ad-flg-recurrence"></a>
+### ad-flg-recurrence · More than four skin infection episodes treated with antibiotics
+
+**The reported odds ratio for crossing the episode threshold was 6.74.** 95% CI 2.29–19.79.
+
+- Retrospective history and genotype comparison · Chinese patients with atopic dermatitis attending a specialist center in Singapore · Skin
+- Index · Inherited barrier variation · Skin · Recurrence or reinfection · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Observational groups
+- Comparison — Carriers of any included filaggrin null variant vs noncarriers
+- Denominator — 228 patients. Group and event counts absent from the abstract.
+- Window — Year before enrollment
+- Limits — The estimate is imprecise. Care seeking and antibiotic prescribing contribute to the definition. A history of repeated treated illness differs from a single confirmed episode.
+
+[Cai 2012](SOURCES.md#21790526) · SINGAPORE-FLG · [PMID 21790526](https://pubmed.ncbi.nlm.nih.gov/21790526/)
+
+Abstract · Abstract, recurrent skin infection requiring antibiotics
+
+Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-flg-recurrence)
+
+<a id="ad-bioday"></a>
+### ad-bioday · Recurrent skin infections including herpetic events
+
+**Unadjusted hazard ratios were 3.0 for abrocitinib, 2.2 for baricitinib, 2.6 for upadacitinib and 2.2 for tralokinumab.** 95% CI 2.2–4.0, 1.2–3.7, 2.0–3.2 and 1.5–3.2, respectively.
+
+- Prospective treatment registry with repeated events and treatment episodes · Dutch registry participants aged 12 or older receiving systemic eczema treatment · Skin
+- Index · Immunomodulatory therapy · Skin · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Each therapy compared with dupilumab
+- Denominator — 1,793 people, 2,366 treatment episodes and 4,044.1 patient-years. The registry recorded 424 skin infections.
+- Window — Start to discontinuation of a treatment episode or July 2024
+- Limits — Treatment choice was clinical. After adjustment the tralokinumab comparison no longer reached significance. A person could contribute multiple treatment episodes.
+
+[van der Gang 2025](SOURCES.md#40176741) · BIODAY-AD · [PMID 40176741](https://pubmed.ncbi.nlm.nih.gov/40176741/)
+
+Article results and figures · Results, univariable skin infection models and text accompanying Figure 3
+
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-bioday)
+
+<a id="ad-records"></a>
+### ad-records · Nonherpetic skin and herpesvirus infection diagnoses
+
+**Hazard ratios for nonherpetic skin infection were 0.55 and 0.68. For herpetic infection the corresponding ratios were 0.59 and 0.65.** 95% CI 0.49–0.63 and 0.58–0.80 for nonherpetic skin infection, 0.47–0.74 and 0.50–0.85 for herpetic infection.
+
+- Propensity-matched retrospective cohorts · Patients with atopic dermatitis in two electronic-record comparisons · Clinical records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Dupilumab vs methotrexate and separately vs cyclosporine
+- Denominator — 10,913 matched pairs with methotrexate as comparator and 6,943 with cyclosporine
+- Window — First year after starting treatment
+- Limits — The two matched populations may share people. The database measures recorded diagnoses and the comparisons can retain differences in severity and care.
+
+[Kridin 2025](SOURCES.md#40415482) · TRINETX-DUPILUMAB · [PMID 40415482](https://pubmed.ncbi.nlm.nih.gov/40415482/)
+
+Abstract · Abstract, matched cohorts and year one analysis
+
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-records)
+
+<a id="ad-meta-mono"></a>
+### ad-meta-mono · Skin infection, with separate analysis of nonherpetic events
+
+**Pooled risk ratio 0.59 for any skin infection and 0.42 for nonherpetic skin infection. The phase 2b subgroup estimate for herpetic infection was 3.38.** 95% CI 0.47–0.75, 0.27–0.66 and 1.98–5.76, respectively.
+
+- Meta-analysis of randomized trials · Moderate to severe atopic dermatitis in monotherapy trials · Skin
+- Index · Immunomodulatory therapy · Skin · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Dupilumab monotherapy vs placebo
+- Denominator — Trial and participant counts absent from the abstract
+- Window — Trial treatment periods, lengths unavailable in the abstract
+- Limits — The last result concerns a trial-phase subgroup. The abstract does not identify all contributing trials. Treat this synthesis as potentially overlapping the pooled report.
+
+[Marko 2024](SOURCES.md#37837270) · MARKO-META-2024 · [PMID 37837270](https://pubmed.ncbi.nlm.nih.gov/37837270/)
+
+Abstract · Abstract, pooled and phase-specific results
+
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-meta-mono)
+
+<a id="ad-meta-eight"></a>
+### ad-meta-eight · All infections, skin infections and selected viral outcomes
+
+**Risk ratios were 0.98 for infection overall, 0.54 for skin infection and 1.16 for herpesvirus infection. For eczema herpeticum the Peto odds ratio was 0.34.** 95% CI 0.83–1.16, 0.42–0.70, 0.78–1.74 and 0.14–0.84, respectively.
+
+- Systematic review and meta-analysis of randomized trials · Adults with moderate to severe atopic dermatitis · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Dupilumab vs placebo
+- Denominator — 2,706 participants across eight trials in four publications
+- Window — Trial follow-up of 4–52 weeks
+- Limits — Short trials and sparse events limit precision. The estimates use different effect measures and likely share participants with other summaries.
+
+[Fleming 2018](SOURCES.md#28987493) · FLEMING-META-2018 · [PMID 28987493](https://pubmed.ncbi.nlm.nih.gov/28987493/)
+
+Abstract · Abstract, trial selection and pooled comparisons
+
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events in eczema](ATLAS.md#skin-viral)
+
+[Measurement index and dictionary terms](MEASURES.md#ad-meta-eight)
 
 ## CONTEXT
 

@@ -126,7 +126,7 @@ A comparison of one active treatment with another, with no untreated or placebo 
 
 **Distinguish** — a placebo-controlled comparison; Endpoint measured under prophylaxis
 
-Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records)
 
 Prior inventory · C1-O1, C1-O2, P02-H1, P02-H2, P02-H3, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P8, P02-P9, P02-P11, P02-C2, P03-H9, P03-P11, P03-P12, P04-C3
 
@@ -225,9 +225,9 @@ Source wording · Adult seven-trial pool: skin-related preferred terms selected 
 
 Broader concept · [Skin infection](#ev.skin-infection)
 
-Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
-Evidence · [P03-P3](EVIDENCE.md#p03-p3) · [child-skin-infections](EVIDENCE.md#child-skin-infections)
+Evidence · [P03-P3](EVIDENCE.md#p03-p3) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled)
 
 Prior inventory · P03-P3, P03-P7
 
@@ -283,7 +283,7 @@ The minimum frequency above which a registry or publication table lists an adver
 
 Source wording · ADRN-09 and AD-1307 EXPLORE: non-serious events listed only if they reached a 5% frequency threshold \[P03-P8, P03-P18\] \| BALISTAD: 2% listing threshold, stated in the limits of a HOST record that is not tagged here \[P03-H10\] \| PELISTAD: 0% listing threshold, stated in the same way \[P03-H7\]
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms)
 
 Prior inventory · P02-P3, P03-P8, P03-P16, P03-P17, P03-P18
 
@@ -465,6 +465,8 @@ Prior inventory · C3-O4, P02-H1, P02-H2, P02-H3, P02-H6, P02-H7, P02-P1, P02-P2
 Days or courses of antibiotic treatment, counted as an indirect measure of infection.
 
 **Distinguish** — Any infection; Organism-confirmed infection
+
+Evidence · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence)
 
 Prior inventory · P01-P1, P01-P2, P03-P10, P05-P3
 
@@ -763,7 +765,7 @@ Any clinical infection counted by a study without restriction as to site, organi
 
 **Distinguish** — Serious, severe or major infection; Organism detection without clinical criteria
 
-Evidence · [P05-P9](EVIDENCE.md#p05-p9) · [graft-infection](EVIDENCE.md#graft-infection) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score) · [child-all-infections](EVIDENCE.md#child-all-infections) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [informs-all](EVIDENCE.md#informs-all) · [informs-steroids](EVIDENCE.md#informs-steroids) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [neonate-thymus-illness](EVIDENCE.md#neonate-thymus-illness) · [hlh-timing](EVIDENCE.md#hlh-timing) · [eliana-early](EVIDENCE.md#eliana-early) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [siga-registry](EVIDENCE.md#siga-registry) · [xla-followup](EVIDENCE.md#xla-followup) · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [ipex-infections](EVIDENCE.md#ipex-infections) · [pal-fever](EVIDENCE.md#pal-fever) · [step-later](EVIDENCE.md#step-later) · [thymus-illness](EVIDENCE.md#thymus-illness) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [cord-infection](EVIDENCE.md#cord-infection)
+Evidence · [P05-P9](EVIDENCE.md#p05-p9) · [graft-infection](EVIDENCE.md#graft-infection) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score) · [child-all-infections](EVIDENCE.md#child-all-infections) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [informs-all](EVIDENCE.md#informs-all) · [informs-steroids](EVIDENCE.md#informs-steroids) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [neonate-thymus-illness](EVIDENCE.md#neonate-thymus-illness) · [hlh-timing](EVIDENCE.md#hlh-timing) · [eliana-early](EVIDENCE.md#eliana-early) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [siga-registry](EVIDENCE.md#siga-registry) · [xla-followup](EVIDENCE.md#xla-followup) · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [ipex-infections](EVIDENCE.md#ipex-infections) · [pal-fever](EVIDENCE.md#pal-fever) · [step-later](EVIDENCE.md#step-later) · [thymus-illness](EVIDENCE.md#thymus-illness) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [cord-infection](EVIDENCE.md#cord-infection) · [ad-records](EVIDENCE.md#ad-records)
 
 Prior inventory · P01-P2, P01-C3, P03-P12, P05-P2, P05-P9, P05-P11, P05-P12
 
@@ -879,7 +881,7 @@ Chronic, relapsing inflammatory skin disease with itch, a weakened skin barrier 
 
 Also indexed under · Atopic eczema
 
-Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [leap-other](EVIDENCE.md#leap-other) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose)
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [leap-other](EVIDENCE.md#leap-other) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [adol-ige](EVIDENCE.md#adol-ige) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [peli-events](EVIDENCE.md#peli-events) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-easi](EVIDENCE.md#explore-easi) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [explore-terms](EVIDENCE.md#explore-terms) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P8, P03-P9, P03-P10, P03-P11, P03-P12, P03-P13, P03-P14, P03-P15, P03-P16, P03-P17, P03-P18
 
@@ -1058,9 +1060,9 @@ Also indexed under · Transepidermal water loss (TEWL), basal · TEWL
 
 Source wording · ADRN-09: measured before tape stripping, in g/m²/hour; "An increase in TEWL values shows damage to the skin barrier function" \[registry record, TEWL outcome description; P03-H1\] \| Chang 2025 trial: "transepidermal water loss", with no word on whether it was measured before tape stripping (abstract) \[P03-H9\]
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
-Evidence · [P03-H1](EVIDENCE.md#p03-h1)
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [peli-basal](EVIDENCE.md#peli-basal) · [bali-basal](EVIDENCE.md#bali-basal) · [adrn-intact](EVIDENCE.md#adrn-intact) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
 Prior inventory · P03-H1, P03-H2, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11
 
@@ -1136,7 +1138,7 @@ Also indexed under · Controlled difference and change from baseline
 
 Source wording · ADRN-09: the difference between randomized arms at a visit \[P03-H1\]
 
-Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P03-H1](EVIDENCE.md#p03-h1) · [varsity-scope](EVIDENCE.md#varsity-scope)
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P03-H1](EVIDENCE.md#p03-h1) · [varsity-scope](EVIDENCE.md#varsity-scope) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-rna](EVIDENCE.md#explore-rna)
 
 Prior inventory · C2-O3, P01-H2, P02-H3, P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6
 
@@ -1994,7 +1996,7 @@ Evidence · [macrophage-sites](EVIDENCE.md#macrophage-sites) · [decidua-pairs](
 
 Spreading bacterial infection of the skin and the tissue beneath it, counted as a clinical syndrome.
 
-Evidence · [french-episodes](EVIDENCE.md#french-episodes)
+Evidence · [french-episodes](EVIDENCE.md#french-episodes) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms)
 
 Prior inventory · P01-P4, P03-P16, P05-P16
 
@@ -2092,7 +2094,7 @@ Also indexed under · Controlled difference and change from baseline
 
 Source wording · PELISTAD: the change from baseline in treated patients (open-label study) \[P03-H7\]
 
-Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells)
+Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
 Prior inventory · P01-H5, P01-H8, P02-H6, P02-H7, P03-H6, P03-H7, P03-H8, P03-H10, P03-H11, P05-P11, P05-H6
 
@@ -2442,6 +2444,10 @@ A combined adverse-event outcome that counts eczema herpeticum and herpes zoster
 Source wording · Adult seven-trial pool: combined preferred terms for eczema herpeticum or herpes zoster (ESM Table E2) \[P03-P6\]
 
 Broader concept · [Herpesviral infection, any](#ev.herpesviral-infection-total)
+
+Questions · [Viral events in eczema](ATLAS.md#skin-viral)
+
+Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite)
 
 Prior inventory · P03-P6
 
@@ -2887,6 +2893,8 @@ Evidence · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [bronchi
 A broadly acting immunosuppressive drug taken by mouth or injection, such as ciclosporin or methotrexate, as distinct from an agent with a single molecular target.
 
 **Distinguish** — Targeted immunomodulatory drug
+
+Evidence · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-records](EVIDENCE.md#ad-records)
 
 Prior inventory · P03-H11, P03-P12
 
@@ -3581,7 +3589,9 @@ An antibody to the α chain of the interleukin 4 receptor, which blocks signalli
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
-Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections)
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [adol-ige](EVIDENCE.md#adol-ige) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [peli-events](EVIDENCE.md#peli-events) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-easi](EVIDENCE.md#explore-easi) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [explore-terms](EVIDENCE.md#explore-terms) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P8, P03-P11, P03-P12, P03-P13, P03-P14, P03-P15, P03-P16, P03-P17, P03-P18
 
@@ -3652,6 +3662,21 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 
 Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global)
 
+<a id="read.easi"></a>
+### Eczema Area and Severity Index
+
+*Host measurement · Atlas draft* · `read.easi`
+
+A clinical score based on the extent of eczema and the severity of visible signs across body regions. EASI-75 means the score has fallen at least 75% relative to baseline.
+
+**Distinguish** — Improvement of 75% can leave residual disease. The score does not measure water loss, infection or itch directly.
+
+Also indexed under · EASI · EASI-75 · EASI 75 · Eczema severity
+
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
+
+Evidence · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [explore-easi](EVIDENCE.md#explore-easi)
+
 <a id="ev.eczema-herpeticum"></a>
 ### Eczema herpeticum
 
@@ -3660,6 +3685,10 @@ Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md
 Widespread infection of eczematous skin with herpes simplex virus.
 
 **Distinguish** — oral herpes; Herpes zoster
+
+Questions · [Viral events in eczema](ATLAS.md#skin-viral)
+
+Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 Prior inventory · P03-P6, P03-P9, P03-P14
 
@@ -3790,6 +3819,21 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Inflam
 
 Evidence · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [skin-ccl5](EVIDENCE.md#skin-ccl5) · [bronchial-sub](EVIDENCE.md#bronchial-sub) · [bronchial-symptoms](EVIDENCE.md#bronchial-symptoms)
 
+<a id="read.epidermal-thickness"></a>
+### Epidermal thickness
+
+*Host measurement · Atlas draft* · `read.epidermal-thickness`
+
+An optical or histologic estimate of the distance across the epidermis, reported here in micrometers.
+
+**Distinguish** — Thickness and water permeability can be measured at the same skin site. They describe structure and function, respectively.
+
+Also indexed under · Optical epidermal thickness
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+Evidence · [peli-structure](EVIDENCE.md#peli-structure)
+
 <a id="site.epidermis"></a>
 ### Epidermis
 
@@ -3801,9 +3845,9 @@ The outer epithelial layer of the skin, populated mainly by keratinocytes and al
 
 - Concept · [UBERON:0001003](https://purl.obolibrary.org/obo/UBERON_0001003) · skin epidermis (2026-11-05, checked 2026-12-27)
 
-Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
-Evidence · [epidermal-contact](EVIDENCE.md#epidermal-contact) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [epidermal-stain](EVIDENCE.md#epidermal-stain)
+Evidence · [epidermal-contact](EVIDENCE.md#epidermal-contact) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
 <a id="da.episode"></a>
 ### Episode as unit of count
@@ -3820,7 +3864,7 @@ Source wording · COSTOP: repeat episodes of clinical malaria counted after a no
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
-Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults)
+Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence)
 
 Prior inventory · C2-O1, C2-O2, P01-P4, P01-P5, P03-P10, P04-P11, P05-P4, P05-P12
 
@@ -3891,7 +3935,7 @@ Source wording · COSTOP: "incidence": all episodes per 100 person-years \[C2-O2
 
 Broader concept · [Incidence (new cases over a period)](#da.incidence)
 
-Evidence · [varsity-adverse](EVIDENCE.md#varsity-adverse)
+Evidence · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes)
 
 Prior inventory · C2-O1, C2-O2, P01-C3, P02-P4, P03-P3, P03-P5, P03-P15, P05-P3, P05-P10
 
@@ -4009,7 +4053,9 @@ Also indexed under · Risk ratio, in the two pooled analyses
 
 Source wording · Adult seven-trial pool: the estimate from a time-to-event exponential regression on exposure-adjusted data \[P03-P1\]
 
-Evidence · [P03-P3](EVIDENCE.md#p03-p3)
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+Evidence · [P03-P3](EVIDENCE.md#p03-p3) · [peds-pooled](EVIDENCE.md#peds-pooled) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other)
 
 Prior inventory · P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P15
 
@@ -4172,6 +4218,24 @@ A connective tissue cell that contributes to the surrounding matrix and particip
 
 Evidence · [human-wound-map](EVIDENCE.md#human-wound-map)
 
+<a id="mol.flg"></a>
+### Filaggrin
+
+*Molecule or complex · Atlas draft* · `mol.flg`
+
+A protein associated with the formation of the outer epidermis. The FLG gene encodes a precursor from which filaggrin is produced.
+
+**Distinguish** — A genetic result, the abundance of an RNA transcript in a biopsy and barrier function in a living person are distinct measurements.
+
+Also indexed under · FLG · Profilaggrin
+
+- Encoding gene · [HGNC:3748](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:3748) · FLG (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P20930
+- Human protein · [UniProtKB:P20930](https://www.uniprot.org/uniprotkb/P20930/entry) · Filaggrin (Reviewed human record, checked 2026-12-27) · paired with HGNC:3748
+
+Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+Evidence · [explore-rna](EVIDENCE.md#explore-rna) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence)
+
 <a id="is.filaggrin-null-variant-carriage"></a>
 ### Filaggrin null variant carriage
 
@@ -4182,6 +4246,10 @@ Carrying one or more loss-of-function variants in FLG, the gene for the skin bar
 **Distinguish** — a measured barrier defect; Atopic dermatitis
 
 Source wording · ADVN genetics: genotype for the loss-of-function variants R501X and 2282del4 \[P03-P9\] \| Singapore FLG series: 22 FLG loss-of-function variants genotyped \[P03-P10\]
+
+Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+Evidence · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence)
 
 Prior inventory · P03-P9, P03-P10
 
@@ -4274,6 +4342,8 @@ Evidence · [tfr-location](EVIDENCE.md#tfr-location) · [tfr-igg](EVIDENCE.md#tf
 Superficial inflammation or infection of hair follicles, reported in trials as a coded adverse-event term.
 
 **Distinguish** — Furuncle
+
+Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms)
 
 Prior inventory · P03-P17, P03-P18
 
@@ -4375,7 +4445,7 @@ A boil: a deep bacterial infection of a hair follicle, reported in trials as a c
 
 Also indexed under · Boil
 
-Evidence · [P03-P8](EVIDENCE.md#p03-p8)
+Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [peds-terms](EVIDENCE.md#peds-terms)
 
 Prior inventory · P03-P8, P03-P16, P03-P17
 
@@ -4607,9 +4677,9 @@ A ratio of instantaneous event rates among people who have remained under observ
 
 Also indexed under · HR · Adjusted hazard ratio · aHR
 
-Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
-Evidence · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [uc-detection](EVIDENCE.md#uc-detection) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [celiac-register](EVIDENCE.md#celiac-register) · [celiac-healing](EVIDENCE.md#celiac-healing) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [stage1-progression](EVIDENCE.md#stage1-progression) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-stable](EVIDENCE.md#step-stable) · [step-mortality](EVIDENCE.md#step-mortality) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [capsil-marker](EVIDENCE.md#capsil-marker) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [mf-cases](EVIDENCE.md#mf-cases) · [clarity-test](EVIDENCE.md#clarity-test) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
+Evidence · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [uc-detection](EVIDENCE.md#uc-detection) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [celiac-register](EVIDENCE.md#celiac-register) · [celiac-healing](EVIDENCE.md#celiac-healing) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [stage1-progression](EVIDENCE.md#stage1-progression) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-stable](EVIDENCE.md#step-stable) · [step-mortality](EVIDENCE.md#step-mortality) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [capsil-marker](EVIDENCE.md#capsil-marker) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [mf-cases](EVIDENCE.md#mf-cases) · [clarity-test](EVIDENCE.md#clarity-test) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records)
 
 <a id="event.ulcer-healing"></a>
 ### Healing of the index ulcer
@@ -4654,7 +4724,7 @@ Also indexed under · Healthy
 
 Source wording · HFGP-200FG: "good health reported by this general population"; no Borrelia infection \[H2-O1\] \| NCT01981616 healthy-volunteer vaccine trial: healthy adults aged 18 to 39 years enrolled in a phase 1 trial \[P02-H4\] \| ZOE-50: adults aged 50 years or older; the trial excluded immunocompromised people \[P04-C1\]
 
-Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [marrow-transit](EVIDENCE.md#marrow-transit) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent)
+Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [marrow-transit](EVIDENCE.md#marrow-transit) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [bali-china](EVIDENCE.md#bali-china)
 
 Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4, H3-O1, H3-O2, H3-O3, H3-O4, P01-H6, P01-C1, P01-C2, P02-H4, P02-H5, P02-C1, P03-H7, P03-H8, P03-H10, P04-C1, P04-C2, P04-C3, P05-P4, P05-H2, P05-H3, P05-H7, P05-H8
 
@@ -4774,6 +4844,8 @@ A herpesvirus that causes oral and genital lesions, stays latent in nerve gangli
 
 **Distinguish** — Varicella-zoster virus
 
+Evidence · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history)
+
 Prior inventory · P03-P9, P03-P16, P04-P8
 
 <a id="ev.herpes-zoster"></a>
@@ -4812,6 +4884,10 @@ Any infection attributed to a herpesvirus, counted from coded adverse-event term
 **Distinguish** — Clinically important herpesviral infection
 
 Source wording · Adult seven-trial pool: any preferred term under the MedDRA high-level term "Herpesviral Infections" (ESM Table E2) \[P03-P5\]
+
+Questions · [Viral events in eczema](ATLAS.md#skin-viral)
+
+Evidence · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 Prior inventory · P03-P5, P03-P12, P03-P13, P03-P14
 
@@ -5171,9 +5247,9 @@ Also indexed under · IgE
 
 - Concept · [GO:0071742](https://www.ebi.ac.uk/QuickGO/term/GO:0071742) · IgE immunoglobulin complex (2026-07-26, checked 2026-12-27)
 
-Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Evidence · [leap-serum](EVIDENCE.md#leap-serum) · [leap-specificity](EVIDENCE.md#leap-specificity) · [grass-inhibition](EVIDENCE.md#grass-inhibition) · [mast-receptor](EVIDENCE.md#mast-receptor) · [mast-return](EVIDENCE.md#mast-return) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [prose-surface](EVIDENCE.md#prose-surface) · [prose-flares](EVIDENCE.md#prose-flares)
+Evidence · [leap-serum](EVIDENCE.md#leap-serum) · [leap-specificity](EVIDENCE.md#leap-specificity) · [grass-inhibition](EVIDENCE.md#grass-inhibition) · [mast-receptor](EVIDENCE.md#mast-receptor) · [mast-return](EVIDENCE.md#mast-return) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [prose-surface](EVIDENCE.md#prose-surface) · [prose-flares](EVIDENCE.md#prose-flares) · [adol-ige](EVIDENCE.md#adol-ige)
 
 <a id="mol.igg"></a>
 ### Immunoglobulin G
@@ -5244,7 +5320,7 @@ Evidence · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVI
 
 A superficial bacterial infection of the skin with crusting, reported in trials as a coded adverse-event term.
 
-Evidence · [petite-impetigo](EVIDENCE.md#petite-impetigo)
+Evidence · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [peds-terms](EVIDENCE.md#peds-terms)
 
 Prior inventory · P03-P17
 
@@ -5378,6 +5454,8 @@ Eczematous skin judged to be secondarily infected, reported in trials as the cod
 
 **Distinguish** — Eczema herpeticum
 
+Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms)
+
 Prior inventory · P03-P17, P03-P18
 
 <a id="ev.syndrome-defined-infection"></a>
@@ -5432,7 +5510,7 @@ An infection recorded through the adverse-event reporting of a trial and coded w
 
 Broader concept · [Any infection](#ev.infection-any)
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [mast-events](EVIDENCE.md#mast-events) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [mast-events](EVIDENCE.md#mast-events) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 Prior inventory · P01-P3, P02-P3, P02-P4, P02-P7, P03-P1, P03-P8, P03-P11, P03-P14, P03-P16, P03-P17, P03-P18
 
@@ -6070,6 +6148,8 @@ Source wording · ZOE-HSCT: serious adverse events by preferred term as reported
 
 Broader concept · [Herpes zoster](#ev.herpes-zoster)
 
+Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite)
+
 Prior inventory · P03-P6, P04-P8
 
 <a id="state.ipex"></a>
@@ -6119,6 +6199,8 @@ A small-molecule drug that inhibits one or more Janus kinases and so blocks sign
 **Distinguish** — Dupilumab (anti-IL-4 receptor α)
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Evidence · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday)
 
 Prior inventory · P03-H9, P03-P11
 
@@ -6307,7 +6389,7 @@ Also indexed under · Lesional and non-lesional skin
 
 Source wording · ADRN-09: sites with and without active eczema in the same patient, analysed in "two linear mixed models", one for each \[registry record, TEWL outcome description; P03-H1, P03-H2\]
 
-Evidence · [P03-H1](EVIDENCE.md#p03-h1)
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [peli-basal](EVIDENCE.md#peli-basal) · [bali-basal](EVIDENCE.md#bali-basal) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
 Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H9, P03-H10, P03-H11
 
@@ -6647,7 +6729,7 @@ Broader concept · [F02](ATLAS.md#f02)
 
 - Related process · [GO:0061436](https://www.ebi.ac.uk/QuickGO/term/GO:0061436) · establishment of skin barrier (2026-07-26, checked 2026-12-27) · Establishing a barrier and maintaining an established one differ.
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) · [Comparing eczema treatments](ATLAS.md#skin-comparators) · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events in eczema](ATLAS.md#skin-viral)
 
 <a id="fn.maintain-neutrophil-supply"></a>
 ### Maintain the supply of circulating neutrophils
@@ -7186,6 +7268,8 @@ Evidence · [ipi-icos](EVIDENCE.md#ipi-icos) · [checkpoint-sites](EVIDENCE.md#c
 
 A skin infection with a poxvirus that gives small raised lesions, reported in trials as a coded adverse-event term.
 
+Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms)
+
 Prior inventory · P03-P16, P03-P17
 
 <a id="cell.monocyte"></a>
@@ -7658,6 +7742,8 @@ Also indexed under · "Non-skin infections"
 
 Source wording · Adult seven-trial pool: all infections other than those under the high-level term skin structures and soft tissue infections (Table 1 footnote e) \[P03-P15\]
 
+Evidence · [ad-pool-other](EVIDENCE.md#ad-pool-other)
+
 Prior inventory · P03-P15
 
 <a id="og.non-tuberculous-mycobacteria"></a>
@@ -7728,6 +7814,19 @@ Also indexed under · Anti-CD20 therapy
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
 Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
+
+<a id="design.odds"></a>
+### Odds ratio
+
+*Design or analysis term · Atlas draft* · `design.odds`
+
+A comparison of the odds of an outcome or exposure between two groups. Odds use the number with a characteristic relative to the number without it.
+
+**Distinguish** — The odds ratio is generally different from a risk ratio. Selecting people by outcome can support an odds comparison without yielding the probability of that outcome.
+
+Also indexed under · OR · Adjusted odds ratio · aOR
+
+Evidence · [pad-swabs](EVIDENCE.md#pad-swabs) · [informs-steroids](EVIDENCE.md#informs-steroids) · [neonate-thymus-illness](EVIDENCE.md#neonate-thymus-illness) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease) · [ra-air](EVIDENCE.md#ra-air) · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [tb-controls](EVIDENCE.md#tb-controls) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [step-relapse](EVIDENCE.md#step-relapse) · [step-later](EVIDENCE.md#step-later) · [thymus-age](EVIDENCE.md#thymus-age) · [prose-flares](EVIDENCE.md#prose-flares) · [uganda-illness](EVIDENCE.md#uganda-illness) · [asthma-households](EVIDENCE.md#asthma-households) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme) · [tractiss-response](EVIDENCE.md#tractiss-response) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 <a id="drug.omalizumab"></a>
 ### Omalizumab
@@ -7883,7 +7982,7 @@ Also indexed under · Buccal mucosa
 
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral) · [Saliva and oral health](ATLAS.md#salivary-flow) · [Wound repair](ATLAS.md#wound-repair) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Evidence · [wound-program](EVIDENCE.md#wound-program) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness) · [french-episodes](EVIDENCE.md#french-episodes) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental)
+Evidence · [wound-program](EVIDENCE.md#wound-program) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness) · [french-episodes](EVIDENCE.md#french-episodes) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms)
 
 <a id="event.mucositis"></a>
 ### Oral mucositis
@@ -8151,7 +8250,7 @@ Source wording · Huang J 2026 cohort: "incidence density": patients with the ev
 
 Broader concept · [Incidence (new cases over a period)](#da.incidence)
 
-Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P03-P3](EVIDENCE.md#p03-p3) · [P04-P1](EVIDENCE.md#p04-p1) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial)
+Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P03-P3](EVIDENCE.md#p03-p3) · [P04-P1](EVIDENCE.md#p04-p1) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other)
 
 Prior inventory · C2-O5, P02-P1, P02-P2, P02-P5, P02-P7, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P15, P03-P16, P03-P17, P04-P1, P04-P3, P04-P4, P04-P5, P04-P7, P04-P9, P04-C1
 
@@ -8267,7 +8366,7 @@ Also indexed under · Circulation
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution) · [Persistence in skin](ATLAS.md#resident-cells) · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P04-H1](EVIDENCE.md#p04-h1) · [P05-H1](EVIDENCE.md#p05-h1) · [P06-H2](EVIDENCE.md#p06-h2) · [P06-C2](EVIDENCE.md#p06-c2) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-sites](EVIDENCE.md#cold-sites) · [lad-count](EVIDENCE.md#lad-count) · [node-overlap](EVIDENCE.md#node-overlap) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [community-serum](EVIDENCE.md#community-serum) · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-uptake](EVIDENCE.md#resection-uptake) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [informs-count](EVIDENCE.md#informs-count) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [gluten-il2](EVIDENCE.md#gluten-il2) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [thymus-late](EVIDENCE.md#thymus-late) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [ipex-like-marker](EVIDENCE.md#ipex-like-marker) · [tb-controls](EVIDENCE.md#tb-controls) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [prose-surface](EVIDENCE.md#prose-surface) · [prose-flares](EVIDENCE.md#prose-flares) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [cmv-action](EVIDENCE.md#cmv-action) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [flu-age-persist](EVIDENCE.md#flu-age-persist) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [renal-recall](EVIDENCE.md#renal-recall) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [influenza-secretion](EVIDENCE.md#influenza-secretion) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [neonatal-display](EVIDENCE.md#neonatal-display) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [neonatal-rsv](EVIDENCE.md#neonatal-rsv) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [spleen-division](EVIDENCE.md#spleen-division) · [decidua-pairs](EVIDENCE.md#decidua-pairs) · [decidua-share](EVIDENCE.md#decidua-share) · [decidua-granules](EVIDENCE.md#decidua-granules) · [decidua-release](EVIDENCE.md#decidua-release) · [plasma-geography](EVIDENCE.md#plasma-geography) · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites) · [childhood-memory](EVIDENCE.md#childhood-memory) · [childhood-lineage](EVIDENCE.md#childhood-lineage) · [dale-response](EVIDENCE.md#dale-response) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scn-plasma](EVIDENCE.md#scn-plasma)
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P04-H1](EVIDENCE.md#p04-h1) · [P05-H1](EVIDENCE.md#p05-h1) · [P06-H2](EVIDENCE.md#p06-h2) · [P06-C2](EVIDENCE.md#p06-c2) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-sites](EVIDENCE.md#cold-sites) · [lad-count](EVIDENCE.md#lad-count) · [node-overlap](EVIDENCE.md#node-overlap) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [community-serum](EVIDENCE.md#community-serum) · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-uptake](EVIDENCE.md#resection-uptake) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [informs-count](EVIDENCE.md#informs-count) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [gluten-il2](EVIDENCE.md#gluten-il2) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [thymus-late](EVIDENCE.md#thymus-late) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [ipex-like-marker](EVIDENCE.md#ipex-like-marker) · [tb-controls](EVIDENCE.md#tb-controls) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [prose-surface](EVIDENCE.md#prose-surface) · [prose-flares](EVIDENCE.md#prose-flares) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [cmv-action](EVIDENCE.md#cmv-action) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [flu-age-persist](EVIDENCE.md#flu-age-persist) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [renal-recall](EVIDENCE.md#renal-recall) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [influenza-secretion](EVIDENCE.md#influenza-secretion) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [neonatal-display](EVIDENCE.md#neonatal-display) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [neonatal-rsv](EVIDENCE.md#neonatal-rsv) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [spleen-division](EVIDENCE.md#spleen-division) · [decidua-pairs](EVIDENCE.md#decidua-pairs) · [decidua-share](EVIDENCE.md#decidua-share) · [decidua-granules](EVIDENCE.md#decidua-granules) · [decidua-release](EVIDENCE.md#decidua-release) · [plasma-geography](EVIDENCE.md#plasma-geography) · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites) · [childhood-memory](EVIDENCE.md#childhood-memory) · [childhood-lineage](EVIDENCE.md#childhood-lineage) · [dale-response](EVIDENCE.md#dale-response) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scn-plasma](EVIDENCE.md#scn-plasma) · [adol-ige](EVIDENCE.md#adol-ige)
 
 <a id="event.bowel-activity"></a>
 ### Persistence of intestinal symptoms
@@ -8700,6 +8799,8 @@ Evidence · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [childhood
 An analysis chosen after the data were seen, not specified in the protocol.
 
 **Distinguish** — Exploratory end point
+
+Evidence · [peds-terms](EVIDENCE.md#peds-terms)
 
 Prior inventory · P03-P17, P04-P5, P04-P6, P04-P7, P04-H4
 
@@ -10317,7 +10418,7 @@ Source wording · Adult seven-trial pool: regulatory seriousness, or investigato
 
 Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe)
 
 Prior inventory · P02-P3, P02-P4, P02-P7, P02-P12, P03-P4, P04-P8
 
@@ -10617,9 +10718,9 @@ Also indexed under · Cutaneous · Epidermis
 
 - Concept · [UBERON:0002097](https://purl.obolibrary.org/obo/UBERON_0002097) · skin of body (2026-11-05, checked 2026-12-27)
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Local signals and cell arrival](ATLAS.md#local-signals) · [Persistence in skin](ATLAS.md#resident-cells) · [Wound repair](ATLAS.md#wound-repair) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Comparing eczema treatments](ATLAS.md#skin-comparators) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Local signals and cell arrival](ATLAS.md#local-signals) · [Persistence in skin](ATLAS.md#resident-cells) · [Wound repair](ATLAS.md#wound-repair) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [cold-symptoms](EVIDENCE.md#cold-symptoms) · [cold-sites](EVIDENCE.md#cold-sites) · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [lad-skin](EVIDENCE.md#lad-skin) · [wound-program](EVIDENCE.md#wound-program) · [wound-time](EVIDENCE.md#wound-time) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad2-skin](EVIDENCE.md#lad2-skin) · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [skin-ccl5](EVIDENCE.md#skin-ccl5) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [skin-origin](EVIDENCE.md#skin-origin) · [langerhans-recall](EVIDENCE.md#langerhans-recall) · [cross-skin](EVIDENCE.md#cross-skin) · [mhc-lineage](EVIDENCE.md#mhc-lineage) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [vitiligo-target](EVIDENCE.md#vitiligo-target) · [vitiligo-v1](EVIDENCE.md#vitiligo-v1) · [vitiligo-v2](EVIDENCE.md#vitiligo-v2) · [grass-other](EVIDENCE.md#grass-other) · [psoriasis-skin](EVIDENCE.md#psoriasis-skin) · [psoriasis-clear](EVIDENCE.md#psoriasis-clear) · [tb-screens](EVIDENCE.md#tb-screens) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-skin](EVIDENCE.md#wound-age-skin) · [skin-time-course](EVIDENCE.md#skin-time-course) · [skin-volume](EVIDENCE.md#skin-volume) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake) · [mast-receptor](EVIDENCE.md#mast-receptor) · [mast-return](EVIDENCE.md#mast-return) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [mast-inducible](EVIDENCE.md#mast-inducible) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lupus-sources](EVIDENCE.md#lupus-sources) · [ulcer-elastase](EVIDENCE.md#ulcer-elastase) · [ulcer-activity](EVIDENCE.md#ulcer-activity) · [dermal-depth](EVIDENCE.md#dermal-depth) · [dermal-lymphatic](EVIDENCE.md#dermal-lymphatic) · [epidermal-contact](EVIDENCE.md#epidermal-contact) · [epidermal-division](EVIDENCE.md#epidermal-division) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [human-wound-map](EVIDENCE.md#human-wound-map)
+Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [cold-symptoms](EVIDENCE.md#cold-symptoms) · [cold-sites](EVIDENCE.md#cold-sites) · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [lad-skin](EVIDENCE.md#lad-skin) · [wound-program](EVIDENCE.md#wound-program) · [wound-time](EVIDENCE.md#wound-time) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad2-skin](EVIDENCE.md#lad2-skin) · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [skin-ccl5](EVIDENCE.md#skin-ccl5) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [skin-origin](EVIDENCE.md#skin-origin) · [langerhans-recall](EVIDENCE.md#langerhans-recall) · [cross-skin](EVIDENCE.md#cross-skin) · [mhc-lineage](EVIDENCE.md#mhc-lineage) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [vitiligo-target](EVIDENCE.md#vitiligo-target) · [vitiligo-v1](EVIDENCE.md#vitiligo-v1) · [vitiligo-v2](EVIDENCE.md#vitiligo-v2) · [grass-other](EVIDENCE.md#grass-other) · [psoriasis-skin](EVIDENCE.md#psoriasis-skin) · [psoriasis-clear](EVIDENCE.md#psoriasis-clear) · [tb-screens](EVIDENCE.md#tb-screens) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-skin](EVIDENCE.md#wound-age-skin) · [skin-time-course](EVIDENCE.md#skin-time-course) · [skin-volume](EVIDENCE.md#skin-volume) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake) · [mast-receptor](EVIDENCE.md#mast-receptor) · [mast-return](EVIDENCE.md#mast-return) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [mast-inducible](EVIDENCE.md#mast-inducible) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lupus-sources](EVIDENCE.md#lupus-sources) · [ulcer-elastase](EVIDENCE.md#ulcer-elastase) · [ulcer-activity](EVIDENCE.md#ulcer-activity) · [dermal-depth](EVIDENCE.md#dermal-depth) · [dermal-lymphatic](EVIDENCE.md#dermal-lymphatic) · [epidermal-contact](EVIDENCE.md#epidermal-contact) · [epidermal-division](EVIDENCE.md#epidermal-division) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [human-wound-map](EVIDENCE.md#human-wound-map) · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [peli-events](EVIDENCE.md#peli-events) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-easi](EVIDENCE.md#explore-easi) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [explore-terms](EVIDENCE.md#explore-terms) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 <a id="ev.skin-infection-coded-hlt"></a>
 ### Skin and soft tissue infections (coded high-level term)
@@ -10636,6 +10737,10 @@ Source wording · Adult seven-trial pool: any preferred term under that MedDRA h
 
 Broader concept · [Skin infection](#ev.skin-infection)
 
+Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
+
+Evidence · [ad-pool-coded](EVIDENCE.md#ad-pool-coded)
+
 Prior inventory · P03-P2
 
 <a id="hm.skin-biopsy-gene-expression"></a>
@@ -10647,7 +10752,9 @@ RNA levels in a skin biopsy, often summarized over a set of genes that differ be
 
 **Distinguish** — Basal transepidermal water loss; Single-cell RNA expression
 
-Evidence · [cold-sites](EVIDENCE.md#cold-sites) · [psoriasis-skin](EVIDENCE.md#psoriasis-skin)
+Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
+
+Evidence · [cold-sites](EVIDENCE.md#cold-sites) · [psoriasis-skin](EVIDENCE.md#psoriasis-skin) · [explore-rna](EVIDENCE.md#explore-rna)
 
 Prior inventory · P03-H5
 
@@ -10660,6 +10767,8 @@ The water content of the outer layer of the skin, measured at the surface with a
 
 **Distinguish** — Basal transepidermal water loss
 
+Evidence · [barrier-active](EVIDENCE.md#barrier-active)
+
 Prior inventory · P03-H9
 
 <a id="ev.skin-infection"></a>
@@ -10671,7 +10780,7 @@ A clinical infection of the skin or soft tissue, however the source identifies i
 
 **Distinguish** — Staphylococcus aureus abundance on skin; Non-skin infections (by exclusion)
 
-Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [lad-skin](EVIDENCE.md#lad-skin) · [lad-india-skin](EVIDENCE.md#lad-india-skin)
+Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [lad-skin](EVIDENCE.md#lad-skin) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 Prior inventory · P03-P8, P03-P10, P03-P11, P03-P12, P03-P13, P03-P14, P03-P16, P03-P17, P03-P18
 
@@ -10877,7 +10986,7 @@ A Gram-positive bacterium that colonizes the skin and nose and causes skin, soft
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [iowa-detection](EVIDENCE.md#iowa-detection)
+Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [iowa-detection](EVIDENCE.md#iowa-detection) · [explore-surface](EVIDENCE.md#explore-surface)
 
 Prior inventory · H2-O1, P01-H6, P01-P4, P03-H4, P03-H6
 
@@ -10894,7 +11003,7 @@ Also indexed under · \*S. aureus\* abundance
 
 Source wording · ADRN-09: femA qPCR signal on a skin swab, in relative colony-forming units per cm² \[P03-H4\]
 
-Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden)
+Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [explore-surface](EVIDENCE.md#explore-surface)
 
 Prior inventory · P03-H4, P03-H6
 
@@ -11695,7 +11804,7 @@ A corticosteroid applied to the skin to reduce local inflammation.
 
 **Distinguish** — systemic corticosteroid
 
-Evidence · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose)
+Evidence · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-easi](EVIDENCE.md#peds-easi) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
 Prior inventory · P03-H11, P03-P3
 
@@ -11744,6 +11853,19 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 
 Evidence · [pnh-activity](EVIDENCE.md#pnh-activity)
 
+<a id="read.total-ige"></a>
+### Total IgE concentration
+
+*Host measurement · Atlas draft* · `read.total-ige`
+
+The concentration of circulating immunoglobulin E measured across specificities. A treatment comparison can report a difference between groups in the median change.
+
+**Distinguish** — Total IgE cannot identify the antigen being recognized. A blood measurement and a change in a skin score occur at different levels of observation.
+
+Also indexed under · Serum IgE · Total immunoglobulin E · Total serum IgE
+
+Evidence · [adol-ige](EVIDENCE.md#adol-ige)
+
 <a id="da.total-vaccinated-cohort"></a>
 ### Total vaccinated cohort
 
@@ -11783,6 +11905,8 @@ An antibody that neutralizes interleukin 13.
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
+Evidence · [ad-bioday](EVIDENCE.md#ad-bioday)
+
 Prior inventory · P03-P11
 
 <a id="hm.tewl-after-tape-stripping"></a>
@@ -11797,6 +11921,10 @@ Transepidermal water loss measured after set numbers of adhesive tape strips, al
 Also indexed under · TEWL area under the curve (stratum corneum integrity)
 
 Source wording · ADRN-09: TEWL before and after 5, 10 and 15 tape strips, summarized by the trapezoidal rule \[P03-H3\] \| PELISTAD: percent change from baseline in TEWL after 5 tape strips on lesional skin \[P03-H7\]
+
+Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
+
+Evidence · [peli-challenge](EVIDENCE.md#peli-challenge) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-curve](EVIDENCE.md#adrn-curve)
 
 Prior inventory · P03-H3, P03-H7, P03-H8, P03-H10
 
@@ -11873,7 +12001,7 @@ A continuous period on one treatment, used as the unit of analysis. One person c
 
 Source wording · Karlqvist 2024 Swedish registers: unit of analysis; one person can contribute more than one \[P02-P9\]
 
-Evidence · [bowel-sweden](EVIDENCE.md#bowel-sweden)
+Evidence · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [ad-bioday](EVIDENCE.md#ad-bioday)
 
 Prior inventory · P02-P9, P03-P11
 
@@ -12152,7 +12280,7 @@ Infection of the nose, throat or sinuses, counted as a clinical syndrome or a co
 
 **Distinguish** — Pneumonia
 
-Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds)
+Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [peli-events](EVIDENCE.md#peli-events)
 
 Prior inventory · P01-P3, P02-P3
 

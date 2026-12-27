@@ -148,6 +148,8 @@ mol.fcg	Example gene	HGNC:3619	FCGR3A	UniProtKB cross-reference	2026-12-27	Encod
 mol.fcg	Example protein	UniProtKB:P08637	Low affinity immunoglobulin gamma Fc region receptor III-A	Reviewed human record	2026-12-27	A member of the receptor family. The atlas term includes multiple subtypes.	HGNC:3619
 mol.fcg	Example protein	UniProtKB:P31994	Low affinity immunoglobulin gamma Fc region receptor II-b	Reviewed human record	2026-12-27	A member of the receptor family. The atlas term includes multiple subtypes.	HGNC:3618
 mol.ferritin	Broader category	GO:0070288	ferritin complex	2026-07-26	2026-12-27	The atlas considers human ferritin, including circulating measurements.	-
+mol.flg	Encoding gene	HGNC:3748	FLG	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P20930
+mol.flg	Human protein	UniProtKB:P20930	Filaggrin	Reviewed human record	2026-12-27	-	HGNC:3748
 mol.foxp3	Encoding gene	HGNC:6106	FOXP3	UniProtKB cross-reference	2026-12-27	-	UniProtKB:Q9BZS1
 mol.foxp3	Human protein	UniProtKB:Q9BZS1	Forkhead box protein P3	Reviewed human record	2026-12-27	-	HGNC:6106
 mol.hepcidin	Encoding gene	HGNC:15598	HAMP	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P81172

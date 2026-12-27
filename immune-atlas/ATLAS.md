@@ -6,16 +6,16 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-147 questions across 12 families · 784 observations · 470 source records · 838 terms
+154 questions across 12 families · 818 observations · 488 source records · 843 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 470 source records, 142 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 488 source records, 149 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) |
-| [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
+| [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
@@ -426,6 +426,12 @@ In children with diarrhea, the zinc comparison differed for urinary recovery of 
 
 Read the comparisons · [Changes in urinary lactulose, mannitol and the paired ratio](EVIDENCE.md#zinc-probes) · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence)
 
+**Same trials, different case definitions**
+
+A seven-trial report counted 40 vs 55 people using a skin and soft-tissue coding category. Clinical review found 113 vs 122 people with nonherpetic skin infections. Counting all infections gave similar rates in the two arms. Those results belong to one set of participants.
+
+Read the comparisons · [Nonherpetic skin and soft-tissue infections by coding hierarchy](EVIDENCE.md#ad-pool-coded) · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3) · [People with any infection reported during treatment](EVIDENCE.md#ad-pool-overall)
+
 **Open question** — How much of the apparent change in detection remains when sampling site, frequency and availability are comparable?
 
 Start here · [Skin permeability](#skin-barrier) · Across families · [Sustaining antibody production](#secretion-persistence)
@@ -437,7 +443,7 @@ Start here · [Skin permeability](#skin-barrier) · Across families · [Sustaini
 
 **HOST** — In atopic dermatitis, lesional skin lost less water with dupilumab than with placebo at day 42. The estimated difference was −7.99 g/m²/h. Differences varied across visits.
 
-Evidence · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1)
+Evidence · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve)
 
 **PATHOGEN** — The same trial listed two people with boils, both in the placebo-first group. A separate pooled analysis found a lower rate of adjudicated non-herpetic skin infection with dupilumab.
 
@@ -451,7 +457,59 @@ Shared study labels · ADRN-09
 
 Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Skin](DICTIONARY.md#site.skin) · [Basal transepidermal water loss](DICTIONARY.md#hm.tewl-basal)
 
-Related questions · [Wound repair](#wound-repair) · [Recruitment into tissue](#cell-recruitment) · [Carriage and clinical disease](#skin-carriage)
+Related questions · [Wound repair](#wound-repair) · [Recruitment into tissue](#cell-recruitment) · [Carriage and clinical disease](#skin-carriage) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Counting skin infection](#skin-outcomes)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="child-eczema"></a>
+### Eczema in children and adolescents
+
+**Which children contribute to the skin response and the infection comparison?**
+
+**HOST** — Both trials measured how many participants had at least a 75% improvement in eczema severity. The adolescent study also measured serum IgE. The younger children had topical treatment in each arm.
+
+Evidence · [Improvement of at least 75% in the eczema score](EVIDENCE.md#peds-easi) · [Improvement of at least 75% in the eczema score](EVIDENCE.md#adol-easi) · [Difference in median change in total IgE](EVIDENCE.md#adol-ige)
+
+**PATHOGEN** — The two studies randomized 618 people. Their safety analysis included 612. Thirty-three people on active treatment and 32 on placebo had nonherpetic skin infections, with roughly twice as many treated as placebo recipients.
+
+Evidence · [Adjudicated skin infection excluding herpetic disease](EVIDENCE.md#adol-infections) · [Nonherpetic skin infection in children and adolescents](EVIDENCE.md#peds-pooled) · [Selected skin infection terms in the two trials](EVIDENCE.md#peds-terms)
+
+Shared study labels · NCT03054428
+
+Study overlap · NCT03345914
+
+**Overlapping trials** — The pooled report compares the rates of affected people. The separate adolescent report lets readers see where some of those events came from.
+
+**Limits** — These publications share participants. Neither the clinical score nor total IgE was tested as the explanation for the group difference in infections.
+
+Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Eczema Area and Severity Index](DICTIONARY.md#read.easi) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated) · [Skin](DICTIONARY.md#site.skin)
+
+Related questions · [Thickness and permeability](#child-skin-structure) · [Skin permeability](#skin-barrier) · [Carriage and clinical disease](#skin-carriage) · [IgE and tissue sensitivity](#allergen-sensing)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="child-skin-structure"></a>
+### Thickness and permeability
+
+**Can a thinner epidermis and lower water loss establish that the barrier has recovered?**
+
+**HOST** — In one childhood study, thickness and basal water loss fell in affected skin. At unaffected sites the average thickness changed little between weeks 16 and 28 while water loss continued to fall.
+
+Evidence · [Mean basal water loss, affected and unaffected sites](EVIDENCE.md#peli-basal) · [Thickness measured by optical coherence tomography](EVIDENCE.md#peli-structure) · [Relative change in water loss after a standardized surface challenge](EVIDENCE.md#peli-challenge) · [Absolute change in basal water loss at two types of site](EVIDENCE.md#bali-basal) · [Relative change in water loss after a surface challenge](EVIDENCE.md#bali-challenge)
+
+**PATHOGEN** — The study listed infected dermatitis in one treated child and an upper respiratory illness in four. The report does not link individual events to barrier measurements.
+
+Evidence · [Nonserious infectious adverse events during observation](EVIDENCE.md#peli-events)
+
+Shared study labels · NCT04718870
+
+**Shared trial** — The optical scan measures a distance. Water loss measures a function. The report also describes how water loss changed after a surface challenge.
+
+**Limits** — The childhood study and a separate barrier study had healthy reference groups. Neither included an untreated group with eczema. Only 18 of 23 children and 21 of 26 in the other study contributed to the challenge endpoint.
+
+Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Epidermal thickness](DICTIONARY.md#read.epidermal-thickness) · [Basal transepidermal water loss](DICTIONARY.md#hm.tewl-basal) · [Transepidermal water loss after tape stripping](DICTIONARY.md#hm.tewl-after-tape-stripping) · [Epidermis](DICTIONARY.md#site.epidermis)
+
+Related questions · [Eczema in children and adolescents](#child-eczema) · [Skin permeability](#skin-barrier) · [Carriage and clinical disease](#skin-carriage)
 
 [Back to Interfaces](#f02) · [All questions](ATLAS.md)
 
@@ -555,7 +613,124 @@ Shared study labels · ADRN-09
 
 Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Skin](DICTIONARY.md#site.skin) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage) · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated)
 
-Related questions · [Skin permeability](#skin-barrier) · [Recruitment into tissue](#cell-recruitment)
+Related questions · [Skin permeability](#skin-barrier) · [Recruitment into tissue](#cell-recruitment) · [Skin gene expression and clinical recovery](#skin-transcripts)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="skin-transcripts"></a>
+### Skin gene expression and clinical recovery
+
+**What does a return toward the gene expression of unaffected skin mean?**
+
+**HOST** — In one randomized study, the average improvement in a tissue expression score exceeded 100%. Two thirds of treated participants met a clinical response threshold. A surface bacterial signal fell during treatment and later returned toward baseline.
+
+Evidence · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi) · [Abundance of S. aureus in lesional skin over time](EVIDENCE.md#explore-surface)
+
+**PATHOGEN** — The adverse-event table listed two people with infected dermatitis in the placebo group and none in the active group. Folliculitis showed the reverse pattern.
+
+Evidence · [Selected reported infections by adverse-event term](EVIDENCE.md#explore-terms)
+
+Shared study labels · NCT01979016
+
+**Shared trial** — The molecular percentage describes distance along an expression scale. The clinical percentage counts people whose eczema score improved. The event table covers a longer period.
+
+**Limits** — This small trial cannot establish whether the biopsy pattern or the surface measurement explained infection outcomes. A single person could appear in multiple adverse-event categories.
+
+Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Epidermis](DICTIONARY.md#site.epidermis) · [Filaggrin](DICTIONARY.md#mol.flg) · [Skin biopsy gene expression](DICTIONARY.md#hm.skin-biopsy-gene-expression) · [Eczema Area and Severity Index](DICTIONARY.md#read.easi)
+
+Related questions · [Carriage and clinical disease](#skin-carriage) · [Skin permeability](#skin-barrier) · [Filaggrin and the skin barrier](#skin-inheritance) · [Eczema in children and adolescents](#child-eczema)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="skin-inheritance"></a>
+### Filaggrin and the skin barrier
+
+**Does a change in filaggrin expression answer the same question as inherited variation?**
+
+**HOST** — In a randomized trial, expression of FLG increased in skin biopsies during treatment. A different trial measured the movement of water through the epidermis.
+
+Evidence · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1)
+
+**PATHOGEN** — One genetic study compared people with eczema who differed in their history of eczema herpeticum. Another counted repeated skin infections that led to antibiotic treatment.
+
+Evidence · [History of eczema herpeticum and filaggrin variation](EVIDENCE.md#ad-flg-history) · [More than four skin infection episodes treated with antibiotics](EVIDENCE.md#ad-flg-recurrence)
+
+**Separate studies** — Genotype is stable. Gene expression and water loss can vary as the lesion changes. None of these measures alone captures all three observations.
+
+**Limits** — Clinical histories were assessed retrospectively and eczema severity differed. The reported odds ratios describe different outcomes. They cannot be combined into a single probability.
+
+Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Filaggrin](DICTIONARY.md#mol.flg) · [Filaggrin null variant carriage](DICTIONARY.md#is.filaggrin-null-variant-carriage) · [Epidermis](DICTIONARY.md#site.epidermis)
+
+Related questions · [Skin gene expression and clinical recovery](#skin-transcripts) · [Skin permeability](#skin-barrier) · [Comparing eczema treatments](#skin-comparators)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="skin-comparators"></a>
+### Comparing eczema treatments
+
+**How do skin measurements in randomized groups compare with observations in routine care?**
+
+**HOST** — A small randomized trial reported a difference in water loss on unaffected skin between two active therapies. In a separate clinical series several groups improved from their own baselines.
+
+Evidence · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active) · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada) · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
+
+**PATHOGEN** — The Dutch registry counted recurrent events during treatment episodes. An electronic-record study compared patients starting treatment in matched pairs. They used different definitions of infection.
+
+Evidence · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday) · [Nonherpetic skin and herpesvirus infection diagnoses](EVIDENCE.md#ad-records)
+
+**Separate studies** — The barrier result concerns a measurement at a skin site. The registry follows a person across treatment episodes. The studies do not estimate the same effect.
+
+**Limits** — Within-group changes do not compare treatments. Registry and record-based comparisons can reflect differences in why a therapy was selected and how events were recorded.
+
+Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Basal transepidermal water loss](DICTIONARY.md#hm.tewl-basal) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Hazard ratio](DICTIONARY.md#design.hazard-ratio) · [Skin](DICTIONARY.md#site.skin)
+
+Related questions · [Filaggrin and the skin barrier](#skin-inheritance) · [Counting skin infection](#skin-outcomes) · [Skin permeability](#skin-barrier)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="skin-outcomes"></a>
+### Counting skin infection
+
+**Why can two reports from the same seven trials give different answers?**
+
+**HOST** — In a separate randomized study, average water loss differed more clearly on affected skin at day 42. On unaffected skin the intervals included zero for basal water loss and the challenge summary.
+
+Evidence · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve)
+
+**PATHOGEN** — The seven-trial analysis found similar overall infection rates. The coded skin category captured 40 vs 55 people. Reviewers using a broader adjudicated definition counted 113 vs 122 in the same treatment groups.
+
+Evidence · [People with any infection reported during treatment](EVIDENCE.md#ad-pool-overall) · [Nonherpetic skin and soft-tissue infections by coding hierarchy](EVIDENCE.md#ad-pool-coded) · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3) · [Events outside the coded skin and soft-tissue category](EVIDENCE.md#ad-pool-other) · [Patients with a serious or severe infection at any site](EVIDENCE.md#ad-pool-severe) · [All infections, skin infections and selected viral outcomes](EVIDENCE.md#ad-meta-eight) · [Skin infection, with separate analysis of nonherpetic events](EVIDENCE.md#ad-meta-mono)
+
+**Separate studies** — How investigators grouped the events changed both the numbers counted and the estimated contrast. Other summaries also distinguish skin infections from infections overall.
+
+**Limits** — The two meta-analyses may reuse the same trials. The water-loss experiment followed a different population. Repeated publications cannot establish that barrier recovery mediated the group difference.
+
+Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Skin and soft tissue infections (coded high-level term)](DICTIONARY.md#ev.skin-infection-coded-hlt) · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated) · [Exposure-adjusted risk ratio](DICTIONARY.md#da.exposure-adjusted-risk-ratio)
+
+Related questions · [Skin permeability](#skin-barrier) · [Viral events in eczema](#skin-viral) · [Comparing eczema treatments](#skin-comparators) · [Eczema in children and adolescents](#child-eczema)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="skin-viral"></a>
+### Viral events in eczema
+
+**Why do estimates differ when the report counts repeated events or narrows the diagnosis?**
+
+**HOST** — The response in the small EXPLORE trial described the area and severity of eczema. It supplied no measure of whether a patient would have a later viral episode.
+
+Evidence · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi)
+
+**PATHOGEN** — In the larger pooled report, the broad herpesvirus category had a ratio of 1.22 for affected people and 1.39 for events. A composite restricted to eczema herpeticum or zoster gave 0.31 for affected people.
+
+Evidence · [People and events in the broad herpesvirus category](EVIDENCE.md#ad-pool-herpes) · [Eczema herpeticum or herpes zoster](EVIDENCE.md#ad-pool-composite) · [Examples of separately coded adverse events](EVIDENCE.md#ad-pool-terms) · [All infections, skin infections and selected viral outcomes](EVIDENCE.md#ad-meta-eight)
+
+**Separate studies** — Repeat episodes count only in the event analysis. Narrowing the diagnosis also removes common events such as oral herpes and can change the direction of the comparison.
+
+**Limits** — The composite included only 27 affected people. Its two components have different clinical meanings. The meta-analysis and the pooled report may include the same individuals.
+
+Dictionary · [Maintain the skin barrier](DICTIONARY.md#fn.maintain-skin-barrier) · [Herpesviral infection, any](DICTIONARY.md#ev.herpesviral-infection-total) · [Clinically important herpesviral infection](DICTIONARY.md#ev.clinically-important-herpesviral-infection) · [Eczema herpeticum](DICTIONARY.md#ev.eczema-herpeticum)
+
+Related questions · [Counting skin infection](#skin-outcomes) · [Filaggrin and the skin barrier](#skin-inheritance) · [Recall after transplantation](#zoster-recall)
 
 [Back to Interfaces](#f02) · [All questions](ATLAS.md)
 

@@ -357,5 +357,33 @@
       "tractiss-dryness",
       "tractiss-response"
     ]
+  },
+  {
+    "id": "child-eczema-care",
+    "name": "A skin infection during childhood eczema treatment",
+    "entry": "child-eczema",
+    "start": "Start with the adolescent trial. The pooled analysis includes the same adolescents alongside a younger group.",
+    "reading": "The safety denominator is smaller than the randomized denominator. A similar number of affected people in two groups can correspond to very different rates when the groups differ in size.",
+    "observations": [
+      "adol-infections",
+      "peds-pooled",
+      "adol-easi",
+      "peds-easi",
+      "adol-ige"
+    ]
+  },
+  {
+    "id": "eczema-events",
+    "name": "An infection listed in a skin trial",
+    "entry": "skin-outcomes",
+    "start": "Check whether the number refers to people with a coded term, an event reviewed by clinicians, or a serious event at any site.",
+    "reading": "A difference within one group of diagnoses can coexist with similar overall infection rates. The study that measured water loss was separate from these seven trials.",
+    "observations": [
+      "ad-pool-coded",
+      "P03-P3",
+      "ad-pool-overall",
+      "ad-pool-severe",
+      "adrn-intact"
+    ]
   }
 ]

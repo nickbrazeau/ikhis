@@ -51,6 +51,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT01590095 | [30963177](#30963177) · [29396217](#29396217) |
 | NCT01912456 | [28328347](#28328347) · [NCT01912456](#nct01912456) |
 | NCT01964989 | [NCT01964989](#nct01964989) · [29631857](#29631857) |
+| NCT01979016 | [NCT01979016](#nct01979016) · [30194992](#30194992) · [31252032](#31252032) |
 | NCT02059291 | [NCT02059291](#nct02059291) · [29768139](#29768139) · [32571870](#32571870) |
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
 | NCT02297542 | [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156) |
@@ -60,6 +61,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04193189 | [39616603](#39616603) · [40601334](#40601334) · [NCT04193189](#nct04193189) |
 | NCT04343729 | [37662953](#37662953) · [32785710](#32785710) · [34917633](#34917633) |
 | NCT04424316 | [39746212](#39746212) · [37018474](#37018474) |
+| NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) |
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
@@ -86,7 +88,7 @@ J Transplant · [PMID 42732395](https://pubmed.ncbi.nlm.nih.gov/42732395/) · [D
 
 ClinicalTrials.gov · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results) · Registry results
 
-- Study · ADRN-09 · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Participants with a furuncle](EVIDENCE.md#p03-p8) · [Surface Staphylococcus aureus abundance](EVIDENCE.md#dermatitis-burden)
+- Study · ADRN-09 · [Lesional transepidermal water loss](EVIDENCE.md#p03-h1) · [Participants with a furuncle](EVIDENCE.md#p03-p8) · [Surface Staphylococcus aureus abundance](EVIDENCE.md#dermatitis-burden) · [Basal water loss on skin without a visible lesion](EVIDENCE.md#adrn-intact) · [Area under the water-loss curve during a surface challenge](EVIDENCE.md#adrn-curve)
 - Participant groups · Adults (registry baseline)
 - Registered studies · [NCT03389893](#reg-nct03389893)
 
@@ -182,6 +184,17 @@ Blood · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/) · [DOI](htt
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Middle Aged · Young Adult
 - Registered studies · [NCT03995108](#reg-nct03995108)
+
+<a id="nct04447417"></a>
+### BALISTAD · NCT04447417
+
+**Basal and challenged water loss in atopic dermatitis**
+
+ClinicalTrials.gov · [NCT04447417](https://clinicaltrials.gov/study/NCT04447417?tab=results) · Registry results
+
+- Study · NCT04447417 · [Absolute change in basal water loss at two types of site](EVIDENCE.md#bali-basal) · [Relative change in water loss after a surface challenge](EVIDENCE.md#bali-challenge)
+- Reported setting · Multi-country
+- Registered studies · [NCT04447417](#reg-nct04447417) · [EUDRACT-2020-000314-15](#reg-eudract-2020-000314-15)
 
 <a id="38714197"></a>
 ### Bandyopadhyay 2024 · 38714197
@@ -614,6 +627,29 @@ Front Pediatr · [PMID 35813375](https://pubmed.ncbi.nlm.nih.gov/35813375/) · [
 - Participant groups · Children and adolescents (study description)
 - Reported setting · Germany
 
+<a id="21790526"></a>
+### Cai 2012 · 21790526
+
+**Filaggrin mutations are associated with recurrent skin infection in Singaporean Chinese patients with atopic dermatitis.**
+
+Br J Dermatol · [PMID 21790526](https://pubmed.ncbi.nlm.nih.gov/21790526/) · [DOI](https://doi.org/10.1111/j.1365-2133.2011.10541.x) · Abstract
+
+- Study · SINGAPORE-FLG · [More than four skin infection episodes treated with antibiotics](EVIDENCE.md#ad-flg-recurrence)
+- Reported setting · Singapore
+- PubMed age headings · Adolescent
+
+<a id="31252032"></a>
+### Callewaert 2020 · 31252032
+
+**IL-4Rα Blockade by Dupilumab Decreases Staphylococcus aureus Colonization and Increases Microbial Diversity in Atopic Dermatitis.**
+
+J Invest Dermatol · [PMID 31252032](https://pubmed.ncbi.nlm.nih.gov/31252032/) · [DOI](https://doi.org/10.1016/j.jid.2019.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7163930/) · Article results and figures
+
+- Study · NCT01979016 · [Abundance of S. aureus in lesional skin over time](EVIDENCE.md#explore-surface)
+- Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT01979016](#reg-nct01979016)
+
 <a id="38640252"></a>
 ### Canales-Herrerias 2024 · 38640252
 
@@ -668,6 +704,16 @@ Clin Cancer Res · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) ·
 - Study · PMID-20460488 · [CD4 cells with high ICOS expression](EVIDENCE.md#ipi-icos)
 - Participant groups · Adults (study description)
 - PubMed age headings · Aged · Middle Aged
+
+<a id="40246083"></a>
+### Chang 2025 · 40246083
+
+**Abrocitinib versus dupilumab: Impact on skin barrier function and proteomics in atopic dermatitis.**
+
+J Am Acad Dermatol · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/) · [DOI](https://doi.org/10.1016/j.jaad.2025.04.027) · Abstract
+
+- Study · PMID-40246083 · [Water loss on nonlesional skin during two treatments](EVIDENCE.md#barrier-active)
+- PubMed age headings · Adult · Middle Aged · Young Adult
 
 <a id="7909099"></a>
 ### Chapel 1994 · 7909099
@@ -866,6 +912,19 @@ Lancet Rheumatol · [PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/) �
 - Participant groups · Adults (study description)
 - Reported setting · United Kingdom and the Netherlands
 - Registered studies · [ISRCTN46017566](#reg-isrctn46017566) · [EUDRACT-2013-003413-18](#reg-eudract-2013-003413-18) · [ISRCTN12680338](#reg-isrctn12680338)
+
+<a id="41611123"></a>
+### Cork 2026 · 41611123
+
+**Dupilumab treatment restores epithelial barrier in nonlesional and lesional skin in children with atopic dermatitis.**
+
+Ann Allergy Asthma Immunol · [PMID 41611123](https://pubmed.ncbi.nlm.nih.gov/41611123/) · [DOI](https://doi.org/10.1016/j.anai.2026.01.008) · Abstract
+
+- Study · NCT04718870 · [Mean basal water loss, affected and unaffected sites](EVIDENCE.md#peli-basal) · [Thickness measured by optical coherence tomography](EVIDENCE.md#peli-structure)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Child
+- Registered studies · [NCT04718870](#reg-nct04718870) · [EUDRACT-2020-001518-40](#reg-eudract-2020-001518-40)
 
 <a id="11897281"></a>
 ### Corne 2002 · 11897281
@@ -1453,7 +1512,7 @@ Clin Immunol · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [D
 
 Am J Clin Dermatol · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/) · [DOI](https://doi.org/10.1007/s40257-019-00445-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/) · Prior full-text extraction
 
-- Study · Adult seven-trial pool · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3)
+- Study · Adult seven-trial pool · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3) · [People with any infection reported during treatment](EVIDENCE.md#ad-pool-overall) · [Nonherpetic skin and soft-tissue infections by coding hierarchy](EVIDENCE.md#ad-pool-coded) · [Patients with a serious or severe infection at any site](EVIDENCE.md#ad-pool-severe) · [People and events in the broad herpesvirus category](EVIDENCE.md#ad-pool-herpes) · [Eczema herpeticum or herpes zoster](EVIDENCE.md#ad-pool-composite) · [Events outside the coded skin and soft-tissue category](EVIDENCE.md#ad-pool-other) · [Examples of separately coded adverse events](EVIDENCE.md#ad-pool-terms)
 - Participant groups · Adults (study description)
 - Reported setting · North America and Europe
 - PubMed age headings · Adult
@@ -1530,6 +1589,18 @@ Pediatr Infect Dis J · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331
 - Study · PMID-26517331 · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
+
+<a id="nct01979016"></a>
+### EXPLORE · NCT01979016
+
+**Eczema score response and adverse events during EXPLORE**
+
+ClinicalTrials.gov · [NCT01979016](https://clinicaltrials.gov/study/NCT01979016?tab=results) · Registry results
+
+- Study · NCT01979016 · [At least a 75% reduction in eczema severity](EVIDENCE.md#explore-easi) · [Selected reported infections by adverse-event term](EVIDENCE.md#explore-terms)
+- Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT01979016](#reg-nct01979016)
 
 <a id="29374589"></a>
 ### Fabbrini 2018 · 29374589
@@ -1625,6 +1696,17 @@ Lancet Reg Health Eur · [PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/3930898
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Germany
 - Registered studies · [DRKS00010050](#reg-drks00010050)
+
+<a id="28987493"></a>
+### Fleming 2018 · 28987493
+
+**Risk of infection in patients with atopic dermatitis treated with dupilumab: A meta-analysis of randomized controlled trials.**
+
+J Am Acad Dermatol · [PMID 28987493](https://pubmed.ncbi.nlm.nih.gov/28987493/) · [DOI](https://doi.org/10.1016/j.jaad.2017.09.052) · Abstract
+
+- Study · FLEMING-META-2018 · [All infections, skin infections and selected viral outcomes](EVIDENCE.md#ad-meta-eight)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
 
 <a id="21757615"></a>
 ### Foley 2011 · 21757615
@@ -1739,6 +1821,17 @@ Immunity · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/) · [DOI](
 
 - Study · SOM · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="19733298"></a>
+### Gao 2009 · 19733298
+
+**Filaggrin mutations that confer risk of atopic dermatitis confer greater risk for eczema herpeticum.**
+
+J Allergy Clin Immunol · [PMID 19733298](https://pubmed.ncbi.nlm.nih.gov/19733298/) · [DOI](https://doi.org/10.1016/j.jaci.2009.07.034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5103856/) · Article and tables
+
+- Study · ADVN-EH · [History of eczema herpeticum and filaggrin variation](EVIDENCE.md#ad-flg-history)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Infant · Young Adult
 
 <a id="3086721"></a>
 ### Gaston 1986 · 3086721
@@ -1867,6 +1960,19 @@ J Allergy Clin Immunol Pract · [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/
 Clin Exp Immunol · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) · [DOI](https://doi.org/10.1111/j.1365-2249.2009.03896.x) · Abstract
 
 - Study · PMID-19302245 · [Phagocytosis of apoptotic material and contribution of classical pathway proteins](EVIDENCE.md#complement-uptake)
+
+<a id="30194992"></a>
+### Guttman-Yassky 2019 · 30194992
+
+**Dupilumab progressively improves systemic and cutaneous abnormalities in patients with atopic dermatitis.**
+
+J Allergy Clin Immunol · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/30194992/) · [DOI](https://doi.org/10.1016/j.jaci.2018.08.022) · Abstract
+
+- Study · NCT01979016 · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna)
+- Participant groups · Adults (registry baseline)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT01979016](#reg-nct01979016)
 
 <a id="33736915"></a>
 ### Habib 2021 · 33736915
@@ -2670,6 +2776,16 @@ Support Care Cancer · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/
 - Reported setting · Japan
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="40415482"></a>
+### Kridin 2025 · 40415482
+
+**The real-world, long-term risk of infections associated with dupilumab in atopic dermatitis: A global cohort study.**
+
+J Eur Acad Dermatol Venereol · [PMID 40415482](https://pubmed.ncbi.nlm.nih.gov/40415482/) · [DOI](https://doi.org/10.1111/jdv.20724) · Abstract
+
+- Study · TRINETX-DUPILUMAB · [Nonherpetic skin and herpesvirus infection diagnoses](EVIDENCE.md#ad-records)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+
 <a id="21859692"></a>
 ### Kuemmerle-Deschner 2011 · 21859692
 
@@ -2893,6 +3009,18 @@ Ther Adv Gastroenterol · [PMID 39975482](https://pubmed.ncbi.nlm.nih.gov/399754
 - Study · LI-FOUR-HOSPITALS · [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent)
 - Reported setting · China
 
+<a id="nct03345914"></a>
+### LIBERTY AD PEDS · NCT03345914
+
+**Childhood eczema severity with topical treatment**
+
+ClinicalTrials.gov · [NCT03345914](https://clinicaltrials.gov/study/NCT03345914?tab=results) · Registry results
+
+- Study · NCT03345914 · [Improvement of at least 75% in the eczema score](EVIDENCE.md#peds-easi)
+- Participant groups · Children and adolescents (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT03345914](#reg-nct03345914) · [EUDRACT-2016-004997-16](#reg-eudract-2016-004997-16)
+
 <a id="nct02847598"></a>
 ### LILAC · NCT02847598
 
@@ -2966,6 +3094,17 @@ Cell Stem Cell · [PMID 39729995](https://pubmed.ncbi.nlm.nih.gov/39729995/) · 
 
 - Study · PMID-39729995 · [Cellular states at the wound margin over time](EVIDENCE.md#human-wound-map)
 - Reported setting · Sweden
+
+<a id="42928785"></a>
+### Liu 2026 · 42928785
+
+**Impact of Dupilumab Therapy on Skin Barrier Function in Patients With Moderate-to-Severe Atopic Dermatitis: A Phase IV, Non-Randomized, Open-Label, Parallel-Group Clinical Study.**
+
+MedComm (2020) · [PMID 42928785](https://pubmed.ncbi.nlm.nih.gov/42928785/) · [DOI](https://doi.org/10.1002/mco2.71091) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13695803/) · Article results and figures
+
+- Study · NCT05624112 · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
+- Reported setting · China
+- Registered studies · [NCT05624112](#reg-nct05624112)
 
 <a id="29346149"></a>
 ### Lockmann 2018 · 29346149
@@ -3222,6 +3361,15 @@ Nat Commun · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/) · [DOI
 - Study · COMMUNITY-2022 · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum)
 - Participant groups · Adults (study description)
 - Reported setting · Sweden
+
+<a id="37837270"></a>
+### Marko 2024 · 37837270
+
+**Skin infections during dupilumab monotherapy in moderate-to-severe atopic dermatitis - a meta-analysis of randomized clinical trials.**
+
+Expert Rev Clin Immunol · [PMID 37837270](https://pubmed.ncbi.nlm.nih.gov/37837270/) · [DOI](https://doi.org/10.1080/1744666x.2023.2271666) · Abstract
+
+- Study · MARKO-META-2024 · [Skin infection, with separate analysis of nonherpetic events](EVIDENCE.md#ad-meta-mono)
 
 <a id="39616603"></a>
 ### Marks 2025 · 39616603
@@ -3555,6 +3703,17 @@ Front Immunol · [PMID 28878775](https://pubmed.ncbi.nlm.nih.gov/28878775/) · [
 - Reported setting · Mozambique and Tanzania
 - Registered studies · [NCT00866619](#reg-nct00866619)
 
+<a id="35743415"></a>
+### Montero-Vilchez 2022 · 35743415
+
+**Dupilumab Improves Skin Barrier Function in Adults with Atopic Dermatitis: A Prospective Observational Study.**
+
+J Clin Med · [PMID 35743415](https://pubmed.ncbi.nlm.nih.gov/35743415/) · [DOI](https://doi.org/10.3390/jcm11123341) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9225017/) · Article and tables
+
+- Study · GRANADA-AD · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada)
+- Participant groups · Adults (study description)
+- Reported setting · Spain
+
 <a id="35247264"></a>
 ### Moorlag 2022 · 35247264
 
@@ -3841,6 +4000,20 @@ N Engl J Med · [PMID 30449234](https://pubmed.ncbi.nlm.nih.gov/30449234/) · [D
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged · Young Adult
 - Registered studies · [NCT02635776](#reg-nct02635776)
 
+<a id="35083774"></a>
+### Paller 2022 · 35083774
+
+**Infections in children and adolescents treated with dupilumab in pediatric clinical trials for atopic dermatitis-A pooled analysis of trial data.**
+
+Pediatr Dermatol · [PMID 35083774](https://pubmed.ncbi.nlm.nih.gov/35083774/) · [DOI](https://doi.org/10.1111/pde.14909) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9302614/) · Article and tables
+
+- Study · LIBERTY-AD-PEDS-ADOL · [Nonherpetic skin infection in children and adolescents](EVIDENCE.md#peds-pooled) · [Selected skin infection terms in the two trials](EVIDENCE.md#peds-terms)
+- Overlap identified with · NCT03345914 · NCT03054428
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Child
+- Registered studies · [NCT03345914](#reg-nct03345914) · [NCT03054428](#reg-nct03054428) · [EUDRACT-2016-004997-16](#reg-eudract-2016-004997-16) · [EUDRACT-2015-004458-16](#reg-eudract-2015-004458-16)
+
 <a id="38267692"></a>
 ### Paller 2024 · 38267692
 
@@ -3921,6 +4094,18 @@ Immunol Res · [PMID 42842170](https://pubmed.ncbi.nlm.nih.gov/42842170/) · [DO
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Brazil
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
+<a id="nct04718870"></a>
+### PELISTAD · NCT04718870
+
+**Childhood skin barrier response and adverse events**
+
+ClinicalTrials.gov · [NCT04718870](https://clinicaltrials.gov/study/NCT04718870?tab=results) · Registry results
+
+- Study · NCT04718870 · [Relative change in water loss after a standardized surface challenge](EVIDENCE.md#peli-challenge) · [Nonserious infectious adverse events during observation](EVIDENCE.md#peli-events)
+- Participant groups · Children and adolescents (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT04718870](#reg-nct04718870) · [EUDRACT-2020-001518-40](#reg-eudract-2020-001518-40)
 
 <a id="23490188"></a>
 ### Peltola 2013 · 23490188
@@ -4777,6 +4962,19 @@ Allergy · [PMID 15932386](https://pubmed.ncbi.nlm.nih.gov/15932386/) · [DOI](h
 - Study · PMID-15932386 · [Epidermal CD1a-positive dendritic cells](EVIDENCE.md#epidermal-stain)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 
+<a id="31693077"></a>
+### Simpson 2020 · 31693077
+
+**Efficacy and Safety of Dupilumab in Adolescents With Uncontrolled Moderate to Severe Atopic Dermatitis: A Phase 3 Randomized Clinical Trial.**
+
+JAMA Dermatol · [PMID 31693077](https://pubmed.ncbi.nlm.nih.gov/31693077/) · [DOI](https://doi.org/10.1001/jamadermatol.2019.3336) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6865265/) · [Reviewed copy](https://jamanetwork.com/journals/jamadermatology/fullarticle/2753673) · Article and tables
+
+- Study · NCT03054428 · [Improvement of at least 75% in the eczema score](EVIDENCE.md#adol-easi) · [Difference in median change in total IgE](EVIDENCE.md#adol-ige) · [Adjudicated skin infection excluding herpetic disease](EVIDENCE.md#adol-infections)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent
+- Registered studies · [NCT03054428](#reg-nct03054428) · [EUDRACT-2015-004458-16](#reg-eudract-2015-004458-16)
+
 <a id="37315812"></a>
 ### Simpson 2023 · 37315812
 
@@ -5170,6 +5368,18 @@ Clin Transl Immunology · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/317630
 J Invest Dermatol · [PMID 19242513](https://pubmed.ncbi.nlm.nih.gov/19242513/) · [DOI](https://doi.org/10.1038/jid.2009.32) · Abstract
 
 - Study · PMID-19242513 · [Melanocyte loss and associated keratinocyte injury](EVIDENCE.md#vitiligo-target)
+
+<a id="40176741"></a>
+### van der Gang 2025 · 40176741
+
+**Infection risk in atopic dermatitis patients treated with biologics and JAK inhibitors: BioDay results.**
+
+J Eur Acad Dermatol Venereol · [PMID 40176741](https://pubmed.ncbi.nlm.nih.gov/40176741/) · [DOI](https://doi.org/10.1111/jdv.20674) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12645187/) · Article results and figures
+
+- Study · BIODAY-AD · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Young Adult
 
 <a id="29017280"></a>
 ### van Deursen 2017 · 29017280
@@ -5657,6 +5867,38 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 85 Years
 - Registry location summary · Multi-country
 - Linked reports · [31553834](#31553834) · [34144047](#34144047) · [NCT02497469](#nct02497469)
+
+<a id="reg-eudract-2015-004458-16"></a>
+### [EUDRACT-2015-004458-16](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2015-004458-16) · LIBERTY AD ADOL · Adolescent atopic dermatitis
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 12 Years – 17 Years
+- Registry location summary · Multi-country
+- Linked reports · [31693077](#31693077) · [35083774](#35083774)
+
+<a id="reg-eudract-2016-004997-16"></a>
+### [EUDRACT-2016-004997-16](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2016-004997-16) · LIBERTY AD PEDS · Childhood atopic dermatitis with topical therapy
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 6 Years – 11 Years
+- Registry location summary · Multi-country
+- Linked reports · [35083774](#35083774) · [NCT03345914](#nct03345914)
+
+<a id="reg-eudract-2020-000314-15"></a>
+### [EUDRACT-2020-000314-15](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2020-000314-15) · BALISTAD · Skin barrier function in atopic dermatitis
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 12 Years – 65 Years
+- Registry location summary · Multi-country
+- Linked reports · [NCT04447417](#nct04447417)
+
+<a id="reg-eudract-2020-001518-40"></a>
+### [EUDRACT-2020-001518-40](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2020-001518-40) · PELISTAD · Skin barrier function in children
+
+- Register · EU Clinical Trials Register
+- Age eligibility · 6 Years – 11 Years
+- Registry location summary · Multi-country
+- Linked reports · [41611123](#41611123) · [NCT04718870](#nct04718870)
 
 <a id="reg-isrctn10980107"></a>
 ### [ISRCTN10980107](https://www.isrctn.com/ISRCTN10980107) · PHOSP-COVID · Outcomes after hospital admission for COVID-19
@@ -6166,6 +6408,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [29631857](#29631857) · [NCT01964989](#nct01964989)
 
+<a id="reg-nct01979016"></a>
+### [NCT01979016](https://clinicaltrials.gov/study/NCT01979016) · Study to Determine the Safety and Effectiveness of Dupilumab for Treatment of Atopic Dermatitis (AD)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [30194992](#30194992) · [31252032](#31252032) · [NCT01979016](#nct01979016)
+
 <a id="reg-nct01981616"></a>
 ### [NCT01981616](https://clinicaltrials.gov/study/NCT01981616) · Immune Response to Systemic and Mucosal Antigenic Challenge in the Presence of Vedolizumab
 
@@ -6374,6 +6624,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [34687214](#34687214)
 
+<a id="reg-nct03054428"></a>
+### [NCT03054428](https://clinicaltrials.gov/study/NCT03054428) · Efficacy and Safety of Dupilumab in Participants ≥12 to &lt;18 Years of Age, With Moderate-to-severe Atopic Dermatitis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 12 Years – 17 Years
+- Registry location summary · Multi-country
+- Linked reports · [31693077](#31693077) · [35083774](#35083774)
+
 <a id="reg-nct03056391"></a>
 ### [NCT03056391](https://clinicaltrials.gov/study/NCT03056391) · Effect of Paracetamol on Renal Function in Plasmodium Knowlesi Malaria
 
@@ -6405,6 +6663,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 65 Years
 - Registry location summary · Greece
 - Linked reports · [32941801](#32941801)
+
+<a id="reg-nct03345914"></a>
+### [NCT03345914](https://clinicaltrials.gov/study/NCT03345914) · Study to Investigate the Efficacy and Safety of Dupilumab Administered With Topical Corticosteroids (TCS) in Participants ≥6 to &lt;12 Years With Severe Atopic Dermatitis (AD)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 6 Years – 11 Years
+- Registry location summary · Multi-country
+- Linked reports · [35083774](#35083774) · [NCT03345914](#nct03345914)
 
 <a id="reg-nct03346434"></a>
 ### [NCT03346434](https://clinicaltrials.gov/study/NCT03346434) · Safety, Pharmacokinetics and Efficacy of Dupilumab in Patients ≥6 Months to &lt;6 Years With Moderate-to-Severe Atopic Dermatitis (Liberty AD PRESCHOOL)
@@ -6573,6 +6839,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 0 Years – 49 Years
 - Linked reports · [37018474](#37018474) · [39746212](#39746212)
 
+<a id="reg-nct04447417"></a>
+### [NCT04447417](https://clinicaltrials.gov/study/NCT04447417) · Dupilumab Skin Barrier Function Study in Atopic Dermatitis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 12 Years – 65 Years
+- Registry location summary · Multi-country
+- Linked reports · [NCT04447417](#nct04447417)
+
 <a id="reg-nct04530344"></a>
 ### [NCT04530344](https://clinicaltrials.gov/study/NCT04530344) · Assess the Long Term Efficacy and Safety of Ruxolitinib Cream in Participants With Vitiligo
 
@@ -6605,6 +6879,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Germany
 - Linked reports · [36385701](#36385701)
 
+<a id="reg-nct04718870"></a>
+### [NCT04718870](https://clinicaltrials.gov/study/NCT04718870) · Dupilumab-PEdiatric Skin Barrier Function and LIpidomics STudy in Patients With Atopic Dermatitis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 6 Years – 11 Years
+- Registry location summary · Multi-country
+- Linked reports · [41611123](#41611123) · [NCT04718870](#nct04718870)
+
 <a id="reg-nct05368285"></a>
 ### [NCT05368285](https://clinicaltrials.gov/study/NCT05368285) · A Phase 2 Study of CDX-0159 in Patients With Chronic Spontaneous Urticaria
 
@@ -6620,6 +6902,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 0 Days – 12 Months
 - Registry location summary · Multi-country
 - Linked reports · [38157500](#38157500)
+
+<a id="reg-nct05624112"></a>
+### [NCT05624112](https://clinicaltrials.gov/study/NCT05624112) · Dupilumab Skin BArrier Function and LIpidomics STudy in Atopic Dermatitis in China
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 12 Years – 65 Years
+- Registry location summary · China
+- Linked reports · [42928785](#42928785)
 
 <a id="withheld"></a>
 ## Withheld reports

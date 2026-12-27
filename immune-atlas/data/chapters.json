@@ -162,6 +162,15 @@
           "zinc-probes",
           "zinc-recurrence"
         ]
+      },
+      {
+        "heading": "Same trials, different case definitions",
+        "text": "A seven-trial report counted 40 vs 55 people using a skin and soft-tissue coding category. Clinical review found 113 vs 122 people with nonherpetic skin infections. Counting all infections gave similar rates in the two arms. Those results belong to one set of participants.",
+        "observations": [
+          "ad-pool-coded",
+          "P03-P3",
+          "ad-pool-overall"
+        ]
       }
     ]
   },

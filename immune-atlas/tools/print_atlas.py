@@ -799,9 +799,9 @@ class Book:
                              ("Qualification", o["qualification"])):
             p.pair(label, value, after=1.7 if compact else 3.7)
         if k in self.data["plots"]:
-            p.gap(4)
+            p.gap(2 if compact else 4)
             p.put(self.chart(k, WIDTH - 84), 81)
-            p.gap(4)
+            p.gap(2 if compact else 4)
         p.gap(1)
         p.pair("Study", o["study"] + "   ·   " + o["access"], color=SUB, size=8.75)
         surname = s["author"] + (" " + s["year"] if s["year"] else "")
@@ -843,6 +843,14 @@ class Book:
                     else:
                         p.line("f." + f, family["capability"], HEAVY, 13.05, GREEN, after=7)
                 parts = [self.evidence_record(k) for k in group]
+                if len(parts) == 2 and p.h + sum(part.h for part in parts) + 11 > BODY:
+                    parts = [self.evidence_record(k, compact=True) for k in group]
+                    # Longer clinical records can require their own page. Keep all the
+                    # evidence and its footnotes together, even when both have a chart.
+                    if p.h + sum(part.h for part in parts) + 10 > BODY:
+                        end = pos + 1
+                        p.title = title + "   /   " + self.obs_codes[group[0]]
+                        parts = [self.evidence_record(group[0])]
                 if len(parts) == 1:
                     key = self.oq[group[0]][0]
                     q = self.Q[key]
@@ -853,9 +861,8 @@ class Book:
                     inner.para(q["boundary"], SANS, 9.8, SUB)
                     panel = Panel()
                     panel.shade(inner)
-                    parts.append(panel)
-                elif p.h + sum(part.h for part in parts) + 11 > BODY:
-                    parts = [self.evidence_record(k, compact=True) for k in group]
+                    if p.h + parts[0].h + panel.h + 10 <= BODY:
+                        parts.append(panel)
                 p.distribute(parts, minimum=10, maximum=60)
                 self.store(p)
                 pos = end

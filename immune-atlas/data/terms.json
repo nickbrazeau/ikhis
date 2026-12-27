@@ -5451,5 +5451,63 @@
       "Inverse probability of treatment weighting",
       "Marginal structural model"
     ]
+  },
+  {
+    "id": "read.easi",
+    "label": "Eczema Area and Severity Index",
+    "definition": "A clinical score based on the extent of eczema and the severity of visible signs across body regions. EASI-75 means the score has fallen at least 75% relative to baseline.",
+    "apart": "Improvement of 75% can leave residual disease. The score does not measure water loss, infection or itch directly.",
+    "type": "host measurement",
+    "aliases": [
+      "EASI",
+      "EASI-75",
+      "EASI 75",
+      "Eczema severity"
+    ]
+  },
+  {
+    "id": "read.total-ige",
+    "label": "Total IgE concentration",
+    "definition": "The concentration of circulating immunoglobulin E measured across specificities. A treatment comparison can report a difference between groups in the median change.",
+    "apart": "Total IgE cannot identify the antigen being recognized. A blood measurement and a change in a skin score occur at different levels of observation.",
+    "type": "host measurement",
+    "aliases": [
+      "Serum IgE",
+      "Total immunoglobulin E",
+      "Total serum IgE"
+    ]
+  },
+  {
+    "id": "read.epidermal-thickness",
+    "label": "Epidermal thickness",
+    "definition": "An optical or histologic estimate of the distance across the epidermis, reported here in micrometers.",
+    "apart": "Thickness and water permeability can be measured at the same skin site. They describe structure and function, respectively.",
+    "type": "host measurement",
+    "aliases": [
+      "Optical epidermal thickness"
+    ]
+  },
+  {
+    "id": "mol.flg",
+    "label": "Filaggrin",
+    "definition": "A protein associated with the formation of the outer epidermis. The FLG gene encodes a precursor from which filaggrin is produced.",
+    "apart": "A genetic result, the abundance of an RNA transcript in a biopsy and barrier function in a living person are distinct measurements.",
+    "type": "molecule or complex",
+    "aliases": [
+      "FLG",
+      "Profilaggrin"
+    ]
+  },
+  {
+    "id": "design.odds",
+    "label": "Odds ratio",
+    "definition": "A comparison of the odds of an outcome or exposure between two groups. Odds use the number with a characteristic relative to the number without it.",
+    "apart": "The odds ratio is generally different from a risk ratio. Selecting people by outcome can support an odds comparison without yielding the probability of that outcome.",
+    "type": "design or analysis term",
+    "aliases": [
+      "OR",
+      "Adjusted odds ratio",
+      "aOR"
+    ]
   }
 ]

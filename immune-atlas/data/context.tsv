@@ -783,3 +783,37 @@ gemini-clostridial	-	-	Clinical follow-up	Any infection	Pooled or reviewed repor
 bowel-coded	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 bowel-multinational	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 bowel-sweden	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+peds-easi	Assigned treatment or comparison	Response classification	Skin	-	-	-	-	-
+adol-easi	Assigned treatment or comparison	Response classification	Skin	-	-	-	-	-
+adol-ige	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+adol-infections	-	-	Skin	Any infection	Adjudicated outcome	Broad infection grouping	Therapy or care strategy	Randomized groups
+peds-pooled	-	-	Skin	Any infection	Adjudicated outcome	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+peds-terms	-	-	Skin	Any infection	Trial adverse event	Several specified classes	Therapy or care strategy	Pooled or mixed designs
+peli-basal	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+peli-structure	Assigned treatment or comparison	Tissue structure	Skin	-	-	-	-	-
+peli-challenge	Assigned treatment or comparison	Functional challenge outcome	Skin	-	-	-	-	-
+peli-events	-	-	Multiple sites	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+bali-basal	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+bali-challenge	Assigned treatment or comparison	Functional challenge outcome	Skin	-	-	-	-	-
+adrn-intact	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+adrn-curve	Assigned treatment or comparison	Functional challenge outcome	Skin	-	-	-	-	-
+explore-easi	Assigned treatment or comparison	Response classification	Skin	-	-	-	-	-
+explore-rna	Assigned treatment or comparison	Gene expression	Skin	-	-	-	-	-
+explore-surface	Assigned treatment or comparison	Organism or burden	Skin	-	-	-	-	-
+explore-terms	-	-	Multiple sites	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+bali-china	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+barrier-active	Assigned treatment or comparison	Organ function	Skin	-	-	-	-	-
+barrier-granada	Treatment in clinical care	Organ function	Skin	-	-	-	-	-
+ad-pool-overall	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+ad-pool-coded	-	-	Skin	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+ad-pool-severe	-	-	Clinical follow-up	Serious or severe illness	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+ad-pool-herpes	-	-	Clinical follow-up	Burden or frequency	Pooled or reviewed reports	Viral	Therapy or care strategy	Pooled or mixed designs
+ad-pool-composite	-	-	Clinical follow-up	Composite or mixed endpoints	Pooled or reviewed reports	Viral	Therapy or care strategy	Pooled or mixed designs
+ad-pool-other	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+ad-pool-terms	-	-	Multiple sites	Any infection	Pooled or reviewed reports	Several specified classes	Therapy or care strategy	Pooled or mixed designs
+ad-flg-history	-	-	Skin	Clinical history	Recorded clinical history	Viral	Clinical history or selected cases	Observational groups
+ad-flg-recurrence	-	-	Skin	Recurrence or reinfection	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Observational groups
+ad-bioday	-	-	Skin	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+ad-records	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+ad-meta-mono	-	-	Skin	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+ad-meta-eight	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs

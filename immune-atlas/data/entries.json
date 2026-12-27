@@ -348,6 +348,8 @@
     "link": "Shared trial",
     "observations": [
       "P03-H1",
+      "adrn-intact",
+      "adrn-curve",
       "P03-P8",
       "P03-P3"
     ],
@@ -363,6 +365,72 @@
     "related": [
       "wound-repair",
       "cell-recruitment",
+      "skin-carriage",
+      "child-eczema",
+      "child-skin-structure",
+      "skin-outcomes"
+    ]
+  },
+  {
+    "id": "child-eczema",
+    "family": "F02",
+    "name": "Eczema in children and adolescents",
+    "question": "Which children contribute to the skin response and the infection comparison?",
+    "link": "Overlapping trials",
+    "observations": [
+      "peds-easi",
+      "adol-easi",
+      "adol-ige",
+      "adol-infections",
+      "peds-pooled",
+      "peds-terms"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "read.easi",
+      "mol.ige",
+      "ev.skin-infection-adjudicated",
+      "site.skin"
+    ],
+    "host": "Both trials measured how many participants had at least a 75% improvement in eczema severity. The adolescent study also measured serum IgE. The younger children had topical treatment in each arm.",
+    "clinical": "The two studies randomized 618 people. Their safety analysis included 612. Thirty-three people on active treatment and 32 on placebo had nonherpetic skin infections, with roughly twice as many treated as placebo recipients.",
+    "reading": "The pooled report compares the rates of affected people. The separate adolescent report lets readers see where some of those events came from.",
+    "boundary": "These publications share participants. Neither the clinical score nor total IgE was tested as the explanation for the group difference in infections.",
+    "related": [
+      "child-skin-structure",
+      "skin-barrier",
+      "skin-carriage",
+      "allergen-sensing"
+    ]
+  },
+  {
+    "id": "child-skin-structure",
+    "family": "F02",
+    "name": "Thickness and permeability",
+    "question": "Can a thinner epidermis and lower water loss establish that the barrier has recovered?",
+    "link": "Shared trial",
+    "observations": [
+      "peli-basal",
+      "peli-structure",
+      "peli-challenge",
+      "bali-basal",
+      "bali-challenge",
+      "peli-events"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "read.epidermal-thickness",
+      "hm.tewl-basal",
+      "hm.tewl-after-tape-stripping",
+      "site.epidermis"
+    ],
+    "host": "In one childhood study, thickness and basal water loss fell in affected skin. At unaffected sites the average thickness changed little between weeks 16 and 28 while water loss continued to fall.",
+    "clinical": "The study listed infected dermatitis in one treated child and an upper respiratory illness in four. The report does not link individual events to barrier measurements.",
+    "reading": "The optical scan measures a distance. Water loss measures a function. The report also describes how water loss changed after a surface challenge.",
+    "boundary": "The childhood study and a separate barrier study had healthy reference groups. Neither included an untreated group with eczema. Only 18 of 23 children and 21 of 26 in the other study contributed to the challenge endpoint.",
+    "related": [
+      "child-eczema",
+      "skin-barrier",
       "skin-carriage"
     ]
   },
@@ -486,7 +554,160 @@
     "boundary": "Individual swab values were not paired here with later diagnoses. Disease control and concomitant skin care could influence both endpoints. Different ages and follow-up periods limit direct comparisons.",
     "related": [
       "skin-barrier",
-      "cell-recruitment"
+      "cell-recruitment",
+      "skin-transcripts"
+    ]
+  },
+  {
+    "id": "skin-transcripts",
+    "family": "F02",
+    "name": "Skin gene expression and clinical recovery",
+    "question": "What does a return toward the gene expression of unaffected skin mean?",
+    "link": "Shared trial",
+    "observations": [
+      "explore-rna",
+      "explore-easi",
+      "explore-surface",
+      "explore-terms"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "site.epidermis",
+      "mol.flg",
+      "hm.skin-biopsy-gene-expression",
+      "read.easi"
+    ],
+    "host": "In one randomized study, the average improvement in a tissue expression score exceeded 100%. Two thirds of treated participants met a clinical response threshold. A surface bacterial signal fell during treatment and later returned toward baseline.",
+    "clinical": "The adverse-event table listed two people with infected dermatitis in the placebo group and none in the active group. Folliculitis showed the reverse pattern.",
+    "reading": "The molecular percentage describes distance along an expression scale. The clinical percentage counts people whose eczema score improved. The event table covers a longer period.",
+    "boundary": "This small trial cannot establish whether the biopsy pattern or the surface measurement explained infection outcomes. A single person could appear in multiple adverse-event categories.",
+    "related": [
+      "skin-carriage",
+      "skin-barrier",
+      "skin-inheritance",
+      "child-eczema"
+    ]
+  },
+  {
+    "id": "skin-inheritance",
+    "family": "F02",
+    "name": "Filaggrin and the skin barrier",
+    "question": "Does a change in filaggrin expression answer the same question as inherited variation?",
+    "link": "Separate studies",
+    "observations": [
+      "explore-rna",
+      "P03-H1",
+      "ad-flg-history",
+      "ad-flg-recurrence"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "mol.flg",
+      "is.filaggrin-null-variant-carriage",
+      "site.epidermis"
+    ],
+    "host": "In a randomized trial, expression of FLG increased in skin biopsies during treatment. A different trial measured the movement of water through the epidermis.",
+    "clinical": "One genetic study compared people with eczema who differed in their history of eczema herpeticum. Another counted repeated skin infections that led to antibiotic treatment.",
+    "reading": "Genotype is stable. Gene expression and water loss can vary as the lesion changes. None of these measures alone captures all three observations.",
+    "boundary": "Clinical histories were assessed retrospectively and eczema severity differed. The reported odds ratios describe different outcomes. They cannot be combined into a single probability.",
+    "related": [
+      "skin-transcripts",
+      "skin-barrier",
+      "skin-comparators"
+    ]
+  },
+  {
+    "id": "skin-comparators",
+    "family": "F02",
+    "name": "Comparing eczema treatments",
+    "question": "How do skin measurements in randomized groups compare with observations in routine care?",
+    "link": "Separate studies",
+    "observations": [
+      "barrier-active",
+      "barrier-granada",
+      "bali-china",
+      "ad-bioday",
+      "ad-records"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "hm.tewl-basal",
+      "pt.dupilumab",
+      "design.hazard-ratio",
+      "site.skin"
+    ],
+    "host": "A small randomized trial reported a difference in water loss on unaffected skin between two active therapies. In a separate clinical series several groups improved from their own baselines.",
+    "clinical": "The Dutch registry counted recurrent events during treatment episodes. An electronic-record study compared patients starting treatment in matched pairs. They used different definitions of infection.",
+    "reading": "The barrier result concerns a measurement at a skin site. The registry follows a person across treatment episodes. The studies do not estimate the same effect.",
+    "boundary": "Within-group changes do not compare treatments. Registry and record-based comparisons can reflect differences in why a therapy was selected and how events were recorded.",
+    "related": [
+      "skin-inheritance",
+      "skin-outcomes",
+      "skin-barrier"
+    ]
+  },
+  {
+    "id": "skin-outcomes",
+    "family": "F02",
+    "name": "Counting skin infection",
+    "question": "Why can two reports from the same seven trials give different answers?",
+    "link": "Separate studies",
+    "observations": [
+      "P03-H1",
+      "adrn-intact",
+      "adrn-curve",
+      "ad-pool-overall",
+      "ad-pool-coded",
+      "P03-P3",
+      "ad-pool-other",
+      "ad-pool-severe",
+      "ad-meta-eight",
+      "ad-meta-mono"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "ev.skin-infection-coded-hlt",
+      "ev.skin-infection-adjudicated",
+      "da.exposure-adjusted-risk-ratio"
+    ],
+    "host": "In a separate randomized study, average water loss differed more clearly on affected skin at day 42. On unaffected skin the intervals included zero for basal water loss and the challenge summary.",
+    "clinical": "The seven-trial analysis found similar overall infection rates. The coded skin category captured 40 vs 55 people. Reviewers using a broader adjudicated definition counted 113 vs 122 in the same treatment groups.",
+    "reading": "How investigators grouped the events changed both the numbers counted and the estimated contrast. Other summaries also distinguish skin infections from infections overall.",
+    "boundary": "The two meta-analyses may reuse the same trials. The water-loss experiment followed a different population. Repeated publications cannot establish that barrier recovery mediated the group difference.",
+    "related": [
+      "skin-barrier",
+      "skin-viral",
+      "skin-comparators",
+      "child-eczema"
+    ]
+  },
+  {
+    "id": "skin-viral",
+    "family": "F02",
+    "name": "Viral events in eczema",
+    "question": "Why do estimates differ when the report counts repeated events or narrows the diagnosis?",
+    "link": "Separate studies",
+    "observations": [
+      "explore-easi",
+      "ad-pool-herpes",
+      "ad-pool-composite",
+      "ad-pool-terms",
+      "ad-meta-eight"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "ev.herpesviral-infection-total",
+      "ev.clinically-important-herpesviral-infection",
+      "ev.eczema-herpeticum"
+    ],
+    "host": "The response in the small EXPLORE trial described the area and severity of eczema. It supplied no measure of whether a patient would have a later viral episode.",
+    "clinical": "In the larger pooled report, the broad herpesvirus category had a ratio of 1.22 for affected people and 1.39 for events. A composite restricted to eczema herpeticum or zoster gave 0.31 for affected people.",
+    "reading": "Repeat episodes count only in the event analysis. Narrowing the diagnosis also removes common events such as oral herpes and can change the direction of the comparison.",
+    "boundary": "The composite included only 27 affected people. Its two components have different clinical meanings. The meta-analysis and the pooled report may include the same individuals.",
+    "related": [
+      "skin-outcomes",
+      "skin-inheritance",
+      "zoster-recall"
     ]
   },
   {

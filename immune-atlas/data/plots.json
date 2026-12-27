@@ -537,5 +537,60 @@
       "39.8",
       "36.8"
     ]
+  },
+  "peds-pooled": {
+    "label": "People affected per 100 patient-years",
+    "groups": [
+      "Dupilumab",
+      "Placebo"
+    ],
+    "values": [
+      "27.8",
+      "56.9"
+    ]
+  },
+  "varsity-scope": {
+    "label": "Endoscopic improvement · %",
+    "groups": [
+      "Vedolizumab",
+      "Adalimumab"
+    ],
+    "values": [
+      "39.7",
+      "27.7"
+    ]
+  },
+  "varsity-withdrawal": {
+    "label": "Remission off steroids · %",
+    "groups": [
+      "Vedolizumab",
+      "Adalimumab"
+    ],
+    "values": [
+      "12.6",
+      "21.8"
+    ]
+  },
+  "ad-pool-coded": {
+    "label": "People per 100 patient-years",
+    "groups": [
+      "Dupilumab",
+      "Placebo"
+    ],
+    "values": [
+      "4.963",
+      "11.255"
+    ]
+  },
+  "explore-easi": {
+    "label": "EASI-75 at week 16 · %",
+    "groups": [
+      "Dupilumab",
+      "Placebo"
+    ],
+    "values": [
+      "66.7",
+      "14.8"
+    ]
   }
 }

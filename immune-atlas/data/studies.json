@@ -706,6 +706,17 @@
     "access": "Article results and figures"
   },
   {
+    "title": "Filaggrin mutations that confer risk of atopic dermatitis confer greater risk for eczema herpeticum.",
+    "author": "Gao",
+    "year": "2009",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2009.07.034",
+    "pmc": "PMC5103856",
+    "id": "19733298",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19733298/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Interleukin-2 therapy in patients with HIV infection.",
     "author": "INSIGHT-ESPRIT",
     "year": "2009",
@@ -1014,6 +1025,17 @@
     "id": "21757615",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21757615/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "Filaggrin mutations are associated with recurrent skin infection in Singaporean Chinese patients with atopic dermatitis.",
+    "author": "Cai",
+    "year": "2012",
+    "journal": "Br J Dermatol",
+    "doi": "10.1111/j.1365-2133.2011.10541.x",
+    "pmc": "",
+    "id": "21790526",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21790526/",
+    "access": "Abstract"
   },
   {
     "title": "Mutations in the ELANE gene are associated with development of periodontitis in patients with severe congenital neutropenia.",
@@ -2283,6 +2305,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Risk of infection in patients with atopic dermatitis treated with dupilumab: A meta-analysis of randomized controlled trials.",
+    "author": "Fleming",
+    "year": "2018",
+    "journal": "J Am Acad Dermatol",
+    "doi": "10.1016/j.jaad.2017.09.052",
+    "pmc": "",
+    "id": "28987493",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28987493/",
+    "access": "Abstract"
+  },
+  {
     "title": "Intravenous immunoglobulin for the prevention of infection in chronic lymphocytic leukemia. A randomized, controlled clinical trial.",
     "author": "Cooperative",
     "year": "1988",
@@ -2574,6 +2607,17 @@
     "notice_url": "https://clinicaltrials.gov/study/NCT01078467"
   },
   {
+    "title": "Dupilumab progressively improves systemic and cutaneous abnormalities in patients with atopic dermatitis.",
+    "author": "Guttman-Yassky",
+    "year": "2019",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2018.08.022",
+    "pmc": "",
+    "id": "30194992",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30194992/",
+    "access": "Abstract"
+  },
+  {
     "title": "Use of quantitative molecular diagnostic methods to investigate the effect of enteropathogen infections on linear growth in children in low-resource settings: longitudinal analysis of results from the MAL-ED cohort study.",
     "author": "Rogawski",
     "year": "2018",
@@ -2754,6 +2798,17 @@
     "reading": "https://onlinelibrary.wiley.com/doi/10.1111/sji.12798"
   },
   {
+    "title": "IL-4Rα Blockade by Dupilumab Decreases Staphylococcus aureus Colonization and Increases Microbial Diversity in Atopic Dermatitis.",
+    "author": "Callewaert",
+    "year": "2020",
+    "journal": "J Invest Dermatol",
+    "doi": "10.1016/j.jid.2019.05.024",
+    "pmc": "PMC7163930",
+    "id": "31252032",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31252032/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Effect of Recombinant Zoster Vaccine on Incidence of Herpes Zoster After Autologous Stem Cell Transplantation: A Randomized Clinical Trial.",
     "author": "Bastidas",
     "year": "2019",
@@ -2868,6 +2923,18 @@
     "id": "31672891",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31672891/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Efficacy and Safety of Dupilumab in Adolescents With Uncontrolled Moderate to Severe Atopic Dermatitis: A Phase 3 Randomized Clinical Trial.",
+    "author": "Simpson",
+    "year": "2020",
+    "journal": "JAMA Dermatol",
+    "doi": "10.1001/jamadermatol.2019.3336",
+    "pmc": "PMC6865265",
+    "id": "31693077",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31693077/",
+    "access": "Article and tables",
+    "reading": "https://jamanetwork.com/journals/jamadermatology/fullarticle/2753673"
   },
   {
     "title": "Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.",
@@ -3733,6 +3800,21 @@
     "access": "Article and tables"
   },
   {
+    "title": "Infections in children and adolescents treated with dupilumab in pediatric clinical trials for atopic dermatitis-A pooled analysis of trial data.",
+    "author": "Paller",
+    "year": "2022",
+    "journal": "Pediatr Dermatol",
+    "doi": "10.1111/pde.14909",
+    "pmc": "PMC9302614",
+    "id": "35083774",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35083774/",
+    "access": "Article and tables",
+    "includes": [
+      "NCT03345914",
+      "NCT03054428"
+    ]
+  },
+  {
     "title": "Human skin-resident host T cells can persist long term after allogeneic stem cell transplantation and maintain recirculation potential.",
     "author": "de Almeida",
     "year": "2022",
@@ -3948,6 +4030,17 @@
     "id": "3570518",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3570518/",
     "access": "Abstract"
+  },
+  {
+    "title": "Dupilumab Improves Skin Barrier Function in Adults with Atopic Dermatitis: A Prospective Observational Study.",
+    "author": "Montero-Vilchez",
+    "year": "2022",
+    "journal": "J Clin Med",
+    "doi": "10.3390/jcm11123341",
+    "pmc": "PMC9225017",
+    "id": "35743415",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35743415/",
+    "access": "Article and tables"
   },
   {
     "title": "The impact of HIV infection on the frequencies, function, spatial localization and heterogeneity of T follicular regulatory cells (TFRs) within human lymph nodes.",
@@ -4294,6 +4387,17 @@
     "id": "37738676",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37738676/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Skin infections during dupilumab monotherapy in moderate-to-severe atopic dermatitis - a meta-analysis of randomized clinical trials.",
+    "author": "Marko",
+    "year": "2024",
+    "journal": "Expert Rev Clin Immunol",
+    "doi": "10.1080/1744666x.2023.2271666",
+    "pmc": "",
+    "id": "37837270",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37837270/",
+    "access": "Abstract"
   },
   {
     "title": "Vedolizumab Efficacy Is Associated With Decreased Intracolonic Dendritic Cells, Not Memory T Cells.",
@@ -4734,6 +4838,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Infection risk in atopic dermatitis patients treated with biologics and JAK inhibitors: BioDay results.",
+    "author": "van der Gang",
+    "year": "2025",
+    "journal": "J Eur Acad Dermatol Venereol",
+    "doi": "10.1111/jdv.20674",
+    "pmc": "PMC12645187",
+    "id": "40176741",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40176741/",
+    "access": "Article results and figures"
+  },
+  {
     "title": "Relationship between theratyping in nasal epithelial cells and clinical outcomes in people with cystic fibrosis.",
     "author": "Ratjen",
     "year": "2025",
@@ -4747,6 +4862,17 @@
     "notice": "Methods specify Spearman correlation. Table 3 is labeled Pearson. The atlas transcribes the table and leaves the estimator unresolved."
   },
   {
+    "title": "Abrocitinib versus dupilumab: Impact on skin barrier function and proteomics in atopic dermatitis.",
+    "author": "Chang",
+    "year": "2025",
+    "journal": "J Am Acad Dermatol",
+    "doi": "10.1016/j.jaad.2025.04.027",
+    "pmc": "",
+    "id": "40246083",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40246083/",
+    "access": "Abstract"
+  },
+  {
     "title": "Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.",
     "author": "Magahis",
     "year": "2025",
@@ -4756,6 +4882,17 @@
     "id": "40341188",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40341188/",
     "access": "Article and tables"
+  },
+  {
+    "title": "The real-world, long-term risk of infections associated with dupilumab in atopic dermatitis: A global cohort study.",
+    "author": "Kridin",
+    "year": "2025",
+    "journal": "J Eur Acad Dermatol Venereol",
+    "doi": "10.1111/jdv.20724",
+    "pmc": "",
+    "id": "40415482",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40415482/",
+    "access": "Abstract"
   },
   {
     "title": "Anti-KIT Barzolvolimab for Chronic Spontaneous Urticaria.",
@@ -4882,6 +5019,17 @@
     ],
     "reading": "https://scholarlypublications.universiteitleiden.nl/download/1887/4300364/1?col=81522199330002711",
     "catalog_note": "All 213 original participants contributed to the primary analysis. Of 70 people who did not re-enroll, 20 had already met the endpoint and 50 were censored after their original follow-up."
+  },
+  {
+    "title": "Dupilumab treatment restores epithelial barrier in nonlesional and lesional skin in children with atopic dermatitis.",
+    "author": "Cork",
+    "year": "2026",
+    "journal": "Ann Allergy Asthma Immunol",
+    "doi": "10.1016/j.anai.2026.01.008",
+    "pmc": "",
+    "id": "41611123",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41611123/",
+    "access": "Abstract"
   },
   {
     "title": "Comparative risk of Clostridioides difficile infection in patients with Crohn's disease receiving ustekinumab versus anti-TNF therapy: a retrospective cohort study.",
@@ -5039,6 +5187,17 @@
     "id": "42910897",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42910897/",
     "access": "Abstract"
+  },
+  {
+    "title": "Impact of Dupilumab Therapy on Skin Barrier Function in Patients With Moderate-to-Severe Atopic Dermatitis: A Phase IV, Non-Randomized, Open-Label, Parallel-Group Clinical Study.",
+    "author": "Liu",
+    "year": "2026",
+    "journal": "MedComm (2020)",
+    "doi": "10.1002/mco2.71091",
+    "pmc": "PMC13695803",
+    "id": "42928785",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42928785/",
+    "access": "Article results and figures"
   },
   {
     "title": "Colonoscopy-based Clostridioides difficile screening for inflammatory bowel disease patients.",
@@ -5322,6 +5481,17 @@
     "catalog_note": "The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples."
   },
   {
+    "id": "NCT01979016",
+    "title": "Eczema score response and adverse events during EXPLORE",
+    "author": "EXPLORE",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01979016?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
     "id": "NCT02059291",
     "title": "Recurrent fever syndromes, randomized flare outcomes by diagnosis",
     "author": "CLUSTER",
@@ -5366,6 +5536,17 @@
     "pmc": ""
   },
   {
+    "id": "NCT03345914",
+    "title": "Childhood eczema severity with topical treatment",
+    "author": "LIBERTY AD PEDS",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03345914?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
     "id": "NCT03389893",
     "title": "Atopic dermatitis, skin barrier outcomes and adverse events",
     "author": "ADRN-09",
@@ -5386,5 +5567,27 @@
     "url": "https://clinicaltrials.gov/study/NCT04193189?tab=results",
     "doi": "",
     "pmc": ""
+  },
+  {
+    "id": "NCT04447417",
+    "title": "Basal and challenged water loss in atopic dermatitis",
+    "author": "BALISTAD",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT04447417?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
+    "id": "NCT04718870",
+    "title": "Childhood skin barrier response and adverse events",
+    "author": "PELISTAD",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT04718870?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
   }
 ]
