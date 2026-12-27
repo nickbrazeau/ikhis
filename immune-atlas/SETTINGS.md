@@ -6,13 +6,13 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 82 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 84 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [WHIM syndrome](#whim)
+[CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim)
 
 ## Acquired immune changes
 
@@ -39,6 +39,21 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 [Acute respiratory illness and later function](#pulmonary-course) · [An established foot ulcer in diabetes](#diabetic-ulcer) · [Children returning home after severe illness](#postdischarge) · [Kidney outcomes during malaria illness](#malaria-renal) · [Neurological outcomes after meningitis](#meningitis) · [New infections during intensive care](#secondary) · [Survival, recovery and organ support after sepsis](#sepsis-course)
 
 ## Primary immune disorders and related conditions · Study populations
+
+<a id="cd19"></a>
+### CD19 deficiency in two families
+
+A child and three adult siblings from a second family entered an immune evaluation after illness and antibody deficiency. A later sequence study also included people with CD19 deficiency.
+
+**Comparison** — Read the history at referral first. Compare the memory fraction, antibody concentration and avidity with their respective reference groups.
+
+**Limits** — The earlier respiratory episodes were not counted after the vaccine probe. Normal total numbers of B cells can coexist with a small memory fraction in these selected families.
+
+Dictionary · [CD19 deficiency](DICTIONARY.md#state.cd19) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia)
+
+Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
+
+- CD19-TWO-FAMILIES · [Respiratory infection history before antibody testing](EVIDENCE.md#cd19-history)
 
 <a id="cd40"></a>
 ### CD40 ligand deficiency and clinical histories
@@ -203,17 +218,18 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 <a id="c1q"></a>
 ### Inherited C1q deficiency
 
-Published cases describe clinical histories in people with inherited C1q deficiency. Inflammatory and infectious features can coexist.
+The international survey recorded diagnoses from treating clinicians. The transplant series selected people who also had inflammatory disease, often persistent despite treatment.
 
-**Comparison** — Keep infection histories distinct from features of systemic autoimmunity. The supporting evidence describes several stages of material clearance.
+**Comparison** — Read the survey by coexisting diagnoses. In transplant recipients the severe category is nested within the severe or recurrent history, before any later recovery assessment.
 
-**Limits** — Case ascertainment favors recognized disease. Neither the fraction with a recorded history nor a clearance assay identifies how much a specific process contributed.
+**Limits** — Clinician reporting and selection for transplant can enrich different presentations. The same patient may appear in more than one source. A history cannot establish the subsequent incidence.
 
 Dictionary · [Inherited C1q deficiency](DICTIONARY.md#state.c1q)
 
-Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
 - PMID-26119135 · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+- C1Q-EBMT-18 · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory)
 
 <a id="periodic-fever"></a>
 ### Inherited autoinflammatory syndromes
@@ -319,6 +335,22 @@ Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [New T 
 - DUKE-ATHYMIA · [Estimated survival after implantation](EVIDENCE.md#thymus-survival)
 - DUKE-ATHYMIA · [Deaths attributed to infection](EVIDENCE.md#thymus-early-deaths)
 - EUROPE-ATHYMIA · [Deaths and infections already present at implantation](EVIDENCE.md#thymus-europe-deaths)
+
+<a id="adhesion-type-ii"></a>
+### Type II leukocyte adhesion deficiency
+
+An intervention report in one child and a clinical record review at age 20 describe different observation windows. A separate functional study examined cell movement.
+
+**Comparison** — Separate measured cell counts, tissue recruitment and the history of illness at a particular age. Each case has its own starting point.
+
+**Limits** — Changing care and maturation can both coincide with fewer reported episodes. These individual observations cannot establish an untreated course or an average treatment effect.
+
+Dictionary · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [Fucose supplementation](DICTIONARY.md#pt.fucose)
+
+Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
+
+- LAD2-CLINICAL-REPORT · [Clinical episodes during observation](EVIDENCE.md#lad2-course)
+- LAD2-ADULT-REVIEW · [History of severe infection after infancy](EVIDENCE.md#lad2-lifetime)
 
 <a id="whim"></a>
 ### WHIM syndrome

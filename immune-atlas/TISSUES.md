@@ -292,7 +292,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 167 | 19 | 31 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 168 | 19 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 47 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
@@ -316,7 +316,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
-| [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 10 |
+| [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 47 | 8 | 8 |
@@ -345,14 +345,14 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 7 | 2 | 6 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 7 | 2 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 15 | 1 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 11 | 0 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 35 | 11 | 5 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 37 | 11 | 5 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 4 |

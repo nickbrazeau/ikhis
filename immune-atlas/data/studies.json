@@ -22,6 +22,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Correction of leukocyte adhesion deficiency type II with oral fucose.",
+    "author": "Marquardt",
+    "year": "1999",
+    "journal": "Blood",
+    "doi": "10.1182/blood.v94.12.3976",
+    "pmc": "",
+    "id": "10590041",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10590041/",
+    "access": "Article results and figures",
+    "reading": "https://doi.org/10.1182/blood.V94.12.3976"
+  },
+  {
     "title": "Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.",
     "author": "Storek",
     "year": "2001",
@@ -456,6 +468,19 @@
     "access": "Abstract"
   },
   {
+    "title": "An antibody-deficiency syndrome due to mutations in the CD19 gene.",
+    "author": "van Zelm",
+    "year": "2006",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa051568",
+    "pmc": "",
+    "id": "16672701",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16672701/",
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa051568",
+    "notice": "Four patients came from two kindreds. The vaccine comparison used previously described controls. A later cellular study may include some of these participants."
+  },
+  {
     "title": "Defective regulatory and effector T cell functions in patients with FOXP3 mutations.",
     "author": "Bacchetta",
     "year": "2006",
@@ -613,6 +638,17 @@
     "id": "17425783",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17425783/",
     "access": "Article and tables"
+  },
+  {
+    "title": "C1q deficiency in an Inuit family: identification of a new class of C1q disease-causing mutations.",
+    "author": "Marquart",
+    "year": "2007",
+    "journal": "Clin Immunol",
+    "doi": "10.1016/j.clim.2007.03.547",
+    "pmc": "",
+    "id": "17513176",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17513176/",
+    "access": "Abstract"
   },
   {
     "title": "Impact of zinc supplementation on subsequent morbidity and growth in Bangladeshi children with persistent diarrhoea.",
@@ -874,6 +910,17 @@
     "pmc": "",
     "id": "20039397",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20039397/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Leukocyte adhesion deficiency type II: long-term follow-up and review of the literature.",
+    "author": "Gazit",
+    "year": "2010",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-009-9354-0",
+    "pmc": "",
+    "id": "20099014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20099014/",
     "access": "Abstract"
   },
   {
@@ -5854,6 +5901,19 @@
     "id": "39399100",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39399100/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Hematopoietic Stem Cell Transplantation for C1q Deficiency: A Study on Behalf of the EBMT Inborn Errors Working Party.",
+    "author": "Buso",
+    "year": "2024",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-024-01819-1",
+    "pmc": "PMC11522153",
+    "id": "39470951",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39470951/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11522153/",
+    "notice": "The transplant analysis includes 18 people with 20 procedures. Four people were previously reported and cases can recur in the separate literature review. Only the transplant series is counted here."
   },
   {
     "title": "A spatial human thymus cell atlas mapped to a continuous tissue axis.",

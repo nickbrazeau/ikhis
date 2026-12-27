@@ -829,6 +829,20 @@ Front Immunol · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/) · [
 - Participant groups · Adults (study description)
 - Registered studies · [NCT00805389](#reg-nct00805389)
 
+<a id="39470951"></a>
+### Buso 2024 · 39470951
+
+**Hematopoietic Stem Cell Transplantation for C1q Deficiency: A Study on Behalf of the EBMT Inborn Errors Working Party.**
+
+J Clin Immunol · [PMID 39470951](https://pubmed.ncbi.nlm.nih.gov/39470951/) · [DOI](https://doi.org/10.1007/s10875-024-01819-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11522153/) · Article and tables
+
+> Source note · The transplant analysis includes 18 people with 20 procedures. Four people were previously reported and cases can recur in the separate literature review. Only the transplant series is counted here.
+
+- Study · C1Q-EBMT-18 · [Documented return of classical pathway function or C1q level](EVIDENCE.md#c1q-recovery) · [Time to neutrophil engraftment](EVIDENCE.md#c1q-early) · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
 <a id="21319275"></a>
 ### Bélard 2011 · 21319275
 
@@ -2273,6 +2287,17 @@ N Engl J Med · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI
 - Study · PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Child, Preschool · Infant
+
+<a id="20099014"></a>
+### Gazit 2010 · 20099014
+
+**Leukocyte adhesion deficiency type II: long-term follow-up and review of the literature.**
+
+J Clin Immunol · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/) · [DOI](https://doi.org/10.1007/s10875-009-9354-0) · Abstract
+
+- Study · LAD2-ADULT-REVIEW · [History of severe infection after infancy](EVIDENCE.md#lad2-lifetime)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
 
 <a id="24627537"></a>
 ### George 2014 · 24627537
@@ -4193,6 +4218,26 @@ JAMA · [PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/) · [DOI](http
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT04193189](#reg-nct04193189)
+
+<a id="10590041"></a>
+### Marquardt 1999 · 10590041
+
+**Correction of leukocyte adhesion deficiency type II with oral fucose.**
+
+Blood · [PMID 10590041](https://pubmed.ncbi.nlm.nih.gov/10590041/) · [DOI](https://doi.org/10.1182/blood.v94.12.3976) · [Reviewed copy](https://doi.org/10.1182/blood.V94.12.3976) · Article results and figures
+
+- Study · LAD2-CLINICAL-REPORT · [Neutrophil counts during fucose supplementation](EVIDENCE.md#lad2-blood) · [Clinical episodes during observation](EVIDENCE.md#lad2-course)
+- Participant groups · Infants and toddlers (study description)
+
+<a id="17513176"></a>
+### Marquart 2007 · 17513176
+
+**C1q deficiency in an Inuit family: identification of a new class of C1q disease-causing mutations.**
+
+Clin Immunol · [PMID 17513176](https://pubmed.ncbi.nlm.nih.gov/17513176/) · [DOI](https://doi.org/10.1016/j.clim.2007.03.547) · Abstract
+
+- Study · C1Q-FAMILY-SERUM · [Function across three complement pathways](EVIDENCE.md#c1q-classical)
+- PubMed age headings · Adolescent · Child · Child, Preschool
 
 <a id="36105885"></a>
 ### Martin 2022 · 36105885
@@ -6591,6 +6636,20 @@ Shock · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/) · [DOI](htt
 - Reported setting · Netherlands
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [NCT01905033](#reg-nct01905033)
+
+<a id="16672701"></a>
+### van Zelm 2006 · 16672701
+
+**An antibody-deficiency syndrome due to mutations in the CD19 gene.**
+
+N Engl J Med · [PMID 16672701](https://pubmed.ncbi.nlm.nih.gov/16672701/) · [DOI](https://doi.org/10.1056/nejmoa051568) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa051568) · Article and tables
+
+> Source note · Four patients came from two kindreds. The vaccine comparison used previously described controls. A later cellular study may include some of these participants.
+
+- Study · CD19-TWO-FAMILIES · [CD27-positive memory B cells as a share of blood B cells](EVIDENCE.md#cd19-memory) · [Specific IgG after repeat vaccination](EVIDENCE.md#cd19-recall) · [Change in antibody avidity after repeat vaccination](EVIDENCE.md#cd19-avidity) · [Respiratory infection history before antibody testing](EVIDENCE.md#cd19-history)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged · Child
 
 <a id="24418477"></a>
 ### van Zelm 2014 · 24418477

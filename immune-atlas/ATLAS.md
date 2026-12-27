@@ -6,21 +6,21 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-194 questions across 12 families · 1079 observations · 598 source records · 917 terms
+197 questions across 12 families · 1090 observations · 603 source records · 919 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 598 source records, 193 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 603 source records, 195 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
-| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
+| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
-| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
-| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
+| [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
+| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
@@ -1487,7 +1487,32 @@ Supporting context · [Persistent neutrophilia](EVIDENCE.md#lad-count)
 
 Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation) · [Movement, blood counts and a changing history](#adhesion-history)
+
+[Back to Coordination](#f04) · [All questions](ATLAS.md)
+
+<a id="adhesion-history"></a>
+### Movement, blood counts and a changing history
+
+**When a circulating cell count falls, has delivery into tissue been restored?**
+
+**HOST** — One report directly measured cell accumulation in skin and estimated blood turnover. A different case report followed circulating neutrophil counts during a clinical intervention.
+
+Evidence · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil counts during fucose supplementation](EVIDENCE.md#lad2-blood)
+
+**PATHOGEN** — The intervention report described a period without further infection. Another long-term history distinguished illness in infancy from severe illness at later ages.
+
+Evidence · [Clinical episodes during observation](EVIDENCE.md#lad2-course) · [History of severe infection after infancy](EVIDENCE.md#lad2-lifetime)
+
+Shared study labels · LAD2-CLINICAL-REPORT
+
+**Related observations** — A change in a blood count cannot substitute for a direct tissue measurement. The observation windows also differ from the interval over which frequency of illness can change with age.
+
+**Limits** — These are individual reports. Clinical care changed over time, and the long-term history cannot supply the missing comparison for the intervention.
+
+Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Fucose supplementation](DICTIONARY.md#pt.fucose)
+
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turnover](#cell-turnover) · [Neutrophils and the mouth](#neutrophil-oral)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -2294,7 +2319,34 @@ Supporting context · [Memory phenotype in activation-induced deaminase deficien
 
 Dictionary · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [CD19 deficiency](DICTIONARY.md#state.cd19)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Memory B cells and antibody maturation](#cd19-selection)
+
+[Back to Selection](#f06) · [All questions](ATLAS.md)
+
+<a id="cd19-selection"></a>
+### Memory B cells and antibody maturation
+
+**Can a circulating B-cell count describe how antibody binding changes after repeat vaccination?**
+
+**HOST** — Four people with CD19 deficiency had normal total B-cell numbers but small memory fractions. Antibody concentrations after repeat vaccination were below the reference band and avidity increased little or not at all.
+
+Evidence · [Specific IgG after repeat vaccination](EVIDENCE.md#cd19-recall) · [Change in antibody avidity after repeat vaccination](EVIDENCE.md#cd19-avidity)
+
+**PATHOGEN** — The affected people had earlier respiratory infection histories. The study did not test whether an antibody measurement preceded a subsequent episode.
+
+Evidence · [Respiratory infection history before antibody testing](EVIDENCE.md#cd19-history)
+
+Supporting context · [CD27-positive memory B cells as a share of blood B cells](EVIDENCE.md#cd19-memory) · [Class-switched antibody sequences and selection for binding](EVIDENCE.md#switch-transcripts)
+
+Shared study labels · CD19-TWO-FAMILIES
+
+**Shared cohort** — The number of circulating B cells, their distribution across states, antibody amount and the strength of binding are distinct observations. The sequence study asks about selection at yet another level.
+
+**Limits** — Two families supplied four affected people. Relatives share exposures and background. Possible overlap between reports precludes treating each as a separate replication.
+
+Dictionary · [Select responding clones](DICTIONARY.md#fn.select-clones) · [CD19 deficiency](DICTIONARY.md#state.cd19) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Rabies vaccination as an immune probe](DICTIONARY.md#pt.rabies-vaccine) · [Antibody avidity index](DICTIONARY.md#read.avidity)
+
+Related questions · [Class switching and selection](#switch-selection) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
@@ -2562,7 +2614,32 @@ Supporting context · [Macrophage IgG receptor profile by organ](EVIDENCE.md#mac
 
 Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Complement C3](DICTIONARY.md#mol.c3) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
 
-Related questions · [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Influenza antibody in early life](#placental-influenza)
+Related questions · [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Influenza antibody in early life](#placental-influenza) · [Complement recovery after transplantation](#c1q-function)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="c1q-function"></a>
+### Complement recovery after transplantation
+
+**Does normalization of a component tell us that a whole pathway recovered?**
+
+**HOST** — A family study tested three pathways separately. In the transplant series, recovery was reported as normalization of either a functional measurement or C1q concentration. Neutrophil engraftment had its own time course.
+
+Evidence · [Function across three complement pathways](EVIDENCE.md#c1q-classical) · [Documented return of classical pathway function or C1q level](EVIDENCE.md#c1q-recovery) · [Time to neutrophil engraftment](EVIDENCE.md#c1q-early)
+
+**PATHOGEN** — The transplant series described severe and recurrent infections before treatment. An international survey also recorded people with autoimmune illness without reported infection and people with infection without lupus.
+
+Evidence · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory) · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+
+Shared study labels · C1Q-EBMT-18
+
+**Shared cohort** — A component concentration, integrated pathway function and cell engraftment are distinct. A combined laboratory endpoint can establish that at least one test normalized without specifying the other.
+
+**Limits** — The subgroup with resolved autoimmune manifestations was selected after treatment. Earlier histories cannot establish whether restored complement changed later infection rates.
+
+Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Inherited C1q deficiency](DICTIONARY.md#state.c1q) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Functional complement pathway activity](DICTIONARY.md#read.complement-capacity)
+
+Related questions · [Coating and engulfment](#coat-and-ingest) · [Terminal complement and red cell injury](#terminal-complement) · [Recovery years after transplantation](#graft-survivors)
 
 [Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
 

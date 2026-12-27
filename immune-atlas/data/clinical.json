@@ -738,5 +738,17 @@
       "thymic-support",
       "thymic-humoral"
     ]
+  },
+  {
+    "id": "c1q-episodes",
+    "name": "The meaning of a severe history",
+    "entry": "c1q-function",
+    "start": "Does the report require severe illness, or does recurrence also count?",
+    "reading": "The narrower group is contained in the broader one. The later laboratory results refer to a subgroup selected after transplant.",
+    "observations": [
+      "c1q-prehistory",
+      "c1q-early",
+      "c1q-recovery"
+    ]
   }
 ]

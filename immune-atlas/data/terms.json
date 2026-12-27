@@ -6289,5 +6289,25 @@
       "On-treatment response",
       "Completer analysis"
     ]
+  },
+  {
+    "id": "pt.rabies-vaccine",
+    "label": "Rabies vaccination as an immune probe",
+    "definition": "A vaccination used here to examine a primary and a secondary response to an antigen.",
+    "apart": "The outcome in these patients was a laboratory measurement. The study did not measure disease incidence after exposure.",
+    "type": "perturbation",
+    "aliases": [
+      "Rabies vaccine"
+    ]
+  },
+  {
+    "id": "pt.fucose",
+    "label": "Fucose supplementation",
+    "definition": "A clinical intervention reported in selected cases of leukocyte adhesion deficiency type II.",
+    "apart": "A change in circulating counts or cell surface markers in one person does not establish a consistent clinical effect across patients.",
+    "type": "perturbation",
+    "aliases": [
+      "L-fucose"
+    ]
   }
 ]

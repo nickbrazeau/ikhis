@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-504 HOST · 466 PATHOGEN · 109 CONTEXT
+510 HOST · 470 PATHOGEN · 110 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1642,7 +1642,7 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
 Abstract · Abstract, skin measurements
 
-Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
 
 [Measurement index and dictionary terms](MEASURES.md#lad2-skin)
 
@@ -1662,7 +1662,7 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue
 
 Abstract · Abstract, kinetic study
 
-Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
 
 [Measurement index and dictionary terms](MEASURES.md#lad2-kinetics)
 
@@ -10596,6 +10596,134 @@ Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course
 
 [Measurement index and dictionary terms](MEASURES.md#vexas-hematology)
 
+<a id="cd19-recall"></a>
+### cd19-recall · Specific IgG after repeat vaccination
+
+**All four responses fell below the lower boundary of the control curve’s 95% confidence band.** The band describes the comparator curve. It is not a prediction interval for four new individuals.
+
+- Family study with vaccination, laboratory comparisons and clinical histories · Four people from two families with CD19 deficiency, one child and three adults · Blood
+- Index · Inborn antibody deficiency · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Secondary IgG response relative to the published control band
+- Denominator — Four affected people and a reference series of 18 vaccine recipients
+- Window — After a second vaccination at week 13
+- Limits — Responses were evaluated in people selected for antibody deficiency. Neither the clinical histories nor the control band defines a protective concentration.
+
+[van Zelm 2006](SOURCES.md#16672701) · CD19-TWO-FAMILIES · [PMID 16672701](https://pubmed.ncbi.nlm.nih.gov/16672701/)
+
+Article and tables · Results, in vivo antibody responses and Figure 4C
+
+> Source note · Four patients came from two kindreds. The vaccine comparison used previously described controls. A later cellular study may include some of these participants.
+
+Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#cd19-recall)
+
+<a id="cd19-avidity"></a>
+### cd19-avidity · Change in antibody avidity after repeat vaccination
+
+**Three affected participants showed no increase in avidity and one had a marginal increase. The two carriers showed a normal increase.** Qualitative interpretation of the curves. Family members share background.
+
+- Family study with vaccination, laboratory comparisons and clinical histories · Four people from two families with CD19 deficiency, one child and three adults · Blood
+- Index · Inborn antibody deficiency · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Change in the affected participants vs carriers
+- Denominator — Four affected people from two families and two evaluated carriers from one family
+- Window — During the secondary response
+- Limits — An avidity change describes the antibody mixture in this test. It cannot identify an individual clone or the cause of earlier respiratory illness.
+
+[van Zelm 2006](SOURCES.md#16672701) · CD19-TWO-FAMILIES · [PMID 16672701](https://pubmed.ncbi.nlm.nih.gov/16672701/)
+
+Article and tables · Results, in vivo antibody responses and Figure 4D
+
+> Source note · Four patients came from two kindreds. The vaccine comparison used previously described controls. A later cellular study may include some of these participants.
+
+Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#cd19-avidity)
+
+<a id="lad2-blood"></a>
+### lad2-blood · Neutrophil counts during fucose supplementation
+
+**The reported pretreatment range ran from 10,000 to above 50,000 cells/μL. Counts returned to the stated reference range by day ten.** Serial observations in one person with no concurrent control.
+
+- Single clinical report before and during supplementation · A child with type II leukocyte adhesion deficiency and recurrent febrile illness · Peripheral blood
+- Index · Inborn disorder · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Before and during treatment in the same child
+- Denominator — One child with repeat blood counts
+- Window — First ten days of follow-up
+- Limits — A return to the reference range for neutrophils does not establish normalization of tissue recruitment. The investigators also described continued elevation of the lymphocyte count.
+
+[Marquardt 1999](SOURCES.md#10590041) · LAD2-CLINICAL-REPORT · [PMID 10590041](https://pubmed.ncbi.nlm.nih.gov/10590041/)
+
+Article results and figures · Results, Figure 6 and accompanying paragraph on circulating counts
+
+Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
+
+[Measurement index and dictionary terms](MEASURES.md#lad2-blood)
+
+<a id="c1q-classical"></a>
+### c1q-classical · Function across three complement pathways
+
+**Classical pathway function was absent while the lectin and alternative pathways retained activity.** Qualitative comparison. No subject-level values in the abstract.
+
+- Clinical family study with functional serum evaluation · Three related people with inherited C1q deficiency · Serum
+- Index · Inborn disorder · Functional test on a sample · Functional challenge outcome · Blood or serum
+- Comparison — Classical, lectin and alternative pathway activity within the family
+- Denominator — Three sisters with the disorder
+- Window — Initial complement evaluation
+- Limits — The pathways were evaluated in a small related group. No direct link to subsequent clinical follow-up was established here.
+
+[Marquart 2007](SOURCES.md#17513176) · C1Q-FAMILY-SERUM · [PMID 17513176](https://pubmed.ncbi.nlm.nih.gov/17513176/)
+
+Abstract · Abstract, initial complement evaluation
+
+Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
+
+[Measurement index and dictionary terms](MEASURES.md#c1q-classical)
+
+<a id="c1q-recovery"></a>
+### c1q-recovery · Documented return of classical pathway function or C1q level
+
+**Ten of the eleven had documented normalization of CH50, C1q level or both. One had neither measure available.** A selected subgroup with incomplete testing. No interval given.
+
+- Retrospective multicenter transplant series · 18 people with C1q deficiency and inflammatory manifestations treated at 11 transplant centers · Blood
+- Index · Inborn disorder · Reconstitution or replacement · Multiple readouts · Blood or serum
+- Comparison — Reported recovery within the subgroup with resolution of autoimmune features
+- Denominator — 18 transplanted people. Eleven had resolution of autoimmune manifestations off immunosuppression and ten of those had laboratory results.
+- Window — Median follow-up 33 months in that subgroup, range 3–84
+- Limits — The combined definition does not show that both measurements normalized in each person. Using all 18 as the denominator would answer a different question.
+
+[Buso 2024](SOURCES.md#39470951) · C1Q-EBMT-18 · [PMID 39470951](https://pubmed.ncbi.nlm.nih.gov/39470951/)
+
+Article and tables · Results following Figure 3, paragraph on 11 patients with clinical resolution
+
+> Source note · The transplant analysis includes 18 people with 20 procedures. Four people were previously reported and cases can recur in the separate literature review. Only the transplant series is counted here.
+
+Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
+
+[Measurement index and dictionary terms](MEASURES.md#c1q-recovery)
+
+<a id="c1q-early"></a>
+### c1q-early · Time to neutrophil engraftment
+
+**All patients reached neutrophil engraftment. Median time was 15 days.** Range 9–36 days.
+
+- Retrospective multicenter transplant series · 18 people with C1q deficiency and inflammatory manifestations treated at 11 transplant centers · Peripheral blood
+- Index · Inborn disorder · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Distribution among the transplant recipients
+- Denominator — 18 recipients and 20 procedures because two people underwent a second transplant
+- Window — After transplantation
+- Limits — The report counts people and procedures separately. Early neutrophil recovery does not establish sustained complement activity.
+
+[Buso 2024](SOURCES.md#39470951) · C1Q-EBMT-18 · [PMID 39470951](https://pubmed.ncbi.nlm.nih.gov/39470951/)
+
+Article and tables · Table 2 and Results, paragraph introducing Figure 3
+
+> Source note · The transplant analysis includes 18 people with 20 procedures. Four people were previously reported and cases can recur in the separate literature review. Only the transplant series is counted here.
+
+Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
+
+[Measurement index and dictionary terms](MEASURES.md#c1q-early)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -12490,7 +12618,7 @@ Abstract · Abstract, case categories
 
 Clinical setting · [Inherited C1q deficiency](SETTINGS.md#c1q)
 
-Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
 [Measurement index and dictionary terms](MEASURES.md#c1q-history)
 
@@ -21396,6 +21524,98 @@ Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course
 
 [Measurement index and dictionary terms](MEASURES.md#vexas-japan-events)
 
+<a id="cd19-history"></a>
+### cd19-history · Respiratory infection history before antibody testing
+
+**The histories included recurrent lower respiratory illness in one family and childhood ear, sinus and throat infections in the three affected siblings of the other.** No uniform period of observation or concurrent comparison.
+
+- Family study with vaccination, laboratory comparisons and clinical histories · Four people from two families with CD19 deficiency, one child and three adults · Earlier clinical records
+- Index · Inborn antibody deficiency · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Selected cases
+- Comparison — Case histories without a population denominator
+- Denominator — Four affected people from two families, including three siblings
+- Window — From childhood through evaluation
+- Limits — These are histories used in clinical evaluation. Later laboratory findings cannot establish a prospective association. Immunoglobulin replacement began after diagnosis.
+
+[van Zelm 2006](SOURCES.md#16672701) · CD19-TWO-FAMILIES · [PMID 16672701](https://pubmed.ncbi.nlm.nih.gov/16672701/)
+
+Article and tables · Methods, Patients, clinical histories before Table 1
+
+> Source note · Four patients came from two kindreds. The vaccine comparison used previously described controls. A later cellular study may include some of these participants.
+
+Clinical setting · [CD19 deficiency in two families](SETTINGS.md#cd19)
+
+Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#cd19-history)
+
+<a id="lad2-course"></a>
+### lad2-course · Clinical episodes during observation
+
+**The authors described no further infections or episodes of high fever during observation.** No comparator or standardized incidence estimate.
+
+- Single clinical report before and during supplementation · A child with type II leukocyte adhesion deficiency and recurrent febrile illness · Clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · Recurrence or reinfection · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · One series or uncontrolled exposure
+- Comparison — Earlier episodes vs subsequent clinical history
+- Denominator — One child with a history of recurrent febrile illness
+- Window — Nine months reported on therapy
+- Limits — Antibiotic prevention changed during follow-up. The earlier episodes did not have a consistent anatomical source, and the illness history can change with age.
+
+[Marquardt 1999](SOURCES.md#10590041) · LAD2-CLINICAL-REPORT · [PMID 10590041](https://pubmed.ncbi.nlm.nih.gov/10590041/)
+
+Article results and figures · Abstract and Results adjacent to Figure 6, Discussion opening
+
+Clinical setting · [Type II leukocyte adhesion deficiency](SETTINGS.md#adhesion-type-ii)
+
+Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
+
+[Measurement index and dictionary terms](MEASURES.md#lad2-course)
+
+<a id="lad2-lifetime"></a>
+### lad2-lifetime · History of severe infection after infancy
+
+**The report describes no severe infection since infancy and mild neutrophilia at the last evaluation.** No systematic interval estimate or comparison group.
+
+- Retrospective single-person clinical history · An adult with type II leukocyte adhesion deficiency · Clinical records
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Selected cases
+- Comparison — Infancy vs later clinical history
+- Denominator — One adult reviewed at age 20
+- Window — After infancy through the record review
+- Limits — The abstract does not document comparable ascertainment across ages. Less severe episodes could still occur. This case cannot serve as an untreated control for a different patient.
+
+[Gazit 2010](SOURCES.md#20099014) · LAD2-ADULT-REVIEW · [PMID 20099014](https://pubmed.ncbi.nlm.nih.gov/20099014/)
+
+Abstract · Abstract, Case report
+
+Clinical setting · [Type II leukocyte adhesion deficiency](SETTINGS.md#adhesion-type-ii)
+
+Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
+
+[Measurement index and dictionary terms](MEASURES.md#lad2-lifetime)
+
+<a id="c1q-prehistory"></a>
+### c1q-prehistory · Severe or recurrent infection before transplant
+
+**Six of 18 had a severe or recurrent infection history. Three had a severe history.** Nested categories with no interval in the report.
+
+- Retrospective multicenter transplant series · 18 people with C1q deficiency and inflammatory manifestations treated at 11 transplant centers · Clinical history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Selected cases
+- Comparison — Any severe or recurrent history vs the narrower severe history
+- Denominator — 18 transplant recipients with C1q deficiency
+- Window — Before transplantation
+- Limits — The narrower count is part of the broader one. Selection for transplantation largely reflected persistent inflammatory disease despite treatment.
+
+[Buso 2024](SOURCES.md#39470951) · C1Q-EBMT-18 · [PMID 39470951](https://pubmed.ncbi.nlm.nih.gov/39470951/)
+
+Article and tables · Table 1 and Results, clinical manifestations before transplant
+
+> Source note · The transplant analysis includes 18 people with 20 procedures. Four people were previously reported and cases can recur in the separate literature review. Only the transplant series is counted here.
+
+Clinical setting · [Inherited C1q deficiency](SETTINGS.md#c1q)
+
+Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
+
+[Measurement index and dictionary terms](MEASURES.md#c1q-prehistory)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -21778,7 +21998,7 @@ Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
 Abstract · Abstract, sequencing and cell phenotypes
 
-Questions · [Class switching and selection](ATLAS.md#switch-selection)
+Questions · [Class switching and selection](ATLAS.md#switch-selection) · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#switch-transcripts)
 
@@ -23633,3 +23853,25 @@ Abstract · Abstract, Methods and Results, three-month review
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
 [Measurement index and dictionary terms](MEASURES.md#vexas-japan-marker)
+
+<a id="cd19-memory"></a>
+### cd19-memory · CD27-positive memory B cells as a share of blood B cells
+
+**CD27-positive cells comprised 1–6% vs 17–28% of B cells.** Observed ranges. No between-group interval.
+
+- Family study with vaccination, laboratory comparisons and clinical histories · Four people from two families with CD19 deficiency, one child and three adults · Peripheral blood
+- Index · Inborn antibody deficiency · Cell abundance · Blood or serum
+- Comparison — Affected participants vs controls and carriers
+- Denominator — Four affected people. The Results combine comparator ranges from age-matched controls and carriers.
+- Window — At immune evaluation
+- Limits — Total circulating B-cell numbers were normal. A small memory fraction does not show why there were fewer cells or how strongly any antibody would bind.
+
+[van Zelm 2006](SOURCES.md#16672701) · CD19-TWO-FAMILIES · [PMID 16672701](https://pubmed.ncbi.nlm.nih.gov/16672701/)
+
+Article and tables · Results, peripheral B-cell subsets and Figure 2C–D
+
+> Source note · Four patients came from two kindreds. The vaccine comparison used previously described controls. A later cellular study may include some of these participants.
+
+Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
+
+[Measurement index and dictionary terms](MEASURES.md#cd19-memory)

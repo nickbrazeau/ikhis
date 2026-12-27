@@ -1078,3 +1078,14 @@ vexas-hematology	Treatment in clinical care	Blood count or hemoglobin index	Bloo
 vexas-uk-safety	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
 vexas-japan-marker	-	Soluble marker	Blood with paired assessment	-	-	-	-	-
 vexas-japan-events	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Descriptive follow-up
+cd19-memory	-	Cell abundance	Blood or serum	-	-	-	-	-
+cd19-recall	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+cd19-avidity	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+cd19-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Selected cases
+lad2-blood	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+lad2-course	-	-	Clinical follow-up	Recurrence or reinfection	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	One series or uncontrolled exposure
+lad2-lifetime	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Selected cases
+c1q-classical	Functional test on a sample	Functional challenge outcome	Blood or serum	-	-	-	-	-
+c1q-recovery	Reconstitution or replacement	Multiple readouts	Blood or serum	-	-	-	-	-
+c1q-early	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+c1q-prehistory	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Selected cases

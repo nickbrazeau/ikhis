@@ -1,5 +1,20 @@
 [
   {
+    "id": "cd19",
+    "name": "CD19 deficiency in two families",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "cd19-history"
+    ],
+    "terms": [
+      "state.cd19",
+      "is.hypogammaglobulinaemia"
+    ],
+    "who": "A child and three adult siblings from a second family entered an immune evaluation after illness and antibody deficiency. A later sequence study also included people with CD19 deficiency.",
+    "comparison": "Read the history at referral first. Compare the memory fraction, antibody concentration and avidity with their respective reference groups.",
+    "limit": "The earlier respiratory episodes were not counted after the vaccine probe. Normal total numbers of B cells can coexist with a small memory fraction in these selected families."
+  },
+  {
     "id": "cd40",
     "name": "CD40 ligand deficiency and clinical histories",
     "group": "Primary immune disorders and related conditions",
@@ -167,14 +182,15 @@
     "name": "Inherited C1q deficiency",
     "group": "Primary immune disorders and related conditions",
     "observations": [
-      "c1q-history"
+      "c1q-history",
+      "c1q-prehistory"
     ],
     "terms": [
       "state.c1q"
     ],
-    "who": "Published cases describe clinical histories in people with inherited C1q deficiency. Inflammatory and infectious features can coexist.",
-    "comparison": "Keep infection histories distinct from features of systemic autoimmunity. The supporting evidence describes several stages of material clearance.",
-    "limit": "Case ascertainment favors recognized disease. Neither the fraction with a recorded history nor a clearance assay identifies how much a specific process contributed."
+    "who": "The international survey recorded diagnoses from treating clinicians. The transplant series selected people who also had inflammatory disease, often persistent despite treatment.",
+    "comparison": "Read the survey by coexisting diagnoses. In transplant recipients the severe category is nested within the severe or recurrent history, before any later recovery assessment.",
+    "limit": "Clinician reporting and selection for transplant can enrich different presentations. The same patient may appear in more than one source. A history cannot establish the subsequent incidence."
   },
   {
     "id": "periodic-fever",
@@ -285,6 +301,22 @@
     "who": "Children entered transplantation or thymus implantation programs with deficient T-cell development. The underlying diagnoses and procedures differed.",
     "comparison": "Compare observed survival by infection status at transplantation with the time course of illness after implantation. Keep early deaths in the original treatment population.",
     "limit": "A child must survive long enough to enter a later interval. Neither a declining event count nor later evidence of thymic output accounts for early attrition."
+  },
+  {
+    "id": "adhesion-type-ii",
+    "name": "Type II leukocyte adhesion deficiency",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "lad2-course",
+      "lad2-lifetime"
+    ],
+    "terms": [
+      "state.lad2",
+      "pt.fucose"
+    ],
+    "who": "An intervention report in one child and a clinical record review at age 20 describe different observation windows. A separate functional study examined cell movement.",
+    "comparison": "Separate measured cell counts, tissue recruitment and the history of illness at a particular age. Each case has its own starting point.",
+    "limit": "Changing care and maturation can both coincide with fewer reported episodes. These individual observations cannot establish an untreated course or an average treatment effect."
   },
   {
     "id": "whim",

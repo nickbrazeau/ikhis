@@ -1494,7 +1494,38 @@
       "cell-turnover",
       "local-signals",
       "resident-cells",
-      "airway-inflammation"
+      "airway-inflammation",
+      "adhesion-history"
+    ]
+  },
+  {
+    "id": "adhesion-history",
+    "family": "F04",
+    "name": "Movement, blood counts and a changing history",
+    "question": "When a circulating cell count falls, has delivery into tissue been restored?",
+    "link": "Related observations",
+    "observations": [
+      "lad2-skin",
+      "lad2-kinetics",
+      "lad2-blood",
+      "lad2-course",
+      "lad2-lifetime"
+    ],
+    "terms": [
+      "fn.recruit-cells-into-tissue",
+      "state.lad2",
+      "cell.neutrophil",
+      "site.skin",
+      "pt.fucose"
+    ],
+    "host": "One report directly measured cell accumulation in skin and estimated blood turnover. A different case report followed circulating neutrophil counts during a clinical intervention.",
+    "clinical": "The intervention report described a period without further infection. Another long-term history distinguished illness in infancy from severe illness at later ages.",
+    "reading": "A change in a blood count cannot substitute for a direct tissue measurement. The observation windows also differ from the interval over which frequency of illness can change with age.",
+    "boundary": "These are individual reports. Clinical care changed over time, and the long-term history cannot supply the missing comparison for the intervention.",
+    "related": [
+      "cell-recruitment",
+      "cell-turnover",
+      "neutrophil-oral"
     ]
   },
   {
@@ -2423,7 +2454,38 @@
       "b-cell-selection",
       "replacement",
       "antibody-response",
-      "marrow-proliferation"
+      "marrow-proliferation",
+      "cd19-selection"
+    ]
+  },
+  {
+    "id": "cd19-selection",
+    "family": "F06",
+    "name": "Memory B cells and antibody maturation",
+    "question": "Can a circulating B-cell count describe how antibody binding changes after repeat vaccination?",
+    "link": "Shared cohort",
+    "observations": [
+      "cd19-memory",
+      "cd19-recall",
+      "cd19-avidity",
+      "switch-transcripts",
+      "cd19-history"
+    ],
+    "terms": [
+      "fn.select-clones",
+      "state.cd19",
+      "cell.memory-b",
+      "pt.rabies-vaccine",
+      "read.avidity"
+    ],
+    "host": "Four people with CD19 deficiency had normal total B-cell numbers but small memory fractions. Antibody concentrations after repeat vaccination were below the reference band and avidity increased little or not at all.",
+    "clinical": "The affected people had earlier respiratory infection histories. The study did not test whether an antibody measurement preceded a subsequent episode.",
+    "reading": "The number of circulating B cells, their distribution across states, antibody amount and the strength of binding are distinct observations. The sequence study asks about selection at yet another level.",
+    "boundary": "Two families supplied four affected people. Relatives share exposures and background. Possible overlap between reports precludes treating each as a separate replication.",
+    "related": [
+      "switch-selection",
+      "b-cell-selection",
+      "b-cell-memory"
     ]
   },
   {
@@ -2686,7 +2748,38 @@
     "related": [
       "clearing-debris",
       "complex-clearance",
-      "placental-influenza"
+      "placental-influenza",
+      "c1q-function"
+    ]
+  },
+  {
+    "id": "c1q-function",
+    "family": "F07",
+    "name": "Complement recovery after transplantation",
+    "question": "Does normalization of a component tell us that a whole pathway recovered?",
+    "link": "Shared cohort",
+    "observations": [
+      "c1q-classical",
+      "c1q-recovery",
+      "c1q-early",
+      "c1q-prehistory",
+      "c1q-history"
+    ],
+    "terms": [
+      "fn.activate-complement",
+      "state.c1q",
+      "mol.c1q",
+      "read.ch50",
+      "read.complement-capacity"
+    ],
+    "host": "A family study tested three pathways separately. In the transplant series, recovery was reported as normalization of either a functional measurement or C1q concentration. Neutrophil engraftment had its own time course.",
+    "clinical": "The transplant series described severe and recurrent infections before treatment. An international survey also recorded people with autoimmune illness without reported infection and people with infection without lupus.",
+    "reading": "A component concentration, integrated pathway function and cell engraftment are distinct. A combined laboratory endpoint can establish that at least one test normalized without specifying the other.",
+    "boundary": "The subgroup with resolved autoimmune manifestations was selected after treatment. Earlier histories cannot establish whether restored complement changed later infection rates.",
+    "related": [
+      "coat-and-ingest",
+      "terminal-complement",
+      "graft-survivors"
     ]
   },
   {
