@@ -754,6 +754,8 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [A
 - PMID-32144074 · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
 - DIALYSIS-DESMYTER · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter)
 - DIALYSIS-DESMYTER · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis)
+- PMID-26445218 · [People with at least one infection-related admission](EVIDENCE.md#home-people)
+- PMID-26445218 · [Infection-related admission rate](EVIDENCE.md#home-rate)
 
 <a id="myeloma"></a>
 ### Myeloma and broader blood cancer studies
@@ -933,7 +935,7 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) �
 - NCT02927067 · [Confirmed clearance of CMV from blood](EVIDENCE.md#cmv-clearance-first)
 - NCT02927067 · [Confirmed clearance maintained through follow-up without tissue-invasive disease](EVIDENCE.md#cmv-maintained)
 - UTRECHT-RECOVERY · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event)
-- UTRECHT-RECOVERY · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated)
+- UTRECHT-RECOVERY · [Serial NK cell counts and CMV DNA detection, termed reactivation in the model](EVIDENCE.md#utrecht-updated)
 - HANNOVER-NK · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event)
 - CMV-CENTRAL · [Refractory or recurrent CMV reactivation by day-30 phenotype](EVIDENCE.md#cmv-central-event)
 - CMV-RECONSTITUTION · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
@@ -2144,6 +2146,7 @@ Questions · [Blood-cell phenotype before illness and separate tracking of clone
 - HITS-NICARAGUA · [Duration of influenza-like illness among confirmed infections](EVIDENCE.md#influenza-illness-time)
 - FLU-WATCH · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology)
 - FLU-WATCH · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
+- UK-PANDEMIC-T-CELLS · [Baseline response by subsequent infection status](EVIDENCE.md#pandemic-incidence)
 
 <a id="tb-contact"></a>
 ### Household contact and community screening
@@ -2225,6 +2228,7 @@ Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Reca
 - ALASKA-HEPB · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
 - MEN-C-ENGLAND-WALES · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough)
 - KPNC-PERTUSSIS · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical)
+- KPNC-PERTUSSIS · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-members)
 
 <a id="seasonal-malaria"></a>
 ### Malaria follow-up in community studies
@@ -2316,6 +2320,7 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [E
 - NCT01427309 · [Confirmed A/H1N1 with protocol-defined illness](EVIDENCE.md#flu-age-h1)
 - NCT01427309 · [Confirmed A/H3N2 with protocol-defined illness](EVIDENCE.md#flu-age-h3)
 - NCT01427309 · [Confirmed influenza with protocol-defined illness by study year](EVIDENCE.md#flu-age-protocol)
+- NCT02297542 · [Week-4 HAI titer and subsequent PCR-confirmed A/H3N2 illness](EVIDENCE.md#four-season-pcr)
 
 <a id="cll-zoster"></a>
 ### Shingles vaccination in leukemia

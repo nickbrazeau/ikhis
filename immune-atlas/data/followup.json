@@ -37,7 +37,7 @@
     "clinical": "community-followup",
     "association": "community-followup",
     "timing": "Earlier measurement",
-    "sequence": "338 participants provided a baseline mucosal sample before four weeks of screening. The study compared the highest quarter of IgA values with the other three quarters.",
+    "sequence": "Of 359 workers with a mucosal sample, 21 tested positive at entry. Among 338 under surveillance, 57 became positive and 281 remained negative over four weeks.",
     "finding": "A smaller proportion of the higher group had a subsequent positive PCR test. The parallel serum analysis has 347 participants and a different antibody measure.",
     "limit": "Prior infection can affect both the measurement and later detection. The boundary is a percentile within this cohort. Detection need not mean symptomatic illness."
   },
@@ -209,9 +209,9 @@
     "clinical": "pandemic-illness",
     "association": "pandemic-illness",
     "timing": "Among later cases",
-    "sequence": "Among 342 adults under surveillance, the authors examined baseline cellular responses and symptom scores among those subsequently infected. The abstract does not give the size of this subset.",
+    "sequence": "Among 342 adults there were 51 incident infections. Of 43 retained for analysis, 25 had a clinical episode that could be assigned a symptom score. The phenotyping comparison retained 22.",
     "finding": "In this group, a higher baseline frequency of the specified CD8 response correlated with a lower symptom score.",
-    "limit": "This association concerns severity conditional on becoming infected. It cannot say whether people with this response were less likely to acquire infection."
+    "limit": "The symptom association is conditional on an identifiable episode. A separate comparison of the 43 infected participants and 34 matched controls found no clear difference in baseline frequencies."
   },
   {
     "id": "norway",
@@ -264,10 +264,10 @@
     "measurement": "adcc-household-test",
     "clinical": "adcc-household-symptoms",
     "association": "adcc-household-symptoms",
-    "timing": "Among later cases",
-    "sequence": "At recognition of a household case, investigators measured antibody-dependent activity in contacts. Subsequent symptom analyses concerned 13 and 29 confirmed contacts across two subtypes, with fewer complete pairs possible.",
+    "timing": "Uncertain order",
+    "sequence": "Household contacts gave blood and began symptom diaries on the day a household case was recognized. A period free of symptoms at blood sampling was not established.",
     "finding": "An inverse association with peak symptoms was described for one subtype. Results did not extend consistently to the other subtype or to shedding.",
-    "limit": "The sample preceded recorded illness and could follow exposure. The analysis is exploratory, and the paper’s signed statistic has an ambiguous label."
+    "limit": "The Results mention 51 infected contacts. The two subtype groups total 42. Completeness of pairing and the label on the signed statistic are unclear. The symptom comparison conditions on confirmed infection."
   },
   {
     "id": "liver-day100",
@@ -772,7 +772,7 @@
     "timing": "Earlier measurement",
     "sequence": "There were 38 patients at entry, 31 with lung specimens and 22 with sufficient macrophages. The investigators grouped these 22 by an early sample and followed survival through day 30 from enrollment.",
     "finding": "Lower uptake was associated with lower survival in this analysis of the sampled patients.",
-    "limit": "The sample came after illness onset, within 48 hours of ventilation. The division between groups came from this cohort. The assay does not independently predict outcome in new patients on this evidence."
+    "limit": "Uptake was measured after illness onset. The cutoff used the ARDS subgroup mean plus one standard deviation. The study did not independently validate it for survival."
   },
   {
     "id": "dara-virus",
@@ -812,9 +812,9 @@
     "clinical": "utrecht-updated",
     "association": "utrecht-updated",
     "timing": "Updated measurement",
-    "sequence": "The investigators used a time-dependent model of subsequent CMV reactivation. They also summarized trajectories by eventual infection status.",
+    "sequence": "The analysis used changing cell counts during CMV DNA surveillance. Separately, investigators grouped trajectories by eventual infection status.",
     "finding": "The time-dependent association differed in precision by which NK marker was used. The cohort also had higher later CD8 counts among people with CMV.",
-    "limit": "The model uses changing risk sets. Order of same-day sampling is not detailed. The later CD8 comparison is not a baseline result."
+    "limit": "Table 2 calls the endpoint reactivation. Two primary CMV infections occurred in the cohort. It is unclear whether both were excluded from the model. The order of same-day sampling is also unclear."
   },
   {
     "id": "kidney-peaks",
@@ -1294,5 +1294,19 @@
     "sequence": "The trial recorded deaths through 90 days. Six months after hospital discharge, 30 people answered the quality-of-life survey.",
     "finding": "Deaths and survey participation differed by group. Reported function was higher among rehabilitation respondents.",
     "limit": "A telephone score is undefined after death. The randomized groups and those available at six months are different sets. The paper does not link a personal score to an earlier immune change."
+  },
+  {
+    "id": "four-season-serology",
+    "name": "When the earlier measurement also helps define illness",
+    "questions": [
+      "cellular-readouts"
+    ],
+    "measurement": "four-season-profile",
+    "clinical": "four-season-cases",
+    "association": "four-season-cases",
+    "timing": "Earlier measurement",
+    "sequence": "The investigators compared week-4 titers with illness at 10 to 20 weeks. They also used week 4 as the denominator of the serologic rise used to count some illnesses.",
+    "finding": "The odds ratio per standard deviation was 0.47 (95% CI 0.24 to 0.87). Requiring PCR confirmation gave 0.498 (0.19 to 1.15).",
+    "limit": "Nine of 17 A/H3N2 cases were supported by serology alone. A low starting titer can make it easier to meet a fold-rise rule. The PCR restriction keeps only eight of the same cases."
   }
 ]

@@ -723,7 +723,9 @@
       "dialysis-hbv",
       "dialysis-incident",
       "dialysis-desmyter",
-      "dialysis-hepatitis"
+      "dialysis-hepatitis",
+      "home-people",
+      "home-rate"
     ],
     "terms": [
       "state.dialysis",
@@ -2210,7 +2212,8 @@
       "adcc-children",
       "influenza-illness-time",
       "flu-watch-serology",
-      "flu-watch-illness"
+      "flu-watch-illness",
+      "pandemic-incidence"
     ],
     "terms": [
       "event.influenza"
@@ -2292,7 +2295,8 @@
       "alaska-core",
       "alaska-disease",
       "menc-breakthrough",
-      "pertussis-clinical"
+      "pertussis-clinical",
+      "pertussis-members"
     ],
     "terms": [
       "pt.hepatitis-b-vaccine",
@@ -2384,7 +2388,8 @@
       "four-season-granzyme",
       "flu-age-h1",
       "flu-age-h3",
-      "flu-age-protocol"
+      "flu-age-protocol",
+      "four-season-pcr"
     ],
     "terms": [
       "pt.influenza-vaccine",

@@ -825,9 +825,14 @@ Blood · [PMID 27166358](https://pubmed.ncbi.nlm.nih.gov/27166358/) · [DOI](htt
 
 **Infection-Related Hospitalizations in Home Hemodialysis Patients.**
 
-Blood Purif · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/) · [DOI](https://doi.org/10.1159/000433517) · Abstract
+Blood Purif · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/) · [DOI](https://doi.org/10.1159/000433517) · Article results
 
-- Study · PMID-26445218 · [Admissions attributable to infection](EVIDENCE.md#home-dialysis)
+> Catalog note · The text reports 176 admissions, 35.8% attributed to infection and 49 infection-related stays. Dividing 49 by 176 gives 27.8%. A common definition for the two figures could not be established. Admission burden and the proportion of patients hospitalized also differ.
+
+> Checked against · [Hospital admission counts and rates](https://karger.com/bpu/article/40/3/187/326669/Infection-Related-Hospitalizations-in-Home)
+
+- Study · PMID-26445218 · [Admissions attributable to infection](EVIDENCE.md#home-dialysis) · [People with at least one infection-related admission](EVIDENCE.md#home-people) · [Infection-related admission rate](EVIDENCE.md#home-rate)
+- Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="15919679"></a>
@@ -2575,7 +2580,7 @@ J Transl Med · [PMID 27484705](https://pubmed.ncbi.nlm.nih.gov/27484705/) · [D
 
 > Source note · The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate.
 
-- Study · UTRECHT-RECOVERY · [NK cell counts under two marker definitions](EVIDENCE.md#utrecht-cells) · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated) · [Late CD8 T-cell counts in people with different CMV histories](EVIDENCE.md#utrecht-cd8)
+- Study · UTRECHT-RECOVERY · [NK cell counts under two marker definitions](EVIDENCE.md#utrecht-cells) · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Serial NK cell counts and CMV DNA detection, termed reactivation in the model](EVIDENCE.md#utrecht-updated) · [Late CD8 T-cell counts in people with different CMV histories](EVIDENCE.md#utrecht-cd8)
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
@@ -3156,9 +3161,12 @@ J Immunother Cancer · [PMID 35074903](https://pubmed.ncbi.nlm.nih.gov/35074903/
 
 **Preserved Cellular Immunity Upon Influenza Vaccination in Most Patients with Common Variable Immunodeficiency.**
 
-J Allergy Clin Immunol Pract · [PMID 32330665](https://pubmed.ncbi.nlm.nih.gov/32330665/) · [DOI](https://doi.org/10.1016/j.jaip.2020.04.019) · Abstract
+J Allergy Clin Immunol Pract · [PMID 32330665](https://pubmed.ncbi.nlm.nih.gov/32330665/) · [DOI](https://doi.org/10.1016/j.jaip.2020.04.019) · Article result excerpt
+
+> Checked against · [Participants and plasmablast results](https://www.sciencedirect.com/science/article/abs/pii/S2213219820303706)
 
 - Study · PMID-32330665 · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts)
+- Participant groups · Adults, Older adults (study description)
 
 <a id="22226319"></a>
 ### Fujimoto 2012 · 22226319
@@ -3833,6 +3841,8 @@ J Immunol Methods · [PMID 31958451](https://pubmed.ncbi.nlm.nih.gov/31958451/) 
 **Anti-Spike Mucosal IgA Protection against SARS-CoV-2 Omicron Infection.**
 
 N Engl J Med · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [DOI](https://doi.org/10.1056/nejmc2209651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9511632/) · Article and tables
+
+> Checked against · [Figure 1A, enrollment and PCR follow-up](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a5bd/9511632/07a0d5005af4/NEJMc2209651_f1.jpg)
 
 - Study · COMMUNITY-2022 · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga) · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [Subsequent PCR detection by baseline BA.1-specific mucosal IgA](EVIDENCE.md#community-variant)
 - Participant groups · Adults (study description)
@@ -4776,9 +4786,11 @@ J Exp Med · [PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/) · [DOI]
 
 **Comparative effectiveness of acellular versus whole-cell pertussis vaccines in teenagers.**
 
-Pediatrics · [PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/) · [DOI](https://doi.org/10.1542/peds.2012-3836) · Abstract
+Pediatrics · [PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/) · [DOI](https://doi.org/10.1542/peds.2012-3836) · Article and table excerpts
 
-- Study · KPNC-PERTUSSIS · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical)
+> Checked against · [Control definitions and Table 2](https://www.academia.edu/121461938/Comparative_Effectiveness_of_Acellular_Versus_Whole_Cell_Pertussis_Vaccines_in_Teenagers)
+
+- Study · KPNC-PERTUSSIS · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical) · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-members)
 - Participant groups · Children and adolescents (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Child
@@ -4841,7 +4853,9 @@ Exp Clin Transplant · [PMID 28836934](https://pubmed.ncbi.nlm.nih.gov/28836934/
 
 **Changes in vaccination strategies contribute to the development of invasive pneumococcal disease in allogeneic hematopoietic stem cell transplantation recipients: a retrospective study for promoting vaccination.**
 
-Int J Hematol · [PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/) · [DOI](https://doi.org/10.1007/s12185-021-03146-2) · Abstract
+Int J Hematol · [PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/) · [DOI](https://doi.org/10.1007/s12185-021-03146-2) · Article and table excerpts
+
+> Checked against · [Results and case histories](https://www.researchgate.net/publication/350830369_Changes_in_vaccination_strategies_contribute_to_the_development_of_invasive_pneumococcal_disease_in_allogeneic_hematopoietic_stem_cell_transplantation_recipients_a_retrospective_study_for_promoting_va)
 
 - Study · PMID-33846960 · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd)
 - Reported setting · Japan
@@ -5736,7 +5750,9 @@ Front Immunol · [PMID 37180160](https://pubmed.ncbi.nlm.nih.gov/37180160/) · [
 
 **Isolated congenital asplenia: a French nationwide retrospective survey of 20 cases.**
 
-J Pediatr · [PMID 20846672](https://pubmed.ncbi.nlm.nih.gov/20846672/) · [DOI](https://doi.org/10.1016/j.jpeds.2010.07.027) · Abstract
+J Pediatr · [PMID 20846672](https://pubmed.ncbi.nlm.nih.gov/20846672/) · [DOI](https://doi.org/10.1016/j.jpeds.2010.07.027) · Article result excerpt
+
+> Checked against · [Study recruitment and affected families](https://www.sciencedirect.com/science/article/abs/pii/S0022347610006050)
 
 - Study · PMID-20846672 · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
@@ -8747,11 +8763,13 @@ N Engl J Med · [PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [D
 
 **Cellular immune correlates of protection against symptomatic pandemic influenza.**
 
-Nat Med · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/) · [DOI](https://doi.org/10.1038/nm.3350) · Abstract
+Nat Med · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/) · [DOI](https://doi.org/10.1038/nm.3350) · Article results and figures
 
-> Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
+> Catalog note · Of 342 participants, 51 had incident infections and 43 had information and cells for study. A single clinical episode could be assigned for 25, with additional phenotyping in 22. Different tests of cellular response use different subsets.
 
-- Study · UK-PANDEMIC-T-CELLS · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells) · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
+> Checked against · [Figures 2, 4 and 5 and accompanying Results](https://www.researchgate.net/publication/256930311_Cellular_immune_correlates_of_protection_against_symptomatic_pandemic_influenza)
+
+- Study · UK-PANDEMIC-T-CELLS · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells) · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness) · [Baseline response by subsequent infection status](EVIDENCE.md#pandemic-incidence)
 - Participant groups · Adults (study description)
 - Reported setting · United Kingdom
 - PubMed age headings · Adult
@@ -8960,10 +8978,15 @@ Blood · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/) · [DOI](htt
 
 **The role of infections in primary hemophagocytic lymphohistiocytosis: a case series and review of the literature.**
 
-Clin Infect Dis · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/) · [DOI](https://doi.org/10.1086/323675) · Abstract
+Clin Infect Dis · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/) · [DOI](https://doi.org/10.1086/323675) · Article and table excerpts
+
+> Catalog note · This historical series distinguishes an infectious history before diagnosis, microbial documentation at diagnosis and significant infections during treatment. Twelve children died and eight underwent autopsy.
+
+> Checked against · [Tables 1–2 and mortality review](https://www.researchgate.net/publication/11754042_The_Role_of_Infections_in_Primary_Hemophagocytic_Lymphohistiocytosis_A_Case_Series_and_Review_of_the_Literature)
 
 - Study · PMID-11595993 · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing) · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
-- Participant groups · Children and adolescents (study description)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Canada
 - PubMed age headings · Child · Child, Preschool · Infant · Infant, Newborn
 
 <a id="35549310"></a>
@@ -9295,6 +9318,8 @@ Clin Transl Immunology · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/317630
 
 > Source note · The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.
 
+> Catalog note · Results reports 51 infected contacts. The two listed subtype groups in Table 1 contain 13 and 29 people. The report does not reconcile these counts.
+
 - Study · HK-HOUSEHOLDS · [Antibody-dependent natural killer cell response in baseline samples](EVIDENCE.md#adcc-household-test) · [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Hong Kong
@@ -9480,7 +9505,9 @@ Vaccines (Basel) · [PMID 33430191](https://pubmed.ncbi.nlm.nih.gov/33430191/) �
 
 > Catalog note · Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations.
 
-- Study · NCT02297542 · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases)
+> Checked against · [Companion report, serologic case definition](https://pmc.ncbi.nlm.nih.gov/articles/PMC9015675/)
+
+- Study · NCT02297542 · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases) · [Week-4 HAI titer and subsequent PCR-confirmed A/H3N2 illness](EVIDENCE.md#four-season-pcr) · [HAI titers after vaccination by later illness group](EVIDENCE.md#four-season-profile)
 - Participant groups · Older adults (study description)
 - Reported setting · United States and Canada
 - Registered studies · [NCT02297542](#reg-nct02297542)

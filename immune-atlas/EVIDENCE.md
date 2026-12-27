@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-809 HOST · 786 PATHOGEN · 115 CONTEXT
+810 HOST · 791 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -797,18 +797,20 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 <a id="cvid-blasts"></a>
 ### cvid-blasts · Rise in circulating plasmablasts
 
-**One participant with CVID and most controls showed a plasmablast response.** Descriptive finding. The abstract gives no interval.
+**One patient met the authors’ response criterion. The results section reports an increase in absolute counts in 79% of controls.** The 79% describes an increase, which may differ from a defined response. No contrast interval extracted.
 
 - Seasonal vaccine probe · People with CVID and healthy controls · Blood plasmablasts
 - Index · Inborn disorder · Vaccine probe · Cell abundance · Blood or serum
 - Comparison — After vs before vaccination in CVID and healthy comparison groups
-- Denominator — The abstract does not specify the sample size.
-- Window — One week after vaccination, 2018–19 season
-- Limits — The positive response criterion here is a change in cell numbers. It cannot be pooled with a serum antibody threshold.
+- Denominator — 17 patients aged 21–67 and 17 adult controls enrolled. Figure-specific denominators are unclear from the excerpt.
+- Window — Before and one week after influenza vaccination
+- Limits — Baseline counts were lower in patients. Do not assume all enrolled participants supplied paired measurements or equate any increase with the specific response criterion.
 
 [Friedmann 2020](SOURCES.md#32330665) · PMID-32330665 · [PMID 32330665](https://pubmed.ncbi.nlm.nih.gov/32330665/)
 
-Abstract · Abstract, results
+Article result excerpt · Patients and blood processing, results on Figure 1B and abstract.
+
+> Checked against · [Participants and plasmablast results](https://www.sciencedirect.com/science/article/abs/pii/S2213219820303706)
 
 [Earlier record · P05-H3](INVENTORY.md#p05-h3)
 
@@ -1326,13 +1328,15 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 - Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort · Mucosal samples
 - Index · Vaccinated cohort · Vaccine probe · Antibody amount or binding · Airway
 - Comparison — At enrollment, with comparison by prior infection history
-- Denominator — 338 participants
+- Denominator — 359 initially sampled. The analysis included 338 after exclusion of 21 with positive entry tests.
 - Window — January–February 2022, baseline and four weeks of screening
 - Limits — No unvaccinated group. Post-vaccine measurements reflect several previous exposures. The assay cannot isolate the contribution of the most recent dose.
 
 [Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/)
 
-Article and tables · Figure 1B and text on baseline detection
+Article and tables · Figure 1A–B and text on baseline detection
+
+> Checked against · [Figure 1A, enrollment and PCR follow-up](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a5bd/9511632/07a0d5005af4/NEJMc2209651_f1.jpg)
 
 Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway) · [Mucosal IgA alongside serum IgG](FOLLOWUP.md#joint-screen)
 
@@ -3060,13 +3064,15 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 - Comparison — Baseline response by subsequent infection and symptom history
 - Denominator — Main comparison of 13 H1N1-positive, 29 H3N2-positive and 45 test-negative contacts
 - Window — Enrollment at household case detection and follow-up
-- Limits — This readout is activation of an effector cell. It does not directly observe target loss in the respiratory tract. The study also used additional archived sera for some comparisons.
+- Limits — Cell activation is distinct from target loss in the airway. The two infected groups total 42, whereas Results mentions 51. Additional archived sera were used for some comparisons.
 
 [Valkenburg 2019](SOURCES.md#31763042) · HK-HOUSEHOLDS · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/)
 
 Article and tables · Table 1 and Figure 2, baseline responses
 
 > Source note · The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.
+
+> Catalog note · Results reports 51 infected contacts. The two listed subtype groups in Table 1 contain 13 and 29 people. The report does not reconcile these counts.
 
 Follow-up · [Illness among exposed household contacts](FOLLOWUP.md#household)
 
@@ -7049,20 +7055,22 @@ Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 <a id="pandemic-cells"></a>
 ### pandemic-cells · Phenotype of responding CD8 T cells in the pre-illness sample
 
-**Investigators distinguished a population of CD8 T cells producing interferon gamma without detectable interleukin-2. They described an effector phenotype within this responding population.** No interval for this comparison in the abstract.
+**Investigators distinguished a population of CD8 T cells producing interferon gamma without detectable interleukin-2. They described an effector phenotype within this responding population.** Phenotype frequencies among the 22 do not estimate the full cohort distribution.
 
 - Prospective cohort with pre-illness cellular assays · Healthy adult volunteers followed through the UK influenza pandemic waves · Peripheral blood
 - Index · Community cohort · Cell or tissue assay · Cell state or expression · Blood or serum
 - Comparison — Pre-existing cellular response in relation to symptoms during subsequent infection
-- Denominator — 342 adults followed. The infected subset for this analysis is smaller and its size is not given in the abstract.
+- Denominator — 25 with an identifiable illness window among 43 analyzed infections. Three of the 25 had insufficient material for additional phenotyping, leaving 22.
 - Window — Baseline cellular testing before subsequent illness
-- Limits — This is a phenotype within the responding sample. It does not trace the same clones through a previous vaccination or establish the distribution of the cells across tissues.
+- Limits — The phenotype analysis and the response-frequency analysis in Figure 4 use different measurements. Neither traces descendants of an individual cell.
 
 [Sridhar 2013](SOURCES.md#24056771) · UK-PANDEMIC-T-CELLS · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/)
 
-Abstract · Abstract, cellular response and phenotype
+Article results and figures · Results, study flow in Figure 2 and phenotypes in Figure 5.
 
-> Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
+> Catalog note · Of 342 participants, 51 had incident infections and 43 had information and cells for study. A single clinical episode could be assigned for 25, with additional phenotyping in 22. Different tests of cellular response use different subsets.
+
+> Checked against · [Figures 2, 4 and 5 and accompanying Results](https://www.researchgate.net/publication/256930311_Cellular_immune_correlates_of_protection_against_symptomatic_pandemic_influenza)
 
 Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
 
@@ -17204,6 +17212,32 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-role)
 
+<a id="four-season-profile"></a>
+### four-season-profile · HAI titers after vaccination by later illness group
+
+**Titers generally peaked at week 4 and declined. The illness groups showed a late rise and tended to have lower earlier titers for the corresponding type.** Qualitative comparison of trajectories. Each curve pools repeated observations.
+
+- Secondary analysis of antibody readouts and subsequent illness within a randomized trial · Older adults returning across four influenza seasons · Serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Antibody course by later strain-specific illness, with the no-illness group as reference
+- Denominator — 608 seasonal observations in the analysis, 17 with A/H3N2 illness and nine with influenza B. The exact numbers at each assay visit are unclear.
+- Window — At entry and 4, 10 and 20 weeks after vaccination
+- Limits — An antibody rise could place someone in the illness group. It is therefore partly built into the contrast. A separate published comparison of vaccine formulations excluded the illness groups.
+
+[Verschoor 2021](SOURCES.md#33430191) · NCT02297542 · [PMID 33430191](https://pubmed.ncbi.nlm.nih.gov/33430191/)
+
+Article results and figures · Section 3.2 and Figure 1, antibody panels.
+
+> Catalog note · Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations.
+
+> Checked against · [Companion report, serologic case definition](https://pmc.ncbi.nlm.nih.gov/articles/PMC9015675/)
+
+Follow-up · [When the earlier measurement also helps define illness](FOLLOWUP.md#four-season-serology)
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#four-season-profile)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -18452,13 +18486,15 @@ Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 - Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort · Mucosal samples
 - Index · Vaccinated cohort · Airway · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Upper quarter of baseline IgA binding to the original spike antigen vs the remainder
-- Denominator — 338 in the mucosal cohort, with 57 participants followed after infection
+- Denominator — 338 initially negative. During screening 57 became positive and 281 remained negative.
 - Window — Four weeks after the enrollment sample
 - Limits — The threshold was a cohort percentile. Prior infection, exposure and sampling can affect the association. This is a test outcome, distinct from symptomatic disease.
 
 [Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/)
 
-Article and tables · Figure 1C and accompanying text
+Article and tables · Figure 1A and 1C and accompanying text
+
+> Checked against · [Figure 1A, enrollment and PCR follow-up](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a5bd/9511632/07a0d5005af4/NEJMc2209651_f1.jpg)
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
@@ -19379,18 +19415,22 @@ Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement r
 <a id="home-dialysis"></a>
 ### home-dialysis · Admissions attributable to infection
 
-**Infections accounted for about 35.8% of all hospitalizations. The rate ratio of non-access to access-related infections was 1.7 to 1.** No contrast interval reported in the abstract.
+**The article attributes 35.8% of admissions to infection. It separately reports 49 infection-related hospitalizations.** The counts yield 49/176 = 27.8% if they refer to the same definition. The discrepancy is unresolved.
 
 - Retrospective hospital record review · People receiving home hemodialysis · Admissions across clinical sites
 - Index · Acquired dysfunction · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Established immune alteration · Descriptive follow-up
-- Comparison — Infection admissions by relationship to vascular access
-- Denominator — 165 people. The published percentage uses admissions as the denominator.
+- Comparison — Infection as a share of admissions vs the reported number of infection-related stays
+- Denominator — 165 patients at a Seattle program, excluding prior kidney transplants. The authors counted 176 admissions.
 - Window — July 2005 to August 2010, median follow-up five years
-- Limits — This is a share of admissions in a home dialysis cohort. Underlying illness, route of access and care setting all matter.
+- Limits — Preserve the printed percentage and count separately. Multiple admissions are possible. Neither figure gives the number of people with an admission.
 
 [Bi 2015](SOURCES.md#26445218) · PMID-26445218 · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/)
 
-Abstract · Abstract, hospitalizations and access-related infections
+Article results · Methods, patients and Results, paragraphs surrounding Table 2.
+
+> Catalog note · The text reports 176 admissions, 35.8% attributed to infection and 49 infection-related stays. Dividing 49 by 176 gives 27.8%. A common definition for the two figures could not be established. Admission burden and the proportion of patients hospitalized also differ.
+
+> Checked against · [Hospital admission counts and rates](https://karger.com/bpu/article/40/3/187/326669/Infection-Related-Hospitalizations-in-Home)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -19787,18 +19827,22 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 <a id="hlh-timing"></a>
 ### hlh-timing · Identified infection at onset and significant illness during therapy
 
-**An agent was documented in 5/18 at presentation. Significant infections occurred in 10/18 during treatment.** No contrast interval reported in the abstract.
+**An agent was documented in 5/18 at presentation. Significant infections occurred in 10/18 during treatment.** Descriptive counts across overlapping periods. Median observation was 3.9 years in survivors and 2.3 months in fatal cases.
 
 - Retrospective pediatric chart review · Children classified with primary HLH · Clinical follow-up
 - Index · Inborn disorder · Clinical follow-up · Composite or mixed endpoints · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Descriptive follow-up
 - Comparison — Infection documentation at presentation and during therapy
-- Denominator — 18 children
+- Denominator — 18 children with primary HLH. Median time from presentation to diagnosis was two weeks.
 - Window — 15-year series
-- Limits — The two groups may overlap. Detection at presentation and clinically significant illness under treatment use different criteria and exposure times.
+- Limits — Five children also had a recent history suggestive of viral illness. That figure does not identify the five with microbiological documentation at diagnosis. Treatment duration and opportunity for ascertainment varied.
 
 [Sung 2001](SOURCES.md#11595993) · PMID-11595993 · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/)
 
-Abstract · Abstract, timing of infection
+Article and table excerpts · Results, presentation and therapy, Tables 1 and 2.
+
+> Catalog note · This historical series distinguishes an infectious history before diagnosis, microbial documentation at diagnosis and significant infections during treatment. Twelve children died and eight underwent autopsy.
+
+> Checked against · [Tables 1–2 and mortality review](https://www.researchgate.net/publication/11754042_The_Role_of_Infections_in_Primary_Hemophagocytic_Lymphohistiocytosis_A_Case_Series_and_Review_of_the_Literature)
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
@@ -19816,13 +19860,17 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 - Retrospective pediatric chart review · Children classified with primary HLH · Clinical follow-up
 - Index · Inborn disorder · Clinical follow-up · Death or survival · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Selected cases
 - Comparison — Causes among the children who died
-- Denominator — 12 deaths among 18 patients
+- Denominator — 12 deaths among 18 children. Eight of the 12 had an autopsy.
 - Window — Terminal illness and autopsy records
-- Limits — This fraction among deaths must not be applied to all children with HLH. Treatment and ascertainment changed over the period.
+- Limits — Three invasive fungal infections were identified only after death. The fraction among deaths depends in part on how intensively a cause was sought. It cannot be applied to all children with HLH.
 
 [Sung 2001](SOURCES.md#11595993) · PMID-11595993 · [PMID 11595993](https://pubmed.ncbi.nlm.nih.gov/11595993/)
 
-Abstract · Abstract, cause of death
+Article and table excerpts · Table 2 and accompanying cause-of-death review, pp. 1645–1646.
+
+> Catalog note · This historical series distinguishes an infectious history before diagnosis, microbial documentation at diagnosis and significant infections during treatment. Twelve children died and eight underwent autopsy.
+
+> Checked against · [Tables 1–2 and mortality review](https://www.researchgate.net/publication/11754042_The_Role_of_Infections_in_Primary_Hemophagocytic_Lymphohistiocytosis_A_Case_Series_and_Review_of_the_Literature)
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
@@ -19840,17 +19888,19 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 **The authors describe an inverse association with baseline activity in the H1N1 subgroup. There was no clear corresponding finding for H3N2 or for shedding.** Reported P = 0.05 in the H1N1 comparison. The signed quantity labeled R² is ambiguous and is left untranscribed.
 
 - Prospective household study with response testing · Household contacts of people with influenza in Hong Kong · Blood and respiratory follow-up
-- Index · Mixed populations · Clinical follow-up · Course after diagnosis · Symptoms or diary · Viral · Earlier immune marker · Marker-defined groups
+- Index · Mixed populations · Clinical follow-up · Course after diagnosis · Symptoms or diary · Viral · Course in diagnosed cases · Marker-defined groups
 - Comparison — Baseline activity versus later peak symptom score within subtype
-- Denominator — 13 and 29 infected contacts in the two main subtype groups. Available symptom pairs may be fewer.
-- Window — Enrollment at household case detection and follow-up
-- Limits — This is a small exploratory comparison conditional on infection. Peak symptoms are distinct from the probability of acquisition.
+- Denominator — 13 H1N1 and 29 H3N2 contacts in Table 1. These account for 42 of the 51 infected contacts mentioned in Results. The number of complete pairs may be smaller.
+- Window — Blood sampling and symptom diaries from the first household visit
+- Limits — Diaries and blood sampling began at the same visit. A symptom-free interval is uncertain. The exploratory symptom comparison concerns confirmed cases and cannot describe acquisition.
 
 [Valkenburg 2019](SOURCES.md#31763042) · HK-HOUSEHOLDS · [PMID 31763042](https://pubmed.ncbi.nlm.nih.gov/31763042/)
 
 Article and tables · Figure 4A–D and accompanying text
 
 > Source note · The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.
+
+> Catalog note · Results reports 51 infected contacts. The two listed subtype groups in Table 1 contain 13 and 29 people. The report does not reconcile these counts.
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
@@ -21271,18 +21321,20 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age)
 <a id="pertussis-clinical"></a>
 ### pertussis-clinical · Odds of PCR-confirmed pertussis according to childhood vaccine history
 
-**The reported odds ratio for acellular relative to whole-cell priming was 5.63.** 95% CI 2.55–12.46.
+**For four acellular vs four whole-cell doses the odds ratio was 5.63. For a mixed series vs four whole-cell doses it was 3.77.** 95% CIs 2.55 to 12.46 and 1.57 to 9.07, respectively.
 
 - Case-control analysis with test-negative and matched community comparators · Adolescents aged 10–17 years in a Northern California health system who received four pertussis-containing vaccines in early childhood · Respiratory testing and health records
 - Index · Healthy volunteers · Airway · New event · Clinical and laboratory criteria · Bacterial · Community or other follow-up · Observational groups
-- Comparison — Four acellular versus four whole-cell childhood vaccinations
-- Denominator — 138 PCR-positive cases, 899 PCR-negative controls and 54,339 matched health system controls
+- Comparison — Acellular or mixed priming vs whole-cell priming among tested adolescents
+- Denominator — 138 positive cases and 899 PCR-negative controls before two controls with missing covariates were excluded.
 - Window — 2010–2011 outbreak in adolescents born in 1994–1999
-- Limits — The abstract describes two control sets without reporting both estimates separately. Birth year, testing practice and later vaccination remain important when interpreting this historical contrast.
+- Limits — This comparison is restricted to people tested. The model accounted for calendar time, demographics, clinic and subsequent booster status. Childhood vaccination histories were observed.
 
 [Klein 2013](SOURCES.md#23690518) · KPNC-PERTUSSIS · [PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/)
 
-Abstract · Abstract, results
+Article and table excerpts · Table 2, PCR-negative controls, note a.
+
+> Checked against · [Control definitions and Table 2](https://www.academia.edu/121461938/Comparative_Effectiveness_of_Acellular_Versus_Whole_Cell_Pertussis_Vaccines_in_Teenagers)
 
 Clinical setting · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
@@ -21482,11 +21534,13 @@ Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 - Comparison — Documented vaccination history among invasive cases
 - Denominator — 1,091 transplant recipients
 - Window — April 2005 through December 2018
-- Limits — Vaccination eligibility varied over time. The case series does not provide comparable observed time in vaccinated and unvaccinated states.
+- Limits — Of ten people with disease before vaccination, nine were classified as late onset. The cohort does not supply comparable time in vaccinated and unvaccinated states. A change in eligibility over time could also affect which cases were recorded before vaccination.
 
 [Konishi 2021](SOURCES.md#33846960) · PMID-33846960 · [PMID 33846960](https://pubmed.ncbi.nlm.nih.gov/33846960/)
 
-Abstract · Abstract, results
+Article and table excerpts · Results, time to illness, vaccine history and Tables 1–2.
+
+> Checked against · [Results and case histories](https://www.researchgate.net/publication/350830369_Changes_in_vaccination_strategies_contribute_to_the_development_of_invasive_pneumococcal_disease_in_allogeneic_hematopoietic_stem_cell_transplantation_recipients_a_retrospective_study_for_promoting_va)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -24479,20 +24533,22 @@ Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 <a id="pandemic-illness"></a>
 ### pandemic-illness · Association of an earlier CD8 response with symptoms during subsequent influenza
 
-**Among infected participants, a higher baseline frequency of the specified response was associated with a lower total symptom score. Reported correlation −0.60.** P = .004. No correlation interval in the abstract.
+**A higher baseline frequency of the specified responding cells correlated with a lower total symptom score. Figure 4e gives r = −0.558, reported as −0.6 in the abstract.** P = .004. The paper compared several cellular measures.
 
 - Prospective cohort with pre-illness cellular assays · Healthy adult volunteers followed through the UK influenza pandemic waves · Follow-up of incident influenza
 - Index · Community cohort · Clinical follow-up · Course after diagnosis · Defined study endpoint · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Pre-existing cellular response in relation to symptoms during subsequent infection
-- Denominator — 342 adults followed. The infected subset for this analysis is smaller and its size is not given in the abstract.
+- Denominator — 342 enrolled, 51 incident infections, 43 included. Only 25 had an assignable clinical episode. More than one reported episode prevented assignment for 18.
 - Window — During incident illness in the UK pandemic waves
-- Limits — The analysis concerns severity among those subsequently infected. It does not establish that these people were less likely to acquire influenza or that this response caused milder symptoms.
+- Limits — Requiring a single identifiable episode may select a distinct illness spectrum. This comparison among infected participants addresses symptom severity, with no direct inference about acquisition.
 
 [Sridhar 2013](SOURCES.md#24056771) · UK-PANDEMIC-T-CELLS · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/)
 
-Abstract · Abstract, symptom score correlation
+Article results and figures · Results, incident illness, Figure 2 and Figure 4e.
 
-> Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
+> Catalog note · Of 342 participants, 51 had incident infections and 43 had information and cells for study. A single clinical episode could be assigned for 25, with additional phenotyping in 22. Different tests of cellular response use different subsets.
+
+> Checked against · [Figures 2, 4 and 5 and accompanying Results](https://www.researchgate.net/publication/256930311_Cellular_immune_correlates_of_protection_against_symptomatic_pandemic_influenza)
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
@@ -24644,19 +24700,23 @@ Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 - Secondary analysis of antibody readouts and subsequent illness within a randomized trial · Older adults returning across four influenza seasons · Serum linked to clinical surveillance
 - Index · Vaccinated cohort · Blood with paired assessment · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — One standard deviation higher A/H3N2 antibody titer in the study model
-- Denominator — 608 seasonal observations retained. The 26 cases included 17 A/H3N2 and nine influenza B illnesses.
+- Denominator — 608 seasonal observations. Of 17 A/H3N2 illnesses, nine were identified by serology alone and eight by both serology and PCR. Nine additional illnesses were influenza B.
 - Window — Four-week titers in relation to illness 10–20 weeks after vaccination
-- Limits — The level can reflect earlier immunity as well as recent vaccination. The smaller PCR-confirmed subset had eight A/H3N2 cases and a wider interval. This association is not the randomized treatment effect.
+- Limits — A fourfold rise from week 4 to week 20 was a case criterion. A low week-4 value can make that rise easier to observe, potentially strengthening the inverse association. This analysis did not randomize titers.
 
 [Verschoor 2021](SOURCES.md#33430191) · NCT02297542 · [PMID 33430191](https://pubmed.ncbi.nlm.nih.gov/33430191/)
 
-Article results and figures · Results, case definition and Figure 3A
+Article results and figures · Section 2.2, Table 1 and Figure 3A. Antibody ratio interval in companion report PMID 35441156.
 
 > Catalog note · Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations.
+
+> Checked against · [Companion report, serologic case definition](https://pmc.ncbi.nlm.nih.gov/articles/PMC9015675/)
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
 [Influenza](EVENTS.md#influenza) · Reported finding
+
+Follow-up · [When the earlier measurement also helps define illness](FOLLOWUP.md#four-season-serology)
 
 Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
@@ -30007,18 +30067,20 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 <a id="spleen-ica-history"></a>
 ### spleen-ica-history · Invasive bacterial infections among patients and relatives
 
-**Fifteen people had 18 episodes of invasive bacterial infection.** No person-time rate or interval reported in the abstract.
+**Fifteen people had 18 episodes of invasive bacterial infection.** No person-time rate. Of 443 clinicians asked to report cases, 294 replied.
 
 - National retrospective hospital survey · A French survey of isolated congenital asplenia identified 10 index cases and 10 affected relatives from 10 families. · Clinical histories
 - Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Bacterial · Clinical history or selected cases · Selected cases
 - Comparison — People affected and episodes in the assembled series
-- Denominator — 20 people, 13 with a definite diagnosis and seven with a probable diagnosis
+- Denominator — 10 index cases led to 20 affected people in 10 unrelated families, 13 definite and seven probable.
 - Window — Reported history through last follow-up at a median age of 9.9 years, range 0.7–52
-- Limits — Detection through an index illness and detection during family evaluation differ. The case histories do not estimate population incidence or relate those illnesses to a vaccine assay.
+- Limits — All index cases were identified in childhood. Relatives could enter through screening. Family clustering, referral and survey nonresponse limit any interpretation as population incidence.
 
 [Mahlaoui 2011](SOURCES.md#20846672) · PMID-20846672 · [PMID 20846672](https://pubmed.ncbi.nlm.nih.gov/20846672/)
 
-Abstract · Abstract, Study design and Results, ascertainment and episodes
+Article result excerpt · Article, Methods and Characteristics of Probands and Affected Relatives. Illness counts from abstract.
+
+> Checked against · [Study recruitment and affected families](https://www.sciencedirect.com/science/article/abs/pii/S0022347610006050)
 
 Clinical setting · [Congenital absence of the spleen](SETTINGS.md#congenital-asplenia)
 
@@ -32421,7 +32483,7 @@ Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recover
 
 - Prospective observational cohort and functional assay in a subset · Ventilated adults with sepsis in Birmingham, grouped by acute respiratory distress syndrome (ARDS) at enrollment · Intensive care follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · No organism assigned · Course in diagnosed cases · Marker-defined groups
-- Comparison — Lower versus higher uptake using a cut point chosen from this cohort
+- Comparison — Lower vs higher uptake at 12.7%, one SD above the ARDS subgroup mean
 - Denominator — 22 with an uptake measurement, 11 per group
 - Window — 30 days from enrollment
 - Limits — No independent validation or adjustment for initial severity in this curve comparison. The comparison includes sepsis with and without initial ARDS.
@@ -32449,7 +32511,7 @@ Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
 
 - Prospective observational cohort and functional assay in a subset · Ventilated adults with sepsis in Birmingham, grouped by acute respiratory distress syndrome (ARDS) at enrollment · Intensive care follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Course after diagnosis · Defined study endpoint · No organism assigned · Course in diagnosed cases · Marker-defined groups
-- Comparison — Lower versus higher uptake using a cut point chosen from this cohort
+- Comparison — Lower vs higher uptake at 12.7%, one SD above the ARDS subgroup mean
 - Denominator — 22 with an uptake measurement, 11 per group
 - Window — 30 days from enrollment
 - Limits — This comparison does not give mean ventilator-free days. Death can affect who becomes free of support. The comparison includes sepsis with and without initial ARDS.
@@ -32897,16 +32959,16 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 [Measurement index and dictionary terms](MEASURES.md#utrecht-event)
 
 <a id="utrecht-updated"></a>
-### utrecht-updated · Association of serial NK cell measurements with recorded CMV reactivation
+### utrecht-updated · Serial NK cell counts and CMV DNA detection, termed reactivation in the model
 
 **The reported hazard ratios were 0.800 for CD16-defined cells and 0.877 for CD56-defined cells.** 95% CIs 0.664 to 0.963 and 0.727 to 1.058.
 
 - Prospective surveillance with serial cell measurements and time-dependent analyses · 116 allogeneic transplant recipients in Utrecht · Repeated blood counts and surveillance
-- Index · Acquired dysfunction · Blood or serum · Reactivation · Laboratory detection · Viral · Earlier immune marker · Marker association
+- Index · Acquired dysfunction · Blood or serum · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Marker association
 - Comparison — Time-dependent estimates for the two NK cell definitions per 50 additional cells per µL
 - Denominator — 116 recipients in the cohort. Risk sets change during follow-up.
 - Window — Measurements updated during surveillance
-- Limits — Overlapping intervals and different P values are not a test of a difference between markers. The study does not detail ordering of same-day samples.
+- Limits — Two primary CMV infections were recorded. Table 2 does not establish their exclusion. The two marker estimates were not directly compared and the order of same-day measurements is unclear.
 
 [Drylewicz 2016](SOURCES.md#27484705) · UTRECHT-RECOVERY · [PMID 27484705](https://pubmed.ncbi.nlm.nih.gov/27484705/)
 
@@ -36126,7 +36188,7 @@ Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertai
 **282/1,287 (22%) vs 192/1,287 (15%) received a diagnosis. Adjusted difference 7.3 percentage points.** 95% CI 4.4–10.2 percentage points.
 
 - Randomized inpatient diagnostic strategy trial · Adults living with HIV admitted to two hospitals in Malawi and South Africa in STAMP · Inpatient assessment
-- Index · HIV and inpatient care · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Randomized regimens or strategies
+- Index · HIV and inpatient care · Clinical follow-up · Composite or mixed endpoints · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Randomized regimens or strategies
 - Comparison — Additional urine-based testing plus standard care vs standard care alone
 - Denominator — 1,287 assigned to each strategy, 2,574 overall
 - Window — During the index admission
@@ -36178,7 +36240,7 @@ Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertai
 **77/1,287 (6%) vs 114/1,287 (9%) had a clinical diagnosis. Adjusted difference −3.1 percentage points.** 95% CI −4.9 to −1.4 percentage points.
 
 - Randomized inpatient diagnostic strategy trial · Adults living with HIV admitted to two hospitals in Malawi and South Africa in STAMP · Inpatient assessment
-- Index · HIV and inpatient care · Clinical follow-up · Detection or carriage · Clinical assessment · Mycobacterial · Therapy or care strategy · Randomized regimens or strategies
+- Index · HIV and inpatient care · Clinical follow-up · Indirect indicator · Clinical assessment · Mycobacterial · Therapy or care strategy · Randomized regimens or strategies
 - Comparison — Additional urine-based testing plus standard care vs standard care alone
 - Denominator — 1,287 assigned to each strategy, 2,574 overall
 - Window — During the index admission
@@ -36372,13 +36434,15 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 - Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the same Swedish screening program · Mucosal samples and respiratory testing
 - Index · Vaccinated cohort · Airway · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Upper quarter vs lower three quarters for baseline BA.1 spike-binding IgA
-- Denominator — 338 in the mucosal cohort. The report follows 57 subsequent infections.
+- Denominator — 338 initially negative, with 57 subsequent positive tests in the cohort.
 - Window — Four weeks of screening, January–February 2022
 - Limits — This interval permits both a lower and a higher risk. The antigen comparison uses the same cohort and does not directly test a difference between the two IgA estimates.
 
 [Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/)
 
-Article and tables · Results following Figure 1C, additional mucosal antibody comparisons
+Article and tables · Figure 1A, Results following Figure 1C, additional mucosal antibody comparisons
+
+> Checked against · [Figure 1A, enrollment and PCR follow-up](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a5bd/9511632/07a0d5005af4/NEJMc2209651_f1.jpg)
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
@@ -38141,6 +38205,148 @@ Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 [Measurement index and dictionary terms](MEASURES.md#ulcer-local-course)
+
+<a id="four-season-pcr"></a>
+### four-season-pcr · Week-4 HAI titer and subsequent PCR-confirmed A/H3N2 illness
+
+**Odds ratio 0.498 per standard deviation higher week-4 titer.** 95% CI 0.19 to 1.15.
+
+- Secondary analysis of antibody readouts and subsequent illness within a randomized trial · Older adults returning across four influenza seasons · Serum linked to clinical surveillance
+- Index · Vaccinated cohort · Blood with paired assessment · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker association
+- Comparison — One standard deviation higher A/H3N2 antibody titer in the study model
+- Denominator — Eight PCR-confirmed cases in the original group of 17. The exact denominator of the restricted model is unclear.
+- Window — Four-week titers in relation to illness 10–20 weeks after vaccination
+- Limits — The point estimate is similar with a case definition independent of the titer rise. Few cases remain, all from the original analysis. Independent replication and validation of a cutoff are separate questions.
+
+[Verschoor 2021](SOURCES.md#33430191) · NCT02297542 · [PMID 33430191](https://pubmed.ncbi.nlm.nih.gov/33430191/)
+
+Article results and figures · Results, Figure 3A and accompanying PCR sensitivity analysis.
+
+> Catalog note · Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations.
+
+> Checked against · [Companion report, serologic case definition](https://pmc.ncbi.nlm.nih.gov/articles/PMC9015675/)
+
+Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#four-season-pcr)
+
+<a id="home-people"></a>
+### home-people · People with at least one infection-related admission
+
+**21.8% had at least one infection-related admission, 15.1% one and 6.7% at least two. Any hospitalization was reported in 40.6%.** No interval extracted for these proportions.
+
+- Retrospective hospital record review · People receiving home hemodialysis · Admissions across clinical sites
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — Within the home program
+- Denominator — 165 home hemodialysis patients
+- Window — July 2005 to August 2010, median follow-up five years
+- Limits — These percentages count people, and follow-up stops at death, transplant or study end. This home program selected people able to manage therapy outside the center.
+
+[Bi 2015](SOURCES.md#26445218) · PMID-26445218 · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/)
+
+Article results · Results, text between Table 2 and Figure 1.
+
+> Catalog note · The text reports 176 admissions, 35.8% attributed to infection and 49 infection-related stays. Dividing 49 by 176 gives 27.8%. A common definition for the two figures could not be established. Admission burden and the proportion of patients hospitalized also differ.
+
+> Checked against · [Hospital admission counts and rates](https://karger.com/bpu/article/40/3/187/326669/Infection-Related-Hospitalizations-in-Home)
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
+
+[Measurement index and dictionary terms](MEASURES.md#home-people)
+
+<a id="home-rate"></a>
+### home-rate · Infection-related admission rate
+
+**The reported rate was 5.94 admissions per 100 person-years. The authors report a non-access to access-related ratio of 1.7 to 1.** Reported rate. An independent check of total person-time was unavailable.
+
+- Retrospective hospital record review · People receiving home hemodialysis · Admissions across clinical sites
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — Within the home program
+- Denominator — 165 patients followed for a reported median of five years. The rate paragraph counts 49 stays.
+- Window — July 2005 to August 2010, median follow-up five years
+- Limits — The stated rate uses a count inconsistent with the reported overall share if both use the same definition. The non-access category covers more than one diagnosis.
+
+[Bi 2015](SOURCES.md#26445218) · PMID-26445218 · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/)
+
+Article results · Results, text between Table 2 and Figure 1.
+
+> Catalog note · The text reports 176 admissions, 35.8% attributed to infection and 49 infection-related stays. Dividing 49 by 176 gives 27.8%. A common definition for the two figures could not be established. Admission burden and the proportion of patients hospitalized also differ.
+
+> Checked against · [Hospital admission counts and rates](https://karger.com/bpu/article/40/3/187/326669/Infection-Related-Hospitalizations-in-Home)
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
+
+[Measurement index and dictionary terms](MEASURES.md#home-rate)
+
+<a id="pertussis-members"></a>
+### pertussis-members · Odds of PCR-confirmed pertussis according to childhood vaccine history
+
+**Four acellular vs four whole-cell doses gave an odds ratio of 6.27. A mixed series vs four whole-cell doses gave 3.12.** 95% CIs 2.97 to 13.21 and 1.35 to 7.20, respectively.
+
+- Case-control analysis with test-negative and matched community comparators · Adolescents aged 10–17 years in a Northern California health system who received four pertussis-containing vaccines in early childhood · Respiratory testing and health records
+- Index · Healthy volunteers · Airway · New event · Clinical and laboratory criteria · Bacterial · Community or other follow-up · Observational groups
+- Comparison — Acellular or mixed priming vs whole-cell priming with matched health plan controls
+- Denominator — The same 138 cases and 54,339 controls from the health plan
+- Window — 2010–2011 outbreak in adolescents born in 1994–1999
+- Limits — The matched members were not required to have a negative test. The analysis reuses cases from the tested comparison. Matching and adjustment cannot ensure identical opportunities for diagnosis.
+
+[Klein 2013](SOURCES.md#23690518) · KPNC-PERTUSSIS · [PMID 23690518](https://pubmed.ncbi.nlm.nih.gov/23690518/)
+
+Article and table excerpts · Table 2, health plan controls, note b.
+
+> Checked against · [Control definitions and Table 2](https://www.academia.edu/121461938/Comparative_Effectiveness_of_Acellular_Versus_Whole_Cell_Pertussis_Vaccines_in_Teenagers)
+
+Clinical setting · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
+
+[Pertussis](EVENTS.md#pertussis) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
+
+Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+[Measurement index and dictionary terms](MEASURES.md#pertussis-members)
+
+<a id="pandemic-incidence"></a>
+### pandemic-incidence · Baseline response by subsequent infection status
+
+**The authors found no clear baseline difference in total responding cells or in the measured subsets between the groups.** No interval recovered for this matched comparison. An absence of a clear difference does not establish equality.
+
+- Prospective cohort with pre-illness cellular assays · Healthy adult volunteers followed through the UK influenza pandemic waves · Blood with clinical and laboratory follow-up
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Observational groups
+- Comparison — Pre-existing response frequencies in those with vs without incident infection
+- Denominator — 43 infected participants and 34 age- and sex-matched participants without detected infection
+- Window — During incident illness in the UK pandemic waves
+- Limits — The comparison concerns detected infection. Restricting attention to symptom scores among infected participants asks a separate question and uses fewer people.
+
+[Sridhar 2013](SOURCES.md#24056771) · UK-PANDEMIC-T-CELLS · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/)
+
+Article results and figures · Results, pre-existing T cells and risk of subsequent infection, text referring to Supplementary Figure 2.
+
+> Catalog note · Of 342 participants, 51 had incident infections and 43 had information and cells for study. A single clinical episode could be assigned for 25, with additional phenotyping in 22. Different tests of cellular response use different subsets.
+
+> Checked against · [Figures 2, 4 and 5 and accompanying Results](https://www.researchgate.net/publication/256930311_Cellular_immune_correlates_of_protection_against_symptomatic_pandemic_influenza)
+
+Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
+
+[Influenza](EVENTS.md#influenza) · Defines comparison groups
+
+Questions · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#pandemic-incidence)
 
 ## CONTEXT
 

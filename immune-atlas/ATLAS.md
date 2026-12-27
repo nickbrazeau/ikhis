@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1710 observations · 833 source records · 1121 terms
+285 questions across 12 families · 1716 observations · 833 source records · 1122 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 833 source records, 231 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 833 source records, 224 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -3160,13 +3160,11 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracki
 
 Evidence · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells)
 
-**PATHOGEN** — In the influenza study, the earlier response was associated with symptom scores among infected adults. The studies tracking clones after vaccination did not measure clinical protection for those clones.
+**PATHOGEN** — Baseline responses were associated with symptom scores among 25 people with an identifiable illness window. Comparing 43 infected people with 34 matched controls gave no clear difference in baseline frequencies. The clone studies did not link the tracked clones to clinical protection.
 
-Evidence · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
+Evidence · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness) · [Baseline response by subsequent infection status](EVIDENCE.md#pandemic-incidence)
 
 Supporting context · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
-
-> PATHOGEN relies on abstracts alone for this question.
 
 Shared study labels · UK-PANDEMIC-T-CELLS
 
@@ -3512,11 +3510,9 @@ Related questions · [Coating and engulfment](#coat-and-ingest) · [Terminal com
 
 Evidence · [Terminal complex in plasma](EVIDENCE.md#dialysis-complex) · [Functional activity of three complement pathways](EVIDENCE.md#dialysis-capacity)
 
-**PATHOGEN** — Another cohort counted hospitalizations during home dialysis and distinguished illness at other sites from events related to access.
+**PATHOGEN** — A separate home dialysis cohort reported that 21.8% of patients had an infection-related admission. Repeat stays occurred. The reported share of admissions attributed to infection cannot be reconciled with another admission count in the paper.
 
-Evidence · [Admissions attributable to infection](EVIDENCE.md#home-dialysis)
-
-> PATHOGEN relies on abstracts alone for this question.
+Evidence · [Admissions attributable to infection](EVIDENCE.md#home-dialysis) · [People with at least one infection-related admission](EVIDENCE.md#home-people) · [Infection-related admission rate](EVIDENCE.md#home-rate)
 
 **Related observations** — The plasma measurement records activation during a session. It cannot substitute for functional testing or follow-up of infection.
 
@@ -3565,8 +3561,6 @@ Evidence · [Antibody concentration against Haemophilus influenzae type b (Hib)]
 **PATHOGEN** — A French clinical survey identified 18 invasive bacterial episodes among 15 of 20 people with definite or probable isolated congenital asplenia. Half the participants were relatives identified through the index cases.
 
 Evidence · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
-
-> PATHOGEN relies on abstracts alone for this question.
 
 **Related observations** — A person without a spleen can produce measurable binding antibody. A blood measurement alone cannot establish how well the spleen would have filtered particles or how long an antibody response will persist.
 
@@ -4027,9 +4021,9 @@ Related questions · [Cell response and later disease](#transplant-response) · 
 
 Evidence · [NK cell counts under two marker definitions](EVIDENCE.md#utrecht-cells) · [Change in the NKG2C-positive NK population](EVIDENCE.md#hanno-count) · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis)
 
-**PATHOGEN** — Utrecht updated the counts over time and observed a lower hazard of recorded CMV reactivation at higher CD16-defined NK counts. In kidney recipients selected for later CMV, lysis often rose during infection.
+**PATHOGEN** — Higher updated CD16-defined NK counts tracked a lower hazard of CMV DNA detection in Utrecht. The authors call this reactivation, although two primary infections occurred in the cohort. In kidney recipients selected for later CMV, lysis often rose during infection.
 
-Evidence · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated) · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event) · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
+Evidence · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Serial NK cell counts and CMV DNA detection, termed reactivation in the model](EVIDENCE.md#utrecht-updated) · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event) · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
 
 Supporting context · [Late CD8 T-cell counts in people with different CMV histories](EVIDENCE.md#utrecht-cd8)
 
@@ -4116,8 +4110,6 @@ Evidence · [Clinical or laboratory signs of infection at presentation](EVIDENCE
 
 Supporting context · [Protein profiles of blood and decidual innate lymphoid cells](EVIDENCE.md#decidua-pairs) · [Natural killer cells as a share of local leukocytes](EVIDENCE.md#decidua-share) · [Detection of stored cytotoxic proteins in NK cells](EVIDENCE.md#decidua-granules)
 
-> PATHOGEN relies on abstracts alone for this question.
-
 **Separate studies** — Storage, delivery and the final response of another cell are separable steps. The clinical series clarify why the timing of an infection matters.
 
 **Limits** — Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.
@@ -4131,7 +4123,7 @@ Related questions · [Natural killer cell recovery](#nk-recovery) · [Activity a
 <a id="antibody-effector"></a>
 ### Antibodies and effector cells
 
-**Does antibody-dependent cellular activity at household enrollment track later symptoms among infected contacts?**
+**How does activity measured at household enrollment relate to peak symptoms among infected contacts?**
 
 **HOST** — Blood-based measurements varied with age and prior exposure. In older vaccine recipients baseline cellular activity did not predict the inhibition response.
 
@@ -4145,9 +4137,9 @@ Shared study labels · HK-HOUSEHOLDS
 
 Follow-up · [Illness among exposed household contacts](FOLLOWUP.md#household)
 
-**Individual follow-up** — Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.
+**Related observations** — Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.
 
-**Limits** — Recognition of a household case can come after exposure. The household comparisons are small, with an ambiguous published statistic and several tests. They do not establish a protective threshold.
+**Limits** — Blood collection and symptom diaries began on the same day. The 42 contacts in the two subgroups differ from the stated total of 51, and the reported statistic has an ambiguous label. A prospective threshold is unsupported.
 
 Dictionary · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Antibody Fc region](DICTIONARY.md#mol.fc) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Influenza](DICTIONARY.md#event.influenza)
 
@@ -4511,19 +4503,19 @@ Related questions · [Timing of cellular recovery after liver transplant](#liver
 
 **HOST** — In a two-season study of older adults, granzyme B activity rose after vaccination. This enzyme readout sums activity in a cell sample. A later trial also measured antibody titers.
 
-Evidence · [Granzyme B activity after seasonal vaccination](EVIDENCE.md#granzyme-change) · [Four-week A/H3N2 hemagglutination inhibition titers](EVIDENCE.md#four-season-titer)
+Evidence · [Granzyme B activity after seasonal vaccination](EVIDENCE.md#granzyme-change) · [Four-week A/H3N2 hemagglutination inhibition titers](EVIDENCE.md#four-season-titer) · [HAI titers after vaccination by later illness group](EVIDENCE.md#four-season-profile)
 
 **PATHOGEN** — The first study reported lower four-week enzyme activity among 12 later cases. A separate four-season study found no clear relation between the change in enzyme activity and later illness. In that trial, antibody level and change also gave different estimates.
 
-Evidence · [Earlier granzyme B activity in participants with and without subsequent influenza](EVIDENCE.md#granzyme-later) · [Laboratory-confirmed influenza during four seasons](EVIDENCE.md#four-season-illness) · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases) · [Change in granzyme B activity in relation to later influenza](EVIDENCE.md#four-season-granzyme)
+Evidence · [Earlier granzyme B activity in participants with and without subsequent influenza](EVIDENCE.md#granzyme-later) · [Laboratory-confirmed influenza during four seasons](EVIDENCE.md#four-season-illness) · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases) · [Week-4 HAI titer and subsequent PCR-confirmed A/H3N2 illness](EVIDENCE.md#four-season-pcr) · [Change in granzyme B activity in relation to later influenza](EVIDENCE.md#four-season-granzyme)
 
 Shared study labels · HARTFORD-FLU-2003 · NCT02297542
 
-Follow-up · [Enzyme activity before the influenza season ended](FOLLOWUP.md#hartford)
+Follow-up · [Enzyme activity before the influenza season ended](FOLLOWUP.md#hartford) · [When the earlier measurement also helps define illness](FOLLOWUP.md#four-season-serology)
 
-**Individual follow-up** — A person may begin with high activity and change little. Comparing postvaccination levels and comparing increments asks different questions. Neither directly measures how much target cell death occurred.
+**Individual follow-up** — A high level can coexist with little change. In the later trial a fourfold rise could define a case. Its denominator was the very measurement being evaluated. The association was similar but imprecise in the eight PCR-confirmed cases.
 
-**Limits** — The first study excluded early illness. The later papers share 246 people who contributed 612 seasonal enrollments. The analyses differ in laboratory exclusions, illness definitions and estimation.
+**Limits** — The first study excluded early illness. The later papers reuse 612 seasonal enrollments from 246 people. An HAI analysis that excludes later cases cannot establish discrimination. PCR confirmation avoids reliance on a titer rise, but shares participants.
 
 Dictionary · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Granzyme B activity in a cell sample](DICTIONARY.md#read.granzyme) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Person-season](DICTIONARY.md#design.person-season) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Correlate of protection analysis](DICTIONARY.md#da.correlate-of-protection-analysis)
 
@@ -4723,8 +4715,6 @@ Evidence · [Serum response to at least one influenza vaccine strain](EVIDENCE.m
 Evidence · [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs) · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria) · [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria)
 
 Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary)
-
-> HOST relies on abstracts alone for this question.
 
 **Separate studies** — The assays show that different components can respond differently in one group. Clinical surveillance shows how much the observed burden depends on the definition and frequency of testing.
 
@@ -6361,13 +6351,11 @@ Related questions · [Recall in older adults](#zoster-age) · [Counting vaccine 
 
 Evidence · [Resident-phenotype CD4 responses to pertussis antigens](EVIDENCE.md#pertussis-tonsil) · [Nasal CD4 memory responses to pertussis antigens](EVIDENCE.md#pertussis-nasal)
 
-**PATHOGEN** — A separate study in adolescents linked earlier vaccine history to confirmed pertussis during an outbreak.
+**PATHOGEN** — Compared with whole-cell priming, acellular priming was associated with higher odds of confirmed pertussis among adolescents. Using test-negative or matched health plan controls gave similar estimates from the same 138 cases.
 
-Evidence · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical)
+Evidence · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical) · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-members)
 
 Supporting context · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage)
-
-> PATHOGEN relies on abstracts alone for this question.
 
 **Separate studies** — The comparison suggests why local sampling could be informative. The clinical data do not establish a specific protective tissue response.
 
@@ -6572,8 +6560,6 @@ Evidence · [Early increase in circulating tetanus-specific antibody-secreting c
 **PATHOGEN** — Two separate cohorts recorded invasive pneumococcal illness, often before post-transplant vaccination. The sickle cell series restricted observation to one year.
 
 Evidence · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd) · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd)
-
-> PATHOGEN relies on abstracts alone for this question.
 
 **Separate studies** — The clinical timeline identifies a period missed by studies beginning with later revaccination. Response among survivors who were tested cannot account for cases that preceded vaccination.
 

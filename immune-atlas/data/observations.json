@@ -1077,12 +1077,12 @@
     "role": "Cell response",
     "outcome": "Rise in circulating plasmablasts",
     "contrast": "After vs before vaccination in CVID and healthy comparison groups",
-    "denominator": "The abstract does not specify the sample size.",
-    "window": "One week after vaccination, 2018–19 season",
-    "estimate": "One participant with CVID and most controls showed a plasmablast response.",
-    "uncertainty": "Descriptive finding. The abstract gives no interval.",
-    "qualification": "The positive response criterion here is a change in cell numbers. It cannot be pooled with a serum antibody threshold.",
-    "locator": "Abstract, results",
+    "denominator": "17 patients aged 21–67 and 17 adult controls enrolled. Figure-specific denominators are unclear from the excerpt.",
+    "window": "Before and one week after influenza vaccination",
+    "estimate": "One patient met the authors’ response criterion. The results section reports an increase in absolute counts in 79% of controls.",
+    "uncertainty": "The 79% describes an increase, which may differ from a defined response. No contrast interval extracted.",
+    "qualification": "Baseline counts were lower in patients. Do not assume all enrolled participants supplied paired measurements or equate any increase with the specific response criterion.",
+    "locator": "Patients and blood processing, results on Figure 1B and abstract.",
     "prior": "P05-H3"
   },
   {
@@ -2471,7 +2471,7 @@
     "population": "Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort",
     "design": "Prospective surveillance after vaccination",
     "compartment": "Mucosal samples",
-    "denominator": "338 participants",
+    "denominator": "359 initially sampled. The analysis included 338 after exclusion of 21 with positive entry tests.",
     "contrast": "At enrollment, with comparison by prior infection history",
     "window": "January–February 2022, baseline and four weeks of screening",
     "terms": [
@@ -2488,7 +2488,7 @@
     "estimate": "210/338 had detectable antigen-specific IgA. IgA levels were higher in those previously infected.",
     "uncertainty": "P < .001 for the prior infection comparison.",
     "qualification": "No unvaccinated group. Post-vaccine measurements reflect several previous exposures. The assay cannot isolate the contribution of the most recent dose.",
-    "locator": "Figure 1B and text on baseline detection"
+    "locator": "Figure 1A–B and text on baseline detection"
   },
   {
     "source": "36103621",
@@ -2497,7 +2497,7 @@
     "population": "Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort",
     "design": "Prospective surveillance after vaccination",
     "compartment": "Mucosal samples",
-    "denominator": "338 in the mucosal cohort, with 57 participants followed after infection",
+    "denominator": "338 initially negative. During screening 57 became positive and 281 remained negative.",
     "contrast": "Upper quarter of baseline IgA binding to the original spike antigen vs the remainder",
     "window": "Four weeks after the enrollment sample",
     "terms": [
@@ -2514,7 +2514,7 @@
     "estimate": "Reported relative risk 0.35.",
     "uncertainty": "97.5% CI 0.11–0.91.",
     "qualification": "The threshold was a cohort percentile. Prior infection, exposure and sampling can affect the association. This is a test outcome, distinct from symptomatic disease.",
-    "locator": "Figure 1C and accompanying text"
+    "locator": "Figure 1A and 1C and accompanying text"
   },
   {
     "source": "36949041",
@@ -5542,8 +5542,8 @@
     "population": "People receiving home hemodialysis",
     "design": "Retrospective hospital record review",
     "compartment": "Admissions across clinical sites",
-    "denominator": "165 people. The published percentage uses admissions as the denominator.",
-    "contrast": "Infection admissions by relationship to vascular access",
+    "denominator": "165 patients at a Seattle program, excluding prior kidney transplants. The authors counted 176 admissions.",
+    "contrast": "Infection as a share of admissions vs the reported number of infection-related stays",
     "window": "July 2005 to August 2010, median follow-up five years",
     "terms": [
       "state.dialysis",
@@ -5553,10 +5553,10 @@
     "arm": "PATHOGEN",
     "role": "Hospitalization",
     "outcome": "Admissions attributable to infection",
-    "estimate": "Infections accounted for about 35.8% of all hospitalizations. The rate ratio of non-access to access-related infections was 1.7 to 1.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "This is a share of admissions in a home dialysis cohort. Underlying illness, route of access and care setting all matter.",
-    "locator": "Abstract, hospitalizations and access-related infections"
+    "estimate": "The article attributes 35.8% of admissions to infection. It separately reports 49 infection-related hospitalizations.",
+    "uncertainty": "The counts yield 49/176 = 27.8% if they refer to the same definition. The discrepancy is unresolved.",
+    "qualification": "Preserve the printed percentage and count separately. Multiple admissions are possible. Neither figure gives the number of people with an admission.",
+    "locator": "Methods, patients and Results, paragraphs surrounding Table 2."
   },
   {
     "source": "22510876",
@@ -6290,7 +6290,7 @@
     "population": "Children classified with primary HLH",
     "design": "Retrospective pediatric chart review",
     "compartment": "Clinical follow-up",
-    "denominator": "18 children",
+    "denominator": "18 children with primary HLH. Median time from presentation to diagnosis was two weeks.",
     "contrast": "Infection documentation at presentation and during therapy",
     "window": "15-year series",
     "terms": [
@@ -6303,9 +6303,9 @@
     "role": "Clinical history",
     "outcome": "Identified infection at onset and significant illness during therapy",
     "estimate": "An agent was documented in 5/18 at presentation. Significant infections occurred in 10/18 during treatment.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The two groups may overlap. Detection at presentation and clinically significant illness under treatment use different criteria and exposure times.",
-    "locator": "Abstract, timing of infection"
+    "uncertainty": "Descriptive counts across overlapping periods. Median observation was 3.9 years in survivors and 2.3 months in fatal cases.",
+    "qualification": "Five children also had a recent history suggestive of viral illness. That figure does not identify the five with microbiological documentation at diagnosis. Treatment duration and opportunity for ascertainment varied.",
+    "locator": "Results, presentation and therapy, Tables 1 and 2."
   },
   {
     "source": "11595993",
@@ -6314,7 +6314,7 @@
     "population": "Children classified with primary HLH",
     "design": "Retrospective pediatric chart review",
     "compartment": "Clinical follow-up",
-    "denominator": "12 deaths among 18 patients",
+    "denominator": "12 deaths among 18 children. Eight of the 12 had an autopsy.",
     "contrast": "Causes among the children who died",
     "window": "Terminal illness and autopsy records",
     "terms": [
@@ -6329,8 +6329,8 @@
     "outcome": "Fatal invasive infection among deaths",
     "estimate": "Invasive infection was attributed as the cause in 8 of 12 deaths, including 6 attributed to invasive fungal infection.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "This fraction among deaths must not be applied to all children with HLH. Treatment and ascertainment changed over the period.",
-    "locator": "Abstract, cause of death"
+    "qualification": "Three invasive fungal infections were identified only after death. The fraction among deaths depends in part on how intensively a cause was sought. It cannot be applied to all children with HLH.",
+    "locator": "Table 2 and accompanying cause-of-death review, pp. 1645–1646."
   },
   {
     "source": "29106590",
@@ -6408,7 +6408,7 @@
     "outcome": "Antibody-dependent natural killer cell response in baseline samples",
     "estimate": "Several baseline responses differed between contacts with subsequent detection and those remaining test negative. Results varied by antigen.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "This readout is activation of an effector cell. It does not directly observe target loss in the respiratory tract. The study also used additional archived sera for some comparisons.",
+    "qualification": "Cell activation is distinct from target loss in the airway. The two infected groups total 42, whereas Results mentions 51. Additional archived sera were used for some comparisons.",
     "locator": "Table 1 and Figure 2, baseline responses"
   },
   {
@@ -6418,9 +6418,9 @@
     "population": "Household contacts of people with influenza in Hong Kong",
     "design": "Prospective household study with response testing",
     "compartment": "Blood and respiratory follow-up",
-    "denominator": "13 and 29 infected contacts in the two main subtype groups. Available symptom pairs may be fewer.",
+    "denominator": "13 H1N1 and 29 H3N2 contacts in Table 1. These account for 42 of the 51 infected contacts mentioned in Results. The number of complete pairs may be smaller.",
     "contrast": "Baseline activity versus later peak symptom score within subtype",
-    "window": "Enrollment at household case detection and follow-up",
+    "window": "Blood sampling and symptom diaries from the first household visit",
     "terms": [
       "event.influenza",
       "read.adcc",
@@ -6432,7 +6432,7 @@
     "outcome": "Peak symptom severity among contacts with confirmed influenza",
     "estimate": "The authors describe an inverse association with baseline activity in the H1N1 subgroup. There was no clear corresponding finding for H3N2 or for shedding.",
     "uncertainty": "Reported P = 0.05 in the H1N1 comparison. The signed quantity labeled R² is ambiguous and is left untranscribed.",
-    "qualification": "This is a small exploratory comparison conditional on infection. Peak symptoms are distinct from the probability of acquisition.",
+    "qualification": "Diaries and blood sampling began at the same visit. A symptom-free interval is uncertain. The exploratory symptom comparison concerns confirmed cases and cannot describe acquisition.",
     "locator": "Figure 4A–D and accompanying text"
   },
   {
@@ -9330,8 +9330,8 @@
     "population": "Adolescents aged 10–17 years in a Northern California health system who received four pertussis-containing vaccines in early childhood",
     "design": "Case-control analysis with test-negative and matched community comparators",
     "compartment": "Respiratory testing and health records",
-    "denominator": "138 PCR-positive cases, 899 PCR-negative controls and 54,339 matched health system controls",
-    "contrast": "Four acellular versus four whole-cell childhood vaccinations",
+    "denominator": "138 positive cases and 899 PCR-negative controls before two controls with missing covariates were excluded.",
+    "contrast": "Acellular or mixed priming vs whole-cell priming among tested adolescents",
     "window": "2010–2011 outbreak in adolescents born in 1994–1999",
     "terms": [
       "pt.pertussis",
@@ -9345,10 +9345,10 @@
     "arm": "PATHOGEN",
     "role": "Confirmed infection",
     "outcome": "Odds of PCR-confirmed pertussis according to childhood vaccine history",
-    "estimate": "The reported odds ratio for acellular relative to whole-cell priming was 5.63.",
-    "uncertainty": "95% CI 2.55–12.46.",
-    "qualification": "The abstract describes two control sets without reporting both estimates separately. Birth year, testing practice and later vaccination remain important when interpreting this historical contrast.",
-    "locator": "Abstract, results"
+    "estimate": "For four acellular vs four whole-cell doses the odds ratio was 5.63. For a mixed series vs four whole-cell doses it was 3.77.",
+    "uncertainty": "95% CIs 2.55 to 12.46 and 1.57 to 9.07, respectively.",
+    "qualification": "This comparison is restricted to people tested. The model accounted for calendar time, demographics, clinic and subsequent booster status. Childhood vaccination histories were observed.",
+    "locator": "Table 2, PCR-negative controls, note a."
   },
   {
     "source": "22286307",
@@ -9835,8 +9835,8 @@
     "outcome": "Patients with invasive pneumococcal disease",
     "estimate": "11 people had 13 episodes. Ten people developed disease before vaccination. The median time to the first episode was 686 days.",
     "uncertainty": "Time to first episode ranged from 10 to 3,040 days.",
-    "qualification": "Vaccination eligibility varied over time. The case series does not provide comparable observed time in vaccinated and unvaccinated states.",
-    "locator": "Abstract, results"
+    "qualification": "Of ten people with disease before vaccination, nine were classified as late onset. The cohort does not supply comparable time in vaccinated and unvaccinated states. A change in eligibility over time could also affect which cases were recorded before vaccination.",
+    "locator": "Results, time to illness, vaccine history and Tables 1–2."
   },
   {
     "source": "42411720",
@@ -17097,7 +17097,7 @@
     "population": "Healthy adult volunteers followed through the UK influenza pandemic waves",
     "design": "Prospective cohort with pre-illness cellular assays",
     "compartment": "Peripheral blood",
-    "denominator": "342 adults followed. The infected subset for this analysis is smaller and its size is not given in the abstract.",
+    "denominator": "25 with an identifiable illness window among 43 analyzed infections. Three of the 25 had insufficient material for additional phenotyping, leaving 22.",
     "contrast": "Pre-existing cellular response in relation to symptoms during subsequent infection",
     "window": "Baseline cellular testing before subsequent illness",
     "terms": [
@@ -17113,9 +17113,9 @@
     "role": "Cell phenotype",
     "outcome": "Phenotype of responding CD8 T cells in the pre-illness sample",
     "estimate": "Investigators distinguished a population of CD8 T cells producing interferon gamma without detectable interleukin-2. They described an effector phenotype within this responding population.",
-    "uncertainty": "No interval for this comparison in the abstract.",
-    "qualification": "This is a phenotype within the responding sample. It does not trace the same clones through a previous vaccination or establish the distribution of the cells across tissues.",
-    "locator": "Abstract, cellular response and phenotype"
+    "uncertainty": "Phenotype frequencies among the 22 do not estimate the full cohort distribution.",
+    "qualification": "The phenotype analysis and the response-frequency analysis in Figure 4 use different measurements. Neither traces descendants of an individual cell.",
+    "locator": "Results, study flow in Figure 2 and phenotypes in Figure 5."
   },
   {
     "source": "24056771",
@@ -17124,7 +17124,7 @@
     "population": "Healthy adult volunteers followed through the UK influenza pandemic waves",
     "design": "Prospective cohort with pre-illness cellular assays",
     "compartment": "Follow-up of incident influenza",
-    "denominator": "342 adults followed. The infected subset for this analysis is smaller and its size is not given in the abstract.",
+    "denominator": "342 enrolled, 51 incident infections, 43 included. Only 25 had an assignable clinical episode. More than one reported episode prevented assignment for 18.",
     "contrast": "Pre-existing cellular response in relation to symptoms during subsequent infection",
     "window": "During incident illness in the UK pandemic waves",
     "terms": [
@@ -17138,10 +17138,10 @@
     "arm": "PATHOGEN",
     "role": "Symptoms among infected adults",
     "outcome": "Association of an earlier CD8 response with symptoms during subsequent influenza",
-    "estimate": "Among infected participants, a higher baseline frequency of the specified response was associated with a lower total symptom score. Reported correlation −0.60.",
-    "uncertainty": "P = .004. No correlation interval in the abstract.",
-    "qualification": "The analysis concerns severity among those subsequently infected. It does not establish that these people were less likely to acquire influenza or that this response caused milder symptoms.",
-    "locator": "Abstract, symptom score correlation"
+    "estimate": "A higher baseline frequency of the specified responding cells correlated with a lower total symptom score. Figure 4e gives r = −0.558, reported as −0.6 in the abstract.",
+    "uncertainty": "P = .004. The paper compared several cellular measures.",
+    "qualification": "Requiring a single identifiable episode may select a distinct illness spectrum. This comparison among infected participants addresses symptom severity, with no direct inference about acquisition.",
+    "locator": "Results, incident illness, Figure 2 and Figure 4e."
   },
   {
     "source": "26942345",
@@ -17430,7 +17430,7 @@
     "population": "Older adults returning across four influenza seasons",
     "design": "Secondary analysis of antibody readouts and subsequent illness within a randomized trial",
     "compartment": "Serum linked to clinical surveillance",
-    "denominator": "608 seasonal observations retained. The 26 cases included 17 A/H3N2 and nine influenza B illnesses.",
+    "denominator": "608 seasonal observations. Of 17 A/H3N2 illnesses, nine were identified by serology alone and eight by both serology and PCR. Nine additional illnesses were influenza B.",
     "contrast": "One standard deviation higher A/H3N2 antibody titer in the study model",
     "window": "Four-week titers in relation to illness 10–20 weeks after vaccination",
     "terms": [
@@ -17439,7 +17439,8 @@
       "read.hai",
       "event.influenza",
       "da.correlate-of-protection-analysis",
-      "design.odds"
+      "design.odds",
+      "design.shared-measure"
     ],
     "id": "four-season-cases",
     "arm": "PATHOGEN",
@@ -17447,8 +17448,8 @@
     "outcome": "Odds of subsequent A/H3N2 illness in relation to the four-week titer",
     "estimate": "Odds ratio 0.47 per standard deviation higher four-week titer. The estimate for the change in titer from baseline was 0.61.",
     "uncertainty": "95% CIs 0.24–0.87 for the level and 0.25–1.27 for the change.",
-    "qualification": "The level can reflect earlier immunity as well as recent vaccination. The smaller PCR-confirmed subset had eight A/H3N2 cases and a wider interval. This association is not the randomized treatment effect.",
-    "locator": "Results, case definition and Figure 3A"
+    "qualification": "A fourfold rise from week 4 to week 20 was a case criterion. A low week-4 value can make that rise easier to observe, potentially strengthening the inverse association. This analysis did not randomize titers.",
+    "locator": "Section 2.2, Table 1 and Figure 3A. Antibody ratio interval in companion report PMID 35441156."
   },
   {
     "source": "35441156",
@@ -29262,7 +29263,7 @@
     "population": "A French survey of isolated congenital asplenia identified 10 index cases and 10 affected relatives from 10 families.",
     "design": "National retrospective hospital survey",
     "compartment": "Clinical histories",
-    "denominator": "20 people, 13 with a definite diagnosis and seven with a probable diagnosis",
+    "denominator": "10 index cases led to 20 affected people in 10 unrelated families, 13 definite and seven probable.",
     "contrast": "People affected and episodes in the assembled series",
     "window": "Reported history through last follow-up at a median age of 9.9 years, range 0.7–52",
     "terms": [
@@ -29277,9 +29278,9 @@
     "role": "Illness history",
     "outcome": "Invasive bacterial infections among patients and relatives",
     "estimate": "Fifteen people had 18 episodes of invasive bacterial infection.",
-    "uncertainty": "No person-time rate or interval reported in the abstract.",
-    "qualification": "Detection through an index illness and detection during family evaluation differ. The case histories do not estimate population incidence or relate those illnesses to a vaccine assay.",
-    "locator": "Abstract, Study design and Results, ascertainment and episodes"
+    "uncertainty": "No person-time rate. Of 443 clinicians asked to report cases, 294 replied.",
+    "qualification": "All index cases were identified in childhood. Relatives could enter through screening. Family clustering, referral and survey nonresponse limit any interpretation as population incidence.",
+    "locator": "Article, Methods and Characteristics of Probands and Affected Relatives. Illness counts from abstract."
   },
   {
     "source": "3900232",
@@ -35400,7 +35401,7 @@
     "design": "Prospective observational cohort and functional assay in a subset",
     "compartment": "Intensive care follow-up",
     "denominator": "22 with an uptake measurement, 11 per group",
-    "contrast": "Lower versus higher uptake using a cut point chosen from this cohort",
+    "contrast": "Lower vs higher uptake at 12.7%, one SD above the ARDS subgroup mean",
     "window": "30 days from enrollment",
     "terms": [
       "state.icu",
@@ -35429,7 +35430,7 @@
     "design": "Prospective observational cohort and functional assay in a subset",
     "compartment": "Intensive care follow-up",
     "denominator": "22 with an uptake measurement, 11 per group",
-    "contrast": "Lower versus higher uptake using a cut point chosen from this cohort",
+    "contrast": "Lower vs higher uptake at 12.7%, one SD above the ARDS subgroup mean",
     "window": "30 days from enrollment",
     "terms": [
       "state.icu",
@@ -36722,10 +36723,10 @@
     "id": "utrecht-updated",
     "arm": "PATHOGEN",
     "role": "Updated count",
-    "outcome": "Association of serial NK cell measurements with recorded CMV reactivation",
+    "outcome": "Serial NK cell counts and CMV DNA detection, termed reactivation in the model",
     "estimate": "The reported hazard ratios were 0.800 for CD16-defined cells and 0.877 for CD56-defined cells.",
     "uncertainty": "95% CIs 0.664 to 0.963 and 0.727 to 1.058.",
-    "qualification": "Overlapping intervals and different P values are not a test of a difference between markers. The study does not detail ordering of same-day samples.",
+    "qualification": "Two primary CMV infections were recorded. Table 2 does not establish their exclusion. The two marker estimates were not directly compared and the order of same-day measurements is unclear.",
     "locator": "Statistical analysis, Cox models, Table 2 and accompanying results"
   },
   {
@@ -43217,7 +43218,7 @@
     "population": "Healthcare workers after three vaccine doses in the same Swedish screening program",
     "design": "Prospective surveillance after vaccination",
     "compartment": "Mucosal samples and respiratory testing",
-    "denominator": "338 in the mucosal cohort. The report follows 57 subsequent infections.",
+    "denominator": "338 initially negative, with 57 subsequent positive tests in the cohort.",
     "contrast": "Upper quarter vs lower three quarters for baseline BA.1 spike-binding IgA",
     "window": "Four weeks of screening, January–February 2022",
     "terms": [
@@ -43235,7 +43236,7 @@
     "estimate": "Relative risk of subsequent detection 0.63. An upper-quarter association was also not established for mucosal IgG against the original antigen.",
     "uncertainty": "97.5% CI 0.22–1.49 for BA.1 IgA.",
     "qualification": "This interval permits both a lower and a higher risk. The antigen comparison uses the same cohort and does not directly test a difference between the two IgA estimates.",
-    "locator": "Results following Figure 1C, additional mucosal antibody comparisons"
+    "locator": "Figure 1A, Results following Figure 1C, additional mucosal antibody comparisons"
   },
   {
     "source": "39099206",
@@ -45464,5 +45465,157 @@
     "uncertainty": "P = .03. The comparison concerns 12 worsening wounds.",
     "qualification": "Stable and healed wounds were grouped. The separate average follow-up reported for serum markers does not date this tissue comparison. Earlier infection and perfusion could affect both measurements.",
     "locator": "Local validation, Results p. 1063, Figure 1E and Table 1."
+  },
+  {
+    "source": "33430191",
+    "study": "NCT02297542",
+    "setting": "Vaccinated cohort",
+    "population": "Older adults returning across four influenza seasons",
+    "design": "Secondary analysis of antibody readouts and subsequent illness within a randomized trial",
+    "compartment": "Serum linked to clinical surveillance",
+    "denominator": "Eight PCR-confirmed cases in the original group of 17. The exact denominator of the restricted model is unclear.",
+    "contrast": "One standard deviation higher A/H3N2 antibody titer in the study model",
+    "window": "Four-week titers in relation to illness 10–20 weeks after vaccination",
+    "terms": [
+      "pt.influenza-vaccine",
+      "design.person-season",
+      "read.hai",
+      "event.influenza",
+      "da.correlate-of-protection-analysis",
+      "design.odds",
+      "design.shared-measure"
+    ],
+    "id": "four-season-pcr",
+    "arm": "PATHOGEN",
+    "role": "Sensitivity analysis",
+    "outcome": "Week-4 HAI titer and subsequent PCR-confirmed A/H3N2 illness",
+    "estimate": "Odds ratio 0.498 per standard deviation higher week-4 titer.",
+    "uncertainty": "95% CI 0.19 to 1.15.",
+    "qualification": "The point estimate is similar with a case definition independent of the titer rise. Few cases remain, all from the original analysis. Independent replication and validation of a cutoff are separate questions.",
+    "locator": "Results, Figure 3A and accompanying PCR sensitivity analysis."
+  },
+  {
+    "source": "33430191",
+    "study": "NCT02297542",
+    "setting": "Vaccinated cohort",
+    "population": "Older adults returning across four influenza seasons",
+    "design": "Secondary analysis of antibody readouts and subsequent illness within a randomized trial",
+    "compartment": "Serum",
+    "denominator": "608 seasonal observations in the analysis, 17 with A/H3N2 illness and nine with influenza B. The exact numbers at each assay visit are unclear.",
+    "contrast": "Antibody course by later strain-specific illness, with the no-illness group as reference",
+    "window": "At entry and 4, 10 and 20 weeks after vaccination",
+    "terms": [
+      "pt.influenza-vaccine",
+      "design.person-season",
+      "read.hai",
+      "design.shared-measure"
+    ],
+    "id": "four-season-profile",
+    "arm": "HOST",
+    "role": "Antibody trajectory",
+    "outcome": "HAI titers after vaccination by later illness group",
+    "estimate": "Titers generally peaked at week 4 and declined. The illness groups showed a late rise and tended to have lower earlier titers for the corresponding type.",
+    "uncertainty": "Qualitative comparison of trajectories. Each curve pools repeated observations.",
+    "qualification": "An antibody rise could place someone in the illness group. It is therefore partly built into the contrast. A separate published comparison of vaccine formulations excluded the illness groups.",
+    "locator": "Section 3.2 and Figure 1, antibody panels."
+  },
+  {
+    "source": "26445218",
+    "study": "PMID-26445218",
+    "setting": "Acquired dysfunction",
+    "population": "People receiving home hemodialysis",
+    "design": "Retrospective hospital record review",
+    "compartment": "Admissions across clinical sites",
+    "denominator": "165 home hemodialysis patients",
+    "contrast": "Within the home program",
+    "window": "July 2005 to August 2010, median follow-up five years",
+    "terms": [
+      "state.dialysis",
+      "ev.infection-requiring-hospitalization"
+    ],
+    "id": "home-people",
+    "arm": "PATHOGEN",
+    "role": "Admission burden",
+    "outcome": "People with at least one infection-related admission",
+    "estimate": "21.8% had at least one infection-related admission, 15.1% one and 6.7% at least two. Any hospitalization was reported in 40.6%.",
+    "uncertainty": "No interval extracted for these proportions.",
+    "qualification": "These percentages count people, and follow-up stops at death, transplant or study end. This home program selected people able to manage therapy outside the center.",
+    "locator": "Results, text between Table 2 and Figure 1."
+  },
+  {
+    "source": "26445218",
+    "study": "PMID-26445218",
+    "setting": "Acquired dysfunction",
+    "population": "People receiving home hemodialysis",
+    "design": "Retrospective hospital record review",
+    "compartment": "Admissions across clinical sites",
+    "denominator": "165 patients followed for a reported median of five years. The rate paragraph counts 49 stays.",
+    "contrast": "Within the home program",
+    "window": "July 2005 to August 2010, median follow-up five years",
+    "terms": [
+      "state.dialysis",
+      "ev.infection-requiring-hospitalization"
+    ],
+    "id": "home-rate",
+    "arm": "PATHOGEN",
+    "role": "Admission burden",
+    "outcome": "Infection-related admission rate",
+    "estimate": "The reported rate was 5.94 admissions per 100 person-years. The authors report a non-access to access-related ratio of 1.7 to 1.",
+    "uncertainty": "Reported rate. An independent check of total person-time was unavailable.",
+    "qualification": "The stated rate uses a count inconsistent with the reported overall share if both use the same definition. The non-access category covers more than one diagnosis.",
+    "locator": "Results, text between Table 2 and Figure 1."
+  },
+  {
+    "source": "23690518",
+    "study": "KPNC-PERTUSSIS",
+    "setting": "Healthy volunteers",
+    "population": "Adolescents aged 10–17 years in a Northern California health system who received four pertussis-containing vaccines in early childhood",
+    "design": "Case-control analysis with test-negative and matched community comparators",
+    "compartment": "Respiratory testing and health records",
+    "denominator": "The same 138 cases and 54,339 controls from the health plan",
+    "contrast": "Acellular or mixed priming vs whole-cell priming with matched health plan controls",
+    "window": "2010–2011 outbreak in adolescents born in 1994–1999",
+    "terms": [
+      "pt.pertussis",
+      "event.pertussis",
+      "site.airway",
+      "ev.respiratory-illness",
+      "ev.organism-confirmed-infection",
+      "design.odds"
+    ],
+    "id": "pertussis-members",
+    "arm": "PATHOGEN",
+    "role": "Alternative control group",
+    "outcome": "Odds of PCR-confirmed pertussis according to childhood vaccine history",
+    "estimate": "Four acellular vs four whole-cell doses gave an odds ratio of 6.27. A mixed series vs four whole-cell doses gave 3.12.",
+    "uncertainty": "95% CIs 2.97 to 13.21 and 1.35 to 7.20, respectively.",
+    "qualification": "The matched members were not required to have a negative test. The analysis reuses cases from the tested comparison. Matching and adjustment cannot ensure identical opportunities for diagnosis.",
+    "locator": "Table 2, health plan controls, note b."
+  },
+  {
+    "source": "24056771",
+    "study": "UK-PANDEMIC-T-CELLS",
+    "setting": "Community cohort",
+    "population": "Healthy adult volunteers followed through the UK influenza pandemic waves",
+    "design": "Prospective cohort with pre-illness cellular assays",
+    "compartment": "Blood with clinical and laboratory follow-up",
+    "denominator": "43 infected participants and 34 age- and sex-matched participants without detected infection",
+    "contrast": "Pre-existing response frequencies in those with vs without incident infection",
+    "window": "During incident illness in the UK pandemic waves",
+    "terms": [
+      "cell.cd8",
+      "fn.differentiate",
+      "event.influenza",
+      "mol.ifng",
+      "mol.il2"
+    ],
+    "id": "pandemic-incidence",
+    "arm": "PATHOGEN",
+    "role": "Matched comparison",
+    "outcome": "Baseline response by subsequent infection status",
+    "estimate": "The authors found no clear baseline difference in total responding cells or in the measured subsets between the groups.",
+    "uncertainty": "No interval recovered for this matched comparison. An absence of a clear difference does not establish equality.",
+    "qualification": "The comparison concerns detected infection. Restricting attention to symptom scores among infected participants asks a separate question and uses fewer people.",
+    "locator": "Results, pre-existing T cells and risk of subsequent infection, text referring to Supplementary Figure 2."
   }
 ]

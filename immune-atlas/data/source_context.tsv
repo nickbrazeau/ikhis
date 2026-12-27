@@ -8,7 +8,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 11369627	-	-	-	Adult|Middle Aged	-
 11406520	-	-	-	Aged|Middle Aged	-
 11487483	Children and adolescents|Adults	Study description	Netherlands	Adolescent|Adult|Aged|Child|Child, Preschool|Infant|Middle Aged	-
-11595993	Children and adolescents	Study description	-	Child|Child, Preschool|Infant|Infant, Newborn	-
+11595993	Infants and toddlers|Children and adolescents	Study description	Canada	Child|Child, Preschool|Infant|Infant, Newborn	-
 11703350	-	-	-	Child	-
 11897281	-	-	-	Adult|Middle Aged	-
 11953981	-	-	-	Adult	-
@@ -267,7 +267,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 26387577	-	-	-	Adult|Aged|Middle Aged	-
 26392095	-	-	-	Adolescent|Adult|Middle Aged|Young Adult	-
 26409243	Adults	Study description	Multi-country	Adult|Middle Aged	NCT00075816
-26445218	-	-	-	Adult|Aged|Middle Aged	-
+26445218	-	-	United States	Adult|Aged|Middle Aged	-
 26517331	Children and adolescents	Study description	-	Adolescent|Adult|Child|Child, Preschool|Young Adult	-
 26558729	Adults	Study description	Uganda	Adult|Middle Aged	ISRCTN44723643
 26605703	Children and adolescents	Study description	-	Adolescent|Child	-
@@ -447,7 +447,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 32286644	Adults	Study description	United States	Adult|Aged|Middle Aged	NCT01552369
 32320566	Children and adolescents|Adults|Older adults	Study description	Multi-country	Adolescent|Adult|Aged|Middle Aged|Child|Young Adult	NCT02913261
 32321817	Adults	Study description	United States	Young Adult	-
-32330665	-	-	-	-	-
+32330665	Adults|Older adults	Study description	-	-	-
 32374962	Infants and toddlers|Children and adolescents	Registry baseline	-	Adolescent|Child|Child, Preschool|Infant	NCT01818492 NCT02069899
 32376646	Pregnancy or postpartum	Study description	United States	Pregnancy	-
 32380069	Children and adolescents|Adults	Study description	Denmark, Germany, Netherlands, Switzerland and the United Kingdom	Adolescent|Adult|Child|Middle Aged|Young Adult	EUDRACT-2013-004664-58

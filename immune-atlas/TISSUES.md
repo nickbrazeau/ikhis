@@ -297,7 +297,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Peripheral blood](DICTIONARY.md#site.blood) | 256 | 32 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 62 | 9 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 63 | 9 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 72 | 27 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
@@ -326,7 +326,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 7 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 65 | 11 | 8 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 21 | 3 | 5 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 21 | 4 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |

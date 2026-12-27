@@ -32,7 +32,7 @@ activate-immune	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
 activate-return	-	-	Clinical follow-up	Recurrence or reinfection	Defined study endpoint	Broad infection grouping	Assigned prevention or vaccine	Randomized groups
 adcc-age	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
 adcc-children	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Selected cases
-adcc-household-symptoms	-	-	Clinical follow-up	Course after diagnosis	Symptoms or diary	Viral	Earlier immune marker	Marker-defined groups
+adcc-household-symptoms	-	-	Clinical follow-up	Course after diagnosis	Symptoms or diary	Viral	Course in diagnosed cases	Marker-defined groups
 adcc-household-test	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
 adcc-older	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
 adjuvant-repeat	Vaccine probe	Model or inferred quantity	Blood or serum	-	-	-	-	-
@@ -1386,7 +1386,7 @@ ft-response	Treatment in clinical care	Response classification	Whole person	-	-	
 ft-events	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
 utrecht-cells	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
 utrecht-event	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Care after immune reconstitution	Descriptive follow-up
-utrecht-updated	-	-	Blood or serum	Reactivation	Laboratory detection	Viral	Earlier immune marker	Marker association
+utrecht-updated	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker association
 utrecht-cd8	-	Cell abundance	Blood or serum	-	-	-	-	-
 hanno-count	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
 hanno-event	-	-	Blood or serum	Reactivation	Laboratory detection	Viral	Care after immune reconstitution	Descriptive follow-up
@@ -1614,9 +1614,9 @@ household-radiograph	-	-	Clinical follow-up	Detection or carriage	Clinical and l
 xphactor-symptoms	-	-	Clinical follow-up	Composite or mixed endpoints	Clinical and laboratory criteria	Mycobacterial	Clinical history or selected cases	Selected cases
 xphactor-other	-	-	Clinical follow-up	Clinical history	Clinical assessment	Infectious and noninfectious conditions	Clinical history or selected cases	Selected cases
 stamp-suspected	-	-	Clinical follow-up	Clinical history	Clinical assessment	Mycobacterial	Established immune alteration	Descriptive follow-up
-stamp-diagnosis	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
+stamp-diagnosis	-	-	Clinical follow-up	Composite or mixed endpoints	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
 stamp-confirmed	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
-stamp-clinical	-	-	Clinical follow-up	Detection or carriage	Clinical assessment	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
+stamp-clinical	-	-	Clinical follow-up	Indirect indicator	Clinical assessment	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
 stamp-survival	-	-	Clinical follow-up	Death or survival	Defined study endpoint	No organism assigned	Therapy or care strategy	Randomized regimens or strategies
 lenograstim-documented	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
 lenograstim-febrile	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Syndrome without specified cause	Care after immune reconstitution	Randomized groups
@@ -1709,3 +1709,9 @@ sepsis-role	Rehabilitation or supportive care	Daily function or performance	Whol
 sepsis-icu-death	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Mixed or unspecified microbiology	Course in diagnosed cases	Randomized groups
 sepsis-rehab-death	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Mixed or unspecified microbiology	Course in diagnosed cases	Randomized groups
 ulcer-local-course	-	-	Skin	Recovery or persistent effects	Clinical assessment	Infectious and noninfectious conditions	Disease cohort under follow-up	Observational groups
+four-season-pcr	-	-	Blood with paired assessment	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker association
+four-season-profile	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+home-people	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Established immune alteration	Descriptive follow-up
+home-rate	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Established immune alteration	Descriptive follow-up
+pertussis-members	-	-	Airway	New event	Clinical and laboratory criteria	Bacterial	Community or other follow-up	Observational groups
+pandemic-incidence	-	-	Blood with paired assessment	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Observational groups

@@ -117,7 +117,14 @@
     "pmc": "",
     "id": "11595993",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11595993/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Tables 1–2 and mortality review",
+        "url": "https://www.researchgate.net/publication/11754042_The_Role_of_Infections_in_Primary_Hemophagocytic_Lymphohistiocytosis_A_Case_Series_and_Review_of_the_Literature"
+      }
+    ],
+    "catalog_note": "This historical series distinguishes an infectious history before diagnosis, microbial documentation at diagnosis and significant infections during treatment. Twelve children died and eight underwent autopsy."
   },
   {
     "title": "Residual expression of functional MHC class II molecules in twin brothers with MHC class II deficiency is cell type specific.",
@@ -1478,7 +1485,13 @@
     "pmc": "",
     "id": "20846672",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20846672/",
-    "access": "Abstract"
+    "access": "Article result excerpt",
+    "checks": [
+      {
+        "label": "Study recruitment and affected families",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022347610006050"
+      }
+    ]
   },
   {
     "title": "Single-dose palifermin prevents severe oral mucositis during multicycle chemotherapy in patients with cancer: a randomized trial.",
@@ -2278,7 +2291,13 @@
     "pmc": "",
     "id": "23690518",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23690518/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Control definitions and Table 2",
+        "url": "https://www.academia.edu/121461938/Comparative_Effectiveness_of_Acellular_Versus_Whole_Cell_Pertussis_Vaccines_in_Teenagers"
+      }
+    ]
   },
   {
     "title": "Evolution of the Macrophage CD163 Phenotype and Cytokine Profiles in a Human Model of Resolving Inflammation.",
@@ -2390,8 +2409,14 @@
     "pmc": "",
     "id": "24056771",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24056771/",
-    "access": "Abstract",
-    "catalog_note": "The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions."
+    "access": "Article results and figures",
+    "catalog_note": "Of 342 participants, 51 had incident infections and 43 had information and cells for study. A single clinical episode could be assigned for 25, with additional phenotyping in 22. Different tests of cellular response use different subsets.",
+    "checks": [
+      {
+        "label": "Figures 2, 4 and 5 and accompanying Results",
+        "url": "https://www.researchgate.net/publication/256930311_Cellular_immune_correlates_of_protection_against_symptomatic_pandemic_influenza"
+      }
+    ]
   },
   {
     "title": "Age and psychological influences on immune responses to trivalent inactivated influenza vaccine in the meditation or exercise for preventing acute respiratory infection (MEPARI) trial.",
@@ -3163,7 +3188,14 @@
     "pmc": "",
     "id": "26445218",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26445218/",
-    "access": "Abstract"
+    "access": "Article results",
+    "checks": [
+      {
+        "label": "Hospital admission counts and rates",
+        "url": "https://karger.com/bpu/article/40/3/187/326669/Infection-Related-Hospitalizations-in-Home"
+      }
+    ],
+    "catalog_note": "The text reports 176 admissions, 35.8% attributed to infection and 49 infection-related stays. Dividing 49 by 176 gives 27.8%. A common definition for the two figures could not be established. Admission burden and the proportion of patients hospitalized also differ."
   },
   {
     "title": "Clinical and Serologic Response to the 23-valent Polysaccharide Pneumococcal Vaccine in Children and Teens with Recurrent Upper Respiratory Tract Infections and Selective Antibody Deficiency.",
@@ -5055,7 +5087,8 @@
     "id": "31763042",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31763042/",
     "access": "Article and tables",
-    "notice": "The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic."
+    "notice": "The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.",
+    "catalog_note": "Results reports 51 infected contacts. The two listed subtype groups in Table 1 contain 13 and 29 people. The report does not reconcile these counts."
   },
   {
     "title": "Genetic T-cell receptor diversity at 1 year following allogeneic hematopoietic stem cell transplantation.",
@@ -5338,7 +5371,13 @@
     "pmc": "",
     "id": "32330665",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32330665/",
-    "access": "Abstract"
+    "access": "Article result excerpt",
+    "checks": [
+      {
+        "label": "Participants and plasmablast results",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2213219820303706"
+      }
+    ]
   },
   {
     "title": "Emapalumab in Children with Primary Hemophagocytic Lymphohistiocytosis.",
@@ -5808,7 +5847,13 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/33430191/",
     "access": "Article results and figures",
     "kind": "Secondary analysis",
-    "catalog_note": "Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations."
+    "catalog_note": "Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations.",
+    "checks": [
+      {
+        "label": "Companion report, serologic case definition",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9015675/"
+      }
+    ]
   },
   {
     "title": "The Trajectory of Alterations in Immune-Cell Counts in Severe-Trauma Patients Is Related to the Later Occurrence of Sepsis and Mortality: Retrospective Study of 917 Cases.",
@@ -5978,7 +6023,13 @@
     "pmc": "",
     "id": "33846960",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33846960/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Results and case histories",
+        "url": "https://www.researchgate.net/publication/350830369_Changes_in_vaccination_strategies_contribute_to_the_development_of_invasive_pneumococcal_disease_in_allogeneic_hematopoietic_stem_cell_transplantation_recipients_a_retrospective_study_for_promoting_va"
+      }
+    ]
   },
   {
     "title": "Defective monocyte-derived macrophage phagocytosis is associated with exacerbation frequency in COPD.",
@@ -7038,7 +7089,13 @@
     "pmc": "PMC9511632",
     "id": "36103621",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36103621/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "checks": [
+      {
+        "label": "Figure 1A, enrollment and PCR follow-up",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/a5bd/9511632/07a0d5005af4/NEJMc2209651_f1.jpg"
+      }
+    ]
   },
   {
     "title": "Comparison of immunogenicity and clinical effectiveness between BNT162b2 and ChAdOx1 SARS-CoV-2 vaccines in people with end-stage kidney disease receiving haemodialysis: A prospective, observational cohort study.",

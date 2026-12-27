@@ -8414,5 +8414,16 @@
       "Ulcer deterioration",
       "Worsening ulcer"
     ]
+  },
+  {
+    "id": "design.shared-measure",
+    "label": "Measurement used in both predictor and outcome",
+    "definition": "A value being evaluated also contributes to the rule used to classify the outcome. This can create an association even without the proposed biological effect.",
+    "apart": "For example, a starting measurement is the denominator of a fold rise. Check a case definition that does not use that rise.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Mathematical coupling",
+      "Shared measurement"
+    ]
   }
 ]

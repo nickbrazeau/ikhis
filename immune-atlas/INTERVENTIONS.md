@@ -1518,7 +1518,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 55 HOST · 25 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 56 HOST · 26 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1544,10 +1544,10 @@ Prior childhood vaccination defined groups in both studies. The tissue study exa
 - **HOST** · Direct comparison · [Resident-phenotype CD4 responses to pertussis antigens](EVIDENCE.md#pertussis-tonsil) · PERTUSSIS-TONSIL
   - Adults undergoing elective tonsillectomy with documented childhood priming histories · Whole-cell versus acellular childhood priming
 - **PATHOGEN** · Direct comparison · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical) · KPNC-PERTUSSIS
-  - Adolescents aged 10–17 years in a Northern California health system who received four pertussis-containing vaccines in early childhood · Four acellular versus four whole-cell childhood vaccinations
+  - Adolescents aged 10–17 years in a Northern California health system who received four pertussis-containing vaccines in early childhood · Acellular or mixed priming vs whole-cell priming among tested adolescents
 - Population · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
-[All indexed observations](DICTIONARY.md#pt.pertussis) · 2 HOST · 1 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pertussis) · 2 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.h4"></a>
 ### H4:IC31 vaccine candidate

@@ -3450,6 +3450,7 @@
       "tcr-contraction",
       "pandemic-cells",
       "pandemic-illness",
+      "pandemic-incidence",
       "infant-memory-sites",
       "childhood-memory",
       "childhood-lineage"
@@ -3465,7 +3466,7 @@
       "event.influenza"
     ],
     "host": "Vaccine studies followed early responding CD8 clones into later blood samples, identified favored cell states within clones and measured contraction using relative abundance. A separate prospective study measured a pre-existing CD8 response before influenza illness.",
-    "clinical": "In the influenza study, the earlier response was associated with symptom scores among infected adults. The studies tracking clones after vaccination did not measure clinical protection for those clones.",
+    "clinical": "Baseline responses were associated with symptom scores among 25 people with an identifiable illness window. Comparing 43 infected people with 34 matched controls gave no clear difference in baseline frequencies. The clone studies did not link the tracked clones to clinical protection.",
     "reading": "Repeated detection of a receptor supports a lineage relationship. A phenotype describes a cell state at sampling. An association with symptoms is a third observation that requires follow-up of the same people.",
     "boundary": "The cellular association applies to the influenza cohort. It cannot be transferred to the traced vaccine clones. Declining frequency in blood can reflect both cell movement and changes in other populations.",
     "related": [
@@ -3784,7 +3785,9 @@
     "observations": [
       "dialysis-complex",
       "dialysis-capacity",
-      "home-dialysis"
+      "home-dialysis",
+      "home-people",
+      "home-rate"
     ],
     "terms": [
       "fn.activate-complement",
@@ -3792,7 +3795,7 @@
       "mol.terminal"
     ],
     "host": "In a five-person study a circulating terminal complex rose early in dialysis. Separate pathway assays followed different patterns.",
-    "clinical": "Another cohort counted hospitalizations during home dialysis and distinguished illness at other sites from events related to access.",
+    "clinical": "A separate home dialysis cohort reported that 21.8% of patients had an infection-related admission. Repeat stays occurred. The reported share of admissions attributed to infection cannot be reconciled with another admission count in the paper.",
     "reading": "The plasma measurement records activation during a session. It cannot substitute for functional testing or follow-up of infection.",
     "boundary": "The clinical series used another setting and a much longer observation window. Neither record connects the measured activation to an admission.",
     "related": [
@@ -4350,7 +4353,7 @@
       "design.reverse-time"
     ],
     "host": "Utrecht measured several circulating populations during reconstitution. Six-month CD8 counts were higher among recipients with a CMV episode. A Hannover study reported expansion of an NK subset after resolution.",
-    "clinical": "Utrecht updated the counts over time and observed a lower hazard of recorded CMV reactivation at higher CD16-defined NK counts. In kidney recipients selected for later CMV, lysis often rose during infection.",
+    "clinical": "Higher updated CD16-defined NK counts tracked a lower hazard of CMV DNA detection in Utrecht. The authors call this reactivation, although two primary infections occurred in the cohort. In kidney recipients selected for later CMV, lysis often rose during infection.",
     "reading": "The earlier comparison concerns who has a subsequent surveillance event. The later comparison asks how cell populations changed among those who already had one.",
     "boundary": "Counts are not functional assays. The studies used different surveillance tests, and a change after resolution cannot explain how the original episode began.",
     "related": [
@@ -4464,8 +4467,8 @@
     "id": "antibody-effector",
     "family": "F08",
     "name": "Antibodies and effector cells",
-    "question": "Does antibody-dependent cellular activity at household enrollment track later symptoms among infected contacts?",
-    "link": "Individual follow-up",
+    "question": "How does activity measured at household enrollment relate to peak symptoms among infected contacts?",
+    "link": "Related observations",
     "observations": [
       "adcc-older",
       "adcc-age",
@@ -4483,7 +4486,7 @@
     "host": "Blood-based measurements varied with age and prior exposure. In older vaccine recipients baseline cellular activity did not predict the inhibition response.",
     "clinical": "In a household study the symptom association varied by subtype. A pediatric study did not find that pre-existing activity protected against clinical illness.",
     "reading": "Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.",
-    "boundary": "Recognition of a household case can come after exposure. The household comparisons are small, with an ambiguous published statistic and several tests. They do not establish a protective threshold.",
+    "boundary": "Blood collection and symptom diaries began on the same day. The 42 contacts in the two subgroups differ from the stated total of 51, and the reported statistic has an ambiguous label. A prospective threshold is unsupported.",
     "related": [
       "nk-recovery",
       "influenza-hiv",
@@ -4944,8 +4947,10 @@
       "granzyme-change",
       "granzyme-later",
       "four-season-titer",
+      "four-season-profile",
       "four-season-illness",
       "four-season-cases",
+      "four-season-pcr",
       "four-season-granzyme"
     ],
     "terms": [
@@ -4958,8 +4963,8 @@
     ],
     "host": "In a two-season study of older adults, granzyme B activity rose after vaccination. This enzyme readout sums activity in a cell sample. A later trial also measured antibody titers.",
     "clinical": "The first study reported lower four-week enzyme activity among 12 later cases. A separate four-season study found no clear relation between the change in enzyme activity and later illness. In that trial, antibody level and change also gave different estimates.",
-    "reading": "A person may begin with high activity and change little. Comparing postvaccination levels and comparing increments asks different questions. Neither directly measures how much target cell death occurred.",
-    "boundary": "The first study excluded early illness. The later papers share 246 people who contributed 612 seasonal enrollments. The analyses differ in laboratory exclusions, illness definitions and estimation.",
+    "reading": "A high level can coexist with little change. In the later trial a fourfold rise could define a case. Its denominator was the very measurement being evaluated. The association was similar but imprecise in the eight PCR-confirmed cases.",
+    "boundary": "The first study excluded early illness. The later papers reuse 612 seasonal enrollments from 246 people. An HAI analysis that excludes later cases cannot establish discrimination. PCR confirmation avoids reliance on a titer rise, but shares participants.",
     "related": [
       "granule-release",
       "older-influenza",
@@ -7170,7 +7175,8 @@
       "pertussis-clinical",
       "infant-memory-sites",
       "childhood-memory",
-      "childhood-lineage"
+      "childhood-lineage",
+      "pertussis-members"
     ],
     "terms": [
       "fn.tissue-memory",
@@ -7181,7 +7187,7 @@
       "event.pertussis"
     ],
     "host": "Tonsil and blood differed in their representation of cells with a resident phenotype. Tonsil and nasal assays each showed differences by recorded childhood priming.",
-    "clinical": "A separate study in adolescents linked earlier vaccine history to confirmed pertussis during an outbreak.",
+    "clinical": "Compared with whole-cell priming, acellular priming was associated with higher odds of confirmed pertussis among adolescents. Using test-negative or matched health plan controls gave similar estimates from the same 138 cases.",
     "reading": "The comparison suggests why local sampling could be informative. The clinical data do not establish a specific protective tissue response.",
     "boundary": "Participants differed in age, place, intervening exposure and the reason for tissue sampling. The clinical cases had no corresponding tissue measurement.",
     "related": [

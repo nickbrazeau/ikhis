@@ -65,7 +65,7 @@ Related question · [Does a higher CD4 count after six months of therapy mean th
 
 One joint analysis directly tested this in the Swedish screening data. Including mucosal IgA improved fit. Portability and a causal role for IgA remain open.
 
-**HOST** — At entry, 210 of 338 vaccinated workers had detectable mucosal IgA against the original spike antigen. Prior infection tracked with higher IgA. The parallel serum analysis began with 347 negative participants.
+**HOST** — Of 359 vaccinated workers, 21 tested positive at entry. Among the other 338, 210 had detectable mucosal IgA against the original spike antigen and 57 later tested positive. Prior infection tracked with higher IgA. The parallel serum analysis included 347 initially negative workers.
 
 **PATHOGEN** — Over four weeks, the upper quarter of mucosal IgA had a relative risk of detection of 0.35 (97.5% CI 0.11–0.91) versus the rest. For binding to BA.1, the estimate was 0.63 (0.22–1.49). The intervals alone cannot establish a difference between antigens.
 
@@ -228,7 +228,7 @@ Lung macrophages showed lower uptake in patients with acute respiratory distress
 
 **HOST** — Of 38 patients, 31 provided lung samples and 22 had sufficient macrophages for an uptake test. Early in ventilation, mean uptake of material from dying neutrophils was 7.6% with ARDS versus 22.7% without (11 per group).
 
-**PATHOGEN** — In the 22 with an assay, the lower uptake group had lower 30-day survival (log-rank P = .013). The grouping came from these data. Everyone already had sepsis, so the outcome concerns the course of illness.
+**PATHOGEN** — Among 22 with an assay, 30-day survival was lower in the lower uptake group (log-rank P = .013). The division at 12.7% used the ARDS subgroup mean plus one SD. Everyone already had sepsis.
 
 **Different questions** — The fraction of apoptotic neutrophils averaged 41.3% versus 14.1% in a partly different set of 21. Only 14 had both measures. Their rank correlation was −0.525 (P = .057). A single fraction reflects both new cell death and removal.
 

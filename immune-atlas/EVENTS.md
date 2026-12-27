@@ -243,7 +243,7 @@ Related · [Reactivation and subclinical events](#reactivation) · [Repeat clini
 - **TRANSFORM** · [CMV syndrome among people with clinical signs](EVIDENCE.md#transform-syndrome) · Defined study endpoint
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV syndrome](DICTIONARY.md#event.cmv-syndrome)
   - Both arms · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
-- **UTRECHT-RECOVERY** · [Association of serial NK cell measurements with recorded CMV reactivation](EVIDENCE.md#utrecht-updated) · Laboratory detection
+- **UTRECHT-RECOVERY** · [Serial NK cell counts and CMV DNA detection, termed reactivation in the model](EVIDENCE.md#utrecht-updated) · Laboratory detection
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
   - Both arms · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 
@@ -451,7 +451,7 @@ Definitions · [Influenza](DICTIONARY.md#event.influenza)
 
 Related · [Influenza-like illness](#flu-like) · [Respiratory detection and duration](#respiratory-detection)
 
-### Reported finding · 29
+### Reported finding · 30
 
 - **FI-KT** · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · Laboratory detection
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
@@ -493,6 +493,9 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 - **NCT02297542** · [Laboratory-confirmed influenza during four seasons](EVIDENCE.md#four-season-illness) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+- **NCT02297542** · [Week-4 HAI titer and subsequent PCR-confirmed A/H3N2 illness](EVIDENCE.md#four-season-pcr) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 - **HARTFORD-FLU-2003** · [Earlier granzyme B activity in participants with and without subsequent influenza](EVIDENCE.md#granzyme-later) · Clinical and laboratory criteria
@@ -570,6 +573,12 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 - **NCT03699839** · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit) · Clinical assessment
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+
+### Defines comparison groups · 1
+
+- **UK-PANDEMIC-T-CELLS** · [Baseline response by subsequent infection status](EVIDENCE.md#pandemic-incidence) · Laboratory detection
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Blood-cell phenotype before illness and separate tracking of clones](ATLAS.md#effector-memory)
 
 <a id="measles"></a>
 ## Measles
@@ -1129,9 +1138,12 @@ Definitions · [Pertussis](DICTIONARY.md#event.pertussis)
 
 Related · [Illness after vaccination](#vaccine) · [Respiratory illness and exacerbations](#airway)
 
-### Reported finding · 1
+### Reported finding · 2
 
 - **KPNC-PERTUSSIS** · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical) · Clinical and laboratory criteria
+  - Matched · [Pertussis](DICTIONARY.md#event.pertussis)
+  - Both arms · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+- **KPNC-PERTUSSIS** · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-members) · Clinical and laboratory criteria
   - Matched · [Pertussis](DICTIONARY.md#event.pertussis)
   - Both arms · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
@@ -2002,7 +2014,7 @@ Definitions · [Respiratory infection reported in clinical follow-up](DICTIONARY
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Lower respiratory illness in adults and infants](#lower-airway) · [Upper respiratory, ear and sinus illness](#ear-nose-throat)
 
-### Reported finding · 37
+### Reported finding · 38
 
 - **PMID-11897281** · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower) · Symptoms or diary
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
@@ -2077,6 +2089,9 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Thickness and permeability](ATLAS.md#child-skin-structure)
 - **KPNC-PERTUSSIS** · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical) · Clinical and laboratory criteria
+  - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+  - Both arms · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+- **KPNC-PERTUSSIS** · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-members) · Clinical and laboratory criteria
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 - **NCT01430403** · [Rhinovirus-associated illnesses in respiratory surveillance](EVIDENCE.md#prose-illness) · Clinical and laboratory criteria
@@ -3406,7 +3421,7 @@ Definitions · [Infection requiring hospital admission](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Organ support, discharge and clinical stability](#support)
 
-### Reported finding · 40
+### Reported finding · 42
 
 - **CHEN-MARKETSCAN** · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
@@ -3454,6 +3469,12 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 - **PMID-26445218** · [Admissions attributable to infection](EVIDENCE.md#home-dialysis) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Complement during dialysis](ATLAS.md#complement-circulation)
+- **PMID-26445218** · [People with at least one infection-related admission](EVIDENCE.md#home-people) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Complement during dialysis](ATLAS.md#complement-circulation)
+- **PMID-26445218** · [Infection-related admission rate](EVIDENCE.md#home-rate) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Complement during dialysis](ATLAS.md#complement-circulation)
 - **PMID-23312343** · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission) · Clinical assessment
@@ -4681,7 +4702,7 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Susp
   - Matched · [Laboratory detection](DICTIONARY.md#read.detection)
   - Both arms · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
-### Case or testing criterion · 7
+### Case or testing criterion · 8
 
 - **CH-SOT** · [People with at least one diagnosed respiratory viral infection](EVIDENCE.md#ch-sot-people) · Clinical and laboratory criteria
   - Matched · [Organism-confirmed infection](DICTIONARY.md#ev.organism-confirmed-infection)
@@ -4702,6 +4723,9 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Susp
   - Matched · [Organism-confirmed infection](DICTIONARY.md#ev.organism-confirmed-infection)
   - Both arms · [Antibody before and after illness](ATLAS.md#measles-paired)
 - **KPNC-PERTUSSIS** · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical) · Clinical and laboratory criteria
+  - Matched · [Organism-confirmed infection](DICTIONARY.md#ev.organism-confirmed-infection)
+  - Both arms · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+- **KPNC-PERTUSSIS** · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-members) · Clinical and laboratory criteria
   - Matched · [Organism-confirmed infection](DICTIONARY.md#ev.organism-confirmed-infection)
   - Both arms · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 

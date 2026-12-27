@@ -294,6 +294,7 @@
         "four-season-cases",
         "four-season-granzyme",
         "four-season-illness",
+        "four-season-pcr",
         "granzyme-later",
         "hiv-flu",
         "mali-flu",
@@ -321,6 +322,9 @@
         "influenza-illness-time",
         "pandemic-illness",
         "sot-flu-admit"
+      ],
+      "Defines comparison groups": [
+        "pandemic-incidence"
       ]
     }
   },
@@ -684,7 +688,8 @@
     ],
     "uses": {
       "Reported finding": [
-        "pertussis-clinical"
+        "pertussis-clinical",
+        "pertussis-members"
       ]
     }
   },
@@ -1313,6 +1318,7 @@
         "pcd-state",
         "peds-us-airway",
         "pertussis-clinical",
+        "pertussis-members",
         "prose-illness",
         "rsv-older-cases",
         "rsv-older-hospital",
@@ -2054,6 +2060,8 @@
         "cll-periods",
         "fi-kt-admission",
         "home-dialysis",
+        "home-people",
+        "home-rate",
         "infant-thymus-admission",
         "iron-fever",
         "iron-malaria-stay",
@@ -2600,7 +2608,8 @@
         "flu-age-illness",
         "flu-age-protocol",
         "measles-workplace",
-        "pertussis-clinical"
+        "pertussis-clinical",
+        "pertussis-members"
       ]
     }
   },
