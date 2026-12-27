@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 131 interventions. 107 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 132 interventions. 108 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -27,7 +27,7 @@ The atlas has named entries matching **30 of 234 agents** in [IDSA 2026, Part 1,
 
 ## Find an intervention
 
-- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
+- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
@@ -220,6 +220,19 @@ Secukinumab was the active comparator. Each result applies to the trial’s two 
 - IDSA · Supplementary Table 2, row 47 (ingredient name)
 
 [All indexed observations](DICTIONARY.md#drug.secukinumab) · 1 HOST · 1 PATHOGEN · 0 context
+
+<a id="tx-drug.tezepelumab"></a>
+### Tezepelumab
+
+The bronchial biopsy analysis included fewer people than the trial’s safety table. The count of nasal illnesses cannot identify which participants showed a tissue response.
+
+- **HOST** · Direct comparison · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · NCT03688074
+  - Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Tezepelumab versus placebo
+- **PATHOGEN** · Direct comparison · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose) · NCT03688074
+  - Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Tezepelumab versus placebo
+- Population · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+[All indexed observations](DICTIONARY.md#drug.tezepelumab) · 16 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-drug.tocilizumab"></a>
 ### Tocilizumab

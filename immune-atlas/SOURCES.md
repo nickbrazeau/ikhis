@@ -51,6 +51,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00973154 | [34031890](#34031890) · [25608756](#25608756) · [38082273](#38082273) |
 | NCT01057771 | [24096366](#24096366) · [22778122](#22778122) |
 | NCT01061203 | [28689794](#28689794) · [EUDRACT-2009-011235-12](#eudract-2009-011235-12) |
+| NCT01405963 | [24846652](#24846652) · [NCT01405963](#nct01405963) |
 | NCT01427309 | [25119609](#25119609) · [26212007](#26212007) |
 | NCT01430403 | [28870461](#28870461) · [28608756](#28608756) |
 | NCT01446289 | [26942345](#26942345) · [29374589](#29374589) |
@@ -63,6 +64,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT01981616 | [24763133](#24763133) · [NCT01981616](#nct01981616) |
 | NCT02059291 | [NCT02059291](#nct02059291) · [29768139](#29768139) · [32571870](#32571870) |
 | NCT02156479 | [33671952](#33671952) · [31879324](#31879324) |
+| NCT02237196 | [NCT02237196](#nct02237196) · [36223848](#36223848) |
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
 | NCT02297542 | [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156) |
 | NCT02435849 | [29385370](#29385370) · [36399695](#36399695) · [42525896](#42525896) |
@@ -77,6 +79,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04343729 | [37662953](#37662953) · [32785710](#32785710) · [34917633](#34917633) |
 | NCT04424316 | [39746212](#39746212) · [37018474](#37018474) |
 | NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
+| NCT04851964 | [NCT04851964](#nct04851964) · [41493192](#41493192) |
 | OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) · [39164477](#39164477) |
 | REACH3 | [NCT03112603](#nct03112603) · [35363318](#35363318) · [34260836](#34260836) |
@@ -272,6 +275,18 @@ Front Immunol · [PMID 31379811](https://pubmed.ncbi.nlm.nih.gov/31379811/) · [
 - Participant groups · Adults (study description)
 - Reported setting · New Zealand
 - PubMed age headings · Adult · Middle Aged
+
+<a id="nct01405963"></a>
+### AMG 157 asthma trial · NCT01405963
+
+**Lung function after allergen exposure and symptoms during follow-up**
+
+ClinicalTrials.gov · [NCT01405963](https://clinicaltrials.gov/study/NCT01405963?tab=results) · Registry results
+
+- Study · NCT01405963 · [Early change in FEV₁ during a controlled allergen assessment](EVIDENCE.md#amg-early) · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
+- Participant groups · Adults (registry baseline)
+- Reported setting · Canada
+- Registered studies · [NCT01405963](#reg-nct01405963)
 
 <a id="32868130"></a>
 ### Amin 2020 · 32868130
@@ -1072,6 +1087,36 @@ Clin Cancer Res · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) ·
 - Participant groups · Adults (study description)
 - PubMed age headings · Aged · Middle Aged
 
+<a id="nct03688074"></a>
+### CASCADE · NCT03688074
+
+**Bronchial cell counts, epithelial findings and adverse events in CASCADE**
+
+ClinicalTrials.gov · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results) · Registry results
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+
+- Study · NCT03688074 · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in neutrophil density in bronchial tissue](EVIDENCE.md#cascade-neut) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium) · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
+- Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT03688074](#reg-nct03688074)
+
+<a id="nct02237196"></a>
+### CATNIP · NCT02237196
+
+**Allergen responses and safety reports in the CATNIP trial**
+
+ClinicalTrials.gov · [NCT02237196](https://clinicaltrials.gov/study/NCT02237196?tab=results) · Registry results
+
+> Catalog note · The lower age limit was 18 years. Denominators differ between assignment, completed challenges and adverse events.
+
+- Study · NCT02237196 · [Integrated nasal symptom score during the first hour](EVIDENCE.md#cat-integrated) · [Maximum nasal symptom score during the first hour](EVIDENCE.md#cat-peak) · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#cat-respiratory)
+- Participant groups · Adults (registry baseline)
+- Reported setting · United States
+- Registered studies · [NCT02237196](#reg-nct02237196)
+
 <a id="37705978"></a>
 ### Cernera 2023 · 37705978
 
@@ -1426,6 +1471,18 @@ J Allergy Clin Immunol · [PMID 18269927](https://pubmed.ncbi.nlm.nih.gov/182699
 
 - Study · PMID-18269927 · [Free IgE and immediate skin test reactivity](EVIDENCE.md#mast-return)
 - PubMed age headings · Adult
+
+<a id="36223848"></a>
+### Corren 2023 · 36223848
+
+**Effects of combination treatment with tezepelumab and allergen immunotherapy on nasal responses to allergen: A randomized controlled trial.**
+
+J Allergy Clin Immunol · [PMID 36223848](https://pubmed.ncbi.nlm.nih.gov/36223848/) · [DOI](https://doi.org/10.1016/j.jaci.2022.08.029) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12205947/) · Article and tables
+
+- Study · NCT02237196 · [Coordinated expression of transcripts in nasal brush samples](EVIDENCE.md#cat-transcripts)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT02237196](#reg-nct02237196)
 
 <a id="42205539"></a>
 ### Cresoe-Ortiz 2026 · 42205539
@@ -2314,6 +2371,22 @@ J Infect · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/) · [DOI](
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [EUDRACT-2014-001372-66](#reg-eudract-2014-001372-66)
 
+<a id="41072729"></a>
+### Feleszko 2026 · 41072729
+
+**Effect of tezepelumab on asthma exacerbations co-occurring with infection-attributed acute respiratory illnesses.**
+
+Ann Allergy Asthma Immunol · [PMID 41072729](https://pubmed.ncbi.nlm.nih.gov/41072729/) · [DOI](https://doi.org/10.1016/j.anai.2025.09.015) · [Reviewed copy](https://doi.org/10.1016/j.anai.2025.09.015) · Article results and figures
+
+> Catalog note · The post hoc population contains the NAVIGATOR trial in this atlas and selected groups from PATHWAY. Counting it as a separate replication would reuse participants.
+
+- Study · PATHWAY-NAVIGATOR-POOL · [Participants with an asthma exacerbation overlapping a reported respiratory illness attributed to infection](EVIDENCE.md#tez-overlap)
+- Overlap identified with · NCT03347279
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT02054130](#reg-nct02054130) · [NCT03347279](#reg-nct03347279)
+
 <a id="42910897"></a>
 ### Ferraro 2026 · 42910897
 
@@ -2559,6 +2632,21 @@ N Engl J Med · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI
 - Study · PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Child, Preschool · Infant
+
+<a id="24846652"></a>
+### Gauvreau 2014 · 24846652
+
+**Effects of an anti-TSLP antibody on allergen-induced asthmatic responses.**
+
+N Engl J Med · [PMID 24846652](https://pubmed.ncbi.nlm.nih.gov/24846652/) · [DOI](https://doi.org/10.1056/nejmoa1402895) · Abstract and registry results
+
+> Catalog note · The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit.
+
+- Study · NCT01405963 · [Difference in the late fall in FEV₁ after an allergen assessment](EVIDENCE.md#amg-volume)
+- Participant groups · Adults (study description)
+- Reported setting · Canada
+- PubMed age headings · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT01405963](#reg-nct01405963)
 
 <a id="20099014"></a>
 ### Gazit 2010 · 20099014
@@ -5170,6 +5258,19 @@ J Clin Invest · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [
 - Study · PMID-29911996 · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Follicular helper T-cell frequency after vaccination](EVIDENCE.md#hiv-node-change)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="41493192"></a>
+### Mullol 2026 · 41493192
+
+**Early and Sustained Improvements in Sense of Smell With Tezepelumab Treatment in Patients With Chronic Rhinosinusitis With Nasal Polyps (WAYPOINT).**
+
+Int Forum Allergy Rhinol · [PMID 41493192](https://pubmed.ncbi.nlm.nih.gov/41493192/) · [DOI](https://doi.org/10.1002/alr.70090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13147228/) · Article results and figures
+
+- Study · NCT04851964 · [Difficulty smelling on the nasal polyp symptom diary](EVIDENCE.md#waypoint-diary) · [Odor identification on the 40-point UPSIT](EVIDENCE.md#waypoint-identify) · [Participants meeting the anosmia cutoff of 18 or less on UPSIT](EVIDENCE.md#waypoint-anosmia)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT04851964](#reg-nct04851964)
+
 <a id="26179226"></a>
 ### Munkholm 2015 · 26179226
 
@@ -5257,6 +5358,20 @@ Clin Infect Dis · [PMID 29253089](https://pubmed.ncbi.nlm.nih.gov/29253089/) ·
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
 - Registered studies · [NCT03139565](#reg-nct03139565)
+
+<a id="nct03347279"></a>
+### NAVIGATOR · NCT03347279
+
+**Blood, exhaled air, lung function and respiratory events in NAVIGATOR**
+
+ClinicalTrials.gov · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results) · Registry results
+
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+
+- Study · NCT03347279 · [Change in circulating eosinophil count](EVIDENCE.md#nav-blood) · [Change in fractional exhaled nitric oxide](EVIDENCE.md#nav-feno) · [Change in prebronchodilator FEV₁](EVIDENCE.md#nav-volume) · [Annualized rate of asthma exacerbations](EVIDENCE.md#nav-annual) · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#nav-illness)
+- Participant groups · Children and adolescents, Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT03347279](#reg-nct03347279)
 
 <a id="29083500"></a>
 ### Ndosi 2018 · 29083500
@@ -7641,6 +7756,18 @@ JAMA · [PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/) · [DOI](http
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [NCT04291508](#reg-nct04291508)
 
+<a id="nct04851964"></a>
+### WAYPOINT · NCT04851964
+
+**Nasal polyp score and respiratory safety reports in WAYPOINT**
+
+ClinicalTrials.gov · [NCT04851964](https://clinicaltrials.gov/study/NCT04851964?tab=results) · Registry results
+
+- Study · NCT04851964 · [Endoscopic nasal polyp score on an eight-point scale](EVIDENCE.md#waypoint-polyps) · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory)
+- Participant groups · Adults, Older adults (registry baseline)
+- Reported setting · Multi-country
+- Registered studies · [NCT04851964](#reg-nct04851964)
+
 <a id="8628358"></a>
 ### Waytes 1996 · 8628358
 
@@ -8736,6 +8863,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [31279870](#31279870)
 
+<a id="reg-nct01405963"></a>
+### [NCT01405963](https://clinicaltrials.gov/study/NCT01405963) · Double-blind, Multiple Dose Study of Tezepelumab (AMG 157) in Adults With Mild Atopic Asthma
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 60 Years
+- Registry location summary · Canada
+- Linked reports · [24846652](#24846652) · [NCT01405963](#nct01405963)
+
 <a id="reg-nct01427309"></a>
 ### [NCT01427309](https://clinicaltrials.gov/study/NCT01427309) · A Study of Fluzone® High-Dose Vaccine Compared With Fluzone® Vaccine In Elderly Adults
 
@@ -8918,6 +9053,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [35246470](#35246470)
 
+<a id="reg-nct02054130"></a>
+### [NCT02054130](https://clinicaltrials.gov/study/NCT02054130) · Study to Evaluate the Efficacy and Safety of MEDI9929 (AMG 157) in Adult Subjects With Inadequately Controlled, Severe Asthma
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · Multi-country
+- Linked reports · [41072729](#41072729)
+
 <a id="reg-nct02059291"></a>
 ### [NCT02059291](https://clinicaltrials.gov/study/NCT02059291) · Study of Efficacy and Safety of Canakinumab in Patients With Hereditary Periodic Fevers
 
@@ -9003,6 +9146,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 3 Years – 21 Years
 - Registry location summary · United States
 - Linked reports · [34353848](#34353848)
+
+<a id="reg-nct02237196"></a>
+### [NCT02237196](https://clinicaltrials.gov/study/NCT02237196) · Anti-TSLP (AMG 157) Plus Antigen-Specific Immunotherapy for Induction of Tolerance in Individuals With Cat Allergy
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 65 Years
+- Registry location summary · United States
+- Linked reports · [36223848](#36223848) · [NCT02237196](#nct02237196)
 
 <a id="reg-nct02247739"></a>
 ### [NCT02247739](https://clinicaltrials.gov/study/NCT02247739) · A Phase 2 HAE Prophylaxis Study With Recombinant Human C1 Inhibitor
@@ -9299,6 +9450,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [38267692](#38267692)
 
+<a id="reg-nct03347279"></a>
+### [NCT03347279](https://clinicaltrials.gov/study/NCT03347279) · Study to Evaluate Tezepelumab in Adults &amp; Adolescents With Severe Uncontrolled Asthma
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 12 Years – 80 Years
+- Registry location summary · Multi-country
+- Linked reports · [41072729](#41072729) · [NCT03347279](#nct03347279)
+
 <a id="reg-nct03363854"></a>
 ### [NCT03363854](https://clinicaltrials.gov/study/NCT03363854) · Tralokinumab in Combination With Topical Corticosteroids for Moderate to Severe Atopic Dermatitis - ECZTRA 3
 
@@ -9386,6 +9545,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 60 Years
 - Registry location summary · Multi-country
 - Linked reports · [33060153](#33060153)
+
+<a id="reg-nct03688074"></a>
+### [NCT03688074](https://clinicaltrials.gov/study/NCT03688074) · Study to Evaluate Tezepelumab on Airway Inflammation in Adults With Uncontrolled Asthma (CASCADE)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · Multi-country
+- Linked reports · [NCT03688074](#nct03688074)
 
 <a id="reg-nct03699839"></a>
 ### [NCT03699839](https://clinicaltrials.gov/study/NCT03699839) · Reducing the Burden of Influenza After Solid-Organ Transplantation
@@ -9561,6 +9728,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Brazil
 - Linked reports · [35193873](#35193873)
+
+<a id="reg-nct04851964"></a>
+### [NCT04851964](https://clinicaltrials.gov/study/NCT04851964) · Efficacy and Safety of Tezepelumab in Participants With Severe Chronic Rhinosinusitis With Nasal Polyposis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [41493192](#41493192) · [NCT04851964](#nct04851964)
 
 <a id="reg-nct05030974"></a>
 ### [NCT05030974](https://clinicaltrials.gov/study/NCT05030974) · RECOVAC Repeated Vaccination Study

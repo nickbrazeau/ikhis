@@ -126,6 +126,15 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "drug.tezepelumab",
+    "group": "Signals between cells",
+    "note": "The bronchial biopsy analysis included fewer people than the trial’s safety table. The count of nasal illnesses cannot identify which participants showed a tissue response.",
+    "host": "cascade-eos",
+    "host_role": "Direct comparison",
+    "clinical": "cascade-nose",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.tocilizumab",
     "group": "Signals between cells",
     "note": "The vaccine visit preceded a change in treatment. Over full follow-up both groups could receive tocilizumab, so sinusitis reports compare start times.",

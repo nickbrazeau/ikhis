@@ -1253,3 +1253,25 @@ tofa-continue-ppv	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 tofa-continue-flu	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
 oral-surveillance-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
 oral-surveillance-zoster	-	-	Clinical follow-up	Reactivation	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
+cascade-eos	Assigned treatment or comparison	Cell abundance	Airway	-	-	-	-	-
+cascade-neut	Assigned treatment or comparison	Cell abundance	Airway	-	-	-	-	-
+cascade-epithelium	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+cascade-nose	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+nav-blood	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+nav-feno	Assigned treatment or comparison	Soluble marker	Airway	-	-	-	-	-
+nav-volume	Assigned treatment or comparison	Organ function	Lung	-	-	-	-	-
+nav-annual	Assigned treatment or comparison	Clinical course	Whole person	-	-	-	-	-
+nav-illness	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+tez-overlap	-	-	Clinical follow-up	Composite or mixed endpoints	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+amg-volume	Noninfectious challenge	Functional challenge outcome	Lung	-	-	-	-	-
+amg-early	Noninfectious challenge	Functional challenge outcome	Lung	-	-	-	-	-
+amg-illness	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+cat-integrated	Noninfectious challenge	Symptoms or reactivity	Airway	-	-	-	-	-
+cat-peak	Noninfectious challenge	Symptoms or reactivity	Airway	-	-	-	-	-
+cat-transcripts	Noninfectious challenge	Gene expression	Airway	-	-	-	-	-
+cat-respiratory	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+waypoint-polyps	Assigned treatment or comparison	Tissue structure	Airway	-	-	-	-	-
+waypoint-diary	Assigned treatment or comparison	Symptoms or reactivity	Airway	-	-	-	-	-
+waypoint-identify	Assigned treatment or comparison	Organ function	Airway	-	-	-	-	-
+waypoint-anosmia	Assigned treatment or comparison	Response classification	Airway	-	-	-	-	-
+waypoint-respiratory	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups

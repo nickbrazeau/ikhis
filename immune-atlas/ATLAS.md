@@ -6,17 +6,17 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-224 questions across 12 families · 1254 observations · 665 source records · 972 terms
+229 questions across 12 families · 1276 observations · 674 source records · 987 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 665 source records, 215 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 674 source records, 215 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Water loss, skin RNA and treated infections](#skin-il13) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
-| [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
+| [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
@@ -25,7 +25,7 @@ Of the 665 source records, 215 rely on abstracts alone. Shared study populations
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
-| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
+| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
 
@@ -720,7 +720,7 @@ Supporting context · [Proportion free of pulmonary exacerbation](EVIDENCE.md#ai
 
 Dictionary · [Mucus clearance](DICTIONARY.md#read.mucus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Laboratory detection](DICTIONARY.md#read.detection) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Recovery after illness](#clinical-recovery) · [Ciliary transport](#ciliary-transport) · [Antibodies at a mucosal surface](#surface-antibodies) · [Epithelial ion transport and breathing](#airway-hydration)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Recovery after illness](#clinical-recovery) · [Ciliary transport](#ciliary-transport) · [Antibodies at a mucosal surface](#surface-antibodies) · [Epithelial ion transport and breathing](#airway-hydration) · [Bronchial inflammation and epithelial integrity](#airway-cells)
 
 [Back to Interfaces](#f02) · [All questions](ATLAS.md)
 
@@ -1128,6 +1128,12 @@ Two trauma cohorts linked an early measurement to subsequent septic shock. A fun
 
 Read the comparisons · [Neutrophil measurements at admission in Utrecht](EVIDENCE.md#trauma-response-a) · [Neutrophil measurements at admission in Cape Town](EVIDENCE.md#trauma-response-b) · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a) · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b)
 
+**One airway, several readouts**
+
+A bronchial biopsy showed a pronounced change in eosinophils. A separate reading of the epithelial surface was less decisive. In a different trial, lower asthma attack rates affected how many people could meet a combined definition of an attack with a reported illness.
+
+Read the comparisons · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium) · [Annualized rate of asthma exacerbations](EVIDENCE.md#nav-annual) · [Participants with an asthma exacerbation overlapping a reported respiratory illness attributed to infection](EVIDENCE.md#tez-overlap)
+
 **Open question** — Which samples add information about a later clinical event beyond what illness severity and earlier responses already tell us?
 
 Start here · [Blood responses in critical illness](#blood-responsiveness) · Across families · [Local signals and cell arrival](#local-signals)
@@ -1363,7 +1369,107 @@ Shared study labels · NCT01430403
 
 Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Mast cell](DICTIONARY.md#cell.mast) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Allergic asthma](DICTIONARY.md#state.asthma)
 
-Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier) · [Sources of a tissue interferon response](#interferon-source) · [Allergy, airflow and recorded illness](#rhinitis-outcomes)
+Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier) · [Sources of a tissue interferon response](#interferon-source) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airflow early and late in an allergic response](#allergen-time)
+
+[Back to Sensing](#f03) · [All questions](ATLAS.md)
+
+<a id="airway-cells"></a>
+### Bronchial inflammation and epithelial integrity
+
+**Does a change in inflammatory cells beneath an airway surface imply that the surface has recovered?**
+
+**HOST** — Tezepelumab and placebo groups differed in the change in submucosal eosinophils. The neutrophil estimate was less precise. A smaller biopsy set supplied separate measurements of intact epithelial coverage.
+
+Evidence · [Change in eosinophil density below the bronchial epithelium](EVIDENCE.md#cascade-eos) · [Change in neutrophil density in bronchial tissue](EVIDENCE.md#cascade-neut) · [Change in the fraction of bronchial epithelium judged intact](EVIDENCE.md#cascade-epithelium)
+
+**PATHOGEN** — Nasopharyngitis was reported in 22 and 21 people in the full treatment groups. These totals include participants without paired tissue measurements.
+
+Evidence · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
+
+Shared study labels · NCT03688074
+
+**Shared trial** — A large relative change in one cell population can coexist with little separation in the average integrity measure. Cell counts and epithelial appearance answer different questions even at one site.
+
+**Limits** — Neither the paired biopsies nor the safety table establish a link between an individual’s tissue response and subsequent illness. Morphology alone cannot establish restored barrier function.
+
+Dictionary · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Bronchial mucosa](DICTIONARY.md#site.bronchial) · [Thymic stromal lymphopoietin](DICTIONARY.md#mol.tslp) · [Tezepelumab](DICTIONARY.md#drug.tezepelumab) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Epithelial cell](DICTIONARY.md#cell.epithelium)
+
+Related questions · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Airway clearance](#airway-clearance)
+
+[Back to Sensing](#f03) · [All questions](ATLAS.md)
+
+<a id="airway-attacks"></a>
+### Airway signals, asthma attacks and respiratory illness
+
+**When an asthma attack overlaps a respiratory illness, what changed in the trial?**
+
+**HOST** — The severe asthma trial found changes in exhaled nitric oxide, blood eosinophils and lung function. The number with results differed across measures. The annual attack rate was lower in the active group.
+
+Evidence · [Change in fractional exhaled nitric oxide](EVIDENCE.md#nav-feno) · [Change in circulating eosinophil count](EVIDENCE.md#nav-blood) · [Change in prebronchodilator FEV₁](EVIDENCE.md#nav-volume) · [Annualized rate of asthma exacerbations](EVIDENCE.md#nav-annual)
+
+**PATHOGEN** — A pooled analysis counted people whose attacks overlapped reported respiratory illness. Its window began seven days before an attack. The original trial also reported respiratory diagnoses separately, with different patterns by label.
+
+Evidence · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#nav-illness) · [Participants with an asthma exacerbation overlapping a reported respiratory illness attributed to infection](EVIDENCE.md#tez-overlap)
+
+Shared study labels · NCT03347279
+
+**Overlapping trials** — An overlap can become less common because attacks become less common. Exacerbation rates count episodes, while the pooled comparison counts affected people over time. The two measures cannot be subtracted.
+
+**Limits** — The pooled analysis reuses trial participants and depends on investigator reports. It cannot identify the effect on infections confirmed by a laboratory or establish what caused each attack.
+
+Dictionary · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Respiratory tract](DICTIONARY.md#site.airway) · [Asthma](DICTIONARY.md#state.airway-asthma) · [Thymic stromal lymphopoietin](DICTIONARY.md#mol.tslp) · [Fractional exhaled nitric oxide](DICTIONARY.md#read.feno) · [Blood eosinophil count](DICTIONARY.md#read.eos) · [Annualized asthma exacerbation rate](DICTIONARY.md#read.asthma-episode) · [Asthma exacerbation overlapping respiratory illness](DICTIONARY.md#event.illness-overlap)
+
+Related questions · [Bronchial inflammation and epithelial integrity](#airway-cells) · [IgE and tissue sensitivity](#allergen-sensing) · [Regaining the sense of smell](#nasal-course)
+
+[Back to Sensing](#f03) · [All questions](ATLAS.md)
+
+<a id="allergen-time"></a>
+### Airflow early and late in an allergic response
+
+**Does the airway response to an allergen look the same at different times?**
+
+**HOST** — A small trial reported early and late falls in expiratory volume on two visits. The adjusted intervals are wide. The later visit also had fewer evaluable measurements.
+
+Evidence · [Early change in FEV₁ during a controlled allergen assessment](EVIDENCE.md#amg-early) · [Difference in the late fall in FEV₁ after an allergen assessment](EVIDENCE.md#amg-volume)
+
+**PATHOGEN** — Nasopharyngitis was recorded for four people in each group. The groups contributing to safety follow-up were larger than those with late spirometry.
+
+Evidence · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
+
+Shared study labels · NCT01405963
+
+**Shared trial** — The relative attenuation in the paper and the adjusted difference in percentage points in the registry describe the same response. The reported intervals do not test whether effects differed by phase.
+
+**Limits** — The experiment concerns a controlled allergic response. It cannot determine infection frequency in patients with severe asthma or attribute an illness report to an allergen.
+
+Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Tezepelumab](DICTIONARY.md#drug.tezepelumab) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Forced expiratory volume in one second](DICTIONARY.md#read.fev1) · [Lung](DICTIONARY.md#site.lung)
+
+Related questions · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Peak symptoms and the full response](#nasal-time) · [IgE and tissue sensitivity](#allergen-sensing)
+
+[Back to Sensing](#f03) · [All questions](ATLAS.md)
+
+<a id="nasal-time"></a>
+### Peak symptoms and the full response
+
+**Does a lower peak imply less total discomfort after treatment ends?**
+
+**HOST** — One year after treatment ended, the primary comparison of accumulated symptoms during the first hour was inconclusive. The authors reported a smaller maximum symptom score with combination treatment. A group of nasal transcripts tracked the peak score.
+
+Evidence · [Integrated nasal symptom score during the first hour](EVIDENCE.md#cat-integrated) · [Maximum nasal symptom score during the first hour](EVIDENCE.md#cat-peak) · [Coordinated expression of transcripts in nasal brush samples](EVIDENCE.md#cat-transcripts)
+
+**PATHOGEN** — The trial recorded upper respiratory illness and nasopharyngitis over two years. Participants could appear under both headings.
+
+Evidence · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#cat-respiratory)
+
+Shared study labels · NCT02237196
+
+**Shared trial** — Two responses with the same integral can have different peaks if one lasts longer. The transcript association concerns the peak. It cannot settle the primary question about total symptoms.
+
+**Limits** — Fewer people completed the final assessment than entered the trial. The study tested many expression patterns and the clinical safety terms can overlap with allergic symptoms.
+
+Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Nasal cavity mucosa](DICTIONARY.md#site.nasal) · [Nasal symptom score](DICTIONARY.md#read.nasal) · [Expression pattern in nasal brush samples](DICTIONARY.md#read.nasal-module) · [Thymic stromal lymphopoietin](DICTIONARY.md#mol.tslp)
+
+Related questions · [Airflow early and late in an allergic response](#allergen-time) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Regaining the sense of smell](#nasal-course)
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
@@ -5617,7 +5723,7 @@ Shared study labels · NCT01061203
 
 Dictionary · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
 
-Related questions · [Allergic responses across tissues](#grass-pollen) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [IgE and tissue sensitivity](#allergen-sensing)
+Related questions · [Allergic responses across tissues](#grass-pollen) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [IgE and tissue sensitivity](#allergen-sensing) · [Peak symptoms and the full response](#nasal-time)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
@@ -6018,6 +6124,12 @@ In one transplant trial early cell recovery and time to a first infection favore
 
 Read the comparisons · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [Chronic graft-versus-host disease after transplantation](EVIDENCE.md#bmt0201-chronic) · [Chronic graft-versus-host disease symptom score](EVIDENCE.md#bmt0201-symptoms) · [Mental Health Inventory psychological well-being](EVIDENCE.md#bmt0201-wellbeing)
 
+**Regaining a sense**
+
+Among people with chronic nasal inflammation, less reported difficulty and better test performance pointed in the same direction. An analysis restricted to complete visits still found substantial sensory loss in some participants.
+
+Read the comparisons · [Difficulty smelling on the nasal polyp symptom diary](EVIDENCE.md#waypoint-diary) · [Odor identification on the 40-point UPSIT](EVIDENCE.md#waypoint-identify) · [Participants meeting the anosmia cutoff of 18 or less on UPSIT](EVIDENCE.md#waypoint-anosmia)
+
 **Open question** — How often does early improvement translate into sustained return to a person’s own function when early deaths, missed visits and recurrent illness are counted?
 
 Start here · [Recovery after illness](#clinical-recovery) · Across families · [Intestinal inflammation](#gut-regulation)
@@ -6393,7 +6505,32 @@ Shared study labels · SWISS-MENINGITIS
 
 Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Cerebrospinal fluid glucose](DICTIONARY.md#read.csf) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone)
 
-Related questions · [Independence after sepsis](#sepsis-recovery) · [Inflammation, survival and lung function](#acute-survival) · [Prevention at different ages](#spleen-prevention)
+Related questions · [Independence after sepsis](#sepsis-recovery) · [Inflammation, survival and lung function](#acute-survival) · [Prevention at different ages](#spleen-prevention) · [Regaining the sense of smell](#nasal-course)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="nasal-course"></a>
+### Regaining the sense of smell
+
+**Do daily experience, a measured ability and a category of sensory loss tell the same recovery story?**
+
+**HOST** — In adults with polyps, endoscopy showed less obstruction by polyps. Participants reported less difficulty smelling and identified more odors. The complete-case analysis showed persistent anosmia in some participants in both groups.
+
+Evidence · [Endoscopic nasal polyp score on an eight-point scale](EVIDENCE.md#waypoint-polyps) · [Difficulty smelling on the nasal polyp symptom diary](EVIDENCE.md#waypoint-diary) · [Odor identification on the 40-point UPSIT](EVIDENCE.md#waypoint-identify) · [Participants meeting the anosmia cutoff of 18 or less on UPSIT](EVIDENCE.md#waypoint-anosmia)
+
+**PATHOGEN** — The trial recorded nasopharyngitis and upper respiratory tract infections during longer follow-up. Those categories can include symptoms resembling the underlying condition.
+
+Evidence · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory)
+
+Shared study labels · NCT04851964
+
+**Shared trial** — Improvement lowers a difficulty score and raises an identification score. The threshold analysis asks how many remain severely affected. Only a subset completed all the relevant tests.
+
+**Limits** — The studies of asthma and nasal polyps use different populations and windows. The safety data do not link individual illness reports to changes in sensory function or distinguish causes of smell loss.
+
+Dictionary · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Chronic rhinosinusitis](DICTIONARY.md#state.crs) · [Nasal cavity mucosa](DICTIONARY.md#site.nasal) · [Tezepelumab](DICTIONARY.md#drug.tezepelumab) · [Odor identification](DICTIONARY.md#read.anosmia) · [Endoscopic nasal polyp score](DICTIONARY.md#read.polyp) · [Nasal symptom score](DICTIONARY.md#read.nasal)
+
+Related questions · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Peak symptoms and the full response](#nasal-time) · [Hearing after meningitis](#meningitis-hearing)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 

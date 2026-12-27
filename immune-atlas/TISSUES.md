@@ -51,7 +51,7 @@ Continue with [Does a higher neutrophil count tell us how often people become il
 
 In the same bowel series, the researchers counted goblet cells among epithelial cells and CD8 T cells among immune cells. Those fractions have different denominators. The airway study instead reported the mix of cells recovered across 35 locations in ten people. A functional test asks another question about the surface.
 
-[Colon](DICTIONARY.md#site.colon) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Respiratory tract](DICTIONARY.md#site.airway) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Goblet cell](DICTIONARY.md#cell.goblet) · [Cell fraction within a sample](DICTIONARY.md#design.composition)
+[Colon](DICTIONARY.md#site.colon) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Respiratory tract](DICTIONARY.md#site.airway) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Goblet cell](DICTIONARY.md#cell.goblet) · [Cell fraction within a sample](DICTIONARY.md#design.composition) · [Nasal cavity mucosa](DICTIONARY.md#site.nasal)
 
 | Observation | Specimen and comparison | Who contributed | Report |
 |---|---|---|---|
@@ -272,6 +272,7 @@ Each count includes observations directly tagged with the term. A record may hav
 |---|---:|---:|---:|
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 0 | 0 | 1 |
 | [Bone marrow](DICTIONARY.md#site.marrow) | 8 | 0 | 4 |
+| [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 6 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 1 | 0 | 0 |
 | [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
@@ -286,15 +287,16 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |
-| [Lung](DICTIONARY.md#site.lung) | 3 | 11 | 4 |
+| [Lung](DICTIONARY.md#site.lung) | 6 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 0 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
+| [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 170 | 19 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 171 | 19 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 47 | 8 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 18 | 53 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 68 | 24 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
@@ -327,8 +329,8 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
 | [Dendritic cell](DICTIONARY.md#cell.dc) | 7 | 0 | 3 |
 | [Effector memory T cell](DICTIONARY.md#cell.tem) | 3 | 0 | 1 |
-| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 5 | 0 | 0 |
-| [Epithelial cell](DICTIONARY.md#cell.epithelium) | 7 | 0 | 3 |
+| [Eosinophil](DICTIONARY.md#cell.eosinophil) | 7 | 0 | 0 |
+| [Epithelial cell](DICTIONARY.md#cell.epithelium) | 8 | 0 | 3 |
 | [Fibroblast](DICTIONARY.md#cell.fibroblast) | 1 | 0 | 0 |
 | [Follicular dendritic cell](DICTIONARY.md#cell.fdc) | 0 | 0 | 1 |
 | [Follicular helper T cell](DICTIONARY.md#cell.tfh) | 9 | 0 | 7 |
@@ -352,7 +354,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 11 | 0 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 42 | 11 | 5 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 43 | 11 | 5 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 4 |

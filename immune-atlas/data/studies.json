@@ -2050,6 +2050,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Effects of an anti-TSLP antibody on allergen-induced asthmatic responses.",
+    "author": "Gauvreau",
+    "year": "2014",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1402895",
+    "pmc": "",
+    "id": "24846652",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24846652/",
+    "access": "Abstract and registry results",
+    "catalog_note": "The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit."
+  },
+  {
     "title": "Improved survival after transplantation of more donor plasmacytoid dendritic or naïve T cells from unrelated-donor marrow grafts: results from BMTCTN 0201.",
     "author": "Waller",
     "year": "2014",
@@ -5587,6 +5599,18 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556747/"
   },
   {
+    "title": "Effects of combination treatment with tezepelumab and allergen immunotherapy on nasal responses to allergen: A randomized controlled trial.",
+    "author": "Corren",
+    "year": "2023",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2022.08.029",
+    "pmc": "PMC12205947",
+    "id": "36223848",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36223848/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12205947/"
+  },
+  {
     "title": "Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo.",
     "author": "Rosmarin",
     "year": "2022",
@@ -6800,6 +6824,22 @@
     "access": "Article and tables"
   },
   {
+    "title": "Effect of tezepelumab on asthma exacerbations co-occurring with infection-attributed acute respiratory illnesses.",
+    "author": "Feleszko",
+    "year": "2026",
+    "journal": "Ann Allergy Asthma Immunol",
+    "doi": "10.1016/j.anai.2025.09.015",
+    "pmc": "",
+    "id": "41072729",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41072729/",
+    "access": "Article results and figures",
+    "reading": "https://doi.org/10.1016/j.anai.2025.09.015",
+    "includes": [
+      "NCT03347279"
+    ],
+    "catalog_note": "The post hoc population contains the NAVIGATOR trial in this atlas and selected groups from PATHWAY. Counting it as a separate replication would reuse participants."
+  },
+  {
     "title": "Long-Term Integrated Safety Summary of Ruxolitinib Cream in Phase 3 Clinical Trials of Patients with Vitiligo.",
     "author": "Rosmarin",
     "year": "2025",
@@ -6874,6 +6914,18 @@
     "access": "Article and tables",
     "notice": "A correction addresses shading and an axis label in figure 2B. The estimate here comes from the abstract.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41770556/"
+  },
+  {
+    "title": "Early and Sustained Improvements in Sense of Smell With Tezepelumab Treatment in Patients With Chronic Rhinosinusitis With Nasal Polyps (WAYPOINT).",
+    "author": "Mullol",
+    "year": "2026",
+    "journal": "Int Forum Allergy Rhinol",
+    "doi": "10.1002/alr.70090",
+    "pmc": "PMC13147228",
+    "id": "41493192",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41493192/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13147228/"
   },
   {
     "title": "Incidence and predictors of self-reported pulmonary exacerbations in primary ciliary dyskinesia: an international prospective cohort study.",
@@ -7483,6 +7535,17 @@
     "access": "Registry results"
   },
   {
+    "id": "NCT01405963",
+    "title": "Lung function after allergen exposure and symptoms during follow-up",
+    "author": "AMG 157 asthma trial",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01405963?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
     "id": "NCT01610414",
     "title": "Zoster vaccination after transplantation, immune and safety outcomes",
     "author": "ZOE-HSCT",
@@ -7577,6 +7640,18 @@
     "pmc": ""
   },
   {
+    "id": "NCT02237196",
+    "title": "Allergen responses and safety reports in the CATNIP trial",
+    "author": "CATNIP",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT02237196?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The lower age limit was 18 years. Denominators differ between assignment, completed challenges and adverse events."
+  },
+  {
     "id": "NCT02247739",
     "title": "Recombinant C1 inhibitor crossover study, adverse-event results",
     "author": "Recombinant C1 inhibitor study",
@@ -7667,6 +7742,18 @@
     "access": "Registry results"
   },
   {
+    "id": "NCT03347279",
+    "title": "Blood, exhaled air, lung function and respiratory events in NAVIGATOR",
+    "author": "NAVIGATOR",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03347279?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period."
+  },
+  {
     "id": "NCT03389893",
     "title": "Atopic dermatitis, skin barrier outcomes and adverse events",
     "author": "ADRN-09",
@@ -7702,6 +7789,20 @@
     "catalog_note": "The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table."
   },
   {
+    "id": "NCT03688074",
+    "title": "Bronchial cell counts, epithelial findings and adverse events in CASCADE",
+    "author": "CASCADE",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03688074?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.",
+    "notice": "The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/34739888/"
+  },
+  {
     "id": "NCT04193189",
     "title": "B-Enhancement of HBV Vaccination in Persons Living With HIV, group A results",
     "author": "BEe-HIVe",
@@ -7729,6 +7830,17 @@
     "author": "PELISTAD",
     "journal": "ClinicalTrials.gov",
     "url": "https://clinicaltrials.gov/study/NCT04718870?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
+    "id": "NCT04851964",
+    "title": "Nasal polyp score and respiratory safety reports in WAYPOINT",
+    "author": "WAYPOINT",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT04851964?tab=results",
     "year": "",
     "doi": "",
     "pmc": "",

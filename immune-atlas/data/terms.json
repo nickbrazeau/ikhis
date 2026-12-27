@@ -6874,5 +6874,159 @@
     "aliases": [
       "PsA"
     ]
+  },
+  {
+    "id": "drug.tezepelumab",
+    "label": "Tezepelumab",
+    "definition": "An antibody directed against thymic stromal lymphopoietin, studied in allergic and inflammatory airway disease.",
+    "apart": "An effect on an airway measurement does not establish how often a participant encounters a respiratory infection.",
+    "type": "perturbation",
+    "aliases": [
+      "AMG 157",
+      "MEDI9929"
+    ]
+  },
+  {
+    "id": "mol.tslp",
+    "label": "Thymic stromal lymphopoietin",
+    "definition": "A signaling protein produced in tissues including the airway epithelium. Human studies measure the protein or compare responses during treatment directed against it.",
+    "apart": "Changes in airway cells after treatment do not identify which cells originally produced the signal.",
+    "type": "molecule or complex",
+    "aliases": [
+      "TSLP"
+    ]
+  },
+  {
+    "id": "site.bronchial",
+    "label": "Bronchial mucosa",
+    "definition": "The lining and underlying mucosal tissue of a bronchus. A biopsy samples a small part of this surface.",
+    "apart": "Cells below the epithelium, cells in airway secretions and cells in blood have different denominators.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Bronchial mucous membrane"
+    ]
+  },
+  {
+    "id": "site.nasal",
+    "label": "Nasal cavity mucosa",
+    "definition": "The lining of the nasal cavity. Surface brushings, secretions and structural assessments sample different features of the same region.",
+    "apart": "A nasal symptom score also depends on how symptoms are perceived.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Nasal mucosa"
+    ]
+  },
+  {
+    "id": "state.airway-asthma",
+    "label": "Asthma",
+    "definition": "A chronic airway disorder with variable symptoms and limitation of airflow. Study populations can be defined by disease control, severity or a particular inflammatory pattern.",
+    "apart": "Severe asthma trials need not require sensitization to allergens. Separate acute worsening from a diagnosed respiratory infection.",
+    "type": "immune state",
+    "aliases": [
+      "Uncontrolled asthma"
+    ]
+  },
+  {
+    "id": "state.crs",
+    "label": "Chronic rhinosinusitis",
+    "definition": "Persistent inflammation of the nose and paranasal sinuses. Some trials require visible nasal polyps in addition to symptoms.",
+    "apart": "A study confined to people with polyps cannot describe all forms of rhinosinusitis. A chronic diagnosis also differs from an acute infection report.",
+    "type": "immune state",
+    "aliases": [
+      "Chronic sinusitis"
+    ]
+  },
+  {
+    "id": "read.fev1",
+    "label": "Forced expiratory volume in one second",
+    "definition": "The volume of air expelled in the first second of a forced expiration. Trials report volumes and changes relative to a reference measurement.",
+    "apart": "An acute fall during a controlled test and a long-term increase in resting lung function have different baselines and time scales.",
+    "type": "host measurement",
+    "aliases": [
+      "FEV1",
+      "FEV₁"
+    ]
+  },
+  {
+    "id": "read.feno",
+    "label": "Fractional exhaled nitric oxide",
+    "definition": "The concentration of nitric oxide in exhaled air, used as an airway inflammatory marker.",
+    "apart": "The gas measurement and the number of circulating eosinophils are different quantities. Neither counts an infection.",
+    "type": "host measurement",
+    "aliases": [
+      "FeNO"
+    ]
+  },
+  {
+    "id": "read.airway-histology",
+    "label": "Bronchial epithelial integrity",
+    "definition": "A microscopic classification of the sampled surface as intact, damaged or missing its covering layer.",
+    "apart": "Tissue appearance, permeability, mucociliary transport and reported respiratory illness require separate measurements.",
+    "type": "host measurement",
+    "aliases": [
+      "Airway epithelial integrity"
+    ]
+  },
+  {
+    "id": "read.anosmia",
+    "label": "Odor identification",
+    "definition": "The ability to identify presented smells on a standardized test. A score can also be categorized using an explicit threshold.",
+    "apart": "A self-report of difficulty smelling measures a related experience. The two scales can run in opposite directions.",
+    "type": "host measurement",
+    "aliases": [
+      "UPSIT",
+      "Anosmia",
+      "Smell identification"
+    ]
+  },
+  {
+    "id": "read.polyp",
+    "label": "Endoscopic nasal polyp score",
+    "definition": "A score combining endoscopic ratings from both sides of the nose.",
+    "apart": "Polyp size does not measure odor identification or prove an infectious cause.",
+    "type": "host measurement",
+    "aliases": [
+      "Nasal polyp score"
+    ]
+  },
+  {
+    "id": "read.asthma-episode",
+    "label": "Annualized asthma exacerbation rate",
+    "definition": "A model estimate of the number of qualifying episodes of asthma worsening per person-year.",
+    "apart": "One person can experience several exacerbations. The episode count does not indicate which events had a microbial cause.",
+    "type": "host measurement",
+    "aliases": [
+      "AAER"
+    ]
+  },
+  {
+    "id": "event.illness-overlap",
+    "label": "Asthma exacerbation overlapping respiratory illness",
+    "definition": "A respiratory illness report attributed to infection and an asthma exacerbation that overlap within a defined time window.",
+    "apart": "The combined event can change if either component changes. Timing alone cannot distinguish an infection trigger from coincident reporting.",
+    "type": "clinical event",
+    "aliases": [
+      "Concurrent respiratory illness"
+    ]
+  },
+  {
+    "id": "read.eos",
+    "label": "Blood eosinophil count",
+    "definition": "The number of eosinophils per unit volume of blood.",
+    "apart": "A lower blood count can coexist with a different pattern in sampled airway tissue.",
+    "type": "host measurement",
+    "aliases": [
+      "Absolute eosinophil count"
+    ]
+  },
+  {
+    "id": "read.nasal-module",
+    "label": "Expression pattern in nasal brush samples",
+    "definition": "A group of transcripts whose measured abundance varies together in samples from the nasal surface.",
+    "apart": "A change in the cells sampled or the expression of genes within cells can affect this measure.",
+    "type": "host measurement",
+    "aliases": [
+      "Nasal gene module"
+    ]
   }
 ]

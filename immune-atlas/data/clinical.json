@@ -902,5 +902,30 @@
       "ana-background",
       "ana-response"
     ]
+  },
+  {
+    "id": "illness-overlap",
+    "name": "Respiratory symptoms around an asthma attack",
+    "entry": "airway-attacks",
+    "start": "Did the study count all reported illnesses, attacks, or people who experienced both within a time window?",
+    "reading": "Compare the event window and denominator first. The pooled study required overlap and included people in the original trial.",
+    "observations": [
+      "tez-overlap",
+      "nav-illness",
+      "nav-annual",
+      "nav-feno"
+    ]
+  },
+  {
+    "id": "smell-recovery",
+    "name": "Nasal symptoms while smell improves",
+    "entry": "nasal-course",
+    "start": "Can reports of respiratory illness and better average odor identification coexist?",
+    "reading": "A safety report, an average test score and the number below a threshold count different things. Read the analysis population for each.",
+    "observations": [
+      "waypoint-respiratory",
+      "waypoint-identify",
+      "waypoint-anosmia"
+    ]
   }
 ]

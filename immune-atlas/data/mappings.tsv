@@ -90,6 +90,7 @@ drug.ruxolitinib	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	In
 drug.secukinumab	Ingredient	RxNorm:1599788	secukinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.sirolimus	Ingredient	RxNorm:35302	sirolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tacrolimus	Ingredient	RxNorm:42316	tacrolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.tezepelumab	Ingredient	RxNorm:2587789	tezepelumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tisa	Ingredient	RxNorm:1986438	tisagenlecleucel	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tocilizumab	Ingredient	RxNorm:612865	tocilizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tofacitinib	Ingredient	RxNorm:1357536	tofacitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -285,6 +286,8 @@ mol.tryptase	Example gene	HGNC:12019	TPSAB1	UniProtKB cross-reference	2026-12-27
 mol.tryptase	Example gene	HGNC:14120	TPSB2	UniProtKB cross-reference	2026-12-27	Encodes the linked example P20231.	UniProtKB:P20231
 mol.tryptase	Example protein	UniProtKB:P20231	Tryptase beta-2	Reviewed human record	2026-12-27	Example of a human mast-cell tryptase. Interpretation of a total concentration does not require resolution to one form.	HGNC:14120
 mol.tryptase	Example protein	UniProtKB:Q15661	Tryptase alpha/beta-1	Reviewed human record	2026-12-27	Example of a human mast-cell tryptase. Interpretation of a total concentration does not require resolution to one form.	HGNC:12019
+mol.tslp	Encoding gene	HGNC:30743	TSLP	UniProtKB cross-reference	2026-12-27	-	UniProtKB:Q969D9
+mol.tslp	Human protein	UniProtKB:Q969D9	Thymic stromal lymphopoietin	Reviewed human record	2026-12-27	-	HGNC:30743
 pt.aspirin	Ingredient	RxNorm:1191	aspirin	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 pt.dupilumab	Ingredient	RxNorm:1876376	dupilumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 pt.marne-cel	Ingredient	RxNorm:2740382	marnetegragene autotemcel	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -297,6 +300,7 @@ pt.vedolizumab	Ingredient	RxNorm:1538097	vedolizumab	07-Dec-2026	2026-12-27	Ingr
 site.airway	Concept	UBERON:0000065	respiratory tract	2026-11-05	2026-12-27	-	-
 site.alveoli	Broader category	UBERON:0002299	alveolus of lung	2026-11-05	2026-12-27	The atlas specifies the airspace within the alveolus.	-
 site.blood	Broader category	UBERON:0000178	blood	2026-11-05	2026-12-27	The reference includes blood sampled outside the peripheral circulation.	-
+site.bronchial	Concept	UBERON:0000410	bronchial mucosa	2026-11-05	2026-12-27	-	-
 site.cilia	Broader category	GO:0031514	motile cilium	2026-07-26	2026-12-27	The atlas entry concerns motile cilia in the airway.	-
 site.colon	Concept	UBERON:0001155	colon	2026-11-05	2026-12-27	-	-
 site.cord	Concept	UBERON:0012168	umbilical cord blood	2026-11-05	2026-12-27	-	-
@@ -321,6 +325,7 @@ site.marrow	Concept	UBERON:0002371	bone marrow	2026-11-05	2026-12-27	-	-
 site.milk	Broader category	UBERON:0001913	milk	2026-11-05	2026-12-27	The atlas is restricted to human milk.	-
 site.mln	Concept	UBERON:0002509	mesenteric lymph node	2026-11-05	2026-12-27	-	-
 site.mouth	Concept	UBERON:0003729	mouth mucosa	2026-11-05	2026-12-27	-	-
+site.nasal	Concept	UBERON:0001826	nasal cavity mucosa	2026-11-05	2026-12-27	-	-
 site.node	Broader category	UBERON:0000029	lymph node	2026-11-05	2026-12-27	The reference does not specify the tissue drained by this node.	-
 site.placenta	Concept	UBERON:0001987	placenta	2026-11-05	2026-12-27	-	-
 site.red-pulp	Concept	UBERON:0001250	red pulp of spleen	2026-11-05	2026-12-27	-	-
@@ -333,6 +338,7 @@ site.thymic-medulla	Concept	UBERON:0002124	medulla of thymus	2026-11-05	2026-12-
 site.thymus	Concept	UBERON:0002370	thymus	2026-11-05	2026-12-27	-	-
 site.tonsil	Concept	UBERON:0002372	tonsil	2026-11-05	2026-12-27	-	-
 state.22q	Concept	MONDO:0018923	22q11.2 deletion syndrome	2026-12-01	2026-12-27	Refers to the deletion syndrome in the named cohorts, not all causes of athymia.	-
+state.airway-asthma	Concept	MONDO:0004979	asthma	2026-12-01	2026-12-27	-	-
 state.apeced	Concept	MONDO:0009411	autoimmune polyendocrine syndrome type 1	2026-12-01	2026-12-27	-	-
 state.asthma	Concept	MONDO:0004784	allergic asthma	2026-12-01	2026-12-27	-	-
 state.ball	Concept	MONDO:0004947	B-cell acute lymphoblastic leukemia	2026-12-01	2026-12-27	-	-
@@ -346,6 +352,7 @@ state.cgd	Concept	MONDO:0018305	chronic granulomatous disease	2026-12-01	2026-12
 state.cirrhosis	Concept	MONDO:0005155	cirrhosis of liver	2026-12-01	2026-12-27	-	-
 state.congenital-asplenia	Example	MONDO:0010066	familial isolated congenital asplenia	2026-12-01	2026-12-27	The clinical series includes relatives and sporadic cases. The broader atlas term also indexes congenital absence without a documented family history.	-
 state.copd	Concept	MONDO:0005002	chronic obstructive pulmonary disease	2026-12-01	2026-12-27	-	-
+state.crs	Concept	MONDO:0006031	chronic rhinosinusitis	2026-12-01	2026-12-27	The featured trial required nasal polyps.	-
 state.ctcl	Concept	MONDO:0000607	primary cutaneous T-cell non-Hodgkin lymphoma	2026-12-01	2026-12-27	-	-
 state.dialysis	Broader category	MONDO:0004375	end stage renal failure	2026-12-01	2026-12-27	The disease term omits current dialysis treatment.	-
 state.fanconi	Concept	MONDO:0019391	Fanconi anemia	2026-12-01	2026-12-27	Includes several genetic forms. The studies use a clinical or laboratory diagnosis and report varying marrow status.	-
@@ -366,6 +373,7 @@ state.mkd	Concept	MONDO:0017708	mevalonate kinase deficiency	2026-12-01	2026-12-
 state.ms	Concept	MONDO:0005301	multiple sclerosis	2026-12-01	2026-12-27	-	-
 state.pcd	Concept	MONDO:0016575	primary ciliary dyskinesia	2026-12-01	2026-12-27	-	-
 state.pnh	Concept	MONDO:0100244	paroxysmal nocturnal hemoglobinuria	2026-12-01	2026-12-27	-	-
+state.psa	Concept	MONDO:0011849	psoriatic arthritis	2026-12-01	2026-12-27	-	-
 state.psoriasis	Broader category	MONDO:0005083	psoriasis	2026-12-01	2026-12-27	The studies here specify plaque psoriasis.	-
 state.ra	Concept	MONDO:0008383	rheumatoid arthritis	2026-12-01	2026-12-27	-	-
 state.rhinitis	Concept	MONDO:0011786	allergic rhinitis	2026-12-01	2026-12-27	-	-

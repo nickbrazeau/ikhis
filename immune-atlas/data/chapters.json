@@ -151,7 +151,8 @@
             "site.airway",
             "cell.epithelium",
             "cell.goblet",
-            "design.composition"
+            "design.composition",
+            "site.nasal"
           ],
           "question": "intestinal-probes",
           "limit": "Proportions among sampled cells cannot be converted to organ-wide cell counts or rates of passage across the surface."
@@ -297,6 +298,16 @@
           "trauma-response-b",
           "trauma-shock-a",
           "trauma-shock-b"
+        ]
+      },
+      {
+        "heading": "One airway, several readouts",
+        "text": "A bronchial biopsy showed a pronounced change in eosinophils. A separate reading of the epithelial surface was less decisive. In a different trial, lower asthma attack rates affected how many people could meet a combined definition of an attack with a reported illness.",
+        "observations": [
+          "cascade-eos",
+          "cascade-epithelium",
+          "nav-annual",
+          "tez-overlap"
         ]
       }
     ]
@@ -1202,6 +1213,15 @@
           "bmt0201-chronic",
           "bmt0201-symptoms",
           "bmt0201-wellbeing"
+        ]
+      },
+      {
+        "heading": "Regaining a sense",
+        "text": "Among people with chronic nasal inflammation, less reported difficulty and better test performance pointed in the same direction. An analysis restricted to complete visits still found substantial sensory loss in some participants.",
+        "observations": [
+          "waypoint-diary",
+          "waypoint-identify",
+          "waypoint-anosmia"
         ]
       }
     ]

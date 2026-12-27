@@ -679,7 +679,8 @@
       "clinical-recovery",
       "ciliary-transport",
       "surface-antibodies",
-      "airway-hydration"
+      "airway-hydration",
+      "airway-cells"
     ]
   },
   {
@@ -1424,7 +1425,133 @@
       "grass-pollen",
       "skin-barrier",
       "interferon-source",
-      "rhinitis-outcomes"
+      "rhinitis-outcomes",
+      "airway-cells",
+      "allergen-time"
+    ]
+  },
+  {
+    "id": "airway-cells",
+    "family": "F03",
+    "name": "Bronchial inflammation and epithelial integrity",
+    "question": "Does a change in inflammatory cells beneath an airway surface imply that the surface has recovered?",
+    "link": "Shared trial",
+    "observations": [
+      "cascade-eos",
+      "cascade-neut",
+      "cascade-epithelium",
+      "cascade-nose"
+    ],
+    "terms": [
+      "fn.trigger-inflammation",
+      "site.bronchial",
+      "mol.tslp",
+      "drug.tezepelumab",
+      "cell.eosinophil",
+      "cell.neutrophil",
+      "cell.epithelium"
+    ],
+    "host": "Tezepelumab and placebo groups differed in the change in submucosal eosinophils. The neutrophil estimate was less precise. A smaller biopsy set supplied separate measurements of intact epithelial coverage.",
+    "clinical": "Nasopharyngitis was reported in 22 and 21 people in the full treatment groups. These totals include participants without paired tissue measurements.",
+    "reading": "A large relative change in one cell population can coexist with little separation in the average integrity measure. Cell counts and epithelial appearance answer different questions even at one site.",
+    "boundary": "Neither the paired biopsies nor the safety table establish a link between an individual’s tissue response and subsequent illness. Morphology alone cannot establish restored barrier function.",
+    "related": [
+      "airway-attacks",
+      "allergen-time",
+      "airway-clearance"
+    ]
+  },
+  {
+    "id": "airway-attacks",
+    "family": "F03",
+    "name": "Airway signals, asthma attacks and respiratory illness",
+    "question": "When an asthma attack overlaps a respiratory illness, what changed in the trial?",
+    "link": "Overlapping trials",
+    "observations": [
+      "nav-feno",
+      "nav-blood",
+      "nav-volume",
+      "nav-annual",
+      "nav-illness",
+      "tez-overlap"
+    ],
+    "terms": [
+      "fn.trigger-inflammation",
+      "site.airway",
+      "state.airway-asthma",
+      "mol.tslp",
+      "read.feno",
+      "read.eos",
+      "read.asthma-episode",
+      "event.illness-overlap"
+    ],
+    "host": "The severe asthma trial found changes in exhaled nitric oxide, blood eosinophils and lung function. The number with results differed across measures. The annual attack rate was lower in the active group.",
+    "clinical": "A pooled analysis counted people whose attacks overlapped reported respiratory illness. Its window began seven days before an attack. The original trial also reported respiratory diagnoses separately, with different patterns by label.",
+    "reading": "An overlap can become less common because attacks become less common. Exacerbation rates count episodes, while the pooled comparison counts affected people over time. The two measures cannot be subtracted.",
+    "boundary": "The pooled analysis reuses trial participants and depends on investigator reports. It cannot identify the effect on infections confirmed by a laboratory or establish what caused each attack.",
+    "related": [
+      "airway-cells",
+      "allergen-sensing",
+      "nasal-course"
+    ]
+  },
+  {
+    "id": "allergen-time",
+    "family": "F03",
+    "name": "Airflow early and late in an allergic response",
+    "question": "Does the airway response to an allergen look the same at different times?",
+    "link": "Shared trial",
+    "observations": [
+      "amg-early",
+      "amg-volume",
+      "amg-illness"
+    ],
+    "terms": [
+      "fn.recognize-allergen",
+      "drug.tezepelumab",
+      "state.asthma",
+      "read.fev1",
+      "site.lung"
+    ],
+    "host": "A small trial reported early and late falls in expiratory volume on two visits. The adjusted intervals are wide. The later visit also had fewer evaluable measurements.",
+    "clinical": "Nasopharyngitis was recorded for four people in each group. The groups contributing to safety follow-up were larger than those with late spirometry.",
+    "reading": "The relative attenuation in the paper and the adjusted difference in percentage points in the registry describe the same response. The reported intervals do not test whether effects differed by phase.",
+    "boundary": "The experiment concerns a controlled allergic response. It cannot determine infection frequency in patients with severe asthma or attribute an illness report to an allergen.",
+    "related": [
+      "airway-cells",
+      "nasal-time",
+      "allergen-sensing"
+    ]
+  },
+  {
+    "id": "nasal-time",
+    "family": "F03",
+    "name": "Peak symptoms and the full response",
+    "question": "Does a lower peak imply less total discomfort after treatment ends?",
+    "link": "Shared trial",
+    "observations": [
+      "cat-integrated",
+      "cat-peak",
+      "cat-transcripts",
+      "cat-respiratory"
+    ],
+    "terms": [
+      "fn.recognize-allergen",
+      "state.rhinitis",
+      "site.nasal",
+      "read.nasal",
+      "read.nasal-module",
+      "mol.tslp"
+    ],
+    "host": "One year after treatment ended, the primary comparison of accumulated symptoms during the first hour was inconclusive. The authors reported a smaller maximum symptom score with combination treatment. A group of nasal transcripts tracked the peak score.",
+    "clinical": "The trial recorded upper respiratory illness and nasopharyngitis over two years. Participants could appear under both headings.",
+    "reading": "Two responses with the same integral can have different peaks if one lasts longer. The transcript association concerns the peak. It cannot settle the primary question about total symptoms.",
+    "boundary": "Fewer people completed the final assessment than entered the trial. The study tested many expression patterns and the clinical safety terms can overlap with allergic symptoms.",
+    "related": [
+      "allergen-time",
+      "grass-pollen",
+      "rhinitis-outcomes",
+      "nasal-course"
     ]
   },
   {
@@ -6267,7 +6394,8 @@
       "grass-pollen",
       "food-tolerance",
       "allergy-withdrawal",
-      "allergen-sensing"
+      "allergen-sensing",
+      "nasal-time"
     ]
   },
   {
@@ -7221,7 +7349,40 @@
     "related": [
       "sepsis-recovery",
       "acute-survival",
-      "spleen-prevention"
+      "spleen-prevention",
+      "nasal-course"
+    ]
+  },
+  {
+    "id": "nasal-course",
+    "family": "F12",
+    "name": "Regaining the sense of smell",
+    "question": "Do daily experience, a measured ability and a category of sensory loss tell the same recovery story?",
+    "link": "Shared trial",
+    "observations": [
+      "waypoint-polyps",
+      "waypoint-diary",
+      "waypoint-identify",
+      "waypoint-anosmia",
+      "waypoint-respiratory"
+    ],
+    "terms": [
+      "fn.restore-organ",
+      "state.crs",
+      "site.nasal",
+      "drug.tezepelumab",
+      "read.anosmia",
+      "read.polyp",
+      "read.nasal"
+    ],
+    "host": "In adults with polyps, endoscopy showed less obstruction by polyps. Participants reported less difficulty smelling and identified more odors. The complete-case analysis showed persistent anosmia in some participants in both groups.",
+    "clinical": "The trial recorded nasopharyngitis and upper respiratory tract infections during longer follow-up. Those categories can include symptoms resembling the underlying condition.",
+    "reading": "Improvement lowers a difficulty score and raises an identification score. The threshold analysis asks how many remain severely affected. Only a subset completed all the relevant tests.",
+    "boundary": "The studies of asthma and nasal polyps use different populations and windows. The safety data do not link individual illness reports to changes in sensory function or distinguish causes of smell loss.",
+    "related": [
+      "airway-attacks",
+      "nasal-time",
+      "meningitis-hearing"
     ]
   },
   {

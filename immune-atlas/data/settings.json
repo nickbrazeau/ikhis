@@ -959,6 +959,29 @@
     "limit": "Relief of allergic symptoms can change respiratory reporting without a corresponding change in laboratory-confirmed illness. Follow-up on treatment and after withdrawal addresses different questions."
   },
   {
+    "id": "airway-tslp",
+    "name": "Asthma, rhinitis and nasal polyps during TSLP treatment",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "cascade-nose",
+      "nav-illness",
+      "tez-overlap",
+      "cat-respiratory",
+      "amg-illness",
+      "waypoint-respiratory"
+    ],
+    "terms": [
+      "drug.tezepelumab",
+      "state.airway-asthma",
+      "state.asthma",
+      "state.crs",
+      "state.rhinitis"
+    ],
+    "who": "Trials enrolled people with mild allergic asthma, severe or uncontrolled asthma, cat allergy or chronic sinus disease with polyps.",
+    "comparison": "Read the active and control groups within each trial. One pooled analysis required overlap between an illness report and asthma worsening.",
+    "limit": "Airway symptoms can reflect the underlying condition. The trials used different reporting periods and case definitions. The pooled analysis reuses NAVIGATOR participants."
+  },
+  {
     "id": "bowel-therapy",
     "name": "Biologic treatment and inflammatory bowel disease",
     "group": "Immune-directed treatment",

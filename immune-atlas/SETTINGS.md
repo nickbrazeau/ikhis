@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 90 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 91 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,7 +24,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
@@ -938,6 +938,26 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desens
 - NCT01061203 · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
 - NCT01061203 · [Nonserious upper respiratory tract infection reports](EVIDENCE.md#gap-uri)
 - PMID-26605703 · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
+
+<a id="airway-tslp"></a>
+### Asthma, rhinitis and nasal polyps during TSLP treatment
+
+Trials enrolled people with mild allergic asthma, severe or uncontrolled asthma, cat allergy or chronic sinus disease with polyps.
+
+**Comparison** — Read the active and control groups within each trial. One pooled analysis required overlap between an illness report and asthma worsening.
+
+**Limits** — Airway symptoms can reflect the underlying condition. The trials used different reporting periods and case definitions. The pooled analysis reuses NAVIGATOR participants.
+
+Dictionary · [Tezepelumab](DICTIONARY.md#drug.tezepelumab) · [Asthma](DICTIONARY.md#state.airway-asthma) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Chronic rhinosinusitis](DICTIONARY.md#state.crs) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis)
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells) · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks) · [Peak symptoms and the full response](ATLAS.md#nasal-time) · [Airflow early and late in an allergic response](ATLAS.md#allergen-time) · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+- NCT03688074 · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
+- NCT03347279 · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#nav-illness)
+- PATHWAY-NAVIGATOR-POOL · [Participants with an asthma exacerbation overlapping a reported respiratory illness attributed to infection](EVIDENCE.md#tez-overlap)
+- NCT02237196 · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#cat-respiratory)
+- NCT01405963 · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
+- NCT04851964 · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory)
 
 <a id="bowel-therapy"></a>
 ### Biologic treatment and inflammatory bowel disease

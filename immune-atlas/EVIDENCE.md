@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-599 HOST · 543 PATHOGEN · 112 CONTEXT
+615 HOST · 549 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -12623,6 +12623,352 @@ Article and tables · Study B, Table 3, influenza rows. Table 1 and Methods, pri
 Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#tofa-continue-flu)
+
+<a id="cascade-eos"></a>
+### cascade-eos · Change in eosinophil density below the bronchial epithelium
+
+**Adjusted geometric mean ratios of final to initial counts were 0.11 vs 0.75. The ratio of these changes was 0.15.** 95% CI 0.05–0.41 in the analysis description. The registry also lists a 90% CI of 0.06–0.35. Nominal P &lt; .001.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 48 vs 51 with evaluable cell measurements. The outcome heading lists 54 vs 56. Safety groups numbered 59 vs 57.
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — Paired biopsies were required. Changes are relative to the baseline density in each group. The trial examined several cell populations without a multiplicity correction.
+
+[CASCADE](SOURCES.md#nct03688074) · NCT03688074 · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results)
+
+Registry results · Posted outcome 1, eosinophils, row denominators and ANCOVA description.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-eos)
+
+<a id="cascade-neut"></a>
+### cascade-neut · Change in neutrophil density in bronchial tissue
+
+**Adjusted geometric mean ratios of final to initial counts were 1.11 vs 0.81. Their ratio was 1.36.** 95% CI 0.94–1.97. The registry’s 90% interval was 0.99–1.86. Nominal P = .106.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 48 vs 51 with evaluable cell measurements. The outcome heading lists 54 vs 56. Safety groups numbered 59 vs 57.
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — The same biopsies supplied the eosinophil result. The neutrophil interval includes little change and a substantial increase. Separate tests do not establish a cell-by-treatment interaction.
+
+[CASCADE](SOURCES.md#nct03688074) · NCT03688074 · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results)
+
+Registry results · Posted outcome 1, neutrophils, row denominators and ANCOVA description.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-neut)
+
+<a id="cascade-epithelium"></a>
+### cascade-epithelium · Change in the fraction of bronchial epithelium judged intact
+
+**Adjusted geometric mean ratios of the final to initial intact fraction were 0.87 vs 0.84.** Group 90% CIs 0.61–1.23 and 0.59–1.19. No contrast interval posted.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Bronchial biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 45 vs 46 evaluable for integrity among 59 vs 57 in the safety groups
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — The ratios are relative changes in a fraction. They are neither absolute percentages of intact lining nor a measure of transport through it.
+
+[CASCADE](SOURCES.md#nct03688074) · NCT03688074 · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results)
+
+Registry results · Posted outcome 3, intact epithelium row.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-epithelium)
+
+<a id="nav-blood"></a>
+### nav-blood · Change in circulating eosinophil count
+
+**Adjusted mean changes −170.02 vs −40.15 cells/µL.** Group standard errors 9.222 and 9.254 cells/µL.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Tezepelumab versus placebo
+- Denominator — 458 vs 451 with week 52 data
+- Window — Change from baseline at week 52
+- Limits — The trial reported the numbers contributing this measure separately from the smaller number assessed for exhaled nitric oxide.
+
+[NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+Registry results · Posted outcome 18, blood eosinophils.
+
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-blood)
+
+<a id="nav-feno"></a>
+### nav-feno · Change in fractional exhaled nitric oxide
+
+**Adjusted mean changes −17.29 vs −3.46 parts per billion.** Group standard errors 1.156 and 1.165 parts per billion.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Exhaled air
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 440 vs 426 with results at week 52
+- Window — Change from baseline at week 52
+- Limits — The concentration in exhaled air is an inflammatory marker. It cannot identify the producing cells or quantify the amount of signal in a tissue biopsy.
+
+[NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+Registry results · Posted outcome 8, clinic FeNO.
+
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-feno)
+
+<a id="nav-volume"></a>
+### nav-volume · Change in prebronchodilator FEV₁
+
+**Adjusted mean changes 0.23 vs 0.10 L. Difference 0.13 L.** 95% CI 0.08–0.18 L.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Lung
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Lung
+- Comparison — Tezepelumab versus placebo
+- Denominator — 471 vs 453 with spirometry results
+- Window — Change from baseline at week 52
+- Limits — This comparison measures lung function at a scheduled visit. A person can have intervening attacks and still contribute to that visit.
+
+[NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+Registry results · Posted outcome 3, week 52 lung function and contrast.
+
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-volume)
+
+<a id="nav-annual"></a>
+### nav-annual · Annualized rate of asthma exacerbations
+
+**Estimated rates 0.93 vs 2.10 episodes per year. Rate ratio 0.44.** 95% CI 0.37–0.53.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Clinical follow-up
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical course · Whole person
+- Comparison — Tezepelumab versus placebo
+- Denominator — 528 vs 531 in the full analysis set
+- Window — 52 weeks
+- Limits — The study counted exacerbations reported by investigators without adjudication. These include episodes without a recorded infection. Individuals could contribute more than once.
+
+[NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+Registry results · Posted outcome 1, annual rate in the entire primary population.
+
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-annual)
+
+<a id="amg-volume"></a>
+### amg-volume · Difference in the late fall in FEV₁ after an allergen assessment
+
+**The maximum fall was 34.0% smaller with active treatment on day 42 and 45.9% smaller on day 84. Posted adjusted differences in the signed changes were 7.65 and 9.91 percentage points.** 95% CIs for the absolute contrasts −1.30 to 16.60 and 1.59 to 18.23 points, respectively. P = .09 and .02.
+
+- Randomized placebo-controlled trial · Adults with mild allergic asthma in the AMG 157 study · Lung
+- Index · Immunomodulatory therapy · Noninfectious challenge · Functional challenge outcome · Lung
+- Comparison — Tezepelumab versus placebo
+- Denominator — 31 randomized, 16 active and 15 placebo. At days 42 and 84 the registry lists 15 vs 15 and 14 vs 12 for this outcome.
+- Window — Late response on study days 42 and 84
+- Limits — The paper expresses relative attenuation. The posted analysis expresses the same measurements in percentage points adjusted for baseline. Positive values mean less decline. The visits reuse participants.
+
+[Gauvreau 2014](SOURCES.md#24846652) · NCT01405963 · [PMID 24846652](https://pubmed.ncbi.nlm.nih.gov/24846652/)
+
+Abstract and registry results · Abstract, late response and Methods. Evaluable counts, contrasts and intervals from NCT01405963, outcome 1.
+
+> Catalog note · The article abstract and the matching registry give different scales for the same late response. The registration and its baseline table identify the population. The analysis unit is a participant at a visit.
+
+Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
+
+[Measurement index and dictionary terms](MEASURES.md#amg-volume)
+
+<a id="amg-early"></a>
+### amg-early · Early change in FEV₁ during a controlled allergen assessment
+
+**Adjusted differences in the signed change were 8.57 and 10.27 percentage points, respectively.** 95% CIs 0.01–17.13 and −0.46 to 21.00 points.
+
+- Randomized placebo-controlled trial · Adults with mild allergic asthma in the AMG 157 study · Lung
+- Index · Immunomodulatory therapy · Noninfectious challenge · Functional challenge outcome · Lung
+- Comparison — Tezepelumab versus placebo
+- Denominator — 15 vs 15 at day 42 and 14 vs 13 at day 84
+- Window — Early response on study days 42 and 84
+- Limits — This was a secondary early response. A positive difference means less decline. One additional placebo recipient contributed to the early compared with the late result on day 84.
+
+[AMG 157 asthma trial](SOURCES.md#nct01405963) · NCT01405963 · [NCT01405963](https://clinicaltrials.gov/study/NCT01405963?tab=results)
+
+Registry results · Posted outcome 6, visit-specific counts and treatment contrasts.
+
+Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
+
+[Measurement index and dictionary terms](MEASURES.md#amg-early)
+
+<a id="cat-integrated"></a>
+### cat-integrated · Integrated nasal symptom score during the first hour
+
+**Posted adjusted difference −0.51 symptom-score hours.** 95% CI −1.51 to 0.49. P = .314.
+
+- Randomized placebo-controlled trial · Adults with allergic rhinitis and cat allergy in the four-group CATNIP trial · Nasal assessment
+- Index · Immunomodulatory therapy · Noninfectious challenge · Symptoms or reactivity · Airway
+- Comparison — Tezepelumab plus cat allergen immunotherapy versus allergen immunotherapy alone
+- Denominator — 32 vs 31 assigned in the two highlighted groups, 121 randomized overall
+- Window — Week 104, a year after the treatment period
+- Limits — This was the primary comparison. The registry separately displays means of 2.46 and 2.81. Their subtraction differs from the reported model contrast. The contrast is retained as posted.
+
+[CATNIP](SOURCES.md#nct02237196) · NCT02237196 · [NCT02237196](https://clinicaltrials.gov/study/NCT02237196?tab=results)
+
+Registry results · Posted outcome 1, statistical analysis of the two immunotherapy groups.
+
+> Catalog note · The lower age limit was 18 years. Denominators differ between assignment, completed challenges and adverse events.
+
+Questions · [Peak symptoms and the full response](ATLAS.md#nasal-time)
+
+[Measurement index and dictionary terms](MEASURES.md#cat-integrated)
+
+<a id="cat-peak"></a>
+### cat-peak · Maximum nasal symptom score during the first hour
+
+**Mean peak scores were 4.67 and 6.16 points.** Group 95% CIs 3.59–5.74 and 5.13–7.19 points.
+
+- Randomized placebo-controlled trial · Adults with allergic rhinitis and cat allergy in the four-group CATNIP trial · Nasal assessment
+- Index · Immunomodulatory therapy · Noninfectious challenge · Symptoms or reactivity · Airway
+- Comparison — Tezepelumab plus cat allergen immunotherapy versus allergen immunotherapy alone
+- Denominator — 24 vs 25 with a reported score among 32 vs 31 originally assigned
+- Window — Week 104
+- Limits — Peak score was a secondary endpoint. These means describe the available participants, while the trial report uses a repeated-measures model for the comparison.
+
+[CATNIP](SOURCES.md#nct02237196) · NCT02237196 · [NCT02237196](https://clinicaltrials.gov/study/NCT02237196?tab=results)
+
+Registry results · Posted outcome 5, week 104. Trial article, Figure 1B.
+
+> Catalog note · The lower age limit was 18 years. Denominators differ between assignment, completed challenges and adverse events.
+
+Questions · [Peak symptoms and the full response](ATLAS.md#nasal-time)
+
+[Measurement index and dictionary terms](MEASURES.md#cat-peak)
+
+<a id="cat-transcripts"></a>
+### cat-transcripts · Coordinated expression of transcripts in nasal brush samples
+
+**Of 18 modules examined for group differences, a 143-gene module showed lower expression with combination therapy than with immunotherapy alone and placebo at both follow-up visits. Higher expression tracked higher peak symptom scores.** Reported false discovery rates below .05 for the highlighted comparisons and association.
+
+- Randomized placebo-controlled trial · Adults with allergic rhinitis and cat allergy in the four-group CATNIP trial · Nasal mucosa
+- Index · Immunomodulatory therapy · Noninfectious challenge · Gene expression · Airway
+- Comparison — Tezepelumab plus cat allergen immunotherapy versus allergen immunotherapy alone
+- Denominator — 121 randomized, 86 completed follow-up. The number with RNA data at each visit differs from the trial denominator.
+- Window — Baseline and weeks 52 and 104
+- Limits — The authors fitted a mediation model. Random assignment of treatment does not randomize expression of a selected module. The primary integrated symptom contrast remained uncertain.
+
+[Corren 2023](SOURCES.md#36223848) · NCT02237196 · [PMID 36223848](https://pubmed.ncbi.nlm.nih.gov/36223848/)
+
+Article and tables · Results on nasal gene expression, Figure 3A–B. Primary and secondary comparisons, Figure 1.
+
+Questions · [Peak symptoms and the full response](ATLAS.md#nasal-time)
+
+[Measurement index and dictionary terms](MEASURES.md#cat-transcripts)
+
+<a id="waypoint-polyps"></a>
+### waypoint-polyps · Endoscopic nasal polyp score on an eight-point scale
+
+**Posted mean changes −2.458 vs −0.380 points. Adjusted difference −2.078 points.** 95% CI −2.399 to −1.757 points.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Nasal cavity
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 203 vs 205 assigned. Longitudinal analysis of the trial population.
+- Window — Change from baseline at week 52
+- Limits — The score sums both sides. Ratings of polyp size and measurements of the ability to smell are separate. This entry uses the posted statistical analysis.
+
+[WAYPOINT](SOURCES.md#nct04851964) · NCT04851964 · [NCT04851964](https://clinicaltrials.gov/study/NCT04851964?tab=results)
+
+Registry results · Posted outcome 1, score definition and primary analysis.
+
+Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+[Measurement index and dictionary terms](MEASURES.md#waypoint-polyps)
+
+<a id="waypoint-diary"></a>
+### waypoint-diary · Difficulty smelling on the nasal polyp symptom diary
+
+**Adjusted treatment differences −0.36 and −1.01 points at weeks 4 and 52.** 95% CIs −0.46 to −0.27 and −1.18 to −0.83 points.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Patient report
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 203 vs 205 assigned. Longitudinal analysis of the trial population.
+- Window — Changes at weeks 4 and 52
+- Limits — Lower scores indicate fewer reported difficulties. A symptom summary depends on perception, recall and completion of the diary.
+
+[Mullol 2026](SOURCES.md#41493192) · NCT04851964 · [PMID 41493192](https://pubmed.ncbi.nlm.nih.gov/41493192/)
+
+Article results and figures · Results, nasal polyp symptom diary loss-of-smell item, biweekly estimates.
+
+Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+[Measurement index and dictionary terms](MEASURES.md#waypoint-diary)
+
+<a id="waypoint-identify"></a>
+### waypoint-identify · Odor identification on the 40-point UPSIT
+
+**Adjusted differences 6.03 and 9.50 points in favor of treatment at weeks 4 and 52.** 95% CIs 4.72–7.34 and 7.84–11.16 points.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Standardized smell assessment
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 203 vs 205 assigned. Longitudinal analysis of the trial population.
+- Window — Changes at weeks 4 and 52
+- Limits — Higher scores indicate more correct identifications. A gain in the average score does not imply that all participants left the anosmia category.
+
+[Mullol 2026](SOURCES.md#41493192) · NCT04851964 · [PMID 41493192](https://pubmed.ncbi.nlm.nih.gov/41493192/)
+
+Article results and figures · Results, UPSIT, Figure 2 and statistical analysis.
+
+Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+[Measurement index and dictionary terms](MEASURES.md#waypoint-identify)
+
+<a id="waypoint-anosmia"></a>
+### waypoint-anosmia · Participants meeting the anosmia cutoff of 18 or less on UPSIT
+
+**126/149 (84.6%) vs 117/132 (88.6%) met the criterion at baseline and 47/149 (31.5%) vs 100/132 (75.8%) did so at week 52.** Observed subset proportions. The report gives no interval for this contrast in the text.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Standardized smell assessment
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Airway
+- Comparison — Tezepelumab versus placebo
+- Denominator — 149 vs 132 with complete longitudinal data from groups of 203 and 205
+- Window — Baseline and week 52
+- Limits — The analysis excludes participants missing any required score. A difference in prevalence does not supply individual transition counts.
+
+[Mullol 2026](SOURCES.md#41493192) · NCT04851964 · [PMID 41493192](https://pubmed.ncbi.nlm.nih.gov/41493192/)
+
+Article results and figures · Results, anosmia paragraph and Figure 3.
+
+Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+[Measurement index and dictionary terms](MEASURES.md#waypoint-anosmia)
 
 ## PATHOGEN
 
@@ -25259,6 +25605,148 @@ Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SE
 Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#oral-surveillance-zoster)
+
+<a id="cascade-nose"></a>
+### cascade-nose · Participants with reported nasopharyngitis
+
+**22/59 vs 21/57 participants had a report of nasopharyngitis.** Descriptive counts of affected participants. No interval for the contrast is posted. The registry lists nonserious events at a 3% reporting threshold.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled asthma in the CASCADE bronchial biopsy study · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab versus placebo
+- Denominator — 59 vs 57 in the safety population
+- Window — Baseline to end of treatment at week 28, extended up to week 48 during the pandemic
+- Limits — All treated participants contributed to safety surveillance. Some did not have evaluable biopsies. A symptom label does not identify a pathogen.
+
+[CASCADE](SOURCES.md#nct03688074) · NCT03688074 · [NCT03688074](https://clinicaltrials.gov/study/NCT03688074?tab=results)
+
+Registry results · Other adverse events, infections and infestations, nasopharyngitis.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34739888/) · The journal report has a separate correction. Only the primary registry results are extracted here. The numerical scope of the journal correction was not verified.
+
+> Catalog note · This entry uses the registered tables directly. The cell-specific and integrity rows give smaller denominators than the outcome headings. The registry displays both 90% and 95% intervals for contrasts between cell counts.
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+
+[Measurement index and dictionary terms](MEASURES.md#cascade-nose)
+
+<a id="nav-illness"></a>
+### nav-illness · Participants with reported nasopharyngitis and other upper respiratory diagnoses
+
+**Nasopharyngitis affected 113/528 vs 114/531. Upper respiratory tract infection was reported for 58 vs 88 and viral upper respiratory tract infection for 17 vs 13.** Descriptive counts of affected participants. No interval for the contrast is posted. The registry lists nonserious events at a 3% reporting threshold.
+
+- Randomized placebo-controlled trial · Adolescents and adults with severe uncontrolled asthma in NAVIGATOR · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab versus placebo
+- Denominator — 528 vs 531 treated participants
+- Window — Through week 64
+- Limits — These are separate safety terms and can occur in the same person. The follow-up extends beyond the 52-week asthma comparison.
+
+[NAVIGATOR](SOURCES.md#nct03347279) · NCT03347279 · [NCT03347279](https://clinicaltrials.gov/study/NCT03347279?tab=results)
+
+Registry results · Other adverse events, infections and infestations, three respiratory terms.
+
+> Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#nav-illness)
+
+<a id="tez-overlap"></a>
+### tez-overlap · Participants with an asthma exacerbation overlapping a reported respiratory illness attributed to infection
+
+**121/665 (18.2%) vs 191/669 (28.6%) had at least one overlap. Rates were 18.83 vs 29.92 affected participants per 100 patient-years.** Exposure-adjusted difference −11.1 per 100 patient-years, 95% CI −15.75 to −6.41.
+
+- Post hoc analysis of two randomized trials · Participants with severe uncontrolled asthma in selected PATHWAY groups and NAVIGATOR · Trial follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Composite or mixed endpoints · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Tezepelumab versus placebo
+- Denominator — 665 vs 669 participants
+- Window — 52 weeks. The window runs from seven days before the exacerbation through its end.
+- Limits — Overlap required one shared day in the window. This measures a combination of two events. Fewer exacerbations alone could reduce overlap. Reporting does not prove microbial causation.
+
+[Feleszko 2026](SOURCES.md#41072729) · PATHWAY-NAVIGATOR-POOL · [PMID 41072729](https://pubmed.ncbi.nlm.nih.gov/41072729/)
+
+Article results and figures · Methods, overlap definition and denominator. Table 1 and Figure 1, overall comparison.
+
+> Catalog note · The post hoc population contains the NAVIGATOR trial in this atlas and selected groups from PATHWAY. Counting it as a separate replication would reuse participants.
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
+
+[Measurement index and dictionary terms](MEASURES.md#tez-overlap)
+
+<a id="amg-illness"></a>
+### amg-illness · Participants with reported nasopharyngitis
+
+**4/16 vs 4/15 had a report of nasopharyngitis.** Descriptive counts of affected participants. No interval for the contrast is posted. The registry lists nonserious events at a 5% reporting threshold.
+
+- Randomized placebo-controlled trial · Adults with mild allergic asthma in the AMG 157 study · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab versus placebo
+- Denominator — 16 vs 15 in the safety population
+- Window — 169 days
+- Limits — The larger safety set includes participants missing the later lung measurement. Few events occurred.
+
+[AMG 157 asthma trial](SOURCES.md#nct01405963) · NCT01405963 · [NCT01405963](https://clinicaltrials.gov/study/NCT01405963?tab=results)
+
+Registry results · Other adverse events, infections and infestations, nasopharyngitis.
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
+
+[Measurement index and dictionary terms](MEASURES.md#amg-illness)
+
+<a id="cat-respiratory"></a>
+### cat-respiratory · Participants with reported nasopharyngitis and other upper respiratory diagnoses
+
+**9/32 vs 4/31 had a report of nasopharyngitis. Upper respiratory infection affected 7/32 vs 6/31.** Descriptive counts of affected participants. No interval for the contrast is posted. The registry lists nonserious events at a 5% reporting threshold.
+
+- Randomized placebo-controlled trial · Adults with allergic rhinitis and cat allergy in the four-group CATNIP trial · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab plus cat allergen immunotherapy versus allergen immunotherapy alone
+- Denominator — 32 vs 31 in the two groups receiving allergen immunotherapy
+- Window — Over two years
+- Limits — The two terms may overlap and can share symptoms with rhinitis. These reports cover a longer interval than any single allergen assessment.
+
+[CATNIP](SOURCES.md#nct02237196) · NCT02237196 · [NCT02237196](https://clinicaltrials.gov/study/NCT02237196?tab=results)
+
+Registry results · Other adverse events, nasopharyngitis and upper respiratory tract infection, first two groups.
+
+> Catalog note · The lower age limit was 18 years. Denominators differ between assignment, completed challenges and adverse events.
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+Questions · [Peak symptoms and the full response](ATLAS.md#nasal-time)
+
+[Measurement index and dictionary terms](MEASURES.md#cat-respiratory)
+
+<a id="waypoint-respiratory"></a>
+### waypoint-respiratory · Participants with reported nasopharyngitis and other upper respiratory diagnoses
+
+**Nasopharyngitis affected 45/203 vs 23/205 participants. Upper respiratory tract infection was reported for 23/203 vs 13/205.** Descriptive counts of affected participants. No interval for the contrast is posted. The registry lists nonserious events at a 5% reporting threshold.
+
+- Randomized placebo-controlled trial · Adults with uncontrolled chronic rhinosinusitis and nasal polyps in WAYPOINT · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Tezepelumab versus placebo
+- Denominator — 203 vs 205 after randomization. The registry lists a separate run-in group.
+- Window — Safety reporting through week 76
+- Limits — These labels can overlap in the same person. The clinical terms do not require laboratory confirmation and share symptoms with the underlying condition.
+
+[WAYPOINT](SOURCES.md#nct04851964) · NCT04851964 · [NCT04851964](https://clinicaltrials.gov/study/NCT04851964?tab=results)
+
+Registry results · Other adverse events, nasopharyngitis and upper respiratory tract infection, randomized groups.
+
+Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+[Measurement index and dictionary terms](MEASURES.md#waypoint-respiratory)
 
 ## CONTEXT
 
