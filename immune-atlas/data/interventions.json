@@ -1357,9 +1357,11 @@
   {
     "id": "pt.rehab",
     "group": "Supportive care, activity and environment",
-    "note": "Adults with post-tuberculosis lung disease completed a walking test. Capacity during follow-up describes recovery after treatment of the original illness.",
-    "host": "uganda-walk",
-    "host_role": "Direct comparison"
+    "note": "The assigned rehabilitation comparison includes mortality in intensive care and through day 90. The six-month survey reached only 30 of 50 assigned participants. Other studies assess walking after lung illness.",
+    "host": "sepsis-reported",
+    "host_role": "Direct comparison",
+    "clinical": "sepsis-rehab-death",
+    "clinical_role": "Direct comparison"
   },
   {
     "id": "pt.case-management",

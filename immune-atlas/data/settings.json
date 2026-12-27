@@ -2563,7 +2563,8 @@
       "ulcer-competing",
       "ulcer-recurrence",
       "ulcer-amputation",
-      "ulcer-death"
+      "ulcer-death",
+      "ulcer-local-course"
     ],
     "terms": [
       "state.diabetic-wound",
@@ -2694,7 +2695,9 @@
       "sepsis-symptoms",
       "aster-support",
       "am-ventilation",
-      "am-survival"
+      "am-survival",
+      "sepsis-icu-death",
+      "sepsis-rehab-death"
     ],
     "terms": [
       "og.sepsis",

@@ -1059,7 +1059,8 @@
       "event.infected-ulcer",
       "event.ulcer-healing",
       "event.amputation",
-      "event.ulcer-recurrence"
+      "event.ulcer-recurrence",
+      "event.wound-worsening"
     ],
     "reading": "An ulcer can heal, recur or lead to an amputation. Death can prevent observation of any of these outcomes. Check whether follow-up concerns a person, an original lesion or a healed site.",
     "related": [
@@ -1073,6 +1074,7 @@
         "ulcer-competing",
         "ulcer-elastase",
         "ulcer-healing",
+        "ulcer-local-course",
         "ulcer-recurrence"
       ],
       "Course during or after illness": [
@@ -1552,6 +1554,8 @@
         "renal-survivors",
         "scid-survival",
         "scnir-deaths",
+        "sepsis-icu-death",
+        "sepsis-rehab-death",
         "stamp-survival",
         "step-mortality",
         "tac-infection-deaths",
@@ -1856,6 +1860,8 @@
         "perfused-course",
         "sepsis-adl",
         "sepsis-cognitive",
+        "sepsis-icu-death",
+        "sepsis-rehab-death",
         "sepsis-secondary",
         "sepsis-states",
         "sepsis-symptoms"

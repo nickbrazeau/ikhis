@@ -8403,5 +8403,16 @@
       "Data-derived cutoff",
       "Post hoc threshold"
     ]
+  },
+  {
+    "id": "event.wound-worsening",
+    "label": "Worsening of a wound",
+    "definition": "An increase in wound severity during follow-up according to the clinical grading system used in a study.",
+    "apart": "Combining stable and healed lesions as a comparison group cannot give the proportion that healed. Worsening can occur without a new infection.",
+    "type": "clinical event",
+    "aliases": [
+      "Ulcer deterioration",
+      "Worsening ulcer"
+    ]
   }
 ]

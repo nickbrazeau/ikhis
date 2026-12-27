@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1704 observations · 833 source records · 1120 terms
+285 questions across 12 families · 1710 observations · 833 source records · 1121 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 833 source records, 234 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 833 source records, 231 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -2055,8 +2055,6 @@ Evidence · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovia
 
 Evidence · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm) · [Tuberculosis at entry and during treatment](EVIDENCE.md#yoo-tb)
 
-> HOST relies on abstracts alone for this question.
-
 **Related observations** — The tissue data narrow the explanation of a falling count. They leave cell movement, residence and sampling unresolved. An infection history in another population cannot distinguish these explanations.
 
 **Limits** — Small tissue subsets, brief observation and different drugs matter. Changes in blood lymphocytes cannot account for a local macrophage count, and a local response is not a measure of systemic defense.
@@ -3224,11 +3222,11 @@ Evidence · [Share of recalled IgG-secreting cells recognizing the receptor-bind
 
 **PATHOGEN** — Infection was identified from reports of positive tests. The group reporting infection already had a lower median RBD-specific share before the booster. Day-14 circulating antibody showed no clear separation in the larger sample.
 
-Evidence · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
+Evidence · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · [Day-14 antibody by reported test status during follow-up](EVIDENCE.md#aiid-titer-groups) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
 
 Shared study labels · AIID-HEALTH-WORKERS
 
-Follow-up · [Before the booster and before the test report](FOLLOWUP.md#aiid-entry) · [Response at day 14 and later reported tests](FOLLOWUP.md#aiid-later) · [Day-14 circulating antibody and later test reports](FOLLOWUP.md#aiid-titer)
+Follow-up · [Before the booster and before the test report](FOLLOWUP.md#aiid-entry) · [Response at day 14 and later reported tests](FOLLOWUP.md#aiid-later) · [Antibody at day 14 and test reports during follow-up](FOLLOWUP.md#aiid-titer)
 
 **Individual follow-up** — A difference between groups after vaccination can reflect a difference already present at entry. The study related levels to later infection. It did not demonstrate that a larger within-person increase explains the difference.
 
@@ -8084,19 +8082,23 @@ Related questions · [Inflammation, survival and lung function](#acute-survival)
 
 **How can better reported physical health coexist with new disability after sepsis?**
 
-**HOST** — A small randomized rehabilitation study found differences in a circulating cytokine and self-reported functioning. Acute performance tests did not clearly separate groups.
+**HOST** — Of 50 people randomized, 42 completed performance tests at intensive care discharge without clear group differences. At six months, 11 of 26 and 19 of 24 answered a survey. The rehabilitation respondents reported better physical function.
 
-Evidence · [Change in circulating IL-10](EVIDENCE.md#sepsis-exercise) · [Physical function assessed in acute care](EVIDENCE.md#sepsis-physical) · [SF-36 physical functioning score](EVIDENCE.md#sepsis-reported)
+Evidence · [Change in circulating IL-10](EVIDENCE.md#sepsis-exercise) · [Physical function on the Acute Care Index of Function](EVIDENCE.md#sepsis-physical) · [Physical Function in Intensive Care Test (PFIT)](EVIDENCE.md#sepsis-mobility) · [Muscle strength by Medical Research Council score](EVIDENCE.md#sepsis-strength) · [SF-36 physical functioning score](EVIDENCE.md#sepsis-reported) · [Limitations in physical roles on the SF-36](EVIDENCE.md#sepsis-role)
 
-**PATHOGEN** — A US cohort with pre-admission assessments documented new limitations among survivors. A German cohort counted death as a distinct outcome alongside functional dependence and independence.
+**PATHOGEN** — By day 90 the trial had recorded eight deaths vs two. A separate US cohort with pre-admission assessments documented new limitations among survivors. A German cohort distinguished death from functional dependence.
 
-Evidence · [Prevalence of moderate or severe cognitive impairment among survivors](EVIDENCE.md#sepsis-cognitive) · [Estimated new limitations in daily activities beyond the earlier trajectory](EVIDENCE.md#sepsis-adl) · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
+Evidence · [All-cause mortality during intensive care](EVIDENCE.md#sepsis-icu-death) · [All-cause mortality at 90 days](EVIDENCE.md#sepsis-rehab-death) · [Prevalence of moderate or severe cognitive impairment among survivors](EVIDENCE.md#sepsis-cognitive) · [Estimated new limitations in daily activities beyond the earlier trajectory](EVIDENCE.md#sepsis-adl) · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
 
-> HOST relies on abstracts alone for this question. Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
-**Separate studies** — A benefit relative to a control group need not mean return to a person’s pre-illness level. Baseline, assessment method and survival determine which changes can be observed.
+Shared study labels · PMID-25851383
 
-**Limits** — The cohorts include different ages and care systems. The studies cannot identify one inflammatory marker as the reason for long-term disability.
+Follow-up · [Survival and ability to report recovery](FOLLOWUP.md#sepsis-rehab)
+
+**Shared trial** — A control-group comparison differs from a comparison with a person’s own health before illness. Unequal survival and survey participation can also change the composition of the two groups.
+
+**Limits** — The mortality estimates are imprecise. The survey describes respondents. The studies do not establish why later scores differed or whether the observed difference in IL-10 explains recovery.
 
 Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Activities of daily living](DICTIONARY.md#read.adl) · [Cognitive function assessment](DICTIONARY.md#read.cognition) · [Health-related quality of life](DICTIONARY.md#read.health)
 
@@ -8394,19 +8396,15 @@ Related questions · [Cellular responses and symptoms at positive visits](#prism
 
 **How can an ulcer heal in someone who also has an amputation during follow-up?**
 
-**HOST** — Blood neutrophils from people with diabetic foot ulcers had different findings at rest and after stimulation. In other studies, a baseline serum marker and enzyme activity in a wound were measured on different timelines.
+**HOST** — Blood neutrophils from people with ulcers had a higher spontaneous signal but a smaller fold response. Separate local comparisons linked tissue elastase to current infection and subsequent wound course. The two populations cannot be assumed identical.
 
 Evidence · [Extracellular trap readout in blood neutrophils](EVIDENCE.md#ulcer-neutrophils)
 
 **PATHOGEN** — Of 299 people followed with a clinically infected wound, 136 had documented healing and 52 had an amputation on the same foot. Twelve had both. The procedures concerned other ulcers on that foot.
 
-Evidence · [Local neutrophil elastase, infection and subsequent wound course](EVIDENCE.md#ulcer-elastase) · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing) · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing) · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence) · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation) · [Death from any cause after enrollment](EVIDENCE.md#ulcer-death)
+Evidence · [Local neutrophil elastase by wound infection status](EVIDENCE.md#ulcer-elastase) · [Local elastase according to later wound severity](EVIDENCE.md#ulcer-local-course) · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing) · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing) · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence) · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation) · [Death from any cause after enrollment](EVIDENCE.md#ulcer-death)
 
 Supporting context · [Baseline serum markers in people subsequently experiencing delayed healing](EVIDENCE.md#ulcer-before) · [Elevated combined protease activity](EVIDENCE.md#ulcer-activity)
-
-> HOST relies on abstracts alone for this question.
-
-Shared study labels · DFU-HUMAN
 
 **Related observations** — A cell, a local measurement, a wound and the person carrying it are different units of observation. Death and amputation can prevent observation of healing, while recurrence requires earlier healing.
 

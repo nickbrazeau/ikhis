@@ -1213,17 +1213,17 @@
   },
   {
     "id": "aiid-titer",
-    "name": "Day-14 circulating antibody and later test reports",
+    "name": "Antibody at day 14 and test reports during follow-up",
     "questions": [
       "recalled-secretion"
     ],
     "measurement": "aiid-antibody",
     "clinical": "aiid-titer-groups",
     "association": "aiid-titer-groups",
-    "timing": "Earlier measurement",
-    "sequence": "Day-14 antibody was compared by later reports of a positive test. Results and Table 1 give 47 workers with a report and 85 without one.",
-    "finding": "Circulating antibody rose after vaccination. There was no clear difference in the day-14 antibody by later test status.",
-    "limit": "The full study included more people than the cellular subset. Figure 1 gives a different infection count. A weak group contrast does not rule out an association."
+    "timing": "Uncertain order",
+    "sequence": "The 132-person comparison used day-14 antibody and reports of positive tests during follow-up. Event times through day 30 are shown for the smaller cellular subset.",
+    "finding": "The study found no clear difference in day-14 antibody by reported test status.",
+    "limit": "The median time to an event cannot establish that every report followed day 14. The 47 vs 85 counts in Table 1 conflict with Figure 1."
   },
   {
     "id": "pmcc-count",
@@ -1276,9 +1276,23 @@
     "measurement": "essen-order",
     "clinical": "essen-dna",
     "association": "essen-order",
-    "timing": "Earlier measurement",
-    "sequence": "Follow-up started at the end of prophylaxis in 14 liver recipients without earlier blood DNA detection in the specified serostatus subgroup.",
+    "timing": "Among later cases",
+    "sequence": "All 14 in this subgroup had negative blood DNA tests through the end of prophylaxis. Among the eight with subsequent detection the order of the first positive cellular and DNA tests varied.",
     "finding": "Eight had detectable DNA during follow-up. At least one cellular response came first in four of the eight.",
-    "limit": "This describes timing within the later positive group. It does not give the chance of detection conditional on a prior cellular response or the time infection began."
+    "limit": "The subset was defined by a later positive blood test. The analysis cannot estimate the probability of a positive DNA test given an early cellular response or identify when infection began."
+  },
+  {
+    "id": "sepsis-rehab",
+    "name": "Survival and ability to report recovery",
+    "questions": [
+      "sepsis-recovery"
+    ],
+    "measurement": "sepsis-reported",
+    "clinical": "sepsis-rehab-death",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The trial recorded deaths through 90 days. Six months after hospital discharge, 30 people answered the quality-of-life survey.",
+    "finding": "Deaths and survey participation differed by group. Reported function was higher among rehabilitation respondents.",
+    "limit": "A telephone score is undefined after death. The randomized groups and those available at six months are different sets. The paper does not link a personal score to an earlier immune change."
   }
 ]

@@ -12397,9 +12397,9 @@
     "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
     "design": "Pilot randomized rehabilitation study",
     "compartment": "Blood and physical assessment",
-    "denominator": "50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.",
+    "denominator": "26 vs 24 randomized. The available number of paired cytokine results remains unclear.",
     "contrast": "Early physical rehabilitation versus standard care",
-    "window": "During acute care and at discharge",
+    "window": "Days 1, 3, 5 and 7 and intensive care discharge. Contrast from baseline to discharge.",
     "terms": [
       "og.sepsis",
       "pt.rehab",
@@ -12416,8 +12416,8 @@
     "outcome": "Change in circulating IL-10",
     "estimate": "Mean change 1.8 versus 0.9 pg/mL. The authors did not identify clear contrasts for IL-6 or TNF-α.",
     "uncertainty": "Nominal P=0.04 for IL-10.",
-    "qualification": "Several secondary outcomes were examined in a small trial. The abstract does not give the exact biomarker sampling interval.",
-    "locator": "Abstract, secondary measures and main results"
+    "qualification": "Several secondary outcomes were examined. Discharge could occur on different days, and a mean change in IL-10 cannot establish the cause of a later change in physical health.",
+    "locator": "Results, Interleukin-10 and Figure 2."
   },
   {
     "source": "25851383",
@@ -12426,7 +12426,7 @@
     "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
     "design": "Pilot randomized rehabilitation study",
     "compartment": "Acute care assessment",
-    "denominator": "50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.",
+    "denominator": "19/26 and 23/24 assigned participants assessed. Four died in intensive care and four had delirium or reduced consciousness.",
     "contrast": "Early physical rehabilitation versus standard care",
     "window": "Intensive care discharge",
     "terms": [
@@ -12438,11 +12438,11 @@
     "id": "sepsis-physical",
     "arm": "HOST",
     "role": "Measured performance",
-    "outcome": "Physical function assessed in acute care",
-    "estimate": "The performance score did not clearly separate groups. The authors also found no clear difference in strength.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Physical function and strength were distinct outcomes. Low precision is possible.",
-    "locator": "Abstract, results"
+    "outcome": "Physical function on the Acute Care Index of Function",
+    "estimate": "Mean Acute Care Index of Function scores were 61.1 vs 55.0.",
+    "uncertainty": "SD 33.1 vs 24.4, P = .45.",
+    "qualification": "The group comparison describes assessable participants at discharge. Survival and ability to complete testing determine who contributed.",
+    "locator": "Results, physical function, Tables 1–2."
   },
   {
     "source": "25851383",
@@ -12451,7 +12451,7 @@
     "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
     "design": "Pilot randomized rehabilitation study",
     "compartment": "Patient report",
-    "denominator": "50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.",
+    "denominator": "11/26 assigned to early rehabilitation and 19/24 assigned standard care completed the survey.",
     "contrast": "Early physical rehabilitation versus standard care",
     "window": "Six months after hospital discharge",
     "terms": [
@@ -12466,8 +12466,8 @@
     "outcome": "SF-36 physical functioning score",
     "estimate": "Mean score 81.8 versus 60.0, with higher scores indicating better function.",
     "uncertainty": "SD 22.2 versus 29.4, P=0.04.",
-    "qualification": "Later self-reports and earlier performance tests differ in both timing and construct. The trial did not establish cytokine mediation.",
-    "locator": "Abstract, results"
+    "qualification": "Participation differed by group. Earlier deaths and other losses can change the composition of survivors who answered. No concurrent performance test was reported.",
+    "locator": "Results, quality of life and Table 3, SF-36, physical function."
   },
   {
     "source": "20978258",
@@ -17889,12 +17889,12 @@
   },
   {
     "source": "26740598",
-    "study": "DFU-HUMAN",
+    "study": "DFU-SYSTEMIC",
     "setting": "Disease cohort",
-    "population": "People with diabetic foot ulcers in the human component of the study",
+    "population": "People with diabetic foot ulcers, diabetes without ulcers and controls without diabetes",
     "design": "Clinical wound measurements and separate tests of circulating neutrophils",
     "compartment": "Blood neutrophils",
-    "denominator": "Human sample sizes are absent from the abstract",
+    "denominator": "Systemic groups included 52 with ulcers, 26 with diabetes alone and 26 without diabetes. The exact subset tested for each panel is unclear.",
     "contrast": "Spontaneous and induced cellular responses in the study comparison",
     "window": "At cellular assessment during active ulceration",
     "terms": [
@@ -17906,21 +17906,21 @@
     "arm": "HOST",
     "role": "Cellular response",
     "outcome": "Extracellular trap readout in blood neutrophils",
-    "estimate": "The study reported a higher spontaneous readout but a lower inducible response in the ulcer group.",
-    "uncertainty": "No interval for this comparison in the abstract.",
-    "qualification": "A high resting measurement need not imply a larger response to a stimulus. The human comparison does not establish that modifying this process promotes healing.",
-    "locator": "Abstract, isolated human cells"
+    "estimate": "The ulcer group showed a higher spontaneous signal and less fold induction over its own baseline.",
+    "uncertainty": "No interval for the fold response was extracted.",
+    "qualification": "A high baseline changes the denominator of a fold response. A smaller fold change does not establish a lower absolute stimulated level. The blood group cannot be paired individually to the local validation data.",
+    "locator": "Human Results, Table 1, systemic groups and Figure 4D–K."
   },
   {
     "source": "26740598",
-    "study": "DFU-HUMAN",
+    "study": "DFU-LOCAL",
     "setting": "Disease cohort",
     "population": "People with diabetic foot ulcers in the human component of the study",
     "design": "Observational human wound validation cohort",
     "compartment": "Foot ulcer and clinical follow-up",
-    "denominator": "Human sample sizes are absent from the abstract",
-    "contrast": "Clinical findings in relation to the local enzyme measurement",
-    "window": "During wound assessment and subsequent follow-up, interval unavailable in the abstract",
+    "denominator": "20 wounds with microbiologically documented infection and 25 without in the 45-person validation cohort.",
+    "contrast": "Microbiologically documented infection vs no documented infection",
+    "window": "At wound assessment",
     "terms": [
       "state.diabetic-wound",
       "cell.neutrophil",
@@ -17931,11 +17931,11 @@
     "id": "ulcer-elastase",
     "arm": "PATHOGEN",
     "role": "Clinical association",
-    "outcome": "Local neutrophil elastase, infection and subsequent wound course",
-    "estimate": "Higher elastase concentration in the wound was associated with infection and subsequent worsening of the ulcer.",
-    "uncertainty": "No interval for this comparison in the abstract.",
-    "qualification": "Infection itself may increase local inflammation. The abstract does not establish the temporal order of infection and the measurement, or attribute later worsening to one cell product.",
-    "locator": "Abstract, separate human validation cohort"
+    "outcome": "Local neutrophil elastase by wound infection status",
+    "estimate": "Local elastase was 76% higher in the group with infection.",
+    "uncertainty": "P = .012. No interval for the relative contrast extracted.",
+    "qualification": "The measurement and infection classification describe the same wound assessment. Infection may contribute to local inflammation. This is not a prediction of new infection.",
+    "locator": "Human validation cohort, Table 1 and Figure 1F."
   },
   {
     "source": "22688339",
@@ -41793,9 +41793,9 @@
     "population": "Rheumatoid arthritis patients participating at one centre of an early D2E7 study",
     "design": "Placebo-controlled trial with a consenting biopsy subset",
     "compartment": "Blood",
-    "denominator": "39 assigned antibody and 11 placebo at the study centre",
+    "denominator": "39 assigned antibody, 11 placebo. The RNA comparison used the 31-person pooled treatment stratum and 11 controls. Counts at each visit are unclear.",
     "contrast": "Post-treatment findings relative to baseline in a placebo-controlled study",
-    "window": "Days 1 and 14",
+    "window": "Baseline and days 1 and 14",
     "terms": [
       "state.ra",
       "drug.adalimumab",
@@ -41808,10 +41808,10 @@
     "arm": "HOST",
     "role": "Measurement compartment",
     "outcome": "Change in circulating and transcript measures of interleukin-1β",
-    "estimate": "Circulating IL-1β protein remained low. IL-1β messenger RNA fell by the first day and remained lower at day 14.",
-    "uncertainty": "Reported P = 0.002 for messenger RNA. No group difference with interval in the abstract.",
-    "qualification": "Transcript and protein measurements have different scales. A low starting protein value may limit the observable fall.",
-    "locator": "Abstract, systemic IL-1β results"
+    "estimate": "Blood IL-1β messenger RNA fell by day 1 and remained below baseline at day 14 in the pooled stratum. Median circulating protein was 0.55, 0.4 and 0.5 pg/mL vs 0.6 at all three visits with placebo.",
+    "uncertainty": "Within the active stratum vs baseline, messenger RNA P = .002 on day 1 and .007 on day 14.",
+    "qualification": "The P values compare visits within a group. They do not test a difference in changes between groups. Low initial protein concentrations also constrain the measurable fall.",
+    "locator": "Table 1, systemic cytokines, Figure 2. Whole blood and circulating protein."
   },
   {
     "source": "11406520",
@@ -41820,7 +41820,7 @@
     "population": "Rheumatoid arthritis patients participating at one centre of an early D2E7 study",
     "design": "Placebo-controlled trial with a consenting biopsy subset",
     "compartment": "Synovial tissue",
-    "denominator": "25 consenting patients from the 50 at the centre",
+    "denominator": "25 consenting participants from 50 at the center, 17 treated and eight placebo.",
     "contrast": "Pretreatment and repeat biopsies",
     "window": "Day 14",
     "terms": [
@@ -41837,9 +41837,9 @@
     "role": "Paired local sample",
     "outcome": "Microscopic inflammation and cytokine staining in the knee",
     "estimate": "The authors found no consistent change in local staining. A tendency toward less endothelial IL-1β staining did not reach conventional significance.",
-    "uncertainty": "Reported P = 0.06 for this staining comparison. No interval in the abstract.",
+    "uncertainty": "For endothelial IL-1β staining in the treated group P = .06. No interval for the between-group contrast was extracted.",
     "qualification": "The biopsied group was selected by consent. A blood change can coexist with an uncertain local result, and these observations do not establish their within-person correspondence.",
-    "locator": "Abstract, biopsy subset and immunohistology results"
+    "locator": "Figure 3 and local cytokine results, serial biopsy group."
   },
   {
     "source": "23434570",
@@ -43839,10 +43839,10 @@
     "id": "aiid-titer-groups",
     "arm": "PATHOGEN",
     "role": "Test reports during follow-up",
-    "outcome": "Day-14 antibody concentration by later test report",
+    "outcome": "Day-14 antibody by reported test status during follow-up",
     "estimate": "Median day-14 anti-RBD concentrations were 7,332 vs 8,310 BAU/mL.",
     "uncertainty": "Interquartile ranges 4,404–11,017 and 4,896–11,959 BAU/mL. P > .05.",
-    "qualification": "No clear difference in this comparison. The cellular study drew on a smaller sample, so this comparison cannot rank the performance of the measurements.",
+    "qualification": "The day-30 risk display covers the 76 with cellular testing. The order of the day-14 result and every positive test is unclear for the 132-person group. This is not a head-to-head evaluation of the tests.",
     "locator": "Results on circulating antibody and Figure 2B"
   },
   {
@@ -45313,5 +45313,156 @@
     "uncertainty": "Within patients both P < .05. Within controls IgG4 P < .01. Pre-vaccine contrasts for IgG1 and IgG3 P < .02 and < .002, respectively.",
     "qualification": "Baseline differences can persist through vaccination. A difference between post-vaccine concentrations alone is not a comparison of change.",
     "locator": "Methods, pp. 201–202 and Results p. 203, Figure 1."
+  },
+  {
+    "source": "25851383",
+    "study": "PMID-25851383",
+    "setting": "Disease cohort",
+    "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
+    "design": "Pilot randomized rehabilitation study",
+    "compartment": "Acute care assessment",
+    "denominator": "19/26 and 23/24 assigned participants assessed. Four died in intensive care and four had delirium or reduced consciousness.",
+    "contrast": "Early physical rehabilitation versus standard care",
+    "window": "Intensive care discharge",
+    "terms": [
+      "og.sepsis",
+      "pt.rehab",
+      "fn.regain",
+      "read.physical-performance"
+    ],
+    "id": "sepsis-mobility",
+    "arm": "HOST",
+    "role": "Performance test",
+    "outcome": "Physical Function in Intensive Care Test (PFIT)",
+    "estimate": "Mean scores were 5.6 vs 5.4.",
+    "uncertainty": "SD 2.1 vs 1.7, P = .61.",
+    "qualification": "This measurement concerns those able to take part at discharge. The test and the later telephone survey measure different abilities.",
+    "locator": "Results, Table 2."
+  },
+  {
+    "source": "25851383",
+    "study": "PMID-25851383",
+    "setting": "Disease cohort",
+    "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
+    "design": "Pilot randomized rehabilitation study",
+    "compartment": "Acute care assessment",
+    "denominator": "19/26 and 23/24 assigned participants assessed. Four died in intensive care and four had delirium or reduced consciousness.",
+    "contrast": "Early physical rehabilitation versus standard care",
+    "window": "Intensive care discharge",
+    "terms": [
+      "og.sepsis",
+      "pt.rehab",
+      "fn.regain",
+      "read.physical-performance"
+    ],
+    "id": "sepsis-strength",
+    "arm": "HOST",
+    "role": "Performance test",
+    "outcome": "Muscle strength by Medical Research Council score",
+    "estimate": "Mean scores were 51.9 vs 47.3.",
+    "uncertainty": "SD 10.5 vs 13.6, P = .24.",
+    "qualification": "This measurement concerns those able to take part at discharge. The test and the later telephone survey measure different abilities.",
+    "locator": "Results, Table 2."
+  },
+  {
+    "source": "25851383",
+    "study": "PMID-25851383",
+    "setting": "Disease cohort",
+    "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
+    "design": "Pilot randomized rehabilitation study",
+    "compartment": "Telephone survey",
+    "denominator": "11/26 assigned to early rehabilitation and 19/24 assigned standard care completed the survey.",
+    "contrast": "Early physical rehabilitation versus standard care",
+    "window": "Six months after hospital discharge",
+    "terms": [
+      "og.sepsis",
+      "pt.rehab",
+      "fn.regain",
+      "read.health"
+    ],
+    "id": "sepsis-role",
+    "arm": "HOST",
+    "role": "Self-reported function",
+    "outcome": "Limitations in physical roles on the SF-36",
+    "estimate": "Mean scores were 61.4 vs 17.1. Higher scores reflect fewer limitations.",
+    "uncertainty": "SD 43.8 vs 34.4, P = .005.",
+    "qualification": "One of several domains measured in the same 30 respondents. Role limitations differ from the ability to perform a specified physical task.",
+    "locator": "Table 3, physical role domain."
+  },
+  {
+    "source": "25851383",
+    "study": "PMID-25851383",
+    "setting": "Disease cohort",
+    "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
+    "design": "Pilot randomized rehabilitation study",
+    "compartment": "Clinical follow-up",
+    "denominator": "26 randomized to early rehabilitation and 24 to standard care",
+    "contrast": "Early physical rehabilitation versus standard care",
+    "window": "During intensive care",
+    "terms": [
+      "og.sepsis",
+      "state.icu",
+      "pt.rehab",
+      "ev.death-any-cause"
+    ],
+    "id": "sepsis-icu-death",
+    "arm": "PATHOGEN",
+    "role": "Mortality",
+    "outcome": "All-cause mortality during intensive care",
+    "estimate": "Three deaths vs one.",
+    "uncertainty": "P = .34. Small trial with few deaths.",
+    "qualification": "Table 1 displays counts with percentages of all 50 participants. Compare the counts against the assigned groups. Mortality periods overlap and cannot be added.",
+    "locator": "Table 1, intensive care and 90-day mortality rows."
+  },
+  {
+    "source": "25851383",
+    "study": "PMID-25851383",
+    "setting": "Disease cohort",
+    "population": "Critically ill adults with sepsis syndromes admitted to a general intensive care unit",
+    "design": "Pilot randomized rehabilitation study",
+    "compartment": "Clinical follow-up",
+    "denominator": "26 randomized to early rehabilitation and 24 to standard care",
+    "contrast": "Early physical rehabilitation versus standard care",
+    "window": "By 90 days",
+    "terms": [
+      "og.sepsis",
+      "state.icu",
+      "pt.rehab",
+      "ev.death-any-cause"
+    ],
+    "id": "sepsis-rehab-death",
+    "arm": "PATHOGEN",
+    "role": "Mortality",
+    "outcome": "All-cause mortality at 90 days",
+    "estimate": "Eight deaths vs two.",
+    "uncertainty": "P = .08. Small trial with few deaths.",
+    "qualification": "Table 1 displays counts with percentages of all 50 participants. Compare the counts against the assigned groups. Mortality periods overlap and cannot be added.",
+    "locator": "Table 1, intensive care and 90-day mortality rows."
+  },
+  {
+    "source": "26740598",
+    "study": "DFU-LOCAL",
+    "setting": "Disease cohort",
+    "population": "People with diabetic foot ulcers in the human component of the study",
+    "design": "Observational human wound validation cohort",
+    "compartment": "Foot ulcer and clinical follow-up",
+    "denominator": "12 worsening vs 33 stable or healed wounds in the 45-person validation cohort",
+    "contrast": "Groups defined by change in wound grade",
+    "window": "At assessment and six months later",
+    "terms": [
+      "state.diabetic-wound",
+      "cell.neutrophil",
+      "read.protease",
+      "event.wound-worsening",
+      "site.skin"
+    ],
+    "id": "ulcer-local-course",
+    "arm": "PATHOGEN",
+    "role": "Follow-up by wound course",
+    "outcome": "Local elastase according to later wound severity",
+    "estimate": "Local elastase was 59% higher in the group whose wounds worsened.",
+    "uncertainty": "P = .03. The comparison concerns 12 worsening wounds.",
+    "qualification": "Stable and healed wounds were grouped. The separate average follow-up reported for serum markers does not date this tissue comparison. Earlier infection and perfusion could affect both measurements.",
+    "locator": "Local validation, Results p. 1063, Figure 1E and Table 1."
   }
 ]

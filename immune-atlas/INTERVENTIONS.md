@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 153 interventions. 132 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 153 interventions. 133 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -2040,13 +2040,15 @@ The trial measured vaccine responses alongside symptom surveillance. Illness day
 <a id="tx-pt.rehab"></a>
 ### Rehabilitation after illness
 
-Adults with post-tuberculosis lung disease completed a walking test. Capacity during follow-up describes recovery after treatment of the original illness.
+The assigned rehabilitation comparison includes mortality in intensive care and through day 90. The six-month survey reached only 30 of 50 assigned participants. Other studies assess walking after lung illness.
 
-- **HOST** · Direct comparison · [Change in incremental shuttle walk distance](EVIDENCE.md#uganda-walk) · ISRCTN18256843
-  - Adults in Uganda with post-tuberculosis lung disease · Pulmonary rehabilitation versus usual care
-- **PATHOGEN** · No directly indexed observation in this edition.
+- **HOST** · Direct comparison · [SF-36 physical functioning score](EVIDENCE.md#sepsis-reported) · PMID-25851383
+  - Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Early physical rehabilitation versus standard care
+- **PATHOGEN** · Direct comparison · [All-cause mortality at 90 days](EVIDENCE.md#sepsis-rehab-death) · PMID-25851383
+  - Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Early physical rehabilitation versus standard care
+- Population · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
-[All indexed observations](DICTIONARY.md#pt.rehab) · 7 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.rehab) · 10 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.case-management"></a>
 ### Structured post-discharge care

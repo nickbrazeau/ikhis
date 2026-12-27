@@ -87,7 +87,14 @@
     "pmc": "PMC1753753",
     "id": "11406520",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11406520/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Tables and Figures 2–3, article copy",
+        "url": "https://ptacts.uspto.gov/ptacts/public-informations/petitions/1494894/download-documents?artifactId=KQIrknEa8IHY9LTrCP3hfnBt6alq0P5utKor-rYvVdg6hhfhWxF0A0g#page=5"
+      }
+    ],
+    "catalog_note": "An early trial reported different analysis groups for whole blood and synovial biopsies. A result attributed to a treatment stratum may not cover all treated patients."
   },
   {
     "title": "The effect of two different dosages of intravenous immunoglobulin on the incidence of recurrent infections in patients with primary hypogammaglobulinemia. A randomized, double-blind, multicenter crossover trial.",
@@ -2926,7 +2933,14 @@
     "pmc": "",
     "id": "25851383",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25851383/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "checks": [
+      {
+        "label": "Tables 1–3 and Figure 2",
+        "url": "https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5"
+      }
+    ],
+    "catalog_note": "The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants."
   },
   {
     "title": "Reduced Responsiveness of Blood Leukocytes to Lipopolysaccharide Does not Predict Nosocomial Infections in Critically Ill Patients.",
@@ -3229,8 +3243,14 @@
     "pmc": "",
     "id": "26740598",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26740598/",
-    "access": "Abstract",
-    "catalog_note": "Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts."
+    "access": "Article and table excerpts",
+    "catalog_note": "Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.",
+    "checks": [
+      {
+        "label": "Human study, Table 1 and Figures 1 and 4",
+        "url": "https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans"
+      }
+    ]
   },
   {
     "title": "Comparison of iron status 28 d after provision of antimalarial treatment with iron therapy compared with antimalarial treatment alone in Ugandan children with severe malaria.",

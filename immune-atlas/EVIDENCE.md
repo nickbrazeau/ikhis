@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-806 HOST · 783 PATHOGEN · 115 CONTEXT
+809 HOST · 786 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -5364,33 +5364,41 @@ Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 - Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Blood and physical assessment
 - Index · Disease cohort · Rehabilitation or supportive care · Soluble marker · Blood or serum
 - Comparison — Early physical rehabilitation versus standard care
-- Denominator — 50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.
-- Window — During acute care and at discharge
-- Limits — Several secondary outcomes were examined in a small trial. The abstract does not give the exact biomarker sampling interval.
+- Denominator — 26 vs 24 randomized. The available number of paired cytokine results remains unclear.
+- Window — Days 1, 3, 5 and 7 and intensive care discharge. Contrast from baseline to discharge.
+- Limits — Several secondary outcomes were examined. Discharge could occur on different days, and a mean change in IL-10 cannot establish the cause of a later change in physical health.
 
 [Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 
-Abstract · Abstract, secondary measures and main results
+Article and tables · Results, Interleukin-10 and Figure 2.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-exercise)
 
 <a id="sepsis-physical"></a>
-### sepsis-physical · Physical function assessed in acute care
+### sepsis-physical · Physical function on the Acute Care Index of Function
 
-**The performance score did not clearly separate groups. The authors also found no clear difference in strength.** No contrast interval reported in the abstract.
+**Mean Acute Care Index of Function scores were 61.1 vs 55.0.** SD 33.1 vs 24.4, P = .45.
 
 - Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Acute care assessment
 - Index · Disease cohort · Rehabilitation or supportive care · Daily function or performance · Whole person
 - Comparison — Early physical rehabilitation versus standard care
-- Denominator — 50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.
+- Denominator — 19/26 and 23/24 assigned participants assessed. Four died in intensive care and four had delirium or reduced consciousness.
 - Window — Intensive care discharge
-- Limits — Physical function and strength were distinct outcomes. Low precision is possible.
+- Limits — The group comparison describes assessable participants at discharge. Survival and ability to complete testing determine who contributed.
 
 [Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 
-Abstract · Abstract, results
+Article and tables · Results, physical function, Tables 1–2.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
@@ -5404,13 +5412,19 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 - Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Patient report
 - Index · Disease cohort · Rehabilitation or supportive care · Daily function or performance · Whole person
 - Comparison — Early physical rehabilitation versus standard care
-- Denominator — 50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.
+- Denominator — 11/26 assigned to early rehabilitation and 19/24 assigned standard care completed the survey.
 - Window — Six months after hospital discharge
-- Limits — Later self-reports and earlier performance tests differ in both timing and construct. The trial did not establish cytokine mediation.
+- Limits — Participation differed by group. Earlier deaths and other losses can change the composition of survivors who answered. No concurrent performance test was reported.
 
 [Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 
-Abstract · Abstract, results
+Article and tables · Results, quality of life and Table 3, SF-36, physical function.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
+
+Follow-up · [Survival and ability to report recovery](FOLLOWUP.md#sepsis-rehab)
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
@@ -7371,20 +7385,22 @@ Questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-
 <a id="ulcer-neutrophils"></a>
 ### ulcer-neutrophils · Extracellular trap readout in blood neutrophils
 
-**The study reported a higher spontaneous readout but a lower inducible response in the ulcer group.** No interval for this comparison in the abstract.
+**The ulcer group showed a higher spontaneous signal and less fold induction over its own baseline.** No interval for the fold response was extracted.
 
-- Clinical wound measurements and separate tests of circulating neutrophils · People with diabetic foot ulcers in the human component of the study · Blood neutrophils
+- Clinical wound measurements and separate tests of circulating neutrophils · People with diabetic foot ulcers, diabetes without ulcers and controls without diabetes · Blood neutrophils
 - Index · Disease cohort · Cell or tissue assay · Cellular activity · Blood or serum
 - Comparison — Spontaneous and induced cellular responses in the study comparison
-- Denominator — Human sample sizes are absent from the abstract
+- Denominator — Systemic groups included 52 with ulcers, 26 with diabetes alone and 26 without diabetes. The exact subset tested for each panel is unclear.
 - Window — At cellular assessment during active ulceration
-- Limits — A high resting measurement need not imply a larger response to a stimulus. The human comparison does not establish that modifying this process promotes healing.
+- Limits — A high baseline changes the denominator of a fold response. A smaller fold change does not establish a lower absolute stimulated level. The blood group cannot be paired individually to the local validation data.
 
-[Fadini 2016](SOURCES.md#26740598) · DFU-HUMAN · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
+[Fadini 2016](SOURCES.md#26740598) · DFU-SYSTEMIC · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
 
-Abstract · Abstract, isolated human cells
+Article and table excerpts · Human Results, Table 1, systemic groups and Figure 4D–K.
 
-> Catalog note · Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts.
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
+
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -16447,18 +16463,22 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 <a id="d2e7-systemic"></a>
 ### d2e7-systemic · Change in circulating and transcript measures of interleukin-1β
 
-**Circulating IL-1β protein remained low. IL-1β messenger RNA fell by the first day and remained lower at day 14.** Reported P = 0.002 for messenger RNA. No group difference with interval in the abstract.
+**Blood IL-1β messenger RNA fell by day 1 and remained below baseline at day 14 in the pooled stratum. Median circulating protein was 0.55, 0.4 and 0.5 pg/mL vs 0.6 at all three visits with placebo.** Within the active stratum vs baseline, messenger RNA P = .002 on day 1 and .007 on day 14.
 
 - Placebo-controlled trial with a consenting biopsy subset · Rheumatoid arthritis patients participating at one centre of an early D2E7 study · Blood
 - Index · Rheumatic disease · Assigned treatment or comparison · Multiple readouts · Blood or serum
 - Comparison — Post-treatment findings relative to baseline in a placebo-controlled study
-- Denominator — 39 assigned antibody and 11 placebo at the study centre
-- Window — Days 1 and 14
-- Limits — Transcript and protein measurements have different scales. A low starting protein value may limit the observable fall.
+- Denominator — 39 assigned antibody, 11 placebo. The RNA comparison used the 31-person pooled treatment stratum and 11 controls. Counts at each visit are unclear.
+- Window — Baseline and days 1 and 14
+- Limits — The P values compare visits within a group. They do not test a difference in changes between groups. Low initial protein concentrations also constrain the measurable fall.
 
 [Barrera 2001](SOURCES.md#11406520) · BARRERA2001-D2E7 · [PMID 11406520](https://pubmed.ncbi.nlm.nih.gov/11406520/)
 
-Abstract · Abstract, systemic IL-1β results
+Article and table excerpts · Table 1, systemic cytokines, Figure 2. Whole blood and circulating protein.
+
+> Catalog note · An early trial reported different analysis groups for whole blood and synovial biopsies. A result attributed to a treatment stratum may not cover all treated patients.
+
+> Checked against · [Tables and Figures 2–3, article copy](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1494894/download-documents?artifactId=KQIrknEa8IHY9LTrCP3hfnBt6alq0P5utKor-rYvVdg6hhfhWxF0A0g#page=5)
 
 Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 
@@ -16467,18 +16487,22 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 <a id="d2e7-local"></a>
 ### d2e7-local · Microscopic inflammation and cytokine staining in the knee
 
-**The authors found no consistent change in local staining. A tendency toward less endothelial IL-1β staining did not reach conventional significance.** Reported P = 0.06 for this staining comparison. No interval in the abstract.
+**The authors found no consistent change in local staining. A tendency toward less endothelial IL-1β staining did not reach conventional significance.** For endothelial IL-1β staining in the treated group P = .06. No interval for the between-group contrast was extracted.
 
 - Placebo-controlled trial with a consenting biopsy subset · Rheumatoid arthritis patients participating at one centre of an early D2E7 study · Synovial tissue
 - Index · Rheumatic disease · Assigned treatment or comparison · Cell state or expression · Joint
 - Comparison — Pretreatment and repeat biopsies
-- Denominator — 25 consenting patients from the 50 at the centre
+- Denominator — 25 consenting participants from 50 at the center, 17 treated and eight placebo.
 - Window — Day 14
 - Limits — The biopsied group was selected by consent. A blood change can coexist with an uncertain local result, and these observations do not establish their within-person correspondence.
 
 [Barrera 2001](SOURCES.md#11406520) · BARRERA2001-D2E7 · [PMID 11406520](https://pubmed.ncbi.nlm.nih.gov/11406520/)
 
-Abstract · Abstract, biopsy subset and immunohistology results
+Article and table excerpts · Figure 3 and local cytokine results, serial biopsy group.
+
+> Catalog note · An early trial reported different analysis groups for whole blood and synovial biopsies. A result attributed to a treatment stratum may not cover all treated patients.
+
+> Checked against · [Tables and Figures 2–3, article copy](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1494894/download-documents?artifactId=KQIrknEa8IHY9LTrCP3hfnBt6alq0P5utKor-rYvVdg6hhfhWxF0A0g#page=5)
 
 Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 
@@ -16812,7 +16836,7 @@ Article and tables · Results on circulating antibody and Figure 2A
 
 > Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
 
-Follow-up · [Day-14 circulating antibody and later test reports](FOLLOWUP.md#aiid-titer)
+Follow-up · [Antibody at day 14 and test reports during follow-up](FOLLOWUP.md#aiid-titer)
 
 Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 
@@ -17066,7 +17090,7 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 **All four subclasses rose in both groups. After vaccination patients had higher median type 14 IgG3 than controls. The study found no clear group difference for IgG2.** Within patients each P &lt; .01. Within controls P &lt; .01 for IgG1 and &lt; .05 for the others. Post-vaccine IgG3 between groups P &lt; .02.
 
 - Paired serum comparison in two vaccinated groups · Adults with low IgA and a history of infections compared with healthy adults · Serum
-- Index · Inborn disorder · Vaccine probe · Antibody activity · Blood or serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Within-group changes and between-group concentrations
 - Denominator — 13 adults with low IgA and nine controls
 - Window — Immediately before and four weeks after vaccination
@@ -17090,7 +17114,7 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 **The study found rises in IgG2 and IgG4 in patients and in IgG4 in controls. Patient IgG1 and IgG3 were higher than controls both before and after vaccination.** Within patients both P &lt; .05. Within controls IgG4 P &lt; .01. Pre-vaccine contrasts for IgG1 and IgG3 P &lt; .02 and &lt; .002, respectively.
 
 - Paired serum comparison in two vaccinated groups · Adults with low IgA and a history of infections compared with healthy adults · Serum
-- Index · Inborn disorder · Vaccine probe · Antibody activity · Blood or serum
+- Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Within-group changes and between-group concentrations
 - Denominator — 13 adults with low IgA and nine controls
 - Window — Immediately before and four weeks after vaccination
@@ -17107,6 +17131,78 @@ Article results and figures · Methods, pp. 201–202 and Results p. 203, Figure
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 [Measurement index and dictionary terms](MEASURES.md#siga-type1)
+
+<a id="sepsis-mobility"></a>
+### sepsis-mobility · Physical Function in Intensive Care Test (PFIT)
+
+**Mean scores were 5.6 vs 5.4.** SD 2.1 vs 1.7, P = .61.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Acute care assessment
+- Index · Disease cohort · Rehabilitation or supportive care · Daily function or performance · Whole person
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 19/26 and 23/24 assigned participants assessed. Four died in intensive care and four had delirium or reduced consciousness.
+- Window — Intensive care discharge
+- Limits — This measurement concerns those able to take part at discharge. The test and the later telephone survey measure different abilities.
+
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
+
+Article and tables · Results, Table 2.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#sepsis-mobility)
+
+<a id="sepsis-strength"></a>
+### sepsis-strength · Muscle strength by Medical Research Council score
+
+**Mean scores were 51.9 vs 47.3.** SD 10.5 vs 13.6, P = .24.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Acute care assessment
+- Index · Disease cohort · Rehabilitation or supportive care · Daily function or performance · Whole person
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 19/26 and 23/24 assigned participants assessed. Four died in intensive care and four had delirium or reduced consciousness.
+- Window — Intensive care discharge
+- Limits — This measurement concerns those able to take part at discharge. The test and the later telephone survey measure different abilities.
+
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
+
+Article and tables · Results, Table 2.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#sepsis-strength)
+
+<a id="sepsis-role"></a>
+### sepsis-role · Limitations in physical roles on the SF-36
+
+**Mean scores were 61.4 vs 17.1. Higher scores reflect fewer limitations.** SD 43.8 vs 34.4, P = .005.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Telephone survey
+- Index · Disease cohort · Rehabilitation or supportive care · Daily function or performance · Whole person
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 11/26 assigned to early rehabilitation and 19/24 assigned standard care completed the survey.
+- Window — Six months after hospital discharge
+- Limits — One of several domains measured in the same 30 respondents. Role limitations differ from the ability to perform a specified physical task.
+
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
+
+Article and tables · Table 3, physical role domain.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#sepsis-role)
 
 ## PATHOGEN
 
@@ -24757,22 +24853,24 @@ Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 [Measurement index and dictionary terms](MEASURES.md#measles-workplace)
 
 <a id="ulcer-elastase"></a>
-### ulcer-elastase · Local neutrophil elastase, infection and subsequent wound course
+### ulcer-elastase · Local neutrophil elastase by wound infection status
 
-**Higher elastase concentration in the wound was associated with infection and subsequent worsening of the ulcer.** No interval for this comparison in the abstract.
+**Local elastase was 76% higher in the group with infection.** P = .012. No interval for the relative contrast extracted.
 
 - Observational human wound validation cohort · People with diabetic foot ulcers in the human component of the study · Foot ulcer and clinical follow-up
-- Index · Disease cohort · Skin · Composite or mixed endpoints · Clinical assessment · Syndrome without specified cause · Disease cohort under follow-up · Observational groups
-- Comparison — Clinical findings in relation to the local enzyme measurement
-- Denominator — Human sample sizes are absent from the abstract
-- Window — During wound assessment and subsequent follow-up, interval unavailable in the abstract
-- Limits — Infection itself may increase local inflammation. The abstract does not establish the temporal order of infection and the measurement, or attribute later worsening to one cell product.
+- Index · Disease cohort · Skin · Any infection · Clinical and laboratory criteria · Mixed or unspecified microbiology · Timing uncertain · Observational groups
+- Comparison — Microbiologically documented infection vs no documented infection
+- Denominator — 20 wounds with microbiologically documented infection and 25 without in the 45-person validation cohort.
+- Window — At wound assessment
+- Limits — The measurement and infection classification describe the same wound assessment. Infection may contribute to local inflammation. This is not a prediction of new infection.
 
-[Fadini 2016](SOURCES.md#26740598) · DFU-HUMAN · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
+[Fadini 2016](SOURCES.md#26740598) · DFU-LOCAL · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
 
-Abstract · Abstract, separate human validation cohort
+Article and table excerpts · Human validation cohort, Table 1 and Figure 1F.
 
-> Catalog note · Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts.
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
+
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
@@ -36719,16 +36817,16 @@ Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secre
 [Measurement index and dictionary terms](MEASURES.md#aiid-reports)
 
 <a id="aiid-titer-groups"></a>
-### aiid-titer-groups · Day-14 antibody concentration by later test report
+### aiid-titer-groups · Day-14 antibody by reported test status during follow-up
 
 **Median day-14 anti-RBD concentrations were 7,332 vs 8,310 BAU/mL.** Interquartile ranges 4,404–11,017 and 4,896–11,959 BAU/mL. P > .05.
 
 - Prospective observational cohort with a nested study of circulating cells · Irish health care workers receiving a third COVID-19 vaccine dose in November 2021 · Clinical follow-up with blood measurements
-- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Earlier immune marker · Marker association
+- Index · Community cohort · Blood with paired assessment · Detection or carriage · Participant report of test · Viral · Timing uncertain · Marker association
 - Comparison — Participants reporting a positive test vs the remainder
 - Denominator — 132 participants. Results and Table 1 give 47 with a reported infection and 85 without. Figure 1 lists 45 with infection.
 - Window — Median follow-up 16.5 weeks after dose three
-- Limits — No clear difference in this comparison. The cellular study drew on a smaller sample, so this comparison cannot rank the performance of the measurements.
+- Limits — The day-30 risk display covers the 76 with cellular testing. The order of the day-14 result and every positive test is unclear for the 132-person group. This is not a head-to-head evaluation of the tests.
 
 [Byrne 2024](SOURCES.md#39355249) · AIID-HEALTH-WORKERS · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/)
 
@@ -36744,7 +36842,7 @@ Clinical setting · [Working adults reporting tests after vaccination](SETTINGS.
 
 [Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
-Follow-up · [Day-14 circulating antibody and later test reports](FOLLOWUP.md#aiid-titer)
+Follow-up · [Antibody at day 14 and test reports during follow-up](FOLLOWUP.md#aiid-titer)
 
 Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 
@@ -37953,6 +38051,96 @@ Clinical setting · [Selective IgA deficiency and low serum measurements](SETTIN
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 [Measurement index and dictionary terms](MEASURES.md#siga-defined)
+
+<a id="sepsis-icu-death"></a>
+### sepsis-icu-death · All-cause mortality during intensive care
+
+**Three deaths vs one.** P = .34. Small trial with few deaths.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Clinical follow-up
+- Index · Disease cohort · Clinical follow-up · Death or survival · Defined study endpoint · Mixed or unspecified microbiology · Course in diagnosed cases · Randomized groups
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 26 randomized to early rehabilitation and 24 to standard care
+- Window — During intensive care
+- Limits — Table 1 displays counts with percentages of all 50 participants. Compare the counts against the assigned groups. Mortality periods overlap and cannot be added.
+
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
+
+Article and tables · Table 1, intensive care and 90-day mortality rows.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
+
+Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#sepsis-icu-death)
+
+<a id="sepsis-rehab-death"></a>
+### sepsis-rehab-death · All-cause mortality at 90 days
+
+**Eight deaths vs two.** P = .08. Small trial with few deaths.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Clinical follow-up
+- Index · Disease cohort · Clinical follow-up · Death or survival · Defined study endpoint · Mixed or unspecified microbiology · Course in diagnosed cases · Randomized groups
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 26 randomized to early rehabilitation and 24 to standard care
+- Window — By 90 days
+- Limits — Table 1 displays counts with percentages of all 50 participants. Compare the counts against the assigned groups. Mortality periods overlap and cannot be added.
+
+[Kayambu 2015](SOURCES.md#25851383) · PMID-25851383 · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
+
+Article and tables · Table 1, intensive care and 90-day mortality rows.
+
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
+
+Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Follow-up · [Survival and ability to report recovery](FOLLOWUP.md#sepsis-rehab)
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#sepsis-rehab-death)
+
+<a id="ulcer-local-course"></a>
+### ulcer-local-course · Local elastase according to later wound severity
+
+**Local elastase was 59% higher in the group whose wounds worsened.** P = .03. The comparison concerns 12 worsening wounds.
+
+- Observational human wound validation cohort · People with diabetic foot ulcers in the human component of the study · Foot ulcer and clinical follow-up
+- Index · Disease cohort · Skin · Recovery or persistent effects · Clinical assessment · Infectious and noninfectious conditions · Disease cohort under follow-up · Observational groups
+- Comparison — Groups defined by change in wound grade
+- Denominator — 12 worsening vs 33 stable or healed wounds in the 45-person validation cohort
+- Window — At assessment and six months later
+- Limits — Stable and healed wounds were grouped. The separate average follow-up reported for serum markers does not date this tissue comparison. Earlier infection and perfusion could affect both measurements.
+
+[Fadini 2016](SOURCES.md#26740598) · DFU-LOCAL · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
+
+Article and table excerpts · Local validation, Results p. 1063, Figure 1E and Table 1.
+
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
+
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
+
+Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
+
+[Infected ulcers, healing and recurrence](EVENTS.md#wounds) · Reported finding
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-local-course)
 
 ## CONTEXT
 

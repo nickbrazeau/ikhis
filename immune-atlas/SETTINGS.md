@@ -2413,7 +2413,7 @@ Dictionary · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#even
 Questions · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 
 - AIID-HEALTH-WORKERS · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports)
-- AIID-HEALTH-WORKERS · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups)
+- AIID-HEALTH-WORKERS · [Day-14 antibody by reported test status during follow-up](EVIDENCE.md#aiid-titer-groups)
 - AIID-HEALTH-WORKERS · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups)
 - AIID-HEALTH-WORKERS · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry)
 - AIID-HEALTH-WORKERS · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later)
@@ -2481,12 +2481,13 @@ Dictionary · [Diabetes with a foot ulcer](DICTIONARY.md#state.diabetic-wound) �
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
-- DFU-HUMAN · [Local neutrophil elastase, infection and subsequent wound course](EVIDENCE.md#ulcer-elastase)
+- DFU-LOCAL · [Local neutrophil elastase by wound infection status](EVIDENCE.md#ulcer-elastase)
 - CODIFI-FOLLOW-UP · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing)
 - CODIFI-FOLLOW-UP · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing)
 - CODIFI-FOLLOW-UP · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence)
 - CODIFI-FOLLOW-UP · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation)
 - CODIFI-FOLLOW-UP · [Death from any cause after enrollment](EVIDENCE.md#ulcer-death)
+- DFU-LOCAL · [Local elastase according to later wound severity](EVIDENCE.md#ulcer-local-course)
 
 <a id="postdischarge"></a>
 ### Children returning home after severe illness
@@ -2612,3 +2613,5 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrie
 - NCT04291508 · [Days alive without mechanical ventilation, vasopressors or kidney replacement](EVIDENCE.md#aster-support)
 - AM-ARDS · [Freedom from mechanical ventilation](EVIDENCE.md#am-ventilation)
 - AM-ARDS · [All-cause survival](EVIDENCE.md#am-survival)
+- PMID-25851383 · [All-cause mortality during intensive care](EVIDENCE.md#sepsis-icu-death)
+- PMID-25851383 · [All-cause mortality at 90 days](EVIDENCE.md#sepsis-rehab-death)

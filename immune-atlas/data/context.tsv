@@ -661,7 +661,7 @@ ulcer-amputation	-	-	Skin	Organ complication	Records, registry or codes	Syndrome
 ulcer-before	-	Soluble marker	Blood with paired assessment	-	-	-	-	-
 ulcer-competing	-	-	Skin	Recovery or persistent effects	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
 ulcer-death	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
-ulcer-elastase	-	-	Skin	Composite or mixed endpoints	Clinical assessment	Syndrome without specified cause	Disease cohort under follow-up	Observational groups
+ulcer-elastase	-	-	Skin	Any infection	Clinical and laboratory criteria	Mixed or unspecified microbiology	Timing uncertain	Observational groups
 ulcer-healing	-	-	Skin	Recovery or persistent effects	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
 ulcer-neutrophils	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 ulcer-recurrence	-	-	Skin	Recurrence or reinfection	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
@@ -1647,7 +1647,7 @@ aiid-antibody	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 aiid-rbd	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
 aiid-spike	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
 aiid-reports	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Community or other follow-up	Descriptive follow-up
-aiid-titer-groups	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker association
+aiid-titer-groups	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Timing uncertain	Marker association
 aiid-cell-groups	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker association
 aiid-entry	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups
 aiid-later	-	-	Blood with paired assessment	Detection or carriage	Participant report of test	Viral	Earlier immune marker	Marker-defined groups
@@ -1701,5 +1701,11 @@ essen-dna	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Th
 siga-count	-	Cell state or expression	Airway	-	-	-	-	-
 siga-broad	-	-	Airway	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Marker-defined groups
 siga-defined	-	-	Airway	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Marker-defined groups
-siga-type14	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
-siga-type1	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+siga-type14	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+siga-type1	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+sepsis-mobility	Rehabilitation or supportive care	Daily function or performance	Whole person	-	-	-	-	-
+sepsis-strength	Rehabilitation or supportive care	Daily function or performance	Whole person	-	-	-	-	-
+sepsis-role	Rehabilitation or supportive care	Daily function or performance	Whole person	-	-	-	-	-
+sepsis-icu-death	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Mixed or unspecified microbiology	Course in diagnosed cases	Randomized groups
+sepsis-rehab-death	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Mixed or unspecified microbiology	Course in diagnosed cases	Randomized groups
+ulcer-local-course	-	-	Skin	Recovery or persistent effects	Clinical assessment	Infectious and noninfectious conditions	Disease cohort under follow-up	Observational groups

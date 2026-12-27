@@ -618,7 +618,11 @@ Minerva Pediatr · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/) ·
 
 **Effects of treatment with a fully human anti-tumour necrosis factor alpha monoclonal antibody on the local and systemic homeostasis of interleukin 1 and TNFalpha in patients with rheumatoid arthritis.**
 
-Ann Rheum Dis · [PMID 11406520](https://pubmed.ncbi.nlm.nih.gov/11406520/) · [DOI](https://doi.org/10.1136/ard.60.7.660) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1753753/) · Abstract
+Ann Rheum Dis · [PMID 11406520](https://pubmed.ncbi.nlm.nih.gov/11406520/) · [DOI](https://doi.org/10.1136/ard.60.7.660) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1753753/) · Article and table excerpts
+
+> Catalog note · An early trial reported different analysis groups for whole blood and synovial biopsies. A result attributed to a treatment stratum may not cover all treated patients.
+
+> Checked against · [Tables and Figures 2–3, article copy](https://ptacts.uspto.gov/ptacts/public-informations/petitions/1494894/download-documents?artifactId=KQIrknEa8IHY9LTrCP3hfnBt6alq0P5utKor-rYvVdg6hhfhWxF0A0g#page=5)
 
 - Study · BARRERA2001-D2E7 · [Change in circulating and transcript measures of interleukin-1β](EVIDENCE.md#d2e7-systemic) · [Microscopic inflammation and cytokine staining in the knee](EVIDENCE.md#d2e7-local)
 - PubMed age headings · Aged · Middle Aged
@@ -1207,7 +1211,7 @@ Front Immunol · [PMID 39355249](https://pubmed.ncbi.nlm.nih.gov/39355249/) · [
 
 > Checked against · [Primary PDF, pages 4 and 9 for participant counts](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2024.1445653/pdf)
 
-- Study · AIID-HEALTH-WORKERS · [Binding IgG against the receptor-binding domain (RBD)](EVIDENCE.md#aiid-antibody) · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Share of recalled IgG-secreting cells recognizing the full spike](EVIDENCE.md#aiid-spike) · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
+- Study · AIID-HEALTH-WORKERS · [Binding IgG against the receptor-binding domain (RBD)](EVIDENCE.md#aiid-antibody) · [Share of recalled IgG-secreting cells recognizing the receptor-binding domain (RBD)](EVIDENCE.md#aiid-rbd) · [Share of recalled IgG-secreting cells recognizing the full spike](EVIDENCE.md#aiid-spike) · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · [Day-14 antibody by reported test status during follow-up](EVIDENCE.md#aiid-titer-groups) · [Recalled B-cell response by subsequent reported infection](EVIDENCE.md#aiid-cell-groups) · [Time to a reported infection by baseline RBD-specific memory response](EVIDENCE.md#aiid-entry) · [Time to a reported infection by day-14 full-spike memory response](EVIDENCE.md#aiid-later) · [Time to a reported infection by day-14 RBD-specific memory response](EVIDENCE.md#aiid-late-rbd)
 - Participant groups · Adults (study description)
 - Reported setting · Ireland
 - PubMed age headings · Adult · Aged · Middle Aged
@@ -2906,11 +2910,14 @@ Clin Res Hepatol Gastroenterol · [PMID 32144074](https://pubmed.ncbi.nlm.nih.go
 
 **NETosis Delays Diabetic Wound Healing in Mice and Humans.**
 
-Diabetes · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/) · [DOI](https://doi.org/10.2337/db15-0863) · Abstract
+Diabetes · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/) · [DOI](https://doi.org/10.2337/db15-0863) · Article and table excerpts
 
-> Catalog note · Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts.
+> Catalog note · Only human observations are included. The wound validation and circulating-marker cohorts have separate labels. Individual overlap is unclear. The 4.5-month average applies to the systemic cohort.
 
-- Study · DFU-HUMAN · [Extracellular trap readout in blood neutrophils](EVIDENCE.md#ulcer-neutrophils) · [Local neutrophil elastase, infection and subsequent wound course](EVIDENCE.md#ulcer-elastase)
+> Checked against · [Human study, Table 1 and Figures 1 and 4](https://www.academia.edu/56612247/NETosis_delays_diabetic_wound_healing_in_mice_and_humans)
+
+- Study · DFU-SYSTEMIC · [Extracellular trap readout in blood neutrophils](EVIDENCE.md#ulcer-neutrophils)
+- Study · DFU-LOCAL · [Local neutrophil elastase by wound infection status](EVIDENCE.md#ulcer-elastase) · [Local elastase according to later wound severity](EVIDENCE.md#ulcer-local-course)
 - PubMed age headings · Aged · Middle Aged
 
 <a id="7472817"></a>
@@ -4654,9 +4661,13 @@ Clin Infect Dis · [PMID 29452372](https://pubmed.ncbi.nlm.nih.gov/29452372/) ·
 
 **Early physical rehabilitation in intensive care patients with sepsis syndromes: a pilot randomised controlled trial.**
 
-Intensive Care Med · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8) · Abstract
+Intensive Care Med · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8) · Article and tables
 
-- Study · PMID-25851383 · [Change in circulating IL-10](EVIDENCE.md#sepsis-exercise) · [Physical function assessed in acute care](EVIDENCE.md#sepsis-physical) · [SF-36 physical functioning score](EVIDENCE.md#sepsis-reported)
+> Catalog note · The acute performance tests, a later telephone survey and the 90-day mortality comparison use different analysis populations. Mortality counts are reported with randomized group denominators. The percentages printed in Table 1 use all 50 participants.
+
+> Checked against · [Tables 1–3 and Figure 2](https://link.springer.com/content/pdf/10.1007/s00134-015-3763-8.pdf#page=5)
+
+- Study · PMID-25851383 · [Change in circulating IL-10](EVIDENCE.md#sepsis-exercise) · [Physical function on the Acute Care Index of Function](EVIDENCE.md#sepsis-physical) · [SF-36 physical functioning score](EVIDENCE.md#sepsis-reported) · [Physical Function in Intensive Care Test (PFIT)](EVIDENCE.md#sepsis-mobility) · [Muscle strength by Medical Research Council score](EVIDENCE.md#sepsis-strength) · [Limitations in physical roles on the SF-36](EVIDENCE.md#sepsis-role) · [All-cause mortality during intensive care](EVIDENCE.md#sepsis-icu-death) · [All-cause mortality at 90 days](EVIDENCE.md#sepsis-rehab-death)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 

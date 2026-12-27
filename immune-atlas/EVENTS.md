@@ -747,7 +747,7 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Reco
 - **AIID-HEALTH-WORKERS** · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · Participant report of test
   - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
   - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
-- **AIID-HEALTH-WORKERS** · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · Participant report of test
+- **AIID-HEALTH-WORKERS** · [Day-14 antibody by reported test status during follow-up](EVIDENCE.md#aiid-titer-groups) · Participant report of test
   - Matched · [Participant-reported positive SARS-CoV-2 test](DICTIONARY.md#event.reported-test)
   - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 - **CLARITY-IBD** · [Hospitalization for COVID-19 after a documented positive test](EVIDENCE.md#clarity-admissions) · Defined study endpoint
@@ -1692,11 +1692,11 @@ Related · [Clostridioides difficile](#c-difficile) · [Cryptosporidiosis](#cryp
 
 An ulcer can heal, recur or lead to an amputation. Death can prevent observation of any of these outcomes. Check whether follow-up concerns a person, an original lesion or a healed site.
 
-Definitions · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer) · [Healing of the index ulcer](DICTIONARY.md#event.ulcer-healing) · [Amputation during foot ulcer follow-up](DICTIONARY.md#event.amputation) · [Recurrence of an index ulcer](DICTIONARY.md#event.ulcer-recurrence)
+Definitions · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer) · [Healing of the index ulcer](DICTIONARY.md#event.ulcer-healing) · [Amputation during foot ulcer follow-up](DICTIONARY.md#event.amputation) · [Recurrence of an index ulcer](DICTIONARY.md#event.ulcer-recurrence) · [Worsening of a wound](DICTIONARY.md#event.wound-worsening)
 
 Related · [Skin and soft tissue infection](#skin) · [Repeat clinical episodes](#repeat) · [Recovery and persistent effects](#recovery)
 
-### Reported finding · 5
+### Reported finding · 6
 
 - **CODIFI-FOLLOW-UP** · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation) · Records, registry or codes
   - Matched · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer) · [Amputation during foot ulcer follow-up](DICTIONARY.md#event.amputation)
@@ -1704,11 +1704,14 @@ Related · [Skin and soft tissue infection](#skin) · [Repeat clinical episodes]
 - **CODIFI-FOLLOW-UP** · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing) · Records, registry or codes
   - Matched · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer) · [Healing of the index ulcer](DICTIONARY.md#event.ulcer-healing)
   - Both arms · [A wound, a limb and a person](ATLAS.md#infected-wound)
-- **DFU-HUMAN** · [Local neutrophil elastase, infection and subsequent wound course](EVIDENCE.md#ulcer-elastase) · Clinical assessment
+- **DFU-LOCAL** · [Local neutrophil elastase by wound infection status](EVIDENCE.md#ulcer-elastase) · Clinical and laboratory criteria
   - Matched · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer)
   - Both arms · [A wound, a limb and a person](ATLAS.md#infected-wound)
 - **CODIFI-FOLLOW-UP** · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing) · Records, registry or codes
   - Matched · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer) · [Healing of the index ulcer](DICTIONARY.md#event.ulcer-healing)
+  - Both arms · [A wound, a limb and a person](ATLAS.md#infected-wound)
+- **DFU-LOCAL** · [Local elastase according to later wound severity](EVIDENCE.md#ulcer-local-course) · Clinical assessment
+  - Matched · [Worsening of a wound](DICTIONARY.md#event.wound-worsening)
   - Both arms · [A wound, a limb and a person](ATLAS.md#infected-wound)
 - **CODIFI-FOLLOW-UP** · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence) · Records, registry or codes
   - Matched · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer) · [Recurrence of an index ulcer](DICTIONARY.md#event.ulcer-recurrence)
@@ -2440,7 +2443,7 @@ Definitions · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Deat
 
 Related · [Organ support, discharge and clinical stability](#support) · [Sepsis and shock](#sepsis) · [Serious and severe infection](#severe)
 
-### Reported finding · 41
+### Reported finding · 43
 
 - **SCNIR** · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6) · Records, registry or codes
   - Matched · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
@@ -2535,6 +2538,12 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
 - **SCNIR** · [Deaths attributed to infection](EVIDENCE.md#scnir-deaths) · Records, registry or codes
   - Matched · [Death from infection](DICTIONARY.md#ev.death-from-infection)
   - Both arms · [Neutropenia over time](ATLAS.md#neutropenia-course)
+- **PMID-25851383** · [All-cause mortality during intensive care](EVIDENCE.md#sepsis-icu-death) · Defined study endpoint
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+- **PMID-25851383** · [All-cause mortality at 90 days](EVIDENCE.md#sepsis-rehab-death) · Defined study endpoint
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 - **ISRCTN71603869** · [Death from any cause by day 56 among admitted adults](EVIDENCE.md#stamp-survival) · Defined study endpoint
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
@@ -2992,7 +3001,7 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-### Course during or after illness · 15
+### Course during or after illness · 17
 
 - **AM-ARDS** · [All-cause survival](EVIDENCE.md#am-survival) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -3028,6 +3037,12 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 - **HRS-SEPSIS** · [Prevalence of moderate or severe cognitive impairment among survivors](EVIDENCE.md#sepsis-cognitive) · Post-discharge assessment
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+- **PMID-25851383** · [All-cause mortality during intensive care](EVIDENCE.md#sepsis-icu-death) · Defined study endpoint
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+- **PMID-25851383** · [All-cause mortality at 90 days](EVIDENCE.md#sepsis-rehab-death) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 - **DREWRY-SEPSIS** · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary) · Clinical assessment
@@ -4503,7 +4518,7 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Susp
 - **AIID-HEALTH-WORKERS** · [Self-reported positive PCR or antigen test](EVIDENCE.md#aiid-reports) · Participant report of test
   - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
   - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
-- **AIID-HEALTH-WORKERS** · [Day-14 antibody concentration by later test report](EVIDENCE.md#aiid-titer-groups) · Participant report of test
+- **AIID-HEALTH-WORKERS** · [Day-14 antibody by reported test status during follow-up](EVIDENCE.md#aiid-titer-groups) · Participant report of test
   - Matched · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
   - Both arms · [A changing fraction of responding B cells](ATLAS.md#recalled-secretion)
 - **PMID-39739363** · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs) · Laboratory detection
