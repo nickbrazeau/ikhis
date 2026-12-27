@@ -412,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 119)
+        self.assertEqual(len(pairs), 124)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -420,7 +420,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(Counter(r["timing"] for r in eligible), {
-            "Earlier measurement": 46, "Among later cases": 7, "Updated measurement": 5})
+            "Earlier measurement": 49, "Among later cases": 9, "Updated measurement": 5})
         icu = build.index(pairs)["icu-changing-fraction"]
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
@@ -657,10 +657,52 @@ class AtlasTests(unittest.TestCase):
                                     "14962793": "Withheld", "30765242": "Withheld"})
         self.assertEqual(len([o for o in self.obs.values() if o["source"] == "21237715"]), 4)
         self.assertEqual(self.obs["myeloma-challenge"]["source"], self.obs["myeloma-serious"]["source"])
-        self.assertEqual(v["records"]["myeloma-challenge"], "abstract")
+        self.assertEqual(self.obs["uptake-antibodies"]["source"], self.obs["uptake-illness"]["source"])
+        self.assertEqual(v["records"]["uptake-antibodies"], "abstract")
+        self.assertEqual(v["records"]["uptake-illness"], "additional")
         self.assertEqual(v["records"]["myeloma-serious"], "additional")
         self.assertEqual(v["records"]["uc-detection"], "article")
         self.assertIn(self.obs["P05-P7"]["corroboration"], self.markdown["EVIDENCE.md"])
+
+    def test_timing_of_shingles_and_substudy_denominators(self):
+        phases = build.index(self.data["followup"])
+        self.assertEqual(phases["zoster-history"]["timing"], "Uncertain order")
+        self.assertIn("timing relative to each test is unclear", self.entries["zoster-order"]["clinical"])
+        for key in ("asan-zoster", "hokkaido-zoster"):
+            self.assertEqual(phases[key]["timing"], "Among later cases")
+        self.assertIn("20-month gap", phases["asan-zoster"]["limit"])
+        self.assertIn("month 23", self.obs["asan-episode"]["estimate"])
+        self.assertIn("fourfold", self.obs["hokkaido-serum"]["estimate"])
+        self.assertIn("passively acquired", self.obs["hokkaido-serum"]["qualification"])
+        self.assertIn("four autologous", self.sources["17035500"]["catalog_note"])
+        for key, arm in (("sps-rash", "HOST"), ("sps-rash-serum", "CONTEXT")):
+            row = phases[key]
+            self.assertEqual((row["timing"], row["clinical"]), ("Earlier measurement", "sps-rash-groups"))
+            record = self.obs[row["measurement"]]
+            self.assertEqual((record["arm"], record["source"]), (arm, "19712037"))
+            self.assertIn("73 cases", record["denominator"])
+            for count in ("23", "680", "70", "679"):
+                self.assertIn(count, record["denominator"])
+        self.assertIn("642 placebo recipients", self.obs["sps-course"]["denominator"])
+
+    def test_secondary_sources_preserve_the_scope_of_the_comparison(self):
+        records = self.data["verification"]["records"]
+        rows = build.index(self.data["followup"])
+        for key in ("adcc-age", "myeloma-challenge", "kim-change", "kim-disease", "oulu-collagen"):
+            self.assertEqual(records[key], "additional")
+        self.assertIn("46–59", self.obs["adcc-age"]["qualification"])
+        self.assertIn("continuous readout", self.obs["adcc-age"]["uncertainty"])
+        self.assertIn("normal circulating neutrophil counts", self.obs["myeloma-challenge"]["estimate"])
+        self.assertIn("interaction", self.obs["myeloma-challenge"]["uncertainty"])
+        self.assertEqual(rows["myeloma-vaccine-response"]["association"], "myeloma-challenge")
+        self.assertEqual(rows["kim-order"]["timing"], "Uncertain order")
+        for interval in ("25.9", "12.3"):
+            self.assertIn(interval, rows["kim-order"]["sequence"])
+        self.assertIn("two diagnoses among 14", self.obs["kim-disease"]["estimate"])
+        self.assertIn("35 of the 44", self.sources["20484539"]["notice"])
+        self.assertEqual(self.obs["oulu-collagen"]["study"], self.obs["oulu-protein-basis"]["study"])
+        self.assertIn("3.4 versus 3.8 µg/g", self.obs["oulu-protein-basis"]["estimate"])
+        self.assertIn("40.8 versus 69.6 µg/L", self.obs["oulu-collagen"]["estimate"])
 
     def test_trial_specific_populations_and_response_criteria(self):
         self.assertEqual(self.sources["20039397"]["registrations"], ["NCT00282308"])
@@ -749,11 +791,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1814, 857, 1137))
+                         (286, 1822, 859, 1137))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 844, "PATHOGEN": 855, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 79)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 117)
+                         {"HOST": 846, "PATHOGEN": 858, "CONTEXT": 118})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 76)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 112)
         self.assertEqual(len(self.data["registrations"]), 259)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 330)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

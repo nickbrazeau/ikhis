@@ -1270,7 +1270,7 @@
     "id": "myeloma-replacement",
     "host": "myeloma-challenge",
     "clinical": "myeloma-serious",
-    "reading": "The review lists 83 participants and one exclusion. The clinical report covers 82 treated, of whom 54 had the pretreatment vaccine test. A larger reported benefit in one subgroup may reflect chance or higher baseline illness.",
+    "reading": "Of 82 treated participants, 54 had the pretreatment test. The abstract reports the greatest benefit in poor responders. A later review adds a normal neutrophil count. The randomized overall result alone cannot establish a subgroup effect.",
     "change": "A direct estimate of how the randomized treatment contrast differed by prior response, with uncertainty, would address effect modification."
   },
   {
@@ -1348,7 +1348,7 @@
     "host": "bmt-proliferation",
     "clinical": "bmt-reactivation",
     "reading": "Five of eight with a response at the later assessment had recorded reactivation. Earlier reactivation could itself elicit that response. The 12 people tested before reactivation and 14 assessed later are different denominators.",
-    "change": "Dated results from the same individuals before and after each event would separate preceding responses from those observed during recovery."
+    "change": "The original 14 need dated measurements relative to their own first episode. The separate pediatric case illustrates why the interval from the last sample to illness also matters."
   },
   {
     "id": "rzv-cll",
@@ -1480,8 +1480,8 @@
     "id": "zoster-age",
     "host": "sps-recall",
     "clinical": "sps-zoster",
-    "reading": "The immune substudy began with 1,395 people. The randomized illness comparison covered a much larger group. Later responses measured after symptoms began may reflect disease severity as well as earlier immunity.",
-    "change": "Comparing the last measurement before symptoms with the response after onset in the same cases would separate the two time points."
+    "reading": "The immune substudy began with 1,395 people. The randomized illness comparison covered many more. Within the placebo group, 23 later cases had a pre-rash sample. Responder frequency increased from the last earlier visit to the first visit after rash.",
+    "change": "Matching the time since enrollment in cases and noncases, and tracking the same people at each visit, would help distinguish a response to illness from a change in who was sampled."
   },
   {
     "id": "zoster-older",
@@ -1781,7 +1781,7 @@
     "id": "tb-retesting",
     "host": "kim-change",
     "clinical": "kim-disease",
-    "reading": "Fourteen of 119 converted. Those who converted were older and differed in their initial response. The report lacks dates establishing whether the newly positive test preceded recognition of active disease.",
+    "reading": "Fourteen of 119 converted. A later guideline counts two diagnoses among the 14. The converters were older and differed in their initial response. The order of the new result and diagnosis remains uncertain.",
     "change": "Diagnosis dates relative to conversion and any preventive treatment would distinguish earlier recognition of existing disease from a later event."
   },
   {

@@ -6179,7 +6179,7 @@
     "host": "A subset underwent specific IgG testing before receiving replacement or placebo. A second report measured responses to three vaccine antigens in a group selected for clinical stability.",
     "clinical": "The trial recorded fewer serious infection episodes with immunoglobulin. A prospective cohort found substantially different rates during active and plateau phases of myeloma.",
     "reading": "The randomized comparison addresses supplied antibody. The pretrial test addresses endogenous production and generates a separate question about variation in benefit.",
-    "boundary": "The trial supplies no interaction estimate establishing who benefits. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events in those records. The two populations may overlap.",
+    "boundary": "The available sources give no treatment interaction estimate. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events there. The two populations may overlap.",
     "related": [
       "replacement",
       "antibody-response",
@@ -6539,7 +6539,11 @@
       "bmt-proliferation",
       "bmt-reactivation",
       "P04-H7",
-      "P04-P10"
+      "P04-P10",
+      "asan-cellular",
+      "asan-episode",
+      "hokkaido-serum",
+      "hokkaido-episodes"
     ],
     "terms": [
       "fn.recall-t",
@@ -6548,9 +6552,9 @@
       "og.varicella-zoster-virus"
     ],
     "host": "In one marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.",
-    "clinical": "Among 14 tested after day 100, five of eight with a response had evidence of prior or concurrent reactivation, compared with none of six without a response. A separate trial analyzed repeated measurements.",
-    "reading": "A response measured after illness can reflect that illness. A time-varying analysis and a comparison using a single late sample have different interpretations.",
-    "boundary": "The series is small and includes subclinical detections. The abstract does not give a complete timeline or distinguish transplant types.",
+    "clinical": "In the older series, five of eight with a response after day 100 had documented reactivation, compared with none of six without a response. The timing relative to each test is unclear. A later pediatric cohort recorded one episode at month 23.",
+    "reading": "One child had measurements on both sides of illness, with a 20-month gap between the last early sample and onset. Another series dated changes in antibody after illness. The trial analysis used only measurements preceding the recorded episode.",
+    "boundary": "The older series includes subclinical detections and lacks a full timeline. The later reports describe different recipients. Neither supplies the missing dates in the original series.",
     "related": [
       "zoster-comparisons",
       "zoster-recall",
@@ -7173,7 +7177,10 @@
       "sps-recall",
       "sps-zoster",
       "sps-neuralgia",
-      "sps-course"
+      "sps-course",
+      "sps-before-rash",
+      "sps-rash-groups",
+      "sps-serum-around-rash"
     ],
     "terms": [
       "fn.recall-t",
@@ -7181,10 +7188,10 @@
       "og.varicella-zoster-virus",
       "ev.postherpetic-neuralgia"
     ],
-    "host": "The immune substudy showed responses to vaccination before illness, with smaller increases at older ages.",
+    "host": "The immune substudy found smaller responses to vaccination at older ages. Among placebo recipients, 23 of 73 participants with shingles at the laboratory sites had a blood sample collected before rash.",
     "clinical": "The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. Among placebo recipients with zoster, stronger first-week cellular responses accompanied less severe illness. At week three, higher antibody levels accompanied greater severity.",
-    "reading": "The same trial permits three readings of immunity, from the randomized vaccine effect through the change in immune function to the response during illness. Only the first comparison randomizes the clinical exposure to vaccine.",
-    "boundary": "The immune analyses use different samples. A response after onset may reflect disease severity, and the historical live vaccine differs from recombinant vaccination after transplantation.",
+    "reading": "Responder cell frequency and antibody were lower in later cases than in noncases before illness. At week six the comparisons reversed. A second cellular measure showed no clear difference before illness. Timing and choice of measure both matter.",
+    "boundary": "The comparison within the placebo group is observational. Week six is counted from rash in cases and enrollment in noncases. The older live vaccine differs from recombinant vaccination after transplantation.",
     "related": [
       "zoster-recall",
       "secretion-persistence",
@@ -8952,7 +8959,8 @@
       "oulu-signals",
       "oulu-local-course",
       "oulu-laminin-followup",
-      "oulu-collagen-followup"
+      "oulu-collagen-followup",
+      "oulu-protein-basis"
     ],
     "terms": [
       "fn.close",
@@ -8964,7 +8972,7 @@
     ],
     "host": "In healthy volunteers, epithelial coverage preceded recovery of water retention. In Oulu, the decline in water loss during early healing was smaller with sepsis than in healthy controls. The comparison on intact skin was inconclusive.",
     "clinical": "Of 35 in the wound study, 27 were alive and hospitalized for later assessment. Of 20 in the overlapping biopsy substudy, 17 contributed to the 30-day mortality comparison for laminin and 13 for type IV collagen. The local fluid study also compared early measurements by later survival.",
-    "reading": "Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.",
+    "reading": "The wound study used 35 of the 44 patients in the collagen study. Differences in local procollagen fragments were less clear per gram of protein than per liter of fluid. Visual closure, water loss and local protein concentrations describe different aspects of repair.",
     "boundary": "Only survivors could contribute to late biopsies. The data do not establish how much an individual’s barrier recovery affects survival, whether illness caused all group differences or how surgical incisions would heal.",
     "related": [
       "wound-repair",

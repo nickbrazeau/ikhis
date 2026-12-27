@@ -8,7 +8,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 The [v0.2.0 baseline](data/evidence_baseline.json) fixes the original observations, highlighted comparisons and correction notices at commit `527ec5e3a28338a1ba3d51426d575810016cf2a6`. New results cannot replace an earlier estimate in these counts.
 
-Of 245 observations previously supported by abstracts alone, 69 were checked in an article or author manuscript and 59 have additional material. Abstracts alone support the other 117.
+Of 245 observations previously supported by abstracts alone, 69 were checked in an article or author manuscript and 64 have additional material. Abstracts alone support the other 112.
 
 Additional material includes individual tables, excerpts, registry results, author theses, meeting reports and regulatory or secondary assessments. The linked record identifies what each source supports. Some exact estimates or intervals in this group appear only in the abstract. A denominator or baseline table alone cannot confirm an effect. These categories describe access. Study design, precision, potential bias and clinical relevance still require judgment.
 
@@ -27,17 +27,17 @@ Within each family an observation counts once. An observation can inform several
 | [Presentation](ATLAS.md#f05) | 11 | 5 | 0 | 6 |
 | [Selection](ATLAS.md#f06) | 10 | 3 | 2 | 5 |
 | [Extracellular clearance](ATLAS.md#f07) | 18 | 3 | 8 | 7 |
-| [Cellular control](ATLAS.md#f08) | 19 | 10 | 0 | 9 |
-| [Antibody function](ATLAS.md#f09) | 52 | 12 | 19 | 21 |
+| [Cellular control](ATLAS.md#f08) | 19 | 10 | 1 | 8 |
+| [Antibody function](ATLAS.md#f09) | 52 | 12 | 20 | 20 |
 | [Memory](ATLAS.md#f10) | 25 | 1 | 8 | 16 |
-| [Regulation](ATLAS.md#f11) | 28 | 13 | 4 | 11 |
-| [Recovery](ATLAS.md#f12) | 19 | 5 | 6 | 8 |
-| **All distinct** | 245 | 69 | 59 | 117 |
+| [Regulation](ATLAS.md#f11) | 28 | 13 | 6 | 9 |
+| [Recovery](ATLAS.md#f12) | 19 | 5 | 7 | 7 |
+| **All distinct** | 245 | 69 | 64 | 112 |
 
 <a id="highlights"></a>
 ## Highlighted comparisons
 
-The same 14 pairs had 22 abstract-only results. 13 results in 10 pairs still depend on an abstract. A change in source access cannot establish a link between people in different studies.
+The same 14 pairs had 22 abstract-only results. 10 results in 8 pairs still depend on an abstract. A change in source access cannot establish a link between people in different studies.
 
 | Original question | Results that relied on abstracts and their current support | Interpretation |
 |---|---|---|
@@ -49,12 +49,12 @@ The same 14 pairs had 22 abstract-only results. 13 results in 10 pairs still dep
 | [Class switching and selection](ATLAS.md#switch-selection) | [HOST](EVIDENCE.md#switch-test) — Abstract only | The summary groups several diagnoses together. The number tested and the response distribution within each diagnosis remain uncertain. |
 | [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function) | [HOST](EVIDENCE.md#carrier-dhr) — Article or author manuscript · [PATHOGEN](EVIDENCE.md#carrier-history) — Article or author manuscript | The figures distinguish the 162 people with laboratory results from the 93 with clinical information. Family relationships and missing records limit interpretation of the clinical comparison. |
 | [Infancy and the next season](ATLAS.md#infant-seasons) | [PATHOGEN](EVIDENCE.md#snds-second) — Abstract only | The figure captions identify 37,336 pairs for 2023 and 37,320 for follow-up in year two. The hazard ratio and interval still rely on the abstract. The serum measurements come from different infants. |
-| [Replacement in myeloma](ATLAS.md#myeloma-replacement) | [HOST](EVIDENCE.md#myeloma-challenge) — Abstract only · [PATHOGEN](EVIDENCE.md#myeloma-serious) — Additional material | The assessment tables separate major from moderate infection episodes. They do not provide the treatment comparison by vaccine response in the 54 immunized participants. |
+| [Replacement in myeloma](ATLAS.md#myeloma-replacement) | [HOST](EVIDENCE.md#myeloma-challenge) — Additional material · [PATHOGEN](EVIDENCE.md#myeloma-serious) — Additional material | A review coauthored by a trial investigator narrows the subgroup to poor responders with normal circulating neutrophil counts. The 54-person comparison still lacks treatment effects and uncertainty by subgroup. |
 | [Variation within IgA deficiency](ATLAS.md#selective-iga) | [HOST](EVIDENCE.md#siga-response) — Article or author manuscript · [PATHOGEN](EVIDENCE.md#siga-history) — Article or author manuscript | The manuscript identifies the histories as earlier and gives counts by response. Table 2 percentages imply 33 responders with histories among 35 classified. The two unaccounted-for records and the overlap between histories remain unresolved. |
 | [Specific antibody response and recurrent illness](ATLAS.md#subclass-response) | [HOST](EVIDENCE.md#subclass-early) — Abstract only · [PATHOGEN](EVIDENCE.md#subclass-clinical) — Additional material | The review gives the clinical threshold and overall proportion. Only the abstract identifies the 12 discordant cases. The complete cross-tabulation by prior vaccine history remains unavailable. The one-year data come from another cohort. |
-| [Timing of reactivation](ATLAS.md#zoster-order) | [HOST](EVIDENCE.md#bmt-proliferation) — Abstract only · [PATHOGEN](EVIDENCE.md#bmt-reactivation) — Abstract only | The timing of each immune assay relative to the first sign of reactivation remains unclear. A detectable response may follow the event. |
+| [Timing of reactivation](ATLAS.md#zoster-order) | [HOST](EVIDENCE.md#bmt-proliferation) — Abstract only · [PATHOGEN](EVIDENCE.md#bmt-reactivation) — Abstract only | The older series does not date each test relative to reactivation. A separate child had measurements on both sides of illness, with a 20-month gap before onset. Antibody changes in a third cohort were recorded after illness. |
 | [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) | [HOST](EVIDENCE.md#dialysis-passive) — Abstract only · [PATHOGEN](EVIDENCE.md#stevens-cases) — Abstract only | The review supplies assignment counts. It cannot identify which of the four later cases retained responder status after accounting for transfusions. |
-| [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting) | [HOST](EVIDENCE.md#kim-change) — Abstract only · [PATHOGEN](EVIDENCE.md#kim-disease) — Abstract only | The report does not establish whether conversion preceded clinical recognition in the individual cases. Retesting in the bowel disease cohort used separate definitions. |
+| [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting) | [HOST](EVIDENCE.md#kim-change) — Additional material · [PATHOGEN](EVIDENCE.md#kim-disease) — Additional material | A secondary review confirms 14 conversions among 119 people and two diagnoses among converters. It distinguishes time to conversion from time to retesting. The order of testing and diagnosis remains unresolved. |
 
 <a id="notices"></a>
 ## Correction notices
@@ -148,12 +148,13 @@ The first group had a warning in the earlier edition. The second group was withh
 | [wound-time](EVIDENCE.md#wound-time) | HOST | Time to the study-defined skin healing endpoint | [Kiecolt-Glaser 1995](SOURCES.md#7475659) | Article results and figures |
 
 <a id="additional"></a>
-## Additional material · 59
+## Additional material · 64
 
 | Observation | Arm | Outcome | Source | Material supporting this result |
 |---|---|---|---|---|
 | [P05-P7](EVIDENCE.md#p05-p7) | PATHOGEN | Bacterial infection episodes in chronic lymphocytic leukemia | [Cooperative 1988](SOURCES.md#2901668) | Abstract and regulatory table |
 | [ad-meta-eight](EVIDENCE.md#ad-meta-eight) | PATHOGEN | All infections, skin infections and selected viral outcomes | [Fleming 2018](SOURCES.md#28987493) | Abstract and article excerpts |
+| [adcc-age](EVIDENCE.md#adcc-age) | HOST | Detectable antibody-dependent cellular activity by age | [Jegaskanda 2013](SOURCES.md#23812238) | Article results and abstract |
 | [alpha-interim](EVIDENCE.md#alpha-interim) | HOST | Change in hemoglobin | [Lee 2023](SOURCES.md#38030318) | Abstract and registry results |
 | [ana-safety](EVIDENCE.md#ana-safety) | PATHOGEN | Serious infection during the blinded safety comparison | [Fleischmann 2003](SOURCES.md#12687534) | Abstract and regulatory table |
 | [asplenia-children](EVIDENCE.md#asplenia-children) | PATHOGEN | Hospital admission with sepsis after childhood splenectomy | [Madenci 2019](SOURCES.md#30029846) | Abstract and article excerpts |
@@ -173,6 +174,8 @@ The first group had a warning in the earlier edition. The second group was withh
 | [flg-return](EVIDENCE.md#flg-return) | HOST | Rate of barrier recovery after disturbance | [Angelova-Fischer 2011](SOURCES.md#21410766) | Article abstract and dissertation tables |
 | [gbs-persistence](EVIDENCE.md#gbs-persistence) | HOST | Infant antibody concentrations relative to birth | [Donders 2016](SOURCES.md#26942345) | Abstract and registry results |
 | [gbs-transfer](EVIDENCE.md#gbs-transfer) | HOST | Transfer of group B streptococcal antibodies at birth | [Donders 2016](SOURCES.md#26942345) | Abstract and registry results |
+| [kim-change](EVIDENCE.md#kim-change) | HOST | Conversion of a previously negative blood test | [Kim 2020](SOURCES.md#31919575) | Abstract and secondary review |
+| [kim-disease](EVIDENCE.md#kim-disease) | PATHOGEN | Active tuberculosis by conversion status | [Kim 2020](SOURCES.md#31919575) | Abstract and secondary review |
 | [kp-rate-ntm](EVIDENCE.md#kp-rate-ntm) | PATHOGEN | Nontuberculous mycobacterial disease after starting a TNF inhibitor | [Winthrop 2013](SOURCES.md#22523429) | Abstract and secondary assessment tables |
 | [kp-rate-tb](EVIDENCE.md#kp-rate-tb) | PATHOGEN | Tuberculosis after starting a TNF inhibitor | [Winthrop 2013](SOURCES.md#22523429) | Abstract and secondary assessment tables |
 | [liver-patient-uptake](EVIDENCE.md#liver-patient-uptake) | HOST | Neutrophil uptake in participants with cirrhosis | [Taylor 2014](SOURCES.md#25060167) | Abstract and author thesis |
@@ -181,9 +184,11 @@ The first group had a warning in the earlier edition. The second group was withh
 | [meningitis-audio](EVIDENCE.md#meningitis-audio) | PATHOGEN | Bilateral hearing impairment and persistence at follow-up | [Wald 1995](SOURCES.md#7770303) | Abstract and secondary assessment tables |
 | [mf-relative](EVIDENCE.md#mf-relative) | PATHOGEN | Relative efficacy against confirmed influenza in the youngest subgroup | [Vesikari 2018](SOURCES.md#29631857) | Registry results and regulatory review |
 | [mite-illness](EVIDENCE.md#mite-illness) | PATHOGEN | Respiratory infection episodes during allergen immunotherapy | [Barberi 2018](SOURCES.md#26605703) | Abstract and secondary assessment tables |
+| [myeloma-challenge](EVIDENCE.md#myeloma-challenge) | HOST | Pneumococcal antibody response and subsequent clinical subgroup | [Chapel 1994](SOURCES.md#7909099) | Abstract and secondary review |
 | [myeloma-invasive](EVIDENCE.md#myeloma-invasive) | PATHOGEN | Episodes of septicemia or pneumonia | [Chapel 1994](SOURCES.md#7909099) | Abstract and secondary assessment tables |
 | [myeloma-serious](EVIDENCE.md#myeloma-serious) | PATHOGEN | Serious infection episodes | [Chapel 1994](SOURCES.md#7909099) | Abstract and secondary assessment tables |
 | [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) | PATHOGEN | Deaths in the biopsy substudy | [Koskela 2015](SOURCES.md#26032240) | Article abstract and dissertation tables |
+| [oulu-collagen](EVIDENCE.md#oulu-collagen) | CONTEXT | Type I and III procollagen fragments in skin fluid | [Gäddnäs 2010](SOURCES.md#20484539) | Article abstract and dissertation tables |
 | [oulu-signals](EVIDENCE.md#oulu-signals) | CONTEXT | IL-10 and IL-6 in skin fluid and serum | [Koskela 2017](SOURCES.md#27514616) | Article abstract and dissertation tables |
 | [oulu-stain](EVIDENCE.md#oulu-stain) | CONTEXT | Weak or absent staining at the dermal–epidermal junction | [Koskela 2015](SOURCES.md#26032240) | Article abstract and dissertation tables |
 | [pal-sarcoma](EVIDENCE.md#pal-sarcoma) | HOST | Cumulative occurrence of moderate or worse oral mucositis | [Vadhan-Raj 2010](SOURCES.md#20855800) | Abstract and registry results |
@@ -213,7 +218,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [zoe-donor](EVIDENCE.md#zoe-donor) | PATHOGEN | Zoster after allogeneic transplantation | [Hall 2026](SOURCES.md#41167523) | Abstract and article excerpts |
 
 <a id="abstract"></a>
-## Abstract only · 117
+## Abstract only · 112
 
 | Observation | Arm | Outcome | Source | Material supporting this result |
 |---|---|---|---|---|
@@ -221,7 +226,6 @@ The first group had a warning in the earlier edition. The second group was withh
 | [P06-P3](EVIDENCE.md#p06-p3) | PATHOGEN | Outcomes after hospital admission with influenza | [Minnema 2011](SOURCES.md#21577178) | Abstract |
 | [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) | PATHOGEN | More than four skin infection episodes treated with antibiotics | [Cai 2012](SOURCES.md#21790526) | Abstract |
 | [ad-meta-mono](EVIDENCE.md#ad-meta-mono) | PATHOGEN | Skin infection, with separate analysis of nonherpetic events | [Marko 2024](SOURCES.md#37837270) | Abstract |
-| [adcc-age](EVIDENCE.md#adcc-age) | HOST | Detectable antibody-dependent cellular activity by age | [Jegaskanda 2013](SOURCES.md#23812238) | Abstract |
 | [adcc-older](EVIDENCE.md#adcc-older) | HOST | Antibody-dependent effector readouts relative to hemagglutination inhibition | [Vanderven 2017](SOURCES.md#29106590) | Abstract |
 | [adhesion-directed](EVIDENCE.md#adhesion-directed) | HOST | Directed movement of granulocytes | [Anderson 1985](SOURCES.md#3900232) | Abstract |
 | [adult-overlap](EVIDENCE.md#adult-overlap) | HOST | Overlap of effector memory CD4 receptor repertoires with the earlier sample | [Ruder 2022](SOURCES.md#36322629) | Abstract |
@@ -268,8 +272,6 @@ The first group had a warning in the earlier edition. The second group was withh
 | [influenza-secretion](EVIDENCE.md#influenza-secretion) | HOST | Appearance of antibody-secreting cells and serum activity | [Huang 2014](SOURCES.md#24415790) | Abstract |
 | [injury-receptor](EVIDENCE.md#injury-receptor) | HOST | Neutrophil receptor response at presentation and subsequent clinical course | [Hietbrink 2013](SOURCES.md#23603769) | Abstract |
 | [injury-timing](EVIDENCE.md#injury-timing) | PATHOGEN | Septic shock during intensive care after major injury | [Hietbrink 2013](SOURCES.md#23603769) | Abstract |
-| [kim-change](EVIDENCE.md#kim-change) | HOST | Conversion of a previously negative blood test | [Kim 2020](SOURCES.md#31919575) | Abstract |
-| [kim-disease](EVIDENCE.md#kim-disease) | PATHOGEN | Active tuberculosis by conversion status | [Kim 2020](SOURCES.md#31919575) | Abstract |
 | [lad2-lifetime](EVIDENCE.md#lad2-lifetime) | PATHOGEN | History of severe infection after infancy | [Gazit 2010](SOURCES.md#20099014) | Abstract |
 | [langerhans-recall](EVIDENCE.md#langerhans-recall) | HOST | T-cell proliferation in response to tetanus toxoid presented by epidermal cells | [Cohen 1992](SOURCES.md#1512470) | Abstract |
 | [lee-conversion](EVIDENCE.md#lee-conversion) | HOST | Change in study classification during treatment | [Lee 2018](SOURCES.md#29757355) | Abstract |
@@ -286,12 +288,10 @@ The first group had a warning in the earlier edition. The second group was withh
 | [mhc-lineage](EVIDENCE.md#mhc-lineage) | CONTEXT | Residual HLA-DR by cell lineage | [Wolf 2001](SOURCES.md#11703350) | Abstract |
 | [mhc-pneumonia](EVIDENCE.md#mhc-pneumonia) | PATHOGEN | History of pneumonia | [Gulec Koksal 2024](SOURCES.md#38996837) | Abstract |
 | [mhc-recognition](EVIDENCE.md#mhc-recognition) | HOST | Response to dermal microvascular endothelial cells after stimulation | [Wolf 2001](SOURCES.md#11703350) | Abstract |
-| [myeloma-challenge](EVIDENCE.md#myeloma-challenge) | HOST | Pneumococcal antibody response and subsequent clinical subgroup | [Chapel 1994](SOURCES.md#7909099) | Abstract |
 | [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) | HOST | Tracer-based estimate of turnover during illness | [Hansen 1978](SOURCES.md#717062) | Abstract |
 | [nk-lysis](EVIDENCE.md#nk-lysis) | HOST | Time course of natural killer cell activity | [Rooney 1986](SOURCES.md#3513817) | Abstract |
 | [opera-imaging](EVIDENCE.md#opera-imaging) | HOST | Inflammation around the tendons on hand MRI | [Axelsen 2015](SOURCES.md#24412895) | Abstract |
 | [opera-synovitis](EVIDENCE.md#opera-synovitis) | HOST | Change in hand synovitis on MRI | [Axelsen 2015](SOURCES.md#24412895) | Abstract |
-| [oulu-collagen](EVIDENCE.md#oulu-collagen) | CONTEXT | Type I and III procollagen fragments in skin fluid | [Gäddnäs 2010](SOURCES.md#20484539) | Abstract |
 | [pcd-baseline](EVIDENCE.md#pcd-baseline) | PATHOGEN | Initial categories based on respiratory microbiology and illness | [Ferraro 2026](SOURCES.md#42910897) | Abstract |
 | [pcd-ever](EVIDENCE.md#pcd-ever) | PATHOGEN | Pseudomonas aeruginosa detection and chronic infection during follow-up | [Maglione 2014](SOURCES.md#24420929) | Abstract |
 | [pcd-state](EVIDENCE.md#pcd-state) | PATHOGEN | Persistence or change of category | [Ferraro 2026](SOURCES.md#42910897) | Abstract |

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1814 observations · 857 source records · 1137 terms
+286 questions across 12 families · 1822 observations · 859 source records · 1137 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 857 source records, 79 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 859 source records, 76 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -7102,20 +7102,22 @@ Evidence · [Pneumococcal antibody response and subsequent clinical subgroup](EV
 
 Evidence · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Episodes of septicemia or pneumonia](EVIDENCE.md#myeloma-invasive) · [Serious infection rates across periods of disease activity](EVIDENCE.md#myeloma-cohort-stage)
 
-**Two results in detail** · Same study
+**Two results in detail** · [Earlier measurement](FOLLOWUP.md#myeloma-vaccine-response)
 
-- **HOST** · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · [Chapel 1994](SOURCES.md#7909099) · Abstract
+- **HOST** · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · [Chapel 1994](SOURCES.md#7909099) · Abstract and secondary review
 - **PATHOGEN** · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Chapel 1994](SOURCES.md#7909099) · Abstract and secondary assessment tables
 
-The review lists 83 participants and one exclusion. The clinical report covers 82 treated, of whom 54 had the pretreatment vaccine test. A larger reported benefit in one subgroup may reflect chance or higher baseline illness.
+Of 82 treated participants, 54 had the pretreatment test. The abstract reports the greatest benefit in poor responders. A later review adds a normal neutrophil count. The randomized overall result alone cannot establish a subgroup effect.
 
 **What would change this reading?** A direct estimate of how the randomized treatment contrast differed by prior response, with uncertainty, would address effect modification.
 
 Shared study labels · UK-MYELOMA-COHORT · UK-MYELOMA-IVIG
 
+Follow-up · [Testing before replacement in stable myeloma](FOLLOWUP.md#myeloma-vaccine-response)
+
 **Shared trial** — The randomized comparison addresses supplied antibody. The pretrial test addresses endogenous production and generates a separate question about variation in benefit.
 
-**Limits** — The trial supplies no interaction estimate establishing who benefits. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events in those records. The two populations may overlap.
+**Limits** — The available sources give no treatment interaction estimate. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events there. The two populations may overlap.
 
 Dictionary · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
 
@@ -7550,11 +7552,13 @@ Related questions · [Recall after transplantation](#zoster-recall) · [Counting
 
 **HOST** — In one marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.
 
-Evidence · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7)
+Evidence · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7) · [Detectable cellular response before and after transplantation](EVIDENCE.md#asan-cellular)
 
-**PATHOGEN** — Among 14 tested after day 100, five of eight with a response had evidence of prior or concurrent reactivation, compared with none of six without a response. A separate trial analyzed repeated measurements.
+**PATHOGEN** — In the older series, five of eight with a response after day 100 had documented reactivation, compared with none of six without a response. The timing relative to each test is unclear. A later pediatric cohort recorded one episode at month 23.
 
-Evidence · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
+Evidence · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10) · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode) · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes)
+
+Supporting context · [Antibody before illness and a more than fourfold increase after onset](EVIDENCE.md#hokkaido-serum)
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#zoster-history)
 
@@ -7563,15 +7567,15 @@ Evidence · [Clinical or subclinical reactivation and a later response measureme
 
 Five of eight with a response at the later assessment had recorded reactivation. Earlier reactivation could itself elicit that response. The 12 people tested before reactivation and 14 assessed later are different denominators.
 
-**What would change this reading?** Dated results from the same individuals before and after each event would separate preceding responses from those observed during recovery.
+**What would change this reading?** The original 14 need dated measurements relative to their own first episode. The separate pediatric case illustrates why the interval from the last sample to illness also matters.
 
-Shared study labels · Hata 2002 · WILSON-BMT
+Shared study labels · ASAN-VZV · Hata 2002 · WILSON-BMT
 
-Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata) · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history)
+Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata) · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history) · [A child with measurements on both sides of illness](FOLLOWUP.md#asan-zoster) · [Pre-illness antibody and timing among cases](FOLLOWUP.md#hokkaido-zoster)
 
-**Shared cohort** — A response measured after illness can reflect that illness. A time-varying analysis and a comparison using a single late sample have different interpretations.
+**Shared cohort** — One child had measurements on both sides of illness, with a 20-month gap between the last early sample and onset. Another series dated changes in antibody after illness. The trial analysis used only measurements preceding the recorded episode.
 
-**Limits** — The series is small and includes subclinical detections. The abstract does not give a complete timeline or distinguish transplant types.
+**Limits** — The older series includes subclinical detections and lacks a full timeline. The later reports describe different recipients. Neither supplies the missing dates in the original series.
 
 Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Subclinical reactivation (detection only)](DICTIONARY.md#ev.subclinical-reactivation) · [Lymphocyte proliferation stimulation index](DICTIONARY.md#hm.t-cell-proliferation-index) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
@@ -8222,30 +8226,32 @@ Related questions · [Memory after malaria immunization](#malaria-memory-trial) 
 
 **How does the timing of a measurement change its meaning in shingles?**
 
-**HOST** — The immune substudy showed responses to vaccination before illness, with smaller increases at older ages.
+**HOST** — The immune substudy found smaller responses to vaccination at older ages. Among placebo recipients, 23 of 73 participants with shingles at the laboratory sites had a blood sample collected before rash.
 
-Evidence · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall)
+Evidence · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall) · [Responder cell frequency and interferon gamma spot count around symptom onset](EVIDENCE.md#sps-before-rash)
 
 **PATHOGEN** — The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. Among placebo recipients with zoster, stronger first-week cellular responses accompanied less severe illness. At week three, higher antibody levels accompanied greater severity.
 
-Evidence · [Confirmed herpes zoster in the efficacy analysis](EVIDENCE.md#sps-zoster) · [Postherpetic neuralgia in the trial efficacy analysis](EVIDENCE.md#sps-neuralgia)
+Evidence · [Confirmed herpes zoster in the efficacy analysis](EVIDENCE.md#sps-zoster) · [Postherpetic neuralgia in the trial efficacy analysis](EVIDENCE.md#sps-neuralgia) · [Confirmed shingles defining the comparison of earlier and later measurements](EVIDENCE.md#sps-rash-groups)
 
-Supporting context · [Cellular responses and antibody in relation to zoster morbidity](EVIDENCE.md#sps-course)
+Supporting context · [Cellular responses and antibody in relation to zoster morbidity](EVIDENCE.md#sps-course) · [Serum antibody concentrations before and after rash](EVIDENCE.md#sps-serum-around-rash)
 
 **Two results in detail** · Same study
 
 - **HOST** · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall) · [Levin 2008](SOURCES.md#18419349) · Article and tables
 - **PATHOGEN** · [Confirmed herpes zoster in the efficacy analysis](EVIDENCE.md#sps-zoster) · [Oxman 2005](SOURCES.md#15930418) · Article and tables
 
-The immune substudy began with 1,395 people. The randomized illness comparison covered a much larger group. Later responses measured after symptoms began may reflect disease severity as well as earlier immunity.
+The immune substudy began with 1,395 people. The randomized illness comparison covered many more. Within the placebo group, 23 later cases had a pre-rash sample. Responder frequency increased from the last earlier visit to the first visit after rash.
 
-**What would change this reading?** Comparing the last measurement before symptoms with the response after onset in the same cases would separate the two time points.
+**What would change this reading?** Matching the time since enrollment in cases and noncases, and tracking the same people at each visit, would help distinguish a response to illness from a change in who was sampled.
 
 Shared study labels · SHINGLES-PREVENTION
 
-**Shared trial** — The same trial permits three readings of immunity, from the randomized vaccine effect through the change in immune function to the response during illness. Only the first comparison randomizes the clinical exposure to vaccine.
+Follow-up · [Before and after rash in the placebo group](FOLLOWUP.md#sps-rash) · [Serum antibody around rash onset](FOLLOWUP.md#sps-rash-serum)
 
-**Limits** — The immune analyses use different samples. A response after onset may reflect disease severity, and the historical live vaccine differs from recombinant vaccination after transplantation.
+**Shared trial** — Responder cell frequency and antibody were lower in later cases than in noncases before illness. At week six the comparisons reversed. A second cellular measure showed no clear difference before illness. Timing and choice of measure both matter.
+
+**Limits** — The comparison within the placebo group is observational. Week six is counted from rash in cases and enrollment in noncases. The older live vaccine differs from recombinant vaccination after transplantation.
 
 Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Postherpetic neuralgia](DICTIONARY.md#ev.postherpetic-neuralgia)
 
@@ -9840,10 +9846,10 @@ Evidence · [Tuberculosis during long follow-up](EVIDENCE.md#athens-disease) · 
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#kim-order)
 
-- **HOST** · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Kim 2020](SOURCES.md#31919575) · Abstract
-- **PATHOGEN** · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · [Kim 2020](SOURCES.md#31919575) · Abstract
+- **HOST** · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Kim 2020](SOURCES.md#31919575) · Abstract and secondary review
+- **PATHOGEN** · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · [Kim 2020](SOURCES.md#31919575) · Abstract and secondary review
 
-Fourteen of 119 converted. Those who converted were older and differed in their initial response. The report lacks dates establishing whether the newly positive test preceded recognition of active disease.
+Fourteen of 119 converted. A later guideline counts two diagnoses among the 14. The converters were older and differed in their initial response. The order of the new result and diagnosis remains uncertain.
 
 **What would change this reading?** Diagnosis dates relative to conversion and any preventive treatment would distinguish earlier recognition of existing disease from a later event.
 
@@ -10200,7 +10206,7 @@ Evidence · [Time course of epithelial cover, water loss and tissue mechanics](E
 
 Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course) · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course) · [Death by day 30 according to initial laminin-332 staining](EVIDENCE.md#oulu-laminin-followup) · [Death by day 30 according to initial type IV collagen staining](EVIDENCE.md#oulu-collagen-followup)
 
-Supporting context · [Water loss at an intact site](EVIDENCE.md#oulu-intact) · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
+Supporting context · [Water loss at an intact site](EVIDENCE.md#oulu-intact) · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals) · [Procollagen fragments relative to total fluid protein](EVIDENCE.md#oulu-protein-basis)
 
 **Two results in detail** · [Group results only](FOLLOWUP.md#oulu-groups)
 
@@ -10217,7 +10223,7 @@ Shared study labels · OULU-SKIN
 
 Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups) · [Skin staining at admission and subsequent survival](FOLLOWUP.md#oulu-staining-time) · [Early local measurement and 30-day survival](FOLLOWUP.md#oulu-local-time) · [Type IV collagen staining and the smaller follow-up sample](FOLLOWUP.md#oulu-type-iv-time)
 
-**Shared cohort** — Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.
+**Shared cohort** — The wound study used 35 of the 44 patients in the collagen study. Differences in local procollagen fragments were less clear per gram of protein than per liter of fluid. Visual closure, water loss and local protein concentrations describe different aspects of repair.
 
 **Limits** — Only survivors could contribute to late biopsies. The data do not establish how much an individual’s barrier recovery affects survival, whether illness caused all group differences or how surgical incisions would heal.
 

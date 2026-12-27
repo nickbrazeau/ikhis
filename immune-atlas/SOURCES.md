@@ -1659,9 +1659,9 @@ J Am Acad Dermatol · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/)
 
 Lancet · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2990180-5) · Abstract and secondary assessment tables
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654. A later review coauthored by trial investigator Helen Chapel describes a narrower subgroup. It gives no participant counts by subgroup or uncertainty for a treatment interaction. The review and trial concern the same participants.
 
-> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
+> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171) · [Kerr and colleagues, multiple myeloma discussion and reference 48](https://pmc.ncbi.nlm.nih.gov/articles/PMC4263903/)
 
 - Study · UK-MYELOMA-IVIG · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Episodes of septicemia or pneumonia](EVIDENCE.md#myeloma-invasive)
 - Participant groups · Adults (study description)
@@ -3995,12 +3995,17 @@ J Exp Med · [PMID 38557723](https://pubmed.ncbi.nlm.nih.gov/38557723/) · [DOI]
 
 **Skin collagen synthesis is depressed in patients with severe sepsis.**
 
-Anesth Analg · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/) · [DOI](https://doi.org/10.1213/ane.0b013e3181e1db48) · Abstract
+Anesth Analg · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/) · [DOI](https://doi.org/10.1213/ane.0b013e3181e1db48) · [Reviewed copy](https://doi.org/10.1213/ANE.0b013e3181e1db48) · Article abstract and dissertation tables
 
-> Source note · The investigators, group sizes and sampling windows resemble the Oulu wound series. The atlas groups the reports conservatively. Participant-level overlap for the collagen analysis remains uncertain.
+> Source note · Gäddnäs’s 2010 dissertation identifies the collagen analysis as study III and the wound analysis as study II. The latter included 35 of the 44 patients in the former. The healthy comparison group was also shared.
 
-- Study · OULU-SKIN · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen)
+> Catalog note · Table 13 reports the fluid concentrations and values per gram of protein at the two early visits. The account of the three- and six-month measurements comes from the journal abstract. The 2016 dissertation by Koskela numbers the same wound study differently.
+
+> Checked against · [Gäddnäs dissertation, original articles, section 4.2 and Table 13](https://oulurepo.oulu.fi/handle/10024/37484) · [Dissertation PDF, Table 13 and accompanying discussion](https://oulurepo.oulu.fi/server/api/core/bitstreams/002daefa-14fd-48e1-a94e-d0cd8519c41e/content)
+
+- Study · OULU-SKIN · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen) · [Procollagen fragments relative to total fluid protein](EVIDENCE.md#oulu-protein-basis)
 - Participant groups · Adults, Older adults (study description)
+- Reported setting · Finland
 - PubMed age headings · Aged · Middle Aged
 
 <a id="36216410"></a>
@@ -4804,10 +4809,15 @@ J Clin Immunol · [PMID 21863400](https://pubmed.ncbi.nlm.nih.gov/21863400/) · 
 
 **Age-associated cross-reactive antibody-dependent cellular cytotoxicity toward 2009 pandemic influenza A virus subtype H1N1.**
 
-J Infect Dis · [PMID 23812238](https://pubmed.ncbi.nlm.nih.gov/23812238/) · [DOI](https://doi.org/10.1093/infdis/jit294) · Abstract
+J Infect Dis · [PMID 23812238](https://pubmed.ncbi.nlm.nih.gov/23812238/) · [DOI](https://doi.org/10.1093/infdis/jit294) · [Reviewed copy](https://doi.org/10.1093/infdis/jit294) · Article results and abstract
+
+> Catalog note · Table 1 separates the 93 pre-pandemic samples from 89 selected later samples. The reported middle band is 15–45 although its printed range extends to 46. The results give comparisons of continuous activity. The three counts of detectable activity come from the abstract.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/33254646/Age_Associated_Cross_reactive_Antibody_Dependent_Cellular_Cytotoxicity_Toward_2009_Pandemic_Influenza_A_Virus_Subtype_H1N1)
 
 - Study · PMID-23812238 · [Detectable antibody-dependent cellular activity by age](EVIDENCE.md#adcc-age)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Australia
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Middle Aged · Young Adult
 
 <a id="24603711"></a>
@@ -5157,14 +5167,28 @@ Vaccine · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](h
 
 **Positive conversion of interferon-γ release assay in patients with rheumatic diseases treated with biologics.**
 
-Rheumatol Int · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/) · [DOI](https://doi.org/10.1007/s00296-019-04510-6) · Abstract
+Rheumatol Int · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/) · [DOI](https://doi.org/10.1007/s00296-019-04510-6) · [Reviewed copy](https://doi.org/10.1007/s00296-019-04510-6) · Abstract and secondary review
 
-> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here.
+> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here. The 2025 Chinese practice guideline cites this article as reference 34. Its evidence summary reports a median 12.3 months to conversion. The journal abstract gives 25.9 months to retesting in the full cohort. These summaries describe different groups and neither dates the two diagnoses.
 
-> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2)
+> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2) · [Guideline, evidence for recommendations 6–7, reference 34 (Chinese)](https://www.huxijie.com/documents/%E5%AD%A6%E6%9C%AF/10309/) · [Publication record for the 2025 guideline](https://pubmed.ncbi.nlm.nih.gov/40289774/)
 
 - Study · KIM2020-RESCREEN · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change) · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease)
+- Reported setting · South Korea
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="41807026"></a>
+### Kim 2026 · 41807026
+
+**Dynamics of Varicella Zoster Virus-Specific Immune Reconstitution and Impact of Varicella Vaccination in Pediatric Allogeneic Hematopoietic Stem Cell Transplant Recipients.**
+
+J Korean Med Sci · [PMID 41807026](https://pubmed.ncbi.nlm.nih.gov/41807026/) · [DOI](https://doi.org/10.3346/jkms.2026.41.e87) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12976633/) · Article and tables
+
+> Catalog note · Table 2 follows 32 children and adolescents through month three. The two-year extension included 15 cellular assessments and 14 antibody assessments. Only one clinical episode is described, with its own dated series.
+
+- Study · ASAN-VZV · [Detectable cellular response before and after transplantation](EVIDENCE.md#asan-cellular) · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode)
+- Participant groups · Children and adolescents (study description)
+- Reported setting · South Korea
 
 <a id="22346503"></a>
 ### King 1994 · 22346503
@@ -5340,6 +5364,8 @@ Support Care Cancer · [PMID 25576433](https://pubmed.ncbi.nlm.nih.gov/25576433/
 Crit Care · [PMID 19552820](https://pubmed.ncbi.nlm.nih.gov/19552820/) · [DOI](https://doi.org/10.1186/cc7932) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2717472/) · Article and tables
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+> Checked against · [Gäddnäs dissertation, section 4.2 and studies II–III](https://oulurepo.oulu.fi/handle/10024/37484)
 
 - Study · OULU-SKIN · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier) · [Water loss at an intact site](EVIDENCE.md#oulu-intact) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
 - Participant groups · Adults, Older adults (study description)
@@ -7522,6 +7548,19 @@ N Engl J Med · [PMID 27355532](https://pubmed.ncbi.nlm.nih.gov/27355532/) · [D
 - Reported setting · Kenya
 - PubMed age headings · Infant
 - Registered studies · [NCT00380393](#reg-nct00380393) · [NCT00872963](#reg-nct00872963)
+
+<a id="17035500"></a>
+### Onozawa 2006 · 17035500
+
+**Relationship between preexisting anti-varicella-zoster virus (VZV) antibody and clinical VZV reactivation in hematopoietic stem cell transplantation recipients.**
+
+J Clin Microbiol · [PMID 17035500](https://pubmed.ncbi.nlm.nih.gov/17035500/) · [DOI](https://doi.org/10.1128/JCM.01312-06) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1698415/) · Article and tables
+
+> Catalog note · The text and Table 1 disagree on the graft types of the 13 cases. The text describes four autologous procedures and Table 1 lists three. The analysis here retains the combined sample only.
+
+- Study · HOKKAIDO-SHINGLES · [Antibody before illness and a more than fourfold increase after onset](EVIDENCE.md#hokkaido-serum) · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Japan
 
 <a id="20675197"></a>
 ### Orange 2010 · 20675197
@@ -10667,8 +10706,11 @@ N Engl J Med · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/) · [DOI
 
 J Infect Dis · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/) · [DOI](https://doi.org/10.1086/605611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014851/) · Article results and figures
 
-- Study · SHINGLES-PREVENTION · [Cellular responses and antibody in relation to zoster morbidity](EVIDENCE.md#sps-course)
+> Catalog note · Figure 5 concerns two US laboratory sites. Its 73 placebo recipients with shingles include 23 with a pre-rash sample. The morbidity analysis in Figure 3 uses a different set of 642 cases. Neither count represents a new trial.
+
+- Study · SHINGLES-PREVENTION · [Cellular responses and antibody in relation to zoster morbidity](EVIDENCE.md#sps-course) · [Responder cell frequency and interferon gamma spot count around symptom onset](EVIDENCE.md#sps-before-rash) · [Confirmed shingles defining the comparison of earlier and later measurements](EVIDENCE.md#sps-rash-groups) · [Serum antibody concentrations before and after rash](EVIDENCE.md#sps-serum-around-rash)
 - Participant groups · Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [NCT00007501](#reg-nct00007501)
 

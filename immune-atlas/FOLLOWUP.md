@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Of 119 comparisons, 46 use an earlier measurement, 7 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 30 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
+Of 124 comparisons, 49 use an earlier measurement, 9 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 30 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 46
+## Earlier measurement · 49
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived donations before rash onset](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel) · [When the earlier measurement also helps define illness](#four-season-serology) · [Inhibitor concentration and discharge disability](#luanda-impairment) · [Restriction to children alive for repeat assessment](#luanda-survival) · [Skin staining at admission and subsequent survival](#oulu-staining-time) · [Early local measurement and 30-day survival](#oulu-local-time) · [Type IV collagen staining and the smaller follow-up sample](#oulu-type-iv-time)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived donations before rash onset](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel) · [When the earlier measurement also helps define illness](#four-season-serology) · [Inhibitor concentration and discharge disability](#luanda-impairment) · [Restriction to children alive for repeat assessment](#luanda-survival) · [Skin staining at admission and subsequent survival](#oulu-staining-time) · [Early local measurement and 30-day survival](#oulu-local-time) · [Type IV collagen staining and the smaller follow-up sample](#oulu-type-iv-time) · [Before and after rash in the placebo group](#sps-rash) · [Serum antibody around rash onset](#sps-rash-serum) · [Testing before replacement in stable myeloma](#myeloma-vaccine-response)
 
 ## Updated measurement · 5
 
@@ -22,11 +22,11 @@ The model updates the test result or response status during follow-up. Check eac
 
 [Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [A cell fraction that changed during intensive care](#icu-changing-fraction) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
-## Among later cases · 7
+## Among later cases · 9
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five) · [Hepatitis after an apparent vaccine response](#stevens-cases)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five) · [Hepatitis after an apparent vaccine response](#stevens-cases) · [A child with measurements on both sides of illness](#asan-zoster) · [Pre-illness antibody and timing among cases](#hokkaido-zoster)
 
 ## Illness before testing · 5
 
@@ -731,7 +731,7 @@ Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 **Who and when** — The older transplant report described 12 recipients tested before documented reactivation and a distinct comparison of 14 people evaluated after day 100.
 
-**Finding** — The later comparison counted prior reactivations in five of eight with a detectable response and none of six without.
+**Finding** — Five of eight with a detectable response in the later comparison had recorded reactivation, compared with none of six without a response.
 
 **Limits** — A detectable response may have arisen after reactivation. The abstract does not show how the two sets of participants overlap. The later comparison has no secure pre-event interpretation.
 
@@ -1257,11 +1257,11 @@ Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-co
 
 **Uncertain order** · KIM2020-RESCREEN
 
-**Who and when** — An initial negative result preceded retesting. The abstract does not place every episode of tuberculosis relative to the new result.
+**Who and when** — The cohort had a median interval of 25.9 months to retesting. A later guideline reports a median of 12.3 months to conversion in those who converted.
 
-**Finding** — The authors compared disease proportions in converters and nonconverters.
+**Finding** — Two of 14 converters had active disease. The abstract reports no cases among 105 nonconverters.
 
-**Limits** — Clinical workup can affect the timing of repeat testing. These proportions cannot be read as future event probabilities.
+**Limits** — Neither median dates the two diagnoses. Clinical evaluation may prompt repeat testing, so these proportions cannot be interpreted as probabilities of future illness.
 
 - HOST · [Conversion of a previously negative blood test](EVIDENCE.md#kim-change)
 - PATHOGEN · [Active tuberculosis by conversion status](EVIDENCE.md#kim-disease) · Association reported here
@@ -1955,3 +1955,83 @@ Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 - PATHOGEN · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history) · Association reported here
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+<a id="asan-zoster"></a>
+### A child with measurements on both sides of illness
+
+**Among later cases** · ASAN-VZV
+
+**Who and when** — All 32 children were tested through month three. One developed shingles at month 23 and had a further measurement three months after the episode.
+
+**Finding** — The child had a detectable response at month one, none at month three and a detectable response after illness.
+
+**Limits** — The 20-month gap between the last early visit and illness leaves the immediate pre-illness response unknown. A single case cannot establish an event rate by test result.
+
+- HOST · [Detectable cellular response before and after transplantation](EVIDENCE.md#asan-cellular)
+- PATHOGEN · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode) · Association reported here
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+<a id="hokkaido-zoster"></a>
+### Pre-illness antibody and timing among cases
+
+**Among later cases** · HOKKAIDO-SHINGLES
+
+**Who and when** — The authors identified 13 recipients with an episode and reviewed earlier serum results. They examined the change after illness separately for eight earlier and five later cases.
+
+**Finding** — Twelve of 13 had detectable antibody before illness. All three rises greater than fourfold followed illness in the later group.
+
+**Limits** — Some earlier antibody may have come from administered immunoglobulin. The 13 separately selected controls supply no population denominator for incidence.
+
+- CONTEXT · [Antibody before illness and a more than fourfold increase after onset](EVIDENCE.md#hokkaido-serum) · Association reported here
+- PATHOGEN · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+<a id="sps-rash"></a>
+### Before and after rash in the placebo group
+
+**Earlier measurement** · SHINGLES-PREVENTION
+
+**Who and when** — Of 73 placebo recipients with shingles at two sites, 23 had a sample one to 12 months before rash. Their comparison group comprised 680 people who remained free of shingles, sampled at enrollment.
+
+**Finding** — Responder cell frequency was lower among later cases before rash and higher at week six. The other cellular measure showed no clear difference before illness.
+
+**Limits** — Only 23 cases had an earlier sample. Week six was measured from rash onset in cases and from enrollment in noncases. More people contributed after onset, so the plotted means are not a fully paired series.
+
+- HOST · [Responder cell frequency and interferon gamma spot count around symptom onset](EVIDENCE.md#sps-before-rash) · Association reported here
+- PATHOGEN · [Confirmed shingles defining the comparison of earlier and later measurements](EVIDENCE.md#sps-rash-groups)
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+<a id="sps-rash-serum"></a>
+### Serum antibody around rash onset
+
+**Earlier measurement** · SHINGLES-PREVENTION
+
+**Who and when** — A pre-rash sample was available for 23 of the 73 placebo recipients with shingles at the laboratory sites. The comparison used enrollment samples from 680 people without shingles.
+
+**Finding** — Among the 23 cases, antibody levels rose between the last earlier visit and the first visit after symptoms. The comparison with noncases changed direction by week six.
+
+**Limits** — The same people contributed to the cellular analysis. Week six follows rash for cases but enrollment for noncases. The larger group measured after rash does not provide 73 paired changes.
+
+- CONTEXT · [Serum antibody concentrations before and after rash](EVIDENCE.md#sps-serum-around-rash) · Association reported here
+- PATHOGEN · [Confirmed shingles defining the comparison of earlier and later measurements](EVIDENCE.md#sps-rash-groups)
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+<a id="myeloma-vaccine-response"></a>
+### Testing before replacement in stable myeloma
+
+**Earlier measurement** · UK-MYELOMA-IVIG
+
+**Who and when** — Fifty-four of 82 treated participants underwent immunization before receiving immunoglobulin or placebo. The trial then counted serious infection episodes over as long as a year.
+
+**Finding** — The authors described the largest benefit in poor responders. A later review adds a normal circulating neutrophil count. Neither gives the randomized contrast separately for each response group.
+
+**Limits** — The episode totals cover the full treatment groups. Without denominators and treatment contrasts within response groups they cannot establish that the treatment effect differed by test result.
+
+- HOST · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · Association reported here
+- PATHOGEN · [Serious infection episodes](EVIDENCE.md#myeloma-serious)
+
+Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)

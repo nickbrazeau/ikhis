@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-844 HOST · 855 PATHOGEN · 115 CONTEXT
+846 HOST · 858 PATHOGEN · 118 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -3105,18 +3105,22 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 <a id="adcc-age"></a>
 ### adcc-age · Detectable antibody-dependent cellular activity by age
 
-**11/31, 17/31 and 28/31 in order of increasing age band** No contrast interval reported in the abstract.
+**The abstract reports detectable activity in 11/31, 17/31 and 28/31 across the three age bands. In the article, average activation was higher in the oldest group than in either younger group.** For the continuous readout, P &lt; .001 versus ages 1–14 and P = .008 versus ages 15–45. No interval for the three proportions was verified.
 
 - Banked serum study by age · Children and adults sampled around the 2009 influenza pandemic · Serum and cell response
 - Index · Mixed populations · Functional test on a sample · Antibody activity · Blood or serum
 - Comparison — Ages 1–14, 15–45 and over 45
-- Denominator — 31 per age band in the pre-pandemic comparison within a study of 182
-- Window — Before the 2009 pandemic
-- Limits — Age is also a marker of earlier exposures. Functional activity in stored sera alone provides no infection follow-up.
+- Denominator — 93 before the pandemic, 31 per age band. The later sample comprised 89 selected people.
+- Window — November 2008 through May 2009, before the Australian pandemic wave
+- Limits — The oldest pre-pandemic group was 46–59 years old. Age also reflects earlier exposure. The later sample was selected by antibody results. These age groups supply neither a paired change nor infection follow-up.
 
 [Jegaskanda 2013](SOURCES.md#23812238) · PMID-23812238 · [PMID 23812238](https://pubmed.ncbi.nlm.nih.gov/23812238/)
 
-Abstract · Abstract, pre-pandemic groups
+Article results and abstract · Table 1, Results and Figure 1G for group sizes and activity levels. Abstract for counts with detectable activity.
+
+> Catalog note · Table 1 separates the 93 pre-pandemic samples from 89 selected later samples. The reported middle band is 15–45 although its printed range extends to 46. The results give comparisons of continuous activity. The three counts of detectable activity come from the abstract.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/33254646/Age_Associated_Cross_reactive_Antibody_Dependent_Cellular_Cytotoxicity_Toward_2009_Pandemic_Influenza_A_Virus_Subtype_H1N1)
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
@@ -3621,22 +3625,24 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 <a id="myeloma-challenge"></a>
 ### myeloma-challenge · Pneumococcal antibody response and subsequent clinical subgroup
 
-**The authors used a rise below twofold to identify the subgroup reported to have the largest benefit from replacement.** No subgroup effect size or interaction test in the abstract.
+**The abstract describes the greatest benefit among people with a less than twofold IgG rise. A later review describes benefit only in poor responders with normal circulating neutrophil counts.** The reviewed sources give neither the treatment contrast in each response group nor a test of interaction.
 
 - Randomized double-blind multicenter replacement trial with pretreatment immunization · Adults with stable plateau-phase multiple myeloma · Blood
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
 - Comparison — Immunization response before trial therapy
 - Denominator — 54 immunized before treatment among the 82 who received immunoglobulin or placebo
 - Window — Before receipt of replacement or placebo
-- Limits — The assessment tables verify clinical events but give no treatment-by-response comparison. The subgroup finding cannot establish a rule for selecting treatment.
+- Limits — The later review adds a neutrophil criterion and a stronger interpretation. A trial investigator coauthored it. This is one trial, and the subgroup report cannot establish a treatment selection rule.
 
 [Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/)
 
-Abstract · Abstract, results of immunization before treatment.
+Abstract and secondary review · Trial abstract, pretreatment immunization. Kerr et al., multiple myeloma, paragraph after the summary box citing reference 48.
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654. A later review coauthored by trial investigator Helen Chapel describes a narrower subgroup. It gives no participant counts by subgroup or uncertainty for a treatment interaction. The review and trial concern the same participants.
 
-> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
+> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171) · [Kerr and colleagues, multiple myeloma discussion and reference 48](https://pmc.ncbi.nlm.nih.gov/articles/PMC4263903/)
+
+Follow-up · [Testing before replacement in stable myeloma](FOLLOWUP.md#myeloma-vaccine-response)
 
 [Earlier record · P05-P13](INVENTORY.md#p05-p13)
 
@@ -9580,6 +9586,8 @@ Article and tables · Results on restoration of the epidermal barrier, Figure 1 
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
 
+> Checked against · [Gäddnäs dissertation, section 4.2 and studies II–III](https://oulurepo.oulu.fi/handle/10024/37484)
+
 Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
 
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
@@ -9603,6 +9611,8 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) ·
 Article and tables · Results on skin blood flow, Table 4, early wound at day four
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+> Checked against · [Gäddnäs dissertation, section 4.2 and studies II–III](https://oulurepo.oulu.fi/handle/10024/37484)
 
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 
@@ -16733,16 +16743,16 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 - Index · Rheumatic disease · Functional test on a sample · Response classification · Blood or serum
 - Comparison — Repeat result vs baseline
 - Denominator — 119 initially negative participants
-- Window — Median 25.9 months from baseline to repeat testing
-- Limits — A baseline result close to the threshold and a strongly negative result can both qualify for this analysis. Underlying disease and treatments varied.
+- Window — Median 25.9 months to retesting overall. The guideline reports median 12.3 months to the positive repeat test among converters.
+- Limits — The overall retesting interval and time to conversion describe different groups. A result near the threshold and a strongly negative result could both qualify at baseline.
 
 [Kim 2020](SOURCES.md#31919575) · KIM2020-RESCREEN · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/)
 
-Abstract · Abstract, conversion and age comparisons
+Abstract and secondary review · Abstract for cohort retesting and age comparison. 2025 Chinese guideline, evidence on repeat screening, reference 34 for conversion count and time.
 
-> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here.
+> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here. The 2025 Chinese practice guideline cites this article as reference 34. Its evidence summary reports a median 12.3 months to conversion. The journal abstract gives 25.9 months to retesting in the full cohort. These summaries describe different groups and neither dates the two diagnoses.
 
-> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2)
+> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2) · [Guideline, evidence for recommendations 6–7, reference 34 (Chinese)](https://www.huxijie.com/documents/%E5%AD%A6%E6%9C%AF/10309/) · [Publication record for the 2025 guideline](https://pubmed.ncbi.nlm.nih.gov/40289774/)
 
 Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order)
 
@@ -18413,6 +18423,54 @@ Follow-up · [Cellular response measured over the course of follow-up](FOLLOWUP.
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-transfer-peak)
+
+<a id="asan-cellular"></a>
+### asan-cellular · Detectable cellular response before and after transplantation
+
+**Responses were detectable in 15/32, 16/32 and 15/32 at the first three visits. In the child with shingles, the response was undetectable before transplantation, detectable at month one, undetectable at month three and detectable after illness.** The report gives a single timeline for the child. There is no repeat measure immediately before illness.
+
+- Prospective pediatric transplant cohort with a smaller two-year extension · Children and adolescents receiving donor blood-forming cells in Seoul, median age 10.5 years · Blood T cells
+- Index · Immune reconstitution · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Serial measurements in the cohort and in the one child with a recorded episode
+- Denominator — 32 tested before transplantation and at months one and three. One later case had an additional measurement after illness.
+- Window — Before transplantation, months one and three, then three months after the episode in the affected child
+- Limits — The last reported early sample preceded the episode by 20 months. The later measurement cannot establish the response present just before symptoms.
+
+[Kim 2026](SOURCES.md#41807026) · ASAN-VZV · [PMID 41807026](https://pubmed.ncbi.nlm.nih.gov/41807026/)
+
+Article and tables · Table 2 and Results, VZV-specific CMI in a recipient with VZV reactivation
+
+> Catalog note · Table 2 follows 32 children and adolescents through month three. The two-year extension included 15 cellular assessments and 14 antibody assessments. Only one clinical episode is described, with its own dated series.
+
+Follow-up · [A child with measurements on both sides of illness](FOLLOWUP.md#asan-zoster)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#asan-cellular)
+
+<a id="sps-before-rash"></a>
+### sps-before-rash · Responder cell frequency and interferon gamma spot count around symptom onset
+
+**Before rash, responder cell frequency was lower in cases than in noncases. It rose after onset, and the direction of the comparison reversed at week six. The pre-rash spot count showed no clear group difference.** Responder frequency, P = .001 before illness between groups and P = .02 for change from the last pre-rash to first post-rash visit. No formal before-and-after spot count test was possible.
+
+- Observational comparison within the placebo group of a randomized trial · Placebo recipients aged 60 or older at the Denver and San Diego sites of the Shingles Prevention Study · Peripheral blood
+- Index · Healthy volunteers · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Last pre-rash sample in cases versus enrollment in noncases, and change around rash onset in cases
+- Denominator — Of 73 cases, 23 had a pre-rash sample. Figure 5 shows 680 noncases at baseline, 68 cases at week one, and 70 cases and 679 noncases at week six.
+- Window — One to 12 months before rash, mean 200 days, then after onset. Follow-up in noncases was indexed to enrollment.
+- Limits — The cellular measures behaved differently. A change in assay performance limited comparison of spot counts over time. The week-six groups also had different reference dates.
+
+[Weinberg 2009](SOURCES.md#19712037) · SHINGLES-PREVENTION · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/)
+
+Article results and figures · Results, kinetics of the immune responses to HZ, Figure 5 upper and middle panels and counts below plot
+
+> Catalog note · Figure 5 concerns two US laboratory sites. Its 73 placebo recipients with shingles include 23 with a pre-rash sample. The morbidity analysis in Figure 3 uses a different set of 642 cases. Neither count represents a new trial.
+
+Follow-up · [Before and after rash in the placebo group](FOLLOWUP.md#sps-rash)
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+[Measurement index and dictionary terms](MEASURES.md#sps-before-rash)
 
 ## PATHOGEN
 
@@ -21856,13 +21914,15 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 Abstract and secondary assessment tables · Article abstract, serious episode totals and patient-months. MSAC 1565, Table 85, p. 171 and Figures 3–4, Chapel 1994. Cochrane study table.
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654. A later review coauthored by trial investigator Helen Chapel describes a narrower subgroup. It gives no participant counts by subgroup or uncertainty for a treatment interaction. The review and trial concern the same participants.
 
-> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
+> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171) · [Kerr and colleagues, multiple myeloma discussion and reference 48](https://pmc.ncbi.nlm.nih.gov/articles/PMC4263903/)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
 [Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Follow-up · [Testing before replacement in stable myeloma](FOLLOWUP.md#myeloma-vaccine-response)
 
 [Earlier record · P05-P13](INVENTORY.md#p05-p13)
 
@@ -21886,9 +21946,9 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 Abstract and secondary assessment tables · MSAC 1565, Table 85, p. 171 and Figure 3, Chapel 1994. Article abstract for the combined endpoint.
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654. A later review coauthored by trial investigator Helen Chapel describes a narrower subgroup. It gives no participant counts by subgroup or uncertainty for a treatment interaction. The review and trial concern the same participants.
 
-> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
+> Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171) · [Kerr and colleagues, multiple myeloma discussion and reference 48](https://pmc.ncbi.nlm.nih.gov/articles/PMC4263903/)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -27901,7 +27961,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 - Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Marker-defined groups
 - Comparison — Detectable vs undetectable cellular response at the later assessment
 - Denominator — 37 tested for viral detection. Fourteen assessed after day 100 in the comparison.
-- Window — After day 100, with history of reactivation
+- Window — Test after day 100. Timing of recorded reactivation relative to testing unclear.
 - Limits — The assay may have followed reactivation. This comparison cannot establish that a preexisting response predicted an episode. The transplant type was unspecified.
 
 [Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
@@ -29203,6 +29263,8 @@ Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 Article and tables · Results, study participants and Table 2
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
+
+> Checked against · [Gäddnäs dissertation, section 4.2 and studies II–III](https://oulurepo.oulu.fi/handle/10024/37484)
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
@@ -36845,22 +36907,22 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 <a id="kim-disease"></a>
 ### kim-disease · Active tuberculosis by conversion status
 
-**Reported active tuberculosis proportions were 14.3% vs 0%.** P = .013. No interval in the abstract.
+**The guideline counts two diagnoses among 14 converters. The article abstract reports 14.3% among converters versus 0% among 105 nonconverters.** P = .013 in the abstract. No interval was verified for this comparison.
 
 - Cohort with repeat blood testing during biologic treatment · People with rheumatoid arthritis or ankylosing spondylitis receiving biologic therapy · Clinical records
 - Index · Rheumatic disease · Clinical follow-up · New event · Defined study endpoint · Mycobacterial · Therapy or care strategy · Marker-defined groups
 - Comparison — Converted vs remained negative
 - Denominator — 14 converters and 105 nonconverters
-- Window — Clinical observation around repeat testing. Exact order of disease and conversion unclear in the abstract.
-- Limits — The groups differed in age and baseline response. Without event dates this does not show how well conversion predicted future disease.
+- Window — Clinical observation around repeat testing. Order of the positive test and diagnosis remains unclear.
+- Limits — The guideline summarizes the same cohort. Neither source gives the two diagnosis dates relative to retesting. Groups differed in age and baseline response.
 
 [Kim 2020](SOURCES.md#31919575) · KIM2020-RESCREEN · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/)
 
-Abstract · Abstract, comparisons by conversion status
+Abstract and secondary review · Abstract, comparisons by conversion status. 2025 Chinese guideline on tuberculosis in rheumatic disease, evidence on repeat screening, reference 34.
 
-> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here.
+> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here. The 2025 Chinese practice guideline cites this article as reference 34. Its evidence summary reports a median 12.3 months to conversion. The journal abstract gives 25.9 months to retesting in the full cohort. These summaries describe different groups and neither dates the two diagnoses.
 
-> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2)
+> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2) · [Guideline, evidence for recommendations 6–7, reference 34 (Chinese)](https://www.huxijie.com/documents/%E5%AD%A6%E6%9C%AF/10309/) · [Publication record for the 2025 guideline](https://pubmed.ncbi.nlm.nih.gov/40289774/)
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
@@ -41732,6 +41794,90 @@ Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-ar
 
 [Measurement index and dictionary terms](MEASURES.md#pawar-abatacept)
 
+<a id="asan-episode"></a>
+### asan-episode · Clinically identified shingles after transplantation
+
+**One child developed shingles at month 23. The next reported cellular measurement came three months later, beyond the two-year surveillance window.** One event with variable observation time. No comparative estimate was reported.
+
+- Prospective pediatric transplant cohort with a smaller two-year extension · Children and adolescents receiving donor blood-forming cells in Seoul, median age 10.5 years · Clinical follow-up
+- Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical assessment · Viral · Care after immune reconstitution · Descriptive follow-up
+- Comparison — Observed episode and the timing of that child’s blood tests
+- Denominator — 32 of 49 recipients entered follow-up. Exclusions included six with early engraftment failure.
+- Window — Surveillance to two years or earlier vaccination, recurrence of the underlying disease or death
+- Limits — The report allowed clinical diagnosis with or without laboratory confirmation. Fifteen children contributed to the two-year cellular assessment. The single test after illness has its own date.
+
+[Kim 2026](SOURCES.md#41807026) · ASAN-VZV · [PMID 41807026](https://pubmed.ncbi.nlm.nih.gov/41807026/)
+
+Article and tables · Methods, VZV serostatus and disease. Figure 1 and Results, recipient with VZV reactivation
+
+> Catalog note · Table 2 follows 32 children and adolescents through month three. The two-year extension included 15 cellular assessments and 14 antibody assessments. Only one clinical episode is described, with its own dated series.
+
+Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+Follow-up · [A child with measurements on both sides of illness](FOLLOWUP.md#asan-zoster)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#asan-episode)
+
+<a id="hokkaido-episodes"></a>
+### hokkaido-episodes · Timing of shingles among identified cases
+
+**Median onset was day 155. Eight cases occurred within six months and five later. Eleven of the 13 occurred within the first year.** The authors found no statistically significant difference in antibody levels between cases and controls at the sampled times. No interval was given.
+
+- Hospital study with serial serum measurements and selected controls · Hokkaido transplant recipients with shingles and a selected comparison group without clinical disease · Clinical records and follow-up
+- Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Clinical history or selected cases · Selected cases
+- Comparison — Time to illness among selected cases, with a separate comparison against controls
+- Denominator — 13 patients with shingles and 13 selected controls without a clinical episode over at least three years
+- Window — Onset 56 to 595 days after transplantation
+- Limits — Controls were selected for an event-free history. The equal group sizes cannot estimate how often shingles occurred. Graft type counts disagree between the text and Table 1.
+
+[Onozawa 2006](SOURCES.md#17035500) · HOKKAIDO-SHINGLES · [PMID 17035500](https://pubmed.ncbi.nlm.nih.gov/17035500/)
+
+Article and tables · Patients, Table 1, and Results, onset and preexisting antibody, Figure 1
+
+> Catalog note · The text and Table 1 disagree on the graft types of the 13 cases. The text describes four autologous procedures and Table 1 lists three. The analysis here retains the combined sample only.
+
+Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Defines comparison groups
+
+Follow-up · [Pre-illness antibody and timing among cases](FOLLOWUP.md#hokkaido-zoster)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#hokkaido-episodes)
+
+<a id="sps-rash-groups"></a>
+### sps-rash-groups · Confirmed shingles defining the comparison of earlier and later measurements
+
+**Figure 5 compares 23 later cases with 680 noncases at the earlier time point. Among cases, 68 contributed at week one and 64 at week three.** These are counts of participants sampled, without a population risk estimate.
+
+- Observational comparison within the placebo group of a randomized trial · Placebo recipients aged 60 or older at the Denver and San Diego sites of the Shingles Prevention Study · Clinical surveillance and laboratory assessment
+- Index · Healthy volunteers · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Earlier immune marker · Within a randomized group
+- Comparison — Participants selected by subsequent clinical history in the placebo group
+- Denominator — 73 placebo recipients with confirmed shingles and 680 placebo recipients without shingles at the immunology sites. Only 23 cases contributed a measurement before rash.
+- Window — Visits relative to rash onset for cases and enrollment for noncases, with measurements through three years
+- Limits — The laboratory sites followed 73 placebo recipients after shingles, including cases outside the serial substudy. Using 73 as the number sampled before illness would overstate the evidence.
+
+[Weinberg 2009](SOURCES.md#19712037) · SHINGLES-PREVENTION · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/)
+
+Article results and figures · Methods, subject population and study design. Results, Figure 5 caption and counts
+
+> Catalog note · Figure 5 concerns two US laboratory sites. Its 73 placebo recipients with shingles include 23 with a pre-rash sample. The morbidity analysis in Figure 3 uses a different set of 642 cases. Neither count represents a new trial.
+
+Clinical setting · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Defines comparison groups
+
+Follow-up · [Before and after rash in the placebo group](FOLLOWUP.md#sps-rash) · [Serum antibody around rash onset](FOLLOWUP.md#sps-rash-serum)
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+[Measurement index and dictionary terms](MEASURES.md#sps-rash-groups)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -42331,6 +42477,8 @@ Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-co
 [Weinberg 2009](SOURCES.md#19712037) · SHINGLES-PREVENTION · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/)
 
 Article results and figures · Results, immune correlates of morbidity, Figure 3A–F
+
+> Catalog note · Figure 5 concerns two US laboratory sites. Its 73 placebo recipients with shingles include 23 with a pre-rash sample. The morbidity analysis in Figure 3 uses a different set of 642 cases. Neither count represents a new trial.
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
@@ -43464,6 +43612,8 @@ Article and tables · Results, text following Table 3
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
 
+> Checked against · [Gäddnäs dissertation, section 4.2 and studies II–III](https://oulurepo.oulu.fi/handle/10024/37484)
+
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#oulu-intact)
@@ -43527,20 +43677,24 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrie
 <a id="oulu-collagen"></a>
 ### oulu-collagen · Type I and III procollagen fragments in skin fluid
 
-**Patient medians were 40.8 µg/L for PIIINP and 69.9 µg/L for PINP initially, both below controls. The authors describe higher values at three months and levels near controls by six months in survivors.** Initial IQRs 22.2–77.1 and 32.4–112.7 µg/L. P = .028 and P &lt; .001 against controls.
+**Initial median PIIINP was 40.8 versus 69.6 µg/L and PINP was 69.9 versus 243.2 µg/L. Both remained lower on day five. The abstract describes higher values at three months and values near controls by six months in survivors.** Initial IQRs in patients were 22.2–77.1 and 32.4–112.7 µg/L. P = .028 and P &lt; .001 versus controls. Both day-five comparisons had P &lt; .001.
 
 - Observational study of local protein levels · Patients with severe sepsis and healthy adults in a prospective study of skin collagen turnover · Skin blister fluid
 - Index · Acquired dysfunction · Soluble marker · Skin
 - Comparison — Severe sepsis vs healthy adults, then follow-up after illness
-- Denominator — 44 patients and 15 healthy controls enrolled. Late visits included survivors.
+- Denominator — 44 patients and 15 controls enrolled. The wound analysis included 35 of the same patients. Numbers with a usable fluid sample at each later visit remain unclear.
 - Window — First 48 hours, day five, three and six months
-- Limits — Numbers returning at late visits are unavailable in the abstract. These local measurements cannot establish mechanical strength. The analysis may overlap the Oulu physiological study.
+- Limits — The same healthy samples provided the reference for both early visits. Total fluid protein also differed. These concentrations do not measure mechanical strength.
 
 [Gäddnäs 2010](SOURCES.md#20484539) · OULU-SKIN · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/)
 
-Abstract · Abstract, measurements of procollagen and follow-up
+Article abstract and dissertation tables · Gäddnäs dissertation, section 4.2 and Table 13 (µg/L). Journal abstract for the later visits.
 
-> Source note · The investigators, group sizes and sampling windows resemble the Oulu wound series. The atlas groups the reports conservatively. Participant-level overlap for the collagen analysis remains uncertain.
+> Source note · Gäddnäs’s 2010 dissertation identifies the collagen analysis as study III and the wound analysis as study II. The latter included 35 of the 44 patients in the former. The healthy comparison group was also shared.
+
+> Catalog note · Table 13 reports the fluid concentrations and values per gram of protein at the two early visits. The account of the three- and six-month measurements comes from the journal abstract. The 2016 dissertation by Koskela numbers the same wound study differently.
+
+> Checked against · [Gäddnäs dissertation, original articles, section 4.2 and Table 13](https://oulurepo.oulu.fi/handle/10024/37484) · [Dissertation PDF, Table 13 and accompanying discussion](https://oulurepo.oulu.fi/server/api/core/bitstreams/002daefa-14fd-48e1-a94e-d0cd8519c41e/content)
 
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
@@ -44161,3 +44315,77 @@ Article results and figures · Methods p. 627 and Results p. 629, Figure 1.
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 [Measurement index and dictionary terms](MEASURES.md#siga-count)
+
+<a id="hokkaido-serum"></a>
+### hokkaido-serum · Antibody before illness and a more than fourfold increase after onset
+
+**Twelve of the 13 cases still had detectable antibody before illness. A more than fourfold increase after illness was recorded in 0/8 with onset in the first six months and in 3/5 with later onset.** P = .04 for the increase by onset period. No confidence interval was reported.
+
+- Hospital study with serial serum measurements and selected controls · Hokkaido transplant recipients with shingles and a selected comparison group without clinical disease · Serum
+- Index · Immune reconstitution · Antibody amount or binding · Blood or serum
+- Comparison — Last pre-illness antibody and change after illness, grouped by time from transplantation to shingles
+- Denominator — 13 cases with serial measurements and 13 controls. The comparison after onset uses only the 13 cases.
+- Window — Before illness and in follow-up after onset, grouped by onset within or after six months
+- Limits — Recipients received immunoglobulin around transplantation, so earlier antibody may include passively acquired antibody. The rise was measured after symptoms. The two groups of cases provide no estimate of incidence by antibody level.
+
+[Onozawa 2006](SOURCES.md#17035500) · HOKKAIDO-SHINGLES · [PMID 17035500](https://pubmed.ncbi.nlm.nih.gov/17035500/)
+
+Article and tables · Results, preexisting antibody and post-illness changes, Figure 1A–B
+
+> Catalog note · The text and Table 1 disagree on the graft types of the 13 cases. The text describes four autologous procedures and Table 1 lists three. The analysis here retains the combined sample only.
+
+Follow-up · [Pre-illness antibody and timing among cases](FOLLOWUP.md#hokkaido-zoster)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#hokkaido-serum)
+
+<a id="sps-serum-around-rash"></a>
+### sps-serum-around-rash · Serum antibody concentrations before and after rash
+
+**Antibody levels were lower in later cases than in noncases at the earlier comparison. Among the 23 cases with earlier samples, levels rose by the first visit after rash. At week six, levels were higher in cases than in noncases.** Earlier comparison P = .02. Within-case rise P &lt; .001. Week-six comparison P &lt; .001.
+
+- Observational comparison within the placebo group of a randomized trial · Placebo recipients aged 60 or older at the Denver and San Diego sites of the Shingles Prevention Study · Serum
+- Index · Healthy volunteers · Antibody amount or binding · Blood or serum
+- Comparison — Change around onset within cases and the corresponding group comparison with noncases
+- Denominator — 23 of 73 cases had an earlier sample. At the first comparison 680 people without shingles contributed. At week six the figure shows 70 cases and 679 noncases.
+- Window — Last sample one to 12 months before rash, first visit after onset and week six. Noncases were assessed relative to enrollment.
+- Limits — The paired comparison uses 23 cases. The group comparisons include different numbers of people over time. A separate severity analysis concerned differences among cases after symptoms began.
+
+[Weinberg 2009](SOURCES.md#19712037) · SHINGLES-PREVENTION · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/)
+
+Article results and figures · Results, kinetics of the immune responses to HZ, gpELISA paragraph and Figure 5 lower panel
+
+> Catalog note · Figure 5 concerns two US laboratory sites. Its 73 placebo recipients with shingles include 23 with a pre-rash sample. The morbidity analysis in Figure 3 uses a different set of 642 cases. Neither count represents a new trial.
+
+Follow-up · [Serum antibody around rash onset](FOLLOWUP.md#sps-rash-serum)
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age)
+
+[Measurement index and dictionary terms](MEASURES.md#sps-serum-around-rash)
+
+<a id="oulu-protein-basis"></a>
+### oulu-protein-basis · Procollagen fragments relative to total fluid protein
+
+**Initial median PIIINP was 3.4 versus 3.8 µg/g protein and PINP was 6.0 versus 13.5 µg/g. At the later acute visit the medians were 3.5 versus 3.8 and 8.9 versus 13.5 µg/g, respectively.** Initial comparisons P = .721 and .07. At the later visit P = .953 and .05. No contrast intervals in the table.
+
+- Observational study of local protein levels · Patients with severe sepsis and healthy adults in a prospective study of skin collagen turnover · Skin blister fluid
+- Index · Acquired dysfunction · Soluble marker · Skin
+- Comparison — Patients versus healthy adults after expressing each concentration per gram of protein
+- Denominator — Same study of 44 patients and 15 controls. Table 13 does not list an assay count for each comparison.
+- Window — First 48 hours and day five in patients. A single reference sample in controls.
+- Limits — These ratios use the same samples as the concentrations per liter. Total protein was lower during illness. The ratio describes a different quantity and supplies no independent replication.
+
+[Gäddnäs 2010](SOURCES.md#20484539) · OULU-SKIN · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/)
+
+Dissertation results and table · Gäddnäs dissertation, section 5.2, Table 13 (µg/g protein)
+
+> Source note · Gäddnäs’s 2010 dissertation identifies the collagen analysis as study III and the wound analysis as study II. The latter included 35 of the 44 patients in the former. The healthy comparison group was also shared.
+
+> Catalog note · Table 13 reports the fluid concentrations and values per gram of protein at the two early visits. The account of the three- and six-month measurements comes from the journal abstract. The 2016 dissertation by Koskela numbers the same wound study differently.
+
+> Checked against · [Gäddnäs dissertation, original articles, section 4.2 and Table 13](https://oulurepo.oulu.fi/handle/10024/37484) · [Dissertation PDF, Table 13 and accompanying discussion](https://oulurepo.oulu.fi/server/api/core/bitstreams/002daefa-14fd-48e1-a94e-d0cd8519c41e/content)
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-protein-basis)

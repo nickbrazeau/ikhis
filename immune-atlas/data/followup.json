@@ -605,7 +605,7 @@
     "association": "bmt-reactivation",
     "timing": "Uncertain order",
     "sequence": "The older transplant report described 12 recipients tested before documented reactivation and a distinct comparison of 14 people evaluated after day 100.",
-    "finding": "The later comparison counted prior reactivations in five of eight with a detectable response and none of six without.",
+    "finding": "Five of eight with a detectable response in the later comparison had recorded reactivation, compared with none of six without a response.",
     "limit": "A detectable response may have arisen after reactivation. The abstract does not show how the two sets of participants overlap. The later comparison has no secure pre-event interpretation."
   },
   {
@@ -1072,9 +1072,9 @@
     "clinical": "kim-disease",
     "association": "kim-disease",
     "timing": "Uncertain order",
-    "sequence": "An initial negative result preceded retesting. The abstract does not place every episode of tuberculosis relative to the new result.",
-    "finding": "The authors compared disease proportions in converters and nonconverters.",
-    "limit": "Clinical workup can affect the timing of repeat testing. These proportions cannot be read as future event probabilities."
+    "sequence": "The cohort had a median interval of 25.9 months to retesting. A later guideline reports a median of 12.3 months to conversion in those who converted.",
+    "finding": "Two of 14 converters had active disease. The abstract reports no cases among 105 nonconverters.",
+    "limit": "Neither median dates the two diagnoses. Clinical evaluation may prompt repeat testing, so these proportions cannot be interpreted as probabilities of future illness."
   },
   {
     "id": "postsurgical-thymus",
@@ -1679,5 +1679,75 @@
     "sequence": "The same investigators recorded baseline clinical histories in 32 people with ataxia-telangiectasia and classified their subsequent antibody response.",
     "finding": "Four of 26 nonresponders and two of six responders had a history of pneumonia.",
     "limit": "The six responders are a small comparison group. Broad infection and recurrent infection are different endpoints. No post-test disease comparison was reported."
+  },
+  {
+    "id": "asan-zoster",
+    "name": "A child with measurements on both sides of illness",
+    "questions": [
+      "zoster-order"
+    ],
+    "measurement": "asan-cellular",
+    "clinical": "asan-episode",
+    "association": "asan-episode",
+    "timing": "Among later cases",
+    "sequence": "All 32 children were tested through month three. One developed shingles at month 23 and had a further measurement three months after the episode.",
+    "finding": "The child had a detectable response at month one, none at month three and a detectable response after illness.",
+    "limit": "The 20-month gap between the last early visit and illness leaves the immediate pre-illness response unknown. A single case cannot establish an event rate by test result."
+  },
+  {
+    "id": "hokkaido-zoster",
+    "name": "Pre-illness antibody and timing among cases",
+    "questions": [
+      "zoster-order"
+    ],
+    "measurement": "hokkaido-serum",
+    "clinical": "hokkaido-episodes",
+    "association": "hokkaido-serum",
+    "timing": "Among later cases",
+    "sequence": "The authors identified 13 recipients with an episode and reviewed earlier serum results. They examined the change after illness separately for eight earlier and five later cases.",
+    "finding": "Twelve of 13 had detectable antibody before illness. All three rises greater than fourfold followed illness in the later group.",
+    "limit": "Some earlier antibody may have come from administered immunoglobulin. The 13 separately selected controls supply no population denominator for incidence."
+  },
+  {
+    "id": "sps-rash",
+    "name": "Before and after rash in the placebo group",
+    "questions": [
+      "zoster-age"
+    ],
+    "measurement": "sps-before-rash",
+    "clinical": "sps-rash-groups",
+    "association": "sps-before-rash",
+    "timing": "Earlier measurement",
+    "sequence": "Of 73 placebo recipients with shingles at two sites, 23 had a sample one to 12 months before rash. Their comparison group comprised 680 people who remained free of shingles, sampled at enrollment.",
+    "finding": "Responder cell frequency was lower among later cases before rash and higher at week six. The other cellular measure showed no clear difference before illness.",
+    "limit": "Only 23 cases had an earlier sample. Week six was measured from rash onset in cases and from enrollment in noncases. More people contributed after onset, so the plotted means are not a fully paired series."
+  },
+  {
+    "id": "sps-rash-serum",
+    "name": "Serum antibody around rash onset",
+    "questions": [
+      "zoster-age"
+    ],
+    "measurement": "sps-serum-around-rash",
+    "clinical": "sps-rash-groups",
+    "association": "sps-serum-around-rash",
+    "timing": "Earlier measurement",
+    "sequence": "A pre-rash sample was available for 23 of the 73 placebo recipients with shingles at the laboratory sites. The comparison used enrollment samples from 680 people without shingles.",
+    "finding": "Among the 23 cases, antibody levels rose between the last earlier visit and the first visit after symptoms. The comparison with noncases changed direction by week six.",
+    "limit": "The same people contributed to the cellular analysis. Week six follows rash for cases but enrollment for noncases. The larger group measured after rash does not provide 73 paired changes."
+  },
+  {
+    "id": "myeloma-vaccine-response",
+    "name": "Testing before replacement in stable myeloma",
+    "questions": [
+      "myeloma-replacement"
+    ],
+    "measurement": "myeloma-challenge",
+    "clinical": "myeloma-serious",
+    "association": "myeloma-challenge",
+    "timing": "Earlier measurement",
+    "sequence": "Fifty-four of 82 treated participants underwent immunization before receiving immunoglobulin or placebo. The trial then counted serious infection episodes over as long as a year.",
+    "finding": "The authors described the largest benefit in poor responders. A later review adds a normal circulating neutrophil count. Neither gives the randomized contrast separately for each response group.",
+    "limit": "The episode totals cover the full treatment groups. Without denominators and treatment contrasts within response groups they cannot establish that the treatment effect differed by test result."
   }
 ]

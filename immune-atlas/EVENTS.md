@@ -916,7 +916,7 @@ Definitions · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
 Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and subclinical events](#reactivation)
 
-### Reported finding · 25
+### Reported finding · 26
 
 - **ZOE-HSCT** · [First confirmed zoster](EVIDENCE.md#p04-p1) · Adjudicated outcome
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
@@ -924,6 +924,9 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and sub
 - **Hata 2002** · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10) · Defined study endpoint
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
   - Both arms · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order)
+- **ASAN-VZV** · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode) · Clinical assessment
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
+  - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
 - **WILSON-BMT** · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · Clinical and laboratory criteria
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
   - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
@@ -1008,6 +1011,15 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and sub
 - **ZOE-HSCT** · [Pain and hospital care after zoster in placebo recipients](EVIDENCE.md#zoe-course) · Clinical assessment
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed) · [Zoster-associated pain](DICTIONARY.md#ev.zoster-associated-pain)
   - Both arms · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+### Defines comparison groups · 2
+
+- **HOKKAIDO-SHINGLES** · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes) · Clinical and laboratory criteria
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster)
+  - Both arms · [Timing of reactivation](ATLAS.md#zoster-order)
+- **SHINGLES-PREVENTION** · [Confirmed shingles defining the comparison of earlier and later measurements](EVIDENCE.md#sps-rash-groups) · Clinical and laboratory criteria
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
+  - Both arms · [Recall in older adults](ATLAS.md#zoster-age)
 
 <a id="c-difficile"></a>
 ## Clostridioides difficile

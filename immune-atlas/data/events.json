@@ -541,6 +541,7 @@
       "Reported finding": [
         "P04-P1",
         "P04-P10",
+        "asan-episode",
         "bmt-reactivation",
         "claims-zoster",
         "oral-surveillance-zoster",
@@ -571,6 +572,10 @@
       ],
       "Course during or after illness": [
         "zoe-course"
+      ],
+      "Defines comparison groups": [
+        "hokkaido-episodes",
+        "sps-rash-groups"
       ]
     }
   },

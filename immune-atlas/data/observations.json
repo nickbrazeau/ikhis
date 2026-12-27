@@ -6378,9 +6378,9 @@
     "population": "Children and adults sampled around the 2009 influenza pandemic",
     "design": "Banked serum study by age",
     "compartment": "Serum and cell response",
-    "denominator": "31 per age band in the pre-pandemic comparison within a study of 182",
+    "denominator": "93 before the pandemic, 31 per age band. The later sample comprised 89 selected people.",
     "contrast": "Ages 1–14, 15–45 and over 45",
-    "window": "Before the 2009 pandemic",
+    "window": "November 2008 through May 2009, before the Australian pandemic wave",
     "terms": [
       "event.influenza",
       "read.adcc",
@@ -6391,10 +6391,11 @@
     "arm": "HOST",
     "role": "Antibody function",
     "outcome": "Detectable antibody-dependent cellular activity by age",
-    "estimate": "11/31, 17/31 and 28/31 in order of increasing age band",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Age is also a marker of earlier exposures. Functional activity in stored sera alone provides no infection follow-up.",
-    "locator": "Abstract, pre-pandemic groups"
+    "estimate": "The abstract reports detectable activity in 11/31, 17/31 and 28/31 across the three age bands. In the article, average activation was higher in the oldest group than in either younger group.",
+    "uncertainty": "For the continuous readout, P < .001 versus ages 1–14 and P = .008 versus ages 15–45. No interval for the three proportions was verified.",
+    "qualification": "The oldest pre-pandemic group was 46–59 years old. Age also reflects earlier exposure. The later sample was selected by antibody results. These age groups supply neither a paired change nor infection follow-up.",
+    "locator": "Table 1, Results and Figure 1G for group sizes and activity levels. Abstract for counts with detectable activity.",
+    "access": "Article results and abstract"
   },
   {
     "source": "31763042",
@@ -7799,12 +7800,12 @@
     "arm": "HOST",
     "role": "Specific antibody",
     "outcome": "Pneumococcal antibody response and subsequent clinical subgroup",
-    "estimate": "The authors used a rise below twofold to identify the subgroup reported to have the largest benefit from replacement.",
-    "uncertainty": "No subgroup effect size or interaction test in the abstract.",
-    "qualification": "The assessment tables verify clinical events but give no treatment-by-response comparison. The subgroup finding cannot establish a rule for selecting treatment.",
-    "locator": "Abstract, results of immunization before treatment.",
+    "estimate": "The abstract describes the greatest benefit among people with a less than twofold IgG rise. A later review describes benefit only in poor responders with normal circulating neutrophil counts.",
+    "uncertainty": "The reviewed sources give neither the treatment contrast in each response group nor a test of interaction.",
+    "qualification": "The later review adds a neutrophil criterion and a stronger interpretation. A trial investigator coauthored it. This is one trial, and the subgroup report cannot establish a treatment selection rule.",
+    "locator": "Trial abstract, pretreatment immunization. Kerr et al., multiple myeloma, paragraph after the summary box citing reference 48.",
     "prior": "P05-P13",
-    "access": "Abstract"
+    "access": "Abstract and secondary review"
   },
   {
     "source": "7909099",
@@ -22029,7 +22030,7 @@
     "compartment": "Clinical follow-up and peripheral blood",
     "denominator": "37 tested for viral detection. Fourteen assessed after day 100 in the comparison.",
     "contrast": "Detectable vs undetectable cellular response at the later assessment",
-    "window": "After day 100, with history of reactivation",
+    "window": "Test after day 100. Timing of recorded reactivation relative to testing unclear.",
     "terms": [
       "is.after-hsct",
       "is.prior-vzv-infection",
@@ -24545,7 +24546,7 @@
     "population": "Patients with severe sepsis and healthy adults in a prospective study of skin collagen turnover",
     "design": "Observational study of local protein levels",
     "compartment": "Skin blister fluid",
-    "denominator": "44 patients and 15 healthy controls enrolled. Late visits included survivors.",
+    "denominator": "44 patients and 15 controls enrolled. The wound analysis included 35 of the same patients. Numbers with a usable fluid sample at each later visit remain unclear.",
     "contrast": "Severe sepsis vs healthy adults, then follow-up after illness",
     "window": "First 48 hours, day five, three and six months",
     "terms": [
@@ -24557,10 +24558,11 @@
     "arm": "CONTEXT",
     "role": "Matrix production markers",
     "outcome": "Type I and III procollagen fragments in skin fluid",
-    "estimate": "Patient medians were 40.8 µg/L for PIIINP and 69.9 µg/L for PINP initially, both below controls. The authors describe higher values at three months and levels near controls by six months in survivors.",
-    "uncertainty": "Initial IQRs 22.2–77.1 and 32.4–112.7 µg/L. P = .028 and P < .001 against controls.",
-    "qualification": "Numbers returning at late visits are unavailable in the abstract. These local measurements cannot establish mechanical strength. The analysis may overlap the Oulu physiological study.",
-    "locator": "Abstract, measurements of procollagen and follow-up"
+    "estimate": "Initial median PIIINP was 40.8 versus 69.6 µg/L and PINP was 69.9 versus 243.2 µg/L. Both remained lower on day five. The abstract describes higher values at three months and values near controls by six months in survivors.",
+    "uncertainty": "Initial IQRs in patients were 22.2–77.1 and 32.4–112.7 µg/L. P = .028 and P < .001 versus controls. Both day-five comparisons had P < .001.",
+    "qualification": "The same healthy samples provided the reference for both early visits. Total fluid protein also differed. These concentrations do not measure mechanical strength.",
+    "locator": "Gäddnäs dissertation, section 4.2 and Table 13 (µg/L). Journal abstract for the later visits.",
+    "access": "Article abstract and dissertation tables"
   },
   {
     "source": "23924838",
@@ -41778,7 +41780,7 @@
     "compartment": "Peripheral blood",
     "denominator": "119 initially negative participants",
     "contrast": "Repeat result vs baseline",
-    "window": "Median 25.9 months from baseline to repeat testing",
+    "window": "Median 25.9 months to retesting overall. The guideline reports median 12.3 months to the positive repeat test among converters.",
     "terms": [
       "pt.targeted-immunomodulator",
       "og.mycobacterium-tuberculosis",
@@ -41791,8 +41793,9 @@
     "outcome": "Conversion of a previously negative blood test",
     "estimate": "14/119 (11.8%) converted. Converters were older on average, 53.4 vs 44.4 years.",
     "uncertainty": "Reported P = .040 for the age comparison. No conversion interval in the abstract.",
-    "qualification": "A baseline result close to the threshold and a strongly negative result can both qualify for this analysis. Underlying disease and treatments varied.",
-    "locator": "Abstract, conversion and age comparisons"
+    "qualification": "The overall retesting interval and time to conversion describe different groups. A result near the threshold and a strongly negative result could both qualify at baseline.",
+    "locator": "Abstract for cohort retesting and age comparison. 2025 Chinese guideline, evidence on repeat screening, reference 34 for conversion count and time.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "31919575",
@@ -41803,7 +41806,7 @@
     "compartment": "Clinical records",
     "denominator": "14 converters and 105 nonconverters",
     "contrast": "Converted vs remained negative",
-    "window": "Clinical observation around repeat testing. Exact order of disease and conversion unclear in the abstract.",
+    "window": "Clinical observation around repeat testing. Order of the positive test and diagnosis remains unclear.",
     "terms": [
       "pt.targeted-immunomodulator",
       "read.igra",
@@ -41814,10 +41817,11 @@
     "arm": "PATHOGEN",
     "role": "Group comparison",
     "outcome": "Active tuberculosis by conversion status",
-    "estimate": "Reported active tuberculosis proportions were 14.3% vs 0%.",
-    "uncertainty": "P = .013. No interval in the abstract.",
-    "qualification": "The groups differed in age and baseline response. Without event dates this does not show how well conversion predicted future disease.",
-    "locator": "Abstract, comparisons by conversion status"
+    "estimate": "The guideline counts two diagnoses among 14 converters. The article abstract reports 14.3% among converters versus 0% among 105 nonconverters.",
+    "uncertainty": "P = .013 in the abstract. No interval was verified for this comparison.",
+    "qualification": "The guideline summarizes the same cohort. Neither source gives the two diagnosis dates relative to retesting. Groups differed in age and baseline response.",
+    "locator": "Abstract, comparisons by conversion status. 2025 Chinese guideline on tuberculosis in rheumatic disease, evidence on repeat screening, reference 34.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "12905468",
@@ -48344,5 +48348,202 @@
     "qualification": "Changing the comparator also changed the matched cohort. These data do not provide a direct randomized comparison of the three treatment groups. Some tocilizumab initiators may contribute to both analyses.",
     "locator": "Table 3, combined rows. Compare Table 2 for the other matched cohort.",
     "access": "Article and tables"
+  },
+  {
+    "source": "41807026",
+    "study": "ASAN-VZV",
+    "setting": "Immune reconstitution",
+    "population": "Children and adolescents receiving donor blood-forming cells in Seoul, median age 10.5 years",
+    "design": "Prospective pediatric transplant cohort with a smaller two-year extension",
+    "compartment": "Blood T cells",
+    "denominator": "32 tested before transplantation and at months one and three. One later case had an additional measurement after illness.",
+    "contrast": "Serial measurements in the cohort and in the one child with a recorded episode",
+    "window": "Before transplantation, months one and three, then three months after the episode in the affected child",
+    "terms": [
+      "og.varicella-zoster-virus",
+      "is.after-allogeneic-hsct",
+      "hm.ifn-gamma-elispot",
+      "site.blood"
+    ],
+    "id": "asan-cellular",
+    "arm": "HOST",
+    "role": "Cellular response",
+    "outcome": "Detectable cellular response before and after transplantation",
+    "estimate": "Responses were detectable in 15/32, 16/32 and 15/32 at the first three visits. In the child with shingles, the response was undetectable before transplantation, detectable at month one, undetectable at month three and detectable after illness.",
+    "uncertainty": "The report gives a single timeline for the child. There is no repeat measure immediately before illness.",
+    "qualification": "The last reported early sample preceded the episode by 20 months. The later measurement cannot establish the response present just before symptoms.",
+    "locator": "Table 2 and Results, VZV-specific CMI in a recipient with VZV reactivation"
+  },
+  {
+    "source": "41807026",
+    "study": "ASAN-VZV",
+    "setting": "Immune reconstitution",
+    "population": "Children and adolescents receiving donor blood-forming cells in Seoul, median age 10.5 years",
+    "design": "Prospective pediatric transplant cohort with a smaller two-year extension",
+    "compartment": "Clinical follow-up",
+    "denominator": "32 of 49 recipients entered follow-up. Exclusions included six with early engraftment failure.",
+    "contrast": "Observed episode and the timing of that child’s blood tests",
+    "window": "Surveillance to two years or earlier vaccination, recurrence of the underlying disease or death",
+    "terms": [
+      "is.after-allogeneic-hsct",
+      "og.varicella-zoster-virus",
+      "ev.herpes-zoster"
+    ],
+    "id": "asan-episode",
+    "arm": "PATHOGEN",
+    "role": "Reactivation",
+    "outcome": "Clinically identified shingles after transplantation",
+    "estimate": "One child developed shingles at month 23. The next reported cellular measurement came three months later, beyond the two-year surveillance window.",
+    "uncertainty": "One event with variable observation time. No comparative estimate was reported.",
+    "qualification": "The report allowed clinical diagnosis with or without laboratory confirmation. Fifteen children contributed to the two-year cellular assessment. The single test after illness has its own date.",
+    "locator": "Methods, VZV serostatus and disease. Figure 1 and Results, recipient with VZV reactivation"
+  },
+  {
+    "source": "17035500",
+    "study": "HOKKAIDO-SHINGLES",
+    "setting": "Immune reconstitution",
+    "population": "Hokkaido transplant recipients with shingles and a selected comparison group without clinical disease",
+    "design": "Hospital study with serial serum measurements and selected controls",
+    "compartment": "Serum",
+    "denominator": "13 cases with serial measurements and 13 controls. The comparison after onset uses only the 13 cases.",
+    "contrast": "Last pre-illness antibody and change after illness, grouped by time from transplantation to shingles",
+    "window": "Before illness and in follow-up after onset, grouped by onset within or after six months",
+    "terms": [
+      "is.after-hsct",
+      "og.varicella-zoster-virus",
+      "read.serum-trajectory",
+      "mol.antibody"
+    ],
+    "id": "hokkaido-serum",
+    "arm": "CONTEXT",
+    "role": "Antibody before and after illness",
+    "outcome": "Antibody before illness and a more than fourfold increase after onset",
+    "estimate": "Twelve of the 13 cases still had detectable antibody before illness. A more than fourfold increase after illness was recorded in 0/8 with onset in the first six months and in 3/5 with later onset.",
+    "uncertainty": "P = .04 for the increase by onset period. No confidence interval was reported.",
+    "qualification": "Recipients received immunoglobulin around transplantation, so earlier antibody may include passively acquired antibody. The rise was measured after symptoms. The two groups of cases provide no estimate of incidence by antibody level.",
+    "locator": "Results, preexisting antibody and post-illness changes, Figure 1A–B"
+  },
+  {
+    "source": "17035500",
+    "study": "HOKKAIDO-SHINGLES",
+    "setting": "Immune reconstitution",
+    "population": "Hokkaido transplant recipients with shingles and a selected comparison group without clinical disease",
+    "design": "Hospital study with serial serum measurements and selected controls",
+    "compartment": "Clinical records and follow-up",
+    "denominator": "13 patients with shingles and 13 selected controls without a clinical episode over at least three years",
+    "contrast": "Time to illness among selected cases, with a separate comparison against controls",
+    "window": "Onset 56 to 595 days after transplantation",
+    "terms": [
+      "is.after-hsct",
+      "og.varicella-zoster-virus",
+      "ev.herpes-zoster"
+    ],
+    "id": "hokkaido-episodes",
+    "arm": "PATHOGEN",
+    "role": "Reactivation",
+    "outcome": "Timing of shingles among identified cases",
+    "estimate": "Median onset was day 155. Eight cases occurred within six months and five later. Eleven of the 13 occurred within the first year.",
+    "uncertainty": "The authors found no statistically significant difference in antibody levels between cases and controls at the sampled times. No interval was given.",
+    "qualification": "Controls were selected for an event-free history. The equal group sizes cannot estimate how often shingles occurred. Graft type counts disagree between the text and Table 1.",
+    "locator": "Patients, Table 1, and Results, onset and preexisting antibody, Figure 1"
+  },
+  {
+    "source": "19712037",
+    "study": "SHINGLES-PREVENTION",
+    "setting": "Healthy volunteers",
+    "population": "Placebo recipients aged 60 or older at the Denver and San Diego sites of the Shingles Prevention Study",
+    "design": "Observational comparison within the placebo group of a randomized trial",
+    "compartment": "Peripheral blood",
+    "denominator": "Of 73 cases, 23 had a pre-rash sample. Figure 5 shows 680 noncases at baseline, 68 cases at week one, and 70 cases and 679 noncases at week six.",
+    "contrast": "Last pre-rash sample in cases versus enrollment in noncases, and change around rash onset in cases",
+    "window": "One to 12 months before rash, mean 200 days, then after onset. Follow-up in noncases was indexed to enrollment.",
+    "terms": [
+      "og.varicella-zoster-virus",
+      "fn.recall-t",
+      "cell.t",
+      "hm.ifn-gamma-elispot",
+      "site.blood"
+    ],
+    "id": "sps-before-rash",
+    "arm": "HOST",
+    "role": "Cellular response",
+    "outcome": "Responder cell frequency and interferon gamma spot count around symptom onset",
+    "estimate": "Before rash, responder cell frequency was lower in cases than in noncases. It rose after onset, and the direction of the comparison reversed at week six. The pre-rash spot count showed no clear group difference.",
+    "uncertainty": "Responder frequency, P = .001 before illness between groups and P = .02 for change from the last pre-rash to first post-rash visit. No formal before-and-after spot count test was possible.",
+    "qualification": "The cellular measures behaved differently. A change in assay performance limited comparison of spot counts over time. The week-six groups also had different reference dates.",
+    "locator": "Results, kinetics of the immune responses to HZ, Figure 5 upper and middle panels and counts below plot"
+  },
+  {
+    "source": "19712037",
+    "study": "SHINGLES-PREVENTION",
+    "setting": "Healthy volunteers",
+    "population": "Placebo recipients aged 60 or older at the Denver and San Diego sites of the Shingles Prevention Study",
+    "design": "Observational comparison within the placebo group of a randomized trial",
+    "compartment": "Clinical surveillance and laboratory assessment",
+    "denominator": "73 placebo recipients with confirmed shingles and 680 placebo recipients without shingles at the immunology sites. Only 23 cases contributed a measurement before rash.",
+    "contrast": "Participants selected by subsequent clinical history in the placebo group",
+    "window": "Visits relative to rash onset for cases and enrollment for noncases, with measurements through three years",
+    "terms": [
+      "og.varicella-zoster-virus",
+      "ev.herpes-zoster-confirmed"
+    ],
+    "id": "sps-rash-groups",
+    "arm": "PATHOGEN",
+    "role": "Clinical comparison groups",
+    "outcome": "Confirmed shingles defining the comparison of earlier and later measurements",
+    "estimate": "Figure 5 compares 23 later cases with 680 noncases at the earlier time point. Among cases, 68 contributed at week one and 64 at week three.",
+    "uncertainty": "These are counts of participants sampled, without a population risk estimate.",
+    "qualification": "The laboratory sites followed 73 placebo recipients after shingles, including cases outside the serial substudy. Using 73 as the number sampled before illness would overstate the evidence.",
+    "locator": "Methods, subject population and study design. Results, Figure 5 caption and counts"
+  },
+  {
+    "source": "19712037",
+    "study": "SHINGLES-PREVENTION",
+    "setting": "Healthy volunteers",
+    "population": "Placebo recipients aged 60 or older at the Denver and San Diego sites of the Shingles Prevention Study",
+    "design": "Observational comparison within the placebo group of a randomized trial",
+    "compartment": "Serum",
+    "denominator": "23 of 73 cases had an earlier sample. At the first comparison 680 people without shingles contributed. At week six the figure shows 70 cases and 679 noncases.",
+    "contrast": "Change around onset within cases and the corresponding group comparison with noncases",
+    "window": "Last sample one to 12 months before rash, first visit after onset and week six. Noncases were assessed relative to enrollment.",
+    "terms": [
+      "og.varicella-zoster-virus",
+      "read.serum-trajectory",
+      "hm.binding-antibody-concentration",
+      "mol.antibody"
+    ],
+    "id": "sps-serum-around-rash",
+    "arm": "CONTEXT",
+    "role": "Antibody around illness",
+    "outcome": "Serum antibody concentrations before and after rash",
+    "estimate": "Antibody levels were lower in later cases than in noncases at the earlier comparison. Among the 23 cases with earlier samples, levels rose by the first visit after rash. At week six, levels were higher in cases than in noncases.",
+    "uncertainty": "Earlier comparison P = .02. Within-case rise P < .001. Week-six comparison P < .001.",
+    "qualification": "The paired comparison uses 23 cases. The group comparisons include different numbers of people over time. A separate severity analysis concerned differences among cases after symptoms began.",
+    "locator": "Results, kinetics of the immune responses to HZ, gpELISA paragraph and Figure 5 lower panel"
+  },
+  {
+    "source": "20484539",
+    "study": "OULU-SKIN",
+    "setting": "Acquired dysfunction",
+    "population": "Patients with severe sepsis and healthy adults in a prospective study of skin collagen turnover",
+    "design": "Observational study of local protein levels",
+    "compartment": "Skin blister fluid",
+    "denominator": "Same study of 44 patients and 15 controls. Table 13 does not list an assay count for each comparison.",
+    "contrast": "Patients versus healthy adults after expressing each concentration per gram of protein",
+    "window": "First 48 hours and day five in patients. A single reference sample in controls.",
+    "terms": [
+      "site.skin",
+      "read.procollagen",
+      "og.sepsis"
+    ],
+    "id": "oulu-protein-basis",
+    "arm": "CONTEXT",
+    "role": "Measurement scale",
+    "outcome": "Procollagen fragments relative to total fluid protein",
+    "estimate": "Initial median PIIINP was 3.4 versus 3.8 µg/g protein and PINP was 6.0 versus 13.5 µg/g. At the later acute visit the medians were 3.5 versus 3.8 and 8.9 versus 13.5 µg/g, respectively.",
+    "uncertainty": "Initial comparisons P = .721 and .07. At the later visit P = .953 and .05. No contrast intervals in the table.",
+    "qualification": "These ratios use the same samples as the concentrations per liter. Total protein was lower during illness. The ratio describes a different quantity and supplies no independent replication.",
+    "locator": "Gäddnäs dissertation, section 5.2, Table 13 (µg/g protein)",
+    "access": "Dissertation results and table"
   }
 ]

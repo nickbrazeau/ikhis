@@ -892,7 +892,9 @@
       "bmt0201-density",
       "graft-infection",
       "lenograstim-documented",
-      "lenograstim-febrile"
+      "lenograstim-febrile",
+      "asan-episode",
+      "hokkaido-episodes"
     ],
     "terms": [
       "state.hct",
@@ -2590,7 +2592,8 @@
       "sps-zoster",
       "sps-neuralgia",
       "zoe-fifty",
-      "zoe-seventy"
+      "zoe-seventy",
+      "sps-rash-groups"
     ],
     "terms": [
       "pt.live-zoster-vaccine",

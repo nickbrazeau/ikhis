@@ -1813,3 +1813,11 @@ pdmc-malawi-admissions	-	-	Clinical follow-up	Health care use	Defined study endp
 pdmc-malawi-mortality	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Infectious and noninfectious conditions	Assigned prevention or vaccine	Randomized groups
 ataxia-history	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Broad infection grouping	Clinical history or selected cases	Marker-defined groups
 pawar-abatacept	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Several specified classes	Therapy or care strategy	Observational groups
+asan-cellular	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+asan-episode	-	-	Clinical follow-up	Reactivation	Clinical assessment	Viral	Care after immune reconstitution	Descriptive follow-up
+hokkaido-serum	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
+hokkaido-episodes	-	-	Clinical follow-up	Reactivation	Clinical and laboratory criteria	Viral	Clinical history or selected cases	Selected cases
+sps-before-rash	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+sps-rash-groups	-	-	Clinical follow-up	Reactivation	Clinical and laboratory criteria	Viral	Earlier immune marker	Within a randomized group
+sps-serum-around-rash	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
+oulu-protein-basis	-	Soluble marker	Skin	-	-	-	-	-

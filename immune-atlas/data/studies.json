@@ -1279,7 +1279,13 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2717472/",
     "notice": "Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.",
-    "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660"
+    "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660",
+    "checks": [
+      {
+        "label": "Gäddnäs dissertation, section 4.2 and studies II–III",
+        "url": "https://oulurepo.oulu.fi/handle/10024/37484"
+      }
+    ]
   },
   {
     "title": "Nontuberculous mycobacteria isolated during the treatment of pulmonary tuberculosis.",
@@ -1366,7 +1372,9 @@
     "pmc": "PMC4014851",
     "id": "19712037",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19712037/",
-    "access": "Article results and figures"
+    "access": "Article results and figures",
+    "catalog_note": "Figure 5 concerns two US laboratory sites. Its 73 placebo recipients with shingles include 23 with a pre-rash sample. The morbidity analysis in Figure 3 uses a different set of 642 cases. Neither count represents a new trial.",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4014851/"
   },
   {
     "title": "A phase II, randomized, double-blind, placebo-controlled, dose-ranging study of belimumab in patients with active systemic lupus erythematosus.",
@@ -1550,8 +1558,20 @@
     "pmc": "",
     "id": "20484539",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20484539/",
-    "access": "Abstract",
-    "notice": "The investigators, group sizes and sampling windows resemble the Oulu wound series. The atlas groups the reports conservatively. Participant-level overlap for the collagen analysis remains uncertain."
+    "access": "Article abstract and dissertation tables",
+    "notice": "Gäddnäs’s 2010 dissertation identifies the collagen analysis as study III and the wound analysis as study II. The latter included 35 of the 44 patients in the former. The healthy comparison group was also shared.",
+    "catalog_note": "Table 13 reports the fluid concentrations and values per gram of protein at the two early visits. The account of the three- and six-month measurements comes from the journal abstract. The 2016 dissertation by Koskela numbers the same wound study differently.",
+    "reading": "https://doi.org/10.1213/ANE.0b013e3181e1db48",
+    "checks": [
+      {
+        "label": "Gäddnäs dissertation, original articles, section 4.2 and Table 13",
+        "url": "https://oulurepo.oulu.fi/handle/10024/37484"
+      },
+      {
+        "label": "Dissertation PDF, Table 13 and accompanying discussion",
+        "url": "https://oulurepo.oulu.fi/server/api/core/bitstreams/002daefa-14fd-48e1-a94e-d0cd8519c41e/content"
+      }
+    ]
   },
   {
     "title": "In vivo expansion of naive and activated CD4+CD25+FOXP3+ regulatory T cell populations in interleukin-2-treated HIV patients.",
@@ -2644,7 +2664,15 @@
     "pmc": "",
     "id": "23812238",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23812238/",
-    "access": "Abstract"
+    "access": "Article results and abstract",
+    "catalog_note": "Table 1 separates the 93 pre-pandemic samples from 89 selected later samples. The reported middle band is 15–45 although its printed range extends to 46. The results give comparisons of continuous activity. The three counts of detectable activity come from the abstract.",
+    "reading": "https://doi.org/10.1093/infdis/jit294",
+    "checks": [
+      {
+        "label": "Journal article with results and tables",
+        "url": "https://www.academia.edu/33254646/Age_Associated_Cross_reactive_Antibody_Dependent_Cellular_Cytotoxicity_Toward_2009_Pandemic_Influenza_A_Virus_Subtype_H1N1"
+      }
+    ]
   },
   {
     "title": "Characterisation of epidermal regeneration in vivo: a 60-day follow-up study.",
@@ -5775,14 +5803,23 @@
     "pmc": "",
     "id": "31919575",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31919575/",
-    "access": "Abstract",
+    "access": "Abstract and secondary review",
     "checks": [
       {
         "label": "Earlier abstract FRI0717",
         "url": "https://ard.bmj.com/content/76/Suppl_2/762.2"
+      },
+      {
+        "label": "Guideline, evidence for recommendations 6–7, reference 34 (Chinese)",
+        "url": "https://www.huxijie.com/documents/%E5%AD%A6%E6%9C%AF/10309/"
+      },
+      {
+        "label": "Publication record for the 2025 guideline",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40289774/"
       }
     ],
-    "catalog_note": "The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here."
+    "catalog_note": "The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here. The 2025 Chinese practice guideline cites this article as reference 34. Its evidence summary reports a median 12.3 months to conversion. The journal abstract gives 25.9 months to retesting in the full cohort. These summaries describe different groups and neither dates the two diagnoses.",
+    "reading": "https://doi.org/10.1007/s00296-019-04510-6"
   },
   {
     "title": "Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.",
@@ -10361,7 +10398,7 @@
     "id": "7909099",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7909099/",
     "access": "Abstract and secondary assessment tables",
-    "catalog_note": "The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.",
+    "catalog_note": "The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654. A later review coauthored by trial investigator Helen Chapel describes a narrower subgroup. It gives no participant counts by subgroup or uncertainty for a treatment interaction. The review and trial concern the same participants.",
     "checks": [
       {
         "label": "Cochrane study characteristics, Chapel 1994",
@@ -10370,6 +10407,10 @@
       {
         "label": "Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4",
         "url": "https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171"
+      },
+      {
+        "label": "Kerr and colleagues, multiple myeloma discussion and reference 48",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4263903/"
       }
     ]
   },
@@ -11247,5 +11288,31 @@
     "access": "Systematic review and study-level tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/",
     "catalog_note": "The entries here use the Wald 1995 and Schaad 1993 rows in the systematic review, with each trial’s original identifier. The review separated hearing from other neurological outcomes and used endpoint-specific denominators. Study rows and the original reports concern the same children."
+  },
+  {
+    "id": "41807026",
+    "title": "Dynamics of Varicella Zoster Virus-Specific Immune Reconstitution and Impact of Varicella Vaccination in Pediatric Allogeneic Hematopoietic Stem Cell Transplant Recipients.",
+    "author": "Kim",
+    "journal": "J Korean Med Sci",
+    "year": "2026",
+    "doi": "10.3346/jkms.2026.41.e87",
+    "pmc": "PMC12976633",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41807026/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12976633/",
+    "catalog_note": "Table 2 follows 32 children and adolescents through month three. The two-year extension included 15 cellular assessments and 14 antibody assessments. Only one clinical episode is described, with its own dated series."
+  },
+  {
+    "id": "17035500",
+    "title": "Relationship between preexisting anti-varicella-zoster virus (VZV) antibody and clinical VZV reactivation in hematopoietic stem cell transplantation recipients.",
+    "author": "Onozawa",
+    "journal": "J Clin Microbiol",
+    "year": "2006",
+    "doi": "10.1128/JCM.01312-06",
+    "pmc": "PMC1698415",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17035500/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1698415/",
+    "catalog_note": "The text and Table 1 disagree on the graft types of the 13 cases. The text describes four autologous procedures and Table 1 lists three. The analysis here retains the combined sample only."
   }
 ]

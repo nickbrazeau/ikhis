@@ -7,10 +7,10 @@
   "switch-selection": "The summary groups several diagnoses together. The number tested and the response distribution within each diagnosis remain uncertain.",
   "carrier-function": "The figures distinguish the 162 people with laboratory results from the 93 with clinical information. Family relationships and missing records limit interpretation of the clinical comparison.",
   "infant-seasons": "The figure captions identify 37,336 pairs for 2023 and 37,320 for follow-up in year two. The hazard ratio and interval still rely on the abstract. The serum measurements come from different infants.",
-  "myeloma-replacement": "The assessment tables separate major from moderate infection episodes. They do not provide the treatment comparison by vaccine response in the 54 immunized participants.",
+  "myeloma-replacement": "A review coauthored by a trial investigator narrows the subgroup to poor responders with normal circulating neutrophil counts. The 54-person comparison still lacks treatment effects and uncertainty by subgroup.",
   "selective-iga": "The manuscript identifies the histories as earlier and gives counts by response. Table 2 percentages imply 33 responders with histories among 35 classified. The two unaccounted-for records and the overlap between histories remain unresolved.",
   "subclass-response": "The review gives the clinical threshold and overall proportion. Only the abstract identifies the 12 discordant cases. The complete cross-tabulation by prior vaccine history remains unavailable. The one-year data come from another cohort.",
-  "zoster-order": "The timing of each immune assay relative to the first sign of reactivation remains unclear. A detectable response may follow the event.",
+  "zoster-order": "The older series does not date each test relative to reactivation. A separate child had measurements on both sides of illness, with a 20-month gap before onset. Antibody changes in a third cohort were recorded after illness.",
   "dialysis-persistence": "The review supplies assignment counts. It cannot identify which of the four later cases retained responder status after accounting for transfusions.",
-  "tb-retesting": "The report does not establish whether conversion preceded clinical recognition in the individual cases. Retesting in the bowel disease cohort used separate definitions."
+  "tb-retesting": "A secondary review confirms 14 conversions among 119 people and two diagnoses among converters. It distinguishes time to conversion from time to retesting. The order of testing and diagnosis remains unresolved."
 }

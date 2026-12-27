@@ -901,7 +901,7 @@ Studies span autologous procedures, marrow or mobilized blood from a donor and c
 
 Dictionary · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [State after haematopoietic stem cell transplantation](DICTIONARY.md#is.after-hsct) · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Umbilical cord blood transplantation](DICTIONARY.md#pt.cord-graft) · [Omidubicel](DICTIONARY.md#pt.expanded-cord)
 
-Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Recovery after cord blood transplantation](ATLAS.md#cord-blood) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection) · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors) · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Recovery after cord blood transplantation](ATLAS.md#cord-blood) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection) · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors) · [Natural killer cell recovery](ATLAS.md#nk-recovery) · [Timing of reactivation](ATLAS.md#zoster-order)
 
 - MS-CULL-AUTO · [Febrile neutropenia requiring antibiotics and recorded viral events](EVIDENCE.md#adult-fever)
 - NCT00412360 · [Recipients with at least one infectious episode after cord blood transplantation](EVIDENCE.md#cord-infection)
@@ -918,6 +918,8 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Reco
 - PMID-28491889 · [At least one infection recorded after transplantation](EVIDENCE.md#graft-infection)
 - PMID-7510813 · [Duration of microbiologically documented infections](EVIDENCE.md#lenograstim-documented)
 - PMID-7510813 · [Duration of febrile neutropenia](EVIDENCE.md#lenograstim-febrile)
+- ASAN-VZV · [Clinically identified shingles after transplantation](EVIDENCE.md#asan-episode)
+- HOKKAIDO-SHINGLES · [Timing of shingles among identified cases](EVIDENCE.md#hokkaido-episodes)
 
 <a id="cart"></a>
 ### CD19-directed cellular therapy
@@ -2515,6 +2517,7 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age) · [Immune recall acr
 - SHINGLES-PREVENTION · [Postherpetic neuralgia in the trial efficacy analysis](EVIDENCE.md#sps-neuralgia)
 - ZOE-50 · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.md#zoe-fifty)
 - ZOE-70 · [First zoster episode in the trial enrolling adults aged 70 or older](EVIDENCE.md#zoe-seventy)
+- SHINGLES-PREVENTION · [Confirmed shingles defining the comparison of earlier and later measurements](EVIDENCE.md#sps-rash-groups)
 
 ## Course during or after illness · Study populations
 
