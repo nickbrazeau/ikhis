@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-632 HOST · 554 PATHOGEN · 112 CONTEXT
+650 HOST · 562 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -13330,6 +13330,366 @@ Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clone
 
 [Measurement index and dictionary terms](MEASURES.md#neo-overlap)
 
+<a id="pnh-coating"></a>
+### pnh-coating · C3 on red cells with the PNH phenotype
+
+**All 41 treated patients had a detectable C3-positive fraction confined to PNH red cells. In the 13 paired patients it was seen during treatment only.** Fraction varied between people. There was no randomized untreated comparison here.
+
+- Laboratory cohort with partially paired samples and a selected tracer substudy · Italian patients with paroxysmal nocturnal hemoglobinuria (PNH), including participants in earlier eculizumab trials · Circulating red cells
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell state or expression · Blood or serum
+- Comparison — During eculizumab versus untreated
+- Denominator — 56 people. The untreated group of 28 and treated group of 41 include 13 sampled in both states.
+- Window — Before and during therapy where paired
+- Limits — The surviving red cells available to sample may change during treatment. This cohort includes TRIUMPH participants.
+
+[Risitano 2009](SOURCES.md#19179465) · ITALY-PNH-C3 · [PMID 19179465](https://pubmed.ncbi.nlm.nih.gov/19179465/)
+
+Article and tables · Methods, Patients and results on C3 binding, Figures 1 and 2
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pnh-coating)
+
+<a id="pnh-survival"></a>
+### pnh-survival · Survival of labeled red cells and location of excess signal
+
+**Half-lives spanned 10 to 13 days against a reference of 25 to 35 days. All three had normal LDH and excess signal over spleen and liver.** Observed range in a selected subgroup. No population interval.
+
+- Laboratory cohort with partially paired samples and a selected tracer substudy · Italian patients with paroxysmal nocturnal hemoglobinuria (PNH), including participants in earlier eculizumab trials · Blood, spleen and liver
+- Index · Immunomodulatory therapy · Physiology or tracer study · Movement or uptake · Multiple sites
+- Comparison — Labeled red cell half-life versus the reported reference range
+- Denominator — 3 selected people with a suboptimal hematologic response and extensive C3 binding
+- Window — During eculizumab treatment
+- Limits — Short survival with organ uptake is consistent with removal outside the circulation. The scans do not identify a macrophage subset or prove a C3 requirement.
+
+[Risitano 2009](SOURCES.md#19179465) · ITALY-PNH-C3 · [PMID 19179465](https://pubmed.ncbi.nlm.nih.gov/19179465/)
+
+Article and tables · In vivo RBC survival study and Figure 4
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pnh-survival)
+
+<a id="pegasus-transfusion"></a>
+### pegasus-transfusion · No further transfusion requirement
+
+**35 of 41 (85%) versus 6 of 39 (15%) no longer required transfusions.** No interval in the abstract for this count.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood and transfusion records
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical decision or exposure · Blood with paired assessment
+- Comparison — Pegcetacoplan versus eculizumab
+- Denominator — 41 assigned pegcetacoplan and 39 assigned eculizumab
+- Window — 16-week controlled period
+- Limits — Transfusion use has a clinical decision component. Neither group began this period without prior treatment.
+
+[Hillmen 2021](SOURCES.md#33730455) · PEGASUS-PNH · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/)
+
+Abstract · Abstract, design and results
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-transfusion)
+
+<a id="pegasus-hgb"></a>
+### pegasus-hgb · Change in hemoglobin
+
+**2.37 versus −1.47 g/dL. Adjusted difference 3.84 g/dL.** 95% CI 2.33 to 5.34 g/dL.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Pegcetacoplan versus eculizumab, least-squares mean changes in g/dL
+- Denominator — 41 versus 39 in the registry analysis
+- Window — Baseline to week 16
+- Limits — This concentration is affected by both production and loss.
+
+[PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
+
+Registry results · Registry outcome 1, week 16 estimates
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-hgb)
+
+<a id="pegasus-reticulocytes"></a>
+### pegasus-reticulocytes · Change in absolute reticulocyte count
+
+**−135.82 versus 27.79 billion cells per L. Adjusted difference −163.61 billion per L.** 95% CI −189.91 to −137.30 billion per L.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Pegcetacoplan versus eculizumab, least-squares mean changes in billion cells per L
+- Denominator — 41 versus 39 in the registry analysis
+- Window — Baseline to week 16
+- Limits — Fewer immature red cells can accompany improved anemia. This is an indirect reading of turnover.
+
+[PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
+
+Registry results · Registry outcome 3, week 16 estimates
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-reticulocytes)
+
+<a id="pegasus-ldh"></a>
+### pegasus-ldh · Change in LDH
+
+**−14.76 versus −10.12 U/L. Adjusted difference −4.63 U/L.** 95% CI −181.30 to 172.04 U/L.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Pegcetacoplan versus eculizumab, least-squares mean changes in U/L
+- Denominator — 41 versus 39 in the registry analysis
+- Window — Baseline to week 16
+- Limits — The wide interval allows differences in either direction. Failure to show noninferiority for this marker does not erase the hemoglobin result.
+
+[PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
+
+Registry results · Registry outcome 4, week 16 estimates
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-ldh)
+
+<a id="alpha-interim"></a>
+### alpha-interim · Change in hemoglobin
+
+**Adjusted changes 2.94 versus 0.50 g/dL. Difference 2.44 g/dL.** 95% CI 1.69 to 3.20 g/dL.
+
+- Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Add danicopan versus add placebo under background C5 blockade
+- Denominator — First 63 in the interim efficacy analysis, 42 and 21. At this cutoff 73 contributed safety data.
+- Window — Baseline to week 12
+- Limits — This prespecified analysis precedes the full registry analysis and contributes participants to it.
+
+[Lee 2023](SOURCES.md#38030318) · ALPHA-PNH · [PMID 38030318](https://pubmed.ncbi.nlm.nih.gov/38030318/)
+
+Abstract · Abstract, interim efficacy set and primary result
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-interim)
+
+<a id="alpha-blood"></a>
+### alpha-blood · Change in hemoglobin
+
+**Adjusted mean change 28.08 versus 4.62 g/L. Difference 23.46 g/L.** 95% CI 16.31 to 30.61 g/L.
+
+- Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
+- Comparison — Danicopan versus placebo added to C5 treatment
+- Denominator — Full analysis includes 57 versus 28 evaluable participants for this outcome
+- Window — Baseline to week 12
+- Limits — The registry uses g/L and the article abstract uses g/dL. The analyses share participants.
+
+[ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+
+Registry results · Registry primary outcome, Full Analysis and difference in LS means
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-blood)
+
+<a id="alpha-c3"></a>
+### alpha-c3 · Change in the percentage with detectable C3 fragments on type III PNH red cells
+
+**Full analysis least-squares mean change −19.00 versus 0.68 percentage points.** SE 1.814 and 2.690 points. No between-group interval in this registry result.
+
+- Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Red cells in blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell state or expression · Blood or serum
+- Comparison — Danicopan versus placebo added to C5 treatment
+- Denominator — 56 and 26 evaluable for the full analysis. Only 23 and 10 contributed to the interim analysis of this measurement.
+- Window — Baseline to week 12
+- Limits — The registry expresses deposition relative to a cell population. A smaller fraction does not directly measure the rate of organ clearance.
+
+[ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+
+Registry results · Registry outcome 16, C3d PNH type 3 cells, class-specific denominators and Full Analysis
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-c3)
+
+<a id="apply-observed"></a>
+### apply-observed · Hemoglobin increase of at least 2 g/dL without transfusion
+
+**51 of 60 versus 0 of 35 reached the response endpoint.** Raw counts in the abstract.
+
+- Randomized comparison of switching treatment with continuing the prior therapy · Patients with PNH and persistent anemia while receiving a C5 antibody · Blood and transfusion records
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Switch to iptacopan versus continue C5 antibody
+- Denominator — 60 and 35 in the reported response comparison
+- Window — 24-week treatment period
+- Limits — The report separately assessed transfusion avoidance in 62 versus 35. That endpoint does not require a hemoglobin rise.
+
+[Peffault de Latour 2024](SOURCES.md#38477987) · APPLY-PNH · [PMID 38477987](https://pubmed.ncbi.nlm.nih.gov/38477987/)
+
+Abstract · Abstract, first trial, hemoglobin and transfusion results
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#apply-observed)
+
+<a id="apply-estimate"></a>
+### apply-estimate · Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion
+
+**Estimated response 82.3% versus 2.0%. Adjusted difference 80.2 percentage points.** 95% CI for difference 71.2 to 87.6 points.
+
+- Randomized comparison of switching treatment with continuing the prior therapy · Patients with PNH and persistent anemia while receiving a C5 antibody · Serial blood measurements and transfusion criteria
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Model or inferred quantity · Blood with paired assessment
+- Comparison — Switch versus continuation, marginal proportions
+- Denominator — All 62 versus 35 assigned participants
+- Window — At least three of four visits on days 126–168, transfusion criterion over days 14–168
+- Limits — The analysis adjusts for baseline variables and missing data. The percentage in the control arm is a population estimate even though no observed control participant responded.
+
+[APPLY-PNH](SOURCES.md#nct04558918) · APPLY-PNH · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918?tab=results)
+
+Registry results · Registry primary outcome 1, full analysis and marginal difference
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#apply-estimate)
+
+<a id="appoint-observed"></a>
+### appoint-observed · Hemoglobin increase of at least 2 g/dL without red cell transfusion
+
+**31 of 33 met the endpoint.** Observed count. No concurrent comparison group.
+
+- Single-group prospective treatment study · Patients with PNH and anemia without previous complement inhibitor treatment · Blood and transfusion records
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — After initiation of iptacopan versus own baseline
+- Denominator — 33 with the reported response assessment
+- Window — 24-week treatment period
+- Limits — This second study had different entry criteria from the randomized switch trial in the same article.
+
+[Peffault de Latour 2024](SOURCES.md#38477987) · APPOINT-PNH · [PMID 38477987](https://pubmed.ncbi.nlm.nih.gov/38477987/)
+
+Abstract · Abstract, second trial, response
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#appoint-observed)
+
+<a id="appoint-estimate"></a>
+### appoint-estimate · Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion
+
+**Estimated response probability 92.2%.** 95% CI 82.5% to 100.0%.
+
+- Single-group prospective treatment study · Patients with PNH and anemia without previous complement inhibitor treatment · Serial blood measurements and transfusion criteria
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Model or inferred quantity · Blood with paired assessment
+- Comparison — Response during iptacopan treatment with missing data imputed
+- Denominator — All 40 assigned participants
+- Window — At least three of four visits on days 126–168, transfusion criterion over days 14–168
+- Limits — Multiple imputation allowed inclusion of all 40. Protocol transfusion criteria include specified regional differences.
+
+[APPOINT-PNH](SOURCES.md#nct04820530) · APPOINT-PNH · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results)
+
+Registry results · Registry primary outcome 1, definition and full analysis
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#appoint-estimate)
+
+<a id="cadenza-path"></a>
+### cadenza-path · Classical complement pathway activity
+
+**Mean activity changed from 22.4% to 3.2% with treatment and from 32.8% to 29.3% with placebo.** Week 26 SEs 0.5 and 7.0 percentage points.
+
+- Double-blind randomized trial of sutimlimab versus placebo · Adults with primary cold agglutinin disease without recent transfusion · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Functional challenge outcome · Blood or serum
+- Comparison — Sutimlimab versus placebo
+- Denominator — 22 and 20 randomized. Time-specific sample counts are not given in the results paragraph.
+- Window — Baseline and week 26
+- Limits — Baseline activity was low in both groups. The percentages refer to a functional test, not patients responding.
+
+[Röth 2022](SOURCES.md#35687757) · CADENZA · [PMID 35687757](https://pubmed.ncbi.nlm.nih.gov/35687757/)
+
+Article and tables · Pharmacodynamics and Figure 5A
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cadenza-path)
+
+<a id="cadenza-c4"></a>
+### cadenza-c4 · Total C4 concentration
+
+**Mean C4 rose from 0.06 to 0.31 g/L with treatment. The placebo mean was 0.07 g/L at both visits.** Week 26 SE 0.02 g/L in each group.
+
+- Double-blind randomized trial of sutimlimab versus placebo · Adults with primary cold agglutinin disease without recent transfusion · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Sutimlimab versus placebo
+- Denominator — 22 and 20 randomized. Time-specific sample counts are not given in the results paragraph.
+- Window — Baseline and week 26
+- Limits — A larger circulating pool is compatible with reduced consumption. Turnover was not directly measured.
+
+[Röth 2022](SOURCES.md#35687757) · CADENZA · [PMID 35687757](https://pubmed.ncbi.nlm.nih.gov/35687757/)
+
+Article and tables · Pharmacodynamics and Figure 5B
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cadenza-c4)
+
+<a id="cadenza-hgb"></a>
+### cadenza-hgb · Hemoglobin gain of at least 1.5 g/dL without transfusions or prohibited medication
+
+**16 of 22 (72.7%) versus 3 of 20 (15.0%) met the composite.** Odds ratio 15.9, 95% CI 2.9 to 88.0.
+
+- Double-blind randomized trial of sutimlimab versus placebo · Adults with primary cold agglutinin disease without recent transfusion · Blood and treatment records
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Sutimlimab versus placebo
+- Denominator — 22 and 20 randomized
+- Window — Mean hemoglobin over weeks 23, 25 and 26, additional criteria during weeks 5–26
+- Limits — The composite combines a laboratory measure with care decisions. The wide interval limits precision.
+
+[Röth 2022](SOURCES.md#35687757) · CADENZA · [PMID 35687757](https://pubmed.ncbi.nlm.nih.gov/35687757/)
+
+Article and tables · Efficacy endpoints and Figure 1
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cadenza-hgb)
+
+<a id="cadenza-return"></a>
+### cadenza-return · Hemoglobin and classical pathway activity
+
+**Mean hemoglobin fell from 11.6 to 9.5 g/dL, near the original baseline of 9.3 g/dL. Classical pathway activity recovered.** Hemoglobin SE 0.3 g/dL at both post-baseline assessments.
+
+- Open-label extension and off-treatment follow-up · Participants completing the controlled CADENZA period and entering the extension · Blood and serum
+- Index · Immunomodulatory therapy · Treatment in clinical care · Multiple readouts · Blood or serum
+- Comparison — Last on-treatment assessment versus follow-up after cessation
+- Denominator — 39 entered the extension. Available visit measurements, including early terminations.
+- Window — Nine weeks from last dose
+- Limits — Last available visits varied. The extension lacked a randomized continuation comparison, and some participants were transfused during follow-up.
+
+[Röth 2024](SOURCES.md#39091672) · CADENZA · [PMID 39091672](https://pubmed.ncbi.nlm.nih.gov/39091672/)
+
+Article and tables · Results, Figure 4 and paragraph on washout
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cadenza-return)
+
+<a id="cardinal-hgb"></a>
+### cardinal-hgb · Hemoglobin normalization or gain without transfusion or prohibited treatment
+
+**13 of 24 (54%) met the composite. Separately, 17 of 24 avoided transfusion from weeks 5 through 26.** No concurrent control.
+
+- Open-label, single-group study · People with cold agglutinin disease and a recent history of transfusion · Blood and treatment records
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Hemoglobin at least 12 g/dL or increase of at least 2 g/dL with additional response rules
+- Denominator — 24 treated participants
+- Window — 26 weeks, hemoglobin assessment at weeks 23, 25 and 26
+- Limits — Thresholds and transfusion history differ from CADENZA. Comparing raw percentages would mix the patient and endpoint differences.
+
+[Röth 2021](SOURCES.md#33826820) · CARDINAL-CAD · [PMID 33826820](https://pubmed.ncbi.nlm.nih.gov/33826820/)
+
+Abstract · Abstract, composite criterion and transfusion results
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cardinal-hgb)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -26223,6 +26583,182 @@ Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SE
 Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
 
 [Measurement index and dictionary terms](MEASURES.md#neo-respiratory)
+
+<a id="pegasus-airway"></a>
+### pegasus-airway · Participants with a nonserious upper respiratory infection report
+
+**1 of 41 versus 1 of 39.** Sparse counts with no comparative interval.
+
+- Open-label randomized comparison of two monotherapies · Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Pegcetacoplan versus eculizumab
+- Denominator — 41 on pegcetacoplan and 39 on eculizumab in the controlled period
+- Window — 16-week randomized period only
+- Limits — The registry uses a 5% listing threshold across reporting groups. The joint run-in and later open-label period have overlapping participants.
+
+[PEGASUS](SOURCES.md#nct03500549) · PEGASUS-PNH · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results)
+
+Registry results · Registry adverse events, Other, upper respiratory tract infection, RCP columns
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+[Measurement index and dictionary terms](MEASURES.md#pegasus-airway)
+
+<a id="alpha-uti"></a>
+### alpha-uti · Participants with a nonserious urinary tract infection report
+
+**3 of 57 versus 1 of 29.** Small counts. No interval for this event in the listing.
+
+- Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Danicopan versus placebo added to C5 treatment
+- Denominator — 57 versus 29 in treatment period 1
+- Window — First 12 weeks
+- Limits — The registry lists terms reaching 5% in a reporting group. The row need not include every related diagnosis.
+
+[ALPHA](SOURCES.md#nct04469465) · ALPHA-PNH · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results)
+
+Registry results · Registry adverse events, Other, urinary tract infection, TP1 columns
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-uti)
+
+<a id="alpha-extension"></a>
+### alpha-extension · Patients and reports of urinary tract infection
+
+**10 of 84 participants (11.9%) had 12 urinary tract infection events.** Exposure ranged from 44 to 785 days. No concurrent placebo period for this total.
+
+- Double-blind randomized add-on comparison followed by active treatment · Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized start with extension
+- Comparison — Cumulative experience during active treatment
+- Denominator — 84 exposed to danicopan, 57 from the start and 27 after placebo
+- Window — All periods on danicopan, median exposure 508 days
+- Limits — The count includes earlier exposures. The number of reports can exceed the number of people. Do not add this row to the initial safety row.
+
+[Kulasekararaj 2025](SOURCES.md#39700502) · ALPHA-PNH · [PMID 39700502](https://pubmed.ncbi.nlm.nih.gov/39700502/)
+
+Article and tables · Safety results and Table 3, all participants on danicopan
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+[Measurement index and dictionary terms](MEASURES.md#alpha-extension)
+
+<a id="apply-airway"></a>
+### apply-airway · Participants with nonserious upper respiratory infection
+
+**2 of 62 versus 3 of 35 participants.** No interval supplied for this event.
+
+- Randomized comparison of switching treatment with continuing the prior therapy · Patients with PNH and persistent anemia while receiving a C5 antibody · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Switch versus continuation
+- Denominator — 62 and 35 in the randomized groups
+- Window — Randomized period to week 24
+- Limits — The registry applies a 5% listing threshold. Exclude the longer exposure columns when comparing random assignment.
+
+[APPLY-PNH](SOURCES.md#nct04558918) · APPLY-PNH · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918?tab=results)
+
+Registry results · Registry adverse events, Other, upper respiratory tract infection, first two groups
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#apply-airway)
+
+<a id="appoint-airway"></a>
+### appoint-airway · Participants with nonserious upper respiratory infection
+
+**7 of 40 participants.** No comparative interval.
+
+- Single-group prospective treatment study · Patients with PNH and anemia without previous complement inhibitor treatment · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — One exposed population without a concurrent comparison
+- Denominator — 40 participants
+- Window — Registry safety window up to 48 weeks
+- Limits — The 5% listing threshold concerns adverse-event terms. This window extends beyond the 24-week primary endpoint.
+
+[APPOINT-PNH](SOURCES.md#nct04820530) · APPOINT-PNH · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results)
+
+Registry results · Registry adverse events, Other, upper respiratory tract infection
+
+Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+[Measurement index and dictionary terms](MEASURES.md#appoint-airway)
+
+<a id="cadenza-events"></a>
+### cadenza-events · Infections recorded as treatment-emergent adverse events
+
+**10 of 22 participants reported 18 events versus 10 of 20 reporting 19. One infection was serious in each group.** Small groups. No infection comparison interval reported.
+
+- Double-blind randomized trial of sutimlimab versus placebo · Adults with primary cold agglutinin disease without recent transfusion · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Sutimlimab versus placebo
+- Denominator — 22 and 20 treated
+- Window — 26-week controlled period
+- Limits — Seriousness and severity grade differ. Two versus one participants had infection of grade 3 or higher. No equivalence claim is supported.
+
+[Röth 2022](SOURCES.md#35687757) · CADENZA · [PMID 35687757](https://pubmed.ncbi.nlm.nih.gov/35687757/)
+
+Article and tables · Safety, Table 2 and infection paragraph
+
+Clinical setting · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cadenza-events)
+
+<a id="cadenza-later"></a>
+### cadenza-later · Participants with a serious infection event
+
+**1 of 39 (2.6%) had a serious infection adverse event.** One participant. Exposure durations differed.
+
+- Open-label extension and off-treatment follow-up · Participants completing the controlled CADENZA period and entering the extension · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized start with extension
+- Comparison — All participants received active treatment in the extension
+- Denominator — 39 extension participants including 20 originally assigned placebo
+- Window — Part B including end-of-treatment follow-up
+- Limits — This is a separate period in the same study. The original treatment assignment no longer defines current exposure.
+
+[Röth 2024](SOURCES.md#39091672) · CADENZA · [PMID 39091672](https://pubmed.ncbi.nlm.nih.gov/39091672/)
+
+Article and tables · Table 2, all patients, treatment-emergent serious infection row
+
+Clinical setting · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cadenza-later)
+
+<a id="cardinal-events"></a>
+### cardinal-events · Reported meningococcal infection
+
+**No cases reported among 24 participants.** A short series with zero observed events gives limited information about uncommon events.
+
+- Open-label, single-group study · People with cold agglutinin disease and a recent history of transfusion · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Trial adverse event · Bacterial · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — One treated group
+- Denominator — 24 treated participants
+- Window — 26 weeks
+- Limits — This observation is specific to one event category. It cannot be used to infer absence of other infections.
+
+[Röth 2021](SOURCES.md#33826820) · CARDINAL-CAD · [PMID 33826820](https://pubmed.ncbi.nlm.nih.gov/33826820/)
+
+Abstract · Abstract, final safety results
+
+Clinical setting · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+[Measurement index and dictionary terms](MEASURES.md#cardinal-events)
 
 ## CONTEXT
 

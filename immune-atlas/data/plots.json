@@ -911,5 +911,16 @@
       "75.0",
       "84.6"
     ]
+  },
+  "cadenza-hgb": {
+    "label": "Composite response (%)",
+    "groups": [
+      "Sutimlimab",
+      "Placebo"
+    ],
+    "values": [
+      "72.7",
+      "15.0"
+    ]
   }
 }

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 134 interventions. 110 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 139 interventions. 115 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -21,7 +21,7 @@ These labels describe the highlighted results only. Two results can come from di
 
 ## Coverage against a clinical reference
 
-The atlas has named entries matching **30 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 204 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
+The atlas has named entries matching **35 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 199 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
 
 [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) includes agent-specific assessments. The row links below identify names in the classification table. They carry no risk grade, recommendation or assertion about a particular route or indication.
 
@@ -31,7 +31,7 @@ The atlas has named entries matching **30 of 234 agents** in [IDSA 2026, Part 1,
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
-- **Replacement, antibodies and tissue support** — [C1 inhibitor replacement](#tx-pt.c1inh) · [CFTR modulation](#tx-pt.cftr) · [Eculizumab](#tx-drug.eculizumab) · [Granulocyte colony-stimulating factor (G-CSF)](#tx-pt.g-csf) · [Granulocyte-macrophage colony-stimulating factor](#tx-drug.gmcsf) · [Immunoglobulin (IgG) replacement](#tx-pt.immunoglobulin-replacement) · [Nirsevimab](#tx-drug.nirsevimab) · [Omalizumab](#tx-drug.omalizumab) · [Palifermin](#tx-drug.palifermin) · [Pegfilgrastim](#tx-drug.pegfilgrastim)
+- **Replacement, antibodies and tissue support** — [C1 inhibitor replacement](#tx-pt.c1inh) · [CFTR modulation](#tx-pt.cftr) · [Danicopan](#tx-drug.danicopan) · [Eculizumab](#tx-drug.eculizumab) · [Granulocyte colony-stimulating factor (G-CSF)](#tx-pt.g-csf) · [Granulocyte-macrophage colony-stimulating factor](#tx-drug.gmcsf) · [Immunoglobulin (IgG) replacement](#tx-pt.immunoglobulin-replacement) · [Iptacopan](#tx-drug.iptacopan) · [Nirsevimab](#tx-drug.nirsevimab) · [Omalizumab](#tx-drug.omalizumab) · [Palifermin](#tx-drug.palifermin) · [Pegcetacoplan](#tx-drug.pegcetacoplan) · [Pegfilgrastim](#tx-drug.pegfilgrastim) · [Ravulizumab](#tx-drug.ravulizumab) · [Sutimlimab](#tx-drug.sutimlimab)
 - **Cell therapies, grafts and surgery** — [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Dendritic cell immunotherapy](#tx-pt.dc-immunotherapy) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Sipuleucel-T](#tx-drug.sipuleucel) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
 - **Infection prevention and monitoring** — [Antifungal prophylaxis](#tx-pt.antifungal-prophylaxis) · [Antimicrobial chemoprophylaxis](#tx-pt.antimicrobial-chemoprophylaxis) · [Antiviral prophylaxis](#tx-pt.antiviral-prophylaxis) · [Co-trimoxazole prophylaxis](#tx-pt.cotrimoxazole-prophylaxis) · [Immune monitoring strategy](#tx-pt.monitoring) · [Penicillin prophylaxis](#tx-drug.penicillin) · [Preemptive antiviral strategy](#tx-pt.preemptive)
 - **Influenza, COVID-19 and maternal vaccines** — [COVID-19 vaccination](#tx-pt.covid-vaccine) · [High-dose influenza vaccine](#tx-pt.enhanced-flu) · [Maternal influenza vaccination](#tx-pt.maternal-flu) · [Maternal RSV vaccination](#tx-pt.maternal-rsv) · [Maternal vaccination against group B streptococcus](#tx-pt.maternal-gbs) · [MF59-adjuvanted influenza vaccination](#tx-pt.mf59) · [SARS-CoV-2 mRNA vaccine](#tx-pt.sars-cov-2-mrna-vaccine) · [Seasonal influenza vaccine](#tx-pt.influenza-vaccine)
@@ -799,6 +799,20 @@ Both series compared people before and after triple therapy. Improved clearance 
 
 [All indexed observations](DICTIONARY.md#pt.cftr) · 5 HOST · 2 PATHOGEN · 2 context
 
+<a id="tx-drug.danicopan"></a>
+### Danicopan
+
+The randomized comparison adds this agent to continuing therapy. Fewer people contributed a C3 measurement than contributed safety data.
+
+- **HOST** · Direct comparison · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3) · ALPHA-PNH
+  - Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Danicopan versus placebo added to C5 treatment
+- **PATHOGEN** · Direct comparison · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti) · ALPHA-PNH
+  - Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Danicopan versus placebo added to C5 treatment
+- Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+- IDSA · Supplementary Table 2, row 84 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.danicopan) · 3 HOST · 2 PATHOGEN · 0 context
+
 <a id="tx-drug.eculizumab"></a>
 ### Eculizumab
 
@@ -811,7 +825,7 @@ A trial assessed transfusion-free hemoglobin stability. Global safety reports sp
 - Population · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 - IDSA · Supplementary Table 2, row 75 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.eculizumab) · 3 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.eculizumab) · 12 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.g-csf"></a>
 ### Granulocyte colony-stimulating factor (G-CSF)
@@ -851,6 +865,20 @@ The same participants crossed between two replacement amounts. A measured trough
 - Population · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
 [All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 21 PATHOGEN · 1 context
+
+<a id="tx-drug.iptacopan"></a>
+### Iptacopan
+
+Read modeled response and observed counts separately. The randomized switch study differs from the separate series in patients without prior complement therapy.
+
+- **HOST** · Direct comparison · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · APPLY-PNH
+  - Patients with PNH and persistent anemia while receiving a C5 antibody · Switch versus continuation, marginal proportions
+- **PATHOGEN** · Direct comparison · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway) · APPLY-PNH
+  - Patients with PNH and persistent anemia while receiving a C5 antibody · Switch versus continuation
+- Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+- IDSA · Supplementary Table 2, row 82 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.iptacopan) · 4 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-drug.nirsevimab"></a>
 ### Nirsevimab
@@ -892,6 +920,20 @@ Mucosal injury and febrile events came from different cancer treatment settings.
 
 [All indexed observations](DICTIONARY.md#drug.palifermin) · 6 HOST · 1 PATHOGEN · 0 context
 
+<a id="tx-drug.pegcetacoplan"></a>
+### Pegcetacoplan
+
+In PEGASUS both groups started with the same two drugs. The comparison and the selected respiratory events are from the subsequent randomized period.
+
+- **HOST** · Direct comparison · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · PEGASUS-PNH
+  - Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Pegcetacoplan versus eculizumab, least-squares mean changes in g/dL
+- **PATHOGEN** · Direct comparison · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway) · PEGASUS-PNH
+  - Adults with PNH and anemia despite eculizumab, after a four-week period on both agents · Pegcetacoplan versus eculizumab
+- Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+- IDSA · Supplementary Table 2, row 72 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.pegcetacoplan) · 4 HOST · 1 PATHOGEN · 0 context
+
 <a id="tx-drug.pegfilgrastim"></a>
 ### Pegfilgrastim
 
@@ -904,6 +946,34 @@ The same chemotherapy trial counted low neutrophils alone and fever with neutrop
 - Population · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
 [All indexed observations](DICTIONARY.md#drug.pegfilgrastim) · 1 HOST · 2 PATHOGEN · 0 context
+
+<a id="tx-drug.ravulizumab"></a>
+### Ravulizumab
+
+Participants continued either this antibody or eculizumab. The randomized add-on comparison pools the two background options.
+
+- **HOST** · Shared background · [Change in hemoglobin](EVIDENCE.md#alpha-blood) · ALPHA-PNH
+  - Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Danicopan versus placebo added to C5 treatment
+- **PATHOGEN** · Shared background · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti) · ALPHA-PNH
+  - Adults with PNH and clinically significant extravascular hemolysis despite established eculizumab or ravulizumab · Danicopan versus placebo added to C5 treatment
+- Population · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+- IDSA · Supplementary Table 2, row 77 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.ravulizumab) · 3 HOST · 2 PATHOGEN · 0 context
+
+<a id="tx-drug.sutimlimab"></a>
+### Sutimlimab
+
+Classical pathway activity fell while the amount of C4 in serum rose. The infection table counts patients and events separately.
+
+- **HOST** · Direct comparison · [Classical complement pathway activity](EVIDENCE.md#cadenza-path) · CADENZA
+  - Adults with primary cold agglutinin disease without recent transfusion · Sutimlimab versus placebo
+- **PATHOGEN** · Direct comparison · [Infections recorded as treatment-emergent adverse events](EVIDENCE.md#cadenza-events) · CADENZA
+  - Adults with primary cold agglutinin disease without recent transfusion · Sutimlimab versus placebo
+- Population · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
+- IDSA · Supplementary Table 2, row 70 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.sutimlimab) · 5 HOST · 3 PATHOGEN · 0 context
 
 
 ## Cell therapies, grafts and surgery

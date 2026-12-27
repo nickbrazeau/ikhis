@@ -717,6 +717,16 @@
           "spleen-filter",
           "spleen-ica-history"
         ]
+      },
+      {
+        "heading": "How long do circulating cells survive?",
+        "text": "Three people selected for persistent anemia had short red cell survival despite normal LDH. In a larger randomized comparison, hemoglobin and reticulocytes showed a clear difference between treatment groups while the interval for LDH remained wide. A selected scan, a blood count and an enzyme each capture a different feature of turnover.",
+        "observations": [
+          "pnh-survival",
+          "pegasus-hgb",
+          "pegasus-reticulocytes",
+          "pegasus-ldh"
+        ]
       }
     ]
   },

@@ -826,6 +826,18 @@
     "notice": "PubMed records a correction to the middle initial of an author in 2009 (N Engl J Med 360, p. 648)."
   },
   {
+    "title": "Complement fraction 3 binding on erythrocytes as additional mechanism of disease in paroxysmal nocturnal hemoglobinuria patients treated by eculizumab.",
+    "author": "Risitano",
+    "year": "2009",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2008-11-189944",
+    "pmc": "",
+    "id": "19179465",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19179465/",
+    "access": "Article and tables",
+    "reading": "https://www.iris.unina.it/retrieve/e268a72e-0c6e-4c8f-e053-1705fe0a812c/%2340%20Risitano%20C3%20Blood%202009.pdf"
+  },
+  {
     "title": "Autoimmune destruction of skin melanocytes by perilesional T cells from vitiligo patients.",
     "author": "van den Boorn",
     "year": "2009",
@@ -4724,6 +4736,17 @@
     "notice": "Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study."
   },
   {
+    "title": "Pegcetacoplan versus Eculizumab in Paroxysmal Nocturnal Hemoglobinuria.",
+    "author": "Hillmen",
+    "year": "2021",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2029073",
+    "pmc": "",
+    "id": "33730455",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33730455/",
+    "access": "Abstract"
+  },
+  {
     "title": "Correlation of protection against varicella in a randomized Phase III varicella-containing vaccine efficacy trial in healthy infants.",
     "author": "Habib",
     "year": "2021",
@@ -4778,6 +4801,17 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8003090/",
     "notice": "The recruitment sites overlap with earlier Cincinnati reports. For consecutive results Table 2 implies 129 affected participants but recruitment text describes 128 with repeated samples. Keep the published event counts separate from the clearly specified 114 initially negative participants in the incidence analysis."
+  },
+  {
+    "title": "Sutimlimab in Cold Agglutinin Disease.",
+    "author": "Röth",
+    "year": "2021",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2027760",
+    "pmc": "",
+    "id": "33826820",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33826820/",
+    "access": "Abstract"
   },
   {
     "title": "Changes in vaccination strategies contribute to the development of invasive pneumococcal disease in allogeneic hematopoietic stem cell transplantation recipients: a retrospective study for promoting vaccination.",
@@ -5440,6 +5474,18 @@
     "id": "35661156",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35661156/",
     "access": "Abstract"
+  },
+  {
+    "title": "Sutimlimab in patients with cold agglutinin disease: results of the randomized placebo-controlled phase 3 CADENZA trial.",
+    "author": "Röth",
+    "year": "2022",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2021014955",
+    "pmc": "PMC9437710",
+    "id": "35687757",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35687757/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9437710/"
   },
   {
     "title": "Ustekinumab versus adalimumab for induction and maintenance therapy in biologic-naive patients with moderately to severely active Crohn's disease: a multicentre, randomised, double-blind, parallel-group, phase 3b trial.",
@@ -6157,6 +6203,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Addition of danicopan to ravulizumab or eculizumab in patients with paroxysmal nocturnal haemoglobinuria and clinically significant extravascular haemolysis (ALPHA): a double-blind, randomised, phase 3 trial.",
+    "author": "Lee",
+    "year": "2023",
+    "journal": "Lancet Haematol",
+    "doi": "10.1016/s2352-3026(23)00315-0",
+    "pmc": "",
+    "id": "38030318",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38030318/",
+    "access": "Abstract"
+  },
+  {
     "title": "Treatment for First Cytomegalovirus Infection Post-Hematopoietic Cell Transplant in the AURORA Trial: A Multicenter, Double-Blind, Randomized, Phase 3 Trial Comparing Maribavir With Valganciclovir.",
     "author": "Papanicolaou",
     "year": "2024",
@@ -6337,6 +6394,17 @@
     "access": "Article and tables",
     "reading": "https://www.journalofinfection.com/article/S0163-4453%2824%2900067-7/pdf",
     "catalog_note": "Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph."
+  },
+  {
+    "title": "Oral Iptacopan Monotherapy in Paroxysmal Nocturnal Hemoglobinuria.",
+    "author": "Peffault de Latour",
+    "year": "2024",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2308695",
+    "pmc": "",
+    "id": "38477987",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38477987/",
+    "access": "Abstract"
   },
   {
     "title": "Blockade of interleukin-13 signalling improves skin barrier function and biology in patients with moderate-to-severe atopic dermatitis.",
@@ -6546,6 +6614,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Long-term efficacy and safety of continued complement C1s inhibition with sutimlimab in cold agglutinin disease: CADENZA study Part B.",
+    "author": "Röth",
+    "year": "2024",
+    "journal": "EClinicalMedicine",
+    "doi": "10.1016/j.eclinm.2024.102733",
+    "pmc": "PMC11293518",
+    "id": "39091672",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39091672/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11293518/"
+  },
+  {
     "title": "Cytomegalovirus immunity in high-risk liver transplant recipients following preemptive antiviral therapy versus prophylaxis.",
     "author": "Zamora",
     "year": "2024",
@@ -6646,6 +6726,18 @@
     "id": "39616603",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39616603/",
     "access": "Article and figures"
+  },
+  {
+    "title": "Long-term efficacy and safety of danicopan as add-on therapy to ravulizumab or eculizumab in PNH with significant EVH.",
+    "author": "Kulasekararaj",
+    "year": "2025",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2024026299",
+    "pmc": "PMC11867134",
+    "id": "39700502",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39700502/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/"
   },
   {
     "title": "Spatiotemporal single-cell roadmap of human skin wound healing.",
@@ -7888,6 +7980,17 @@
     "catalog_note": "PMID 35691323 reports the clinical and safety outcomes. The posted endoscopy result uses baseline score eligibility and lists adalimumab first."
   },
   {
+    "id": "NCT03500549",
+    "title": "PEGASUS | Hematologic measures and adverse events during the randomized comparison",
+    "author": "PEGASUS",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03500549?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
     "id": "NCT03562377",
     "title": "Antibody responses and adverse events in adults with atopic dermatitis",
     "author": "ECZTRA 5",
@@ -7936,11 +8039,44 @@
     "access": "Registry results"
   },
   {
+    "id": "NCT04469465",
+    "title": "ALPHA | C3 fragments, hemoglobin and events in the first treatment period",
+    "author": "ALPHA",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT04469465?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
+    "id": "NCT04558918",
+    "title": "APPLY-PNH | Response estimates and adverse events during the switch comparison",
+    "author": "APPLY-PNH",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT04558918?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
     "id": "NCT04718870",
     "title": "Childhood skin barrier response and adverse events",
     "author": "PELISTAD",
     "journal": "ClinicalTrials.gov",
     "url": "https://clinicaltrials.gov/study/NCT04718870?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
+    "id": "NCT04820530",
+    "title": "APPOINT-PNH | Response with missing measurements and clinical follow-up",
+    "author": "APPOINT-PNH",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT04820530?tab=results",
     "year": "",
     "doi": "",
     "pmc": "",

@@ -3145,7 +3145,8 @@
     "related": [
       "coat-and-ingest",
       "terminal-complement",
-      "graft-survivors"
+      "graft-survivors",
+      "cad-pathway"
     ]
   },
   {
@@ -3358,7 +3359,142 @@
     "related": [
       "complement-circulation",
       "coat-and-ingest",
-      "meningococcal-recall"
+      "meningococcal-recall",
+      "red-survival"
+    ]
+  },
+  {
+    "id": "red-survival",
+    "family": "F07",
+    "name": "Red cell survival beyond a serum marker",
+    "question": "Can red cells disappear rapidly even when a circulating marker of damage looks normal?",
+    "link": "Related observations",
+    "observations": [
+      "pnh-coating",
+      "pnh-survival",
+      "pegasus-hgb",
+      "pegasus-reticulocytes",
+      "pegasus-ldh",
+      "pegasus-transfusion",
+      "pegasus-airway"
+    ],
+    "terms": [
+      "fn.coat",
+      "fn.filter",
+      "read.rbc-survival",
+      "read.complement-deposition",
+      "read.ldh",
+      "read.reticulocytes",
+      "state.pnh",
+      "drug.pegcetacoplan"
+    ],
+    "host": "In three selected patients with normal LDH, labeled cells disappeared early and signal accumulated over the liver and spleen. In PEGASUS, treatment groups separated clearly on hemoglobin and reticulocyte count. The LDH difference was imprecise.",
+    "clinical": "The same trial recorded one participant in each arm with the selected respiratory event during the controlled period.",
+    "reading": "A surface mark, the location of labeled material and a serum enzyme describe different parts of red cell loss. The trial quantifies a treatment contrast in patients with residual anemia.",
+    "boundary": "Three tracer studies cannot establish how often this mechanism operates. The trial did not randomize C3 coating itself or estimate a link from red cell survival to infection.",
+    "related": [
+      "terminal-complement",
+      "splenic-filter",
+      "coat-and-ingest",
+      "add-on-complement"
+    ]
+  },
+  {
+    "id": "add-on-complement",
+    "family": "F07",
+    "name": "Complement on red cells during add-on treatment",
+    "question": "When two blood measures change together, which clinical comparison was actually randomized?",
+    "link": "Shared trial",
+    "observations": [
+      "alpha-interim",
+      "alpha-blood",
+      "alpha-c3",
+      "alpha-uti",
+      "alpha-extension"
+    ],
+    "terms": [
+      "fn.coat",
+      "read.complement-deposition",
+      "mol.c3",
+      "drug.danicopan",
+      "drug.ravulizumab",
+      "read.hgb",
+      "state.pnh"
+    ],
+    "host": "Across 12 weeks of ALPHA, the group receiving add-on treatment had a larger hemoglobin increase and a larger fall in red cell C3 deposition. The assays have different evaluable populations.",
+    "clinical": "The initial safety comparison covered 86 people, with four participants reporting the selected urinary event. The later report counts 84 people ever exposed to active treatment.",
+    "reading": "The first period compares adding a treatment to continuing shared care. That assignment did not select the background drug.",
+    "boundary": "The measurements do not establish whether the change in deposition explains a particular person’s improvement or their later illness. Counting reports across both periods would duplicate follow-up.",
+    "related": [
+      "red-survival",
+      "terminal-complement",
+      "pnh-response"
+    ]
+  },
+  {
+    "id": "pnh-response",
+    "family": "F07",
+    "name": "Observed and estimated responses in PNH",
+    "question": "How can a study observe no responders in a group yet estimate a nonzero response probability?",
+    "link": "Shared trial",
+    "observations": [
+      "apply-observed",
+      "apply-estimate",
+      "apply-airway",
+      "appoint-observed",
+      "appoint-estimate",
+      "appoint-airway"
+    ],
+    "terms": [
+      "fn.activate-complement",
+      "read.hgb",
+      "design.marginal-response",
+      "design.transfusion-free",
+      "drug.iptacopan",
+      "state.pnh"
+    ],
+    "host": "APPLY reported 51 of 60 versus 0 of 35 responders. Its model included 62 versus 35 and estimated 82.3% versus 2.0%. APPOINT also reported a count and an estimate with different denominators.",
+    "clinical": "APPLY reports upper respiratory events over the randomized 24 weeks. The single APPOINT safety group spans up to 48 weeks.",
+    "reading": "The modeled percentages are compatible with the observed counts because they answer a population question with assumptions about incomplete measurements. They are not extra observations.",
+    "boundary": "Only the switch comparison was randomized. Previous treatment, endpoint rules and time observed all matter when reading the two studies together.",
+    "related": [
+      "red-survival",
+      "add-on-complement"
+    ]
+  },
+  {
+    "id": "cad-pathway",
+    "family": "F07",
+    "name": "Complement consumption and recovery",
+    "question": "How can C4 concentration rise while classical pathway activity falls?",
+    "link": "Shared trial",
+    "observations": [
+      "cadenza-path",
+      "cadenza-c4",
+      "cadenza-hgb",
+      "cadenza-events",
+      "cadenza-return",
+      "cadenza-later",
+      "cardinal-hgb",
+      "cardinal-events"
+    ],
+    "terms": [
+      "fn.activate-complement",
+      "read.complement-capacity",
+      "read.c4",
+      "mol.c4",
+      "mol.c1s",
+      "state.cold-agglutinin",
+      "drug.sutimlimab"
+    ],
+    "host": "In randomized CADENZA groups, a fall in classical pathway activity coexisted with higher C4 and more hematologic responses. Hemoglobin moved back toward baseline after treatment stopped in the extension.",
+    "clinical": "The same number of people in each arm reported infection, with different group sizes. CARDINAL reported on a specific event among people with recent transfusion.",
+    "reading": "C4 concentration describes a pool. Functional testing asks what the pathway can do. Reduced consumption could account for the opposing directions.",
+    "boundary": "The study did not measure a C4 production rate. The extension and the separate transfusion cohort cannot substitute for a randomized comparison of uncommon infections.",
+    "related": [
+      "terminal-complement",
+      "c1q-function",
+      "complement-circulation"
     ]
   },
   {

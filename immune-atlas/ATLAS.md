@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-233 questions across 12 families · 1298 observations · 683 source records · 1000 terms
+237 questions across 12 families · 1324 observations · 695 source records · 1014 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 683 source records, 217 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 695 source records, 221 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -20,7 +20,7 @@ Of the 683 source records, 217 rely on abstracts alone. Shared study populations
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [First response or recall?](#new-antigen) · [Who had a measurable T-cell response?](#melanoma-testing) · [From a cell product to a response in blood](#cellular-product) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
-| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
+| [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
@@ -2842,6 +2842,12 @@ An infant without a spleen developed measurable antibody to a vaccine. A French 
 
 Read the comparisons · [Antibody concentration against the type b capsule](EVIDENCE.md#spleen-hib-infant) · [Splenic retention of red cells with altered deformability](EVIDENCE.md#spleen-filter) · [Invasive bacterial infections among patients and relatives](EVIDENCE.md#spleen-ica-history)
 
+**How long do circulating cells survive?**
+
+Three people selected for persistent anemia had short red cell survival despite normal LDH. In a larger randomized comparison, hemoglobin and reticulocytes showed a clear difference between treatment groups while the interval for LDH remained wide. A selected scan, a blood count and an enzyme each capture a different feature of turnover.
+
+Read the comparisons · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival) · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh)
+
 **Open question** — Which step in clearance accounts for the difference between an early blood measurement and a later organ or clinical outcome?
 
 Start here · [Immune complex handling](#complex-clearance) · Across families · [Antibodies and effector cells](#antibody-effector)
@@ -2940,7 +2946,7 @@ Shared study labels · C1Q-EBMT-18
 
 Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Inherited C1q deficiency](DICTIONARY.md#state.c1q) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Functional complement pathway activity](DICTIONARY.md#read.complement-capacity)
 
-Related questions · [Coating and engulfment](#coat-and-ingest) · [Terminal complement and red cell injury](#terminal-complement) · [Recovery years after transplantation](#graft-survivors)
+Related questions · [Coating and engulfment](#coat-and-ingest) · [Terminal complement and red cell injury](#terminal-complement) · [Recovery years after transplantation](#graft-survivors) · [Complement consumption and recovery](#cad-pathway)
 
 [Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
 
@@ -3109,7 +3115,107 @@ Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-u
 
 Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Meningococcal disease](DICTIONARY.md#event.meningococcal) · [Complete the terminal complement response](DICTIONARY.md#fn.terminal-complement)
 
-Related questions · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest) · [Recall and breakthrough illness](#meningococcal-recall)
+Related questions · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest) · [Recall and breakthrough illness](#meningococcal-recall) · [Red cell survival beyond a serum marker](#red-survival)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="red-survival"></a>
+### Red cell survival beyond a serum marker
+
+**Can red cells disappear rapidly even when a circulating marker of damage looks normal?**
+
+**HOST** — In three selected patients with normal LDH, labeled cells disappeared early and signal accumulated over the liver and spleen. In PEGASUS, treatment groups separated clearly on hemoglobin and reticulocyte count. The LDH difference was imprecise.
+
+Evidence · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival) · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [No further transfusion requirement](EVIDENCE.md#pegasus-transfusion)
+
+**PATHOGEN** — The same trial recorded one participant in each arm with the selected respiratory event during the controlled period.
+
+Evidence · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway)
+
+Shared study labels · PEGASUS-PNH
+
+**Related observations** — A surface mark, the location of labeled material and a serum enzyme describe different parts of red cell loss. The trial quantifies a treatment contrast in patients with residual anemia.
+
+**Limits** — Three tracer studies cannot establish how often this mechanism operates. The trial did not randomize C3 coating itself or estimate a link from red cell survival to infection.
+
+Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter) · [Red cell survival by tracer](DICTIONARY.md#read.rbc-survival) · [Complement deposition](DICTIONARY.md#read.complement-deposition) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Absolute reticulocyte count](DICTIONARY.md#read.reticulocytes) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Pegcetacoplan](DICTIONARY.md#drug.pegcetacoplan)
+
+Related questions · [Terminal complement and red cell injury](#terminal-complement) · [Splenic filtration](#splenic-filter) · [Coating and engulfment](#coat-and-ingest) · [Complement on red cells during add-on treatment](#add-on-complement)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="add-on-complement"></a>
+### Complement on red cells during add-on treatment
+
+**When two blood measures change together, which clinical comparison was actually randomized?**
+
+**HOST** — Across 12 weeks of ALPHA, the group receiving add-on treatment had a larger hemoglobin increase and a larger fall in red cell C3 deposition. The assays have different evaluable populations.
+
+Evidence · [Change in hemoglobin](EVIDENCE.md#alpha-interim) · [Change in hemoglobin](EVIDENCE.md#alpha-blood) · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3)
+
+**PATHOGEN** — The initial safety comparison covered 86 people, with four participants reporting the selected urinary event. The later report counts 84 people ever exposed to active treatment.
+
+Evidence · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti) · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
+
+Shared study labels · ALPHA-PNH
+
+**Shared trial** — The first period compares adding a treatment to continuing shared care. That assignment did not select the background drug.
+
+**Limits** — The measurements do not establish whether the change in deposition explains a particular person’s improvement or their later illness. Counting reports across both periods would duplicate follow-up.
+
+Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Complement deposition](DICTIONARY.md#read.complement-deposition) · [Complement C3](DICTIONARY.md#mol.c3) · [Danicopan](DICTIONARY.md#drug.danicopan) · [Ravulizumab](DICTIONARY.md#drug.ravulizumab) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh)
+
+Related questions · [Red cell survival beyond a serum marker](#red-survival) · [Terminal complement and red cell injury](#terminal-complement) · [Observed and estimated responses in PNH](#pnh-response)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="pnh-response"></a>
+### Observed and estimated responses in PNH
+
+**How can a study observe no responders in a group yet estimate a nonzero response probability?**
+
+**HOST** — APPLY reported 51 of 60 versus 0 of 35 responders. Its model included 62 versus 35 and estimated 82.3% versus 2.0%. APPOINT also reported a count and an estimate with different denominators.
+
+Evidence · [Hemoglobin increase of at least 2 g/dL without transfusion](EVIDENCE.md#apply-observed) · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · [Hemoglobin increase of at least 2 g/dL without red cell transfusion](EVIDENCE.md#appoint-observed) · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#appoint-estimate)
+
+**PATHOGEN** — APPLY reports upper respiratory events over the randomized 24 weeks. The single APPOINT safety group spans up to 48 weeks.
+
+Evidence · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
+
+Shared study labels · APPLY-PNH · APPOINT-PNH
+
+**Shared trial** — The modeled percentages are compatible with the observed counts because they answer a population question with assumptions about incomplete measurements. They are not extra observations.
+
+**Limits** — Only the switch comparison was randomized. Previous treatment, endpoint rules and time observed all matter when reading the two studies together.
+
+Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Marginal response probability](DICTIONARY.md#design.marginal-response) · [Transfusion-free response](DICTIONARY.md#design.transfusion-free) · [Iptacopan](DICTIONARY.md#drug.iptacopan) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh)
+
+Related questions · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement)
+
+[Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
+
+<a id="cad-pathway"></a>
+### Complement consumption and recovery
+
+**How can C4 concentration rise while classical pathway activity falls?**
+
+**HOST** — In randomized CADENZA groups, a fall in classical pathway activity coexisted with higher C4 and more hematologic responses. Hemoglobin moved back toward baseline after treatment stopped in the extension.
+
+Evidence · [Classical complement pathway activity](EVIDENCE.md#cadenza-path) · [Total C4 concentration](EVIDENCE.md#cadenza-c4) · [Hemoglobin gain of at least 1.5 g/dL without transfusions or prohibited medication](EVIDENCE.md#cadenza-hgb) · [Hemoglobin and classical pathway activity](EVIDENCE.md#cadenza-return) · [Hemoglobin normalization or gain without transfusion or prohibited treatment](EVIDENCE.md#cardinal-hgb)
+
+**PATHOGEN** — The same number of people in each arm reported infection, with different group sizes. CARDINAL reported on a specific event among people with recent transfusion.
+
+Evidence · [Infections recorded as treatment-emergent adverse events](EVIDENCE.md#cadenza-events) · [Participants with a serious infection event](EVIDENCE.md#cadenza-later) · [Reported meningococcal infection](EVIDENCE.md#cardinal-events)
+
+Shared study labels · CADENZA · CARDINAL-CAD
+
+**Shared trial** — C4 concentration describes a pool. Functional testing asks what the pathway can do. Reduced consumption could account for the opposing directions.
+
+**Limits** — The study did not measure a C4 production rate. The extension and the separate transfusion cohort cannot substitute for a randomized comparison of uncommon infections.
+
+Dictionary · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Functional complement pathway activity](DICTIONARY.md#read.complement-capacity) · [Serum C4 concentration](DICTIONARY.md#read.c4) · [Complement C4](DICTIONARY.md#mol.c4) · [Complement C1s](DICTIONARY.md#mol.c1s) · [Cold agglutinin disease](DICTIONARY.md#state.cold-agglutinin) · [Sutimlimab](DICTIONARY.md#drug.sutimlimab)
+
+Related questions · [Terminal complement and red cell injury](#terminal-complement) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation)
 
 [Back to Extracellular clearance](#f07) · [All questions](ATLAS.md)
 

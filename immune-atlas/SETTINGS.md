@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 92 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 94 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,7 +24,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
@@ -1036,6 +1036,23 @@ Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint
 - MELANOMA-SAFETY · [Serious infection by treatment course, ipilimumab alone](EVIDENCE.md#ipi-alone-records)
 - MELANOMA-SAFETY · [Serious infection by treatment course, ipilimumab plus nivolumab](EVIDENCE.md#ipi-combo-records)
 
+<a id="cold-agglutinin"></a>
+### Cold agglutinin disease during therapy
+
+CADENZA enrolled patients without a recent transfusion. CARDINAL studied patients with a recent transfusion.
+
+**Comparison** — The controlled period, extension and separate single-group study answer different questions. Separate all reported infections, serious episodes and a single named disease.
+
+**Limits** — The studies are small and the endpoints differ. Read each count with its own treatment period.
+
+Dictionary · [Cold agglutinin disease](DICTIONARY.md#state.cold-agglutinin) · [Sutimlimab](DICTIONARY.md#drug.sutimlimab)
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+- CADENZA · [Infections recorded as treatment-emergent adverse events](EVIDENCE.md#cadenza-events)
+- CADENZA · [Participants with a serious infection event](EVIDENCE.md#cadenza-later)
+- CARDINAL-CAD · [Reported meningococcal infection](EVIDENCE.md#cardinal-events)
+
 <a id="malignancy"></a>
 ### Immune intervention during cancer care
 
@@ -1072,6 +1089,25 @@ Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [
 - PMID-38343112 · [Serious infection requiring emergency care or admission](EVIDENCE.md#ms-ig)
 - PMID-38343112 · [Rates of serious infection by immunoglobulin class](EVIDENCE.md#ms-ig-classes)
 - PMID-39399100 · [Participants and episodes of serious infection excluding COVID-19](EVIDENCE.md#ms-serious)
+
+<a id="pnh-anemia"></a>
+### Persistent anemia during treatment for PNH
+
+The controlled periods in these trials enrolled people with residual anemia during C5 treatment. A separate series began treatment without previous complement inhibitors.
+
+**Comparison** — Separate the randomized period, extension and pooled exposed population. Each safety term counts people within its own window.
+
+**Limits** — Follow-up length and prior therapy differ. Events selected from safety tables are examples and cannot rank treatments.
+
+Dictionary · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh)
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival) · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement) · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+- PEGASUS-PNH · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway)
+- ALPHA-PNH · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti)
+- ALPHA-PNH · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
+- APPLY-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway)
+- APPOINT-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
 
 <a id="chemotherapy"></a>
 ### Supportive care during chemotherapy for breast cancer

@@ -1071,6 +1071,23 @@
     "limit": "The indication for added treatment can itself lead to hospitalization or testing. A positive stool test may occur alongside treatment-related inflammation."
   },
   {
+    "id": "cold-agglutinin",
+    "name": "Cold agglutinin disease during therapy",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "cadenza-events",
+      "cadenza-later",
+      "cardinal-events"
+    ],
+    "terms": [
+      "state.cold-agglutinin",
+      "drug.sutimlimab"
+    ],
+    "who": "CADENZA enrolled patients without a recent transfusion. CARDINAL studied patients with a recent transfusion.",
+    "comparison": "The controlled period, extension and separate single-group study answer different questions. Separate all reported infections, serious episodes and a single named disease.",
+    "limit": "The studies are small and the endpoints differ. Read each count with its own treatment period."
+  },
+  {
     "id": "malignancy",
     "name": "Immune intervention during cancer care",
     "group": "Immune-directed treatment",
@@ -1110,6 +1127,24 @@
     "who": "People with multiple sclerosis contributed to trials and observational follow-up involving fingolimod or ocrelizumab. These reports address different treatment comparisons.",
     "comparison": "Compare infection rates by assigned group where available. Then distinguish a low immunoglobulin result during treatment from the ability to respond to a vaccine.",
     "limit": "Observing an immunoglobulin decline and an infection during the same follow-up does not establish their order. Pooled publications may reuse individual trials."
+  },
+  {
+    "id": "pnh-anemia",
+    "name": "Persistent anemia during treatment for PNH",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "pegasus-airway",
+      "alpha-uti",
+      "alpha-extension",
+      "apply-airway",
+      "appoint-airway"
+    ],
+    "terms": [
+      "state.pnh"
+    ],
+    "who": "The controlled periods in these trials enrolled people with residual anemia during C5 treatment. A separate series began treatment without previous complement inhibitors.",
+    "comparison": "Separate the randomized period, extension and pooled exposed population. Each safety term counts people within its own window.",
+    "limit": "Follow-up length and prior therapy differ. Events selected from safety tables are examples and cannot rank treatments."
   },
   {
     "id": "chemotherapy",

@@ -286,7 +286,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Intestinal mucosa](DICTIONARY.md#site.intestine) | 14 | 18 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
-| [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |
+| [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |
 | [Lung](DICTIONARY.md#site.lung) | 6 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 1 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
@@ -301,7 +301,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 70 | 24 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
-| [Spleen](DICTIONARY.md#site.spleen) | 9 | 3 | 7 |
+| [Spleen](DICTIONARY.md#site.spleen) | 10 | 3 | 7 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
 | [Splenic red pulp](DICTIONARY.md#site.red-pulp) | 0 | 0 | 1 |
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
@@ -362,7 +362,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Plasmablast](DICTIONARY.md#cell.plasmablast) | 10 | 0 | 1 |
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
 | [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) | 1 | 0 | 0 |
-| [Red blood cell](DICTIONARY.md#cell.red) | 6 | 0 | 0 |
+| [Red blood cell](DICTIONARY.md#cell.red) | 9 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
 | [T cell](DICTIONARY.md#cell.t) | 25 | 2 | 8 |

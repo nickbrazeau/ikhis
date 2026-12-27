@@ -90,6 +90,21 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [R
 
 Evidence · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [il2-proliferation](EVIDENCE.md#il2-proliferation) · [themba-count](EVIDENCE.md#themba-count) · [themba-condition](EVIDENCE.md#themba-condition) · [artcc-gain](EVIDENCE.md#artcc-gain) · [artcc-aids](EVIDENCE.md#artcc-aids) · [artcc-current](EVIDENCE.md#artcc-current) · [bmt0201-lineages](EVIDENCE.md#bmt0201-lineages) · [graft-early-cells](EVIDENCE.md#graft-early-cells) · [uptake-antibodies](EVIDENCE.md#uptake-antibodies) · [clinic-cd4](EVIDENCE.md#clinic-cd4)
 
+<a id="read.reticulocytes"></a>
+### Absolute reticulocyte count
+
+*Host measurement · Atlas draft* · `read.reticulocytes`
+
+Number of immature red blood cells per volume of blood. The count can increase when marrow compensates for red cell loss.
+
+**Distinguish** — A decline can accompany reduced loss or reduced production. Interpret it with hemoglobin, recent transfusions and evidence of cell injury.
+
+Also indexed under · absolute reticulocyte count · ARC (red cells)
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+Evidence · [pegasus-reticulocytes](EVIDENCE.md#pegasus-reticulocytes)
+
 <a id="read.tissue-cell-density"></a>
 ### Abundance of cells at a tissue site
 
@@ -152,9 +167,9 @@ Broader concept · [F07](ATLAS.md#f07)
 
 - Concept · [GO:0006956](https://www.ebi.ac.uk/QuickGO/term/GO:0006956) · complement activation (2026-07-26, checked 2026-12-27)
 
-Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function) · [Complement during dialysis](ATLAS.md#complement-circulation)
+Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function) · [Complement during dialysis](ATLAS.md#complement-circulation) · [Observed and estimated responses in PNH](ATLAS.md#pnh-response) · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
-Evidence · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity)
+Evidence · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [cadenza-path](EVIDENCE.md#cadenza-path) · [cadenza-c4](EVIDENCE.md#cadenza-c4) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-events](EVIDENCE.md#cadenza-events) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cadenza-later](EVIDENCE.md#cadenza-later) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb) · [cardinal-events](EVIDENCE.md#cardinal-events)
 
 <a id="read.fc-response"></a>
 ### Activation of a neutrophil Fc receptor
@@ -422,7 +437,7 @@ The minimum frequency above which a registry or publication table lists an adver
 
 Source wording · ADRN-09 and AD-1307 EXPLORE: non-serious events listed only if they reached a 5% frequency threshold \[P03-P8, P03-P18\] \| BALISTAD: 2% listing threshold, stated in the limits of a HOST record that is not tagged here \[P03-H10\] \| PELISTAD: 0% listing threshold, stated in the same way \[P03-H7\]
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms) · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [cascade-nose](EVIDENCE.md#cascade-nose) · [nav-illness](EVIDENCE.md#nav-illness) · [amg-illness](EVIDENCE.md#amg-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [sip-infections](EVIDENCE.md#sip-infections)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms) · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [cascade-nose](EVIDENCE.md#cascade-nose) · [nav-illness](EVIDENCE.md#nav-illness) · [amg-illness](EVIDENCE.md#amg-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [sip-infections](EVIDENCE.md#sip-infections) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [alpha-uti](EVIDENCE.md#alpha-uti) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-airway](EVIDENCE.md#appoint-airway)
 
 Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P03-P8](INVENTORY.md#p03-p8), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
@@ -1409,7 +1424,7 @@ Source wording · CLL-IVIG-1988: "bacterial infections", not defined in the abst
 
 Broader concept · [Any infection](#ev.infection-any)
 
-Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [props-later](EVIDENCE.md#props-later) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [xla-periods](EVIDENCE.md#xla-periods) · [hct-ipd](EVIDENCE.md#hct-ipd) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [french-adults](EVIDENCE.md#french-adults) · [spleen-ica-history](EVIDENCE.md#spleen-ica-history) · [transform-bacterial](EVIDENCE.md#transform-bacterial) · [pawar-bacterial](EVIDENCE.md#pawar-bacterial)
+Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [props-later](EVIDENCE.md#props-later) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [xla-periods](EVIDENCE.md#xla-periods) · [hct-ipd](EVIDENCE.md#hct-ipd) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [french-adults](EVIDENCE.md#french-adults) · [spleen-ica-history](EVIDENCE.md#spleen-ica-history) · [transform-bacterial](EVIDENCE.md#transform-bacterial) · [pawar-bacterial](EVIDENCE.md#pawar-bacterial) · [cardinal-events](EVIDENCE.md#cardinal-events)
 
 Prior inventory · [P01-P10](INVENTORY.md#p01-p10), [P05-P7](INVENTORY.md#p05-p7)
 
@@ -3423,6 +3438,25 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
 Evidence · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive)
 
+<a id="state.cold-agglutinin"></a>
+### Cold agglutinin disease
+
+*Immune state · Atlas draft* · `state.cold-agglutinin`
+
+An autoimmune hemolytic anemia in which cold-reactive antibodies bind red cells and activate complement.
+
+**Distinguish** — The primary disorder studied here differs from a transient syndrome secondary to another illness.
+
+Also indexed under · CAD (cold agglutinin disease)
+
+- Concept · [MONDO:0018922](https://purl.obolibrary.org/obo/MONDO_0018922) · cold agglutinin disease (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+Evidence · [cadenza-path](EVIDENCE.md#cadenza-path) · [cadenza-c4](EVIDENCE.md#cadenza-c4) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-events](EVIDENCE.md#cadenza-events) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cadenza-later](EVIDENCE.md#cadenza-later) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb) · [cardinal-events](EVIDENCE.md#cardinal-events)
+
 <a id="read.procollagen"></a>
 ### Collagen formation marker
 
@@ -3546,6 +3580,24 @@ Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement r
 
 Evidence · [complement-uptake](EVIDENCE.md#complement-uptake) · [c1q-history](EVIDENCE.md#c1q-history) · [c1q-classical](EVIDENCE.md#c1q-classical) · [c1q-recovery](EVIDENCE.md#c1q-recovery)
 
+<a id="mol.c1s"></a>
+### Complement C1s
+
+*Molecule or complex · Atlas draft* · `mol.c1s`
+
+An enzyme within the C1 complex involved in activation of the classical complement pathway.
+
+**Distinguish** — A measured C4 level is a downstream quantity. It does not specify the amount or activity of C1s.
+
+Also indexed under · C1S · C1s
+
+- Encoding gene · [HGNC:1247](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1247) · C1S (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P09871
+- Human protein · [UniProtKB:P09871](https://www.uniprot.org/uniprotkb/P09871/entry) · Complement C1s subcomponent (Reviewed human record, checked 2026-12-27) · paired with HGNC:1247
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+Evidence · [cadenza-path](EVIDENCE.md#cadenza-path) · [cadenza-c4](EVIDENCE.md#cadenza-c4) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-events](EVIDENCE.md#cadenza-events) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cadenza-later](EVIDENCE.md#cadenza-later) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb) · [cardinal-events](EVIDENCE.md#cardinal-events)
+
 <a id="mol.c3"></a>
 ### Complement C3
 
@@ -3560,9 +3612,9 @@ Also indexed under · C3 · complement component 3
 - Encoding gene · [HGNC:1318](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1318) · C3 (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P01024
 - Human protein · [UniProtKB:P01024](https://www.uniprot.org/uniprotkb/P01024/entry) · Complement C3 (Reviewed human record, checked 2026-12-27) · paired with HGNC:1318
 
-Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
-Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [complement-uptake](EVIDENCE.md#complement-uptake)
+Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [complement-uptake](EVIDENCE.md#complement-uptake) · [pnh-coating](EVIDENCE.md#pnh-coating) · [pnh-survival](EVIDENCE.md#pnh-survival) · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [pegasus-reticulocytes](EVIDENCE.md#pegasus-reticulocytes) · [pegasus-ldh](EVIDENCE.md#pegasus-ldh) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [alpha-c3](EVIDENCE.md#alpha-c3)
 
 <a id="mol.c4"></a>
 ### Complement C4
@@ -3578,9 +3630,9 @@ A component of the classical and lectin pathways of complement activation.
 - Example protein · [UniProtKB:P0C0L4](https://www.uniprot.org/uniprotkb/P0C0L4/entry) · Complement C4-A (Reviewed human record, checked 2026-12-27) · paired with HGNC:1323 · A human C4 form. A total concentration need not distinguish gene products or copy number.
 - Example protein · [UniProtKB:P0C0L5](https://www.uniprot.org/uniprotkb/P0C0L5/entry) · Complement C4-B (Reviewed human record, checked 2026-12-27) · paired with HGNC:1324 · A human C4 form. A total concentration need not distinguish gene products or copy number.
 
-Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway) · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
-Evidence · [hae-protein](EVIDENCE.md#hae-protein)
+Evidence · [hae-protein](EVIDENCE.md#hae-protein) · [cadenza-c4](EVIDENCE.md#cadenza-c4)
 
 <a id="mol.c5"></a>
 ### Complement C5
@@ -3598,7 +3650,7 @@ Also indexed under · C5 · complement component 5
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage)
+Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [pegasus-reticulocytes](EVIDENCE.md#pegasus-reticulocytes) · [pegasus-ldh](EVIDENCE.md#pegasus-ldh) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [alpha-c3](EVIDENCE.md#alpha-c3) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension) · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate)
 
 <a id="read.complement-deposition"></a>
 ### Complement deposition
@@ -3609,7 +3661,41 @@ Detection of a complement component or fragment associated with a surface after 
 
 **Distinguish** — A surface signal is distinct from a soluble product, uptake by a cell or completion of the entire pathway.
 
-Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity)
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival) · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [pnh-coating](EVIDENCE.md#pnh-coating) · [alpha-c3](EVIDENCE.md#alpha-c3)
+
+<a id="mol.cfb"></a>
+### Complement factor B
+
+*Molecule or complex · Atlas draft* · `mol.cfb`
+
+A component of the alternative complement pathway that contributes to an enzyme complex acting on C3.
+
+**Distinguish** — Its role as a treatment target is separate from measuring it in a patient.
+
+Also indexed under · CFB
+
+- Encoding gene · [HGNC:1037](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1037) · CFB (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P00751
+- Human protein · [UniProtKB:P00751](https://www.uniprot.org/uniprotkb/P00751/entry) · Complement factor B (Reviewed human record, checked 2026-12-27) · paired with HGNC:1037
+
+Evidence · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [appoint-airway](EVIDENCE.md#appoint-airway)
+
+<a id="mol.cfd"></a>
+### Complement factor D
+
+*Molecule or complex · Atlas draft* · `mol.cfd`
+
+A circulating enzyme that acts on factor B during alternative pathway activation.
+
+**Distinguish** — It is distinct from C3 fragments detected on circulating cells.
+
+Also indexed under · CFD · adipsin
+
+- Encoding gene · [HGNC:2771](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2771) · CFD (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P00746
+- Human protein · [UniProtKB:P00746](https://www.uniprot.org/uniprotkb/P00746/entry) · Complement factor D (Reviewed human record, checked 2026-12-27) · paired with HGNC:2771
+
+Evidence · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [alpha-c3](EVIDENCE.md#alpha-c3) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension)
 
 <a id="fn.terminal-complement"></a>
 ### Complete the terminal complement response
@@ -4131,6 +4217,23 @@ Also indexed under · CTL
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 Evidence · [vitiligo-target](EVIDENCE.md#vitiligo-target) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response)
+
+<a id="drug.danicopan"></a>
+### Danicopan
+
+*Perturbation · Atlas draft* · `drug.danicopan`
+
+A complement factor D inhibitor added to established C5 treatment in the ALPHA trial.
+
+**Distinguish** — The placebo comparison tested an addition to background care.
+
+- Ingredient · [RxNorm:2678952](https://rxnav.nlm.nih.gov/REST/rxcui/2678952/properties.json) · danicopan (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.danicopan)
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+Evidence · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [alpha-c3](EVIDENCE.md#alpha-c3) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension)
 
 <a id="event.alive-out"></a>
 ### Days alive and out of hospital
@@ -4701,7 +4804,7 @@ Clinical settings · [Terminal complement inhibition in clinical care](SETTINGS.
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global)
+Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [pnh-coating](EVIDENCE.md#pnh-coating) · [pnh-survival](EVIDENCE.md#pnh-survival) · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [pegasus-reticulocytes](EVIDENCE.md#pegasus-reticulocytes) · [pegasus-ldh](EVIDENCE.md#pegasus-ldh) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [alpha-c3](EVIDENCE.md#alpha-c3) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension)
 
 <a id="read.easi"></a>
 ### Eczema Area and Severity Index
@@ -5495,9 +5598,9 @@ Remove selected particles, damaged cells or cellular inclusions as blood passes 
 
 Broader concept · [F07](ATLAS.md#f07)
 
-Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins) · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
+Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins) · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention) · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
-Evidence · [spleen-filter](EVIDENCE.md#spleen-filter) · [baby-filtration](EVIDENCE.md#baby-filtration)
+Evidence · [spleen-filter](EVIDENCE.md#spleen-filter) · [baby-filtration](EVIDENCE.md#baby-filtration) · [pnh-survival](EVIDENCE.md#pnh-survival)
 
 <a id="drug.fingolimod"></a>
 ### Fingolimod
@@ -5748,9 +5851,9 @@ A response in a test of the sample’s ability to support a named complement pat
 
 **Distinguish** — A functional result depends on several components. It is distinct from a concentration of one protein or a product of recent activation.
 
-Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
+Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function) · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
-Evidence · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [c1q-classical](EVIDENCE.md#c1q-classical)
+Evidence · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [c1q-classical](EVIDENCE.md#c1q-classical) · [cadenza-path](EVIDENCE.md#cadenza-path) · [cadenza-return](EVIDENCE.md#cadenza-return)
 
 <a id="read.recovery"></a>
 ### Functional recovery
@@ -6233,9 +6336,9 @@ Amount of the oxygen-carrying protein hemoglobin per volume of blood.
 
 Also indexed under · haemoglobin · hemoglobin · Hgb
 
-Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement) · [Observed and estimated responses in PNH](ATLAS.md#pnh-response) · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [vexas-hematology](EVIDENCE.md#vexas-hematology)
+Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [vexas-hematology](EVIDENCE.md#vexas-hematology) · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb)
 
 <a id="pt.hepatitis-b-vaccine"></a>
 ### Hepatitis B vaccine
@@ -7191,7 +7294,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [mast-events](EVIDENCE.md#mast-events) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight) · [leap-uri](EVIDENCE.md#leap-uri) · [leap-lri](EVIDENCE.md#leap-lri) · [leap-ge](EVIDENCE.md#leap-ge) · [palisade-uri](EVIDENCE.md#palisade-uri) · [palisade-ge](EVIDENCE.md#palisade-ge) · [gap-nose](EVIDENCE.md#gap-nose) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-skin](EVIDENCE.md#tralo-skin) · [tralo-eczema](EVIDENCE.md#tralo-eczema) · [tralo-urti](EVIDENCE.md#tralo-urti) · [stardust-respiratory](EVIDENCE.md#stardust-respiratory) · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation) · [transform-all](EVIDENCE.md#transform-all) · [transform-bacterial](EVIDENCE.md#transform-bacterial) · [transform-fungal](EVIDENCE.md#transform-fungal) · [transform-viral](EVIDENCE.md#transform-viral) · [transform-cmv-ae](EVIDENCE.md#transform-cmv-ae) · [transform-cmv-term](EVIDENCE.md#transform-cmv-term) · [ana-infections](EVIDENCE.md#ana-infections) · [ambition-infection](EVIDENCE.md#ambition-infection) · [visara-sinus](EVIDENCE.md#visara-sinus) · [cascade-nose](EVIDENCE.md#cascade-nose) · [nav-illness](EVIDENCE.md#nav-illness) · [amg-illness](EVIDENCE.md#amg-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [mind-safety](EVIDENCE.md#mind-safety) · [sip-infections](EVIDENCE.md#sip-infections) · [neo-respiratory](EVIDENCE.md#neo-respiratory)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [mast-events](EVIDENCE.md#mast-events) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight) · [leap-uri](EVIDENCE.md#leap-uri) · [leap-lri](EVIDENCE.md#leap-lri) · [leap-ge](EVIDENCE.md#leap-ge) · [palisade-uri](EVIDENCE.md#palisade-uri) · [palisade-ge](EVIDENCE.md#palisade-ge) · [gap-nose](EVIDENCE.md#gap-nose) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-skin](EVIDENCE.md#tralo-skin) · [tralo-eczema](EVIDENCE.md#tralo-eczema) · [tralo-urti](EVIDENCE.md#tralo-urti) · [stardust-respiratory](EVIDENCE.md#stardust-respiratory) · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation) · [transform-all](EVIDENCE.md#transform-all) · [transform-bacterial](EVIDENCE.md#transform-bacterial) · [transform-fungal](EVIDENCE.md#transform-fungal) · [transform-viral](EVIDENCE.md#transform-viral) · [transform-cmv-ae](EVIDENCE.md#transform-cmv-ae) · [transform-cmv-term](EVIDENCE.md#transform-cmv-term) · [ana-infections](EVIDENCE.md#ana-infections) · [ambition-infection](EVIDENCE.md#ambition-infection) · [visara-sinus](EVIDENCE.md#visara-sinus) · [cascade-nose](EVIDENCE.md#cascade-nose) · [nav-illness](EVIDENCE.md#nav-illness) · [amg-illness](EVIDENCE.md#amg-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [mind-safety](EVIDENCE.md#mind-safety) · [sip-infections](EVIDENCE.md#sip-infections) · [neo-respiratory](EVIDENCE.md#neo-respiratory) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-airway](EVIDENCE.md#appoint-airway) · [cadenza-events](EVIDENCE.md#cadenza-events)
 
 Prior inventory · [P01-P3](INVENTORY.md#p01-p3), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P7](INVENTORY.md#p02-p7), [P03-P1](INVENTORY.md#p03-p1), [P03-P8](INVENTORY.md#p03-p8), [P03-P11](INVENTORY.md#p03-p11), [P03-P14](INVENTORY.md#p03-p14), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
@@ -8034,6 +8137,23 @@ Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-cou
 
 Evidence · [ipi-icos](EVIDENCE.md#ipi-icos) · [checkpoint-sites](EVIDENCE.md#checkpoint-sites) · [colitis-care](EVIDENCE.md#colitis-care) · [ipi-cd4](EVIDENCE.md#ipi-cd4) · [ipi-multiple](EVIDENCE.md#ipi-multiple) · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [ipi-alone-records](EVIDENCE.md#ipi-alone-records) · [ipi-combo-records](EVIDENCE.md#ipi-combo-records)
 
+<a id="drug.iptacopan"></a>
+### Iptacopan
+
+*Perturbation · Atlas draft* · `drug.iptacopan`
+
+A complement factor B inhibitor studied in paroxysmal nocturnal hemoglobinuria.
+
+**Distinguish** — A switch from prior treatment and first use in previously untreated patients involve different populations.
+
+- Ingredient · [RxNorm:2671061](https://rxnav.nlm.nih.gov/REST/rxcui/2671061/properties.json) · iptacopan (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.iptacopan)
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+Evidence · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [appoint-airway](EVIDENCE.md#appoint-airway)
+
 <a id="pt.iron"></a>
 ### Iron supplementation
 
@@ -8210,9 +8330,9 @@ An enzyme released during cell damage. In a hemolysis study its circulating leve
 
 Also indexed under · LDH
 
-Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement) · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
-Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-damage](EVIDENCE.md#pnh-damage)
+Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-damage](EVIDENCE.md#pnh-damage) · [pnh-survival](EVIDENCE.md#pnh-survival) · [pegasus-ldh](EVIDENCE.md#pegasus-ldh)
 
 <a id="read.lm"></a>
 ### Lactulose to mannitol ratio
@@ -8450,7 +8570,7 @@ Also indexed under · Hepatic
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Evidence · [complex-liver](EVIDENCE.md#complex-liver) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cgd-sites](EVIDENCE.md#cgd-sites) · [prenatal-supply](EVIDENCE.md#prenatal-supply) · [macrophage-sites](EVIDENCE.md#macrophage-sites) · [liver-signal](EVIDENCE.md#liver-signal) · [plasma-geography](EVIDENCE.md#plasma-geography)
+Evidence · [complex-liver](EVIDENCE.md#complex-liver) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cgd-sites](EVIDENCE.md#cgd-sites) · [prenatal-supply](EVIDENCE.md#prenatal-supply) · [macrophage-sites](EVIDENCE.md#macrophage-sites) · [liver-signal](EVIDENCE.md#liver-signal) · [plasma-geography](EVIDENCE.md#plasma-geography) · [pnh-survival](EVIDENCE.md#pnh-survival)
 
 <a id="read.perfusion"></a>
 ### Local skin perfusion
@@ -8809,6 +8929,21 @@ Evidence · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [adult-thymu
 
 Prior inventory · [P01-C1](INVENTORY.md#p01-c1)
 
+<a id="design.marginal-response"></a>
+### Marginal response probability
+
+*Design or analysis term · Atlas draft* · `design.marginal-response`
+
+A model estimates response under a given treatment averaged across a population. The model may also address missing measurements.
+
+**Distinguish** — The estimate need not equal the proportion among participants with complete measurements. A small nonzero estimate can coexist with no observed responses.
+
+Also indexed under · marginal proportion
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+Evidence · [apply-estimate](EVIDENCE.md#apply-estimate) · [appoint-estimate](EVIDENCE.md#appoint-estimate)
+
 <a id="cell.mzb"></a>
 ### Marginal zone B cell
 
@@ -8839,9 +8974,9 @@ Broader concept · [F07](ATLAS.md#f07)
 
 - Concept · [GO:0008228](https://www.ebi.ac.uk/QuickGO/term/GO:0008228) · opsonization (2026-07-26, checked 2026-12-27)
 
-Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Antibody function at birth](ATLAS.md#cord-function) · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Red cell survival beyond a serum marker](ATLAS.md#red-survival) · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement) · [Antibody function at birth](ATLAS.md#cord-function) · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
 
-Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [gbs-activity](EVIDENCE.md#gbs-activity) · [beyond-opa](EVIDENCE.md#beyond-opa)
+Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [gbs-activity](EVIDENCE.md#gbs-activity) · [beyond-opa](EVIDENCE.md#beyond-opa) · [pnh-coating](EVIDENCE.md#pnh-coating) · [pnh-survival](EVIDENCE.md#pnh-survival) · [alpha-c3](EVIDENCE.md#alpha-c3)
 
 <a id="read.lineage-estimate"></a>
 ### Marker-based estimate of a cell population
@@ -9170,7 +9305,7 @@ Also indexed under · Neisseria meningitidis · meningococcemia
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement) · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
-Evidence · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [menc-breakthrough](EVIDENCE.md#menc-breakthrough) · [menc-recall](EVIDENCE.md#menc-recall)
+Evidence · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [menc-breakthrough](EVIDENCE.md#menc-breakthrough) · [menc-recall](EVIDENCE.md#menc-recall) · [cardinal-events](EVIDENCE.md#cardinal-events)
 
 <a id="pt.menc"></a>
 ### Meningococcal serogroup C immunization
@@ -10571,11 +10706,11 @@ Also indexed under · PNH · paroxysmal nocturnal haemoglobinuria
 
 - Concept · [MONDO:0100244](https://purl.obolibrary.org/obo/MONDO_0100244) · paroxysmal nocturnal hemoglobinuria (2026-12-01, checked 2026-12-27)
 
-Clinical settings · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
+Clinical settings · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia) · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 
-Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement) · [Red cell survival beyond a serum marker](ATLAS.md#red-survival) · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement) · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
-Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [c5-us-history](EVIDENCE.md#c5-us-history)
+Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [c5-us-history](EVIDENCE.md#c5-us-history) · [pnh-coating](EVIDENCE.md#pnh-coating) · [pnh-survival](EVIDENCE.md#pnh-survival) · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [pegasus-reticulocytes](EVIDENCE.md#pegasus-reticulocytes) · [pegasus-ldh](EVIDENCE.md#pegasus-ldh) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [alpha-c3](EVIDENCE.md#alpha-c3) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension) · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [appoint-airway](EVIDENCE.md#appoint-airway)
 
 <a id="read.particle-uptake"></a>
 ### Particle uptake by phagocytes
@@ -10645,6 +10780,23 @@ Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.m
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 Evidence · [palisade-challenge](EVIDENCE.md#palisade-challenge) · [palisade-events](EVIDENCE.md#palisade-events) · [poised-early](EVIDENCE.md#poised-early) · [poised-late](EVIDENCE.md#poised-late) · [poised-basophils](EVIDENCE.md#poised-basophils) · [palisade-uri](EVIDENCE.md#palisade-uri) · [palisade-ge](EVIDENCE.md#palisade-ge)
+
+<a id="drug.pegcetacoplan"></a>
+### Pegcetacoplan
+
+*Perturbation · Atlas draft* · `drug.pegcetacoplan`
+
+A C3-targeted treatment studied in people with persistent anemia during eculizumab treatment.
+
+**Distinguish** — In PEGASUS all participants received both agents before randomization.
+
+- Ingredient · [RxNorm:2557372](https://rxnav.nlm.nih.gov/REST/rxcui/2557372/properties.json) · pegcetacoplan (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.pegcetacoplan)
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+Evidence · [pegasus-transfusion](EVIDENCE.md#pegasus-transfusion) · [pegasus-hgb](EVIDENCE.md#pegasus-hgb) · [pegasus-reticulocytes](EVIDENCE.md#pegasus-reticulocytes) · [pegasus-ldh](EVIDENCE.md#pegasus-ldh) · [pegasus-airway](EVIDENCE.md#pegasus-airway)
 
 <a id="drug.pegfilgrastim"></a>
 ### Pegfilgrastim
@@ -11610,6 +11762,8 @@ Broader concept · [F07](ATLAS.md#f07)
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment) · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
+Evidence · [cgd-function](EVIDENCE.md#cgd-function) · [cgd-residual](EVIDENCE.md#cgd-residual)
+
 <a id="fn.produce-and-deploy-antibodies"></a>
 ### Produce and deploy antibodies
 
@@ -11902,6 +12056,23 @@ Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 Evidence · [caps-activity](EVIDENCE.md#caps-activity) · [caps-suspected](EVIDENCE.md#caps-suspected) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small)
 
 Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [C2-O3](INVENTORY.md#c2-o3), [C2-O4](INVENTORY.md#c2-o4), [C2-O5](INVENTORY.md#c2-o5)
+
+<a id="drug.ravulizumab"></a>
+### Ravulizumab
+
+*Perturbation · Atlas draft* · `drug.ravulizumab`
+
+A C5-directed antibody used as background treatment in studies of hemolysis.
+
+**Distinguish** — When background therapy can be either of two agents, pooled outcomes cannot be attributed to this one alone.
+
+- Ingredient · [RxNorm:2107301](https://rxnav.nlm.nih.gov/REST/rxcui/2107301/properties.json) · ravulizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.ravulizumab)
+
+Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+
+Evidence · [alpha-interim](EVIDENCE.md#alpha-interim) · [alpha-blood](EVIDENCE.md#alpha-blood) · [alpha-c3](EVIDENCE.md#alpha-c3) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension)
 
 <a id="read.surface"></a>
 ### Re-epithelialization
@@ -12238,7 +12409,7 @@ Also indexed under · erythrocyte · RBC
 
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
-Evidence · [spleen-filter](EVIDENCE.md#spleen-filter) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb)
+Evidence · [spleen-filter](EVIDENCE.md#spleen-filter) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pnh-coating](EVIDENCE.md#pnh-coating) · [pnh-survival](EVIDENCE.md#pnh-survival) · [alpha-c3](EVIDENCE.md#alpha-c3)
 
 <a id="read.inclusions"></a>
 ### Red cell inclusions and pits
@@ -12254,6 +12425,21 @@ Also indexed under · Howell-Jolly bodies · pitted red cells
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 Evidence · [baby-filtration](EVIDENCE.md#baby-filtration)
+
+<a id="read.rbc-survival"></a>
+### Red cell survival by tracer
+
+*Host measurement · Atlas draft* · `read.rbc-survival`
+
+The decline of a signal from labeled red cells over time can estimate how long those cells remain in circulation.
+
+**Distinguish** — The half-life of the signal is method dependent. Organ counts help locate retained label but do not identify the cell responsible for uptake.
+
+Also indexed under · erythrocyte survival
+
+Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+
+Evidence · [pnh-survival](EVIDENCE.md#pnh-survival)
 
 <a id="fn.regain"></a>
 ### Regain everyday function
@@ -13368,7 +13554,7 @@ Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-in
 
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [zoe-serious](EVIDENCE.md#zoe-serious) · [seavue-serious](EVIDENCE.md#seavue-serious) · [ana-severe](EVIDENCE.md#ana-severe) · [ana-safety](EVIDENCE.md#ana-safety) · [ana-rate](EVIDENCE.md#ana-rate) · [ana-background](EVIDENCE.md#ana-background) · [ambition-serious](EVIDENCE.md#ambition-serious) · [oral-surveillance-serious](EVIDENCE.md#oral-surveillance-serious) · [sip-line](EVIDENCE.md#sip-line)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [zoe-serious](EVIDENCE.md#zoe-serious) · [seavue-serious](EVIDENCE.md#seavue-serious) · [ana-severe](EVIDENCE.md#ana-severe) · [ana-safety](EVIDENCE.md#ana-safety) · [ana-rate](EVIDENCE.md#ana-rate) · [ana-background](EVIDENCE.md#ana-background) · [ambition-serious](EVIDENCE.md#ambition-serious) · [oral-surveillance-serious](EVIDENCE.md#oral-surveillance-serious) · [sip-line](EVIDENCE.md#sip-line) · [cadenza-events](EVIDENCE.md#cadenza-events) · [cadenza-later](EVIDENCE.md#cadenza-later)
 
 Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P7](INVENTORY.md#p02-p7), [P02-P12](INVENTORY.md#p02-p12), [P03-P4](INVENTORY.md#p03-p4), [P04-P8](INVENTORY.md#p04-p8)
 
@@ -13433,6 +13619,21 @@ Also indexed under · SBA · serum bactericidal antibody
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
 Evidence · [menc-child](EVIDENCE.md#menc-child) · [menc-adolescent](EVIDENCE.md#menc-adolescent) · [menc-recall](EVIDENCE.md#menc-recall)
+
+<a id="read.c4"></a>
+### Serum C4 concentration
+
+*Host measurement · Atlas draft* · `read.c4`
+
+Mass of complement C4 per unit volume of serum. Concentration reflects the balance between production and consumption.
+
+**Distinguish** — C4 can accumulate when less is consumed, even as measured pathway activity falls.
+
+Also indexed under · total C4
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+Evidence · [cadenza-c4](EVIDENCE.md#cadenza-c4)
 
 <a id="read.creatinine"></a>
 ### Serum creatinine
@@ -14008,7 +14209,7 @@ Also indexed under · Splenic
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic filtration](ATLAS.md#splenic-filter) · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins) · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Evidence · [complex-spleen](EVIDENCE.md#complex-spleen) · [spleen-filter](EVIDENCE.md#spleen-filter) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-imaging](EVIDENCE.md#baby-imaging) · [baby-filtration](EVIDENCE.md#baby-filtration) · [baby-change](EVIDENCE.md#baby-change) · [spleen-switch](EVIDENCE.md#spleen-switch) · [spleen-division](EVIDENCE.md#spleen-division) · [plasma-geography](EVIDENCE.md#plasma-geography) · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites) · [infant-treg-activity](EVIDENCE.md#infant-treg-activity) · [childhood-lineage](EVIDENCE.md#childhood-lineage) · [spleen-hib-all](EVIDENCE.md#spleen-hib-all) · [spleen-hib-birth](EVIDENCE.md#spleen-hib-birth) · [spleen-hib-surgery](EVIDENCE.md#spleen-hib-surgery) · [spleen-hib-infant](EVIDENCE.md#spleen-hib-infant) · [spleen-ica-history](EVIDENCE.md#spleen-ica-history)
+Evidence · [complex-spleen](EVIDENCE.md#complex-spleen) · [spleen-filter](EVIDENCE.md#spleen-filter) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-imaging](EVIDENCE.md#baby-imaging) · [baby-filtration](EVIDENCE.md#baby-filtration) · [baby-change](EVIDENCE.md#baby-change) · [spleen-switch](EVIDENCE.md#spleen-switch) · [spleen-division](EVIDENCE.md#spleen-division) · [plasma-geography](EVIDENCE.md#plasma-geography) · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites) · [infant-treg-activity](EVIDENCE.md#infant-treg-activity) · [childhood-lineage](EVIDENCE.md#childhood-lineage) · [spleen-hib-all](EVIDENCE.md#spleen-hib-all) · [spleen-hib-birth](EVIDENCE.md#spleen-hib-birth) · [spleen-hib-surgery](EVIDENCE.md#spleen-hib-surgery) · [spleen-hib-infant](EVIDENCE.md#spleen-hib-infant) · [spleen-ica-history](EVIDENCE.md#spleen-ica-history) · [pnh-survival](EVIDENCE.md#pnh-survival)
 
 <a id="site.splenic-marginal"></a>
 ### Splenic marginal zone
@@ -14379,6 +14580,25 @@ The first period during which a patient meets the study’s clinical criteria co
 **Distinguish** — A trial can measure time to this event. Stable vital signs and recovery of daily activities can occur at different times.
 
 Evidence · [step-stable](EVIDENCE.md#step-stable)
+
+<a id="drug.sutimlimab"></a>
+### Sutimlimab
+
+*Perturbation · Atlas draft* · `drug.sutimlimab`
+
+An antibody targeting C1s, studied in cold agglutinin disease.
+
+**Distinguish** — Circulating C4 concentration and functional activity of the classical complement pathway can change in opposite directions.
+
+- Ingredient · [RxNorm:2591404](https://rxnav.nlm.nih.gov/REST/rxcui/2591404/properties.json) · sutimlimab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Study comparisons · [Replacement, antibodies and tissue support](INTERVENTIONS.md#tx-drug.sutimlimab)
+
+Clinical settings · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
+
+Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+
+Evidence · [cadenza-path](EVIDENCE.md#cadenza-path) · [cadenza-c4](EVIDENCE.md#cadenza-c4) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cadenza-events](EVIDENCE.md#cadenza-events) · [cadenza-return](EVIDENCE.md#cadenza-return) · [cadenza-later](EVIDENCE.md#cadenza-later) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb) · [cardinal-events](EVIDENCE.md#cardinal-events)
 
 <a id="read.sweat"></a>
 ### Sweat chloride concentration
@@ -15342,6 +15562,19 @@ Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 Evidence · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing)
 
+<a id="design.transfusion-free"></a>
+### Transfusion-free response
+
+*Design or analysis term · Atlas draft* · `design.transfusion-free`
+
+A hematologic endpoint that combines a specified laboratory response with rules about transfusion during a defined period.
+
+**Distinguish** — Check whether a transfusion was given, indicated by protocol or prohibited, and whether other treatment changes also count as failures.
+
+Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+
+Evidence · [apply-observed](EVIDENCE.md#apply-observed) · [apply-estimate](EVIDENCE.md#apply-estimate) · [appoint-observed](EVIDENCE.md#appoint-observed) · [appoint-estimate](EVIDENCE.md#appoint-estimate) · [cadenza-hgb](EVIDENCE.md#cadenza-hgb) · [cardinal-hgb](EVIDENCE.md#cardinal-hgb)
+
 <a id="v2.recipient"></a>
 ### Transplant recipient in clinical follow-up
 
@@ -15731,7 +15964,7 @@ Infection of the nose, throat or sinuses, counted as a clinical syndrome or a co
 
 Clinical settings · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
 
-Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [peli-events](EVIDENCE.md#peli-events) · [leap-uri](EVIDENCE.md#leap-uri) · [palisade-uri](EVIDENCE.md#palisade-uri) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-urti](EVIDENCE.md#tralo-urti) · [nav-illness](EVIDENCE.md#nav-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [neo-respiratory](EVIDENCE.md#neo-respiratory)
+Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [peli-events](EVIDENCE.md#peli-events) · [leap-uri](EVIDENCE.md#leap-uri) · [palisade-uri](EVIDENCE.md#palisade-uri) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-urti](EVIDENCE.md#tralo-urti) · [nav-illness](EVIDENCE.md#nav-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [neo-respiratory](EVIDENCE.md#neo-respiratory) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-airway](EVIDENCE.md#appoint-airway)
 
 Prior inventory · [P01-P3](INVENTORY.md#p01-p3), [P02-P3](INVENTORY.md#p02-p3)
 
@@ -15770,7 +16003,7 @@ Evidence · [zinc-probes](EVIDENCE.md#zinc-probes)
 
 Infection of the bladder or kidneys, counted as a clinical syndrome or a coded adverse-event term.
 
-Evidence · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [sip-infections](EVIDENCE.md#sip-infections)
+Evidence · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [sip-infections](EVIDENCE.md#sip-infections) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension)
 
 Prior inventory · [P01-P3](INVENTORY.md#p01-p3)
 

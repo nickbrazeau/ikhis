@@ -21,11 +21,15 @@ These identifiers connect reports in this edition. They do not guarantee identic
 |---|---|
 | ADRN-09 | [NCT03389893](#nct03389893) · [37315812](#37315812) |
 | ALASKA-HEPB | [35320592](#35320592) · [42319091](#42319091) |
+| ALPHA-PNH | [38030318](#38030318) · [NCT04469465](#nct04469465) · [39700502](#39700502) |
 | ANAKINRA-RA-SAFETY | [12687534](#12687534) · [16396977](#16396977) |
 | APIPPRA | [38364839](#38364839) · [41576971](#41576971) |
+| APPLY-PNH | [38477987](#38477987) · [NCT04558918](#nct04558918) |
+| APPOINT-PNH | [38477987](#38477987) · [NCT04820530](#nct04820530) |
 | BLANTYRE-MENINGITIS | [12133656](#12133656) · [14670782](#14670782) |
 | BLANTYRE-PTB | [32102951](#32102951) · [34937802](#34937802) |
 | BMT-CTN-0201 | [23075175](#23075175) · [26409243](#26409243) · [31345792](#31345792) · [24982459](#24982459) · [27532508](#27532508) |
+| CADENZA | [35687757](#35687757) · [39091672](#39091672) |
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
@@ -83,6 +87,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
 | NCT04851964 | [NCT04851964](#nct04851964) · [41493192](#41493192) |
 | OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
+| PEGASUS-PNH | [33730455](#33730455) · [NCT03500549](#nct03500549) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) · [39164477](#39164477) |
 | REACH3 | [NCT03112603](#nct03112603) · [35363318](#35363318) · [34260836](#34260836) |
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
@@ -239,6 +244,17 @@ Gut Microbes · [PMID 42999039](https://pubmed.ncbi.nlm.nih.gov/42999039/) · [D
 - Study · ALLEGRETTI-COLONOSCOPY · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="nct04469465"></a>
+### ALPHA · NCT04469465
+
+**ALPHA \| C3 fragments, hemoglobin and events in the first treatment period**
+
+ClinicalTrials.gov · [NCT04469465](https://clinicaltrials.gov/study/NCT04469465?tab=results) · Registry results
+
+- Study · ALPHA-PNH · [Change in hemoglobin](EVIDENCE.md#alpha-blood) · [Change in the percentage with detectable C3 fragments on type III PNH red cells](EVIDENCE.md#alpha-c3) · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT04469465](#reg-nct04469465)
+
 <a id="24295807"></a>
 ### Alter 2014 · 24295807
 
@@ -377,6 +393,28 @@ PLoS One · [PMID 30596666](https://pubmed.ncbi.nlm.nih.gov/30596666/) · [DOI](
 - Reported setting · Uganda
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [ISRCTN44723643](#reg-isrctn44723643)
+
+<a id="nct04558918"></a>
+### APPLY-PNH · NCT04558918
+
+**APPLY-PNH \| Response estimates and adverse events during the switch comparison**
+
+ClinicalTrials.gov · [NCT04558918](https://clinicaltrials.gov/study/NCT04558918?tab=results) · Registry results
+
+- Study · APPLY-PNH · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#apply-estimate) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT04558918](#reg-nct04558918)
+
+<a id="nct04820530"></a>
+### APPOINT-PNH · NCT04820530
+
+**APPOINT-PNH \| Response with missing measurements and clinical follow-up**
+
+ClinicalTrials.gov · [NCT04820530](https://clinicaltrials.gov/study/NCT04820530?tab=results) · Registry results
+
+- Study · APPOINT-PNH · [Sustained hemoglobin increase of at least 2 g/dL without requiring transfusion](EVIDENCE.md#appoint-estimate) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT04820530](#reg-nct04820530)
 
 <a id="35193873"></a>
 ### Araujo 2022 · 35193873
@@ -3265,6 +3303,18 @@ N Engl J Med · [PMID 16990386](https://pubmed.ncbi.nlm.nih.gov/16990386/) · [D
 - Study · TRIUMPH-PNH · [Hemoglobin stability without transfusion](EVIDENCE.md#pnh-stable) · [Cumulative lactate dehydrogenase over follow-up](EVIDENCE.md#pnh-damage)
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged
 
+<a id="33730455"></a>
+### Hillmen 2021 · 33730455
+
+**Pegcetacoplan versus Eculizumab in Paroxysmal Nocturnal Hemoglobinuria.**
+
+N Engl J Med · [PMID 33730455](https://pubmed.ncbi.nlm.nih.gov/33730455/) · [DOI](https://doi.org/10.1056/nejmoa2029073) · Abstract
+
+- Study · PEGASUS-PNH · [No further transfusion requirement](EVIDENCE.md#pegasus-transfusion)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT03500549](#reg-nct03500549)
+
 <a id="34787567"></a>
 ### Hoehn 2021 · 34787567
 
@@ -4061,6 +4111,19 @@ N Engl J Med · [PMID 21190454](https://pubmed.ncbi.nlm.nih.gov/21190454/) · [D
 - Study · CGD-KUHNS · [Residual oxidative activity and overall survival](EVIDENCE.md#cgd-residual)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 
+<a id="39700502"></a>
+### Kulasekararaj 2025 · 39700502
+
+**Long-term efficacy and safety of danicopan as add-on therapy to ravulizumab or eculizumab in PNH with significant EVH.**
+
+Blood · [PMID 39700502](https://pubmed.ncbi.nlm.nih.gov/39700502/) · [DOI](https://doi.org/10.1182/blood.2024026299) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11867134/) · Article and tables
+
+- Study · ALPHA-PNH · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT04469465](#reg-nct04469465)
+
 <a id="23312343"></a>
 ### Kurobe 2013 · 23312343
 
@@ -4271,6 +4334,19 @@ Support Care Cancer · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/
 - Study · PMID-31832822 · [Fever during neutropenia in a regimen subgroup](EVIDENCE.md#tc-hk-fever) · [Hospital use among patients who developed febrile neutropenia](EVIDENCE.md#tc-hk-admit)
 - Reported setting · Hong Kong
 - PubMed age headings · Middle Aged
+
+<a id="38030318"></a>
+### Lee 2023 · 38030318
+
+**Addition of danicopan to ravulizumab or eculizumab in patients with paroxysmal nocturnal haemoglobinuria and clinically significant extravascular haemolysis (ALPHA): a double-blind, randomised, phase 3 trial.**
+
+Lancet Haematol · [PMID 38030318](https://pubmed.ncbi.nlm.nih.gov/38030318/) · [DOI](https://doi.org/10.1016/s2352-3026%2823%2900315-0) · Abstract
+
+- Study · ALPHA-PNH · [Change in hemoglobin](EVIDENCE.md#alpha-interim)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult
+- Registered studies · [NCT04469465](#reg-nct04469465)
 
 <a id="23610374"></a>
 ### Leen 2013 · 23610374
@@ -5774,6 +5850,28 @@ Blood · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](htt
 - Study · PMID-25477495 · [Functional hemolytic activity during treatment](EVIDENCE.md#pnh-activity)
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="38477987"></a>
+### Peffault de Latour 2024 · 38477987
+
+**Oral Iptacopan Monotherapy in Paroxysmal Nocturnal Hemoglobinuria.**
+
+N Engl J Med · [PMID 38477987](https://pubmed.ncbi.nlm.nih.gov/38477987/) · [DOI](https://doi.org/10.1056/nejmoa2308695) · Abstract
+
+- Study · APPLY-PNH · [Hemoglobin increase of at least 2 g/dL without transfusion](EVIDENCE.md#apply-observed)
+- Study · APPOINT-PNH · [Hemoglobin increase of at least 2 g/dL without red cell transfusion](EVIDENCE.md#appoint-observed)
+- Registered studies · [NCT04558918](#reg-nct04558918) · [NCT04820530](#reg-nct04820530)
+
+<a id="nct03500549"></a>
+### PEGASUS · NCT03500549
+
+**PEGASUS \| Hematologic measures and adverse events during the randomized comparison**
+
+ClinicalTrials.gov · [NCT03500549](https://clinicaltrials.gov/study/NCT03500549?tab=results) · Registry results
+
+- Study · PEGASUS-PNH · [Change in hemoglobin](EVIDENCE.md#pegasus-hgb) · [Change in absolute reticulocyte count](EVIDENCE.md#pegasus-reticulocytes) · [Change in LDH](EVIDENCE.md#pegasus-ldh) · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway)
+- Participant groups · Adults, Older adults (registry baseline)
+- Registered studies · [NCT03500549](#reg-nct03500549)
+
 <a id="42842170"></a>
 ### Pegler 2026 · 42842170
 
@@ -6219,6 +6317,16 @@ Lancet · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](ht
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT02247739](#reg-nct02247739)
 
+<a id="19179465"></a>
+### Risitano 2009 · 19179465
+
+**Complement fraction 3 binding on erythrocytes as additional mechanism of disease in paroxysmal nocturnal hemoglobinuria patients treated by eculizumab.**
+
+Blood · [PMID 19179465](https://pubmed.ncbi.nlm.nih.gov/19179465/) · [DOI](https://doi.org/10.1182/blood-2008-11-189944) · [Reviewed copy](https://www.iris.unina.it/retrieve/e268a72e-0c6e-4c8f-e053-1705fe0a812c/%2340%20Risitano%20C3%20Blood%202009.pdf) · Article and tables
+
+- Study · ITALY-PNH-C3 · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) · [Survival of labeled red cells and location of excess signal](EVIDENCE.md#pnh-survival)
+- Reported setting · Italy
+
 <a id="34290713"></a>
 ### Robbins 2021 · 34290713
 
@@ -6477,6 +6585,41 @@ J Allergy Clin Immunol · [PMID 17321581](https://pubmed.ncbi.nlm.nih.gov/173215
 - Study · PMID-17321581 · [Daily combined nasal and eye symptom score](EVIDENCE.md#grass-pediatric)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Adolescent · Child
+
+<a id="33826820"></a>
+### Röth 2021 · 33826820
+
+**Sutimlimab in Cold Agglutinin Disease.**
+
+N Engl J Med · [PMID 33826820](https://pubmed.ncbi.nlm.nih.gov/33826820/) · [DOI](https://doi.org/10.1056/nejmoa2027760) · Abstract
+
+- Study · CARDINAL-CAD · [Hemoglobin normalization or gain without transfusion or prohibited treatment](EVIDENCE.md#cardinal-hgb) · [Reported meningococcal infection](EVIDENCE.md#cardinal-events)
+- PubMed age headings · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT03347396](#reg-nct03347396)
+
+<a id="35687757"></a>
+### Röth 2022 · 35687757
+
+**Sutimlimab in patients with cold agglutinin disease: results of the randomized placebo-controlled phase 3 CADENZA trial.**
+
+Blood · [PMID 35687757](https://pubmed.ncbi.nlm.nih.gov/35687757/) · [DOI](https://doi.org/10.1182/blood.2021014955) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9437710/) · Article and tables
+
+- Study · CADENZA · [Classical complement pathway activity](EVIDENCE.md#cadenza-path) · [Total C4 concentration](EVIDENCE.md#cadenza-c4) · [Hemoglobin gain of at least 1.5 g/dL without transfusions or prohibited medication](EVIDENCE.md#cadenza-hgb) · [Infections recorded as treatment-emergent adverse events](EVIDENCE.md#cadenza-events)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT03347422](#reg-nct03347422)
+
+<a id="39091672"></a>
+### Röth 2024 · 39091672
+
+**Long-term efficacy and safety of continued complement C1s inhibition with sutimlimab in cold agglutinin disease: CADENZA study Part B.**
+
+EClinicalMedicine · [PMID 39091672](https://pubmed.ncbi.nlm.nih.gov/39091672/) · [DOI](https://doi.org/10.1016/j.eclinm.2024.102733) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11293518/) · Article and tables
+
+- Study · CADENZA · [Hemoglobin and classical pathway activity](EVIDENCE.md#cadenza-return) · [Participants with a serious infection event](EVIDENCE.md#cadenza-later)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT03347422](#reg-nct03347422)
 
 <a id="38578558"></a>
 ### Saad 2024 · 38578558
@@ -9600,6 +9743,22 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [41072729](#41072729) · [NCT03347279](#nct03347279)
 
+<a id="reg-nct03347396"></a>
+### [NCT03347396](https://clinicaltrials.gov/study/NCT03347396) · A Study to Assess the Efficacy and Safety of BIVV009 (Sutimlimab) in Participants With Primary Cold Agglutinin Disease Who Have a Recent History of Blood Transfusion (Cardinal Study)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [33826820](#33826820)
+
+<a id="reg-nct03347422"></a>
+### [NCT03347422](https://clinicaltrials.gov/study/NCT03347422) · A Study to Assess the Efficacy and Safety of BIVV009 (Sutimlimab) in Participants With Primary Cold Agglutinin Disease Without A Recent History of Blood Transfusion
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [35687757](#35687757) · [39091672](#39091672)
+
 <a id="reg-nct03363854"></a>
 ### [NCT03363854](https://clinicaltrials.gov/study/NCT03363854) · Tralokinumab in Combination With Topical Corticosteroids for Moderate to Severe Atopic Dermatitis - ECZTRA 3
 
@@ -9639,6 +9798,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [35691323](#35691323) · [NCT03464136](#nct03464136)
+
+<a id="reg-nct03500549"></a>
+### [NCT03500549](https://clinicaltrials.gov/study/NCT03500549) · Study to Evaluate the Efficacy and Safety of APL-2 in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [33730455](#33730455) · [NCT03500549](#nct03500549)
 
 <a id="reg-nct03525444"></a>
 ### [NCT03525444](https://clinicaltrials.gov/study/NCT03525444) · A Phase 3 Study of VX-445 Combination Therapy in Subjects With Cystic Fibrosis Heterozygous for the F508del Mutation and a Minimal Function Mutation (F/MF)
@@ -9823,6 +9990,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [NCT04447417](#nct04447417)
 
+<a id="reg-nct04469465"></a>
+### [NCT04469465](https://clinicaltrials.gov/study/NCT04469465) · Danicopan as Add-on Therapy to a C5 Inhibitor in Paroxysmal Nocturnal Hemoglobinuria (PNH) Participants Who Have Clinically Evident Extravascular Hemolysis (EVH)(ALPHA)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [38030318](#38030318) · [39700502](#39700502) · [NCT04469465](#nct04469465)
+
 <a id="reg-nct04530344"></a>
 ### [NCT04530344](https://clinicaltrials.gov/study/NCT04530344) · Assess the Long Term Efficacy and Safety of Ruxolitinib Cream in Participants With Vitiligo
 
@@ -9855,6 +10030,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Germany
 - Linked reports · [36385701](#36385701)
 
+<a id="reg-nct04558918"></a>
+### [NCT04558918](https://clinicaltrials.gov/study/NCT04558918) · Study of Efficacy and Safety of Twice Daily Oral LNP023 in Adult PNH Patients With Residual Anemia Despite Anti-C5 Antibody Treatment
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [38477987](#38477987) · [NCT04558918](#nct04558918)
+
 <a id="reg-nct04718870"></a>
 ### [NCT04718870](https://clinicaltrials.gov/study/NCT04718870) · Dupilumab-PEdiatric Skin Barrier Function and LIpidomics STudy in Patients With Atopic Dermatitis
 
@@ -9870,6 +10053,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Brazil
 - Linked reports · [35193873](#35193873)
+
+<a id="reg-nct04820530"></a>
+### [NCT04820530](https://clinicaltrials.gov/study/NCT04820530) · Study of Efficacy and Safety of Twice Daily Oral Iptacopan (LNP023) in Adult PNH Patients Who Are Naive to Complement Inhibitor Therapy
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [38477987](#38477987) · [NCT04820530](#nct04820530)
 
 <a id="reg-nct04851964"></a>
 ### [NCT04851964](https://clinicaltrials.gov/study/NCT04851964) · Efficacy and Safety of Tezepelumab in Participants With Severe Chronic Rhinosinusitis With Nasal Polyposis

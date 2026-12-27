@@ -7159,5 +7159,136 @@
     "aliases": [
       "Assay yield"
     ]
+  },
+  {
+    "id": "state.cold-agglutinin",
+    "label": "Cold agglutinin disease",
+    "definition": "An autoimmune hemolytic anemia in which cold-reactive antibodies bind red cells and activate complement.",
+    "apart": "The primary disorder studied here differs from a transient syndrome secondary to another illness.",
+    "type": "immune state",
+    "aliases": [
+      "CAD (cold agglutinin disease)"
+    ]
+  },
+  {
+    "id": "read.rbc-survival",
+    "label": "Red cell survival by tracer",
+    "definition": "The decline of a signal from labeled red cells over time can estimate how long those cells remain in circulation.",
+    "apart": "The half-life of the signal is method dependent. Organ counts help locate retained label but do not identify the cell responsible for uptake.",
+    "type": "host measurement",
+    "aliases": [
+      "erythrocyte survival"
+    ]
+  },
+  {
+    "id": "read.reticulocytes",
+    "label": "Absolute reticulocyte count",
+    "definition": "Number of immature red blood cells per volume of blood. The count can increase when marrow compensates for red cell loss.",
+    "apart": "A decline can accompany reduced loss or reduced production. Interpret it with hemoglobin, recent transfusions and evidence of cell injury.",
+    "type": "host measurement",
+    "aliases": [
+      "absolute reticulocyte count",
+      "ARC (red cells)"
+    ]
+  },
+  {
+    "id": "design.marginal-response",
+    "label": "Marginal response probability",
+    "definition": "A model estimates response under a given treatment averaged across a population. The model may also address missing measurements.",
+    "apart": "The estimate need not equal the proportion among participants with complete measurements. A small nonzero estimate can coexist with no observed responses.",
+    "type": "design or analysis term",
+    "aliases": [
+      "marginal proportion"
+    ]
+  },
+  {
+    "id": "design.transfusion-free",
+    "label": "Transfusion-free response",
+    "definition": "A hematologic endpoint that combines a specified laboratory response with rules about transfusion during a defined period.",
+    "apart": "Check whether a transfusion was given, indicated by protocol or prohibited, and whether other treatment changes also count as failures.",
+    "type": "design or analysis term",
+    "aliases": []
+  },
+  {
+    "id": "drug.pegcetacoplan",
+    "label": "Pegcetacoplan",
+    "definition": "A C3-targeted treatment studied in people with persistent anemia during eculizumab treatment.",
+    "apart": "In PEGASUS all participants received both agents before randomization.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.danicopan",
+    "label": "Danicopan",
+    "definition": "A complement factor D inhibitor added to established C5 treatment in the ALPHA trial.",
+    "apart": "The placebo comparison tested an addition to background care.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.ravulizumab",
+    "label": "Ravulizumab",
+    "definition": "A C5-directed antibody used as background treatment in studies of hemolysis.",
+    "apart": "When background therapy can be either of two agents, pooled outcomes cannot be attributed to this one alone.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.iptacopan",
+    "label": "Iptacopan",
+    "definition": "A complement factor B inhibitor studied in paroxysmal nocturnal hemoglobinuria.",
+    "apart": "A switch from prior treatment and first use in previously untreated patients involve different populations.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.sutimlimab",
+    "label": "Sutimlimab",
+    "definition": "An antibody targeting C1s, studied in cold agglutinin disease.",
+    "apart": "Circulating C4 concentration and functional activity of the classical complement pathway can change in opposite directions.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "mol.c1s",
+    "label": "Complement C1s",
+    "definition": "An enzyme within the C1 complex involved in activation of the classical complement pathway.",
+    "apart": "A measured C4 level is a downstream quantity. It does not specify the amount or activity of C1s.",
+    "type": "molecule or complex",
+    "aliases": [
+      "C1S",
+      "C1s"
+    ]
+  },
+  {
+    "id": "mol.cfb",
+    "label": "Complement factor B",
+    "definition": "A component of the alternative complement pathway that contributes to an enzyme complex acting on C3.",
+    "apart": "Its role as a treatment target is separate from measuring it in a patient.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CFB"
+    ]
+  },
+  {
+    "id": "mol.cfd",
+    "label": "Complement factor D",
+    "definition": "A circulating enzyme that acts on factor B during alternative pathway activation.",
+    "apart": "It is distinct from C3 fragments detected on circulating cells.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CFD",
+      "adipsin"
+    ]
+  },
+  {
+    "id": "read.c4",
+    "label": "Serum C4 concentration",
+    "definition": "Mass of complement C4 per unit volume of serum. Concentration reflects the balance between production and consumption.",
+    "apart": "C4 can accumulate when less is consumed, even as measured pathway activity falls.",
+    "type": "host measurement",
+    "aliases": [
+      "total C4"
+    ]
   }
 ]

@@ -524,6 +524,16 @@
     "clinical_role": "Treated series"
   },
   {
+    "id": "drug.danicopan",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "The randomized comparison adds this agent to continuing therapy. Fewer people contributed a C3 measurement than contributed safety data.",
+    "reference_row": 84,
+    "host": "alpha-c3",
+    "host_role": "Direct comparison",
+    "clinical": "alpha-uti",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.eculizumab",
     "group": "Replacement, antibodies and tissue support",
     "note": "A trial assessed transfusion-free hemoglobin stability. Global safety reports span several indications and use different methods to count cases and exposure.",
@@ -561,6 +571,16 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "drug.iptacopan",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "Read modeled response and observed counts separately. The randomized switch study differs from the separate series in patients without prior complement therapy.",
+    "reference_row": 82,
+    "host": "apply-estimate",
+    "host_role": "Direct comparison",
+    "clinical": "apply-airway",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.nirsevimab",
     "group": "Replacement, antibodies and tissue support",
     "note": "Infant serum measurements include passively acquired antibody. A separate randomized comparison counted admissions during the first RSV season.",
@@ -589,12 +609,42 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "drug.pegcetacoplan",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "In PEGASUS both groups started with the same two drugs. The comparison and the selected respiratory events are from the subsequent randomized period.",
+    "reference_row": 72,
+    "host": "pegasus-hgb",
+    "host_role": "Direct comparison",
+    "clinical": "pegasus-airway",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.pegfilgrastim",
     "group": "Replacement, antibodies and tissue support",
     "note": "The same chemotherapy trial counted low neutrophils alone and fever with neutropenia. The fever definition does not require an identified organism.",
     "host": "tc-grade4",
     "host_role": "Direct comparison",
     "clinical": "tc-febrile",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.ravulizumab",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "Participants continued either this antibody or eculizumab. The randomized add-on comparison pools the two background options.",
+    "reference_row": 77,
+    "host": "alpha-blood",
+    "host_role": "Shared background",
+    "clinical": "alpha-uti",
+    "clinical_role": "Shared background"
+  },
+  {
+    "id": "drug.sutimlimab",
+    "group": "Replacement, antibodies and tissue support",
+    "note": "Classical pathway activity fell while the amount of C4 in serum rose. The infection table counts patients and events separately.",
+    "reference_row": 70,
+    "host": "cadenza-path",
+    "host_role": "Direct comparison",
+    "clinical": "cadenza-events",
     "clinical_role": "Direct comparison"
   },
   {

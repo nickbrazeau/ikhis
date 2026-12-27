@@ -939,5 +939,31 @@
       "sip-line",
       "sip-proliferation"
     ]
+  },
+  {
+    "id": "alpha-uti",
+    "name": "Urinary events reported during a trial extension",
+    "entry": "add-on-complement",
+    "start": "Start with the patients reporting urinary infection, then reconstruct who received active treatment and when.",
+    "reading": "Contrast the initial randomized comparison with the later exposed group. Read the red cell assay denominator separately.",
+    "observations": [
+      "alpha-extension",
+      "alpha-uti",
+      "alpha-c3",
+      "alpha-blood"
+    ]
+  },
+  {
+    "id": "cad-events",
+    "name": "Infections during therapy for cold agglutinin disease",
+    "entry": "cad-pathway",
+    "start": "Start with the numbers of people and infection reports in the two arms.",
+    "reading": "Compare two blood tests that moved in opposite directions, then the trial response that included transfusion history. Infection events were recorded separately.",
+    "observations": [
+      "cadenza-events",
+      "cadenza-path",
+      "cadenza-c4",
+      "cadenza-hgb"
+    ]
   }
 ]

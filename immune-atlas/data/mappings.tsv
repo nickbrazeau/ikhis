@@ -65,6 +65,7 @@ drug.belatacept	Ingredient	RxNorm:1112973	belatacept	07-Dec-2026	2026-12-27	Ingr
 drug.bimekizumab	Ingredient	RxNorm:2668041	bimekizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.canakinumab	Ingredient	RxNorm:853491	canakinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.ciclosporin	Ingredient	RxNorm:3008	cyclosporine	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.danicopan	Ingredient	RxNorm:2678952	danicopan	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.dexamethasone	Ingredient	RxNorm:3264	dexamethasone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.eculizumab	Ingredient	RxNorm:591781	eculizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.emapalumab	Ingredient	RxNorm:2104604	emapalumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -74,6 +75,7 @@ drug.fingolimod	Ingredient	RxNorm:1012892	fingolimod	07-Dec-2026	2026-12-27	Ingr
 drug.hydroxyurea	Ingredient	RxNorm:5552	hydroxyurea	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.infliximab	Ingredient	RxNorm:191831	infliximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.ipilimumab	Ingredient	RxNorm:1094833	ipilimumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.iptacopan	Ingredient	RxNorm:2671061	iptacopan	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.methylprednisolone	Ingredient	RxNorm:6902	methylprednisolone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.mmf	Ingredient	RxNorm:68149	mycophenolate mofetil	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.mpa	Ingredient	RxNorm:7145	mycophenolic acid	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -82,15 +84,18 @@ drug.nivolumab	Ingredient	RxNorm:1597876	nivolumab	07-Dec-2026	2026-12-27	Ingred
 drug.ocrelizumab	Ingredient	RxNorm:1876366	ocrelizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.omalizumab	Ingredient	RxNorm:302379	omalizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.palifermin	Ingredient	RxNorm:196319	palifermin	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.pegcetacoplan	Ingredient	RxNorm:2557372	pegcetacoplan	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.pegfilgrastim	Ingredient	RxNorm:338036	pegfilgrastim	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.pilocarpine	Ingredient	RxNorm:8328	pilocarpine	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.prednisone	Ingredient	RxNorm:8640	prednisone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.ravulizumab	Ingredient	RxNorm:2107301	ravulizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.rituximab	Ingredient	RxNorm:121191	rituximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.rux-cream	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	The intervention specifies a topical product. The code identifies its active ingredient.	-
 drug.ruxolitinib	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.secukinumab	Ingredient	RxNorm:1599788	secukinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.sipuleucel	Ingredient	RxNorm:997261	sipuleucel-T	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.sirolimus	Ingredient	RxNorm:35302	sirolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.sutimlimab	Ingredient	RxNorm:2591404	sutimlimab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tacrolimus	Ingredient	RxNorm:42316	tacrolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tezepelumab	Ingredient	RxNorm:2587789	tezepelumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tisa	Ingredient	RxNorm:1986438	tisagenlecleucel	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -178,6 +183,8 @@ mol.bdca2	Human protein	UniProtKB:Q8WTT0	C-type lectin domain family 4 member C	
 mol.c1inh	Encoding gene	HGNC:1228	SERPING1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P05155
 mol.c1inh	Human protein	UniProtKB:P05155	Plasma protease C1 inhibitor	Reviewed human record	2026-12-27	-	HGNC:1228
 mol.c1q	Concept	GO:0062167	complement component C1q complex	2026-07-26	2026-12-27	-	-
+mol.c1s	Encoding gene	HGNC:1247	C1S	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P09871
+mol.c1s	Human protein	UniProtKB:P09871	Complement C1s subcomponent	Reviewed human record	2026-12-27	-	HGNC:1247
 mol.c3	Encoding gene	HGNC:1318	C3	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P01024
 mol.c3	Human protein	UniProtKB:P01024	Complement C3	Reviewed human record	2026-12-27	-	HGNC:1318
 mol.c4	Example gene	HGNC:1323	C4A	UniProtKB cross-reference	2026-12-27	Encodes the linked example P0C0L4.	UniProtKB:P0C0L4
@@ -202,6 +209,10 @@ mol.cd40l	Encoding gene	HGNC:11935	CD40LG	UniProtKB cross-reference	2026-12-27	-
 mol.cd40l	Human protein	UniProtKB:P29965	CD40 ligand	Reviewed human record	2026-12-27	-	HGNC:11935
 mol.cd86	Encoding gene	HGNC:1705	CD86	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P42081
 mol.cd86	Human protein	UniProtKB:P42081	T-lymphocyte activation antigen CD86	Reviewed human record	2026-12-27	-	HGNC:1705
+mol.cfb	Encoding gene	HGNC:1037	CFB	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P00751
+mol.cfb	Human protein	UniProtKB:P00751	Complement factor B	Reviewed human record	2026-12-27	-	HGNC:1037
+mol.cfd	Encoding gene	HGNC:2771	CFD	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P00746
+mol.cfd	Human protein	UniProtKB:P00746	Complement factor D	Reviewed human record	2026-12-27	-	HGNC:2771
 mol.cftr	Encoding gene	HGNC:1884	CFTR	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P13569
 mol.cftr	Human protein	UniProtKB:P13569	Cystic fibrosis transmembrane conductance regulator	Reviewed human record	2026-12-27	-	HGNC:1884
 mol.chemokine	Related process	GO:0008009	chemokine activity	2026-07-26	2026-12-27	The reference describes a molecular activity shared by more than one protein.	-
@@ -355,6 +366,7 @@ state.celiac	Concept	MONDO:0005130	celiac disease	2026-12-01	2026-12-27	-	-
 state.cf	Concept	MONDO:0009061	cystic fibrosis	2026-12-01	2026-12-27	-	-
 state.cgd	Concept	MONDO:0018305	chronic granulomatous disease	2026-12-01	2026-12-27	-	-
 state.cirrhosis	Concept	MONDO:0005155	cirrhosis of liver	2026-12-01	2026-12-27	-	-
+state.cold-agglutinin	Concept	MONDO:0018922	cold agglutinin disease	2026-12-01	2026-12-27	-	-
 state.congenital-asplenia	Example	MONDO:0010066	familial isolated congenital asplenia	2026-12-01	2026-12-27	The clinical series includes relatives and sporadic cases. The broader atlas term also indexes congenital absence without a documented family history.	-
 state.copd	Concept	MONDO:0005002	chronic obstructive pulmonary disease	2026-12-01	2026-12-27	-	-
 state.crs	Concept	MONDO:0006031	chronic rhinosinusitis	2026-12-01	2026-12-27	The featured trial required nasal polyps.	-

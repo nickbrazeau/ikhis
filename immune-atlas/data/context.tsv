@@ -1297,3 +1297,29 @@ neo-visits	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-
 neo-clones	Assigned treatment or comparison	Clonal composition	Blood or serum	-	-	-	-	-
 neo-overlap	Assigned treatment or comparison	Clonal composition	Multiple sites	-	-	-	-	-
 neo-respiratory	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+pnh-coating	Treatment in clinical care	Cell state or expression	Blood or serum	-	-	-	-	-
+pnh-survival	Physiology or tracer study	Movement or uptake	Multiple sites	-	-	-	-	-
+pegasus-transfusion	Assigned treatment or comparison	Clinical decision or exposure	Blood with paired assessment	-	-	-	-	-
+pegasus-hgb	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+pegasus-reticulocytes	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+pegasus-ldh	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+pegasus-airway	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+alpha-interim	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+alpha-blood	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+alpha-c3	Assigned treatment or comparison	Cell state or expression	Blood or serum	-	-	-	-	-
+alpha-uti	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+alpha-extension	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized start with extension
+apply-observed	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+apply-estimate	Assigned treatment or comparison	Model or inferred quantity	Blood with paired assessment	-	-	-	-	-
+apply-airway	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups
+appoint-observed	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+appoint-estimate	Assigned treatment or comparison	Model or inferred quantity	Blood with paired assessment	-	-	-	-	-
+appoint-airway	-	-	Clinical follow-up	New event	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	One series or uncontrolled exposure
+cadenza-path	Assigned treatment or comparison	Functional challenge outcome	Blood or serum	-	-	-	-	-
+cadenza-c4	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+cadenza-hgb	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+cadenza-events	-	-	Clinical follow-up	New event	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+cadenza-return	Treatment in clinical care	Multiple readouts	Blood or serum	-	-	-	-	-
+cadenza-later	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized start with extension
+cardinal-hgb	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+cardinal-events	-	-	Clinical follow-up	New event	Trial adverse event	Bacterial	Therapy or care strategy	One series or uncontrolled exposure
