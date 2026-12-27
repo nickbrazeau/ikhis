@@ -5607,6 +5607,71 @@
     ]
   },
   {
+    "id": "acute-gvhd",
+    "family": "F11",
+    "name": "Control of acute graft-versus-host disease",
+    "question": "How many patients still meet a response criterion a month after the first assessment?",
+    "link": "Shared trial",
+    "observations": [
+      "reach2-day",
+      "reach2-later",
+      "reach2-cmv"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "drug.ruxolitinib",
+      "state.hct",
+      "state.gvhd",
+      "read.gvhd-response",
+      "event.cmv-reported"
+    ],
+    "host": "In REACH2 more recipients met the initial and durable response criteria on ruxolitinib than on investigator-selected therapy. In both arms fewer met the durable endpoint.",
+    "clinical": "CMV infection was recorded through day 28 in roughly a quarter and a fifth of the two treated groups.",
+    "reading": "By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.",
+    "boundary": "CMV was a safety event. The arm totals do not show whether people with a durable response were also the ones who had infection.",
+    "related": [
+      "chronic-gvhd",
+      "graft-source",
+      "graft-survivors"
+    ]
+  },
+  {
+    "id": "chronic-gvhd",
+    "family": "F11",
+    "name": "Whose assessment, and which visit?",
+    "question": "How do the assessor and observation window change the measured response in chronic graft-versus-host disease?",
+    "link": "Shared trial",
+    "observations": [
+      "reach3-visit",
+      "reach3-review",
+      "reach3-best",
+      "reach3-any",
+      "reach3-lee",
+      "reach3-lee-any",
+      "reach3-unspecified",
+      "reach3-viral",
+      "reach3-reactivation"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "drug.ruxolitinib",
+      "state.hct",
+      "state.gvhd",
+      "read.gvhd-response",
+      "read.gvhd-symptoms",
+      "ev.infection-adverse-event"
+    ],
+    "host": "Investigators and FDA reviewers both counted more responses on ruxolitinib. Both counted substantially more when any qualifying visit through week 24 was eligible. Fewer recipients met the symptom criterion at week 24.",
+    "clinical": "In the treated population, 5% in each arm had a grade 3 or higher viral infection through week 24. The registry also reports later surveillance by treatment period.",
+    "reading": "Holding the assessor fixed isolates the change in window. Holding the visit fixed shows the change with review of organ data. These are four readings of one trial.",
+    "boundary": "Patient ratings, investigator organ scores and safety categories measure different experiences. Safety denominators exclude six untreated controls. There is no person-level link between response and infection here.",
+    "related": [
+      "acute-gvhd",
+      "graft-survivors",
+      "graft-source"
+    ]
+  },
+  {
     "id": "fever-control",
     "family": "F11",
     "name": "Control of inflammatory flares",
@@ -6379,7 +6444,8 @@
     "related": [
       "graft-source",
       "post-illness-selection",
-      "sepsis-aftercare"
+      "sepsis-aftercare",
+      "chronic-gvhd"
     ]
   },
   {

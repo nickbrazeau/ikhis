@@ -76,6 +76,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT04718870 | [41611123](#41611123) · [NCT04718870](#nct04718870) |
 | OULU-SKIN | [19552820](#19552820) · [26032240](#26032240) · [27514616](#27514616) · [20484539](#20484539) |
 | QIV-2018-NODE | [32866963](#32866963) · [38935072](#38935072) · [34787567](#34787567) · [39164477](#39164477) |
+| REACH3 | [NCT03112603](#nct03112603) · [35363318](#35363318) · [34260836](#34260836) |
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
@@ -3903,6 +3904,19 @@ Infection · [PMID 36696043](https://pubmed.ncbi.nlm.nih.gov/36696043/) · [DOI]
 
 - Study · PMID-36696043 · [Monocyte number at presentation by later illness](EVIDENCE.md#critical-monocytes) · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis)
 
+<a id="35363318"></a>
+### Le 2022 · 35363318
+
+**FDA Approval Summary: Ruxolitinib for Treatment of Chronic Graft-Versus-Host Disease after Failure of One or Two Lines of Systemic Therapy.**
+
+Oncologist · [PMID 35363318](https://pubmed.ncbi.nlm.nih.gov/35363318/) · [DOI](https://doi.org/10.1093/oncolo/oyac042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9177119/) · [Reviewed copy](https://academic.oup.com/oncolo/article/27/6/493/6562290) · Article and tables
+
+- Study · REACH3 · [FDA response at the week 24 visit](EVIDENCE.md#reach3-review) · [FDA response at any visit through week 24](EVIDENCE.md#reach3-any) · [Patient-reported symptom response through week 24](EVIDENCE.md#reach3-lee-any) · [Infections with no pathogen specified during randomized treatment](EVIDENCE.md#reach3-unspecified) · [Viral infections during randomized treatment](EVIDENCE.md#reach3-viral)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Child
+- Registered studies · [NCT03112603](#reg-nct03112603)
+
 <a id="39351379"></a>
 ### Leavy 2024 · 39351379
 
@@ -5735,6 +5749,19 @@ Eur Respir J · [PMID 40210411](https://pubmed.ncbi.nlm.nih.gov/40210411/) · [D
 - Study · PMID-40210411 · [Association with lung measurements, sweat chloride and respiratory quality of life](EVIDENCE.md#cftr-nasal)
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Young Adult
+
+<a id="nct03112603"></a>
+### REACH3 · NCT03112603
+
+**REACH3 trial results for chronic graft-versus-host disease**
+
+ClinicalTrials.gov · [NCT03112603](https://clinicaltrials.gov/study/NCT03112603?tab=results) · Registry results
+
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+
+- Study · REACH3 · [Investigator response at the week 24 visit](EVIDENCE.md#reach3-visit) · [Investigator response at any visit through week 24](EVIDENCE.md#reach3-best) · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT03112603](#reg-nct03112603)
 
 <a id="38364841"></a>
 ### Rech 2024 · 38364841
@@ -7625,6 +7652,28 @@ JCI Insight · [PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DO
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT01552369](#reg-nct01552369)
 
+<a id="32320566"></a>
+### Zeiser 2020 · 32320566
+
+**Ruxolitinib for Glucocorticoid-Refractory Acute Graft-versus-Host Disease.**
+
+N Engl J Med · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/) · [DOI](https://doi.org/10.1056/nejmoa1917635) · Abstract
+
+- Study · REACH2 · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later) · [Cytomegalovirus infection during acute graft treatment](EVIDENCE.md#reach2-cmv)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Young Adult
+- Registered studies · [NCT02913261](#reg-nct02913261)
+
+<a id="34260836"></a>
+### Zeiser 2021 · 34260836
+
+**Ruxolitinib for Glucocorticoid-Refractory Chronic Graft-versus-Host Disease.**
+
+N Engl J Med · [PMID 34260836](https://pubmed.ncbi.nlm.nih.gov/34260836/) · [DOI](https://doi.org/10.1056/nejmoa2033122) · Abstract
+
+- Study · REACH3 · [Patient-reported symptom response at week 24](EVIDENCE.md#reach3-lee)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Young Adult
+- Registered studies · [NCT03112603](#reg-nct03112603)
+
 <a id="34988341"></a>
 ### Zhan 2021 · 34988341
 
@@ -8704,6 +8753,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [37095249](#37095249)
 
+<a id="reg-nct02913261"></a>
+### [NCT02913261](https://clinicaltrials.gov/study/NCT02913261) · Safety and Efficacy of Ruxolitinib Versus Best Available Therapy in Patients With Corticosteroid-refractory Acute Graft vs. Host Disease After Allogeneic Stem Cell Transplantation
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 12 Years
+- Registry location summary · Multi-country
+- Linked reports · [32320566](#32320566)
+
 <a id="reg-nct02927067"></a>
 ### [NCT02927067](https://clinicaltrials.gov/study/NCT02927067) · A Study of Maribavir Compared to Valganciclovir to Treat Cytomegalovirus Infections in People Who Have Received Stem Cell Transplants
 
@@ -8743,6 +8800,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [35120656](#35120656) · [NCT03107793](#nct03107793)
+
+<a id="reg-nct03112603"></a>
+### [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) · A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Transplantation (REACH3)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 12 Years
+- Registry location summary · Multi-country
+- Linked reports · [34260836](#34260836) · [35363318](#35363318) · [NCT03112603](#nct03112603)
 
 <a id="reg-nct03123627"></a>
 ### [NCT03123627](https://clinicaltrials.gov/study/NCT03123627) · Randomized Clinical Trial, Open, Multicenter Parallel, no Suspension Inferiority Prophylactic Treatment With Valganciclovir in Kidney Transplant CMV-seropositive Cellular Immunity to Develop CD8 + CMV-specific Treatment After Induction Thym...

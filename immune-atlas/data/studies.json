@@ -3997,6 +3997,17 @@
     "access": "Article result excerpt"
   },
   {
+    "title": "Ruxolitinib for Glucocorticoid-Refractory Acute Graft-versus-Host Disease.",
+    "author": "Zeiser",
+    "year": "2020",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1917635",
+    "pmc": "",
+    "id": "32320566",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32320566/",
+    "access": "Abstract"
+  },
+  {
     "title": "Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.",
     "author": "Eberhardt",
     "year": "2020",
@@ -4622,6 +4633,17 @@
     "catalog_note": "Table 3 and the text give the same disease and replication counts. A test of proportions and a comparison of time-to-event curves answer different questions. The two disease cases are included in the replication count."
   },
   {
+    "title": "Ruxolitinib for Glucocorticoid-Refractory Chronic Graft-versus-Host Disease.",
+    "author": "Zeiser",
+    "year": "2021",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2033122",
+    "pmc": "",
+    "id": "34260836",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34260836/",
+    "access": "Abstract"
+  },
+  {
     "title": "The 13-Valent Pneumococcal Conjugate Vaccine Elicits Serological Response and Lasting Protection in Selected Patients With Primary Humoral Immunodeficiency.",
     "author": "Robbins",
     "year": "2021",
@@ -5026,6 +5048,18 @@
     "id": "35355994",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35355994/",
     "access": "Article and tables"
+  },
+  {
+    "title": "FDA Approval Summary: Ruxolitinib for Treatment of Chronic Graft-Versus-Host Disease after Failure of One or Two Lines of Systemic Therapy.",
+    "author": "Le",
+    "year": "2022",
+    "journal": "Oncologist",
+    "doi": "10.1093/oncolo/oyac042",
+    "pmc": "PMC9177119",
+    "id": "35363318",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35363318/",
+    "access": "Article and tables",
+    "reading": "https://academic.oup.com/oncolo/article/27/6/493/6562290"
   },
   {
     "title": "Granzyme B: a double-edged sword in the response to influenza infection in vaccinated older adults.",
@@ -7304,6 +7338,18 @@
     "pmc": "",
     "access": "Registry results",
     "catalog_note": "The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct."
+  },
+  {
+    "id": "NCT03112603",
+    "title": "REACH3 trial results for chronic graft-versus-host disease",
+    "author": "REACH3",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03112603?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study."
   },
   {
     "id": "NCT03345914",

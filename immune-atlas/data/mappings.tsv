@@ -79,6 +79,7 @@ drug.pilocarpine	Ingredient	RxNorm:8328	pilocarpine	07-Dec-2026	2026-12-27	Ingre
 drug.prednisone	Ingredient	RxNorm:8640	prednisone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.rituximab	Ingredient	RxNorm:121191	rituximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.rux-cream	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	The intervention specifies a topical product. The code identifies its active ingredient.	-
+drug.ruxolitinib	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.secukinumab	Ingredient	RxNorm:1599788	secukinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.sirolimus	Ingredient	RxNorm:35302	sirolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tacrolimus	Ingredient	RxNorm:42316	tacrolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-

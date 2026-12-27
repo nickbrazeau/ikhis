@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 87 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 88 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -20,7 +20,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Transplantation and cell therapy
 
-[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Vaccination during recovery from transplantation](#hct-vaccination)
+[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
 
 ## Immune-directed treatment
 
@@ -814,6 +814,24 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 - NCT03699839 · [Influenza identified only by surveillance](EVIDENCE.md#sot-flu-screen)
 - NCT03699839 · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit)
 - NCT05663463 · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
+
+<a id="gvhd"></a>
+### Treatment of graft-versus-host disease
+
+Allogeneic transplant recipients needing further therapy for acute or chronic graft-versus-host disease.
+
+**Comparison** — REACH2 and REACH3 compared oral ruxolitinib with investigator-selected care. The first gives a 28-day CMV report. The second includes a 24-week comparison and longer registry surveillance.
+
+**Limits** — Acute and chronic disease were studied separately. Crossovers appear in more than one period of extended follow-up.
+
+Dictionary · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Oral ruxolitinib](DICTIONARY.md#drug.ruxolitinib)
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+- REACH2 · [Cytomegalovirus infection during acute graft treatment](EVIDENCE.md#reach2-cmv)
+- REACH3 · [Infections with no pathogen specified during randomized treatment](EVIDENCE.md#reach3-unspecified)
+- REACH3 · [Viral infections during randomized treatment](EVIDENCE.md#reach3-viral)
+- REACH3 · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation)
 
 <a id="hct-vaccination"></a>
 ### Vaccination during recovery from transplantation

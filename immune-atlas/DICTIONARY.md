@@ -412,11 +412,11 @@ The period of recovery after an infusion of blood-forming cells. The graft sourc
 
 Also indexed under · HCT recovery
 
-Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv) · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
-Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Persistence in skin](ATLAS.md#resident-cells) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Persistence in skin](ATLAS.md#resident-cells) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
-Evidence · [scid-survival](EVIDENCE.md#scid-survival) · [skin-origin](EVIDENCE.md#skin-origin) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [mhc-survivors](EVIDENCE.md#mhc-survivors) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [graft-late](EVIDENCE.md#graft-late) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [cmv-format](EVIDENCE.md#cmv-format) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat) · [allo-disease](EVIDENCE.md#allo-disease) · [allo-later-cells](EVIDENCE.md#allo-later-cells) · [bmt0201-count](EVIDENCE.md#bmt0201-count) · [bmt0201-chronic](EVIDENCE.md#bmt0201-chronic) · [bmt0201-overall](EVIDENCE.md#bmt0201-overall) · [bmt0201-episodes](EVIDENCE.md#bmt0201-episodes) · [bmt0201-first](EVIDENCE.md#bmt0201-first) · [bmt0201-density](EVIDENCE.md#bmt0201-density) · [bmt0201-lineages](EVIDENCE.md#bmt0201-lineages) · [bmt0201-circles](EVIDENCE.md#bmt0201-circles) · [bmt0201-graft](EVIDENCE.md#bmt0201-graft) · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms) · [bmt0201-wellbeing](EVIDENCE.md#bmt0201-wellbeing) · [bmt0201-work](EVIDENCE.md#bmt0201-work) · [graft-early-cells](EVIDENCE.md#graft-early-cells) · [graft-early-function](EVIDENCE.md#graft-early-function) · [graft-early-illness](EVIDENCE.md#graft-early-illness)
+Evidence · [scid-survival](EVIDENCE.md#scid-survival) · [skin-origin](EVIDENCE.md#skin-origin) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [mhc-survivors](EVIDENCE.md#mhc-survivors) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [graft-late](EVIDENCE.md#graft-late) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [cmv-format](EVIDENCE.md#cmv-format) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat) · [allo-disease](EVIDENCE.md#allo-disease) · [allo-later-cells](EVIDENCE.md#allo-later-cells) · [bmt0201-count](EVIDENCE.md#bmt0201-count) · [bmt0201-chronic](EVIDENCE.md#bmt0201-chronic) · [bmt0201-overall](EVIDENCE.md#bmt0201-overall) · [bmt0201-episodes](EVIDENCE.md#bmt0201-episodes) · [bmt0201-first](EVIDENCE.md#bmt0201-first) · [bmt0201-density](EVIDENCE.md#bmt0201-density) · [bmt0201-lineages](EVIDENCE.md#bmt0201-lineages) · [bmt0201-circles](EVIDENCE.md#bmt0201-circles) · [bmt0201-graft](EVIDENCE.md#bmt0201-graft) · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms) · [bmt0201-wellbeing](EVIDENCE.md#bmt0201-wellbeing) · [bmt0201-work](EVIDENCE.md#bmt0201-work) · [graft-early-cells](EVIDENCE.md#graft-early-cells) · [graft-early-function](EVIDENCE.md#graft-early-function) · [graft-early-illness](EVIDENCE.md#graft-early-illness) · [reach2-day](EVIDENCE.md#reach2-day) · [reach2-later](EVIDENCE.md#reach2-later) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-visit](EVIDENCE.md#reach3-visit) · [reach3-best](EVIDENCE.md#reach3-best) · [reach3-review](EVIDENCE.md#reach3-review) · [reach3-any](EVIDENCE.md#reach3-any) · [reach3-lee](EVIDENCE.md#reach3-lee) · [reach3-lee-any](EVIDENCE.md#reach3-lee-any) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
 
 <a id="state.liver-graft"></a>
 ### After liver transplantation
@@ -3003,7 +3003,9 @@ An episode identified as cytomegalovirus infection using the reporting study’s
 
 **Distinguish** — A pooled report can combine several definitions. Read detection, a treatment decision and organ disease separately when possible.
 
-Evidence · [bela-pooled](EVIDENCE.md#bela-pooled) · [lung-strategy](EVIDENCE.md#lung-strategy)
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+Evidence · [bela-pooled](EVIDENCE.md#bela-pooled) · [lung-strategy](EVIDENCE.md#lung-strategy) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
 
 <a id="event.cmv-treated"></a>
 ### CMV reactivation requiring treatment
@@ -3736,7 +3738,7 @@ Clinical settings · [CMV follow-up after donor cell transplantation](SETTINGS.m
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
-Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [adult-fever](EVIDENCE.md#adult-fever) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat) · [allo-disease](EVIDENCE.md#allo-disease) · [allo-later-cells](EVIDENCE.md#allo-later-cells) · [lung-assay-visits](EVIDENCE.md#lung-assay-visits) · [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv) · [lung-strategy](EVIDENCE.md#lung-strategy) · [lung-five-month](EVIDENCE.md#lung-five-month) · [lung-assay-agreement](EVIDENCE.md#lung-assay-agreement) · [lung-paired-sites](EVIDENCE.md#lung-paired-sites) · [lung-dual-test](EVIDENCE.md#lung-dual-test)
+Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [adult-fever](EVIDENCE.md#adult-fever) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat) · [allo-disease](EVIDENCE.md#allo-disease) · [allo-later-cells](EVIDENCE.md#allo-later-cells) · [lung-assay-visits](EVIDENCE.md#lung-assay-visits) · [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv) · [lung-strategy](EVIDENCE.md#lung-strategy) · [lung-five-month](EVIDENCE.md#lung-five-month) · [lung-assay-agreement](EVIDENCE.md#lung-assay-agreement) · [lung-paired-sites](EVIDENCE.md#lung-paired-sites) · [lung-dual-test](EVIDENCE.md#lung-dual-test) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
 
 Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P04-P8](INVENTORY.md#p04-p8)
 
@@ -5444,9 +5446,11 @@ Also indexed under · GVHD · Chronic GVHD
 
 - Concept · [MONDO:0013730](https://purl.obolibrary.org/obo/MONDO_0013730) · graft versus host disease (2026-12-01, checked 2026-12-27)
 
-Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+Clinical settings · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
-Evidence · [bmt0201-chronic](EVIDENCE.md#bmt0201-chronic) · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms)
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+Evidence · [bmt0201-chronic](EVIDENCE.md#bmt0201-chronic) · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms) · [reach2-day](EVIDENCE.md#reach2-day) · [reach2-later](EVIDENCE.md#reach2-later) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-visit](EVIDENCE.md#reach3-visit) · [reach3-best](EVIDENCE.md#reach3-best) · [reach3-review](EVIDENCE.md#reach3-review) · [reach3-any](EVIDENCE.md#reach3-any) · [reach3-lee](EVIDENCE.md#reach3-lee) · [reach3-lee-any](EVIDENCE.md#reach3-lee-any) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
 
 <a id="pt.g-csf"></a>
 ### Granulocyte colony-stimulating factor (G-CSF)
@@ -6628,7 +6632,9 @@ An infection recorded through the adverse-event reporting of a trial and coded w
 
 Broader concept · [Any infection](#ev.infection-any)
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [mast-events](EVIDENCE.md#mast-events) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight) · [leap-uri](EVIDENCE.md#leap-uri) · [leap-lri](EVIDENCE.md#leap-lri) · [leap-ge](EVIDENCE.md#leap-ge) · [palisade-uri](EVIDENCE.md#palisade-uri) · [palisade-ge](EVIDENCE.md#palisade-ge) · [gap-nose](EVIDENCE.md#gap-nose) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-skin](EVIDENCE.md#tralo-skin) · [tralo-eczema](EVIDENCE.md#tralo-eczema) · [tralo-urti](EVIDENCE.md#tralo-urti) · [stardust-respiratory](EVIDENCE.md#stardust-respiratory) · [ipi-urinary](EVIDENCE.md#ipi-urinary)
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [mast-events](EVIDENCE.md#mast-events) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight) · [leap-uri](EVIDENCE.md#leap-uri) · [leap-lri](EVIDENCE.md#leap-lri) · [leap-ge](EVIDENCE.md#leap-ge) · [palisade-uri](EVIDENCE.md#palisade-uri) · [palisade-ge](EVIDENCE.md#palisade-ge) · [gap-nose](EVIDENCE.md#gap-nose) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-skin](EVIDENCE.md#tralo-skin) · [tralo-eczema](EVIDENCE.md#tralo-eczema) · [tralo-urti](EVIDENCE.md#tralo-urti) · [stardust-respiratory](EVIDENCE.md#stardust-respiratory) · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
 
 Prior inventory · [P01-P3](INVENTORY.md#p01-p3), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P7](INVENTORY.md#p02-p7), [P03-P1](INVENTORY.md#p03-p1), [P03-P8](INVENTORY.md#p03-p8), [P03-P11](INVENTORY.md#p03-p11), [P03-P14](INVENTORY.md#p03-p14), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
@@ -9610,6 +9616,25 @@ Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Evidence · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain)
 
+<a id="drug.ruxolitinib"></a>
+### Oral ruxolitinib
+
+*Perturbation · Atlas draft* · `drug.ruxolitinib`
+
+An oral inhibitor of Janus kinases 1 and 2. The transplant trials studied systemic treatment for graft-versus-host disease.
+
+**Distinguish** — The cream contains the same active ingredient. Its treatment area, exposure and study populations differ.
+
+Also indexed under · Systemic ruxolitinib · Ruxolitinib tablets
+
+- Ingredient · [RxNorm:1193326](https://rxnav.nlm.nih.gov/REST/rxcui/1193326/properties.json) · ruxolitinib (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+Evidence · [reach2-day](EVIDENCE.md#reach2-day) · [reach2-later](EVIDENCE.md#reach2-later) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-visit](EVIDENCE.md#reach3-visit) · [reach3-best](EVIDENCE.md#reach3-best) · [reach3-review](EVIDENCE.md#reach3-review) · [reach3-any](EVIDENCE.md#reach3-any) · [reach3-lee](EVIDENCE.md#reach3-lee) · [reach3-lee-any](EVIDENCE.md#reach3-lee-any) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
+
 <a id="ev.organism-detection"></a>
 ### Organism detection without clinical criteria
 
@@ -11046,7 +11071,7 @@ Also indexed under · Reactivation · Reactivation (IDSA)
 
 Source wording · ZOE-HSCT: zoster as disease from latent VZV \[trial reports\] \| Wilson 1992: reactivation defined as herpes zoster and/or subclinical viraemia \[P04-H11\] \| IDSA-2026-IMMUNOMODULATORS: TB disease on therapy "due to reactivation of prior M.tb infection", as opposed to new infection; no criterion stated \[mycobacterial manuscript, page 19; C3-O1\]
 
-Evidence · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [adult-fever](EVIDENCE.md#adult-fever) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
+Evidence · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [adult-fever](EVIDENCE.md#adult-fever) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
 
 Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O4](INVENTORY.md#c3-o4), [P04-H11](INVENTORY.md#p04-h11)
 
@@ -11859,6 +11884,21 @@ Clinical or laboratory improvement according to a study rule, which may include 
 
 Evidence · [transfer-response](EVIDENCE.md#transfer-response)
 
+<a id="read.gvhd-response"></a>
+### Response of graft-versus-host disease
+
+*Host measurement · Atlas draft* · `read.gvhd-response`
+
+A change in affected organs that meets the study’s criteria for a complete or partial response after treatment.
+
+**Distinguish** — Some studies require a response on a particular day. A suitable response at any earlier visit can count for a best response even if disease later worsens.
+
+Also indexed under · GVHD overall response · GVHD organ response
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+Evidence · [reach2-day](EVIDENCE.md#reach2-day) · [reach2-later](EVIDENCE.md#reach2-later) · [reach3-visit](EVIDENCE.md#reach3-visit) · [reach3-best](EVIDENCE.md#reach3-best) · [reach3-review](EVIDENCE.md#reach3-review) · [reach3-any](EVIDENCE.md#reach3-any)
+
 <a id="fn.close"></a>
 ### Restore epithelial coverage
 
@@ -11889,9 +11929,9 @@ Broader concept · [F11](ATLAS.md#f11)
 
 - Related process · [GO:0050728](https://www.ebi.ac.uk/QuickGO/term/GO:0050728) · negative regulation of inflammatory response (2026-07-26, checked 2026-12-27) · A reduction in activity need not identify the process responsible for it.
 
-Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course) · [Measures of response in primary HLH](ATLAS.md#hlh-activation) · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inflammation during preventive care](ATLAS.md#inflammation-followup) · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course) · [Measures of response in primary HLH](ATLAS.md#hlh-activation) · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd) · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inflammation during preventive care](ATLAS.md#inflammation-followup) · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
-Evidence · [caps-activity](EVIDENCE.md#caps-activity)
+Evidence · [caps-activity](EVIDENCE.md#caps-activity) · [reach2-day](EVIDENCE.md#reach2-day) · [reach2-later](EVIDENCE.md#reach2-later) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-visit](EVIDENCE.md#reach3-visit) · [reach3-best](EVIDENCE.md#reach3-best) · [reach3-review](EVIDENCE.md#reach3-review) · [reach3-any](EVIDENCE.md#reach3-any) · [reach3-lee](EVIDENCE.md#reach3-lee) · [reach3-lee-any](EVIDENCE.md#reach3-lee-any) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation)
 
 <a id="fn.limit-injury"></a>
 ### Restrain inflammatory damage
@@ -12383,7 +12423,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
-Evidence · [ms-ig](EVIDENCE.md#ms-ig) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [cgd-repeats](EVIDENCE.md#cgd-repeats) · [eliana-late](EVIDENCE.md#eliana-late) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [subclass-severe](EVIDENCE.md#subclass-severe) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes) · [cord-infection](EVIDENCE.md#cord-infection) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [cll-before-after](EVIDENCE.md#cll-before-after) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [lad2-lifetime](EVIDENCE.md#lad2-lifetime) · [c1q-prehistory](EVIDENCE.md#c1q-prehistory) · [deletion-history](EVIDENCE.md#deletion-history) · [was-infections](EVIDENCE.md#was-infections) · [was-mortality](EVIDENCE.md#was-mortality) · [caps-registry-serious](EVIDENCE.md#caps-registry-serious) · [fcas-registry-serious](EVIDENCE.md#fcas-registry-serious) · [ipi-alone-records](EVIDENCE.md#ipi-alone-records) · [ipi-combo-records](EVIDENCE.md#ipi-combo-records) · [ema-safety](EVIDENCE.md#ema-safety)
+Evidence · [ms-ig](EVIDENCE.md#ms-ig) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [cgd-repeats](EVIDENCE.md#cgd-repeats) · [eliana-late](EVIDENCE.md#eliana-late) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [subclass-severe](EVIDENCE.md#subclass-severe) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes) · [cord-infection](EVIDENCE.md#cord-infection) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [cll-before-after](EVIDENCE.md#cll-before-after) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [lad2-lifetime](EVIDENCE.md#lad2-lifetime) · [c1q-prehistory](EVIDENCE.md#c1q-prehistory) · [deletion-history](EVIDENCE.md#deletion-history) · [was-infections](EVIDENCE.md#was-infections) · [was-mortality](EVIDENCE.md#was-mortality) · [caps-registry-serious](EVIDENCE.md#caps-registry-serious) · [fcas-registry-serious](EVIDENCE.md#fcas-registry-serious) · [ipi-alone-records](EVIDENCE.md#ipi-alone-records) · [ipi-combo-records](EVIDENCE.md#ipi-combo-records) · [ema-safety](EVIDENCE.md#ema-safety) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral)
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P01-P10](INVENTORY.md#p01-p10), [P02-P11](INVENTORY.md#p02-p11), [P05-P5](INVENTORY.md#p05-p5), [P05-P7](INVENTORY.md#p05-p7), [P05-P11](INVENTORY.md#p05-p11), [P05-P13](INVENTORY.md#p05-p13), [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15)
 
@@ -13419,9 +13459,9 @@ The recipient’s report of symptoms associated with chronic graft-versus-host d
 
 Also indexed under · Lee chronic GVHD symptom scale · Chronic GVHD symptom burden
 
-Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
-Evidence · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms)
+Evidence · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms) · [reach3-lee](EVIDENCE.md#reach3-lee) · [reach3-lee-any](EVIDENCE.md#reach3-lee-any)
 
 <a id="da.synthetic-replicate"></a>
 ### Synthetic replicate

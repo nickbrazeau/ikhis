@@ -836,5 +836,18 @@
       "sot-flu-symptoms",
       "sot-ha-response"
     ]
+  },
+  {
+    "id": "gvhd",
+    "name": "Graft-versus-host disease after transplantation",
+    "entry": "chronic-gvhd",
+    "start": "What does a viral infection rate tell us about response to treatment?",
+    "reading": "Begin with treated recipients in the safety table. Then compare two definitions of response in the full randomized groups. The number responding changes even with the same assessor.",
+    "observations": [
+      "reach3-viral",
+      "reach3-review",
+      "reach3-any",
+      "reach3-lee"
+    ]
   }
 ]

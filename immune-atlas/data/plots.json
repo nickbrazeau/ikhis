@@ -790,5 +790,49 @@
       "78.6",
       "55.8"
     ]
+  },
+  "reach3-visit": {
+    "label": "Recipients meeting the response criterion (%)",
+    "groups": [
+      "Ruxolitinib",
+      "Control"
+    ],
+    "values": [
+      "49.7",
+      "25.6"
+    ]
+  },
+  "reach3-best": {
+    "label": "Recipients meeting the response criterion (%)",
+    "groups": [
+      "Ruxolitinib",
+      "Control"
+    ],
+    "values": [
+      "76.4",
+      "60.4"
+    ]
+  },
+  "reach3-review": {
+    "label": "Recipients meeting the response criterion (%)",
+    "groups": [
+      "Ruxolitinib",
+      "Control"
+    ],
+    "values": [
+      "42",
+      "24"
+    ]
+  },
+  "reach3-any": {
+    "label": "Recipients meeting the response criterion (%)",
+    "groups": [
+      "Ruxolitinib",
+      "Control"
+    ],
+    "values": [
+      "70",
+      "57"
+    ]
   }
 }

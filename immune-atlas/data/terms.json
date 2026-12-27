@@ -6600,5 +6600,27 @@
       "Booster vaccination",
       "Booster dose"
     ]
+  },
+  {
+    "id": "drug.ruxolitinib",
+    "label": "Oral ruxolitinib",
+    "definition": "An oral inhibitor of Janus kinases 1 and 2. The transplant trials studied systemic treatment for graft-versus-host disease.",
+    "apart": "The cream contains the same active ingredient. Its treatment area, exposure and study populations differ.",
+    "type": "perturbation",
+    "aliases": [
+      "Systemic ruxolitinib",
+      "Ruxolitinib tablets"
+    ]
+  },
+  {
+    "id": "read.gvhd-response",
+    "label": "Response of graft-versus-host disease",
+    "definition": "A change in affected organs that meets the study’s criteria for a complete or partial response after treatment.",
+    "apart": "Some studies require a response on a particular day. A suitable response at any earlier visit can count for a best response even if disease later worsens.",
+    "type": "host measurement",
+    "aliases": [
+      "GVHD overall response",
+      "GVHD organ response"
+    ]
   }
 ]

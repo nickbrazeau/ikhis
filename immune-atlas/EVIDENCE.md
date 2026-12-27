@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-552 HOST · 501 PATHOGEN · 111 CONTEXT
+560 HOST · 505 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11625,6 +11625,170 @@ Article result excerpt · Abstract, exploratory analysis and Results, Study part
 Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#sot-boost-later)
+
+<a id="reach2-day"></a>
+### reach2-day · Acute graft-versus-host disease response at day 28
+
+**96/154 (62%) versus 61/155 (39%) met the complete or partial response criteria.** Odds ratio 2.64, 95% CI 1.65 to 4.22. P &lt; 0.001.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 309 randomized recipients, 154 assigned ruxolitinib and 155 control
+- Window — Day 28
+- Limits — This comparison uses the full randomized population. Patients who improved by day 28 could subsequently lose their response.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Abstract · Abstract, primary outcome and response counts
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-day)
+
+<a id="reach2-later"></a>
+### reach2-later · Durable response in acute graft-versus-host disease
+
+**61/154 (40%) versus 34/155 (22%) met the durable response endpoint.** Odds ratio 2.38, 95% CI 1.43 to 3.94. P &lt; 0.001.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 309 randomized recipients, 154 assigned ruxolitinib and 155 control
+- Window — Day 56
+- Limits — These percentages use all randomized recipients as the denominator. They cannot be read as percentages of day 28 responders.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Abstract · Abstract, key secondary endpoint
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-later)
+
+<a id="reach3-visit"></a>
+### reach3-visit · Investigator response at the week 24 visit
+
+**49.7% versus 25.6% met the overall response criterion.** Odds ratio 2.99, 95% CI 1.86 to 4.80. P &lt; 0.0001.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Affected organs
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 329 randomized recipients, 165 assigned ruxolitinib and 164 control
+- Window — At week 24 (cycle 7, day 1)
+- Limits — Investigators used changes in individual organ scores. A response that ended before this visit does not satisfy this endpoint.
+
+[REACH3](SOURCES.md#nct03112603) · REACH3 · [NCT03112603](https://clinicaltrials.gov/study/NCT03112603?tab=results)
+
+Registry results · Posted primary outcome, full analysis set, 8 May 2020 cutoff
+
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-visit)
+
+<a id="reach3-best"></a>
+### reach3-best · Investigator response at any visit through week 24
+
+**76.4% versus 60.4% had a qualifying complete or partial response.** Odds ratio 2.17, 95% CI 1.34 to 3.52. Nominal P = 0.0011.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Affected organs
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 329 randomized recipients, 165 assigned ruxolitinib and 164 control
+- Window — Through week 24 (cycle 7, day 1)
+- Limits — The window ends at the cutoff or the start of additional systemic treatment. It includes transient improvements.
+
+[REACH3](SOURCES.md#nct03112603) · REACH3 · [NCT03112603](https://clinicaltrials.gov/study/NCT03112603?tab=results)
+
+Registry results · Posted secondary outcome, best overall response at cycle 7 day 1, May 2020 cutoff
+
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-best)
+
+<a id="reach3-review"></a>
+### reach3-review · FDA response at the week 24 visit
+
+**42% versus 24% met the criteria after FDA review of the component data.** Odds ratio 2.4, 95% CI 1.4 to 3.9.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Affected organs
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 329 randomized recipients, 165 assigned ruxolitinib and 164 control
+- Window — At week 24 (cycle 7, day 1)
+- Limits — Reclassification of the same people changes the estimate even while holding the visit fixed. The FDA and investigator analyses are dependent.
+
+[Le 2022](SOURCES.md#35363318) · REACH3 · [PMID 35363318](https://pubmed.ncbi.nlm.nih.gov/35363318/)
+
+Article and tables · Efficacy, adjudication paragraph after Table 2
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-review)
+
+<a id="reach3-any"></a>
+### reach3-any · FDA response at any visit through week 24
+
+**70% versus 57% met the response criteria at some time in the window. The absolute difference was 13 percentage points.** 95% CI for the difference 2.6 to 23.1 points. The trial did not reserve a formal significance test for this analysis.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Affected organs
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 329 randomized recipients, 165 assigned ruxolitinib and 164 control
+- Window — Through week 24 (cycle 7, day 1)
+- Limits — Counting earlier responses changes the question. The difference from the primary result also reflects a change of assessor.
+
+[Le 2022](SOURCES.md#35363318) · REACH3 · [PMID 35363318](https://pubmed.ncbi.nlm.nih.gov/35363318/)
+
+Article and tables · Efficacy, Table 3 and benefit–risk assessment, benefit row
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-any)
+
+<a id="reach3-lee"></a>
+### reach3-lee · Patient-reported symptom response at week 24
+
+**24.2% versus 11.0% met the modified Lee scale improvement criterion.** Odds ratio 2.62. P = 0.001. The abstract gives no interval.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 329 randomized recipients, 165 assigned ruxolitinib and 164 control
+- Window — At week 24 (cycle 7, day 1)
+- Limits — Patients rated symptom burden. The denominators cover the full randomized groups and do not identify people whose organ score also improved.
+
+[Zeiser 2021](SOURCES.md#34260836) · REACH3 · [PMID 34260836](https://pubmed.ncbi.nlm.nih.gov/34260836/)
+
+Abstract · Abstract, modified Lee symptom response
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-lee)
+
+<a id="reach3-lee-any"></a>
+### reach3-lee-any · Patient-reported symptom response through week 24
+
+**40% versus 29% achieved a reduction of at least seven points in the total symptom score.** The benefit summary gives no interval for this difference.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Whole person
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 329 randomized recipients, 165 assigned ruxolitinib and 164 control
+- Window — Through week 24 (cycle 7, day 1)
+- Limits — A reduction at some time during follow-up does not require that it persist to the last visit.
+
+[Le 2022](SOURCES.md#35363318) · REACH3 · [PMID 35363318](https://pubmed.ncbi.nlm.nih.gov/35363318/)
+
+Article and tables · Benefit–risk assessment, change in total symptom score by cycle 7 day 1
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-lee-any)
 
 ## PATHOGEN
 
@@ -23261,6 +23425,96 @@ Clinical setting · [Solid organ transplantation and respiratory illness](SETTIN
 Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#sot-boost-illness)
+
+<a id="reach2-cmv"></a>
+### reach2-cmv · Cytomegalovirus infection during acute graft treatment
+
+**39/152 (26%) versus 31/150 (21%) had a reported cytomegalovirus infection.** The abstract gives counts without an interval for the arm difference.
+
+- Open-label randomized trial with nine available control options · Allogeneic transplant recipients with steroid-refractory acute graft-versus-host disease · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 302 treated recipients, 152 and 150 respectively
+- Window — Through day 28
+- Limits — The safety report groups these events as CMV infection. It does not give a separate estimate for symptomatic organ disease or link events to individual response status.
+
+[Zeiser 2020](SOURCES.md#32320566) · REACH2 · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/)
+
+Abstract · Abstract, most frequent adverse events through day 28
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach2-cmv)
+
+<a id="reach3-unspecified"></a>
+### reach3-unspecified · Infections with no pathogen specified during randomized treatment
+
+**45% versus 44% had an event of any grade in this category. For grade 3 or above the figures were 15% versus 16%.** No confidence interval for the arm difference appears in this safety table.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · No organism assigned · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 323 treated recipients, 165 and 158 respectively
+- Window — Through week 24 (cycle 7, day 1)
+- Limits — This category excludes the separately presented viral grouping. People could have more than one type of infection. Grade measures severity and has a different definition from regulatory seriousness.
+
+[Le 2022](SOURCES.md#35363318) · REACH3 · [PMID 35363318](https://pubmed.ncbi.nlm.nih.gov/35363318/)
+
+Article and tables · Table 4, infections with pathogen unspecified
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-unspecified)
+
+<a id="reach3-viral"></a>
+### reach3-viral · Viral infections during randomized treatment
+
+**28% versus 23% had a viral infection of any grade. For grade 3 or above the figures were 5% in both groups.** No confidence interval for the arm difference appears in this safety table.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Oral ruxolitinib versus investigator-selected therapy
+- Denominator — 323 treated recipients, 165 and 158 respectively
+- Window — Through week 24 (cycle 7, day 1)
+- Limits — This broad safety grouping can include multiple viral diagnoses. Equal rounded percentages give no equivalence bound.
+
+[Le 2022](SOURCES.md#35363318) · REACH3 · [PMID 35363318](https://pubmed.ncbi.nlm.nih.gov/35363318/)
+
+Article and tables · Table 4, viral infections
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-viral)
+
+<a id="reach3-reactivation"></a>
+### reach3-reactivation · Nonserious CMV reactivation over extended observation
+
+**8/165 and 15/158 people had a report in the initial periods. The crossover period accounts for 4/70.** No comparative interval is posted for this adverse event.
+
+- Open-label randomized trial comparing systemic treatment with ten available control options · Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Reactivation · Trial adverse event · Viral · Therapy or care strategy · Randomized start with extension
+- Comparison — Initial ruxolitinib and control periods, with crossover shown separately
+- Denominator — 165 and 158 recipients in the initial treatment periods. Another period covers 70 people who crossed from control to ruxolitinib.
+- Window — Baseline to the last participant visit, up to about five years across the trial
+- Limits — This row covers only the specified nonserious event term. Crossover participants contribute to more than one period. Follow-up time varies and extends beyond week 24.
+
+[REACH3](SOURCES.md#nct03112603) · REACH3 · [NCT03112603](https://clinicaltrials.gov/study/NCT03112603?tab=results)
+
+Registry results · Posted adverse events, other events, cytomegalovirus infection reactivation
+
+> Catalog note · The posted outcomes include the 2020 primary analysis and longer safety follow-up. The FDA reanalysis and the published trial are from the same study.
+
+Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
+
+[Measurement index and dictionary terms](MEASURES.md#reach3-reactivation)
 
 ## CONTEXT
 

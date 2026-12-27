@@ -818,6 +818,25 @@
     "limit": "A hospital case series describes course among admissions. It cannot supply the underlying incidence of infection among all transplant recipients."
   },
   {
+    "id": "gvhd",
+    "name": "Treatment of graft-versus-host disease",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "reach2-cmv",
+      "reach3-unspecified",
+      "reach3-viral",
+      "reach3-reactivation"
+    ],
+    "terms": [
+      "state.gvhd",
+      "state.hct",
+      "drug.ruxolitinib"
+    ],
+    "who": "Allogeneic transplant recipients needing further therapy for acute or chronic graft-versus-host disease.",
+    "comparison": "REACH2 and REACH3 compared oral ruxolitinib with investigator-selected care. The first gives a 28-day CMV report. The second includes a 24-week comparison and longer registry surveillance.",
+    "limit": "Acute and chronic disease were studied separately. Crossovers appear in more than one period of extended follow-up."
+  },
+  {
     "id": "hct-vaccination",
     "name": "Vaccination during recovery from transplantation",
     "group": "Transplantation and cell therapy",

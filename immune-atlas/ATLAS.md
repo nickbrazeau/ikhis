@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-209 questions across 12 families · 1164 observations · 637 source records · 946 terms
+211 questions across 12 families · 1176 observations · 641 source records · 948 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 637 source records, 208 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 641 source records, 210 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -24,7 +24,7 @@ Of the 637 source records, 208 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -5146,6 +5146,56 @@ Related questions · [Delivery and target loss](#granule-release) · [Inflammati
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
+<a id="acute-gvhd"></a>
+### Control of acute graft-versus-host disease
+
+**How many patients still meet a response criterion a month after the first assessment?**
+
+**HOST** — In REACH2 more recipients met the initial and durable response criteria on ruxolitinib than on investigator-selected therapy. In both arms fewer met the durable endpoint.
+
+Evidence · [Acute graft-versus-host disease response at day 28](EVIDENCE.md#reach2-day) · [Durable response in acute graft-versus-host disease](EVIDENCE.md#reach2-later)
+
+**PATHOGEN** — CMV infection was recorded through day 28 in roughly a quarter and a fifth of the two treated groups.
+
+Evidence · [Cytomegalovirus infection during acute graft treatment](EVIDENCE.md#reach2-cmv)
+
+Shared study labels · REACH2
+
+**Shared trial** — By day 28, the trial reports both control of inflammation and an infection outcome. Only the response figures here extend to day 56.
+
+**Limits** — CMV was a safety event. The arm totals do not show whether people with a durable response were also the ones who had infection.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Oral ruxolitinib](DICTIONARY.md#drug.ruxolitinib) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Response of graft-versus-host disease](DICTIONARY.md#read.gvhd-response) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
+
+Related questions · [Whose assessment, and which visit?](#chronic-gvhd) · [Two sources of blood-forming cells](#graft-source) · [Recovery years after transplantation](#graft-survivors)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="chronic-gvhd"></a>
+### Whose assessment, and which visit?
+
+**How do the assessor and observation window change the measured response in chronic graft-versus-host disease?**
+
+**HOST** — Investigators and FDA reviewers both counted more responses on ruxolitinib. Both counted substantially more when any qualifying visit through week 24 was eligible. Fewer recipients met the symptom criterion at week 24.
+
+Evidence · [Investigator response at the week 24 visit](EVIDENCE.md#reach3-visit) · [FDA response at the week 24 visit](EVIDENCE.md#reach3-review) · [Investigator response at any visit through week 24](EVIDENCE.md#reach3-best) · [FDA response at any visit through week 24](EVIDENCE.md#reach3-any) · [Patient-reported symptom response at week 24](EVIDENCE.md#reach3-lee) · [Patient-reported symptom response through week 24](EVIDENCE.md#reach3-lee-any)
+
+**PATHOGEN** — In the treated population, 5% in each arm had a grade 3 or higher viral infection through week 24. The registry also reports later surveillance by treatment period.
+
+Evidence · [Infections with no pathogen specified during randomized treatment](EVIDENCE.md#reach3-unspecified) · [Viral infections during randomized treatment](EVIDENCE.md#reach3-viral) · [Nonserious CMV reactivation over extended observation](EVIDENCE.md#reach3-reactivation)
+
+Shared study labels · REACH3
+
+**Shared trial** — Holding the assessor fixed isolates the change in window. Holding the visit fixed shows the change with review of organ data. These are four readings of one trial.
+
+**Limits** — Patient ratings, investigator organ scores and safety categories measure different experiences. Safety denominators exclude six untreated controls. There is no person-level link between response and infection here.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Oral ruxolitinib](DICTIONARY.md#drug.ruxolitinib) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Response of graft-versus-host disease](DICTIONARY.md#read.gvhd-response) · [Symptoms of chronic graft-versus-host disease](DICTIONARY.md#read.gvhd-symptoms) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+
+Related questions · [Control of acute graft-versus-host disease](#acute-gvhd) · [Recovery years after transplantation](#graft-survivors) · [Two sources of blood-forming cells](#graft-source)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
 <a id="fever-control"></a>
 ### Control of inflammatory flares
 
@@ -5799,7 +5849,7 @@ Shared study labels · BMT-CTN-0201
 
 Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Health-related quality of life](DICTIONARY.md#read.health) · [Symptoms of chronic graft-versus-host disease](DICTIONARY.md#read.gvhd-symptoms) · [Work status at follow-up](DICTIONARY.md#read.work-status)
 
-Related questions · [Two sources of blood-forming cells](#graft-source) · [Who returns for follow-up?](#post-illness-selection) · [Specific symptoms and global health](#sepsis-aftercare)
+Related questions · [Two sources of blood-forming cells](#graft-source) · [Who returns for follow-up?](#post-illness-selection) · [Specific symptoms and global health](#sepsis-aftercare) · [Whose assessment, and which visit?](#chronic-gvhd)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 
