@@ -1137,5 +1137,27 @@
       "7.1",
       "7.0"
     ]
+  },
+  "opera-low": {
+    "label": "Low disease activity (%)",
+    "groups": [
+      "Adalimumab",
+      "Placebo"
+    ],
+    "values": [
+      "80",
+      "76"
+    ]
+  },
+  "opera-remission": {
+    "label": "Remission (%)",
+    "groups": [
+      "Adalimumab",
+      "Placebo"
+    ],
+    "values": [
+      "74",
+      "49"
+    ]
   }
 }

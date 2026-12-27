@@ -304,6 +304,8 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Spleen](DICTIONARY.md#site.spleen) | 10 | 3 | 7 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
 | [Splenic red pulp](DICTIONARY.md#site.red-pulp) | 0 | 0 | 1 |
+| [Synovial membrane of a joint](DICTIONARY.md#site.synovium) | 5 | 0 | 0 |
+| [Tendon sheath](DICTIONARY.md#site.tendon-sheath) | 1 | 0 | 0 |
 | [Thymic cortex](DICTIONARY.md#site.thymic-cortex) | 0 | 0 | 2 |
 | [Thymic medulla](DICTIONARY.md#site.thymic-medulla) | 0 | 0 | 2 |
 | [Thymus](DICTIONARY.md#site.thymus) | 8 | 5 | 3 |
@@ -345,7 +347,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Kupffer cell](DICTIONARY.md#cell.kupffer) | 0 | 0 | 2 |
 | [Langerhans cell](DICTIONARY.md#cell.langerhans) | 3 | 0 | 2 |
 | [Long-lived plasma cell](DICTIONARY.md#cell.llpc) | 1 | 0 | 0 |
-| [Macrophage](DICTIONARY.md#cell.macrophage) | 13 | 2 | 2 |
+| [Macrophage](DICTIONARY.md#cell.macrophage) | 14 | 2 | 2 |
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |

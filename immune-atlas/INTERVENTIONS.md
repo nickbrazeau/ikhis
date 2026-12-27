@@ -55,7 +55,7 @@ In ulcerative colitis, the trial measured biopsy remission and recorded one seri
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 - IDSA · Supplementary Table 2, row 60 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.adalimumab) · 8 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.adalimumab) · 14 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-drug.anakinra"></a>
 ### Anakinra
@@ -82,7 +82,7 @@ The registry compares periods around the first course. Disease activity and care
   - People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · First year on treatment versus the preceding year
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
-[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 16 HOST · 26 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 26 HOST · 36 PATHOGEN · 0 context
 
 <a id="tx-drug.belimumab"></a>
 ### Belimumab
@@ -180,7 +180,7 @@ The cohort compared existing treatments. Blood testing and subsequent PCR testin
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 - IDSA · Supplementary Table 2, row 64 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.infliximab) · 3 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.infliximab) · 7 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-drug.ifnb1a"></a>
 ### Interferon beta-1a
@@ -714,7 +714,7 @@ The trial assigned an interruption around vaccination. A rise in binding antibod
   - Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Assigned temporary interruption versus continuation of methotrexate
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
-[All indexed observations](DICTIONARY.md#pt.methotrexate) · 29 HOST · 10 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.methotrexate) · 33 HOST · 10 PATHOGEN · 0 context
 
 <a id="tx-drug.mmf"></a>
 ### Mycophenolate mofetil

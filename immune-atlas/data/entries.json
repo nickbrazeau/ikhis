@@ -2101,6 +2101,42 @@
     ]
   },
   {
+    "id": "synovial-cellularity",
+    "family": "F04",
+    "name": "Fewer cells in a joint lining",
+    "question": "Does a lower tissue count show how inflammation subsided, or what happened elsewhere?",
+    "link": "Related observations",
+    "observations": [
+      "synovial-macrophages",
+      "synovial-death",
+      "synovial-early",
+      "synovial-blood",
+      "d2e7-systemic",
+      "d2e7-local",
+      "yoo-ntm",
+      "yoo-tb"
+    ],
+    "terms": [
+      "fn.recruit-cells-into-tissue",
+      "fn.retain-and-organize-cells-at-a-site",
+      "site.synovium",
+      "cell.macrophage",
+      "read.apoptotic",
+      "state.ra",
+      "pt.anti-tnf-therapy",
+      "ev.ntm-infection-or-disease"
+    ],
+    "host": "One randomized study detected fewer lining macrophages after treatment. Early biopsies gave little evidence of increased cell death. Another study found different changes in blood RNA, protein and local staining.",
+    "clinical": "A separate series described two kinds of mycobacterial disease at screening and on therapy. No joint-cell measurement was linked to these events.",
+    "reading": "The tissue data narrow the explanation of a falling count. They leave cell movement, residence and sampling unresolved. An infection history in another population cannot distinguish these explanations.",
+    "boundary": "Small tissue subsets, brief observation and different drugs matter. Changes in blood lymphocytes cannot account for a local macrophage count, and a local response is not a measure of systemic defense.",
+    "related": [
+      "synovial-regulation",
+      "circulating-lymphocytes",
+      "joint-targets"
+    ]
+  },
+  {
     "id": "local-signals",
     "family": "F04",
     "name": "Local signals and cell arrival",
@@ -2161,7 +2197,8 @@
     "related": [
       "cell-turnover",
       "treatment-antibodies",
-      "cell-recruitment"
+      "cell-recruitment",
+      "synovial-cellularity"
     ]
   },
   {
@@ -8172,7 +8209,45 @@
       "anakinra-arthritis",
       "visara",
       "synovial-regulation",
-      "vexas-course"
+      "vexas-course",
+      "joint-targets"
+    ]
+  },
+  {
+    "id": "joint-targets",
+    "family": "F11",
+    "name": "Which arthritis comparison is being made?",
+    "question": "Can less inflammation in an early arthritis trial explain different disease rates in national records?",
+    "link": "Separate studies",
+    "observations": [
+      "opera-low",
+      "opera-remission",
+      "opera-imaging",
+      "opera-synovitis",
+      "nhis-index-ntm",
+      "nhis-same-date",
+      "nhis-arthritis",
+      "nhis-serology"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "state.ra",
+      "pt.anti-tnf-therapy",
+      "read.ra-low",
+      "read.ra-remission",
+      "read.joint-image",
+      "design.index-date",
+      "ev.ntm-infection-or-disease"
+    ],
+    "host": "Low activity and remission gave different answers in the same randomized trial. The imaging subset also distinguished change over time in the whole group from a treatment comparison.",
+    "clinical": "Two insurance analyses of mycobacterial diagnoses gave different point estimates. One started untreated observation at arthritis diagnosis. The other used treated comparison patients on matched dates. A third study asked about arthritis itself.",
+    "reading": "A treatment effect on joint inflammation and a disease association during treatment are separate findings. Both the outcome threshold and the point at which follow-up begins matter.",
+    "boundary": "The two treatment estimates have overlapping intervals. Calendar time, prior therapy, lung disease and clinical observation may differ. The Korean analyses may include some of the same people. There is no basis for a pooled drug effect.",
+    "related": [
+      "synovial-cellularity",
+      "toci-arthritis",
+      "synovial-regulation",
+      "mycobacterial-records"
     ]
   },
   {
@@ -8241,7 +8316,48 @@
     "boundary": "Retesting intervals, attrition, initial risk, assay choice and prevention differed. These observations cannot determine how often to screen or establish the effect of prevention.",
     "related": [
       "screening-context",
-      "bcg-conversion"
+      "bcg-conversion",
+      "mycobacterial-records"
+    ]
+  },
+  {
+    "id": "mycobacterial-records",
+    "family": "F11",
+    "name": "Which records count as mycobacterial disease?",
+    "question": "How often do screening, culture and diagnosis records describe the same clinical event?",
+    "link": "Related observations",
+    "observations": [
+      "tb-pair",
+      "athens-positive",
+      "kp-tb-validation",
+      "kp-ntm-validation",
+      "kp-ntm-culture",
+      "jun-ntm",
+      "kp-rate-tb",
+      "kp-rate-ntm",
+      "yoo-tb",
+      "yoo-ntm",
+      "nhis-index-tb"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "read.igra",
+      "pt.anti-tnf-therapy",
+      "ev.tb-disease",
+      "og.non-tuberculous-mycobacteria",
+      "ev.ntm-infection-or-disease",
+      "ev.organism-detection",
+      "design.case-validation"
+    ],
+    "host": "Blood and skin screening responses differed in some people. A test could also change at a repeat visit. Neither result counts cases of active disease.",
+    "clinical": "In one health system, codes captured only half the confirmed cases of nontuberculous disease. For tuberculosis, all confirmed cases had codes but some additional coded patients had no active disease. Other cohorts measured new disease or positive specimens.",
+    "reading": "The definition changes both who enters a numerator and who belongs in its denominator. A chart review can reject coded cases, while a patient with several detections can still represent just one person under observation.",
+    "boundary": "Health systems, case definitions and years differ. Positive predictive value depends on the population. Some validation and incidence records may refer to the same patients. No study here converts an immune-test result into an individual risk estimate.",
+    "related": [
+      "screening-context",
+      "tb-retesting",
+      "joint-targets",
+      "lung-after-tb"
     ]
   },
   {

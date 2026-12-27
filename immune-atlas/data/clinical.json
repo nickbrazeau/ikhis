@@ -1188,5 +1188,19 @@
       "prism-symptoms",
       "surveys-fever"
     ]
+  },
+  {
+    "id": "mycobacterial-records",
+    "name": "Mycobacterial diagnoses and positive specimens",
+    "entry": "mycobacterial-records",
+    "start": "Start with a recorded case. Determine whether it came from a diagnosis code, a clinical review or an additional laboratory finding during another illness.",
+    "reading": "Separate the blood or skin response to testing from the event under surveillance. Use the chart review to check how much information a diagnosis code retained.",
+    "observations": [
+      "kp-tb-validation",
+      "kp-ntm-validation",
+      "kp-ntm-culture",
+      "jun-ntm",
+      "tb-pair"
+    ]
   }
 ]

@@ -79,6 +79,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Effects of treatment with a fully human anti-tumour necrosis factor alpha monoclonal antibody on the local and systemic homeostasis of interleukin 1 and TNFalpha in patients with rheumatoid arthritis.",
+    "author": "Barrera",
+    "year": "2001",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/ard.60.7.660",
+    "pmc": "PMC1753753",
+    "id": "11406520",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11406520/",
+    "access": "Abstract"
+  },
+  {
     "title": "The effect of two different dosages of intravenous immunoglobulin on the incidence of recurrent infections in patients with primary hypogammaglobulinemia. A randomized, double-blind, multicenter crossover trial.",
     "author": "Eijkhout",
     "year": "2001",
@@ -215,6 +226,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/12840068/",
     "access": "Article and tables",
     "reading": "https://www.jci.org/articles/view/18161"
+  },
+  {
+    "title": "Tumor necrosis factor alpha blockade reduces the synovial cell infiltrate early after initiation of treatment, but apparently not by induction of apoptosis in synovial tissue.",
+    "author": "Smeets",
+    "year": "2003",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.11098",
+    "pmc": "",
+    "id": "12905468",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12905468/",
+    "access": "Abstract"
   },
   {
     "title": "Fungal load and candidiasis in Sjögren's syndrome.",
@@ -928,6 +950,17 @@
     "notice": "PubMed records a correction to the middle initial of an author in 2009 (N Engl J Med 360, p. 648)."
   },
   {
+    "title": "Analysis of apoptosis in peripheral blood and synovial tissue very early after initiation of infliximab treatment in rheumatoid arthritis patients.",
+    "author": "Wijbrandts",
+    "year": "2008",
+    "journal": "Arthritis Rheum",
+    "doi": "10.1002/art.23989",
+    "pmc": "",
+    "id": "18975323",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18975323/",
+    "access": "Abstract"
+  },
+  {
     "title": "Efficacy of RTS,S/AS01E vaccine against malaria in children 5 to 17 months of age.",
     "author": "Bejon",
     "year": "2008",
@@ -1077,6 +1110,17 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2717472/",
     "notice": "Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.",
     "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660"
+  },
+  {
+    "title": "Nontuberculous mycobacteria isolated during the treatment of pulmonary tuberculosis.",
+    "author": "Jun",
+    "year": "2009",
+    "journal": "Respir Med",
+    "doi": "10.1016/j.rmed.2009.05.025",
+    "pmc": "",
+    "id": "19576745",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19576745/",
+    "access": "Abstract"
   },
   {
     "title": "Granulocyte-macrophage colony-stimulating factor to reverse sepsis-associated immunosuppression: a double-blind, randomized, placebo-controlled multicenter trial.",
@@ -1496,6 +1540,19 @@
     "access": "Abstract"
   },
   {
+    "title": "The reliability of diagnostic coding and laboratory data to identify tuberculosis and nontuberculous mycobacterial disease among rheumatoid arthritis patients using anti-tumor necrosis factor therapy.",
+    "author": "Winthrop",
+    "year": "2011",
+    "journal": "Pharmacoepidemiol Drug Saf",
+    "doi": "10.1002/pds.2049",
+    "pmc": "PMC4094092",
+    "id": "21351303",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21351303/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4094092/",
+    "catalog_note": "The Northern California validation cohort covers the same health system and years as PMID 22523429. Their definitions and inclusion rules matter more than the similar case counts. No independent replication is assumed."
+  },
+  {
     "title": "Effectiveness of immunoglobulin replacement therapy on clinical outcome in patients with primary antibody deficiencies: results from a multicenter prospective cohort study.",
     "author": "Quinti",
     "year": "2011",
@@ -1850,6 +1907,18 @@
     "access": "Article results and figures"
   },
   {
+    "title": "Mycobacterial diseases and antitumour necrosis factor therapy in USA.",
+    "author": "Winthrop",
+    "year": "2013",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2011-200690",
+    "pmc": "",
+    "id": "22523429",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22523429/",
+    "access": "Abstract",
+    "catalog_note": "The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants."
+  },
+  {
     "title": "Human epidermal Langerhans cells maintain immune homeostasis in skin by activating skin resident regulatory T cells.",
     "author": "Seneschal",
     "year": "2012",
@@ -2041,6 +2110,17 @@
     "pmc": "",
     "id": "23312343",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23312343/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Adalimumab added to a treat-to-target strategy with methotrexate and intra-articular triamcinolone in early rheumatoid arthritis increased remission rates, function and quality of life. The OPERA Study: an investigator-initiated, randomised, double-blind, parallel-group, placebo-controlled trial.",
+    "author": "Hørslev-Petersen",
+    "year": "2014",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2012-202735",
+    "pmc": "",
+    "id": "23434570",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23434570/",
     "access": "Abstract"
   },
   {
@@ -2297,6 +2377,18 @@
     "access": "Abstract"
   },
   {
+    "title": "A treat-to-target strategy with methotrexate and intra-articular triamcinolone with or without adalimumab effectively reduces MRI synovitis, osteitis and tenosynovitis and halts structural damage progression in early rheumatoid arthritis: results from the OPERA randomised controlled trial.",
+    "author": "Axelsen",
+    "year": "2015",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2013-204537",
+    "pmc": "",
+    "id": "24412895",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24412895/",
+    "access": "Abstract",
+    "catalog_note": "OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol."
+  },
+  {
     "title": "Virus-specific antibody secreting cell, memory B-cell, and sero-antibody responses in the human influenza challenge model.",
     "author": "Huang",
     "year": "2014",
@@ -2469,6 +2561,17 @@
     "pmc": "",
     "id": "25060167",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25060167/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Mycobacterial diseases developed during anti-tumour necrosis factor-α therapy.",
+    "author": "Yoo",
+    "year": "2014",
+    "journal": "Eur Respir J",
+    "doi": "10.1183/09031936.00063514",
+    "pmc": "",
+    "id": "25102962",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25102962/",
     "access": "Abstract"
   },
   {
@@ -6184,6 +6287,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "TNF inhibitors increase the risk of nontuberculous mycobacteria in patients with seropositive rheumatoid arthritis in a mycobacterium tuberculosis endemic area.",
+    "author": "Park",
+    "year": "2022",
+    "journal": "Sci Rep",
+    "doi": "10.1038/s41598-022-07968-w",
+    "pmc": "PMC8901670",
+    "id": "35256729",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35256729/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8901670/",
+    "catalog_note": "These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ."
+  },
+  {
     "title": "Antibody decay, T cell immunity and breakthrough infections following two SARS-CoV-2 vaccine doses in inflammatory bowel disease patients treated with infliximab and vedolizumab.",
     "author": "Lin",
     "year": "2022",
@@ -7182,6 +7298,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Association of Tumor Necrosis Factor Inhibitors with the Risk of Nontuberculous Mycobacterial Infection in Patients with Rheumatoid Arthritis: A Nationwide Cohort Study.",
+    "author": "Park",
+    "year": "2023",
+    "journal": "J Clin Med",
+    "doi": "10.3390/jcm12226998",
+    "pmc": "",
+    "id": "38002613",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38002613/",
+    "access": "Article result excerpt",
+    "reading": "https://www.mdpi.com/2077-0383/12/22/6998",
+    "catalog_note": "These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Methods and Results text supplied the comparisons. The article also specifies age subgroups below and above 65."
+  },
+  {
     "title": "Addition of danicopan to ravulizumab or eculizumab in patients with paroxysmal nocturnal haemoglobinuria and clinically significant extravascular haemolysis (ALPHA): a double-blind, randomised, phase 3 trial.",
     "author": "Lee",
     "year": "2023",
@@ -8129,6 +8258,19 @@
     "id": "41167523",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41167523/",
     "access": "Abstract"
+  },
+  {
+    "title": "Rheumatoid arthritis and risk of non-tuberculous mycobacterial pulmonary disease: a nationwide longitudinal cohort study.",
+    "author": "Yang",
+    "year": "2025",
+    "journal": "BMJ Open Respir Res",
+    "doi": "10.1136/bmjresp-2025-003397",
+    "pmc": "PMC12666120",
+    "id": "41314664",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41314664/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12666120/",
+    "catalog_note": "These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Tables 1 and 2 give 60,315 patients with rheumatoid arthritis, consistent with the sum of both serological subgroups. The Results prose instead gives 60,375. Use the tables for denominators and rates."
   },
   {
     "title": "Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Prediction of Postprophylaxis CMV Disease in a Phase 3 Trial of Letermovir Versus Valganciclovir Prophylaxis in Donor CMV-Seropositive/Recipient CMV-Seronegative Kidney Transplant Recipients.",

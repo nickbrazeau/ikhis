@@ -58,6 +58,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00329784 | [25705822](#25705822) · [33592205](#33592205) · [29097103](#29097103) · [NCT00329784](#nct00329784) |
 | NCT00505375 | [21719096](#21719096) · [23962535](#23962535) |
 | NCT00574288 | [NCT00574288](#nct00574288) · [31558675](#31558675) |
+| NCT00660647 | [23434570](#23434570) · [24412895](#24412895) |
 | NCT00715104 | [25255802](#25255802) · [NCT00715104](#nct00715104) · [27216195](#27216195) |
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
@@ -469,6 +470,20 @@ J Infect Dis · [PMID 17109348](https://pubmed.ncbi.nlm.nih.gov/17109348/) · [D
 - Reported setting · United Kingdom
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant
 
+<a id="24412895"></a>
+### Axelsen 2015 · 24412895
+
+**A treat-to-target strategy with methotrexate and intra-articular triamcinolone with or without adalimumab effectively reduces MRI synovitis, osteitis and tenosynovitis and halts structural damage progression in early rheumatoid arthritis: results from the OPERA randomised controlled trial.**
+
+Ann Rheum Dis · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/) · [DOI](https://doi.org/10.1136/annrheumdis-2013-204537) · Abstract
+
+> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol.
+
+- Study · NCT00660647 · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis)
+- Reported setting · Denmark
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
+- Registered studies · [NCT00660647](#reg-nct00660647)
+
 <a id="16741580"></a>
 ### Bacchetta 2006 · 16741580
 
@@ -577,6 +592,16 @@ Minerva Pediatr · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/) ·
 - Study · PMID-26605703 · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Adolescent · Child
+
+<a id="11406520"></a>
+### Barrera 2001 · 11406520
+
+**Effects of treatment with a fully human anti-tumour necrosis factor alpha monoclonal antibody on the local and systemic homeostasis of interleukin 1 and TNFalpha in patients with rheumatoid arthritis.**
+
+Ann Rheum Dis · [PMID 11406520](https://pubmed.ncbi.nlm.nih.gov/11406520/) · [DOI](https://doi.org/10.1136/ard.60.7.660) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1753753/) · Abstract
+
+- Study · BARRERA2001-D2E7 · [Change in circulating and transcript measures of interleukin-1β](EVIDENCE.md#d2e7-systemic) · [Microscopic inflammation and cytokine staining in the knee](EVIDENCE.md#d2e7-local)
+- PubMed age headings · Aged · Middle Aged
 
 <a id="22778122"></a>
 ### Barrett 2012 · 22778122
@@ -3909,6 +3934,18 @@ Nat Commun · [PMID 31959757](https://pubmed.ncbi.nlm.nih.gov/31959757/) · [DOI
 - Participant groups · Pregnancy or postpartum (study description)
 - PubMed age headings · Pregnancy
 
+<a id="23434570"></a>
+### Hørslev-Petersen 2014 · 23434570
+
+**Adalimumab added to a treat-to-target strategy with methotrexate and intra-articular triamcinolone in early rheumatoid arthritis increased remission rates, function and quality of life. The OPERA Study: an investigator-initiated, randomised, double-blind, parallel-group, placebo-controlled trial.**
+
+Ann Rheum Dis · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/) · [DOI](https://doi.org/10.1136/annrheumdis-2012-202735) · Abstract
+
+- Study · NCT00660647 · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission)
+- Reported setting · Denmark
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT00660647](#reg-nct00660647)
+
 <a id="30593798"></a>
 ### Høydahl 2019 · 30593798
 
@@ -4216,6 +4253,16 @@ Am J Med · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/) · [DOI](ht
 
 - Study · JOYCE1980-FELTY · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
 - PubMed age headings · Aged · Middle Aged
+
+<a id="19576745"></a>
+### Jun 2009 · 19576745
+
+**Nontuberculous mycobacteria isolated during the treatment of pulmonary tuberculosis.**
+
+Respir Med · [PMID 19576745](https://pubmed.ncbi.nlm.nih.gov/19576745/) · [DOI](https://doi.org/10.1016/j.rmed.2009.05.025) · Abstract
+
+- Study · JUN2009-PULMONARY · [Additional mycobacteria found during pulmonary tuberculosis treatment](EVIDENCE.md#jun-ntm)
+- PubMed age headings · Adult · Middle Aged
 
 <a id="28411047"></a>
 ### Justus 2019 · 28411047
@@ -6672,6 +6719,32 @@ J Infect · [PMID 27394404](https://pubmed.ncbi.nlm.nih.gov/27394404/) · [DOI](
 - Reported setting · South Korea
 - PubMed age headings · Adult · Middle Aged · Young Adult
 
+<a id="35256729"></a>
+### Park 2022 · 35256729
+
+**TNF inhibitors increase the risk of nontuberculous mycobacteria in patients with seropositive rheumatoid arthritis in a mycobacterium tuberculosis endemic area.**
+
+Sci Rep · [PMID 35256729](https://pubmed.ncbi.nlm.nih.gov/35256729/) · [DOI](https://doi.org/10.1038/s41598-022-07968-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8901670/) · Article and tables
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ.
+
+- Study · PARK2022-NHIS · [First principal diagnosis code for nontuberculous mycobacterial infection](EVIDENCE.md#nhis-index-ntm) · [Tuberculosis recorded by diagnosis and registration codes](EVIDENCE.md#nhis-index-tb)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · South Korea
+
+<a id="38002613"></a>
+### Park 2023 · 38002613
+
+**Association of Tumor Necrosis Factor Inhibitors with the Risk of Nontuberculous Mycobacterial Infection in Patients with Rheumatoid Arthritis: A Nationwide Cohort Study.**
+
+J Clin Med · [PMID 38002613](https://pubmed.ncbi.nlm.nih.gov/38002613/) · [DOI](https://doi.org/10.3390/jcm12226998) · [Reviewed copy](https://www.mdpi.com/2077-0383/12/22/6998) · Article result excerpt
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Methods and Results text supplied the comparisons. The article also specifies age subgroups below and above 65.
+
+- Study · PARK2023-NHIS · [First recorded nontuberculous mycobacterial infection using the A31 code family](EVIDENCE.md#nhis-same-date)
+- Participant groups · Adults (study description)
+- Reported setting · South Korea
+
 <a id="35572992"></a>
 ### Parodis 2022 · 35572992
 
@@ -8163,6 +8236,16 @@ ClinicalTrials.gov · [NCT01985126](https://clinicaltrials.gov/study/NCT01985126
 - Participant groups · Adults, Older adults (registry baseline)
 - Registered studies · [NCT01985126](#reg-nct01985126)
 
+<a id="12905468"></a>
+### Smeets 2003 · 12905468
+
+**Tumor necrosis factor alpha blockade reduces the synovial cell infiltrate early after initiation of treatment, but apparently not by induction of apoptosis in synovial tissue.**
+
+Arthritis Rheum · [PMID 12905468](https://pubmed.ncbi.nlm.nih.gov/12905468/) · [DOI](https://doi.org/10.1002/art.11098) · Abstract
+
+- Study · SMEETS2003-SYNOVIUM · [Macrophages in the lining of an inflamed joint](EVIDENCE.md#synovial-macrophages) · [Evidence of programmed cell death in joint tissue](EVIDENCE.md#synovial-death)
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
 <a id="33206257"></a>
 ### Smits 2021 · 33206257
 
@@ -9287,6 +9370,16 @@ J Clin Oncol · [PMID 34618601](https://pubmed.ncbi.nlm.nih.gov/34618601/) · [D
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT02910583](#reg-nct02910583)
 
+<a id="18975323"></a>
+### Wijbrandts 2008 · 18975323
+
+**Analysis of apoptosis in peripheral blood and synovial tissue very early after initiation of infliximab treatment in rheumatoid arthritis patients.**
+
+Arthritis Rheum · [PMID 18975323](https://pubmed.ncbi.nlm.nih.gov/18975323/) · [DOI](https://doi.org/10.1002/art.23989) · Abstract
+
+- Study · WIJBRANDTS2008-RA · [Early tissue evidence of apoptosis](EVIDENCE.md#synovial-early) · [Circulating lymphocyte counts after therapy](EVIDENCE.md#synovial-blood)
+- PubMed age headings · Middle Aged
+
 <a id="37095249"></a>
 ### Wilkins 2023 · 37095249
 
@@ -9371,6 +9464,32 @@ Lancet · [PMID 29856344](https://pubmed.ncbi.nlm.nih.gov/29856344/) · [DOI](ht
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT01229267](#reg-nct01229267) · [EUDRACT-2010-020150-34](#reg-eudract-2010-020150-34)
+
+<a id="21351303"></a>
+### Winthrop 2011 · 21351303
+
+**The reliability of diagnostic coding and laboratory data to identify tuberculosis and nontuberculous mycobacterial disease among rheumatoid arthritis patients using anti-tumor necrosis factor therapy.**
+
+Pharmacoepidemiol Drug Saf · [PMID 21351303](https://pubmed.ncbi.nlm.nih.gov/21351303/) · [DOI](https://doi.org/10.1002/pds.2049) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4094092/) · Article results and figures
+
+> Catalog note · The Northern California validation cohort covers the same health system and years as PMID 22523429. Their definitions and inclusion rules matter more than the similar case counts. No independent replication is assumed.
+
+- Study · WINTHROP2011-VALIDATE · [Recognition of nontuberculous mycobacterial disease in coded records](EVIDENCE.md#kp-ntm-validation) · [Active tuberculosis compared with diagnostic codes](EVIDENCE.md#kp-tb-validation) · [Proportion of culture-positive people meeting clinical criteria](EVIDENCE.md#kp-ntm-culture)
+- Reported setting · United States
+
+<a id="22523429"></a>
+### Winthrop 2013 · 22523429
+
+**Mycobacterial diseases and antitumour necrosis factor therapy in USA.**
+
+Ann Rheum Dis · [PMID 22523429](https://pubmed.ncbi.nlm.nih.gov/22523429/) · [DOI](https://doi.org/10.1136/annrheumdis-2011-200690) · Abstract
+
+> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants.
+
+- Study · WINTHROP2013-INCIDENCE · [Nontuberculous mycobacterial disease after starting a TNF inhibitor](EVIDENCE.md#kp-rate-ntm) · [Tuberculosis after starting a TNF inhibitor](EVIDENCE.md#kp-rate-tb)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Middle Aged
 
 <a id="25795907"></a>
 ### Winthrop 2016 · 25795907
@@ -9484,6 +9603,20 @@ J Acquir Immune Defic Syndr · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/1
 - Study · Yamanaka influenza cohort · [Antibody response according to baseline antibody and CD4 count](EVIDENCE.md#uptake-antibodies) · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness)
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="41314664"></a>
+### Yang 2025 · 41314664
+
+**Rheumatoid arthritis and risk of non-tuberculous mycobacterial pulmonary disease: a nationwide longitudinal cohort study.**
+
+BMJ Open Respir Res · [PMID 41314664](https://pubmed.ncbi.nlm.nih.gov/41314664/) · [DOI](https://doi.org/10.1136/bmjresp-2025-003397) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12666120/) · Article and tables
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Tables 1 and 2 give 60,315 patients with rheumatoid arthritis, consistent with the sum of both serological subgroups. The Results prose instead gives 60,375. Use the tables for denominators and rates.
+
+- Study · YANG2025-NHIS · [Pulmonary nontuberculous mycobacterial disease by repeated diagnoses](EVIDENCE.md#nhis-arthritis) · [Pulmonary disease claims in two arthritis groups against a common reference](EVIDENCE.md#nhis-serology)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · South Korea
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="39567784"></a>
 ### Yayon 2024 · 39567784
 
@@ -9516,6 +9649,16 @@ Sci Rep · [PMID 26119962](https://pubmed.ncbi.nlm.nih.gov/26119962/) · [DOI](h
 
 - Study · SWEDEN-SCN · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
+<a id="25102962"></a>
+### Yoo 2014 · 25102962
+
+**Mycobacterial diseases developed during anti-tumour necrosis factor-α therapy.**
+
+Eur Respir J · [PMID 25102962](https://pubmed.ncbi.nlm.nih.gov/25102962/) · [DOI](https://doi.org/10.1183/09031936.00063514) · Abstract
+
+- Study · YOO2014-TNF · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm) · [Tuberculosis at entry and during treatment](EVIDENCE.md#yoo-tb)
+- PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="26409243"></a>
 ### Young 2016 · 26409243
@@ -10135,6 +10278,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 75 Years
 - Registry location summary · Canada
 - Linked reports · [26893500](#26893500)
+
+<a id="reg-nct00660647"></a>
+### [NCT00660647](https://clinicaltrials.gov/study/NCT00660647) · Optimized Treatment Algorithm for Patients With Early Rheumatoid Arthritis (RA)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Denmark
+- Linked reports · [23434570](#23434570) · [24412895](#24412895)
 
 <a id="reg-nct00685373"></a>
 ### [NCT00685373](https://clinicaltrials.gov/study/NCT00685373) · Efficacy and Safety of ACZ885 in Patients With the Following Cryopyrin-associated Periodic Syndromes: Familial Cold Autoinflammatory Syndrome, Muckle-Wells Syndrome, or Neonatal Onset Multisystem Inflammatory Disease

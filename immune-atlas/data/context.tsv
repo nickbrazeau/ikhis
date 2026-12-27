@@ -1566,3 +1566,26 @@ lee-conversion	Functional test on a sample	Response classification	Multiple site
 lee-course	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Mycobacterial	Therapy or care strategy	Selected cases
 kim-change	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
 kim-disease	-	-	Clinical follow-up	New event	Defined study endpoint	Mycobacterial	Therapy or care strategy	Marker-defined groups
+synovial-macrophages	Assigned treatment or comparison	Cell abundance	Joint	-	-	-	-	-
+synovial-death	Assigned treatment or comparison	Cell state or expression	Joint	-	-	-	-	-
+synovial-early	Treatment in clinical care	Cell state or expression	Joint	-	-	-	-	-
+synovial-blood	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+d2e7-systemic	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+d2e7-local	Assigned treatment or comparison	Cell state or expression	Joint	-	-	-	-	-
+opera-low	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+opera-remission	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+opera-imaging	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
+opera-synovitis	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
+nhis-index-ntm	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
+nhis-index-tb	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
+nhis-same-date	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
+nhis-arthritis	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Disease cohort under follow-up	Observational groups
+nhis-serology	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Disease cohort under follow-up	Observational groups
+kp-ntm-validation	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Selected cases
+kp-tb-validation	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Selected cases
+kp-ntm-culture	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Selected cases
+kp-rate-ntm	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
+kp-rate-tb	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
+yoo-ntm	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
+yoo-tb	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
+jun-ntm	-	-	Airway	Detection or carriage	Laboratory detection	Mycobacterial	Course in diagnosed cases	Descriptive follow-up

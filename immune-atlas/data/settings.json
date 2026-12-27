@@ -1428,6 +1428,32 @@
     "limit": "Observing an immunoglobulin decline and an infection during the same follow-up does not establish their order. Pooled publications may reuse individual trials."
   },
   {
+    "id": "mycobacterial-treatment",
+    "name": "Mycobacterial diagnoses during TNF inhibition",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "nhis-index-ntm",
+      "nhis-index-tb",
+      "nhis-same-date",
+      "kp-ntm-validation",
+      "kp-ntm-culture",
+      "kp-tb-validation",
+      "kp-rate-ntm",
+      "kp-rate-tb",
+      "yoo-ntm",
+      "yoo-tb"
+    ],
+    "terms": [
+      "pt.anti-tnf-therapy",
+      "state.ra",
+      "ev.ntm-infection-or-disease",
+      "ev.tb-disease"
+    ],
+    "who": "Inflammatory disease cohorts, including people treated for rheumatoid arthritis. Some reports investigate the validity of cases in clinical records.",
+    "comparison": "Compare treatment starts with matched dates or diagnosis dates separately. Separate case validation from estimates of incidence.",
+    "limit": "The two Northern California reports share a clinical setting and years. Korean national analyses can also share participants. A code or a positive specimen can fail to meet a disease definition."
+  },
+  {
     "id": "cd38",
     "name": "Myeloma during CD38-directed therapy",
     "group": "Immune-directed treatment",
@@ -1864,6 +1890,23 @@
     "who": "Children entered two surgical series because of recurrent tonsillitis or sleep apnea. The illness histories largely preceded the tissue examination.",
     "comparison": "Read each series within its own recruitment group and compare lymphoid measurements in tissue obtained at surgery with the recorded indication.",
     "limit": "Both groups underwent surgery. Tissue collected after repeated episodes can reflect previous illness. The comparison does not estimate future incidence in the general population."
+  },
+  {
+    "id": "arthritis-background",
+    "name": "Rheumatoid arthritis and pulmonary diagnoses",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "nhis-arthritis",
+      "nhis-serology"
+    ],
+    "terms": [
+      "state.ra",
+      "ev.infection-code",
+      "ev.ntm-infection-or-disease"
+    ],
+    "who": "Adults with rheumatoid arthritis and controls in the same national insurance system.",
+    "comparison": "Compare arthritis status, then the two recorded serological subgroups against a shared reference.",
+    "limit": "The cohort omits the first year after diagnosis. Treatment choices and underlying lung conditions differ, and codes cannot confirm all clinical criteria."
   },
   {
     "id": "dry-mouth",
@@ -2312,7 +2355,8 @@
       "step-stable",
       "step-relapse",
       "step-later",
-      "step-mortality"
+      "step-mortality",
+      "jun-ntm"
     ],
     "terms": [
       "event.covid",

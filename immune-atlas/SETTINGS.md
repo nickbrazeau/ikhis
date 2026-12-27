@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 119 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 121 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,11 +24,11 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [BTK inhibitor treatment in leukemia](#btki) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Lymphocyte depletion and follow-up in multiple sclerosis](#ms-courses) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Repeated tuberculosis screening during biologic therapy](#biologic-retest) · [Residual disease and continued treatment](#cap-leukemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [BTK inhibitor treatment in leukemia](#btki) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Lymphocyte depletion and follow-up in multiple sclerosis](#ms-courses) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Mycobacterial diagnoses during TNF inhibition](#mycobacterial-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Repeated tuberculosis screening during biologic therapy](#biologic-retest) · [Residual disease and continued treatment](#cap-leukemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
-[Absent or impaired splenic function](#splenic) · [Acute deterioration of cirrhosis](#cirrhosis) · [Atopic dermatitis and inherited barrier variation](#eczema-history) · [Cardiac, lung and other surgery](#operation) · [Chronic airway disease and respiratory episodes](#airway-history) · [Chronic intestinal disease and tissue findings](#mucosal-history) · [Clinical follow-up after a lupus diagnosis](#lupus-register) · [Cystic fibrosis and primary ciliary dyskinesia](#airway-clearance) · [Recurrent tonsillitis and surgical referral](#tonsil-history) · [Sjögren disease and oral findings](#dry-mouth) · [Trauma and the early critical care course](#trauma)
+[Absent or impaired splenic function](#splenic) · [Acute deterioration of cirrhosis](#cirrhosis) · [Atopic dermatitis and inherited barrier variation](#eczema-history) · [Cardiac, lung and other surgery](#operation) · [Chronic airway disease and respiratory episodes](#airway-history) · [Chronic intestinal disease and tissue findings](#mucosal-history) · [Clinical follow-up after a lupus diagnosis](#lupus-register) · [Cystic fibrosis and primary ciliary dyskinesia](#airway-clearance) · [Recurrent tonsillitis and surgical referral](#tonsil-history) · [Rheumatoid arthritis and pulmonary diagnoses](#arthritis-background) · [Sjögren disease and oral findings](#dry-mouth) · [Trauma and the early critical care course](#trauma)
 
 ## Prevention and community follow-up
 
@@ -1380,6 +1380,30 @@ Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [
 - PMID-38343112 · [Rates of serious infection by immunoglobulin class](EVIDENCE.md#ms-ig-classes)
 - PMID-39399100 · [Participants and episodes of serious infection excluding COVID-19](EVIDENCE.md#ms-serious)
 
+<a id="mycobacterial-treatment"></a>
+### Mycobacterial diagnoses during TNF inhibition
+
+Inflammatory disease cohorts, including people treated for rheumatoid arthritis. Some reports investigate the validity of cases in clinical records.
+
+**Comparison** — Compare treatment starts with matched dates or diagnosis dates separately. Separate case validation from estimates of incidence.
+
+**Limits** — The two Northern California reports share a clinical setting and years. Korean national analyses can also share participants. A code or a positive specimen can fail to meet a disease definition.
+
+Dictionary · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Non-tuberculous mycobacterial infection or disease](DICTIONARY.md#ev.ntm-infection-or-disease) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records) · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
+
+- PARK2022-NHIS · [First principal diagnosis code for nontuberculous mycobacterial infection](EVIDENCE.md#nhis-index-ntm)
+- PARK2022-NHIS · [Tuberculosis recorded by diagnosis and registration codes](EVIDENCE.md#nhis-index-tb)
+- PARK2023-NHIS · [First recorded nontuberculous mycobacterial infection using the A31 code family](EVIDENCE.md#nhis-same-date)
+- WINTHROP2011-VALIDATE · [Recognition of nontuberculous mycobacterial disease in coded records](EVIDENCE.md#kp-ntm-validation)
+- WINTHROP2011-VALIDATE · [Proportion of culture-positive people meeting clinical criteria](EVIDENCE.md#kp-ntm-culture)
+- WINTHROP2011-VALIDATE · [Active tuberculosis compared with diagnostic codes](EVIDENCE.md#kp-tb-validation)
+- WINTHROP2013-INCIDENCE · [Nontuberculous mycobacterial disease after starting a TNF inhibitor](EVIDENCE.md#kp-rate-ntm)
+- WINTHROP2013-INCIDENCE · [Tuberculosis after starting a TNF inhibitor](EVIDENCE.md#kp-rate-tb)
+- YOO2014-TNF · [Nontuberculous mycobacterial disease at entry and during treatment](EVIDENCE.md#yoo-ntm)
+- YOO2014-TNF · [Tuberculosis at entry and during treatment](EVIDENCE.md#yoo-tb)
+
 <a id="cd38"></a>
 ### Myeloma during CD38-directed therapy
 
@@ -1794,6 +1818,22 @@ Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selec
 
 - SD-TONSIL-1 · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes)
 - SD-TONSIL-2 · [Recurrent tonsillitis as the indication for surgery](EVIDENCE.md#tonsil-history-two)
+
+<a id="arthritis-background"></a>
+### Rheumatoid arthritis and pulmonary diagnoses
+
+Adults with rheumatoid arthritis and controls in the same national insurance system.
+
+**Comparison** — Compare arthritis status, then the two recorded serological subgroups against a shared reference.
+
+**Limits** — The cohort omits the first year after diagnosis. Treatment choices and underlying lung conditions differ, and codes cannot confirm all clinical criteria.
+
+Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code) · [Non-tuberculous mycobacterial infection or disease](DICTIONARY.md#ev.ntm-infection-or-disease)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+- YANG2025-NHIS · [Pulmonary nontuberculous mycobacterial disease by repeated diagnoses](EVIDENCE.md#nhis-arthritis)
+- YANG2025-NHIS · [Pulmonary disease claims in two arthritis groups against a common reference](EVIDENCE.md#nhis-serology)
 
 <a id="dry-mouth"></a>
 ### Sjögren disease and oral findings
@@ -2236,7 +2276,7 @@ Some patients entered treatment trials after hospital admission. Others were rec
 
 Dictionary · [COVID-19](DICTIONARY.md#event.covid) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Prednisone](DICTIONARY.md#drug.prednisone)
 
-Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb) · [Life after hospital discharge](ATLAS.md#covid-rehabilitation) · [Inflammation, survival and lung function](ATLAS.md#acute-survival) · [Early stability and later illness](ATLAS.md#pneumonia-course)
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb) · [Life after hospital discharge](ATLAS.md#covid-rehabilitation) · [Inflammation, survival and lung function](ATLAS.md#acute-survival) · [Early stability and later illness](ATLAS.md#pneumonia-course) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 - BLANTYRE-PTB · [Participants reporting one or more respiratory symptoms](EVIDENCE.md#blantyre-symptoms)
 - BLANTYRE-PTB · [Bronchiectasis in at least one lobe at treatment completion](EVIDENCE.md#blantyre-imaging)
@@ -2252,6 +2292,7 @@ Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb) · [Life
 - NCT00973154 · [Recurrent pneumonia](EVIDENCE.md#step-relapse)
 - NCT00973154 · [Secondary infections across sites](EVIDENCE.md#step-later)
 - NCT00973154 · [Time to death from any cause](EVIDENCE.md#step-mortality)
+- JUN2009-PULMONARY · [Additional mycobacteria found during pulmonary tuberculosis treatment](EVIDENCE.md#jun-ntm)
 
 <a id="diabetic-ulcer"></a>
 ### An established foot ulcer in diabetes

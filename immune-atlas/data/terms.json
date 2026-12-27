@@ -6449,7 +6449,8 @@
     "apart": "A result against one named agent need not apply to all TNF inhibitors or to comparison with placebo.",
     "type": "perturbation",
     "aliases": [
-      "Anti-TNF antibody adalimumab"
+      "Anti-TNF antibody adalimumab",
+      "D2E7"
     ]
   },
   {
@@ -8071,6 +8072,80 @@
     "type": "clinical event",
     "aliases": [
       "Opportunistic infection report"
+    ]
+  },
+  {
+    "id": "read.synovial-signal",
+    "label": "Protein staining in the joint lining",
+    "definition": "The amount or distribution of staining for a particular protein in a sample of synovial tissue. A score can concern an anatomical layer or vessels within the tissue.",
+    "apart": "Both the mix of cells and expression within cells can change the score. Circulating protein levels have a different source population.",
+    "type": "host measurement",
+    "aliases": [
+      "Synovial immunostaining"
+    ]
+  },
+  {
+    "id": "read.ra-low",
+    "label": "Low disease activity by DAS28-CRP",
+    "definition": "Activity below a study threshold on a composite arthritis score based on assessment of 28 joints and including a blood inflammatory marker.",
+    "apart": "The cut point for low activity is less stringent than that for remission. Imaging can still show inflammation.",
+    "type": "host measurement",
+    "aliases": [
+      "DAS28CRP <3.2",
+      "Low arthritis disease activity"
+    ]
+  },
+  {
+    "id": "design.index-date",
+    "label": "Start of observation",
+    "definition": "The event or date from which an analysis counts time and looks for outcomes.",
+    "apart": "Starting at diagnosis in one group and treatment initiation in another can select different parts of the clinical course.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Index date",
+      "Time zero"
+    ]
+  },
+  {
+    "id": "design.case-validation",
+    "label": "Clinical validation of recorded diagnoses",
+    "definition": "Checking the events found by a rule against a separate clinical assessment or record review.",
+    "apart": "The proportion of detected events that qualify and the fraction of true cases the rule finds have different denominators. Neither establishes how many events were missed by both methods.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Validation of diagnostic coding",
+      "Case review"
+    ]
+  },
+  {
+    "id": "design.positive-prediction",
+    "label": "Positive predictive value",
+    "definition": "The proportion of positive results that meet the reference definition of a case in the population studied.",
+    "apart": "Sensitivity starts instead from all reference cases. Both depend on how reference cases were identified. The positive predictive value also depends on how common the condition is.",
+    "type": "design or analysis term",
+    "aliases": [
+      "PPV"
+    ]
+  },
+  {
+    "id": "site.synovium",
+    "label": "Synovial membrane of a joint",
+    "definition": "The tissue lining the inner surface of a synovial joint capsule. A biopsy can distinguish a lining layer and deeper tissue.",
+    "apart": "A joint examination, an image of inflammation and a count in a sampled area of the lining provide different information.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Joint synovium",
+      "Synovial lining"
+    ]
+  },
+  {
+    "id": "site.tendon-sheath",
+    "label": "Tendon sheath",
+    "definition": "A sleeve around a tendon that allows movement relative to nearby tissues.",
+    "apart": "An image of inflammation around a tendon is a different finding from inflammation in the joint lining.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "Tendon sheath"
     ]
   }
 ]

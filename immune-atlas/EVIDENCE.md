@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-773 HOST · 680 PATHOGEN · 114 CONTEXT
+783 HOST · 693 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -4872,7 +4872,7 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 
 Abstract · Abstract, paired result
 
-Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 [Measurement index and dictionary terms](MEASURES.md#tb-pair)
 
@@ -16166,7 +16166,7 @@ Article and tables · Figure 1 and Table 2, enrollment and test conversion
 
 > Catalog note · Analysis is limited to the 50 people with two rounds of rescreening. Reversion counts follow the two five-person groups reported in the abstract and Results. The later summary fraction for persistent positives has an unclear denominator and is omitted.
 
-Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 [Measurement index and dictionary terms](MEASURES.md#athens-positive)
 
@@ -16273,6 +16273,210 @@ Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
 [Measurement index and dictionary terms](MEASURES.md#kim-change)
+
+<a id="synovial-macrophages"></a>
+### synovial-macrophages · Macrophages in the lining of an inflamed joint
+
+**The lining macrophage count fell significantly from baseline in the infliximab arm. The authors did not report such a fall on placebo.** The abstract supplies no between-group contrast or interval.
+
+- Randomized placebo-controlled comparison before crossover · 24 people with active rheumatoid arthritis · Same joint before and after treatment
+- Index · Rheumatic disease · Assigned treatment or comparison · Cell abundance · Joint
+- Comparison — Change from baseline in the infliximab and placebo groups
+- Denominator — 12 assigned infliximab and 12 placebo. The abstract gives no separate counts of evaluable tissue.
+- Window — 48 hours, before crossover
+- Limits — A difference in within-arm significance cannot establish a treatment difference. Other cell populations showed less definite changes.
+
+[Smeets 2003](SOURCES.md#12905468) · SMEETS2003-SYNOVIUM · [PMID 12905468](https://pubmed.ncbi.nlm.nih.gov/12905468/)
+
+Abstract · Abstract, first two results sentences
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
+
+[Measurement index and dictionary terms](MEASURES.md#synovial-macrophages)
+
+<a id="synovial-death"></a>
+### synovial-death · Evidence of programmed cell death in joint tissue
+
+**No increase in apoptotic cells was detected following treatment.** The abstract supplies neither a count nor an interval for the change.
+
+- Randomized placebo-controlled comparison before crossover · 24 people with active rheumatoid arthritis · Synovial biopsy
+- Index · Rheumatic disease · Assigned treatment or comparison · Cell state or expression · Joint
+- Comparison — Before and after infliximab in the trial
+- Denominator — 12 assigned infliximab and 12 placebo. The abstract gives no separate counts of evaluable tissue.
+- Window — Early repeat sample at 48 hours. Placebo patients subsequently crossed over.
+- Limits — The finding is conditional on the sampled tissue and times. It leaves several explanations for a lower local cell count, including changes in entry or residence.
+
+[Smeets 2003](SOURCES.md#12905468) · SMEETS2003-SYNOVIUM · [PMID 12905468](https://pubmed.ncbi.nlm.nih.gov/12905468/)
+
+Abstract · Abstract, results on apoptosis and sequence of biopsies
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
+
+[Measurement index and dictionary terms](MEASURES.md#synovial-death)
+
+<a id="synovial-early"></a>
+### synovial-early · Early tissue evidence of apoptosis
+
+**The authors found no clear induction of apoptosis except in one patient at 24 hours.** Descriptive finding in small samples with different sampling times.
+
+- Paired tissue and blood assessments with separate sampling times · Patients with rheumatoid arthritis starting infliximab · Synovial tissue
+- Index · Rheumatic disease · Treatment in clinical care · Cell state or expression · Joint
+- Comparison — Findings relative to pretreatment tissue in two small groups
+- Denominator — Five follow-up samples at one hour and five at 24 hours
+- Window — First 24 hours
+- Limits — Each patient did not contribute tissue at every time. An isolated positive finding gives no population frequency.
+
+[Wijbrandts 2008](SOURCES.md#18975323) · WIJBRANDTS2008-RA · [PMID 18975323](https://pubmed.ncbi.nlm.nih.gov/18975323/)
+
+Abstract · Abstract, tissue sample sizes and early apoptosis findings
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
+
+[Measurement index and dictionary terms](MEASURES.md#synovial-early)
+
+<a id="synovial-blood"></a>
+### synovial-blood · Circulating lymphocyte counts after therapy
+
+**Lymphocyte counts were higher within one hour.** P &lt; 0.05. No absolute change or interval in the abstract.
+
+- Paired tissue and blood assessments with separate sampling times · Patients with rheumatoid arthritis starting infliximab · Peripheral blood
+- Index · Rheumatic disease · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — After initiation versus pretreatment
+- Denominator — 21 people with blood assessed
+- Window — One hour, with a further blood assessment at 24 hours
+- Limits — A circulating lymphocyte count and a tissue macrophage count refer to different cell populations. They cannot be used as a balance of cells leaving and entering the joint.
+
+[Wijbrandts 2008](SOURCES.md#18975323) · WIJBRANDTS2008-RA · [PMID 18975323](https://pubmed.ncbi.nlm.nih.gov/18975323/)
+
+Abstract · Abstract, first blood count result
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
+
+[Measurement index and dictionary terms](MEASURES.md#synovial-blood)
+
+<a id="d2e7-systemic"></a>
+### d2e7-systemic · Change in circulating and transcript measures of interleukin-1β
+
+**Circulating IL-1β protein remained low. IL-1β messenger RNA fell by the first day and remained lower at day 14.** Reported P = 0.002 for messenger RNA. No group difference with interval in the abstract.
+
+- Placebo-controlled trial with a consenting biopsy subset · Rheumatoid arthritis patients participating at one centre of an early D2E7 study · Blood
+- Index · Rheumatic disease · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Comparison — Post-treatment findings relative to baseline in a placebo-controlled study
+- Denominator — 39 assigned antibody and 11 placebo at the study centre
+- Window — Days 1 and 14
+- Limits — Transcript and protein measurements have different scales. A low starting protein value may limit the observable fall.
+
+[Barrera 2001](SOURCES.md#11406520) · BARRERA2001-D2E7 · [PMID 11406520](https://pubmed.ncbi.nlm.nih.gov/11406520/)
+
+Abstract · Abstract, systemic IL-1β results
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
+
+[Measurement index and dictionary terms](MEASURES.md#d2e7-systemic)
+
+<a id="d2e7-local"></a>
+### d2e7-local · Microscopic inflammation and cytokine staining in the knee
+
+**The authors found no consistent change in local staining. A tendency toward less endothelial IL-1β staining did not reach conventional significance.** Reported P = 0.06 for this staining comparison. No interval in the abstract.
+
+- Placebo-controlled trial with a consenting biopsy subset · Rheumatoid arthritis patients participating at one centre of an early D2E7 study · Synovial tissue
+- Index · Rheumatic disease · Assigned treatment or comparison · Cell state or expression · Joint
+- Comparison — Pretreatment and repeat biopsies
+- Denominator — 25 consenting patients from the 50 at the centre
+- Window — Day 14
+- Limits — The biopsied group was selected by consent. A blood change can coexist with an uncertain local result, and these observations do not establish their within-person correspondence.
+
+[Barrera 2001](SOURCES.md#11406520) · BARRERA2001-D2E7 · [PMID 11406520](https://pubmed.ncbi.nlm.nih.gov/11406520/)
+
+Abstract · Abstract, biopsy subset and immunohistology results
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
+
+[Measurement index and dictionary terms](MEASURES.md#d2e7-local)
+
+<a id="opera-low"></a>
+### opera-low · Low disease activity by DAS28-CRP below 3.2
+
+**80% vs 76% reached the primary activity target.** P = 0.65. The abstract supplies no interval for the difference.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Joint examination with laboratory assessment
+- Index · Rheumatic disease · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 89 assigned additional adalimumab and 91 placebo
+- Window — 12 months
+- Limits — The analysis carried forward last observations. Subsequent therapy could change with response, so the comparison concerns two strategies.
+
+[Hørslev-Petersen 2014](SOURCES.md#23434570) · NCT00660647 · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/)
+
+Abstract · Abstract, primary objective and 12-month results
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-low)
+
+<a id="opera-remission"></a>
+### opera-remission · Remission by DAS28-CRP below 2.6
+
+**74% vs 49% met the lower threshold for remission.** Reported P values ranged from 0.0008 to 0.014 across the four remission criteria. No separate interval in the abstract.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Joint examination with laboratory assessment
+- Index · Rheumatic disease · Assigned treatment or comparison · Response classification · Blood with paired assessment
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 89 assigned additional adalimumab and 91 placebo
+- Window — 12 months
+- Limits — Remission was secondary. The two thresholds classify the same people. Results cannot be added or interpreted as replications.
+
+[Hørslev-Petersen 2014](SOURCES.md#23434570) · NCT00660647 · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/)
+
+Abstract · Abstract, first of four remission criteria
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-remission)
+
+<a id="opera-imaging"></a>
+### opera-imaging · Inflammation around the tendons on hand MRI
+
+**Mean tenosynovitis scores were 1.3 vs 3.9, with medians of 0 vs 2.** Reported P &lt; 0.035. No interval or visit denominator in the abstract.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Right hand
+- Index · Rheumatic disease · Assigned treatment or comparison · Tissue structure · Joint
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 42 assigned additional adalimumab and 43 placebo in the imaging report
+- Window — Month 6
+- Limits — This is one of multiple tissue scores. Imaging in a subset cannot explain the clinical treatment comparison in the full trial.
+
+[Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
+
+Abstract · Abstract, month 6 tenosynovitis finding
+
+> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol.
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-imaging)
+
+<a id="opera-synovitis"></a>
+### opera-synovitis · Change in hand synovitis on MRI
+
+**Mean change was −3.7 points and median change −3.0.** Reported P &lt; 0.0001 for change over time. No interval in the abstract.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Right hand
+- Index · Rheumatic disease · Assigned treatment or comparison · Tissue structure · Joint
+- Comparison — Follow-up vs baseline, both treatment strategies combined
+- Denominator — 85 in the imaging report. Numbers with each scan are absent from the abstract.
+- Window — 12 months
+- Limits — This pooled change does not compare additional adalimumab with placebo. The primary clinical endpoint concerned low disease activity across 28 joints.
+
+[Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
+
+Abstract · Abstract, inflammation scores over one year
+
+> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol.
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-synovitis)
 
 ## PATHOGEN
 
@@ -32083,6 +32287,312 @@ Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
 [Measurement index and dictionary terms](MEASURES.md#kim-disease)
+
+<a id="nhis-index-ntm"></a>
+### nhis-index-ntm · First principal diagnosis code for nontuberculous mycobacterial infection
+
+**26 vs 60 events, or 328.1 vs 187.4 per 100,000 person-years. Adjusted hazard ratio 1.751.** 95% CI 1.105–2.774.
+
+- Matched claims analysis with treatment and diagnosis as different starting points · South Korean adults with seropositive rheumatoid arthritis identified in 2009–2010 · Insurance claims
+- Index · Rheumatic disease · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
+- Comparison — TNF inhibitor use vs no use, matched on age, sex and comorbidity
+- Denominator — 1,089 TNF inhibitor users and 4,356 people without recorded TNF inhibitor treatment. Follow-up of 7,925 vs 32,011 person-years.
+- Window — From first prescription vs arthritis diagnosis through the end of 2016
+- Limits — The outcome required one principal A31 diagnosis. The groups entered follow-up at different points in care. Differences in disease activity and prior therapy can remain after matching.
+
+[Park 2022](SOURCES.md#35256729) · PARK2022-NHIS · [PMID 35256729](https://pubmed.ncbi.nlm.nih.gov/35256729/)
+
+Article and tables · Methods, index date and outcome definition. Table 2, NTM row with treatment group first.
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#nhis-index-ntm)
+
+<a id="nhis-index-tb"></a>
+### nhis-index-tb · Tuberculosis recorded by diagnosis and registration codes
+
+**27 vs 80 events, or 340.9 vs 251.1 per 100,000 person-years. Adjusted hazard ratio 1.352.** 95% CI 0.874–2.091.
+
+- Matched claims analysis with treatment and diagnosis as different starting points · South Korean adults with seropositive rheumatoid arthritis identified in 2009–2010 · Insurance and registry records
+- Index · Rheumatic disease · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
+- Comparison — TNF inhibitor use vs no use, matched on age, sex and comorbidity
+- Denominator — 1,089 TNF inhibitor users and 4,356 people without recorded TNF inhibitor treatment. Follow-up of 7,920 vs 31,863 person-years.
+- Window — From first prescription vs arthritis diagnosis through the end of 2016
+- Limits — This endpoint also required a registration code. It is distinct from the principal diagnosis approach used for other mycobacteria. The interval includes no difference.
+
+[Park 2022](SOURCES.md#35256729) · PARK2022-NHIS · [PMID 35256729](https://pubmed.ncbi.nlm.nih.gov/35256729/)
+
+Article and tables · Methods, mycobacterial infection codes. Table 2, MTB row with treatment group first.
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#nhis-index-tb)
+
+<a id="nhis-same-date"></a>
+### nhis-same-date · First recorded nontuberculous mycobacterial infection using the A31 code family
+
+**2.47 vs 3.66 events per 1,000 person-years. Adjusted hazard ratio 0.517.** 95% CI 0.205–1.301. The interval includes no difference.
+
+- Matched insurance cohort with an active comparison group · Korean adults with seropositive rheumatoid arthritis and at least six months of the specified treatment · Insurance claims
+- Index · Rheumatic disease · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
+- Comparison — TNF inhibitor users vs users of conventional disease-modifying drugs with no TNF inhibitor use
+- Denominator — 2,278 people per group after matching
+- Window — Matched start date at the first TNF inhibitor prescription, followed through 2016
+- Limits — The same calendar date was used within each pair. Requiring sustained treatment selects patients. The estimate permits both a substantial reduction and an increase.
+
+[Park 2023](SOURCES.md#38002613) · PARK2023-NHIS · [PMID 38002613](https://pubmed.ncbi.nlm.nih.gov/38002613/)
+
+Article result excerpt · Methods, index date and outcome. Matched cohort results accompanying Tables 2–3.
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Methods and Results text supplied the comparisons. The article also specifies age subgroups below and above 65.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#nhis-same-date)
+
+<a id="nhis-arthritis"></a>
+### nhis-arthritis · Pulmonary nontuberculous mycobacterial disease by repeated diagnoses
+
+**147 vs 189 participants met criteria, 0.54 vs 0.14 per 1,000 person-years. Adjusted hazard ratio 3.11.** 95% CI 2.50–3.88, model 2.
+
+- Population cohort using repeated pulmonary disease claims · Adults with rheumatoid arthritis and matched comparison participants in South Korea · Insurance claims
+- Index · Rheumatic disease · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Disease cohort under follow-up · Observational groups
+- Comparison — Matched groups with vs without rheumatoid arthritis
+- Denominator — 60,315 with rheumatoid arthritis and 301,575 controls in Table 2
+- Window — From one year after diagnosis or matched date. Median follow-up 4.5 years.
+- Limits — The definition required a new pulmonary diagnosis and repeated coded visits or admissions within one year. Clinical monitoring and lung disease differed. The exposure was arthritis status, not assignment to a drug.
+
+[Yang 2025](SOURCES.md#41314664) · YANG2025-NHIS · [PMID 41314664](https://pubmed.ncbi.nlm.nih.gov/41314664/)
+
+Article and tables · Methods, definition of NTM-PD. Tables 1 and 2, entire RA cohort. See denominator note.
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Tables 1 and 2 give 60,315 patients with rheumatoid arthritis, consistent with the sum of both serological subgroups. The Results prose instead gives 60,375. Use the tables for denominators and rates.
+
+Clinical setting · [Rheumatoid arthritis and pulmonary diagnoses](SETTINGS.md#arthritis-background)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#nhis-arthritis)
+
+<a id="nhis-serology"></a>
+### nhis-serology · Pulmonary disease claims in two arthritis groups against a common reference
+
+**133 vs 14 events in the two arthritis groups. The respective adjusted hazard ratios against controls were 3.77 and 1.18.** 95% CIs 3.00–4.73 and 0.68–2.04, model 2.
+
+- Population cohort using repeated pulmonary disease claims · Adults with rheumatoid arthritis and matched comparison participants in South Korea · Insurance claims
+- Index · Rheumatic disease · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Disease cohort under follow-up · Observational groups
+- Comparison — Each arthritis subgroup vs the same group without arthritis
+- Denominator — 42,062 seropositive and 18,253 seronegative patients, with 301,575 common controls
+- Window — From one year after diagnosis or matched date, through 2019
+- Limits — Both estimates reuse controls. Their individual intervals do not test a direct seropositive versus seronegative contrast. The seronegative analysis had few events.
+
+[Yang 2025](SOURCES.md#41314664) · YANG2025-NHIS · [PMID 41314664](https://pubmed.ncbi.nlm.nih.gov/41314664/)
+
+Article and tables · Table 2, model 2 by serological status
+
+> Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Tables 1 and 2 give 60,315 patients with rheumatoid arthritis, consistent with the sum of both serological subgroups. The Results prose instead gives 60,375. Use the tables for denominators and rates.
+
+Clinical setting · [Rheumatoid arthritis and pulmonary diagnoses](SETTINGS.md#arthritis-background)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#nhis-serology)
+
+<a id="kp-ntm-validation"></a>
+### kp-ntm-validation · Recognition of nontuberculous mycobacterial disease in coded records
+
+**Codes captured 50% of the 18 confirmed cases.** No interval supplied here.
+
+- Electronic case finding with clinical record review · TNF inhibitor users in a Northern California health system · Clinical records
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Selected cases
+- Comparison — Detection by a diagnosis code compared with review of records
+- Denominator — 4,524 users, 57 flagged for possible mycobacterial disease. Chart review identified 18 cases of nontuberculous mycobacterial disease.
+- Window — 2000–2008
+- Limits — The denominator starts from confirmed cases. The reference review itself included microbiological results, and cases missed by all search routes would be absent.
+
+[Winthrop 2011](SOURCES.md#21351303) · WINTHROP2011-VALIDATE · [PMID 21351303](https://pubmed.ncbi.nlm.nih.gov/21351303/)
+
+Article results and figures · Methods on validation and Results for KPNC, paragraph referring to Table 2a
+
+> Catalog note · The Northern California validation cohort covers the same health system and years as PMID 22523429. Their definitions and inclusion rules matter more than the similar case counts. No independent replication is assumed.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#kp-ntm-validation)
+
+<a id="kp-tb-validation"></a>
+### kp-tb-validation · Active tuberculosis compared with diagnostic codes
+
+**All 14 confirmed cases carried a code for active tuberculosis. Twelve of the 26 people with these codes did not have active disease, including six with latent infection.** The study reports 46% without active disease among those with the code.
+
+- Electronic case finding with clinical record review · TNF inhibitor users in a Northern California health system · Clinical records
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Selected cases
+- Comparison — Diagnosis codes for active disease compared with record review
+- Denominator — 4,524 users, 57 flagged for possible mycobacterial disease. Chart review identified 14 cases of tuberculosis.
+- Window — 2000–2008
+- Limits — Record review followed a broader search. The overlap with a later incidence report precludes counting these as independent patients.
+
+[Winthrop 2011](SOURCES.md#21351303) · WINTHROP2011-VALIDATE · [PMID 21351303](https://pubmed.ncbi.nlm.nih.gov/21351303/)
+
+Article results and figures · Results for KPNC, paragraph referring to Table 1a
+
+> Catalog note · The Northern California validation cohort covers the same health system and years as PMID 22523429. Their definitions and inclusion rules matter more than the similar case counts. No independent replication is assumed.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#kp-tb-validation)
+
+<a id="kp-ntm-culture"></a>
+### kp-ntm-culture · Proportion of culture-positive people meeting clinical criteria
+
+**The reported positive predictive value was 74%.** The article text provides a point estimate.
+
+- Electronic case finding with clinical record review · TNF inhibitor users in a Northern California health system · Clinical record review after laboratory detection
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Selected cases
+- Comparison — Clinical case definition among people with a positive finding
+- Denominator — Patients with a positive culture under the study exclusions, within 4,524 TNF inhibitor users. The paragraph gives no test-positive count.
+- Window — 2000–2008
+- Limits — This estimate starts from a laboratory finding and is specific to the population evaluated. Clinical adjudication also drew on microbiological results. The proportion is not an incidence rate.
+
+[Winthrop 2011](SOURCES.md#21351303) · WINTHROP2011-VALIDATE · [PMID 21351303](https://pubmed.ncbi.nlm.nih.gov/21351303/)
+
+Article results and figures · Results for KPNC, NTM paragraph referring to Table 2a
+
+> Catalog note · The Northern California validation cohort covers the same health system and years as PMID 22523429. Their definitions and inclusion rules matter more than the similar case counts. No independent replication is assumed.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#kp-ntm-culture)
+
+<a id="kp-rate-ntm"></a>
+### kp-rate-ntm · Nontuberculous mycobacterial disease after starting a TNF inhibitor
+
+**18 treated people developed disease. Reported rates per 100,000 person-years were 74 during exposure, 19.2 with unexposed rheumatoid arthritis and 4.1 in the general population.** 95% CI 37–111 for the exposed rate.
+
+- Health system cohort with electronic case finding and contextual background rates · Northern California patients treated for inflammatory conditions. 60% had rheumatoid arthritis. · Clinical and pharmacy records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
+- Comparison — Treated inflammatory disease cohort vs background rates in arthritis without TNF inhibition and the general population
+- Denominator — 8,418 treated people. The abstract does not give person-time by group.
+- Window — Exposure during 2000–2008
+- Limits — The treated cohort includes conditions other than arthritis. The two background rates answer different questions. Neither supplies an exchangeable untreated group for the whole treated population.
+
+[Winthrop 2013](SOURCES.md#22523429) · WINTHROP2013-INCIDENCE · [PMID 22523429](https://pubmed.ncbi.nlm.nih.gov/22523429/)
+
+Abstract · Abstract, exposed and background incidence rates for nontuberculous mycobacterial disease
+
+> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#kp-rate-ntm)
+
+<a id="kp-rate-tb"></a>
+### kp-rate-tb · Tuberculosis after starting a TNF inhibitor
+
+**16 treated people developed disease. Reported rates per 100,000 person-years were 49 during exposure, 8.7 with unexposed rheumatoid arthritis and 2.8 in the general population.** 95% CI 18–79 for the exposed rate.
+
+- Health system cohort with electronic case finding and contextual background rates · Northern California patients treated for inflammatory conditions. 60% had rheumatoid arthritis. · Clinical and pharmacy records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
+- Comparison — Treated inflammatory disease cohort vs background rates in arthritis without TNF inhibition and the general population
+- Denominator — 8,418 treated people. The abstract does not give person-time by group.
+- Window — Exposure during 2000–2008
+- Limits — The treated cohort includes conditions other than arthritis. The two background rates answer different questions. Neither supplies an exchangeable untreated group for the whole treated population.
+
+[Winthrop 2013](SOURCES.md#22523429) · WINTHROP2013-INCIDENCE · [PMID 22523429](https://pubmed.ncbi.nlm.nih.gov/22523429/)
+
+Abstract · Abstract, exposed and background incidence rates for tuberculosis
+
+> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants.
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#kp-rate-tb)
+
+<a id="yoo-ntm"></a>
+### yoo-ntm · Nontuberculous mycobacterial disease at entry and during treatment
+
+**3 cases at screening and 6 during treatment. The reported incidence rate during treatment was 238.2 per 100,000 person-years.** No interval or person-time denominator in the abstract.
+
+- Clinical series separating baseline screening from diagnoses during treatment · People screened before TNF inhibitor treatment for inflammatory disease · Clinical records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Disease present at screening vs disease developing during treatment
+- Denominator — 1,165 screened and treated. The three named indication counts in the abstract do not exhaust the total.
+- Window — Series from July 2004 to July 2013
+- Limits — Screening counts concern existing disease. Only new diagnoses contribute to the incidence estimate. There was no concurrent untreated group.
+
+[Yoo 2014](SOURCES.md#25102962) · YOO2014-TNF · [PMID 25102962](https://pubmed.ncbi.nlm.nih.gov/25102962/)
+
+Abstract · Abstract, baseline and on-treatment diagnoses and rates
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#yoo-ntm)
+
+<a id="yoo-tb"></a>
+### yoo-tb · Tuberculosis at entry and during treatment
+
+**4 cases at screening and 19 during treatment. The reported incidence rate during treatment was 747.7 per 100,000 person-years.** No interval or person-time denominator in the abstract.
+
+- Clinical series separating baseline screening from diagnoses during treatment · People screened before TNF inhibitor treatment for inflammatory disease · Clinical records
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Disease present at screening vs disease developing during treatment
+- Denominator — 1,165 screened and treated. The three named indication counts in the abstract do not exhaust the total.
+- Window — Series from July 2004 to July 2013
+- Limits — Screening counts concern existing disease. Only new diagnoses contribute to the incidence estimate. There was no concurrent untreated group.
+
+[Yoo 2014](SOURCES.md#25102962) · YOO2014-TNF · [PMID 25102962](https://pubmed.ncbi.nlm.nih.gov/25102962/)
+
+Abstract · Abstract, baseline and on-treatment diagnoses and rates
+
+Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#yoo-tb)
+
+<a id="jun-ntm"></a>
+### jun-ntm · Additional mycobacteria found during pulmonary tuberculosis treatment
+
+**68/958 patients (7.1%) had a positive finding for other mycobacteria. The 113 positive samples included 48 patients with only one detection and 20 with repeated detections.** Descriptive counts. No interval in the abstract.
+
+- Retrospective review of additional respiratory detections during treatment · Patients with culture-confirmed pulmonary tuberculosis · Respiratory samples
+- Index · Course of infection · Airway · Detection or carriage · Laboratory detection · Mycobacterial · Course in diagnosed cases · Descriptive follow-up
+- Comparison — All patients followed, then those with at least one positive sample
+- Denominator — 958 patients with confirmed pulmonary tuberculosis
+- Window — Tuberculosis diagnosed in 2003–2005, with observation during therapy
+- Limits — Samples, people and episodes of clinical disease count different things. Repeated detection could involve different species. These patients were selected for existing lung disease.
+
+[Jun 2009](SOURCES.md#19576745) · JUN2009-PULMONARY · [PMID 19576745](https://pubmed.ncbi.nlm.nih.gov/19576745/)
+
+Abstract · Abstract, patients, specimens and repeat detections
+
+Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
+
+[Measurement index and dictionary terms](MEASURES.md#jun-ntm)
 
 ## CONTEXT
 
