@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-546 HOST · 496 PATHOGEN · 111 CONTEXT
+552 HOST · 501 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11495,6 +11495,136 @@ Article and tables · Results, normalization of laboratory parameters and Figure
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
 [Measurement index and dictionary terms](MEASURES.md#real-hlh-chemokine)
+
+<a id="sot-ha-response"></a>
+### sot-ha-response · Fourfold or greater rise in hemagglutination-inhibition titer to at least one vaccine antigen
+
+**84/198 (42%), 122/205 (60%) and 129/195 (66%) met the response criterion.** The prespecified pooled comparison with standard vaccine gave a difference of 0.20 with a 97.5% interval of 0.12 to 1 as reported.
+
+- Three-group randomized vaccine trial · Adult solid organ recipients at nine clinics in Spain and Switzerland. Most had a kidney graft. · Serum
+- Index · Vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — Standard vaccine, MF59-adjuvanted vaccine and high-dose vaccine, in that order
+- Denominator — 198 standard, 205 adjuvanted and 195 high-dose recipients with serum available. The trial randomized 619 and vaccinated 616.
+- Window — Baseline to day 28
+- Limits — The definition allows response to any one antigen. Most participants had a previous influenza vaccination. The assay does not identify which individuals later developed illness.
+
+[Mombelli 2024](SOURCES.md#37584344) · NCT03699839 · [PMID 37584344](https://pubmed.ncbi.nlm.nih.gov/37584344/)
+
+Article and tables · Outcomes, Figure 1 and Results, Table 2, primary response
+
+> Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
+
+Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-ha-response)
+
+<a id="sot-independent"></a>
+### sot-independent · Seroconversion to at least one influenza vaccine antigen
+
+**78.6% versus 55.8% had seroconversion to one or more of the three antigens.** P &lt; 0.001 as reported. The abstract gives no confidence interval for the difference.
+
+- Double-blind randomized study · Adult solid organ recipients in a trial of two influenza vaccine formulations. · Serum
+- Index · Vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — High-dose versus standard vaccine
+- Denominator — 172 vaccinated, 161 analyzed, with 84 in the high-dose group and 77 in the standard group
+- Window — Four weeks after vaccination
+- Limits — The study compares two formulations. An antibody response to any one antigen cannot substitute for clinical follow-up.
+
+[Natori 2018](SOURCES.md#29253089) · NCT03139565 · [PMID 29253089](https://pubmed.ncbi.nlm.nih.gov/29253089/)
+
+Abstract · Abstract, Methods and Results, serum analysis
+
+Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-independent)
+
+<a id="sot-tran-response"></a>
+### sot-tran-response · Seroconversion to individual influenza vaccine antigens
+
+**The authors did not report a significant difference in the modified intention-to-treat analysis. In the per-protocol analysis, seroconversion was 53.8% versus 37.6%, 48.1% versus 32.3% and 90.7% versus 75.0% for the three antigens.** Reported P &lt; 0.05 for each per-protocol comparison. No corresponding intervals in the abstract.
+
+- Open-label randomized trial · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Blood
+- Index · Vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — Booster versus standard schedule, comparison of analysis populations
+- Denominator — 499 enrolled. The abstract does not give the antigen-specific per-protocol denominators.
+- Window — Week 10
+- Limits — The abstract lists H1N1, H3N2 and B in that order. Restriction to protocol completers can change a randomized comparison. The posted conversion table lacks an exact visit label.
+
+[Cordero 2017](SOURCES.md#28362949) · TRANSGRIPE-1-2 · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/)
+
+Abstract · Abstract, Results, modified intention-to-treat and per-protocol analyses
+
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EC register reports control before booster and labels 213 and 211 analyzed participants for the week 10 titer outcome. Its seroconversion table does not specify an exact visit. Do not substitute those table values for per-protocol rates in the article.
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-tran-response)
+
+<a id="sot-tran-threshold"></a>
+### sot-tran-threshold · Attainment of a titer criterion by influenza antigen
+
+**The register reports 43.2% versus 54.0% for H1N1, 45.5% versus 56.9% for H3N2 and 71.8% versus 83.4% for B.** No confidence intervals in the posted table. The article abstract reports P &lt; 0.05.
+
+- Open-label randomized trial · Solid organ recipients in the multicenter Spanish TRANSGRIPE trial. · Blood
+- Index · Vaccination · Vaccine probe · Response classification · Blood or serum
+- Comparison — Control versus booster, retaining the order of the EU results table
+- Denominator — 213 controls and 211 in the experimental group analyzed at the stated visit
+- Window — Week 10
+- Limits — This is the table labelled seroprotection. It concerns titer attainment, a different outcome from seroconversion. Do not interpret the label as evidence of observed clinical protection.
+
+[TRANSGRIPE](SOURCES.md#eudract-2011-003243-21) · TRANSGRIPE-1-2 · [EUDRACT-2011-003243-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results)
+
+Registry results · EU registry v1, primary outcome 1, Seroprotection rate at 10 weeks
+
+> Catalog note · The public study code and enrollment link this report with NCT01761435 and PMID 28362949. Group labels have been checked against the article. This is one trial.
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-tran-threshold)
+
+<a id="sot-boost-primary"></a>
+### sot-boost-primary · Change in antibody titers over the entire observation period
+
+**The booster group had larger geometric mean fold rises in neutralizing and binding titers. The primary comparison did not reach statistical significance.** No complete set of strain-specific intervals in the abstract. Incomplete specimen series required separate analysis choices.
+
+- Double-blind trial with randomization at the second visit · Adults with solid organ transplants in a University of Minnesota study during the 2023–2024 and 2024–2025 influenza seasons. · Serum
+- Index · Vaccination · Vaccine probe · Multiple readouts · Blood or serum
+- Comparison — Second high-dose vaccine versus placebo after the same initial vaccine in both groups
+- Denominator — 65 randomized, 32 to a booster and 33 to placebo after initial immunization. Twenty-seven and 31 contributed serum at all three visits.
+- Window — Baseline to month four
+- Limits — This change includes the response to the first dose in both groups. Failure to detect a difference does not demonstrate equal responses.
+
+[Escandón 2026](SOURCES.md#42614627) · NCT05663463 · [PMID 42614627](https://pubmed.ncbi.nlm.nih.gov/42614627/)
+
+Article result excerpt · Abstract, primary analysis and Results, Study participants
+
+> Source note · Sixty-five people were randomized at the second visit. Complete serology at all visits was available for 58 and clinical follow-up for 64. The exploratory and primary intervals use different baselines.
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-boost-primary)
+
+<a id="sot-boost-later"></a>
+### sot-boost-later · Change in antibody titers after the randomization visit
+
+**The investigators reported larger fold rises with the booster and significant differences in both neutralizing and binding readouts for most vaccine strains.** The abstract does not provide simultaneous intervals across strains and endpoints.
+
+- Double-blind trial with randomization at the second visit · Adults with solid organ transplants in a University of Minnesota study during the 2023–2024 and 2024–2025 influenza seasons. · Serum
+- Index · Vaccination · Vaccine probe · Multiple readouts · Blood or serum
+- Comparison — Same treatment groups with a later reference measurement
+- Denominator — 65 randomized, 32 to a booster and 33 to placebo after initial immunization. Twenty-seven and 31 contributed serum at all three visits.
+- Window — Month one to month four
+- Limits — The measurement at month one already incorporates the first response. The analysis was exploratory and reused the same participants as the primary comparison.
+
+[Escandón 2026](SOURCES.md#42614627) · NCT05663463 · [PMID 42614627](https://pubmed.ncbi.nlm.nih.gov/42614627/)
+
+Article result excerpt · Abstract, exploratory analysis and Results, Study participants
+
+> Source note · Sixty-five people were randomized at the second visit. Complete serology at all visits was available for 58 and clinical follow-up for 64. The exploratory and primary intervals use different baselines.
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-boost-later)
 
 ## PATHOGEN
 
@@ -23011,6 +23141,126 @@ Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
 [Measurement index and dictionary terms](MEASURES.md#real-hlh-initial)
+
+<a id="sot-flu-any"></a>
+### sot-flu-any · Participants with laboratory-confirmed influenza by either testing route
+
+**11/198 (6%), 11/205 (5%) and 13/195 (7%) had confirmed influenza.** 35 affected participants. The trial was designed around a laboratory response and had limited power to detect clinical differences.
+
+- Three-group randomized vaccine trial · Adult solid organ recipients at nine clinics in Spain and Switzerland. Most had a kidney graft. · Respiratory surveillance
+- Index · Vaccination · Clinical follow-up · Detection or carriage · Surveillance · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Standard vaccine, MF59-adjuvanted vaccine and high-dose vaccine, in that order
+- Denominator — 198 standard, 205 adjuvanted and 195 high-dose recipients with serum available. The trial randomized 619 and vaccinated 616.
+- Window — Influenza surveillance in the 2018–2019 and 2019–2020 seasons
+- Limits — A positive result counted with or without symptoms. Table 4 uses the 598-person analysis population. Conditioning on an available specimen can change the comparison.
+
+[Mombelli 2024](SOURCES.md#37584344) · NCT03699839 · [PMID 37584344](https://pubmed.ncbi.nlm.nih.gov/37584344/)
+
+Article and tables · Outcomes and Table 4, Patients with influenza
+
+> Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
+
+Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-flu-any)
+
+<a id="sot-flu-symptoms"></a>
+### sot-flu-symptoms · Participants with symptomatic influenza
+
+**8/198 (4%), 8/205 (4%) and 10/195 (5%) had symptomatic influenza.** Small counts. No confidence interval for a group difference in Table 4.
+
+- Three-group randomized vaccine trial · Adult solid organ recipients at nine clinics in Spain and Switzerland. Most had a kidney graft. · Respiratory follow-up
+- Index · Vaccination · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Standard vaccine, MF59-adjuvanted vaccine and high-dose vaccine, in that order
+- Denominator — 198 standard, 205 adjuvanted and 195 high-dose recipients with serum available. The trial randomized 619 and vaccinated 616.
+- Window — Study influenza season
+- Limits — The same participant can have symptoms and be detected by scheduled testing. This subset is already included in the total with confirmed influenza.
+
+[Mombelli 2024](SOURCES.md#37584344) · NCT03699839 · [PMID 37584344](https://pubmed.ncbi.nlm.nih.gov/37584344/)
+
+Article and tables · Table 4, Symptomatic influenza
+
+> Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
+
+Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-flu-symptoms)
+
+<a id="sot-flu-screen"></a>
+### sot-flu-screen · Influenza identified only by surveillance
+
+**23/35 (66%) came to attention only through surveillance. Three people were detected by both routes.** The study does not give a comparison interval for the fraction identified by surveillance alone.
+
+- Three-group randomized vaccine trial · Adult solid organ recipients at nine clinics in Spain and Switzerland. Most had a kidney graft. · Respiratory surveillance
+- Index · Vaccination · Clinical follow-up · Detection or carriage · Surveillance · Viral · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Episodes identified only by scheduled testing among all identified episodes
+- Denominator — 35 confirmed influenza episodes in the three groups combined
+- Window — During the study influenza season
+- Limits — Surveillance-only does not mean asymptomatic. Incomplete symptom-driven testing and overlapping routes affect case counts. The cases described in the text cannot be added to all positive swabs.
+
+[Mombelli 2024](SOURCES.md#37584344) · NCT03699839 · [PMID 37584344](https://pubmed.ncbi.nlm.nih.gov/37584344/)
+
+Article and tables · Results, microbiologically confirmed influenza paragraph and Table 4, surveillance row and footnote a
+
+> Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
+
+Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-flu-screen)
+
+<a id="sot-flu-admit"></a>
+### sot-flu-admit · Hospital admissions among the influenza outcomes
+
+**Zero, one and one participant required admission. The two admitted participants had bacterial pneumonia.** Two admissions. No comparative conclusion is supported by these counts.
+
+- Three-group randomized vaccine trial · Adult solid organ recipients at nine clinics in Spain and Switzerland. Most had a kidney graft. · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Health care use · Clinical assessment · Several specified classes · Assigned prevention or vaccine · Randomized groups
+- Comparison — Standard vaccine, MF59-adjuvanted vaccine and high-dose vaccine, in that order
+- Denominator — 198 standard, 205 adjuvanted and 195 high-dose recipients with serum available. The trial randomized 619 and vaccinated 616.
+- Window — During the study influenza season
+- Limits — The table reports enrolled groups, while the text describes outcomes among those with influenza. The admissions also appear in the confirmed case totals.
+
+[Mombelli 2024](SOURCES.md#37584344) · NCT03699839 · [PMID 37584344](https://pubmed.ncbi.nlm.nih.gov/37584344/)
+
+Article and tables · Table 4, clinical outcomes and accompanying Results paragraph
+
+> Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
+
+Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-flu-admit)
+
+<a id="sot-boost-illness"></a>
+### sot-boost-illness · Reports of influenza-like illness and laboratory confirmation
+
+**Seven versus nine reported influenza-like symptoms. Three symptomatic participants in each group were tested. The two laboratory-confirmed episodes were in the single-vaccine group.** Only six of 16 symptomatic participants were tested. Two confirmed infections do not support a precise efficacy comparison.
+
+- Double-blind trial with randomization at the second visit · Adults with solid organ transplants in a University of Minnesota study during the 2023–2024 and 2024–2025 influenza seasons. · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Symptom reports and confirmations after booster versus placebo
+- Denominator — 64 of 65 randomized participants in clinical analyses. One person in the booster group died of an unrelated cause.
+- Window — Study season. The two diagnoses occurred five to six months after initial vaccination.
+- Limits — The clinical population differs from the set with three serum measurements. No per-person analysis relating titers to the later infections is established here.
+
+[Escandón 2026](SOURCES.md#42614627) · NCT05663463 · [PMID 42614627](https://pubmed.ncbi.nlm.nih.gov/42614627/)
+
+Article result excerpt · Results, clinical outcomes paragraph on the 64 participants
+
+> Source note · Sixty-five people were randomized at the second visit. Complete serology at all visits was available for 58 and clinical follow-up for 64. The exploratory and primary intervals use different baselines.
+
+Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#sot-boost-illness)
 
 ## CONTEXT
 

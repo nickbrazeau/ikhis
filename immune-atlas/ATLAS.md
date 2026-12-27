@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-207 questions across 12 families · 1153 observations · 632 source records · 944 terms
+209 questions across 12 families · 1164 observations · 637 source records · 946 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 632 source records, 206 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 637 source records, 208 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -23,7 +23,7 @@ Of the 632 source records, 206 rely on abstracts alone. Shared study populations
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
-| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
+| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
@@ -4348,7 +4348,57 @@ Shared study labels · NCT00764998 · Tasker military clinic influenza trial · 
 
 Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Doubling of a hemagglutination inhibition titer](DICTIONARY.md#read.hai-double)
 
-Related questions · [Vaccination in adults living with HIV](#influenza-hiv) · [Cellular memory and symptoms](#influenza-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv)
+Related questions · [Vaccination in adults living with HIV](#influenza-hiv) · [Cellular memory and symptoms](#influenza-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Vaccine responses after an organ transplant](#organ-flu)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="organ-flu"></a>
+### Vaccine responses after an organ transplant
+
+**Did a more frequent antibody response translate into fewer influenza diagnoses?**
+
+**HOST** — Two randomized trials found more frequent antibody rises with a high-dose vaccine than with a standard formulation. The larger study also tested an adjuvanted vaccine. A rise to any one antigen counted as a response.
+
+Evidence · [Fourfold or greater rise in hemagglutination-inhibition titer to at least one vaccine antigen](EVIDENCE.md#sot-ha-response) · [Seroconversion to at least one influenza vaccine antigen](EVIDENCE.md#sot-independent)
+
+**PATHOGEN** — In the larger trial, 35 participants had confirmed influenza. Twenty-three were detected only through surveillance. The table lists 26 symptomatic participants and two admissions. These categories overlap.
+
+Evidence · [Participants with laboratory-confirmed influenza by either testing route](EVIDENCE.md#sot-flu-any) · [Participants with symptomatic influenza](EVIDENCE.md#sot-flu-symptoms) · [Influenza identified only by surveillance](EVIDENCE.md#sot-flu-screen) · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit)
+
+Shared study labels · NCT03699839
+
+**Shared trial** — The trial detected a difference in serologic responses. Its 35 cases do not resolve whether the groups had different clinical protection. A scheduled test can also detect illness in a person who had symptoms but did not seek testing.
+
+**Limits** — The trial analyzed 598 of 619 randomized participants for the primary endpoint. It did not reach the intended enrollment. The group results do not establish individual protection by a particular titer.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [MF59-adjuvanted influenza vaccination](DICTIONARY.md#pt.mf59) · [High-dose influenza vaccine](DICTIONARY.md#pt.enhanced-flu) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Scheduled testing](DICTIONARY.md#da.scheduled-testing) · [Influenza](DICTIONARY.md#event.influenza)
+
+Related questions · [When does the booster comparison start?](#organ-booster) · [Influenza schedules and illness](#influenza-comparators) · [Who returns for follow-up?](#post-illness-selection) · [Costimulation after kidney transplant](#transplant-costimulation)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="organ-booster"></a>
+### When does the booster comparison start?
+
+**How do the reference visit and analysis population affect the answer after transplant?**
+
+**HOST** — In Spain, the per-protocol comparison differed from the broader analysis. In Minnesota, a four-month comparison from baseline was inconclusive. An exploratory comparison starting at the second visit favored a booster for most strains.
+
+Evidence · [Seroconversion to individual influenza vaccine antigens](EVIDENCE.md#sot-tran-response) · [Attainment of a titer criterion by influenza antigen](EVIDENCE.md#sot-tran-threshold) · [Change in antibody titers over the entire observation period](EVIDENCE.md#sot-boost-primary) · [Change in antibody titers after the randomization visit](EVIDENCE.md#sot-boost-later)
+
+**PATHOGEN** — In Minnesota, six of 16 people reporting influenza-like symptoms underwent viral testing. Both confirmed cases occurred in the group that received placebo at the second visit.
+
+Evidence · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
+
+Shared study labels · NCT05663463
+
+**Shared trial** — A reference sample after the first vaccination estimates the additional response from that point. It is a different question from change across the full study. The same samples contribute to both analyses.
+
+**Limits** — The Spanish and Minnesota studies used different vaccines and response measures. Two detected infections and incomplete testing cannot resolve a difference in clinical protection.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Additional vaccine dose](DICTIONARY.md#pt.booster) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Analysis population](DICTIONARY.md#design.analysis-set)
+
+Related questions · [Vaccine responses after an organ transplant](#organ-flu) · [Cellular memory and symptoms](#influenza-recall) · [Revaccination after transplantation](#post-transplant-recall)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 
@@ -4704,7 +4754,7 @@ Evidence · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd) �
 
 Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
 
-Related questions · [New T cells in infancy](#infant-reconstitution) · [Recall during B-cell recovery](#recovered-recall) · [Recall after transplantation](#zoster-recall) · [Size and function of the spleen](#infant-spleen)
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Recall during B-cell recovery](#recovered-recall) · [Recall after transplantation](#zoster-recall) · [Size and function of the spleen](#infant-spleen) · [When does the booster comparison start?](#organ-booster)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 
@@ -5722,7 +5772,7 @@ Shared study labels · PMID-34805494
 
 Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Influenza](DICTIONARY.md#event.influenza) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
 
-Related questions · [Recovery after illness](#clinical-recovery) · [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Cell response and later disease](#transplant-response) · [Recovery years after transplantation](#graft-survivors)
+Related questions · [Recovery after illness](#clinical-recovery) · [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Cell response and later disease](#transplant-response) · [Recovery years after transplantation](#graft-survivors) · [Vaccine responses after an organ transplant](#organ-flu)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 

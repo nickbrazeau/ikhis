@@ -791,15 +791,15 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limit
 <a id="organ"></a>
 ### Solid organ transplantation and respiratory illness
 
-A population study followed kidney recipients. Other data describe solid organ recipients under surveillance or people admitted with influenza.
+Population studies follow kidney and other organ recipients. Influenza trials compare vaccine formulations or a second immunization, with different opportunities to detect illness.
 
-**Comparison** — First establish whether all recipients, all detected cases or only admitted cases enter the denominator. Compare like outcomes within each population.
+**Comparison** — Separate all recipients, the subset with repeat serum samples, participants with detected influenza and admitted patients. Look for scheduled testing as well as testing prompted by symptoms.
 
 **Limits** — A hospital case series describes course among admissions. It cannot supply the underlying incidence of infection among all transplant recipients.
 
-Dictionary · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Kidney transplant recipient](DICTIONARY.md#state.kidney)
+Dictionary · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [High-dose influenza vaccine](DICTIONARY.md#pt.enhanced-flu) · [MF59-adjuvanted influenza vaccination](DICTIONARY.md#pt.mf59) · [Additional vaccine dose](DICTIONARY.md#pt.booster)
 
-Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
 - FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1)
 - FI-KT · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission)
@@ -809,6 +809,11 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 - CH-SOT · [Hospital admission rate for respiratory viral infections](EVIDENCE.md#ch-sot-burden)
 - CH-SOT · [Intensive care admission during a respiratory viral infection](EVIDENCE.md#ch-sot-icu)
 - CH-SOT · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths)
+- NCT03699839 · [Participants with laboratory-confirmed influenza by either testing route](EVIDENCE.md#sot-flu-any)
+- NCT03699839 · [Participants with symptomatic influenza](EVIDENCE.md#sot-flu-symptoms)
+- NCT03699839 · [Influenza identified only by surveillance](EVIDENCE.md#sot-flu-screen)
+- NCT03699839 · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit)
+- NCT05663463 · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
 
 <a id="hct-vaccination"></a>
 ### Vaccination during recovery from transplantation

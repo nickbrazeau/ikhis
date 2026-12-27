@@ -4694,7 +4694,74 @@
     "related": [
       "influenza-hiv",
       "influenza-recall",
-      "hepb-hiv"
+      "hepb-hiv",
+      "organ-flu"
+    ]
+  },
+  {
+    "id": "organ-flu",
+    "family": "F10",
+    "name": "Vaccine responses after an organ transplant",
+    "question": "Did a more frequent antibody response translate into fewer influenza diagnoses?",
+    "link": "Shared trial",
+    "observations": [
+      "sot-ha-response",
+      "sot-independent",
+      "sot-flu-any",
+      "sot-flu-symptoms",
+      "sot-flu-screen",
+      "sot-flu-admit"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "state.sot",
+      "pt.influenza-vaccine",
+      "pt.mf59",
+      "pt.enhanced-flu",
+      "read.hai",
+      "da.scheduled-testing",
+      "event.influenza"
+    ],
+    "host": "Two randomized trials found more frequent antibody rises with a high-dose vaccine than with a standard formulation. The larger study also tested an adjuvanted vaccine. A rise to any one antigen counted as a response.",
+    "clinical": "In the larger trial, 35 participants had confirmed influenza. Twenty-three were detected only through surveillance. The table lists 26 symptomatic participants and two admissions. These categories overlap.",
+    "reading": "The trial detected a difference in serologic responses. Its 35 cases do not resolve whether the groups had different clinical protection. A scheduled test can also detect illness in a person who had symptoms but did not seek testing.",
+    "boundary": "The trial analyzed 598 of 619 randomized participants for the primary endpoint. It did not reach the intended enrollment. The group results do not establish individual protection by a particular titer.",
+    "related": [
+      "organ-booster",
+      "influenza-comparators",
+      "post-illness-selection",
+      "transplant-costimulation"
+    ]
+  },
+  {
+    "id": "organ-booster",
+    "family": "F10",
+    "name": "When does the booster comparison start?",
+    "question": "How do the reference visit and analysis population affect the answer after transplant?",
+    "link": "Shared trial",
+    "observations": [
+      "sot-tran-response",
+      "sot-tran-threshold",
+      "sot-boost-primary",
+      "sot-boost-later",
+      "sot-boost-illness"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "state.sot",
+      "pt.booster",
+      "pt.influenza-vaccine",
+      "read.neutralization",
+      "design.analysis-set"
+    ],
+    "host": "In Spain, the per-protocol comparison differed from the broader analysis. In Minnesota, a four-month comparison from baseline was inconclusive. An exploratory comparison starting at the second visit favored a booster for most strains.",
+    "clinical": "In Minnesota, six of 16 people reporting influenza-like symptoms underwent viral testing. Both confirmed cases occurred in the group that received placebo at the second visit.",
+    "reading": "A reference sample after the first vaccination estimates the additional response from that point. It is a different question from change across the full study. The same samples contribute to both analyses.",
+    "boundary": "The Spanish and Minnesota studies used different vaccines and response measures. Two detected infections and incomplete testing cannot resolve a difference in clinical protection.",
+    "related": [
+      "organ-flu",
+      "influenza-recall",
+      "post-transplant-recall"
     ]
   },
   {
@@ -5130,7 +5197,8 @@
       "infant-reconstitution",
       "recovered-recall",
       "zoster-recall",
-      "infant-spleen"
+      "infant-spleen",
+      "organ-booster"
     ]
   },
   {
@@ -6276,7 +6344,8 @@
       "early-signals",
       "airway-timing",
       "transplant-response",
-      "graft-survivors"
+      "graft-survivors",
+      "organ-flu"
     ]
   },
   {

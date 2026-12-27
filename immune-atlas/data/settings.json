@@ -798,14 +798,23 @@
       "ch-sot-people",
       "ch-sot-burden",
       "ch-sot-icu",
-      "ch-sot-deaths"
+      "ch-sot-deaths",
+      "sot-flu-any",
+      "sot-flu-symptoms",
+      "sot-flu-screen",
+      "sot-flu-admit",
+      "sot-boost-illness"
     ],
     "terms": [
       "state.sot",
-      "state.kidney"
+      "state.kidney",
+      "pt.influenza-vaccine",
+      "pt.enhanced-flu",
+      "pt.mf59",
+      "pt.booster"
     ],
-    "who": "A population study followed kidney recipients. Other data describe solid organ recipients under surveillance or people admitted with influenza.",
-    "comparison": "First establish whether all recipients, all detected cases or only admitted cases enter the denominator. Compare like outcomes within each population.",
+    "who": "Population studies follow kidney and other organ recipients. Influenza trials compare vaccine formulations or a second immunization, with different opportunities to detect illness.",
+    "comparison": "Separate all recipients, the subset with repeat serum samples, participants with detected influenza and admitted patients. Look for scheduled testing as well as testing prompted by symptoms.",
     "limit": "A hospital case series describes course among admissions. It cannot supply the underlying incidence of infection among all transplant recipients."
   },
   {

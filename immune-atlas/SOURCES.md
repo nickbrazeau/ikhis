@@ -79,6 +79,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
+| TRANSGRIPE-1-2 | [28362949](#28362949) · [EUDRACT-2011-003243-21](#eudract-2011-003243-21) |
 | TRAUMA-UTRECHT | [23603769](#23603769) · [28665985](#28665985) |
 | US-RENAL-CARE | [34904856](#34904856) · [35973733](#35973733) |
 | V212-001 | [32665955](#32665955) · [29856344](#29856344) |
@@ -1303,6 +1304,21 @@ Lancet Rheumatol · [PMID 41576971](https://pubmed.ncbi.nlm.nih.gov/41576971/) �
 - Reported setting · United Kingdom and the Netherlands
 - Registered studies · [ISRCTN46017566](#reg-isrctn46017566) · [EUDRACT-2013-003413-18](#reg-eudract-2013-003413-18) · [ISRCTN12680338](#reg-isrctn12680338)
 
+<a id="28362949"></a>
+### Cordero 2017 · 28362949
+
+**Two Doses of Inactivated Influenza Vaccine Improve Immune Response in Solid Organ Transplant Recipients: Results of TRANSGRIPE 1-2, a Randomized Controlled Clinical Trial.**
+
+Clin Infect Dis · [PMID 28362949](https://pubmed.ncbi.nlm.nih.gov/28362949/) · [DOI](https://doi.org/10.1093/cid/ciw855) · Abstract
+
+> [Source notice](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · The EC register reports control before booster and labels 213 and 211 analyzed participants for the week 10 titer outcome. Its seroconversion table does not specify an exact visit. Do not substitute those table values for per-protocol rates in the article.
+
+- Study · TRANSGRIPE-1-2 · [Seroconversion to individual influenza vaccine antigens](EVIDENCE.md#sot-tran-response)
+- Participant groups · Adults (registry baseline)
+- Reported setting · Spain
+- PubMed age headings · Middle Aged
+- Registered studies · [NCT01761435](#reg-nct01761435) · [EUDRACT-2011-003243-21](#reg-eudract-2011-003243-21)
+
 <a id="41611123"></a>
 ### Cork 2026 · 41611123
 
@@ -2072,6 +2088,20 @@ Arch Drug Inf · [PMID 19639030](https://pubmed.ncbi.nlm.nih.gov/19639030/) · [
 
 - Study · PMID-19639030 · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever) · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics)
 - Reported setting · Multi-country
+
+<a id="42614627"></a>
+### Escandón 2026 · 42614627
+
+**A Randomized, Double-Blind Clinical Trial of One vs Two Doses of High-Dose Influenza Vaccine in Solid Organ Transplant Recipients.**
+
+Open Forum Infect Dis · [PMID 42614627](https://pubmed.ncbi.nlm.nih.gov/42614627/) · [DOI](https://doi.org/10.1093/ofid/ofag494) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13481982/) · Article result excerpt
+
+> Source note · Sixty-five people were randomized at the second visit. Complete serology at all visits was available for 58 and clinical follow-up for 64. The exploratory and primary intervals use different baselines.
+
+- Study · NCT05663463 · [Change in antibody titers over the entire observation period](EVIDENCE.md#sot-boost-primary) · [Change in antibody titers after the randomization visit](EVIDENCE.md#sot-boost-later) · [Reports of influenza-like illness and laboratory confirmation](EVIDENCE.md#sot-boost-illness)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT05663463](#reg-nct05663463)
 
 <a id="28608756"></a>
 ### Esquivel 2017 · 28608756
@@ -4838,6 +4868,21 @@ Am J Transplant · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/) ·
 - Study · CH-SOT · [Hospital admission rate for respiratory viral infections](EVIDENCE.md#ch-sot-burden) · [People with at least one diagnosed respiratory viral infection](EVIDENCE.md#ch-sot-people) · [Intensive care admission during a respiratory viral infection](EVIDENCE.md#ch-sot-icu) · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths)
 - Reported setting · Switzerland
 
+<a id="37584344"></a>
+### Mombelli 2024 · 37584344
+
+**Immunogenicity of High-Dose Versus MF59-Adjuvanted Versus Standard Influenza Vaccine in Solid Organ Transplant Recipients: The Swiss/Spanish Trial in Solid Organ Transplantation on Prevention of Influenza (STOP-FLU Trial).**
+
+Clin Infect Dis · [PMID 37584344](https://pubmed.ncbi.nlm.nih.gov/37584344/) · [DOI](https://doi.org/10.1093/cid/ciad477) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10810716/) · Article and tables
+
+> Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
+
+- Study · NCT03699839 · [Fourfold or greater rise in hemagglutination-inhibition titer to at least one vaccine antigen](EVIDENCE.md#sot-ha-response) · [Participants with laboratory-confirmed influenza by either testing route](EVIDENCE.md#sot-flu-any) · [Participants with symptomatic influenza](EVIDENCE.md#sot-flu-symptoms) · [Influenza identified only by surveillance](EVIDENCE.md#sot-flu-screen) · [Hospital admissions among the influenza outcomes](EVIDENCE.md#sot-flu-admit)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult
+- Registered studies · [NCT03699839](#reg-nct03699839)
+
 <a id="28878775"></a>
 ### Moncunill 2017 · 28878775
 
@@ -5020,6 +5065,18 @@ Hum Vaccin Immunother · [PMID 34435933](https://pubmed.ncbi.nlm.nih.gov/3443593
 - Reported setting · Russia
 - PubMed age headings · Child · Infant
 - Registered studies · [NCT00226499](#reg-nct00226499)
+
+<a id="29253089"></a>
+### Natori 2018 · 29253089
+
+**A Double-Blind, Randomized Trial of High-Dose vs Standard-Dose Influenza Vaccine in Adult Solid-Organ Transplant Recipients.**
+
+Clin Infect Dis · [PMID 29253089](https://pubmed.ncbi.nlm.nih.gov/29253089/) · [DOI](https://doi.org/10.1093/cid/cix1082) · Abstract
+
+- Study · NCT03139565 · [Seroconversion to at least one influenza vaccine antigen](EVIDENCE.md#sot-independent)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
+- Registered studies · [NCT03139565](#reg-nct03139565)
 
 <a id="29083500"></a>
 ### Ndosi 2018 · 29083500
@@ -6858,6 +6915,20 @@ Clin Infect Dis · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) ·
 - Reported setting · Mali
 - PubMed age headings · Adult · Child
 
+<a id="eudract-2011-003243-21"></a>
+### TRANSGRIPE · EUDRACT-2011-003243-21
+
+**TRANSGRIPE 1-2, results version 1, 3 April 2021**
+
+EU Clinical Trials Register · [EUDRACT-2011-003243-21](https://www.clinicaltrialsregister.eu/ctr-search/trial/2011-003243-21/results) · Registry results
+
+> Catalog note · The public study code and enrollment link this report with NCT01761435 and PMID 28362949. Group labels have been checked against the article. This is one trial.
+
+- Study · TRANSGRIPE-1-2 · [Attainment of a titer criterion by influenza antigen](EVIDENCE.md#sot-tran-threshold)
+- Participant groups · Adults (registry baseline)
+- Reported setting · Spain
+- Registered studies · [NCT01761435](#reg-nct01761435) · [EUDRACT-2011-003243-21](#reg-eudract-2011-003243-21)
+
 <a id="32866963"></a>
 ### Turner 2020 · 32866963
 
@@ -7672,6 +7743,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Linked reports · [32665955](#32665955) · [NCT01254630](#nct01254630)
 
+<a id="reg-eudract-2011-003243-21"></a>
+### [EUDRACT-2011-003243-21](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-003243-21) · TRANSGRIPE 1-2, one vaccination versus booster in solid organ recipients
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 16 Years
+- Registry location summary · Spain
+- Linked reports · [28362949](#28362949) · [EUDRACT-2011-003243-21](#eudract-2011-003243-21)
+
 <a id="reg-eudract-2012-000138-20"></a>
 ### [EUDRACT-2012-000138-20](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2012-000138-20) · ZOE-HSCT · Prevention of zoster after autologous transplantation
 
@@ -8323,6 +8402,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United States
 - Linked reports · [25474535](#25474535)
 
+<a id="reg-nct01761435"></a>
+### [NCT01761435](https://clinicaltrials.gov/study/NCT01761435) · Clinical Trial Evaluating Efficacy and Safety of One Dose Versus Two Doses of Influenza Vaccination
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 16 Years
+- Registry location summary · Spain
+- Linked reports · [28362949](#28362949) · [EUDRACT-2011-003243-21](#eudract-2011-003243-21)
+
 <a id="reg-nct01818492"></a>
 ### [NCT01818492](https://clinicaltrials.gov/study/NCT01818492) · Study to Investigate Safety, Efficacy of an Anti-IFNγ mAb in Children With Primary Haemophagocytic Lymphohistiocytosis
 
@@ -8673,6 +8760,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [36082590](#36082590) · [38563683](#38563683)
 
+<a id="reg-nct03139565"></a>
+### [NCT03139565](https://clinicaltrials.gov/study/NCT03139565) · High Dose vs. Standard Influenza Vaccine in Adult SOT
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Canada
+- Linked reports · [29253089](#29253089)
+
 <a id="reg-nct03160885"></a>
 ### [NCT03160885](https://clinicaltrials.gov/study/NCT03160885) · Tralokinumab Monotherapy for Moderate to Severe Atopic Dermatitis - ECZTRA 2 (ECZema TRAlokinumab Trial no. 2)
 
@@ -8800,6 +8895,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 60 Years
 - Registry location summary · Multi-country
 - Linked reports · [33060153](#33060153)
+
+<a id="reg-nct03699839"></a>
+### [NCT03699839](https://clinicaltrials.gov/study/NCT03699839) · Reducing the Burden of Influenza After Solid-Organ Transplantation
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [37584344](#37584344)
 
 <a id="reg-nct03765073"></a>
 ### [NCT03765073](https://clinicaltrials.gov/study/NCT03765073) · Trial To Evaluate The Safety, Tolerability, And Immunogenicity Of A Multivalent Group B Streptococcus Vaccine In Healthy Nonpregnant Women And Pregnant Women And Their Infants
@@ -8991,6 +9094,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 12 Years – 65 Years
 - Registry location summary · China
 - Linked reports · [42928785](#42928785)
+
+<a id="reg-nct05663463"></a>
+### [NCT05663463](https://clinicaltrials.gov/study/NCT05663463) · Seasonal Influenza Vaccine High Dose Boosting in Solid Organ Transplant Recipients
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [42614627](#42614627)
 
 <a id="reg-nct06282432"></a>
 ### [NCT06282432](https://clinicaltrials.gov/study/NCT06282432) · Long-Term Follow-Up (LTFU) for Gene Therapy of Leukocyte Adhesion Deficiency-I (LAD-I)

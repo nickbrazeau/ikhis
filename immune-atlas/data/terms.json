@@ -6578,5 +6578,27 @@
       "Serum cytokine",
       "Circulating cytokine in serum"
     ]
+  },
+  {
+    "id": "pt.enhanced-flu",
+    "label": "High-dose influenza vaccine",
+    "definition": "A seasonal influenza vaccine formulation with more antigen than the standard comparator in the study.",
+    "apart": "A higher antigen content is distinct from adding an adjuvant or returning for a second immunization.",
+    "type": "perturbation",
+    "aliases": [
+      "High-dose influenza vaccination",
+      "HD influenza vaccine"
+    ]
+  },
+  {
+    "id": "pt.booster",
+    "label": "Additional vaccine dose",
+    "definition": "An extra immunization after an initial vaccine exposure. Its interpretation depends on the timing of the reference sample.",
+    "apart": "A change measured from before the first dose includes the initial response. Starting after that dose asks how much additional change occurred.",
+    "type": "perturbation",
+    "aliases": [
+      "Booster vaccination",
+      "Booster dose"
+    ]
   }
 ]

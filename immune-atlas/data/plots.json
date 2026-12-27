@@ -779,5 +779,16 @@
       "44.4",
       "86.7"
     ]
+  },
+  "sot-independent": {
+    "label": "Seroconversion to at least one antigen (%)",
+    "groups": [
+      "High-dose",
+      "Standard"
+    ],
+    "values": [
+      "78.6",
+      "55.8"
+    ]
   }
 }

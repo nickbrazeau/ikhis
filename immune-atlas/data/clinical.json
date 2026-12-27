@@ -824,5 +824,17 @@
       "ema-all",
       "real-hlh-ferritin"
     ]
+  },
+  {
+    "id": "organ-screen",
+    "name": "Influenza detected during transplant follow-up",
+    "entry": "organ-flu",
+    "start": "How much illness was found through scheduled testing?",
+    "reading": "Compare surveillance with symptom reports, then check the serum subset. The presence of symptoms and the way an infection came to attention can overlap.",
+    "observations": [
+      "sot-flu-screen",
+      "sot-flu-symptoms",
+      "sot-ha-response"
+    ]
   }
 ]
