@@ -2,11 +2,11 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-An entry can have a definition before it has a study in this collection. Older record identifiers refer to the [prior inventory](../research/pilot-v2/results/inventory.csv). Use the offline edition to search the source wording and inspect those records.
+An entry can have a definition before it has a study in this collection. Older record identifiers link to the [inventory review](INVENTORY.md). Use the offline edition to search the source wording and inspect those records.
 
 ## How to read the external references
 
@@ -128,7 +128,7 @@ A comparison of one active treatment with another, with no untreated or placebo 
 
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [zoe-clones](EVIDENCE.md#zoe-clones) · [park-ifd](EVIDENCE.md#park-ifd) · [park-switch](EVIDENCE.md#park-switch)
 
-Prior inventory · C1-O1, C1-O2, P02-H1, P02-H2, P02-H3, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P8, P02-P9, P02-P11, P02-C2, P03-H9, P03-P11, P03-P12, P04-C3
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [P02-H1](INVENTORY.md#p02-h1), [P02-H2](INVENTORY.md#p02-h2), [P02-H3](INVENTORY.md#p02-h3), [P02-P1](INVENTORY.md#p02-p1), [P02-P2](INVENTORY.md#p02-p2), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P8](INVENTORY.md#p02-p8), [P02-P9](INVENTORY.md#p02-p9), [P02-P11](INVENTORY.md#p02-p11), [P02-C2](INVENTORY.md#p02-c2), [P03-H9](INVENTORY.md#p03-h9), [P03-P11](INVENTORY.md#p03-p11), [P03-P12](INVENTORY.md#p03-p12), [P04-C3](INVENTORY.md#p04-c3)
 
 <a id="read.adl"></a>
 ### Activities of daily living
@@ -158,7 +158,7 @@ Source wording · ZOE-HSCT: days of prophylaxis in the period starting 1 month a
 
 Evidence · [zoe-background](EVIDENCE.md#zoe-background)
 
-Prior inventory · P04-P6
+Prior inventory · [P04-P6](INVENTORY.md#p04-p6)
 
 <a id="event.meningitis"></a>
 ### Acute bacterial meningitis
@@ -231,7 +231,7 @@ Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Car
 
 Evidence · [P03-P3](EVIDENCE.md#p03-p3) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled)
 
-Prior inventory · P03-P3, P03-P7
+Prior inventory · [P03-P3](INVENTORY.md#p03-p3), [P03-P7](INVENTORY.md#p03-p7)
 
 <a id="fn.distinguish-repeated"></a>
 ### Adjust a response on repeated exposure
@@ -300,7 +300,7 @@ Source wording · ADRN-09 and AD-1307 EXPLORE: non-serious events listed only if
 
 Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms)
 
-Prior inventory · P02-P3, P03-P8, P03-P16, P03-P17, P03-P18
+Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P03-P8](INVENTORY.md#p03-p8), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
 <a id="state.hct"></a>
 ### After hematopoietic cell transplantation
@@ -485,7 +485,7 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [uc-detection](EVIDENCE.md#uc-detection) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [tb-era](EVIDENCE.md#tb-era) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-remission](EVIDENCE.md#varsity-remission) · [varsity-withdrawal](EVIDENCE.md#varsity-withdrawal) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
-Prior inventory · C3-O4, P02-H1, P02-H2, P02-H3, P02-H6, P02-H7, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P8, P02-P9, P02-P11, P02-C2
+Prior inventory · [C3-O4](INVENTORY.md#c3-o4), [P02-H1](INVENTORY.md#p02-h1), [P02-H2](INVENTORY.md#p02-h2), [P02-H3](INVENTORY.md#p02-h3), [P02-H6](INVENTORY.md#p02-h6), [P02-H7](INVENTORY.md#p02-h7), [P02-P1](INVENTORY.md#p02-p1), [P02-P2](INVENTORY.md#p02-p2), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P8](INVENTORY.md#p02-p8), [P02-P9](INVENTORY.md#p02-p9), [P02-P11](INVENTORY.md#p02-p11), [P02-C2](INVENTORY.md#p02-c2)
 
 <a id="ev.antibiotic-use"></a>
 ### Antibiotic use
@@ -498,7 +498,7 @@ Days or courses of antibiotic treatment, counted as an indirect measure of infec
 
 Evidence · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness)
 
-Prior inventory · P01-P1, P01-P2, P03-P10, P05-P3
+Prior inventory · [P01-P1](INVENTORY.md#p01-p1), [P01-P2](INVENTORY.md#p01-p2), [P03-P10](INVENTORY.md#p03-p10), [P05-P3](INVENTORY.md#p05-p3)
 
 <a id="mol.antibody"></a>
 ### Antibody
@@ -532,7 +532,7 @@ Source wording · REIMS-PID-PCV13: "globally protected": five or more tested ser
 
 Evidence · [gut-injected](EVIDENCE.md#gut-injected) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold) · [nz-response](EVIDENCE.md#nz-response)
 
-Prior inventory · P02-H5, P04-H9, P05-H2, P05-H4, P05-H5
+Prior inventory · [P02-H5](INVENTORY.md#p02-h5), [P04-H9](INVENTORY.md#p04-h9), [P05-H2](INVENTORY.md#p05-h2), [P05-H4](INVENTORY.md#p05-h4), [P05-H5](INVENTORY.md#p05-h5)
 
 <a id="read.avidity"></a>
 ### Antibody avidity index
@@ -689,7 +689,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd) · [park-switch](EVIDENCE.md#park-switch) · [park-survival](EVIDENCE.md#park-survival)
 
-Prior inventory · C1-O1, C1-O2
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2)
 
 <a id="read.recognition"></a>
 ### Antigen recognition by T cells
@@ -719,7 +719,7 @@ Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specif
 
 Evidence · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [transplant-early](EVIDENCE.md#transplant-early) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells)
 
-Prior inventory · P04-C2, P04-H2, P04-H3, P04-H4, P04-H10
+Prior inventory · [P04-C2](INVENTORY.md#p04-c2), [P04-H2](INVENTORY.md#p04-h2), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4), [P04-H10](INVENTORY.md#p04-h10)
 
 <a id="read.germinal-response"></a>
 ### Antigen-specific germinal center response
@@ -745,7 +745,7 @@ Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specif
 
 Evidence · [zoe-clones](EVIDENCE.md#zoe-clones)
 
-Prior inventory · P04-C3
+Prior inventory · [P04-C3](INVENTORY.md#p04-c3)
 
 <a id="hm.antigen-specific-t-cell-response"></a>
 ### Antigen-specific T-cell response ex vivo
@@ -758,7 +758,7 @@ Any measure of the T cells that respond when a person's blood cells are stimulat
 
 Evidence · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory)
 
-Prior inventory · P05-H3
+Prior inventory · [P05-H3](INVENTORY.md#p05-h3)
 
 <a id="pt.antimicrobial-chemoprophylaxis"></a>
 ### Antimicrobial chemoprophylaxis
@@ -775,7 +775,7 @@ Source wording · WHO malaria terminology: "Administration of a medicine, at pre
 
 Evidence · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pdmc-status](EVIDENCE.md#pdmc-status) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [subclass-igg](EVIDENCE.md#subclass-igg) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [subclass-severe](EVIDENCE.md#subclass-severe)
 
-Prior inventory · P05-P1, P05-P3, P05-P5
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P3](INVENTORY.md#p05-p3), [P05-P5](INVENTORY.md#p05-p5)
 
 <a id="pt.antiviral-prophylaxis"></a>
 ### Antiviral prophylaxis
@@ -792,7 +792,7 @@ Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [cmv-disease](EVIDENCE.md#cmv-disease) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-donor](EVIDENCE.md#zoe-donor)
 
-Prior inventory · P04-P5, P04-P6, P04-P9, P04-P11, P04-H6
+Prior inventory · [P04-P5](INVENTORY.md#p04-p5), [P04-P6](INVENTORY.md#p04-p6), [P04-P9](INVENTORY.md#p04-p9), [P04-P11](INVENTORY.md#p04-p11), [P04-H6](INVENTORY.md#p04-h6)
 
 <a id="ev.infection-any"></a>
 ### Any infection
@@ -805,7 +805,7 @@ Any clinical infection counted by a study without restriction as to site, organi
 
 Evidence · [P05-P9](EVIDENCE.md#p05-p9) · [graft-infection](EVIDENCE.md#graft-infection) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score) · [child-all-infections](EVIDENCE.md#child-all-infections) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [informs-all](EVIDENCE.md#informs-all) · [informs-steroids](EVIDENCE.md#informs-steroids) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [neonate-thymus-illness](EVIDENCE.md#neonate-thymus-illness) · [hlh-timing](EVIDENCE.md#hlh-timing) · [eliana-early](EVIDENCE.md#eliana-early) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [siga-registry](EVIDENCE.md#siga-registry) · [xla-followup](EVIDENCE.md#xla-followup) · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [ipex-infections](EVIDENCE.md#ipex-infections) · [pal-fever](EVIDENCE.md#pal-fever) · [step-later](EVIDENCE.md#step-later) · [thymus-illness](EVIDENCE.md#thymus-illness) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [cord-infection](EVIDENCE.md#cord-infection) · [ad-records](EVIDENCE.md#ad-records) · [cll-before-after](EVIDENCE.md#cll-before-after) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness)
 
-Prior inventory · P01-P2, P01-C3, P03-P12, P05-P2, P05-P9, P05-P11, P05-P12
+Prior inventory · [P01-P2](INVENTORY.md#p01-p2), [P01-C3](INVENTORY.md#p01-c3), [P03-P12](INVENTORY.md#p03-p12), [P05-P2](INVENTORY.md#p05-p2), [P05-P9](INVENTORY.md#p05-p9), [P05-P11](INVENTORY.md#p05-p11), [P05-P12](INVENTORY.md#p05-p12)
 
 <a id="state.apeced"></a>
 ### APECED
@@ -831,7 +831,7 @@ A genus of moulds; the commonest cause of invasive mould disease in people with 
 
 **Distinguish** — Candida
 
-Prior inventory · P04-P8
+Prior inventory · [P04-P8](INVENTORY.md#p04-p8)
 
 <a id="pt.aspirin"></a>
 ### Aspirin
@@ -842,7 +842,7 @@ A non-steroidal anti-inflammatory drug that inhibits cyclooxygenase enzymes and 
 
 Evidence · [skin-volume](EVIDENCE.md#skin-volume)
 
-Prior inventory · H3-O1
+Prior inventory · [H3-O1](INVENTORY.md#h3-o1)
 
 <a id="state.asplenia"></a>
 ### Asplenia and splenic dysfunction
@@ -874,7 +874,7 @@ Source wording · KANG2018-SLE-PBMC-IFNB: the reference cell type with which a c
 
 Evidence · [tonsil-border](EVIDENCE.md#tonsil-border) · [ifnb-variation](EVIDENCE.md#ifnb-variation)
 
-Prior inventory · H1-O3, H1-O4
+Prior inventory · [H1-O3](INVENTORY.md#h1-o3), [H1-O4](INVENTORY.md#h1-o4)
 
 <a id="ev.asymptomatic-parasitaemia"></a>
 ### Asymptomatic parasitaemia
@@ -906,7 +906,7 @@ Source wording · WHO web page on asymptomatic TB (Global tuberculosis report 20
 
 Broader concept · [Tuberculosis disease](#ev.tb-disease)
 
-Prior inventory · C3-O2
+Prior inventory · [C3-O2](INVENTORY.md#c3-o2)
 
 <a id="is.atopic-dermatitis"></a>
 ### Atopic dermatitis
@@ -921,7 +921,7 @@ Also indexed under · Atopic eczema
 
 Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [leap-other](EVIDENCE.md#leap-other) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [adol-ige](EVIDENCE.md#adol-ige) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [peli-events](EVIDENCE.md#peli-events) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-easi](EVIDENCE.md#explore-easi) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [explore-terms](EVIDENCE.md#explore-terms) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
-Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P8, P03-P9, P03-P10, P03-P11, P03-P12, P03-P13, P03-P14, P03-P15, P03-P16, P03-P17, P03-P18
+Prior inventory · [P03-H1](INVENTORY.md#p03-h1), [P03-H2](INVENTORY.md#p03-h2), [P03-H3](INVENTORY.md#p03-h3), [P03-H4](INVENTORY.md#p03-h4), [P03-H5](INVENTORY.md#p03-h5), [P03-H6](INVENTORY.md#p03-h6), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H9](INVENTORY.md#p03-h9), [P03-H10](INVENTORY.md#p03-h10), [P03-H11](INVENTORY.md#p03-h11), [P03-P1](INVENTORY.md#p03-p1), [P03-P2](INVENTORY.md#p03-p2), [P03-P3](INVENTORY.md#p03-p3), [P03-P4](INVENTORY.md#p03-p4), [P03-P5](INVENTORY.md#p03-p5), [P03-P6](INVENTORY.md#p03-p6), [P03-P7](INVENTORY.md#p03-p7), [P03-P8](INVENTORY.md#p03-p8), [P03-P9](INVENTORY.md#p03-p9), [P03-P10](INVENTORY.md#p03-p10), [P03-P11](INVENTORY.md#p03-p11), [P03-P12](INVENTORY.md#p03-p12), [P03-P13](INVENTORY.md#p03-p13), [P03-P14](INVENTORY.md#p03-p14), [P03-P15](INVENTORY.md#p03-p15), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
 <a id="read.hearing"></a>
 ### Auditory function assessment
@@ -1061,7 +1061,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [props-later](EVIDENCE.md#props-later) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [xla-periods](EVIDENCE.md#xla-periods) · [hct-ipd](EVIDENCE.md#hct-ipd) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [french-adults](EVIDENCE.md#french-adults)
 
-Prior inventory · P01-P10, P05-P7
+Prior inventory · [P01-P10](INVENTORY.md#p01-p10), [P05-P7](INVENTORY.md#p05-p7)
 
 <a id="og.bacteroides-fragilis"></a>
 ### Bacteroides fragilis
@@ -1070,7 +1070,7 @@ Prior inventory · P01-P10, P05-P7
 
 An anaerobic Gram-negative bacterium of the gut.
 
-Prior inventory · H2-O1
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1)
 
 <a id="drug.barzolvolimab"></a>
 ### Barzolvolimab
@@ -1102,7 +1102,7 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Thickness and permea
 
 Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [peli-basal](EVIDENCE.md#peli-basal) · [bali-basal](EVIDENCE.md#bali-basal) · [adrn-intact](EVIDENCE.md#adrn-intact) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
-Prior inventory · P03-H1, P03-H2, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11
+Prior inventory · [P03-H1](INVENTORY.md#p03-h1), [P03-H2](INVENTORY.md#p03-h2), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H9](INVENTORY.md#p03-h9), [P03-H10](INVENTORY.md#p03-h10), [P03-H11](INVENTORY.md#p03-h11)
 
 <a id="cell.basophil"></a>
 ### Basophil
@@ -1178,7 +1178,7 @@ Source wording · ADRN-09: the difference between randomized arms at a visit \[P
 
 Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P03-H1](EVIDENCE.md#p03-h1) · [varsity-scope](EVIDENCE.md#varsity-scope) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-rna](EVIDENCE.md#explore-rna)
 
-Prior inventory · C2-O3, P01-H2, P02-H3, P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6
+Prior inventory · [C2-O3](INVENTORY.md#c2-o3), [P01-H2](INVENTORY.md#p01-h2), [P02-H3](INVENTORY.md#p02-h3), [P03-H1](INVENTORY.md#p03-h1), [P03-H2](INVENTORY.md#p03-h2), [P03-H3](INVENTORY.md#p03-h3), [P03-H4](INVENTORY.md#p03-h4), [P03-H5](INVENTORY.md#p03-h5), [P03-H6](INVENTORY.md#p03-h6)
 
 <a id="drug.bimekizumab"></a>
 ### Bimekizumab
@@ -1223,7 +1223,7 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [sps-course](EVIDENCE.md#sps-course) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [leap-serum](EVIDENCE.md#leap-serum) · [renal-binding](EVIDENCE.md#renal-binding) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-both](EVIDENCE.md#clarity-both) · [gbs-persistence](EVIDENCE.md#gbs-persistence) · [gbs-matched-a](EVIDENCE.md#gbs-matched-a) · [gbs-matched-b](EVIDENCE.md#gbs-matched-b) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [measles-before](EVIDENCE.md#measles-before) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [pad-serology](EVIDENCE.md#pad-serology) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold) · [vienna-new](EVIDENCE.md#vienna-new) · [nz-response](EVIDENCE.md#nz-response)
 
-Prior inventory · P02-H4, P02-H5, P04-H1, P04-H3, P04-H4, P04-H5, P04-H6, P04-H8, P04-H9, P04-H10, P05-H2, P05-H4, P05-H5, P05-H8
+Prior inventory · [P02-H4](INVENTORY.md#p02-h4), [P02-H5](INVENTORY.md#p02-h5), [P04-H1](INVENTORY.md#p04-h1), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4), [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H8](INVENTORY.md#p04-h8), [P04-H9](INVENTORY.md#p04-h9), [P04-H10](INVENTORY.md#p04-h10), [P05-H2](INVENTORY.md#p05-h2), [P05-H4](INVENTORY.md#p05-h4), [P05-H5](INVENTORY.md#p05-h5), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="da.biological-replicate"></a>
 ### Biological replicate (a person)
@@ -1238,7 +1238,7 @@ Also indexed under · Biological replicate
 
 Source wording · KANG2018-SLE-PBMC-IFNB: one of "the 8 individuals within each pool"; counts are summed per individual before testing \[Results, paragraph beginning 'Demultiplexing individuals enables'; H1-O3\]
 
-Prior inventory · H1-O3
+Prior inventory · [H1-O3](INVENTORY.md#h1-o3)
 
 <a id="da.blister-fluid-sample"></a>
 ### Blister fluid and blister leukocytes
@@ -1255,7 +1255,7 @@ Source wording · JENNER2014 and EVANS2013 cantharidin blister studies: fluid an
 
 Evidence · [skin-phenotype](EVIDENCE.md#skin-phenotype) · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H3-O1, H3-O2, H3-O3, H3-O4
+Prior inventory · [H3-O1](INVENTORY.md#h3-o1), [H3-O2](INVENTORY.md#h3-o2), [H3-O3](INVENTORY.md#h3-o3), [H3-O4](INVENTORY.md#h3-o4)
 
 <a id="hm.blister-fluid-mediators"></a>
 ### Blister fluid mediators
@@ -1268,7 +1268,7 @@ The concentrations of cytokines, chemokines or lipid mediators in fluid drawn fr
 
 Evidence · [skin-late-proteins](EVIDENCE.md#skin-late-proteins)
 
-Prior inventory · H3-O1
+Prior inventory · [H3-O1](INVENTORY.md#h3-o1)
 
 <a id="hm.blister-fluid-volume"></a>
 ### Blister fluid volume
@@ -1281,7 +1281,7 @@ The volume of fluid drawn from a skin blister raised by a challenge, read as a m
 
 Evidence · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H3-O2, H3-O4
+Prior inventory · [H3-O2](INVENTORY.md#h3-o2), [H3-O4](INVENTORY.md#h3-o4)
 
 <a id="hm.blister-leukocyte-number"></a>
 ### Blister leukocyte number
@@ -1298,7 +1298,7 @@ Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: number: cells per blis
 
 Evidence · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [skin-time-course](EVIDENCE.md#skin-time-course) · [skin-volume](EVIDENCE.md#skin-volume) · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H3-O1, H3-O2, H3-O4
+Prior inventory · [H3-O1](INVENTORY.md#h3-o1), [H3-O2](INVENTORY.md#h3-o2), [H3-O4](INVENTORY.md#h3-o4)
 
 <a id="hm.blister-leukocyte-proportion"></a>
 ### Blister leukocyte proportion
@@ -1315,7 +1315,7 @@ Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: proportion: share of a
 
 Evidence · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H3-O2, H3-O4
+Prior inventory · [H3-O2](INVENTORY.md#h3-o2), [H3-O4](INVENTORY.md#h3-o4)
 
 <a id="hm.blister-macrophage-phenotype"></a>
 ### Blister macrophage phenotype
@@ -1330,7 +1330,7 @@ Source wording · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER: proportion of CD14+CD1
 
 Evidence · [skin-phenotype](EVIDENCE.md#skin-phenotype)
 
-Prior inventory · H3-O3
+Prior inventory · [H3-O3](INVENTORY.md#h3-o3)
 
 <a id="hm.absolute-neutrophil-count"></a>
 ### Blood absolute neutrophil count
@@ -1349,7 +1349,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutropen
 
 Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P6](EVIDENCE.md#p01-p6) · [whim-count](EVIDENCE.md#whim-count) · [tc-grade4](EVIDENCE.md#tc-grade4) · [step-cells](EVIDENCE.md#step-cells) · [dale-response](EVIDENCE.md#dale-response) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental) · [marrow-anc](EVIDENCE.md#marrow-anc) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc)
 
-Prior inventory · P01-H1, P01-H2, P01-H5, P01-H7, P01-H8, P01-P6, P01-P9, P01-P10, P01-P11, P01-C1, P01-C3
+Prior inventory · [P01-H1](INVENTORY.md#p01-h1), [P01-H2](INVENTORY.md#p01-h2), [P01-H5](INVENTORY.md#p01-h5), [P01-H7](INVENTORY.md#p01-h7), [P01-H8](INVENTORY.md#p01-h8), [P01-P6](INVENTORY.md#p01-p6), [P01-P9](INVENTORY.md#p01-p9), [P01-P10](INVENTORY.md#p01-p10), [P01-P11](INVENTORY.md#p01-p11), [P01-C1](INVENTORY.md#p01-c1), [P01-C3](INVENTORY.md#p01-c3)
 
 <a id="v2.compartment"></a>
 ### Blood and airway compartments
@@ -1362,7 +1362,7 @@ The sample location constrains interpretation of the observed signal.
 
 Evidence · [flu27-fluid](EVIDENCE.md#flu27-fluid) · [flu27-cell-markers](EVIDENCE.md#flu27-cell-markers) · [rsv-baseline-selection](EVIDENCE.md#rsv-baseline-selection) · [cold-nasal-time](EVIDENCE.md#cold-nasal-time)
 
-Prior inventory · P06-H3, P06-H4, P06-H6, P06-H7
+Prior inventory · [P06-H3](INVENTORY.md#p06-h3), [P06-H4](INVENTORY.md#p06-h4), [P06-H6](INVENTORY.md#p06-h6), [P06-H7](INVENTORY.md#p06-h7)
 
 <a id="ev.blood-culture-drawn"></a>
 ### Blood culture drawn (proxy for infection)
@@ -1379,7 +1379,7 @@ Source wording · DANISH-CLL-REGISTRY: first blood culture drawn before CLL ther
 
 Evidence · [P05-P6](EVIDENCE.md#p05-p6)
 
-Prior inventory · P05-P6
+Prior inventory · [P05-P6](INVENTORY.md#p05-p6)
 
 <a id="hm.blood-leukocyte-subset-counts"></a>
 ### Blood leukocyte subset counts
@@ -1392,7 +1392,7 @@ The number or proportion of cells of a given type or subset in blood, by differe
 
 Evidence · [lad-count](EVIDENCE.md#lad-count) · [informs-count](EVIDENCE.md#informs-count) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [switch-phenotype](EVIDENCE.md#switch-phenotype) · [cd40-memory](EVIDENCE.md#cd40-memory) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [aire-regulators](EVIDENCE.md#aire-regulators) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [cord-lymphocytes](EVIDENCE.md#cord-lymphocytes) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [hfgp-counts](EVIDENCE.md#hfgp-counts)
 
-Prior inventory · H2-O4, P01-H8, P01-C1, P01-C3, P02-H6, P05-H3
+Prior inventory · [H2-O4](INVENTORY.md#h2-o4), [P01-H8](INVENTORY.md#p01-h8), [P01-C1](INVENTORY.md#p01-c1), [P01-C3](INVENTORY.md#p01-c3), [P02-H6](INVENTORY.md#p02-h6), [P05-H3](INVENTORY.md#p05-h3)
 
 <a id="hm.lps-host-response-marker"></a>
 ### Blood marker of host response to lipopolysaccharide
@@ -1409,7 +1409,7 @@ Source wording · COSTOP: soluble CD14 labelled a marker of monocyte activation 
 
 Evidence · [costop-primary](EVIDENCE.md#costop-primary)
 
-Prior inventory · C2-O3
+Prior inventory · [C2-O3](INVENTORY.md#c2-o3)
 
 <a id="hm.intestinal-barrier-damage-marker"></a>
 ### Blood marker of intestinal barrier damage
@@ -1424,7 +1424,7 @@ Also indexed under · Marker of microbial translocation; of intestinal barrier d
 
 Source wording · COSTOP: the substudy's label for IFABP, measured in blood \[C2-O3\]
 
-Prior inventory · C2-O3
+Prior inventory · [C2-O3](INVENTORY.md#c2-o3)
 
 <a id="hm.microbial-translocation-marker"></a>
 ### Blood marker of microbial translocation
@@ -1441,7 +1441,7 @@ Source wording · COSTOP: the substudy's label for LPS \[C2-O3\]
 
 Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation)
 
-Prior inventory · C2-O3
+Prior inventory · [C2-O3](INVENTORY.md#c2-o3)
 
 <a id="hm.systemic-inflammation-marker"></a>
 ### Blood marker of systemic inflammation
@@ -1458,7 +1458,7 @@ Source wording · COSTOP: the substudy's labels for IL-6, TNF-α and CRP \[C2-O3
 
 Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise)
 
-Prior inventory · C2-O3
+Prior inventory · [C2-O3](INVENTORY.md#c2-o3)
 
 <a id="read.iron-status"></a>
 ### Blood markers of iron regulation
@@ -1527,7 +1527,7 @@ Measures of how the marrow is making neutrophils: the proportions of neutrophil-
 
 Evidence · [dale-marrow](EVIDENCE.md#dale-marrow) · [marrow-transit](EVIDENCE.md#marrow-transit)
 
-Prior inventory · P01-H4, P01-C2
+Prior inventory · [P01-H4](INVENTORY.md#p01-h4), [P01-C2](INVENTORY.md#p01-c2)
 
 <a id="read.breadth"></a>
 ### Breadth of antibody recognition
@@ -1594,7 +1594,7 @@ Source wording · VARSITY: MedDRA 21.0 preferred terms "Clostridium difficile co
 
 Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
-Prior inventory · P02-P3, P02-P6, P02-P9
+Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P02-P6](INVENTORY.md#p02-p6), [P02-P9](INVENTORY.md#p02-p9)
 
 <a id="ev.c-difficile-test-positivity"></a>
 ### C. difficile test positivity
@@ -1615,7 +1615,7 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 Evidence · [uc-detection](EVIDENCE.md#uc-detection) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-crohn](EVIDENCE.md#bowel-crohn)
 
-Prior inventory · P02-P2, P02-P8, P02-P10, P02-C2
+Prior inventory · [P02-P2](INVENTORY.md#p02-p2), [P02-P8](INVENTORY.md#p02-p8), [P02-P10](INVENTORY.md#p02-p10), [P02-C2](INVENTORY.md#p02-c2)
 
 <a id="mol.c1inh"></a>
 ### C1 inhibitor
@@ -1676,7 +1676,7 @@ Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
 Evidence · [apeced-exceptions](EVIDENCE.md#apeced-exceptions) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease)
 
-Prior inventory · H2-O1, H2-O4
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [H2-O4](INVENTORY.md#h2-o4)
 
 <a id="cell.cart"></a>
 ### CAR T cell
@@ -1712,7 +1712,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd)
 
-Prior inventory · C1-O1, C1-O3, C1-O4
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O3](INVENTORY.md#c1-o3), [C1-O4](INVENTORY.md#c1-o4)
 
 <a id="mol.cd107"></a>
 ### CD107a
@@ -1972,7 +1972,7 @@ Source wording · KANG2018-SLE-PBMC-IFNB: a stimulated versus control difference
 
 Evidence · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [ifnb-donors](EVIDENCE.md#ifnb-donors) · [ifnb-variation](EVIDENCE.md#ifnb-variation)
 
-Prior inventory · H1-O3
+Prior inventory · [H1-O3](INVENTORY.md#h1-o3)
 
 <a id="read.node-yield"></a>
 ### Cell yield from a lymph node sample
@@ -2000,7 +2000,7 @@ Source wording · KANG2018-SLE-PBMC-IFNB: a droplet with a cell barcode \[H1-O2\
 
 Evidence · [ifnb-cells](EVIDENCE.md#ifnb-cells)
 
-Prior inventory · H1-O2
+Prior inventory · [H1-O2](INVENTORY.md#h1-o2)
 
 <a id="read.free-hgb"></a>
 ### Cell-free hemoglobin
@@ -2036,7 +2036,7 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 Evidence · [sps-recall](EVIDENCE.md#sps-recall) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells)
 
-Prior inventory · P04-C2, P04-H2, P04-H4, P04-H10
+Prior inventory · [P04-C2](INVENTORY.md#p04-c2), [P04-H2](INVENTORY.md#p04-h2), [P04-H4](INVENTORY.md#p04-h4), [P04-H10](INVENTORY.md#p04-h10)
 
 <a id="read.intracellular-profile"></a>
 ### Cellular protein profile
@@ -2058,7 +2058,7 @@ Spreading bacterial infection of the skin and the tissue beneath it, counted as 
 
 Evidence · [french-episodes](EVIDENCE.md#french-episodes) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms)
 
-Prior inventory · P01-P4, P03-P16, P05-P16
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P03-P16](INVENTORY.md#p03-p16), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="cell.tcm"></a>
 ### Central memory T cell
@@ -2156,7 +2156,7 @@ Source wording · PELISTAD: the change from baseline in treated patients (open-l
 
 Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells) · [barrier-granada](EVIDENCE.md#barrier-granada) · [cll-serum](EVIDENCE.md#cll-serum) · [cll-before-after](EVIDENCE.md#cll-before-after)
 
-Prior inventory · P01-H5, P01-H8, P02-H6, P02-H7, P03-H6, P03-H7, P03-H8, P03-H10, P03-H11, P05-P11, P05-H6
+Prior inventory · [P01-H5](INVENTORY.md#p01-h5), [P01-H8](INVENTORY.md#p01-h8), [P02-H6](INVENTORY.md#p02-h6), [P02-H7](INVENTORY.md#p02-h7), [P03-H6](INVENTORY.md#p03-h6), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H10](INVENTORY.md#p03-h10), [P03-H11](INVENTORY.md#p03-h11), [P05-P11](INVENTORY.md#p05-p11), [P05-H6](INVENTORY.md#p05-h6)
 
 <a id="read.clearance-time"></a>
 ### Change in inflammatory cell burden
@@ -2293,7 +2293,7 @@ Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [P05-P6](EVIDENCE.md#p05-p6) · [cll-serum](EVIDENCE.md#cll-serum) · [cll-before-after](EVIDENCE.md#cll-before-after) · [cll-periods](EVIDENCE.md#cll-periods) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier)
 
-Prior inventory · P05-P6, P05-P7, P05-P8, P05-P11, P05-P15, P05-H6
+Prior inventory · [P05-P6](INVENTORY.md#p05-p6), [P05-P7](INVENTORY.md#p05-p7), [P05-P8](INVENTORY.md#p05-p8), [P05-P11](INVENTORY.md#p05-p11), [P05-P15](INVENTORY.md#p05-p15), [P05-H6](INVENTORY.md#p05-h6)
 
 <a id="event.cmc"></a>
 ### Chronic mucocutaneous candidiasis
@@ -2389,7 +2389,7 @@ Broader concept · [Blood leukocyte subset counts](#hm.blood-leukocyte-subset-co
 
 Evidence · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [bela-blasts](EVIDENCE.md#bela-blasts) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma)
 
-Prior inventory · P02-H7, P05-H3
+Prior inventory · [P02-H7](INVENTORY.md#p02-h7), [P05-H3](INVENTORY.md#p05-h3)
 
 <a id="read.circulating-protein"></a>
 ### Circulating protein concentration
@@ -2473,7 +2473,7 @@ Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) 
 
 Evidence · [costop-malaria](EVIDENCE.md#costop-malaria) · [rtss-clinical](EVIDENCE.md#rtss-clinical) · [rtss-severe](EVIDENCE.md#rtss-severe) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [uganda-illness](EVIDENCE.md#uganda-illness) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first)
 
-Prior inventory · C2-O1, C2-O2, C2-O5
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [C2-O5](INVENTORY.md#c2-o5)
 
 <a id="read.mayo-remission"></a>
 ### Clinical remission in ulcerative colitis
@@ -2505,7 +2505,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-secondary](EVIDENCE.md#icu-secondary) · [saliva-disease](EVIDENCE.md#saliva-disease) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant)
 
-Prior inventory · P05-P14, P05-P15
+Prior inventory · [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15)
 
 <a id="ev.clinically-important-herpesviral-infection"></a>
 ### Clinically important herpesviral infection
@@ -2524,7 +2524,7 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite)
 
-Prior inventory · P03-P6
+Prior inventory · [P03-P6](INVENTORY.md#p03-p6)
 
 <a id="event.infected-ulcer"></a>
 ### Clinically infected diabetic foot ulcer
@@ -2586,7 +2586,7 @@ Source wording · GEMINI programme: MedDRA high-level term grouping several adve
 
 Evidence · [gemini-clostridial](EVIDENCE.md#gemini-clostridial)
 
-Prior inventory · P02-P7
+Prior inventory · [P02-P7](INVENTORY.md#p02-p7)
 
 <a id="og.clostridioides-difficile"></a>
 ### Clostridioides difficile
@@ -2603,7 +2603,7 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and
 
 Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [uc-detection](EVIDENCE.md#uc-detection) · [checkpoint-cdi](EVIDENCE.md#checkpoint-cdi) · [checkpoint-overlap](EVIDENCE.md#checkpoint-overlap) · [checkpoint-recurrence](EVIDENCE.md#checkpoint-recurrence) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
-Prior inventory · P02-P1, P02-P2, P02-P3, P02-P5, P02-P6, P02-P8, P02-C1, P02-P9, P02-P10, P02-C2, P02-C3
+Prior inventory · [P02-P1](INVENTORY.md#p02-p1), [P02-P2](INVENTORY.md#p02-p2), [P02-P3](INVENTORY.md#p02-p3), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P8](INVENTORY.md#p02-p8), [P02-C1](INVENTORY.md#p02-c1), [P02-P9](INVENTORY.md#p02-p9), [P02-P10](INVENTORY.md#p02-p10), [P02-C2](INVENTORY.md#p02-c2), [P02-C3](INVENTORY.md#p02-c3)
 
 <a id="ev.c-difficile-infection"></a>
 ### Clostridioides difficile infection
@@ -2622,7 +2622,7 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-weighting](EVIDENCE.md#bowel-weighting)
 
-Prior inventory · P02-P1, P02-P5, P02-P8, P02-C1, P02-P10, P02-C2
+Prior inventory · [P02-P1](INVENTORY.md#p02-p1), [P02-P5](INVENTORY.md#p02-p5), [P02-P8](INVENTORY.md#p02-p8), [P02-C1](INVENTORY.md#p02-c1), [P02-P10](INVENTORY.md#p02-p10), [P02-C2](INVENTORY.md#p02-c2)
 
 <a id="ev.cmv-blood"></a>
 ### CMV detected in blood
@@ -2699,7 +2699,7 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 
 Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [costop-malaria](EVIDENCE.md#costop-malaria) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small)
 
-Prior inventory · C2-O1, C2-O2, C2-O3, C2-O4, C2-O5
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [C2-O3](INVENTORY.md#c2-o3), [C2-O4](INVENTORY.md#c2-o4), [C2-O5](INVENTORY.md#c2-o5)
 
 <a id="read.cognition"></a>
 ### Cognitive function assessment
@@ -2750,7 +2750,7 @@ Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 Evidence · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested)
 
-Prior inventory · P02-P8, P02-C1, P02-P10, P02-C3
+Prior inventory · [P02-P8](INVENTORY.md#p02-p8), [P02-C1](INVENTORY.md#p02-c1), [P02-P10](INVENTORY.md#p02-p10), [P02-C3](INVENTORY.md#p02-c3)
 
 <a id="is.common-variable-immunodeficiency"></a>
 ### Common variable immunodeficiency
@@ -2769,7 +2769,7 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [
 
 Evidence · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [cvid-memory](EVIDENCE.md#cvid-memory) · [cvid-diary](EVIDENCE.md#cvid-diary) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [pad-serology](EVIDENCE.md#pad-serology) · [pad-cellular](EVIDENCE.md#pad-cellular) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold) · [vienna-new](EVIDENCE.md#vienna-new) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion)
 
-Prior inventory · P05-P2, P05-P3, P05-P4, P05-P12, P05-H2, P05-H3, P05-H4, P05-H7, P05-H8
+Prior inventory · [P05-P2](INVENTORY.md#p05-p2), [P05-P3](INVENTORY.md#p05-p3), [P05-P4](INVENTORY.md#p05-p4), [P05-P12](INVENTORY.md#p05-p12), [P05-H2](INVENTORY.md#p05-h2), [P05-H3](INVENTORY.md#p05-h3), [P05-H4](INVENTORY.md#p05-h4), [P05-H7](INVENTORY.md#p05-h7), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="da.competing-risks-analysis"></a>
 ### Competing-risks analysis
@@ -2782,7 +2782,7 @@ A time-to-event analysis that treats another event, which would prevent the even
 
 Evidence · [P01-P6](EVIDENCE.md#p01-p6) · [P05-P6](EVIDENCE.md#p05-p6) · [ulcer-competing](EVIDENCE.md#ulcer-competing)
 
-Prior inventory · P01-P6, P05-P6
+Prior inventory · [P01-P6](INVENTORY.md#p01-p6), [P05-P6](INVENTORY.md#p05-p6)
 
 <a id="mol.complement"></a>
 ### Complement
@@ -2932,7 +2932,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations) · [Immune rec
 
 Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [sps-zoster](EVIDENCE.md#sps-zoster) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-course](EVIDENCE.md#zoe-course) · [zoe-donor](EVIDENCE.md#zoe-donor) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
 
-Prior inventory · P04-P1, P04-P2, P04-P3, P04-P5, P04-P6, P04-P7, P04-P9, P04-P11, P04-C1, P04-H6
+Prior inventory · [P04-P1](INVENTORY.md#p04-p1), [P04-P2](INVENTORY.md#p04-p2), [P04-P3](INVENTORY.md#p04-p3), [P04-P5](INVENTORY.md#p04-p5), [P04-P6](INVENTORY.md#p04-p6), [P04-P7](INVENTORY.md#p04-p7), [P04-P9](INVENTORY.md#p04-p9), [P04-P11](INVENTORY.md#p04-p11), [P04-C1](INVENTORY.md#p04-c1), [P04-H6](INVENTORY.md#p04-h6)
 
 <a id="state.athymia"></a>
 ### Congenital athymia
@@ -2973,7 +2973,7 @@ A broadly acting immunosuppressive drug taken by mouth or injection, such as cic
 
 Evidence · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-records](EVIDENCE.md#ad-records)
 
-Prior inventory · P03-H11, P03-P12
+Prior inventory · [P03-H11](INVENTORY.md#p03-h11), [P03-P12](INVENTORY.md#p03-p12)
 
 <a id="hm.tst-igra-conversion"></a>
 ### Conversion of a tuberculosis immune test
@@ -2988,7 +2988,7 @@ Also indexed under · Conversion (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: a skin test or release assay negative at baseline and positive on follow-up during therapy (page 19) \[C3-O1\]
 
-Prior inventory · C3-O1
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1)
 
 <a id="v2.early-response"></a>
 ### Coordinate an early inflammatory response
@@ -3003,7 +3003,7 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
 Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [flu27-groups](EVIDENCE.md#flu27-groups) · [flu27-fluid](EVIDENCE.md#flu27-fluid) · [flu27-cell-markers](EVIDENCE.md#flu27-cell-markers) · [flu27-later](EVIDENCE.md#flu27-later) · [cold-nasal-time](EVIDENCE.md#cold-nasal-time)
 
-Prior inventory · P06-H1, P06-H2, P06-H3, P06-H4, P06-H5, P06-H7
+Prior inventory · [P06-H1](INVENTORY.md#p06-h1), [P06-H2](INVENTORY.md#p06-h2), [P06-H3](INVENTORY.md#p06-h3), [P06-H4](INVENTORY.md#p06-h4), [P06-H5](INVENTORY.md#p06-h5), [P06-H7](INVENTORY.md#p06-h7)
 
 <a id="da.correlate-of-protection-analysis"></a>
 ### Correlate of protection analysis
@@ -3022,7 +3022,7 @@ Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
 Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [granzyme-later](EVIDENCE.md#granzyme-later) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme) · [varicella-marker](EVIDENCE.md#varicella-marker) · [measles-donors](EVIDENCE.md#measles-donors) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker)
 
-Prior inventory · P04-H3, P04-H6, P04-H8
+Prior inventory · [P04-H3](INVENTORY.md#p04-h3), [P04-H6](INVENTORY.md#p04-h6), [P04-H8](INVENTORY.md#p04-h8)
 
 <a id="event.covid"></a>
 ### COVID-19
@@ -3080,7 +3080,7 @@ Broader concept · [Inflammatory bowel disease](#is.inflammatory-bowel-disease)
 
 Evidence · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-multinational](EVIDENCE.md#bowel-multinational)
 
-Prior inventory · P02-P6, P02-C1, P02-P10, P02-P11, P02-C2, P02-C3
+Prior inventory · [P02-P6](INVENTORY.md#p02-p6), [P02-C1](INVENTORY.md#p02-c1), [P02-P10](INVENTORY.md#p02-p10), [P02-P11](INVENTORY.md#p02-p11), [P02-C2](INVENTORY.md#p02-c2), [P02-C3](INVENTORY.md#p02-c3)
 
 <a id="state.caps"></a>
 ### Cryopyrin-associated periodic syndromes
@@ -3181,7 +3181,7 @@ Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-sepsis](EVIDENCE.md#french-sepsis)
 
-Prior inventory · P01-H3, P01-H5, P01-P4, P01-P5, P01-P7, P01-P8
+Prior inventory · [P01-H3](INVENTORY.md#p01-h3), [P01-H5](INVENTORY.md#p01-h5), [P01-P4](INVENTORY.md#p01-p4), [P01-P5](INVENTORY.md#p01-p5), [P01-P7](INVENTORY.md#p01-p7), [P01-P8](INVENTORY.md#p01-p8)
 
 <a id="state.cf"></a>
 ### Cystic fibrosis
@@ -3215,7 +3215,7 @@ Questions · [Variation across people](ATLAS.md#response-spread)
 
 Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [cold-secretion](EVIDENCE.md#cold-secretion) · [urate-history](EVIDENCE.md#urate-history) · [urate-monocytes](EVIDENCE.md#urate-monocytes) · [infant-treg-activity](EVIDENCE.md#infant-treg-activity) · [flu27-later](EVIDENCE.md#flu27-later) · [hfgp-rounds](EVIDENCE.md#hfgp-rounds) · [hfgp-spread](EVIDENCE.md#hfgp-spread) · [hfgp-groups](EVIDENCE.md#hfgp-groups) · [hfgp-counts](EVIDENCE.md#hfgp-counts)
 
-Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [H2-O2](INVENTORY.md#h2-o2), [H2-O3](INVENTORY.md#h2-o3), [H2-O4](INVENTORY.md#h2-o4)
 
 <a id="da.cqtl"></a>
 ### Cytokine quantitative trait locus (cQTL)
@@ -3230,7 +3230,7 @@ Also indexed under · cQTL
 
 Source wording · HFGP-500FG: a genetic variant associated with supernatant cytokine level after a given stimulus \[H2-O4\]
 
-Prior inventory · H2-O4
+Prior inventory · [H2-O4](INVENTORY.md#h2-o4)
 
 <a id="da.attributed-source-cell"></a>
 ### Cytokine source cell assigned from prior knowledge
@@ -3247,7 +3247,7 @@ Source wording · HFGP-200FG: "monocyte-derived", "T cell-derived": assigned by 
 
 Evidence · [hfgp-groups](EVIDENCE.md#hfgp-groups)
 
-Prior inventory · H2-O3
+Prior inventory · [H2-O3](INVENTORY.md#h2-o3)
 
 <a id="og.cytomegalovirus"></a>
 ### Cytomegalovirus
@@ -3262,7 +3262,7 @@ Questions · [Cell response and later disease](ATLAS.md#transplant-response) · 
 
 Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [adult-fever](EVIDENCE.md#adult-fever) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
 
-Prior inventory · P02-P3, P04-P8
+Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P04-P8](INVENTORY.md#p04-p8)
 
 <a id="event.cmv"></a>
 ### Cytomegalovirus disease
@@ -3339,7 +3339,7 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 Evidence · [silcaat-events](EVIDENCE.md#silcaat-events) · [esprit-events](EVIDENCE.md#esprit-events) · [scid-survival](EVIDENCE.md#scid-survival) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-mortality](EVIDENCE.md#step-mortality) · [sepsis-states](EVIDENCE.md#sepsis-states) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [renal-survivors](EVIDENCE.md#renal-survivors) · [ulcer-death](EVIDENCE.md#ulcer-death) · [french-adults](EVIDENCE.md#french-adults) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant) · [fi-kt-mortality](EVIDENCE.md#fi-kt-mortality) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [park-survival](EVIDENCE.md#park-survival)
 
-Prior inventory · C1-O2, P01-P10, P05-P6, P05-P14, P05-P15, P05-P16
+Prior inventory · [C1-O2](INVENTORY.md#c1-o2), [P01-P10](INVENTORY.md#p01-p10), [P05-P6](INVENTORY.md#p05-p6), [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="ev.death-from-infection"></a>
 ### Death from infection
@@ -3352,7 +3352,7 @@ A death that the source attributes to an infection.
 
 Evidence · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [wan-mortality](EVIDENCE.md#wan-mortality)
 
-Prior inventory · P01-P5, P01-P7
+Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P01-P7](INVENTORY.md#p01-p7)
 
 <a id="ev.sepsis-death"></a>
 ### Death from sepsis
@@ -3371,7 +3371,7 @@ Broader concept · [Death from infection](#ev.death-from-infection)
 
 Evidence · [P01-P6](EVIDENCE.md#p01-p6) · [french-sepsis](EVIDENCE.md#french-sepsis)
 
-Prior inventory · P01-P6, P01-P8
+Prior inventory · [P01-P6](INVENTORY.md#p01-p6), [P01-P8](INVENTORY.md#p01-p8)
 
 <a id="site.decidua"></a>
 ### Decidua
@@ -3517,7 +3517,7 @@ Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 Evidence · [switch-test](EVIDENCE.md#switch-test) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [nz-response](EVIDENCE.md#nz-response)
 
-Prior inventory · P05-H5
+Prior inventory · [P05-H5](INVENTORY.md#p05-h5)
 
 <a id="event.diarrhea-report"></a>
 ### Diarrhea during a defined observation period
@@ -3562,7 +3562,7 @@ Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redi
 
 Evidence · [mepari-illness](EVIDENCE.md#mepari-illness) · [mepari2-events](EVIDENCE.md#mepari2-events) · [mepari2-burden](EVIDENCE.md#mepari2-burden) · [turku-respiratory](EVIDENCE.md#turku-respiratory)
 
-Prior inventory · P05-P3, P05-P4
+Prior inventory · [P05-P3](INVENTORY.md#p05-p3), [P05-P4](INVENTORY.md#p05-p4)
 
 <a id="read.response-classifier"></a>
 ### Discrimination of clinical groups
@@ -3668,7 +3668,7 @@ A comparison of outcomes between different doses of the same agent.
 
 Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [marrow-transit](EVIDENCE.md#marrow-transit) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion)
 
-Prior inventory · P01-C2, P05-P9, P05-P12, P05-H1
+Prior inventory · [P01-C2](INVENTORY.md#p01-c2), [P05-P9](INVENTORY.md#p05-p9), [P05-P12](INVENTORY.md#p05-p12), [P05-H1](INVENTORY.md#p05-h1)
 
 <a id="site.node"></a>
 ### Draining lymph node
@@ -3702,7 +3702,7 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [adol-ige](EVIDENCE.md#adol-ige) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [peli-events](EVIDENCE.md#peli-events) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-easi](EVIDENCE.md#explore-easi) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [explore-terms](EVIDENCE.md#explore-terms) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
-Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H8, P03-H9, P03-H10, P03-H11, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P8, P03-P11, P03-P12, P03-P13, P03-P14, P03-P15, P03-P16, P03-P17, P03-P18
+Prior inventory · [P03-H1](INVENTORY.md#p03-h1), [P03-H2](INVENTORY.md#p03-h2), [P03-H3](INVENTORY.md#p03-h3), [P03-H4](INVENTORY.md#p03-h4), [P03-H5](INVENTORY.md#p03-h5), [P03-H6](INVENTORY.md#p03-h6), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H9](INVENTORY.md#p03-h9), [P03-H10](INVENTORY.md#p03-h10), [P03-H11](INVENTORY.md#p03-h11), [P03-P1](INVENTORY.md#p03-p1), [P03-P2](INVENTORY.md#p03-p2), [P03-P3](INVENTORY.md#p03-p3), [P03-P4](INVENTORY.md#p03-p4), [P03-P5](INVENTORY.md#p03-p5), [P03-P6](INVENTORY.md#p03-p6), [P03-P7](INVENTORY.md#p03-p7), [P03-P8](INVENTORY.md#p03-p8), [P03-P11](INVENTORY.md#p03-p11), [P03-P12](INVENTORY.md#p03-p12), [P03-P13](INVENTORY.md#p03-p13), [P03-P14](INVENTORY.md#p03-p14), [P03-P15](INVENTORY.md#p03-p15), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
 <a id="read.ventilation-time"></a>
 ### Duration of assisted ventilation
@@ -3741,7 +3741,7 @@ Also indexed under · Early resolver; delayed resolver
 
 Source wording · MORRIS2010-UCL-CANTHARIDIN-BLISTER: two types of responders that differ in the timing of leukocyte accumulation and of resolution \[H3-O1\]
 
-Prior inventory · H3-O1
+Prior inventory · [H3-O1](INVENTORY.md#h3-o1)
 
 <a id="pt.peanut-early"></a>
 ### Early peanut exposure in a prevention trial
@@ -3799,7 +3799,7 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
-Prior inventory · P03-P6, P03-P9, P03-P14
+Prior inventory · [P03-P6](INVENTORY.md#p03-p6), [P03-P9](INVENTORY.md#p03-p9), [P03-P14](INVENTORY.md#p03-p14)
 
 <a id="event.eczema-infected"></a>
 ### Eczema infected
@@ -3847,7 +3847,7 @@ Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 Evidence · [french-episodes](EVIDENCE.md#french-episodes)
 
-Prior inventory · P01-P4, P01-P9
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P01-P9](INVENTORY.md#p01-p9)
 
 <a id="hm.endoscopic-improvement"></a>
 ### Endoscopic improvement
@@ -3866,7 +3866,7 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
 Evidence · [varsity-scope](EVIDENCE.md#varsity-scope)
 
-Prior inventory · P02-H3
+Prior inventory · [P02-H3](INVENTORY.md#p02-h3)
 
 <a id="da.endpoint-under-prophylaxis"></a>
 ### Endpoint measured under prophylaxis
@@ -3883,7 +3883,7 @@ Source wording · PARK2016: proven or probable IFI on one antifungal drug, compa
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd)
 
-Prior inventory · C1-O1, C1-O2
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2)
 
 <a id="read.uptake"></a>
 ### Engulfment of apoptotic material
@@ -3977,7 +3977,7 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [zoe-donor](EVIDENCE.md#zoe-donor) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [costop-episodes](EVIDENCE.md#costop-episodes)
 
-Prior inventory · C2-O1, C2-O2, P01-P4, P01-P5, P03-P10, P04-P11, P05-P4, P05-P12
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [P01-P4](INVENTORY.md#p01-p4), [P01-P5](INVENTORY.md#p01-p5), [P03-P10](INVENTORY.md#p03-p10), [P04-P11](INVENTORY.md#p04-p11), [P05-P4](INVENTORY.md#p05-p4), [P05-P12](INVENTORY.md#p05-p12)
 
 <a id="cell.epithelium"></a>
 ### Epithelial cell
@@ -4014,7 +4014,7 @@ Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](
 
 A Gram-negative bacterium of the gut that causes urinary, abdominal and bloodstream infections.
 
-Prior inventory · H2-O1, P01-P4
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [P01-P4](INVENTORY.md#p01-p4)
 
 <a id="state.hiv"></a>
 ### Established HIV infection
@@ -4048,7 +4048,7 @@ Broader concept · [Incidence (new cases over a period)](#da.incidence)
 
 Evidence · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [cvid-trough](EVIDENCE.md#cvid-trough) · [costop-episodes](EVIDENCE.md#costop-episodes)
 
-Prior inventory · C2-O1, C2-O2, P01-C3, P02-P4, P03-P3, P03-P5, P03-P15, P05-P3, P05-P10
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [P01-C3](INVENTORY.md#p01-c3), [P02-P4](INVENTORY.md#p02-p4), [P03-P3](INVENTORY.md#p03-p3), [P03-P5](INVENTORY.md#p03-p5), [P03-P15](INVENTORY.md#p03-p15), [P05-P3](INVENTORY.md#p05-p3), [P05-P10](INVENTORY.md#p05-p10)
 
 <a id="da.ever-treated-exposure"></a>
 ### Ever-treated exposure
@@ -4063,7 +4063,7 @@ Also indexed under · IgG replacement, ever
 
 Source wording · USIDNET-XLA: registry field: received IgG replacement "at some point" \[P05-P1\]
 
-Prior inventory · P05-P1
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1)
 
 <a id="event.concurrent"></a>
 ### Evidence of concurrent infection
@@ -4091,7 +4091,7 @@ Source wording · HFGP-200FG: "stimulus": a preparation added to cells in an ass
 
 Evidence · [hfgp-spread](EVIDENCE.md#hfgp-spread) · [hfgp-groups](EVIDENCE.md#hfgp-groups)
 
-Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4, P01-H6
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [H2-O2](INVENTORY.md#h2-o2), [H2-O3](INVENTORY.md#h2-o3), [H2-O4](INVENTORY.md#h2-o4), [P01-H6](INVENTORY.md#p01-h6)
 
 <a id="pt.ex-vivo-interferon-beta"></a>
 ### Ex vivo stimulation with interferon beta
@@ -4106,7 +4106,7 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 Evidence · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [ifnb-donors](EVIDENCE.md#ifnb-donors) · [ifnb-cells](EVIDENCE.md#ifnb-cells) · [ifnb-variation](EVIDENCE.md#ifnb-variation)
 
-Prior inventory · H1-O1, H1-O2, H1-O3, H1-O4
+Prior inventory · [H1-O1](INVENTORY.md#h1-o1), [H1-O2](INVENTORY.md#h1-o2), [H1-O3](INVENTORY.md#h1-o3), [H1-O4](INVENTORY.md#h1-o4)
 
 <a id="pt.exercise"></a>
 ### Exercise exposure
@@ -4151,7 +4151,7 @@ An end point outside the primary and secondary hypotheses of a trial, reported w
 
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P04-H6](EVIDENCE.md#p04-h6) · [varsity-early](EVIDENCE.md#varsity-early)
 
-Prior inventory · P02-H1, P02-H2, P04-P4, P04-H5, P04-H6, P04-H8
+Prior inventory · [P02-H1](INVENTORY.md#p02-h1), [P02-H2](INVENTORY.md#p02-h2), [P04-P4](INVENTORY.md#p04-p4), [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H8](INVENTORY.md#p04-h8)
 
 <a id="da.exposure-adjusted-risk-ratio"></a>
 ### Exposure-adjusted risk ratio
@@ -4170,7 +4170,7 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 Evidence · [P03-P3](EVIDENCE.md#p03-p3) · [peds-pooled](EVIDENCE.md#peds-pooled) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other)
 
-Prior inventory · P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P15
+Prior inventory · [P03-P1](INVENTORY.md#p03-p1), [P03-P2](INVENTORY.md#p03-p2), [P03-P3](INVENTORY.md#p03-p3), [P03-P4](INVENTORY.md#p03-p4), [P03-P5](INVENTORY.md#p03-p5), [P03-P6](INVENTORY.md#p03-p6), [P03-P7](INVENTORY.md#p03-p7), [P03-P15](INVENTORY.md#p03-p15)
 
 <a id="read.f2isop"></a>
 ### F2-isoprostanes
@@ -4316,7 +4316,7 @@ A raised body temperature counted as a clinical outcome in its own right, withou
 
 Evidence · [tc-febrile](EVIDENCE.md#tc-febrile) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [fmf-control](EVIDENCE.md#fmf-control) · [mkd-control](EVIDENCE.md#mkd-control) · [traps-control](EVIDENCE.md#traps-control) · [fmf-extension](EVIDENCE.md#fmf-extension) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [uganda-temperature](EVIDENCE.md#uganda-temperature) · [uganda-illness](EVIDENCE.md#uganda-illness) · [marrow-fever](EVIDENCE.md#marrow-fever)
 
-Prior inventory · P01-P2
+Prior inventory · [P01-P2](INVENTORY.md#p01-p2)
 
 <a id="cell.fibroblast"></a>
 ### Fibroblast
@@ -4364,7 +4364,7 @@ Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 
 Evidence · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence)
 
-Prior inventory · P03-P9, P03-P10
+Prior inventory · [P03-P9](INVENTORY.md#p03-p9), [P03-P10](INVENTORY.md#p03-p10)
 
 <a id="fn.filter"></a>
 ### Filter circulating cells and particles
@@ -4473,7 +4473,7 @@ Superficial inflammation or infection of hair follicles, reported in trials as a
 
 Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms)
 
-Prior inventory · P03-P17, P03-P18
+Prior inventory · [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
 <a id="mol.foxp3"></a>
 ### FOXP3
@@ -4510,7 +4510,7 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [kilifi-activity](EVIDENCE.md#kilifi-activity) · [kilifi-recall](EVIDENCE.md#kilifi-recall) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold)
 
-Prior inventory · P05-H4
+Prior inventory · [P05-H4](INVENTORY.md#p05-h4)
 
 <a id="read.presentation"></a>
 ### Functional antigen presentation
@@ -4577,7 +4577,7 @@ Also indexed under · Boil
 
 Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [peds-terms](EVIDENCE.md#peds-terms)
 
-Prior inventory · P03-P8, P03-P16, P03-P17
+Prior inventory · [P03-P8](INVENTORY.md#p03-p8), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17)
 
 <a id="cell.gd"></a>
 ### Gamma delta T cell
@@ -4609,7 +4609,7 @@ Source wording · ZOE-HSCT: geometric mean concentration of antibody \[P04-H1\]
 
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg)
 
-Prior inventory · P02-H4, P02-H5, P04-H1, P04-H9
+Prior inventory · [P02-H4](INVENTORY.md#p02-h4), [P02-H5](INVENTORY.md#p02-h5), [P04-H1](INVENTORY.md#p04-h1), [P04-H9](INVENTORY.md#p04-h9)
 
 <a id="da.geometric-mean-count"></a>
 ### Geometric mean count (GMC)
@@ -4624,7 +4624,7 @@ Also indexed under · GMC
 
 Source wording · V212-001: geometric mean count of spot-forming cells (Boeckh 2020) \[P04-H6\]
 
-Prior inventory · P04-H5, P04-H6, P04-H8
+Prior inventory · [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H8](INVENTORY.md#p04-h8)
 
 <a id="design.gmt-ratio"></a>
 ### Geometric mean titer ratio
@@ -4697,7 +4697,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [dale-response](EVIDENCE.md#dale-response) · [dale-marrow](EVIDENCE.md#dale-marrow) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [french-adults](EVIDENCE.md#french-adults) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [marrow-anc](EVIDENCE.md#marrow-anc) · [marrow-fever](EVIDENCE.md#marrow-fever) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality)
 
-Prior inventory · P01-H1, P01-H2, P01-H3, P01-H4, P01-H5, P01-H6, P01-H7, P01-H8, P01-P1, P01-P2, P01-P3, P01-P5, P01-P6, P01-P7, P01-P8, P01-P9, P01-P10, P01-C1, P01-C2
+Prior inventory · [P01-H1](INVENTORY.md#p01-h1), [P01-H2](INVENTORY.md#p01-h2), [P01-H3](INVENTORY.md#p01-h3), [P01-H4](INVENTORY.md#p01-h4), [P01-H5](INVENTORY.md#p01-h5), [P01-H6](INVENTORY.md#p01-h6), [P01-H7](INVENTORY.md#p01-h7), [P01-H8](INVENTORY.md#p01-h8), [P01-P1](INVENTORY.md#p01-p1), [P01-P2](INVENTORY.md#p01-p2), [P01-P3](INVENTORY.md#p01-p3), [P01-P5](INVENTORY.md#p01-p5), [P01-P6](INVENTORY.md#p01-p6), [P01-P7](INVENTORY.md#p01-p7), [P01-P8](INVENTORY.md#p01-p8), [P01-P9](INVENTORY.md#p01-p9), [P01-P10](INVENTORY.md#p01-p10), [P01-C1](INVENTORY.md#p01-c1), [P01-C2](INVENTORY.md#p01-c2)
 
 <a id="drug.gmcsf"></a>
 ### Granulocyte-macrophage colony-stimulating factor
@@ -4772,7 +4772,7 @@ Source wording · NZHS: "Patients were considered to be asymptomatic if their cl
 
 Evidence · [nz-response](EVIDENCE.md#nz-response)
 
-Prior inventory · P05-P5, P05-H5
+Prior inventory · [P05-P5](INVENTORY.md#p05-p5), [P05-H5](INVENTORY.md#p05-h5)
 
 <a id="is.haematological-malignancy"></a>
 ### Haematological malignancy
@@ -4787,7 +4787,7 @@ Broader concept · [Malignancy](#is.malignancy)
 
 Evidence · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant)
 
-Prior inventory · P04-H8, P04-H10, P05-P14
+Prior inventory · [P04-H8](INVENTORY.md#p04-h8), [P04-H10](INVENTORY.md#p04-h10), [P05-P14](INVENTORY.md#p05-p14)
 
 <a id="is.haemophagocytic-lymphohistiocytosis"></a>
 ### Haemophagocytic lymphohistiocytosis
@@ -4798,7 +4798,7 @@ A syndrome of extreme immune activation with uncontrolled activity of macrophage
 
 Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [hlh-timing](EVIDENCE.md#hlh-timing) · [hlh-fatal](EVIDENCE.md#hlh-fatal)
 
-Prior inventory · C3-O4
+Prior inventory · [C3-O4](INVENTORY.md#c3-o4)
 
 <a id="design.hazard-ratio"></a>
 ### Hazard ratio
@@ -4860,7 +4860,7 @@ Source wording · HFGP-200FG: "good health reported by this general population";
 
 Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [marrow-transit](EVIDENCE.md#marrow-transit) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [bali-china](EVIDENCE.md#bali-china) · [zoe-clones](EVIDENCE.md#zoe-clones) · [pad-cellular](EVIDENCE.md#pad-cellular) · [vienna-new](EVIDENCE.md#vienna-new) · [hfgp-rounds](EVIDENCE.md#hfgp-rounds) · [hfgp-spread](EVIDENCE.md#hfgp-spread) · [hfgp-groups](EVIDENCE.md#hfgp-groups) · [hfgp-counts](EVIDENCE.md#hfgp-counts) · [skin-phenotype](EVIDENCE.md#skin-phenotype) · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4, H3-O1, H3-O2, H3-O3, H3-O4, P01-H6, P01-C1, P01-C2, P02-H4, P02-H5, P02-C1, P03-H7, P03-H8, P03-H10, P04-C1, P04-C2, P04-C3, P05-P4, P05-H2, P05-H3, P05-H7, P05-H8
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [H2-O2](INVENTORY.md#h2-o2), [H2-O3](INVENTORY.md#h2-o3), [H2-O4](INVENTORY.md#h2-o4), [H3-O1](INVENTORY.md#h3-o1), [H3-O2](INVENTORY.md#h3-o2), [H3-O3](INVENTORY.md#h3-o3), [H3-O4](INVENTORY.md#h3-o4), [P01-H6](INVENTORY.md#p01-h6), [P01-C1](INVENTORY.md#p01-c1), [P01-C2](INVENTORY.md#p01-c2), [P02-H4](INVENTORY.md#p02-h4), [P02-H5](INVENTORY.md#p02-h5), [P02-C1](INVENTORY.md#p02-c1), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H10](INVENTORY.md#p03-h10), [P04-C1](INVENTORY.md#p04-c1), [P04-C2](INVENTORY.md#p04-c2), [P04-C3](INVENTORY.md#p04-c3), [P05-P4](INVENTORY.md#p05-p4), [P05-H2](INVENTORY.md#p05-h2), [P05-H3](INVENTORY.md#p05-h3), [P05-H7](INVENTORY.md#p05-h7), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="read.hai"></a>
 ### Hemagglutination inhibition
@@ -4921,7 +4921,7 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [R
 
 Evidence · [gut-injected](EVIDENCE.md#gut-injected) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident)
 
-Prior inventory · P02-H5
+Prior inventory · [P02-H5](INVENTORY.md#p02-h5)
 
 <a id="event.hbv"></a>
 ### Hepatitis B virus infection
@@ -4980,7 +4980,7 @@ A herpesvirus that causes oral and genital lesions, stays latent in nerve gangli
 
 Evidence · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history)
 
-Prior inventory · P03-P9, P03-P16, P04-P8
+Prior inventory · [P03-P9](INVENTORY.md#p03-p9), [P03-P16](INVENTORY.md#p03-p16), [P04-P8](INVENTORY.md#p04-p8)
 
 <a id="ev.herpes-zoster"></a>
 ### Herpes zoster
@@ -4995,7 +4995,7 @@ Also indexed under · Shingles
 
 Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
-Prior inventory · P04-P10, P04-H7, P04-H8, P04-H11
+Prior inventory · [P04-P10](INVENTORY.md#p04-p10), [P04-H7](INVENTORY.md#p04-h7), [P04-H8](INVENTORY.md#p04-h8), [P04-H11](INVENTORY.md#p04-h11)
 
 <a id="ev.herpes-zoster-complications"></a>
 ### Herpes zoster complications
@@ -5008,7 +5008,7 @@ A composite of complications of a herpes zoster episode, as prespecified by a tr
 
 Evidence · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia)
 
-Prior inventory · P04-P4, P04-P9
+Prior inventory · [P04-P4](INVENTORY.md#p04-p4), [P04-P9](INVENTORY.md#p04-p9)
 
 <a id="ev.herpesviral-infection-total"></a>
 ### Herpesviral infection, any
@@ -5025,7 +5025,7 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 Evidence · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
-Prior inventory · P03-P5, P03-P12, P03-P13, P03-P14
+Prior inventory · [P03-P5](INVENTORY.md#p03-p5), [P03-P12](INVENTORY.md#p03-p12), [P03-P13](INVENTORY.md#p03-p13), [P03-P14](INVENTORY.md#p03-p14)
 
 <a id="mol.hmgb1"></a>
 ### High mobility group box 1
@@ -5075,7 +5075,7 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [varsity-early](EVIDENCE.md#varsity-early)
 
-Prior inventory · P02-H1, P02-H2
+Prior inventory · [P02-H1](INVENTORY.md#p02-h1), [P02-H2](INVENTORY.md#p02-h2)
 
 <a id="is.treated-hiv-infection"></a>
 ### HIV infection on antiretroviral therapy
@@ -5090,7 +5090,7 @@ Questions · [Vaccination in different immune states](ATLAS.md#node-immunization
 
 Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [costop-malaria](EVIDENCE.md#costop-malaria) · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-follicle](EVIDENCE.md#hiv-follicle) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small)
 
-Prior inventory · C2-O1, C2-O2, C2-O3, C2-O4, C2-O5
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [C2-O3](INVENTORY.md#c2-o3), [C2-O4](INVENTORY.md#c2-o4), [C2-O5](INVENTORY.md#c2-o5)
 
 <a id="mol.hladq"></a>
 ### HLA-DQ
@@ -5154,7 +5154,7 @@ Also indexed under · Host factor
 
 Source wording · EORTC-MSG-CONSENSUS: "a characteristic of individuals clearly predisposed to, and not simply at risk of, an IFD" \[C1-O3\]
 
-Prior inventory · C1-O3, C1-O4
+Prior inventory · [C1-O3](INVENTORY.md#c1-o3), [C1-O4](INVENTORY.md#c1-o4)
 
 <a id="site.milk"></a>
 ### Human milk
@@ -5188,7 +5188,7 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 Evidence · [cvid-serology](EVIDENCE.md#cvid-serology) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [gut-oral](EVIDENCE.md#gut-oral) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [abatacept-toxoid](EVIDENCE.md#abatacept-toxoid) · [abatacept-threshold](EVIDENCE.md#abatacept-threshold) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [mepari-vaccine](EVIDENCE.md#mepari-vaccine) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold) · [nz-response](EVIDENCE.md#nz-response)
 
-Prior inventory · P02-H4, P04-C2, P04-H4, P04-H9, P04-H10, P05-P13, P05-H4, P05-H5
+Prior inventory · [P02-H4](INVENTORY.md#p02-h4), [P04-C2](INVENTORY.md#p04-c2), [P04-H4](INVENTORY.md#p04-h4), [P04-H9](INVENTORY.md#p04-h9), [P04-H10](INVENTORY.md#p04-h10), [P05-P13](INVENTORY.md#p05-p13), [P05-H4](INVENTORY.md#p05-h4), [P05-H5](INVENTORY.md#p05-h5)
 
 <a id="drug.hydroxyurea"></a>
 ### Hydroxyurea
@@ -5222,7 +5222,7 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [P05-P6](EVIDENCE.md#p05-p6) · [ms-ig](EVIDENCE.md#ms-ig) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [rhino-duration](EVIDENCE.md#rhino-duration) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes) · [vienna-new](EVIDENCE.md#vienna-new) · [nz-response](EVIDENCE.md#nz-response) · [nz-decision](EVIDENCE.md#nz-decision) · [nz-pneumonia](EVIDENCE.md#nz-pneumonia) · [cll-serum](EVIDENCE.md#cll-serum) · [cvid-trough](EVIDENCE.md#cvid-trough)
 
-Prior inventory · P05-P5, P05-P6, P05-P7, P05-P10, P05-H5, P05-H6, P05-H8
+Prior inventory · [P05-P5](INVENTORY.md#p05-p5), [P05-P6](INVENTORY.md#p05-p6), [P05-P7](INVENTORY.md#p05-p7), [P05-P10](INVENTORY.md#p05-p10), [P05-H5](INVENTORY.md#p05-h5), [P05-H6](INVENTORY.md#p05-h6), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="is.idiopathic-or-autoimmune-neutropenia"></a>
 ### Idiopathic or autoimmune chronic neutropenia
@@ -5239,7 +5239,7 @@ Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scn-plasma](EVIDENCE.md#scn-plasma)
 
-Prior inventory · P01-H5, P01-H7, P01-H8, P01-P7, P01-P10
+Prior inventory · [P01-H5](INVENTORY.md#p01-h5), [P01-H7](INVENTORY.md#p01-h7), [P01-H8](INVENTORY.md#p01-h8), [P01-P7](INVENTORY.md#p01-p7), [P01-P10](INVENTORY.md#p01-p10)
 
 <a id="is.igg-subclass-deficiency"></a>
 ### IgG subclass deficiency
@@ -5256,7 +5256,7 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 
 Evidence · [subclass-igg](EVIDENCE.md#subclass-igg) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [subclass-severe](EVIDENCE.md#subclass-severe) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold)
 
-Prior inventory · P05-H4
+Prior inventory · [P05-H4](INVENTORY.md#p05-h4)
 
 <a id="hm.intestinal-biopsy-immune-cells"></a>
 ### Immune cells in intestinal biopsies
@@ -5269,7 +5269,7 @@ The proportions of immune cell subsets among cells from intestinal biopsies, by 
 
 Evidence · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [gut-dendritic](EVIDENCE.md#gut-dendritic) · [checkpoint-sites](EVIDENCE.md#checkpoint-sites) · [checkpoint-cd8](EVIDENCE.md#checkpoint-cd8) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells)
 
-Prior inventory · P02-H6, P02-H7
+Prior inventory · [P02-H6](INVENTORY.md#p02-h6), [P02-H7](INVENTORY.md#p02-h7)
 
 <a id="pt.checkpoint"></a>
 ### Immune checkpoint inhibitor therapy
@@ -5323,7 +5323,7 @@ No immune state of a study population is described, as in a definition document 
 
 **Distinguish** — Healthy, no known immune alteration
 
-Prior inventory · C3-O1, C3-O2, C3-O3, C3-O4
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O2](INVENTORY.md#c3-o2), [C3-O3](INVENTORY.md#c3-o3), [C3-O4](INVENTORY.md#c3-o4)
 
 <a id="state.ircolitis"></a>
 ### Immune-related enterocolitis
@@ -5355,7 +5355,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Replacement in m
 
 Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [subclass-igg](EVIDENCE.md#subclass-igg) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [subclass-severe](EVIDENCE.md#subclass-severe) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [pad-serology](EVIDENCE.md#pad-serology) · [pad-cellular](EVIDENCE.md#pad-cellular) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold) · [vienna-new](EVIDENCE.md#vienna-new) · [nz-decision](EVIDENCE.md#nz-decision) · [nz-pneumonia](EVIDENCE.md#nz-pneumonia) · [cll-serum](EVIDENCE.md#cll-serum) · [cll-before-after](EVIDENCE.md#cll-before-after) · [cll-periods](EVIDENCE.md#cll-periods) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [cvid-trough](EVIDENCE.md#cvid-trough) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant)
 
-Prior inventory · P05-P1, P05-P2, P05-P3, P05-P4, P05-P5, P05-P7, P05-P8, P05-P9, P05-P10, P05-P11, P05-P12, P05-P13, P05-P14, P05-P15, P05-H1, P05-H2, P05-H4, P05-H6, P05-H7, P05-H8
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P2](INVENTORY.md#p05-p2), [P05-P3](INVENTORY.md#p05-p3), [P05-P4](INVENTORY.md#p05-p4), [P05-P5](INVENTORY.md#p05-p5), [P05-P7](INVENTORY.md#p05-p7), [P05-P8](INVENTORY.md#p05-p8), [P05-P9](INVENTORY.md#p05-p9), [P05-P10](INVENTORY.md#p05-p10), [P05-P11](INVENTORY.md#p05-p11), [P05-P12](INVENTORY.md#p05-p12), [P05-P13](INVENTORY.md#p05-p13), [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15), [P05-H1](INVENTORY.md#p05-h1), [P05-H2](INVENTORY.md#p05-h2), [P05-H4](INVENTORY.md#p05-h4), [P05-H6](INVENTORY.md#p05-h6), [P05-H7](INVENTORY.md#p05-h7), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="mol.iga"></a>
 ### Immunoglobulin A
@@ -5462,7 +5462,7 @@ A superficial bacterial infection of the skin with crusting, reported in trials 
 
 Evidence · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [peds-terms](EVIDENCE.md#peds-terms)
 
-Prior inventory · P03-P17
+Prior inventory · [P03-P17](INVENTORY.md#p03-p17)
 
 <a id="event.symptom-improvement"></a>
 ### Improvement in recurrent illness
@@ -5488,7 +5488,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness)
 
-Prior inventory · P04-P9, P04-P10, P04-H5, P04-H6, P04-H7, P04-H8
+Prior inventory · [P04-P9](INVENTORY.md#p04-p9), [P04-P10](INVENTORY.md#p04-p10), [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H7](INVENTORY.md#p04-h7), [P04-H8](INVENTORY.md#p04-h8)
 
 <a id="is.inborn-antibody-deficiency"></a>
 ### Inborn antibody deficiency
@@ -5503,7 +5503,7 @@ Also indexed under · Primary antibody deficiency · PAD
 
 Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [pad-swabs](EVIDENCE.md#pad-swabs) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [rhino-duration](EVIDENCE.md#rhino-duration) · [nz-response](EVIDENCE.md#nz-response) · [cvid-trough](EVIDENCE.md#cvid-trough)
 
-Prior inventory · P05-P5, P05-P9, P05-P10, P05-H1, P05-H5
+Prior inventory · [P05-P5](INVENTORY.md#p05-p5), [P05-P9](INVENTORY.md#p05-p9), [P05-P10](INVENTORY.md#p05-p10), [P05-H1](INVENTORY.md#p05-h1), [P05-H5](INVENTORY.md#p05-h5)
 
 <a id="da.incidence"></a>
 ### Incidence (new cases over a period)
@@ -5520,7 +5520,7 @@ Source wording · WHO malaria terminology: "Number of newly diagnosed malaria ca
 
 Evidence · [P01-P1](EVIDENCE.md#p01-p1) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
-Prior inventory · P01-P1, P01-P2, P02-P6, P02-P9
+Prior inventory · [P01-P1](INVENTORY.md#p01-p1), [P01-P2](INVENTORY.md#p01-p2), [P02-P6](INVENTORY.md#p02-p6), [P02-P9](INVENTORY.md#p02-p9)
 
 <a id="da.incidence-proportion"></a>
 ### Incidence proportion
@@ -5539,7 +5539,7 @@ Broader concept · [Incidence (new cases over a period)](#da.incidence)
 
 Evidence · [P01-P6](EVIDENCE.md#p01-p6) · [P04-P10](EVIDENCE.md#p04-p10) · [P05-P6](EVIDENCE.md#p05-p6)
 
-Prior inventory · C1-O2, P01-P6, P02-P10, P04-P10, P05-P6
+Prior inventory · [C1-O2](INVENTORY.md#c1-o2), [P01-P6](INVENTORY.md#p01-p6), [P02-P10](INVENTORY.md#p02-p10), [P04-P10](INVENTORY.md#p04-p10), [P05-P6](INVENTORY.md#p05-p6)
 
 <a id="design.index-wound"></a>
 ### Index wound
@@ -5598,7 +5598,7 @@ Eczematous skin judged to be secondarily infected, reported in trials as the cod
 
 Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms)
 
-Prior inventory · P03-P17, P03-P18
+Prior inventory · [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
 <a id="ev.syndrome-defined-infection"></a>
 ### Infection counted by clinical syndrome
@@ -5613,7 +5613,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [mhc-pneumonia](EVIDENCE.md#mhc-pneumonia) · [resection-pneumonia](EVIDENCE.md#resection-pneumonia) · [lad-pneumonia](EVIDENCE.md#lad-pneumonia) · [mhc-initial](EVIDENCE.md#mhc-initial) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-usid](EVIDENCE.md#xla-usid) · [xla-earlier](EVIDENCE.md#xla-earlier) · [nz-pneumonia](EVIDENCE.md#nz-pneumonia) · [cvid-trough](EVIDENCE.md#cvid-trough)
 
-Prior inventory · P05-P1, P05-P2, P05-P5, P05-P10, P05-P13, P05-P16
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P2](INVENTORY.md#p05-p2), [P05-P5](INVENTORY.md#p05-p5), [P05-P10](INVENTORY.md#p05-p10), [P05-P13](INVENTORY.md#p05-p13), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="ev.registry-reported-infection-history"></a>
 ### Infection ever reported to a registry
@@ -5630,7 +5630,7 @@ Source wording · USIDNET-XLA: an infection type entered in the registry at any 
 
 Evidence · [xla-usid](EVIDENCE.md#xla-usid) · [xla-earlier](EVIDENCE.md#xla-earlier)
 
-Prior inventory · P05-P1, P05-P16
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="ev.reported-history"></a>
 ### Infection history
@@ -5656,7 +5656,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [caps-followup](EVIDENCE.md#caps-followup) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [mast-events](EVIDENCE.md#mast-events) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
-Prior inventory · P01-P3, P02-P3, P02-P4, P02-P7, P03-P1, P03-P8, P03-P11, P03-P14, P03-P16, P03-P17, P03-P18
+Prior inventory · [P01-P3](INVENTORY.md#p01-p3), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P7](INVENTORY.md#p02-p7), [P03-P1](INVENTORY.md#p03-p1), [P03-P8](INVENTORY.md#p03-p8), [P03-P11](INVENTORY.md#p03-p11), [P03-P14](INVENTORY.md#p03-p14), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
 <a id="ev.infection-requiring-hospitalization"></a>
 ### Infection requiring hospital admission
@@ -5677,7 +5677,7 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital) · [Who r
 
 Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-course](EVIDENCE.md#zoe-course) · [cll-periods](EVIDENCE.md#cll-periods) · [fi-kt-admission](EVIDENCE.md#fi-kt-admission) · [ch-sot-burden](EVIDENCE.md#ch-sot-burden)
 
-Prior inventory · P01-P5, P02-P5, P02-P6, P02-P9, P04-P4, P04-P5, P05-P4, P05-P8
+Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P9](INVENTORY.md#p02-p9), [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5), [P05-P4](INVENTORY.md#p05-p4), [P05-P8](INVENTORY.md#p05-p8)
 
 <a id="v2.admission"></a>
 ### Infection-related admission
@@ -5690,7 +5690,7 @@ A hospitalization attributed to infection by the study criteria.
 
 Evidence · [fi-kt-admission](EVIDENCE.md#fi-kt-admission) · [ch-sot-burden](EVIDENCE.md#ch-sot-burden)
 
-Prior inventory · P06-P2, P06-P4
+Prior inventory · [P06-P2](INVENTORY.md#p06-p2), [P06-P4](INVENTORY.md#p06-p4)
 
 <a id="ev.infection-related-event"></a>
 ### Infection-related event
@@ -5705,7 +5705,7 @@ Source wording · DALE1993-SCN-RCT: trial abstract term for the clinical outcome
 
 Evidence · [P01-P1](EVIDENCE.md#p01-p1)
 
-Prior inventory · P01-P1, P01-P3
+Prior inventory · [P01-P1](INVENTORY.md#p01-p1), [P01-P3](INVENTORY.md#p01-p3)
 
 <a id="da.infections-per-infusion"></a>
 ### Infections per infusion (morbidity score)
@@ -5724,7 +5724,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 Evidence · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion)
 
-Prior inventory · P05-P12
+Prior inventory · [P05-P12](INVENTORY.md#p05-p12)
 
 <a id="event.safety-record"></a>
 ### Infectious event in safety reporting
@@ -5771,7 +5771,7 @@ Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 
 Evidence · [gut-dendritic](EVIDENCE.md#gut-dendritic) · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-cell](EVIDENCE.md#clarity-cell) · [clarity-both](EVIDENCE.md#clarity-both) · [clarity-test](EVIDENCE.md#clarity-test) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-multinational](EVIDENCE.md#bowel-multinational)
 
-Prior inventory · P02-P6, P02-C1, P02-P10, P02-P11, P02-C3
+Prior inventory · [P02-P6](INVENTORY.md#p02-p6), [P02-C1](INVENTORY.md#p02-c1), [P02-P10](INVENTORY.md#p02-p10), [P02-P11](INVENTORY.md#p02-p11), [P02-C3](INVENTORY.md#p02-c3)
 
 <a id="read.nasal-mediator"></a>
 ### Inflammatory protein in nasal fluid
@@ -5927,7 +5927,7 @@ A result conditional on already having the infection and being admitted.
 
 Evidence · [P06-P3](EVIDENCE.md#p06-p3)
 
-Prior inventory · P06-P3
+Prior inventory · [P06-P3](INVENTORY.md#p06-p3)
 
 <a id="mol.integrin"></a>
 ### Integrin
@@ -5961,7 +5961,7 @@ Questions · [Variation across people](ATLAS.md#response-spread)
 
 Evidence · [ifnb-variation](EVIDENCE.md#ifnb-variation) · [hfgp-spread](EVIDENCE.md#hfgp-spread)
 
-Prior inventory · H1-O4, H2-O2
+Prior inventory · [H1-O4](INVENTORY.md#h1-o4), [H2-O2](INVENTORY.md#h2-o2)
 
 <a id="mol.ifna"></a>
 ### Interferon alpha
@@ -5994,7 +5994,7 @@ A drug that neutralizes interferon gamma.
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
-Prior inventory · C3-O4
+Prior inventory · [C3-O4](INVENTORY.md#c3-o4)
 
 <a id="hm.ifn-gamma-elispot"></a>
 ### Interferon gamma ELISPOT count
@@ -6013,7 +6013,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons) ·
 
 Evidence · [sps-recall](EVIDENCE.md#sps-recall) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [renal-recall](EVIDENCE.md#renal-recall) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [pad-cellular](EVIDENCE.md#pad-cellular)
 
-Prior inventory · P04-H5, P04-H6, P04-H8, P05-H2, P05-H7
+Prior inventory · [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H8](INVENTORY.md#p04-h8), [P05-H2](INVENTORY.md#p05-h2), [P05-H7](INVENTORY.md#p05-h7)
 
 <a id="read.ifng-spot"></a>
 ### Interferon gamma spots in a cellular assay
@@ -6276,7 +6276,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Evidence · [hlh-fatal](EVIDENCE.md#hlh-fatal) · [park-ifd](EVIDENCE.md#park-ifd) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality)
 
-Prior inventory · C1-O1, C1-O2, C1-O3, C1-O4
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [C1-O3](INVENTORY.md#c1-o3), [C1-O4](INVENTORY.md#c1-o4)
 
 <a id="event.gbs"></a>
 ### Invasive group B streptococcal disease in infancy
@@ -6321,7 +6321,7 @@ Broader concept · [Herpes zoster](#ev.herpes-zoster)
 
 Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [zoe-serious](EVIDENCE.md#zoe-serious)
 
-Prior inventory · P03-P6, P04-P8
+Prior inventory · [P03-P6](INVENTORY.md#p03-p6), [P04-P8](INVENTORY.md#p04-p8)
 
 <a id="state.ipex"></a>
 ### IPEX syndrome
@@ -6373,7 +6373,7 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 Evidence · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday)
 
-Prior inventory · P03-H9, P03-P11
+Prior inventory · [P03-H9](INVENTORY.md#p03-h9), [P03-P11](INVENTORY.md#p03-p11)
 
 <a id="site.jejunum"></a>
 ### Jejunum
@@ -6562,7 +6562,7 @@ Source wording · ADRN-09: sites with and without active eczema in the same pati
 
 Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [peli-basal](EVIDENCE.md#peli-basal) · [bali-basal](EVIDENCE.md#bali-basal) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
-Prior inventory · P03-H1, P03-H2, P03-H3, P03-H4, P03-H5, P03-H6, P03-H7, P03-H9, P03-H10, P03-H11
+Prior inventory · [P03-H1](INVENTORY.md#p03-h1), [P03-H2](INVENTORY.md#p03-h2), [P03-H3](INVENTORY.md#p03-h3), [P03-H4](INVENTORY.md#p03-h4), [P03-H5](INVENTORY.md#p03-h5), [P03-H6](INVENTORY.md#p03-h6), [P03-H7](INVENTORY.md#p03-h7), [P03-H9](INVENTORY.md#p03-h9), [P03-H10](INVENTORY.md#p03-h10), [P03-H11](INVENTORY.md#p03-h11)
 
 <a id="state.lad"></a>
 ### Leukocyte adhesion deficiency type I
@@ -6654,7 +6654,7 @@ Also indexed under · Lineage-specific (label)
 
 Source wording · NEUPOGEN-LABEL-PHARMACOLOGY: "minimal direct in vivo or in vitro effects on the production or activity of hematopoietic cell types other than the neutrophil lineage" \[P01-C1\]
 
-Prior inventory · P01-C1
+Prior inventory · [P01-C1](INVENTORY.md#p01-c1)
 
 <a id="drug.litifilimab"></a>
 ### Litifilimab
@@ -6684,7 +6684,7 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 Evidence · [vz-diversity](EVIDENCE.md#vz-diversity) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
-Prior inventory · P04-C3
+Prior inventory · [P04-C3](INVENTORY.md#p04-c3)
 
 <a id="site.liver"></a>
 ### Liver
@@ -6776,7 +6776,7 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 
 Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
-Prior inventory · P04-H7, P04-H11
+Prior inventory · [P04-H7](INVENTORY.md#p04-h7), [P04-H11](INVENTORY.md#p04-h11)
 
 <a id="is.lymphoma"></a>
 ### Lymphoma
@@ -6791,7 +6791,7 @@ Broader concept · [Haematological malignancy](#is.haematological-malignancy)
 
 Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis)
 
-Prior inventory · P04-P7, P04-P10, P04-H4, P04-H7
+Prior inventory · [P04-P7](INVENTORY.md#p04-p7), [P04-P10](INVENTORY.md#p04-p10), [P04-H4](INVENTORY.md#p04-h4), [P04-H7](INVENTORY.md#p04-h7)
 
 <a id="cell.macrophage"></a>
 ### Macrophage
@@ -6932,7 +6932,7 @@ Illness or infection caused by Plasmodium parasites. Used where the source gives
 
 Evidence · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pdmc-status](EVIDENCE.md#pdmc-status) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [falciparum-creatinine](EVIDENCE.md#falciparum-creatinine) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [knowlesi-creatinine](EVIDENCE.md#knowlesi-creatinine) · [knowlesi-aki](EVIDENCE.md#knowlesi-aki) · [uganda-density](EVIDENCE.md#uganda-density) · [uganda-temperature](EVIDENCE.md#uganda-temperature) · [uganda-illness](EVIDENCE.md#uganda-illness) · [mali-illness](EVIDENCE.md#mali-illness) · [costop-small](EVIDENCE.md#costop-small)
 
-Prior inventory · C2-O4
+Prior inventory · [C2-O4](INVENTORY.md#c2-o4)
 
 <a id="ev.malaria-case-who"></a>
 ### Malaria case (WHO surveillance sense)
@@ -6973,7 +6973,7 @@ Any cancer. The disease and its treatment can each lower immunity, and a source 
 
 Evidence · [adult-thymus](EVIDENCE.md#adult-thymus)
 
-Prior inventory · P01-C1
+Prior inventory · [P01-C1](INVENTORY.md#p01-c1)
 
 <a id="cell.mzb"></a>
 ### Marginal zone B cell
@@ -7119,7 +7119,7 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 Evidence · [whim-count](EVIDENCE.md#whim-count) · [whim-lymph](EVIDENCE.md#whim-lymph) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score)
 
-Prior inventory · P01-C3
+Prior inventory · [P01-C3](INVENTORY.md#p01-c3)
 
 <a id="hm.mayo-score"></a>
 ### Mayo score of ulcerative colitis activity
@@ -7136,7 +7136,7 @@ Source wording · VARSITY: four subscores (rectal bleeding, stool frequency, fin
 
 Evidence · [P02-P12](EVIDENCE.md#p02-p12) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-remission](EVIDENCE.md#varsity-remission) · [varsity-withdrawal](EVIDENCE.md#varsity-withdrawal)
 
-Prior inventory · P02-P8, P02-P10, P02-P12
+Prior inventory · [P02-P8](INVENTORY.md#p02-p8), [P02-P10](INVENTORY.md#p02-p10), [P02-P12](INVENTORY.md#p02-p12)
 
 <a id="event.measles"></a>
 ### Measles
@@ -7263,7 +7263,7 @@ Infection of the membranes around the brain or of the brain itself, counted as a
 
 Evidence · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
-Prior inventory · P05-P1, P05-P16
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="event.meningococcal"></a>
 ### Meningococcal disease
@@ -7400,7 +7400,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [french-episodes](EVIDENCE.md#french-episodes)
 
-Prior inventory · P01-P4
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4)
 
 <a id="da.modified-total-vaccinated-cohort"></a>
 ### Modified total vaccinated cohort
@@ -7417,7 +7417,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
 
-Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P6, P04-P7, P04-H3, P04-H4
+Prior inventory · [P04-P1](INVENTORY.md#p04-p1), [P04-P2](INVENTORY.md#p04-p2), [P04-P3](INVENTORY.md#p04-p3), [P04-P4](INVENTORY.md#p04-p4), [P04-P6](INVENTORY.md#p04-p6), [P04-P7](INVENTORY.md#p04-p7), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4)
 
 <a id="fn.checkpoint"></a>
 ### Modulate activation through inhibitory receptors
@@ -7445,7 +7445,7 @@ A skin infection with a poxvirus that gives small raised lesions, reported in tr
 
 Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms)
 
-Prior inventory · P03-P16, P03-P17
+Prior inventory · [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17)
 
 <a id="cell.monocyte"></a>
 ### Monocyte
@@ -7539,7 +7539,7 @@ Also indexed under · Endoscopic improvement, "mucosal healing"
 
 Source wording · VARSITY: "mucosal healing" as a composite of histologic plus endoscopic improvement (Peyrin-Biroulet 2021) \[P02-H2\]
 
-Prior inventory · P02-H2
+Prior inventory · [P02-H2](INVENTORY.md#p02-h2)
 
 <a id="read.mucus"></a>
 ### Mucus clearance
@@ -7571,7 +7571,7 @@ Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 Evidence · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier)
 
-Prior inventory · P04-P7, P04-H4, P05-P13, P05-P15
+Prior inventory · [P04-P7](INVENTORY.md#p04-p7), [P04-H4](INVENTORY.md#p04-h4), [P05-P13](INVENTORY.md#p05-p13), [P05-P15](INVENTORY.md#p05-p15)
 
 <a id="state.ms"></a>
 ### Multiple sclerosis
@@ -7612,7 +7612,7 @@ The bacterium that causes tuberculosis. It can persist in the body for years wit
 
 Evidence · [tb-incident](EVIDENCE.md#tb-incident) · [tb-era](EVIDENCE.md#tb-era) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [blantyre-imaging](EVIDENCE.md#blantyre-imaging) · [blantyre-average](EVIDENCE.md#blantyre-average) · [blantyre-individual](EVIDENCE.md#blantyre-individual) · [uganda-walk](EVIDENCE.md#uganda-walk) · [uganda-symptoms](EVIDENCE.md#uganda-symptoms)
 
-Prior inventory · C3-O1, C3-O2, C3-O4, H2-O1
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O2](INVENTORY.md#c3-o2), [C3-O4](INVENTORY.md#c3-o4), [H2-O1](INVENTORY.md#h2-o1)
 
 <a id="da.mycologic-evidence"></a>
 ### Mycologic evidence
@@ -7625,7 +7625,7 @@ Laboratory findings that indicate a fungus, from culture or microscopy of non-st
 
 Source wording · EORTC-MSG-CONSENSUS: for mold disease: culture or microscopy of respiratory samples, galactomannan antigen, Aspergillus PCR \[C1-O3\]
 
-Prior inventory · C1-O3
+Prior inventory · [C1-O3](INVENTORY.md#c1-o3)
 
 <a id="cell.myeloid-progenitor"></a>
 ### Myeloid progenitor
@@ -7696,7 +7696,7 @@ Source wording · FRENCH-SCN-REGISTRY: person-time without G-CSF \[P01-P4\]
 
 Evidence · [french-episodes](EVIDENCE.md#french-episodes)
 
-Prior inventory · P01-P4, P04-P5
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P04-P5](INVENTORY.md#p04-p5)
 
 <a id="cell.nk"></a>
 ### Natural killer cell
@@ -7756,7 +7756,7 @@ Also indexed under · PMN clearance
 
 Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: "calculated as 72 h PMNs - 24 h PMNs", from two different blisters \[Results, 'Correlations in cells profiles from onset to resolution'; H3-O2\]
 
-Prior inventory · H3-O2
+Prior inventory · [H3-O2](INVENTORY.md#h3-o2)
 
 <a id="hm.anc-response"></a>
 ### Neutrophil count response category
@@ -7775,7 +7775,7 @@ Broader concept · [Blood absolute neutrophil count](#hm.absolute-neutrophil-cou
 
 Evidence · [dale-response](EVIDENCE.md#dale-response)
 
-Prior inventory · P01-H3
+Prior inventory · [P01-H3](INVENTORY.md#p01-h3)
 
 <a id="read.engraftment"></a>
 ### Neutrophil engraftment
@@ -7818,7 +7818,7 @@ What a person's neutrophils do in a laboratory assay, such as migrate, ingest, p
 
 Evidence · [P01-H6](EVIDENCE.md#p01-h6)
 
-Prior inventory · P01-H6, P01-C1
+Prior inventory · [P01-H6](INVENTORY.md#p01-h6), [P01-C1](INVENTORY.md#p01-c1)
 
 <a id="hm.neutrophil-kinetics"></a>
 ### Neutrophil kinetics in vivo
@@ -7831,7 +7831,7 @@ Measures made in the living person of how long neutrophils stay in blood, how ma
 
 Evidence · [marrow-transit](EVIDENCE.md#marrow-transit)
 
-Prior inventory · P01-C2
+Prior inventory · [P01-C2](INVENTORY.md#p01-c2)
 
 <a id="event.hbv-new"></a>
 ### New evidence of hepatitis B infection
@@ -7874,7 +7874,7 @@ Source wording · CLL-IVIG-1988: "nonbacterial infection", not defined in the ab
 
 Broader concept · [Any infection](#ev.infection-any)
 
-Prior inventory · P05-P7
+Prior inventory · [P05-P7](INVENTORY.md#p05-p7)
 
 <a id="pt.cantharidin-blister-challenge"></a>
 ### Non-infectious skin blister challenge (cantharidin)
@@ -7891,7 +7891,7 @@ Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: topical cantharidin, a che
 
 Evidence · [skin-time-course](EVIDENCE.md#skin-time-course) · [skin-volume](EVIDENCE.md#skin-volume) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake) · [skin-phenotype](EVIDENCE.md#skin-phenotype) · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H3-O1, H3-O2, H3-O3, H3-O4
+Prior inventory · [H3-O1](INVENTORY.md#h3-o1), [H3-O2](INVENTORY.md#h3-o2), [H3-O3](INVENTORY.md#h3-o3), [H3-O4](INVENTORY.md#h3-o4)
 
 <a id="da.non-inferiority-comparison"></a>
 ### Non-inferiority comparison
@@ -7902,7 +7902,7 @@ A comparison designed to show that one group is not worse than another by more t
 
 **Distinguish** — a test for a difference; equivalence of mechanism
 
-Prior inventory · P02-H4, P02-H5
+Prior inventory · [P02-H4](INVENTORY.md#p02-h4), [P02-H5](INVENTORY.md#p02-h5)
 
 <a id="ev.non-skin-infections-by-exclusion"></a>
 ### Non-skin infections (by exclusion)
@@ -7919,7 +7919,7 @@ Source wording · Adult seven-trial pool: all infections other than those under 
 
 Evidence · [ad-pool-other](EVIDENCE.md#ad-pool-other)
 
-Prior inventory · P03-P15
+Prior inventory · [P03-P15](INVENTORY.md#p03-p15)
 
 <a id="og.non-tuberculous-mycobacteria"></a>
 ### Non-tuberculous mycobacteria
@@ -7930,7 +7930,7 @@ Mycobacteria other than the Mycobacterium tuberculosis complex and Mycobacterium
 
 **Distinguish** — Mycobacterium tuberculosis
 
-Prior inventory · C3-O1
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1)
 
 <a id="ev.ntm-infection-or-disease"></a>
 ### Non-tuberculous mycobacterial infection or disease
@@ -7945,7 +7945,7 @@ Also indexed under · NTM infection; NTM disease; colonization
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: "NTM infection" and "NTM disease" used without a stated distinction (pages 24 and 40) \[C3-O1\]
 
-Prior inventory · C3-O1
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1)
 
 <a id="design.noninferiority"></a>
 ### Noninferiority comparison
@@ -7973,7 +7973,7 @@ A period after an episode during which a new episode is not counted and the time
 
 Source wording · COSTOP: time after an episode until symptoms have gone and a repeat slide at the 14-day visit is negative, or 28 days \[C2-O1\]
 
-Prior inventory · C2-O1
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1)
 
 <a id="drug.ocrelizumab"></a>
 ### Ocrelizumab
@@ -8061,7 +8061,7 @@ Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: the blister aspirated 24 h
 
 Evidence · [skin-phenotype](EVIDENCE.md#skin-phenotype) · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H3-O2, H3-O3, H3-O4
+Prior inventory · [H3-O2](INVENTORY.md#h3-o2), [H3-O3](INVENTORY.md#h3-o3), [H3-O4](INVENTORY.md#h3-o4)
 
 <a id="da.open-label-extension"></a>
 ### Open-label extension
@@ -8076,7 +8076,7 @@ Source wording · ADRN-09: period after day 42 when both arms received dupilumab
 
 Evidence · [P03-P8](EVIDENCE.md#p03-p8)
 
-Prior inventory · P03-P8
+Prior inventory · [P03-P8](INVENTORY.md#p03-p8)
 
 <a id="event.oi"></a>
 ### Opportunistic disease
@@ -8138,7 +8138,7 @@ Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
 Evidence · [gut-oral](EVIDENCE.md#gut-oral)
 
-Prior inventory · P02-H4
+Prior inventory · [P02-H4](INVENTORY.md#p02-h4)
 
 <a id="read.ofc"></a>
 ### Oral food challenge outcome
@@ -8172,7 +8172,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [french-episodes](EVIDENCE.md#french-episodes)
 
-Prior inventory · P01-P4
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4)
 
 <a id="site.mouth"></a>
 ### Oral mucosa
@@ -8230,7 +8230,7 @@ A sample from a person that tests positive for an organism, counted without any 
 
 Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [mali-detection](EVIDENCE.md#mali-detection) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection) · [ureca-visits](EVIDENCE.md#ureca-visits) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [turku-respiratory](EVIDENCE.md#turku-respiratory)
 
-Prior inventory · P04-H11, P05-P3, P05-P4
+Prior inventory · [P04-H11](INVENTORY.md#p04-h11), [P05-P3](INVENTORY.md#p05-p3), [P05-P4](INVENTORY.md#p05-p4)
 
 <a id="ev.organism-confirmed-infection"></a>
 ### Organism-confirmed infection
@@ -8245,7 +8245,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [measles-workplace](EVIDENCE.md#measles-workplace) · [ch-sot-people](EVIDENCE.md#ch-sot-people) · [ch-sot-icu](EVIDENCE.md#ch-sot-icu) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths)
 
-Prior inventory · P01-P4
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4)
 
 <a id="ev.oropharyngeal-ulcers"></a>
 ### Oropharyngeal ulcers
@@ -8256,7 +8256,7 @@ Ulcers of the mouth and throat, counted by incidence, duration or severity as a 
 
 **Distinguish** — Oral infectious event; Periodontal disease
 
-Prior inventory · P01-P2
+Prior inventory · [P01-P2](INVENTORY.md#p01-p2)
 
 <a id="og.otitis-media"></a>
 ### Otitis media
@@ -8265,7 +8265,7 @@ Prior inventory · P01-P2
 
 Infection of the middle ear, counted as a clinical syndrome.
 
-Prior inventory · P05-P1, P05-P16
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="v2.challenge-outcome"></a>
 ### Outcome following controlled exposure
@@ -8278,7 +8278,7 @@ A volunteer result conditional on participation in an assigned exposure study.
 
 Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [flu27-groups](EVIDENCE.md#flu27-groups) · [flu27-fluid](EVIDENCE.md#flu27-fluid) · [flu27-cell-markers](EVIDENCE.md#flu27-cell-markers) · [flu27-later](EVIDENCE.md#flu27-later) · [rsv-baseline-selection](EVIDENCE.md#rsv-baseline-selection) · [cold-nasal-time](EVIDENCE.md#cold-nasal-time)
 
-Prior inventory · P06-H1, P06-H2, P06-H3, P06-H4, P06-H5, P06-H6, P06-H7
+Prior inventory · [P06-H1](INVENTORY.md#p06-h1), [P06-H2](INVENTORY.md#p06-h2), [P06-H3](INVENTORY.md#p06-h3), [P06-H4](INVENTORY.md#p06-h4), [P06-H5](INVENTORY.md#p06-h5), [P06-H6](INVENTORY.md#p06-h6), [P06-H7](INVENTORY.md#p06-h7)
 
 <a id="hm.own-antibody-production"></a>
 ### Own antibody production
@@ -8297,7 +8297,7 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function) �
 
 Evidence · [pad-serology](EVIDENCE.md#pad-serology) · [vienna-new](EVIDENCE.md#vienna-new) · [nz-response](EVIDENCE.md#nz-response)
 
-Prior inventory · P05-P5, P05-P6, P05-H2, P05-H5, P05-H8
+Prior inventory · [P05-P5](INVENTORY.md#p05-p5), [P05-P6](INVENTORY.md#p05-p6), [P05-H2](INVENTORY.md#p05-h2), [P05-H5](INVENTORY.md#p05-h5), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="read.burst"></a>
 ### Oxidative burst
@@ -8463,7 +8463,7 @@ Broader concept · [Incidence (new cases over a period)](#da.incidence)
 
 Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P03-P3](EVIDENCE.md#p03-p3) · [P04-P1](EVIDENCE.md#p04-p1) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [costop-first](EVIDENCE.md#costop-first)
 
-Prior inventory · C2-O5, P02-P1, P02-P2, P02-P5, P02-P7, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P15, P03-P16, P03-P17, P04-P1, P04-P3, P04-P4, P04-P5, P04-P7, P04-P9, P04-C1
+Prior inventory · [C2-O5](INVENTORY.md#c2-o5), [P02-P1](INVENTORY.md#p02-p1), [P02-P2](INVENTORY.md#p02-p2), [P02-P5](INVENTORY.md#p02-p5), [P02-P7](INVENTORY.md#p02-p7), [P03-P1](INVENTORY.md#p03-p1), [P03-P2](INVENTORY.md#p03-p2), [P03-P3](INVENTORY.md#p03-p3), [P03-P4](INVENTORY.md#p03-p4), [P03-P5](INVENTORY.md#p03-p5), [P03-P6](INVENTORY.md#p03-p6), [P03-P7](INVENTORY.md#p03-p7), [P03-P15](INVENTORY.md#p03-p15), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P04-P1](INVENTORY.md#p04-p1), [P04-P3](INVENTORY.md#p04-p3), [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5), [P04-P7](INVENTORY.md#p04-p7), [P04-P9](INVENTORY.md#p04-p9), [P04-C1](INVENTORY.md#p04-c1)
 
 <a id="read.tetramer"></a>
 ### Peptide–HLA multimer binding
@@ -8493,7 +8493,7 @@ Source wording · ZOE-HSCT: "adapted According-to-Protocol (ATP) cohort": receiv
 
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells)
 
-Prior inventory · P04-C2, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H8, P04-H9
+Prior inventory · [P04-C2](INVENTORY.md#p04-c2), [P04-H1](INVENTORY.md#p04-h1), [P04-H2](INVENTORY.md#p04-h2), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4), [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H8](INVENTORY.md#p04-h8), [P04-H9](INVENTORY.md#p04-h9)
 
 <a id="read.oral-dryness"></a>
 ### Perceived dry mouth
@@ -8539,7 +8539,7 @@ Disease of the gums and of the tissues that support the teeth. Used where a sour
 
 Evidence · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental)
 
-Prior inventory · P01-P11
+Prior inventory · [P01-P11](INVENTORY.md#p01-p11)
 
 <a id="ev.periodontitis"></a>
 ### Periodontitis
@@ -8560,7 +8560,7 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
 Evidence · [scn-exam](EVIDENCE.md#scn-exam)
 
-Prior inventory · P01-P9
+Prior inventory · [P01-P9](INVENTORY.md#p01-p9)
 
 <a id="site.blood"></a>
 ### Peripheral blood
@@ -8620,7 +8620,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 Evidence · [P05-P6](EVIDENCE.md#p05-p6) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant) · [costop-first](EVIDENCE.md#costop-first)
 
-Prior inventory · C2-O1, C2-O5, P02-P5, P05-P1, P05-P6, P05-P14, P05-P16
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O5](INVENTORY.md#c2-o5), [P02-P5](INVENTORY.md#p02-p5), [P05-P1](INVENTORY.md#p05-p1), [P05-P6](INVENTORY.md#p05-p6), [P05-P14](INVENTORY.md#p05-p14), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="design.person-season"></a>
 ### Person-season
@@ -8652,7 +8652,7 @@ Source wording · COSTOP: rates per 100 person-years at risk \[C2-O2\]
 
 Evidence · [ch-sot-burden](EVIDENCE.md#ch-sot-burden) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first)
 
-Prior inventory · C2-O1, C2-O2, C2-O5
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [C2-O5](INVENTORY.md#c2-o5)
 
 <a id="event.pertussis"></a>
 ### Pertussis
@@ -8800,7 +8800,7 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
 Evidence · [scn-plasma](EVIDENCE.md#scn-plasma)
 
-Prior inventory · P01-H7
+Prior inventory · [P01-H7](INVENTORY.md#p01-h7)
 
 <a id="cell.plasmablast"></a>
 ### Plasmablast
@@ -8860,7 +8860,7 @@ Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) 
 
 Evidence · [costop-malaria](EVIDENCE.md#costop-malaria) · [rtss-clinical](EVIDENCE.md#rtss-clinical) · [rtss-severe](EVIDENCE.md#rtss-severe) · [junju-mbc](EVIDENCE.md#junju-mbc) · [junju-serum](EVIDENCE.md#junju-serum) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [falciparum-creatinine](EVIDENCE.md#falciparum-creatinine) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [knowlesi-creatinine](EVIDENCE.md#knowlesi-creatinine) · [knowlesi-aki](EVIDENCE.md#knowlesi-aki) · [uganda-density](EVIDENCE.md#uganda-density) · [uganda-temperature](EVIDENCE.md#uganda-temperature) · [uganda-illness](EVIDENCE.md#uganda-illness) · [mali-detection](EVIDENCE.md#mali-detection) · [mali-illness](EVIDENCE.md#mali-illness) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small)
 
-Prior inventory · C2-O1, C2-O2, C2-O4, C2-O5
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [C2-O4](INVENTORY.md#c2-o4), [C2-O5](INVENTORY.md#c2-o5)
 
 <a id="pt.pneumococcal-conjugate-vaccine"></a>
 ### Pneumococcal conjugate vaccine
@@ -8877,7 +8877,7 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Revacci
 
 Evidence · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [capita-all](EVIDENCE.md#capita-all) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold)
 
-Prior inventory · P05-H4
+Prior inventory · [P05-H4](INVENTORY.md#p05-h4)
 
 <a id="event.pneumococcus"></a>
 ### Pneumococcal disease
@@ -8907,7 +8907,7 @@ Broader concept · [Pneumococcal vaccine](#pt.pneumococcal-vaccine)
 
 Evidence · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [props-later](EVIDENCE.md#props-later) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [ra-capsule](EVIDENCE.md#ra-capsule) · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [subclass-late](EVIDENCE.md#subclass-late) · [subclass-early](EVIDENCE.md#subclass-early) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [nz-response](EVIDENCE.md#nz-response)
 
-Prior inventory · P05-H5
+Prior inventory · [P05-H5](INVENTORY.md#p05-h5)
 
 <a id="pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine
@@ -8918,7 +8918,7 @@ A vaccine against capsular types of Streptococcus pneumoniae, of either the conj
 
 Evidence · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [hct-ipd](EVIDENCE.md#hct-ipd)
 
-Prior inventory · P05-P13
+Prior inventory · [P05-P13](INVENTORY.md#p05-p13)
 
 <a id="event.pjp"></a>
 ### Pneumocystis pneumonia
@@ -8946,7 +8946,7 @@ Questions · [Responses after tissue injury](ATLAS.md#surgery-response) · [Earl
 
 Evidence · [mhc-pneumonia](EVIDENCE.md#mhc-pneumonia) · [resection-il6](EVIDENCE.md#resection-il6) · [resection-pneumonia](EVIDENCE.md#resection-pneumonia) · [lad-pneumonia](EVIDENCE.md#lad-pneumonia) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-initial](EVIDENCE.md#mhc-initial) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-all](EVIDENCE.md#capita-all) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [siga-history](EVIDENCE.md#siga-history) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [step-relapse](EVIDENCE.md#step-relapse) · [step-later](EVIDENCE.md#step-later) · [step-mortality](EVIDENCE.md#step-mortality) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [french-episodes](EVIDENCE.md#french-episodes) · [xla-usid](EVIDENCE.md#xla-usid) · [xla-earlier](EVIDENCE.md#xla-earlier) · [nz-pneumonia](EVIDENCE.md#nz-pneumonia) · [cvid-trough](EVIDENCE.md#cvid-trough)
 
-Prior inventory · P01-P4, P02-P3, P04-P8, P05-P1, P05-P2, P05-P4, P05-P5, P05-P10, P05-P13, P05-P16
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P02-P3](INVENTORY.md#p02-p3), [P04-P8](INVENTORY.md#p04-p8), [P05-P1](INVENTORY.md#p05-p1), [P05-P2](INVENTORY.md#p05-p2), [P05-P4](INVENTORY.md#p05-p4), [P05-P5](INVENTORY.md#p05-p5), [P05-P10](INVENTORY.md#p05-p10), [P05-P13](INVENTORY.md#p05-p13), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="read.polyfunction"></a>
 ### Polyfunctional cellular response
@@ -8993,7 +8993,7 @@ Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd)
 
-Prior inventory · C1-O1, C1-O3, C1-O4
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O3](INVENTORY.md#c1-o3), [C1-O4](INVENTORY.md#c1-o4)
 
 <a id="design.panel-overlap"></a>
 ### Possible participant overlap between reports
@@ -9019,7 +9019,7 @@ An analysis chosen after the data were seen, not specified in the protocol.
 
 Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-course](EVIDENCE.md#zoe-course)
 
-Prior inventory · P03-P17, P04-P5, P04-P6, P04-P7, P04-H4
+Prior inventory · [P03-P17](INVENTORY.md#p03-p17), [P04-P5](INVENTORY.md#p04-p5), [P04-P6](INVENTORY.md#p04-p6), [P04-P7](INVENTORY.md#p04-p7), [P04-H4](INVENTORY.md#p04-h4)
 
 <a id="event.long-covid"></a>
 ### Post-COVID-19 condition
@@ -9068,7 +9068,7 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 Evidence · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia)
 
-Prior inventory · P04-P4, P04-P5, P04-P9
+Prior inventory · [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5), [P04-P9](INVENTORY.md#p04-p9)
 
 <a id="drug.prednisone"></a>
 ### Prednisone
@@ -9169,7 +9169,7 @@ Also indexed under · TB case; person with presumptive TB (WHO)
 
 Source wording · WHO-TB-SURVEILLANCE-2024: "A person with symptoms or signs suggestive of TB disease." (Table 3.2, page 13) \[C3-O2\]
 
-Prior inventory · C3-O2
+Prior inventory · [C3-O2](INVENTORY.md#c3-o2)
 
 <a id="state.pcd"></a>
 ### Primary ciliary dyskinesia
@@ -9197,7 +9197,7 @@ Having been infected with varicella-zoster virus in the past, so that the virus 
 
 Evidence · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
-Prior inventory · P04-P9, P04-C3, P04-H11
+Prior inventory · [P04-P9](INVENTORY.md#p04-p9), [P04-C3](INVENTORY.md#p04-c3), [P04-H11](INVENTORY.md#p04-h11)
 
 <a id="ev.ifd-probable"></a>
 ### Probable invasive fungal disease
@@ -9216,7 +9216,7 @@ Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd) · [wan-fungal](EVIDENCE.md#wan-fungal)
 
-Prior inventory · C1-O1, C1-O2, C1-O3, C1-O4
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [C1-O3](INVENTORY.md#c1-o3), [C1-O4](INVENTORY.md#c1-o4)
 
 <a id="mol.pct"></a>
 ### Procalcitonin
@@ -9333,7 +9333,7 @@ Source wording · Xu and Xie 2026 Shengjing cohort: positivity and infection as 
 
 Evidence · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-tested](EVIDENCE.md#bowel-tested)
 
-Prior inventory · P02-P8, P02-C1, P02-C3
+Prior inventory · [P02-P8](INVENTORY.md#p02-p8), [P02-C1](INVENTORY.md#p02-c1), [P02-C3](INVENTORY.md#p02-c3)
 
 <a id="ev.ifd-proven"></a>
 ### Proven invasive fungal disease
@@ -9352,7 +9352,7 @@ Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd) · [wan-fungal](EVIDENCE.md#wan-fungal)
 
-Prior inventory · C1-O1, C1-O2, C1-O3, C1-O4
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [C1-O3](INVENTORY.md#c1-o3), [C1-O4](INVENTORY.md#c1-o4)
 
 <a id="fn.costimulate"></a>
 ### Provide a second signal to a T cell
@@ -9412,7 +9412,7 @@ A Gram-negative environmental bacterium that causes infections mainly in people 
 
 Evidence · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
-Prior inventory · P01-P4
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4)
 
 <a id="read.pasi"></a>
 ### Psoriasis Area and Severity Index
@@ -9459,7 +9459,7 @@ Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
 Evidence · [caps-activity](EVIDENCE.md#caps-activity) · [caps-suspected](EVIDENCE.md#caps-suspected) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small)
 
-Prior inventory · C2-O1, C2-O2, C2-O3, C2-O4, C2-O5
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [C2-O3](INVENTORY.md#c2-o3), [C2-O4](INVENTORY.md#c2-o4), [C2-O5](INVENTORY.md#c2-o5)
 
 <a id="read.surface"></a>
 ### Re-epithelialization
@@ -9489,7 +9489,7 @@ Source wording · ZOE-HSCT: zoster as disease from latent VZV \[trial reports\] 
 
 Evidence · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [adult-fever](EVIDENCE.md#adult-fever) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
-Prior inventory · C3-O1, C3-O4, P04-H11
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O4](INVENTORY.md#c3-o4), [P04-H11](INVENTORY.md#p04-h11)
 
 <a id="fn.rebuild-lymphocytes"></a>
 ### Rebuild a lymphocyte population
@@ -9634,7 +9634,7 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-donor](EVIDENCE.md#zoe-donor) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
-Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P6, P04-P7, P04-P8, P04-P11, P04-C1, P04-C2, P04-C3, P04-H1, P04-H2, P04-H3, P04-H4, P04-H9, P04-H10
+Prior inventory · [P04-P1](INVENTORY.md#p04-p1), [P04-P2](INVENTORY.md#p04-p2), [P04-P3](INVENTORY.md#p04-p3), [P04-P4](INVENTORY.md#p04-p4), [P04-P6](INVENTORY.md#p04-p6), [P04-P7](INVENTORY.md#p04-p7), [P04-P8](INVENTORY.md#p04-p8), [P04-P11](INVENTORY.md#p04-p11), [P04-C1](INVENTORY.md#p04-c1), [P04-C2](INVENTORY.md#p04-c2), [P04-C3](INVENTORY.md#p04-c3), [P04-H1](INVENTORY.md#p04-h1), [P04-H2](INVENTORY.md#p04-h2), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4), [P04-H9](INVENTORY.md#p04-h9), [P04-H10](INVENTORY.md#p04-h10)
 
 <a id="ev.infection-code"></a>
 ### Recorded infection diagnosis
@@ -9732,7 +9732,7 @@ Source wording · WHO malaria terminology: "Reappearance of asexual parasitaemia
 
 Evidence · [checkpoint-recurrence](EVIDENCE.md#checkpoint-recurrence) · [step-relapse](EVIDENCE.md#step-relapse) · [zinc-recurrence](EVIDENCE.md#zinc-recurrence)
 
-Prior inventory · C3-O2, P02-P5, P02-P8
+Prior inventory · [C3-O2](INVENTORY.md#c3-o2), [P02-P5](INVENTORY.md#p02-p5), [P02-P8](INVENTORY.md#p02-p8)
 
 <a id="cell.red"></a>
 ### Red blood cell
@@ -9807,7 +9807,7 @@ A laboratory-confirmed episode known to surveillance under the study definition.
 
 Evidence · [P06-P1](EVIDENCE.md#p06-p1)
 
-Prior inventory · P06-P1
+Prior inventory · [P06-P1](INVENTORY.md#p06-p1)
 
 <a id="design.regression-mean"></a>
 ### Regression to the mean
@@ -10067,7 +10067,7 @@ Source wording · JENNER2014-UCL-CANTHARIDIN-BLISTER: the blister aspirated at 7
 
 Evidence · [skin-phenotype](EVIDENCE.md#skin-phenotype) · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H3-O1, H3-O2, H3-O3, H3-O4
+Prior inventory · [H3-O1](INVENTORY.md#h3-o1), [H3-O2](INVENTORY.md#h3-o2), [H3-O3](INVENTORY.md#h3-o3), [H3-O4](INVENTORY.md#h3-o4)
 
 <a id="fn.resolve-inflammation"></a>
 ### Resolve inflammation
@@ -10163,7 +10163,7 @@ Broader concept · [Organism detection without clinical criteria](#ev.organism-d
 
 Evidence · [cvid-viral](EVIDENCE.md#cvid-viral) · [prose-illness](EVIDENCE.md#prose-illness) · [mepari2-tested](EVIDENCE.md#mepari2-tested) · [ureca-visits](EVIDENCE.md#ureca-visits) · [turku-respiratory](EVIDENCE.md#turku-respiratory)
 
-Prior inventory · P05-P3, P05-P4
+Prior inventory · [P05-P3](INVENTORY.md#p05-p3), [P05-P4](INVENTORY.md#p05-p4)
 
 <a id="fn.sense-microbial"></a>
 ### Respond to a microbial signal
@@ -10362,7 +10362,7 @@ Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
 Evidence · [cvid-viral](EVIDENCE.md#cvid-viral) · [prose-illness](EVIDENCE.md#prose-illness) · [bronchial-epi](EVIDENCE.md#bronchial-epi) · [bronchial-sub](EVIDENCE.md#bronchial-sub) · [bronchial-symptoms](EVIDENCE.md#bronchial-symptoms) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [asthma-households](EVIDENCE.md#asthma-households) · [asthma-lower](EVIDENCE.md#asthma-lower) · [rhino-duration](EVIDENCE.md#rhino-duration) · [cold-nasal-time](EVIDENCE.md#cold-nasal-time)
 
-Prior inventory · P05-P3, P05-P4
+Prior inventory · [P05-P3](INVENTORY.md#p05-p3), [P05-P4](INVENTORY.md#p05-p4)
 
 <a id="da.idsa-no-known-risk"></a>
 ### Risk category: no known risk
@@ -10377,7 +10377,7 @@ Also indexed under · No known risk (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: "Insufficient evidence to indicate an increased risk of infection"; page 19 calls the same group "low or no identified risk" \[C3-O3\]
 
-Prior inventory · C3-O3
+Prior inventory · [C3-O3](INVENTORY.md#c3-o3)
 
 <a id="da.idsa-possible-risk"></a>
 ### Risk category: possible risk
@@ -10392,7 +10392,7 @@ Also indexed under · Possible risk (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: limited clinical reports or observational data in which attribution to the drug is uncertain (introduction manuscript, page 16) \[C3-O3\]
 
-Prior inventory · C3-O3
+Prior inventory · [C3-O3](INVENTORY.md#c3-o3)
 
 <a id="da.idsa-probable-definite-risk"></a>
 ### Risk category: probable or definite risk
@@ -10407,7 +10407,7 @@ Also indexed under · Probable/definite risk (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: "Clinically meaningful increased risk" supported by trial data, population-based studies, FDA label and/or "strong mechanistic plausibility"; also covers severe infections with low incidence \[C3-O3\]
 
-Prior inventory · C3-O3, C3-O4
+Prior inventory · [C3-O3](INVENTORY.md#c3-o3), [C3-O4](INVENTORY.md#c3-o4)
 
 <a id="da.idsa-theoretical-risk"></a>
 ### Risk designation: theoretical risk
@@ -10422,7 +10422,7 @@ Also indexed under · Theoretical risk (IDSA web page)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: risk inferred from class, target or mechanism "when direct clinical evidence for the individual drug is absent or limited"; not in the manuscript tables \[IDSA web page; C3-O3, limits\]
 
-Prior inventory · C3-O3
+Prior inventory · [C3-O3](INVENTORY.md#c3-o3)
 
 <a id="da.idsa-mixed-heading"></a>
 ### Risk heading: mixed
@@ -10437,7 +10437,7 @@ Also indexed under · "Mixed" (IDSA)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: heading of two class-level conclusions whose agents receive different categories (pages 26 and 29) \[C3-O3\]
 
-Prior inventory · C3-O3
+Prior inventory · [C3-O3](INVENTORY.md#c3-o3)
 
 <a id="drug.rituximab"></a>
 ### Rituximab
@@ -10514,7 +10514,7 @@ Source wording · HFGP-200FG: "cohort" (2009, 2011, 2013): a sampling year of on
 
 Evidence · [hfgp-rounds](EVIDENCE.md#hfgp-rounds) · [hfgp-spread](EVIDENCE.md#hfgp-spread) · [hfgp-groups](EVIDENCE.md#hfgp-groups)
 
-Prior inventory · H2-O1, H2-O2, H2-O3
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [H2-O2](INVENTORY.md#h2-o2), [H2-O3](INVENTORY.md#h2-o3)
 
 <a id="pt.sars-cov-2-mrna-vaccine"></a>
 ### SARS-CoV-2 mRNA vaccine
@@ -10525,7 +10525,7 @@ A vaccine that delivers messenger RNA coding for the spike protein of SARS-CoV-2
 
 Evidence · [saliva-iga](EVIDENCE.md#saliva-iga) · [mrna-node](EVIDENCE.md#mrna-node) · [graft-node](EVIDENCE.md#graft-node) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [pad-serology](EVIDENCE.md#pad-serology) · [pad-cellular](EVIDENCE.md#pad-cellular)
 
-Prior inventory · P05-H2, P05-H7
+Prior inventory · [P05-H2](INVENTORY.md#p05-h2), [P05-H7](INVENTORY.md#p05-h7)
 
 <a id="da.scheduled-testing"></a>
 ### Scheduled testing
@@ -10540,7 +10540,7 @@ Also indexed under · Scheduled and symptom-led testing
 
 Source wording · Li 2025 four-hospital vedolizumab cohort: tests at fixed weeks and on suspicion \[P02-P10\]
 
-Prior inventory · C2-O1, P02-P10
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [P02-P10](INVENTORY.md#p02-p10)
 
 <a id="pt.influenza-vaccine"></a>
 ### Seasonal influenza vaccine
@@ -10555,7 +10555,7 @@ Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redi
 
 Evidence · [node-tfh](EVIDENCE.md#node-tfh) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity) · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [cvid-memory](EVIDENCE.md#cvid-memory) · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-flu](EVIDENCE.md#hiv-flu) · [node-yield](EVIDENCE.md#node-yield) · [node-b-yield](EVIDENCE.md#node-b-yield) · [node-all-lineages](EVIDENCE.md#node-all-lineages) · [hiv-follicle](EVIDENCE.md#hiv-follicle) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [node-evolution](EVIDENCE.md#node-evolution) · [adcc-older](EVIDENCE.md#adcc-older) · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [xla-response](EVIDENCE.md#xla-response) · [newdiabetes-influenza](EVIDENCE.md#newdiabetes-influenza) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [flu-age-persist](EVIDENCE.md#flu-age-persist) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [flu-age-serum](EVIDENCE.md#flu-age-serum) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [mf-first](EVIDENCE.md#mf-first) · [mf-second](EVIDENCE.md#mf-second) · [mf-all](EVIDENCE.md#mf-all) · [mf-cases](EVIDENCE.md#mf-cases) · [mf-young](EVIDENCE.md#mf-young) · [mf-relative](EVIDENCE.md#mf-relative) · [mepari-vaccine](EVIDENCE.md#mepari-vaccine) · [granzyme-change](EVIDENCE.md#granzyme-change) · [granzyme-later](EVIDENCE.md#granzyme-later) · [four-season-titer](EVIDENCE.md#four-season-titer) · [four-season-illness](EVIDENCE.md#four-season-illness) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme)
 
-Prior inventory · P05-H3
+Prior inventory · [P05-H3](INVENTORY.md#p05-h3)
 
 <a id="event.secondary"></a>
 ### Secondary infection during acute care
@@ -10645,7 +10645,7 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Independence afte
 
 Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [sepsis-physical](EVIDENCE.md#sepsis-physical) · [sepsis-reported](EVIDENCE.md#sepsis-reported) · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVIDENCE.md#sepsis-adl) · [sepsis-states](EVIDENCE.md#sepsis-states) · [sepsis-symptoms](EVIDENCE.md#sepsis-symptoms) · [smooth-primary](EVIDENCE.md#smooth-primary) · [smooth-late](EVIDENCE.md#smooth-late) · [sepsis-oxidation](EVIDENCE.md#sepsis-oxidation) · [sepsis-creatinine](EVIDENCE.md#sepsis-creatinine) · [aster-support](EVIDENCE.md#aster-support) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness)
 
-Prior inventory · P01-P5, P04-P8, P05-P1, P05-P13, P05-P16
+Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P04-P8](INVENTORY.md#p04-p8), [P05-P1](INVENTORY.md#p05-p1), [P05-P13](INVENTORY.md#p05-p13), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="ev.serious-infection-adverse-event"></a>
 ### Serious or severe infection adverse event
@@ -10664,7 +10664,7 @@ Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-in
 
 Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [zoe-serious](EVIDENCE.md#zoe-serious)
 
-Prior inventory · P02-P3, P02-P4, P02-P7, P02-P12, P03-P4, P04-P8
+Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P7](INVENTORY.md#p02-p7), [P02-P12](INVENTORY.md#p02-p12), [P03-P4](INVENTORY.md#p03-p4), [P04-P8](INVENTORY.md#p04-p8)
 
 <a id="ev.serious-or-severe-infection"></a>
 ### Serious, severe or major infection
@@ -10683,7 +10683,7 @@ Broader concept · [Any infection](#ev.infection-any)
 
 Evidence · [ms-ig](EVIDENCE.md#ms-ig) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [cgd-repeats](EVIDENCE.md#cgd-repeats) · [eliana-late](EVIDENCE.md#eliana-late) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [subclass-severe](EVIDENCE.md#subclass-severe) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes) · [cord-infection](EVIDENCE.md#cord-infection) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [cll-before-after](EVIDENCE.md#cll-before-after) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current)
 
-Prior inventory · P01-P4, P01-P10, P02-P11, P05-P5, P05-P7, P05-P11, P05-P13, P05-P14, P05-P15
+Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P01-P10](INVENTORY.md#p01-p10), [P02-P11](INVENTORY.md#p02-p11), [P05-P5](INVENTORY.md#p05-p5), [P05-P7](INVENTORY.md#p05-p7), [P05-P11](INVENTORY.md#p05-p11), [P05-P13](INVENTORY.md#p05-p13), [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15)
 
 <a id="read.seroconversion"></a>
 ### Seroconversion
@@ -10750,7 +10750,7 @@ The concentration of total IgG, IgA or IgM in serum, without regard to antigen s
 
 Evidence · [P05-P6](EVIDENCE.md#p05-p6) · [subclass-igg](EVIDENCE.md#subclass-igg) · [vienna-new](EVIDENCE.md#vienna-new) · [cll-serum](EVIDENCE.md#cll-serum)
 
-Prior inventory · P05-P2, P05-P5, P05-P6, P05-H6, P05-H8
+Prior inventory · [P05-P2](INVENTORY.md#p05-p2), [P05-P5](INVENTORY.md#p05-p5), [P05-P6](INVENTORY.md#p05-p6), [P05-H6](INVENTORY.md#p05-h6), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="read.neutralization"></a>
 ### Serum neutralizing activity
@@ -10799,7 +10799,7 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [dale-response](EVIDENCE.md#dale-response) · [dale-marrow](EVIDENCE.md#dale-marrow) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [french-adults](EVIDENCE.md#french-adults)
 
-Prior inventory · P01-H1, P01-H2, P01-H3, P01-H4, P01-H5, P01-P1, P01-P2, P01-P3, P01-P7, P01-P10
+Prior inventory · [P01-H1](INVENTORY.md#p01-h1), [P01-H2](INVENTORY.md#p01-h2), [P01-H3](INVENTORY.md#p01-h3), [P01-H4](INVENTORY.md#p01-h4), [P01-H5](INVENTORY.md#p01-h5), [P01-P1](INVENTORY.md#p01-p1), [P01-P2](INVENTORY.md#p01-p2), [P01-P3](INVENTORY.md#p01-p3), [P01-P7](INVENTORY.md#p01-p7), [P01-P10](INVENTORY.md#p01-p10)
 
 <a id="state.scid"></a>
 ### Severe combined immunodeficiency
@@ -10829,7 +10829,7 @@ Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [french-sepsis](EVIDENCE.md#french-sepsis) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental)
 
-Prior inventory · P01-H5, P01-H6, P01-H7, P01-P6, P01-P7, P01-P8, P01-P9, P01-P11
+Prior inventory · [P01-H5](INVENTORY.md#p01-h5), [P01-H6](INVENTORY.md#p01-h6), [P01-H7](INVENTORY.md#p01-h7), [P01-P6](INVENTORY.md#p01-p6), [P01-P7](INVENTORY.md#p01-p7), [P01-P8](INVENTORY.md#p01-p8), [P01-P9](INVENTORY.md#p01-p9), [P01-P11](INVENTORY.md#p01-p11)
 
 <a id="ev.severe-malaria"></a>
 ### Severe malaria
@@ -10850,7 +10850,7 @@ Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
 Evidence · [rtss-severe](EVIDENCE.md#rtss-severe) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi)
 
-Prior inventory · C2-O1
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1)
 
 <a id="v2.presentation"></a>
 ### Severity score at presentation
@@ -10863,7 +10863,7 @@ A blood expression score evaluated for contemporaneous severity in the named pop
 
 Evidence · [P06-C2](EVIDENCE.md#p06-c2) · [som-source-collection](EVIDENCE.md#som-source-collection)
 
-Prior inventory · P06-C1, P06-C2
+Prior inventory · [P06-C1](INVENTORY.md#p06-c1), [P06-C2](INVENTORY.md#p06-c2)
 
 <a id="state.sca"></a>
 ### Sickle cell anemia
@@ -10893,7 +10893,7 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [
 
 Evidence · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [prenatal-supply](EVIDENCE.md#prenatal-supply) · [airway-cell-map](EVIDENCE.md#airway-cell-map) · [tonsil-border](EVIDENCE.md#tonsil-border) · [thymus-epithelium](EVIDENCE.md#thymus-epithelium) · [plasma-geography](EVIDENCE.md#plasma-geography) · [human-wound-map](EVIDENCE.md#human-wound-map) · [ifnb-donors](EVIDENCE.md#ifnb-donors) · [ifnb-cells](EVIDENCE.md#ifnb-cells) · [ifnb-variation](EVIDENCE.md#ifnb-variation)
 
-Prior inventory · H1-O1, H1-O2, H1-O3, H1-O4
+Prior inventory · [H1-O1](INVENTORY.md#h1-o1), [H1-O2](INVENTORY.md#h1-o2), [H1-O3](INVENTORY.md#h1-o3), [H1-O4](INVENTORY.md#h1-o4)
 
 <a id="da.singlet"></a>
 ### Singlet (genotype-assigned droplet)
@@ -10910,7 +10910,7 @@ Source wording · KANG2018-SLE-PBMC-IFNB: a droplet whose reads fit one donor's 
 
 Evidence · [ifnb-cells](EVIDENCE.md#ifnb-cells)
 
-Prior inventory · H1-O2
+Prior inventory · [H1-O2](INVENTORY.md#h1-o2)
 
 <a id="og.sinusitis"></a>
 ### Sinusitis
@@ -10921,7 +10921,7 @@ Infection or inflammation of the sinuses around the nose, counted as a clinical 
 
 **Distinguish** — Upper respiratory tract infection
 
-Prior inventory · P05-P1, P05-P16
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
 
 <a id="drug.sirolimus"></a>
 ### Sirolimus
@@ -10987,7 +10987,7 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 Evidence · [ad-pool-coded](EVIDENCE.md#ad-pool-coded)
 
-Prior inventory · P03-P2
+Prior inventory · [P03-P2](INVENTORY.md#p03-p2)
 
 <a id="hm.skin-biopsy-gene-expression"></a>
 ### Skin biopsy gene expression
@@ -11002,7 +11002,7 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 
 Evidence · [cold-sites](EVIDENCE.md#cold-sites) · [psoriasis-skin](EVIDENCE.md#psoriasis-skin) · [explore-rna](EVIDENCE.md#explore-rna)
 
-Prior inventory · P03-H5
+Prior inventory · [P03-H5](INVENTORY.md#p03-h5)
 
 <a id="hm.skin-hydration"></a>
 ### Skin hydration
@@ -11015,7 +11015,7 @@ The water content of the outer layer of the skin, measured at the surface with a
 
 Evidence · [barrier-active](EVIDENCE.md#barrier-active)
 
-Prior inventory · P03-H9
+Prior inventory · [P03-H9](INVENTORY.md#p03-h9)
 
 <a id="ev.skin-infection"></a>
 ### Skin infection
@@ -11028,7 +11028,7 @@ A clinical infection of the skin or soft tissue, however the source identifies i
 
 Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [lad-skin](EVIDENCE.md#lad-skin) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
-Prior inventory · P03-P8, P03-P10, P03-P11, P03-P12, P03-P13, P03-P14, P03-P16, P03-P17, P03-P18
+Prior inventory · [P03-P8](INVENTORY.md#p03-p8), [P03-P10](INVENTORY.md#p03-p10), [P03-P11](INVENTORY.md#p03-p11), [P03-P12](INVENTORY.md#p03-p12), [P03-P13](INVENTORY.md#p03-p13), [P03-P14](INVENTORY.md#p03-p14), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
 
 <a id="read.allergy-test"></a>
 ### Skin test reactivity
@@ -11090,7 +11090,7 @@ Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
 Evidence · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness)
 
-Prior inventory · P04-H8
+Prior inventory · [P04-H8](INVENTORY.md#p04-h8)
 
 <a id="read.somatic"></a>
 ### Somatic hypermutation
@@ -11249,7 +11249,7 @@ Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [iowa-detection](EVIDENCE.md#iowa-detection) · [explore-surface](EVIDENCE.md#explore-surface)
 
-Prior inventory · H2-O1, P01-H6, P01-P4, P03-H4, P03-H6
+Prior inventory · [H2-O1](INVENTORY.md#h2-o1), [P01-H6](INVENTORY.md#p01-h6), [P01-P4](INVENTORY.md#p01-p4), [P03-H4](INVENTORY.md#p03-h4), [P03-H6](INVENTORY.md#p03-h6)
 
 <a id="hm.s-aureus-abundance"></a>
 ### Staphylococcus aureus abundance on skin
@@ -11266,7 +11266,7 @@ Source wording · ADRN-09: femA qPCR signal on a skin swab, in relative colony-f
 
 Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [explore-surface](EVIDENCE.md#explore-surface)
 
-Prior inventory · P03-H4, P03-H6
+Prior inventory · [P03-H4](INVENTORY.md#p03-h4), [P03-H6](INVENTORY.md#p03-h6)
 
 <a id="is.after-allogeneic-hsct"></a>
 ### State after allogeneic stem cell transplantation
@@ -11285,7 +11285,7 @@ Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood) ·
 
 Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [graft-infection](EVIDENCE.md#graft-infection) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [scid-survival](EVIDENCE.md#scid-survival) · [scid-diversity](EVIDENCE.md#scid-diversity) · [skin-origin](EVIDENCE.md#skin-origin) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cord-neutrophils](EVIDENCE.md#cord-neutrophils) · [cord-lymphocytes](EVIDENCE.md#cord-lymphocytes) · [cord-infection](EVIDENCE.md#cord-infection) · [zoe-donor](EVIDENCE.md#zoe-donor) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant) · [park-ifd](EVIDENCE.md#park-ifd) · [marrow-anc](EVIDENCE.md#marrow-anc) · [marrow-fever](EVIDENCE.md#marrow-fever) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality)
 
-Prior inventory · C1-O1, C1-O2, P04-P11
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [P04-P11](INVENTORY.md#p04-p11)
 
 <a id="is.after-autologous-hsct"></a>
 ### State after autologous stem cell transplantation
@@ -11304,7 +11304,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [gut-citrulline](EVIDENCE.md#gut-citrulline) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-course](EVIDENCE.md#zoe-course) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [park-ifd](EVIDENCE.md#park-ifd)
 
-Prior inventory · C1-O1, C1-O2, P04-P1, P04-P2, P04-P3, P04-P4, P04-P5, P04-P6, P04-P7, P04-P8, P04-P9, P04-P10, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H7, P04-H9, P04-H10
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [P04-P1](INVENTORY.md#p04-p1), [P04-P2](INVENTORY.md#p04-p2), [P04-P3](INVENTORY.md#p04-p3), [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5), [P04-P6](INVENTORY.md#p04-p6), [P04-P7](INVENTORY.md#p04-p7), [P04-P8](INVENTORY.md#p04-p8), [P04-P9](INVENTORY.md#p04-p9), [P04-P10](INVENTORY.md#p04-p10), [P04-H1](INVENTORY.md#p04-h1), [P04-H2](INVENTORY.md#p04-h2), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4), [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H7](INVENTORY.md#p04-h7), [P04-H9](INVENTORY.md#p04-h9), [P04-H10](INVENTORY.md#p04-h10)
 
 <a id="is.after-hsct"></a>
 ### State after haematopoietic stem cell transplantation
@@ -11319,7 +11319,7 @@ Also indexed under · HSCT · Hematopoietic stem cell transplantation
 
 Evidence · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [park-ifd](EVIDENCE.md#park-ifd) · [park-switch](EVIDENCE.md#park-switch) · [park-survival](EVIDENCE.md#park-survival) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness)
 
-Prior inventory · C1-O1, C1-O2, P04-H11
+Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [P04-H11](INVENTORY.md#p04-h11)
 
 <a id="v2.cell-response"></a>
 ### Stimulated blood-cell IL-1β response
@@ -11332,7 +11332,7 @@ Protein output from a mixed blood-cell preparation under the assay comparison.
 
 Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [flu27-later](EVIDENCE.md#flu27-later)
 
-Prior inventory · P06-H2, P06-H5
+Prior inventory · [P06-H2](INVENTORY.md#p06-h2), [P06-H5](INVENTORY.md#p06-h5)
 
 <a id="read.cpeptide"></a>
 ### Stimulated C-peptide
@@ -11424,7 +11424,7 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 
 Evidence · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
-Prior inventory · P04-H11
+Prior inventory · [P04-H11](INVENTORY.md#p04-h11)
 
 <a id="ev.submicroscopic-malaria-infection"></a>
 ### Submicroscopic malaria infection
@@ -11536,7 +11536,7 @@ Also indexed under · Passive case detection (WHO) · Scheduled and symptom-led 
 
 Source wording · Dalal 2023 Boston cohort: tests for acute or worsening symptoms \[P02-P5\] \| WHO malaria terminology: passive case detection: among patients who, "on their own initiative, visit health services for diagnosis and treatment, usually for a febrile illness" \[page 9\] \| COSTOP: the trial combined scheduled slides with sick visits \[C2-O1\]
 
-Prior inventory · C2-O1, P02-P5
+Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [P02-P5](INVENTORY.md#p02-p5)
 
 <a id="event.infant-lri"></a>
 ### Symptomatic RSV lower respiratory infection in infancy
@@ -11575,7 +11575,7 @@ Study-defined symptomatic status restricted to infected volunteers with the requ
 
 Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [flu27-groups](EVIDENCE.md#flu27-groups) · [flu27-later](EVIDENCE.md#flu27-later)
 
-Prior inventory · P06-H1, P06-H2, P06-H5
+Prior inventory · [P06-H1](INVENTORY.md#p06-h1), [P06-H2](INVENTORY.md#p06-h2), [P06-H5](INVENTORY.md#p06-h5)
 
 <a id="da.synthetic-replicate"></a>
 ### Synthetic replicate
@@ -11590,7 +11590,7 @@ Source wording · KANG2018-SLE-PBMC-IFNB: a random subsample of one person's cel
 
 Evidence · [ifnb-variation](EVIDENCE.md#ifnb-variation)
 
-Prior inventory · H1-O4
+Prior inventory · [H1-O4](INVENTORY.md#h1-o4)
 
 <a id="read.essdai"></a>
 ### Systemic activity in Sjögren disease
@@ -11635,7 +11635,7 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [
 
 Evidence · [uptake-cells](EVIDENCE.md#uptake-cells) · [uptake-serum](EVIDENCE.md#uptake-serum) · [uptake-without-serum](EVIDENCE.md#uptake-without-serum) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [complex-liver](EVIDENCE.md#complex-liver) · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [c1q-history](EVIDENCE.md#c1q-history) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [lilac-joints](EVIDENCE.md#lilac-joints) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry) · [lupus-sources](EVIDENCE.md#lupus-sources) · [ifnb-donors](EVIDENCE.md#ifnb-donors) · [ifnb-cells](EVIDENCE.md#ifnb-cells) · [ifnb-variation](EVIDENCE.md#ifnb-variation)
 
-Prior inventory · H1-O1, H1-O2, H1-O3, H1-O4
+Prior inventory · [H1-O1](INVENTORY.md#h1-o1), [H1-O2](INVENTORY.md#h1-o2), [H1-O3](INVENTORY.md#h1-o3), [H1-O4](INVENTORY.md#h1-o4)
 
 <a id="cell.t"></a>
 ### T cell
@@ -11669,7 +11669,7 @@ Source wording · COSTOP: "markers of CD4 and CD8 T-cell activation": CD38 and H
 
 Evidence · [ipi-icos](EVIDENCE.md#ipi-icos) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [il2-marker](EVIDENCE.md#il2-marker) · [flu27-cell-markers](EVIDENCE.md#flu27-cell-markers)
 
-Prior inventory · C2-O3
+Prior inventory · [C2-O3](INVENTORY.md#c2-o3)
 
 <a id="mol.tcr"></a>
 ### T-cell receptor
@@ -11766,7 +11766,7 @@ A biologic or small-molecule drug that blocks a named cytokine, receptor, adhesi
 
 **Distinguish** — Conventional systemic immunosuppressant; Antimicrobial chemoprophylaxis
 
-Prior inventory · C3-O1, C3-O3
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O3](INVENTORY.md#c3-o3)
 
 <a id="mol.terminal"></a>
 ### Terminal complement complex
@@ -11800,7 +11800,7 @@ Source wording · Huang J 2026 Crohn's disease companion cohort: stool taken wit
 
 Evidence · [bowel-crohn](EVIDENCE.md#bowel-crohn)
 
-Prior inventory · P02-P8, P02-C2
+Prior inventory · [P02-P8](INVENTORY.md#p02-p8), [P02-C2](INVENTORY.md#p02-c2)
 
 <a id="read.tetanus-titer"></a>
 ### Tetanus antibody positivity
@@ -11930,7 +11930,7 @@ A vaccine against tick-borne encephalitis virus.
 
 Evidence · [vienna-new](EVIDENCE.md#vienna-new)
 
-Prior inventory · P05-H8
+Prior inventory · [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="read.time-threshold"></a>
 ### Time above a cell-count threshold
@@ -12090,7 +12090,7 @@ A corticosteroid applied to the skin to reduce local inflammation.
 
 Evidence · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-easi](EVIDENCE.md#peds-easi) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
-Prior inventory · P03-H11, P03-P3
+Prior inventory · [P03-H11](INVENTORY.md#p03-h11), [P03-P3](INVENTORY.md#p03-p3)
 
 <a id="pt.pimecrolimus"></a>
 ### Topical pimecrolimus
@@ -12165,7 +12165,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 Evidence · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-serious](EVIDENCE.md#zoe-serious)
 
-Prior inventory · P04-P3, P04-P8, P04-H3
+Prior inventory · [P04-P3](INVENTORY.md#p04-p3), [P04-P8](INVENTORY.md#p04-p8), [P04-H3](INVENTORY.md#p04-h3)
 
 <a id="pt.toxoid"></a>
 ### Toxoid immunization
@@ -12195,7 +12195,7 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 Evidence · [ad-bioday](EVIDENCE.md#ad-bioday)
 
-Prior inventory · P03-P11
+Prior inventory · [P03-P11](INVENTORY.md#p03-p11)
 
 <a id="hm.tewl-after-tape-stripping"></a>
 ### Transepidermal water loss after tape stripping
@@ -12214,7 +12214,7 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 Evidence · [peli-challenge](EVIDENCE.md#peli-challenge) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-curve](EVIDENCE.md#adrn-curve)
 
-Prior inventory · P03-H3, P03-H7, P03-H8, P03-H10
+Prior inventory · [P03-H3](INVENTORY.md#p03-h3), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H10](INVENTORY.md#p03-h10)
 
 <a id="fn.transfer"></a>
 ### Transfer antibodies between parent and infant
@@ -12259,7 +12259,7 @@ An immunologically altered clinical population defined by the study’s organ an
 
 Evidence · [P06-P1](EVIDENCE.md#p06-p1) · [P06-P3](EVIDENCE.md#p06-p3) · [fi-kt-admission](EVIDENCE.md#fi-kt-admission) · [ch-sot-burden](EVIDENCE.md#ch-sot-burden)
 
-Prior inventory · P06-P1, P06-P2, P06-P3, P06-P4
+Prior inventory · [P06-P1](INVENTORY.md#p06-p1), [P06-P2](INVENTORY.md#p06-p2), [P06-P3](INVENTORY.md#p06-p3), [P06-P4](INVENTORY.md#p06-p4)
 
 <a id="fn.complex-disposal"></a>
 ### Transport and remove immune complexes
@@ -12306,7 +12306,7 @@ Source wording · Karlqvist 2024 Swedish registers: unit of analysis; one person
 
 Evidence · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [ad-bioday](EVIDENCE.md#ad-bioday)
 
-Prior inventory · P02-P9, P03-P11
+Prior inventory · [P02-P9](INVENTORY.md#p02-p9), [P03-P11](INVENTORY.md#p03-p11)
 
 <a id="hm.trough-igg"></a>
 ### Trough IgG
@@ -12325,7 +12325,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [cvid-trough](EVIDENCE.md#cvid-trough)
 
-Prior inventory · P05-P2, P05-P3, P05-P4, P05-P10, P05-H1
+Prior inventory · [P05-P2](INVENTORY.md#p05-p2), [P05-P3](INVENTORY.md#p05-p3), [P05-P4](INVENTORY.md#p05-p4), [P05-P10](INVENTORY.md#p05-p10), [P05-H1](INVENTORY.md#p05-h1)
 
 <a id="mol.tryptase"></a>
 ### Tryptase
@@ -12377,7 +12377,7 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 
 Evidence · [tb-incident](EVIDENCE.md#tb-incident) · [tb-era](EVIDENCE.md#tb-era) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [blantyre-imaging](EVIDENCE.md#blantyre-imaging)
 
-Prior inventory · C3-O1, C3-O2, C3-O4
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O2](INVENTORY.md#c3-o2), [C3-O4](INVENTORY.md#c3-o4)
 
 <a id="ev.tb-disease-confirmed"></a>
 ### Tuberculosis disease, bacteriologically confirmed
@@ -12394,7 +12394,7 @@ Source wording · IDSA-2026-IMMUNOMODULATORS: confirmed: M.tb identified by cult
 
 Broader concept · [Tuberculosis disease](#ev.tb-disease)
 
-Prior inventory · C3-O1, C3-O2
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O2](INVENTORY.md#c3-o2)
 
 <a id="ev.tb-disease-clinically-diagnosed"></a>
 ### Tuberculosis disease, clinically diagnosed
@@ -12411,7 +12411,7 @@ Source wording · WHO-TB-SURVEILLANCE-2024: criteria for bacteriological confirm
 
 Broader concept · [Tuberculosis disease](#ev.tb-disease)
 
-Prior inventory · C3-O2
+Prior inventory · [C3-O2](INVENTORY.md#c3-o2)
 
 <a id="ev.tb-disease-suspected"></a>
 ### Tuberculosis disease, suspected
@@ -12428,7 +12428,7 @@ Source wording · IDSA-2026-IMMUNOMODULATORS: suspected: compatible clinical or 
 
 Broader concept · [Tuberculosis disease](#ev.tb-disease)
 
-Prior inventory · C3-O1
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1)
 
 <a id="ev.tb-infection"></a>
 ### Tuberculosis infection without disease
@@ -12447,7 +12447,7 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 
 Evidence · [tb-screens](EVIDENCE.md#tb-screens) · [tb-pair](EVIDENCE.md#tb-pair) · [tb-incident](EVIDENCE.md#tb-incident)
 
-Prior inventory · C3-O1, C3-O2, C3-O4
+Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O2](INVENTORY.md#c3-o2), [C3-O4](INVENTORY.md#c3-o4)
 
 <a id="mol.tnf"></a>
 ### Tumor necrosis factor
@@ -12514,7 +12514,7 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [uc-detection](EVIDENCE.md#uc-detection) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [checkpoint-cd8](EVIDENCE.md#checkpoint-cd8) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-remission](EVIDENCE.md#varsity-remission) · [varsity-withdrawal](EVIDENCE.md#varsity-withdrawal) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
-Prior inventory · P02-H1, P02-H2, P02-H3, P02-H6, P02-H7, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P7, P02-P8, P02-C1, P02-P9, P02-P10, P02-P11, P02-P12, P02-C3
+Prior inventory · [P02-H1](INVENTORY.md#p02-h1), [P02-H2](INVENTORY.md#p02-h2), [P02-H3](INVENTORY.md#p02-h3), [P02-H6](INVENTORY.md#p02-h6), [P02-H7](INVENTORY.md#p02-h7), [P02-P1](INVENTORY.md#p02-p1), [P02-P2](INVENTORY.md#p02-p2), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P7](INVENTORY.md#p02-p7), [P02-P8](INVENTORY.md#p02-p8), [P02-C1](INVENTORY.md#p02-c1), [P02-P9](INVENTORY.md#p02-p9), [P02-P10](INVENTORY.md#p02-p10), [P02-P11](INVENTORY.md#p02-p11), [P02-P12](INVENTORY.md#p02-p12), [P02-C3](INVENTORY.md#p02-c3)
 
 <a id="site.cord"></a>
 ### Umbilical cord blood
@@ -12576,7 +12576,7 @@ Source wording · KANG2018-SLE-PBMC-IFNB: "control": the untreated aliquot of th
 
 Evidence · [ifnb-donors](EVIDENCE.md#ifnb-donors) · [ifnb-cells](EVIDENCE.md#ifnb-cells) · [hfgp-spread](EVIDENCE.md#hfgp-spread)
 
-Prior inventory · H1-O1, H1-O2, H1-O3, H2-O1, H2-O2
+Prior inventory · [H1-O1](INVENTORY.md#h1-o1), [H1-O2](INVENTORY.md#h1-o2), [H1-O3](INVENTORY.md#h1-o3), [H2-O1](INVENTORY.md#h2-o1), [H2-O2](INVENTORY.md#h2-o2)
 
 <a id="og.upper-respiratory-tract-infection"></a>
 ### Upper respiratory tract infection
@@ -12589,7 +12589,7 @@ Infection of the nose, throat or sinuses, counted as a clinical syndrome or a co
 
 Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [peli-events](EVIDENCE.md#peli-events)
 
-Prior inventory · P01-P3, P02-P3
+Prior inventory · [P01-P3](INVENTORY.md#p01-p3), [P02-P3](INVENTORY.md#p02-p3)
 
 <a id="mol.urate"></a>
 ### Urate
@@ -12626,7 +12626,7 @@ Evidence · [zinc-probes](EVIDENCE.md#zinc-probes)
 
 Infection of the bladder or kidneys, counted as a clinical syndrome or a coded adverse-event term.
 
-Prior inventory · P01-P3
+Prior inventory · [P01-P3](INVENTORY.md#p01-p3)
 
 <a id="event.antiviral-use"></a>
 ### Use of infection-directed therapy
@@ -12652,7 +12652,7 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 Evidence · [bowel-crohn](EVIDENCE.md#bowel-crohn)
 
-Prior inventory · P02-C2
+Prior inventory · [P02-C2](INVENTORY.md#p02-c2)
 
 <a id="pt.new-antigen-vaccination"></a>
 ### Vaccination with a new antigen
@@ -12669,7 +12669,7 @@ Source wording · ROME-NAPLES-PAD-MRNA-VACCINE: Spike in an mRNA vaccine \[P05-H
 
 Evidence · [ra-new](EVIDENCE.md#ra-new) · [vienna-new](EVIDENCE.md#vienna-new)
 
-Prior inventory · P05-H2, P05-H8
+Prior inventory · [P05-H2](INVENTORY.md#p05-h2), [P05-H8](INVENTORY.md#p05-h8)
 
 <a id="da.vaccine-efficacy"></a>
 ### Vaccine efficacy
@@ -12684,7 +12684,7 @@ Source wording · ZOE-HSCT: 1 minus the rate ratio for first confirmed zoster \[
 
 Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [varicella-country](EVIDENCE.md#varicella-country) · [measles-workplace](EVIDENCE.md#measles-workplace) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
 
-Prior inventory · P04-P1, P04-P3, P04-P7, P04-P9, P04-C1
+Prior inventory · [P04-P1](INVENTORY.md#p04-p1), [P04-P3](INVENTORY.md#p04-p3), [P04-P7](INVENTORY.md#p04-p7), [P04-P9](INVENTORY.md#p04-p9), [P04-C1](INVENTORY.md#p04-c1)
 
 <a id="da.vaccine-response-rate"></a>
 ### Vaccine response rate
@@ -12699,7 +12699,7 @@ Source wording · ZOE-HSCT: share of people who meet the response definition for
 
 Evidence · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [pad-cellular](EVIDENCE.md#pad-cellular) · [reims-threshold](EVIDENCE.md#reims-threshold) · [reims-fold](EVIDENCE.md#reims-fold)
 
-Prior inventory · P02-H4, P02-H5, P04-C2, P04-H2, P04-H4, P04-H9, P04-H10, P05-H4, P05-H7
+Prior inventory · [P02-H4](INVENTORY.md#p02-h4), [P02-H5](INVENTORY.md#p02-h5), [P04-C2](INVENTORY.md#p04-c2), [P04-H2](INVENTORY.md#p04-h2), [P04-H4](INVENTORY.md#p04-h4), [P04-H9](INVENTORY.md#p04-h9), [P04-H10](INVENTORY.md#p04-h10), [P05-H4](INVENTORY.md#p05-h4), [P05-H7](INVENTORY.md#p05-h7)
 
 <a id="event.varicella"></a>
 ### Varicella
@@ -12731,7 +12731,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [vz-diversity](EVIDENCE.md#vz-diversity) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-phase-b](EVIDENCE.md#varicella-phase-b) · [varicella-marker](EVIDENCE.md#varicella-marker) · [varicella-country](EVIDENCE.md#varicella-country) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [varicella-clinical](EVIDENCE.md#varicella-clinical) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-course](EVIDENCE.md#zoe-course) · [zoe-donor](EVIDENCE.md#zoe-donor) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
-Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P5, P04-P6, P04-P7, P04-P8, P04-P9, P04-P10, P04-P11, P04-C1, P04-C2, P04-C3, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H7, P04-H8, P04-H9, P04-H10, P04-H11
+Prior inventory · [P04-P1](INVENTORY.md#p04-p1), [P04-P2](INVENTORY.md#p04-p2), [P04-P3](INVENTORY.md#p04-p3), [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5), [P04-P6](INVENTORY.md#p04-p6), [P04-P7](INVENTORY.md#p04-p7), [P04-P8](INVENTORY.md#p04-p8), [P04-P9](INVENTORY.md#p04-p9), [P04-P10](INVENTORY.md#p04-p10), [P04-P11](INVENTORY.md#p04-p11), [P04-C1](INVENTORY.md#p04-c1), [P04-C2](INVENTORY.md#p04-c2), [P04-C3](INVENTORY.md#p04-c3), [P04-H1](INVENTORY.md#p04-h1), [P04-H2](INVENTORY.md#p04-h2), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4), [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H7](INVENTORY.md#p04-h7), [P04-H8](INVENTORY.md#p04-h8), [P04-H9](INVENTORY.md#p04-h9), [P04-H10](INVENTORY.md#p04-h10), [P04-H11](INVENTORY.md#p04-h11)
 
 <a id="pt.vedolizumab"></a>
 ### Vedolizumab (anti-α4β7 integrin)
@@ -12750,7 +12750,7 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [gut-oral](EVIDENCE.md#gut-oral) · [gut-injected](EVIDENCE.md#gut-injected) · [uc-detection](EVIDENCE.md#uc-detection) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [gut-dendritic](EVIDENCE.md#gut-dendritic) · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-cell](EVIDENCE.md#clarity-cell) · [clarity-both](EVIDENCE.md#clarity-both) · [clarity-test](EVIDENCE.md#clarity-test) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-remission](EVIDENCE.md#varsity-remission) · [varsity-withdrawal](EVIDENCE.md#varsity-withdrawal) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
-Prior inventory · P02-H1, P02-H2, P02-H3, P02-H4, P02-H5, P02-H6, P02-H7, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P7, P02-P8, P02-P9, P02-P10, P02-P11, P02-P12
+Prior inventory · [P02-H1](INVENTORY.md#p02-h1), [P02-H2](INVENTORY.md#p02-h2), [P02-H3](INVENTORY.md#p02-h3), [P02-H4](INVENTORY.md#p02-h4), [P02-H5](INVENTORY.md#p02-h5), [P02-H6](INVENTORY.md#p02-h6), [P02-H7](INVENTORY.md#p02-h7), [P02-P1](INVENTORY.md#p02-p1), [P02-P2](INVENTORY.md#p02-p2), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P7](INVENTORY.md#p02-p7), [P02-P8](INVENTORY.md#p02-p8), [P02-P9](INVENTORY.md#p02-p9), [P02-P10](INVENTORY.md#p02-p10), [P02-P11](INVENTORY.md#p02-p11), [P02-P12](INVENTORY.md#p02-p12)
 
 <a id="read.villus"></a>
 ### Villus height to crypt depth ratio
@@ -12851,7 +12851,7 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 Evidence · [whim-count](EVIDENCE.md#whim-count) · [whim-lymph](EVIDENCE.md#whim-lymph) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score)
 
-Prior inventory · P01-C3
+Prior inventory · [P01-C3](INVENTORY.md#p01-c3)
 
 <a id="da.within-person-contrast"></a>
 ### Within-person contrast
@@ -12864,7 +12864,7 @@ A comparison of periods or conditions within the same people, as in a crossover 
 
 Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [cll-periods](EVIDENCE.md#cll-periods) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [ifnb-donors](EVIDENCE.md#ifnb-donors) · [skin-phenotype](EVIDENCE.md#skin-phenotype) · [skin-composition](EVIDENCE.md#skin-composition)
 
-Prior inventory · H1-O1, H3-O2, H3-O3, H3-O4, P05-P8, P05-P9, P05-P12, P05-H1
+Prior inventory · [H1-O1](INVENTORY.md#h1-o1), [H3-O2](INVENTORY.md#h3-o2), [H3-O3](INVENTORY.md#h3-o3), [H3-O4](INVENTORY.md#h3-o4), [P05-P8](INVENTORY.md#p05-p8), [P05-P9](INVENTORY.md#p05-p9), [P05-P12](INVENTORY.md#p05-p12), [P05-H1](INVENTORY.md#p05-h1)
 
 <a id="site.edge"></a>
 ### Wound edge
@@ -12924,7 +12924,7 @@ Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 Evidence · [xla-response](EVIDENCE.md#xla-response) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [xla-usid](EVIDENCE.md#xla-usid) · [xla-earlier](EVIDENCE.md#xla-earlier) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [pad-serology](EVIDENCE.md#pad-serology) · [pad-cellular](EVIDENCE.md#pad-cellular)
 
-Prior inventory · P05-P1, P05-P2, P05-P4, P05-P16, P05-H2, P05-H7
+Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P2](INVENTORY.md#p05-p2), [P05-P4](INVENTORY.md#p05-p4), [P05-P16](INVENTORY.md#p05-p16), [P05-H2](INVENTORY.md#p05-h2), [P05-H7](INVENTORY.md#p05-h7)
 
 <a id="pt.yellow-fever-vaccine"></a>
 ### Yellow fever vaccination
@@ -12967,4 +12967,4 @@ Source wording · ZOE-HSCT: duration of severe "worst" pain: Zoster Brief Pain I
 
 Evidence · [sps-course](EVIDENCE.md#sps-course) · [zoe-course](EVIDENCE.md#zoe-course)
 
-Prior inventory · P04-P4, P04-P5
+Prior inventory · [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5)

@@ -23,7 +23,7 @@ for (const q of entries) addSearch(q,[q.name,q.question,q.id,q.family,F.get(q.fa
 for (const t of terms) addSearch(t,[...termWords(t),t.id,t.type,t.definition,t.wording,t.apart,
   ...t.mappings.flatMap(m=>[m.identifier,m.label])]);
 for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...observationsBySource.get(s.id).map(o=>o.study)]);
-for (const h of inventory) addSearch(h,[h.id,h.measure,h.scope,h.study,termIndex(h.terms)]);
+for (const h of inventory) addSearch(h,[h.id,h.measure,h.scope,h.study,h.reference?.reason,h.reference?.role,h.identifiers.join(" "),...h.current,termIndex(h.terms)]);
 for (const r of registrations) addSearch(r,[r.id,r.name,r.register,r.sites,r.eligibility]);
 for (const c of clinical) addSearch(c,[c.name,c.start,c.reading]);
 for (const f of families) {
@@ -63,9 +63,9 @@ function browse(path) {
     registries: ["Study metadata","Trial registrations","Search by register, study number, title or listed sites. A registration contributes evidence only if a specific observation cites a registry result.",
       registrations,[["register","All registers",options(setFor(registrations,"register"))],
         ["sites","All site summaries",options(setFor(registrations,"sites").filter(Boolean))]]],
-    inventory: ["Earlier work","Prior inventory","Look up earlier measurement labels, source locations and definition exercises. These records are separate from the evidence totals.",
+    inventory: ["Earlier work","Prior inventory","Follow earlier records to current observations or see why a definition, guideline or product label remains a reference. These records do not add to evidence totals.",
       inventory,[["use","All prior uses",options(setFor(inventory,"use"))],
-        ["mapped","All records",[["yes","With a direct crosswalk"],["no","Without a direct crosswalk"]]]]],
+        ["mapped","All records",[["yes","Linked to current observations"],["no","Reference material only"]]]]],
     search: ["Whole atlas","Search","Search chapters, questions, clinical examples, observations, terms, sources and trial registrations.",
       allRecords,[]]
   };

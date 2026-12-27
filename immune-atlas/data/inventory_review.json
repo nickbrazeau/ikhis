@@ -1,0 +1,62 @@
+[
+  {
+    "id": "C1-O3",
+    "role": "Case definition",
+    "entry": "post-graft-infection",
+    "reason": "The revised consensus defines diagnostic certainty. Its criteria cannot retrospectively classify participants in the earlier transplant trial."
+  },
+  {
+    "id": "C1-O4",
+    "role": "Case definition",
+    "entry": "post-graft-infection",
+    "reason": "The older consensus establishes which definitions were available at the time. The trial abstract does not establish which revision the investigators used."
+  },
+  {
+    "id": "C3-O1",
+    "role": "Guidance",
+    "entry": "screening-context",
+    "reason": "The guidance distinguishes evidence of infection from clinical disease. It supplies a distinction for reading studies, without an additional cohort."
+  },
+  {
+    "id": "C3-O2",
+    "role": "Case definition",
+    "entry": "screening-context",
+    "reason": "WHO terminology separates infection, clinical diagnosis and bacteriological confirmation. This record defines the outcome and has no participants."
+  },
+  {
+    "id": "C3-O3",
+    "role": "Guidance",
+    "entry": "screening-context",
+    "reason": "An expert category summarizes a body of evidence. It provides neither an additional event count nor a patient-level probability."
+  },
+  {
+    "id": "C3-O4",
+    "role": "Guidance",
+    "entry": "screening-context",
+    "reason": "The drug-class example in the guidance synthesizes other reports. Reusing that summary as a cohort could count the same studies twice."
+  },
+  {
+    "id": "P01-C1",
+    "role": "Product label",
+    "entry": "neutrophil-supply",
+    "reason": "The label describes receptor lineage and cell responses across several populations. It does not supply a separately delimited participant comparison here."
+  },
+  {
+    "id": "P01-H3",
+    "role": "Product label",
+    "entry": "neutrophil-supply",
+    "reason": "The response summary overlaps the severe chronic neutropenia trial. The atlas uses the primary report and keeps its stated analysis population."
+  },
+  {
+    "id": "P01-P2",
+    "role": "Product label",
+    "entry": "neutropenia-course",
+    "reason": "The label groups five clinical outcomes from the same trial. The observation ledger separates reported endpoints using their primary sources."
+  },
+  {
+    "id": "P01-P3",
+    "role": "Product label",
+    "entry": "neutropenia-course",
+    "reason": "A safety table uses different event categories than the trial efficacy analysis. The label remains available for checking those terms without treating it as a new cohort."
+  }
+]

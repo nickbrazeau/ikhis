@@ -74,6 +74,12 @@ function checkPages() {
       const count=Number($("#result-list [role=status]").innerText.split(" ")[0]);
       check(count>0,"no results "+s);
     }
+    jump("inventory?mapped=no");
+    check($("#result-list [role=status]").innerText.startsWith("10 "),"reference inventory");
+    jump("archive/C1-O3");
+    check(main.innerText.includes("revised consensus") && main.querySelector('a[href="#q/post-graft-infection"]'),"reference reason or clinical link");
+    jump("archive/P01-C3");
+    check(main.querySelectorAll(".evidence details").length===4,"historical split");
     jump("pathogen?q=CVID");
     check($("#ev-cvid-viral") && !$("#ev-cvid-diary"),"clinical vs context");
     jump("pathogen?event=og.cytomegalovirus");

@@ -276,13 +276,27 @@ def collection():
         # curated terms for this result. Retain the older tags in history below.
         observations.append(obs)
     observations.extend(curated("observations"))
-    # Pointers for looking up older definitions, deliberately outside the evidence set.
+    # Each earlier record is linked to current evidence or retained for reference.
+    review = index(curated("inventory_review"))
+    require(review.keys() <= inventory.keys(), "Unknown historical reference")
+    current = defaultdict(list)
+    for obs in observations:
+        if obs.get("prior"):
+            current[obs["prior"]].append(obs["id"])
     history = []
     for key, row in inventory.items():
         checked = evidence.get(key)
         link = (checked["source"] if checked else row["amendment_url"] or row["source"])
         location = (checked["locator"] if checked else row["locator"])
+        # Prefer the corrected source in the earlier review over a superseded citation.
+        cited = set(re.findall(r"\b(?:NCT\d{8}|PMC\d+)\b", link))
+        cited.update(re.findall(r"pubmed\.ncbi\.nlm\.nih\.gov/(\d+)", link))
+        original = set(re.findall(r"\b(?:NCT\d{8}|PMC\d+)\b", row["identifiers"]))
+        original.update(re.findall(r"\bPMID\s+(\d+)\b", row["identifiers"]))
+        replaced = row["amendment"] and cited and not cited & original
+        identifiers = sorted(cited if replaced else cited | original)
         history.append(dict(id=key, study=row["study"], arm=row["arm"], use=row["use"],
+                            identifiers=identifiers, current=current[key], reference=review.get(key),
                             measure=row["measure"], unit=row["unit"], scope=row["scope"],
                             terms=row["term_ids"].split(), url=link, locator=location,
                             amendment=row["amendment"], limit=row["amendment_limit"]))
@@ -338,9 +352,22 @@ def validate(data):
             require(p["id"] not in seen, f"{t['id']} circular definition hierarchy")
             seen.add(p["id"])
             p = terms.get(p.get("parent"))
+    linked_obs = defaultdict(list)
+    for o in obs.values():
+        if o.get("prior"):
+            linked_obs[o["prior"]].append(o["id"])
     for h in history.values():
         references(h, "terms", terms)
         safe_url(h["url"])
+        k = h["id"]
+        require(h["current"] == linked_obs[k], f"{k} inconsistent inventory links")
+        ref = h["reference"]
+        require(bool(h["current"]) != bool(ref), f"{k} must have one inventory disposition")
+        if ref:
+            nonempty(ref, ("id", "role", "reason", "entry"))
+            require(ref["entry"] in entries and k == ref["id"], f"{k} invalid reference question")
+            require(ref["role"] in ("Guidance", "Product label", "Case definition"),
+                    f"{k} unexpected inventory role")
     for k, s in sources.items():
         nonempty(s, ("title", "access", "author", "journal", "url"))
         if k.isdigit():
@@ -360,8 +387,10 @@ def validate(data):
         references(o, "terms", terms)
         if "prior" in o:
             require(o["prior"] in history, f"{k} unknown inventory record")
+            s = sources[o["source"]]
+            require({s["id"], s["pmc"]} & set(history[o["prior"]]["identifiers"]),
+                    f"{k} earlier record points to an unrelated source")
             if k == o["prior"]:
-                s = sources[o["source"]]
                 require(history[k]["url"] in (s.get("reading"), s["url"]),
                         f"{k} previous extraction points to a different paper")
     for key, plot in data["plots"].items():
@@ -473,7 +502,7 @@ def start(data, title):
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
-            "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)", "",
+            "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
             "This edition is for research and education.", ""]
 
@@ -891,6 +920,51 @@ def shared_labels(q, obs, studies):
     return sorted(shared), sorted((members & direct["HOST"]) - shared)
 
 
+def inventory_md(data, questions, obs):
+    rows = data["history"]
+    current = [h for h in rows if h["current"]]
+    grouped = Counter(h["reference"]["role"] for h in rows if h["reference"])
+    out = start(data, "IKHIS · From the pilot to the current observations")
+    out += [f"Of {len(rows)} earlier records, {len(current)} link to observations in this edition. "
+            f"The remaining {len(rows) - len(current)} supply definitions, guidance or label context. "
+            "Each record has one disposition. The [earlier inventory](../research/pilot-v2/results/inventory.csv) "
+            "and its [source checks](../research/pilot/verification/source-update.md) remain available.", "",
+            "A link identifies the earlier item that prompted a reading. The current record can split a "
+            "study into distinct outcomes, use a more appropriate source from the same trial, or change "
+            "the arm assigned to a result. See each result for the current source, population and limitations. "
+            "The earlier inventory adds no independent participants to the atlas.", "",
+            "## Reference material", "", " · ".join(f"{k} ({v})" for k, v in sorted(grouped.items())), ""]
+    for h in rows:
+        ref = h["reference"]
+        if not ref:
+            continue
+        out += [anchor(h["id"]), f"### {h['id']} · {md(h['measure'])}", "",
+                f"[{ref['role']}]({h['url']}) · " +
+                link("ATLAS.md", ref["entry"], questions[ref["entry"]]["name"]), "",
+                md(ref["reason"]), ""]
+    out += ["## Revisited records", "",
+            "The left column identifies the earlier source and arm. The right column links to the current "
+            "observations. A change in the arm can reflect a narrower definition of the measurement.", ""]
+    for group in sorted({h["id"].split("-")[0] for h in current}):
+        out += ["### " + group, "", "| Earlier record | Earlier measurement | Current observations |",
+                "|---|---|---|"]
+        for h in current:
+            if h["id"].split("-")[0] != group:
+                continue
+            k = h["id"]
+            refs = [link("EVIDENCE.md", oid, obs[oid]["arm"] + " · " + obs[oid]["outcome"])
+                    for oid in h["current"]]
+            out += [f"| {anchor(k)}[{k}]({h['url']}) · {h['arm']} | {md(h['measure'])} | "
+                    + "<br>".join(refs) + " |"]
+        out += [""]
+    out += ["## Earlier source amendments", "",
+            "These are dated checks from the pilot. Use the current ledger for subsequent readings.", ""]
+    for h in rows:
+        if h["amendment"]:
+            out += [link("", h["id"], h["id"]) + " · " + md(h["amendment"]), ""]
+    return out
+
+
 def markdown(data):
     chapters = index(data["chapters"])
     questions, obs, studies, terms = (index(data[key]) for key in
@@ -973,11 +1047,13 @@ def markdown(data):
                        " · " + md(o["study"]) + " · " + article_address(src, compact=True), "",
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             ledger += source_notice(src)
+            if o.get("prior"):
+                ledger += [link("INVENTORY.md", o["prior"], "Earlier record · " + o["prior"]), ""]
             ledger += ["Questions · " + joinlinks("ATLAS.md", obs_entries[k], questions, "name"), "",
                        link("MEASURES.md", k, "Measurement index and dictionary terms"), ""]
     book = start(data, "IKHIS · Dictionary")
     book += ["An entry can have a definition before it has a study in this collection. "
-             "Older record identifiers refer to the [prior inventory](../research/pilot-v2/results/inventory.csv). "
+             "Older record identifiers link to the [inventory review](INVENTORY.md). "
              "Use the offline edition to search the source wording and inspect those records.", ""]
     book += ["## How to read the external references", "",
              "A concept link identifies the intended biological concept. A broader category "
@@ -1016,12 +1092,13 @@ def markdown(data):
         if term_obs[k]:
             book += ["Evidence · " + joinlinks("EVIDENCE.md", term_obs[k], obs, "id"), ""]
         if history[k]:
-            book += ["Prior inventory · " + ", ".join(history[k]), ""]
+            book += ["Prior inventory · " + ", ".join(link("INVENTORY.md", rs, rs) for rs in history[k]), ""]
     ledgers = {
         "ATLAS.md": atlas, "EVIDENCE.md": ledger, "DICTIONARY.md": book,
         "MEASURES.md": measurements_md(data, obs, studies, terms),
         "TISSUES.md": tissues_md(data, questions, obs, studies, terms, term_obs),
         "SOURCES.md": sources_md(data, obs, studies),
+        "INVENTORY.md": inventory_md(data, questions, obs),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),
     }

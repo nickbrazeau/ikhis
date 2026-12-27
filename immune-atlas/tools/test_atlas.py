@@ -74,6 +74,41 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(self.obs["uc-detection"]["access"], "Abstract")
         self.assertNotEqual(self.obs["P02-P1"]["access"], self.obs["uc-detection"]["access"])
 
+    def test_inventory_review_accounts_for_every_record(self):
+        review = build.index(self.data["history"])
+        self.assertEqual(sum(bool(h["current"]) for h in review.values()), 150)
+        self.assertEqual(Counter(h["reference"]["role"] for h in review.values() if h["reference"]),
+                         {"Guidance": 3, "Case definition": 3, "Product label": 4})
+        for k, h in review.items():
+            self.assertIn(build.anchor(k), self.markdown["INVENTORY.md"])
+            self.assertNotEqual(bool(h["current"]), bool(h["reference"]))
+            for oid in h["current"]:
+                self.assertEqual(self.obs[oid]["prior"], k)
+        self.assertEqual(review["P01-H2"]["identifiers"], ["PMC4120868"])
+        self.assertEqual(len(review["P01-C3"]["current"]), 4)
+        self.assertEqual(review["C1-O3"]["reference"]["entry"], "post-graft-infection")
+
+    def test_inventory_detects_missing_duplicated_and_unrelated_mappings(self):
+        cases = [("P01-C1", "reference", None, "one inventory disposition"),
+                 ("P01-H2", "reference", {"id": "P01-H2"}, "one inventory disposition"),
+                 ("C1-O1", "identifiers", ["99999999"], "unrelated source"),
+                 ("C2-O2", "current", [], "inconsistent inventory links")]
+        for k, field, value, error in cases:
+            with self.subTest(k=k):
+                changed = copy.deepcopy(self.data)
+                build.index(changed["history"])[k][field] = value
+                with self.assertRaisesRegex(ValueError, error):
+                    build.validate(changed)
+
+    def test_early_recovery_and_infection_sources(self):
+        self.assertEqual(self.obs["cord-expanded-anc"]["study"], self.obs["cord-expanded-risk"]["study"])
+        self.assertNotEqual(self.obs["cord-expanded-events"]["source"], self.obs["cord-expanded-risk"]["source"])
+        self.assertIn("24 vs 38", self.obs["cord-expanded-events"]["estimate"])
+        self.assertIn("37% vs 57%", self.obs["cord-expanded-risk"]["estimate"])
+        self.assertEqual(len({self.obs[k]["study"] for k in
+                              ("costop-first", "costop-episodes", "costop-small")}), 1)
+        self.assertNotEqual(self.obs["ch-sot-icu"]["denominator"], self.obs["ch-sot-deaths"]["denominator"])
+
     def test_one_record_can_support_multiple_questions(self):
         obs_entries, term_obs, _, _ = build.linked(self.data)
         self.assertIn("cell-recruitment", obs_entries["lad-skin"])

@@ -211,15 +211,16 @@ function termRow(t) {
     <span>${esc(t.definition)}</span>${icon("right")}</a>`;
 }
 
-const historyRow = h => rowLink("archive/"+h.id,h.id+" · "+h.measure,h.study+" · "+h.use);
+const historyRow = h => rowLink("archive/"+h.id,h.id+" · "+h.measure,h.study+" · "+(h.reference?.role||h.use));
 function archivePage(h) {
-  const current = observations.filter(o=>o.prior===h.id);
+  const current = getObs(h.current);
   return `<div class="page narrow"><a class="return" href="#inventory">${icon("left")} Earlier inventory</a>
     ${sectionHead("Prior record · "+h.id, h.measure, h.study)}
-    <div class="notice">Earlier indexing only. ${current.length
-       ? "See the linked observations below for this edition’s extraction."
-       : "This record does not contribute an observation to this edition."}</div>
-    <dl>${join([["Earlier use",h.use],["Unit",h.unit],["Scope",h.scope],["Location",h.locator],
+    <div class="notice">${h.reference
+       ? "<strong>"+esc(h.reference.role)+"</strong> · "+esc(h.reference.reason)
+       : "See the linked observations for the current reading. One earlier record can cover several results."}</div>
+    ${h.reference ? questionLink(Q.get(h.reference.entry)) : ""}
+    <dl>${join([["Earlier use",h.use],["Earlier arm",h.arm],["Unit",h.unit],["Scope",h.scope],["Location",h.locator],
           ["Amendment",h.amendment],["Qualification",h.limit]].filter(row=>row[1]),
           ([label,v])=>`<dt>${label}</dt><dd>${esc(v)}</dd>`)}</dl>
     ${ext(h.url,"Prior source")}<h2>Indexed terms</h2>${chips(h.terms)}
@@ -293,7 +294,7 @@ function coverage() {
     <h2>What is missing?</h2>
     <p>These examples are not a systematic sample of human immunity. Blood and selected clinical settings are prominent. Direct tissue measurements, childhood and later life, geography, exposure opportunity and individual follow-up remain uneven.</p>
     <p>${linked.size} of ${terms.length} terms have a direct observation in this edition. Older records include definition exercises, source corrections and measurements outside these questions. Their presence does not add clinical evidence.</p>
-    ${rowLink("inventory?mapped=no","Earlier records without a direct crosswalk · "+(inventory.length-mapped.size))}
+    ${rowLink("inventory?mapped=no","Definitions, guidance and product labels · "+(inventory.length-mapped.size))}
     ${rowLink("inventory","All earlier inventory records · "+inventory.length)}
     ${rowLink("context","Supporting context · "+count(observations,"CONTEXT"))}
     ${rowLink("questions?link=HOST+only","Questions without clinical follow-up here")}

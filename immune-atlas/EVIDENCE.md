@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -30,6 +30,8 @@ The clinical context, event definition and denominator belong to the result. An 
 
 Prior full-text extraction · Table 2, A and B, Methods
 
+[Earlier record · P01-H2](INVENTORY.md#p01-h2)
+
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 [Measurement index and dictionary terms](MEASURES.md#p01-h2)
@@ -49,6 +51,8 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 [Roesler 1991](SOURCES.md#1704852) · ROESLER1991-SCN-FUNCTION · [PMID 1704852](https://pubmed.ncbi.nlm.nih.gov/1704852/)
 
 Abstract · Abstract, migration comparison
+
+[Earlier record · P01-H6](INVENTORY.md#p01-h6)
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
@@ -70,6 +74,8 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutrophi
 
 Prior indexed extraction · Statistical analysis, histologic remission and Figure 1B
 
+[Earlier record · P02-H2](INVENTORY.md#p02-h2)
+
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
 
 [Measurement index and dictionary terms](MEASURES.md#p02-h2)
@@ -89,6 +95,8 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions 
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
 Registry results · Secondary basal water loss, Day 42 Lesional, mixed model
+
+[Earlier record · P03-H1](INVENTORY.md#p03-h1)
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
@@ -112,6 +120,8 @@ Registry results · Secondary anti-gE concentrations, Month 2 class and denomina
 
 > Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
 
+[Earlier record · P04-H1](INVENTORY.md#p04-h1)
+
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-h1)
@@ -131,6 +141,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Counting
 [Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
 
 Prior full-text extraction · Statistical analyses and Table 5, auto-HSCT, notes b and d
+
+[Earlier record · P04-H6](INVENTORY.md#p04-h6)
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
@@ -152,6 +164,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Vaccine 
 
 Prior indexed extraction · Statistical Analysis, p 27, proliferation and zoster results, pp 30–31
 
+[Earlier record · P04-H7](INVENTORY.md#p04-h7)
+
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-h7)
@@ -172,6 +186,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 
 Prior full-text extraction · Eijkhout Table 4, p 170, month 9, total IgG
 
+[Earlier record · P05-H1](INVENTORY.md#p05-h1)
+
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#p05-h1)
@@ -191,6 +207,8 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people
 [Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
 
 Prior full-text extraction · Results and Figure 6a–b
+
+[Earlier record · P06-H2](INVENTORY.md#p06-h2)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
@@ -372,6 +390,8 @@ Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
 Article and tables · Results, resolution phase and figures 7–8. Earlier extraction H3-O2.
 
+[Earlier record · H3-O2](INVENTORY.md#h3-o2)
+
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 [Measurement index and dictionary terms](MEASURES.md#skin-neutrophils)
@@ -391,6 +411,8 @@ Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repa
 [Jenner 2014](SOURCES.md#24603711) · JENNER2014-UCL-CANTHARIDIN-BLISTER · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/)
 
 Article and tables · Abstract, resolution phase and earlier H3-O2 extraction
+
+[Earlier record · H3-O2](INVENTORY.md#h3-o2)
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
@@ -778,6 +800,8 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
 Abstract · Abstract, results
 
+[Earlier record · P05-H3](INVENTORY.md#p05-h3)
+
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibody concentration and function](ATLAS.md#antibody-function) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-blasts)
@@ -900,6 +924,8 @@ Questions · [Wound repair](ATLAS.md#wound-repair)
 
 Abstract and prior registry extraction · Abstract, secondary outcome. Denominators from earlier P02-H4 review.
 
+[Earlier record · P02-H4](INVENTORY.md#p02-h4)
+
 Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#gut-oral)
@@ -919,6 +945,8 @@ Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 [Wyant 2015](SOURCES.md#24763133) · NCT01981616 · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/)
 
 Abstract and prior registry extraction · Abstract, primary outcome. Denominators from earlier P02-H5 review.
+
+[Earlier record · P02-H5](INVENTORY.md#p02-h5)
 
 Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
@@ -940,6 +968,8 @@ Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
 Prior full-text extraction · Table 2, primary outcome. Earlier extraction C2-O3.
 
+[Earlier record · C2-O3](INVENTORY.md#c2-o3)
+
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#costop-primary)
@@ -959,6 +989,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 [Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
 
 Prior full-text extraction · Table 3, model without time interaction. Earlier extraction C2-O3.
+
+[Earlier record · C2-O3](INVENTORY.md#c2-o3)
 
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
@@ -1022,6 +1054,8 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
 Prior full-text extraction · Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.
 
+[Earlier record · H1-O3](INVENTORY.md#h1-o3)
+
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 [Measurement index and dictionary terms](MEASURES.md#interferon-shared)
@@ -1041,6 +1075,8 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 [Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
 Prior full-text extraction · Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.
+
+[Earlier record · H1-O3](INVENTORY.md#h1-o3)
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
@@ -1102,6 +1138,8 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [W
 
 Article and tables · Table 2, overall TATANC, and methods
 
+[Earlier record · P01-C3](INVENTORY.md#p01-c3)
+
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-count)
@@ -1121,6 +1159,8 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 [Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/)
 
 Article and tables · Table 2, overall TATALC
+
+[Earlier record · P01-C3](INVENTORY.md#p01-c3)
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
@@ -1221,6 +1261,8 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
 Registry results · Primary outcome at day 28, ClinicalTrials.gov results and earlier P03-H4 extraction.
+
+[Earlier record · P03-H4](INVENTORY.md#p03-h4)
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
@@ -1804,6 +1846,8 @@ Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
 Article and tables · Figure 4A–B and preceding results
 
+[Earlier record · P02-H6](INVENTORY.md#p02-h6)
+
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
 [Measurement index and dictionary terms](MEASURES.md#gut-integrin-t)
@@ -1823,6 +1867,8 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 [Veny 2021](SOURCES.md#32926095) · PMID-32926095 · [PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/)
 
 Article and tables · Figures 1 and 4 and accompanying results
+
+[Earlier record · P02-H6](INVENTORY.md#p02-h6)
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
@@ -3458,6 +3504,8 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 Abstract · Abstract, pretrial immunization results
 
+[Earlier record · P05-P13](INVENTORY.md#p05-p13)
+
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 [Measurement index and dictionary terms](MEASURES.md#myeloma-challenge)
@@ -4887,6 +4935,8 @@ Questions · [Wound repair](ATLAS.md#wound-repair)
 [Morris 2010](SOURCES.md#20421472) · PMID-20421472 · [PMID 20421472](https://pubmed.ncbi.nlm.nih.gov/20421472/)
 
 Article result excerpt · Results accompanying Figures 1 and 2A
+
+[Earlier record · H3-O1](INVENTORY.md#h3-o1)
 
 Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
@@ -7646,6 +7696,8 @@ Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 
 Prior full-text extraction · Results, response categories and participant flow
 
+[Earlier record · P01-H1](INVENTORY.md#p01-h1)
+
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 [Measurement index and dictionary terms](MEASURES.md#dale-response)
@@ -7665,6 +7717,8 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 [Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
 Prior full-text extraction · Table 3 and preceding paragraph, paired marrow findings
+
+[Earlier record · P01-H4](INVENTORY.md#p01-h4)
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
@@ -7686,6 +7740,8 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 Abstract · Abstract, marrow pools and blood kinetics
 
+[Earlier record · P01-C2](INVENTORY.md#p01-c2)
+
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
 [Measurement index and dictionary terms](MEASURES.md#marrow-transit)
@@ -7705,6 +7761,8 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover)
 [Dale 2022](SOURCES.md#35476051) · SCNIR · [PMID 35476051](https://pubmed.ncbi.nlm.nih.gov/35476051/)
 
 Article and tables · Table 3, median ANC rows by diagnosis and age
+
+[Earlier record · P01-H5](INVENTORY.md#p01-h5)
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
@@ -7726,6 +7784,8 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 Article and tables · Table 1, counts before and on G-CSF. Figure 1 for age at onset.
 
+[Earlier record · P01-H8](INVENTORY.md#p01-h8)
+
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#scnir-other-cells)
@@ -7745,6 +7805,8 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 [Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/)
 
 Abstract · Abstract, week 14 histology by index
+
+[Earlier record · P02-H1](INVENTORY.md#p02-h1)
 
 Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
@@ -7766,6 +7828,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
 Registry results · Secondary outcome 1, mucosal healing. Also PMID 31553834.
 
+[Earlier record · P02-H3](INVENTORY.md#p02-h3)
+
 Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 [Measurement index and dictionary terms](MEASURES.md#varsity-scope)
@@ -7785,6 +7849,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital r
 [VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
 
 Registry results · Primary outcome, clinical remission. Also PMID 31553834.
+
+[Earlier record · P02-H3](INVENTORY.md#p02-h3)
 
 Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
@@ -7806,6 +7872,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
 Registry results · Secondary outcome 2, corticosteroid discontinuation and remission. Also PMID 31553834.
 
+[Earlier record · P02-H3](INVENTORY.md#p02-h3)
+
 Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 
 [Measurement index and dictionary terms](MEASURES.md#varsity-withdrawal)
@@ -7825,6 +7893,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission)
 [Canales-Herrerias 2024](SOURCES.md#38640252) · MOUNT-SINAI-VDZ · [PMID 38640252](https://pubmed.ncbi.nlm.nih.gov/38640252/)
 
 Article results and figures · Results, first section and Figure 1B, longitudinal colonic biopsies
+
+[Earlier record · P02-H7](INVENTORY.md#p02-h7)
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
@@ -7906,6 +7976,8 @@ Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 
 Abstract · Abstract, basal water loss at three visits
 
+[Earlier record · P03-H7](INVENTORY.md#p03-h7)
+
 Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 [Measurement index and dictionary terms](MEASURES.md#peli-basal)
@@ -7946,6 +8018,8 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 Registry results · Registry primary outcome, percentage change in challenged lesional skin
 
+[Earlier record · P03-H7](INVENTORY.md#p03-h7)
+
 Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 [Measurement index and dictionary terms](MEASURES.md#peli-challenge)
@@ -7965,6 +8039,8 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 [BALISTAD](SOURCES.md#nct04447417) · NCT04447417 · [NCT04447417](https://clinicaltrials.gov/study/NCT04447417?tab=results)
 
 Registry results · Registry, absolute change in TEWL before challenge through week 16, both sites
+
+[Earlier record · P03-H10](INVENTORY.md#p03-h10)
 
 Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
@@ -7986,6 +8062,8 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 Registry results · Registered primary outcome, percentage change after challenge
 
+[Earlier record · P03-H10](INVENTORY.md#p03-h10)
+
 Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 [Measurement index and dictionary terms](MEASURES.md#bali-challenge)
@@ -8006,6 +8084,8 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 Registry results · Registered water-loss outcome, nonlesional day 42 and corresponding analysis
 
+[Earlier record · P03-H2](INVENTORY.md#p03-h2)
+
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#adrn-intact)
@@ -8025,6 +8105,8 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infect
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
 Registry results · Registry, area under the TEWL curve at day 42, estimate and analysis
+
+[Earlier record · P03-H3](INVENTORY.md#p03-h3)
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
@@ -8066,6 +8148,8 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 
 Abstract · Abstract, lesional transcriptome and epidermal markers
 
+[Earlier record · P03-H5](INVENTORY.md#p03-h5)
+
 Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 
 [Measurement index and dictionary terms](MEASURES.md#explore-rna)
@@ -8085,6 +8169,8 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 [Callewaert 2020](SOURCES.md#31252032) · NCT01979016 · [PMID 31252032](https://pubmed.ncbi.nlm.nih.gov/31252032/)
 
 Article results and figures · Results, absolute abundance and Figure 4. Supplementary Figure S5 for group comparisons.
+
+[Earlier record · P03-H6](INVENTORY.md#p03-h6)
 
 Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
 
@@ -8106,6 +8192,8 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 
 Article results and figures · Results, water loss and Figure 2
 
+[Earlier record · P03-H8](INVENTORY.md#p03-h8)
+
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#bali-china)
@@ -8125,6 +8213,8 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 [Chang 2025](SOURCES.md#40246083) · PMID-40246083 · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/)
 
 Abstract · Abstract, randomized groups and barrier results
+
+[Earlier record · P03-H9](INVENTORY.md#p03-h9)
 
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
@@ -8146,6 +8236,8 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 Article and tables · Results 3.3, skin barrier function
 
+[Earlier record · P03-H11](INVENTORY.md#p03-h11)
+
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#barrier-granada)
@@ -8165,6 +8257,8 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 [Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
 
 Article and tables · Supplementary Table 2, age strata and CD4 frequency columns
+
+[Earlier record · P04-H2](INVENTORY.md#p04-h2)
 
 Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
@@ -8186,6 +8280,8 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 Article and tables · Supplementary Table 2, age strata and cellular response columns
 
+[Earlier record · P04-H2](INVENTORY.md#p04-h2)
+
 Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-cell-response)
@@ -8205,6 +8301,8 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 [Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
 
 Article and tables · Supplementary Table 1, humoral response by age
+
+[Earlier record · P04-H9](INVENTORY.md#p04-h9)
 
 Questions · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who counts as a case?](ATLAS.md#zoster-populations)
 
@@ -8226,6 +8324,8 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who c
 
 Article and tables · Supplementary Table 3, antibody response at one month
 
+[Earlier record · P04-H4](INVENTORY.md#p04-h4)
+
 Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-antibody-diagnosis)
@@ -8245,6 +8345,8 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 [Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
 
 Article and tables · Supplementary Table 2, disease strata and cellular response columns
+
+[Earlier record · P04-H4](INVENTORY.md#p04-h4)
 
 Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
@@ -8266,6 +8368,8 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 Abstract · Abstract, antibody and cellular results
 
+[Earlier record · P04-H10](INVENTORY.md#p04-h10)
+
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Measurement index and dictionary terms](MEASURES.md#transplant-early)
@@ -8285,6 +8389,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 [Zoster phase 1/2](SOURCES.md#nct00920218) · NCT00920218 · [NCT00920218](https://clinicaltrials.gov/study/NCT00920218?tab=results)
 
 Registry results · Registry, antigen-specific antibody geometric means at month 4
+
+[Earlier record · P04-H10](INVENTORY.md#p04-h10)
 
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
@@ -8306,6 +8412,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Prior full-text extraction · Table 1, autologous transplant columns
 
+[Earlier record · P04-H5](INVENTORY.md#p04-h5)
+
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Measurement index and dictionary terms](MEASURES.md#v212-titre)
@@ -8325,6 +8433,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 [Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
 
 Prior full-text extraction · Table 2, autologous transplant columns
+
+[Earlier record · P04-H5](INVENTORY.md#p04-h5)
 
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
@@ -8346,6 +8456,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Prior full-text extraction · Table 5, cellular measurement and zoster hazard, solid and hematologic columns
 
+[Earlier record · P04-H8](INVENTORY.md#p04-h8)
+
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Measurement index and dictionary terms](MEASURES.md#v212-cancer-marker)
@@ -8365,6 +8477,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 [Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
 
 Abstract · Abstract, proliferation by time since transplantation
+
+[Earlier record · P04-H11](INVENTORY.md#p04-h11)
 
 Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 
@@ -8386,6 +8500,8 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 
 Article and tables · Methods, subset selection. Table 1 and Results, humoral immunogenicity.
 
+[Earlier record · P04-C2](INVENTORY.md#p04-c2)
+
 Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-older-antibody)
@@ -8405,6 +8521,8 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 [Cunningham 2018](SOURCES.md#29529222) · ZOE-50 · [PMID 29529222](https://pubmed.ncbi.nlm.nih.gov/29529222/)
 
 Article and tables · Study design, Table 1 and Results, cellular immunogenicity.
+
+[Earlier record · P04-C2](INVENTORY.md#p04-c2)
 
 Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
@@ -8426,6 +8544,8 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 Article results and figures · Figure 2B and legend, matching to baseline repertoires
 
+[Earlier record · P04-C3](INVENTORY.md#p04-c3)
+
 Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-clones)
@@ -8445,6 +8565,8 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 [Salinas 2021](SOURCES.md#34669144) · ROME-NAPLES-PAD · [PMID 34669144](https://pubmed.ncbi.nlm.nih.gov/34669144/)
 
 Article and tables · Patient groups and Results, antibody responses in previously uninfected participants
+
+[Earlier record · P05-H2](INVENTORY.md#p05-h2)
 
 Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
@@ -8466,6 +8588,8 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 Article and tables · Table of immune responses and Results, cellular response. Abstract for the 30% summary.
 
+[Earlier record · P05-H7](INVENTORY.md#p05-h7)
+
 Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 [Measurement index and dictionary terms](MEASURES.md#pad-cellular)
@@ -8485,6 +8609,8 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 [Robbins 2021](SOURCES.md#34290713) · REIMS-PCV13 · [PMID 34290713](https://pubmed.ncbi.nlm.nih.gov/34290713/)
 
 Article and tables · Methods, global thresholds. Results, baseline and one-month assessments.
+
+[Earlier record · P05-H4](INVENTORY.md#p05-h4)
 
 Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
@@ -8506,6 +8632,8 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 Article and tables · Methods, response definitions. Results, global responders by assay.
 
+[Earlier record · P05-H4](INVENTORY.md#p05-h4)
+
 Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 [Measurement index and dictionary terms](MEASURES.md#reims-fold)
@@ -8525,6 +8653,8 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 [Wolf 2015](SOURCES.md#25699049) · VIENNA-HYPOGAMMA · [PMID 25699049](https://pubmed.ncbi.nlm.nih.gov/25699049/)
 
 Article results and figures · Results, IgG response to a primary antigen and Figure 3
+
+[Earlier record · P05-H8](INVENTORY.md#p05-h8)
 
 Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
@@ -8546,6 +8676,8 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 Article and tables · Table 2, serotype response row and footnotes
 
+[Earlier record · P05-H5](INVENTORY.md#p05-h5)
+
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 [Measurement index and dictionary terms](MEASURES.md#nz-response)
@@ -8565,6 +8697,8 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 [Soumerai 2024](SOURCES.md#38904477) · MGB-RPDR-CLL-NHL · [PMID 38904477](https://pubmed.ncbi.nlm.nih.gov/38904477/)
 
 Article and tables · Table 4, chronic lymphocytic leukemia, three-month column
+
+[Earlier record · P05-H6](INVENTORY.md#p05-h6)
 
 Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
@@ -8586,6 +8720,8 @@ Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 Article results and figures · Results, opening paragraph and Figure 1
 
+[Earlier record · P06-H1](INVENTORY.md#p06-h1)
+
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#flu27-groups)
@@ -8605,6 +8741,8 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who return
 [Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
 
 Article results and figures · Results, Figure 3a–d and Extended Data Figure 2
+
+[Earlier record · P06-H3](INVENTORY.md#p06-h3)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
 
@@ -8626,6 +8764,8 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 
 Article results and figures · Results and Figure 4e,j
 
+[Earlier record · P06-H4](INVENTORY.md#p06-h4)
+
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#flu27-cell-markers)
@@ -8645,6 +8785,8 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 [Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
 
 Article results and figures · Results, Figure 6e and Extended Data Figure 9d
+
+[Earlier record · P06-H5](INVENTORY.md#p06-h5)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
@@ -8666,6 +8808,8 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who return
 
 Abstract · Abstract, findings
 
+[Earlier record · P06-H6](INVENTORY.md#p06-h6)
+
 Questions · [Local and circulating responses](ATLAS.md#airway-timing)
 
 [Measurement index and dictionary terms](MEASURES.md#rsv-baseline-selection)
@@ -8685,6 +8829,8 @@ Questions · [Local and circulating responses](ATLAS.md#airway-timing)
 [Proud 2008](SOURCES.md#18658112) · HRV2008 · [PMID 18658112](https://pubmed.ncbi.nlm.nih.gov/18658112/)
 
 Abstract · Abstract, Measurements and main results, human nasal samples
+
+[Earlier record · P06-H7](INVENTORY.md#p06-h7)
 
 Questions · [Local and circulating responses](ATLAS.md#airway-timing)
 
@@ -8766,6 +8912,8 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 Article results and figures · Results on the interferon study and Methods on donor sampling
 
+[Earlier record · H1-O1](INVENTORY.md#h1-o1)
+
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#ifnb-donors)
@@ -8786,6 +8934,8 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [
 
 Article results and figures · Results on cell-containing droplets, Figure 1 for the classification method
 
+[Earlier record · H1-O2](INVENTORY.md#h1-o2)
+
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#ifnb-cells)
@@ -8805,6 +8955,8 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [
 [Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
 Article results and figures · Results and Figure 3e–f, Methods on within-cell-type variation
+
+[Earlier record · H1-O4](INVENTORY.md#h1-o4)
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Variation across people](ATLAS.md#response-spread)
 
@@ -8828,6 +8980,8 @@ Article results and figures · Results on interindividual variability and geneti
 
 > [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
 
+[Earlier record · H2-O1](INVENTORY.md#h2-o1)
+
 Questions · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#hfgp-rounds)
@@ -8849,6 +9003,8 @@ Questions · [Variation across people](ATLAS.md#response-spread)
 Article results and figures · Results on variation after stimulation, Figure 1e–f and variance analysis in Methods
 
 > [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
+
+[Earlier record · H2-O2](INVENTORY.md#h2-o2)
 
 Questions · [Variation across people](ATLAS.md#response-spread)
 
@@ -8872,6 +9028,8 @@ Article results and figures · Results and Figure 2b, Methods on cytokine correl
 
 > [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
 
+[Earlier record · H2-O3](INVENTORY.md#h2-o3)
+
 Questions · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#hfgp-groups)
@@ -8894,6 +9052,8 @@ Article results and figures · Results on cell composition and Methods on cell c
 
 > [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
 
+[Earlier record · H2-O4](INVENTORY.md#h2-o4)
+
 Questions · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#hfgp-counts)
@@ -8914,6 +9074,8 @@ Questions · [Variation across people](ATLAS.md#response-spread)
 
 Article and tables · Methods 2.2–2.4 and 2.8, Results 3.3
 
+[Earlier record · H3-O3](INVENTORY.md#h3-o3)
+
 Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 [Measurement index and dictionary terms](MEASURES.md#skin-phenotype)
@@ -8933,6 +9095,8 @@ Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 [Evans 2013](SOURCES.md#23738227) · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER · [PMID 23738227](https://pubmed.ncbi.nlm.nih.gov/23738227/)
 
 Article and tables · Methods 2.3 and 2.8, Results 3.1, Table 1 and Figure 1
+
+[Earlier record · H3-O4](INVENTORY.md#h3-o4)
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
@@ -8976,6 +9140,8 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Resolv
 
 Prior full-text extraction · Clinical measurements and Table 4, A and B
 
+[Earlier record · P01-P1](INVENTORY.md#p01-p1)
+
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 [Measurement index and dictionary terms](MEASURES.md#p01-p1)
@@ -8995,6 +9161,8 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 [Rosenberg 2010](SOURCES.md#20456363) · SCNIR · [PMID 20456363](https://pubmed.ncbi.nlm.nih.gov/20456363/)
 
 Prior full-text extraction · Statistical methods, Results and Figure 2
+
+[Earlier record · P01-P6](INVENTORY.md#p01-p6)
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
@@ -9016,6 +9184,8 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 Prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 and Fig 3A
 
+[Earlier record · P02-P1](INVENTORY.md#p02-p1)
+
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#p02-p1)
@@ -9035,6 +9205,8 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 [VARSITY](SOURCES.md#nct02497469) · VARSITY · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469?tab=results)
 
 Registry results · Serious events, infection term, EG001 then EG000
+
+[Earlier record · P02-P3](INVENTORY.md#p02-p3)
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions of remission](ATLAS.md#bowel-remission)
 
@@ -9056,6 +9228,8 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions 
 
 Prior full-text extraction · Statistical analysis, Tables 1 and 6, ulcerative colitis
 
+[Earlier record · P02-P12](INVENTORY.md#p02-p12)
+
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#p02-p12)
@@ -9076,6 +9250,8 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
 Prior full-text extraction · Table 1, adjudicated row, note d
 
+[Earlier record · P03-P3](INVENTORY.md#p03-p3)
+
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#p03-p3)
@@ -9095,6 +9271,8 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 [ADRN-09](SOURCES.md#nct03389893) · ADRN-09 · [NCT03389893](https://clinicaltrials.gov/study/NCT03389893?tab=results)
 
 Registry results · Other adverse events, furuncle, EG000 then EG001
+
+[Earlier record · P03-P8](INVENTORY.md#p03-p8)
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
@@ -9118,6 +9296,8 @@ Prior full-text extraction · Primary endpoint and Table 2, modified vaccinated 
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
+[Earlier record · P04-P1](INVENTORY.md#p04-p1)
+
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-p1)
@@ -9137,6 +9317,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who coun
 [Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/)
 
 Prior indexed extraction · Results, clinical zoster and exclusions
+
+[Earlier record · P04-P10](INVENTORY.md#p04-p10)
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order)
 
@@ -9158,6 +9340,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 
 Prior full-text extraction · Eijkhout Table 1 including paired footnote, p 169
 
+[Earlier record · P05-P9](INVENTORY.md#p05-p9)
+
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#p05-p9)
@@ -9177,6 +9361,8 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people
 [Cooperative 1988](SOURCES.md#2901668) · CLL-IVIG-1988 · [PMID 2901668](https://pubmed.ncbi.nlm.nih.gov/2901668/)
 
 Abstract · Abstract, full study period
+
+[Earlier record · P05-P7](INVENTORY.md#p05-p7)
 
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
@@ -9200,6 +9386,8 @@ Prior full-text extraction · Methods, Tables 1 and 2A
 
 > Catalog note · The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal.
 
+[Earlier record · P05-P6](INVENTORY.md#p05-p6)
+
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 [Measurement index and dictionary terms](MEASURES.md#p05-p6)
@@ -9220,6 +9408,8 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 
 Prior full-text extraction · Results, Table 2 and Figure 2
 
+[Earlier record · P06-P1](INVENTORY.md#p06-p1)
+
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-p1)
@@ -9239,6 +9429,8 @@ Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and 
 [Minnema 2011](SOURCES.md#21577178) · INPATIENT2011 · [PMID 21577178](https://pubmed.ncbi.nlm.nih.gov/21577178/)
 
 Abstract · Abstract, Methods and Results
+
+[Earlier record · P06-P3](INVENTORY.md#p06-p3)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
@@ -9562,6 +9754,8 @@ Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
 Prior full-text extraction · Methods, clinical malaria and recurrent events, and results. Earlier extraction C2-O1.
 
+[Earlier record · C2-O1](INVENTORY.md#c2-o1)
+
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#costop-malaria)
@@ -9645,6 +9839,8 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 [Huang 2026](SOURCES.md#42897030) · Huang J 2026 cohort · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/)
 
 Abstract · Abstract, results for nucleic acid positivity, secondary endpoint
+
+[Earlier record · P02-P2](INVENTORY.md#p02-p2)
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
@@ -9746,6 +9942,8 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [W
 
 Article and tables · Table 2, annualized infection rate and notes
 
+[Earlier record · P01-C3](INVENTORY.md#p01-c3)
+
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-episodes)
@@ -9765,6 +9963,8 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 [Badolato 2024](SOURCES.md#38643510) · NCT03995108 · [PMID 38643510](https://pubmed.ncbi.nlm.nih.gov/38643510/)
 
 Article and tables · Table 2, total infection score
+
+[Earlier record · P01-C3](INVENTORY.md#p01-c3)
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
@@ -11560,6 +11760,8 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 Abstract · Abstract, serious infection results
 
+[Earlier record · P05-P13](INVENTORY.md#p05-p13)
+
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints) · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 [Measurement index and dictionary terms](MEASURES.md#myeloma-serious)
@@ -11579,6 +11781,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 [Chapel 1994](SOURCES.md#7909099) · UK-MYELOMA-IVIG · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/)
 
 Abstract · Abstract, septicemia and pneumonia results
+
+[Earlier record · P05-P13](INVENTORY.md#p05-p13)
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
@@ -11722,6 +11926,8 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 Abstract · Abstract, overall infection burden
 
+[Earlier record · P05-P2](INVENTORY.md#p05-p2)
+
 Questions · [Antibody concentration and function](ATLAS.md#antibody-function) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#xla-followup)
@@ -11741,6 +11947,8 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function) �
 [Quinti 2011](SOURCES.md#21365217) · ITALY-IG · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/)
 
 Abstract · Abstract, pneumonia incidence
+
+[Earlier record · P05-P2](INVENTORY.md#p05-p2)
 
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
@@ -15226,6 +15434,8 @@ Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 
 Article and tables · Fever, infections, and inflammation. Tables 1 and 6
 
+[Earlier record · P01-P7](INVENTORY.md#p01-p7)
+
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#scnir-deaths)
@@ -15245,6 +15455,8 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 [Dale 2017](SOURCES.md#29211670) · SCNIR · [PMID 29211670](https://pubmed.ncbi.nlm.nih.gov/29211670/)
 
 Article results and figures · Figure 1A and accompanying text, prospective registry subset
+
+[Earlier record · P01-P5](INVENTORY.md#p01-p5)
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
@@ -15266,6 +15478,8 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 Abstract · Abstract, natural history period
 
+[Earlier record · P01-P4](INVENTORY.md#p01-p4)
+
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#french-episodes)
@@ -15285,6 +15499,8 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 [Donadieu 2005](SOURCES.md#15642668) · FRENCH-SCN-REGISTRY · [PMID 15642668](https://pubmed.ncbi.nlm.nih.gov/15642668/)
 
 Abstract · Abstract, results on septic deaths
+
+[Earlier record · P01-P8](INVENTORY.md#p01-p8)
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
@@ -15306,6 +15522,8 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 Abstract · Abstract, infection and mortality outcomes
 
+[Earlier record · P01-P10](INVENTORY.md#p01-p10)
+
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#french-adults)
@@ -15325,6 +15543,8 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 [Ye 2011](SOURCES.md#21796505) · SWEDEN-SCN · [PMID 21796505](https://pubmed.ncbi.nlm.nih.gov/21796505/)
 
 Article and tables · Results, periodontal assessment and Tables I–III
+
+[Earlier record · P01-P9](INVENTORY.md#p01-p9)
 
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
@@ -15346,6 +15566,8 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
 Abstract · Abstract, methods and periodontal outcomes
 
+[Earlier record · P01-P11](INVENTORY.md#p01-p11)
+
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
 [Measurement index and dictionary terms](MEASURES.md#scn-dental)
@@ -15365,6 +15587,8 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 [Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
 
 Abstract · Abstract, exposure-adjusted incidence
+
+[Earlier record · P02-P4](INVENTORY.md#p02-p4)
 
 Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
@@ -15386,6 +15610,8 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital r
 
 Abstract · Abstract, outpatient comparison and follow-up
 
+[Earlier record · P02-C1](INVENTORY.md#p02-c1)
+
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#bowel-quiescent)
@@ -15405,6 +15631,8 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 [Allegretti 2026](SOURCES.md#42999039) · ALLEGRETTI-COLONOSCOPY · [PMID 42999039](https://pubmed.ncbi.nlm.nih.gov/42999039/)
 
 Article and tables · Results, opening paragraph and Table 2
+
+[Earlier record · P02-C3](INVENTORY.md#p02-c3)
 
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
@@ -15426,6 +15654,8 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 Article and tables · Table 1 and Results, incidence and classification of positive tests
 
+[Earlier record · P02-P10](INVENTORY.md#p02-p10)
+
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#bowel-silent)
@@ -15445,6 +15675,8 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 [Xu 2026](SOURCES.md#41969661) · XU-XIE-UC · [PMID 41969661](https://pubmed.ncbi.nlm.nih.gov/41969661/)
 
 Article and tables · Diagnostic criteria and Results, Tables 2 and 3
+
+[Earlier record · P02-P8](INVENTORY.md#p02-p8)
 
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
@@ -15466,6 +15698,8 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 Article and tables · Outcome definitions and Results, incidence densities for both endpoints
 
+[Earlier record · P02-C2](INVENTORY.md#p02-c2)
+
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#bowel-crohn)
@@ -15485,6 +15719,8 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 [Dalal 2023](SOURCES.md#36156528) · DALAL-BOSTON-UC · [PMID 36156528](https://pubmed.ncbi.nlm.nih.gov/36156528/)
 
 Article and tables · Outcomes and Results, first infection. Tables 1 and 2.
+
+[Earlier record · P02-P5](INVENTORY.md#p02-p5)
 
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
@@ -15506,6 +15742,8 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 Prior full-text extraction · Tables 2, 4 and 5, ulcerative colitis columns and clostridial rows
 
+[Earlier record · P02-P7](INVENTORY.md#p02-p7)
+
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 [Measurement index and dictionary terms](MEASURES.md#gemini-clostridial)
@@ -15525,6 +15763,8 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 [Singh 2022](SOURCES.md#33640480) · OPTUM-IBD · [PMID 33640480](https://pubmed.ncbi.nlm.nih.gov/33640480/)
 
 Article and tables · Tables 2 and 3, ulcerative colitis stratum
+
+[Earlier record · P02-P6](INVENTORY.md#p02-p6)
 
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
@@ -15546,6 +15786,8 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 Abstract · Abstract, matched cohort and subgroup analysis
 
+[Earlier record · P02-P11](INVENTORY.md#p02-p11)
+
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 [Measurement index and dictionary terms](MEASURES.md#bowel-multinational)
@@ -15565,6 +15807,8 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 [Karlqvist 2024](SOURCES.md#38994835) · SWEDEN-IBD · [PMID 38994835](https://pubmed.ncbi.nlm.nih.gov/38994835/)
 
 Article results and figures · Ulcerative colitis results, Figure 1b and exploratory organism analysis
+
+[Earlier record · P02-P9](INVENTORY.md#p02-p9)
 
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
@@ -15606,6 +15850,8 @@ Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 
 Article and tables · Table 2, adjudicated nonherpetic skin infections and footnotes
 
+[Earlier record · P03-P7](INVENTORY.md#p03-p7)
+
 Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 
 [Measurement index and dictionary terms](MEASURES.md#peds-pooled)
@@ -15625,6 +15871,8 @@ Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 [Paller 2022](SOURCES.md#35083774) · LIBERTY-AD-PEDS-ADOL · [PMID 35083774](https://pubmed.ncbi.nlm.nih.gov/35083774/)
 
 Article and tables · Table 3, preferred terms by treatment
+
+[Earlier record · P03-P17](INVENTORY.md#p03-p17)
 
 Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 
@@ -15666,6 +15914,8 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 Registry results · Registry adverse events, time frame, threshold and three nonserious terms
 
+[Earlier record · P03-P18](INVENTORY.md#p03-p18)
+
 Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts)
 
 [Measurement index and dictionary terms](MEASURES.md#explore-terms)
@@ -15685,6 +15935,8 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
 Prior full-text extraction · Table 1, overall infections
+
+[Earlier record · P03-P1](INVENTORY.md#p03-p1)
 
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
@@ -15706,6 +15958,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 Prior full-text extraction · Table 1, skin structures and soft tissue infections and footnote c
 
+[Earlier record · P03-P2](INVENTORY.md#p03-p2)
+
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-pool-coded)
@@ -15725,6 +15979,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
 Prior full-text extraction · Table 1, serious or severe infections
+
+[Earlier record · P03-P4](INVENTORY.md#p03-p4)
 
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
@@ -15746,6 +16002,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 Prior full-text extraction · Table 1, herpesviral total, and supplementary Table E3, events
 
+[Earlier record · P03-P5](INVENTORY.md#p03-p5)
+
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-pool-herpes)
@@ -15765,6 +16023,8 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
 Prior full-text extraction · Table 1, clinically important herpesviral infections and the component rows
+
+[Earlier record · P03-P6](INVENTORY.md#p03-p6)
 
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
@@ -15786,6 +16046,8 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 Prior full-text extraction · Table 1, non-skin infections and footnote e
 
+[Earlier record · P03-P15](INVENTORY.md#p03-p15)
+
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-pool-other)
@@ -15805,6 +16067,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
 Prior full-text extraction · Table 2, preferred terms for oral herpes, molluscum contagiosum, cellulitis and bacterial skin infection
+
+[Earlier record · P03-P16](INVENTORY.md#p03-p16)
 
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
@@ -15826,6 +16090,8 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 Article and tables · Table II, European American eczema groups and combined genotype contrast
 
+[Earlier record · P03-P9](INVENTORY.md#p03-p9)
+
 Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-flg-history)
@@ -15845,6 +16111,8 @@ Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 [Cai 2012](SOURCES.md#21790526) · SINGAPORE-FLG · [PMID 21790526](https://pubmed.ncbi.nlm.nih.gov/21790526/)
 
 Abstract · Abstract, recurrent skin infection requiring antibiotics
+
+[Earlier record · P03-P10](INVENTORY.md#p03-p10)
 
 Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 
@@ -15866,6 +16134,8 @@ Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 
 Article results and figures · Results, univariable skin infection models and text accompanying Figure 3
 
+[Earlier record · P03-P11](INVENTORY.md#p03-p11)
+
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-bioday)
@@ -15885,6 +16155,8 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 [Kridin 2025](SOURCES.md#40415482) · TRINETX-DUPILUMAB · [PMID 40415482](https://pubmed.ncbi.nlm.nih.gov/40415482/)
 
 Abstract · Abstract, matched cohorts and year one analysis
+
+[Earlier record · P03-P12](INVENTORY.md#p03-p12)
 
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
@@ -15906,6 +16178,8 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 Abstract · Abstract, pooled and phase-specific results
 
+[Earlier record · P03-P13](INVENTORY.md#p03-p13)
+
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-meta-mono)
@@ -15926,6 +16200,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 Abstract · Abstract, trial selection and pooled comparisons
 
+[Earlier record · P03-P14](INVENTORY.md#p03-p14)
+
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events in eczema](ATLAS.md#skin-viral)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-meta-eight)
@@ -15945,6 +16221,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events 
 [Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
 
 Article and tables · Table 2, myeloma and non-Hodgkin B-cell lymphoma rows
+
+[Earlier record · P04-P7](INVENTORY.md#p04-p7)
 
 Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
@@ -15968,6 +16246,8 @@ Prior full-text extraction · Figure 1, participant flow. Table 2, total vaccina
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
+[Earlier record · P04-P3](INVENTORY.md#p04-p3)
+
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-all)
@@ -15989,6 +16269,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 Prior full-text extraction · Results, secondary clinical outcomes following the primary efficacy table
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
+
+[Earlier record · P04-P4](INVENTORY.md#p04-p4)
 
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
@@ -16012,6 +16294,8 @@ Prior full-text extraction · Results, hospitalization rate and hazard ratio
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
+[Earlier record · P04-P4](INVENTORY.md#p04-p4)
+
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-admissions)
@@ -16033,6 +16317,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 Prior full-text extraction · Table 1, antiviral duration. Results, participant characteristics and post hoc analyses.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
+
+[Earlier record · P04-P6](INVENTORY.md#p04-p6)
 
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
@@ -16056,6 +16342,8 @@ Registry results · Registry, serious adverse events, four terms beginning with 
 
 > Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
 
+[Earlier record · P04-P8](INVENTORY.md#p04-p8)
+
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-serious)
@@ -16075,6 +16363,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 [Curran 2022](SOURCES.md#36322332) · ZOE-HSCT · [PMID 36322332](https://pubmed.ncbi.nlm.nih.gov/36322332/)
 
 Article and tables · Results following Table 3, and Table 6, duration of pain
+
+[Earlier record · P04-P5](INVENTORY.md#p04-p5)
 
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
@@ -16096,6 +16386,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 Abstract · Abstract, cohort, follow-up and vaccination analysis
 
+[Earlier record · P04-P11](INVENTORY.md#p04-p11)
+
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-donor)
@@ -16115,6 +16407,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 [Winston 2018](SOURCES.md#29856344) · V212-001 · [PMID 29856344](https://pubmed.ncbi.nlm.nih.gov/29856344/)
 
 Abstract · Abstract, efficacy population and confirmed cases
+
+[Earlier record · P04-P9](INVENTORY.md#p04-p9)
 
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
@@ -16156,6 +16450,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Abstract · Abstract, reactivation among people assessed after day 100
 
+[Earlier record · P04-H11](INVENTORY.md#p04-h11)
+
 Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 
 [Measurement index and dictionary terms](MEASURES.md#bmt-reactivation)
@@ -16175,6 +16471,8 @@ Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 [Lal 2015](SOURCES.md#25916341) · ZOE-50 · [PMID 25916341](https://pubmed.ncbi.nlm.nih.gov/25916341/)
 
 Abstract and registry results · Abstract, results. NCT01165177, first outcome, overall age groups.
+
+[Earlier record · P04-C1](INVENTORY.md#p04-c1)
 
 Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
@@ -16216,6 +16514,8 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 Article and tables · Results, infections and Figure 1. Supplementary Table 2 is cited for the total.
 
+[Earlier record · P05-P1](INVENTORY.md#p05-p1)
+
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 [Measurement index and dictionary terms](MEASURES.md#xla-usid)
@@ -16235,6 +16535,8 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 [Winkelstein 2006](SOURCES.md#16862044) · US-XLA-2006 · [PMID 16862044](https://pubmed.ncbi.nlm.nih.gov/16862044/)
 
 Abstract · Abstract, registry description and infection history
+
+[Earlier record · P05-P16](INVENTORY.md#p05-p16)
 
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
@@ -16256,6 +16558,8 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 Article and tables · Table I and Results, respiratory episodes and comparison with spouses
 
+[Earlier record · P05-P4](INVENTORY.md#p05-p4)
+
 Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 
 [Measurement index and dictionary terms](MEASURES.md#turku-respiratory)
@@ -16275,6 +16579,8 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
 [Ameratunga 2019](SOURCES.md#31379811) · NZHS · [PMID 31379811](https://pubmed.ncbi.nlm.nih.gov/31379811/)
 
 Article and tables · Table 1, group sizes and pneumonia row
+
+[Earlier record · P05-P5](INVENTORY.md#p05-p5)
 
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
@@ -16296,6 +16602,8 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 Article and tables · Table 5 and Results, chronic lymphocytic leukemia at three months
 
+[Earlier record · P05-P11](INVENTORY.md#p05-p11)
+
 Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 [Measurement index and dictionary terms](MEASURES.md#cll-before-after)
@@ -16315,6 +16623,8 @@ Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 [Carrillo de Albornoz 2025](SOURCES.md#40742276) · VICTORIA-CLL-IGRT · [PMID 40742276](https://pubmed.ncbi.nlm.nih.gov/40742276/)
 
 Article and tables · Figure 5 and Results, regular recipients and adjusted recurrent-event model
+
+[Earlier record · P05-P8](INVENTORY.md#p05-p8)
 
 Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
@@ -16336,6 +16646,8 @@ Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 Abstract · Abstract, three crossover periods and morbidity scores
 
+[Earlier record · P05-P12](INVENTORY.md#p05-p12)
+
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-per-infusion)
@@ -16355,6 +16667,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 [Orange 2010](SOURCES.md#20675197) · ORANGE-2010-META · [PMID 20675197](https://pubmed.ncbi.nlm.nih.gov/20675197/)
 
 Abstract · Abstract, pooled incidence model
+
+[Earlier record · P05-P10](INVENTORY.md#p05-p10)
 
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
@@ -16376,6 +16690,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 Abstract · Abstract, meta-analysis of nine trials
 
+[Earlier record · P05-P15](INVENTORY.md#p05-p15)
+
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#ig-meta-earlier)
@@ -16395,6 +16711,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
 Abstract · Abstract, synthesis for participants without allogeneic transplantation
+
+[Earlier record · P05-P14](INVENTORY.md#p05-p14)
 
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
@@ -16436,6 +16754,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 Article and tables · Results on hospitalization, Table 4 and Figure 4
 
+[Earlier record · P06-P2](INVENTORY.md#p06-p2)
+
 Questions · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#fi-kt-admission)
@@ -16475,6 +16795,8 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 [Mombelli 2021](SOURCES.md#33131188) · CH-SOT · [PMID 33131188](https://pubmed.ncbi.nlm.nih.gov/33131188/)
 
 Abstract · Abstract, Results on hospital admissions
+
+[Earlier record · P06-P4](INVENTORY.md#p06-p4)
 
 Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
@@ -16556,6 +16878,8 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 Article and tables · Results, follow-up and clinical malaria, Table 2 and footnote a, and abstract
 
+[Earlier record · C2-O2](INVENTORY.md#c2-o2)
+
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#costop-episodes)
@@ -16576,6 +16900,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 
 Article and tables · Results, follow-up, Secondary Outcomes and Table 3, confirmed clinical malaria
 
+[Earlier record · C2-O5](INVENTORY.md#c2-o5)
+
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#costop-first)
@@ -16595,6 +16921,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 [Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
 
 Article and tables · Results, opening paragraph and Supplementary Figure 1 as described in text
+
+[Earlier record · C2-O4](INVENTORY.md#c2-o4)
 
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
@@ -16676,6 +17004,8 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 Abstract · Abstract, Methods and Results, primary endpoint
 
+[Earlier record · C1-O1](INVENTORY.md#c1-o1)
+
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 [Measurement index and dictionary terms](MEASURES.md#park-ifd)
@@ -16696,6 +17026,8 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Abstract · Abstract, Results on change of antifungal agent
 
+[Earlier record · C1-O2](INVENTORY.md#c1-o2)
+
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 [Measurement index and dictionary terms](MEASURES.md#park-switch)
@@ -16715,6 +17047,8 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 [Park 2016](SOURCES.md#27394404) · PARK2016 · [PMID 27394404](https://pubmed.ncbi.nlm.nih.gov/27394404/)
 
 Abstract · Abstract, Results on mortality
+
+[Earlier record · C1-O2](INVENTORY.md#c1-o2)
 
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
@@ -16838,6 +17172,8 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Prior full-text extraction · Results, Figure 1A–C
 
+[Earlier record · P06-C2](INVENTORY.md#p06-c2)
+
 Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
 [Measurement index and dictionary terms](MEASURES.md#p06-c2)
@@ -16937,6 +17273,8 @@ Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Rec
 [Sperlich 2018](SOURCES.md#28734862) · ROYAL-FREE-CVID · [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/)
 
 Article and tables · Figure 1 and Results, symptomatic and treated exacerbations
+
+[Earlier record · P05-P3](INVENTORY.md#p05-p3)
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
@@ -18400,6 +18738,8 @@ Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Memor
 
 Article results and figures · Figure 1a–b and corresponding results, concentrations and counts
 
+[Earlier record · P01-H7](INVENTORY.md#p01-h7)
+
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
 [Measurement index and dictionary terms](MEASURES.md#scn-plasma)
@@ -18419,6 +18759,8 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 [Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
 
 Article and tables · Study population and Table 1, with methods for disease-specific analyses
+
+[Earlier record · P04-H3](INVENTORY.md#p04-h3)
 
 Questions · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who counts as a case?](ATLAS.md#zoster-populations)
 
@@ -18442,6 +18784,8 @@ Regulatory review · FDA clinical review, efficacy summary for Zoster-002, parag
 
 > Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
 
+[Earlier record · P04-P2](INVENTORY.md#p04-p2)
+
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-review)
@@ -18462,6 +18806,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 Article and tables · Treatment results, Figure 1 and Table 1
 
+[Earlier record · P05-P5](INVENTORY.md#p05-p5)
+
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
 [Measurement index and dictionary terms](MEASURES.md#nz-decision)
@@ -18481,6 +18827,8 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 [Ganesan 2025](SOURCES.md#40532705) · SOM · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/)
 
 Article results and figures · Abstract, Results on pre-existing risk factors and cohort descriptions
+
+[Earlier record · P06-C1](INVENTORY.md#p06-c1)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing)
 
