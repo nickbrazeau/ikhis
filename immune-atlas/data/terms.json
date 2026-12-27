@@ -8382,5 +8382,26 @@
     "aliases": [
       "Probable cohort overlap"
     ]
+  },
+  {
+    "id": "mol.igd",
+    "label": "Immunoglobulin D",
+    "definition": "An antibody class found on many mature B cells and produced by some antibody-secreting cells, including cells in the upper airway.",
+    "apart": "Staining for an antibody class in tissue is distinct from measuring its quantity in serum or its activity in secretions.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IgD"
+    ]
+  },
+  {
+    "id": "design.selected-threshold",
+    "label": "Threshold chosen after seeing outcomes",
+    "definition": "Investigators use the observed outcome groups to choose where to divide a continuous measurement.",
+    "apart": "Even a striking separation in the data that selected a cutoff does not tell us how that cutoff performs in independent people.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Data-derived cutoff",
+      "Post hoc threshold"
+    ]
   }
 ]

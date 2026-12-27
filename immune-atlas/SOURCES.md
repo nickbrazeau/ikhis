@@ -20,6 +20,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | Study label | Source records |
 |---|---|
 | ADRN-09 | [NCT03389893](#nct03389893) · [37315812](#37315812) |
+| AIRWAY-IGA-1987 | [3570518](#3570518) · [3301101](#3301101) |
 | ALASKA-HEPB | [35320592](#35320592) · [42319091](#42319091) |
 | ALPHA-PNH | [38030318](#38030318) · [NCT04469465](#nct04469465) · [39700502](#39700502) |
 | AM-ARDS | [34112730](#34112730) · [37180160](#37180160) |
@@ -1051,6 +1052,22 @@ Front Immunol · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/) · [
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Uganda
 
+<a id="3301101"></a>
+### Brandtzaeg 1987 · 3301101
+
+**The clinical condition of IgA-deficient patients is related to the proportion of IgD- and IgM-producing cells in their nasal mucosa.**
+
+Clin Exp Immunol · [PMID 3301101](https://pubmed.ncbi.nlm.nih.gov/3301101/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1542640/) · Article results and figures
+
+> Catalog note · Companion to PMID 3570518. Participants were mostly referred for repeated respiratory illness. The displayed syndrome history differs slightly from the broader description in the text.
+
+> Checked against · [Tissue and clinical groups, Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/ceb7af786e2b/clinexpimmunol00114-0174.png) · [Discussion of the discordant history, p. 633](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/c6d5f255cab9/clinexpimmunol00114-0178.png)
+
+- Study · AIRWAY-IGA-1987 · [Local antibody-producing cell patterns](EVIDENCE.md#siga-count) · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · [At least one of the three specified recurrent upper airway syndromes](EVIDENCE.md#siga-defined)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Sweden
+- PubMed age headings · Adolescent · Adult · Middle Aged
+
 <a id="3570518"></a>
 ### Brandtzaeg 1987 · 3570518
 
@@ -1058,7 +1075,9 @@ Front Immunol · [PMID 29097996](https://pubmed.ncbi.nlm.nih.gov/29097996/) · [
 
 Int Arch Allergy Appl Immunol · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/) · [DOI](https://doi.org/10.1159/000234260) · Abstract
 
-- Study · PMID-3570518 · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history)
+> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication.
+
+- Study · AIRWAY-IGA-1987 · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged
 
@@ -1471,11 +1490,14 @@ Lupus · [PMID 28467293](https://pubmed.ncbi.nlm.nih.gov/28467293/) · [DOI](htt
 
 **Measles antibody: reevaluation of protective titers.**
 
-J Infect Dis · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/) · [DOI](https://doi.org/10.1093/infdis/162.5.1036) · Abstract
+J Infect Dis · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/) · [DOI](https://doi.org/10.1093/infdis/162.5.1036) · Article and table excerpts
 
-> Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
 
-- Study · MEASLES-DONORS · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors) · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs)
+> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
+
+- Study · MEASLES-DONORS · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs)
+- Reported setting · United States
 - PubMed age headings · Adult
 
 <a id="30570833"></a>
@@ -7669,6 +7691,21 @@ Front Immunol · [PMID 34290713](https://pubmed.ncbi.nlm.nih.gov/34290713/) · [
 - Participant groups · Adults (study description)
 - Reported setting · France
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
+
+<a id="2702775"></a>
+### Roberton 1989 · 2702775
+
+**Enhanced IgG1 and IgG3 responses to pneumococcal polysaccharides in isolated IgA deficiency.**
+
+Clin Exp Immunol · [PMID 2702775](https://pubmed.ncbi.nlm.nih.gov/2702775/) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1542114/) · Article results and figures
+
+> Catalog note · Twelve patients had undetectable IgA, one had 0.4 g/L and one had mildly low IgG2. Individual overlap with the earlier airway studies is unknown.
+
+> Checked against · [Patients, p. 201](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/a895135eebc4/clinexpimmunol00089-0037.png) · [Subclass results, p. 203](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/6717578d9803/clinexpimmunol00089-0039.png)
+
+- Study · IGA-VACCINE-1989 · [IgG subclasses binding pneumococcal type 14 polysaccharide](EVIDENCE.md#siga-type14) · [IgG subclasses binding pneumococcal type 1 polysaccharide](EVIDENCE.md#siga-type1)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
 
 <a id="30044224"></a>
 ### Rodriguez-Barraquer 2018 · 30044224

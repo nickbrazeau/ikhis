@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1699 observations · 831 source records · 1118 terms
+285 questions across 12 families · 1704 observations · 833 source records · 1120 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 831 source records, 235 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 833 source records, 234 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -5474,23 +5474,21 @@ Related questions · [Antibody responses during therapy](#treatment-antibodies) 
 
 **Why can people with low serum IgA have different antibody responses and infection histories?**
 
-**HOST** — Responses to pneumococcal vaccination varied within low-IgA groups. Nasal tissue showed variation in other antibody-producing cells.
+**HOST** — Low serum IgA did not preclude a rise in every IgG subclass at group level for one pneumococcal type. Responses to another type differed. Upper airway biopsies also revealed three local patterns.
 
-Evidence · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Antibody response across twelve pneumococcal serotypes](EVIDENCE.md#siga-igg2)
+Evidence · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Antibody response across twelve pneumococcal serotypes](EVIDENCE.md#siga-igg2) · [IgG subclasses binding pneumococcal type 14 polysaccharide](EVIDENCE.md#siga-type14) · [IgG subclasses binding pneumococcal type 1 polysaccharide](EVIDENCE.md#siga-type1)
 
-**PATHOGEN** — One clinic study reported more past illness among vaccine nonresponders. Another found no association. Registry linkage showed more hospital-recorded infections overall in people with low IgA.
+**PATHOGEN** — One study linked vaccine nonresponse to past illness and a second did not. In 15 people grouped by biopsy, including frequent colds changed one group’s count from four to five. A registry captured illness requiring hospital care.
 
-Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
+Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · [At least one of the three specified recurrent upper airway syndromes](EVIDENCE.md#siga-defined) · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
 
-Supporting context · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal)
-
-> Both arms rely on abstracts alone for this question.
+Supporting context · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal) · [Local antibody-producing cell patterns](EVIDENCE.md#siga-count)
 
 Shared study labels · PMID-15093556 · PMID-35135457
 
-**Shared cohort** — The studies address local tissue composition, antigen-specific function and group-level burden. Their disagreement cautions against treating any single test as a summary of prior illness.
+**Shared cohort** — Antibody change in serum, cell composition in tissue and a history of illness answer different questions. A retrospective association may reflect changes in tissue after illness, differences in referral or who met a response definition.
 
-**Limits** — The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy. The Swedish classification is based on a low serum result. The reported ratios differ from simple ratios of the displayed percentages.
+**Limits** — The two 1987 biopsy reports likely overlap. The small response study included one person with measurable IgA. A low serum value in the registry alone cannot establish a selective deficiency. Its reported ratios differ from simple ratios of the displayed percentages.
 
 Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Respiratory tract](DICTIONARY.md#site.airway) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies)
 
@@ -5627,9 +5625,9 @@ Read the comparisons · [IL-6 response of blood cells to influenza antigens](EVI
 
 **What time was the blood drawn?**
 
-During a school outbreak, investigators already had serum from blood donors. Two antibody assays did not classify every donor in the same way. In a separate hospital outbreak, all five cases with convalescent specimens had a large antibody rise. A strong result during recovery cannot reconstruct the level present before illness.
+University donors gave blood while an outbreak was underway. The samples preceded rash in eight cases. Seven had detectable neutralization and none had detectable binding antibody. The authors chose the cutoff after seeing the cases. In a separate hospital outbreak all five cases with paired results had large rises. A later high value cannot reconstruct the earlier one.
 
-Read the comparisons · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
+Read the comparisons · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
 
 **Where a response rate gets its denominator**
 
@@ -6596,25 +6594,23 @@ Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [
 
 **What can a strong antibody response during recovery tell us about the level present before illness?**
 
-**HOST** — Blood collected before a school outbreak allowed investigators to compare two assays in samples taken before illness. Antibody activity could be detectable by one test while binding antibody was undetectable by the other.
+**HOST** — Serum donated during a university outbreak preceded the donors’ rashes. Seven of eight cases had detectable neutralizing activity, although none had detectable binding antibody by the other assay.
 
 Evidence · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before)
 
-**PATHOGEN** — Pre-outbreak results were associated with clinical cases among donors. In a separate hospital outbreak, all five cases with convalescent samples had large rises in neutralizing activity.
+**PATHOGEN** — Eight of nine donors in the lower group and none of 71 in the higher group met the clinical definition. The investigators drew the dividing line at the highest result among cases. Five hospital cases with paired specimens in another outbreak all had large antibody rises.
 
-Evidence · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors) · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace)
+Evidence · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace)
 
 Supporting context · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
 
-> HOST relies on abstracts alone for this question.
-
 Shared study labels · MEASLES-DONORS
 
-Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
+Follow-up · [Archived donations before rash onset](FOLLOWUP.md#donors)
 
-**Individual follow-up** — Blood obtained in advance can address the state before illness. A sample collected during recovery can already reflect recall. Even paired results depend on which people returned and how clinical cases were defined.
+**Individual follow-up** — The archived samples predate rash, but exposure could have preceded collection. Even among university noncases, seven of 18 with paired samples showed a substantial rise. A later high result cannot recover an earlier one.
 
-**Limits** — The pre-illness study was small. Staff and donors differed in exposure and sampling. The data cannot define an individual threshold or identify the source of each antibody response.
+**Limits** — The cutoff was selected with outcomes already known. It needs an independent evaluation. Recruitment, prior vaccination, exposure and selection for repeat testing also differed between the outbreaks.
 
 Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Measles](DICTIONARY.md#event.measles) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Paired serum samples](DICTIONARY.md#design.paired-sera)
 

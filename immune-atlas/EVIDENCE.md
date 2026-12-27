@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-804 HOST · 781 PATHOGEN · 114 CONTEXT
+806 HOST · 783 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -7259,22 +7259,24 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 <a id="measles-before"></a>
 ### measles-before · Pre-illness neutralization and binding antibody detection
 
-**All nine donors in the lower neutralization group had detectable activity by that test. Binding antibody was undetectable by the separate enzyme immunoassay in every clinical case.** Descriptive result. No interval was extracted.
+**Seven of eight cases had measurable neutralization. None of the eight had measurable binding antibody by enzyme immunoassay. Binding antibody was also undetectable in three of 72 noncases.** Descriptive paired assay results. One case had neither signal.
 
-- Functional testing of stored serum linked to outbreak follow-up · School blood donors whose samples predated a measles outbreak · Serum
+- Retrospective outbreak study using archived donations · Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases. · Serum
 - Index · Community cohort · Functional test on a sample · Antibody activity · Blood or serum
 - Comparison — Neutralization compared with binding antibody detection in stored samples
-- Denominator — 80 donors in the reported comparison, nine in the lower and 71 in the higher group
-- Window — Before the school outbreak
-- Limits — The methods use different detection criteria. A result below one assay’s limit cannot be treated as proof that no antibody activity was present.
+- Denominator — 80 donors with stored samples, eight clinical cases and 72 noncases.
+- Window — January 31 to February 7, 1985. Among cases this was 12 to 36 days before rash, median 16.
+- Limits — The detailed Results and the abstract differ on detectability. The donation dates overlap the outbreak. A sample taken before rash may still follow exposure.
 
 [Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
 
-Abstract · Abstract, pre-exposure results by assay
+Article and table excerpts · Methods, blood drive, and Results, cases and noncases, comparison by assay.
 
-> Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
 
-Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
+> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
+
+Follow-up · [Archived donations before rash onset](FOLLOWUP.md#donors)
 
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
@@ -17058,6 +17060,54 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 [Measurement index and dictionary terms](MEASURES.md#essen-order)
 
+<a id="siga-type14"></a>
+### siga-type14 · IgG subclasses binding pneumococcal type 14 polysaccharide
+
+**All four subclasses rose in both groups. After vaccination patients had higher median type 14 IgG3 than controls. The study found no clear group difference for IgG2.** Within patients each P &lt; .01. Within controls P &lt; .01 for IgG1 and &lt; .05 for the others. Post-vaccine IgG3 between groups P &lt; .02.
+
+- Paired serum comparison in two vaccinated groups · Adults with low IgA and a history of infections compared with healthy adults · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Within-group changes and between-group concentrations
+- Denominator — 13 adults with low IgA and nine controls
+- Window — Immediately before and four weeks after vaccination
+- Limits — A rise in a group median need not occur in every individual. Neither binding nor the between-group difference measures subsequent illness.
+
+[Roberton 1989](SOURCES.md#2702775) · IGA-VACCINE-1989 · [PMID 2702775](https://pubmed.ncbi.nlm.nih.gov/2702775/)
+
+Article results and figures · Methods, pp. 201–202 and Results p. 203, Figure 2.
+
+> Catalog note · Twelve patients had undetectable IgA, one had 0.4 g/L and one had mildly low IgG2. Individual overlap with the earlier airway studies is unknown.
+
+> Checked against · [Patients, p. 201](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/a895135eebc4/clinexpimmunol00089-0037.png) · [Subclass results, p. 203](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/6717578d9803/clinexpimmunol00089-0039.png)
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#siga-type14)
+
+<a id="siga-type1"></a>
+### siga-type1 · IgG subclasses binding pneumococcal type 1 polysaccharide
+
+**The study found rises in IgG2 and IgG4 in patients and in IgG4 in controls. Patient IgG1 and IgG3 were higher than controls both before and after vaccination.** Within patients both P &lt; .05. Within controls IgG4 P &lt; .01. Pre-vaccine contrasts for IgG1 and IgG3 P &lt; .02 and &lt; .002, respectively.
+
+- Paired serum comparison in two vaccinated groups · Adults with low IgA and a history of infections compared with healthy adults · Serum
+- Index · Inborn disorder · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Within-group changes and between-group concentrations
+- Denominator — 13 adults with low IgA and nine controls
+- Window — Immediately before and four weeks after vaccination
+- Limits — Baseline differences can persist through vaccination. A difference between post-vaccine concentrations alone is not a comparison of change.
+
+[Roberton 1989](SOURCES.md#2702775) · IGA-VACCINE-1989 · [PMID 2702775](https://pubmed.ncbi.nlm.nih.gov/2702775/)
+
+Article results and figures · Methods, pp. 201–202 and Results p. 203, Figure 1.
+
+> Catalog note · Twelve patients had undetectable IgA, one had 0.4 g/L and one had mildly low IgG2. Individual overlap with the earlier airway studies is unknown.
+
+> Checked against · [Patients, p. 201](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/a895135eebc4/clinexpimmunol00089-0037.png) · [Subclass results, p. 203](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/6717578d9803/clinexpimmunol00089-0039.png)
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#siga-type1)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -20580,13 +20630,15 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - Blinded histological assessment and clinical history · Adults with selective IgA deficiency · Clinical history
 - Index · Inborn disorder · Airway · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Marker-defined groups
 - Comparison — Histories grouped by the nasal cell pattern
-- Denominator — 15 biopsy specimens
+- Denominator — 15 people in the short series
 - Window — At biopsy and clinical examination
-- Limits — The abstract does not give subgroup counts or establish the order of illness and sampling.
+- Limits — The abstract gives a qualitative ordering. Use the fuller report for counts under two definitions. Treat these as potentially the same participants.
 
-[Brandtzaeg 1987](SOURCES.md#3570518) · PMID-3570518 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
+[Brandtzaeg 1987](SOURCES.md#3570518) · AIRWAY-IGA-1987 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
 
 Abstract · Abstract, clinical examination
+
+> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication.
 
 Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
@@ -24645,28 +24697,30 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 [Measurement index and dictionary terms](MEASURES.md#varicella-clinical)
 
 <a id="measles-donors"></a>
-### measles-donors · Donors meeting the clinical case definition during follow-up
+### measles-donors · Donors meeting the clinical case definition during the outbreak
 
-**Eight of nine versus none of 71 met the clinical definition. Seven of the eight clinical cases were confirmed serologically.** P &lt; .0001 in the original comparison.
+**Eight of nine versus none of 71 met the clinical definition. Seven of the eight clinical cases were confirmed serologically.** Reported Fisher test P &lt; .0001. This comparison uses a cutoff chosen from the same cases.
 
-- Functional testing of stored serum linked to outbreak follow-up · School blood donors whose samples predated a measles outbreak · Archived serum linked to clinical assessment
+- Retrospective outbreak study using archived donations · Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases. · Archived serum linked to clinical assessment
 - Index · Community cohort · Blood with paired assessment · Symptomatic illness · Clinical assessment · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Lower versus higher of the study-defined baseline neutralization groups
 - Denominator — 80 donors in the reported comparison, nine in the lower and 71 in the higher group
-- Window — Subsequent school outbreak
-- Limits — This is a small, selected group of donors with a particular pre-illness test. The comparison does not give a transferable individual cutoff. A noncase could still report symptoms.
+- Window — University outbreak, January 28 to March 20, 1985
+- Limits — The investigators used the highest result among cases to divide the groups. The separation is descriptive and cannot validate that cutoff. Three nonresident cases were included by design. One clinical case lacked confirmatory serum.
 
 [Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
 
-Abstract · Abstract, clinical outcomes following pre-exposure testing
+Article and table excerpts · Methods, case definition and donor selection. Results, comparison of cases and noncases.
 
-> Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
+
+> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
 [Measles](EVENTS.md#measles) · Reported finding
 
-Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
+Follow-up · [Archived donations before rash onset](FOLLOWUP.md#donors)
 
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
@@ -37840,6 +37894,66 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 
 [Measurement index and dictionary terms](MEASURES.md#essen-dna)
 
+<a id="siga-broad"></a>
+### siga-broad · Broad history of repeated upper respiratory illness
+
+**The authors describe recurrent illness in 1/5, 5/5 and 5/5, respectively.** Descriptive counts in a selected series. No prospective event rate.
+
+- Cross-sectional tissue assessment with interview, examination and review of ear, nose and throat records · 15 people aged 17–64 with selective IgA deficiency, mostly referred for repeated respiratory illness · Clinical history
+- Index · Inborn disorder · Airway · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Marker-defined groups
+- Comparison — Prominent local IgM, prominent local IgD and sparse local antibody production, in order
+- Denominator — 15 participants grouped by tissue findings, five per group
+- Window — Illness before tissue sampling
+- Limits — One person in the second group reported frequent colds but lacked confirmation of recurrent rhinosinusitis. The tissue measurement followed the history.
+
+[Brandtzaeg 1987](SOURCES.md#3301101) · AIRWAY-IGA-1987 · [PMID 3301101](https://pubmed.ncbi.nlm.nih.gov/3301101/)
+
+Article results and figures · Results, pp. 632–633 and abstract.
+
+> Catalog note · Companion to PMID 3570518. Participants were mostly referred for repeated respiratory illness. The displayed syndrome history differs slightly from the broader description in the text.
+
+> Checked against · [Tissue and clinical groups, Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/ceb7af786e2b/clinexpimmunol00114-0174.png) · [Discussion of the discordant history, p. 633](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/c6d5f255cab9/clinexpimmunol00114-0178.png)
+
+Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#siga-broad)
+
+<a id="siga-defined"></a>
+### siga-defined · At least one of the three specified recurrent upper airway syndromes
+
+**The figure marks one or more of the specified diagnoses for 1/5, 4/5 and 5/5, respectively.** Descriptive counts in a selected series. No prospective event rate.
+
+- Cross-sectional tissue assessment with interview, examination and review of ear, nose and throat records · 15 people aged 17–64 with selective IgA deficiency, mostly referred for repeated respiratory illness · Clinical history
+- Index · Inborn disorder · Airway · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Marker-defined groups
+- Comparison — Prominent local IgM, prominent local IgD and sparse local antibody production, in order
+- Denominator — 15 participants grouped by tissue findings, five per group
+- Window — Illness before tissue sampling
+- Limits — Counted across the rhinosinusitis, acute otitis media and acute tonsillitis columns, once per person. The broader history includes an additional person with frequent colds.
+
+[Brandtzaeg 1987](SOURCES.md#3301101) · AIRWAY-IGA-1987 · [PMID 3301101](https://pubmed.ncbi.nlm.nih.gov/3301101/)
+
+Article results and figures · Methods p. 627 and Figure 1b p. 629, first three diagnostic columns.
+
+> Catalog note · Companion to PMID 3570518. Participants were mostly referred for repeated respiratory illness. The displayed syndrome history differs slightly from the broader description in the text.
+
+> Checked against · [Tissue and clinical groups, Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/ceb7af786e2b/clinexpimmunol00114-0174.png) · [Discussion of the discordant history, p. 633](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/c6d5f255cab9/clinexpimmunol00114-0178.png)
+
+Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#siga-defined)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -38289,18 +38403,20 @@ Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Preve
 <a id="siga-nasal"></a>
 ### siga-nasal · Local immunoglobulin-producing cell patterns
 
-**Samples differed in the abundance of IgM- and IgG-producing cells. A subset contained few antibody-producing cells overall.** Descriptive result. No interval was extracted.
+**One pattern included prominent IgG and IgM production, another IgG and IgD. The remaining samples had few local antibody-producing cells.** Descriptive result. No interval was extracted.
 
 - Blinded histological assessment and clinical history · Adults with selective IgA deficiency · Nasal mucosa
 - Index · Inborn disorder · Cell state or expression · Airway
 - Comparison — Antibody-producing cell populations in different biopsy samples
 - Denominator — 15 biopsy specimens
 - Window — At biopsy and clinical examination
-- Limits — This small descriptive series measures tissue composition. It cannot show whether one antibody class functionally replaces another.
+- Limits — This short report describes nasal biopsies. The fuller paper reports that sinus tissue supplied counts for two participants. Staining does not establish functional compensation.
 
-[Brandtzaeg 1987](SOURCES.md#3570518) · PMID-3570518 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
+[Brandtzaeg 1987](SOURCES.md#3570518) · AIRWAY-IGA-1987 · [PMID 3570518](https://pubmed.ncbi.nlm.nih.gov/3570518/)
 
 Abstract · Abstract, results
+
+> Catalog note · The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication.
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -38861,18 +38977,20 @@ Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
 **Seven of 11 versus none of seven showed a fourfold or greater rise in neutralizing activity.** P &lt; .02.
 
-- Functional testing of stored serum linked to outbreak follow-up · School blood donors whose samples predated a measles outbreak · Serum
+- Retrospective outbreak study using archived donations · Boston University blood donors selected for an outbreak investigation. The comparison included 77 residence hall donors and three additional nonresident cases. · Serum
 - Index · Community cohort · Antibody activity · Blood or serum
 - Comparison — Two baseline neutralization bands used for paired testing
-- Denominator — 18 donors in the two reported baseline bands for the paired analysis
-- Window — Samples before and after the outbreak
-- Limits — The two baseline bands for this paired comparison differ from the bands used for the clinical case analysis. A rise in activity alone does not establish clinical disease.
+- Denominator — 18 of 36 noncases who did not receive vaccine during outbreak control contributed paired results, out of 72 noncases.
+- Window — Blood drive during the outbreak and repeat sampling afterward
+- Limits — The two bands here differ from those in the case comparison. These participants did not meet the clinical definition. A rise alone cannot establish illness.
 
 [Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
 
-Abstract · Abstract, paired neutralization results
+Article and table excerpts · Results and Table 2, paired specimens among noncases.
 
-> Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+> Catalog note · The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.
+
+> Checked against · [Article text and tables](https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers)
 
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
@@ -40189,3 +40307,27 @@ Article and tables · Results on CD8 counts at six months and Table 2, CD8 row
 Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 
 [Measurement index and dictionary terms](MEASURES.md#utrecht-cd8)
+
+<a id="siga-count"></a>
+### siga-count · Local antibody-producing cell patterns
+
+**Five had prominent local IgM production, five had prominent IgD production and five had few antibody-producing cells overall.** Three groups of five. No interval for the classification.
+
+- Cross-sectional tissue assessment with interview, examination and review of ear, nose and throat records · 15 people aged 17–64 with selective IgA deficiency, mostly referred for repeated respiratory illness · Nasal or sinus mucosa
+- Index · Inborn disorder · Cell state or expression · Airway
+- Comparison — Grouping by local cell pattern
+- Denominator — 15 participants. Counts used nasal tissue in 13 and sinus tissue in two.
+- Window — At examination
+- Limits — Prior illness could affect the sampled tissue. These cross-sectional counts supply background for the clinical comparison.
+
+[Brandtzaeg 1987](SOURCES.md#3301101) · AIRWAY-IGA-1987 · [PMID 3301101](https://pubmed.ncbi.nlm.nih.gov/3301101/)
+
+Article results and figures · Methods p. 627 and Results p. 629, Figure 1.
+
+> Catalog note · Companion to PMID 3570518. Participants were mostly referred for repeated respiratory illness. The displayed syndrome history differs slightly from the broader description in the text.
+
+> Checked against · [Tissue and clinical groups, Figure 1](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/ceb7af786e2b/clinexpimmunol00114-0174.png) · [Discussion of the discordant history, p. 633](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/c6d5f255cab9/clinexpimmunol00114-0178.png)
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#siga-count)

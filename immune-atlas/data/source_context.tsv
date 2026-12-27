@@ -163,7 +163,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 22286307	Adults	Study description	-	Adolescent|Adult|Middle Aged|Young Adult	-
 22289994	Children and adolescents|Adults	Study description	-	Adolescent|Adult|Young Adult	-
 22294731	Infants and toddlers|Children and adolescents|Adults	Study description	-	-	-
-2230231	-	-	-	Adult	-
+2230231	-	-	United States	Adult	-
 22460071	Infants and toddlers	Study description	United States	Pregnancy|Adolescent|Adult|Child|Infant|Infant, Newborn|Young Adult	-
 22510876	Adults|Older adults	Study description	-	Aged|Middle Aged	-
 22523429	Adults|Older adults	Study description	United States	Middle Aged	-
@@ -279,6 +279,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 26893500	Adults	Study description	-	Adult|Middle Aged|Young Adult	NCT00619489 NCT00783692 NCT00783718 NCT00790933 NCT01177228 NCT01224171
 26942345	Pregnancy or postpartum|Infants and toddlers	Study description	Belgium and Canada	Adult|Infant, Newborn|Pregnancy|Young Adult	NCT01446289
 26942922	Children and adolescents	Study description	United Kingdom	Child, Preschool|Infant	NCT01366846
+2702775	Adults	Study description	-	Adult	-
 27030598	Adults	Study description	-	-	-
 27055021	-	-	-	Adult|Middle Aged	-
 27113415	Adults	Study description	United States	Adult|Aged|Middle Aged	-
@@ -472,6 +473,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 32887873	Adults|Older adults	Study description	Multi-country	Adult|Aged|Aged, 80 and over|Middle Aged	NCT01239797
 32926095	-	-	Spain	Adult|Middle Aged	-
 32941801	Older adults	Study description	Greece	Aged|Aged, 80 and over|Middle Aged	NCT03296423
+3301101	Children and adolescents|Adults	Study description	Sweden	Adolescent|Adult|Middle Aged	-
 33060153	Adults|Older adults	Study description	Europe	Aged|Aged, 80 and over|Infant|Middle Aged	NCT03621930
 33080623	Adults	Study description	Multi-country	Adult|Aged|Aged, 80 and over|Middle Aged	NCT01084252
 33130104	Adults	Study description	United States	Adult|Middle Aged|Young Adult	NCT03409796

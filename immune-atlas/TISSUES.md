@@ -292,12 +292,12 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
-| [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
+| [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 13 | 0 |
 | [Peripheral blood](DICTIONARY.md#site.blood) | 256 | 32 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 60 | 8 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 62 | 9 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 72 | 26 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |

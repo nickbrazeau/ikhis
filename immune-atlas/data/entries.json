@@ -6209,8 +6209,13 @@
       "siga-history",
       "siga-igg2",
       "siga-history-other",
+      "siga-type14",
+      "siga-type1",
       "siga-nasal",
       "siga-nasal-history",
+      "siga-count",
+      "siga-broad",
+      "siga-defined",
       "siga-registry",
       "siga-respiratory"
     ],
@@ -6223,10 +6228,10 @@
       "site.airway",
       "fn.produce-and-deploy-antibodies"
     ],
-    "host": "Responses to pneumococcal vaccination varied within low-IgA groups. Nasal tissue showed variation in other antibody-producing cells.",
-    "clinical": "One clinic study reported more past illness among vaccine nonresponders. Another found no association. Registry linkage showed more hospital-recorded infections overall in people with low IgA.",
-    "reading": "The studies address local tissue composition, antigen-specific function and group-level burden. Their disagreement cautions against treating any single test as a summary of prior illness.",
-    "boundary": "The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy. The Swedish classification is based on a low serum result. The reported ratios differ from simple ratios of the displayed percentages.",
+    "host": "Low serum IgA did not preclude a rise in every IgG subclass at group level for one pneumococcal type. Responses to another type differed. Upper airway biopsies also revealed three local patterns.",
+    "clinical": "One study linked vaccine nonresponse to past illness and a second did not. In 15 people grouped by biopsy, including frequent colds changed one group’s count from four to five. A registry captured illness requiring hospital care.",
+    "reading": "Antibody change in serum, cell composition in tissue and a history of illness answer different questions. A retrospective association may reflect changes in tissue after illness, differences in referral or who met a response definition.",
+    "boundary": "The two 1987 biopsy reports likely overlap. The small response study included one person with measurable IgA. A low serum value in the registry alone cannot establish a selective deficiency. Its reported ratios differ from simple ratios of the displayed percentages.",
     "related": [
       "surface-antibodies",
       "antibody-response",
@@ -7551,10 +7556,10 @@
       "read.neutralization",
       "design.paired-sera"
     ],
-    "host": "Blood collected before a school outbreak allowed investigators to compare two assays in samples taken before illness. Antibody activity could be detectable by one test while binding antibody was undetectable by the other.",
-    "clinical": "Pre-outbreak results were associated with clinical cases among donors. In a separate hospital outbreak, all five cases with convalescent samples had large rises in neutralizing activity.",
-    "reading": "Blood obtained in advance can address the state before illness. A sample collected during recovery can already reflect recall. Even paired results depend on which people returned and how clinical cases were defined.",
-    "boundary": "The pre-illness study was small. Staff and donors differed in exposure and sampling. The data cannot define an individual threshold or identify the source of each antibody response.",
+    "host": "Serum donated during a university outbreak preceded the donors’ rashes. Seven of eight cases had detectable neutralizing activity, although none had detectable binding antibody by the other assay.",
+    "clinical": "Eight of nine donors in the lower group and none of 71 in the higher group met the clinical definition. The investigators drew the dividing line at the highest result among cases. Five hospital cases with paired specimens in another outbreak all had large antibody rises.",
+    "reading": "The archived samples predate rash, but exposure could have preceded collection. Even among university noncases, seven of 18 with paired samples showed a substantial rise. A later high result cannot recover an earlier one.",
+    "boundary": "The cutoff was selected with outcomes already known. It needs an independent evaluation. Recruitment, prior vaccination, exposure and selection for repeat testing also differed between the outbreaks.",
     "related": [
       "post-measles",
       "influenza-recall",

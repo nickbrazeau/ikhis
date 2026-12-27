@@ -294,7 +294,7 @@
     "name": "Measles despite earlier immunization",
     "entry": "measles-paired",
     "start": "Six of eight hospital cases had received two vaccinations. Only five cases contributed a convalescent comparison. The outbreak effectiveness estimate covered 106 potentially exposed staff.",
-    "reading": "Start with the people exposed before interpreting vaccination histories among cases. A strong response after illness answers a different question from a measurement obtained before exposure.",
+    "reading": "First identify who was under observation. University donors gave blood during an outbreak and before rash in those who developed symptoms. That timing differs from a convalescent sample and does not guarantee a sample before exposure.",
     "observations": [
       "measles-workplace",
       "measles-convalescent",

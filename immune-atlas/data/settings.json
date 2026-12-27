@@ -378,7 +378,9 @@
       "siga-history-other",
       "siga-nasal-history",
       "siga-registry",
-      "siga-respiratory"
+      "siga-respiratory",
+      "siga-broad",
+      "siga-defined"
     ],
     "terms": [
       "state.siga",
@@ -2194,7 +2196,7 @@
       "event.covid",
       "event.measles"
     ],
-    "who": "A health care worker cohort used scheduled screening. Separate studies examined samples collected before a school outbreak and vaccination histories during a hospital outbreak.",
+    "who": "A health care worker cohort used scheduled screening. Other reports examined samples donated before rash during a university outbreak and vaccination histories during a hospital outbreak.",
     "comparison": "Check whether the starting information was a blood sample, a mucosal antibody measurement or a vaccination record. Compare laboratory detection separately from illness.",
     "limit": "Screening during ordinary work and case finding during a recognized outbreak involve different exposures and testing rules. The populations and antibody tests differ."
   },

@@ -416,9 +416,11 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 - PMID-35135457 · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history)
 - PMID-15093556 · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other)
-- PMID-3570518 · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history)
+- AIRWAY-IGA-1987 · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history)
 - SWEDEN-IGA · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry)
 - SWEDEN-IGA · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
+- AIRWAY-IGA-1987 · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad)
+- AIRWAY-IGA-1987 · [At least one of the three specified recurrent upper airway syndromes](EVIDENCE.md#siga-defined)
 
 <a id="tcell-development"></a>
 ### Severe combined immunodeficiency and congenital athymia
@@ -2104,7 +2106,7 @@ Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redi
 <a id="work-outbreak"></a>
 ### Health care work and community screening
 
-A health care worker cohort used scheduled screening. Separate studies examined samples collected before a school outbreak and vaccination histories during a hospital outbreak.
+A health care worker cohort used scheduled screening. Other reports examined samples donated before rash during a university outbreak and vaccination histories during a hospital outbreak.
 
 **Comparison** — Check whether the starting information was a blood sample, a mucosal antibody measurement or a vaccination record. Compare laboratory detection separately from illness.
 
@@ -2116,7 +2118,7 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [
 
 - COMMUNITY-2022 · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup)
 - COMMUNITY-2022 · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum)
-- MEASLES-DONORS · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors)
+- MEASLES-DONORS · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors)
 - NL-MEASLES-2014 · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace)
 - COMMUNITY-2022 · [Subsequent PCR detection by baseline BA.1-specific mucosal IgA](EVIDENCE.md#community-variant)
 - COMMUNITY-2022 · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous)

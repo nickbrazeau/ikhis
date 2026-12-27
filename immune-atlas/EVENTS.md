@@ -582,7 +582,7 @@ Related · [Illness after vaccination](#vaccine) · [Testing, identification and
 
 ### Reported finding · 2
 
-- **MEASLES-DONORS** · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors) · Clinical assessment
+- **MEASLES-DONORS** · [Donors meeting the clinical case definition during the outbreak](EVIDENCE.md#measles-donors) · Clinical assessment
   - Matched · [Measles](DICTIONARY.md#event.measles) · [Clinical case of measles](DICTIONARY.md#event.measles-syndrome)
   - Both arms · [Antibody before and after illness](ATLAS.md#measles-paired)
 - **NL-MEASLES-2014** · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace) · Clinical and laboratory criteria
@@ -2236,7 +2236,7 @@ Definitions · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respir
 
 Related · [Respiratory illness and exacerbations](#airway) · [Oral infections and periodontal disease](#mouth) · [Reported infection histories](#history)
 
-### Reported finding · 28
+### Reported finding · 30
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Otitis media](DICTIONARY.md#og.otitis-media)
@@ -2292,7 +2292,13 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 - **NCT00120523** · [Nasopharyngitis during five years](EVIDENCE.md#petite-nose) · Trial adverse event
   - Matched · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
   - Both arms · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
-- **PMID-3570518** · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · Recorded clinical history
+- **AIRWAY-IGA-1987** · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · Recorded clinical history
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+- **AIRWAY-IGA-1987** · [At least one of the three specified recurrent upper airway syndromes](EVIDENCE.md#siga-defined) · Recorded clinical history
+  - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+- **AIRWAY-IGA-1987** · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · Recorded clinical history
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - **NCT01985126** · [Participants with a nonserious upper respiratory tract infection report](EVIDENCE.md#sirius-airway) · Trial adverse event
@@ -3934,7 +3940,7 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 33
+### Reported finding · 35
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
@@ -4008,13 +4014,19 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
 - **LUM-MHCII** · [Significant infections at survivor follow-up](EVIDENCE.md#mhc-survivors) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+- **AIRWAY-IGA-1987** · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+- **AIRWAY-IGA-1987** · [At least one of the three specified recurrent upper airway syndromes](EVIDENCE.md#siga-defined) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - **PMID-35135457** · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · Records, registry or codes
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - **PMID-15093556** · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
-- **PMID-3570518** · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · Recorded clinical history
+- **AIRWAY-IGA-1987** · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - **NCT02064933** · [History of severe infection before a graft](EVIDENCE.md#was-infections) · Records, registry or codes

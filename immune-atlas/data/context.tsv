@@ -1698,3 +1698,8 @@ dialysis-desmyter	-	-	Clinical follow-up	New event	Defined study endpoint	Viral	
 dialysis-hepatitis	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Viral	Assigned prevention or vaccine	Randomized groups
 essen-order	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
 essen-dna	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Descriptive follow-up
+siga-count	-	Cell state or expression	Airway	-	-	-	-	-
+siga-broad	-	-	Airway	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Marker-defined groups
+siga-defined	-	-	Airway	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Marker-defined groups
+siga-type14	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+siga-type1	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-

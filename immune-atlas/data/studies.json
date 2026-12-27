@@ -1931,8 +1931,14 @@
     "pmc": "",
     "id": "2230231",
     "url": "https://pubmed.ncbi.nlm.nih.gov/2230231/",
-    "access": "Abstract",
-    "catalog_note": "Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators."
+    "access": "Article and table excerpts",
+    "catalog_note": "The abstract implies detectable neutralization throughout the lower group. The detailed Results explicitly describe one case with undetectable neutralization. The atlas uses the Results and dates the donations against the outbreak and rash separately.",
+    "checks": [
+      {
+        "label": "Article text and tables",
+        "url": "https://www.researchgate.net/publication/20926293_Measles_Antibody_Reevaluation_of_Protective_Titers"
+      }
+    ]
   },
   {
     "title": "Antiviral IFN-γ responses of monocytes at birth predict respiratory tract illness in the first year of life.",
@@ -3275,6 +3281,28 @@
     "kind": "Follow-up",
     "includes": [
       "NCT00329784"
+    ]
+  },
+  {
+    "title": "Enhanced IgG1 and IgG3 responses to pneumococcal polysaccharides in isolated IgA deficiency.",
+    "author": "Roberton",
+    "year": "1989",
+    "journal": "Clin Exp Immunol",
+    "doi": "",
+    "pmc": "PMC1542114",
+    "id": "2702775",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2702775/",
+    "access": "Article results and figures",
+    "catalog_note": "Twelve patients had undetectable IgA, one had 0.4 g/L and one had mildly low IgG2. Individual overlap with the earlier airway studies is unknown.",
+    "checks": [
+      {
+        "label": "Patients, p. 201",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/a895135eebc4/clinexpimmunol00089-0037.png"
+      },
+      {
+        "label": "Subclass results, p. 203",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/8c61/1542114/6717578d9803/clinexpimmunol00089-0039.png"
+      }
     ]
   },
   {
@@ -5590,6 +5618,28 @@
     "access": "Article and tables"
   },
   {
+    "title": "The clinical condition of IgA-deficient patients is related to the proportion of IgD- and IgM-producing cells in their nasal mucosa.",
+    "author": "Brandtzaeg",
+    "year": "1987",
+    "journal": "Clin Exp Immunol",
+    "doi": "",
+    "pmc": "PMC1542640",
+    "id": "3301101",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3301101/",
+    "access": "Article results and figures",
+    "catalog_note": "Companion to PMID 3570518. Participants were mostly referred for repeated respiratory illness. The displayed syndrome history differs slightly from the broader description in the text.",
+    "checks": [
+      {
+        "label": "Tissue and clinical groups, Figure 1",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/ceb7af786e2b/clinexpimmunol00114-0174.png"
+      },
+      {
+        "label": "Discussion of the discordant history, p. 633",
+        "url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/e252/1542640/c6d5f255cab9/clinexpimmunol00114-0178.png"
+      }
+    ]
+  },
+  {
     "title": "Burden of respiratory syncytial virus infection in community-dwelling older adults in Europe (RESCEU): an international prospective cohort study.",
     "author": "Korsten",
     "year": "2021",
@@ -6805,7 +6855,8 @@
     "pmc": "",
     "id": "3570518",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3570518/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "catalog_note": "The fuller report, PMID 3301101, describes the same three tissue patterns in 15 people. The two reports share a study label to avoid counting possible overlap as replication."
   },
   {
     "title": "Dupilumab Improves Skin Barrier Function in Adults with Atopic Dermatitis: A Prospective Observational Study.",

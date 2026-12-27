@@ -426,7 +426,7 @@
   },
   {
     "id": "donors",
-    "name": "Archived samples before a measles outbreak",
+    "name": "Archived donations before rash onset",
     "questions": [
       "measles-paired"
     ],
@@ -434,9 +434,9 @@
     "clinical": "measles-donors",
     "association": "measles-donors",
     "timing": "Earlier measurement",
-    "sequence": "Serum collected before a school outbreak was available for 80 donors in the comparison. Nine were in the lower group and 71 in the higher group. Illness was assessed during the outbreak.",
+    "sequence": "The university outbreak started on January 28. Donations between January 31 and February 7 preceded rash by 12 to 36 days among the eight cases. The 80 donors included three additional nonresident cases.",
     "finding": "Eight of nine donors in the lower group and none in the higher group met the clinical definition. Seven of the eight cases had serologic confirmation.",
-    "limit": "The small lower group limits precision. The 18 donors with paired before-and-after results address another question. A later rise cannot replace a baseline measurement."
+    "limit": "The dividing line was the highest result observed in cases. It was chosen retrospectively and cannot be validated in this comparison. The 18 donors with paired results were all noncases."
   },
   {
     "id": "critical-course",

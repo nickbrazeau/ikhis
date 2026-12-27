@@ -295,6 +295,7 @@ mol.ifnb	Human protein	UniProtKB:P01574	Interferon beta	Reviewed human record	20
 mol.ifng	Encoding gene	HGNC:5438	IFNG	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P01579
 mol.ifng	Human protein	UniProtKB:P01579	Interferon gamma	Reviewed human record	2026-12-27	-	HGNC:5438
 mol.iga	Concept	GO:0071745	IgA immunoglobulin complex	2026-07-26	2026-12-27	-	-
+mol.igd	Concept	GO:0071738	IgD immunoglobulin complex	2026-07-26	2026-12-27	-	-
 mol.ige	Concept	GO:0071742	IgE immunoglobulin complex	2026-07-26	2026-12-27	-	-
 mol.igg	Concept	GO:0071735	IgG immunoglobulin complex	2026-07-26	2026-12-27	-	-
 mol.igg4	Broader category	GO:0071735	IgG immunoglobulin complex	2026-07-26	2026-12-27	The reference covers all IgG subclasses.	-
