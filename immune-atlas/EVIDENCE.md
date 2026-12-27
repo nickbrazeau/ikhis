@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-318 HOST · 249 PATHOGEN · 40 CONTEXT
+328 HOST · 260 PATHOGEN · 45 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -683,7 +683,7 @@ Limaye 2026 · *Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Predic
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [QuantiFERON-CMV](DICTIONARY.md#read.cmv-qft)
 
 <a id="cvid-serology"></a>
 ### cvid-serology · Serum response to at least one influenza vaccine strain
@@ -1846,7 +1846,7 @@ Haniffa 2012 · *Human tissues contain CD141hi cross-presenting dendritic cells 
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Present external material through class I](DICTIONARY.md#fn.cross-present) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot)
+Terms · [Skin](DICTIONARY.md#site.skin) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Present external material through class I](DICTIONARY.md#fn.cross-present) · [Interferon gamma spots in a cellular assay](DICTIONARY.md#read.ifng-spot) · [Interferon-γ](DICTIONARY.md#mol.ifng)
 
 <a id="melanoma-recall"></a>
 ### melanoma-recall · Detectable tumor antigen-specific T-cell responses
@@ -3140,7 +3140,7 @@ Davis 2020 · *Influenza vaccine-induced human bone marrow plasma cells decline 
 
 [PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/) · [DOI](https://doi.org/10.1126/science.aaz8432) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10155619/) · Article and tables · Figures 1B, 2A and 3A–B
 
-Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
 Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting)
 
@@ -3159,7 +3159,7 @@ Davis 2020 · *Influenza vaccine-induced human bone marrow plasma cells decline 
 
 [PMID 32792465](https://pubmed.ncbi.nlm.nih.gov/32792465/) · [DOI](https://doi.org/10.1126/science.aaz8432) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10155619/) · Article and tables · Figure 4A and clonal results
 
-Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
 Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood)
 
@@ -3762,7 +3762,7 @@ Wilkinson 2012 · *Preexisting influenza-specific CD4+ T cells correlate with di
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood)
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood) · [Controlled human exposure study](DICTIONARY.md#da.human-exposure)
 
 <a id="flu-watch-t"></a>
 ### flu-watch-t · Detectable influenza-specific T-cell response at baseline
@@ -5631,7 +5631,7 @@ Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prop
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Peripheral blood](DICTIONARY.md#site.blood) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot)
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interferon gamma spots in a cellular assay](DICTIONARY.md#read.ifng-spot) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
 
 <a id="capsil-cells"></a>
 ### capsil-cells · Numbers of multifunctional CMV-responsive CD4 and CD8 cells
@@ -6118,6 +6118,196 @@ Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
 Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Cell-free hemoglobin](DICTIONARY.md#read.free-hgb) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [Kidney](DICTIONARY.md#site.kidney)
 
+<a id="renal-recall"></a>
+### renal-recall · Blood T-cell response in convalescence on a defined antigen panel
+
+**26 of 26 transplant recipients and 10 of 11 dialysis patients had cells responsive to at least six of nine antigen pools. Median reactive counts were 1.15 versus 1.11 cells/mm³.** IQRs 0.40–1.90 and 0.39–2.16 cells/mm³. P = 0.60 for the counts.
+
+- Clinical follow-up with immune testing in a subset of survivors · People diagnosed with COVID-19 during 2020 after kidney transplantation or on dialysis · Peripheral blood
+- Comparison — Kidney transplant versus dialysis cohorts
+- Denominator — 26 transplant recipients and 11 patients on dialysis who recovered and were tested
+- Window — Mean 83 versus 97 days after symptom onset
+- Limits — This measures reactivity in survivors after illness. A response cannot retrospectively explain survival or establish restored kidney function.
+
+Bertrand 2021 · *SARS-CoV-2-specific Humoral and Cellular Immunities in Kidney Transplant Recipients and Dialyzed Patients Recovered From Severe and Nonsevere COVID-19.* · Transplant Direct
+
+[PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) · [DOI](https://doi.org/10.1097/txd.0000000000001230) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8601300/) · Article and tables · Results, T-cell responses and Figure 2
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [T cell](DICTIONARY.md#cell.t) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Interferon gamma spots in a cellular assay](DICTIONARY.md#read.ifng-spot)
+
+<a id="neutrophil-acute-turnover"></a>
+### neutrophil-acute-turnover · Tracer-based estimate of turnover during illness
+
+**The report describes increased early turnover, with estimates up to ten times normal. The blood tracer signal then plateaued in early convalescence.** No contrast interval reported in the abstract.
+
+- Human tracer study during acute illness and convalescence · Patients with acute severe bacterial infection · Peripheral blood
+- Comparison — Early illness and convalescence, with reference to normal turnover
+- Denominator — Eight patients
+- Window — Across acute illness and early convalescence
+- Limits — The upper extreme is not the group mean. A plateau can suggest a change in marrow output but cannot directly show the production rate.
+
+Hansen 1978 · *Neutrophil kinetics in acute bacterial infection. A clinical study.* · Acta Med Scand
+
+[PMID 717062](https://pubmed.ncbi.nlm.nih.gov/717062/) · [DOI](https://doi.org/10.1111/j.0954-6820.1978.tb08463.x) · Abstract · Abstract, acute phase and convalescence
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover)
+
+Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Cell turnover](DICTIONARY.md#read.turnover) · [Peripheral blood](DICTIONARY.md#site.blood) · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+
+<a id="bronchial-epi"></a>
+### bronchial-epi · Median neutrophil count in the bronchial epithelium
+
+**4 at baseline, 8 on day 7 and 14 at week 6 per 0.1 mm² of epithelium.** Ranges 1–18, 1–46 and 2–47. Reported comparisons with baseline P = 0.032 and 0.005.
+
+- Published human respiratory challenge study with serial bronchial assessments · Volunteers with chronic obstructive pulmonary disease (COPD) in a study including smoking and nonsmoking controls · Bronchial mucosa
+- Comparison — After challenge versus the same group at baseline
+- Denominator — 17 volunteers with COPD had baseline and day 7 measurements. Eleven contributed week 6 samples.
+- Window — Baseline, day 7 and week 6
+- Limits — Follow-up at six weeks involved a smaller group. A count reflects retention and loss as well as entry.
+
+Zhu 2020 · *Bronchial mucosal inflammation and illness severity in response to experimental rhinovirus infection in COPD.* · J Allergy Clin Immunol
+
+[PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/) · [DOI](https://doi.org/10.1016/j.jaci.2020.03.021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173046/) · Article and tables · Table II, epithelial neutrophils and Figure 3A
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Epithelial cell](DICTIONARY.md#cell.epithelium)
+
+<a id="bronchial-sub"></a>
+### bronchial-sub · Median eosinophil count beneath the bronchial epithelium
+
+**11 at baseline and 72 on day 7 per mm² of subepithelium. The week 6 median was 23.** Ranges 0–87, 11–349 and 2–169. P = 0.0005 for day 7 versus baseline.
+
+- Published human respiratory challenge study with serial bronchial assessments · Volunteers with chronic obstructive pulmonary disease (COPD) in a study including smoking and nonsmoking controls · Bronchial mucosa
+- Comparison — After challenge versus the same group at baseline
+- Denominator — 17 volunteers with COPD had baseline and day 7 measurements. Eleven contributed week 6 samples.
+- Window — Baseline, day 7 and week 6
+- Limits — The counted area and cell type differ from the epithelial neutrophil result. A fall in the group median need not mark resolution in each participant.
+
+Zhu 2020 · *Bronchial mucosal inflammation and illness severity in response to experimental rhinovirus infection in COPD.* · J Allergy Clin Immunol
+
+[PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/) · [DOI](https://doi.org/10.1016/j.jaci.2020.03.021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173046/) · Article and tables · Table II, subepithelial EG2 positive cells and Figure 2A
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Eosinophil](DICTIONARY.md#cell.eosinophil)
+
+<a id="bronchial-symptoms"></a>
+### bronchial-symptoms · Association of subepithelial eosinophil counts with peak breathlessness
+
+**The reported correlation with peak breathlessness was 0.62.** P = 0.013. This was one of several exploratory correlations.
+
+- Published human respiratory challenge study with serial bronchial assessments · Volunteers with chronic obstructive pulmonary disease (COPD) in a study including smoking and nonsmoking controls · Bronchial mucosa
+- Comparison — After challenge versus the same group at baseline
+- Denominator — COPD group of 17 at day 7. The text does not give a separate complete-pair count.
+- Window — Day 7 tissue sample and peak symptom score during the observation period
+- Limits — Symptoms followed a defined study exposure. Joint changes in cell density and symptoms cannot establish which one produced the other.
+
+Zhu 2020 · *Bronchial mucosal inflammation and illness severity in response to experimental rhinovirus infection in COPD.* · J Allergy Clin Immunol
+
+[PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/32283204/) · [DOI](https://doi.org/10.1016/j.jaci.2020.03.021) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7173046/) · Article and tables · Figure 5B and corresponding paragraph
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Eosinophil](DICTIONARY.md#cell.eosinophil)
+
+<a id="influenza-secretion"></a>
+### influenza-secretion · Appearance of antibody-secreting cells and serum activity
+
+**Circulating antigen-specific antibody-secreting cells were evident on day 7 while serum hemagglutination inhibition was still undetectable. Class-switched antigen-specific B cells were identified by day 28.** No contrast interval reported in the abstract.
+
+- Published human respiratory challenge with blood cell and serum follow-up · Healthy adult volunteers with initially negative serology in a controlled influenza study · Peripheral blood and serum
+- Comparison — Antibody-secreting cells compared with serum antibody activity over time
+- Denominator — Previously seronegative adult participants. The indexed abstract gives no count for the cell comparison.
+- Window — First month of follow-up
+- Limits — These are different measurements with different limits of detection. Finding a circulating cell population cannot establish its eventual marrow residence.
+
+Huang 2014 · *Virus-specific antibody secreting cell, memory B-cell, and sero-antibody responses in the human influenza challenge model.* · J Infect Dis
+
+[PMID 24415790](https://pubmed.ncbi.nlm.nih.gov/24415790/) · [DOI](https://doi.org/10.1093/infdis/jit650) · Abstract · Abstract, results
+
+Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
+
+Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Peripheral blood](DICTIONARY.md#site.blood) · [B cell](DICTIONARY.md#cell.b) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Influenza](DICTIONARY.md#event.influenza) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete)
+
+<a id="rsv-challenge-illness"></a>
+### rsv-challenge-illness · Laboratory detection and symptoms under assigned exposure
+
+**34 of 61 had documented infection. Among those 34, 23 experienced a symptomatic cold.** No contrast interval reported in the abstract.
+
+- Published human RSV challenge with longitudinal follow-up · Healthy adult volunteers followed during a controlled respiratory study · Respiratory testing and symptoms
+- Comparison — Detected infection among all participants, then illness among those with detection
+- Denominator — 61 participants in the study
+- Window — Study follow-up and convalescence
+- Limits — These are different denominators. Both observations followed assigned exposure and belong to the experimental arm.
+
+Habibi 2015 · *Impaired Antibody-mediated Protection and Defective IgA B-Cell Memory in Experimental Infection of Adults with Respiratory Syncytial Virus.* · Am J Respir Crit Care Med
+
+[PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/) · [DOI](https://doi.org/10.1164/rccm.201412-2256oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435460/) · Abstract · Abstract, main results
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="rsv-challenge-b"></a>
+### rsv-challenge-b · Circulating antibody-secreting cells and class-specific memory
+
+**The plasmablast response peaked around day 10. In convalescence the investigators could detect IgG memory in blood and did not detect the corresponding IgA memory population.** No contrast interval reported in the abstract.
+
+- Published human RSV challenge with longitudinal follow-up · Healthy adult volunteers followed during a controlled respiratory study · Peripheral blood
+- Comparison — Detected infection among all participants, then illness among those with detection
+- Denominator — Study of 61 healthy adults. The assay subset is not enumerated in the abstract.
+- Window — Study follow-up and convalescence
+- Limits — A negative finding in circulating cells does not cover tissue-resident cells or all later visits. The abstract does not give assay-specific counts.
+
+Habibi 2015 · *Impaired Antibody-mediated Protection and Defective IgA B-Cell Memory in Experimental Infection of Adults with Respiratory Syncytial Virus.* · Am J Respir Crit Care Med
+
+[PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/) · [DOI](https://doi.org/10.1164/rccm.201412-2256oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435460/) · Abstract · Abstract, main results
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+
+<a id="kilifi-activity"></a>
+### kilifi-activity · Mean serum neutralizing activity on a log10 titer scale
+
+**The reference value was 1.8, the mean at 0.5–0.9 months was 2.8 and the mean at 3.0–3.9 months was 2.0.** P &lt; 0.0001 and P = 0.052, respectively, versus the pre-exposure reference.
+
+- Longitudinal functional antibody analysis in a selected cohort subset · Children in the Kilifi birth cohort in Kenya with serial samples across three RSV epidemics · Serum
+- Comparison — After first infection versus pre-exposure reference samples
+- Denominator — 28 of 635 children had sufficient samples for this series. Nine of the 28 had a confirmed secondary infection.
+- Window — First four months after primary infection
+- Limits — The defined functional assay is the experiment. Infection occurred naturally. The reference used samples from children older than five months, and the later comparison cannot prove a return to baseline.
+
+Sande 2013 · *Kinetics of the neutralizing antibody response to respiratory syncytial virus infections in a birth cohort.* · J Med Virol
+
+[PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/) · [DOI](https://doi.org/10.1002/jmv.23696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3798117/) · Article and tables · Study population, Results and Figure 1
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Functional antibody activity](DICTIONARY.md#hm.functional-antibody-activity) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
+
+<a id="kilifi-recall"></a>
+### kilifi-recall · Neutralizing activity early in first and second infections
+
+**Mean log10 titer 3.02 after a secondary infection versus 1.9 after a first infection.** P &lt; 0.0001. No contrast interval extracted.
+
+- Longitudinal functional antibody analysis in a selected cohort subset · Children in the Kilifi birth cohort in Kenya with serial samples across three RSV epidemics · Serum
+- Comparison — Early samples from secondary versus primary episodes
+- Denominator — 28 of 635 children had sufficient samples for this series. Nine of the 28 had a confirmed secondary infection.
+- Window — First ten days after identification of an episode
+- Limits — The participants were older by the second episode and had already been exposed. Samples were obtained after detection. The size of a future response cannot be inferred for an individual.
+
+Sande 2013 · *Kinetics of the neutralizing antibody response to respiratory syncytial virus infections in a birth cohort.* · J Med Virol
+
+[PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/) · [DOI](https://doi.org/10.1002/jmv.23696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3798117/) · Article and tables · Results and Figure 2
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Functional antibody activity](DICTIONARY.md#hm.functional-antibody-activity) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -6557,7 +6747,7 @@ Limaye 2026 · *Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Predic
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis)
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [QuantiFERON-CMV](DICTIONARY.md#read.cmv-qft)
 
 <a id="cvid-diary"></a>
 ### cvid-diary · Respiratory exacerbations recorded in diaries
@@ -10475,7 +10665,7 @@ Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prop
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority)
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
 
 <a id="cmv-component"></a>
 ### cmv-component · First events classified as treated asymptomatic replication, viral syndrome or tissue-invasive disease
@@ -10494,7 +10684,7 @@ Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prop
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
 
 <a id="cmv-kidney-monitor"></a>
 ### cmv-kidney-monitor · CMV disease and replication as distinct endpoints
@@ -10899,6 +11089,215 @@ Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
 Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Malaria](DICTIONARY.md#ev.malaria)
 
+<a id="renal-survivors"></a>
+### renal-survivors · Deaths among diagnosed patients before post-illness testing
+
+**8 of 40 transplant recipients and 3 of 14 patients on dialysis died. Immune tests were available for 26 of 32 and 11 of 11 survivors, respectively.** Descriptive result. No interval was extracted.
+
+- Clinical follow-up with immune testing in a subset of survivors · People diagnosed with COVID-19 during 2020 after kidney transplantation or on dialysis · Clinical follow-up
+- Comparison — Kidney transplant versus dialysis cohorts
+- Denominator — 40 transplant recipients and 14 patients on dialysis at diagnosis
+- Window — From diagnosis through acute follow-up
+- Limits — The compared groups were selected by kidney disease and treatment. The tested group further conditions on survival and attendance.
+
+Bertrand 2021 · *SARS-CoV-2-specific Humoral and Cellular Immunities in Kidney Transplant Recipients and Dialyzed Patients Recovered From Severe and Nonsevere COVID-19.* · Transplant Direct
+
+[PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) · [DOI](https://doi.org/10.1097/txd.0000000000001230) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8601300/) · Article and tables · Results, first paragraph
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="graft-cmv-events"></a>
+### graft-cmv-events · CMV reactivation defining groups in a repertoire analysis
+
+**13 of the 34 seropositive recipients had a recorded reactivation. The other 21 had none recorded.** Descriptive result. No interval was extracted.
+
+- Longitudinal transplant cohort stratified by recipient CMV status and observed reactivation · Recipients of allogeneic hematopoietic cell transplants at a center in Geneva · Post-transplant clinical monitoring
+- Comparison — Documented reactivation versus no recorded reactivation among seropositive recipients
+- Denominator — 54 donor–recipient pairs. Of the recipients, 20 were seronegative and 34 seropositive.
+- Window — First year after transplantation
+- Limits — Reactivation can occur before the later immune sample. The classification does not require organ disease.
+
+Schäfer 2024 · *NK- and T-cell repertoire is established early after allogeneic HSCT and is imprinted by CMV reactivation.* · Blood Adv
+
+[PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/) · [DOI](https://doi.org/10.1182/bloodadvances.2024013117) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11550366/) · Article and tables · Results, group definitions preceding Figure 2
+
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
+
+<a id="copd-exacerbation"></a>
+### copd-exacerbation · Respiratory samples with rhinovirus detection
+
+**53.3% at exacerbation presentation versus 17.2% in the stable state.** P &lt; 0.001. Per-visit denominators are absent from the abstract.
+
+- Longitudinal cohort with symptom diaries and respiratory testing · People living with COPD observed at routine and illness visits · Sputum and diary follow-up
+- Comparison — Clinical exacerbation versus stable visits
+- Denominator — 77 people, 388 sputum samples tested for rhinovirus
+- Window — During follow-up including recovery from exacerbations
+- Limits — Participants could contribute several specimens. Testing during an episode does not identify the cause of each exacerbation.
+
+George 2014 · *Human rhinovirus infection during naturally occurring COPD exacerbations.* · Eur Respir J
+
+[PMID 24627537](https://pubmed.ncbi.nlm.nih.gov/24627537/) · [DOI](https://doi.org/10.1183/09031936.00223113) · Abstract · Abstract, visit comparison
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+Terms · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Acute respiratory exacerbation](DICTIONARY.md#event.airway-flare) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="asthma-households"></a>
+### asthma-households · Detection across nasal samples and adjusted infection odds
+
+**38 of 378 (10.1%) samples versus 32 of 375 (8.5%). Adjusted odds ratio 1.15.** 95% CI 0.71–1.87.
+
+- Longitudinal household study with serial sampling, symptom diaries and mixed models · Cohabiting pairs including one partner with atopic asthma and one healthy partner · Nasal samples and daily symptoms
+- Comparison — Atopic asthma versus healthy household partner
+- Denominator — 76 pairs, 753 respiratory samples
+- Window — Serial follow-up including first detected episodes
+- Limits — The confidence interval allows differences in either direction. The specimens are repeated measures. Sharing a household does not equalize all exposures.
+
+Corne 2002 · *Frequency, severity, and duration of rhinovirus infections in asthmatic and non-asthmatic individuals: a longitudinal cohort study.* · Lancet
+
+[PMID 11897281](https://pubmed.ncbi.nlm.nih.gov/11897281/) · [DOI](https://doi.org/10.1016/s0140-6736(02)07953-9) · Abstract · Abstract, Findings
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+Terms · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="asthma-lower"></a>
+### asthma-lower · Lower respiratory involvement at the first detected rhinovirus infection
+
+**12 of 28 versus 4 of 23 first infections had lower respiratory involvement. Lower respiratory symptoms were more severe and lasted longer in the asthma group.** P = 0.051 for lower respiratory involvement. P = 0.001 for symptom severity and 0.005 for duration.
+
+- Longitudinal household study with serial sampling, symptom diaries and mixed models · Cohabiting pairs including one partner with atopic asthma and one healthy partner · Nasal samples and daily symptoms
+- Comparison — Atopic asthma versus healthy household partner
+- Denominator — First infections in 28 participants with asthma and 23 comparison participants for the lower respiratory event analysis
+- Window — Serial follow-up including first detected episodes
+- Limits — The three comparisons use different endpoints. A severity difference observed among detected cases cannot estimate infection incidence.
+
+Corne 2002 · *Frequency, severity, and duration of rhinovirus infections in asthmatic and non-asthmatic individuals: a longitudinal cohort study.* · Lancet
+
+[PMID 11897281](https://pubmed.ncbi.nlm.nih.gov/11897281/) · [DOI](https://doi.org/10.1016/s0140-6736(02)07953-9) · Abstract · Abstract, Findings
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+Terms · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+
+<a id="rhino-duration"></a>
+### rhino-duration · Duration of laboratory detection during a naturally acquired episode
+
+**Mean durations of 11.4 days in children, 10.1 in adults and 40.9 in the antibody deficiency group.** 95% CIs 8.2–14.7, 7.4–12.9 and 26.4–55.4 days. Overall P &lt; 0.001.
+
+- Serial follow-up of respiratory illness and household contacts · Immunocompetent children and adults and people with primary hypogammaglobulinemia · Nasal samples
+- Comparison — Children, adults and patients with primary antibody deficiency
+- Denominator — 62 rhinovirus episodes in 54 people
+- Window — From detection until a negative test or different type was detected
+- Limits — The endpoint is repeated detection. It gives no estimate of infectiousness and does not directly measure symptoms or inflammation in bronchial tissue.
+
+Peltola 2013 · *Virus shedding after human rhinovirus infection in children, adults and patients with hypogammaglobulinaemia.* · Clin Microbiol Infect
+
+[PMID 23490188](https://pubmed.ncbi.nlm.nih.gov/23490188/) · [DOI](https://doi.org/10.1111/1469-0691.12193) · Abstract · Abstract, episode follow-up
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+Terms · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Duration of respiratory detection](DICTIONARY.md#event.repeat-detection) · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency)
+
+<a id="influenza-illness-time"></a>
+### influenza-illness-time · Duration of influenza-like illness among confirmed infections
+
+**The event time ratio was 0.18 for higher relative to lower antibody.** 95% CI 0.05–0.61.
+
+- Household follow-up with symptom diaries and age- and sex-adjusted models · Household study participants aged 15 or older with PCR-confirmed influenza in Nicaragua · Baseline serum and diary follow-up
+- Comparison — Higher versus lower antibody to neuraminidase at enrollment, using the study cutoff of 80
+- Denominator — 52 PCR-positive infections in the age stratum in Table 1. The model-specific count is not separately identified in Figure 5.
+- Window — Symptom onset to resolution, 2013 and 2015 seasons
+- Limits — The model assigned half a day to cases without symptoms. Many cutoffs and symptoms were examined. Enrollment can follow illness onset in index cases, and the corresponding association was unclear in children.
+
+Maier 2020 · *Pre-existing Antineuraminidase Antibodies Are Associated With Shortened Duration of Influenza A(H1N1)pdm Virus Shedding and Illness in Naturally Infected Adults.* · Clin Infect Dis
+
+[PMID 31300819](https://pubmed.ncbi.nlm.nih.gov/31300819/) · [DOI](https://doi.org/10.1093/cid/ciz639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7245146/) · Article and tables · Table 1 totals, Results on symptom duration and Figure 5D
+
+Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+
+<a id="kilifi-repeat"></a>
+### kilifi-repeat · Adjusted incidence of a second RSV infection in the first six months after a first
+
+**Adjusted hazard ratio 0.30 relative to primary incidence.** 95% CI 0.21–0.42, P &lt; 0.001.
+
+- Birth cohort with clinical surveillance and serological ascertainment under the primary pragmatic definition · Children in the Kilifi birth cohort in Kenya · Community follow-up
+- Comparison — Second infection during the first six months after a first infection versus primary incidence
+- Denominator — 635 children. The primary classification yielded 598 infections including 411 first infections.
+- Window — Birth cohort followed from 2002 to 2005
+- Limits — The comparison changes with elapsed time. The cohort used both clinical testing and serology, which can miss some episodes and assign dates imprecisely.
+
+Ohuma 2012 · *The natural history of respiratory syncytial virus in a birth cohort: the influence of age and previous infection on reinfection and disease.* · Am J Epidemiol
+
+[PMID 23059788](https://pubmed.ncbi.nlm.nih.gov/23059788/) · [DOI](https://doi.org/10.1093/aje/kws257) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3481264/) · Article and tables · Table 3, first six months after primary infection
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv)
+
+<a id="kilifi-severe"></a>
+### kilifi-severe · Severe lower respiratory illness among identified infections
+
+**9 of 187 repeat infections and 58 of 411 first infections met the severe definition. Age-adjusted risk ratio 0.58.** 95% CI 0.29–1.18, P = 0.14.
+
+- Birth cohort with clinical surveillance and serological ascertainment under the primary pragmatic definition · Children in the Kilifi birth cohort in Kenya · Community follow-up
+- Comparison — All repeat infections versus first infections, adjusting for age class
+- Denominator — 598 classified episodes in the cohort of 635 children
+- Window — Birth cohort followed from 2002 to 2005
+- Limits — The denominators count episodes. Restricting to detected infections changes the clinical question. The adjusted estimate remains compatible with little difference.
+
+Ohuma 2012 · *The natural history of respiratory syncytial virus in a birth cohort: the influence of age and previous infection on reinfection and disease.* · Am J Epidemiol
+
+[PMID 23059788](https://pubmed.ncbi.nlm.nih.gov/23059788/) · [DOI](https://doi.org/10.1093/aje/kws257) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3481264/) · Article and tables · Table 5, severe lower respiratory illness
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+
+<a id="rsv-older-cases"></a>
+### rsv-older-cases · Seasonal RSV illness by symptomatic PCR testing or seroconversion
+
+**22 of 527 in the first season and 37 of 513 in the second met the broad definition. In 36 PCR-confirmed acute illnesses, mean symptom duration was 19 days.** No contrast interval reported in the abstract.
+
+- Prospective observational study with weekly contact, home assessment and serology (RESCEU) · European adults aged 60–100, predominantly living independently · Community follow-up
+- Comparison — Broad seasonal case definition versus the subgroup with PCR-confirmed acute illness
+- Denominator — 1,040 participants in two seasonal cohorts of 527 and 513 people
+- Window — One season per participant in 2017–2018 or 2018–2019
+- Limits — The seasons involved separate people. The symptom duration pertains to the PCR-confirmed subgroup and cannot be assigned to everyone meeting the broader definition.
+
+Korsten 2021 · *Burden of respiratory syncytial virus infection in community-dwelling older adults in Europe (RESCEU): an international prospective cohort study.* · Eur Respir J
+
+[PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/) · [DOI](https://doi.org/10.1183/13993003.02688-2020) · Abstract · Abstract, results
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+
+<a id="rsv-older-hospital"></a>
+### rsv-older-hospital · Admissions or deaths attributed to RSV in the observed seasons
+
+**The authors reported no hospitalizations or deaths due to RSV in this cohort.** Descriptive result. No interval was extracted.
+
+- Prospective observational study with weekly contact, home assessment and serology (RESCEU) · European adults aged 60–100, predominantly living independently · Community follow-up
+- Comparison — Events during clinical follow-up without a treatment comparator
+- Denominator — 1,040 participants in two seasonal cohorts of 527 and 513 people
+- Window — One season per participant in 2017–2018 or 2018–2019
+- Limits — This observed zero comes from a community cohort with few cases. It cannot establish absence of severe disease in other settings.
+
+Korsten 2021 · *Burden of respiratory syncytial virus infection in community-dwelling older adults in Europe (RESCEU): an international prospective cohort study.* · Eur Respir J
+
+[PMID 33060153](https://pubmed.ncbi.nlm.nih.gov/33060153/) · [DOI](https://doi.org/10.1183/13993003.02688-2020) · Abstract · Abstract, Results
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -11260,7 +11659,7 @@ McCarville 2011 · *Abdominal ultrasound with scintigraphic and clinical correla
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
 
-Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia)
+Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen)
 
 <a id="baby-filtration"></a>
 ### baby-filtration · Association of red cell inclusions with splenic uptake
@@ -11663,4 +12062,99 @@ Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prop
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft)
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
+
+<a id="renal-binding"></a>
+### renal-binding · Serum reactivity in the same convalescent sample
+
+**20 of 26 transplant recipients (76.9%) and 10 of 11 patients on dialysis (90.9%) had anti-S1 IgG.** P = 0.34. No equivalence margin was tested here.
+
+- Clinical follow-up with immune testing in a subset of survivors · People diagnosed with COVID-19 during 2020 after kidney transplantation or on dialysis · Serum
+- Comparison — Kidney transplant versus dialysis cohorts
+- Denominator — The same 37 people tested in convalescence
+- Window — Mean 83 versus 97 days after symptom onset
+- Limits — The binding assay and cellular panel cover different sets of targets and use different thresholds. This serology was measured after natural illness.
+
+Bertrand 2021 · *SARS-CoV-2-specific Humoral and Cellular Immunities in Kidney Transplant Recipients and Dialyzed Patients Recovered From Severe and Nonsevere COVID-19.* · Transplant Direct
+
+[PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) · [DOI](https://doi.org/10.1097/txd.0000000000001230) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8601300/) · Article and tables · Results, humoral response and Figure 1
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration)
+
+<a id="graft-cmv-overlap"></a>
+### graft-cmv-overlap · Similarity of circulating T-cell receptor repertoires across two visits
+
+**The reactivation group had the lowest median overlap, 0.035 on a 0–1 scale.** IQR 0.005–0.247. P = 0.013 versus seronegative recipients.
+
+- Longitudinal transplant cohort stratified by recipient CMV status and observed reactivation · Recipients of allogeneic hematopoietic cell transplants at a center in Geneva · Peripheral blood
+- Comparison — Within-person overlap in the reactivation group versus seronegative recipients
+- Denominator — 54 at month 3 and 48 at month 12. The two comparison groups began with 13 and 20 participants. Paired subgroup counts were not given in the caption.
+- Window — Months 3 and 12 after transplant
+- Limits — Status and event history differ together in this comparison. The association may reflect a response to reactivation. These data do not show that baseline diversity predicts a later event.
+
+Schäfer 2024 · *NK- and T-cell repertoire is established early after allogeneic HSCT and is imprinted by CMV reactivation.* · Blood Adv
+
+[PMID 39047210](https://pubmed.ncbi.nlm.nih.gov/39047210/) · [DOI](https://doi.org/10.1182/bloodadvances.2024013117) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11550366/) · Article and tables · Figures 1A and 2C and accompanying results
+
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="graft-cmv-diversity"></a>
+### graft-cmv-diversity · Association of clinical history with receptor diversity
+
+**Older age and CMV seropositivity, particularly with infection or reactivation, were associated with lower diversity.** No contrast interval reported in the abstract.
+
+- Observational analysis of receptor diversity in recipients surviving to the one-year assessment · Allogeneic transplant recipients with full donor chimerism at one year and their donors · T-cell repertoire
+- Comparison — One-year repertoire in relation to age and CMV status or history
+- Denominator — 116 transplant recipients with their donors
+- Window — At one year, with earlier donor comparison
+- Limits — The abstract provides no prospective threshold or effect size. A different sampling year or paper alone cannot establish independence between transplant cohorts.
+
+Buhler 2020 · *Genetic T-cell receptor diversity at 1 year following allogeneic hematopoietic stem cell transplantation.* · Leukemia
+
+[PMID 31772297](https://pubmed.ncbi.nlm.nih.gov/31772297/) · [DOI](https://doi.org/10.1038/s41375-019-0654-y) · Abstract · Abstract, results
+
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+
+<a id="influenza-surface"></a>
+### influenza-surface · Nasal secretory IgA and circulating IgG trajectories
+
+**Nasal specific IgA and serum IgG peaked at a visit averaging 9.6 days. At a later visit averaging 143 days the reported nasal IgA level was 3.03 times the initial value.** Timing SDs 3.3 and 70 days. No interval for the fold change in the abstract.
+
+- Longitudinal sampling after natural illness · Adults followed during two influenza seasons · Nasal secretions and serum
+- Comparison — Early illness versus subsequent visits
+- Denominator — 16 participants, mean age 35.6 years. Sample availability by visit is absent from the abstract.
+- Window — First year after infection
+- Limits — The first sample was taken during illness. The group mean is sensitive to intervening events and cannot measure the life of an individual secreting cell.
+
+Fujimoto 2012 · *Induction and maintenance of anti-influenza antigen-specific nasal secretory IgA levels and serum IgG levels after influenza infection in adults.* · Influenza Other Respir Viruses
+
+[PMID 22226319](https://pubmed.ncbi.nlm.nih.gov/22226319/) · [DOI](https://doi.org/10.1111/j.1750-2659.2011.00330.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4941696/) · Abstract · Abstract, results
+
+Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
+
+Terms · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
+
+<a id="rsv-serum-decay"></a>
+### rsv-serum-decay · Serum antibody change after illness
+
+**Mean titers rose roughly eightfold. By one year, 75% had a decline of at least fourfold. The comparison group was relatively stable.** No contrast interval reported in the abstract.
+
+- Serial serology · Adults followed with and without naturally acquired RSV infection · Serum
+- Comparison — Antibody change in infected and uninfected participants
+- Denominator — 20 with infection and 10 without detected infection
+- Window — 16–25 months of observation
+- Limits — The abstract does not give a separate one-year denominator. An individual clinical endpoint was not linked to the decline in this analysis.
+
+Falsey 2006 · *Serum antibody decay in adults following natural respiratory syncytial virus infection.* · J Med Virol
+
+[PMID 16998887](https://pubmed.ncbi.nlm.nih.gov/16998887/) · [DOI](https://doi.org/10.1002/jmv.20724) · Abstract · Abstract, results
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)

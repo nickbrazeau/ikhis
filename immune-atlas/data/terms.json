@@ -429,12 +429,11 @@
     "id": "read.cmv",
     "label": "CMV-specific interferon release assay",
     "type": "host measurement",
-    "definition": "A blood test that measures an interferon response to cytomegalovirus antigens. The study distinguishes reactive, nonreactive and indeterminate results.",
-    "apart": "An indeterminate result cannot automatically be merged with a negative result. The assay does not diagnose disease.",
+    "definition": "A family of blood tests measuring the interferon response to cytomegalovirus antigens. Assays differ in the cells, response units and interpretation they support.",
+    "apart": "Indeterminate results differ from negative results. The tests do not diagnose CMV disease, and the same label across assays need not imply the same cutoff.",
     "aliases": [
-      "QuantiFERON-CMV",
-      "QFT-CMV",
-      "CMV-CMI"
+      "CMV-CMI",
+      "CMV-specific cellular immunity"
     ]
   },
   {
@@ -4018,5 +4017,88 @@
       "Anti-disease immunity"
     ],
     "parent": "F12"
+  },
+  {
+    "id": "state.copd",
+    "label": "Chronic obstructive pulmonary disease",
+    "definition": "A clinical condition with persistent airflow obstruction. Studies here compare airway inflammation and worsening respiratory symptoms over time.",
+    "apart": "Smoking history, usual lung function, acute symptoms and detection of an organism have different roles in the interpretation.",
+    "type": "immune state",
+    "aliases": [
+      "COPD"
+    ]
+  },
+  {
+    "id": "event.repeat-rsv",
+    "label": "Repeat RSV infection",
+    "definition": "A subsequent episode classified as a separate infection under a cohort’s testing or serological rule.",
+    "apart": "A later positive specimen alone cannot establish a distinct episode. Clinical severity uses a separate definition.",
+    "type": "clinical event",
+    "aliases": [
+      "RSV reinfection"
+    ]
+  },
+  {
+    "id": "event.airway-flare",
+    "label": "Acute respiratory exacerbation",
+    "definition": "Worsening from the usual respiratory state according to prespecified symptom or care criteria in a person with an underlying airway disorder.",
+    "apart": "An exacerbation can have several causes. A positive test at the same visit does not identify a single cause.",
+    "type": "clinical event",
+    "aliases": [
+      "Airway exacerbation"
+    ]
+  },
+  {
+    "id": "event.repeat-detection",
+    "label": "Duration of respiratory detection",
+    "definition": "Time from the start of an episode to the end of detection under a specified sampling and follow-up rule.",
+    "apart": "A laboratory result can outlast symptoms. It cannot by itself establish infectiousness or a new infection.",
+    "type": "clinical event",
+    "aliases": [
+      "Persistent detection"
+    ]
+  },
+  {
+    "id": "da.human-exposure",
+    "label": "Controlled human exposure study",
+    "definition": "A study in volunteers in which the exposure under study is assigned and the response is followed. Findings here summarize published aggregate observations.",
+    "apart": "Illness following the assigned exposure belongs to HOST. Illness encountered naturally in a separate follow-up belongs to PATHOGEN.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Controlled human challenge",
+      "Human infection study"
+    ]
+  },
+  {
+    "id": "read.cmv-qft",
+    "label": "QuantiFERON-CMV",
+    "definition": "A CMV-specific blood test based on released interferon gamma. The kidney transplant analysis distinguishes reactive, nonreactive and indeterminate results.",
+    "apart": "An antigen response in whole blood and a count of responding cells use different units. Other CMV assays have their own decision criteria.",
+    "type": "host measurement",
+    "aliases": [
+      "QFT-CMV"
+    ],
+    "parent": "read.cmv"
+  },
+  {
+    "id": "read.cmv-spot",
+    "label": "CMV-specific interferon ELISpot",
+    "definition": "A cellular test of the interferon gamma response to CMV antigens that counts responding cells as spots.",
+    "apart": "The number of responding cells and the concentration of released interferon have different denominators. A trial of test-guided care evaluates a strategy.",
+    "type": "host measurement",
+    "aliases": [
+      "T-Track CMV"
+    ],
+    "parent": "read.cmv"
+  },
+  {
+    "id": "read.ifng-spot",
+    "label": "Interferon gamma spots in a cellular assay",
+    "definition": "A count of cells releasing interferon gamma under the conditions of a specified cellular comparison.",
+    "apart": "An experiment using selected T cells and a count normalized to blood mononuclear cells have different reference populations. Neither is an antibody-secreting cell count.",
+    "type": "host measurement",
+    "aliases": [
+      "IFN-γ ELISpot"
+    ]
   }
 ]

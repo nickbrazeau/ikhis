@@ -36,7 +36,8 @@
       "turnover-half",
       "monocyte-return",
       "lad2-kinetics",
-      "lad2-skin"
+      "lad2-skin",
+      "neutrophil-acute-turnover"
     ],
     "terms": [
       "read.turnover",
@@ -45,8 +46,8 @@
       "site.blood",
       "fn.renew-cells"
     ],
-    "host": "Human tracer studies produced different estimates for neutrophil turnover. One reported a 5.4-day average lifespan. A later analysis estimated a half-life of about 19 hours. Another study recorded the order in which monocyte subsets returned after inflammation.",
-    "clinical": "No clinical follow-up in this entry links a measured residence time to subsequent illness.",
+    "host": "Human tracer analyses reported a 5.4-day average neutrophil lifespan and, in a later model, a half-life of about 19 hours. An eight-person series also found different kinetics in acute illness and convalescence. A separate experiment tracked returning monocytes.",
+    "clinical": "The infection series started after illness began. None of these comparisons tests whether a prior measure of residence time predicts a subsequent clinical event.",
     "reading": "An isotope label provides a time signal. Estimating a lifespan requires assumptions about the size of the precursor pool and the delay before cells enter blood.",
     "boundary": "Mean lifespan and half-life are different quantities. Part of the later work reanalyzed earlier data. The monocyte study concerns another cell lineage and a response to perturbation.",
     "related": [
@@ -409,7 +410,9 @@
       "airway-clearance",
       "antibody-response",
       "milk-antibodies",
-      "salivary-flow"
+      "salivary-flow",
+      "rsv-memory",
+      "respiratory-secretion"
     ]
   },
   {
@@ -786,7 +789,8 @@
       "wound-repair",
       "cell-turnover",
       "local-signals",
-      "resident-cells"
+      "resident-cells",
+      "airway-inflammation"
     ]
   },
   {
@@ -841,7 +845,8 @@
     "boundary": "The studies used different signals. Responses in allergic skin cannot define whole-body traffic or a clinical infection risk.",
     "related": [
       "cell-recruitment",
-      "skin-barrier"
+      "skin-barrier",
+      "airway-inflammation"
     ]
   },
   {
@@ -1025,6 +1030,41 @@
       "interferon-response",
       "allergen-sensing",
       "early-signals"
+    ]
+  },
+  {
+    "id": "airway-inflammation",
+    "family": "F04",
+    "name": "Inflammation in the bronchial wall",
+    "question": "Which airway changes accompany symptoms, and which measurements describe another part of the illness?",
+    "link": "Separate studies",
+    "observations": [
+      "bronchial-epi",
+      "bronchial-sub",
+      "bronchial-symptoms",
+      "copd-exacerbation",
+      "asthma-households",
+      "asthma-lower",
+      "rhino-duration"
+    ],
+    "terms": [
+      "fn.recruit-cells-into-tissue",
+      "site.airway",
+      "state.copd",
+      "state.asthma",
+      "cell.eosinophil",
+      "cell.neutrophil",
+      "og.rhinovirus"
+    ],
+    "host": "Serial human observations placed rising cell counts in different layers of the bronchial wall. One study related subepithelial eosinophil counts to breathlessness during a controlled exposure.",
+    "clinical": "COPD follow-up compared detection during routine and illness visits. A household study separated first infections from lower airway symptoms. Another cohort measured the duration of nasal detection.",
+    "reading": "The clinical observations distinguish three questions hidden by the word “response”. A test can be positive, symptoms can become more severe, and a tissue cell count can change on different schedules.",
+    "boundary": "The diseases, denominators, specimens and ascertainment schedules differ. None of these studies identifies how much cellular recruitment caused a given symptom in the other cohorts.",
+    "related": [
+      "cell-recruitment",
+      "local-signals",
+      "airway-clearance",
+      "surface-antibodies"
     ]
   },
   {
@@ -1321,32 +1361,37 @@
     "family": "F06",
     "name": "Tracking T-cell clones",
     "question": "How much does a change in receptor frequency tell us about antigen recognition?",
-    "link": "HOST only",
+    "link": "Separate studies",
     "observations": [
       "tcr-expansion",
       "tcr-specificity",
       "tcr-contraction",
       "vz-diversity",
       "graft-repertoire",
-      "adult-overlap"
+      "adult-overlap",
+      "graft-cmv-events",
+      "graft-cmv-overlap",
+      "graft-cmv-diversity"
     ],
     "terms": [
       "mol.tcr",
       "fn.select-clones",
       "fn.expand",
       "read.clonotype",
-      "read.repertoire"
+      "read.repertoire",
+      "is.after-allogeneic-hsct"
     ],
     "host": "After vaccination many receptor sequences increased in frequency and some later contracted. One donor had additional assays of specificity. A different recall study documented increased repertoire diversity.",
-    "clinical": "The repertoire cohorts did not directly estimate rates of subsequent clinical disease. The linked shingles trial used another population and vaccine setting.",
-    "reading": "Expanding sequences, contracting sequences and those with additional assay support overlap only partly. Reversing the denominator changes the answer.",
-    "boundary": "The studies sampled small groups that included relatives. Low-abundance clones can be missed, and one receptor chain only partly identifies a cell’s specificity.",
+    "clinical": "A transplant cohort classified 13 recipients by CMV reactivation during follow-up. Their early and late repertoires showed little overlap. A one-year repertoire analysis also associated diversity with age and clinical history.",
+    "reading": "A change in the frequency of a clone can follow an event. Timing matters as much as specificity when asking whether an immune difference preceded an infection.",
+    "boundary": "Small vaccine studies and transplant cohorts differ in age, treatment and sampling. One receptor chain only partly identifies specificity. Later samples select for survival. The overlap score does not identify which antigen expanded a clone.",
     "related": [
       "b-cell-selection",
       "zoster-recall",
       "thymic-selection",
       "effector-memory",
-      "adult-renewal"
+      "adult-renewal",
+      "transplant-response"
     ]
   },
   {
@@ -1851,7 +1896,8 @@
       "og.cytomegalovirus",
       "read.cmv",
       "event.cmv",
-      "fn.monitor-cellular"
+      "fn.monitor-cellular",
+      "read.cmv-qft"
     ],
     "host": "The proportion of positive cytomegalovirus (CMV) blood tests rose over successive visits. At week 28, 7.7% of tests were positive across the two prophylaxis groups.",
     "clinical": "Among 460 recipients eligible for later follow-up, investigators recorded disease in 4 of 32 with reactive tests, 66 of 377 with nonreactive tests and 14 of 51 with indeterminate tests.",
@@ -2043,7 +2089,8 @@
       "pt.antiviral-prophylaxis",
       "event.cmv",
       "ev.cmv-blood",
-      "design.noninferiority"
+      "design.noninferiority",
+      "read.cmv-spot"
     ],
     "host": "In the Swiss trial, a positive response accounted for 38 of 87 prophylaxis stops in the monitoring group. The monitoring strategy shortened drug exposure.",
     "clinical": "The adjusted difference in the combined infection outcome was close to zero, but the upper confidence limit exceeded the trial margin. A separate kidney trial counted both clinical disease and replication.",
@@ -2206,7 +2253,8 @@
     "related": [
       "replacement",
       "antibody-response",
-      "placental-rsv"
+      "placental-rsv",
+      "rsv-memory"
     ]
   },
   {
@@ -2333,7 +2381,8 @@
       "tracking-clones",
       "b-cell-memory",
       "antibody-after-cart",
-      "zoster-recall"
+      "zoster-recall",
+      "respiratory-secretion"
     ]
   },
   {
@@ -2526,6 +2575,38 @@
     ]
   },
   {
+    "id": "respiratory-secretion",
+    "family": "F09",
+    "name": "Antibody timing during influenza",
+    "question": "Can a blood cell measurement, a nasal antibody result and the duration of symptoms stand in for each other?",
+    "link": "Separate studies",
+    "observations": [
+      "influenza-secretion",
+      "marrow-influenza",
+      "marrow-clones",
+      "influenza-surface",
+      "influenza-illness-time"
+    ],
+    "terms": [
+      "fn.secrete",
+      "cell.plasmablast",
+      "read.secreting",
+      "read.hai",
+      "mol.iga",
+      "site.airway",
+      "event.influenza"
+    ],
+    "host": "A controlled study detected antibody-secreting cells before measurable serum activity. A vaccination study linked some blood and marrow lineages.",
+    "clinical": "The household study related antibody measured at enrollment to symptom duration among infected participants. In a separate series the first nasal antibody measurement was already during illness.",
+    "reading": "The clinical comparison concerns antibody present around the start of an episode. The later cellular and mucosal responses arise during follow-up. These observations cannot be put together as a single individual time course.",
+    "boundary": "The studies measured different antibody targets, compartments and populations. Duration among people classified as infected cannot establish how much illness was prevented.",
+    "related": [
+      "secretion-persistence",
+      "surface-antibodies",
+      "influenza-recall"
+    ]
+  },
+  {
     "id": "zoster-recall",
     "family": "F10",
     "name": "Recall after transplantation",
@@ -2581,7 +2662,8 @@
       "b-cell-selection",
       "antibody-response",
       "zoster-recall",
-      "secretion-persistence"
+      "secretion-persistence",
+      "rsv-memory"
     ]
   },
   {
@@ -2881,7 +2963,8 @@
     "related": [
       "influenza-hiv",
       "pertussis-recall",
-      "antibody-response"
+      "antibody-response",
+      "respiratory-secretion"
     ]
   },
   {
@@ -3010,6 +3093,43 @@
       "hepb-decades",
       "hepb-hiv",
       "complement-circulation"
+    ]
+  },
+  {
+    "id": "rsv-memory",
+    "family": "F10",
+    "name": "Antibody recall and repeat respiratory illness",
+    "question": "How do early antibody responses, the interval to another infection and severity of illness relate?",
+    "link": "Shared cohort",
+    "observations": [
+      "rsv-challenge-illness",
+      "rsv-challenge-b",
+      "kilifi-activity",
+      "kilifi-recall",
+      "kilifi-repeat",
+      "kilifi-severe",
+      "rsv-serum-decay",
+      "rsv-older-cases",
+      "rsv-older-hospital"
+    ],
+    "terms": [
+      "fn.recall-b",
+      "event.rsv",
+      "event.repeat-rsv",
+      "cell.memory-b",
+      "cell.plasmablast",
+      "read.neutralization"
+    ],
+    "host": "An adult challenge study distinguished circulating plasmablasts and memory cells. In a Kenyan birth cohort, serum activity early in a second episode exceeded the early response to a first episode.",
+    "clinical": "The Kenyan cohort found a lower incidence of repeat infection soon after an episode. The estimate for severe disease conditional on infection was less precise after age adjustment. Older adult surveillance used a different illness definition.",
+    "reading": "The serum series came from 28 children within the cohort of 635. It demonstrates a measurable response after infection. The incidence model describes the larger cohort without testing whether the measured response explains the event pattern.",
+    "boundary": "Age, timing and testing all change between episodes. The adult volunteer, community and pediatric cohorts address different populations. The lack of a circulating signal at one visit cannot establish absence of tissue memory.",
+    "related": [
+      "surface-antibodies",
+      "b-cell-memory",
+      "respiratory-secretion",
+      "infant-antibody",
+      "placental-rsv"
     ]
   },
   {
@@ -3477,24 +3597,29 @@
     "family": "F12",
     "name": "Recovery after illness",
     "question": "After COVID-19 in kidney transplant recipients, what counts as recovery?",
-    "link": "Clinical only",
+    "link": "Shared cohort",
     "observations": [
       "recovery-survival",
       "recovery-function",
       "recovery-symptoms",
       "graft-mild",
       "graft-acute",
-      "graft-course"
+      "graft-course",
+      "renal-survivors",
+      "renal-recall",
+      "renal-binding"
     ],
     "terms": [
       "read.recovery",
       "state.kidney",
+      "state.dialysis",
       "event.covid",
-      "fn.restore-organ"
+      "fn.restore-organ",
+      "hm.ifn-gamma-elispot"
     ],
-    "host": "No controlled host assay here measures tissue repair in the kidney transplant recipients whose recovery was recorded.",
-    "clinical": "A registry distinguished survival at three months from return to prior function among survivors. Other studies measured persistent respiratory symptoms or kidney function. The hospitalized graft series excluded four deaths from its recovery analysis.",
-    "reading": "Survival determines who can report a later outcome. Stable group creatinine, absence of breathing symptoms and return to usual activities require separate assessments.",
+    "host": "An antigen response test detected reactive T cells in all 26 transplant recipients sampled after recovery in one cohort. This assay addresses immune recall in survivors. It does not measure repair of the kidney.",
+    "clinical": "Among 40 transplant recipients in the assay study, eight died and six surviving recipients were outside the tested group. A separate registry distinguished survival from return to prior function. Other reports described persistent symptoms or graft function.",
+    "reading": "Starting at diagnosis reveals who is missing from the later immune sample. Cellular recall, creatinine, breathing symptoms and return to daily activities each answer a different recovery question.",
     "boundary": "Hospital admission, illness severity, baseline graft function and availability of laboratory data differ across cohorts. Group averages cannot recover missing individual outcomes. These early-pandemic observations do not establish a mechanism.",
     "related": [
       "wound-repair",

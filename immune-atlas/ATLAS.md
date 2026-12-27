@@ -6,24 +6,24 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-128 questions across 12 families · 607 observations · 369 source records · 687 terms
+131 questions across 12 families · 633 observations · 385 source records · 695 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 369 source records, 182 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 385 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | F01 · Renewal | [Circulating neutrophils](#neutrophil-supply) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) |
 | F02 · Interfaces | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Epithelial ion transport and breathing](#airway-hydration) |
 | F03 · Sensing | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) |
-| F04 · Coordination | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Rapid shifts in blood cells](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) |
+| F04 · Coordination | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Rapid shifts in blood cells](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | F05 · Presentation | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) |
 | F06 · Selection | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | F07 · Extracellular clearance | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) |
 | F08 · Cellular control | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) |
-| F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) |
-| F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) |
+| F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) |
 | F11 · Regulation | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) |
 | F12 · Recovery | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) |
 
@@ -71,11 +71,11 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turno
 
 **How long do cells stay in the circulation?**
 
-**HOST** — Human tracer studies produced different estimates for neutrophil turnover. One reported a 5.4-day average lifespan. A later analysis estimated a half-life of about 19 hours. Another study recorded the order in which monocyte subsets returned after inflammation.
+**HOST** — Human tracer analyses reported a 5.4-day average neutrophil lifespan and, in a later model, a half-life of about 19 hours. An eight-person series also found different kinetics in acute illness and convalescence. A separate experiment tracked returning monocytes.
 
-Evidence · [Mean time in circulation](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin)
+Evidence · [Mean time in circulation](EVIDENCE.md#turnover-mean) · [Blood neutrophil half-life](EVIDENCE.md#turnover-half) · [Order of monocyte return after a temporary fall](EVIDENCE.md#monocyte-return) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Tracer-based estimate of turnover during illness](EVIDENCE.md#neutrophil-acute-turnover)
 
-**PATHOGEN** — No clinical follow-up in this entry links a measured residence time to subsequent illness.
+**PATHOGEN** — The infection series started after illness began. None of these comparisons tests whether a prior measure of residence time predicts a subsequent clinical event.
 
 **HOST only** — An isotope label provides a time signal. Estimating a lifespan requires assumptions about the size of the precursor pool and the delay before cells enter blood.
 
@@ -353,7 +353,7 @@ Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#commu
 
 Dictionary · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Saliva](DICTIONARY.md#site.saliva) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Laboratory detection](DICTIONARY.md#read.detection)
 
-Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response) · [Antibody in human milk](#milk-antibodies) · [Saliva and oral health](#salivary-flow)
+Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response) · [Antibody in human milk](#milk-antibodies) · [Saliva and oral health](#salivary-flow) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody timing during influenza](#respiratory-secretion)
 
 <a id="salivary-flow"></a>
 ### Saliva and oral health
@@ -627,7 +627,7 @@ Supporting context · [Persistent neutrophilia](EVIDENCE.md#lad-count)
 
 Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation)
 
 <a id="interferon-response"></a>
 ### Cell-specific signal reception
@@ -667,7 +667,7 @@ Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md
 
 Dictionary · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine) · [Chemokine](DICTIONARY.md#mol.chemokine) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Inflammation in the bronchial wall](#airway-inflammation)
 
 <a id="circulating-lymphocytes"></a>
 ### Lymphocytes in circulation
@@ -794,6 +794,27 @@ Supporting context · [Correlation of serum interferon alpha change with changes
 Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Litifilimab](DICTIONARY.md#drug.litifilimab)
 
 Related questions · [Cell-specific signal reception](#interferon-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Early inflammatory signals](#early-signals)
+
+<a id="airway-inflammation"></a>
+### Inflammation in the bronchial wall
+
+**Which airway changes accompany symptoms, and which measurements describe another part of the illness?**
+
+**HOST** — Serial human observations placed rising cell counts in different layers of the bronchial wall. One study related subepithelial eosinophil counts to breathlessness during a controlled exposure.
+
+Evidence · [Median neutrophil count in the bronchial epithelium](EVIDENCE.md#bronchial-epi) · [Median eosinophil count beneath the bronchial epithelium](EVIDENCE.md#bronchial-sub) · [Association of subepithelial eosinophil counts with peak breathlessness](EVIDENCE.md#bronchial-symptoms)
+
+**PATHOGEN** — COPD follow-up compared detection during routine and illness visits. A household study separated first infections from lower airway symptoms. Another cohort measured the duration of nasal detection.
+
+Evidence · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation) · [Detection across nasal samples and adjusted infection odds](EVIDENCE.md#asthma-households) · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower) · [Duration of laboratory detection during a naturally acquired episode](EVIDENCE.md#rhino-duration)
+
+**Separate studies** — The clinical observations distinguish three questions hidden by the word “response”. A test can be positive, symptoms can become more severe, and a tissue cell count can change on different schedules.
+
+**Limits** — The diseases, denominators, specimens and ascertainment schedules differ. None of these studies identifies how much cellular recruitment caused a given symptom in the other cohorts.
+
+Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Respiratory tract](DICTIONARY.md#site.airway) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Rhinovirus](DICTIONARY.md#og.rhinovirus)
+
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Local signals and cell arrival](#local-signals) · [Airway clearance](#airway-clearance) · [Antibodies at a mucosal surface](#surface-antibodies)
 
 
 <a id="f05"></a>
@@ -1015,15 +1036,19 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 Evidence · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Expanded sequences also supported by a response assay](EVIDENCE.md#tcr-specificity) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Diversity of antigen-reactive receptor sequences](EVIDENCE.md#vz-diversity) · [Early changes in T-cell receptor diversity](EVIDENCE.md#graft-repertoire) · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
 
-**PATHOGEN** — The repertoire cohorts did not directly estimate rates of subsequent clinical disease. The linked shingles trial used another population and vaccine setting.
+**PATHOGEN** — A transplant cohort classified 13 recipients by CMV reactivation during follow-up. Their early and late repertoires showed little overlap. A one-year repertoire analysis also associated diversity with age and clinical history.
 
-**HOST only** — Expanding sequences, contracting sequences and those with additional assay support overlap only partly. Reversing the denominator changes the answer.
+Evidence · [CMV reactivation defining groups in a repertoire analysis](EVIDENCE.md#graft-cmv-events)
 
-**Limits** — The studies sampled small groups that included relatives. Low-abundance clones can be missed, and one receptor chain only partly identifies a cell’s specificity.
+Supporting context · [Similarity of circulating T-cell receptor repertoires across two visits](EVIDENCE.md#graft-cmv-overlap) · [Association of clinical history with receptor diversity](EVIDENCE.md#graft-cmv-diversity)
 
-Dictionary · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+**Separate studies** — A change in the frequency of a clone can follow an event. Timing matters as much as specificity when asking whether an immune difference preceded an infection.
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall after transplantation](#zoster-recall) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Rebuilding the adult T-cell pool](#adult-renewal)
+**Limits** — Small vaccine studies and transplant cohorts differ in age, treatment and sampling. One receptor chain only partly identifies specificity. Later samples select for survival. The overlap score does not identify which antigen expanded a clone.
+
+Dictionary · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct)
+
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall after transplantation](#zoster-recall) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Cell response and later disease](#transplant-response)
 
 <a id="switch-selection"></a>
 ### Class switching and selection
@@ -1398,7 +1423,7 @@ Evidence · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE
 
 **Limits** — The blood test measures cytokine release. It does not directly measure target-cell removal. Assignment to preventive therapy was randomized, assay status was observational, and earlier disease changed eligibility.
 
-Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [QuantiFERON-CMV](DICTIONARY.md#read.cmv-qft)
 
 Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall after transplantation](#zoster-recall) · [Recovery after illness](#clinical-recovery) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv)
 
@@ -1526,7 +1551,7 @@ Supporting context · [Duration of antiviral prophylaxis](EVIDENCE.md#cmv-days)
 
 **Limits** — Differences in prior immune history, transplanted organ, assays and endpoint definitions preclude reading these studies as a single test-performance estimate. The studies do not establish a generally safe stopping rule.
 
-Dictionary · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority)
+Dictionary · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
 
 Related questions · [Cell response and later disease](#transplant-response) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Cell transfer and clinical response](#adoptive-recovery)
 
@@ -1641,7 +1666,7 @@ Evidence · [Hospital admission for RSV-associated lower respiratory tract infec
 
 Dictionary · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize)
 
-Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody transfer before birth](#placental-rsv)
+Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody transfer before birth](#placental-rsv) · [Antibody recall and repeat respiratory illness](#rsv-memory)
 
 <a id="placental-rsv"></a>
 ### Antibody transfer before birth
@@ -1723,7 +1748,7 @@ Evidence · [Influenza-specific fraction of marrow IgG-secreting plasma cells](E
 
 Dictionary · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Bone marrow](DICTIONARY.md#site.marrow) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
 
-Related questions · [Tracking T-cell clones](#tracking-clones) · [Persistence in blood](#b-cell-memory) · [Antibody after cellular therapy](#antibody-after-cart) · [Recall after transplantation](#zoster-recall)
+Related questions · [Tracking T-cell clones](#tracking-clones) · [Persistence in blood](#b-cell-memory) · [Antibody after cellular therapy](#antibody-after-cart) · [Recall after transplantation](#zoster-recall) · [Antibody timing during influenza](#respiratory-secretion)
 
 <a id="antibody-after-cart"></a>
 ### Antibody after cellular therapy
@@ -1853,6 +1878,29 @@ Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · 
 
 Related questions · [Responses in antibody deficiency](#antibody-response) · [T cells and supplied antibodies](#xla-followup) · [Antibody-assisted clearance](#opsonic-vaccine)
 
+<a id="respiratory-secretion"></a>
+### Antibody timing during influenza
+
+**Can a blood cell measurement, a nasal antibody result and the duration of symptoms stand in for each other?**
+
+**HOST** — A controlled study detected antibody-secreting cells before measurable serum activity. A vaccination study linked some blood and marrow lineages.
+
+Evidence · [Appearance of antibody-secreting cells and serum activity](EVIDENCE.md#influenza-secretion) · [Influenza-specific fraction of marrow IgG-secreting plasma cells](EVIDENCE.md#marrow-influenza) · [Fate of clonotypes expanded in the blood antibody-secreting population](EVIDENCE.md#marrow-clones)
+
+**PATHOGEN** — The household study related antibody measured at enrollment to symptom duration among infected participants. In a separate series the first nasal antibody measurement was already during illness.
+
+Evidence · [Duration of influenza-like illness among confirmed infections](EVIDENCE.md#influenza-illness-time)
+
+Supporting context · [Nasal secretory IgA and circulating IgG trajectories](EVIDENCE.md#influenza-surface)
+
+**Separate studies** — The clinical comparison concerns antibody present around the start of an episode. The later cellular and mucosal responses arise during follow-up. These observations cannot be put together as a single individual time course.
+
+**Limits** — The studies measured different antibody targets, compartments and populations. Duration among people classified as infected cannot establish how much illness was prevented.
+
+Dictionary · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Respiratory tract](DICTIONARY.md#site.airway) · [Influenza](DICTIONARY.md#event.influenza)
+
+Related questions · [Sustaining antibody production](#secretion-persistence) · [Antibodies at a mucosal surface](#surface-antibodies) · [Cellular memory and symptoms](#influenza-recall)
+
 
 <a id="f10"></a>
 ## F10 · Memory
@@ -1901,7 +1949,7 @@ Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-dia
 
 Dictionary · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Responses in antibody deficiency](#antibody-response) · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Responses in antibody deficiency](#antibody-response) · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory)
 
 <a id="influenza-hiv"></a>
 ### Vaccination in adults living with HIV
@@ -2119,7 +2167,7 @@ Evidence · [Fourfold or greater increase in influenza antibody titer across a s
 
 Dictionary · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Seroconversion](DICTIONARY.md#read.seroconversion)
 
-Related questions · [Vaccination in adults living with HIV](#influenza-hiv) · [Memory at respiratory surfaces](#pertussis-recall) · [Responses in antibody deficiency](#antibody-response)
+Related questions · [Vaccination in adults living with HIV](#influenza-hiv) · [Memory at respiratory surfaces](#pertussis-recall) · [Responses in antibody deficiency](#antibody-response) · [Antibody timing during influenza](#respiratory-secretion)
 
 <a id="trained-responses"></a>
 ### Changing innate responsiveness
@@ -2204,6 +2252,29 @@ Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) �
 Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
 
 Related questions · [Early signals after vaccination](#adjuvant-response) · [Hepatitis B memory across decades](#hepb-decades) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Complement during dialysis](#complement-circulation)
+
+<a id="rsv-memory"></a>
+### Antibody recall and repeat respiratory illness
+
+**How do early antibody responses, the interval to another infection and severity of illness relate?**
+
+**HOST** — An adult challenge study distinguished circulating plasmablasts and memory cells. In a Kenyan birth cohort, serum activity early in a second episode exceeded the early response to a first episode.
+
+Evidence · [Laboratory detection and symptoms under assigned exposure](EVIDENCE.md#rsv-challenge-illness) · [Circulating antibody-secreting cells and class-specific memory](EVIDENCE.md#rsv-challenge-b) · [Mean serum neutralizing activity on a log10 titer scale](EVIDENCE.md#kilifi-activity) · [Neutralizing activity early in first and second infections](EVIDENCE.md#kilifi-recall)
+
+**PATHOGEN** — The Kenyan cohort found a lower incidence of repeat infection soon after an episode. The estimate for severe disease conditional on infection was less precise after age adjustment. Older adult surveillance used a different illness definition.
+
+Evidence · [Adjusted incidence of a second RSV infection in the first six months after a first](EVIDENCE.md#kilifi-repeat) · [Severe lower respiratory illness among identified infections](EVIDENCE.md#kilifi-severe) · [Seasonal RSV illness by symptomatic PCR testing or seroconversion](EVIDENCE.md#rsv-older-cases) · [Admissions or deaths attributed to RSV in the observed seasons](EVIDENCE.md#rsv-older-hospital)
+
+Supporting context · [Serum antibody change after illness](EVIDENCE.md#rsv-serum-decay)
+
+**Shared cohort** — The serum series came from 28 children within the cohort of 635. It demonstrates a measurable response after infection. The incidence model describes the larger cohort without testing whether the measured response explains the event pattern.
+
+**Limits** — Age, timing and testing all change between episodes. The adult volunteer, community and pediatric cohorts address different populations. The lack of a circulating signal at one visit cannot establish absence of tissue memory.
+
+Dictionary · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization)
+
+Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [Persistence in blood](#b-cell-memory) · [Antibody timing during influenza](#respiratory-secretion) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv)
 
 
 <a id="f11"></a>
@@ -2541,17 +2612,21 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin perme
 
 **After COVID-19 in kidney transplant recipients, what counts as recovery?**
 
-**HOST** — No controlled host assay here measures tissue repair in the kidney transplant recipients whose recovery was recorded.
+**HOST** — An antigen response test detected reactive T cells in all 26 transplant recipients sampled after recovery in one cohort. This assay addresses immune recall in survivors. It does not measure repair of the kidney.
 
-**PATHOGEN** — A registry distinguished survival at three months from return to prior function among survivors. Other studies measured persistent respiratory symptoms or kidney function. The hospitalized graft series excluded four deaths from its recovery analysis.
+Evidence · [Blood T-cell response in convalescence on a defined antigen panel](EVIDENCE.md#renal-recall)
 
-Evidence · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival) · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function) · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms) · [Median creatinine before and after infection](EVIDENCE.md#graft-mild) · [Acute kidney injury among hospitalized survivors](EVIDENCE.md#graft-acute) · [Serum creatinine over the hospital and follow-up period](EVIDENCE.md#graft-course)
+**PATHOGEN** — Among 40 transplant recipients in the assay study, eight died and six surviving recipients were outside the tested group. A separate registry distinguished survival from return to prior function. Other reports described persistent symptoms or graft function.
 
-**Clinical only** — Survival determines who can report a later outcome. Stable group creatinine, absence of breathing symptoms and return to usual activities require separate assessments.
+Evidence · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival) · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function) · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms) · [Median creatinine before and after infection](EVIDENCE.md#graft-mild) · [Acute kidney injury among hospitalized survivors](EVIDENCE.md#graft-acute) · [Serum creatinine over the hospital and follow-up period](EVIDENCE.md#graft-course) · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors)
+
+Supporting context · [Serum reactivity in the same convalescent sample](EVIDENCE.md#renal-binding)
+
+**Shared cohort** — Starting at diagnosis reveals who is missing from the later immune sample. Cellular recall, creatinine, breathing symptoms and return to daily activities each answer a different recovery question.
 
 **Limits** — Hospital admission, illness severity, baseline graft function and availability of laboratory data differ across cohorts. Group averages cannot recover missing individual outcomes. These early-pandemic observations do not establish a mechanism.
 
-Dictionary · [Functional recovery](DICTIONARY.md#read.recovery) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+Dictionary · [Functional recovery](DICTIONARY.md#read.recovery) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot)
 
 Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation)
 

@@ -34,6 +34,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Frequency, severity, and duration of rhinovirus infections in asthmatic and non-asthmatic individuals: a longitudinal cohort study.",
+    "author": "Corne",
+    "year": "2002",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(02)07953-9",
+    "pmc": "",
+    "id": "11897281",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11897281/",
+    "access": "Abstract"
+  },
+  {
     "title": "Defective Fc-dependent processing of immune complexes in patients with systemic lupus erythematosus.",
     "author": "Davies",
     "year": "2002",
@@ -335,6 +346,17 @@
     "pmc": "",
     "id": "16990386",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16990386/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Serum antibody decay in adults following natural respiratory syncytial virus infection.",
+    "author": "Falsey",
+    "year": "2006",
+    "journal": "J Med Virol",
+    "doi": "10.1002/jmv.20724",
+    "pmc": "",
+    "id": "16998887",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16998887/",
     "access": "Abstract"
   },
   {
@@ -879,6 +901,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Induction and maintenance of anti-influenza antigen-specific nasal secretory IgA levels and serum IgG levels after influenza infection in adults.",
+    "author": "Fujimoto",
+    "year": "2012",
+    "journal": "Influenza Other Respir Viruses",
+    "doi": "10.1111/j.1750-2659.2011.00330.x",
+    "pmc": "PMC4941696",
+    "id": "22226319",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22226319/",
+    "access": "Abstract"
+  },
+  {
     "title": "Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.",
     "author": "Clark",
     "year": "2012",
@@ -956,6 +989,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "The natural history of respiratory syncytial virus in a birth cohort: the influence of age and previous infection on reinfection and disease.",
+    "author": "Ohuma",
+    "year": "2012",
+    "journal": "Am J Epidemiol",
+    "doi": "10.1093/aje/kws257",
+    "pmc": "PMC3481264",
+    "id": "23059788",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23059788/",
+    "access": "Article and tables"
+  },
+  {
     "title": "In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.",
     "author": "Blijlevens",
     "year": "2013",
@@ -1008,6 +1052,17 @@
     "pmc": "PMC3669526",
     "id": "23487390",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23487390/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Virus shedding after human rhinovirus infection in children, adults and patients with hypogammaglobulinaemia.",
+    "author": "Peltola",
+    "year": "2013",
+    "journal": "Clin Microbiol Infect",
+    "doi": "10.1111/1469-0691.12193",
+    "pmc": "",
+    "id": "23490188",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23490188/",
     "access": "Abstract"
   },
   {
@@ -1077,6 +1132,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Kinetics of the neutralizing antibody response to respiratory syncytial virus infections in a birth cohort.",
+    "author": "Sande",
+    "year": "2013",
+    "journal": "J Med Virol",
+    "doi": "10.1002/jmv.23696",
+    "pmc": "PMC3798117",
+    "id": "23983183",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23983183/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Splenectomy and the risk of sepsis: a population-based cohort study.",
     "author": "Edgren",
     "year": "2014",
@@ -1085,6 +1151,17 @@
     "pmc": "",
     "id": "24374533",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24374533/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Virus-specific antibody secreting cell, memory B-cell, and sero-antibody responses in the human influenza challenge model.",
+    "author": "Huang",
+    "year": "2014",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/jit650",
+    "pmc": "",
+    "id": "24415790",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24415790/",
     "access": "Abstract"
   },
   {
@@ -1108,6 +1185,17 @@
     "id": "24603711",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24603711/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Human rhinovirus infection during naturally occurring COPD exacerbations.",
+    "author": "George",
+    "year": "2014",
+    "journal": "Eur Respir J",
+    "doi": "10.1183/09031936.00223113",
+    "pmc": "",
+    "id": "24627537",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24627537/",
+    "access": "Abstract"
   },
   {
     "title": "Vedolizumab affects antibody responses to immunisation selectively in the gastrointestinal tract: randomised controlled trial results.",
@@ -1266,6 +1354,17 @@
     "access": "Article and tables",
     "notice": "The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.",
     "notice_url": "https://www.nejm.org/doi/10.1056/NEJMx150044"
+  },
+  {
+    "title": "Impaired Antibody-mediated Protection and Defective IgA B-Cell Memory in Experimental Infection of Adults with Respiratory Syncytial Virus.",
+    "author": "Habibi",
+    "year": "2015",
+    "journal": "Am J Respir Crit Care Med",
+    "doi": "10.1164/rccm.201412-2256oc",
+    "pmc": "PMC4435460",
+    "id": "25730467",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25730467/",
+    "access": "Abstract"
   },
   {
     "title": "Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.",
@@ -2170,6 +2269,17 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/31454023/"
   },
   {
+    "title": "Pre-existing Antineuraminidase Antibodies Are Associated With Shortened Duration of Influenza A(H1N1)pdm Virus Shedding and Illness in Naturally Infected Adults.",
+    "author": "Maier",
+    "year": "2020",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciz639",
+    "pmc": "PMC7245146",
+    "id": "31300819",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31300819/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Crystallized but not soluble uric acid elicits pro-inflammatory response in short-term whole blood cultures from healthy men.",
     "author": "Brovold",
     "year": "2019",
@@ -2272,6 +2382,17 @@
     "notice": "The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic."
   },
   {
+    "title": "Genetic T-cell receptor diversity at 1 year following allogeneic hematopoietic stem cell transplantation.",
+    "author": "Buhler",
+    "year": "2020",
+    "journal": "Leukemia",
+    "doi": "10.1038/s41375-019-0654-y",
+    "pmc": "",
+    "id": "31772297",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31772297/",
+    "access": "Abstract"
+  },
+  {
     "title": "Treatment with rapamycin can restore regulatory T-cell function in IPEX patients.",
     "author": "Passerini",
     "year": "2020",
@@ -2349,6 +2470,17 @@
     "access": "Article and tables",
     "notice": "The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32303726/"
+  },
+  {
+    "title": "Bronchial mucosal inflammation and illness severity in response to experimental rhinovirus infection in COPD.",
+    "author": "Zhu",
+    "year": "2020",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2020.03.021",
+    "pmc": "PMC7173046",
+    "id": "32283204",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32283204/",
+    "access": "Article and tables"
   },
   {
     "title": "Effect of Preemptive Therapy vs Antiviral Prophylaxis on Cytomegalovirus Disease in Seronegative Liver Transplant Recipients With Seropositive Donors: A Randomized Clinical Trial.",
@@ -2555,6 +2687,17 @@
     "id": "32941801",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32941801/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Burden of respiratory syncytial virus infection in community-dwelling older adults in Europe (RESCEU): an international prospective cohort study.",
+    "author": "Korsten",
+    "year": "2021",
+    "journal": "Eur Respir J",
+    "doi": "10.1183/13993003.02688-2020",
+    "pmc": "",
+    "id": "33060153",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33060153/",
+    "access": "Abstract"
   },
   {
     "title": "Evaluating Responses to Gluten Challenge: A Randomized, Double-Blind, 2-Dose Gluten Challenge Trial.",
@@ -2835,6 +2978,17 @@
     "includes": [
       "QIV-2018-NODE"
     ]
+  },
+  {
+    "title": "SARS-CoV-2-specific Humoral and Cellular Immunities in Kidney Transplant Recipients and Dialyzed Patients Recovered From Severe and Nonsevere COVID-19.",
+    "author": "Bertrand",
+    "year": "2021",
+    "journal": "Transplant Direct",
+    "doi": "10.1097/txd.0000000000001230",
+    "pmc": "PMC8601300",
+    "id": "34805494",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34805494/",
+    "access": "Article and tables"
   },
   {
     "title": "Short-Course of Methylprednisolone Improves Respiratory Functional Parameters After 120 Days in Hospitalized COVID-19 Patients (Metcovid Trial): A Randomized Clinical Trial.",
@@ -3565,6 +3719,17 @@
     "access": "Abstract"
   },
   {
+    "title": "NK- and T-cell repertoire is established early after allogeneic HSCT and is imprinted by CMV reactivation.",
+    "author": "Schäfer",
+    "year": "2024",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2024013117",
+    "pmc": "PMC11550366",
+    "id": "39047210",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39047210/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Cytomegalovirus immunity in high-risk liver transplant recipients following preemptive antiviral therapy versus prophylaxis.",
     "author": "Zamora",
     "year": "2024",
@@ -3924,6 +4089,17 @@
     "pmc": "",
     "id": "6235453",
     "url": "https://pubmed.ncbi.nlm.nih.gov/6235453/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Neutrophil kinetics in acute bacterial infection. A clinical study.",
+    "author": "Hansen",
+    "year": "1978",
+    "journal": "Acta Med Scand",
+    "doi": "10.1111/j.0954-6820.1978.tb08463.x",
+    "pmc": "",
+    "id": "717062",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/717062/",
     "access": "Abstract"
   },
   {
