@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -30,6 +30,8 @@ A fusion protein that binds CD80 and CD86 and modifies T-cell costimulation.
 Also indexed under · CTLA4-Ig
 
 - Ingredient · [RxNorm:614391](https://rxnav.nlm.nih.gov/REST/rxcui/614391/properties.json) · abatacept (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials) · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
@@ -73,6 +75,8 @@ A medicine used for fever and pain, studied here during established illness.
 Also indexed under · Paracetamol
 
 - Ingredient · [RxNorm:161](https://rxnav.nlm.nih.gov/REST/rxcui/161/properties.json) · acetaminophen (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal) · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
@@ -192,6 +196,8 @@ Acute illness involving inflammation of the membranes around the brain and spina
 
 Also indexed under · pyogenic meningitis
 
+Clinical settings · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 Evidence · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors)
@@ -206,6 +212,8 @@ A rapid deterioration in kidney function recognized using changes in filtration 
 **Distinguish** — An admission creatinine value, an acute change from baseline and permanent graft loss are different outcomes.
 
 Also indexed under · AKI
+
+Clinical settings · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
@@ -347,6 +355,8 @@ The period of recovery after an infusion of blood-forming cells. The graft sourc
 
 Also indexed under · HCT recovery
 
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Persistence in skin](ATLAS.md#resident-cells) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
 Evidence · [scid-survival](EVIDENCE.md#scid-survival) · [skin-origin](EVIDENCE.md#skin-origin) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [mhc-survivors](EVIDENCE.md#mhc-survivors) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [graft-late](EVIDENCE.md#graft-late) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [cmv-format](EVIDENCE.md#cmv-format) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat) · [allo-disease](EVIDENCE.md#allo-disease) · [allo-later-cells](EVIDENCE.md#allo-later-cells) · [bmt0201-count](EVIDENCE.md#bmt0201-count) · [bmt0201-chronic](EVIDENCE.md#bmt0201-chronic) · [bmt0201-overall](EVIDENCE.md#bmt0201-overall) · [bmt0201-episodes](EVIDENCE.md#bmt0201-episodes) · [bmt0201-first](EVIDENCE.md#bmt0201-first) · [bmt0201-density](EVIDENCE.md#bmt0201-density) · [bmt0201-lineages](EVIDENCE.md#bmt0201-lineages) · [bmt0201-circles](EVIDENCE.md#bmt0201-circles) · [bmt0201-graft](EVIDENCE.md#bmt0201-graft) · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms) · [bmt0201-wellbeing](EVIDENCE.md#bmt0201-wellbeing) · [bmt0201-work](EVIDENCE.md#bmt0201-work) · [graft-early-cells](EVIDENCE.md#graft-early-cells) · [graft-early-function](EVIDENCE.md#graft-early-function) · [graft-early-illness](EVIDENCE.md#graft-early-illness)
@@ -361,6 +371,8 @@ An acquired clinical setting in which a recipient has received a donor liver and
 **Distinguish** — Donor and recipient immune histories, time since transplant and the strategy used to prevent infection all affect comparisons.
 
 Also indexed under · liver transplant recipient · liver allograft
+
+Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
@@ -407,6 +419,8 @@ An antibody targeting CD52 that can deplete circulating lymphocytes. Studies hav
 
 - Ingredient · [RxNorm:117055](https://rxnav.nlm.nih.gov/REST/rxcui/117055/properties.json) · alemtuzumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Immune intervention during cancer care](SETTINGS.md#malignancy)
+
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
 Evidence · [skin-remains](EVIDENCE.md#skin-remains) · [skin-series-infection](EVIDENCE.md#skin-series-infection)
@@ -432,6 +446,8 @@ A form of variable airway disease associated with sensitization to allergens.
 **Distinguish** — Allergic sensitization, symptoms, lung function and exacerbations have distinct definitions. A respiratory infection may occur without an exacerbation.
 
 - Concept · [MONDO:0004784](https://purl.obolibrary.org/obo/MONDO_0004784) · allergic asthma (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
@@ -460,6 +476,8 @@ Symptoms of nasal inflammation associated with exposure to allergens such as gra
 Also indexed under · hay fever
 
 - Concept · [MONDO:0011786](https://purl.obolibrary.org/obo/MONDO_0011786) · allergic rhinitis (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
@@ -535,6 +553,8 @@ A drug that blocks tumour necrosis factor, such as adalimumab or infliximab.
 Also indexed under · TNF inhibitors
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint) · [Testing before immunomodulatory therapy](SETTINGS.md#screening)
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
@@ -757,6 +777,8 @@ An antifungal drug given to people without fungal disease in order to prevent it
 
 Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
 
+Clinical settings · [Early preventive care after transplantation](SETTINGS.md#hct-prevent)
+
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd) · [park-switch](EVIDENCE.md#park-switch) · [park-survival](EVIDENCE.md#park-survival)
@@ -845,6 +867,8 @@ Also indexed under · Chemoprophylaxis (WHO)
 
 Source wording · WHO malaria terminology: "Administration of a medicine, at predefined intervals, to prevent either the development of an infection or progression of an infection to manifest disease" \[page 10\]
 
+Clinical settings · [Children returning home after severe illness](SETTINGS.md#postdischarge)
+
 Evidence · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pdmc-status](EVIDENCE.md#pdmc-status) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [subclass-igg](EVIDENCE.md#subclass-igg) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [subclass-severe](EVIDENCE.md#subclass-severe)
 
 Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P3](INVENTORY.md#p05-p3), [P05-P5](INVENTORY.md#p05-p5)
@@ -859,6 +883,8 @@ An antiviral drug given to people without active disease to prevent reactivation
 **Distinguish** — antiviral treatment of an episode
 
 Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
+
+Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
@@ -891,6 +917,8 @@ A disorder of immune tolerance also called autoimmune polyendocrine syndrome typ
 Also indexed under · APS-1 · APS-I · autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy
 
 - Concept · [MONDO:0009411](https://purl.obolibrary.org/obo/MONDO_0009411) · autoimmune polyendocrine syndrome type 1 (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
@@ -930,6 +958,8 @@ Absence of a spleen or impaired splenic function. Reduced function can occur eve
 **Distinguish** — Surgical removal, functional impairment and loss of a particular filtration measurement describe different populations.
 
 Also indexed under · hyposplenism · functional asplenia · splenectomy
+
+Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
@@ -997,6 +1027,8 @@ Also indexed under · Atopic eczema
 
 - Concept · [MONDO:0004980](https://purl.obolibrary.org/obo/MONDO_0004980) · atopic eczema (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic) · [Topical care in eczema and vitiligo](SETTINGS.md#topical) · [Atopic dermatitis and inherited barrier variation](SETTINGS.md#eczema-history)
+
 Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [leap-other](EVIDENCE.md#leap-other) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [adol-ige](EVIDENCE.md#adol-ige) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [peli-events](EVIDENCE.md#peli-events) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-easi](EVIDENCE.md#explore-easi) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [explore-terms](EVIDENCE.md#explore-terms) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
 
 Prior inventory · [P03-H1](INVENTORY.md#p03-h1), [P03-H2](INVENTORY.md#p03-h2), [P03-H3](INVENTORY.md#p03-h3), [P03-H4](INVENTORY.md#p03-h4), [P03-H5](INVENTORY.md#p03-h5), [P03-H6](INVENTORY.md#p03-h6), [P03-H7](INVENTORY.md#p03-h7), [P03-H8](INVENTORY.md#p03-h8), [P03-H9](INVENTORY.md#p03-h9), [P03-H10](INVENTORY.md#p03-h10), [P03-H11](INVENTORY.md#p03-h11), [P03-P1](INVENTORY.md#p03-p1), [P03-P2](INVENTORY.md#p03-p2), [P03-P3](INVENTORY.md#p03-p3), [P03-P4](INVENTORY.md#p03-p4), [P03-P5](INVENTORY.md#p03-p5), [P03-P6](INVENTORY.md#p03-p6), [P03-P7](INVENTORY.md#p03-p7), [P03-P8](INVENTORY.md#p03-p8), [P03-P9](INVENTORY.md#p03-p9), [P03-P10](INVENTORY.md#p03-p10), [P03-P11](INVENTORY.md#p03-p11), [P03-P12](INVENTORY.md#p03-p12), [P03-P13](INVENTORY.md#p03-p13), [P03-P14](INVENTORY.md#p03-p14), [P03-P15](INVENTORY.md#p03-p15), [P03-P16](INVENTORY.md#p03-p16), [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
@@ -1060,6 +1092,8 @@ Return of a person’s own blood-forming cells after intensive treatment. Used i
 
 Also indexed under · autologous stem cell transplant · aHSCT · ASCT
 
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
 Evidence · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap)
@@ -1104,6 +1138,8 @@ A malignancy of immature B-lineage cells. Treatment studies often enroll people 
 Also indexed under · B-ALL · B cell acute lymphoblastic leukaemia
 
 - Concept · [MONDO:0004947](https://purl.obolibrary.org/obo/MONDO_0004947) · B-cell acute lymphoblastic leukemia (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [CD19-directed cellular therapy](SETTINGS.md#cart)
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
@@ -1160,6 +1196,8 @@ Prior inventory · [H2-O1](INVENTORY.md#h2-o1)
 An antibody studied in chronic urticaria that targets KIT, a receptor involved in mast cell maintenance.
 
 **Distinguish** — Clinical symptoms, a measured skin response and serum tryptase reflect different features of mast cell biology.
+
+Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
@@ -1225,6 +1263,8 @@ Bacillus Calmette–Guérin vaccination, examined here in trials of responses to
 
 Also indexed under · BCG · Bacillus Calmette-Guérin
 
+Clinical settings · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
 Evidence · [activate-immune](EVIDENCE.md#activate-immune) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [bcg-responses](EVIDENCE.md#bcg-responses) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit)
@@ -1255,6 +1295,8 @@ A CTLA4-based fusion protein that competes for costimulatory ligands. It is stud
 **Distinguish** — Transplant regimens include several agents. A between-regimen comparison does not isolate every downstream consequence of this interaction.
 
 - Ingredient · [RxNorm:1112973](https://rxnav.nlm.nih.gov/REST/rxcui/1112973/properties.json) · belatacept (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
@@ -1289,6 +1331,8 @@ A monoclonal antibody that inhibits signaling by IL-17A and IL-17F and has been 
 Also indexed under · BKZ
 
 - Ingredient · [RxNorm:2668041](https://rxnav.nlm.nih.gov/REST/rxcui/2668041/properties.json) · bimekizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
@@ -1743,6 +1787,8 @@ An intervention supplying functional C1 inhibitor in hereditary angioedema studi
 
 **Distinguish** — Trials differ in product, observation period, population and outcome. A swelling episode and a reported infection are separate events.
 
+Clinical settings · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
+
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
 Evidence · [hae-protein](EVIDENCE.md#hae-protein) · [hae-attacks](EVIDENCE.md#hae-attacks) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-recombinant](EVIDENCE.md#hae-recombinant) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis)
@@ -1759,6 +1805,8 @@ A monoclonal antibody directed against interleukin-1β. The studies here disting
 Also indexed under · IL-1β antibody
 
 - Ingredient · [RxNorm:853491](https://rxnav.nlm.nih.gov/REST/rxcui/853491/properties.json) · canakinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever) · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [Control of inflammatory flares](ATLAS.md#fever-control)
 
@@ -1806,6 +1854,8 @@ A care setting in which blood circulation is supported outside the body during c
 **Distinguish** — Concurrent changes can reflect the operation, the underlying condition, medications and time in intensive care.
 
 Also indexed under · Cardiopulmonary bypass · CPB
+
+Clinical settings · [Cardiac, lung and other surgery](SETTINGS.md#operation)
 
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
@@ -1892,6 +1942,8 @@ Treatment with engineered immune cells directed against CD19-bearing cells in a 
 
 Also indexed under · CD19 CAR T-cell therapy
 
+Clinical settings · [CD19-directed cellular therapy](SETTINGS.md#cart)
+
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 Evidence · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [cart-residual](EVIDENCE.md#cart-residual)
@@ -1962,6 +2014,8 @@ Also indexed under · XHIGM · X-linked hyper-IgM syndrome · CD40LG deficiency
 
 - Concept · [MONDO:0010626](https://purl.obolibrary.org/obo/MONDO_0010626) · hyper-IgM syndrome type 1 (2026-12-01, checked 2026-12-27) · This is the X-linked form due to CD40 ligand deficiency.
 
+Clinical settings · [CD40 ligand deficiency and clinical histories](SETTINGS.md#cd40)
+
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
 Evidence · [switch-test](EVIDENCE.md#switch-test) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [cd40-memory](EVIDENCE.md#cd40-memory) · [cd40-history](EVIDENCE.md#cd40-history) · [xhigm-pneumocystis](EVIDENCE.md#xhigm-pneumocystis) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite)
@@ -2013,6 +2067,8 @@ A gluten-associated immune disorder of the small intestine. The biopsy studies c
 Also indexed under · Coeliac disease
 
 - Concept · [MONDO:0005130](https://purl.obolibrary.org/obo/MONDO_0005130) · celiac disease (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
@@ -2274,6 +2330,8 @@ Treatment aimed at improving the activity of CFTR in people with responsive form
 
 Also indexed under · CFTR modulators · ivacaftor · elexacaftor · tezacaftor · ETI
 
+Clinical settings · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
 Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [cftr-correlation](EVIDENCE.md#cftr-correlation) · [promise-samples](EVIDENCE.md#promise-samples) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
@@ -2366,6 +2424,8 @@ An intervention combining nutrition counseling and nutrient supplementation in a
 
 **Distinguish** — Diet, caregiver behavior and other exposures can all change. A combined intervention does not isolate one nutrient.
 
+Clinical settings · [Enteric illness and growth in early life](SETTINGS.md#growth)
+
 Evidence · [wash-early](EVIDENCE.md#wash-early) · [wash-late](EVIDENCE.md#wash-late) · [wash-symptoms](EVIDENCE.md#wash-symptoms) · [wash-growth](EVIDENCE.md#wash-growth)
 
 <a id="pt.pertussis"></a>
@@ -2378,6 +2438,8 @@ Immunization against pertussis with whole-cell or acellular formulations, studie
 **Distinguish** — Calendar period, childhood priming and subsequent boosters all affect comparisons.
 
 Also indexed under · DTaP · DTwP · pertussis priming
+
+Clinical settings · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
@@ -2393,6 +2455,8 @@ Immunization to protect against primary varicella, which can leave long-lived re
 **Distinguish** — Distinguish a later zoster vaccine and reactivation of a prior infection.
 
 Also indexed under · varicella vaccine
+
+Clinical settings · [Childhood vaccination against varicella](SETTINGS.md#varicella)
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
@@ -2410,6 +2474,8 @@ An inborn disorder of phagocyte oxidative function with both infectious and infl
 Also indexed under · CGD
 
 - Concept · [MONDO:0018305](https://purl.obolibrary.org/obo/MONDO_0018305) · chronic granulomatous disease (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
@@ -2429,6 +2495,8 @@ Also indexed under · CLL · Chronic lymphocytic leukemia
 Broader concept · [Haematological malignancy](#is.haematological-malignancy)
 
 - Concept · [MONDO:0004948](https://purl.obolibrary.org/obo/MONDO_0004948) · B-cell chronic lymphocytic leukemia (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Chronic lymphocytic leukemia](SETTINGS.md#cll) · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
 Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
@@ -2466,6 +2534,8 @@ Also indexed under · COPD
 
 - Concept · [MONDO:0005002](https://purl.obolibrary.org/obo/MONDO_0005002) · chronic obstructive pulmonary disease (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
+
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
 Evidence · [bronchial-epi](EVIDENCE.md#bronchial-epi) · [bronchial-sub](EVIDENCE.md#bronchial-sub) · [bronchial-symptoms](EVIDENCE.md#bronchial-symptoms) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation)
@@ -2482,6 +2552,8 @@ Recurrent wheals, swelling or both over an extended period. Symptoms may occur s
 Also indexed under · hives · dermographism · CSU
 
 - Concept · [MONDO:0850230](https://purl.obolibrary.org/obo/MONDO_0850230) · chronic urticaria (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
@@ -2572,6 +2644,8 @@ A chronic condition with scarring and reorganization of liver tissue. Clinical s
 Also indexed under · Liver cirrhosis · Decompensated cirrhosis
 
 - Concept · [MONDO:0005155](https://purl.obolibrary.org/obo/MONDO_0005155) · cirrhosis of liver (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Acute deterioration of cirrhosis](SETTINGS.md#cirrhosis)
 
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
@@ -2698,6 +2772,8 @@ An ulcer of the foot in a person with diabetes that meets clinical criteria for 
 **Distinguish** — The initial diagnosis, the presence of an organism, later wound closure and recurrence of the ulcer are separate observations.
 
 Also indexed under · Infected foot ulcer · Diabetic foot infection
+
+Clinical settings · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -2872,6 +2948,8 @@ The antimicrobial co-trimoxazole taken continuously to prevent infections, as in
 
 Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoprophylaxis)
 
+Clinical settings · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention)
+
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
 Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [costop-malaria](EVIDENCE.md#costop-malaria) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small)
@@ -2956,6 +3034,8 @@ Also indexed under · CVID
 Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
 
 - Concept · [MONDO:0015517](https://purl.obolibrary.org/obo/MONDO_0015517) · common variable immunodeficiency (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
 Questions · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
@@ -3137,6 +3217,8 @@ Developmental absence of effective thymic tissue, with very limited generation o
 
 Also indexed under · complete DiGeorge syndrome · complete DiGeorge anomaly · cDGS
 
+Clinical settings · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
+
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
 Evidence · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-illness](EVIDENCE.md#thymus-illness) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths)
@@ -3227,6 +3309,8 @@ The clinical condition attributed to SARS-CoV-2. The recovery records start afte
 
 Also indexed under · COVID · Coronavirus disease 2019 · SARS-CoV-2
 
+Clinical settings · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course) · [Health care work and community screening](SETTINGS.md#work-outbreak) · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses) · [Recovery after illness](ATLAS.md#clinical-recovery) · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
 Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [graft-mild](EVIDENCE.md#graft-mild) · [graft-acute](EVIDENCE.md#graft-acute) · [graft-course](EVIDENCE.md#graft-course) · [regain-three](EVIDENCE.md#regain-three) · [regain-later](EVIDENCE.md#regain-later) · [phosp-recovery](EVIDENCE.md#phosp-recovery) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [phosp-steroids](EVIDENCE.md#phosp-steroids) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [metcovid-volume](EVIDENCE.md#metcovid-volume) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [vroom-hospital](EVIDENCE.md#vroom-hospital)
@@ -3242,6 +3326,8 @@ Immunization against COVID-19. Some comparisons include more than one vaccine pl
 
 Also indexed under · SARS-CoV-2 vaccination
 
+Clinical settings · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 Evidence · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-cell](EVIDENCE.md#clarity-cell) · [clarity-both](EVIDENCE.md#clarity-both) · [clarity-test](EVIDENCE.md#clarity-test) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [renal-care-binding](EVIDENCE.md#renal-care-binding) · [renal-care-matched](EVIDENCE.md#renal-care-matched) · [renal-care-later](EVIDENCE.md#renal-care-later) · [renal-care-december](EVIDENCE.md#renal-care-december) · [dci-binding](EVIDENCE.md#dci-binding) · [dci-diagnoses](EVIDENCE.md#dci-diagnoses) · [dci-severe](EVIDENCE.md#dci-severe) · [imperial-response](EVIDENCE.md#imperial-response) · [imperial-repeats](EVIDENCE.md#imperial-repeats) · [imperial-illness](EVIDENCE.md#imperial-illness) · [imperial-levels](EVIDENCE.md#imperial-levels) · [vroom-interim](EVIDENCE.md#vroom-interim) · [vroom-binding](EVIDENCE.md#vroom-binding) · [vroom-later](EVIDENCE.md#vroom-later) · [vroom-activity](EVIDENCE.md#vroom-activity) · [vroom-flare](EVIDENCE.md#vroom-flare) · [vroom-infections](EVIDENCE.md#vroom-infections) · [vroom-hospital](EVIDENCE.md#vroom-hospital) · [berlin-activity](EVIDENCE.md#berlin-activity) · [rheum-conversion](EVIDENCE.md#rheum-conversion) · [rheum-activity](EVIDENCE.md#rheum-activity)
@@ -3256,6 +3342,8 @@ An acute clinical state that may combine tissue injury, organ dysfunction, drug 
 **Distinguish** — Intensive care admission alone does not diagnose a specific immune defect.
 
 Also indexed under · ICU · intensive care
+
+Clinical settings · [Trauma and the early critical care course](SETTINGS.md#trauma) · [New infections during intensive care](SETTINGS.md#secondary) · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
@@ -3274,6 +3362,8 @@ Broader concept · [Inflammatory bowel disease](#is.inflammatory-bowel-disease)
 
 - Concept · [MONDO:0005011](https://purl.obolibrary.org/obo/MONDO_0005011) · Crohn disease (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy) · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
+
 Evidence · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-multinational](EVIDENCE.md#bowel-multinational)
 
 Prior inventory · [P02-P6](INVENTORY.md#p02-p6), [P02-C1](INVENTORY.md#p02-c1), [P02-P10](INVENTORY.md#p02-p10), [P02-P11](INVENTORY.md#p02-p11), [P02-C2](INVENTORY.md#p02-c2), [P02-C3](INVENTORY.md#p02-c3)
@@ -3290,6 +3380,8 @@ A group of inherited autoinflammatory conditions with recurrent or persistent in
 Also indexed under · CAPS
 
 - Concept · [MONDO:0016168](https://purl.obolibrary.org/obo/MONDO_0016168) · cryopyrin-associated periodic syndrome (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
 
@@ -3350,6 +3442,8 @@ Also indexed under · CTCL · L-CTCL
 
 - Concept · [MONDO:0000607](https://purl.obolibrary.org/obo/MONDO_0000607) · primary cutaneous T-cell non-Hodgkin lymphoma (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Immune intervention during cancer care](SETTINGS.md#malignancy)
+
 Evidence · [skin-remains](EVIDENCE.md#skin-remains) · [skin-series-infection](EVIDENCE.md#skin-series-infection)
 
 <a id="mol.cxcl10"></a>
@@ -3381,6 +3475,8 @@ Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 - Concept · [MONDO:0008090](https://purl.obolibrary.org/obo/MONDO_0008090) · cyclic neutropenia (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
 Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-sepsis](EVIDENCE.md#french-sepsis)
 
 Prior inventory · [P01-H3](INVENTORY.md#p01-h3), [P01-H5](INVENTORY.md#p01-h5), [P01-P4](INVENTORY.md#p01-p4), [P01-P5](INVENTORY.md#p01-p5), [P01-P7](INVENTORY.md#p01-p7), [P01-P8](INVENTORY.md#p01-p8)
@@ -3397,6 +3493,8 @@ An inherited condition affecting epithelial transport and secretions. The airway
 Also indexed under · CF
 
 - Concept · [MONDO:0009061](https://purl.obolibrary.org/obo/MONDO_0009061) · cystic fibrosis (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
@@ -3461,6 +3559,8 @@ Prior inventory · [H2-O3](INVENTORY.md#h2-o3)
 A herpesvirus that stays latent after first infection and can reactivate and cause disease when immunity is lowered.
 
 Also indexed under · CMV
+
+Clinical settings · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
@@ -3706,6 +3806,8 @@ A glucocorticoid studied as an anti-inflammatory intervention in acute illness.
 
 - Ingredient · [RxNorm:3264](https://rxnav.nlm.nih.gov/REST/rxcui/3264/properties.json) · dexamethasone (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course) · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 Evidence · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi)
@@ -3720,6 +3822,8 @@ A clinical setting in which a wound in a person with diabetes can reflect vascul
 **Distinguish** — The presence of an ulcer alone does not establish infection or a primary defect in a particular immune cell.
 
 Also indexed under · Diabetic foot ulcer · DFU
+
+Clinical settings · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -3953,6 +4057,8 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 - Ingredient · [RxNorm:1876376](https://rxnav.nlm.nih.gov/REST/rxcui/1876376/properties.json) · dupilumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [peds-easi](EVIDENCE.md#peds-easi) · [adol-easi](EVIDENCE.md#adol-easi) · [adol-ige](EVIDENCE.md#adol-ige) · [adol-infections](EVIDENCE.md#adol-infections) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [peli-challenge](EVIDENCE.md#peli-challenge) · [peli-events](EVIDENCE.md#peli-events) · [bali-basal](EVIDENCE.md#bali-basal) · [bali-challenge](EVIDENCE.md#bali-challenge) · [adrn-intact](EVIDENCE.md#adrn-intact) · [adrn-curve](EVIDENCE.md#adrn-curve) · [explore-easi](EVIDENCE.md#explore-easi) · [explore-rna](EVIDENCE.md#explore-rna) · [explore-surface](EVIDENCE.md#explore-surface) · [explore-terms](EVIDENCE.md#explore-terms) · [bali-china](EVIDENCE.md#bali-china) · [barrier-active](EVIDENCE.md#barrier-active) · [barrier-granada](EVIDENCE.md#barrier-granada) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight)
@@ -4009,6 +4115,8 @@ A randomized comparison of infant dietary exposure histories in LEAP. The preven
 
 Also indexed under · LEAP
 
+Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 Evidence · [leap-serum](EVIDENCE.md#leap-serum) · [leap-negative](EVIDENCE.md#leap-negative) · [leap-positive](EVIDENCE.md#leap-positive) · [leap-specificity](EVIDENCE.md#leap-specificity) · [leap-avoidance](EVIDENCE.md#leap-avoidance) · [leap-teen](EVIDENCE.md#leap-teen) · [leap-other](EVIDENCE.md#leap-other) · [leap-uri](EVIDENCE.md#leap-uri) · [leap-lri](EVIDENCE.md#leap-lri) · [leap-ge](EVIDENCE.md#leap-ge)
@@ -4023,6 +4131,8 @@ An antibody targeting C5, used in clinical studies of complement-mediated diseas
 **Distinguish** — An effect on hemolysis and clinical infection surveillance require separate evidence.
 
 - Ingredient · [RxNorm:591781](https://rxnav.nlm.nih.gov/REST/rxcui/591781/properties.json) · eculizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -4104,6 +4214,8 @@ Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 - Concept · [MONDO:1060165](https://purl.obolibrary.org/obo/MONDO_1060165) · ELANE-related neutropenia (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
 Evidence · [french-episodes](EVIDENCE.md#french-episodes)
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P01-P9](INVENTORY.md#p01-p9)
@@ -4169,6 +4281,8 @@ A proposed pattern of intestinal inflammation and altered barrier or absorptive 
 **Distinguish** — No single noninvasive marker in these studies defines the condition. Linear growth is influenced by nutrition and many other exposures.
 
 Also indexed under · EED · environmental enteropathy
+
+Clinical settings · [Enteric illness and growth in early life](SETTINGS.md#growth)
 
 Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
@@ -4288,6 +4402,8 @@ Also indexed under · HIV · Human immunodeficiency virus
 
 - Concept · [MONDO:0005109](https://purl.obolibrary.org/obo/MONDO_0005109) · HIV infectious disease (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [HIV treatment and cell recovery](SETTINGS.md#hiv-count) · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine) · [Vaccination in pregnancy and early life](SETTINGS.md#maternal) · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
 Evidence · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-flu](EVIDENCE.md#hiv-flu) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [il2-proliferation](EVIDENCE.md#il2-proliferation) · [il2-selected](EVIDENCE.md#il2-selected) · [il2-marker](EVIDENCE.md#il2-marker) · [il2-functional](EVIDENCE.md#il2-functional) · [canada-hai](EVIDENCE.md#canada-hai) · [canada-influenza](EVIDENCE.md#canada-influenza) · [uptake-antibodies](EVIDENCE.md#uptake-antibodies) · [uptake-illness](EVIDENCE.md#uptake-illness) · [clinic-cd4](EVIDENCE.md#clinic-cd4) · [clinic-symptoms](EVIDENCE.md#clinic-symptoms) · [clinic-influenza](EVIDENCE.md#clinic-influenza)
@@ -4379,6 +4495,8 @@ A defined period of physical activity or a training program observed in a human 
 **Distinguish** — A blood draw around a single exercise session, an assignment to a training program and habitual activity describe different exposures.
 
 Also indexed under · Exercise training
+
+Clinical settings · [Exercise and reported respiratory illness](SETTINGS.md#physical-activity)
 
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
@@ -4478,6 +4596,8 @@ Broader concept · [Haemophagocytic lymphohistiocytosis](#is.haemophagocytic-lym
 
 - Concept · [MONDO:0015541](https://purl.obolibrary.org/obo/MONDO_0015541) · hereditary hemophagocytic lymphohistiocytosis (2026-12-01, checked 2026-12-27) · This term specifies an inherited disorder. The broader hemophagocytic syndrome has a separate entry.
 
+Clinical settings · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 Evidence · [hlh-release](EVIDENCE.md#hlh-release) · [hlh-assays](EVIDENCE.md#hlh-assays) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [hlh-timing](EVIDENCE.md#hlh-timing) · [hlh-fatal](EVIDENCE.md#hlh-fatal)
@@ -4494,6 +4614,8 @@ An inherited autoinflammatory disorder with recurrent inflammatory episodes, oft
 Also indexed under · FMF · crFMF
 
 - Concept · [MONDO:0018088](https://purl.obolibrary.org/obo/MONDO_0018088) · familial Mediterranean fever (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
@@ -4627,6 +4749,8 @@ Carrying one or more loss-of-function variants in FLG, the gene for the skin bar
 
 Source wording · ADVN genetics: genotype for the loss-of-function variants R501X and 2282del4 \[P03-P9\] \| Singapore FLG series: 22 FLG loss-of-function variants genotyped \[P03-P10\]
 
+Clinical settings · [Atopic dermatitis and inherited barrier variation](SETTINGS.md#eczema-history)
+
 Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 
 Evidence · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence)
@@ -4660,6 +4784,8 @@ A sphingosine-1-phosphate receptor modulator that changes lymphocyte circulation
 Also indexed under · FTY720
 
 - Ingredient · [RxNorm:1012892](https://rxnav.nlm.nih.gov/REST/rxcui/1012892/properties.json) · fingolimod (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
@@ -5018,6 +5144,8 @@ A clinical disease associated with deposits of monosodium urate crystals and epi
 
 - Concept · [MONDO:0005393](https://purl.obolibrary.org/obo/MONDO_0005393) · gout (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
+
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
 Evidence · [urate-history](EVIDENCE.md#urate-history) · [urate-monocytes](EVIDENCE.md#urate-monocytes) · [gout-recurrence](EVIDENCE.md#gout-recurrence) · [gout-infection](EVIDENCE.md#gout-infection)
@@ -5050,6 +5178,8 @@ A growth factor given as a drug to raise the production of neutrophils in the bo
 
 Also indexed under · GCSF · Filgrastim
 
+Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia) · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
+
 Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [dale-response](EVIDENCE.md#dale-response) · [dale-marrow](EVIDENCE.md#dale-marrow) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [french-adults](EVIDENCE.md#french-adults) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [marrow-anc](EVIDENCE.md#marrow-anc) · [marrow-fever](EVIDENCE.md#marrow-fever) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality) · [tc-hk-fever](EVIDENCE.md#tc-hk-fever) · [tc-hk-admit](EVIDENCE.md#tc-hk-admit) · [tc-charts](EVIDENCE.md#tc-charts)
@@ -5066,6 +5196,8 @@ A signaling protein used as a treatment in trials of immune dysfunction. Some st
 **Distinguish** — Granulocyte colony-stimulating factor is a different protein. A change in a marker does not establish an effect on illness.
 
 Also indexed under · GM-CSF · CSF2
+
+Clinical settings · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [New infections during intensive care](SETTINGS.md#secondary)
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
@@ -5097,6 +5229,8 @@ An intervention for grass pollen allergy studied with natural seasonal exposure 
 
 Also indexed under · grass pollen SCIT · grass pollen SLIT
 
+Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
 Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
 Evidence · [grass-nose](EVIDENCE.md#grass-nose) · [grass-other](EVIDENCE.md#grass-other) · [grass-inhibition](EVIDENCE.md#grass-inhibition) · [gap-markers](EVIDENCE.md#gap-markers) · [gap-onset](EVIDENCE.md#gap-onset) · [gap-symptom](EVIDENCE.md#gap-symptom) · [gap-nose](EVIDENCE.md#gap-nose) · [gap-uri](EVIDENCE.md#gap-uri) · [grass-pediatric](EVIDENCE.md#grass-pediatric)
@@ -5111,6 +5245,8 @@ Streptococcus agalactiae, a bacterial species described in studies of maternal c
 **Distinguish** — Maternal carriage, antibodies in cord blood and invasive disease in the newborn are three distinct observations.
 
 Also indexed under · GBS · Streptococcus agalactiae
+
+Clinical settings · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
 
 Evidence · [gbs-matched-a](EVIDENCE.md#gbs-matched-a) · [gbs-matched-b](EVIDENCE.md#gbs-matched-b) · [gbs-surveillance](EVIDENCE.md#gbs-surveillance)
 
@@ -5144,6 +5280,8 @@ Broader concept · [Malignancy](#is.malignancy)
 
 - Broader category · [MONDO:0002334](https://purl.obolibrary.org/obo/MONDO_0002334) · hematopoietic and lymphoid system neoplasm (2026-12-01, checked 2026-12-27) · The atlas requires malignant disease. The reference includes a broader group of neoplasms.
 
+Clinical settings · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma) · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
 Evidence · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant)
 
 Prior inventory · [P04-H8](INVENTORY.md#p04-h8), [P04-H10](INVENTORY.md#p04-h10), [P05-P14](INVENTORY.md#p05-p14)
@@ -5156,6 +5294,8 @@ Prior inventory · [P04-H8](INVENTORY.md#p04-h8), [P04-H10](INVENTORY.md#p04-h10
 A syndrome of extreme immune activation with uncontrolled activity of macrophages and T cells, arising as an inborn error or secondary to another disease.
 
 - Concept · [MONDO:0015540](https://purl.obolibrary.org/obo/MONDO_0015540) · hemophagocytic syndrome (2026-12-01, checked 2026-12-27) · The syndrome alone does not identify an inherited etiology.
+
+Clinical settings · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [hlh-timing](EVIDENCE.md#hlh-timing) · [hlh-fatal](EVIDENCE.md#hlh-fatal)
 
@@ -5278,6 +5418,8 @@ A vaccine against hepatitis B virus given by injection, so that the antigen is m
 
 **Distinguish** — Oral cholera vaccine
 
+Clinical settings · [Kidney failure and dialysis](SETTINGS.md#renal-replacement) · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine) · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
+
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
 Evidence · [gut-injected](EVIDENCE.md#gut-injected) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [alaska-35](EVIDENCE.md#alaska-35) · [alaska-35-boost](EVIDENCE.md#alaska-35-boost) · [alaska-41](EVIDENCE.md#alaska-41) · [alaska-41-boost](EVIDENCE.md#alaska-41-boost) · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [bee-primary](EVIDENCE.md#bee-primary) · [bee-late](EVIDENCE.md#bee-late) · [bee-registry](EVIDENCE.md#bee-registry) · [mil-hbv-response](EVIDENCE.md#mil-hbv-response) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident)
@@ -5327,6 +5469,8 @@ An inherited disorder associated with insufficient C1 inhibitor quantity or func
 Also indexed under · HAE · hereditary angio-oedema
 
 - Concept · [MONDO:0033946](https://purl.obolibrary.org/obo/MONDO_0033946) · hereditary angioedema with C1Inh deficiency (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -5451,6 +5595,8 @@ Infection with HIV in people who are taking antiretroviral therapy. How far immu
 
 - Broader category · [MONDO:0005109](https://purl.obolibrary.org/obo/MONDO_0005109) · HIV infectious disease (2026-12-01, checked 2026-12-27) · The reference identifies HIV infection. This atlas entry also specifies current antiretroviral therapy.
 
+Clinical settings · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention) · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
+
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
 Evidence · [costop-primary](EVIDENCE.md#costop-primary) · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [costop-malaria](EVIDENCE.md#costop-malaria) · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-follicle](EVIDENCE.md#hiv-follicle) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small) · [themba-count](EVIDENCE.md#themba-count) · [themba-condition](EVIDENCE.md#themba-condition) · [artcc-gain](EVIDENCE.md#artcc-gain) · [artcc-aids](EVIDENCE.md#artcc-aids) · [artcc-current](EVIDENCE.md#artcc-current)
@@ -5532,6 +5678,8 @@ An intervention intended to reduce reactivity to a dust mite allergen in people 
 
 Also indexed under · Mite immunotherapy · HDM immunotherapy
 
+Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
 Evidence · [mite-illness](EVIDENCE.md#mite-illness)
 
 <a id="site.milk"></a>
@@ -5581,6 +5729,8 @@ Also indexed under · hydroxycarbamide
 
 - Ingredient · [RxNorm:5552](https://rxnav.nlm.nih.gov/REST/rxcui/5552/properties.json) · hydroxyurea (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
 
 Evidence · [baby-change](EVIDENCE.md#baby-change) · [baby-sepsis](EVIDENCE.md#baby-sepsis)
@@ -5597,6 +5747,8 @@ A serum IgG concentration below a lower limit set by the source, whatever the ca
 Also indexed under · Hypogammaglobulinemia
 
 Source wording · NZHS: IgG &lt; 7 g/l \[P05-P5\] \| DANISH-CLL-REGISTRY: "low" IgG, &lt;6.1 g/L; the cohort does not use the word \[P05-P6\] \| MGB-RPDR-CLL-NHL: IgG &lt;500 mg/dL \[P05-H6\]
+
+Clinical settings · [Primary antibody deficiencies and replacement](SETTINGS.md#pad) · [Chronic lymphocytic leukemia](SETTINGS.md#cll) · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 
@@ -5617,6 +5769,8 @@ Source wording · FRENCH-SCN-REGISTRY: "Severe chronic primary neutropenia" in a
 
 Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
+Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
 Evidence · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scn-plasma](EVIDENCE.md#scn-plasma)
 
 Prior inventory · [P01-H5](INVENTORY.md#p01-h5), [P01-H7](INVENTORY.md#p01-h7), [P01-H8](INVENTORY.md#p01-h8), [P01-P7](INVENTORY.md#p01-p7), [P01-P10](INVENTORY.md#p01-p10)
@@ -5633,6 +5787,8 @@ A low serum level of one or more IgG subclasses with a normal or near-normal tot
 Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
 
 - Concept · [MONDO:0001901](https://purl.obolibrary.org/obo/MONDO_0001901) · selective IgG subclass deficiency (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -5664,6 +5820,8 @@ Cancer treatment that interferes with inhibitory signaling, including regimens d
 
 Also indexed under · ICI · checkpoint blockade
 
+Clinical settings · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
 Evidence · [ipi-icos](EVIDENCE.md#ipi-icos) · [checkpoint-sites](EVIDENCE.md#checkpoint-sites) · [checkpoint-cd8](EVIDENCE.md#checkpoint-cd8) · [colitis-care](EVIDENCE.md#colitis-care) · [checkpoint-cdi](EVIDENCE.md#checkpoint-cdi) · [checkpoint-overlap](EVIDENCE.md#checkpoint-overlap) · [checkpoint-recurrence](EVIDENCE.md#checkpoint-recurrence) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions)
@@ -5692,6 +5850,8 @@ Use of a measured immune response as part of a prespecified decision in a clinic
 
 **Distinguish** — A marker can be associated with later events yet fail to improve outcomes when used to make decisions.
 
+Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 Evidence · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [lung-strategy](EVIDENCE.md#lung-strategy)
@@ -5718,6 +5878,8 @@ Inflammation of the bowel attributed to immune checkpoint therapy based on clini
 
 Also indexed under · immune-mediated colitis · ICI colitis · irEC
 
+Clinical settings · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
 Evidence · [checkpoint-sites](EVIDENCE.md#checkpoint-sites) · [checkpoint-cd8](EVIDENCE.md#checkpoint-cd8) · [colitis-care](EVIDENCE.md#colitis-care) · [checkpoint-overlap](EVIDENCE.md#checkpoint-overlap)
@@ -5732,6 +5894,8 @@ Regular infusion of IgG pooled from donors, into a vein or under the skin, to su
 **Distinguish** — Own antibody production
 
 Also indexed under · IVIG · Immunoglobulin replacement therapy
+
+Clinical settings · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses) · [Primary antibody deficiencies and replacement](SETTINGS.md#pad) · [Chronic lymphocytic leukemia](SETTINGS.md#cll) · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Replacement in myeloma](ATLAS.md#myeloma-replacement) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -5866,6 +6030,8 @@ A whole-virus varicella-zoster vaccine that cannot replicate, intended for peopl
 
 **Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Live attenuated zoster vaccine
 
+Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination) · [Immune intervention during cancer care](SETTINGS.md#malignancy)
+
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness)
@@ -5882,6 +6048,8 @@ An inborn error of immunity in which the main defect is reduced or absent produc
 **Distinguish** — Hypogammaglobulinaemia; antibody deficiency acquired through another disease or its treatment
 
 Also indexed under · Primary antibody deficiency · PAD
+
+Clinical settings · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
 Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [pad-swabs](EVIDENCE.md#pad-swabs) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [rhino-duration](EVIDENCE.md#rhino-duration) · [nz-response](EVIDENCE.md#nz-response) · [cvid-trough](EVIDENCE.md#cvid-trough)
 
@@ -6196,6 +6364,8 @@ Also indexed under · IBD
 
 - Concept · [MONDO:0005265](https://purl.obolibrary.org/obo/MONDO_0005265) · inflammatory bowel disease (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy) · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
+
 Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout) · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
 Evidence · [gut-dendritic](EVIDENCE.md#gut-dendritic) · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-cell](EVIDENCE.md#clarity-cell) · [clarity-both](EVIDENCE.md#clarity-both) · [clarity-test](EVIDENCE.md#clarity-test) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [swibreg-crp](EVIDENCE.md#swibreg-crp) · [swibreg-first](EVIDENCE.md#swibreg-first) · [swibreg-late](EVIDENCE.md#swibreg-late) · [espresso-periods](EVIDENCE.md#espresso-periods) · [espresso-codes](EVIDENCE.md#espresso-codes)
@@ -6232,6 +6402,8 @@ Broader concept · [Anti-TNF therapy](#pt.anti-tnf-therapy)
 
 - Ingredient · [RxNorm:191831](https://rxnav.nlm.nih.gov/REST/rxcui/191831/properties.json) · infliximab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
 Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 
 Evidence · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-cell](EVIDENCE.md#clarity-cell) · [clarity-both](EVIDENCE.md#clarity-both) · [clarity-test](EVIDENCE.md#clarity-test) · [clarity-admissions](EVIDENCE.md#clarity-admissions)
@@ -6246,6 +6418,8 @@ Influenza can be a specified stimulus, laboratory detection or an illness meetin
 **Distinguish** — A surveillance episode and symptomatic laboratory-confirmed illness use different populations.
 
 Also indexed under · Flu · Influenza illness
+
+Clinical settings · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [From effector to memory state](ATLAS.md#effector-memory) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators) · [Cellular memory and symptoms](ATLAS.md#influenza-recall) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
@@ -6282,6 +6456,8 @@ An inborn complement disorder described in studies of inflammatory disease and i
 Also indexed under · C1q deficiency
 
 - Concept · [MONDO:0013343](https://purl.obolibrary.org/obo/MONDO_0013343) · C1Q deficiency (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Inherited C1q deficiency](SETTINGS.md#c1q)
 
 Evidence · [c1q-history](EVIDENCE.md#c1q-history)
 
@@ -6472,6 +6648,8 @@ Administration of interferon gamma as a treatment in human studies.
 
 Also indexed under · IFN gamma therapy
 
+Clinical settings · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
+
 Evidence · [cgd-function](EVIDENCE.md#cgd-function) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cgd-repeats](EVIDENCE.md#cgd-repeats)
 
 <a id="read.igra"></a>
@@ -6610,6 +6788,8 @@ An externally supplied cytokine studied here for its effect on circulating lymph
 
 Also indexed under · IL-2 · Interleukin 2
 
+Clinical settings · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
 Evidence · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [il2-proliferation](EVIDENCE.md#il2-proliferation) · [il2-selected](EVIDENCE.md#il2-selected) · [il2-marker](EVIDENCE.md#il2-marker) · [il2-functional](EVIDENCE.md#il2-functional)
@@ -6724,6 +6904,8 @@ Disease attributed to group B streptococcus at a normally sterile site in a youn
 
 Also indexed under · Invasive GBS disease
 
+Clinical settings · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
+
 Questions · [Antibody function at birth](ATLAS.md#cord-function)
 
 Evidence · [gbs-matched-a](EVIDENCE.md#gbs-matched-a) · [gbs-matched-b](EVIDENCE.md#gbs-matched-b) · [gbs-surveillance](EVIDENCE.md#gbs-surveillance)
@@ -6771,6 +6953,8 @@ Also indexed under · immune dysregulation, polyendocrinopathy, enteropathy, X-l
 
 - Concept · [MONDO:0010580](https://purl.obolibrary.org/obo/MONDO_0010580) · immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
+
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
 Evidence · [ipex-suppression](EVIDENCE.md#ipex-suppression) · [ipex-treatment](EVIDENCE.md#ipex-treatment) · [ipex-enteropathy](EVIDENCE.md#ipex-enteropathy) · [ipex-infections](EVIDENCE.md#ipex-infections) · [ipex-transplant](EVIDENCE.md#ipex-transplant)
@@ -6809,6 +6993,8 @@ A small-molecule drug that inhibits one or more Janus kinases and so blocks sign
 **Distinguish** — Dupilumab (anti-IL-4 receptor α)
 
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
+
+Clinical settings · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
 Evidence · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday)
 
@@ -6881,6 +7067,8 @@ Also indexed under · hemodialysis · haemodialysis
 
 - Broader category · [MONDO:0004375](https://purl.obolibrary.org/obo/MONDO_0004375) · end stage renal failure (2026-12-01, checked 2026-12-27) · The disease term omits current dialysis treatment.
 
+Clinical settings · [Kidney failure and dialysis](SETTINGS.md#renal-replacement) · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
+
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence) · [Recovery after illness](ATLAS.md#clinical-recovery)
 
 Evidence · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [home-dialysis](EVIDENCE.md#home-dialysis) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-as04](EVIDENCE.md#dialysis-as04) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding) · [renal-care-binding](EVIDENCE.md#renal-care-binding) · [renal-care-matched](EVIDENCE.md#renal-care-matched) · [renal-care-later](EVIDENCE.md#renal-care-later) · [renal-care-december](EVIDENCE.md#renal-care-december) · [dci-binding](EVIDENCE.md#dci-binding) · [dci-diagnoses](EVIDENCE.md#dci-diagnoses) · [dci-severe](EVIDENCE.md#dci-severe) · [imperial-response](EVIDENCE.md#imperial-response) · [imperial-repeats](EVIDENCE.md#imperial-repeats) · [imperial-illness](EVIDENCE.md#imperial-illness) · [imperial-levels](EVIDENCE.md#imperial-levels)
@@ -6895,6 +7083,8 @@ A person with a kidney graft. Immune treatment, preventive care and prior exposu
 **Distinguish** — Transplant status does not specify the treatment regimen, baseline function or infection history.
 
 Also indexed under · Renal transplant · KTR · Kidney transplantation
+
+Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv) · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course) · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care) · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Cell response and later disease](ATLAS.md#transplant-response) · [Recovery after illness](ATLAS.md#clinical-recovery)
 
@@ -7033,6 +7223,8 @@ Also indexed under · LAD-I · LAD1 · CD18 deficiency
 
 - Concept · [MONDO:0007293](https://purl.obolibrary.org/obo/MONDO_0007293) · leukocyte adhesion deficiency 1 (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
 Evidence · [lad-count](EVIDENCE.md#lad-count) · [lad-skin](EVIDENCE.md#lad-skin) · [lad-pneumonia](EVIDENCE.md#lad-pneumonia) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad-india-chest](EVIDENCE.md#lad-india-chest)
@@ -7127,6 +7319,8 @@ An antibody targeting BDCA2 studied in systemic and cutaneous lupus.
 
 Also indexed under · BIIB059
 
+Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
+
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
 Evidence · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [lilac-joints](EVIDENCE.md#lilac-joints) · [lilac-infections](EVIDENCE.md#lilac-infections) · [lilac-registry](EVIDENCE.md#lilac-registry)
@@ -7139,6 +7333,8 @@ Evidence · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lila
 A vaccine containing live, weakened varicella-zoster virus.
 
 **Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Inactivated varicella-zoster virus vaccine
+
+Clinical settings · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
@@ -7243,6 +7439,8 @@ Receipt of a donor lung or lungs. Immune history, treatment and follow-up can di
 
 Also indexed under · Lung allograft recipient · LTx recipient
 
+Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 Evidence · [lung-assay-visits](EVIDENCE.md#lung-assay-visits) · [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv) · [lung-strategy](EVIDENCE.md#lung-strategy) · [lung-five-month](EVIDENCE.md#lung-five-month) · [lung-assay-agreement](EVIDENCE.md#lung-assay-agreement) · [lung-paired-sites](EVIDENCE.md#lung-paired-sites) · [lung-dual-test](EVIDENCE.md#lung-dual-test)
@@ -7310,6 +7508,8 @@ A malignancy of lymphocytes arising in lymphoid tissue; includes Hodgkin and non
 Broader concept · [Haematological malignancy](#is.haematological-malignancy)
 
 - Concept · [MONDO:0005062](https://purl.obolibrary.org/obo/MONDO_0005062) · lymphoma (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
 Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis)
 
@@ -7585,6 +7785,8 @@ Vaccination of a pregnant participant with immune and clinical follow-up that ma
 
 Also indexed under · IIV3 in pregnancy
 
+Clinical settings · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
 Evidence · [mali-titer](EVIDENCE.md#mali-titer) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-cord](EVIDENCE.md#nepal-cord) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-titers](EVIDENCE.md#sa-titers) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [pooled-flu-pair](EVIDENCE.md#pooled-flu-pair) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease)
@@ -7599,6 +7801,8 @@ Vaccination during pregnancy studied through the parent’s immune response and 
 **Distinguish** — An antibody administered directly to an infant is a distinct intervention with a different time origin.
 
 Also indexed under · RSVpreF · MATISSE
+
+Clinical settings · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
@@ -7643,6 +7847,8 @@ An oral drug that blocks the chemokine receptor CXCR4 and so releases neutrophil
 
 - Ingredient · [RxNorm:2684021](https://rxnav.nlm.nih.gov/REST/rxcui/2684021/properties.json) · mavorixafor (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [WHIM syndrome](SETTINGS.md#whim)
+
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 Evidence · [whim-count](EVIDENCE.md#whim-count) · [whim-lymph](EVIDENCE.md#whim-lymph) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score)
@@ -7676,6 +7882,8 @@ A viral illness studied here in relation to prior immune memory and subsequent h
 **Distinguish** — Having measles, showing a change in a blood marker and developing a later unrelated illness are separate events.
 
 Also indexed under · rubeola
+
+Clinical settings · [Clinical history after measles](SETTINGS.md#post-measles) · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles) · [Antibody before and after illness](ATLAS.md#measles-paired)
 
@@ -7819,6 +8027,8 @@ A vaccine exposure used in studies of antibody persistence and recall. Prior con
 
 Also indexed under · MenC vaccine · MCC vaccine
 
+Clinical settings · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
+
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
 Evidence · [menc-child](EVIDENCE.md#menc-child) · [menc-adolescent](EVIDENCE.md#menc-adolescent) · [menc-breakthrough](EVIDENCE.md#menc-breakthrough) · [menc-recall](EVIDENCE.md#menc-recall)
@@ -7851,6 +8061,8 @@ Also indexed under · MTX
 
 - Ingredient · [RxNorm:6851](https://rxnav.nlm.nih.gov/REST/rxcui/6851/properties.json) · methotrexate (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
 
 Evidence · [vroom-interim](EVIDENCE.md#vroom-interim) · [vroom-binding](EVIDENCE.md#vroom-binding) · [vroom-later](EVIDENCE.md#vroom-later) · [vroom-activity](EVIDENCE.md#vroom-activity) · [vroom-flare](EVIDENCE.md#vroom-flare) · [vroom-infections](EVIDENCE.md#vroom-infections) · [vroom-hospital](EVIDENCE.md#vroom-hospital) · [berlin-activity](EVIDENCE.md#berlin-activity) · [rheum-conversion](EVIDENCE.md#rheum-conversion) · [rheum-activity](EVIDENCE.md#rheum-activity)
@@ -7865,6 +8077,8 @@ A glucocorticoid studied for its effects on inflammation during illness.
 **Distinguish** — Different steroids, clinical indications and enrolled populations limit comparisons across trials.
 
 - Ingredient · [RxNorm:6902](https://rxnav.nlm.nih.gov/REST/rxcui/6902/properties.json) · methylprednisolone (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
 Evidence · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [metcovid-volume](EVIDENCE.md#metcovid-volume)
 
@@ -7881,6 +8095,8 @@ Also indexed under · MKD · HIDS
 
 - Concept · [MONDO:0017708](https://purl.obolibrary.org/obo/MONDO_0017708) · mevalonate kinase deficiency (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Evidence · [mkd-control](EVIDENCE.md#mkd-control) · [mkd-infections](EVIDENCE.md#mkd-infections)
@@ -7895,6 +8111,8 @@ Immunization with an influenza vaccine containing an oil-in-water adjuvant inten
 **Distinguish** — Comparisons with another active vaccine estimate relative efficacy. They do not measure efficacy against no vaccination.
 
 Also indexed under · MF59 · Adjuvanted influenza vaccine
+
+Clinical settings · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
@@ -7929,6 +8147,8 @@ An inherited disorder with impaired expression of class II antigen-presenting mo
 Also indexed under · MHC-II deficiency · Bare lymphocyte syndrome type II
 
 - Concept · [MONDO:0008855](https://purl.obolibrary.org/obo/MONDO_0008855) · MHC class II deficiency (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Deficient expression of MHC class II](SETTINGS.md#presentation)
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
@@ -8120,6 +8340,8 @@ Broader concept · [Haematological malignancy](#is.haematological-malignancy)
 
 - Concept · [MONDO:0009693](https://purl.obolibrary.org/obo/MONDO_0009693) · plasma cell myeloma (2026-12-01, checked 2026-12-27) · Human plasma cell myeloma.
 
+Clinical settings · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma) · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning) · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 Evidence · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier)
@@ -8138,6 +8360,8 @@ A chronic immune-mediated disorder of the central nervous system. Its clinical f
 Also indexed under · MS · Relapsing multiple sclerosis
 
 - Concept · [MONDO:0005301](https://purl.obolibrary.org/obo/MONDO_0005301) · multiple sclerosis (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
@@ -8446,6 +8670,8 @@ Also indexed under · RSV monoclonal antibody · Passive RSV immunization
 
 - Ingredient · [RxNorm:2642401](https://rxnav.nlm.nih.gov/REST/rxcui/2642401/properties.json) · nirsevimab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Infant passive immunization](SETTINGS.md#infant-passive)
+
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe) · [snds-rsv](EVIDENCE.md#snds-rsv) · [snds-care](EVIDENCE.md#snds-care) · [snds-one-year](EVIDENCE.md#snds-one-year) · [snds-second](EVIDENCE.md#snds-second) · [snds-next-birth](EVIDENCE.md#snds-next-birth) · [snds-other](EVIDENCE.md#snds-other)
@@ -8579,6 +8805,8 @@ Also indexed under · Anti-CD20 therapy
 
 - Ingredient · [RxNorm:1876366](https://rxnav.nlm.nih.gov/REST/rxcui/1876366/properties.json) · ocrelizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
+
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
 Evidence · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [ms-polysaccharide](EVIDENCE.md#ms-polysaccharide) · [ms-serious](EVIDENCE.md#ms-serious) · [ms-ig](EVIDENCE.md#ms-ig) · [ms-ig-classes](EVIDENCE.md#ms-ig-classes)
@@ -8622,6 +8850,8 @@ A monoclonal antibody directed against free IgE. Studies examine effects on free
 
 - Ingredient · [RxNorm:302379](https://rxnav.nlm.nih.gov/REST/rxcui/302379/properties.json) · omalizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
+
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
 Evidence · [mast-receptor](EVIDENCE.md#mast-receptor) · [mast-return](EVIDENCE.md#mast-return) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [prose-surface](EVIDENCE.md#prose-surface) · [prose-flares](EVIDENCE.md#prose-flares) · [prose-illness](EVIDENCE.md#prose-illness)
@@ -8636,6 +8866,8 @@ A cord blood graft containing an expanded progenitor cell component alongside ot
 **Distinguish** — The comparison between grafts changes more than the number of circulating neutrophils. It cannot isolate the effect of an individual cell type.
 
 Also indexed under · NiCord · Omisirge
+
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
@@ -8935,6 +9167,8 @@ A form of keratinocyte growth factor studied for protection of oral epithelium d
 
 - Ingredient · [RxNorm:196319](https://rxnav.nlm.nih.gov/REST/rxcui/196319/properties.json) · palifermin (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Evidence · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain)
@@ -8964,6 +9198,8 @@ An acquired blood disorder in which some circulating cells have impaired protect
 Also indexed under · PNH · paroxysmal nocturnal haemoglobinuria
 
 - Concept · [MONDO:0100244](https://purl.obolibrary.org/obo/MONDO_0100244) · paroxysmal nocturnal hemoglobinuria (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -9013,6 +9249,8 @@ Also indexed under · peanut hypersensitivity
 
 - Broader category · [MONDO:0700226](https://purl.obolibrary.org/obo/MONDO_0700226) · food allergy (2026-12-01, checked 2026-12-27) · The atlas term specifies clinical reactivity to peanut.
 
+Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 Evidence · [leap-serum](EVIDENCE.md#leap-serum) · [leap-negative](EVIDENCE.md#leap-negative) · [leap-positive](EVIDENCE.md#leap-positive) · [leap-specificity](EVIDENCE.md#leap-specificity) · [leap-avoidance](EVIDENCE.md#leap-avoidance) · [leap-teen](EVIDENCE.md#leap-teen) · [palisade-challenge](EVIDENCE.md#palisade-challenge) · [palisade-events](EVIDENCE.md#palisade-events) · [poised-early](EVIDENCE.md#poised-early) · [poised-late](EVIDENCE.md#poised-late) · [poised-basophils](EVIDENCE.md#poised-basophils) · [palisade-uri](EVIDENCE.md#palisade-uri) · [palisade-ge](EVIDENCE.md#palisade-ge)
@@ -9027,6 +9265,8 @@ An intervention studied in people already diagnosed with peanut allergy to asses
 **Distinguish** — The threshold during treatment and a later challenge after withdrawal are distinct endpoints.
 
 Also indexed under · peanut OIT
+
+Clinical settings · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -9045,6 +9285,8 @@ Also indexed under · Pegylated G-CSF
 
 - Ingredient · [RxNorm:338036](https://rxnav.nlm.nih.gov/REST/rxcui/338036/properties.json) · pegfilgrastim (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
+
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
 Evidence · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit)
@@ -9059,6 +9301,8 @@ A preventive antibacterial intervention evaluated in children with sickle cell a
 **Distinguish** — The timing of starting prevention and the decision to continue it after earlier preventive care are different study questions.
 
 Also indexed under · penicillin V
+
+Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
@@ -9371,6 +9615,8 @@ Also indexed under · psoriasis vulgaris
 
 - Broader category · [MONDO:0005083](https://purl.obolibrary.org/obo/MONDO_0005083) · psoriasis (2026-12-01, checked 2026-12-27) · The studies here specify plaque psoriasis.
 
+Clinical settings · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
+
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
 Evidence · [psoriasis-skin](EVIDENCE.md#psoriasis-skin) · [psoriasis-clear](EVIDENCE.md#psoriasis-clear) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort)
@@ -9478,6 +9724,8 @@ A genus of protozoan parasites, carried by mosquitoes, that infect human red blo
 
 **Distinguish** — Clinical malaria (fever plus parasitaemia); Malaria
 
+Clinical settings · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria) · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)
+
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort) · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
 Evidence · [costop-malaria](EVIDENCE.md#costop-malaria) · [rtss-clinical](EVIDENCE.md#rtss-clinical) · [rtss-severe](EVIDENCE.md#rtss-severe) · [junju-mbc](EVIDENCE.md#junju-mbc) · [junju-serum](EVIDENCE.md#junju-serum) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [falciparum-creatinine](EVIDENCE.md#falciparum-creatinine) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [knowlesi-creatinine](EVIDENCE.md#knowlesi-creatinine) · [knowlesi-aki](EVIDENCE.md#knowlesi-aki) · [uganda-density](EVIDENCE.md#uganda-density) · [uganda-temperature](EVIDENCE.md#uganda-temperature) · [uganda-illness](EVIDENCE.md#uganda-illness) · [mali-detection](EVIDENCE.md#mali-detection) · [mali-illness](EVIDENCE.md#mali-illness) · [costop-episodes](EVIDENCE.md#costop-episodes) · [costop-first](EVIDENCE.md#costop-first) · [costop-small](EVIDENCE.md#costop-small)
@@ -9494,6 +9742,8 @@ A pneumococcal vaccine in which capsular polysaccharides are linked to a carrier
 **Distinguish** — Pneumococcal polysaccharide vaccine
 
 Broader concept · [Pneumococcal vaccine](#pt.pneumococcal-vaccine)
+
+Clinical settings · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
@@ -9538,6 +9788,8 @@ Prior inventory · [P05-H5](INVENTORY.md#p05-h5)
 
 A vaccine against capsular types of Streptococcus pneumoniae, of either the conjugate or the plain polysaccharide kind.
 
+Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
 Evidence · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [hct-ipd](EVIDENCE.md#hct-ipd)
 
 Prior inventory · [P05-P13](INVENTORY.md#p05-p13)
@@ -9563,6 +9815,8 @@ Evidence · [xhigm-pneumocystis](EVIDENCE.md#xhigm-pneumocystis)
 Infection of the lung tissue, counted as a clinical syndrome whatever the organism.
 
 **Distinguish** — Upper respiratory tract infection
+
+Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
 Questions · [Responses after tissue injury](ATLAS.md#surgery-response) · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
@@ -9673,6 +9927,8 @@ Also indexed under · PTLD · post-TB lung disease
 
 Broader concept · [Mycobacterium tuberculosis](#og.mycobacterium-tuberculosis)
 
+Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
 Evidence · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [blantyre-imaging](EVIDENCE.md#blantyre-imaging) · [blantyre-average](EVIDENCE.md#blantyre-average) · [blantyre-individual](EVIDENCE.md#blantyre-individual) · [uganda-walk](EVIDENCE.md#uganda-walk) · [uganda-symptoms](EVIDENCE.md#uganda-symptoms)
@@ -9705,6 +9961,8 @@ A systemic glucocorticoid studied in inflammatory conditions and acute respirato
 
 - Ingredient · [RxNorm:8640](https://rxnav.nlm.nih.gov/REST/rxcui/8640/properties.json) · prednisone (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
 Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [step-relapse](EVIDENCE.md#step-relapse) · [step-later](EVIDENCE.md#step-later) · [step-mortality](EVIDENCE.md#step-mortality)
 
 <a id="pt.preemptive"></a>
@@ -9715,6 +9973,8 @@ Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.
 A trial policy in which surveillance for evidence of infection informs the decision to start treatment.
 
 **Distinguish** — It differs from routine prophylaxis and from treatment begun after symptoms. The effects of a policy include testing and follow-up as well as drug exposure.
+
+Clinical settings · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
 Evidence · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease)
 
@@ -9810,6 +10070,8 @@ Also indexed under · PCD
 
 - Concept · [MONDO:0016575](https://purl.obolibrary.org/obo/MONDO_0016575) · primary ciliary dyskinesia (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 Evidence · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-care](EVIDENCE.md#pcd-care) · [pcd-detections](EVIDENCE.md#pcd-detections)
@@ -9825,6 +10087,8 @@ Episodes recorded before evaluation of the tonsils. The history can contribute t
 
 Also indexed under · Recurrent tonsillitis · Recurrent throat infection
 
+Clinical settings · [Recurrent tonsillitis and surgical referral](SETTINGS.md#tonsil-history)
+
 Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 
 Evidence · [tonsil-episodes](EVIDENCE.md#tonsil-episodes) · [tonsil-history-two](EVIDENCE.md#tonsil-history-two)
@@ -9837,6 +10101,8 @@ Evidence · [tonsil-episodes](EVIDENCE.md#tonsil-episodes) · [tonsil-history-tw
 Having been infected with varicella-zoster virus in the past, so that the virus persists in latent form and virus-specific memory exists. The state from which herpes zoster can arise.
 
 **Distinguish** — Herpes zoster; Reactivation of a latent infection
+
+Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
 Evidence · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
@@ -10272,6 +10538,8 @@ Evidence · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [subclass-late](EVIDENCE.md#
 A non-live vaccine containing glycoprotein E of varicella-zoster virus with an adjuvant, given to raise immunity to the virus.
 
 **Distinguish** — Inactivated varicella-zoster virus vaccine; Live attenuated zoster vaccine
+
+Clinical settings · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination) · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
 Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
@@ -10798,6 +11066,8 @@ A respiratory virus studied through antibody measurements, laboratory-confirmed 
 
 Also indexed under · RSV · RSV-associated admission
 
+Clinical settings · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response) · [Infant passive immunization](SETTINGS.md#infant-passive) · [Respiratory surveillance at different ages](SETTINGS.md#rsv-course)
+
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons) · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
 Evidence · [rsv-neutralization](EVIDENCE.md#rsv-neutralization) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [matisse-transfer](EVIDENCE.md#matisse-transfer) · [matisse-maternal](EVIDENCE.md#matisse-maternal) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [kilifi-activity](EVIDENCE.md#kilifi-activity) · [kilifi-recall](EVIDENCE.md#kilifi-recall) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [kilifi-severe](EVIDENCE.md#kilifi-severe) · [rsv-serum-decay](EVIDENCE.md#rsv-serum-decay) · [rsv-older-cases](EVIDENCE.md#rsv-older-cases) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe) · [neonatal-rsv](EVIDENCE.md#neonatal-rsv) · [rsv-baseline-selection](EVIDENCE.md#rsv-baseline-selection) · [snds-rsv](EVIDENCE.md#snds-rsv) · [snds-care](EVIDENCE.md#snds-care) · [snds-one-year](EVIDENCE.md#snds-one-year) · [snds-second](EVIDENCE.md#snds-second) · [snds-next-birth](EVIDENCE.md#snds-next-birth)
@@ -11022,6 +11292,8 @@ Also indexed under · RA
 
 - Concept · [MONDO:0008383](https://purl.obolibrary.org/obo/MONDO_0008383) · rheumatoid arthritis (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
 Evidence · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [ariaa-mri](EVIDENCE.md#ariaa-mri) · [apippra-primary](EVIDENCE.md#apippra-primary) · [apippra-alto](EVIDENCE.md#apippra-alto) · [rheum-conversion](EVIDENCE.md#rheum-conversion) · [rheum-activity](EVIDENCE.md#rheum-activity)
@@ -11142,6 +11414,8 @@ Also indexed under · RTX · anti-CD20
 
 - Ingredient · [RxNorm:121191](https://rxnav.nlm.nih.gov/REST/rxcui/121191/properties.json) · rituximab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid) · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
+
 Questions · [Symptoms and gland function](ATLAS.md#gland-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
 Evidence · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [tractiss-response](EVIDENCE.md#tractiss-response) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness) · [tractiss-flow](EVIDENCE.md#tractiss-flow) · [tractiss-systemic](EVIDENCE.md#tractiss-systemic) · [tractiss-events](EVIDENCE.md#tractiss-events)
@@ -11156,6 +11430,8 @@ A preventive immunization studied in children for its effects on malaria illness
 **Distinguish** — A trial of an initial series and a later booster must preserve the assigned comparison and time since vaccination.
 
 Also indexed under · RTS,S/AS01 · RTS,S/AS01E
+
+Clinical settings · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
 
@@ -11230,6 +11506,8 @@ Evidence · [vroom-infections](EVIDENCE.md#vroom-infections)
 
 A vaccine that delivers messenger RNA coding for the spike protein of SARS-CoV-2.
 
+Clinical settings · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
 Evidence · [saliva-iga](EVIDENCE.md#saliva-iga) · [mrna-node](EVIDENCE.md#mrna-node) · [graft-node](EVIDENCE.md#graft-node) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [pad-serology](EVIDENCE.md#pad-serology) · [pad-cellular](EVIDENCE.md#pad-cellular)
 
 Prior inventory · [P05-H2](INVENTORY.md#p05-h2), [P05-H7](INVENTORY.md#p05-h7)
@@ -11258,6 +11536,8 @@ A vaccine against the influenza strains expected to circulate in a season.
 
 Also indexed under · Flu vaccine
 
+Clinical settings · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine) · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [From enzyme activity to later illness](ATLAS.md#cellular-readouts) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 Evidence · [node-tfh](EVIDENCE.md#node-tfh) · [node-binding](EVIDENCE.md#node-binding) · [node-overlap](EVIDENCE.md#node-overlap) · [node-persistence](EVIDENCE.md#node-persistence) · [node-affinity](EVIDENCE.md#node-affinity) · [cvid-serology](EVIDENCE.md#cvid-serology) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [cvid-memory](EVIDENCE.md#cvid-memory) · [hiv-hai](EVIDENCE.md#hiv-hai) · [hiv-flu](EVIDENCE.md#hiv-flu) · [node-yield](EVIDENCE.md#node-yield) · [node-b-yield](EVIDENCE.md#node-b-yield) · [node-all-lineages](EVIDENCE.md#node-all-lineages) · [hiv-follicle](EVIDENCE.md#hiv-follicle) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [node-evolution](EVIDENCE.md#node-evolution) · [adcc-older](EVIDENCE.md#adcc-older) · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [xla-response](EVIDENCE.md#xla-response) · [newdiabetes-influenza](EVIDENCE.md#newdiabetes-influenza) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [flu-age-persist](EVIDENCE.md#flu-age-persist) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [flu-age-serum](EVIDENCE.md#flu-age-serum) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [mf-first](EVIDENCE.md#mf-first) · [mf-second](EVIDENCE.md#mf-second) · [mf-all](EVIDENCE.md#mf-all) · [mf-cases](EVIDENCE.md#mf-cases) · [mf-young](EVIDENCE.md#mf-young) · [mf-relative](EVIDENCE.md#mf-relative) · [mepari-vaccine](EVIDENCE.md#mepari-vaccine) · [granzyme-change](EVIDENCE.md#granzyme-change) · [granzyme-later](EVIDENCE.md#granzyme-later) · [four-season-titer](EVIDENCE.md#four-season-titer) · [four-season-illness](EVIDENCE.md#four-season-illness) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme) · [node-two-years](EVIDENCE.md#node-two-years) · [node-t-overlap](EVIDENCE.md#node-t-overlap) · [canada-hai](EVIDENCE.md#canada-hai) · [canada-influenza](EVIDENCE.md#canada-influenza) · [uptake-antibodies](EVIDENCE.md#uptake-antibodies) · [uptake-illness](EVIDENCE.md#uptake-illness) · [clinic-cd4](EVIDENCE.md#clinic-cd4) · [clinic-symptoms](EVIDENCE.md#clinic-symptoms) · [clinic-influenza](EVIDENCE.md#clinic-influenza)
@@ -11275,6 +11555,8 @@ An infection recorded after an initial illness or admission according to the stu
 
 Also indexed under · nosocomial infection · hospital-acquired infection
 
+Clinical settings · [New infections during intensive care](SETTINGS.md#secondary)
+
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin) · [mott-illness](EVIDENCE.md#mott-illness) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [icu-myeloid-illness](EVIDENCE.md#icu-myeloid-illness) · [icu-regulatory-first-cases](EVIDENCE.md#icu-regulatory-first-cases) · [infect-outcomes](EVIDENCE.md#infect-outcomes) · [infect-treg](EVIDENCE.md#infect-treg) · [infect-early](EVIDENCE.md#infect-early) · [infect-later](EVIDENCE.md#infect-later)
@@ -11289,6 +11571,8 @@ An antibody against IL-17A evaluated here as an active comparator in plaque psor
 **Distinguish** — The comparator has biological activity. Event rates cannot be interpreted as those of untreated disease.
 
 - Ingredient · [RxNorm:1599788](https://rxnav.nlm.nih.gov/REST/rxcui/1599788/properties.json) · secukinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
@@ -11339,6 +11623,8 @@ Also indexed under · SIgAD · selective immunoglobulin A deficiency
 
 - Concept · [MONDO:0001341](https://purl.obolibrary.org/obo/MONDO_0001341) · selective IgA deficiency disease (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Selective IgA deficiency](SETTINGS.md#iga)
+
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 Evidence · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [siga-registry](EVIDENCE.md#siga-registry)
@@ -11351,6 +11637,8 @@ Evidence · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENC
 A severe systemic illness caused by infection, or organisms in the blood with illness, as a source uses either word.
 
 **Distinguish** — Death from sepsis; Blood culture drawn (proxy for infection)
+
+Clinical settings · [New infections during intensive care](SETTINGS.md#secondary) · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response) · [Splenic filtration](ATLAS.md#splenic-filter) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
@@ -11504,6 +11792,8 @@ A marked reduction in hemoglobin during illness, defined by a study threshold or
 
 Also indexed under · severe anaemia
 
+Clinical settings · [Children returning home after severe illness](SETTINGS.md#postdischarge)
+
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
 Evidence · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pdmc-status](EVIDENCE.md#pdmc-status) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi)
@@ -11522,6 +11812,8 @@ Also indexed under · SCN
 Source wording · DALE1993-SCN-RCT: ANC below 0.5 × 10^9/L with recurrent infections, due to idiopathic, cyclic or congenital neutropenia \[P01-P1\] \| DALE1993-SCN-RCT: G-CSF label: ANC below 500/mm3 on three occasions in 6 months, or 5 consecutive days per cycle in cyclic neutropenia \[P01-H3\]
 
 - Concept · [MONDO:1060264](https://purl.obolibrary.org/obo/MONDO_1060264) · severe chronic neutropenia (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
@@ -11542,6 +11834,8 @@ Also indexed under · SCID
 
 - Concept · [MONDO:0015974](https://purl.obolibrary.org/obo/MONDO_0015974) · severe combined immunodeficiency (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
+
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
 Evidence · [trec-screen](EVIDENCE.md#trec-screen) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [scid-survival](EVIDENCE.md#scid-survival) · [scid-diversity](EVIDENCE.md#scid-diversity) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [graft-late](EVIDENCE.md#graft-late)
@@ -11558,6 +11852,8 @@ Severe chronic neutropenia present from early life and caused by an inherited or
 Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 - Concept · [MONDO:0018542](https://purl.obolibrary.org/obo/MONDO_0018542) · severe congenital neutropenia (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
 Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [french-sepsis](EVIDENCE.md#french-sepsis) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental)
 
@@ -11609,6 +11905,8 @@ An inherited hemoglobin disorder in which splenic dysfunction can begin during i
 Also indexed under · sickle cell anaemia · HbSS · SCA
 
 - Broader category · [MONDO:0011382](https://purl.obolibrary.org/obo/MONDO_0011382) · sickle cell disease (2026-12-01, checked 2026-12-27) · This term names sickle cell anemia. The external code covers several sickling disorders.
+
+Clinical settings · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
@@ -11684,6 +11982,8 @@ A systemic autoimmune disorder that often reduces secretion from salivary and la
 Also indexed under · Sjögren syndrome · Sjögren’s syndrome · Sjogren · primary Sjogren syndrome · sicca
 
 - Concept · [MONDO:0010030](https://purl.obolibrary.org/obo/MONDO_0010030) · Sjogren syndrome (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Symptoms and gland function](ATLAS.md#gland-response)
 
@@ -11811,6 +12111,8 @@ Receipt of an organ such as a kidney, lung or liver. Studies may begin follow-up
 
 Also indexed under · Solid organ recipient · SOT
 
+Clinical settings · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
 Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 Evidence · [ch-sot-burden](EVIDENCE.md#ch-sot-burden) · [ch-sot-people](EVIDENCE.md#ch-sot-people) · [ch-sot-icu](EVIDENCE.md#ch-sot-icu) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths)
@@ -11825,6 +12127,8 @@ A cancer of a solid organ in a person receiving cytotoxic chemotherapy, which lo
 **Distinguish** — Haematological malignancy
 
 Broader concept · [Malignancy](#is.malignancy)
+
+Clinical settings · [Immune intervention during cancer care](SETTINGS.md#malignancy) · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
@@ -11857,6 +12161,8 @@ Donated blood-forming cells can come from bone marrow, circulating blood or cord
 **Distinguish** — Differences in graft composition, subsequent care and cell recovery cannot be separated by the source comparison alone.
 
 Also indexed under · Graft source · Donor stem cell source
+
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
@@ -11900,6 +12206,8 @@ Impaired antibody responses to selected antigens despite preserved overall immun
 Also indexed under · impaired polysaccharide responsiveness · SPAD · specific polysaccharide antibody deficiency
 
 - Example · [MONDO:0019093](https://purl.obolibrary.org/obo/MONDO_0019093) · immunodeficiency due to selective anti-polysaccharide antibody deficiency (2026-12-01, checked 2026-12-27) · This identifier specifies impaired responses to polysaccharides. Study definitions and the antigens tested can differ.
+
+Clinical settings · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -12038,6 +12346,8 @@ Also indexed under · Allo-HCT · Allogeneic stem cell transplant
 
 Broader concept · [State after haematopoietic stem cell transplantation](#is.after-hsct)
 
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv) · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
 Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood) · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [Natural killer cell recovery](ATLAS.md#nk-recovery) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
 Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [graft-infection](EVIDENCE.md#graft-infection) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [scid-survival](EVIDENCE.md#scid-survival) · [scid-diversity](EVIDENCE.md#scid-diversity) · [skin-origin](EVIDENCE.md#skin-origin) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cord-neutrophils](EVIDENCE.md#cord-neutrophils) · [cord-lymphocytes](EVIDENCE.md#cord-lymphocytes) · [cord-infection](EVIDENCE.md#cord-infection) · [zoe-donor](EVIDENCE.md#zoe-donor) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant) · [park-ifd](EVIDENCE.md#park-ifd) · [marrow-anc](EVIDENCE.md#marrow-anc) · [marrow-fever](EVIDENCE.md#marrow-fever) · [marrow-antibiotics](EVIDENCE.md#marrow-antibiotics) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality)
@@ -12057,6 +12367,8 @@ Also indexed under · Auto-HSCT · Autologous stem cell transplant
 
 Broader concept · [State after haematopoietic stem cell transplantation](#is.after-hsct)
 
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning) · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [gut-citrulline](EVIDENCE.md#gut-citrulline) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-course](EVIDENCE.md#zoe-course) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [park-ifd](EVIDENCE.md#park-ifd)
@@ -12073,6 +12385,8 @@ The period after a person's blood-forming system has been rebuilt from infused s
 **Distinguish** — solid organ transplantation
 
 Also indexed under · HSCT · Hematopoietic stem cell transplantation
+
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic) · [Early preventive care after transplantation](SETTINGS.md#hct-prevent) · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
 Evidence · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [park-ifd](EVIDENCE.md#park-ifd) · [park-switch](EVIDENCE.md#park-switch) · [park-survival](EVIDENCE.md#park-survival) · [lenograstim-anc](EVIDENCE.md#lenograstim-anc) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness)
 
@@ -12407,6 +12721,8 @@ Treatment with a glucocorticoid acting throughout the body. These drugs can chan
 
 Also indexed under · systemic corticosteroids · prednisolone · glucocorticoids
 
+Clinical settings · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint) · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context) · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Inflammation, survival and lung function](ATLAS.md#acute-survival) · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
 Evidence · [tb-controls](EVIDENCE.md#tb-controls) · [tb-screens](EVIDENCE.md#tb-screens) · [tb-pair](EVIDENCE.md#tb-pair) · [colitis-care](EVIDENCE.md#colitis-care) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [phosp-steroids](EVIDENCE.md#phosp-steroids) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [step-relapse](EVIDENCE.md#step-relapse) · [step-later](EVIDENCE.md#step-later) · [step-mortality](EVIDENCE.md#step-mortality)
@@ -12421,6 +12737,8 @@ A systemic autoimmune disease marked by autoantibodies against components of the
 Also indexed under · SLE · Lupus
 
 - Concept · [MONDO:0007915](https://purl.obolibrary.org/obo/MONDO_0007915) · systemic lupus erythematosus (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials) · [Clinical follow-up after a lupus diagnosis](SETTINGS.md#lupus-register)
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Sources of a tissue interferon response](ATLAS.md#interferon-source) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
 
@@ -12533,6 +12851,8 @@ A calcineurin inhibitor used in studies of transplant immunosuppression.
 
 - Ingredient · [RxNorm:42316](https://rxnav.nlm.nih.gov/REST/rxcui/42316/properties.json) · tacrolimus (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
 Evidence · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [bela-surveillance](EVIDENCE.md#bela-surveillance)
@@ -12643,6 +12963,8 @@ Removal of part or all of the thymus, sometimes during surgery for congenital he
 
 **Distinguish** — A surgical comparison can also reflect anatomy, disease severity and other care. Partial removal differs from complete removal.
 
+Clinical settings · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
+
 Evidence · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [neonate-thymus-illness](EVIDENCE.md#neonate-thymus-illness) · [thymus-late](EVIDENCE.md#thymus-late)
 
 <a id="site.thymic-cortex"></a>
@@ -12736,6 +13058,8 @@ A restorative intervention studied in children born without functioning thymic t
 
 Also indexed under · thymus transplantation
 
+Clinical settings · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
+
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
 Evidence · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-illness](EVIDENCE.md#thymus-illness) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths)
@@ -12816,6 +13140,8 @@ Also indexed under · CTL019 · tisagenlecleucel
 
 - Ingredient · [RxNorm:1986438](https://rxnav.nlm.nih.gov/REST/rxcui/1986438/properties.json) · tisagenlecleucel (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [CD19-directed cellular therapy](SETTINGS.md#cart)
+
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
 Evidence · [eliana-response](EVIDENCE.md#eliana-response) · [eliana-aplasia](EVIDENCE.md#eliana-aplasia) · [eliana-relapse](EVIDENCE.md#eliana-relapse) · [eliana-early](EVIDENCE.md#eliana-early) · [eliana-late](EVIDENCE.md#eliana-late)
@@ -12863,6 +13189,8 @@ Also indexed under · TRAPS · TNFRSF1A
 
 - Concept · [MONDO:0007727](https://purl.obolibrary.org/obo/MONDO_0007727) · TNF receptor 1-associated periodic fever syndrome (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Evidence · [traps-control](EVIDENCE.md#traps-control) · [traps-infections](EVIDENCE.md#traps-infections)
@@ -12898,6 +13226,8 @@ Also indexed under · tonsillar tissue
 
 - Concept · [UBERON:0002372](https://purl.obolibrary.org/obo/UBERON_0002372) · tonsil (2026-11-05, checked 2026-12-27)
 
+Clinical settings · [Recurrent tonsillitis and surgical referral](SETTINGS.md#tonsil-history)
+
 Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 Evidence · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [tonsil-border](EVIDENCE.md#tonsil-border) · [tonsil-episodes](EVIDENCE.md#tonsil-episodes) · [tonsil-helper-one](EVIDENCE.md#tonsil-helper-one) · [tonsil-b-one](EVIDENCE.md#tonsil-b-one) · [tonsil-area-one](EVIDENCE.md#tonsil-area-one) · [tonsil-history-two](EVIDENCE.md#tonsil-history-two) · [tonsil-helper-two](EVIDENCE.md#tonsil-helper-two) · [tonsil-b-two](EVIDENCE.md#tonsil-b-two) · [tonsil-hypertrophy](EVIDENCE.md#tonsil-hypertrophy)
@@ -12910,6 +13240,8 @@ Evidence · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal
 A corticosteroid applied to the skin to reduce local inflammation.
 
 **Distinguish** — systemic corticosteroid
+
+Clinical settings · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
 Evidence · [child-all-infections](EVIDENCE.md#child-all-infections) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose) · [peds-easi](EVIDENCE.md#peds-easi) · [barrier-granada](EVIDENCE.md#barrier-granada)
 
@@ -12928,6 +13260,8 @@ Also indexed under · Pimecrolimus
 
 - Ingredient · [RxNorm:321952](https://rxnav.nlm.nih.gov/REST/rxcui/321952/properties.json) · pimecrolimus (07-Dec-2026, checked 2026-12-27) · The intervention specifies a topical product. The code identifies its active ingredient.
 
+Clinical settings · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
+
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
 Evidence · [epidermal-trial](EVIDENCE.md#epidermal-trial) · [epidermal-stain](EVIDENCE.md#epidermal-stain) · [petite-coexposure](EVIDENCE.md#petite-coexposure) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [petite-eczema](EVIDENCE.md#petite-eczema) · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [petite-nose](EVIDENCE.md#petite-nose)
@@ -12944,6 +13278,8 @@ A topical Janus kinase inhibitor studied in patients with vitiligo and other ski
 Also indexed under · ruxolitinib cream
 
 - Ingredient · [RxNorm:1193326](https://rxnav.nlm.nih.gov/REST/rxcui/1193326/properties.json) · ruxolitinib (07-Dec-2026, checked 2026-12-27) · The intervention specifies a topical product. The code identifies its active ingredient.
+
+Clinical settings · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
@@ -13022,6 +13358,8 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 - Ingredient · [RxNorm:2589225](https://rxnav.nlm.nih.gov/REST/rxcui/2589225/properties.json) · tralokinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
 Evidence · [ad-bioday](EVIDENCE.md#ad-bioday)
 
 Prior inventory · [P03-P11](INVENTORY.md#p03-p11)
@@ -13072,6 +13410,8 @@ Administration of T cells selected for a defined clinical indication in a transp
 **Distinguish** — A rise in detectable cells, less need for other treatment and resolution of organ disease are distinct outcomes.
 
 Also indexed under · adoptive T-cell therapy · virus-specific T cells
+
+Clinical settings · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
@@ -13309,6 +13649,8 @@ Also indexed under · T1D · autoimmune diabetes
 
 - Concept · [MONDO:0005147](https://purl.obolibrary.org/obo/MONDO_0005147) · type 1 diabetes mellitus (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
+
 Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
 Evidence · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [stage1-progression](EVIDENCE.md#stage1-progression) · [newdiabetes-cpeptide](EVIDENCE.md#newdiabetes-cpeptide) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [newdiabetes-influenza](EVIDENCE.md#newdiabetes-influenza) · [newdiabetes-tetanus](EVIDENCE.md#newdiabetes-tetanus)
@@ -13343,6 +13685,8 @@ Broader concept · [Inflammatory bowel disease](#is.inflammatory-bowel-disease)
 
 - Concept · [MONDO:0005101](https://purl.obolibrary.org/obo/MONDO_0005101) · ulcerative colitis (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy) · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
+
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [uc-detection](EVIDENCE.md#uc-detection) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [checkpoint-cd8](EVIDENCE.md#checkpoint-cd8) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-remission](EVIDENCE.md#varsity-remission) · [varsity-withdrawal](EVIDENCE.md#varsity-withdrawal) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-colonoscopy](EVIDENCE.md#bowel-colonoscopy) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
@@ -13374,6 +13718,8 @@ A donor blood-forming cell transplant using cells collected from umbilical cord 
 **Distinguish** — The number of units and total cell count describe the graft. Engraftment, recovery of lymphocyte function and illness describe different outcomes in the recipient.
 
 Also indexed under · Cord blood transplant · UCBT
+
+Clinical settings · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
 Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood)
 
@@ -13419,6 +13765,8 @@ Prior inventory · [H1-O1](INVENTORY.md#h1-o1), [H1-O2](INVENTORY.md#h1-o2), [H1
 Infection of the nose, throat or sinuses, counted as a clinical syndrome or a coded adverse-event term whatever the organism.
 
 **Distinguish** — Pneumonia
+
+Clinical settings · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
 
 Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [peli-events](EVIDENCE.md#peli-events) · [leap-uri](EVIDENCE.md#leap-uri) · [palisade-uri](EVIDENCE.md#palisade-uri) · [gap-uri](EVIDENCE.md#gap-uri)
 
@@ -13485,6 +13833,8 @@ Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator
 
 - Ingredient · [RxNorm:847083](https://rxnav.nlm.nih.gov/REST/rxcui/847083/properties.json) · ustekinumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
 
+Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
 Evidence · [bowel-crohn](EVIDENCE.md#bowel-crohn)
 
 Prior inventory · [P02-C2](INVENTORY.md#p02-c2)
@@ -13547,6 +13897,8 @@ The primary clinical illness caused by varicella-zoster virus. Research reports 
 
 Also indexed under · Chickenpox · Chicken pox · Breakthrough varicella
 
+Clinical settings · [Childhood vaccination against varicella](SETTINGS.md#varicella)
+
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 Evidence · [varicella-phase-b](EVIDENCE.md#varicella-phase-b) · [varicella-marker](EVIDENCE.md#varicella-marker) · [varicella-country](EVIDENCE.md#varicella-country) · [varicella-clinical](EVIDENCE.md#varicella-clinical)
@@ -13582,6 +13934,8 @@ Also indexed under · VDZ
 Broader concept · [Targeted immunomodulatory drug](#pt.targeted-immunomodulator)
 
 - Ingredient · [RxNorm:1538097](https://rxnav.nlm.nih.gov/REST/rxcui/1538097/properties.json) · vedolizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Recognition of supplied fragments](ATLAS.md#peptide-readout) · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
@@ -13628,6 +13982,8 @@ A condition with localized loss of skin pigmentation involving loss or impairmen
 
 - Concept · [MONDO:0008661](https://purl.obolibrary.org/obo/MONDO_0008661) · vitiligo (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
+
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
 Evidence · [vitiligo-target](EVIDENCE.md#vitiligo-target) · [vitiligo-v1](EVIDENCE.md#vitiligo-v1) · [vitiligo-v2](EVIDENCE.md#vitiligo-v2) · [vitiligo-nose](EVIDENCE.md#vitiligo-nose) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious)
@@ -13673,6 +14029,8 @@ A household or community program that changes water access or treatment, sanitat
 
 Also indexed under · WASH · WSH
 
+Clinical settings · [Enteric illness and growth in early life](SETTINGS.md#growth)
+
 Evidence · [wash-early](EVIDENCE.md#wash-early) · [wash-late](EVIDENCE.md#wash-late) · [wash-symptoms](EVIDENCE.md#wash-symptoms) · [wash-growth](EVIDENCE.md#wash-growth)
 
 <a id="read.uas"></a>
@@ -13715,6 +14073,8 @@ An inborn error of immunity in which mature neutrophils and lymphocytes are held
 **Distinguish** — Severe congenital neutropenia
 
 - Concept · [MONDO:0023880](https://purl.obolibrary.org/obo/MONDO_0023880) · WHIM syndrome (2026-12-01, checked 2026-12-27)
+
+Clinical settings · [WHIM syndrome](SETTINGS.md#whim)
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
@@ -13806,6 +14166,8 @@ Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
 
 - Concept · [MONDO:0010421](https://purl.obolibrary.org/obo/MONDO_0010421) · Bruton-type agammaglobulinemia (2026-12-01, checked 2026-12-27)
 
+Clinical settings · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 Evidence · [xla-response](EVIDENCE.md#xla-response) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [xla-usid](EVIDENCE.md#xla-usid) · [xla-earlier](EVIDENCE.md#xla-earlier) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [pad-serology](EVIDENCE.md#pad-serology) · [pad-cellular](EVIDENCE.md#pad-cellular)
@@ -13835,6 +14197,8 @@ Evidence · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVID
 Provision of additional zinc in a clinical or nutritional comparison.
 
 **Distinguish** — A treatment assignment does not establish a deficiency at baseline. Uptake, tissue recovery and reported symptoms are separate outcomes.
+
+Clinical settings · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
 Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
 

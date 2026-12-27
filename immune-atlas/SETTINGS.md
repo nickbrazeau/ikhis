@@ -1,0 +1,1615 @@
+# IKHIS · Clinical settings
+
+**Research draft · 2026-12-27 · v0.2.0**
+
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+
+Selected human studies. Independent clinical review is pending. This edition is for research and education.
+
+The 79 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+
+Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
+
+## Primary immune disorders and related conditions
+
+[CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial hemophagocytic syndromes](#cytotoxic-disorders) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [WHIM syndrome](#whim)
+
+## Acquired immune changes
+
+[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [Vaccination in people living with HIV](#hiv-vaccine)
+
+## Transplantation and cell therapy
+
+[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Vaccination during recovery from transplantation](#hct-vaccination)
+
+## Immune-directed treatment
+
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+
+## Chronic disease and surgery
+
+[Absent or impaired splenic function](#splenic) · [Acute deterioration of cirrhosis](#cirrhosis) · [Atopic dermatitis and inherited barrier variation](#eczema-history) · [Cardiac, lung and other surgery](#operation) · [Chronic airway disease and respiratory episodes](#airway-history) · [Chronic intestinal disease and tissue findings](#mucosal-history) · [Clinical follow-up after a lupus diagnosis](#lupus-register) · [Cystic fibrosis and primary ciliary dyskinesia](#airway-clearance) · [Recurrent tonsillitis and surgical referral](#tonsil-history) · [Sjögren disease and oral findings](#dry-mouth) · [Trauma and the early critical care course](#trauma)
+
+## Prevention and community follow-up
+
+[Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
+
+## Course during or after illness
+
+[Acute respiratory illness and later function](#pulmonary-course) · [An established foot ulcer in diabetes](#diabetic-ulcer) · [Children returning home after severe illness](#postdischarge) · [Kidney outcomes during malaria illness](#malaria-renal) · [Neurological outcomes after meningitis](#meningitis) · [New infections during intensive care](#secondary) · [Survival, recovery and organ support after sepsis](#sepsis-course)
+
+## Primary immune disorders and related conditions · Study populations
+
+<a id="cd40"></a>
+### CD40 ligand deficiency and clinical histories
+
+Participants had an inherited disorder involving T-cell help. The reports differ in their diagnostic criteria, age distribution and recruitment.
+
+**Comparison** — Compare clinical histories in people already diagnosed with the disorder. Read the accompanying antibody and cell findings as evidence about different parts of the response.
+
+**Limits** — A historical proportion among diagnosed patients depends on referral, survival and prior treatment. It supplies no population incidence or untreated comparison.
+
+Dictionary · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l)
+
+Questions · [Class switching and selection](ATLAS.md#switch-selection)
+
+- PMID-31179555 · [Presenting respiratory infection and severe infection history](EVIDENCE.md#cd40-history)
+- XHIGM-176 · [Pneumocystis as a presenting feature](EVIDENCE.md#xhigm-pneumocystis)
+- XHIGM-176 · [Recorded identification of Cryptosporidium](EVIDENCE.md#xhigm-parasite)
+
+<a id="phagocytes"></a>
+### Chronic granulomatous disease
+
+A randomized trial and a clinical cohort started with patients who already had chronic granulomatous disease.
+
+**Comparison** — The trial compared assigned therapy and counted serious infections. The cohort characterized sites of disease during clinical follow-up.
+
+**Limits** — The cohorts describe different care settings and periods. A change in the frequency of serious events does not establish mediation by an individual laboratory measurement.
+
+Dictionary · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng)
+
+Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
+
+- CGD-IFNG · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious)
+- CGD-IFNG · [Total serious infections including repeat episodes](EVIDENCE.md#cgd-repeats)
+- CGD-MARCIANO · [Reported clinical sites of infection](EVIDENCE.md#cgd-sites)
+
+<a id="neutropenia"></a>
+### Congenital, cyclic and other chronic neutropenias
+
+The trial enrolled several causes of severe chronic neutropenia. Registry and family studies allow narrower readings by diagnosis, inheritance and age.
+
+**Comparison** — Read the randomized growth-factor comparison first, then the longer histories of infection and the examinations of surviving relatives.
+
+**Limits** — An assigned treatment group, a response group defined during care and a surviving family member provide three different comparisons. The broad trial also included acquired forms.
+
+Dictionary · [Severe chronic neutropenia](DICTIONARY.md#is.severe-chronic-neutropenia) · [Severe congenital neutropenia](DICTIONARY.md#is.severe-congenital-neutropenia) · [Cyclic neutropenia](DICTIONARY.md#is.cyclic-neutropenia) · [ELANE-related neutropenia](DICTIONARY.md#is.elane-related-neutropenia) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Idiopathic or autoimmune chronic neutropenia](DICTIONARY.md#is.idiopathic-or-autoimmune-neutropenia)
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutropenia over time](ATLAS.md#neutropenia-course) · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
+
+- DALE1993-SCN-RCT · [Median monthly infection-related events](EVIDENCE.md#p01-p1)
+- SCNIR · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6)
+- SCNIR · [Deaths attributed to infection](EVIDENCE.md#scnir-deaths)
+- SCNIR · [Infections requiring hospital admission and antibiotics](EVIDENCE.md#scnir-cyclic)
+- FRENCH-SCN-REGISTRY · [Severe, mild and oral infectious events](EVIDENCE.md#french-episodes)
+- FRENCH-SCN-REGISTRY · [Deaths attributed to sepsis](EVIDENCE.md#french-sepsis)
+- FRENCH-SCN-REGISTRY · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults)
+- SWEDEN-SCN · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental)
+- SWEDEN-SCN · [Periodontal status and history of tooth loss](EVIDENCE.md#scn-exam)
+
+<a id="presentation"></a>
+### Deficient expression of MHC class II
+
+The reports describe children with a defined antigen presentation disorder. Some observations concern presentation before treatment and others follow transplant recipients.
+
+**Comparison** — Locate the immune finding and its measurement date relative to diagnosis or transplant. Separate initial illnesses, deaths and outcomes among survivors.
+
+**Limits** — A transplant series is selected from those diagnosed. Its follow-up cannot be used as the natural history of everyone with the disorder.
+
+Dictionary · [MHC class II deficiency](DICTIONARY.md#state.mhc-def)
+
+Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
+
+- PMID-38996837 · [History of pneumonia](EVIDENCE.md#mhc-pneumonia)
+- HASKOGLU-MHCII · [Pneumonia as an initial manifestation](EVIDENCE.md#mhc-initial)
+- HASKOGLU-MHCII · [CMV in blood after transplantation, by prior infection history](EVIDENCE.md#mhc-post-cmv)
+- LUM-MHCII · [Significant infections at survivor follow-up](EVIDENCE.md#mhc-survivors)
+
+<a id="cytotoxic-disorders"></a>
+### Familial hemophagocytic syndromes
+
+The series concern inherited forms of severe immune dysregulation. A clinical syndrome alone does not establish inherited disease.
+
+**Comparison** — Check whether infection was documented at presentation or later in the course. Compare the clinical timing with tests of cell activity and granule release.
+
+**Limits** — Detection near a flare cannot by itself establish a trigger. Later findings may also reflect critical illness, treatment and more intensive surveillance.
+
+Dictionary · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis)
+
+Questions · [Delivery and target loss](ATLAS.md#granule-release)
+
+- PMID-8391350 · [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent)
+- PMID-11595993 · [Identified infection at onset and significant illness during therapy](EVIDENCE.md#hlh-timing)
+- PMID-11595993 · [Fatal invasive infection among deaths](EVIDENCE.md#hlh-fatal)
+
+<a id="angioedema"></a>
+### Hereditary angioedema with C1 inhibitor deficiency
+
+People with an established inherited condition contributed treatment and placebo periods during preventive replacement trials.
+
+**Comparison** — Keep respiratory events recorded during follow-up separate from the swelling attacks for which treatment was tested.
+
+**Limits** — A person can contribute to more than one period. An adverse-event label may not require a confirmed cause. The primary efficacy endpoint was angioedema.
+
+Dictionary · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh)
+
+Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+- NCT01912456 · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory)
+- NCT02247739 · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis)
+
+<a id="tolerance-disorders"></a>
+### IPEX and APECED
+
+These inherited disorders of immune regulation have distinct diagnoses. The cohorts document both autoimmune manifestations and histories of infection.
+
+**Comparison** — In IPEX, separate periods before and during immunosuppression and consider selection for transplantation. In APECED, check age and the definition used for each clinical manifestation.
+
+**Limits** — These are different disorders with different clinical trajectories. Combining their event proportions would obscure both age at onset and care history.
+
+Dictionary · [IPEX syndrome](DICTIONARY.md#state.ipex) · [APECED](DICTIONARY.md#state.apeced)
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function) · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+- IPEX-INTERNATIONAL · [Recorded infection frequency during immunosuppression](EVIDENCE.md#ipex-infections)
+- IPEX-INTERNATIONAL · [Clinical course following transplantation](EVIDENCE.md#ipex-transplant)
+- APECED-MULTICENTER · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions)
+- APECED-AMERICAS · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc)
+
+<a id="subclasses"></a>
+### IgG subclass and specific antibody deficiencies
+
+The pediatric series started with recurrent symptoms. A crossover trial enrolled people meeting criteria for incomplete antibody deficiency.
+
+**Comparison** — A response to diagnostic vaccination addresses a laboratory question. In the trial, replacement and antimicrobial prevention were compared over treatment periods.
+
+**Limits** — A low subclass concentration and an impaired response to a specific antigen identify overlapping groups. Clinical improvement after referral may have other explanations.
+
+Dictionary · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement)
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+- PMID-26517331 · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical)
+- SMITS-CROSSOVER · [Infections per participant-year](EVIDENCE.md#subclass-crossover)
+- SMITS-CROSSOVER · [Severe infections per participant-year](EVIDENCE.md#subclass-severe)
+
+<a id="c1q"></a>
+### Inherited C1q deficiency
+
+Published cases describe clinical histories in people with inherited C1q deficiency. Inflammatory and infectious features can coexist.
+
+**Comparison** — Keep infection histories distinct from features of systemic autoimmunity. The supporting evidence describes several stages of material clearance.
+
+**Limits** — Case ascertainment favors recognized disease. Neither the fraction with a recorded history nor a clearance assay identifies how much a specific process contributed.
+
+Dictionary · [Inherited C1q deficiency](DICTIONARY.md#state.c1q)
+
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
+
+- PMID-26119135 · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+
+<a id="periodic-fever"></a>
+### Inherited autoinflammatory syndromes
+
+The reports concern cryopyrin-associated syndromes or inherited recurrent fevers, with observations during anti-inflammatory treatment.
+
+**Comparison** — Compare diagnosed infections with suspected events and with inflammatory attacks. Separate time receiving canakinumab from the initial randomized window.
+
+**Limits** — Several reports count events during exposure without a concurrent untreated period. Do not infer one effect across diagnoses or classify every fever as infection.
+
+Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Canakinumab](DICTIONARY.md#drug.canakinumab)
+
+Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+
+- PMID-21859692 · [Infection adverse events](EVIDENCE.md#caps-followup)
+- NCT02059291 · [Infections and serious infections during active treatment](EVIDENCE.md#fmf-infections)
+- NCT02059291 · [Infections and serious infections during active treatment](EVIDENCE.md#mkd-infections)
+- NCT02059291 · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections)
+- NCT02059291 · [Investigator-reported serious infection events](EVIDENCE.md#fmf-extension-infection)
+- PMID-19494217 · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected)
+
+<a id="adhesion"></a>
+### Leukocyte adhesion disorders
+
+Clinical series identified people with leukocyte adhesion deficiency and documented presentations in skin and other tissues.
+
+**Comparison** — Start with patients in each series and the way clinicians recorded infection. Compare these findings with the corresponding blood and tissue observations.
+
+**Limits** — Referred patients are selected. The presence of circulating cells and their arrival at a tissue site need separate evidence. Do not generalize across molecular subtypes.
+
+Dictionary · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad)
+
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair)
+
+- PMID-38578558 · [Reported skin infections within a broader category of skin and soft tissue disease](EVIDENCE.md#lad-skin)
+- PMID-38578558 · [Recurrent or unresolved pneumonia](EVIDENCE.md#lad-pneumonia)
+- PMID-33391282 · [Patients recorded with skin infections](EVIDENCE.md#lad-india-skin)
+- PMID-33391282 · [Lower respiratory tract infection](EVIDENCE.md#lad-india-chest)
+
+<a id="pad"></a>
+### Primary antibody deficiencies and replacement
+
+The evidence includes diagnosed common variable immunodeficiency, X-linked agammaglobulinemia and broader groups with low immunoglobulins. Treatment history varies.
+
+**Comparison** — Read reported symptoms, scheduled swabs, tissue detection and pneumonia separately. Distinguish comparison periods during replacement from histories before diagnosis or treatment.
+
+**Limits** — Baseline severity can influence treatment selection. A patient, an episode, a visit and an infusion are different denominators. Some follow-up combines several diagnoses.
+
+Dictionary · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia)
+
+Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory) · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people and observation time](ATLAS.md#replacement-endpoints) · [Antibody concentration and function](ATLAS.md#antibody-function) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Clinical history and later care](ATLAS.md#antibody-histories)
+
+- PMID-23490188 · [Duration of laboratory detection during a naturally acquired episode](EVIDENCE.md#rhino-duration)
+- PMID-24789743 · [Evidence of viral infection in sampled lymph nodes](EVIDENCE.md#node-cvid-detection)
+- ROYAL-FREE-CVID · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral)
+- ROYAL-FREE-CVID · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria)
+- DUTCH-IVIG-DOSE · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9)
+- TORONTO-CVID-DOSE · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion)
+- ORANGE-2010-META · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough)
+- PMID-32841749 · [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs)
+- PMID-32841749 · [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria)
+- TURKU-HYPOGAMMA · [Acute respiratory illnesses and detections during episodes](EVIDENCE.md#turku-respiratory)
+- ITALY-IG · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup)
+- ITALY-IG · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia)
+- NZHS · [Recorded pneumonia in groups defined by symptoms and subsequent care](EVIDENCE.md#nz-pneumonia)
+- US-XLA-2006 · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier)
+- USIDNET-XLA · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid)
+- OXFORD-IG · [Trough IgG observed during periods without breakthrough bacterial infections](EVIDENCE.md#xla-periods)
+
+<a id="iga"></a>
+### Selective IgA deficiency
+
+Participants entered studies through a clinical diagnosis, a low serum result or a registry. Tissue studies also examined local cell patterns.
+
+**Comparison** — Contrast respiratory histories with diagnoses requiring hospital care. Compare local antibody measurements with their own sampling population.
+
+**Limits** — The timing of previous illness relative to testing can be unclear. Selection for biopsy and selection into a registry are different processes.
+
+Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga)
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+- PMID-35135457 · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history)
+- PMID-15093556 · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other)
+- PMID-3570518 · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history)
+- SWEDEN-IGA · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry)
+
+<a id="tcell-development"></a>
+### Severe combined immunodeficiency and congenital athymia
+
+Children entered transplantation or thymus implantation programs with deficient T-cell development. The underlying diagnoses and procedures differed.
+
+**Comparison** — Compare observed survival by infection status at transplantation with the time course of illness after implantation. Keep early deaths in the original treatment population.
+
+**Limits** — A child must survive long enough to enter a later interval. Neither a declining event count nor later evidence of thymic output accounts for early attrition.
+
+Dictionary · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft)
+
+Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+- NCT01186913 · [Survival according to infection status at transplantation](EVIDENCE.md#scid-survival)
+- DUKE-ATHYMIA · [Infections in successive follow-up periods](EVIDENCE.md#thymus-illness)
+- DUKE-ATHYMIA · [Estimated survival after implantation](EVIDENCE.md#thymus-survival)
+- DUKE-ATHYMIA · [Deaths attributed to infection](EVIDENCE.md#thymus-early-deaths)
+- EUROPE-ATHYMIA · [Deaths and infections already present at implantation](EVIDENCE.md#thymus-europe-deaths)
+
+<a id="whim"></a>
+### WHIM syndrome
+
+The participants were adolescents and adults with a defined inherited disorder affecting the distribution of leukocytes.
+
+**Comparison** — The trial assigned mavorixafor or placebo. Read the frequency of infections separately from the score used to describe their severity.
+
+**Limits** — Time above a blood-count threshold need not reflect cell activity in tissue. Infection frequency and severity can also change differently in the same person.
+
+Dictionary · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor)
+
+Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
+
+- NCT03995108 · [Annualized infection rate](EVIDENCE.md#whim-episodes)
+- NCT03995108 · [Total infection score](EVIDENCE.md#whim-score)
+
+## Acquired immune changes · Study populations
+
+<a id="cll"></a>
+### Chronic lymphocytic leukemia
+
+Some cohorts started before leukemia treatment. Others studied people already selected for low immunoglobulins, prior infections or replacement therapy.
+
+**Comparison** — Distinguish a first clinical event after a baseline test from recurrent infections during a trial, a crossover period or routine care.
+
+**Limits** — The reasons for starting replacement may be related to subsequent event frequency. A blood culture order also measures care use and need not indicate a positive culture.
+
+Dictionary · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement)
+
+Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
+
+- CLL-IVIG-1988 · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7)
+- DANISH-CLL-REGISTRY · [First pretreatment blood culture](EVIDENCE.md#p05-p6)
+- MGB-RPDR-CLL-NHL · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after)
+- VICTORIA-CLL-IGRT · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods)
+
+<a id="post-measles"></a>
+### Clinical history after measles
+
+Previously diagnosed measles was the starting exposure in records from primary care and pediatric hospitals. Investigators selected comparison children with different prior histories.
+
+**Comparison** — The studies follow later consultations, infections or admissions. Complementary blood studies examine whether previously recognized antigens were still recognized.
+
+**Limits** — Care seeking, vaccination history and the reason a child originally presented can differ. The records did not measure each child’s loss of antibody recognition.
+
+Dictionary · [Measles](DICTIONARY.md#event.measles)
+
+Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
+
+- UK-THIN-MEASLES · [Rate of recorded non-measles infections](EVIDENCE.md#measles-later)
+- UK-THIN-MEASLES · [Rate of hospitalization for any cause over the same period](EVIDENCE.md#measles-admission)
+- BERLIN-MEASLES · [Probability of an infectious diagnosis at a repeat emergency visit](EVIDENCE.md#measles-berlin)
+
+<a id="hiv-prevention"></a>
+### Continuing prevention during antiretroviral therapy
+
+Adults in Uganda were stable on antiretroviral therapy when they entered a comparison of continued co-trimoxazole with placebo.
+
+**Comparison** — Use the parent trial for the first event and total episodes. Compare the size and selection of the smaller laboratory study with the parent population.
+
+**Limits** — The clinical comparison estimates the consequence of a prevention strategy in this setting. A change in a subset’s blood measurements does not explain the assignment effect by itself.
+
+Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis)
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+- COSTOP · [Malaria cases during the immunology substudy](EVIDENCE.md#costop-small)
+- COSTOP · [First episode of confirmed clinical malaria in the parent report](EVIDENCE.md#costop-first)
+- COSTOP · [Rate of clinical malaria including repeat episodes](EVIDENCE.md#costop-episodes)
+- COSTOP · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria)
+
+<a id="hiv-count"></a>
+### HIV treatment and cell recovery
+
+People starting combination therapy contributed to analyses at six months. Separate trials enrolled adults with HIV receiving background antiretroviral treatment.
+
+**Comparison** — In the cohorts, compare events after a measured response. In the trials, compare people assigned additional interleukin-2 with those on background treatment alone.
+
+**Limits** — An achieved CD4 count can reflect prior health, disease and care. Changing the count with an additional treatment asks a different causal question.
+
+Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2)
+
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+
+- SILCAAT · [Opportunistic disease or death in SILCAAT](EVIDENCE.md#silcaat-events)
+- SILCAAT · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness)
+- ESPRIT · [Opportunistic disease or death in ESPRIT](EVIDENCE.md#esprit-events)
+- ESPRIT · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
+- THEMBA-LETHU-2004 · [New AIDS-defining condition after initial viral suppression](EVIDENCE.md#themba-condition)
+- ART-CC-1998 · [Later AIDS events in relation to the six-month gain](EVIDENCE.md#artcc-aids)
+- ART-CC-1998 · [Later AIDS events in relation to the count reached](EVIDENCE.md#artcc-current)
+
+<a id="renal-replacement"></a>
+### Kidney failure and dialysis
+
+Participants were receiving long-term dialysis. The collection spans home hemodialysis, vaccine studies and repeated blood sampling during routine treatment.
+
+**Comparison** — Read admissions related to vascular access separately from infection surveillance. For vaccination, distinguish assigned prevention, a measured response before diagnosis and an observed vaccination history.
+
+**Limits** — The screening schedule, calendar period, treatment site and opportunity for exposure can all differ. Blood samples obtained during care are available only while patients remain under observation.
+
+Dictionary · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19 vaccination](DICTIONARY.md#pt.covid-vaccine) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine)
+
+Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+- PMID-26445218 · [Admissions attributable to infection](EVIDENCE.md#home-dialysis)
+- US-RENAL-CARE · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched)
+- US-RENAL-CARE · [Recorded infection after the December observation window](EVIDENCE.md#renal-care-december)
+- DIALYSIS-CLINIC-INC · [COVID-19 diagnoses by prior antibody category](EVIDENCE.md#dci-diagnoses)
+- DIALYSIS-CLINIC-INC · [Hospitalization or death following a diagnosis](EVIDENCE.md#dci-severe)
+- IMPERIAL-HD-2021 · [First positive PCR test under weekly screening](EVIDENCE.md#imperial-illness)
+- IMPERIAL-HD-2021 · [PCR detection by antibody category after vaccination](EVIDENCE.md#imperial-levels)
+- PMID-6235453 · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv)
+- PMID-32144074 · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
+
+<a id="myeloma"></a>
+### Myeloma and broader blood cancer studies
+
+The myeloma reports include people with stable disease. Reviews of immunoglobulin replacement also include other blood cancers and distinguish some transplant populations.
+
+**Comparison** — Compare the clinical trial and the prospective monitoring cohort before interpreting pooled outcomes. Distinguish serious illness, microbiologically documented disease and mortality.
+
+**Limits** — A synthesis can contain the individual trial. Care during the original trial may differ from treatment today. Results from a stable disease phase do not cover every line of therapy.
+
+Dictionary · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia)
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints) · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+
+- UK-MYELOMA-IVIG · [Serious infection episodes](EVIDENCE.md#myeloma-serious)
+- UK-MYELOMA-IVIG · [Episodes of septicemia or pneumonia](EVIDENCE.md#myeloma-invasive)
+- RAANANI-2009-META · [Major and documented infections and mortality](EVIDENCE.md#ig-meta-earlier)
+- COCHRANE-2026-HAEM · [People with at least one documented or serious infection](EVIDENCE.md#ig-meta-current)
+- COCHRANE-2026-HAEM · [People with documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
+- UK-MYELOMA-COHORT · [Serious infection rates across periods of disease activity](EVIDENCE.md#myeloma-cohort-stage)
+
+<a id="thymus-surgery"></a>
+### Thymus removal during cardiac surgery
+
+Infants or neonates underwent surgery for congenital heart disease. The amount of thymic tissue removed varied.
+
+**Comparison** — Use the operation as the starting point for comparison and read hospital admissions separately from other postoperative illness reports.
+
+**Limits** — The operations and underlying anatomy may differ. The amount removed does not establish the amount of functioning tissue that remains. These infants differ from those born without effective thymic tissue.
+
+Dictionary · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+
+Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
+
+- PMID-23312343 · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
+- PMID-42999988 · [Patients with multiple recorded infections](EVIDENCE.md#neonate-thymus-illness)
+
+<a id="hiv-vaccine"></a>
+### Vaccination in people living with HIV
+
+Clinical studies of influenza and hepatitis B vaccination enrolled people with HIV. Prior treatment, immune recovery and vaccination histories vary across studies.
+
+**Comparison** — Read randomized vaccination, observed uptake, comparisons between active schedules and analyses conditional on an antibody response separately.
+
+**Limits** — A response after vaccination can only be classified in people with a result. HIV treatment status or earlier health can differ across the groups even when the vaccine itself was assigned.
+
+Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+- NCT00757900 · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
+- NCT00764998 · [Influenza-like symptoms and laboratory confirmation](EVIDENCE.md#canada-influenza)
+- Yamanaka influenza cohort · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness)
+- Tasker military clinic influenza trial · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms)
+- Tasker military clinic influenza trial · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza)
+- US-NHS-HBV · [New hepatitis B infection by paired or repeated serologic evidence](EVIDENCE.md#mil-hbv-events)
+- US-NHS-HBV · [Persistent surface antigen on two occasions at least six months apart](EVIDENCE.md#mil-hbv-chronic)
+- US-NHS-HBV · [Hepatitis B incidence by recorded vaccination status in the wider cohort](EVIDENCE.md#mil-hbv-overall)
+
+## Transplantation and cell therapy · Study populations
+
+<a id="hematopoietic"></a>
+### Blood-forming cell transplantation
+
+Studies span autologous procedures, marrow or mobilized blood from a donor and cord blood recipients. The original conditions include malignancy and progressive multiple sclerosis.
+
+**Comparison** — Separate graft source and growth-factor assignment from observational follow-up. Read time to count recovery beside time to first event, repeated episodes and days under observation.
+
+**Limits** — Early death, second procedures and discharge change the time available for an event. Findings from a donor graft or a cancer cohort need not apply to an autologous procedure for another disease.
+
+Dictionary · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [State after haematopoietic stem cell transplantation](DICTIONARY.md#is.after-hsct) · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Umbilical cord blood transplantation](DICTIONARY.md#pt.cord-graft) · [Omidubicel](DICTIONARY.md#pt.expanded-cord)
+
+Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Recovery after cord blood transplantation](ATLAS.md#cord-blood) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection) · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors) · [Natural killer cell recovery](ATLAS.md#nk-recovery)
+
+- MS-CULL-AUTO · [Febrile neutropenia requiring antibiotics and recorded viral events](EVIDENCE.md#adult-fever)
+- NCT00412360 · [Recipients with at least one infectious episode after cord blood transplantation](EVIDENCE.md#cord-infection)
+- NCT02730299 · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk)
+- NCT02730299 · [Participants with a qualifying bacterial or fungal infection](EVIDENCE.md#cord-expanded-events)
+- NCT02730299 · [Days alive outside the hospital](EVIDENCE.md#cord-expanded-days)
+- PMID-19639030 · [Days with neutropenic fever](EVIDENCE.md#marrow-fever)
+- PMID-19639030 · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics)
+- PMID-7510813 · [Days with infection and the separate sepsis comparison](EVIDENCE.md#lenograstim-illness)
+- PMID-11369627 · [Definite infections and those requiring inpatient treatment](EVIDENCE.md#graft-early-illness)
+- BMT-CTN-0201 · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first)
+- BMT-CTN-0201 · [People and episodes with infections of at least moderate severity](EVIDENCE.md#bmt0201-episodes)
+- BMT-CTN-0201 · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density)
+- PMID-28491889 · [At least one infection recorded after transplantation](EVIDENCE.md#graft-infection)
+
+<a id="cart"></a>
+### CD19-directed cellular therapy
+
+Children and young adults with acute lymphoblastic leukemia received CD19-directed therapy. The studies report events during early and later follow-up.
+
+**Comparison** — Compare the early period with later observations only after checking who remained under observation. Read antibody replacement and B-cell findings as features of subsequent care.
+
+**Limits** — The series have no contemporaneous untreated group. Prior chemotherapy, disease status, intensive care and supportive interventions can also affect recorded illness.
+
+Dictionary · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care)
+
+Questions · [Early remission and later follow-up](ATLAS.md#target-remission) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
+
+- ELIANA-ENSIGN · [Participants with a reported infection in each interval](EVIDENCE.md#eliana-early)
+- ELIANA-ENSIGN · [Grade 3 or 4 infections at least a year after infusion without leukemia relapse](EVIDENCE.md#eliana-late)
+- BARCELONA-CART19 · [Participants with an infection early after treatment](EVIDENCE.md#cart-infections-early)
+- BARCELONA-CART19 · [Participants with subsequent infection during ongoing response](EVIDENCE.md#cart-infections-late)
+
+<a id="hct-cmv"></a>
+### CMV follow-up after donor cell transplantation
+
+Studies began before a first documented episode, after treatment, at detection without symptoms or after persistent illness. Some participants received transferred immune cells.
+
+**Comparison** — Identify the starting event before comparing measurements. Reactivation requiring treatment, recurrence, sustained clearance and response in previously treated patients have different denominators.
+
+**Limits** — Response series after prior therapy are selected. Concurrent antivirals, changing immune recovery and the timing of repeat tests complicate attribution to cell transfer.
+
+Dictionary · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+- NCT02156479 · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course)
+- NCT02156479 · [Patients with reactivation requiring treatment after transplantation](EVIDENCE.md#allo-first)
+- NCT02156479 · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat)
+- NCT02156479 · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease)
+- PMID-39047210 · [CMV reactivation defining groups in a repertoire analysis](EVIDENCE.md#graft-cmv-events)
+- NCT00711035 · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response)
+- BLYTH-CMV · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing)
+- BLYTH-CMV · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use)
+- NCT02927067 · [Confirmed clearance of CMV from blood](EVIDENCE.md#cmv-clearance-first)
+- NCT02927067 · [Confirmed clearance maintained through follow-up without tissue-invasive disease](EVIDENCE.md#cmv-maintained)
+
+<a id="organ-cmv"></a>
+### CMV prevention after kidney, liver or lung transplantation
+
+Recipients entered different programs according to organ, donor and recipient history and preventive care. Some measurements could influence treatment.
+
+**Comparison** — Read an assigned strategy separately from an association with the test itself. Check whether the endpoint is a laboratory signal, initiation of treatment or disease requiring clinical evidence.
+
+**Limits** — The test can alter subsequent care. A test performed after an early event cannot explain its occurrence. Neither baseline history nor follow-up windows are interchangeable across graft types.
+
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Lung transplantation](DICTIONARY.md#state.lung-graft) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive)
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy) · [Blood testing after lung transplantation](ATLAS.md#lung-cmv) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
+
+- NCT03443869 · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
+- NCT02538172 · [At least one episode of CMV disease or treated asymptomatic infection](EVIDENCE.md#cmv-meaningful)
+- NCT02538172 · [First events classified as treated asymptomatic replication, viral syndrome or tissue-invasive disease](EVIDENCE.md#cmv-component)
+- NCT03123627 · [CMV disease in kidney transplant recipients](EVIDENCE.md#cmv-kidney-monitor)
+- NCT03123627 · [Documented CMV replication](EVIDENCE.md#cmv-kidney-replication)
+- Westall lung trial · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy)
+- Westall lung trial · [Blood detection by cellular test result in recipients stopping prophylaxis at five months](EVIDENCE.md#lung-five-month)
+- Westall lung trial · [Detection in blood and in bronchoalveolar lavage](EVIDENCE.md#lung-paired-sites)
+- Westall lung trial · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
+- Campos lung cohort · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
+- NCT01552369 · [CMV disease within one year](EVIDENCE.md#capsil-disease)
+
+<a id="hct-prevent"></a>
+### Early preventive care after transplantation
+
+Stem cell transplant recipients entered trials of antifungal prevention or growth-factor support under a background of intensive care.
+
+**Comparison** — Compare like endpoints in their assigned time windows. Read a change in antifungal therapy separately from a classified fungal infection or a death.
+
+**Limits** — The interventions, clinical rules and eligibility criteria differ. A treatment change can result from clinical suspicion or toxicity as well as confirmed disease.
+
+Dictionary · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Antifungal prophylaxis](DICTIONARY.md#pt.antifungal-prophylaxis) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [State after haematopoietic stem cell transplantation](DICTIONARY.md#is.after-hsct) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf)
+
+Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+- PARK2016 · [Proven or probable invasive fungal infection](EVIDENCE.md#park-ifd)
+- PARK2016 · [Participants who needed to change antifungal agents before engraftment](EVIDENCE.md#park-switch)
+- PARK2016 · [Deaths in the first 100 days](EVIDENCE.md#park-survival)
+- PMID-26392095 · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal)
+- PMID-26392095 · [Deaths attributed to invasive fungal disease](EVIDENCE.md#wan-mortality)
+
+<a id="kidney-course"></a>
+### Kidney recipients after COVID-19 diagnosis
+
+Follow-up began with an established diagnosis, sometimes limited to survivors or to recipients with paired clinical measurements. One comparison included dialysis patients.
+
+**Comparison** — Distinguish mortality in the diagnosed cohort from function and symptoms among those who returned. Compare an individual’s earlier organ function with later measurements when available.
+
+**Limits** — A survivor comparison omits early deaths. Follow-up after diagnosis cannot establish which immune alteration changed the chance of acquiring infection.
+
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid)
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+- PMID-35320154 · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival)
+- PMID-35320154 · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function)
+- PMID-35498893 · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms)
+- PMID-35501173 · [Median creatinine before and after infection](EVIDENCE.md#graft-mild)
+- PMID-36523681 · [Acute kidney injury among hospitalized survivors](EVIDENCE.md#graft-acute)
+- PMID-36523681 · [Serum creatinine over the hospital and follow-up period](EVIDENCE.md#graft-course)
+- PMID-34805494 · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors)
+
+<a id="kidney-care"></a>
+### Maintenance treatment after kidney transplantation
+
+Kidney recipients had ongoing immunosuppression. The reports include assigned or observed maintenance regimens and registry follow-up during vaccination.
+
+**Comparison** — Distinguish maintenance treatment comparisons from models using an antibody result obtained before infection. Follow-up after a diagnosis instead addresses progression.
+
+**Limits** — Antibody sampling, time from transplantation, calendar period and co-therapy differ. A peripheral antibody measurement cannot establish the activity of a lymph node.
+
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine)
+
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+- PMID-32519434 · [CMV in blood during follow-up](EVIDENCE.md#bela-surveillance)
+- BELATACEPT-REVIEW · [Reported CMV infection across trial definitions](EVIDENCE.md#bela-pooled)
+- NORWAY-KTR-COVID · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough)
+- NORWAY-KTR-COVID · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality)
+
+<a id="conditioning"></a>
+### Mucosal injury during intensive treatment
+
+Participants received intensive treatment for blood cancers, including conditioning for transplantation. Some cohorts started at the onset of fever.
+
+**Comparison** — Compare bloodstream findings in an already febrile sample with outcomes in the full treatment group. Separate supportive care for mucosal injury from medication given for infection.
+
+**Limits** — Mucosal injury and low blood cell counts can occur together. Sampling blood during an episode cannot establish the site of entry or the cause of the fever.
+
+Dictionary · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy) · [Palifermin](DICTIONARY.md#drug.palifermin) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma)
+
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+- HERBERS-2008 · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream)
+- DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
+- PMID-23241739 · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever)
+
+<a id="organ"></a>
+### Solid organ transplantation and respiratory illness
+
+A population study followed kidney recipients. Other data describe solid organ recipients under surveillance or people admitted with influenza.
+
+**Comparison** — First establish whether all recipients, all detected cases or only admitted cases enter the denominator. Compare like outcomes within each population.
+
+**Limits** — A hospital case series describes course among admissions. It cannot supply the underlying incidence of infection among all transplant recipients.
+
+Dictionary · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Kidney transplant recipient](DICTIONARY.md#state.kidney)
+
+Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Local and circulating responses](ATLAS.md#airway-timing) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
+
+- FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1)
+- FI-KT · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission)
+- FI-KT · [All-cause mortality after an influenza-coded admission](EVIDENCE.md#fi-kt-mortality)
+- INPATIENT2011 · [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3)
+- CH-SOT · [People with at least one diagnosed respiratory viral infection](EVIDENCE.md#ch-sot-people)
+- CH-SOT · [Hospital admission rate for respiratory viral infections](EVIDENCE.md#ch-sot-burden)
+- CH-SOT · [Intensive care admission during a respiratory viral infection](EVIDENCE.md#ch-sot-icu)
+- CH-SOT · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths)
+
+<a id="hct-vaccination"></a>
+### Vaccination during recovery from transplantation
+
+The reports concern recipients of autologous or donor grafts. Some were randomized to vaccination. Other records describe clinical histories or vaccination status among cases.
+
+**Comparison** — Place each vaccination relative to the procedure, prior infection and antiviral use. Separate new illness after a measured response from a later response measured after illness.
+
+**Limits** — Graft source, indication and eligibility at the first vaccine visit differ. The fraction of cases vaccinated cannot yield incidence without a population under surveillance.
+
+Dictionary · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Inactivated varicella-zoster virus vaccine](DICTIONARY.md#pt.inactivated-vzv-vaccine) · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md#pt.recombinant-zoster-vaccine) · [State after haematopoietic stem cell transplantation](DICTIONARY.md#is.after-hsct) · [Lymphoma](DICTIONARY.md#is.lymphoma) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Prior varicella-zoster virus infection](DICTIONARY.md#is.prior-vzv-infection) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine)
+
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who counts as a case?](ATLAS.md#zoster-populations) · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Timing of reactivation](ATLAS.md#zoster-order) · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
+
+- ZOE-HSCT · [First confirmed zoster](EVIDENCE.md#p04-p1)
+- ZOE-HSCT · [First confirmed zoster by underlying diagnosis](EVIDENCE.md#zoe-diagnosis)
+- ZOE-HSCT · [First confirmed case in all vaccine or placebo recipients](EVIDENCE.md#zoe-all)
+- ZOE-HSCT · [Postherpetic neuralgia and other complications](EVIDENCE.md#zoe-neuralgia)
+- ZOE-HSCT · [Hospitalizations related to zoster](EVIDENCE.md#zoe-admissions)
+- ZOE-HSCT · [Pain and hospital care after zoster in placebo recipients](EVIDENCE.md#zoe-course)
+- ZOE-HSCT · [Serious reports under selected zoster terms](EVIDENCE.md#zoe-serious)
+- ZOE-HSCT · [First zoster episode by recorded duration of antiviral prophylaxis](EVIDENCE.md#zoe-background)
+- Hata 2002 · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
+- TORONTO-ALLO-HCT · [Zoster after allogeneic transplantation](EVIDENCE.md#zoe-donor)
+- V212-001 · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md#v212-zoster)
+- WILSON-BMT · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation)
+- PMID-33846960 · [Patients with invasive pneumococcal disease](EVIDENCE.md#hct-ipd)
+- STAR-HCT · [Invasive pneumococcal disease after transplant](EVIDENCE.md#sickle-ipd)
+
+## Immune-directed treatment · Study populations
+
+<a id="allergy"></a>
+### Allergen exposure, avoidance and immunotherapy
+
+The studies include early dietary exposure in children, treatment of established food allergy and interventions for respiratory allergy.
+
+**Comparison** — Separate planned tests of clinical reactivity from respiratory events reported during follow-up. Check whether infections were a study endpoint or a safety category.
+
+**Limits** — Relief of allergic symptoms can change respiratory reporting without a corresponding change in laboratory-confirmed illness. Follow-up on treatment and after withdrawal addresses different questions.
+
+Dictionary · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [House dust mite allergen immunotherapy](DICTIONARY.md#pt.mite-allergen)
+
+Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Desensitization after treatment](ATLAS.md#allergy-withdrawal) · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
+
+- NCT00329784 · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri)
+- NCT00329784 · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri)
+- NCT00329784 · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge)
+- NCT02635776 · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri)
+- NCT02635776 · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
+- NCT01061203 · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
+- NCT01061203 · [Nonserious upper respiratory tract infection reports](EVIDENCE.md#gap-uri)
+- PMID-26605703 · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
+
+<a id="bowel-therapy"></a>
+### Biologic treatment and inflammatory bowel disease
+
+The populations include ulcerative colitis, Crohn disease and combined groups. Some entered at an initial treatment decision. Others were already receiving therapy or undergoing stool testing.
+
+**Comparison** — Separate a positive test, symptomatic illness and admission for infection. The randomized trial, treatment registries and claims studies differ in comparator, previous treatment and follow-up.
+
+**Limits** — Disease activity can influence drug selection, steroid exposure, testing and the admission decision. An analysis limited to tested patients cannot give incidence among all who started treatment.
+
+Dictionary · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Crohn's disease](DICTIONARY.md#is.crohns-disease) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Infliximab](DICTIONARY.md#drug.infliximab) · [Ustekinumab (anti-IL-12/23)](DICTIONARY.md#pt.ustekinumab)
+
+Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection) · [Recognition of supplied fragments](ATLAS.md#peptide-readout) · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital) · [When the observation period begins](ATLAS.md#inflammation-intervals)
+
+- Huang J 2026 cohort · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1)
+- Huang J 2026 cohort · [Positive C. difficile nucleic acid test regardless of symptoms](EVIDENCE.md#uc-detection)
+- CLARITY-IBD · [First positive SARS-CoV-2 PCR test after vaccination](EVIDENCE.md#clarity-test)
+- CLARITY-IBD · [Hospitalization for COVID-19 after a documented positive test](EVIDENCE.md#clarity-admissions)
+- VARSITY · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
+- VARSITY · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse)
+- GEMINI programme · [Serious infection of any type](EVIDENCE.md#p02-p12)
+- GEMINI programme · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial)
+- LI-FOUR-HOSPITALS · [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent)
+- XU-XIE-UC · [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested)
+- HUANG-CROHN-2026 · [Clinical illness within the broader group testing positive for C. difficile](EVIDENCE.md#bowel-crohn)
+- DALAL-BOSTON-UC · [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting)
+- OPTUM-IBD · [Serious infections overall and by site](EVIDENCE.md#bowel-coded)
+- KIRCHGESNER-IBD · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational)
+- SWEDEN-IBD · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden)
+- SWIBREG-FIVE · [First infection requiring hospitalization in each treatment period](EVIDENCE.md#swibreg-first)
+- SWIBREG-FIVE · [First infection admission after longer exposure](EVIDENCE.md#swibreg-late)
+
+<a id="checkpoint"></a>
+### Cancer therapy and treatment of inflammatory complications
+
+People receiving checkpoint inhibitors entered the studies at treatment, at a gastrointestinal evaluation or during follow-up for serious illness.
+
+**Comparison** — Place steroid or additional immunosuppressive treatment on the timeline. Check whether testing was prompted by diarrhea and whether the analysis tracked infection-related admission.
+
+**Limits** — The indication for added treatment can itself lead to hospitalization or testing. A positive stool test may occur alongside treatment-related inflammation.
+
+Dictionary · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis)
+
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+
+- MSK-CHECKPOINT-DIARRHEA · [Positive C. difficile nucleic acid test at presentation with diarrhea](EVIDENCE.md#checkpoint-cdi)
+- MSK-CHECKPOINT-DIARRHEA · [Clinical management for suspected or confirmed concurrent immune enterocolitis among those testing positive](EVIDENCE.md#checkpoint-overlap)
+- MSK-CHECKPOINT-DIARRHEA · [Reported recurrent C. difficile infection](EVIDENCE.md#checkpoint-recurrence)
+- MELANOMA-SAFETY · [People with serious infections during checkpoint therapy](EVIDENCE.md#melanoma-infection)
+- DENMARK-ICI · [Hospitalizations for infection](EVIDENCE.md#checkpoint-admissions)
+
+<a id="malignancy"></a>
+### Immune intervention during cancer care
+
+A treated series involved people with leukemic cutaneous lymphoma. A separate trial evaluated vaccination during chemotherapy for solid tumors.
+
+**Comparison** — Keep events observed in a single treatment series separate from efficacy against a specified endpoint in randomized groups. Read tissue and circulating cells within the lymphoma study.
+
+**Limits** — Disease, prior treatment and current therapy can all alter the immune measurements. The lymphoma series has no parallel untreated population.
+
+Dictionary · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Inactivated varicella-zoster virus vaccine](DICTIONARY.md#pt.inactivated-vzv-vaccine)
+
+Questions · [Persistence in skin](ATLAS.md#resident-cells) · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+- CLARK-CTCL · [Serious infectious complications during observation](EVIDENCE.md#skin-series-infection)
+- V212-011 · [Incidence of confirmed zoster in the solid tumor population](EVIDENCE.md#v212-cancer-illness)
+
+<a id="ms-treatment"></a>
+### Maintenance treatment for multiple sclerosis
+
+People with multiple sclerosis contributed to trials and observational follow-up involving fingolimod or ocrelizumab. These reports address different treatment comparisons.
+
+**Comparison** — Compare infection rates by assigned group where available. Then distinguish a low immunoglobulin result during treatment from the ability to respond to a vaccine.
+
+**Limits** — Observing an immunoglobulin decline and an infection during the same follow-up does not establish their order. Pooled publications may reuse individual trials.
+
+Dictionary · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia)
+
+Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
+
+- NCT00731692 · [All reported infection events](EVIDENCE.md#informs-all)
+- NCT00731692 · [Respiratory infections during follow-up](EVIDENCE.md#informs-respiratory)
+- NCT00731692 · [Odds of reported infection by systemic corticosteroid use](EVIDENCE.md#informs-steroids)
+- SYNTHESIS-FINGOLIMOD-2021 · [Relative risk of infection across randomized trials](EVIDENCE.md#fingolimod-synthesis)
+- PMID-38343112 · [Serious infection requiring emergency care or admission](EVIDENCE.md#ms-ig)
+- PMID-38343112 · [Rates of serious infection by immunoglobulin class](EVIDENCE.md#ms-ig-classes)
+- PMID-39399100 · [Participants and episodes of serious infection excluding COVID-19](EVIDENCE.md#ms-serious)
+
+<a id="chemotherapy"></a>
+### Supportive care during chemotherapy for breast cancer
+
+Participants were receiving breast cancer chemotherapy. The trial specified docetaxel plus cyclophosphamide. The Hong Kong analysis reports a subgroup of a broader treatment series.
+
+**Comparison** — Compare assigned growth-factor support with recorded clinical use. For admissions, check whether the population includes everyone treated or only people with febrile neutropenia.
+
+**Limits** — A fever during neutropenia need not have an identified organism. The patients selected for primary support can differ in underlying health, intended regimen and prior care.
+
+Dictionary · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim)
+
+Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
+
+- KOSAKA-TC · [At least one episode of fever with neutropenia](EVIDENCE.md#tc-febrile)
+- KOSAKA-TC · [Admission associated with febrile neutropenia](EVIDENCE.md#tc-admit)
+- PMID-26387577 · [Patients with a recorded episode by preventive care group](EVIDENCE.md#tc-charts)
+- PMID-31832822 · [Fever during neutropenia in a regimen subgroup](EVIDENCE.md#tc-hk-fever)
+- PMID-31832822 · [Hospital use among patients who developed febrile neutropenia](EVIDENCE.md#tc-hk-admit)
+
+<a id="psoriasis"></a>
+### Systemic therapy for psoriasis
+
+The evidence includes treatment comparisons in plaque psoriasis, longer-term exposure to a trial drug and clinical cohort follow-up.
+
+**Comparison** — Read oral events, their recurrence and the clinical care required separately. Compare the two active treatments within the randomized trial before looking at longer or pooled follow-up.
+
+**Limits** — An event count can include multiple episodes in one participant. Treatment choice in a cohort and criteria for continuing in an extension can both select patients.
+
+Dictionary · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab)
+
+Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
+
+- NCT03536884 · [People reported to have oral candidiasis](EVIDENCE.md#psoriasis-oral)
+- BE-BRIGHT-POOL · [Exposure-adjusted oral candidiasis reports](EVIDENCE.md#psoriasis-long)
+- BE-BRIGHT-POOL · [Reported exposure-adjusted serious infection incidence across sites](EVIDENCE.md#psoriasis-serious)
+- PSORIASIS-CLINIC · [Oropharyngeal candidiasis by treatment episode](EVIDENCE.md#psoriasis-cohort)
+
+<a id="eczema-systemic"></a>
+### Systemic treatment for atopic dermatitis
+
+Children, adolescents and adults entered treatment trials, extensions and clinical cohorts with differing eczema severity. Background topical treatment varied.
+
+**Comparison** — Separate any infection from a skin event, a specific diagnosis and a serious event. Compare randomized arms, pooled trials and treatment starts in routine care on their own terms.
+
+**Limits** — Several analyses revisit the same trials. Skin improvement can change the chance of recording a skin infection. Assignment to one medicine does not isolate the effect of a single immune function.
+
+Dictionary · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Tralokinumab (anti-IL-13)](DICTIONARY.md#pt.tralokinumab) · [Janus kinase inhibitor](DICTIONARY.md#pt.jak-inhibitor)
+
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events in eczema](ATLAS.md#skin-viral) · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+
+- ADRN-09 · [Participants with a furuncle](EVIDENCE.md#p03-p8)
+- Adult seven-trial pool · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3)
+- Adult seven-trial pool · [People with any infection reported during treatment](EVIDENCE.md#ad-pool-overall)
+- Adult seven-trial pool · [Nonherpetic skin and soft-tissue infections by coding hierarchy](EVIDENCE.md#ad-pool-coded)
+- Adult seven-trial pool · [Events outside the coded skin and soft-tissue category](EVIDENCE.md#ad-pool-other)
+- Adult seven-trial pool · [Patients with a serious or severe infection at any site](EVIDENCE.md#ad-pool-severe)
+- Adult seven-trial pool · [People and events in the broad herpesvirus category](EVIDENCE.md#ad-pool-herpes)
+- Adult seven-trial pool · [Eczema herpeticum or herpes zoster](EVIDENCE.md#ad-pool-composite)
+- Adult seven-trial pool · [Examples of separately coded adverse events](EVIDENCE.md#ad-pool-terms)
+- NCT03054428 · [Adjudicated skin infection excluding herpetic disease](EVIDENCE.md#adol-infections)
+- LIBERTY-AD-PEDS-ADOL · [Nonherpetic skin infection in children and adolescents](EVIDENCE.md#peds-pooled)
+- LIBERTY-AD-PEDS-ADOL · [Selected skin infection terms in the two trials](EVIDENCE.md#peds-terms)
+- NCT04718870 · [Nonserious infectious adverse events during observation](EVIDENCE.md#peli-events)
+- NCT03346434-B · [Children with a non-herpetic skin infection](EVIDENCE.md#child-skin-infections)
+- NCT03346434-B · [Children with treatment-emergent infections of any type](EVIDENCE.md#child-all-infections)
+- NCT01979016 · [Selected reported infections by adverse-event term](EVIDENCE.md#explore-terms)
+- BIODAY-AD · [Recurrent skin infections including herpetic events](EVIDENCE.md#ad-bioday)
+- TRINETX-DUPILUMAB · [Nonherpetic skin and herpesvirus infection diagnoses](EVIDENCE.md#ad-records)
+- FLEMING-META-2018 · [All infections, skin infections and selected viral outcomes](EVIDENCE.md#ad-meta-eight)
+- MARKO-META-2024 · [Skin infection, with separate analysis of nonherpetic events](EVIDENCE.md#ad-meta-mono)
+
+<a id="inflammatory-trials"></a>
+### Targeted treatment in distinct inflammatory conditions
+
+Separate clinical trials enrolled people with gout, chronic urticaria, lupus or recent-onset type 1 diabetes. Each study was organized around its own disease outcome.
+
+**Comparison** — Use the comparator actually assigned in each trial. Check whether the publication reports affected people, a coded group of events or individual clinical cases.
+
+**Limits** — These trial populations and agents cannot supply a common estimate. Small safety counts cannot establish the absence of a difference.
+
+Dictionary · [Gout](DICTIONARY.md#state.gout) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Abatacept](DICTIONARY.md#drug.abatacept)
+
+Questions · [Urate and sterile inflammation](ATLAS.md#urate-form) · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response) · [Sources of a tissue interferon response](ATLAS.md#interferon-source) · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+
+- NCT00819585 · [Participants with at least one infectious adverse event](EVIDENCE.md#gout-infection)
+- NCT04538794 · [Participants with events coded under infections and infestations](EVIDENCE.md#mast-events)
+- NCT02847598-A · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections)
+- NCT02847598-A · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry)
+- NCT00505375 · [Participants with an infection during the trial](EVIDENCE.md#newdiabetes-infection)
+
+<a id="complement-treatment"></a>
+### Terminal complement inhibition in clinical care
+
+The reports concern patients receiving eculizumab. The case review starts with recognized events. The safety report describes clinical trial and postmarketing experience.
+
+**Comparison** — Compare which events were identified and how exposure was counted. A case history and a reporting rate cannot be combined as if both arose from prospective surveillance.
+
+**Limits** — Underlying indications, preventive care, reporting completeness and follow-up differ. The reports do not provide a randomized comparison with untreated patients.
+
+Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh)
+
+Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
+
+- US-C5-CASES · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history)
+- C5-GLOBAL-SAFETY · [Reports of meningococcal infection during cumulative exposure](EVIDENCE.md#c5-global)
+
+<a id="screening"></a>
+### Testing before immunomodulatory therapy
+
+People with rheumatic disease entered clinical programs with different screening and preventive care practices before or during treatment.
+
+**Comparison** — The studies compare strategies or calendar eras. Read the clinical events against eligibility for screening and use of preventive care.
+
+**Limits** — Changes in testing, background incidence and treatment selection may accompany a change in policy. The effect of an individual drug is not isolated by the program comparison.
+
+Dictionary · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy)
+
+Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+
+- RHEUM-SCREEN · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#tb-incident)
+- BIOBADASER · [Active tuberculosis rate across prevention eras](EVIDENCE.md#tb-era)
+
+<a id="rheumatoid"></a>
+### Therapy for rheumatoid arthritis and related conditions
+
+The arthritis cohorts followed clinical treatment starts and repeated courses. The booster trial enrolled adults with a wider range of inflammatory conditions already taking methotrexate.
+
+**Comparison** — Compare new treatment strategies, prior immunoglobulin values or a randomized change around vaccination only within the corresponding study. Check the type of infection surveillance.
+
+**Limits** — Disease severity, previous courses and concurrent treatments influence clinical comparisons. Serologic surveillance and admission records can classify different events.
+
+Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate)
+
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
+
+- CHEN-MARKETSCAN · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions)
+- CHEN-MARKETSCAN · [Hospitalized infection by individual comparison drug](EVIDENCE.md#abatacept-comparators)
+- VROOM · ISRCTN11442263 · [New infection by anti-nucleocapsid serology](EVIDENCE.md#vroom-infections)
+- VROOM · ISRCTN11442263 · [Hospitalization or death due to COVID-19](EVIDENCE.md#vroom-hospital)
+- AIR-RA · [Severe infections and their relation to pretreatment IgG](EVIDENCE.md#ra-air)
+- LEEDS-RTX · [Serious infection events per 100 person-years](EVIDENCE.md#rheum-igg)
+
+<a id="topical"></a>
+### Topical care in eczema and vitiligo
+
+The eczema trial followed two treatment strategies that allowed different use of topical corticosteroids. Vitiligo follow-up compared cream and vehicle exposure.
+
+**Comparison** — Check the underlying diagnosis, comparator, follow-up duration and specific event label. An event on a treatment period and an event per treated person are different outcomes.
+
+**Limits** — A comparator strategy can include rescue therapy. A reported respiratory event offers little direct information about the treated skin site.
+
+Dictionary · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Topical pimecrolimus](DICTIONARY.md#pt.pimecrolimus) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Topical corticosteroid](DICTIONARY.md#pt.topical-corticosteroid)
+
+Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation) · [Cell loss and visible recovery](ATLAS.md#skin-targets)
+
+- NCT00120523 · [Eczema infected during five years](EVIDENCE.md#petite-eczema)
+- NCT00120523 · [Impetigo during five years](EVIDENCE.md#petite-impetigo)
+- NCT00120523 · [Nasopharyngitis during five years](EVIDENCE.md#petite-nose)
+- TRUE-V-POOLED · [Nasopharyngitis reported during treatment](EVIDENCE.md#vitiligo-nose)
+- TRUE-V-POOLED · [Serious infections during treatment](EVIDENCE.md#vitiligo-serious)
+
+## Chronic disease and surgery · Study populations
+
+<a id="splenic"></a>
+### Absent or impaired splenic function
+
+The studies include congenital or acquired loss of splenic function and children with sickle cell disease. A surgical history and a functional impairment do not identify the same population.
+
+**Comparison** — Compare follow-up after loss of splenic function with trials of supportive treatment in children. Consider age and concurrent vaccination when reading later prevention periods.
+
+**Limits** — The cause of splenic dysfunction and prior care differ. The inherited hemoglobin disorder has effects beyond the spleen. The eligible children changed across the prevention trials.
+
+Dictionary · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin)
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
+
+- PMID-24374533 · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis)
+- PMID-30029846 · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children)
+- NCT00006400 · [Episodes of sepsis or bacteremia](EVIDENCE.md#baby-sepsis)
+- PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early)
+- PROPS-II · [Children with systemic pneumococcal infection](EVIDENCE.md#props-later)
+
+<a id="cirrhosis"></a>
+### Acute deterioration of cirrhosis
+
+Plasma from people with acute deterioration was examined alongside samples from participants with stable disease and healthy comparators.
+
+**Comparison** — Follow the plasma contributor when interpreting subsequent infection. The functional measurement concerns cells from a donor and the plasma environment in the assay.
+
+**Limits** — Severity and concurrent clinical care can affect both plasma and outcome. The abstract gives limited information on who had an event and when.
+
+Dictionary · [Cirrhosis](DICTIONARY.md#state.cirrhosis)
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+- PMID-41321173 · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup)
+
+<a id="eczema-history"></a>
+### Atopic dermatitis and inherited barrier variation
+
+Participants had atopic dermatitis and were classified by recorded history or an inherited barrier variant.
+
+**Comparison** — Compare people with the same underlying skin diagnosis and different variant histories. Retain each definition of prior illness and recurrence.
+
+**Limits** — A variant is not a direct measurement of current permeability. Disease severity, treatment and recall can differ between groups.
+
+Dictionary · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Filaggrin null variant carriage](DICTIONARY.md#is.filaggrin-null-variant-carriage)
+
+Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+- ADVN-EH · [History of eczema herpeticum and filaggrin variation](EVIDENCE.md#ad-flg-history)
+- SINGAPORE-FLG · [More than four skin infection episodes treated with antibiotics](EVIDENCE.md#ad-flg-recurrence)
+
+<a id="operation"></a>
+### Cardiac, lung and other surgery
+
+The studies include children undergoing bypass and adults undergoing lung resection. A pooled analysis includes several surgical populations.
+
+**Comparison** — Compare the preoperative visit, early blood responses and postoperative criteria for infection. Check whether the clinical determination came after the specific sample.
+
+**Limits** — A clinical diagnosis can occur after the biological process begins. The type of operation, underlying condition, length of stay and surveillance can differ.
+
+Dictionary · [Cardiac surgery with cardiopulmonary bypass](DICTIONARY.md#pt.cardiac-bypass)
+
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response) · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake) · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+- JONES-RESECTION · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
+- MOTT-CPB · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness)
+- MOTT-CPB · [First-day response classification by infection status](EVIDENCE.md#mott-day)
+- SURGICAL-POOL-JACOBS · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness)
+
+<a id="airway-history"></a>
+### Chronic airway disease and respiratory episodes
+
+The reports describe people with chronic obstructive pulmonary disease, atopic asthma in household pairs and children with allergic asthma receiving usual care.
+
+**Comparison** — Compare stable and symptomatic visits, household partners, and assigned add-on treatment separately. Distinguish viral detection from lower respiratory symptoms.
+
+**Limits** — The likelihood of an exacerbation, reporting symptoms and providing a sample can vary with baseline airway disease. Household membership does not ensure identical exposure.
+
+Dictionary · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Omalizumab](DICTIONARY.md#drug.omalizumab)
+
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+
+- NCT01430403 · [Rhinovirus-associated illnesses in respiratory surveillance](EVIDENCE.md#prose-illness)
+- PMID-24627537 · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation)
+- PMID-11897281 · [Detection across nasal samples and adjusted infection odds](EVIDENCE.md#asthma-households)
+- PMID-11897281 · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower)
+
+<a id="mucosal-history"></a>
+### Chronic intestinal disease and tissue findings
+
+Celiac disease and inflammatory bowel disease were evaluated in separate biopsy, outpatient and registry populations. Some comparisons required a repeat examination.
+
+**Comparison** — Distinguish sampling during clinical remission from surveillance for a later hospitalization. Compare histologic activity with subsequent events in each disease separately.
+
+**Limits** — Repeat biopsy can select people with persistent symptoms or greater access to care. A positive sample during a routine visit does not establish active intestinal illness.
+
+Dictionary · [Celiac disease](DICTIONARY.md#state.celiac) · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Crohn's disease](DICTIONARY.md#is.crohns-disease) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis)
+
+Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection) · [When the observation period begins](ATLAS.md#inflammation-intervals)
+
+- SWEDEN-CELIAC-ESPRESSO · [Infection coded during hospital-based care](EVIDENCE.md#celiac-register)
+- SWEDEN-CELIAC-REBIOPSY · [Recorded infection after the follow-up biopsy](EVIDENCE.md#celiac-healing)
+- CLAYTON-REMISSION · [Carriage of toxigenic C. difficile in remission](EVIDENCE.md#bowel-quiescent)
+- ALLEGRETTI-COLONOSCOPY · [C. difficile at colonoscopy](EVIDENCE.md#bowel-colonoscopy)
+- ESPRESSO-IBD-1990 · [Inpatient infection diagnosis following an intestinal biopsy](EVIDENCE.md#espresso-codes)
+
+<a id="lupus-register"></a>
+### Clinical follow-up after a lupus diagnosis
+
+A national cohort identified newly diagnosed lupus and comparison participants from the general population.
+
+**Comparison** — The reports distinguish first and repeat admissions. Examine how the comparison changes with adjustment for illness and treatment history.
+
+**Limits** — A new diagnosis does not mark the biological onset. Treatment and disease activity can both influence care after diagnosis.
+
+Dictionary · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
+
+- PMID-34526357 · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-admission)
+- PMID-34526357 · [First admission for serious infection](EVIDENCE.md#lupus-adjustment)
+- PMID-34526357 · [Recurrent serious infection](EVIDENCE.md#lupus-recurrence)
+
+<a id="airway-clearance"></a>
+### Cystic fibrosis and primary ciliary dyskinesia
+
+Inherited conditions affecting airway clearance were established before repeated airway assessments. Some cystic fibrosis studies followed a change in treatment.
+
+**Comparison** — Compare scheduled sampling, any prior detection, repeated negative cultures and treatment follow-up. Keep each disease and sampling site separate.
+
+**Limits** — The availability and type of specimen may change with clinical improvement. A negative sample need not mean sustained clearance throughout the airway.
+
+Dictionary · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [CFTR modulation](DICTIONARY.md#pt.cftr)
+
+Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport](ATLAS.md#ciliary-transport) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+- PMID-39739363 · [Respiratory viral detection on routine sampling](EVIDENCE.md#airway-swabs)
+- PMID-42910897 · [Initial categories based on respiratory microbiology and illness](EVIDENCE.md#pcd-baseline)
+- PMID-42910897 · [Persistence or change of category](EVIDENCE.md#pcd-state)
+- PMID-24420929 · [Pseudomonas aeruginosa detection and chronic infection during follow-up](EVIDENCE.md#pcd-ever)
+- LIVING-WITH-PCD · [Samples reported positive for Pseudomonas aeruginosa](EVIDENCE.md#pcd-detections)
+- NCT04038047 · [Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline](EVIDENCE.md#promise-persistence)
+- PMID-36807558 · [Respiratory cultures positive for two bacterial species](EVIDENCE.md#iowa-detection)
+
+<a id="tonsil-history"></a>
+### Recurrent tonsillitis and surgical referral
+
+Children entered two surgical series because of recurrent tonsillitis or sleep apnea. The illness histories largely preceded the tissue examination.
+
+**Comparison** — Read each series within its own recruitment group and compare lymphoid measurements in tissue obtained at surgery with the recorded indication.
+
+**Limits** — Both groups underwent surgery. Tissue collected after repeated episodes can reflect previous illness. The comparison does not estimate future incidence in the general population.
+
+Dictionary · [Tonsil](DICTIONARY.md#site.tonsil) · [Prior episodes of tonsillitis](DICTIONARY.md#event.tonsillitis-history)
+
+Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
+
+- SD-TONSIL-1 · [Total number of previous tonsillitis episodes](EVIDENCE.md#tonsil-episodes)
+- SD-TONSIL-2 · [Recurrent tonsillitis as the indication for surgery](EVIDENCE.md#tonsil-history-two)
+
+<a id="dry-mouth"></a>
+### Sjögren disease and oral findings
+
+People with Sjögren disease contributed oral examinations, carriage measurements and clinical trial follow-up. These observations come from different studies.
+
+**Comparison** — Separate an organism identified in saliva from clinically diagnosed oral disease. The randomized treatment trial counted clinical events during follow-up.
+
+**Limits** — Salivary function, concurrent therapy and dental care can affect oral findings. Treatment comparisons cannot be reconstructed from a separate group examined for carriage.
+
+Dictionary · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Rituximab](DICTIONARY.md#drug.rituximab)
+
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Symptoms and gland function](ATLAS.md#gland-response)
+
+- PMID-12973284 · [Oral Candida detection and its association with salivary flow](EVIDENCE.md#saliva-carriage)
+- PMID-31880282 · [Oral candidiasis on examination](EVIDENCE.md#saliva-disease)
+- TRACTISS · [Serious events listed under infections and infestations](EVIDENCE.md#tractiss-events)
+
+<a id="trauma"></a>
+### Trauma and the early critical care course
+
+Admission samples came from people hospitalized after trauma or needing organ support. Some analyses required survival to a later assessment.
+
+**Comparison** — Compare initial function, later blood counts and subsequent illness by the actual time under observation. Keep the different centers and clinical definitions visible.
+
+**Limits** — Injury severity, early mortality and discharge affect who remains. The two reports of 36 people may share participants. A later sample cannot substitute for an admission result.
+
+Dictionary · [Critical illness](DICTIONARY.md#state.icu)
+
+Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after injury](ATLAS.md#trauma-response)
+
+- WUHAN-TRAUMA · [Sepsis after surviving the early period of severe trauma](EVIDENCE.md#injury-late)
+- TRAUMA-UTRECHT · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing)
+- TRAUMA-UTRECHT · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a)
+- TRAUMA-CAPE · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b)
+- PMID-36696043 · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis)
+
+## Prevention and community follow-up · Study populations
+
+<a id="varicella"></a>
+### Childhood vaccination against varicella
+
+The reports follow young children after different vaccine schedules. Some analyses compare trial groups, while others relate measured antibody to later illness.
+
+**Comparison** — Compare definitions, analysis sets and duration of follow-up. The atlas distinguishes posted results, national data and a separate antibody analysis.
+
+**Limits** — One global publication remains withheld pending reconciliation of its correction. The other reports retain their own sources. The antibody analysis does not establish a complete clinical surrogate.
+
+Dictionary · [Childhood varicella vaccination](DICTIONARY.md#pt.varicella) · [Varicella](DICTIONARY.md#event.varicella)
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+- NCT00226499 · [Participants with confirmed varicella in the second follow-up phase](EVIDENCE.md#varicella-phase-b)
+- NCT00226499 · [Whether antibody concentration captured the clinical vaccine effect](EVIDENCE.md#varicella-marker)
+- NCT00226499 · [Confirmed varicella in the trial’s Russian subgroup](EVIDENCE.md#varicella-country)
+- VARICELLA-1991 · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical)
+
+<a id="prevention-older"></a>
+### Clinical endpoints in prevention trials among older adults
+
+Community participants and people enrolled at hospital discharge entered different prevention trials. Some populations included comorbidities by design.
+
+**Comparison** — Read the pneumococcal vaccine endpoints by specificity. Separately, distinguish BCG trials by whether they counted any infection, respiratory illness or a particular laboratory diagnosis.
+
+**Limits** — An experimentally induced change in a cellular response cannot stand in for the trial endpoint. Changing the endpoint or the entry setting changes the question.
+
+Dictionary · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [BCG vaccination](DICTIONARY.md#pt.bcg)
+
+Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Changing innate responsiveness](ATLAS.md#trained-responses)
+
+- NCT00744263 · [First episode of community-acquired pneumonia due to a vaccine serotype](EVIDENCE.md#capita-pneumonia)
+- NCT00744263 · [First vaccine-type invasive pneumococcal disease](EVIDENCE.md#capita-invasive)
+- NCT00744263 · [Community-acquired pneumonia from any cause](EVIDENCE.md#capita-all)
+- NCT03296423 · [At least one new infection after discharge](EVIDENCE.md#activate-first)
+- NCT03296423 · [Second infection during follow-up](EVIDENCE.md#activate-return)
+- NCT04417335 · [Cumulative incidence of a respiratory infection requiring medical intervention](EVIDENCE.md#bcg-respiratory)
+- NCT04537663 · [COVID-19 events](EVIDENCE.md#prime-covid)
+- NCT04537663 · [COVID-19-related admissions](EVIDENCE.md#prime-admit)
+
+<a id="newborn-illness"></a>
+### Early invasive disease and maternal antibody
+
+An infant comparison started with invasive cases and controls matched on maternal carriage. The parallel surveillance analysis counted disease in the wider population.
+
+**Comparison** — Use the case comparison for the association with antibody at birth. Use surveillance data to locate the population and ascertainment of illness.
+
+**Limits** — The proportion of infants with disease in a matched set is determined by sampling. The comparison concerns naturally acquired antibody and cannot estimate vaccine efficacy.
+
+Dictionary · [Group B streptococcus](DICTIONARY.md#og.gbs) · [Invasive group B streptococcal disease in infancy](DICTIONARY.md#event.gbs)
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+- NCT02215226 · [Antibody at birth in infants with or without subsequent serotype Ia disease](EVIDENCE.md#gbs-matched-a)
+- NCT02215226 · [Antibody at birth in infants with or without subsequent serotype III disease](EVIDENCE.md#gbs-matched-b)
+- GBS-SURVEILLANCE-SA · [Prospectively observed and retrospectively recruited invasive disease](EVIDENCE.md#gbs-surveillance)
+
+<a id="growth"></a>
+### Enteric illness and growth in early life
+
+Households entered a prevention trial during pregnancy. In separate birth cohorts, children were repeatedly assessed for growth, illness and detection in stool.
+
+**Comparison** — Keep assigned nutrition and water or hygiene interventions separate from associations with measured exposure. Read growth at the stated age and illness in its reported observation window.
+
+**Limits** — Caregiver reporting, sample collection and previous illness can differ. An association with growth does not identify a single mechanism of intestinal injury.
+
+Dictionary · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed)
+
+Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
+
+- NCT01590095 · [Seven-day diarrhea prevalence in children](EVIDENCE.md#wash-symptoms)
+- MAL-ED · [Difference in length-for-age z score at two years](EVIDENCE.md#maled-length)
+
+<a id="physical-activity"></a>
+### Exercise and reported respiratory illness
+
+Two studies assigned exercise training or observation to adults with different ages and prior histories of colds.
+
+**Comparison** — Compare the number of episodes with total illness burden and the subset tested. Record symptoms, time missed and a laboratory diagnosis as different outcomes.
+
+**Limits** — The intervention was apparent to participants. Knowledge of assignment can affect reporting, and only some episodes yielded a specimen.
+
+Dictionary · [Exercise exposure](DICTIONARY.md#pt.exercise)
+
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+- NCT01057771 · [Episodes, days and global severity of acute respiratory illness](EVIDENCE.md#mepari-illness)
+- NCT01654289 · [Number of people affected and number of respiratory episodes](EVIDENCE.md#mepari2-events)
+- NCT01654289 · [Mean area under the symptom and daily impact score](EVIDENCE.md#mepari2-burden)
+- NCT01654289 · [Viral detection in sampled respiratory episodes](EVIDENCE.md#mepari2-tested)
+
+<a id="work-outbreak"></a>
+### Health care work and community screening
+
+A health care worker cohort used scheduled screening. Separate studies examined samples collected before a school outbreak and vaccination histories during a hospital outbreak.
+
+**Comparison** — Check whether the starting information was a blood sample, a mucosal antibody measurement or a vaccination record. Compare laboratory detection separately from illness.
+
+**Limits** — Screening during ordinary work and case finding during a recognized outbreak involve different exposures and testing rules. The populations and antibody tests differ.
+
+Dictionary · [COVID-19](DICTIONARY.md#event.covid) · [Measles](DICTIONARY.md#event.measles)
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+- COMMUNITY-2022 · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup)
+- COMMUNITY-2022 · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum)
+- MEASLES-DONORS · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors)
+- NL-MEASLES-2014 · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace)
+
+<a id="influenza-exposure"></a>
+### Household and community influenza surveillance
+
+The studies enrolled household contacts, children or community participants. Some analyses include only participants subsequently classified as infected.
+
+**Comparison** — Distinguish a measurement at the start of the season from one obtained after a household case was recognized. Check which participants provided paired specimens and illness swabs.
+
+**Limits** — A laboratory result at enrollment could follow exposure. Infection ascertainment and a symptom score among confirmed cases answer different questions.
+
+Dictionary · [Influenza](DICTIONARY.md#event.influenza)
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+- UK-PANDEMIC-T-CELLS · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
+- HK-HOUSEHOLDS · [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms)
+- PMID-25141276 · [Pre-existing antibody-dependent cellular activity in relation to clinical illness](EVIDENCE.md#adcc-children)
+- HITS-NICARAGUA · [Duration of influenza-like illness among confirmed infections](EVIDENCE.md#influenza-illness-time)
+- FLU-WATCH · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology)
+- FLU-WATCH · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
+
+<a id="newborn-response"></a>
+### Immune measurements at birth or in infancy
+
+One study used cord blood from a selected birth cohort. Another measured responses at one month in infants from a healthy birth cohort.
+
+**Comparison** — Compare the age at sampling and distinguish reported colds from lower respiratory illness with laboratory evidence.
+
+**Limits** — A selected subgroup with adequate cord blood can differ from the full birth cohort. Repeated episodes and affected children require different denominators.
+
+Dictionary · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+- URECA-STLOUIS · [Number of reported upper respiratory illnesses in the first year](EVIDENCE.md#ureca-colds)
+- URECA-STLOUIS · [Respiratory virus detected at illness and routine visits](EVIDENCE.md#ureca-visits)
+- PMID-22092594 · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv)
+
+<a id="infant-passive"></a>
+### Infant passive immunization
+
+Randomized and observational studies followed infants during respiratory seasons. Some examined another birth cohort and others returned to children in their second season.
+
+**Comparison** — Compare hospital admission, laboratory confirmation and illness severity within each study. Distinguish assignment of infant antibody from recorded receipt in routine care.
+
+**Limits** — Testing and admission decisions can vary by place and calendar period. A new birth cohort does not measure how long protection lasted in children enrolled a year earlier.
+
+Dictionary · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+- NCT05437510 · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions)
+- NCT05437510 · [Very severe RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-very-severe)
+- PMID-41428480 · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance)
+- FR-SNDS-RSV-2023 · [Hospitalization attributed to lower respiratory illness with RSV](EVIDENCE.md#snds-rsv)
+- FR-SNDS-RSV-2023 · [RSV-related lower respiratory admission requiring additional support](EVIDENCE.md#snds-care)
+- FR-SNDS-RSV-2023 · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year)
+- FR-SNDS-RSV-2023 · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second)
+- FR-SNDS-RSV-2024 · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth)
+- FR-SNDS-RSV-2024 · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
+
+<a id="vaccine-time"></a>
+### Longer observation after vaccination
+
+Examples include initial responders followed for decades, people already diagnosed with invasive disease and adolescents enrolled in a health system.
+
+**Comparison** — Ask whether follow-up began with a measured response, a vaccine date or an established case. Compare persistence, recorded exposure and illness by time since vaccination separately.
+
+**Limits** — Responders and cases are selected for different reasons. Antibody persistence or the vaccination history of cases cannot substitute for follow-up in the full vaccinated and unvaccinated population.
+
+Dictionary · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis)
+
+Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
+
+- ALASKA-HEPB · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core)
+- ALASKA-HEPB · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease)
+- MEN-C-ENGLAND-WALES · [Cases meeting the study definition of vaccine failure](EVIDENCE.md#menc-breakthrough)
+- KPNC-PERTUSSIS · [Odds of PCR-confirmed pertussis according to childhood vaccine history](EVIDENCE.md#pertussis-clinical)
+
+<a id="seasonal-malaria"></a>
+### Malaria follow-up in community studies
+
+Clinical surveillance covered a vaccine trial and distinct cohorts of children or young adults in several countries. Some children had documented prior illness.
+
+**Comparison** — Separate assigned vaccination from measurements before a transmission season. Compare first detection, symptomatic illness, parasite burden and fever within each population.
+
+**Limits** — Age, recent exposure and background transmission can all influence clinical comparisons. Lower illness at a similar measured burden needs evidence beyond a difference in infection frequency.
+
+Dictionary · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss)
+
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Illness at a given infection burden](ATLAS.md#disease-tolerance) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+- NCT00866619 · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical)
+- NCT00866619 · [Children with at least one episode meeting the primary severe malaria definition](EVIDENCE.md#rtss-severe)
+- JUNJU-2016 · [First subsequent clinical malaria episode by baseline memory B-cell breadth](EVIDENCE.md#junju-mbc-event)
+- JUNJU-2016 · [First subsequent clinical malaria episode by baseline circulating antibody breadth](EVIDENCE.md#junju-ab-event)
+- PMID-30044224 · [Relative blood parasite density at positive visits](EVIDENCE.md#uganda-density)
+- PMID-30044224 · [Measured temperature conditional on concurrent parasite density](EVIDENCE.md#uganda-temperature)
+- PMID-30044224 · [Fever given detected infection](EVIDENCE.md#uganda-illness)
+- PMID-23487390 · [Time to first blood-stage detection by PCR or microscopy](EVIDENCE.md#mali-detection)
+- PMID-23487390 · [Time to clinical malaria under active follow-up and self-referral](EVIDENCE.md#mali-illness)
+
+<a id="rsv-course"></a>
+### Respiratory surveillance at different ages
+
+A birth cohort followed children through repeated episodes. A separate community study followed adults aged 60 and older.
+
+**Comparison** — Distinguish second detection in an already observed child from the first illness meeting a seasonal definition in an older adult.
+
+**Limits** — Swab frequency, earlier exposure and reasons for seeking care differ. The two populations cannot be used to estimate an isolated effect of age.
+
+Dictionary · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+
+Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
+
+- KILIFI-RSV · [Adjusted incidence of a second RSV infection in the first six months after a first](EVIDENCE.md#kilifi-repeat)
+- KILIFI-RSV · [Severe lower respiratory illness among identified infections](EVIDENCE.md#kilifi-severe)
+- NCT03621930 · [Seasonal RSV illness by symptomatic PCR testing or seroconversion](EVIDENCE.md#rsv-older-cases)
+- NCT03621930 · [Admissions or deaths attributed to RSV in the observed seasons](EVIDENCE.md#rsv-older-hospital)
+
+<a id="influenza-vaccine"></a>
+### Seasonal vaccination across age groups
+
+Children and older adults entered different vaccination studies. Some individuals participated in more than one season.
+
+**Comparison** — Compare children within their assigned formulation groups. In older adults, distinguish the randomized vaccine comparison from analyses of later illness by a measured response.
+
+**Limits** — A seasonal enrollment can represent a returning participant. All-cause pneumonia, laboratory-confirmed influenza and immune measurements in a selected substudy must retain their own denominators.
+
+Dictionary · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [MF59-adjuvanted influenza vaccination](DICTIONARY.md#pt.mf59)
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+- NCT01964989 · [First episode of PCR-confirmed influenza from any strain](EVIDENCE.md#mf-cases)
+- NCT01964989 · [First confirmed influenza among the youngest participants](EVIDENCE.md#mf-young)
+- NCT01964989 · [Relative efficacy against confirmed influenza in the youngest subgroup](EVIDENCE.md#mf-relative)
+- NCT01427309 · [Protocol-defined influenza-like illness with laboratory-confirmed influenza](EVIDENCE.md#flu-age-illness)
+- NCT01427309 · [Serious pneumonia classified during review of adverse events](EVIDENCE.md#flu-age-pneumonia)
+- HARTFORD-FLU-2003 · [Earlier granzyme B activity in participants with and without subsequent influenza](EVIDENCE.md#granzyme-later)
+- NCT02297542 · [Laboratory-confirmed influenza during four seasons](EVIDENCE.md#four-season-illness)
+- NCT02297542 · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases)
+- NCT02297542 · [Change in granzyme B activity in relation to later influenza](EVIDENCE.md#four-season-granzyme)
+
+<a id="maternal"></a>
+### Vaccination in pregnancy and early life
+
+Participants entered vaccination trials during pregnancy. Outcomes concern pregnant or postpartum participants, their infants or both. Some analyses distinguish maternal HIV status.
+
+**Comparison** — Identify who received the vaccine and who experienced the event. Distinguish infant illness at different ages from antibody transfer at delivery, later milk measurements and maternal illness.
+
+**Limits** — A mother and infant are related observations. Several reports come from the same trials. Transfer of a measured antibody need not account for all differences in illness.
+
+Dictionary · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Established HIV infection](DICTIONARY.md#state.hiv)
+
+Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody in human milk](ATLAS.md#milk-antibodies)
+
+- NCT04424316 · [Severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-primary-severe)
+- NCT04424316 · [Medically attended RSV lower respiratory illness of any severity](EVIDENCE.md#matisse-primary)
+- NCT04424316 · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-90)
+- NCT04424316 · [Adjudicated severe medically attended RSV lower respiratory tract illness](EVIDENCE.md#matisse-severe-180)
+- NCT01430689 · [First laboratory-confirmed influenza illness in the infant](EVIDENCE.md#mali-flu)
+- NCT01430689 · [Influenza-like illness irrespective of laboratory confirmation](EVIDENCE.md#mali-syndrome)
+- NCT01034254 · [Laboratory-confirmed infant influenza in each timing stratum](EVIDENCE.md#nepal-flu)
+- NCT01306669 · [Laboratory-confirmed influenza in infants of mothers without HIV](EVIDENCE.md#sa-infant)
+- NCT01306682 · [Laboratory-confirmed influenza during maternal follow-up](EVIDENCE.md#sa-mothers-hiv)
+- SA-MATERNAL-FC · [Influenza in relation to post-vaccination complement deposition](EVIDENCE.md#sa-fc-disease)
+- NCT00142389 · [Laboratory-confirmed influenza in infants](EVIDENCE.md#dhaka-infant)
+- NCT00142389 · [Respiratory illness with fever](EVIDENCE.md#dhaka-feeding)
+
+<a id="zoster-age"></a>
+### Zoster prevention in later adulthood
+
+Adults entered trials with different age criteria and vaccine formulations. These trial populations are distinct from those selected after transplantation.
+
+**Comparison** — Read assignment, analytic eligibility and the number of cases in each trial before comparing outcomes. Persistent pain is a different endpoint from a first episode.
+
+**Limits** — Differences between trials may reflect age, formulation, timing and case definitions. Cross-trial contrasts do not estimate a head-to-head treatment effect.
+
+Dictionary · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md#pt.recombinant-zoster-vaccine)
+
+Questions · [Recall in older adults](ATLAS.md#zoster-age) · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+- SHINGLES-PREVENTION · [Confirmed herpes zoster in the efficacy analysis](EVIDENCE.md#sps-zoster)
+- SHINGLES-PREVENTION · [Postherpetic neuralgia in the trial efficacy analysis](EVIDENCE.md#sps-neuralgia)
+- ZOE-50 · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.md#zoe-fifty)
+- ZOE-70 · [First zoster episode in the trial enrolling adults aged 70 or older](EVIDENCE.md#zoe-seventy)
+
+## Course during or after illness · Study populations
+
+<a id="pulmonary-course"></a>
+### Acute respiratory illness and later function
+
+Some patients entered treatment trials after hospital admission. Others were recruited at discharge or after completing treatment.
+
+**Comparison** — Acute trials assessed outcomes such as survival or time to clinical stability. Follow-up studies examined symptoms, imaging and recovery among people available later.
+
+**Limits** — These studies address the course of an established illness. Treatment effects during admission cannot be inferred from a rehabilitation or survivor cohort.
+
+Dictionary · [COVID-19](DICTIONARY.md#event.covid) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Prednisone](DICTIONARY.md#drug.prednisone)
+
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb) · [Life after hospital discharge](ATLAS.md#covid-rehabilitation) · [Inflammation, survival and lung function](ATLAS.md#acute-survival) · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+- BLANTYRE-PTB · [Participants reporting one or more respiratory symptoms](EVIDENCE.md#blantyre-symptoms)
+- BLANTYRE-PTB · [Bronchiectasis in at least one lobe at treatment completion](EVIDENCE.md#blantyre-imaging)
+- BLANTYRE-PTB · [Mean forced vital capacity z score](EVIDENCE.md#blantyre-average)
+- BLANTYRE-PTB · [Paired decline in expiratory volume or vital capacity of more than 100 mL](EVIDENCE.md#blantyre-individual)
+- ISRCTN10980107 · [Participants reporting that they felt fully recovered](EVIDENCE.md#phosp-recovery)
+- ISRCTN10980107 · [EQ-5D-5L utility index, higher values indicating better health](EVIDENCE.md#phosp-steroids)
+- NCT04343729 · [All-cause mortality](EVIDENCE.md#metcovid-survival)
+- NCT04343729 · [Forced vital capacity in liters and as a percentage of predicted volume](EVIDENCE.md#metcovid-volume)
+- NCT04381936 · [All-cause mortality](EVIDENCE.md#recovery-mortality)
+- NCT04381936 · [All-cause mortality by initial level of respiratory support](EVIDENCE.md#recovery-support)
+- NCT00973154 · [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable)
+- NCT00973154 · [Recurrent pneumonia](EVIDENCE.md#step-relapse)
+- NCT00973154 · [Secondary infections across sites](EVIDENCE.md#step-later)
+- NCT00973154 · [Time to death from any cause](EVIDENCE.md#step-mortality)
+
+<a id="diabetic-ulcer"></a>
+### An established foot ulcer in diabetes
+
+People presented with diabetic foot ulcers. Investigators assessed clinical infection and wound features, with a separate cohort following ulcers considered infected at entry.
+
+**Comparison** — A local enzyme measurement at examination and the later probability of healing address different stages. Keep recurrence, amputation and death in view.
+
+**Limits** — A cross-sectional difference cannot establish whether the finding preceded infection. Loss of a limb or death can prevent subsequent observation of healing.
+
+Dictionary · [Diabetes with a foot ulcer](DICTIONARY.md#state.diabetic-wound) · [Clinically infected diabetic foot ulcer](DICTIONARY.md#event.infected-ulcer)
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+- DFU-HUMAN · [Local neutrophil elastase, infection and subsequent wound course](EVIDENCE.md#ulcer-elastase)
+- CODIFI-FOLLOW-UP · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing)
+- CODIFI-FOLLOW-UP · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing)
+- CODIFI-FOLLOW-UP · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence)
+- CODIFI-FOLLOW-UP · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation)
+- CODIFI-FOLLOW-UP · [Death from any cause after enrollment](EVIDENCE.md#ulcer-death)
+
+<a id="postdischarge"></a>
+### Children returning home after severe illness
+
+The studies enrolled children treated for persistent diarrhea or children recently hospitalized with severe anemia. The subsequent preventive interventions differed.
+
+**Comparison** — Check the time since discharge. Compare recurrent illness or readmission during the intervention with events in later follow-up in the same trial.
+
+**Limits** — Readmission and death can form one endpoint. An early difference need not persist beyond treatment. Prior diarrhea and severe anemia identify different study populations.
+
+Dictionary · [Zinc supplementation](DICTIONARY.md#pt.zinc) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis)
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes) · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+- DHAKA-MORBIDITY · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence)
+- DHAKA-MORBIDITY · [Frequency and duration of reported respiratory tract infection](EVIDENCE.md#zinc-respiratory)
+- NCT02671175 · [Malaria infection at the final visit](EVIDENCE.md#pdmc-status)
+- NCT02671175 · [Readmission for any reason or death](EVIDENCE.md#pdmc-events)
+- NCT02671175 · [Readmission or death in two successive periods](EVIDENCE.md#pdmc-periods)
+- ISRCTN89727873 · [Death from any cause or readmission for severe malaria or severe anemia](EVIDENCE.md#pdmc-malawi)
+
+<a id="malaria-renal"></a>
+### Kidney outcomes during malaria illness
+
+Hospitalized patients with malaria entered comparisons of adjunctive care. The reports concern different species and severity distributions.
+
+**Comparison** — Compare defined kidney injury and changes in kidney function within each trial. Keep measurements at the start of treatment separate from changes that follow.
+
+**Limits** — Patients already had infection at enrollment. A difference in renal function concerns injury or recovery and cannot estimate prevention of infection.
+
+Dictionary · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Acute kidney injury](DICTIONARY.md#event.aki) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium)
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+- NCT01641289 · [Progression to kidney injury defined by a further rise in creatinine during admission](EVIDENCE.md#falciparum-aki)
+- NCT03056391 · [Acute kidney injury developing after enrollment](EVIDENCE.md#knowlesi-aki)
+
+<a id="meningitis"></a>
+### Neurological outcomes after meningitis
+
+Participants had suspected or established meningitis when they entered studies of adjunctive therapy. Populations and diagnostic inclusion rules varied.
+
+**Comparison** — Separate survival in the randomized population from hearing and neurological assessments among people available after treatment.
+
+**Limits** — A person who died cannot contribute a later audiogram. Clinical settings and additional therapies can differ between trials.
+
+Dictionary · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Established HIV infection](DICTIONARY.md#state.hiv)
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+- SWISS-MENINGITIS · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late)
+- US-MENINGITIS · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio)
+- BLANTYRE-MENINGITIS · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi)
+- BLANTYRE-MENINGITIS · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors)
+
+<a id="secondary"></a>
+### New infections during intensive care
+
+Adults entered intensive care with sepsis or another critical illness. Some studies required a biomarker result or continued organ support before inclusion.
+
+**Comparison** — Distinguish early functional tests, repeated cell measurements and an assigned intervention. For each event, check the minimum time in hospital, clinical definition and whether death was included.
+
+**Limits** — Early discharge or death changes the time available for observation. A measurement made during a developing complication may be a consequence rather than an earlier predictor.
+
+Dictionary · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf)
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+- DREWRY-SEPSIS · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
+- VAN-VUGHT-ICU · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
+- GRID · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition)
+- PMID-22742734 · [Second infection or death after enrollment with severe sepsis](EVIDENCE.md#icu-combined-course)
+- UF-SEPSIS-MYEL · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness)
+- PMID-23756248 · [Infections during single-center follow-up](EVIDENCE.md#icu-regulatory-first-cases)
+- NCT02186522 · [Confirmed and clinically likely secondary infections](EVIDENCE.md#infect-outcomes)
+- NCT02186522 · [Regulatory T cells among CD4 cells before a secondary infection](EVIDENCE.md#infect-treg)
+- NCT02186522 · [Secondary infection by a combined classification at enrollment](EVIDENCE.md#infect-early)
+- NCT02186522 · [Secondary infection by the same combined classification later in admission](EVIDENCE.md#infect-later)
+
+<a id="sepsis-course"></a>
+### Survival, recovery and organ support after sepsis
+
+Some studies began during organ support or shock. Others studied people who survived intensive care or had functional measurements before illness.
+
+**Comparison** — Compare early tissue responses with survival only where measured in the same people. Read days alive without support and later cognitive and daily function separately.
+
+**Limits** — Discharge, readmission and death change who can contribute a later measurement. The starting point for follow-up differs across these studies.
+
+Dictionary · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu) · [Acetaminophen](DICTIONARY.md#drug.acetaminophen)
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution) · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare) · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+- OULU-SKIN · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
+- OULU-SKIN · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+- OULU-SKIN · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup)
+- PMID-28641580 · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course)
+- HRS-SEPSIS · [Prevalence of moderate or severe cognitive impairment among survivors](EVIDENCE.md#sepsis-cognitive)
+- HRS-SEPSIS · [Estimated new limitations in daily activities beyond the earlier trajectory](EVIDENCE.md#sepsis-adl)
+- DRKS00010050 · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states)
+- DRKS00010050 · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
+- NCT04291508 · [Days alive without mechanical ventilation, vasopressors or kidney replacement](EVIDENCE.md#aster-support)

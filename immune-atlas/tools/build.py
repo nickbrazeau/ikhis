@@ -317,6 +317,39 @@ def validate_followup(data, entries, obs):
             require(k in supported, f"{k} needs an earlier host measurement and individual follow-up")
 
 
+def setting_index(data):
+    """One location per clinical record, with any number of dictionary paths."""
+    by_record, by_term = {}, defaultdict(list)
+    for p in data["settings"]:
+        for k in p["observations"]:
+            by_record[k] = p["id"]
+        for k in p["terms"]:
+            by_term[k].append(p["id"])
+    return by_record, by_term
+
+
+def setting_groups(data):
+    groups = defaultdict(list)
+    for p in data["settings"]:
+        groups[p["group"]].append(p)
+    return groups
+
+
+def validate_settings(data, obs, terms):
+    expected = {k for k, o in obs.items() if o["arm"] == "PATHOGEN"}
+    placed = set()
+    for key, p in index(data["settings"]).items():
+        nonempty(p, ("name", "group", "who", "comparison", "limit"))
+        references(p, "observations", expected)
+        references(p, "terms", terms)
+        rows = p["observations"]
+        require(not placed.intersection(rows), f"{key} duplicates a clinical placement")
+        placed.update(rows)
+        direct = {t for k in rows for t in obs[k]["terms"]}
+        require(set(p["terms"]) <= direct, f"{key} links an unsupported clinical term")
+    require(placed == expected, f"Missing clinical placements {sorted(expected - placed)}")
+
+
 def earlier_pilot():
     """Keep the six historical questions in their own identifier namespace."""
     claims = index(table("pilot-v3/protocol/claims.tsv"))
@@ -408,6 +441,7 @@ def collection():
     return dict(vocabularies=vocabulary_credit(),
                 chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
                 registrations=regs, review=curated("review"), followup=curated("followup"),
+                settings=curated("settings"),
                 edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
@@ -533,6 +567,7 @@ def validate(data):
     validate_context(data, entries, obs, sources, terms)
     validate_pilot(data["pilot"], obs, sources)
     validate_followup(data, entries, obs)
+    validate_settings(data, obs, terms)
     for route in index(data["clinical"]).values():
         nonempty(route, ("name", "entry", "start", "reading"))
         require(route["entry"] in entries, f"{route['id']} unknown clinical question")
@@ -602,7 +637,7 @@ def start(data, title):
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
-            "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
+            "[Clinical settings](SETTINGS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
             "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · "
             "[Six-question pilot](PILOT.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
@@ -1022,6 +1057,34 @@ def shared_labels(q, obs, studies):
     return sorted(shared), sorted((members & direct["HOST"]) - shared)
 
 
+def settings_md(data, questions, obs, terms, obs_entries):
+    out = start(data, "IKHIS · Clinical settings")
+    groups = setting_groups(data)
+    out += [f"The {len(data['settings'])} profiles below describe how participants entered each study, "
+            "which comparisons the study supports and what remains uncertain. Each clinical observation "
+            "has one primary location here. Patients can have several conditions and a study can appear in "
+            "multiple profiles. Totals count observations, not distinct people or independent studies.", "",
+            "Use the [clinical examples](CLINICAL.md) to work back from an event or the "
+            "[follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.", ""]
+    for group, profiles in groups.items():
+        out += [f"## {md(group)}", "",
+                " · ".join(link("", p["id"], p["name"]) for p in profiles), ""]
+    for group, profiles in groups.items():
+        out += [f"## {md(group)} · Study populations", ""]
+        for p in profiles:
+            records = p["observations"]
+            qids = list(dict.fromkeys(k for o in records for k in obs_entries[o]))
+            out += [anchor(p["id"]), f"### {md(p['name'])}", "",
+                    md(p["who"]), "", "**Comparison** — " + md(p["comparison"]), "",
+                    "**Limits** — " + md(p["limit"]), "",
+                    "Dictionary · " + joinlinks("DICTIONARY.md", p["terms"], terms, "label"), "",
+                    "Questions · " + joinlinks("ATLAS.md", qids, questions, "name"), ""]
+            for k in records:
+                out += [f"- {md(obs[k]['study'])} · " + link("EVIDENCE.md", k, obs[k]["outcome"])]
+            out.append("")
+    return out
+
+
 def followup_md(data, questions, obs):
     out = start(data, "IKHIS · From measurement to follow-up")
     rows = data["followup"]
@@ -1129,6 +1192,8 @@ def markdown(data):
     obs_entries, term_obs, term_entries, history = linked(data)
     counts = Counter(r["arm"] for r in obs.values())
     access = Counter(r["access"] for r in studies.values())
+    profiles = index(data["settings"])
+    by_record, by_term = setting_index(data)
     followups = index(data["followup"])
     trace_questions, trace_evidence = followup_index(data)
     atlas = start(data, "IKHIS · Human immune atlas")
@@ -1209,6 +1274,9 @@ def markdown(data):
                        " · " + md(o["study"]) + " · " + article_address(src, compact=True), "",
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             ledger += source_notice(src)
+            if k in by_record:
+                key = by_record[k]
+                ledger += ["Clinical setting · " + link("SETTINGS.md", key, profiles[key]["name"]), ""]
             if k in trace_evidence:
                 ledger += ["Follow-up · " + joinlinks("FOLLOWUP.md", trace_evidence[k], followups, "name"), ""]
             if k in pilot:
@@ -1257,6 +1325,8 @@ def markdown(data):
                     text += " · paired with " + md(r["paired"])
                 book += [text + (" · " + md(r["note"]) if r["note"] else "")]
             book.append("")
+        if k in by_term:
+            book += ["Clinical settings · " + joinlinks("SETTINGS.md", by_term[k], profiles, "name"), ""]
         if term_entries[k]:
             book += ["Questions · " + joinlinks("ATLAS.md", term_entries[k], questions, "name"), ""]
         if term_obs[k]:
@@ -1271,6 +1341,7 @@ def markdown(data):
         "INVENTORY.md": inventory_md(data, questions, obs),
         "PILOT.md": pilot_md(data, questions, obs, obs_entries),
         "FOLLOWUP.md": followup_md(data, questions, obs),
+        "SETTINGS.md": settings_md(data, questions, obs, terms, obs_entries),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),
     }

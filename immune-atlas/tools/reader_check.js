@@ -17,7 +17,7 @@ function checkPages() {
     pages++;
   }
   { // record
-    for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["pilot",pilot],["followup",followup],["registry",registrations]]) {
+    for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["pilot",pilot],["settings",profiles],["followup",followup],["registry",registrations]]) {
       for(const item of list)jump(prefix+"/"+item.id);
     }
   }
@@ -67,13 +67,25 @@ function checkPages() {
       "dictionary?q=plasmablast","search?q=vedolizumab","search?q=8490166","search?q=neutrophil",
       "pathogen?endpointFilter=Reactivation","pathogen?frameFilter=Course+in+diagnosed+cases","dictionary?vocabulary=UBERON","search?q=HGNC%3A6018",
       "sources?mesh=Infant","host?age=Older+adults","pathogen?age=Children+and+adolescents&family=F02","host?registered=yes","pathogen?location=Italy","sources?family=F02&age=Older+adults",
-      "registries?register=ISRCTN","sources?q=ISRCTN65360827"
+      "settings?family=F04","settings?q=transplant","registries?register=ISRCTN","sources?q=ISRCTN65360827"
     ];
     for(const s of searches){
       jump(s);
       const count=Number($("#result-list [role=status]").innerText.split(" ")[0]);
       check(count>0,"no results "+s);
     }
+    jump("settings");
+    check($("#result-list [role=status]").innerText.startsWith(profiles.length+" "),"profile count");
+    const profile=Profiles.get("tonsil-history");
+    jump("settings/"+profile.id);
+    check(all(".evidence details").length===profile.observations.length,"profile detail");
+    jump("pathogen?profile="+profile.id);
+    check(all(".evidence details").length===profile.observations.length &&
+      profile.observations.every(k=>$("#ev-"+k)),"profile filter");
+    jump("term/site.tonsil");
+    check($("a[href='#settings/tonsil-history']"),"dictionary to clinical setting");
+    jump("o/tonsil-episodes");
+    check($("a[href='#settings/tonsil-history']"),"observation to clinical setting");
     jump("followup");
     check(all("a[href^='#followup/']").length===followup.length,"follow-up index");
     jump("followup/kidney-cmv");
@@ -123,8 +135,8 @@ function checkPages() {
   for(const hash of links){
     const [prefix,key] = hash.slice(1).split("?")[0].split("/");
     if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
-    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R})[prefix]?.has(key),"bad target "+hash);
-    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","followup"].includes(prefix),"unknown index "+hash);
+    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,settings:Profiles,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R})[prefix]?.has(key),"bad target "+hash);
+    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","followup"].includes(prefix),"unknown index "+hash);
   }
   jump("functions");
   check(errors.length===0,errors.slice(0,9).join(", "));
@@ -158,6 +170,8 @@ async function checkExports() {
     expect(Object.keys(row).length===headers.length,'column length '+i);
     expect(Object.entries(o.context).every(([k,v])=>row[k]===v),'missing filters '+i);
     expect(row.source===o.source && row.id===o.id && row.title===S.get(o.source).title,"source "+row.id);
+    const profile=profileByObs.get(o.id);
+    expect(row.profile===(profile?.id||"") && row.profile_name===(profile?.name||"") && row.profile_group===(profile?.group||""),"profile "+i);
     expect(row.questions===relatedTo(o).map(q=>q.id).join(" "),'question '+i);
     expect(row.locator===o.locator && row.access===o.access,"access "+i);
     expect(row.terms===o.terms.join(" "),"terms "+i);
@@ -168,7 +182,7 @@ async function checkExports() {
  const subset=filtered.trim().split(/\r?\n/).slice(1).map(fromLine);
  const target=rows.filter(o=>o.arm==='PATHOGEN' && o.frame==="Course in diagnosed cases");
  expect(JSON.stringify(subset)===JSON.stringify(target) && subset.length>40, "incomplete filtered export");
- expect(headers.length===48,"export fields");
+ expect(headers.length===51,"export fields");
  route("#functions");
  return rows.length+" observations, "+headers.length+" fields, "+subset.length+" filtered rows";
 }

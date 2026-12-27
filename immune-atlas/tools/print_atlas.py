@@ -299,6 +299,8 @@ class Book:
             idx(data[name]) for name in ("families", "entries", "observations", "studies",
                                          "terms", "chapters", "registrations")]
         self.oq, self.to, self.tq, _ = build.linked(data)
+        self.profiles = idx(data["settings"])
+        self.profile_obs, self.profile_terms = build.setting_index(data)
         self.followups = idx(data["followup"])
         self.traces, _ = build.followup_index(data)
         self.so, _, self.rs = build.source_index(data, self.O, self.S)
@@ -332,7 +334,7 @@ class Book:
         expected = {prefix + k for prefix, rows in (
             ("q.", self.Q), ("o.", self.O), ("t.", self.T),
             ("s.", self.S), ("r.", self.R), ("f.", self.F), ("case.", idx(self.data["clinical"])),
-            ("seq.", self.followups)) for k in rows}
+            ("seq.", self.followups), ("setting.", self.profiles)) for k in rows}
         if expected - self.pointers.keys():
             raise ValueError(f"Missing destinations {expected - self.pointers.keys()}")
 
@@ -441,6 +443,7 @@ class Book:
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", "The twelve families", "A guide to anatomy, physiology and the questions in each chapter"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to start from an event and work back to an experiment"),
+            ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
             ("followup", "Measurement and follow-up", f"{len(self.followups)} comparisons tracing timing, participants and outcome definitions"),
             ("questions", "Questions", f"{len(self.Q)} entries with a reading of each arm and its limits"),
             ("evidence", "Evidence", f"{counts['HOST']} HOST · {counts['PATHOGEN']} PATHOGEN · {counts['CONTEXT']} supporting observations"),
@@ -452,7 +455,7 @@ class Book:
         for key, title, detail in sections:
             page.line(key, title, SERIF, 14, after=1.5)
             page.para(detail, SANS, 9.5, SUB)
-            page.rule(pad=6.35)
+            page.rule(pad=4.15)
         page.gap(12)
         page.para("This is a research draft for education and review. It summarizes selected public "
                   "human studies. Clinical and methods review remain pending. It offers no treatment "
@@ -741,6 +744,48 @@ class Book:
             p.distribute(rows, minimum=8, maximum=67, edge=True)
             self.store(p)
 
+    def settings(self):
+        section = "Part II   /   Clinical settings"
+        p = Page(section, "Index of study populations")
+        p.mark("settings", "Clinical settings", 1)
+        p.heading("Part II   /   Start with a population", "Clinical settings",
+                  "Each PATHOGEN observation has one primary location here. A study can appear more "
+                  "than once, and participants can have several conditions. Totals count observations. "
+                  "The Q links lead to questions that also include a human experiment.")
+        p.gap(6)
+        parts = []
+        for group, profiles in build.setting_groups(self.data).items():
+            for n, r in enumerate(profiles):
+                row = Panel()
+                if not n:
+                    row.gap(9)
+                    row.tag(group, after=5)
+                row.line("setting." + r["id"], r["name"], SANS, 10, after=3)
+                parts.append(row)
+        for start, end in self.divide([item.h for item in parts], BODY - p.h, BODY, 0):
+            page = p if start == 0 else Page(section, "Index of study populations   /   continued")
+            page.distribute(parts[start:end], maximum=6)
+            self.store(page)
+        panels = []
+        for i, r in enumerate(self.profiles.values(), 1):
+            b = Panel()
+            b.mark("setting." + r["id"], r["name"], 2)
+            b.rule(pad=4)
+            b.tag(f"{i:02}   /   {r['group']}")
+            b.para(r["name"], SERIF, 16, after=6)
+            b.para(r["who"], SANS, 10.15, after=5)
+            b.para(r["comparison"], SANS, 10.15, after=5)
+            b.para(r["limit"], SANS, 9.8, SUB, after=8)
+            qs = ordered(q for k in r["observations"] for q in self.oq[k])
+            b.tokens(((self.question_codes[q], "q." + q, GREEN) for q in qs), 8.2)
+            b.tokens(self.citation_tokens(r["observations"]), 7.8)
+            b.tokens(((self.T[t]["label"], "t." + t, SLATE) for t in r["terms"]), 7.8)
+            panels.append(b)
+        for start, end in self.divide([r.h for r in panels], BODY, BODY, 10):
+            page = Page(section, f"Populations   /   {start+1:02}–{end:02}")
+            page.distribute(panels[start:end], minimum=10, maximum=48, edge=True)
+            self.store(page)
+
     def followup(self):
         rows = list(self.followups.values())
         section = "Part II   /   Measurement and follow-up"
@@ -911,6 +956,10 @@ class Book:
         p.line("s." + s["id"], self.sources[s["id"]] + "   /   " + surname + "   ·   " + pub,
                BOLD, 8.55, GREEN, after=3)
         p.pair("Locator", o["locator"], color=SUB, size=8.75, link=s["url"])
+        if k in self.profile_obs:
+            profile = self.profile_obs[k]
+            p.line("setting." + profile, "Setting   /   " + self.profiles[profile]["name"],
+                   SANS, 8.8, GREEN, after=1.8)
         for q in self.oq[k]:
             p.line("q." + q, self.question_codes[q] + "   /   " + self.Q[q]["name"],
                    SANS, 8.8, SUB, after=1.8)
@@ -1010,6 +1059,9 @@ class Book:
             if len(obs) > 8 or len(qs) > 4:
                 tokens.append((f"Selection from {len(qs)} questions and {len(obs)} records", None, SUB))
             p.tokens(tokens, 7.9, after=0)
+        for profile in self.profile_terms.get(k, []):
+            p.line("setting." + profile, "Setting   /   " + self.profiles[profile]["name"],
+                   SANS, 8.5, GREEN, after=2)
         return p
 
     def dictionary(self):
@@ -1261,6 +1313,7 @@ class Book:
         for k in self.F:
             self.chapter(k)
         self.clinical()
+        self.settings()
         self.followup()
         self.questions()
         self.evidence()

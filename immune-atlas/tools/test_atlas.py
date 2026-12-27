@@ -64,6 +64,38 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("og.cytomegalovirus", self.obs["P02-P3"]["terms"])
         self.assertNotIn("ev.respiratory-virus-detection", self.obs["pad-swabs"]["terms"])
 
+    def test_settings_place_every_clinical_record_once(self):
+        by_record, by_term = build.setting_index(self.data)
+        self.assertEqual(len(build.setting_groups(self.data)), 7)
+        clinical = {k for k, o in self.obs.items() if o["arm"] == "PATHOGEN"}
+        self.assertEqual(set(by_record), clinical)
+        self.assertEqual(sum(len(p["observations"]) for p in self.data["settings"]), len(clinical))
+        page = self.markdown["SETTINGS.md"]
+        for oid in clinical:
+            self.assertEqual(page.count("(EVIDENCE.md#" + oid.lower() + ")"), 1)
+        for profile in self.data["settings"]:
+            self.assertIn(build.anchor(profile["id"]), page)
+            ref = "(SETTINGS.md#" + profile["id"] + ")"
+            self.assertEqual(self.markdown["EVIDENCE.md"].count(ref), len(profile["observations"]))
+            self.assertEqual(self.markdown["DICTIONARY.md"].count(ref), len(profile["terms"]))
+        self.assertIn("tonsil-history", by_term["site.tonsil"])
+        self.assertEqual(by_record["tonsil-episodes"], "tonsil-history")
+
+    def test_clinical_placements_fail_on_wrong_arm_duplicates_or_missing_terms(self):
+        for field, key, error in [("observations", "P01-H2", "unknown observations"),
+                                  ("observations", "P01-P1", "duplicates a clinical placement"),
+                                  ("terms", "drug.eculizumab", "unsupported clinical term"),
+                                  ("observations", None, "Missing clinical placements")]:
+            with self.subTest(field=field, key=key):
+                changed = dict(self.data, settings=copy.deepcopy(self.data["settings"]))
+                values = build.index(changed["settings"])["tonsil-history"][field]
+                if key:
+                    values.append(key)
+                else:
+                    values.pop()
+                with self.assertRaisesRegex(ValueError, error):
+                    build.validate_settings(changed, self.obs, self.terms)
+
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
         self.assertEqual(len(pairs), 45)

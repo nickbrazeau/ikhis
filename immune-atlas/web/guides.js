@@ -72,7 +72,8 @@ function home() {
     </section>
     <section class="begin"><div><h2>Start with a clinical observation</h2>
       ${join([clinical[0],clinical[1],clinical.at(-2)],caseLink)}
-      <a class="anchor" href="#clinical">All ${clinical.length} clinical examples ${icon("arrow")}</a></div>
+      <a class="anchor" href="#clinical">All ${clinical.length} clinical examples ${icon("arrow")}</a>
+      <p><a href="#settings">Browse ${profiles.length} profiles by condition, treatment or setting ${icon("arrow")}</a></p></div>
       <aside><h2>How to read an entry</h2>
         <p>Each question keeps the experimental response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>
         <p>In ${entries.filter(q=>q.link==="Individual follow-up").length} questions, individual follow-up is the main comparison. <a href="#followup">Trace measurement and follow-up</a> to see who contributed to each result and where the sequence remains unclear.</p>
@@ -129,6 +130,7 @@ function clinicalPage() {
   return `<div class="page">
     ${sectionHead("Arm 02 · PATHOGEN","Start with a clinical event",
       "Who could experience the event? What counted as a case? Follow each example from the clinical denominator back to a host measurement.")}
+    <p><a href="#settings">Find a condition, treatment or clinical setting ${icon("arrow")}</a></p>
     <a class="call" href="#pathogen">Explore all ${observations.filter(o=>o.arm==="PATHOGEN").length} clinical observations ${icon("arrow")}</a>
     <div class="cases">${join(clinical,caseLink)}</div>
     ${guidance()}

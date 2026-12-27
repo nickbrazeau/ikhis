@@ -15,7 +15,7 @@ const searchText = new Map();
 const addSearch = (record,fields) => searchText.set(record,fold(fields.join(" ")));
 for (const o of observations) {
   const pilotLink=pilotByObs.get(o.id);
-  addSearch(o,[o.id,pilotLink?.id,pilotLink?.pmid,o.study,o.setting,o.design,o.role,o.outcome,o.population,o.compartment,
+  addSearch(o,[o.id,profileByObs.get(o.id)?.name,pilotLink?.id,pilotLink?.pmid,o.study,o.setting,o.design,o.role,o.outcome,o.population,o.compartment,
     o.contrast,o.estimate,o.window,o.qualification,o.denominator,o.uncertainty,o.locator,termIndex(o.terms),...Object.values(o.context),address(S.get(o.source)),
     ...relatedTo(o).map(q=>q.name)]);
 }
@@ -26,6 +26,7 @@ for (const t of terms) addSearch(t,[...termWords(t),t.id,t.type,t.definition,t.w
 for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...observationsBySource.get(s.id).map(o=>o.study)]);
 for (const h of inventory) addSearch(h,[h.id,h.measure,h.scope,h.study,h.reference?.reason,h.reference?.role,h.identifiers.join(" "),...h.current,termIndex(h.terms)]);
 for (const r of registrations) addSearch(r,[r.id,r.name,r.register,r.sites,r.eligibility]);
+for (const p of profiles) addSearch(p,[p.name,p.group,p.who,p.comparison,p.limit,termIndex(p.terms)]);
 for (const c of clinical) addSearch(c,[c.name,c.start,c.reading]);
 for (const f of families) {
   const ch=C.get(f.id);
@@ -45,11 +46,15 @@ const reportFamilies = new Map(studies.map(s=>[s.id,new Set(
 const areaFilter = ["location","Reported study location",[...options(setFor(studies,"study_setting").filter(Boolean)),missing]];
 const sourceFilters = [groupFilter,areaFilter,
   ["registered","Registration link",[["yes","With a trial link"],["no","Without a trial link"]]]];
-const allRecords = [...families,...entries,...clinical,...observations,...terms,...studies,...registrations];
+const allRecords = [...families,...entries,...clinical,...profiles,...observations,...terms,...studies,...registrations];
 
 function browse(path) {
   const arm = path.toUpperCase();
   const shared = {
+    settings: ["Arm 02 · PATHOGEN","Clinical settings",
+      "Start with a condition, treatment or stage of illness. Check who entered the studies and which comparisons the participants support. Each clinical observation appears once here. People and study populations can overlap.",
+      profiles,[["group","All clinical groups",options(unique(profiles.map(p=>p.group)))],
+        ["family","All families",familyOptions]]],
     questions: ["Function index","All questions","Choose a family or a relationship between the two arms.",
       entries,[["family","All families",familyOptions],["link","All relationships",options(setFor(entries,"link"))]]],
     dictionary: ["Definitions and distinctions","Dictionary","Find a term, its source wording and the observations that use it. A definition can precede a study.",
@@ -67,7 +72,7 @@ function browse(path) {
     inventory: ["Earlier work","Prior inventory","Follow earlier records to current observations or see why a definition, guideline or product label remains a reference. These records do not add to evidence totals.",
       inventory,[["use","All prior uses",options(setFor(inventory,"use"))],
         ["mapped","All records",[["yes","Linked to current observations"],["no","Reference material only"]]]]],
-    search: ["Whole atlas","Search","Search chapters, questions, clinical examples, observations, terms, sources and trial registrations.",
+    search: ["Whole atlas","Search","Search chapters, questions, clinical settings and examples, observations, terms, sources and trial registrations.",
       allRecords,[]]
   };
   if (shared[path]) return shared[path];
@@ -87,6 +92,7 @@ function browse(path) {
   const context = axes.map(k=>[k+"Filter",data.context_fields[k].name,options(unique(rows.map(o=>o.context[k])).sort())]);
   return [...titles[arm],rows,[["family","All families",familyOptions],topic,
     ["state","Conditions and interventions",topicOptions(["immune state","perturbation"])],
+    ...(arm==="PATHOGEN"?[["profile","Clinical settings",[...profiles].sort((a,b)=>a.name.localeCompare(b.name,"en")).map(p=>[p.id,p.name])]]:[]),
     ["setting","All populations",options(setFor(rows,"setting"))],...context,...sourceFilters,
     ["role","All outcomes",options(setFor(rows,"role"))],["access","Reading level",options(setFor(rows,"access"))]]];
 }
@@ -94,6 +100,8 @@ function browse(path) {
 function matches(row,field,val) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
+  if (field==="profile") return profileByObs.get(row.id)?.id===val;
+  if (field==="family" && Profiles.get(row.id)===row) return row.observations.some(k=>relatedTo(O.get(k)).some(q=>q.family===val));
   if (field==="family" && row.arm) return relatedTo(row).some(q=>q.family===val);
   if (field==="family" && S.get(row.id)===row) return reportFamilies.get(row.id).has(val);
   if (field==="mapped") return hasPrior.has(row.id)===(val==="yes");
@@ -110,7 +118,8 @@ function matches(row,field,val) {
 
 function listingLinks(path) {
   const links = {
-    questions:["functions","Browse by family"],pathogen:["clinical","Read the clinical examples"],
+    questions:["functions","Browse by family"],pathogen:["settings","Browse clinical settings"],
+    settings:["clinical","Clinical examples"],
     host:["questions","Read the questions"],dictionary:["vocabulary","About terminology links"],
     sources:["registries","Trial registrations"],registries:["sources","All cited reports"],
     context:["coverage","Coverage and limits"],inventory:["coverage","Coverage and limits"]
@@ -147,6 +156,7 @@ function renderListing(path,params) {
   const results = main.querySelector("#result-list");
   const controls = [...tools.querySelectorAll("input,select")];
   const drawn = {
+    settings: items=>join(items,profileLink),
     dictionary: items=>join(items,termRow), questions: items=>join(items,questionLink),
     sources: items=>join(items,studyRow), inventory: items=>join(items,historyRow), registries:items=>join(items,regRow)
   };
@@ -181,7 +191,7 @@ function renderListing(path,params) {
       body = empty("No matches in this collection.","#"+path);
     } else if (path==="search") {
       const groups = [["Chapters",F,items=>join(items,familyLink)],["Questions",Q,drawn.questions],
-        ["Clinical examples",Cases,items=>join(items,caseLink)],["Terms",T,drawn.dictionary],
+        ["Clinical examples",Cases,items=>join(items,caseLink)],["Clinical settings",Profiles,drawn.settings],["Terms",T,drawn.dictionary],
         ["Observations",O,evidence],["Sources",S,drawn.sources],["Registrations",R,drawn.registries]];
       body = join(groups,([name,idx,fn])=>{
         const matched = found.filter(o=>idx.get(o.id)===o);

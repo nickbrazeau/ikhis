@@ -6,6 +6,9 @@ const byId = rows => new Map(rows.map(row => [row.id, row]));
 const F = byId(families), Q = byId(entries), T = byId(terms), O = byId(observations);
 const S = byId(studies), H = byId(inventory);
 const {chapters,clinical,registrations,pilot,followup}=data;
+const profiles=data.settings, Profiles=byId(profiles);
+const profilesByTerm=grouped(profiles,p=>p.terms);
+const profileByObs=new Map(profiles.flatMap(p=>p.observations.map(id=>[id,p])));
 const Followup=byId(followup);
 const followupByQuestion=grouped(followup,r=>r.questions);
 const followupByObs=grouped(followup,r=>[r.measurement,r.clinical]);
@@ -149,6 +152,7 @@ function sourceNote(s, access=s.access) {
 
 function observation(o, standalone=false) {
   const src = S.get(o.source);
+  const profile = profileByObs.get(o.id);
   const priorPilot = pilotByObs.get(o.id);
   const fields = [
     ["Population",o.population],["Setting",o.setting],["Design",o.design],["Compartment",o.compartment],
@@ -163,6 +167,7 @@ function observation(o, standalone=false) {
     <div class="identifiers"><a href="#o/${o.id}">Record · ${o.id}</a>
     ${o.prior ? `<a href="#archive/${o.prior}">Prior record · ${o.prior}</a>` : ""}
     ${priorPilot ? `<a href="#pilot/${priorPilot.id}">Pilot comparison · ${priorPilot.id}</a>` : ""}
+    ${profile ? `<a href="#settings/${profile.id}">Clinical setting · ${esc(profile.name)}</a>` : ""}
     ${join(followupByObs.get(o.id)||[],r=>`<a href="#followup/${r.id}">Follow-up · ${esc(r.name)}</a>`)}
     <span>Study · ${esc(o.study)}</span>${pick(o)}</div>
     ${chips(o.terms)}
@@ -206,6 +211,7 @@ function termPage(t) {
       <dt>Record</dt><dd>${t.id} · ${esc(t.origin)}</dd>
     </dl>
     ${mappingList(t)}
+    ${profilesByTerm.has(t.id)?`<h2>Clinical settings</h2>${join(profilesByTerm.get(t.id),profileLink)}`:""}
     ${tissues.length ? `<h2>Tissue guide</h2>${join(tissues,tissueLink)}`:""}
     ${qs.length ? `<h2>Questions</h2>${join(qs,questionLink)}`:""}
     ${obs.length ? `<h2>${total(obs.length,"observation")}</h2>${evidence(obs)}` :
@@ -221,6 +227,28 @@ function termRow(t) {
 }
 
 const historyRow = h => rowLink("archive/"+h.id,h.id+" · "+h.measure,h.study+" · "+(h.reference?.role||h.use));
+const profileLink = p => rowLink("settings/"+p.id,p.name,p.group+" · "+total(p.observations.length,"observation"));
+
+function settingPage(item) {
+  const rows=item.observations.map(id=>O.get(id));
+  const qs=unique(rows.flatMap(relatedTo));
+  const traces=unique(rows.flatMap(o=>followupByObs.get(o.id)||[]));
+  return `<div class="page narrow">
+    <a class="return" href="#settings">${icon("left")} All clinical settings</a>
+    ${sectionHead(item.group,item.name,item.who)}
+    <section class="reading"><h2>What can be compared?</h2>
+      <p>${esc(item.comparison)}</p><p class="limit"><b>Limits</b> ${esc(item.limit)}</p></section>
+    ${chips(item.terms)}
+    ${traces.length?`<h2>Measurement and follow-up</h2>
+      ${join(traces,t=>rowLink("followup/"+t.id,t.name,t.timing))}`:""}
+    <h2>Read both arms</h2>${join(qs,questionLink)}
+    <div class="section-bar"><h2>${total(rows.length,"clinical observation")}</h2>
+      <a href="#pathogen?profile=${item.id}">Filter or export ${icon("arrow")}</a></div>
+    <p class="fine">Each observation appears in one profile. An article can contribute several observations. Open a result for its population, denominator and source.</p>
+    ${evidence(rows)}
+  </div>`;
+}
+
 function followupPage(item) {
   if (!item) {
     const groups=grouped(followup,r=>[r.timing]);
@@ -350,6 +378,7 @@ function coverage() {
     ${populationTable()}
     <h2>What links the observations?</h2>
     <p>A shared drug, disease or paper does not by itself establish a mechanism. The labels describe the main comparison in a question. Additional studies can have other designs.</p>
+    ${rowLink("settings","Clinical settings · "+profiles.length+" profiles","Start with a diagnosis or a treatment and check who was included.")}
     ${rowLink("followup","From measurement to follow-up · "+followup.length+" comparisons","Check which results came first and which participants contributed to the comparison.")}
     ${join(Object.entries(edition.links).filter(([kind])=>entries.some(q=>q.link===kind)),([kind,note])=>rowLink("questions?link="+encodeURIComponent(kind),
       kind+" · "+entries.filter(q=>q.link===kind).length,note))}

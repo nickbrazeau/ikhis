@@ -1,0 +1,1647 @@
+[
+  {
+    "id": "cd40",
+    "name": "CD40 ligand deficiency and clinical histories",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "cd40-history",
+      "xhigm-pneumocystis",
+      "xhigm-parasite"
+    ],
+    "terms": [
+      "state.cd40l"
+    ],
+    "who": "Participants had an inherited disorder involving T-cell help. The reports differ in their diagnostic criteria, age distribution and recruitment.",
+    "comparison": "Compare clinical histories in people already diagnosed with the disorder. Read the accompanying antibody and cell findings as evidence about different parts of the response.",
+    "limit": "A historical proportion among diagnosed patients depends on referral, survival and prior treatment. It supplies no population incidence or untreated comparison."
+  },
+  {
+    "id": "phagocytes",
+    "name": "Chronic granulomatous disease",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "cgd-serious",
+      "cgd-repeats",
+      "cgd-sites"
+    ],
+    "terms": [
+      "state.cgd",
+      "drug.ifng"
+    ],
+    "who": "A randomized trial and a clinical cohort started with patients who already had chronic granulomatous disease.",
+    "comparison": "The trial compared assigned therapy and counted serious infections. The cohort characterized sites of disease during clinical follow-up.",
+    "limit": "The cohorts describe different care settings and periods. A change in the frequency of serious events does not establish mediation by an individual laboratory measurement."
+  },
+  {
+    "id": "neutropenia",
+    "name": "Congenital, cyclic and other chronic neutropenias",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "P01-P1",
+      "P01-P6",
+      "scnir-deaths",
+      "scnir-cyclic",
+      "french-episodes",
+      "french-sepsis",
+      "french-adults",
+      "scn-dental",
+      "scn-exam"
+    ],
+    "terms": [
+      "is.severe-chronic-neutropenia",
+      "is.severe-congenital-neutropenia",
+      "is.cyclic-neutropenia",
+      "is.elane-related-neutropenia",
+      "pt.g-csf",
+      "is.idiopathic-or-autoimmune-neutropenia"
+    ],
+    "who": "The trial enrolled several causes of severe chronic neutropenia. Registry and family studies allow narrower readings by diagnosis, inheritance and age.",
+    "comparison": "Read the randomized growth-factor comparison first, then the longer histories of infection and the examinations of surviving relatives.",
+    "limit": "An assigned treatment group, a response group defined during care and a surviving family member provide three different comparisons. The broad trial also included acquired forms."
+  },
+  {
+    "id": "presentation",
+    "name": "Deficient expression of MHC class II",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "mhc-pneumonia",
+      "mhc-initial",
+      "mhc-post-cmv",
+      "mhc-survivors"
+    ],
+    "terms": [
+      "state.mhc-def"
+    ],
+    "who": "The reports describe children with a defined antigen presentation disorder. Some observations concern presentation before treatment and others follow transplant recipients.",
+    "comparison": "Locate the immune finding and its measurement date relative to diagnosis or transplant. Separate initial illnesses, deaths and outcomes among survivors.",
+    "limit": "A transplant series is selected from those diagnosed. Its follow-up cannot be used as the natural history of everyone with the disorder."
+  },
+  {
+    "id": "cytotoxic-disorders",
+    "name": "Familial hemophagocytic syndromes",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "hlh-concurrent",
+      "hlh-timing",
+      "hlh-fatal"
+    ],
+    "terms": [
+      "state.hlh",
+      "is.haemophagocytic-lymphohistiocytosis"
+    ],
+    "who": "The series concern inherited forms of severe immune dysregulation. A clinical syndrome alone does not establish inherited disease.",
+    "comparison": "Check whether infection was documented at presentation or later in the course. Compare the clinical timing with tests of cell activity and granule release.",
+    "limit": "Detection near a flare cannot by itself establish a trigger. Later findings may also reflect critical illness, treatment and more intensive surveillance."
+  },
+  {
+    "id": "angioedema",
+    "name": "Hereditary angioedema with C1 inhibitor deficiency",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "hae-respiratory",
+      "hae-rhinitis"
+    ],
+    "terms": [
+      "state.hae",
+      "pt.c1inh"
+    ],
+    "who": "People with an established inherited condition contributed treatment and placebo periods during preventive replacement trials.",
+    "comparison": "Keep respiratory events recorded during follow-up separate from the swelling attacks for which treatment was tested.",
+    "limit": "A person can contribute to more than one period. An adverse-event label may not require a confirmed cause. The primary efficacy endpoint was angioedema."
+  },
+  {
+    "id": "tolerance-disorders",
+    "name": "IPEX and APECED",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "ipex-infections",
+      "ipex-transplant",
+      "apeced-exceptions",
+      "apeced-cmc"
+    ],
+    "terms": [
+      "state.ipex",
+      "state.apeced"
+    ],
+    "who": "These inherited disorders of immune regulation have distinct diagnoses. The cohorts document both autoimmune manifestations and histories of infection.",
+    "comparison": "In IPEX, separate periods before and during immunosuppression and consider selection for transplantation. In APECED, check age and the definition used for each clinical manifestation.",
+    "limit": "These are different disorders with different clinical trajectories. Combining their event proportions would obscure both age at onset and care history."
+  },
+  {
+    "id": "subclasses",
+    "name": "IgG subclass and specific antibody deficiencies",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "subclass-clinical",
+      "subclass-crossover",
+      "subclass-severe"
+    ],
+    "terms": [
+      "is.igg-subclass-deficiency",
+      "state.sad",
+      "pt.immunoglobulin-replacement"
+    ],
+    "who": "The pediatric series started with recurrent symptoms. A crossover trial enrolled people meeting criteria for incomplete antibody deficiency.",
+    "comparison": "A response to diagnostic vaccination addresses a laboratory question. In the trial, replacement and antimicrobial prevention were compared over treatment periods.",
+    "limit": "A low subclass concentration and an impaired response to a specific antigen identify overlapping groups. Clinical improvement after referral may have other explanations."
+  },
+  {
+    "id": "c1q",
+    "name": "Inherited C1q deficiency",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "c1q-history"
+    ],
+    "terms": [
+      "state.c1q"
+    ],
+    "who": "Published cases describe clinical histories in people with inherited C1q deficiency. Inflammatory and infectious features can coexist.",
+    "comparison": "Keep infection histories distinct from features of systemic autoimmunity. The supporting evidence describes several stages of material clearance.",
+    "limit": "Case ascertainment favors recognized disease. Neither the fraction with a recorded history nor a clearance assay identifies how much a specific process contributed."
+  },
+  {
+    "id": "periodic-fever",
+    "name": "Inherited autoinflammatory syndromes",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "caps-followup",
+      "fmf-infections",
+      "mkd-infections",
+      "traps-infections",
+      "fmf-extension-infection",
+      "caps-suspected"
+    ],
+    "terms": [
+      "state.caps",
+      "state.fmf",
+      "state.mkd",
+      "state.traps",
+      "drug.canakinumab"
+    ],
+    "who": "The reports concern cryopyrin-associated syndromes or inherited recurrent fevers, with observations during anti-inflammatory treatment.",
+    "comparison": "Compare diagnosed infections with suspected events and with inflammatory attacks. Separate time receiving canakinumab from the initial randomized window.",
+    "limit": "Several reports count events during exposure without a concurrent untreated period. Do not infer one effect across diagnoses or classify every fever as infection."
+  },
+  {
+    "id": "adhesion",
+    "name": "Leukocyte adhesion disorders",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "lad-skin",
+      "lad-pneumonia",
+      "lad-india-skin",
+      "lad-india-chest"
+    ],
+    "terms": [
+      "state.lad"
+    ],
+    "who": "Clinical series identified people with leukocyte adhesion deficiency and documented presentations in skin and other tissues.",
+    "comparison": "Start with patients in each series and the way clinicians recorded infection. Compare these findings with the corresponding blood and tissue observations.",
+    "limit": "Referred patients are selected. The presence of circulating cells and their arrival at a tissue site need separate evidence. Do not generalize across molecular subtypes."
+  },
+  {
+    "id": "pad",
+    "name": "Primary antibody deficiencies and replacement",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "rhino-duration",
+      "node-cvid-detection",
+      "cvid-viral",
+      "cvid-bacteria",
+      "P05-P9",
+      "cvid-per-infusion",
+      "cvid-trough",
+      "pad-swabs",
+      "pad-bacteria",
+      "turku-respiratory",
+      "xla-followup",
+      "xla-pneumonia",
+      "nz-pneumonia",
+      "xla-earlier",
+      "xla-usid",
+      "xla-periods"
+    ],
+    "terms": [
+      "is.inborn-antibody-deficiency",
+      "is.common-variable-immunodeficiency",
+      "is.x-linked-agammaglobulinaemia",
+      "pt.immunoglobulin-replacement",
+      "is.hypogammaglobulinaemia"
+    ],
+    "who": "The evidence includes diagnosed common variable immunodeficiency, X-linked agammaglobulinemia and broader groups with low immunoglobulins. Treatment history varies.",
+    "comparison": "Read reported symptoms, scheduled swabs, tissue detection and pneumonia separately. Distinguish comparison periods during replacement from histories before diagnosis or treatment.",
+    "limit": "Baseline severity can influence treatment selection. A patient, an episode, a visit and an infusion are different denominators. Some follow-up combines several diagnoses."
+  },
+  {
+    "id": "iga",
+    "name": "Selective IgA deficiency",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "siga-history",
+      "siga-history-other",
+      "siga-nasal-history",
+      "siga-registry"
+    ],
+    "terms": [
+      "state.siga"
+    ],
+    "who": "Participants entered studies through a clinical diagnosis, a low serum result or a registry. Tissue studies also examined local cell patterns.",
+    "comparison": "Contrast respiratory histories with diagnoses requiring hospital care. Compare local antibody measurements with their own sampling population.",
+    "limit": "The timing of previous illness relative to testing can be unclear. Selection for biopsy and selection into a registry are different processes."
+  },
+  {
+    "id": "tcell-development",
+    "name": "Severe combined immunodeficiency and congenital athymia",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "scid-survival",
+      "thymus-illness",
+      "thymus-survival",
+      "thymus-early-deaths",
+      "thymus-europe-deaths"
+    ],
+    "terms": [
+      "state.scid",
+      "state.athymia",
+      "pt.thymus-graft"
+    ],
+    "who": "Children entered transplantation or thymus implantation programs with deficient T-cell development. The underlying diagnoses and procedures differed.",
+    "comparison": "Compare observed survival by infection status at transplantation with the time course of illness after implantation. Keep early deaths in the original treatment population.",
+    "limit": "A child must survive long enough to enter a later interval. Neither a declining event count nor later evidence of thymic output accounts for early attrition."
+  },
+  {
+    "id": "whim",
+    "name": "WHIM syndrome",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "whim-episodes",
+      "whim-score"
+    ],
+    "terms": [
+      "is.whim-syndrome",
+      "pt.mavorixafor"
+    ],
+    "who": "The participants were adolescents and adults with a defined inherited disorder affecting the distribution of leukocytes.",
+    "comparison": "The trial assigned mavorixafor or placebo. Read the frequency of infections separately from the score used to describe their severity.",
+    "limit": "Time above a blood-count threshold need not reflect cell activity in tissue. Infection frequency and severity can also change differently in the same person."
+  },
+  {
+    "id": "cll",
+    "name": "Chronic lymphocytic leukemia",
+    "group": "Acquired immune changes",
+    "observations": [
+      "P05-P7",
+      "P05-P6",
+      "cll-before-after",
+      "cll-periods"
+    ],
+    "terms": [
+      "is.chronic-lymphocytic-leukaemia",
+      "is.hypogammaglobulinaemia",
+      "pt.immunoglobulin-replacement"
+    ],
+    "who": "Some cohorts started before leukemia treatment. Others studied people already selected for low immunoglobulins, prior infections or replacement therapy.",
+    "comparison": "Distinguish a first clinical event after a baseline test from recurrent infections during a trial, a crossover period or routine care.",
+    "limit": "The reasons for starting replacement may be related to subsequent event frequency. A blood culture order also measures care use and need not indicate a positive culture."
+  },
+  {
+    "id": "post-measles",
+    "name": "Clinical history after measles",
+    "group": "Acquired immune changes",
+    "observations": [
+      "measles-later",
+      "measles-admission",
+      "measles-berlin"
+    ],
+    "terms": [
+      "event.measles"
+    ],
+    "who": "Previously diagnosed measles was the starting exposure in records from primary care and pediatric hospitals. Investigators selected comparison children with different prior histories.",
+    "comparison": "The studies follow later consultations, infections or admissions. Complementary blood studies examine whether previously recognized antigens were still recognized.",
+    "limit": "Care seeking, vaccination history and the reason a child originally presented can differ. The records did not measure each child’s loss of antibody recognition."
+  },
+  {
+    "id": "hiv-prevention",
+    "name": "Continuing prevention during antiretroviral therapy",
+    "group": "Acquired immune changes",
+    "observations": [
+      "costop-small",
+      "costop-first",
+      "costop-episodes",
+      "costop-malaria"
+    ],
+    "terms": [
+      "is.treated-hiv-infection",
+      "pt.cotrimoxazole-prophylaxis"
+    ],
+    "who": "Adults in Uganda were stable on antiretroviral therapy when they entered a comparison of continued co-trimoxazole with placebo.",
+    "comparison": "Use the parent trial for the first event and total episodes. Compare the size and selection of the smaller laboratory study with the parent population.",
+    "limit": "The clinical comparison estimates the consequence of a prevention strategy in this setting. A change in a subset’s blood measurements does not explain the assignment effect by itself."
+  },
+  {
+    "id": "hiv-count",
+    "name": "HIV treatment and cell recovery",
+    "group": "Acquired immune changes",
+    "observations": [
+      "silcaat-events",
+      "silcaat-illness",
+      "esprit-events",
+      "esprit-illness",
+      "themba-condition",
+      "artcc-aids",
+      "artcc-current"
+    ],
+    "terms": [
+      "state.hiv",
+      "is.treated-hiv-infection",
+      "drug.il2"
+    ],
+    "who": "People starting combination therapy contributed to analyses at six months. Separate trials enrolled adults with HIV receiving background antiretroviral treatment.",
+    "comparison": "In the cohorts, compare events after a measured response. In the trials, compare people assigned additional interleukin-2 with those on background treatment alone.",
+    "limit": "An achieved CD4 count can reflect prior health, disease and care. Changing the count with an additional treatment asks a different causal question."
+  },
+  {
+    "id": "renal-replacement",
+    "name": "Kidney failure and dialysis",
+    "group": "Acquired immune changes",
+    "observations": [
+      "home-dialysis",
+      "renal-care-matched",
+      "renal-care-december",
+      "dci-diagnoses",
+      "dci-severe",
+      "imperial-illness",
+      "imperial-levels",
+      "dialysis-hbv",
+      "dialysis-incident"
+    ],
+    "terms": [
+      "state.dialysis",
+      "pt.covid-vaccine",
+      "pt.hepatitis-b-vaccine"
+    ],
+    "who": "Participants were receiving long-term dialysis. The collection spans home hemodialysis, vaccine studies and repeated blood sampling during routine treatment.",
+    "comparison": "Read admissions related to vascular access separately from infection surveillance. For vaccination, distinguish assigned prevention, a measured response before diagnosis and an observed vaccination history.",
+    "limit": "The screening schedule, calendar period, treatment site and opportunity for exposure can all differ. Blood samples obtained during care are available only while patients remain under observation."
+  },
+  {
+    "id": "myeloma",
+    "name": "Myeloma and broader blood cancer studies",
+    "group": "Acquired immune changes",
+    "observations": [
+      "myeloma-serious",
+      "myeloma-invasive",
+      "ig-meta-earlier",
+      "ig-meta-current",
+      "ig-meta-transplant",
+      "myeloma-cohort-stage"
+    ],
+    "terms": [
+      "is.multiple-myeloma",
+      "is.haematological-malignancy",
+      "pt.immunoglobulin-replacement",
+      "is.chronic-lymphocytic-leukaemia"
+    ],
+    "who": "The myeloma reports include people with stable disease. Reviews of immunoglobulin replacement also include other blood cancers and distinguish some transplant populations.",
+    "comparison": "Compare the clinical trial and the prospective monitoring cohort before interpreting pooled outcomes. Distinguish serious illness, microbiologically documented disease and mortality.",
+    "limit": "A synthesis can contain the individual trial. Care during the original trial may differ from treatment today. Results from a stable disease phase do not cover every line of therapy."
+  },
+  {
+    "id": "thymus-surgery",
+    "name": "Thymus removal during cardiac surgery",
+    "group": "Acquired immune changes",
+    "observations": [
+      "infant-thymus-admission",
+      "neonate-thymus-illness"
+    ],
+    "terms": [
+      "pt.thymectomy"
+    ],
+    "who": "Infants or neonates underwent surgery for congenital heart disease. The amount of thymic tissue removed varied.",
+    "comparison": "Use the operation as the starting point for comparison and read hospital admissions separately from other postoperative illness reports.",
+    "limit": "The operations and underlying anatomy may differ. The amount removed does not establish the amount of functioning tissue that remains. These infants differ from those born without effective thymic tissue."
+  },
+  {
+    "id": "hiv-vaccine",
+    "name": "Vaccination in people living with HIV",
+    "group": "Acquired immune changes",
+    "observations": [
+      "hiv-flu",
+      "canada-influenza",
+      "uptake-illness",
+      "clinic-symptoms",
+      "clinic-influenza",
+      "mil-hbv-events",
+      "mil-hbv-chronic",
+      "mil-hbv-overall"
+    ],
+    "terms": [
+      "state.hiv",
+      "pt.influenza-vaccine",
+      "pt.hepatitis-b-vaccine"
+    ],
+    "who": "Clinical studies of influenza and hepatitis B vaccination enrolled people with HIV. Prior treatment, immune recovery and vaccination histories vary across studies.",
+    "comparison": "Read randomized vaccination, observed uptake, comparisons between active schedules and analyses conditional on an antibody response separately.",
+    "limit": "A response after vaccination can only be classified in people with a result. HIV treatment status or earlier health can differ across the groups even when the vaccine itself was assigned."
+  },
+  {
+    "id": "hematopoietic",
+    "name": "Blood-forming cell transplantation",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "adult-fever",
+      "cord-infection",
+      "cord-expanded-risk",
+      "cord-expanded-events",
+      "cord-expanded-days",
+      "marrow-fever",
+      "marrow-antibiotics",
+      "lenograstim-illness",
+      "graft-early-illness",
+      "bmt0201-first",
+      "bmt0201-episodes",
+      "bmt0201-density",
+      "graft-infection"
+    ],
+    "terms": [
+      "state.hct",
+      "is.after-autologous-hsct",
+      "is.after-allogeneic-hsct",
+      "pt.graft-source",
+      "pt.g-csf",
+      "is.after-hsct",
+      "pt.autograft",
+      "pt.cord-graft",
+      "pt.expanded-cord"
+    ],
+    "who": "Studies span autologous procedures, marrow or mobilized blood from a donor and cord blood recipients. The original conditions include malignancy and progressive multiple sclerosis.",
+    "comparison": "Separate graft source and growth-factor assignment from observational follow-up. Read time to count recovery beside time to first event, repeated episodes and days under observation.",
+    "limit": "Early death, second procedures and discharge change the time available for an event. Findings from a donor graft or a cancer cohort need not apply to an autologous procedure for another disease."
+  },
+  {
+    "id": "cart",
+    "name": "CD19-directed cellular therapy",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "eliana-early",
+      "eliana-late",
+      "cart-infections-early",
+      "cart-infections-late"
+    ],
+    "terms": [
+      "state.ball",
+      "drug.tisa",
+      "pt.cd19-care"
+    ],
+    "who": "Children and young adults with acute lymphoblastic leukemia received CD19-directed therapy. The studies report events during early and later follow-up.",
+    "comparison": "Compare the early period with later observations only after checking who remained under observation. Read antibody replacement and B-cell findings as features of subsequent care.",
+    "limit": "The series have no contemporaneous untreated group. Prior chemotherapy, disease status, intensive care and supportive interventions can also affect recorded illness."
+  },
+  {
+    "id": "hct-cmv",
+    "name": "CMV follow-up after donor cell transplantation",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "cmv-format-course",
+      "allo-first",
+      "allo-repeat",
+      "allo-disease",
+      "graft-cmv-events",
+      "transfer-response",
+      "cmv-transfer-timing",
+      "cmv-treatment-use",
+      "cmv-clearance-first",
+      "cmv-maintained"
+    ],
+    "terms": [
+      "state.hct",
+      "is.after-allogeneic-hsct",
+      "pt.transfer-tcells",
+      "og.cytomegalovirus"
+    ],
+    "who": "Studies began before a first documented episode, after treatment, at detection without symptoms or after persistent illness. Some participants received transferred immune cells.",
+    "comparison": "Identify the starting event before comparing measurements. Reactivation requiring treatment, recurrence, sustained clearance and response in previously treated patients have different denominators.",
+    "limit": "Response series after prior therapy are selected. Concurrent antivirals, changing immune recovery and the timing of repeat tests complicate attribution to cell transfer."
+  },
+  {
+    "id": "organ-cmv",
+    "name": "CMV prevention after kidney, liver or lung transplantation",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "cmv-disease",
+      "cmv-meaningful",
+      "cmv-component",
+      "cmv-kidney-monitor",
+      "cmv-kidney-replication",
+      "lung-strategy",
+      "lung-five-month",
+      "lung-paired-sites",
+      "lung-dual-test",
+      "lung-mixed-cmv",
+      "capsil-disease"
+    ],
+    "terms": [
+      "state.kidney",
+      "state.liver-graft",
+      "state.lung-graft",
+      "pt.antiviral-prophylaxis",
+      "pt.monitoring",
+      "pt.preemptive"
+    ],
+    "who": "Recipients entered different programs according to organ, donor and recipient history and preventive care. Some measurements could influence treatment.",
+    "comparison": "Read an assigned strategy separately from an association with the test itself. Check whether the endpoint is a laboratory signal, initiation of treatment or disease requiring clinical evidence.",
+    "limit": "The test can alter subsequent care. A test performed after an early event cannot explain its occurrence. Neither baseline history nor follow-up windows are interchangeable across graft types."
+  },
+  {
+    "id": "hct-prevent",
+    "name": "Early preventive care after transplantation",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "park-ifd",
+      "park-switch",
+      "park-survival",
+      "wan-fungal",
+      "wan-mortality"
+    ],
+    "terms": [
+      "is.after-allogeneic-hsct",
+      "pt.antifungal-prophylaxis",
+      "drug.gmcsf",
+      "is.after-autologous-hsct",
+      "is.after-hsct",
+      "pt.g-csf"
+    ],
+    "who": "Stem cell transplant recipients entered trials of antifungal prevention or growth-factor support under a background of intensive care.",
+    "comparison": "Compare like endpoints in their assigned time windows. Read a change in antifungal therapy separately from a classified fungal infection or a death.",
+    "limit": "The interventions, clinical rules and eligibility criteria differ. A treatment change can result from clinical suspicion or toxicity as well as confirmed disease."
+  },
+  {
+    "id": "kidney-course",
+    "name": "Kidney recipients after COVID-19 diagnosis",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "recovery-survival",
+      "recovery-function",
+      "recovery-symptoms",
+      "graft-mild",
+      "graft-acute",
+      "graft-course",
+      "renal-survivors"
+    ],
+    "terms": [
+      "state.kidney",
+      "state.dialysis",
+      "event.covid"
+    ],
+    "who": "Follow-up began with an established diagnosis, sometimes limited to survivors or to recipients with paired clinical measurements. One comparison included dialysis patients.",
+    "comparison": "Distinguish mortality in the diagnosed cohort from function and symptoms among those who returned. Compare an individual’s earlier organ function with later measurements when available.",
+    "limit": "A survivor comparison omits early deaths. Follow-up after diagnosis cannot establish which immune alteration changed the chance of acquiring infection."
+  },
+  {
+    "id": "kidney-care",
+    "name": "Maintenance treatment after kidney transplantation",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "bela-surveillance",
+      "bela-pooled",
+      "nkr-breakthrough",
+      "nkr-mortality"
+    ],
+    "terms": [
+      "state.kidney",
+      "drug.belatacept",
+      "drug.tacrolimus",
+      "pt.sars-cov-2-mrna-vaccine"
+    ],
+    "who": "Kidney recipients had ongoing immunosuppression. The reports include assigned or observed maintenance regimens and registry follow-up during vaccination.",
+    "comparison": "Distinguish maintenance treatment comparisons from models using an antibody result obtained before infection. Follow-up after a diagnosis instead addresses progression.",
+    "limit": "Antibody sampling, time from transplantation, calendar period and co-therapy differ. A peripheral antibody measurement cannot establish the activity of a lymph node."
+  },
+  {
+    "id": "conditioning",
+    "name": "Mucosal injury during intensive treatment",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "gut-bloodstream",
+      "bsi-class",
+      "pal-fever"
+    ],
+    "terms": [
+      "is.after-autologous-hsct",
+      "is.haematological-malignancy",
+      "drug.palifermin",
+      "is.multiple-myeloma"
+    ],
+    "who": "Participants received intensive treatment for blood cancers, including conditioning for transplantation. Some cohorts started at the onset of fever.",
+    "comparison": "Compare bloodstream findings in an already febrile sample with outcomes in the full treatment group. Separate supportive care for mucosal injury from medication given for infection.",
+    "limit": "Mucosal injury and low blood cell counts can occur together. Sampling blood during an episode cannot establish the site of entry or the cause of the fever."
+  },
+  {
+    "id": "organ",
+    "name": "Solid organ transplantation and respiratory illness",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "P06-P1",
+      "fi-kt-admission",
+      "fi-kt-mortality",
+      "P06-P3",
+      "ch-sot-people",
+      "ch-sot-burden",
+      "ch-sot-icu",
+      "ch-sot-deaths"
+    ],
+    "terms": [
+      "state.sot",
+      "state.kidney"
+    ],
+    "who": "A population study followed kidney recipients. Other data describe solid organ recipients under surveillance or people admitted with influenza.",
+    "comparison": "First establish whether all recipients, all detected cases or only admitted cases enter the denominator. Compare like outcomes within each population.",
+    "limit": "A hospital case series describes course among admissions. It cannot supply the underlying incidence of infection among all transplant recipients."
+  },
+  {
+    "id": "hct-vaccination",
+    "name": "Vaccination during recovery from transplantation",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "P04-P1",
+      "zoe-diagnosis",
+      "zoe-all",
+      "zoe-neuralgia",
+      "zoe-admissions",
+      "zoe-course",
+      "zoe-serious",
+      "zoe-background",
+      "P04-P10",
+      "zoe-donor",
+      "v212-zoster",
+      "bmt-reactivation",
+      "hct-ipd",
+      "sickle-ipd"
+    ],
+    "terms": [
+      "is.after-autologous-hsct",
+      "is.after-allogeneic-hsct",
+      "pt.inactivated-vzv-vaccine",
+      "pt.recombinant-zoster-vaccine",
+      "is.after-hsct",
+      "is.lymphoma",
+      "is.multiple-myeloma",
+      "is.prior-vzv-infection",
+      "pt.pneumococcal-vaccine"
+    ],
+    "who": "The reports concern recipients of autologous or donor grafts. Some were randomized to vaccination. Other records describe clinical histories or vaccination status among cases.",
+    "comparison": "Place each vaccination relative to the procedure, prior infection and antiviral use. Separate new illness after a measured response from a later response measured after illness.",
+    "limit": "Graft source, indication and eligibility at the first vaccine visit differ. The fraction of cases vaccinated cannot yield incidence without a population under surveillance."
+  },
+  {
+    "id": "allergy",
+    "name": "Allergen exposure, avoidance and immunotherapy",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "leap-uri",
+      "leap-lri",
+      "leap-ge",
+      "palisade-uri",
+      "palisade-ge",
+      "gap-nose",
+      "gap-uri",
+      "mite-illness"
+    ],
+    "terms": [
+      "state.food-allergy",
+      "state.rhinitis",
+      "pt.peanut-early",
+      "pt.peanut-oit",
+      "pt.grass",
+      "pt.mite-allergen"
+    ],
+    "who": "The studies include early dietary exposure in children, treatment of established food allergy and interventions for respiratory allergy.",
+    "comparison": "Separate planned tests of clinical reactivity from respiratory events reported during follow-up. Check whether infections were a study endpoint or a safety category.",
+    "limit": "Relief of allergic symptoms can change respiratory reporting without a corresponding change in laboratory-confirmed illness. Follow-up on treatment and after withdrawal addresses different questions."
+  },
+  {
+    "id": "bowel-therapy",
+    "name": "Biologic treatment and inflammatory bowel disease",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "P02-P1",
+      "uc-detection",
+      "clarity-test",
+      "clarity-admissions",
+      "P02-P3",
+      "varsity-adverse",
+      "P02-P12",
+      "gemini-clostridial",
+      "bowel-silent",
+      "bowel-tested",
+      "bowel-crohn",
+      "bowel-weighting",
+      "bowel-coded",
+      "bowel-multinational",
+      "bowel-sweden",
+      "swibreg-first",
+      "swibreg-late"
+    ],
+    "terms": [
+      "is.inflammatory-bowel-disease",
+      "is.ulcerative-colitis",
+      "is.crohns-disease",
+      "pt.vedolizumab",
+      "pt.anti-tnf-therapy",
+      "drug.infliximab",
+      "pt.ustekinumab"
+    ],
+    "who": "The populations include ulcerative colitis, Crohn disease and combined groups. Some entered at an initial treatment decision. Others were already receiving therapy or undergoing stool testing.",
+    "comparison": "Separate a positive test, symptomatic illness and admission for infection. The randomized trial, treatment registries and claims studies differ in comparator, previous treatment and follow-up.",
+    "limit": "Disease activity can influence drug selection, steroid exposure, testing and the admission decision. An analysis limited to tested patients cannot give incidence among all who started treatment."
+  },
+  {
+    "id": "checkpoint",
+    "name": "Cancer therapy and treatment of inflammatory complications",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "checkpoint-cdi",
+      "checkpoint-overlap",
+      "checkpoint-recurrence",
+      "melanoma-infection",
+      "checkpoint-admissions"
+    ],
+    "terms": [
+      "pt.checkpoint",
+      "pt.systemic-steroid",
+      "pt.anti-tnf-therapy",
+      "state.ircolitis"
+    ],
+    "who": "People receiving checkpoint inhibitors entered the studies at treatment, at a gastrointestinal evaluation or during follow-up for serious illness.",
+    "comparison": "Place steroid or additional immunosuppressive treatment on the timeline. Check whether testing was prompted by diarrhea and whether the analysis tracked infection-related admission.",
+    "limit": "The indication for added treatment can itself lead to hospitalization or testing. A positive stool test may occur alongside treatment-related inflammation."
+  },
+  {
+    "id": "malignancy",
+    "name": "Immune intervention during cancer care",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "skin-series-infection",
+      "v212-cancer-illness"
+    ],
+    "terms": [
+      "state.ctcl",
+      "drug.alemtuzumab",
+      "is.solid-tumour-on-chemotherapy",
+      "pt.inactivated-vzv-vaccine"
+    ],
+    "who": "A treated series involved people with leukemic cutaneous lymphoma. A separate trial evaluated vaccination during chemotherapy for solid tumors.",
+    "comparison": "Keep events observed in a single treatment series separate from efficacy against a specified endpoint in randomized groups. Read tissue and circulating cells within the lymphoma study.",
+    "limit": "Disease, prior treatment and current therapy can all alter the immune measurements. The lymphoma series has no parallel untreated population."
+  },
+  {
+    "id": "ms-treatment",
+    "name": "Maintenance treatment for multiple sclerosis",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "informs-all",
+      "informs-respiratory",
+      "informs-steroids",
+      "fingolimod-synthesis",
+      "ms-ig",
+      "ms-ig-classes",
+      "ms-serious"
+    ],
+    "terms": [
+      "state.ms",
+      "drug.fingolimod",
+      "drug.ocrelizumab",
+      "is.hypogammaglobulinaemia"
+    ],
+    "who": "People with multiple sclerosis contributed to trials and observational follow-up involving fingolimod or ocrelizumab. These reports address different treatment comparisons.",
+    "comparison": "Compare infection rates by assigned group where available. Then distinguish a low immunoglobulin result during treatment from the ability to respond to a vaccine.",
+    "limit": "Observing an immunoglobulin decline and an infection during the same follow-up does not establish their order. Pooled publications may reuse individual trials."
+  },
+  {
+    "id": "chemotherapy",
+    "name": "Supportive care during chemotherapy for breast cancer",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "tc-febrile",
+      "tc-admit",
+      "tc-charts",
+      "tc-hk-fever",
+      "tc-hk-admit"
+    ],
+    "terms": [
+      "is.solid-tumour-on-chemotherapy",
+      "pt.g-csf",
+      "drug.pegfilgrastim"
+    ],
+    "who": "Participants were receiving breast cancer chemotherapy. The trial specified docetaxel plus cyclophosphamide. The Hong Kong analysis reports a subgroup of a broader treatment series.",
+    "comparison": "Compare assigned growth-factor support with recorded clinical use. For admissions, check whether the population includes everyone treated or only people with febrile neutropenia.",
+    "limit": "A fever during neutropenia need not have an identified organism. The patients selected for primary support can differ in underlying health, intended regimen and prior care."
+  },
+  {
+    "id": "psoriasis",
+    "name": "Systemic therapy for psoriasis",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "psoriasis-oral",
+      "psoriasis-long",
+      "psoriasis-serious",
+      "psoriasis-cohort"
+    ],
+    "terms": [
+      "state.psoriasis",
+      "drug.bimekizumab",
+      "drug.secukinumab"
+    ],
+    "who": "The evidence includes treatment comparisons in plaque psoriasis, longer-term exposure to a trial drug and clinical cohort follow-up.",
+    "comparison": "Read oral events, their recurrence and the clinical care required separately. Compare the two active treatments within the randomized trial before looking at longer or pooled follow-up.",
+    "limit": "An event count can include multiple episodes in one participant. Treatment choice in a cohort and criteria for continuing in an extension can both select patients."
+  },
+  {
+    "id": "eczema-systemic",
+    "name": "Systemic treatment for atopic dermatitis",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "P03-P8",
+      "P03-P3",
+      "ad-pool-overall",
+      "ad-pool-coded",
+      "ad-pool-other",
+      "ad-pool-severe",
+      "ad-pool-herpes",
+      "ad-pool-composite",
+      "ad-pool-terms",
+      "adol-infections",
+      "peds-pooled",
+      "peds-terms",
+      "peli-events",
+      "child-skin-infections",
+      "child-all-infections",
+      "explore-terms",
+      "ad-bioday",
+      "ad-records",
+      "ad-meta-eight",
+      "ad-meta-mono"
+    ],
+    "terms": [
+      "is.atopic-dermatitis",
+      "pt.dupilumab",
+      "pt.tralokinumab",
+      "pt.jak-inhibitor"
+    ],
+    "who": "Children, adolescents and adults entered treatment trials, extensions and clinical cohorts with differing eczema severity. Background topical treatment varied.",
+    "comparison": "Separate any infection from a skin event, a specific diagnosis and a serious event. Compare randomized arms, pooled trials and treatment starts in routine care on their own terms.",
+    "limit": "Several analyses revisit the same trials. Skin improvement can change the chance of recording a skin infection. Assignment to one medicine does not isolate the effect of a single immune function."
+  },
+  {
+    "id": "inflammatory-trials",
+    "name": "Targeted treatment in distinct inflammatory conditions",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "gout-infection",
+      "mast-events",
+      "lilac-infections",
+      "lilac-registry",
+      "newdiabetes-infection"
+    ],
+    "terms": [
+      "state.gout",
+      "state.urticaria",
+      "is.systemic-lupus-erythematosus",
+      "state.t1d",
+      "drug.canakinumab",
+      "drug.barzolvolimab",
+      "drug.litifilimab",
+      "drug.abatacept"
+    ],
+    "who": "Separate clinical trials enrolled people with gout, chronic urticaria, lupus or recent-onset type 1 diabetes. Each study was organized around its own disease outcome.",
+    "comparison": "Use the comparator actually assigned in each trial. Check whether the publication reports affected people, a coded group of events or individual clinical cases.",
+    "limit": "These trial populations and agents cannot supply a common estimate. Small safety counts cannot establish the absence of a difference."
+  },
+  {
+    "id": "complement-treatment",
+    "name": "Terminal complement inhibition in clinical care",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "c5-us-history",
+      "c5-global"
+    ],
+    "terms": [
+      "drug.eculizumab",
+      "state.pnh"
+    ],
+    "who": "The reports concern patients receiving eculizumab. The case review starts with recognized events. The safety report describes clinical trial and postmarketing experience.",
+    "comparison": "Compare which events were identified and how exposure was counted. A case history and a reporting rate cannot be combined as if both arose from prospective surveillance.",
+    "limit": "Underlying indications, preventive care, reporting completeness and follow-up differ. The reports do not provide a randomized comparison with untreated patients."
+  },
+  {
+    "id": "screening",
+    "name": "Testing before immunomodulatory therapy",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "tb-incident",
+      "tb-era"
+    ],
+    "terms": [
+      "pt.anti-tnf-therapy"
+    ],
+    "who": "People with rheumatic disease entered clinical programs with different screening and preventive care practices before or during treatment.",
+    "comparison": "The studies compare strategies or calendar eras. Read the clinical events against eligibility for screening and use of preventive care.",
+    "limit": "Changes in testing, background incidence and treatment selection may accompany a change in policy. The effect of an individual drug is not isolated by the program comparison."
+  },
+  {
+    "id": "rheumatoid",
+    "name": "Therapy for rheumatoid arthritis and related conditions",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "abatacept-admissions",
+      "abatacept-comparators",
+      "vroom-infections",
+      "vroom-hospital",
+      "ra-air",
+      "rheum-igg"
+    ],
+    "terms": [
+      "state.ra",
+      "drug.abatacept",
+      "drug.rituximab",
+      "pt.methotrexate"
+    ],
+    "who": "The arthritis cohorts followed clinical treatment starts and repeated courses. The booster trial enrolled adults with a wider range of inflammatory conditions already taking methotrexate.",
+    "comparison": "Compare new treatment strategies, prior immunoglobulin values or a randomized change around vaccination only within the corresponding study. Check the type of infection surveillance.",
+    "limit": "Disease severity, previous courses and concurrent treatments influence clinical comparisons. Serologic surveillance and admission records can classify different events."
+  },
+  {
+    "id": "topical",
+    "name": "Topical care in eczema and vitiligo",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "petite-eczema",
+      "petite-impetigo",
+      "petite-nose",
+      "vitiligo-nose",
+      "vitiligo-serious"
+    ],
+    "terms": [
+      "is.atopic-dermatitis",
+      "state.vitiligo",
+      "pt.pimecrolimus",
+      "drug.rux-cream",
+      "pt.topical-corticosteroid"
+    ],
+    "who": "The eczema trial followed two treatment strategies that allowed different use of topical corticosteroids. Vitiligo follow-up compared cream and vehicle exposure.",
+    "comparison": "Check the underlying diagnosis, comparator, follow-up duration and specific event label. An event on a treatment period and an event per treated person are different outcomes.",
+    "limit": "A comparator strategy can include rescue therapy. A reported respiratory event offers little direct information about the treated skin site."
+  },
+  {
+    "id": "splenic",
+    "name": "Absent or impaired splenic function",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "asplenia-sepsis",
+      "asplenia-children",
+      "baby-sepsis",
+      "props-early",
+      "props-later"
+    ],
+    "terms": [
+      "state.asplenia",
+      "state.sca",
+      "drug.hydroxyurea",
+      "drug.penicillin"
+    ],
+    "who": "The studies include congenital or acquired loss of splenic function and children with sickle cell disease. A surgical history and a functional impairment do not identify the same population.",
+    "comparison": "Compare follow-up after loss of splenic function with trials of supportive treatment in children. Consider age and concurrent vaccination when reading later prevention periods.",
+    "limit": "The cause of splenic dysfunction and prior care differ. The inherited hemoglobin disorder has effects beyond the spleen. The eligible children changed across the prevention trials."
+  },
+  {
+    "id": "cirrhosis",
+    "name": "Acute deterioration of cirrhosis",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "liver-plasma-followup"
+    ],
+    "terms": [
+      "state.cirrhosis"
+    ],
+    "who": "Plasma from people with acute deterioration was examined alongside samples from participants with stable disease and healthy comparators.",
+    "comparison": "Follow the plasma contributor when interpreting subsequent infection. The functional measurement concerns cells from a donor and the plasma environment in the assay.",
+    "limit": "Severity and concurrent clinical care can affect both plasma and outcome. The abstract gives limited information on who had an event and when."
+  },
+  {
+    "id": "eczema-history",
+    "name": "Atopic dermatitis and inherited barrier variation",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "ad-flg-history",
+      "ad-flg-recurrence"
+    ],
+    "terms": [
+      "is.atopic-dermatitis",
+      "is.filaggrin-null-variant-carriage"
+    ],
+    "who": "Participants had atopic dermatitis and were classified by recorded history or an inherited barrier variant.",
+    "comparison": "Compare people with the same underlying skin diagnosis and different variant histories. Retain each definition of prior illness and recurrence.",
+    "limit": "A variant is not a direct measurement of current permeability. Disease severity, treatment and recall can differ between groups."
+  },
+  {
+    "id": "operation",
+    "name": "Cardiac, lung and other surgery",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "resection-pneumonia",
+      "mott-illness",
+      "mott-day",
+      "periop-illness"
+    ],
+    "terms": [
+      "pt.cardiac-bypass"
+    ],
+    "who": "The studies include children undergoing bypass and adults undergoing lung resection. A pooled analysis includes several surgical populations.",
+    "comparison": "Compare the preoperative visit, early blood responses and postoperative criteria for infection. Check whether the clinical determination came after the specific sample.",
+    "limit": "A clinical diagnosis can occur after the biological process begins. The type of operation, underlying condition, length of stay and surveillance can differ."
+  },
+  {
+    "id": "airway-history",
+    "name": "Chronic airway disease and respiratory episodes",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "prose-illness",
+      "copd-exacerbation",
+      "asthma-households",
+      "asthma-lower"
+    ],
+    "terms": [
+      "state.copd",
+      "state.asthma",
+      "drug.omalizumab"
+    ],
+    "who": "The reports describe people with chronic obstructive pulmonary disease, atopic asthma in household pairs and children with allergic asthma receiving usual care.",
+    "comparison": "Compare stable and symptomatic visits, household partners, and assigned add-on treatment separately. Distinguish viral detection from lower respiratory symptoms.",
+    "limit": "The likelihood of an exacerbation, reporting symptoms and providing a sample can vary with baseline airway disease. Household membership does not ensure identical exposure."
+  },
+  {
+    "id": "mucosal-history",
+    "name": "Chronic intestinal disease and tissue findings",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "celiac-register",
+      "celiac-healing",
+      "bowel-quiescent",
+      "bowel-colonoscopy",
+      "espresso-codes"
+    ],
+    "terms": [
+      "state.celiac",
+      "is.inflammatory-bowel-disease",
+      "is.crohns-disease",
+      "is.ulcerative-colitis"
+    ],
+    "who": "Celiac disease and inflammatory bowel disease were evaluated in separate biopsy, outpatient and registry populations. Some comparisons required a repeat examination.",
+    "comparison": "Distinguish sampling during clinical remission from surveillance for a later hospitalization. Compare histologic activity with subsequent events in each disease separately.",
+    "limit": "Repeat biopsy can select people with persistent symptoms or greater access to care. A positive sample during a routine visit does not establish active intestinal illness."
+  },
+  {
+    "id": "lupus-register",
+    "name": "Clinical follow-up after a lupus diagnosis",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "lupus-admission",
+      "lupus-adjustment",
+      "lupus-recurrence"
+    ],
+    "terms": [
+      "is.systemic-lupus-erythematosus"
+    ],
+    "who": "A national cohort identified newly diagnosed lupus and comparison participants from the general population.",
+    "comparison": "The reports distinguish first and repeat admissions. Examine how the comparison changes with adjustment for illness and treatment history.",
+    "limit": "A new diagnosis does not mark the biological onset. Treatment and disease activity can both influence care after diagnosis."
+  },
+  {
+    "id": "airway-clearance",
+    "name": "Cystic fibrosis and primary ciliary dyskinesia",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "airway-swabs",
+      "pcd-baseline",
+      "pcd-state",
+      "pcd-ever",
+      "pcd-detections",
+      "promise-persistence",
+      "iowa-detection"
+    ],
+    "terms": [
+      "state.cf",
+      "state.pcd",
+      "pt.cftr"
+    ],
+    "who": "Inherited conditions affecting airway clearance were established before repeated airway assessments. Some cystic fibrosis studies followed a change in treatment.",
+    "comparison": "Compare scheduled sampling, any prior detection, repeated negative cultures and treatment follow-up. Keep each disease and sampling site separate.",
+    "limit": "The availability and type of specimen may change with clinical improvement. A negative sample need not mean sustained clearance throughout the airway."
+  },
+  {
+    "id": "tonsil-history",
+    "name": "Recurrent tonsillitis and surgical referral",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "tonsil-episodes",
+      "tonsil-history-two"
+    ],
+    "terms": [
+      "site.tonsil",
+      "event.tonsillitis-history"
+    ],
+    "who": "Children entered two surgical series because of recurrent tonsillitis or sleep apnea. The illness histories largely preceded the tissue examination.",
+    "comparison": "Read each series within its own recruitment group and compare lymphoid measurements in tissue obtained at surgery with the recorded indication.",
+    "limit": "Both groups underwent surgery. Tissue collected after repeated episodes can reflect previous illness. The comparison does not estimate future incidence in the general population."
+  },
+  {
+    "id": "dry-mouth",
+    "name": "Sjögren disease and oral findings",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "saliva-carriage",
+      "saliva-disease",
+      "tractiss-events"
+    ],
+    "terms": [
+      "state.sjogren",
+      "drug.rituximab"
+    ],
+    "who": "People with Sjögren disease contributed oral examinations, carriage measurements and clinical trial follow-up. These observations come from different studies.",
+    "comparison": "Separate an organism identified in saliva from clinically diagnosed oral disease. The randomized treatment trial counted clinical events during follow-up.",
+    "limit": "Salivary function, concurrent therapy and dental care can affect oral findings. Treatment comparisons cannot be reconstructed from a separate group examined for carriage."
+  },
+  {
+    "id": "trauma",
+    "name": "Trauma and the early critical care course",
+    "group": "Chronic disease and surgery",
+    "observations": [
+      "injury-late",
+      "injury-timing",
+      "trauma-shock-a",
+      "trauma-shock-b",
+      "critical-sepsis"
+    ],
+    "terms": [
+      "state.icu"
+    ],
+    "who": "Admission samples came from people hospitalized after trauma or needing organ support. Some analyses required survival to a later assessment.",
+    "comparison": "Compare initial function, later blood counts and subsequent illness by the actual time under observation. Keep the different centers and clinical definitions visible.",
+    "limit": "Injury severity, early mortality and discharge affect who remains. The two reports of 36 people may share participants. A later sample cannot substitute for an admission result."
+  },
+  {
+    "id": "varicella",
+    "name": "Childhood vaccination against varicella",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "varicella-phase-b",
+      "varicella-marker",
+      "varicella-country",
+      "varicella-clinical"
+    ],
+    "terms": [
+      "pt.varicella",
+      "event.varicella"
+    ],
+    "who": "The reports follow young children after different vaccine schedules. Some analyses compare trial groups, while others relate measured antibody to later illness.",
+    "comparison": "Compare definitions, analysis sets and duration of follow-up. The atlas distinguishes posted results, national data and a separate antibody analysis.",
+    "limit": "One global publication remains withheld pending reconciliation of its correction. The other reports retain their own sources. The antibody analysis does not establish a complete clinical surrogate."
+  },
+  {
+    "id": "prevention-older",
+    "name": "Clinical endpoints in prevention trials among older adults",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "capita-pneumonia",
+      "capita-invasive",
+      "capita-all",
+      "activate-first",
+      "activate-return",
+      "bcg-respiratory",
+      "prime-covid",
+      "prime-admit"
+    ],
+    "terms": [
+      "pt.pneumococcal-conjugate-vaccine",
+      "pt.bcg"
+    ],
+    "who": "Community participants and people enrolled at hospital discharge entered different prevention trials. Some populations included comorbidities by design.",
+    "comparison": "Read the pneumococcal vaccine endpoints by specificity. Separately, distinguish BCG trials by whether they counted any infection, respiratory illness or a particular laboratory diagnosis.",
+    "limit": "An experimentally induced change in a cellular response cannot stand in for the trial endpoint. Changing the endpoint or the entry setting changes the question."
+  },
+  {
+    "id": "newborn-illness",
+    "name": "Early invasive disease and maternal antibody",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "gbs-matched-a",
+      "gbs-matched-b",
+      "gbs-surveillance"
+    ],
+    "terms": [
+      "og.gbs",
+      "event.gbs"
+    ],
+    "who": "An infant comparison started with invasive cases and controls matched on maternal carriage. The parallel surveillance analysis counted disease in the wider population.",
+    "comparison": "Use the case comparison for the association with antibody at birth. Use surveillance data to locate the population and ascertainment of illness.",
+    "limit": "The proportion of infants with disease in a matched set is determined by sampling. The comparison concerns naturally acquired antibody and cannot estimate vaccine efficacy."
+  },
+  {
+    "id": "growth",
+    "name": "Enteric illness and growth in early life",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "wash-symptoms",
+      "maled-length"
+    ],
+    "terms": [
+      "pt.nutrition",
+      "pt.wash",
+      "state.eed"
+    ],
+    "who": "Households entered a prevention trial during pregnancy. In separate birth cohorts, children were repeatedly assessed for growth, illness and detection in stool.",
+    "comparison": "Keep assigned nutrition and water or hygiene interventions separate from associations with measured exposure. Read growth at the stated age and illness in its reported observation window.",
+    "limit": "Caregiver reporting, sample collection and previous illness can differ. An association with growth does not identify a single mechanism of intestinal injury."
+  },
+  {
+    "id": "physical-activity",
+    "name": "Exercise and reported respiratory illness",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "mepari-illness",
+      "mepari2-events",
+      "mepari2-burden",
+      "mepari2-tested"
+    ],
+    "terms": [
+      "pt.exercise"
+    ],
+    "who": "Two studies assigned exercise training or observation to adults with different ages and prior histories of colds.",
+    "comparison": "Compare the number of episodes with total illness burden and the subset tested. Record symptoms, time missed and a laboratory diagnosis as different outcomes.",
+    "limit": "The intervention was apparent to participants. Knowledge of assignment can affect reporting, and only some episodes yielded a specimen."
+  },
+  {
+    "id": "work-outbreak",
+    "name": "Health care work and community screening",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "community-followup",
+      "community-serum",
+      "measles-donors",
+      "measles-workplace"
+    ],
+    "terms": [
+      "event.covid",
+      "event.measles"
+    ],
+    "who": "A health care worker cohort used scheduled screening. Separate studies examined samples collected before a school outbreak and vaccination histories during a hospital outbreak.",
+    "comparison": "Check whether the starting information was a blood sample, a mucosal antibody measurement or a vaccination record. Compare laboratory detection separately from illness.",
+    "limit": "Screening during ordinary work and case finding during a recognized outbreak involve different exposures and testing rules. The populations and antibody tests differ."
+  },
+  {
+    "id": "influenza-exposure",
+    "name": "Household and community influenza surveillance",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "pandemic-illness",
+      "adcc-household-symptoms",
+      "adcc-children",
+      "influenza-illness-time",
+      "flu-watch-serology",
+      "flu-watch-illness"
+    ],
+    "terms": [
+      "event.influenza"
+    ],
+    "who": "The studies enrolled household contacts, children or community participants. Some analyses include only participants subsequently classified as infected.",
+    "comparison": "Distinguish a measurement at the start of the season from one obtained after a household case was recognized. Check which participants provided paired specimens and illness swabs.",
+    "limit": "A laboratory result at enrollment could follow exposure. Infection ascertainment and a symptom score among confirmed cases answer different questions."
+  },
+  {
+    "id": "newborn-response",
+    "name": "Immune measurements at birth or in infancy",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "ureca-colds",
+      "ureca-visits",
+      "neonatal-rsv"
+    ],
+    "terms": [
+      "event.rsv",
+      "og.upper-respiratory-tract-infection"
+    ],
+    "who": "One study used cord blood from a selected birth cohort. Another measured responses at one month in infants from a healthy birth cohort.",
+    "comparison": "Compare the age at sampling and distinguish reported colds from lower respiratory illness with laboratory evidence.",
+    "limit": "A selected subgroup with adequate cord blood can differ from the full birth cohort. Repeated episodes and affected children require different denominators."
+  },
+  {
+    "id": "infant-passive",
+    "name": "Infant passive immunization",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "rsv-admissions",
+      "rsv-very-severe",
+      "rsv-surveillance",
+      "snds-rsv",
+      "snds-care",
+      "snds-one-year",
+      "snds-second",
+      "snds-next-birth",
+      "snds-other"
+    ],
+    "terms": [
+      "drug.nirsevimab",
+      "event.rsv"
+    ],
+    "who": "Randomized and observational studies followed infants during respiratory seasons. Some examined another birth cohort and others returned to children in their second season.",
+    "comparison": "Compare hospital admission, laboratory confirmation and illness severity within each study. Distinguish assignment of infant antibody from recorded receipt in routine care.",
+    "limit": "Testing and admission decisions can vary by place and calendar period. A new birth cohort does not measure how long protection lasted in children enrolled a year earlier."
+  },
+  {
+    "id": "vaccine-time",
+    "name": "Longer observation after vaccination",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "alaska-core",
+      "alaska-disease",
+      "menc-breakthrough",
+      "pertussis-clinical"
+    ],
+    "terms": [
+      "pt.hepatitis-b-vaccine",
+      "pt.menc",
+      "pt.pertussis"
+    ],
+    "who": "Examples include initial responders followed for decades, people already diagnosed with invasive disease and adolescents enrolled in a health system.",
+    "comparison": "Ask whether follow-up began with a measured response, a vaccine date or an established case. Compare persistence, recorded exposure and illness by time since vaccination separately.",
+    "limit": "Responders and cases are selected for different reasons. Antibody persistence or the vaccination history of cases cannot substitute for follow-up in the full vaccinated and unvaccinated population."
+  },
+  {
+    "id": "seasonal-malaria",
+    "name": "Malaria follow-up in community studies",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "rtss-clinical",
+      "rtss-severe",
+      "junju-mbc-event",
+      "junju-ab-event",
+      "uganda-density",
+      "uganda-temperature",
+      "uganda-illness",
+      "mali-detection",
+      "mali-illness"
+    ],
+    "terms": [
+      "og.plasmodium",
+      "pt.rtss"
+    ],
+    "who": "Clinical surveillance covered a vaccine trial and distinct cohorts of children or young adults in several countries. Some children had documented prior illness.",
+    "comparison": "Separate assigned vaccination from measurements before a transmission season. Compare first detection, symptomatic illness, parasite burden and fever within each population.",
+    "limit": "Age, recent exposure and background transmission can all influence clinical comparisons. Lower illness at a similar measured burden needs evidence beyond a difference in infection frequency."
+  },
+  {
+    "id": "rsv-course",
+    "name": "Respiratory surveillance at different ages",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "kilifi-repeat",
+      "kilifi-severe",
+      "rsv-older-cases",
+      "rsv-older-hospital"
+    ],
+    "terms": [
+      "event.rsv"
+    ],
+    "who": "A birth cohort followed children through repeated episodes. A separate community study followed adults aged 60 and older.",
+    "comparison": "Distinguish second detection in an already observed child from the first illness meeting a seasonal definition in an older adult.",
+    "limit": "Swab frequency, earlier exposure and reasons for seeking care differ. The two populations cannot be used to estimate an isolated effect of age."
+  },
+  {
+    "id": "influenza-vaccine",
+    "name": "Seasonal vaccination across age groups",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "mf-cases",
+      "mf-young",
+      "mf-relative",
+      "flu-age-illness",
+      "flu-age-pneumonia",
+      "granzyme-later",
+      "four-season-illness",
+      "four-season-cases",
+      "four-season-granzyme"
+    ],
+    "terms": [
+      "pt.influenza-vaccine",
+      "pt.mf59"
+    ],
+    "who": "Children and older adults entered different vaccination studies. Some individuals participated in more than one season.",
+    "comparison": "Compare children within their assigned formulation groups. In older adults, distinguish the randomized vaccine comparison from analyses of later illness by a measured response.",
+    "limit": "A seasonal enrollment can represent a returning participant. All-cause pneumonia, laboratory-confirmed influenza and immune measurements in a selected substudy must retain their own denominators."
+  },
+  {
+    "id": "maternal",
+    "name": "Vaccination in pregnancy and early life",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "matisse-primary-severe",
+      "matisse-primary",
+      "matisse-severe-90",
+      "matisse-severe-180",
+      "mali-flu",
+      "mali-syndrome",
+      "nepal-flu",
+      "sa-infant",
+      "sa-mothers-hiv",
+      "sa-fc-disease",
+      "dhaka-infant",
+      "dhaka-feeding"
+    ],
+    "terms": [
+      "pt.maternal-flu",
+      "pt.maternal-rsv",
+      "state.hiv"
+    ],
+    "who": "Participants entered vaccination trials during pregnancy. Outcomes concern pregnant or postpartum participants, their infants or both. Some analyses distinguish maternal HIV status.",
+    "comparison": "Identify who received the vaccine and who experienced the event. Distinguish infant illness at different ages from antibody transfer at delivery, later milk measurements and maternal illness.",
+    "limit": "A mother and infant are related observations. Several reports come from the same trials. Transfer of a measured antibody need not account for all differences in illness."
+  },
+  {
+    "id": "zoster-age",
+    "name": "Zoster prevention in later adulthood",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "sps-zoster",
+      "sps-neuralgia",
+      "zoe-fifty",
+      "zoe-seventy"
+    ],
+    "terms": [
+      "pt.live-zoster-vaccine",
+      "pt.recombinant-zoster-vaccine"
+    ],
+    "who": "Adults entered trials with different age criteria and vaccine formulations. These trial populations are distinct from those selected after transplantation.",
+    "comparison": "Read assignment, analytic eligibility and the number of cases in each trial before comparing outcomes. Persistent pain is a different endpoint from a first episode.",
+    "limit": "Differences between trials may reflect age, formulation, timing and case definitions. Cross-trial contrasts do not estimate a head-to-head treatment effect."
+  },
+  {
+    "id": "pulmonary-course",
+    "name": "Acute respiratory illness and later function",
+    "group": "Course during or after illness",
+    "observations": [
+      "blantyre-symptoms",
+      "blantyre-imaging",
+      "blantyre-average",
+      "blantyre-individual",
+      "phosp-recovery",
+      "phosp-steroids",
+      "metcovid-survival",
+      "metcovid-volume",
+      "recovery-mortality",
+      "recovery-support",
+      "step-stable",
+      "step-relapse",
+      "step-later",
+      "step-mortality"
+    ],
+    "terms": [
+      "event.covid",
+      "event.post-tb",
+      "og.pneumonia",
+      "pt.systemic-steroid",
+      "drug.dexamethasone",
+      "drug.methylprednisolone",
+      "drug.prednisone"
+    ],
+    "who": "Some patients entered treatment trials after hospital admission. Others were recruited at discharge or after completing treatment.",
+    "comparison": "Acute trials assessed outcomes such as survival or time to clinical stability. Follow-up studies examined symptoms, imaging and recovery among people available later.",
+    "limit": "These studies address the course of an established illness. Treatment effects during admission cannot be inferred from a rehabilitation or survivor cohort."
+  },
+  {
+    "id": "diabetic-ulcer",
+    "name": "An established foot ulcer in diabetes",
+    "group": "Course during or after illness",
+    "observations": [
+      "ulcer-elastase",
+      "ulcer-healing",
+      "ulcer-competing",
+      "ulcer-recurrence",
+      "ulcer-amputation",
+      "ulcer-death"
+    ],
+    "terms": [
+      "state.diabetic-wound",
+      "event.infected-ulcer"
+    ],
+    "who": "People presented with diabetic foot ulcers. Investigators assessed clinical infection and wound features, with a separate cohort following ulcers considered infected at entry.",
+    "comparison": "A local enzyme measurement at examination and the later probability of healing address different stages. Keep recurrence, amputation and death in view.",
+    "limit": "A cross-sectional difference cannot establish whether the finding preceded infection. Loss of a limb or death can prevent subsequent observation of healing."
+  },
+  {
+    "id": "postdischarge",
+    "name": "Children returning home after severe illness",
+    "group": "Course during or after illness",
+    "observations": [
+      "zinc-recurrence",
+      "zinc-respiratory",
+      "pdmc-status",
+      "pdmc-events",
+      "pdmc-periods",
+      "pdmc-malawi"
+    ],
+    "terms": [
+      "pt.zinc",
+      "state.anemia",
+      "pt.antimicrobial-chemoprophylaxis"
+    ],
+    "who": "The studies enrolled children treated for persistent diarrhea or children recently hospitalized with severe anemia. The subsequent preventive interventions differed.",
+    "comparison": "Check the time since discharge. Compare recurrent illness or readmission during the intervention with events in later follow-up in the same trial.",
+    "limit": "Readmission and death can form one endpoint. An early difference need not persist beyond treatment. Prior diarrhea and severe anemia identify different study populations."
+  },
+  {
+    "id": "malaria-renal",
+    "name": "Kidney outcomes during malaria illness",
+    "group": "Course during or after illness",
+    "observations": [
+      "falciparum-aki",
+      "knowlesi-aki"
+    ],
+    "terms": [
+      "drug.acetaminophen",
+      "event.aki",
+      "og.plasmodium"
+    ],
+    "who": "Hospitalized patients with malaria entered comparisons of adjunctive care. The reports concern different species and severity distributions.",
+    "comparison": "Compare defined kidney injury and changes in kidney function within each trial. Keep measurements at the start of treatment separate from changes that follow.",
+    "limit": "Patients already had infection at enrollment. A difference in renal function concerns injury or recovery and cannot estimate prevention of infection."
+  },
+  {
+    "id": "meningitis",
+    "name": "Neurological outcomes after meningitis",
+    "group": "Course during or after illness",
+    "observations": [
+      "meningitis-late",
+      "meningitis-audio",
+      "meningitis-malawi",
+      "meningitis-survivors"
+    ],
+    "terms": [
+      "event.meningitis",
+      "drug.dexamethasone",
+      "state.hiv"
+    ],
+    "who": "Participants had suspected or established meningitis when they entered studies of adjunctive therapy. Populations and diagnostic inclusion rules varied.",
+    "comparison": "Separate survival in the randomized population from hearing and neurological assessments among people available after treatment.",
+    "limit": "A person who died cannot contribute a later audiogram. Clinical settings and additional therapies can differ between trials."
+  },
+  {
+    "id": "secondary",
+    "name": "New infections during intensive care",
+    "group": "Course during or after illness",
+    "observations": [
+      "sepsis-secondary",
+      "icu-secondary",
+      "grid-acquisition",
+      "icu-combined-course",
+      "icu-myeloid-illness",
+      "icu-regulatory-first-cases",
+      "infect-outcomes",
+      "infect-treg",
+      "infect-early",
+      "infect-later"
+    ],
+    "terms": [
+      "state.icu",
+      "og.sepsis",
+      "event.secondary",
+      "drug.gmcsf"
+    ],
+    "who": "Adults entered intensive care with sepsis or another critical illness. Some studies required a biomarker result or continued organ support before inclusion.",
+    "comparison": "Distinguish early functional tests, repeated cell measurements and an assigned intervention. For each event, check the minimum time in hospital, clinical definition and whether death was included.",
+    "limit": "Early discharge or death changes the time available for observation. A measurement made during a developing complication may be a consequence rather than an earlier predictor."
+  },
+  {
+    "id": "sepsis-course",
+    "name": "Survival, recovery and organ support after sepsis",
+    "group": "Course during or after illness",
+    "observations": [
+      "oulu-local-course",
+      "oulu-course",
+      "oulu-biopsy-followup",
+      "perfused-course",
+      "sepsis-cognitive",
+      "sepsis-adl",
+      "sepsis-states",
+      "sepsis-symptoms",
+      "aster-support"
+    ],
+    "terms": [
+      "og.sepsis",
+      "state.icu",
+      "drug.acetaminophen"
+    ],
+    "who": "Some studies began during organ support or shock. Others studied people who survived intensive care or had functional measurements before illness.",
+    "comparison": "Compare early tissue responses with survival only where measured in the same people. Read days alive without support and later cognitive and daily function separately.",
+    "limit": "Discharge, readmission and death change who can contribute a later measurement. The starting point for follow-up differs across these studies."
+  }
+]
