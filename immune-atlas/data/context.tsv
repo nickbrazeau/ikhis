@@ -1137,3 +1137,11 @@ stardust-respiratory	-	-	Clinical follow-up	Symptomatic illness	Trial adverse ev
 cal-ust-tnf	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 cal-ust-vedo	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 cal-vedo-tnf	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+ipi-cd4	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+ipi-multiple	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
+ipi-urinary	-	-	Clinical follow-up	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Observational groups
+ipi-alone-records	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+ipi-combo-records	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+vexas-tocilizumab	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+vexas-anakinra	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+vexas-azacitidine	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up

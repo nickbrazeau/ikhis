@@ -5479,6 +5479,9 @@
       "vexas-continuing",
       "vexas-hematology",
       "vexas-uk-safety",
+      "vexas-tocilizumab",
+      "vexas-anakinra",
+      "vexas-azacitidine",
       "vexas-japan-marker",
       "vexas-japan-events"
     ],
@@ -5956,7 +5959,40 @@
       "gut-regulation",
       "resident-cells",
       "islet-regulation",
-      "bowel-detection"
+      "bowel-detection",
+      "checkpoint-courses"
+    ]
+  },
+  {
+    "id": "checkpoint-courses",
+    "family": "F11",
+    "name": "Cell changes and cancer treatment courses",
+    "question": "When are the relevant groups patients, samples or courses of treatment?",
+    "link": "Shared trial",
+    "observations": [
+      "ipi-cd4",
+      "ipi-multiple",
+      "ipi-urinary",
+      "melanoma-infection",
+      "ipi-alone-records",
+      "ipi-combo-records"
+    ],
+    "terms": [
+      "fn.checkpoint",
+      "pt.checkpoint",
+      "drug.ipilimumab",
+      "drug.nivolumab",
+      "cell.cd4",
+      "da.treatment-episode"
+    ],
+    "host": "Of 20 randomized participants, 16 contributed to a T-cell comparison and 18 to a cytokine analysis. Both grouped patients by later cancer outcomes. More CD4 cells as a share of leukocytes and higher cytokine activity accompanied clinical benefit.",
+    "clinical": "The trial safety list included one urinary infection among 19 treated participants. Separate records from 740 patients provided 898 treatment courses. Only the first part of the hospital study’s table uses 740 as its denominator.",
+    "reading": "The laboratory comparison asks about cancer outcomes. Its groups differ from the randomized assignments and the safety groups. In the hospital study each regimen uses the other courses as its reference.",
+    "boundary": "Care for inflammatory complications can alter the chance of infection and the probability of testing. Neither study establishes that a change in circulating cells predicted an individual infection.",
+    "related": [
+      "checkpoint-colitis",
+      "regulatory-function",
+      "expansion-regulation"
     ]
   },
   {

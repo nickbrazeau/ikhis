@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-539 HOST · 488 PATHOGEN · 111 CONTEXT
+541 HOST · 494 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11342,6 +11342,50 @@ Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
 [Measurement index and dictionary terms](MEASURES.md#stardust-ulcers)
 
+<a id="ipi-cd4"></a>
+### ipi-cd4 · CD4 and CD8 T-cell proportions after checkpoint treatment
+
+**The CD4 T-cell share of leukocytes increased more in the group with clinical benefit. The authors did not find the same pattern for CD8 cells.** The text gives P &lt; 0.05 for the early CD4 comparison without a numeric interval. The figure shows individual trajectories.
+
+- Exploratory biomarker study within a randomized open-label phase 2 trial · Adults with advanced melanoma after progression on PD-1 blockade, studied at four US institutions. · Blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Change in cell proportions across later cancer benefit groups, combining both treatment arms
+- Denominator — 16 in Figure 2A, 10 with and six without the authors’ definition of clinical benefit
+- Window — From baseline through treatment, with a comparison before cycle two
+- Limits — Benefit meant tumor response or freedom from progression for at least six months. Those groups were defined by outcomes. They were not randomized.
+
+[Friedman 2022](SOURCES.md#35074903) · NCT02731729 · [PMID 35074903](https://pubmed.ncbi.nlm.nih.gov/35074903/)
+
+Article and tables · Peripheral immune characteristics and Figure 2A–C
+
+> Source note · Twenty people were randomized, 19 received treatment, and blood measurements were available in different subsets. The safety table uses treatment received and the marker analysis groups people by observed clinical benefit.
+
+Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
+
+[Measurement index and dictionary terms](MEASURES.md#ipi-cd4)
+
+<a id="ipi-multiple"></a>
+### ipi-multiple · CD4 T-cell cytokine polyfunctional strength
+
+**The group with clinical benefit showed a greater increase in the index after therapy, especially for effector cytokines.** Qualitative reading of the reported direction. No single group difference with confidence limits in the text.
+
+- Exploratory biomarker study within a randomized open-label phase 2 trial · Adults with advanced melanoma after progression on PD-1 blockade, studied at four US institutions. · Peripheral blood T cells
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cellular activity · Blood or serum
+- Comparison — Changes by tumor response or sustained absence of progression in recipients of ipilimumab with or without nivolumab
+- Denominator — 18 in Figure 2D, 11 with and seven without clinical benefit
+- Window — Blood samples before and during treatment
+- Limits — The index incorporates signal intensity and cell frequency. This exploratory comparison combines treatments and does not relate the individual measurements to infections.
+
+[Friedman 2022](SOURCES.md#35074903) · NCT02731729 · [PMID 35074903](https://pubmed.ncbi.nlm.nih.gov/35074903/)
+
+Article and tables · Peripheral immune characteristics, analysis of polyfunctionality and Figure 2D
+
+> Source note · Twenty people were randomized, 19 received treatment, and blood measurements were available in different subsets. The safety table uses treatment received and the marker analysis groups people by observed clinical benefit.
+
+Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
+
+[Measurement index and dictionary terms](MEASURES.md#ipi-multiple)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -15416,9 +15460,11 @@ Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint
 
 Article and tables · Methods, definition of serious infection, Results and Table 1
 
+> Source note · Table 1 contains a patient block and a treatment-course block. The second block repeats the heading “Yes” over the 844 column. The table and prose also differ on the number exposed to infliximab. Use the stated unit and retain the reported odds ratio without reconstructing the exposure table.
+
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
-Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
 
 [Measurement index and dictionary terms](MEASURES.md#melanoma-infection)
 
@@ -22663,6 +22709,150 @@ Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
 
 [Measurement index and dictionary terms](MEASURES.md#cal-vedo-tnf)
+
+<a id="ipi-urinary"></a>
+### ipi-urinary · Urinary tract infection in the table of treatment-related events
+
+**One person in the monotherapy group and none in the combination group had a reported urinary infection. The single event was grade 3 or 4.** One of nine versus zero of ten. No precise comparison is possible.
+
+- Randomized open-label trial with a safety analysis by treatment received · Adults with advanced melanoma after progression on PD-1 blockade, studied at four US institutions. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Comparison — Groups by treatment received among 20 randomized participants
+- Denominator — 19 receiving therapy, nine with ipilimumab alone and ten with ipilimumab plus nivolumab
+- Window — Trial safety observation during treatment and follow-up
+- Limits — Table 3 lists investigator-attributed events affecting more than 10% in either arm. One event qualifies in a group of nine. This selected list cannot yield the incidence of all infections.
+
+[Friedman 2022](SOURCES.md#35074903) · NCT02731729 · [PMID 35074903](https://pubmed.ncbi.nlm.nih.gov/35074903/)
+
+Article and tables · Results, toxicity and Table 3, urinary tract infection and selection footnote
+
+> Source note · Twenty people were randomized, 19 received treatment, and blood measurements were available in different subsets. The safety table uses treatment received and the marker analysis groups people by observed clinical benefit.
+
+Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
+Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
+
+[Measurement index and dictionary terms](MEASURES.md#ipi-urinary)
+
+<a id="ipi-alone-records"></a>
+### ipi-alone-records · Serious infection by treatment course, ipilimumab alone
+
+**40 of 658 courses were in the serious infection column. The reported odds ratio was 1.05.** 95% CI 0.55 to 1.90.
+
+- Retrospective treatment course analysis · People with melanoma who received checkpoint therapy, sometimes in more than one course. · Medical records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Ipilimumab alone compared with the remaining courses in the same table
+- Denominator — 658 courses within 898 treatments among 740 people
+- Window — Start of therapy through one year after discontinuation
+- Limits — The odds ratios have different reference sets. Courses can involve the same person. Inflammatory toxicity and additional immunosuppression complicate interpretation.
+
+[Del Castillo 2016](SOURCES.md#27501841) · MELANOMA-SAFETY · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/)
+
+Article and tables · Table 1, treatment block, Ipilimumab alone. See source note about headings.
+
+> Source note · Table 1 contains a patient block and a treatment-course block. The second block repeats the heading “Yes” over the 844 column. The table and prose also differ on the number exposed to infliximab. Use the stated unit and retain the reported odds ratio without reconstructing the exposure table.
+
+Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
+Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
+
+[Measurement index and dictionary terms](MEASURES.md#ipi-alone-records)
+
+<a id="ipi-combo-records"></a>
+### ipi-combo-records · Serious infection by treatment course, ipilimumab plus nivolumab
+
+**12 of 80 courses were in the serious infection column. The reported odds ratio was 3.26.** 95% CI 1.70 to 6.27.
+
+- Retrospective treatment course analysis · People with melanoma who received checkpoint therapy, sometimes in more than one course. · Medical records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Ipilimumab plus nivolumab compared with the remaining courses in the same table
+- Denominator — 80 courses within 898 treatments among 740 people
+- Window — Start of therapy through one year after discontinuation
+- Limits — The odds ratios have different reference sets. Courses can involve the same person. Inflammatory toxicity and additional immunosuppression complicate interpretation.
+
+[Del Castillo 2016](SOURCES.md#27501841) · MELANOMA-SAFETY · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/)
+
+Article and tables · Table 1, treatment block, Ipilimumab plus nivolumab. See source note about headings.
+
+> Source note · Table 1 contains a patient block and a treatment-course block. The second block repeats the heading “Yes” over the 844 column. The table and prose also differ on the number exposed to infliximab. Use the stated unit and retain the reported odds ratio without reconstructing the exposure table.
+
+Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
+Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
+
+[Measurement index and dictionary terms](MEASURES.md#ipi-combo-records)
+
+<a id="vexas-tocilizumab"></a>
+### vexas-tocilizumab · Recorded infection during tocilizumab treatment
+
+**Investigators recorded infection in 9/19 (47%) of courses.** No interval in Table 2. The groups are small and some patients contributed multiple courses.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Tocilizumab column of the adverse-event summary
+- Denominator — 19 courses among the 71 treatment starts in the UK analysis
+- Window — Up to 12 months after a treatment start, 2014–2024
+- Limits — Included in the overall treatment total. Adverse events required attribution to treatment. Differences in previous illness, discontinuation and time observed preclude a direct comparison of the drugs.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Table 2, Infection row, Tocilizumab column and footnotes
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-tocilizumab)
+
+<a id="vexas-anakinra"></a>
+### vexas-anakinra · Recorded infection during anakinra treatment
+
+**Investigators recorded infection in 2/13 (15%) of courses.** No interval in Table 2. The groups are small and some patients contributed multiple courses.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Anakinra column of the adverse-event summary
+- Denominator — 13 courses among the 71 treatment starts in the UK analysis
+- Window — Up to 12 months after a treatment start, 2014–2024
+- Limits — Included in the overall treatment total. Adverse events required attribution to treatment. Differences in previous illness, discontinuation and time observed preclude a direct comparison of the drugs.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Table 2, Infection row, Anakinra column and footnotes
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-anakinra)
+
+<a id="vexas-azacitidine"></a>
+### vexas-azacitidine · Recorded infection during azacitidine treatment
+
+**Investigators recorded infection in 8/13 (62%) of courses.** No interval in Table 2. The groups are small and some patients contributed multiple courses.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — Azacitidine column of the adverse-event summary
+- Denominator — 13 courses among the 71 treatment starts in the UK analysis
+- Window — Up to 12 months after a treatment start, 2014–2024
+- Limits — Included in the overall treatment total. Adverse events required attribution to treatment. Differences in previous illness, discontinuation and time observed preclude a direct comparison of the drugs.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Table 2, Infection row, Azacitidine column and footnotes
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-azacitidine)
 
 ## CONTEXT
 

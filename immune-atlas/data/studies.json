@@ -2650,7 +2650,8 @@
     "pmc": "PMC5106605",
     "id": "27501841",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27501841/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "notice": "Table 1 contains a patient block and a treatment-course block. The second block repeats the heading “Yes” over the 844 column. The table and prose also differ on the number exposed to infliximab. Use the stated unit and retain the reported odds ratio without reconstructing the exposure table."
   },
   {
     "title": "Blister fluid and serum cytokine levels in severe sepsis in humans reflect skin dysfunction.",
@@ -4810,6 +4811,19 @@
     "id": "35028536",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35028536/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Ipilimumab alone or in combination with nivolumab in patients with advanced melanoma who have progressed or relapsed on PD-1 blockade: clinical outcomes and translational biomarker analyses.",
+    "author": "Friedman",
+    "year": "2022",
+    "journal": "J Immunother Cancer",
+    "doi": "10.1136/jitc-2021-003853",
+    "pmc": "PMC8788323",
+    "id": "35074903",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35074903/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8788323/",
+    "notice": "Twenty people were randomized, 19 received treatment, and blood measurements were available in different subsets. The safety table uses treatment received and the marker analysis groups people by observed clinical benefit."
   },
   {
     "title": "Infections in children and adolescents treated with dupilumab in pediatric clinical trials for atopic dermatitis-A pooled analysis of trial data.",

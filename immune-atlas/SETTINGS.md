@@ -583,12 +583,15 @@ A Japanese registry distinguished confirmed cases from suspected cases. In the U
 
 **Limits** — A lower inflammatory marker need not coincide with remission. Continuing treatment until a scheduled visit selects a subset of the initial group.
 
-Dictionary · [VEXAS syndrome](DICTIONARY.md#state.vexas) · [Treatment episode](DICTIONARY.md#da.treatment-episode)
+Dictionary · [VEXAS syndrome](DICTIONARY.md#state.vexas) · [Treatment episode](DICTIONARY.md#da.treatment-episode) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Anakinra](DICTIONARY.md#drug.anakinra) · [Azacitidine](DICTIONARY.md#drug.azacitidine)
 
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
 - UK-VEXAS-6-CENTERS · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety)
 - JAPAN-VEXAS-REGISTRY · [Infections among reported adverse events](EVIDENCE.md#vexas-japan-events)
+- UK-VEXAS-6-CENTERS · [Recorded infection during tocilizumab treatment](EVIDENCE.md#vexas-tocilizumab)
+- UK-VEXAS-6-CENTERS · [Recorded infection during anakinra treatment](EVIDENCE.md#vexas-anakinra)
+- UK-VEXAS-6-CENTERS · [Recorded infection during azacitidine treatment](EVIDENCE.md#vexas-azacitidine)
 
 <a id="hiv-vaccine"></a>
 ### Vaccination in people living with HIV
@@ -902,15 +905,18 @@ People receiving checkpoint inhibitors entered the studies at treatment, at a ga
 
 **Limits** — The indication for added treatment can itself lead to hospitalization or testing. A positive stool test may occur alongside treatment-related inflammation.
 
-Dictionary · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis)
+Dictionary · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [Nivolumab](DICTIONARY.md#drug.nivolumab)
 
-Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
+Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
 
 - MSK-CHECKPOINT-DIARRHEA · [Positive C. difficile nucleic acid test at presentation with diarrhea](EVIDENCE.md#checkpoint-cdi)
 - MSK-CHECKPOINT-DIARRHEA · [Clinical management for suspected or confirmed concurrent immune enterocolitis among those testing positive](EVIDENCE.md#checkpoint-overlap)
 - MSK-CHECKPOINT-DIARRHEA · [Reported recurrent C. difficile infection](EVIDENCE.md#checkpoint-recurrence)
 - MELANOMA-SAFETY · [People with serious infections during checkpoint therapy](EVIDENCE.md#melanoma-infection)
 - DENMARK-ICI · [Hospitalizations for infection](EVIDENCE.md#checkpoint-admissions)
+- NCT02731729 · [Urinary tract infection in the table of treatment-related events](EVIDENCE.md#ipi-urinary)
+- MELANOMA-SAFETY · [Serious infection by treatment course, ipilimumab alone](EVIDENCE.md#ipi-alone-records)
+- MELANOMA-SAFETY · [Serious infection by treatment course, ipilimumab plus nivolumab](EVIDENCE.md#ipi-combo-records)
 
 <a id="malignancy"></a>
 ### Immune intervention during cancer care

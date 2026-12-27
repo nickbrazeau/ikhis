@@ -799,5 +799,17 @@
       "seavue-remission",
       "seavue-scope"
     ]
+  },
+  {
+    "id": "checkpoint-courses",
+    "name": "Serious infection during melanoma therapy",
+    "entry": "checkpoint-courses",
+    "start": "Why are there more treatment courses than participants?",
+    "reading": "Start with a course count, then inspect the patient count. The separate trial grouped its cell measurements by cancer outcome.",
+    "observations": [
+      "ipi-combo-records",
+      "melanoma-infection",
+      "ipi-cd4"
+    ]
   }
 ]

@@ -6503,5 +6503,26 @@
     "aliases": [
       "Propensity-matched cohort"
     ]
+  },
+  {
+    "id": "drug.nivolumab",
+    "label": "Nivolumab",
+    "definition": "A monoclonal antibody directed at the inhibitory receptor PD-1. The melanoma studies distinguish its use alone from combinations.",
+    "apart": "Treatment history before checkpoint therapy and care for subsequent inflammatory complications can both affect a comparison.",
+    "type": "perturbation",
+    "aliases": [
+      "Anti-PD-1 nivolumab"
+    ]
+  },
+  {
+    "id": "read.polystrength",
+    "label": "Polyfunctional strength index",
+    "definition": "A study summary combining the fraction of individual cells releasing multiple cytokines and the measured intensity of those signals.",
+    "apart": "The index can change because more cells met the definition, their signals changed in strength, or both. It differs from a simple proportion of positive cells.",
+    "type": "host measurement",
+    "aliases": [
+      "PSI",
+      "Polyfunctionality strength index"
+    ]
   }
 ]

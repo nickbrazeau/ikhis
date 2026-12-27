@@ -422,7 +422,7 @@ The 2026 classification separates somatic and acquired disorders that can resemb
 - PATHOGEN · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety) · UK-VEXAS-6-CENTERS
 - Population · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
 
-[All indexed observations](DICTIONARY.md#state.vexas) · 4 HOST · 2 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#state.vexas) · 4 HOST · 5 PATHOGEN · 1 context
 
 <a id="dx-state.good"></a>
 ### Good syndrome

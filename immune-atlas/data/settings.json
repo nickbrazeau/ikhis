@@ -551,11 +551,17 @@
     "group": "Acquired immune changes",
     "observations": [
       "vexas-uk-safety",
-      "vexas-japan-events"
+      "vexas-japan-events",
+      "vexas-tocilizumab",
+      "vexas-anakinra",
+      "vexas-azacitidine"
     ],
     "terms": [
       "state.vexas",
-      "da.treatment-episode"
+      "da.treatment-episode",
+      "drug.tocilizumab",
+      "drug.anakinra",
+      "drug.azacitidine"
     ],
     "who": "A Japanese registry distinguished confirmed cases from suspected cases. In the UK referral cohort, people with the syndrome could have an additional marrow diagnosis and change treatments over time.",
     "comparison": "Read UK safety events by treatment course and the Japanese observations by event. Compare the laboratory visit dates with the start of clinical observation.",
@@ -910,13 +916,18 @@
       "checkpoint-overlap",
       "checkpoint-recurrence",
       "melanoma-infection",
-      "checkpoint-admissions"
+      "checkpoint-admissions",
+      "ipi-urinary",
+      "ipi-alone-records",
+      "ipi-combo-records"
     ],
     "terms": [
       "pt.checkpoint",
       "pt.systemic-steroid",
       "pt.anti-tnf-therapy",
-      "state.ircolitis"
+      "state.ircolitis",
+      "drug.ipilimumab",
+      "drug.nivolumab"
     ],
     "who": "People receiving checkpoint inhibitors entered the studies at treatment, at a gastrointestinal evaluation or during follow-up for serious illness.",
     "comparison": "Place steroid or additional immunosuppressive treatment on the timeline. Check whether testing was prompted by diarrhea and whether the analysis tracked infection-related admission.",

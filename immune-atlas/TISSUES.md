@@ -319,8 +319,8 @@ Each count includes observations directly tagged with the term. A record may hav
 | [B cell](DICTIONARY.md#cell.b) | 31 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 47 | 8 | 8 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 14 | 1 | 4 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 49 | 8 | 8 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 15 | 1 | 4 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 1 | 0 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |

@@ -173,7 +173,7 @@ Lancet Rheumatol · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/) �
 
 > Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
 
-- Study · UK-VEXAS-6-CENTERS · [Circulating C-reactive protein during tocilizumab therapy](EVIDENCE.md#vexas-crp-il6) · [Circulating C-reactive protein during anakinra therapy](EVIDENCE.md#vexas-crp-il1) · [Clinical and biochemical response among people continuing anakinra](EVIDENCE.md#vexas-continuing) · [Hemoglobin during azacitidine therapy](EVIDENCE.md#vexas-hematology) · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety)
+- Study · UK-VEXAS-6-CENTERS · [Circulating C-reactive protein during tocilizumab therapy](EVIDENCE.md#vexas-crp-il6) · [Circulating C-reactive protein during anakinra therapy](EVIDENCE.md#vexas-crp-il1) · [Clinical and biochemical response among people continuing anakinra](EVIDENCE.md#vexas-continuing) · [Hemoglobin during azacitidine therapy](EVIDENCE.md#vexas-hematology) · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety) · [Recorded infection during tocilizumab treatment](EVIDENCE.md#vexas-tocilizumab) · [Recorded infection during anakinra treatment](EVIDENCE.md#vexas-anakinra) · [Recorded infection during azacitidine treatment](EVIDENCE.md#vexas-azacitidine)
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · United Kingdom
 - PubMed age headings · Adult · Aged · Middle Aged
@@ -1668,7 +1668,9 @@ Cureus · [PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/) · [DOI](ht
 
 Clin Infect Dis · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/) · [DOI](https://doi.org/10.1093/cid/ciw539) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5106605/) · Article and tables
 
-- Study · MELANOMA-SAFETY · [People with serious infections during checkpoint therapy](EVIDENCE.md#melanoma-infection)
+> Source note · Table 1 contains a patient block and a treatment-course block. The second block repeats the heading “Yes” over the 844 column. The table and prose also differ on the number exposed to infliximab. Use the stated unit and retain the reported odds ratio without reconstructing the exposure table.
+
+- Study · MELANOMA-SAFETY · [People with serious infections during checkpoint therapy](EVIDENCE.md#melanoma-infection) · [Serious infection by treatment course, ipilimumab alone](EVIDENCE.md#ipi-alone-records) · [Serious infection by treatment course, ipilimumab plus nivolumab](EVIDENCE.md#ipi-combo-records)
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Child · Child, Preschool · Middle Aged · Young Adult
@@ -2255,6 +2257,21 @@ Mult Scler · [PMID 23950550](https://pubmed.ncbi.nlm.nih.gov/23950550/) · [DOI
 
 - Study · FINGOLIMOD-FOLLOWUP · [Circulating lymphocyte recovery](EVIDENCE.md#fingolimod-return)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+
+<a id="35074903"></a>
+### Friedman 2022 · 35074903
+
+**Ipilimumab alone or in combination with nivolumab in patients with advanced melanoma who have progressed or relapsed on PD-1 blockade: clinical outcomes and translational biomarker analyses.**
+
+J Immunother Cancer · [PMID 35074903](https://pubmed.ncbi.nlm.nih.gov/35074903/) · [DOI](https://doi.org/10.1136/jitc-2021-003853) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8788323/) · Article and tables
+
+> Source note · Twenty people were randomized, 19 received treatment, and blood measurements were available in different subsets. The safety table uses treatment received and the marker analysis groups people by observed clinical benefit.
+
+- Study · NCT02731729 · [CD4 and CD8 T-cell proportions after checkpoint treatment](EVIDENCE.md#ipi-cd4) · [CD4 T-cell cytokine polyfunctional strength](EVIDENCE.md#ipi-multiple) · [Urinary tract infection in the table of treatment-related events](EVIDENCE.md#ipi-urinary)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT02731729](#reg-nct02731729)
 
 <a id="32330665"></a>
 ### Friedmann 2020 · 32330665
@@ -8480,6 +8497,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 12 Years – 65 Years
 - Registry location summary · Multi-country
 - Linked reports · [34157093](#34157093) · [NCT02730299](#nct02730299)
+
+<a id="reg-nct02731729"></a>
+### [NCT02731729](https://clinicaltrials.gov/study/NCT02731729) · Ipilimumab vs Ipilimumab Plus Nivolumab in Patients With Stage III-IV Melanoma Who Have Progressed or Relapsed on PD-1 Inhibitor Therapy
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [35074903](#35074903)
 
 <a id="reg-nct02755649"></a>
 ### [NCT02755649](https://clinicaltrials.gov/study/NCT02755649) · A Study to Assess the Efficacy and Safety of Dupilumab in Participants With Severe Atopic Dermatitis (AD) That Are Not Controlled With Oral Cyclosporine A (CSA) or for Those Who Cannot Take Oral CSA Because it is Not Medically Advisable
