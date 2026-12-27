@@ -1874,9 +1874,9 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 
 - [Any infection](#category-any-infection) (91)
 - [Burden or frequency](#category-burden-or-frequency) (74)
-- [Clinical history](#category-clinical-history) (56)
+- [Clinical history](#category-clinical-history) (57)
 - [Composite or mixed endpoints](#category-composite-or-mixed-endpoints) (42)
-- [Course after diagnosis](#category-course-after-diagnosis) (12)
+- [Course after diagnosis](#category-course-after-diagnosis) (11)
 - [Death or survival](#category-death-or-survival) (42)
 - [Detection or carriage](#category-detection-or-carriage) (77)
 - [Health care use](#category-health-care-use) (49)
@@ -2079,6 +2079,7 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) | 15 people aged 17–64 with selective IgA deficiency, mostly referred for repeated respiratory illness | Recorded clinical history | [Variation within IgA deficiency](ATLAS.md#selective-iga) |
 | [Clinical or laboratory signs of infection at presentation](EVIDENCE.md#hlh-concurrent) | Children with HLH including 16 with affected siblings | Clinical assessment | [Delivery and target loss](ATLAS.md#granule-release) |
 | [Clinical presentation at diagnosis](EVIDENCE.md#c1q-history) | People with C1q deficiency reported by treating clinicians internationally | Recorded clinical history | [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function) |
+| [CMV infection defining the monitored case group](EVIDENCE.md#kidney-episode) | Kidney transplant recipients with documented CMV and a noninfected comparison group | Defined study endpoint | [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order) |
 | [Confirmed pulmonary tuberculosis without reported symptoms](EVIDENCE.md#household-asymptomatic) | Adult household contacts of people with pulmonary tuberculosis at three South African sites | Clinical and laboratory criteria | [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) |
 | [Different infection histories within one family](EVIDENCE.md#cd4-histories) | Seven individuals from five families with inherited CD4 deficiency, aged 5 to 61 | Recorded clinical history | [Counting helper cells and testing their function](ATLAS.md#follicle-help) |
 | [Documented meningococcal disease during treatment](EVIDENCE.md#c5-us-history) | US surveillance cases in eculizumab recipients from ten jurisdictions | Clinical and laboratory criteria | [Terminal complement and red cell injury](ATLAS.md#terminal-complement) |
@@ -2192,7 +2193,6 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [Moderate or greater clinical severity among documented cases](EVIDENCE.md#good-clinical) | Adults attending a thymic tumor referral center. Of 47 with known immune history, 31 had a positive SARS-CoV-2 test. | Clinical and laboratory criteria | [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody) · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster) |
 | [Outcomes after hospital admission with influenza](EVIDENCE.md#p06-p3) | Hospitalized influenza cases in solid organ transplant recipients and comparison patients | Records, registry or codes | [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection) |
 | [Pain and hospital care after zoster in placebo recipients](EVIDENCE.md#zoe-course) | Placebo recipients with confirmed zoster following an autologous transplant | Clinical assessment | [Who counts as a case?](ATLAS.md#zoster-populations) |
-| [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode) | Kidney transplant recipients with documented CMV and a noninfected comparison group | Defined study endpoint | [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order) |
 | [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms) | Household contacts of people with influenza in Hong Kong | Symptoms or diary | [Antibodies and effector cells](ATLAS.md#antibody-effector) |
 | [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable) | Adults admitted to Swiss hospitals with community-acquired pneumonia | Defined study endpoint | [Early stability and later illness](ATLAS.md#pneumonia-course) |
 

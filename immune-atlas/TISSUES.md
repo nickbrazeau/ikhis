@@ -358,7 +358,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive B cell](DICTIONARY.md#cell.naive-b) | 4 | 0 | 0 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
-| [Natural killer cell](DICTIONARY.md#cell.nk) | 29 | 7 | 3 |
+| [Natural killer cell](DICTIONARY.md#cell.nk) | 29 | 6 | 3 |
 | [Neutrophil](DICTIONARY.md#cell.neutrophil) | 59 | 13 | 6 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |

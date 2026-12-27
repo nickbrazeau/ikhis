@@ -36833,9 +36833,9 @@
     "arm": "HOST",
     "role": "Infection-anchored assay",
     "outcome": "Target cell lysis by a peripheral blood preparation",
-    "estimate": "Median lysis was 6% before onset and 7% in controls. During CMV the reported peak summary was 25%.",
+    "estimate": "Median lysis was 6% before onset and 7% in controls. During CMV, peak activity was reported as 25%. In 9/15 cases it exceeded the control range.",
     "uncertainty": "Ranges 2–18%, 7–21% and 6–60% respectively. During infection P < 0.001 versus controls.",
-    "qualification": "A peak selected from serial assays cannot be compared to an isolated baseline as though the sampling schedules were identical.",
+    "qualification": "A peak selected during infection is a response measurement. These laboratory values cannot establish which recipients would become infected or whether recovery was faster.",
     "locator": "Abstract, functional results"
   },
   {
@@ -36846,24 +36846,21 @@
     "design": "Prospective monitoring of NK function before and during an episode",
     "compartment": "Clinical monitoring and serial blood results",
     "denominator": "15 kidney recipients with CMV infection",
-    "contrast": "Peak activity in the clinical episode versus range of noninfected controls",
-    "window": "During CMV infection in patients who also had earlier measurements",
+    "contrast": "Selection of infected participants for comparison with noninfected controls",
+    "window": "CMV identified during follow-up. Immune activity was measured both before and during the episode.",
     "terms": [
       "state.kidney",
       "og.cytomegalovirus",
-      "fn.monitor-cellular",
-      "read.lysis",
-      "cell.nk",
       "event.cmv-reported",
       "design.reverse-time"
     ],
     "id": "kidney-episode",
     "arm": "PATHOGEN",
-    "role": "Later cases only",
-    "outcome": "Participants in whom lysis during CMV rose above the control range",
-    "estimate": "9 of 15 reached a peak above the control range.",
+    "role": "Case selection",
+    "outcome": "CMV infection defining the monitored case group",
+    "estimate": "All 15 recipients in the case series had CMV infection by selection. The report also describes noninfected controls.",
     "uncertainty": "No interval reported. No denominator of all transplant recipients followed.",
-    "qualification": "Cases were selected for having CMV. The comparison concerns activity during infection and cannot estimate the incidence of CMV or an effect on recovery.",
+    "qualification": "Only an episode series is available. Nine of the 15 had a laboratory value above the control range during CMV. This counts laboratory responses among cases and does not count additional events.",
     "locator": "Abstract, maximum activity and reference group"
   },
   {

@@ -290,7 +290,7 @@ def validate_context(data, entries, obs, sources, terms):
 
 
 FOLLOWUP = ("Earlier measurement", "Updated measurement", "Among later cases")
-LIMITS = ("Illness before testing", "Uncertain order", "Group results only")
+LIMITS = ("Illness before testing", "During illness", "Uncertain order", "Group results only")
 
 
 def followup_index(data):
@@ -320,8 +320,10 @@ def validate_followup(data, entries, obs):
         require(row["timing"] in categories, f"{k} unknown timing")
         expected = {""} if row["timing"] == "Group results only" else {a, b}
         require(row.get("association") in expected, f"{k} missing or inconsistent association")
+        expected_pages = {q for q, entry in entries.items() if {a, b} <= set(entry["observations"])}
+        require(set(row["questions"]) <= expected_pages, f"{k} pair not in question")
+        require(set(row["questions"]) == expected_pages, f"{k} missing timing links")
         for q in row["questions"]:
-            require({a, b} <= set(entries[q]["observations"]), f"{k} not in question {q}")
             if row["timing"] in FOLLOWUP and obs[a]["arm"] == "HOST":
                 supported.add(q)
     for k, q in entries.items():

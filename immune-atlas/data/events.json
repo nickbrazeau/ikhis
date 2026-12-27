@@ -130,11 +130,11 @@
         "utrecht-event"
       ],
       "Course during or after illness": [
-        "kidney-episode",
         "liver-tetramer-course"
       ],
       "Defines comparison groups": [
-        "graft-cmv-events"
+        "graft-cmv-events",
+        "kidney-episode"
       ]
     }
   },

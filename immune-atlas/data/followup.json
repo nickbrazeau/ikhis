@@ -301,7 +301,8 @@
     "id": "renal-care",
     "name": "Blood samples before a recorded infection during dialysis care",
     "questions": [
-      "dialysis-followup"
+      "dialysis-followup",
+      "dialysis-surveillance"
     ],
     "measurement": "renal-care-binding",
     "clinical": "renal-care-matched",
@@ -498,7 +499,8 @@
     "id": "antigen-pairs",
     "name": "Paired assays in transplant recipients",
     "questions": [
-      "cmv-assay-pairs"
+      "cmv-assay-pairs",
+      "protein-processing"
     ],
     "measurement": "cmv-format",
     "clinical": "cmv-format-course",
@@ -624,7 +626,9 @@
     "id": "oulu-groups",
     "name": "Healing and later availability for testing",
     "questions": [
-      "sepsis-perfusion"
+      "sepsis-perfusion",
+      "epidermal-restoration",
+      "skin-resolution"
     ],
     "measurement": "oulu-barrier",
     "clinical": "oulu-course",
@@ -792,7 +796,8 @@
     "id": "carnk-cells",
     "name": "B-cell counts and early reports in a cellular therapy trial",
     "questions": [
-      "carnk-followup"
+      "carnk-followup",
+      "carnk-denominators"
     ],
     "measurement": "carnk-bcells",
     "clinical": "carnk-early",
@@ -824,11 +829,11 @@
     ],
     "measurement": "kidney-lysis",
     "clinical": "kidney-episode",
-    "association": "kidney-episode",
-    "timing": "Among later cases",
+    "association": "kidney-lysis",
+    "timing": "During illness",
     "sequence": "The prospective series describes activity before and during CMV in 15 people who became cases.",
     "finding": "Nine cases had a peak during infection above the reference range of the controls.",
-    "limit": "The selection starts from people known to have become cases. Their earlier results do not estimate event rates for the full transplant population."
+    "limit": "The peak comes from a laboratory test during illness. Earlier measurements provide context but did not define the case group. Neither the frequency of infection among all recipients nor time to clinical recovery was measured here."
   },
   {
     "id": "liver-poly",
@@ -974,7 +979,8 @@
     "id": "promote-groups",
     "name": "Immune recovery and recurrent malaria during pediatric HIV care",
     "questions": [
-      "promote-recovery"
+      "promote-recovery",
+      "malaria-return"
     ],
     "measurement": "promote-first-count",
     "clinical": "promote-recurrence",
@@ -1269,14 +1275,14 @@
   },
   {
     "id": "essen-detection",
-    "name": "When a cellular signal precedes blood DNA",
+    "name": "Order of the cellular signal and blood DNA detection",
     "questions": [
       "liver-polyfunction"
     ],
     "measurement": "essen-order",
     "clinical": "essen-dna",
     "association": "essen-order",
-    "timing": "Among later cases",
+    "timing": "Uncertain order",
     "sequence": "All 14 in this subgroup had negative blood DNA tests through the end of prophylaxis. Among the eight with subsequent detection the order of the first positive cellular and DNA tests varied.",
     "finding": "Eight had detectable DNA during follow-up. At least one cellular response came first in four of the eight.",
     "limit": "The subset was defined by a later positive blood test. The analysis cannot estimate the probability of a positive DNA test given an early cellular response or identify when infection began."

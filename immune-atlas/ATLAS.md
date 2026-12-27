@@ -331,6 +331,8 @@ Evidence · [Recurrent clinical malaria](EVIDENCE.md#promote-recurrence) · [New
 
 Shared study labels · NCT00978068
 
+Follow-up · [Immune recovery and recurrent malaria during pediatric HIV care](FOLLOWUP.md#promote-groups)
+
 **Related observations** — A recurrent event alone leaves its cause open. The two HIV-status comparisons also used different ages, care histories and comparison groups. They cannot be read as two estimates of a single treatment effect.
 
 **Limits** — The new infection and recrudescence estimates are imprecise. Neither study assigned HIV status. No clinical recommendation follows from comparing these historical regimens.
@@ -2427,6 +2429,8 @@ Supporting context · [Receptor overlap and antigen recognition in paired tissue
 
 Shared study labels · NCT02156479
 
+Follow-up · [Paired assays in transplant recipients](FOLLOWUP.md#antigen-pairs)
+
 **Shared cohort** — In the transplant study, the two formats gave the same overall classification in 29 of 39 paired measurements. Testing fragments and testing intact proteins place different demands on presenting cells. Repeated measurements and the clinical follow-up do not identify the cause of disagreement.
 
 **Limits** — The two tests were compared within samples, while the clinical outcomes describe people. The study does not establish that either format better predicts disease or that a particular antigen-processing step explained the results.
@@ -4019,7 +4023,7 @@ Evidence · [NK cell counts under two marker definitions](EVIDENCE.md#utrecht-ce
 
 **PATHOGEN** — Higher updated CD16-defined NK counts tracked a lower hazard of CMV DNA detection in Utrecht. The authors call this reactivation, although two primary infections occurred in the cohort. In kidney recipients selected for later CMV, lysis often rose during infection.
 
-Evidence · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Serial NK cell counts and CMV DNA detection, termed reactivation in the model](EVIDENCE.md#utrecht-updated) · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event) · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
+Evidence · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event) · [Serial NK cell counts and CMV DNA detection, termed reactivation in the model](EVIDENCE.md#utrecht-updated) · [CMV reactivation by blood antigen surveillance](EVIDENCE.md#hanno-event) · [CMV infection defining the monitored case group](EVIDENCE.md#kidney-episode)
 
 Supporting context · [Late CD8 T-cell counts in people with different CMV histories](EVIDENCE.md#utrecht-cd8)
 
@@ -4027,7 +4031,7 @@ Shared study labels · HANNOVER-NK · KIDNEY-NK-CMV · UTRECHT-RECOVERY
 
 Follow-up · [Updated cell counts during CMV surveillance](FOLLOWUP.md#utrecht-nk) · [Lysis before and during CMV in kidney recipients](FOLLOWUP.md#kidney-peaks)
 
-**Individual follow-up** — The earlier comparison concerns who has a subsequent surveillance event. The later comparison asks how cell populations changed among those who already had one.
+**Individual follow-up** — The time-updated model examines counts in relation to a surveillance event. Same-day order is unclear. The other measurements describe changes in recipients already known to have had an episode.
 
 **Limits** — Counts are not functional assays. The studies used different surveillance tests, and a change after resolution cannot explain how the original episode began.
 
@@ -4345,6 +4349,8 @@ Evidence · [Participants with an infection of grade 3 or higher](EVIDENCE.md#ft
 
 Shared study labels · NCT03056339 · NCT04245722
 
+Follow-up · [B-cell counts and early reports in a cellular therapy trial](FOLLOWUP.md#carnk-cells)
+
 **Shared trial** — Duration of a laboratory signal, best response, normal B-cell recovery and clinical events each use their own clock. They may also describe different patients.
 
 **Limits** — Patient histories, assays, products and accompanying care differed. The studies cannot compare efficacy, exposure duration or infection frequency head to head.
@@ -4480,7 +4486,7 @@ Evidence · [CMV infection and relation to the pretransplant test](EVIDENCE.md#l
 
 Shared study labels · ESSEN-LIVER-CMV · LIVER-CMV-POLY · LIVER-TETRAMER
 
-Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly) · [When a cellular signal precedes blood DNA](FOLLOWUP.md#essen-detection)
+Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly) · [Order of the cellular signal and blood DNA detection](FOLLOWUP.md#essen-detection)
 
 **Individual follow-up** — An earlier response can coexist with later detection. A response seen during recovery answers a different question. Donor and recipient antibody status also affect how to interpret the timeline.
 
@@ -5243,7 +5249,7 @@ Evidence · [First positive PCR test under weekly screening](EVIDENCE.md#imperia
 
 Shared study labels · IMPERIAL-HD-2021 · US-RENAL-CARE
 
-Follow-up · [Calendar of dialysis screening](FOLLOWUP.md#imperial)
+Follow-up · [Blood samples before a recorded infection during dialysis care](FOLLOWUP.md#renal-care) · [Calendar of dialysis screening](FOLLOWUP.md#imperial)
 
 **Shared cohort** — The order of measurements is crucial. Weekly screening could identify infection from day 14, before the typical blood draw. In the US matched analysis the comparison used a prediagnosis sample.
 
@@ -7779,6 +7785,8 @@ Supporting context · [Water loss at an intact site](EVIDENCE.md#oulu-intact) ·
 
 Shared study labels · OULU-SKIN
 
+Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
+
 **Shared cohort** — Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.
 
 **Limits** — Only survivors could contribute to late biopsies. The data do not establish how much an individual’s barrier recovery affects survival, whether illness caused all group differences or how surgical incisions would heal.
@@ -7917,6 +7925,8 @@ Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 Shared study labels · OULU-SKIN
+
+Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
 
 **Shared cohort** — In one study, total cells rose even as the neutrophil percentage fell. More cells expressed both CD14 and CD163 later in the response. Neither a percentage nor a surface marker establishes faster removal of dying cells.
 

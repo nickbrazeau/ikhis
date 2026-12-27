@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 95 comparisons trace who was measured and who contributed an event. In 53, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 95 comparisons trace who was measured and who contributed an event. In 51, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -18,15 +18,15 @@ People had a measurement before the recorded outcome or before follow-up for it 
 
 ## Updated measurement · 4
 
-The analysis changes a person’s measurement or response status as new results arrive. Only earlier results contribute to the comparison at an event.
+The model updates the test result or response status during follow-up. Check each study’s rule for measurements made on the day of an event.
 
 [Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
-## Among later cases · 8
+## Among later cases · 6
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [Clinical malaria around a later positive smear](#prism-condition) · [When a cellular signal precedes blood DNA](#essen-detection) · [Antibody results in children with later bacteremia](#props-five)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five)
 
 ## Illness before testing · 2
 
@@ -34,11 +34,17 @@ The reported clinical episode began before the linked immune assessment. The lat
 
 [Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after)
 
-## Uncertain order · 18
+## During illness · 1
+
+Participants were selected because of a clinical episode. The comparison concerns a result measured during that episode. Earlier samples may provide a reference.
+
+[Lysis before and during CMV in kidney recipients](#kidney-peaks)
+
+## Uncertain order · 19
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer)
+[Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection)
 
 ## Group results only · 22
 
@@ -396,7 +402,7 @@ Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 - HOST · [Binding antibody index after vaccination](EVIDENCE.md#renal-care-binding)
 - PATHOGEN · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched) · Association reported here
 
-Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 <a id="december"></a>
 ### A fixed December sampling window
@@ -620,7 +626,7 @@ Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 - HOST · [Agreement of overall protein and peptide response classifications](EVIDENCE.md#cmv-format)
 - PATHOGEN · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course)
 
-Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
 <a id="cgd-groups"></a>
 ### Laboratory activity and clinical benefit
@@ -764,7 +770,7 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 - HOST · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier)
 - PATHOGEN · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
 
-Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 <a id="naples-booster"></a>
 ### When illness precedes the booster
@@ -956,7 +962,7 @@ Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 - HOST · [Peripheral B cells before and after treatment](EVIDENCE.md#carnk-bcells)
 - PATHOGEN · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early)
 
-Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup) · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
 
 <a id="utrecht-nk"></a>
 ### Updated cell counts during CMV surveillance
@@ -977,16 +983,16 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 <a id="kidney-peaks"></a>
 ### Lysis before and during CMV in kidney recipients
 
-**Among later cases** · KIDNEY-NK-CMV
+**During illness** · KIDNEY-NK-CMV
 
 **Who and when** — The prospective series describes activity before and during CMV in 15 people who became cases.
 
 **Finding** — Nine cases had a peak during infection above the reference range of the controls.
 
-**Limits** — The selection starts from people known to have become cases. Their earlier results do not estimate event rates for the full transplant population.
+**Limits** — The peak comes from a laboratory test during illness. Earlier measurements provide context but did not define the case group. Neither the frequency of infection among all recipients nor time to clinical recovery was measured here.
 
-- HOST · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis)
-- PATHOGEN · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode) · Association reported here
+- HOST · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis) · Association reported here
+- PATHOGEN · [CMV infection defining the monitored case group](EVIDENCE.md#kidney-episode)
 
 Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 
@@ -1164,7 +1170,7 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 - HOST · [CD4 recovery among children new to treatment](EVIDENCE.md#promote-first-count)
 - PATHOGEN · [Recurrent clinical malaria](EVIDENCE.md#promote-recurrence)
 
-Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
+Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 
 <a id="prism-detect"></a>
 ### A blood response before routine infection surveillance
@@ -1487,9 +1493,9 @@ Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
 <a id="essen-detection"></a>
-### When a cellular signal precedes blood DNA
+### Order of the cellular signal and blood DNA detection
 
-**Among later cases** · ESSEN-LIVER-CMV
+**Uncertain order** · ESSEN-LIVER-CMV
 
 **Who and when** — All 14 in this subgroup had negative blood DNA tests through the end of prophylaxis. Among the eight with subsequent detection the order of the first positive cellular and DNA tests varied.
 

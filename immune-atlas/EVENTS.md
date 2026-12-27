@@ -271,20 +271,20 @@ Related · [Reactivation and subclinical events](#reactivation) · [Repeat clini
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
   - Both arms · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 
-### Course during or after illness · 2
+### Course during or after illness · 1
 
-- **KIDNEY-NK-CMV** · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode) · Defined study endpoint
-  - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
-  - Both arms · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 - **LIVER-TETRAMER** · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course) · Clinical and laboratory criteria
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
   - Both arms · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
 
-### Defines comparison groups · 1
+### Defines comparison groups · 2
 
 - **PMID-39047210** · [CMV reactivation defining groups in a repertoire analysis](EVIDENCE.md#graft-cmv-events) · Surveillance
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
   - Both arms · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+- **KIDNEY-NK-CMV** · [CMV infection defining the monitored case group](EVIDENCE.md#kidney-episode) · Defined study endpoint
+  - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV infection as reported by a study](DICTIONARY.md#event.cmv-reported)
+  - Both arms · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 
 <a id="ebv"></a>
 ## Epstein–Barr virus

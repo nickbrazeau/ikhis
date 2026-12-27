@@ -966,7 +966,7 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - Westall lung trial · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
 - Campos lung cohort · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
 - NCT01552369 · [CMV disease within one year](EVIDENCE.md#capsil-disease)
-- KIDNEY-NK-CMV · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
+- KIDNEY-NK-CMV · [CMV infection defining the monitored case group](EVIDENCE.md#kidney-episode)
 - LIVER-CMV-POLY · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event)
 - LIVER-TETRAMER · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
 - NCT01552369 · [Adjudicated CMV disease after day 100](EVIDENCE.md#capsil-late)

@@ -1391,7 +1391,7 @@ utrecht-cd8	-	Cell abundance	Blood or serum	-	-	-	-	-
 hanno-count	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
 hanno-event	-	-	Blood or serum	Reactivation	Laboratory detection	Viral	Care after immune reconstitution	Descriptive follow-up
 kidney-lysis	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
-kidney-episode	-	-	Clinical follow-up	Course after diagnosis	Defined study endpoint	Viral	Course in diagnosed cases	Selected cases
+kidney-episode	-	-	Clinical follow-up	Clinical history	Defined study endpoint	Viral	Clinical history or selected cases	Selected cases
 liver-poly	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
 liver-poly-event	-	-	Clinical follow-up	Any infection	Defined study endpoint	Viral	Earlier immune marker	Marker-defined groups
 liver-tetramer	Functional test on a sample	Cell state or expression	Blood or serum	-	-	-	-	-

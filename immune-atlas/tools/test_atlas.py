@@ -363,7 +363,10 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(tuple(self.data["edition"]["earlier"]), build.FOLLOWUP)
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
-        self.assertEqual(len(eligible), 53)
+        self.assertEqual(len(eligible), 51)
+        self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
+        self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
+        self.assertIn("9/15", self.obs["kidney-lysis"]["estimate"])
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
         self.assertEqual({self.entries[k]["family"] for k in questions}, set(build.index(self.data["families"])))
         for row in pairs:
@@ -379,6 +382,7 @@ class AtlasTests(unittest.TestCase):
                 ("renal-care", "measurement", "dci-binding", "different studies"),
                 ("junju-cells", "measurement", "junju-ab-event", "invalid follow-up"),
                 ("artcc", "questions", ["measles-paired"], "not in question"),
+                ("renal-care", "questions", ["dialysis-followup"], "missing timing links"),
                 ("mtx-groups", "association", "vroom-infections", "inconsistent association")):
             with self.subTest(k=k, key=key):
                 changed = dict(self.data, followup=copy.deepcopy(self.data["followup"]))

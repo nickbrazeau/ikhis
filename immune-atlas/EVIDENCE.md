@@ -14507,14 +14507,14 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 <a id="kidney-lysis"></a>
 ### kidney-lysis · Target cell lysis by a peripheral blood preparation
 
-**Median lysis was 6% before onset and 7% in controls. During CMV the reported peak summary was 25%.** Ranges 2–18%, 7–21% and 6–60% respectively. During infection P &lt; 0.001 versus controls.
+**Median lysis was 6% before onset and 7% in controls. During CMV, peak activity was reported as 25%. In 9/15 cases it exceeded the control range.** Ranges 2–18%, 7–21% and 6–60% respectively. During infection P &lt; 0.001 versus controls.
 
 - Prospective monitoring of NK function before and during an episode · Kidney transplant recipients with documented CMV and a noninfected comparison group · Blood-cell functional assay
 - Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
 - Comparison — Prior specimen versus peak during infection, with noninfected controls
 - Denominator — 15 recipients who developed CMV. The abstract does not supply the number of controls.
 - Window — Before and during the episode
-- Limits — A peak selected from serial assays cannot be compared to an isolated baseline as though the sampling schedules were identical.
+- Limits — A peak selected during infection is a response measurement. These laboratory values cannot establish which recipients would become infected or whether recovery was faster.
 
 [Venema 1994](SOURCES.md#7512614) · KIDNEY-NK-CMV · [PMID 7512614](https://pubmed.ncbi.nlm.nih.gov/7512614/)
 
@@ -17102,7 +17102,7 @@ Article and tables · Results, section 3.2 and Table 3, donor-positive, recipien
 
 > Checked against · [Results and serial measurements](https://www.mdpi.com/2076-393X/9/2/88)
 
-Follow-up · [When a cellular signal precedes blood DNA](FOLLOWUP.md#essen-detection)
+Follow-up · [Order of the cellular signal and blood DNA detection](FOLLOWUP.md#essen-detection)
 
 Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
 
@@ -33189,16 +33189,16 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 [Measurement index and dictionary terms](MEASURES.md#hanno-event)
 
 <a id="kidney-episode"></a>
-### kidney-episode · Participants in whom lysis during CMV rose above the control range
+### kidney-episode · CMV infection defining the monitored case group
 
-**9 of 15 reached a peak above the control range.** No interval reported. No denominator of all transplant recipients followed.
+**All 15 recipients in the case series had CMV infection by selection. The report also describes noninfected controls.** No interval reported. No denominator of all transplant recipients followed.
 
 - Prospective monitoring of NK function before and during an episode · Kidney transplant recipients with documented CMV and a noninfected comparison group · Clinical monitoring and serial blood results
-- Index · Acquired dysfunction · Clinical follow-up · Course after diagnosis · Defined study endpoint · Viral · Course in diagnosed cases · Selected cases
-- Comparison — Peak activity in the clinical episode versus range of noninfected controls
+- Index · Acquired dysfunction · Clinical follow-up · Clinical history · Defined study endpoint · Viral · Clinical history or selected cases · Selected cases
+- Comparison — Selection of infected participants for comparison with noninfected controls
 - Denominator — 15 kidney recipients with CMV infection
-- Window — During CMV infection in patients who also had earlier measurements
-- Limits — Cases were selected for having CMV. The comparison concerns activity during infection and cannot estimate the incidence of CMV or an effect on recovery.
+- Window — CMV identified during follow-up. Immune activity was measured both before and during the episode.
+- Limits — Only an episode series is available. Nine of the 15 had a laboratory value above the control range during CMV. This counts laboratory responses among cases and does not count additional events.
 
 [Venema 1994](SOURCES.md#7512614) · KIDNEY-NK-CMV · [PMID 7512614](https://pubmed.ncbi.nlm.nih.gov/7512614/)
 
@@ -33206,7 +33206,7 @@ Abstract · Abstract, maximum activity and reference group
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
-[Cytomegalovirus](EVENTS.md#cmv) · Course during or after illness
+[Cytomegalovirus](EVENTS.md#cmv) · Defines comparison groups
 
 Follow-up · [Lysis before and during CMV in kidney recipients](FOLLOWUP.md#kidney-peaks)
 
@@ -38226,7 +38226,7 @@ Clinical setting · [CMV prevention after kidney, liver or lung transplantation]
 
 [Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
-Follow-up · [When a cellular signal precedes blood DNA](FOLLOWUP.md#essen-detection)
+Follow-up · [Order of the cellular signal and blood DNA detection](FOLLOWUP.md#essen-detection)
 
 Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
 

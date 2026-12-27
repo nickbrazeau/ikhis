@@ -339,9 +339,9 @@ What counted as an event. A detected organism, a new illness and recovery after 
 |---|---:|---:|---:|
 | Any infection | 0 | 91 | 0 |
 | Burden or frequency | 0 | 74 | 0 |
-| Clinical history | 0 | 56 | 0 |
+| Clinical history | 0 | 57 | 0 |
 | Composite or mixed endpoints | 0 | 42 | 0 |
-| Course after diagnosis | 0 | 12 | 0 |
+| Course after diagnosis | 0 | 11 | 0 |
 | Death or survival | 0 | 42 | 0 |
 | Detection or carriage | 0 | 77 | 0 |
 | Health care use | 0 | 49 | 0 |
@@ -403,9 +403,9 @@ How the immune state, intervention or preceding illness relates to clinical obse
 |---|---:|---:|---:|
 | Assigned prevention or vaccine | 0 | 98 | 0 |
 | Care after immune reconstitution | 0 | 48 | 0 |
-| Clinical history or selected cases | 0 | 53 | 0 |
+| Clinical history or selected cases | 0 | 54 | 0 |
 | Community or other follow-up | 0 | 38 | 0 |
-| Course in diagnosed cases | 0 | 77 | 0 |
+| Course in diagnosed cases | 0 | 76 | 0 |
 | Disease cohort under follow-up | 0 | 27 | 0 |
 | Earlier immune marker | 0 | 65 | 0 |
 | Established immune alteration | 0 | 57 | 0 |

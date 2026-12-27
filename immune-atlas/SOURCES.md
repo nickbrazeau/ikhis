@@ -9541,7 +9541,7 @@ ClinicalTrials.gov · [NCT01981616](https://clinicaltrials.gov/study/NCT01981616
 
 J Med Virol · [PMID 7512614](https://pubmed.ncbi.nlm.nih.gov/7512614/) · [DOI](https://doi.org/10.1002/jmv.1890420216) · Abstract
 
-- Study · KIDNEY-NK-CMV · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis) · [Participants in whom lysis during CMV rose above the control range](EVIDENCE.md#kidney-episode)
+- Study · KIDNEY-NK-CMV · [Target cell lysis by a peripheral blood preparation](EVIDENCE.md#kidney-lysis) · [CMV infection defining the monitored case group](EVIDENCE.md#kidney-episode)
 
 <a id="32926095"></a>
 ### Veny 2021 · 32926095

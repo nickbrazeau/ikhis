@@ -4376,7 +4376,7 @@
     ],
     "host": "Utrecht measured several circulating populations during reconstitution. Six-month CD8 counts were higher among recipients with a CMV episode. A Hannover study reported expansion of an NK subset after resolution.",
     "clinical": "Higher updated CD16-defined NK counts tracked a lower hazard of CMV DNA detection in Utrecht. The authors call this reactivation, although two primary infections occurred in the cohort. In kidney recipients selected for later CMV, lysis often rose during infection.",
-    "reading": "The earlier comparison concerns who has a subsequent surveillance event. The later comparison asks how cell populations changed among those who already had one.",
+    "reading": "The time-updated model examines counts in relation to a surveillance event. Same-day order is unclear. The other measurements describe changes in recipients already known to have had an episode.",
     "boundary": "Counts are not functional assays. The studies used different surveillance tests, and a change after resolution cannot explain how the original episode began.",
     "related": [
       "nk-recovery",
