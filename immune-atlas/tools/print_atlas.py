@@ -623,21 +623,27 @@ class Book:
         p.heading(k + "   /   Reading the evidence", f["capability"], size=21)
         p.para("Distinguish " + f["distinction"][:1].lower() + f["distinction"][1:] + ".",
                SANS, 10.1, SUB, after=9)
-        parts = []
-        dense = len(ch["sections"]) > 6
-        for item in ch["sections"]:
-            if item is section:
-                continue
-            row = Panel()
-            row.rule(pad=2 if dense else 3)
-            row.gap(3 if dense else 4)
-            row.para(item["heading"], HEAVY, 11 if dense else 11.9, after=3 if dense else 4)
-            row.para(item["text"], SANS, 9.55 if dense else 10,
-                     leading=12.3 if dense else 13.5, after=3.5 if dense else 5)
-            row.tokens(self.citation_tokens(item["observations"], long=True), 7.7)
-            parts.append(row)
-        p.distribute(parts, minimum=2 if dense else 4)
-        self.store(p)
+        # Keep a section and its linked sources together. Prefer a single overview,
+        # then break between sections if it would require smaller body text.
+        for size, leading, pad, after in [(10, 13.5, 3, 5), (9.55, 12.3, 2, 3.5),
+                                          (9.25, 11.6, 1.5, 2.5)]:
+            parts = []
+            for item in ch["sections"]:
+                if item is section:
+                    continue
+                row = Panel()
+                row.rule(pad=pad)
+                row.gap(pad + 1)
+                row.para(item["heading"], HEAVY, size + 1.6, after=pad + 1)
+                row.para(item["text"], SANS, size, leading=leading, after=after)
+                row.tokens(self.citation_tokens(item["observations"], long=True), 7.7)
+                parts.append(row)
+            if p.h + sum(x.h for x in parts) + (len(parts) - 1) * 2 <= BODY:
+                break
+        for start, end in self.divide([x.h for x in parts], BODY - p.h, BODY, 2):
+            page = p if start == 0 else Page(p.section, label + "   /   Evidence continued")
+            page.distribute(parts[start:end], minimum=2)
+            self.store(page)
 
     def observation_line(self, p, k, size=9.25):
         o = self.O[k]
@@ -666,8 +672,10 @@ class Book:
             row.ref(WIDTH, row.h, "case." + c["id"], 9.2)
             row.para(c["name"], SANS, 10.2, x=27, span=WIDTH-55, link="case." + c["id"])
             rows.append(row)
-        p.distribute(rows, maximum=6)
-        self.store(p)
+        for start, end in self.divide([row.h for row in rows], BODY - p.h, BODY, 0):
+            page = p if start == 0 else Page(section, "Clinical index   /   continued")
+            page.distribute(rows[start:end], maximum=6)
+            self.store(page)
         for i in range(0, len(items), 2):
             stop = min(i+2, len(items))
             for scale in (1, .96, .92, .88):

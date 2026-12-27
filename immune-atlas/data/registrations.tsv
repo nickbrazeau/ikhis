@@ -1,6 +1,11 @@
 id	name	eligibility	sites
 DRKS00010050	MSC · Mid-German Sepsis Cohort	From 18 Years	Germany
+EUDRACT-2008-000367-42	ZOE-50 · Prevention of zoster from age 50	From 50 Years	Multi-country
+EUDRACT-2009-015791-94	ZOE-70 · Prevention of zoster from age 70	From 70 Years	Multi-country
+EUDRACT-2010-020150-34	V212-001 · Zoster after autologous transplantation	From 18 Years	-
 EUDRACT-2010-021430-64	TRACTISS · Rituximab for primary Sjögren disease	18 Years – 80 Years	United Kingdom
+EUDRACT-2010-023156-89	V212-011 · Zoster in adults with cancer	From 18 Years	-
+EUDRACT-2012-000138-20	ZOE-HSCT · Prevention of zoster after autologous transplantation	From 18 Years	Multi-country
 EUDRACT-2012-003169-16	Immune response during belatacept treatment after kidney transplantation	From 18 Years	Netherlands
 EUDRACT-2013-003413-18	APIPPRA · Abatacept before clinical rheumatoid arthritis	From 18 Years	Multi-country
 EUDRACT-2013-004664-58	BESTCILIA · Exacerbations during maintenance treatment in primary ciliary dyskinesia	7 Years – 50 Years	Multi-country
@@ -46,11 +51,14 @@ NCT00790933	An Open-label Study of Vedolizumab (MLN0002) in Participants With Ul
 NCT00805389	Study to Compare the Efficacy of GSK Biologicals' Adjuvants in Combination With the Antigen of the Hepatitis B Vaccine	18 Years – 45 Years	Multi-country
 NCT00819585	A Study of the Efficacy of Canakinumab in Prevention of Acute Flares in Chronic Gout Patients Initiating Allopurinol Therapy (Core Study) and a Long-term Study of the Efficacy and Safety of Canakinumab in Patients With Gout (Extension Study...	18 Years – 80 Years	Multi-country
 NCT00866619	Efficacy of GSK Biologicals' Candidate Malaria Vaccine 257049 Against Malaria Disease in Infants and Children in Africa	6 Weeks – 17 Months	Multi-country
+NCT00920218	Safety & Immunogenicity of GlaxoSmithKline Biologicals' Herpes Zoster Vaccine 1437173A	From 18 Years	United States
 NCT00973154	Corticosteroid Treatment for Community-Acquired Pneumonia - The STEP Trial	From 18 Years	Switzerland
 NCT01034254	Field Trial of Maternal Influenza Immunization in Asia	15 Years – 45 Years	Nepal
 NCT01057771	Meditation and Exercise for Prevention of Acute Respiratory Infection	From 50 Years	United States
 NCT01078467	The Molecular Anatomy of Oral Wound Healing	18 Years – 40 Years	United States
 NCT01093989	Acute vs. Delayed Iron Therapy: Effect on Iron Status, Anemia and Cognition	18 Months – 5 Years	Uganda
+NCT01165177	Study to Evaluate Efficacy, Safety and Immunogenicity of GSK Biologicals' Herpes Zoster (HZ) Vaccine GSK1437173A in Adults Aged 50 Years and Older	From 50 Years	Multi-country
+NCT01165229	Study to Evaluate Efficacy, Safety and Immunogenicity of GlaxoSmithKline (GSK) Biologicals' Herpes Zoster (HZ) Vaccine GSK1437173A in Adults Aged 70 Years and Older	From 70 Years	Multi-country
 NCT01177228	Study of Vedolizumab Following Multiple Intravenous Doses in Patients With Ulcerative Colitis	18 Years – 70 Years	-
 NCT01186913	Natural History Study of SCID Disorders	-	Multi-country
 NCT01224171	Study of Vedolizumab in Patients With Moderate to Severe Crohn's Disease	18 Years – 80 Years	Multi-country

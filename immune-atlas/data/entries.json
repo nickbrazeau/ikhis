@@ -3267,7 +3267,141 @@
     "related": [
       "transplant-response",
       "b-cell-memory",
+      "zoster-age",
+      "zoster-responders",
+      "zoster-populations",
+      "zoster-comparisons",
+      "zoster-order"
+    ]
+  },
+  {
+    "id": "zoster-responders",
+    "family": "F10",
+    "name": "Counting vaccine responders",
+    "question": "How many people contributed to a 100% cellular response?",
+    "link": "Shared trial",
+    "observations": [
+      "zoe-sets",
+      "P04-H1",
+      "zoe-cells",
+      "zoe-cell-response",
+      "zoe-antibody-age",
+      "zoe-antibody-diagnosis",
+      "zoe-cell-diagnosis",
+      "zoe-diagnosis"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "cell.cd4",
+      "hm.humoral-vaccine-response",
+      "hm.cell-mediated-vaccine-response",
+      "design.analysis-set"
+    ],
+    "host": "In B-cell lymphoma, 32 of 226 vaccine recipients met the antibody criterion. All 12 with an evaluable cellular response met that definition. The denominators are different even though both come from one trial.",
+    "clinical": "The clinical comparison included 237 vaccine and 244 placebo recipients with B-cell lymphoma. Confirmed cases occurred in 19 and 45 participants, respectively.",
+    "reading": "The small cellular subset cannot represent every participant who lacked an antibody response. A group can have a low antibody response rate and still have fewer cases after vaccination.",
+    "boundary": "The aggregate results do not link the two responses to clinical outcomes in individuals. The analysis by disease was exploratory. Later visits include fewer participants.",
+    "related": [
+      "zoster-recall",
+      "zoster-populations",
+      "zoster-comparisons",
+      "zoster-older"
+    ]
+  },
+  {
+    "id": "zoster-populations",
+    "family": "F10",
+    "name": "Who counts as a case?",
+    "question": "Why does one report describe 135 placebo cases and another 172?",
+    "link": "Shared trial",
+    "observations": [
+      "zoe-sets",
+      "zoe-antibody-age",
+      "P04-P1",
+      "zoe-all",
+      "zoe-review",
+      "zoe-neuralgia",
+      "zoe-admissions",
+      "zoe-course",
+      "zoe-serious",
+      "zoe-background",
+      "zoe-donor"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "ev.herpes-zoster-confirmed",
+      "da.modified-total-vaccinated-cohort",
+      "da.total-vaccinated-cohort",
+      "design.analysis-set"
+    ],
+    "host": "The transplant trial followed 1,846 vaccinated people. Only 158 entered the protocol antibody cohort. The definition of an immune response relies on a baseline and a follow-up sample.",
+    "clinical": "The primary comparison began a month after the second dose and included 135 placebo cases. Counting from the first dose gave 172. A report of pain in placebo recipients also used 172 cases.",
+    "reading": "The admission rate in everyone eligible for efficacy and the proportion hospitalized among those who developed zoster answer different questions. The safety table uses a third definition.",
+    "boundary": "Recorded prophylaxis duration was not randomized. A separate cohort receiving donor cells had different eligibility, vaccine timing and incomplete exposure data.",
+    "related": [
+      "zoster-responders",
+      "zoster-recall",
       "zoster-age"
+    ]
+  },
+  {
+    "id": "zoster-comparisons",
+    "family": "F10",
+    "name": "Vaccine effect and immune markers",
+    "question": "When a vaccine reduces disease, does the measured immune response identify who benefits?",
+    "link": "Shared trial",
+    "observations": [
+      "transplant-early",
+      "transplant-early-igg",
+      "v212-titre",
+      "v212-spots",
+      "P04-H6",
+      "v212-zoster",
+      "v212-cancer-marker",
+      "v212-cancer-illness"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "pt.inactivated-vzv-vaccine",
+      "hm.ifn-gamma-elispot",
+      "da.correlate-of-protection-analysis"
+    ],
+    "host": "The inactivated vaccine trial after transplantation reported larger average antibody and cellular responses than placebo. A time-updated analysis of antibody and illness had a hazard ratio of 1.037 with a confidence interval including one.",
+    "clinical": "The main efficacy comparison recorded 42 vs 113 cases after transplantation. A separate trial in adults with solid tumors had its own efficacy population and a smaller marker study.",
+    "reading": "Random assignment addresses an average vaccine effect. The association of a measured response with subsequent illness is a second analysis, subject to selection and variation in the assay.",
+    "boundary": "The early subunit vaccine study, the inactivated vaccine trials and the recombinant vaccine trial enrolled different people. Their assay scales and populations differ.",
+    "related": [
+      "zoster-recall",
+      "zoster-responders",
+      "zoster-order"
+    ]
+  },
+  {
+    "id": "zoster-order",
+    "family": "F10",
+    "name": "Timing of reactivation",
+    "question": "Did the immune response precede the episode or follow it?",
+    "link": "Shared cohort",
+    "observations": [
+      "bmt-proliferation",
+      "bmt-reactivation",
+      "P04-H7",
+      "P04-P10"
+    ],
+    "terms": [
+      "fn.recall-t",
+      "ev.subclinical-reactivation",
+      "hm.t-cell-proliferation-index",
+      "og.varicella-zoster-virus"
+    ],
+    "host": "In one marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.",
+    "clinical": "Among 14 tested after day 100, five of eight with a response had evidence of prior or concurrent reactivation, compared with none of six without a response. A separate trial analyzed repeated measurements.",
+    "reading": "A response measured after illness can reflect that illness. A time-varying analysis and a comparison using a single late sample have different interpretations.",
+    "boundary": "The series is small and includes subclinical detections. The abstract does not give a complete timeline or distinguish transplant types.",
+    "related": [
+      "zoster-comparisons",
+      "zoster-recall",
+      "post-transplant-recall"
     ]
   },
   {
@@ -3544,7 +3678,38 @@
     "related": [
       "zoster-recall",
       "secretion-persistence",
-      "hepb-decades"
+      "hepb-decades",
+      "zoster-older"
+    ]
+  },
+  {
+    "id": "zoster-older",
+    "family": "F10",
+    "name": "Immune recall across older age groups",
+    "question": "Do the antibody, cellular and clinical estimates cover the same older adults?",
+    "link": "Shared trial",
+    "observations": [
+      "zoe-older-antibody",
+      "zoe-older-cells",
+      "zoe-clones",
+      "zoe-fifty",
+      "zoe-seventy"
+    ],
+    "terms": [
+      "fn.recall-t",
+      "read.clonotype",
+      "cell.cd4",
+      "pt.recombinant-zoster-vaccine",
+      "ev.herpes-zoster-confirmed"
+    ],
+    "host": "The antibody study sampled two trials. The CD4 study selected 466 people in three countries from ZOE-50 alone. A separate small study compared responding cell lineages with the naive and memory populations present before vaccination.",
+    "clinical": "ZOE-50 recorded 6 vs 210 cases in its primary analysis. ZOE-70 recorded 23 vs 223. A separate pooled comparison of adults aged 70 or older includes participants from both trials.",
+    "reading": "An age threshold in the study title does not make the groups mutually exclusive in age. The clinical trials had separate participants, while the immune reports reuse their samples.",
+    "boundary": "The data do not pair protection with a response threshold in individuals. The clonal study selected responders and cannot explain the clinical contrast by itself.",
+    "related": [
+      "zoster-age",
+      "zoster-responders",
+      "zoster-order"
     ]
   },
   {

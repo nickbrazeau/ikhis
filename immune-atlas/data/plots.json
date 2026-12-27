@@ -592,5 +592,49 @@
       "66.7",
       "14.8"
     ]
+  },
+  "zoe-all": {
+    "label": "Cases per 1,000 person-years",
+    "groups": [
+      "Vaccine",
+      "Placebo"
+    ],
+    "values": [
+      "34.7",
+      "95.6"
+    ]
+  },
+  "zoe-antibody-diagnosis": {
+    "label": "Antibody response · %",
+    "groups": [
+      "B-cell lymphoma",
+      "Myeloma"
+    ],
+    "values": [
+      "14.2",
+      "90.7"
+    ]
+  },
+  "zoe-fifty": {
+    "label": "Cases per 1,000 person-years",
+    "groups": [
+      "Vaccine",
+      "Placebo"
+    ],
+    "values": [
+      "0.3",
+      "9.1"
+    ]
+  },
+  "zoe-seventy": {
+    "label": "Cases per 1,000 person-years",
+    "groups": [
+      "Vaccine",
+      "Placebo"
+    ],
+    "values": [
+      "0.9",
+      "9.2"
+    ]
   }
 }

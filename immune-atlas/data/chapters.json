@@ -801,6 +801,15 @@
           "measles-donors",
           "measles-convalescent"
         ]
+      },
+      {
+        "heading": "Where a response rate gets its denominator",
+        "text": "One month after vaccination, all 12 evaluable recipients with B-cell lymphoma met the trial’s cellular response criterion. The antibody criterion was met by 32 of 226. The clinical evaluation covered 237 vaccinated people with that diagnosis. The records do not show which individuals appear in all three groups.",
+        "observations": [
+          "zoe-cell-diagnosis",
+          "zoe-antibody-diagnosis",
+          "zoe-diagnosis"
+        ]
       }
     ]
   },

@@ -42,6 +42,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00505375 | [21719096](#21719096) · [23962535](#23962535) |
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
+| NCT00920218 | [25237196](#25237196) · [NCT00920218](#nct00920218) |
 | NCT00973154 | [34031890](#34031890) · [25608756](#25608756) · [38082273](#38082273) |
 | NCT01057771 | [24096366](#24096366) · [22778122](#22778122) |
 | NCT01427309 | [25119609](#25119609) · [26212007](#26212007) |
@@ -66,8 +67,11 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
+| V212-001 | [32665955](#32665955) · [29856344](#29856344) |
+| V212-011 | [32665955](#32665955) · [NCT01254630](#nct01254630) |
 | VARSITY | [34144047](#34144047) · [NCT02497469](#nct02497469) · [31553834](#31553834) |
-| ZOE-HSCT | [NCT01610414](#nct01610414) · [31287523](#31287523) |
+| ZOE-50 | [29529222](#29529222) · [25916341](#25916341) |
+| ZOE-HSCT | [NCT01610414](#nct01610414) · [31287523](#31287523) · [34406911](#34406911) · [36322332](#36322332) |
 
 <a id="reports"></a>
 ## Reports
@@ -293,11 +297,11 @@ JAMA · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/) · [DOI](http
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
-- Study · ZOE-HSCT · [First confirmed zoster](EVIDENCE.md#p04-p1)
+- Study · ZOE-HSCT · [First confirmed zoster](EVIDENCE.md#p04-p1) · [First confirmed case in all vaccine or placebo recipients](EVIDENCE.md#zoe-all) · [Postherpetic neuralgia and other complications](EVIDENCE.md#zoe-neuralgia) · [Hospitalizations related to zoster](EVIDENCE.md#zoe-admissions) · [First zoster episode by recorded duration of antiviral prophylaxis](EVIDENCE.md#zoe-background)
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Middle Aged
-- Registered studies · [NCT01610414](#reg-nct01610414)
+- Registered studies · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20)
 
 <a id="9300720"></a>
 ### Beck 1997 · 9300720
@@ -473,9 +477,10 @@ Inflamm Bowel Dis · [PMID 37837660](https://pubmed.ncbi.nlm.nih.gov/37837660/) 
 
 Open Forum Infect Dis · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/) · [DOI](https://doi.org/10.1093/ofid/ofaa172) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336559/) · Prior full-text extraction
 
-- Study · V212-001 · [Confirmed zoster by time-updated antibody titre](EVIDENCE.md#p04-h6)
+- Study · V212-001 · [Confirmed zoster by time-updated antibody titre](EVIDENCE.md#p04-h6) · [Geometric mean antibody response over time](EVIDENCE.md#v212-titre) · [Geometric mean cellular response over time](EVIDENCE.md#v212-spots)
+- Study · V212-011 · [Zoster hazard per log unit of the cellular response](EVIDENCE.md#v212-cancer-marker)
 - Participant groups · Adults (study description)
-- Registered studies · [NCT01229267](#reg-nct01229267) · [NCT01254630](#reg-nct01254630)
+- Registered studies · [NCT01229267](#reg-nct01229267) · [NCT01254630](#reg-nct01254630) · [EUDRACT-2010-020150-34](#reg-eudract-2010-020150-34) · [EUDRACT-2010-023156-89](#reg-eudract-2010-023156-89)
 
 <a id="25785969"></a>
 ### Bonten 2015 · 25785969
@@ -978,6 +983,45 @@ Mult Scler J Exp Transl Clin · [PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/
 
 - Study · MS-CULL-AUTO · [Time for two T-cell phenotypes to return to baseline](EVIDENCE.md#adult-rte) · [Febrile neutropenia requiring antibiotics and recorded viral events](EVIDENCE.md#adult-fever)
 - Participant groups · Adults (study description)
+
+<a id="27626517"></a>
+### Cunningham 2016 · 27626517
+
+**Efficacy of the Herpes Zoster Subunit Vaccine in Adults 70 Years of Age or Older.**
+
+N Engl J Med · [PMID 27626517](https://pubmed.ncbi.nlm.nih.gov/27626517/) · [DOI](https://doi.org/10.1056/nejmoa1603800) · Abstract
+
+- Study · ZOE-70 · [First zoster episode in the trial enrolling adults aged 70 or older](EVIDENCE.md#zoe-seventy)
+- Participant groups · Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT01165177](#reg-nct01165177) · [NCT01165229](#reg-nct01165229) · [EUDRACT-2008-000367-42](#reg-eudract-2008-000367-42) · [EUDRACT-2009-015791-94](#reg-eudract-2009-015791-94)
+
+<a id="29529222"></a>
+### Cunningham 2018 · 29529222
+
+**Immune Responses to a Recombinant Glycoprotein E Herpes Zoster Vaccine in Adults Aged 50 Years or Older.**
+
+J Infect Dis · [PMID 29529222](https://pubmed.ncbi.nlm.nih.gov/29529222/) · [DOI](https://doi.org/10.1093/infdis/jiy095) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5946839/) · Article and tables
+
+- Study · ZOE-50-70-IMMUNE · [Antibody response to the recombinant vaccine in older adults](EVIDENCE.md#zoe-older-antibody)
+- Study · ZOE-50 · [Response of antigen-specific CD4 cells over time](EVIDENCE.md#zoe-older-cells)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT01165177](#reg-nct01165177) · [NCT01165229](#reg-nct01165229) · [EUDRACT-2008-000367-42](#reg-eudract-2008-000367-42) · [EUDRACT-2009-015791-94](#reg-eudract-2009-015791-94)
+
+<a id="36322332"></a>
+### Curran 2022 · 36322332
+
+**Natural History of Herpes Zoster in the Placebo Groups of Three Randomized Phase III Clinical Trials.**
+
+Infect Dis Ther · [PMID 36322332](https://pubmed.ncbi.nlm.nih.gov/36322332/) · [DOI](https://doi.org/10.1007/s40121-022-00689-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9669262/) · Article and tables
+
+- Study · ZOE-HSCT · [Pain and hospital care after zoster in placebo recipients](EVIDENCE.md#zoe-course)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT01165177](#reg-nct01165177) · [NCT01165229](#reg-nct01165229) · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20) · [EUDRACT-2008-000367-42](#reg-eudract-2008-000367-42) · [EUDRACT-2009-015791-94](#reg-eudract-2009-015791-94)
 
 <a id="26843153"></a>
 ### Cusick 2016 · 26843153
@@ -2025,6 +2069,18 @@ J Clin Invest · [PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/) · [
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="41167523"></a>
+### Hall 2026 · 41167523
+
+**Herpes Zoster Frequency and Adjuvanted Recombinant Zoster Vaccination after Allogeneic Hematopoietic Cell Transplantation.**
+
+Transplant Cell Ther · [PMID 41167523](https://pubmed.ncbi.nlm.nih.gov/41167523/) · [DOI](https://doi.org/10.1016/j.jtct.2025.10.028) · Abstract
+
+- Study · TORONTO-ALLO-HCT · [Zoster after allogeneic transplantation](EVIDENCE.md#zoe-donor)
+- Participant groups · Adults (study description)
+- Reported setting · Canada
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="26187412"></a>
 ### Halliley 2015 · 26187412
 
@@ -2902,6 +2958,30 @@ Blood · [PMID 27136946](https://pubmed.ncbi.nlm.nih.gov/27136946/) · [DOI](htt
 - Study · PMID-27136946 · [Blood neutrophil half-life](EVIDENCE.md#turnover-half)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged
+
+<a id="37788096"></a>
+### Laing 2023 · 37788096
+
+**Recruitment of naive CD4+ T cells by the recombinant zoster vaccine correlates with persistent immunity.**
+
+J Clin Invest · [PMID 37788096](https://pubmed.ncbi.nlm.nih.gov/37788096/) · [DOI](https://doi.org/10.1172/jci172634) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10688978/) · Article results and figures
+
+- Study · LAING-REPERTOIRE · [Peak CD4 clonotypes matched to earlier naive and memory populations](EVIDENCE.md#zoe-clones)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Aged
+
+<a id="25916341"></a>
+### Lal 2015 · 25916341
+
+**Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults.**
+
+N Engl J Med · [PMID 25916341](https://pubmed.ncbi.nlm.nih.gov/25916341/) · [DOI](https://doi.org/10.1056/nejmoa1501184) · Abstract
+
+- Study · ZOE-50 · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.md#zoe-fifty)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT01165177](#reg-nct01165177) · [EUDRACT-2008-000367-42](#reg-eudract-2008-000367-42)
 
 <a id="19487908"></a>
 ### Landrum 2010 · 19487908
@@ -5114,6 +5194,31 @@ Nat Med · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/) · [DOI](h
 - Reported setting · United Kingdom
 - PubMed age headings · Adult
 
+<a id="25237196"></a>
+### Stadtmauer 2014 · 25237196
+
+**A phase 1/2 study of an adjuvanted varicella-zoster virus subunit vaccine in autologous hematopoietic cell transplant recipients.**
+
+Blood · [PMID 25237196](https://pubmed.ncbi.nlm.nih.gov/25237196/) · [DOI](https://doi.org/10.1182/blood-2014-04-573048) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4327150/) · Abstract
+
+- Study · NCT00920218 · [Antibody concentrations and activated CD4 cells](EVIDENCE.md#transplant-early)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Middle Aged · Young Adult
+- Registered studies · [NCT00920218](#reg-nct00920218)
+
+<a id="34406911"></a>
+### Stadtmauer 2021 · 34406911
+
+**Adjuvanted recombinant zoster vaccine in adult autologous stem cell transplant recipients: polyfunctional immune responses and lessons for clinical practice.**
+
+Hum Vaccin Immunother · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/) · [DOI](https://doi.org/10.1080/21645515.2021.1953346) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8828160/) · [Reviewed copy](https://pmc-oa-opendata.s3.amazonaws.com/PMC8828160.1/KHVI_A_1953346_SM1625.docx) · Article and tables
+
+- Study · ZOE-HSCT · [Who contributed to the different analyses?](EVIDENCE.md#zoe-sets) · [Median activated CD4 cells per million CD4 cells](EVIDENCE.md#zoe-cells) · [Meeting the trial’s fold-rise criterion for activated CD4 cells](EVIDENCE.md#zoe-cell-response) · [Antibody response by age and visit](EVIDENCE.md#zoe-antibody-age) · [Antibody response by underlying diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [Cellular response by underlying diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [First confirmed zoster by underlying diagnosis](EVIDENCE.md#zoe-diagnosis)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20)
+
 <a id="42319091"></a>
 ### Steinberg 2026 · 42319091
 
@@ -5321,6 +5426,17 @@ Nature · [PMID 34182569](https://pubmed.ncbi.nlm.nih.gov/34182569/) · [DOI](ht
 - Study · TURNER-MRNA-NODE · [Spike-binding germinal center B cells](EVIDENCE.md#mrna-node)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
+
+<a id="nct01254630"></a>
+### V212-011 · NCT01254630
+
+**Confirmed zoster in adults with solid tumors**
+
+ClinicalTrials.gov · [NCT01254630](https://clinicaltrials.gov/study/NCT01254630?tab=results) · Registry results
+
+- Study · V212-011 · [Incidence of confirmed zoster in the solid tumor population](EVIDENCE.md#v212-cancer-illness)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT01254630](#reg-nct01254630) · [EUDRACT-2010-023156-89](#reg-eudract-2010-023156-89)
 
 <a id="37267804"></a>
 ### Vacheron 2023 · 37267804
@@ -5658,6 +5774,16 @@ Nat Med · [PMID 22286307](https://pubmed.ncbi.nlm.nih.gov/22286307/) · [DOI](h
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
+<a id="1309369"></a>
+### Wilson 1992 · 1309369
+
+**Subclinical varicella-zoster virus viremia, herpes zoster, and T lymphocyte immunity to varicella-zoster viral antigens after bone marrow transplantation.**
+
+J Infect Dis · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/) · [DOI](https://doi.org/10.1093/infdis/165.1.119) · Abstract
+
+- Study · WILSON-BMT · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation)
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool
+
 <a id="32519092"></a>
 ### Winkler 2020 · 32519092
 
@@ -5668,6 +5794,19 @@ Ann Hematol · [PMID 32519092](https://pubmed.ncbi.nlm.nih.gov/32519092/) · [DO
 - Study · ERLANGEN-HCT · [Early increase in circulating tetanus-specific antibody-secreting cells](EVIDENCE.md#hct-recall-cells) · [Serum tetanus antibody response among evaluable transplant recipients](EVIDENCE.md#hct-recall-serum) · [Serotype 1 pneumococcal response versus an absolute titer criterion](EVIDENCE.md#hct-pneumococcus)
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
+
+<a id="29856344"></a>
+### Winston 2018 · 29856344
+
+**Inactivated varicella zoster vaccine in autologous haemopoietic stem-cell transplant recipients: an international, multicentre, randomised, double-blind, placebo-controlled trial.**
+
+Lancet · [PMID 29856344](https://pubmed.ncbi.nlm.nih.gov/29856344/) · [DOI](https://doi.org/10.1016/s0140-6736%2818%2930631-7) · Abstract
+
+- Study · V212-001 · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md#v212-zoster)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged · Young Adult
+- Registered studies · [NCT01229267](#reg-nct01229267) · [EUDRACT-2010-020150-34](#reg-eudract-2010-020150-34)
 
 <a id="11703350"></a>
 ### Wolf 2001 · 11703350
@@ -5799,13 +5938,27 @@ J Allergy Clin Immunol · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/322832
 <a id="nct01610414"></a>
 ### ZOE-HSCT · NCT01610414
 
-**Zoster vaccination after transplantation, immune outcomes**
+**Zoster vaccination after transplantation, immune and safety outcomes**
 
-ClinicalTrials.gov · [NCT01610414](https://clinicaltrials.gov/study/NCT01610414?tab=results) · Registry results
+ClinicalTrials.gov · [NCT01610414](https://clinicaltrials.gov/study/NCT01610414?tab=results) · [Reviewed copy](https://www.fda.gov/media/151234/download#page=9) · Registry results
 
-- Study · ZOE-HSCT · [Geometric mean anti-gE antibody concentration](EVIDENCE.md#p04-h1)
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+
+- Study · ZOE-HSCT · [Geometric mean anti-gE antibody concentration](EVIDENCE.md#p04-h1) · [Laboratory and committee confirmation among cases](EVIDENCE.md#zoe-review) · [Serious reports under selected zoster terms](EVIDENCE.md#zoe-serious)
 - Participant groups · Adults (registry baseline)
-- Registered studies · [NCT01610414](#reg-nct01610414)
+- Registered studies · [NCT01610414](#reg-nct01610414) · [EUDRACT-2012-000138-20](#reg-eudract-2012-000138-20)
+
+<a id="nct00920218"></a>
+### Zoster phase 1/2 · NCT00920218
+
+**Subunit vaccine antibody concentrations after autologous transplantation**
+
+ClinicalTrials.gov · [NCT00920218](https://clinicaltrials.gov/study/NCT00920218?tab=results) · Registry results
+
+- Study · NCT00920218 · [Geometric mean binding antibody concentration](EVIDENCE.md#transplant-early-igg)
+- Participant groups · Adults (registry baseline)
+- Reported setting · United States
+- Registered studies · [NCT00920218](#reg-nct00920218)
 
 <a id="registrations"></a>
 ## Trial registrations
@@ -5820,6 +5973,29 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Germany
 - Linked reports · [39308983](#39308983)
 
+<a id="reg-eudract-2008-000367-42"></a>
+### [EUDRACT-2008-000367-42](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2008-000367-42) · ZOE-50 · Prevention of zoster from age 50
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 50 Years
+- Registry location summary · Multi-country
+- Linked reports · [25916341](#25916341) · [27626517](#27626517) · [29529222](#29529222) · [36322332](#36322332)
+
+<a id="reg-eudract-2009-015791-94"></a>
+### [EUDRACT-2009-015791-94](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2009-015791-94) · ZOE-70 · Prevention of zoster from age 70
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 70 Years
+- Registry location summary · Multi-country
+- Linked reports · [27626517](#27626517) · [29529222](#29529222) · [36322332](#36322332)
+
+<a id="reg-eudract-2010-020150-34"></a>
+### [EUDRACT-2010-020150-34](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2010-020150-34) · V212-001 · Zoster after autologous transplantation
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 18 Years
+- Linked reports · [29856344](#29856344) · [32665955](#32665955)
+
 <a id="reg-eudract-2010-021430-64"></a>
 ### [EUDRACT-2010-021430-64](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2010-021430-64) · TRACTISS · Rituximab for primary Sjögren disease
 
@@ -5827,6 +6003,21 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 80 Years
 - Registry location summary · United Kingdom
 - Linked reports · [28296257](#28296257)
+
+<a id="reg-eudract-2010-023156-89"></a>
+### [EUDRACT-2010-023156-89](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2010-023156-89) · V212-011 · Zoster in adults with cancer
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 18 Years
+- Linked reports · [32665955](#32665955) · [NCT01254630](#nct01254630)
+
+<a id="reg-eudract-2012-000138-20"></a>
+### [EUDRACT-2012-000138-20](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2012-000138-20) · ZOE-HSCT · Prevention of zoster after autologous transplantation
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [31287523](#31287523) · [34406911](#34406911) · [36322332](#36322332) · [NCT01610414](#nct01610414)
 
 <a id="reg-eudract-2012-003169-16"></a>
 ### [EUDRACT-2012-003169-16](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2012-003169-16) · Immune response during belatacept treatment after kidney transplantation
@@ -6182,6 +6373,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [25913272](#25913272) · [28878775](#28878775)
 
+<a id="reg-nct00920218"></a>
+### [NCT00920218](https://clinicaltrials.gov/study/NCT00920218) · Safety &amp; Immunogenicity of GlaxoSmithKline Biologicals' Herpes Zoster Vaccine 1437173A
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [25237196](#25237196) · [NCT00920218](#nct00920218)
+
 <a id="reg-nct00973154"></a>
 ### [NCT00973154](https://clinicaltrials.gov/study/NCT00973154) · Corticosteroid Treatment for Community-Acquired Pneumonia - The STEP Trial
 
@@ -6222,6 +6421,22 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Uganda
 - Linked reports · [26843153](#26843153)
 
+<a id="reg-nct01165177"></a>
+### [NCT01165177](https://clinicaltrials.gov/study/NCT01165177) · Study to Evaluate Efficacy, Safety and Immunogenicity of GSK Biologicals' Herpes Zoster (HZ) Vaccine GSK1437173A in Adults Aged 50 Years and Older
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 50 Years
+- Registry location summary · Multi-country
+- Linked reports · [25916341](#25916341) · [27626517](#27626517) · [29529222](#29529222) · [36322332](#36322332)
+
+<a id="reg-nct01165229"></a>
+### [NCT01165229](https://clinicaltrials.gov/study/NCT01165229) · Study to Evaluate Efficacy, Safety and Immunogenicity of GlaxoSmithKline (GSK) Biologicals' Herpes Zoster (HZ) Vaccine GSK1437173A in Adults Aged 70 Years and Older
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 70 Years
+- Registry location summary · Multi-country
+- Linked reports · [27626517](#27626517) · [29529222](#29529222) · [36322332](#36322332)
+
 <a id="reg-nct01177228"></a>
 ### [NCT01177228](https://clinicaltrials.gov/study/NCT01177228) · Study of Vedolizumab Following Multiple Intravenous Doses in Patients With Ulcerative Colitis
 
@@ -6249,14 +6464,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
-- Linked reports · [32665955](#32665955)
+- Linked reports · [29856344](#29856344) · [32665955](#32665955)
 
 <a id="reg-nct01254630"></a>
 ### [NCT01254630](https://clinicaltrials.gov/study/NCT01254630) · A Study to Evaluate the Safety and Efficacy of Inactivated Varicella-zoster Vaccine (VZV) as a Preventative Treatment for Herpes Zoster (HZ) and HZ-related Complications in Adult Participants With Solid Tumor or Hematologic Malignancy (V212...
 
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
-- Linked reports · [32665955](#32665955)
+- Linked reports · [32665955](#32665955) · [NCT01254630](#nct01254630)
 
 <a id="reg-nct01306669"></a>
 ### [NCT01306669](https://clinicaltrials.gov/study/NCT01306669) · Influenza Vaccine Trial in HIV Uninfected Pregnant Women
@@ -6350,7 +6565,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
-- Linked reports · [31287523](#31287523) · [NCT01610414](#nct01610414)
+- Linked reports · [31287523](#31287523) · [34406911](#34406911) · [36322332](#36322332) · [NCT01610414](#nct01610414)
 
 <a id="reg-nct01641289"></a>
 ### [NCT01641289](https://clinicaltrials.gov/study/NCT01641289) · Paracetamol Effect on Oxidative Stress and Renal Function in Severe Malaria

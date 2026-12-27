@@ -113,6 +113,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Subclinical varicella-zoster virus viremia, herpes zoster, and T lymphocyte immunity to varicella-zoster viral antigens after bone marrow transplantation.",
+    "author": "Wilson",
+    "year": "1992",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/165.1.119",
+    "pmc": "",
+    "id": "1309369",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1309369/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune complex processing in patients with systemic lupus erythematosus. In vivo imaging and clearance studies.",
     "author": "Davies",
     "year": "1992",
@@ -1550,6 +1561,17 @@
     "access": "Abstract"
   },
   {
+    "title": "A phase 1/2 study of an adjuvanted varicella-zoster virus subunit vaccine in autologous hematopoietic cell transplant recipients.",
+    "author": "Stadtmauer",
+    "year": "2014",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2014-04-573048",
+    "pmc": "PMC4327150",
+    "id": "25237196",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25237196/",
+    "access": "Abstract"
+  },
+  {
     "title": "One-unit versus two-unit cord-blood transplantation for hematologic cancers.",
     "author": "Wagner",
     "year": "2014",
@@ -1758,6 +1780,17 @@
     "access": "Article and tables",
     "notice": "The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/26169866/"
+  },
+  {
+    "title": "Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults.",
+    "author": "Lal",
+    "year": "2015",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1501184",
+    "pmc": "",
+    "id": "25916341",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25916341/",
+    "access": "Abstract"
   },
   {
     "title": "An analysis of functional activity via the three complement pathways during hemodialysis sessions: a new insight into the association between the lectin pathway and C5 activation.",
@@ -2064,6 +2097,17 @@
     "id": "27588307",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27588307/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Efficacy of the Herpes Zoster Subunit Vaccine in Adults 70 Years of Age or Older.",
+    "author": "Cunningham",
+    "year": "2016",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1603800",
+    "pmc": "",
+    "id": "27626517",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27626517/",
+    "access": "Abstract"
   },
   {
     "title": "Long-term outcomes of 176 patients with X-linked hyper-IgM syndrome treated with or without hematopoietic cell transplantation.",
@@ -2514,6 +2558,17 @@
     "catalog_note": "The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal."
   },
   {
+    "title": "Immune Responses to a Recombinant Glycoprotein E Herpes Zoster Vaccine in Adults Aged 50 Years or Older.",
+    "author": "Cunningham",
+    "year": "2018",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/jiy095",
+    "pmc": "PMC5946839",
+    "id": "29529222",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29529222/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Acetaminophen as a Renoprotective Adjunctive Treatment in Patients With Severe and Moderately Severe Falciparum Malaria: A Randomized, Controlled, Open-Label Trial.",
     "author": "Plewes",
     "year": "2018",
@@ -2547,6 +2602,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/29768139/",
     "access": "Article and tables",
     "reading": "https://orbi.uliege.be/bitstream/2268/233446/1/nejmoa1706314.pdf"
+  },
+  {
+    "title": "Inactivated varicella zoster vaccine in autologous haemopoietic stem-cell transplant recipients: an international, multicentre, randomised, double-blind, placebo-controlled trial.",
+    "author": "Winston",
+    "year": "2018",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(18)30631-7",
+    "pmc": "",
+    "id": "29856344",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29856344/",
+    "access": "Abstract"
   },
   {
     "title": "Altered immune cell follicular dynamics in HIV infection following influenza vaccination.",
@@ -3657,6 +3723,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Adjuvanted recombinant zoster vaccine in adult autologous stem cell transplant recipients: polyfunctional immune responses and lessons for clinical practice.",
+    "author": "Stadtmauer",
+    "year": "2021",
+    "journal": "Hum Vaccin Immunother",
+    "doi": "10.1080/21645515.2021.1953346",
+    "pmc": "PMC8828160",
+    "id": "34406911",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34406911/",
+    "access": "Article and tables",
+    "reading": "https://pmc-oa-opendata.s3.amazonaws.com/PMC8828160.1/KHVI_A_1953346_SM1625.docx"
+  },
+  {
     "title": "A randomized trial assessing the efficacy, immunogenicity, and safety of vaccination with live attenuated varicella zoster virus-containing vaccines: ten-year follow-up in Russian children.",
     "author": "Namazova-Baranova",
     "year": "2022",
@@ -4157,6 +4235,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Natural History of Herpes Zoster in the Placebo Groups of Three Randomized Phase III Clinical Trials.",
+    "author": "Curran",
+    "year": "2022",
+    "journal": "Infect Dis Ther",
+    "doi": "10.1007/s40121-022-00689-7",
+    "pmc": "PMC9669262",
+    "id": "36322332",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36322332/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Dynamics of T cell repertoire renewal following autologous hematopoietic stem cell transplantation in multiple sclerosis.",
     "author": "Ruder",
     "year": "2022",
@@ -4387,6 +4476,17 @@
     "id": "37738676",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37738676/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Recruitment of naive CD4+ T cells by the recombinant zoster vaccine correlates with persistent immunity.",
+    "author": "Laing",
+    "year": "2023",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci172634",
+    "pmc": "PMC10688978",
+    "id": "37788096",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37788096/",
+    "access": "Article results and figures"
   },
   {
     "title": "Skin infections during dupilumab monotherapy in moderate-to-severe atopic dermatitis - a meta-analysis of randomized clinical trials.",
@@ -4969,6 +5069,17 @@
     ]
   },
   {
+    "title": "Herpes Zoster Frequency and Adjuvanted Recombinant Zoster Vaccination after Allogeneic Hematopoietic Cell Transplantation.",
+    "author": "Hall",
+    "year": "2026",
+    "journal": "Transplant Cell Ther",
+    "doi": "10.1016/j.jtct.2025.10.028",
+    "pmc": "",
+    "id": "41167523",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41167523/",
+    "access": "Abstract"
+  },
+  {
     "title": "Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Prediction of Postprophylaxis CMV Disease in a Phase 3 Trial of Letermovir Versus Valganciclovir Prophylaxis in Donor CMV-Seropositive/Recipient CMV-Seronegative Kidney Transplant Recipients.",
     "author": "Limaye",
     "year": "2026",
@@ -5447,15 +5558,39 @@
     "pmc": ""
   },
   {
+    "id": "NCT00920218",
+    "title": "Subunit vaccine antibody concentrations after autologous transplantation",
+    "author": "Zoster phase 1/2",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT00920218?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
+    "id": "NCT01254630",
+    "title": "Confirmed zoster in adults with solid tumors",
+    "author": "V212-011",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01254630?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results"
+  },
+  {
     "id": "NCT01610414",
-    "title": "Zoster vaccination after transplantation, immune outcomes",
+    "title": "Zoster vaccination after transplantation, immune and safety outcomes",
     "author": "ZOE-HSCT",
     "year": "",
     "journal": "ClinicalTrials.gov",
     "url": "https://clinicaltrials.gov/study/NCT01610414?tab=results",
     "access": "Registry results",
     "doi": "",
-    "pmc": ""
+    "pmc": "",
+    "reading": "https://www.fda.gov/media/151234/download#page=9",
+    "catalog_note": "The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts."
   },
   {
     "id": "NCT01912456",

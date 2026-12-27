@@ -126,7 +126,7 @@ A comparison of one active treatment with another, with no untreated or placebo 
 
 **Distinguish** — a placebo-controlled comparison; Endpoint measured under prophylaxis
 
-Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records)
+Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [barrier-active](EVIDENCE.md#barrier-active) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 Prior inventory · C1-O1, C1-O2, P02-H1, P02-H2, P02-H3, P02-P1, P02-P2, P02-P3, P02-P4, P02-P5, P02-P6, P02-P8, P02-P9, P02-P11, P02-C2, P03-H9, P03-P11, P03-P12, P04-C3
 
@@ -155,6 +155,8 @@ The number of days a participant in fact received antiviral prophylaxis during f
 **Distinguish** — anticipated duration (eligibility and minimization factor); antiviral treatment of an episode
 
 Source wording · ZOE-HSCT: days of prophylaxis in the period starting 1 month after dose 2 \[P04-P6\]
+
+Evidence · [zoe-background](EVIDENCE.md#zoe-background)
 
 Prior inventory · P04-P6
 
@@ -425,6 +427,21 @@ Also indexed under · Pulmonary alveolus
 
 Evidence · [macrophage-sites](EVIDENCE.md#macrophage-sites)
 
+<a id="design.analysis-set"></a>
+### Analysis population
+
+*Design or analysis term · Atlas draft* · `design.analysis-set`
+
+The people included in a particular estimate after applying study-specific entry, follow-up or measurement rules.
+
+**Distinguish** — People assigned treatment, people observed for safety and people providing paired specimens can form three overlapping populations of different sizes.
+
+Also indexed under · Analysis set · Evaluable population · Analysis denominator
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+Evidence · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-donor](EVIDENCE.md#zoe-donor) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
+
 <a id="read.boost"></a>
 ### Anamnestic response
 
@@ -683,6 +700,8 @@ Source wording · ZOE-HSCT: "CD4\[2+\]": gE-specific CD4 T cells expressing at l
 
 Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
 
+Evidence · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [transplant-early](EVIDENCE.md#transplant-early) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells)
+
 Prior inventory · P04-C2, P04-H2, P04-H3, P04-H4, P04-H10
 
 <a id="read.germinal-response"></a>
@@ -706,6 +725,8 @@ The distinct T-cell receptor sequences found among T cells that respond to an an
 **Distinguish** — Antigen-specific CD4 T-cell frequency
 
 Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
+
+Evidence · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 Prior inventory · P04-C3
 
@@ -752,7 +773,7 @@ Broader concept · [Antimicrobial chemoprophylaxis](#pt.antimicrobial-chemoproph
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [cmv-disease](EVIDENCE.md#cmv-disease) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication)
+Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [cmv-disease](EVIDENCE.md#cmv-disease) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-donor](EVIDENCE.md#zoe-donor)
 
 Prior inventory · P04-P5, P04-P6, P04-P9, P04-P11, P04-H6
 
@@ -1181,7 +1202,7 @@ The amount of antibody that binds a given antigen in an immunoassay, reported as
 
 Source wording · ZOE-HSCT: serum anti-glycoprotein E antibody by ELISA, in mIU/mL \[P04-H1\] \| V212-001: serum VZV antibody by glycoprotein ELISA, in gpELISA units/mL \[P04-H5\]
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [sps-course](EVIDENCE.md#sps-course) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [leap-serum](EVIDENCE.md#leap-serum) · [renal-binding](EVIDENCE.md#renal-binding) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-both](EVIDENCE.md#clarity-both) · [gbs-persistence](EVIDENCE.md#gbs-persistence) · [gbs-matched-a](EVIDENCE.md#gbs-matched-a) · [gbs-matched-b](EVIDENCE.md#gbs-matched-b) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [measles-before](EVIDENCE.md#measles-before)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [sps-course](EVIDENCE.md#sps-course) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [leap-serum](EVIDENCE.md#leap-serum) · [renal-binding](EVIDENCE.md#renal-binding) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-both](EVIDENCE.md#clarity-both) · [gbs-persistence](EVIDENCE.md#gbs-persistence) · [gbs-matched-a](EVIDENCE.md#gbs-matched-a) · [gbs-matched-b](EVIDENCE.md#gbs-matched-b) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [measles-before](EVIDENCE.md#measles-before) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody)
 
 Prior inventory · P02-H4, P02-H5, P04-H1, P04-H3, P04-H4, P04-H5, P04-H6, P04-H8, P04-H9, P04-H10, P05-H2, P05-H4, P05-H5, P05-H8
 
@@ -1753,9 +1774,9 @@ Also indexed under · CD4+ T lymphocyte
 
 - Example · [CL:0000624](https://purl.obolibrary.org/obo/CL_0000624) · CD4-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · The ontology term specifies an alpha-beta T-cell receptor. The atlas label alone does not require receptor typing.
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Thymic output after early surgery](ATLAS.md#thymic-selection) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Cellular memory and symptoms](ATLAS.md#influenza-recall) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Thymic output after early surgery](ATLAS.md#thymic-selection) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Immune recall across older age groups](ATLAS.md#zoster-older) · [Cellular memory and symptoms](ATLAS.md#influenza-recall) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [skin-remains](EVIDENCE.md#skin-remains) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [node-yield](EVIDENCE.md#node-yield) · [vz-diversity](EVIDENCE.md#vz-diversity) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [ipi-icos](EVIDENCE.md#ipi-icos) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus](EVIDENCE.md#adult-thymus) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [il2-proliferation](EVIDENCE.md#il2-proliferation) · [il2-selected](EVIDENCE.md#il2-selected) · [il2-marker](EVIDENCE.md#il2-marker) · [il2-functional](EVIDENCE.md#il2-functional) · [tonsil-border](EVIDENCE.md#tonsil-border) · [thymus-lineages](EVIDENCE.md#thymus-lineages) · [epidermal-division](EVIDENCE.md#epidermal-division) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites)
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [skin-remains](EVIDENCE.md#skin-remains) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [node-yield](EVIDENCE.md#node-yield) · [vz-diversity](EVIDENCE.md#vz-diversity) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [ipi-icos](EVIDENCE.md#ipi-icos) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus](EVIDENCE.md#adult-thymus) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [il2-proliferation](EVIDENCE.md#il2-proliferation) · [il2-selected](EVIDENCE.md#il2-selected) · [il2-marker](EVIDENCE.md#il2-marker) · [il2-functional](EVIDENCE.md#il2-functional) · [tonsil-border](EVIDENCE.md#tonsil-border) · [thymus-lineages](EVIDENCE.md#thymus-lineages) · [epidermal-division](EVIDENCE.md#epidermal-division) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [transplant-early](EVIDENCE.md#transplant-early) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 <a id="mol.cd40l"></a>
 ### CD40 ligand
@@ -1974,7 +1995,9 @@ Source wording · ZOE-HSCT: a rise of 2-fold or more in gE-specific CD4\[2+\] T 
 
 Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
 
-Evidence · [sps-recall](EVIDENCE.md#sps-recall)
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
+
+Evidence · [sps-recall](EVIDENCE.md#sps-recall) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells)
 
 Prior inventory · P04-C2, P04-H2, P04-H4, P04-H10
 
@@ -2492,9 +2515,9 @@ The fraction of sampled receptor sequences or cells that meet a study’s defini
 
 Also indexed under · TCR repertoire
 
-Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [From effector to memory state](ATLAS.md#effector-memory) · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [From effector to memory state](ATLAS.md#effector-memory) · [Sustaining antibody production](ATLAS.md#secretion-persistence) · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
-Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state) · [marrow-clones](EVIDENCE.md#marrow-clones) · [measles-bcells](EVIDENCE.md#measles-bcells) · [adult-overlap](EVIDENCE.md#adult-overlap) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap)
+Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [graft-repertoire](EVIDENCE.md#graft-repertoire) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state) · [marrow-clones](EVIDENCE.md#marrow-clones) · [measles-bcells](EVIDENCE.md#measles-bcells) · [adult-overlap](EVIDENCE.md#adult-overlap) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 <a id="ev.clostridial-infections-hlt"></a>
 ### Clostridial infections (coded high-level term)
@@ -2853,7 +2876,9 @@ Source wording · ZOE-HSCT: a suspected case confirmed either by PCR or by the H
 
 Broader concept · [Herpes zoster](#ev.herpes-zoster)
 
-Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [sps-zoster](EVIDENCE.md#sps-zoster)
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations) · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [sps-zoster](EVIDENCE.md#sps-zoster) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-course](EVIDENCE.md#zoe-course) · [zoe-donor](EVIDENCE.md#zoe-donor) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
 
 Prior inventory · P04-P1, P04-P2, P04-P3, P04-P5, P04-P6, P04-P7, P04-P9, P04-P11, P04-C1, P04-H6
 
@@ -2941,9 +2966,9 @@ Also indexed under · Correlate of protection assessment
 
 Source wording · ZOE-HSCT: a separate analysis for which sera were taken from all participants, not reported (Stadtmauer 2021) \[P04-H3\] \| V212-001: a Cox model with the marker as covariate (Boeckh 2020) \[P04-H6\]
 
-Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts) · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
-Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [granzyme-later](EVIDENCE.md#granzyme-later) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme) · [varicella-marker](EVIDENCE.md#varicella-marker) · [measles-donors](EVIDENCE.md#measles-donors)
+Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [granzyme-later](EVIDENCE.md#granzyme-later) · [four-season-cases](EVIDENCE.md#four-season-cases) · [four-season-granzyme](EVIDENCE.md#four-season-granzyme) · [varicella-marker](EVIDENCE.md#varicella-marker) · [measles-donors](EVIDENCE.md#measles-donors) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker)
 
 Prior inventory · P04-H3, P04-H6, P04-H8
 
@@ -3864,7 +3889,7 @@ Source wording · COSTOP: repeat episodes of clinical malaria counted after a no
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
-Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence)
+Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [zoe-donor](EVIDENCE.md#zoe-donor)
 
 Prior inventory · C2-O1, C2-O2, P01-P4, P01-P5, P03-P10, P04-P11, P05-P4, P05-P12
 
@@ -4477,7 +4502,7 @@ Also indexed under · GMC
 
 Source wording · ZOE-HSCT: geometric mean concentration of antibody \[P04-H1\]
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg)
 
 Prior inventory · P02-H4, P02-H5, P04-H1, P04-H9
 
@@ -4651,7 +4676,7 @@ A cancer of blood-forming or lymphoid cells. The disease and its treatment can e
 
 Broader concept · [Malignancy](#is.malignancy)
 
-Evidence · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis)
+Evidence · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker)
 
 Prior inventory · P04-H8, P04-H10, P05-P14
 
@@ -4679,7 +4704,7 @@ Also indexed under · HR · Adjusted hazard ratio · aHR
 
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
-Evidence · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [uc-detection](EVIDENCE.md#uc-detection) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [celiac-register](EVIDENCE.md#celiac-register) · [celiac-healing](EVIDENCE.md#celiac-healing) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [stage1-progression](EVIDENCE.md#stage1-progression) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-stable](EVIDENCE.md#step-stable) · [step-mortality](EVIDENCE.md#step-mortality) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [capsil-marker](EVIDENCE.md#capsil-marker) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [mf-cases](EVIDENCE.md#mf-cases) · [clarity-test](EVIDENCE.md#clarity-test) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records)
+Evidence · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [uc-detection](EVIDENCE.md#uc-detection) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [celiac-register](EVIDENCE.md#celiac-register) · [celiac-healing](EVIDENCE.md#celiac-healing) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [junju-mbc-event](EVIDENCE.md#junju-mbc-event) · [junju-ab-event](EVIDENCE.md#junju-ab-event) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [stage1-progression](EVIDENCE.md#stage1-progression) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-stable](EVIDENCE.md#step-stable) · [step-mortality](EVIDENCE.md#step-mortality) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [capsil-marker](EVIDENCE.md#capsil-marker) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [mf-cases](EVIDENCE.md#mf-cases) · [clarity-test](EVIDENCE.md#clarity-test) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker)
 
 <a id="event.ulcer-healing"></a>
 ### Healing of the index ulcer
@@ -4724,7 +4749,7 @@ Also indexed under · Healthy
 
 Source wording · HFGP-200FG: "good health reported by this general population"; no Borrelia infection \[H2-O1\] \| NCT01981616 healthy-volunteer vaccine trial: healthy adults aged 18 to 39 years enrolled in a phase 1 trial \[P02-H4\] \| ZOE-50: adults aged 50 years or older; the trial excluded immunocompromised people \[P04-C1\]
 
-Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [marrow-transit](EVIDENCE.md#marrow-transit) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [bali-china](EVIDENCE.md#bali-china)
+Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [marrow-transit](EVIDENCE.md#marrow-transit) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [peli-basal](EVIDENCE.md#peli-basal) · [peli-structure](EVIDENCE.md#peli-structure) · [bali-china](EVIDENCE.md#bali-china) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 Prior inventory · H2-O1, H2-O2, H2-O3, H2-O4, H3-O1, H3-O2, H3-O3, H3-O4, P01-H6, P01-C1, P01-C2, P02-H4, P02-H5, P02-C1, P03-H7, P03-H8, P03-H10, P04-C1, P04-C2, P04-C3, P05-P4, P05-H2, P05-H3, P05-H7, P05-H8
 
@@ -4859,7 +4884,7 @@ Disease caused by reactivation of latent varicella-zoster virus, typically a pai
 
 Also indexed under · Shingles
 
-Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections)
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
 Prior inventory · P04-P10, P04-H7, P04-H8, P04-H11
 
@@ -4871,6 +4896,8 @@ Prior inventory · P04-P10, P04-H7, P04-H8, P04-H11
 A composite of complications of a herpes zoster episode, as prespecified by a trial. The components differ by trial and may or may not include postherpetic neuralgia.
 
 **Distinguish** — Postherpetic neuralgia; Confirmed herpes zoster
+
+Evidence · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia)
 
 Prior inventory · P04-P4, P04-P9
 
@@ -5048,7 +5075,9 @@ Also indexed under · "Globally protected", "global responder" · Humoral vaccin
 
 Source wording · ZOE-HSCT: a rise of 4-fold or more in anti-gE over the pre-vaccination value or the 97 mIU/mL cut-off \[P04-H4\] \| NCT01981616 healthy-volunteer vaccine trial: more than 4-fold rise in serum cholera toxin antibodies (abstract); in IgM, IgG or IgA anticholera antibodies (registry) \[P02-H4\] \| REIMS-PID-PCV13: "global responders": a two-fold IgG rise or a four-fold titre rise \[P05-H4\]
 
-Evidence · [cvid-serology](EVIDENCE.md#cvid-serology) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [gut-oral](EVIDENCE.md#gut-oral) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [abatacept-toxoid](EVIDENCE.md#abatacept-toxoid) · [abatacept-threshold](EVIDENCE.md#abatacept-threshold) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [mepari-vaccine](EVIDENCE.md#mepari-vaccine)
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
+
+Evidence · [cvid-serology](EVIDENCE.md#cvid-serology) · [ms-toxoid](EVIDENCE.md#ms-toxoid) · [gut-oral](EVIDENCE.md#gut-oral) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [abatacept-toxoid](EVIDENCE.md#abatacept-toxoid) · [abatacept-threshold](EVIDENCE.md#abatacept-threshold) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [mepari-vaccine](EVIDENCE.md#mepari-vaccine) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody)
 
 Prior inventory · P02-H4, P04-C2, P04-H4, P04-H9, P04-H10, P05-P13, P05-H4, P05-H5
 
@@ -5344,7 +5373,9 @@ A whole-virus varicella-zoster vaccine that cannot replicate, intended for peopl
 
 **Distinguish** — Recombinant zoster vaccine (adjuvanted gE subunit); Live attenuated zoster vaccine
 
-Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+Evidence · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness)
 
 Prior inventory · P04-P9, P04-P10, P04-H5, P04-H6, P04-H7, P04-H8
 
@@ -5531,7 +5562,7 @@ Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-in
 
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
-Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
+Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-course](EVIDENCE.md#zoe-course)
 
 Prior inventory · P01-P5, P02-P5, P02-P6, P02-P9, P04-P4, P04-P5, P05-P4, P05-P8
 
@@ -5840,9 +5871,9 @@ Source wording · V212-001: VZV-specific interferon-γ ELISPOT on blood mononucl
 
 Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
 
-Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons) · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Evidence · [sps-recall](EVIDENCE.md#sps-recall) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [renal-recall](EVIDENCE.md#renal-recall)
+Evidence · [sps-recall](EVIDENCE.md#sps-recall) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [renal-recall](EVIDENCE.md#renal-recall) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker)
 
 Prior inventory · P04-H5, P04-H6, P04-H8, P05-H2, P05-H7
 
@@ -6148,7 +6179,7 @@ Source wording · ZOE-HSCT: serious adverse events by preferred term as reported
 
 Broader concept · [Herpes zoster](#ev.herpes-zoster)
 
-Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite)
+Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [zoe-serious](EVIDENCE.md#zoe-serious)
 
 Prior inventory · P03-P6, P04-P8
 
@@ -6511,7 +6542,7 @@ A vaccine containing live, weakened varicella-zoster virus.
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
-Evidence · [vz-diversity](EVIDENCE.md#vz-diversity) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia)
+Evidence · [vz-diversity](EVIDENCE.md#vz-diversity) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 Prior inventory · P04-C3
 
@@ -6601,7 +6632,9 @@ Source wording · Hata 2002: in vitro CD4 T-cell proliferation in response to va
 
 Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specific-t-cell-response)
 
-Evidence · [P04-H7](EVIDENCE.md#p04-h7)
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
 Prior inventory · P04-H7, P04-H11
 
@@ -6616,7 +6649,7 @@ A malignancy of lymphocytes arising in lymphoid tissue; includes Hodgkin and non
 
 Broader concept · [Haematological malignancy](#is.haematological-malignancy)
 
-Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10)
+Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis)
 
 Prior inventory · P04-P7, P04-P10, P04-H4, P04-H7
 
@@ -7240,7 +7273,9 @@ An efficacy analysis set limited to participants who received every dose of the 
 
 Source wording · ZOE-HSCT: received both doses of the assigned product and had no confirmed zoster before 1 month after dose 2 \[P04-P1\]
 
-Evidence · [P04-P1](EVIDENCE.md#p04-p1)
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
 
 Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P6, P04-P7, P04-H3, P04-H4
 
@@ -7394,7 +7429,7 @@ Broader concept · [Haematological malignancy](#is.haematological-malignancy)
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
-Evidence · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever)
+Evidence · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis)
 
 Prior inventory · P04-P7, P04-H4, P05-P13, P05-P15
 
@@ -7480,7 +7515,7 @@ A mature T cell without prior activation by its cognate antigen. Studies often i
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement) · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Evidence · [thymus-late](EVIDENCE.md#thymus-late) · [measles-bcells](EVIDENCE.md#measles-bcells) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus](EVIDENCE.md#adult-thymus) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [il2-proliferation](EVIDENCE.md#il2-proliferation) · [il2-selected](EVIDENCE.md#il2-selected)
+Evidence · [thymus-late](EVIDENCE.md#thymus-late) · [measles-bcells](EVIDENCE.md#measles-bcells) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus](EVIDENCE.md#adult-thymus) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [il2-proliferation](EVIDENCE.md#il2-proliferation) · [il2-selected](EVIDENCE.md#il2-selected) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 <a id="read.nasal"></a>
 ### Nasal symptom score
@@ -8021,7 +8056,7 @@ A sample from a person that tests positive for an organism, counted without any 
 
 **Distinguish** — Organism-confirmed infection; Any infection
 
-Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [mali-detection](EVIDENCE.md#mali-detection) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection) · [ureca-visits](EVIDENCE.md#ureca-visits)
+Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [mali-detection](EVIDENCE.md#mali-detection) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection) · [ureca-visits](EVIDENCE.md#ureca-visits) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
 Prior inventory · P04-H11, P05-P3, P05-P4
 
@@ -8250,7 +8285,7 @@ Source wording · Huang J 2026 cohort: "incidence density": patients with the ev
 
 Broader concept · [Incidence (new cases over a period)](#da.incidence)
 
-Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P03-P3](EVIDENCE.md#p03-p3) · [P04-P1](EVIDENCE.md#p04-p1) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other)
+Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [P03-P3](EVIDENCE.md#p03-p3) · [P04-P1](EVIDENCE.md#p04-p1) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [peds-pooled](EVIDENCE.md#peds-pooled) · [peds-terms](EVIDENCE.md#peds-terms) · [ad-pool-overall](EVIDENCE.md#ad-pool-overall) · [ad-pool-coded](EVIDENCE.md#ad-pool-coded) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [ad-pool-herpes](EVIDENCE.md#ad-pool-herpes) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-pool-other](EVIDENCE.md#ad-pool-other) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all)
 
 Prior inventory · C2-O5, P02-P1, P02-P2, P02-P5, P02-P7, P03-P1, P03-P2, P03-P3, P03-P4, P03-P5, P03-P6, P03-P7, P03-P15, P03-P16, P03-P17, P04-P1, P04-P3, P04-P4, P04-P5, P04-P7, P04-P9, P04-C1
 
@@ -8280,7 +8315,7 @@ An analysis set for immune readouts limited to participants who followed the pro
 
 Source wording · ZOE-HSCT: "adapted According-to-Protocol (ATP) cohort": received both doses, complied with the protocol and had results \[P04-H1\]
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [dialysis-as02](EVIDENCE.md#dialysis-as02)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [dialysis-as02](EVIDENCE.md#dialysis-as02) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells)
 
 Prior inventory · P04-C2, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H8, P04-H9
 
@@ -8366,7 +8401,7 @@ Also indexed under · Circulation
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution) · [Persistence in skin](ATLAS.md#resident-cells) · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P04-H1](EVIDENCE.md#p04-h1) · [P05-H1](EVIDENCE.md#p05-h1) · [P06-H2](EVIDENCE.md#p06-h2) · [P06-C2](EVIDENCE.md#p06-c2) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-sites](EVIDENCE.md#cold-sites) · [lad-count](EVIDENCE.md#lad-count) · [node-overlap](EVIDENCE.md#node-overlap) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [community-serum](EVIDENCE.md#community-serum) · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-uptake](EVIDENCE.md#resection-uptake) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [informs-count](EVIDENCE.md#informs-count) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [gluten-il2](EVIDENCE.md#gluten-il2) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [thymus-late](EVIDENCE.md#thymus-late) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [ipex-like-marker](EVIDENCE.md#ipex-like-marker) · [tb-controls](EVIDENCE.md#tb-controls) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [prose-surface](EVIDENCE.md#prose-surface) · [prose-flares](EVIDENCE.md#prose-flares) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [cmv-action](EVIDENCE.md#cmv-action) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [flu-age-persist](EVIDENCE.md#flu-age-persist) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [renal-recall](EVIDENCE.md#renal-recall) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [influenza-secretion](EVIDENCE.md#influenza-secretion) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [neonatal-display](EVIDENCE.md#neonatal-display) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [neonatal-rsv](EVIDENCE.md#neonatal-rsv) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [spleen-division](EVIDENCE.md#spleen-division) · [decidua-pairs](EVIDENCE.md#decidua-pairs) · [decidua-share](EVIDENCE.md#decidua-share) · [decidua-granules](EVIDENCE.md#decidua-granules) · [decidua-release](EVIDENCE.md#decidua-release) · [plasma-geography](EVIDENCE.md#plasma-geography) · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites) · [childhood-memory](EVIDENCE.md#childhood-memory) · [childhood-lineage](EVIDENCE.md#childhood-lineage) · [dale-response](EVIDENCE.md#dale-response) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scn-plasma](EVIDENCE.md#scn-plasma) · [adol-ige](EVIDENCE.md#adol-ige)
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P04-H1](EVIDENCE.md#p04-h1) · [P05-H1](EVIDENCE.md#p05-h1) · [P06-H2](EVIDENCE.md#p06-h2) · [P06-C2](EVIDENCE.md#p06-c2) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-sites](EVIDENCE.md#cold-sites) · [lad-count](EVIDENCE.md#lad-count) · [node-overlap](EVIDENCE.md#node-overlap) · [complex-blood](EVIDENCE.md#complex-blood) · [complex-spleen](EVIDENCE.md#complex-spleen) · [interferon-shared](EVIDENCE.md#interferon-shared) · [interferon-restricted](EVIDENCE.md#interferon-restricted) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [community-serum](EVIDENCE.md#community-serum) · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-uptake](EVIDENCE.md#resection-uptake) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [informs-count](EVIDENCE.md#informs-count) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [gluten-il2](EVIDENCE.md#gluten-il2) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-transplant](EVIDENCE.md#mhc-transplant) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [tcr-expansion](EVIDENCE.md#tcr-expansion) · [tcr-specificity](EVIDENCE.md#tcr-specificity) · [tcr-contraction](EVIDENCE.md#tcr-contraction) · [vz-diversity](EVIDENCE.md#vz-diversity) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [neonate-thymus-count](EVIDENCE.md#neonate-thymus-count) · [thymus-late](EVIDENCE.md#thymus-late) · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [dialysis-complex](EVIDENCE.md#dialysis-complex) · [dialysis-capacity](EVIDENCE.md#dialysis-capacity) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [ipex-like-marker](EVIDENCE.md#ipex-like-marker) · [tb-controls](EVIDENCE.md#tb-controls) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [prose-surface](EVIDENCE.md#prose-surface) · [prose-flares](EVIDENCE.md#prose-flares) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [cmv-action](EVIDENCE.md#cmv-action) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [flu-age-persist](EVIDENCE.md#flu-age-persist) · [flu-age-clones](EVIDENCE.md#flu-age-clones) · [renal-recall](EVIDENCE.md#renal-recall) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [influenza-secretion](EVIDENCE.md#influenza-secretion) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b) · [neonatal-plasma](EVIDENCE.md#neonatal-plasma) · [neonatal-display](EVIDENCE.md#neonatal-display) · [neonatal-stimulus](EVIDENCE.md#neonatal-stimulus) · [neonatal-rsv](EVIDENCE.md#neonatal-rsv) · [petite-tetanus](EVIDENCE.md#petite-tetanus) · [spleen-division](EVIDENCE.md#spleen-division) · [decidua-pairs](EVIDENCE.md#decidua-pairs) · [decidua-share](EVIDENCE.md#decidua-share) · [decidua-granules](EVIDENCE.md#decidua-granules) · [decidua-release](EVIDENCE.md#decidua-release) · [plasma-geography](EVIDENCE.md#plasma-geography) · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [infant-treg-sites](EVIDENCE.md#infant-treg-sites) · [childhood-memory](EVIDENCE.md#childhood-memory) · [childhood-lineage](EVIDENCE.md#childhood-lineage) · [dale-response](EVIDENCE.md#dale-response) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scn-plasma](EVIDENCE.md#scn-plasma) · [adol-ige](EVIDENCE.md#adol-ige) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 <a id="event.bowel-activity"></a>
 ### Persistence of intestinal symptoms
@@ -8800,7 +8835,7 @@ An analysis chosen after the data were seen, not specified in the protocol.
 
 **Distinguish** — Exploratory end point
 
-Evidence · [peds-terms](EVIDENCE.md#peds-terms)
+Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-course](EVIDENCE.md#zoe-course)
 
 Prior inventory · P03-P17, P04-P5, P04-P6, P04-P7, P04-H4
 
@@ -8849,7 +8884,7 @@ Source wording · ZOE-HSCT: registry: a count of participants, with no criterion
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
-Evidence · [sps-neuralgia](EVIDENCE.md#sps-neuralgia)
+Evidence · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia)
 
 Prior inventory · P04-P4, P04-P5, P04-P9
 
@@ -8977,6 +9012,8 @@ Evidence · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations
 Having been infected with varicella-zoster virus in the past, so that the virus persists in latent form and virus-specific memory exists. The state from which herpes zoster can arise.
 
 **Distinguish** — Herpes zoster; Reactivation of a latent infection
+
+Evidence · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 Prior inventory · P04-P9, P04-C3, P04-H11
 
@@ -9264,7 +9301,7 @@ Also indexed under · Reactivation · Reactivation (IDSA)
 
 Source wording · ZOE-HSCT: zoster as disease from latent VZV \[trial reports\] \| Wilson 1992: reactivation defined as herpes zoster and/or subclinical viraemia \[P04-H11\] \| IDSA-2026-IMMUNOMODULATORS: TB disease on therapy "due to reactivation of prior M.tb infection", as opposed to new infection; no criterion stated \[mycobacterial manuscript, page 19; C3-O1\]
 
-Evidence · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [adult-fever](EVIDENCE.md#adult-fever) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events)
+Evidence · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [adult-fever](EVIDENCE.md#adult-fever) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
 Prior inventory · C3-O1, C3-O4, P04-H11
 
@@ -9298,7 +9335,7 @@ Broader concept · [F10](ATLAS.md#f10)
 
 - Concept · [GO:0090716](https://www.ebi.ac.uk/QuickGO/term/GO:0090716) · adaptive immune memory response (2026-07-26, checked 2026-12-27)
 
-Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall after transplantation](ATLAS.md#zoster-recall)
+Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall after transplantation](ATLAS.md#zoster-recall) · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who counts as a case?](ATLAS.md#zoster-populations) · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Evidence · [ra-tetanus](EVIDENCE.md#ra-tetanus)
 
@@ -9315,7 +9352,7 @@ Broader concept · [F10](ATLAS.md#f10)
 
 - Broader category · [GO:0090716](https://www.ebi.ac.uk/QuickGO/term/GO:0090716) · adaptive immune memory response (2026-07-26, checked 2026-12-27) · The atlas distinguishes recall in different lymphocyte populations.
 
-Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Recall in older adults](ATLAS.md#zoster-age) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+Questions · [Timing of reactivation](ATLAS.md#zoster-order) · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Recall in older adults](ATLAS.md#zoster-age) · [Immune recall across older age groups](ATLAS.md#zoster-older) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
 Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [sps-recall](EVIDENCE.md#sps-recall) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness)
 
@@ -9407,7 +9444,9 @@ A non-live vaccine containing glycoprotein E of varicella-zoster virus with an a
 
 **Distinguish** — Inactivated varicella-zoster virus vaccine; Live attenuated zoster vaccine
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1)
+Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-donor](EVIDENCE.md#zoe-donor) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P6, P04-P7, P04-P8, P04-P11, P04-C1, P04-C2, P04-C3, P04-H1, P04-H2, P04-H3, P04-H4, P04-H9, P04-H10
 
@@ -10418,7 +10457,7 @@ Source wording · Adult seven-trial pool: regulatory seriousness, or investigato
 
 Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [zoe-serious](EVIDENCE.md#zoe-serious)
 
 Prior inventory · P02-P3, P02-P4, P02-P7, P02-P12, P03-P4, P04-P8
 
@@ -10827,7 +10866,7 @@ Broader concept · [Malignancy](#is.malignancy)
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
-Evidence · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain)
+Evidence · [tc-grade4](EVIDENCE.md#tc-grade4) · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness)
 
 Prior inventory · P04-H8
 
@@ -11022,7 +11061,7 @@ Broader concept · [State after haematopoietic stem cell transplantation](#is.af
 
 Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood) · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [Natural killer cell recovery](ATLAS.md#nk-recovery) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [graft-infection](EVIDENCE.md#graft-infection) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [scid-survival](EVIDENCE.md#scid-survival) · [scid-diversity](EVIDENCE.md#scid-diversity) · [skin-origin](EVIDENCE.md#skin-origin) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cord-neutrophils](EVIDENCE.md#cord-neutrophils) · [cord-lymphocytes](EVIDENCE.md#cord-lymphocytes) · [cord-infection](EVIDENCE.md#cord-infection)
+Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [graft-infection](EVIDENCE.md#graft-infection) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [scid-survival](EVIDENCE.md#scid-survival) · [scid-diversity](EVIDENCE.md#scid-diversity) · [skin-origin](EVIDENCE.md#skin-origin) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cord-neutrophils](EVIDENCE.md#cord-neutrophils) · [cord-lymphocytes](EVIDENCE.md#cord-lymphocytes) · [cord-infection](EVIDENCE.md#cord-infection) · [zoe-donor](EVIDENCE.md#zoe-donor)
 
 Prior inventory · C1-O1, C1-O2, P04-P11
 
@@ -11041,7 +11080,7 @@ Broader concept · [State after haematopoietic stem cell transplantation](#is.af
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [gut-citrulline](EVIDENCE.md#gut-citrulline) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [gut-citrulline](EVIDENCE.md#gut-citrulline) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-course](EVIDENCE.md#zoe-course) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster)
 
 Prior inventory · C1-O1, C1-O2, P04-P1, P04-P2, P04-P3, P04-P4, P04-P5, P04-P6, P04-P7, P04-P8, P04-P9, P04-P10, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H7, P04-H9, P04-H10
 
@@ -11055,6 +11094,8 @@ The period after a person's blood-forming system has been rebuilt from infused s
 **Distinguish** — solid organ transplantation
 
 Also indexed under · HSCT · Hematopoietic stem cell transplantation
+
+Evidence · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
 Prior inventory · C1-O1, C1-O2, P04-H11
 
@@ -11156,6 +11197,10 @@ Also indexed under · Reactivation
 Source wording · Wilson 1992: subclinical VZV viraemia by polymerase chain reaction on blood mononuclear cells \[P04-H11\]
 
 Broader concept · [Reactivation of a latent infection](#ev.reactivation)
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+Evidence · [bmt-reactivation](EVIDENCE.md#bmt-reactivation)
 
 Prior inventory · P04-H11
 
@@ -11877,6 +11922,10 @@ An analysis set of all participants who received at least one dose of the assign
 
 Source wording · ZOE-HSCT: everyone vaccinated: received at least the first dose \[P04-P3\]
 
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+Evidence · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-serious](EVIDENCE.md#zoe-serious)
+
 Prior inventory · P04-P3, P04-P8, P04-H3
 
 <a id="pt.toxoid"></a>
@@ -12375,7 +12424,7 @@ The proportional reduction in the rate of a clinical event in vaccinated people 
 
 Source wording · ZOE-HSCT: 1 minus the rate ratio for first confirmed zoster \[P04-P1\]
 
-Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [varicella-country](EVIDENCE.md#varicella-country) · [measles-workplace](EVIDENCE.md#measles-workplace)
+Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [varicella-country](EVIDENCE.md#varicella-country) · [measles-workplace](EVIDENCE.md#measles-workplace) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
 
 Prior inventory · P04-P1, P04-P3, P04-P7, P04-P9, P04-C1
 
@@ -12389,6 +12438,8 @@ The share of vaccinated people who meet a stated response definition for antibod
 **Distinguish** — Vaccine efficacy
 
 Source wording · ZOE-HSCT: share of people who meet the response definition for antibody or CD4 T cells \[P04-H9, P04-H2\]
+
+Evidence · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age)
 
 Prior inventory · P02-H4, P02-H5, P04-C2, P04-H2, P04-H4, P04-H9, P04-H10, P05-H4, P05-H7
 
@@ -12418,9 +12469,9 @@ The herpesvirus that causes varicella on first infection, stays latent in nerve 
 
 Also indexed under · VZV · Varicella zoster virus
 
-Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Recall in older adults](ATLAS.md#zoster-age)
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order) · [Recall in older adults](ATLAS.md#zoster-age)
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [vz-diversity](EVIDENCE.md#vz-diversity) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-phase-b](EVIDENCE.md#varicella-phase-b) · [varicella-marker](EVIDENCE.md#varicella-marker) · [varicella-country](EVIDENCE.md#varicella-country) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [varicella-clinical](EVIDENCE.md#varicella-clinical)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [vz-diversity](EVIDENCE.md#vz-diversity) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-phase-b](EVIDENCE.md#varicella-phase-b) · [varicella-marker](EVIDENCE.md#varicella-marker) · [varicella-country](EVIDENCE.md#varicella-country) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [varicella-clinical](EVIDENCE.md#varicella-clinical) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-course](EVIDENCE.md#zoe-course) · [zoe-donor](EVIDENCE.md#zoe-donor) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy) · [zoe-clones](EVIDENCE.md#zoe-clones)
 
 Prior inventory · P04-P1, P04-P2, P04-P3, P04-P4, P04-P5, P04-P6, P04-P7, P04-P8, P04-P9, P04-P10, P04-P11, P04-C1, P04-C2, P04-C3, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H7, P04-H8, P04-H9, P04-H10, P04-H11
 
@@ -12656,6 +12707,6 @@ Pain during an episode of herpes zoster, scored for intensity or duration by the
 
 Source wording · ZOE-HSCT: duration of severe "worst" pain: Zoster Brief Pain Inventory score 3 or greater \[P04-P4\]
 
-Evidence · [sps-course](EVIDENCE.md#sps-course)
+Evidence · [sps-course](EVIDENCE.md#sps-course) · [zoe-course](EVIDENCE.md#zoe-course)
 
 Prior inventory · P04-P4, P04-P5

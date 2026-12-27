@@ -5509,5 +5509,17 @@
       "Adjusted odds ratio",
       "aOR"
     ]
+  },
+  {
+    "id": "design.analysis-set",
+    "label": "Analysis population",
+    "definition": "The people included in a particular estimate after applying study-specific entry, follow-up or measurement rules.",
+    "apart": "People assigned treatment, people observed for safety and people providing paired specimens can form three overlapping populations of different sizes.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Analysis set",
+      "Evaluable population",
+      "Analysis denominator"
+    ]
   }
 ]

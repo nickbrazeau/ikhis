@@ -119,13 +119,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (154, 818, 488, 843))
+                         (159, 847, 500, 844))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 399, "PATHOGEN": 341, "CONTEXT": 78})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 149)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 210)
-        self.assertEqual(len(self.data["registrations"]), 139)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 167)
+                         {"HOST": 413, "PATHOGEN": 354, "CONTEXT": 80})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 155)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 215)
+        self.assertEqual(len(self.data["registrations"]), 147)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 176)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)
 
     def test_measurements_cover_each_observation_once(self):
@@ -316,7 +316,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 29)
+        self.assertEqual(len(self.data["clinical"]), 30)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

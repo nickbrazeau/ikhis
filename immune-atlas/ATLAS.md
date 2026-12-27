@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-154 questions across 12 families · 818 observations · 488 source records · 843 terms
+159 questions across 12 families · 847 observations · 500 source records · 844 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 488 source records, 149 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 500 source records, 155 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -23,7 +23,7 @@ Of the 488 source records, 149 rely on abstracts alone. Shared study populations
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
-| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
+| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
@@ -3106,6 +3106,12 @@ During a school outbreak, investigators already had serum from blood donors. Two
 
 Read the comparisons · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before) · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
 
+**Where a response rate gets its denominator**
+
+One month after vaccination, all 12 evaluable recipients with B-cell lymphoma met the trial’s cellular response criterion. The antibody criterion was met by 32 of 226. The clinical evaluation covered 237 vaccinated people with that diagnosis. The records do not show which individuals appear in all three groups.
+
+Read the comparisons · [Cellular response by underlying diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [Antibody response by underlying diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [First confirmed zoster by underlying diagnosis](EVIDENCE.md#zoe-diagnosis)
+
 **Open question** — Which clinical outcomes track the amount present before exposure, and which track the speed or magnitude of recall?
 
 Start here · [Hepatitis B memory across decades](#hepb-decades) · Across families · [Sustaining antibody production](#secretion-persistence)
@@ -3131,7 +3137,111 @@ Shared study labels · Hata 2002 · ZOE-HSCT
 
 Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct)
 
-Related questions · [Cell response and later disease](#transplant-response) · [Persistence in blood](#b-cell-memory) · [Recall in older adults](#zoster-age)
+Related questions · [Cell response and later disease](#transplant-response) · [Persistence in blood](#b-cell-memory) · [Recall in older adults](#zoster-age) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="zoster-responders"></a>
+### Counting vaccine responders
+
+**How many people contributed to a 100% cellular response?**
+
+**HOST** — In B-cell lymphoma, 32 of 226 vaccine recipients met the antibody criterion. All 12 with an evaluable cellular response met that definition. The denominators are different even though both come from one trial.
+
+Evidence · [Geometric mean anti-gE antibody concentration](EVIDENCE.md#p04-h1) · [Median activated CD4 cells per million CD4 cells](EVIDENCE.md#zoe-cells) · [Meeting the trial’s fold-rise criterion for activated CD4 cells](EVIDENCE.md#zoe-cell-response) · [Antibody response by age and visit](EVIDENCE.md#zoe-antibody-age) · [Antibody response by underlying diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [Cellular response by underlying diagnosis](EVIDENCE.md#zoe-cell-diagnosis)
+
+**PATHOGEN** — The clinical comparison included 237 vaccine and 244 placebo recipients with B-cell lymphoma. Confirmed cases occurred in 19 and 45 participants, respectively.
+
+Evidence · [First confirmed zoster by underlying diagnosis](EVIDENCE.md#zoe-diagnosis)
+
+Supporting context · [Who contributed to the different analyses?](EVIDENCE.md#zoe-sets)
+
+Shared study labels · ZOE-HSCT
+
+**Shared trial** — The small cellular subset cannot represent every participant who lacked an antibody response. A group can have a low antibody response rate and still have fewer cases after vaccination.
+
+**Limits** — The aggregate results do not link the two responses to clinical outcomes in individuals. The analysis by disease was exploratory. Later visits include fewer participants.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response) · [Cell-mediated vaccine response (fold rise)](DICTIONARY.md#hm.cell-mediated-vaccine-response) · [Analysis population](DICTIONARY.md#design.analysis-set)
+
+Related questions · [Recall after transplantation](#zoster-recall) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Immune recall across older age groups](#zoster-older)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="zoster-populations"></a>
+### Who counts as a case?
+
+**Why does one report describe 135 placebo cases and another 172?**
+
+**HOST** — The transplant trial followed 1,846 vaccinated people. Only 158 entered the protocol antibody cohort. The definition of an immune response relies on a baseline and a follow-up sample.
+
+Evidence · [Antibody response by age and visit](EVIDENCE.md#zoe-antibody-age)
+
+**PATHOGEN** — The primary comparison began a month after the second dose and included 135 placebo cases. Counting from the first dose gave 172. A report of pain in placebo recipients also used 172 cases.
+
+Evidence · [First confirmed zoster](EVIDENCE.md#p04-p1) · [First confirmed case in all vaccine or placebo recipients](EVIDENCE.md#zoe-all) · [Postherpetic neuralgia and other complications](EVIDENCE.md#zoe-neuralgia) · [Hospitalizations related to zoster](EVIDENCE.md#zoe-admissions) · [Pain and hospital care after zoster in placebo recipients](EVIDENCE.md#zoe-course) · [Serious reports under selected zoster terms](EVIDENCE.md#zoe-serious) · [First zoster episode by recorded duration of antiviral prophylaxis](EVIDENCE.md#zoe-background) · [Zoster after allogeneic transplantation](EVIDENCE.md#zoe-donor)
+
+Supporting context · [Who contributed to the different analyses?](EVIDENCE.md#zoe-sets) · [Laboratory and committee confirmation among cases](EVIDENCE.md#zoe-review)
+
+Shared study labels · ZOE-HSCT
+
+**Shared trial** — The admission rate in everyone eligible for efficacy and the proportion hospitalized among those who developed zoster answer different questions. The safety table uses a third definition.
+
+**Limits** — Recorded prophylaxis duration was not randomized. A separate cohort receiving donor cells had different eligibility, vaccine timing and incomplete exposure data.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed) · [Modified total vaccinated cohort](DICTIONARY.md#da.modified-total-vaccinated-cohort) · [Total vaccinated cohort](DICTIONARY.md#da.total-vaccinated-cohort) · [Analysis population](DICTIONARY.md#design.analysis-set)
+
+Related questions · [Counting vaccine responders](#zoster-responders) · [Recall after transplantation](#zoster-recall) · [Recall in older adults](#zoster-age)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="zoster-comparisons"></a>
+### Vaccine effect and immune markers
+
+**When a vaccine reduces disease, does the measured immune response identify who benefits?**
+
+**HOST** — The inactivated vaccine trial after transplantation reported larger average antibody and cellular responses than placebo. A time-updated analysis of antibody and illness had a hazard ratio of 1.037 with a confidence interval including one.
+
+Evidence · [Antibody concentrations and activated CD4 cells](EVIDENCE.md#transplant-early) · [Geometric mean binding antibody concentration](EVIDENCE.md#transplant-early-igg) · [Geometric mean antibody response over time](EVIDENCE.md#v212-titre) · [Geometric mean cellular response over time](EVIDENCE.md#v212-spots) · [Confirmed zoster by time-updated antibody titre](EVIDENCE.md#p04-h6) · [Zoster hazard per log unit of the cellular response](EVIDENCE.md#v212-cancer-marker)
+
+**PATHOGEN** — The main efficacy comparison recorded 42 vs 113 cases after transplantation. A separate trial in adults with solid tumors had its own efficacy population and a smaller marker study.
+
+Evidence · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md#v212-zoster) · [Incidence of confirmed zoster in the solid tumor population](EVIDENCE.md#v212-cancer-illness)
+
+Shared study labels · V212-001 · V212-011
+
+**Shared trial** — Random assignment addresses an average vaccine effect. The association of a measured response with subsequent illness is a second analysis, subject to selection and variation in the assay.
+
+**Limits** — The early subunit vaccine study, the inactivated vaccine trials and the recombinant vaccine trial enrolled different people. Their assay scales and populations differ.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Inactivated varicella-zoster virus vaccine](DICTIONARY.md#pt.inactivated-vzv-vaccine) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot) · [Correlate of protection analysis](DICTIONARY.md#da.correlate-of-protection-analysis)
+
+Related questions · [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Timing of reactivation](#zoster-order)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="zoster-order"></a>
+### Timing of reactivation
+
+**Did the immune response precede the episode or follow it?**
+
+**HOST** — In one marrow transplant series, T-cell proliferation was undetectable in 12 people tested before reactivation. Average responses were greater later in recovery.
+
+Evidence · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7)
+
+**PATHOGEN** — Among 14 tested after day 100, five of eight with a response had evidence of prior or concurrent reactivation, compared with none of six without a response. A separate trial analyzed repeated measurements.
+
+Evidence · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
+
+Shared study labels · Hata 2002 · WILSON-BMT
+
+**Shared cohort** — A response measured after illness can reflect that illness. A time-varying analysis and a comparison using a single late sample have different interpretations.
+
+**Limits** — The series is small and includes subclinical detections. The abstract does not give a complete timeline or distinguish transplant types.
+
+Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Subclinical reactivation (detection only)](DICTIONARY.md#ev.subclinical-reactivation) · [Lymphocyte proliferation stimulation index](DICTIONARY.md#hm.t-cell-proliferation-index) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
+
+Related questions · [Vaccine effect and immune markers](#zoster-comparisons) · [Recall after transplantation](#zoster-recall) · [Revaccination after transplantation](#post-transplant-recall)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 
@@ -3360,7 +3470,32 @@ Shared study labels · SHINGLES-PREVENTION
 
 Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Postherpetic neuralgia](DICTIONARY.md#ev.postherpetic-neuralgia)
 
-Related questions · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence) · [Hepatitis B memory across decades](#hepb-decades)
+Related questions · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence) · [Hepatitis B memory across decades](#hepb-decades) · [Immune recall across older age groups](#zoster-older)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="zoster-older"></a>
+### Immune recall across older age groups
+
+**Do the antibody, cellular and clinical estimates cover the same older adults?**
+
+**HOST** — The antibody study sampled two trials. The CD4 study selected 466 people in three countries from ZOE-50 alone. A separate small study compared responding cell lineages with the naive and memory populations present before vaccination.
+
+Evidence · [Antibody response to the recombinant vaccine in older adults](EVIDENCE.md#zoe-older-antibody) · [Response of antigen-specific CD4 cells over time](EVIDENCE.md#zoe-older-cells) · [Peak CD4 clonotypes matched to earlier naive and memory populations](EVIDENCE.md#zoe-clones)
+
+**PATHOGEN** — ZOE-50 recorded 6 vs 210 cases in its primary analysis. ZOE-70 recorded 23 vs 223. A separate pooled comparison of adults aged 70 or older includes participants from both trials.
+
+Evidence · [First confirmed zoster in the modified vaccinated cohort](EVIDENCE.md#zoe-fifty) · [First zoster episode in the trial enrolling adults aged 70 or older](EVIDENCE.md#zoe-seventy)
+
+Shared study labels · ZOE-50
+
+**Shared trial** — An age threshold in the study title does not make the groups mutually exclusive in age. The clinical trials had separate participants, while the immune reports reuse their samples.
+
+**Limits** — The data do not pair protection with a response threshold in individuals. The clonal study selected responders and cannot explain the clinical contrast by itself.
+
+Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md#pt.recombinant-zoster-vaccine) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
+
+Related questions · [Recall in older adults](#zoster-age) · [Counting vaccine responders](#zoster-responders) · [Timing of reactivation](#zoster-order)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 

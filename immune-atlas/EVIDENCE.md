@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-399 HOST · 341 PATHOGEN · 78 CONTEXT
+413 HOST · 354 PATHOGEN · 80 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -110,7 +110,9 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Filaggrin and the sk
 
 Registry results · Secondary anti-gE concentrations, Month 2 class and denominators
 
-Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-h1)
 
@@ -130,7 +132,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
 Prior full-text extraction · Statistical analyses and Table 5, auto-HSCT, notes b and d
 
-Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-h6)
 
@@ -150,7 +152,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
 Prior indexed extraction · Statistical Analysis, p 27, proliferation and zoster results, pp 30–31
 
-Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-h7)
 
@@ -8148,6 +8150,286 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#barrier-granada)
 
+<a id="zoe-cells"></a>
+### zoe-cells · Median activated CD4 cells per million CD4 cells
+
+**Medians were 77.9 vs 34.0 at baseline, 12,365.5 vs 3,294.2 at one month and 3,466.0 vs 1,519.6 at 24 months.** Month 1 IQR 3,591.1–21,624.6 vs 1,017.1–11,135.7.
+
+- Randomized placebo-controlled trial with nested immune assessments · Adults undergoing autologous stem cell transplantation · Peripheral blood
+- Index · Vaccination · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Age groups among recombinant vaccine recipients
+- Denominator — Ages 18–49 vs 50 or older. Baseline 16 vs 31, month 1 16 vs 35, month 24 10 vs 20.
+- Window — Before vaccination and 1 and 24 months after the second dose
+- Limits — The count required at least two markers. Contributing participants varied by visit. The responder analysis also needs a reference measurement and uses smaller groups.
+
+[Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
+
+Article and tables · Supplementary Table 2, age strata and CD4 frequency columns
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-cells)
+
+<a id="zoe-cell-response"></a>
+### zoe-cell-response · Meeting the trial’s fold-rise criterion for activated CD4 cells
+
+**At one month, 14/14 vs 25/28 met the definition. At 24 months, 7/7 vs 10/17 did.** 95% CI 76.8–100% vs 71.8–97.7% at month 1 and 59.0–100% vs 32.9–81.6% at month 24.
+
+- Randomized placebo-controlled trial with nested immune assessments · Adults undergoing autologous stem cell transplantation · Peripheral blood
+- Index · Vaccination · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Vaccine recipients aged 18–49 vs 50 or older
+- Denominator — 14 vs 28 at month 1 and 7 vs 17 at month 24 with an evaluable response
+- Window — 1 and 24 months after the second dose
+- Limits — A response is a change relative to baseline or a minimum reference. The seven of seven at month 24 say little about those no longer measured.
+
+[Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
+
+Article and tables · Supplementary Table 2, age strata and cellular response columns
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-cell-response)
+
+<a id="zoe-antibody-age"></a>
+### zoe-antibody-age · Antibody response by age and visit
+
+**At one month, 15/26 (57.7%) vs 40/56 (71.4%) reached the threshold. At 24 months, 3/13 (23.1%) vs 14/25 (56.0%) did.** 95% CI 36.9–76.6% vs 57.8–82.7% at month 1, 5.0–53.8% vs 34.9–75.6% at month 24.
+
+- Randomized placebo-controlled trial with nested immune assessments · Adults undergoing autologous stem cell transplantation · Serum
+- Index · Vaccination · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Ages 18–49 vs 50 or older among vaccine recipients
+- Denominator — 26 vs 56 evaluable vaccine recipients at month 1 and 13 vs 25 at month 24
+- Window — 1 and 24 months after the second dose
+- Limits — The threshold requires a fourfold increase relative to the starting level or a reference. A participant can have detectable antibody without meeting it.
+
+[Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
+
+Article and tables · Supplementary Table 1, humoral response by age
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-antibody-age)
+
+<a id="zoe-antibody-diagnosis"></a>
+### zoe-antibody-diagnosis · Antibody response by underlying diagnosis
+
+**32/226 (14.2%) vs 399/440 (90.7%) met the antibody response definition.** 95% CI 9.9–19.4% and 87.6–93.2%, respectively.
+
+- Randomized placebo-controlled trial with nested immune assessments · Adults undergoing autologous stem cell transplantation · Serum
+- Index · Vaccination · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Non-Hodgkin B-cell lymphoma vs multiple myeloma
+- Denominator — 226 evaluable vaccine recipients with B-cell lymphoma and 440 with myeloma
+- Window — One month after the second dose
+- Limits — The disease comparison was exploratory. Prior treatment differed between diagnoses. The cellular response data come from much smaller groups.
+
+[Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
+
+Article and tables · Supplementary Table 3, antibody response at one month
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-antibody-diagnosis)
+
+<a id="zoe-cell-diagnosis"></a>
+### zoe-cell-diagnosis · Cellular response by underlying diagnosis
+
+**12/12 vs 21/24 met the cellular response criterion at month 1. At month 24 the counts were 5/7 vs 9/13.** Month 1 95% CI 73.5–100% vs 67.6–97.3%. Month 24 29.0–96.3% vs 38.6–90.9%.
+
+- Randomized placebo-controlled trial with nested immune assessments · Adults undergoing autologous stem cell transplantation · Blood CD4 cells
+- Index · Vaccination · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Vaccine recipients with non-Hodgkin B-cell lymphoma vs multiple myeloma
+- Denominator — 12 vs 24 evaluable at one month. Seven vs 13 at 24 months.
+- Window — 1 and 24 months after the second dose
+- Limits — The 100% estimate comes from only 12 people. The tables do not show who also met the antibody criterion or later had zoster.
+
+[Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
+
+Article and tables · Supplementary Table 2, disease strata and cellular response columns
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-cell-diagnosis)
+
+<a id="transplant-early"></a>
+### transplant-early · Antibody concentrations and activated CD4 cells
+
+**The article reports higher antibody concentrations and frequencies of responding CD4 cells in all three active groups at the early visit. Both responses persisted to one year.** No numerical interval in the abstract.
+
+- Early four-arm randomized immunogenicity trial · Adults after an autologous transplant for a hematologic malignancy · Blood
+- Index · Vaccination · Vaccine probe · Multiple readouts · Blood or serum
+- Comparison — Each active group vs saline
+- Denominator — 121 randomized across three active regimens and saline
+- Window — One month after the last dose and follow-up through one year
+- Limits — The short trial measured immunogenicity. It cannot determine how often clinical disease would occur within each response group.
+
+[Stadtmauer 2014](SOURCES.md#25237196) · NCT00920218 · [PMID 25237196](https://pubmed.ncbi.nlm.nih.gov/25237196/)
+
+Abstract · Abstract, antibody and cellular results
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#transplant-early)
+
+<a id="transplant-early-igg"></a>
+### transplant-early-igg · Geometric mean binding antibody concentration
+
+**The geometric means were 29,192.9, 22,503.0 and 11,064.6 vs 406.0 mIU/mL.** 95% CI 11,004.7–77,442.1, 8,432.7–60,050.2, 4,361.2–28,071.8 and 244.2–674.9.
+
+- Early four-arm randomized immunogenicity trial · Adults after an autologous transplant for a hematologic malignancy · Serum
+- Index · Vaccination · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Three study regimens in registry order vs saline
+- Denominator — 29, 26 and 27 evaluable in the three active groups vs 26 placebo
+- Window — Month 4
+- Limits — The registry lists 108 evaluable people at this visit. The paper’s 121 randomized participants include people outside that denominator. No clinical threshold is implied.
+
+[Zoster phase 1/2](SOURCES.md#nct00920218) · NCT00920218 · [NCT00920218](https://clinicaltrials.gov/study/NCT00920218?tab=results)
+
+Registry results · Registry, antigen-specific antibody geometric means at month 4
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#transplant-early-igg)
+
+<a id="v212-titre"></a>
+### v212-titre · Geometric mean antibody response over time
+
+**Early estimated titers were 218.0 vs 107.9 assay units/mL. The fold-rise ratios were 2.02, 1.30 and 1.34 across the three visits.** 95% CI 1.53–2.67, 0.99–1.71 and 0.95–1.87.
+
+- Randomized vaccine trial with per-protocol immune assessments · Adults receiving autologous transplantation in the inactivated vaccine trial · Serum
+- Index · Vaccination · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Inactivated vaccine vs placebo, ratio of fold changes
+- Denominator — 377 vaccine vs 387 placebo at the early visit
+- Window — About 28 days after the last dose and at years 1 and 2
+- Limits — The later intervals include a ratio of one. This comparison concerns treatment groups. A separate model linked antibody measurements to later illness.
+
+[Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
+
+Prior full-text extraction · Table 1, autologous transplant columns
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#v212-titre)
+
+<a id="v212-spots"></a>
+### v212-spots · Geometric mean cellular response over time
+
+**Estimated early counts were 62.3 vs 11.5 spots per million cells. Fold-rise ratios were 5.41, 4.12 and 3.32 across the three visits.** 95% CI 3.60–8.12, 2.62–6.47 and 1.90–5.82.
+
+- Randomized vaccine trial with per-protocol immune assessments · Adults receiving autologous transplantation in the inactivated vaccine trial · Blood mononuclear cells
+- Index · Vaccination · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Inactivated vaccine vs placebo, ratio of fold changes
+- Denominator — 168 vaccine vs 171 placebo at the early visit
+- Window — About 28 days after the last dose and at years 1 and 2
+- Limits — The placebo group also changed relative to its baseline. Fold rise is distinct from an absolute increment or the proportion meeting a threshold.
+
+[Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
+
+Prior full-text extraction · Table 2, autologous transplant columns
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#v212-spots)
+
+<a id="v212-cancer-marker"></a>
+### v212-cancer-marker · Zoster hazard per log unit of the cellular response
+
+**Adjusted hazard ratios per log unit were 1.011 in solid tumors and 0.713 in hematologic malignancy.** 95% CI 0.63–1.61 and 0.54–0.94, respectively.
+
+- Exploratory marker analysis within a randomized trial · Adults with solid tumors on chemotherapy or hematologic malignancy, outside the transplant trial · Blood and clinical follow-up
+- Index · Vaccination · Response linked to later events · Clinical association · Blood with paired assessment
+- Comparison — Association within solid tumors and within hematologic malignancy
+- Denominator — In the early vaccine subset, 3 of 168 with solid tumors and 4 of 135 with blood cancers had subsequent zoster. Cox model counts unspecified.
+- Window — Immune measurements and subsequent follow-up
+- Limits — The strata have few observed events and different underlying conditions. The analysis does not show a difference between strata or establish a protective threshold.
+
+[Boeckh 2020](SOURCES.md#32665955) · V212-011 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
+
+Prior full-text extraction · Table 5, cellular measurement and zoster hazard, solid and hematologic columns
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#v212-cancer-marker)
+
+<a id="bmt-proliferation"></a>
+### bmt-proliferation · Proliferative response before and after transplantation recovery
+
+**None of the 12 tested before reactivation showed proliferation. The mean stimulation index was 1.0 at earlier and 12.0 at later visits.** SD 0.42 and 6.03. P = .003.
+
+- Longitudinal clinical series with antigen response testing · Bone marrow transplant recipients with post-transplant blood sampling · Blood T cells
+- Index · Immune reconstitution · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Earlier vs later after transplantation
+- Denominator — 12 tested before documented reactivation. The abstract omits the complete serial sample denominator.
+- Window — Before vs after day 100
+- Limits — The authors considered re-exposure as an explanation for recovery of a response. The abstract does not establish the event order for every participant.
+
+[Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
+
+Abstract · Abstract, proliferation by time since transplantation
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt-proliferation)
+
+<a id="zoe-older-antibody"></a>
+### zoe-older-antibody · Antibody response to the recombinant vaccine in older adults
+
+**97.8% vs 2.0% met the antibody response criterion. In vaccine recipients, geometric mean concentrations were 39.1 times baseline at one month and 8.3 times at 36 months.** The main text gives no interval for the response percentages.
+
+- Combined humoral subcohort of two randomized trials · Adults aged at least 50 in the ZOE-50 and ZOE-70 trials · Serum
+- Index · Vaccination · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 3,293 selected from the two trials. Protocol groups 1,457 vaccine and 1,479 placebo.
+- Window — One month after the second dose, with later follow-up
+- Limits — These participants came from both trials. A proportion meeting a criterion differs from a fold change in the group geometric mean.
+
+[Cunningham 2018](SOURCES.md#29529222) · ZOE-50-70-IMMUNE · [PMID 29529222](https://pubmed.ncbi.nlm.nih.gov/29529222/)
+
+Article and tables · Methods, subset selection. Table 1 and Results, humoral immunogenicity.
+
+Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-older-antibody)
+
+<a id="zoe-older-cells"></a>
+### zoe-older-cells · Response of antigen-specific CD4 cells over time
+
+**93.3% vs 0% met the cellular response criterion at one month. In vaccine recipients, the median frequency was 24.6 times baseline at month 1 and 7.9 times baseline at month 36.** No interval in the main text for the early response percentage.
+
+- Cellular subcohort of a randomized trial · Adults aged at least 50 in a three-country cellular subset of ZOE-50 · Peripheral blood
+- Index · Vaccination · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 466 selected in ZOE-50 alone. Protocol groups 212 vaccine and 218 placebo.
+- Window — One month after the second dose, then through month 36
+- Limits — This subset came from three countries in ZOE-50. The antibody group also included ZOE-70 participants. Follow-up availability changed over time.
+
+[Cunningham 2018](SOURCES.md#29529222) · ZOE-50 · [PMID 29529222](https://pubmed.ncbi.nlm.nih.gov/29529222/)
+
+Article and tables · Study design, Table 1 and Results, cellular immunogenicity.
+
+Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-older-cells)
+
+<a id="zoe-clones"></a>
+### zoe-clones · Peak CD4 clonotypes matched to earlier naive and memory populations
+
+**Median numbers matched to naive cells were 75.3 vs 11 and to memory cells 43 vs 24. The reported naive-to-memory ratios were 2.04 vs 0.56.** P = .01 for naive matches, .10 for memory matches and .04 for the ratio.
+
+- Selected participants from a vaccine comparison · Adults aged 50–59 or 70–85 with prior varicella exposure and a measurable cellular response · Blood CD4 cells
+- Index · Vaccination · Vaccine probe · Clonal composition · Blood or serum
+- Comparison — Recombinant vs live zoster vaccine
+- Denominator — 10 recombinant and 5 live vaccine recipients in the matching analysis, from 16 and 5 studied
+- Window — Baseline repertoires compared with the peak response 30 days after the last dose
+- Limits — Sequence similarity suggests a cellular origin. It does not directly trace each lineage. Selection required proliferation and just 15 people contributed to matching.
+
+[Laing 2023](SOURCES.md#37788096) · LAING-REPERTOIRE · [PMID 37788096](https://pubmed.ncbi.nlm.nih.gov/37788096/)
+
+Article results and figures · Figure 2B and legend, matching to baseline repertoires
+
+Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-clones)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -8308,7 +8590,7 @@ Prior full-text extraction · Primary endpoint and Table 2, modified vaccinated 
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
-Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-p1)
 
@@ -8328,7 +8610,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
 Prior indexed extraction · Results, clinical zoster and exclusions
 
-Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order)
 
 [Measurement index and dictionary terms](MEASURES.md#p04-p10)
 
@@ -15120,6 +15402,276 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events 
 
 [Measurement index and dictionary terms](MEASURES.md#ad-meta-eight)
 
+<a id="zoe-diagnosis"></a>
+### zoe-diagnosis · First confirmed zoster by underlying diagnosis
+
+**In non-Hodgkin B-cell lymphoma, 19 vs 45 had zoster, estimated efficacy 60.46%. In myeloma, 22 vs 69 had zoster, estimated efficacy 72.35%.** 95% CI 31.02–78.16% and 54.76–83.71%, respectively.
+
+- Randomized placebo-controlled trial with nested immune assessments · Adults undergoing autologous stem cell transplantation · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Vaccine vs placebo within diagnosis
+- Denominator — B-cell lymphoma 237 vs 244. Myeloma 472 vs 465.
+- Window — Modified efficacy period starting one month after the second dose
+- Limits — These exploratory subgroup estimates have overlapping intervals. They do not test whether an individual cellular or antibody response predicts the outcome.
+
+[Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
+
+Article and tables · Table 2, myeloma and non-Hodgkin B-cell lymphoma rows
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-diagnosis)
+
+<a id="zoe-all"></a>
+### zoe-all · First confirmed case in all vaccine or placebo recipients
+
+**70 vs 172 cases. Rates 34.7 vs 95.6 per 1,000 person-years. Incidence rate ratio 0.36.** 95% CI 0.27–0.48.
+
+- Randomized placebo-controlled efficacy trial · Adults receiving their own blood-forming cells after treatment · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 922 vs 924 treated, with 2,017.5 vs 1,798.8 person-years
+- Window — Observation from the first dose
+- Limits — The main analysis excluded 111 without a second dose, 12 with early zoster and 2 with a product error. It also starts later. The counts in the two analyses overlap.
+
+[Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
+
+Prior full-text extraction · Figure 1, participant flow. Table 2, total vaccinated cohort.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-all)
+
+<a id="zoe-neuralgia"></a>
+### zoe-neuralgia · Postherpetic neuralgia and other complications
+
+**1 vs 9 people developed postherpetic neuralgia. The incidence rate ratio was 0.11. For other complications, 3 vs 13 people, the ratio was 0.22.** 95% CI 0.00–0.78 and 0.04–0.81, respectively. Lower bound as printed.
+
+- Randomized placebo-controlled efficacy trial · Adults receiving their own blood-forming cells after treatment · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Organ complication · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 870 vs 851 in the modified vaccinated cohort
+- Window — Follow-up of the main efficacy population
+- Limits — These comparisons use the full efficacy denominator. They combine effects on developing zoster and on developing complications after an episode.
+
+[Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
+
+Prior full-text extraction · Results, secondary clinical outcomes following the primary efficacy table
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-neuralgia)
+
+<a id="zoe-admissions"></a>
+### zoe-admissions · Hospitalizations related to zoster
+
+**1.1 vs 7.1 hospitalizations per 1,000 person-years. Hazard ratio 0.15.** 95% CI 0.03–0.68. P = .01.
+
+- Randomized placebo-controlled efficacy trial · Adults receiving their own blood-forming cells after treatment · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Health care use · Defined study endpoint · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 870 vs 851 in the modified vaccinated cohort
+- Window — Follow-up of the main efficacy population
+- Limits — The text supplies rates. It does not give separate admission counts for this contrast. The denominator includes participants who never developed zoster.
+
+[Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
+
+Prior full-text extraction · Results, hospitalization rate and hazard ratio
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-admissions)
+
+<a id="zoe-background"></a>
+### zoe-background · First zoster episode by recorded duration of antiviral prophylaxis
+
+**Incidence rate ratios were 0.27 without prophylaxis and 0.28 for up to 60 days. The longer-duration stratum contained 353 of 1,721 people.** 95% CI 0.17–0.43 and 0.12–0.56. The paper describes the longer-duration contrast as inconclusive.
+
+- Randomized placebo-controlled efficacy trial · Adults receiving their own blood-forming cells after treatment · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Observational groups
+- Comparison — Recombinant vaccine vs placebo within observed exposure groups
+- Denominator — Without prophylaxis 454 vs 426, up to 60 days 226 vs 262, longer 190 vs 163
+- Window — Prophylaxis from one month after the second dose to study end
+- Limits — Actual duration was a post-randomization characteristic. The article prints 20.0% for the last stratum. Dividing 353 by 1,721 gives 20.5% after rounding.
+
+[Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
+
+Prior full-text extraction · Table 1, antiviral duration. Results, participant characteristics and post hoc analyses.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-background)
+
+<a id="zoe-serious"></a>
+### zoe-serious · Serious reports under selected zoster terms
+
+**1 vs 5 people had the general zoster term and 1 vs 10 the disseminated skin term. The two neurologic terms each affected 0 vs 1.** Counts only. The number of distinct people across terms cannot be inferred.
+
+- Randomized placebo-controlled efficacy trial · Adults receiving their own blood-forming cells after treatment · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Serious or severe illness · Trial adverse event · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 922 vs 924 in the registry safety population
+- Window — Serious adverse events through one year after the last dose
+- Limits — Serious reports follow a different clock and classification rule from confirmed efficacy cases. The rows can describe overlapping people and episodes.
+
+[ZOE-HSCT](SOURCES.md#nct01610414) · ZOE-HSCT · [NCT01610414](https://clinicaltrials.gov/study/NCT01610414?tab=results)
+
+Registry results · Registry, serious adverse events, four terms beginning with herpes zoster
+
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-serious)
+
+<a id="zoe-course"></a>
+### zoe-course · Pain and hospital care after zoster in placebo recipients
+
+**20 people were hospitalized for zoster. Median duration of clinically significant pain was 30 days. Estimated persistence beyond three months was 21.8%.** Median duration 95% CI 22–36 days. 37.2% censored in the pain analysis.
+
+- Post hoc follow-up of cases from the trial placebo group · Placebo recipients with confirmed zoster following an autologous transplant · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Course after diagnosis · Clinical assessment · Viral · Course in diagnosed cases · Within a randomized group
+- Comparison — Course among cases without a vaccine comparison
+- Denominator — 172 confirmed cases in the transplant placebo group. Pain analysis censored 64 participants.
+- Window — Pain after the episode, including persistence past three months
+- Limits — The 172 cases match the broader placebo count, exceeding the 135 in the primary efficacy population. Persistent pain here is defined within cases.
+
+[Curran 2022](SOURCES.md#36322332) · ZOE-HSCT · [PMID 36322332](https://pubmed.ncbi.nlm.nih.gov/36322332/)
+
+Article and tables · Results following Table 3, and Table 6, duration of pain
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-course)
+
+<a id="zoe-donor"></a>
+### zoe-donor · Zoster after allogeneic transplantation
+
+**43 episodes were reported, 26 in the vaccinated group, 7 in the unvaccinated group and 10 with unknown status. Reported relative risk for two doses vs none was 0.90.** 95% CI 0.75–1.07. P = .22.
+
+- Retrospective registry and clinical record study · Adults after transplantation of cells from a donor at a Toronto center · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Records, registry or codes · Viral · Care after immune reconstitution · Observational groups
+- Comparison — Vaccination recorded in clinical care vs none
+- Denominator — 445 people. 263 received at least one dose, 70 none and 112 had unknown status.
+- Window — Months 12–36 after transplantation, with earlier censoring
+- Limits — The abstract repeats 263 for both any dose and two doses. The risk estimate accounts for follow-up. It cannot be reproduced by dividing the crude proportions. Care was not randomized.
+
+[Hall 2026](SOURCES.md#41167523) · TORONTO-ALLO-HCT · [PMID 41167523](https://pubmed.ncbi.nlm.nih.gov/41167523/)
+
+Abstract · Abstract, cohort, follow-up and vaccination analysis
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-donor)
+
+<a id="v212-zoster"></a>
+### v212-zoster · First confirmed zoster in the main efficacy comparison
+
+**42 vs 113 confirmed cases, 32.9 vs 91.9 per 1,000 person-years. Estimated efficacy 63.8%.** 95% CI 48.4–74.6%. The model accounted for age and planned prophylaxis.
+
+- Randomized vaccine trial with per-protocol immune assessments · Adults receiving autologous transplantation in the inactivated vaccine trial · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Inactivated vaccine vs placebo
+- Denominator — 538 vaccine vs 535 placebo after exclusions. The smaller additional vaccine group was outside this comparison.
+- Window — Mean follow-up 2.4 vs 2.3 years
+- Limits — The trial excluded 51 participants from these two groups who did not undergo transplantation or vaccination. The immune subsets are smaller again.
+
+[Winston 2018](SOURCES.md#29856344) · V212-001 · [PMID 29856344](https://pubmed.ncbi.nlm.nih.gov/29856344/)
+
+Abstract · Abstract, efficacy population and confirmed cases
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#v212-zoster)
+
+<a id="v212-cancer-illness"></a>
+### v212-cancer-illness · Incidence of confirmed zoster in the solid tumor population
+
+**6.737 vs 18.457 cases per 1,000 person-years. The age-adjusted efficacy estimate was 63.6%.** Prespecified 97.5% CI 36.4–79.1% for efficacy.
+
+- Randomized placebo-controlled efficacy trial · Adults receiving chemotherapy for solid tumors · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Inactivated vaccine vs placebo
+- Denominator — 1,328 vs 1,350 people in the posted primary outcome
+- Window — Up to approximately five years
+- Limits — The registry primary outcome covers solid tumors only. The marker report also describes a hematologic group. These estimates cannot be used interchangeably.
+
+[V212-011](SOURCES.md#nct01254630) · V212-011 · [NCT01254630](https://clinicaltrials.gov/study/NCT01254630?tab=results)
+
+Registry results · Registry, primary outcome, solid tumor groups and efficacy analysis
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+[Measurement index and dictionary terms](MEASURES.md#v212-cancer-illness)
+
+<a id="bmt-reactivation"></a>
+### bmt-reactivation · Clinical or subclinical reactivation and a later response measurement
+
+**5 of 8 with a detectable response had a recorded reactivation, compared with 0 of 6 without a detectable response.** No interval or comparative test reported for these 14.
+
+- Longitudinal clinical series with antigen response testing · Bone marrow transplant recipients with post-transplant blood sampling · Clinical follow-up and peripheral blood
+- Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Marker-defined groups
+- Comparison — Detectable vs undetectable cellular response at the later assessment
+- Denominator — 37 tested for viral detection. Fourteen assessed after day 100 in the comparison.
+- Window — After day 100, with history of reactivation
+- Limits — The assay may have followed reactivation. This comparison cannot establish that a preexisting response predicted an episode. The transplant type was unspecified.
+
+[Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
+
+Abstract · Abstract, reactivation among people assessed after day 100
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt-reactivation)
+
+<a id="zoe-fifty"></a>
+### zoe-fifty · First confirmed zoster in the modified vaccinated cohort
+
+**6 vs 210 confirmed cases, 0.3 vs 9.1 per 1,000 person-years. Efficacy 97.2%.** 95% CI 93.7–99.0%. P &lt; .001.
+
+- Randomized placebo-controlled trial · Adults aged at least 50 in the main ZOE-50 clinical analysis · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 7,344 vs 7,415 in the primary analysis. The report also describes 7,698 vs 7,713 in the broader population.
+- Window — Mean follow-up 3.2 years
+- Limits — The posted efficacy denominator is smaller than the total evaluable population in the abstract. Immune measurements were made in selected subsets.
+
+[Lal 2015](SOURCES.md#25916341) · ZOE-50 · [PMID 25916341](https://pubmed.ncbi.nlm.nih.gov/25916341/)
+
+Abstract and registry results · Abstract, results. NCT01165177, first outcome, overall age groups.
+
+Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-fifty)
+
+<a id="zoe-seventy"></a>
+### zoe-seventy · First zoster episode in the trial enrolling adults aged 70 or older
+
+**23 vs 223 confirmed cases, 0.9 vs 9.2 per 1,000 person-years. Efficacy 89.8%.** 95% CI 84.2–93.7%. P &lt; .001.
+
+- Randomized placebo-controlled trial · Adults aged at least 70 in the ZOE-70 trial · Clinical follow-up
+- Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Recombinant vaccine vs placebo
+- Denominator — 6,541 vs 6,622 in the primary analysis. The broader population included 6,950 per group.
+- Window — Mean follow-up 3.7 years
+- Limits — The article also pools people aged 70 or older from both trials. This row uses ZOE-70 alone. Comparing it with ZOE-50 does not isolate an age effect.
+
+[Cunningham 2016](SOURCES.md#27626517) · ZOE-70 · [PMID 27626517](https://pubmed.ncbi.nlm.nih.gov/27626517/)
+
+Abstract and registry results · Abstract, ZOE-70 results. NCT01165229, first outcome, overall age groups.
+
+Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-seventy)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -16703,3 +17255,45 @@ Article results and figures · Figure 1a–b and corresponding results, concentr
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
 [Measurement index and dictionary terms](MEASURES.md#scn-plasma)
+
+<a id="zoe-sets"></a>
+### zoe-sets · Who contributed to the different analyses?
+
+**1,721 were eligible for the main efficacy analysis. The protocol antibody group had 158 people, including 114 in the cellular group.** Counts. Assay availability differed further by visit.
+
+- Randomized placebo-controlled trial with nested immune assessments · Adults undergoing autologous stem cell transplantation · Enrollment and blood sampling
+- Index · Vaccination · Clinical decision or exposure · Whole person
+- Comparison — Clinical follow-up and immune analysis populations
+- Denominator — 1,846 vaccinated participants, 922 active and 924 placebo
+- Window — From the first vaccination through follow-up
+- Limits — The disease-specific antibody analysis used a larger collection from the efficacy population. The 158-person group is not the denominator for every antibody estimate.
+
+[Stadtmauer 2021](SOURCES.md#34406911) · ZOE-HSCT · [PMID 34406911](https://pubmed.ncbi.nlm.nih.gov/34406911/)
+
+Article and tables · Study population and Table 1, with methods for disease-specific analyses
+
+Questions · [Counting vaccine responders](ATLAS.md#zoster-responders) · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-sets)
+
+<a id="zoe-review"></a>
+### zoe-review · Laboratory and committee confirmation among cases
+
+**83.7% of cases were confirmed by PCR and 16.3% by the adjudication committee.** No arm-specific breakdown of the confirmation method in the review summary.
+
+- Randomized placebo-controlled efficacy trial · Adults receiving their own blood-forming cells after treatment · Clinical follow-up
+- Index · Vaccination · Clinical course · Clinical follow-up
+- Comparison — Two routes to a confirmed endpoint
+- Denominator — 184 cases across both treatment groups in the primary efficacy set
+- Window — From 30 days after dose two
+- Limits — These are the 49 plus 135 primary cases. The two routes to confirmation do not constitute two independent case series.
+
+[ZOE-HSCT](SOURCES.md#nct01610414) · ZOE-HSCT · [NCT01610414](https://clinicaltrials.gov/study/NCT01610414?tab=results)
+
+Regulatory review · FDA clinical review, efficacy summary for Zoster-002, paragraph on 184 confirmed cases
+
+> Catalog note · The FDA clinical review of this trial gives the split between laboratory and committee confirmation. The register supplies immune and safety counts.
+
+Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
+
+[Measurement index and dictionary terms](MEASURES.md#zoe-review)

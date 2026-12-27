@@ -817,3 +817,32 @@ ad-bioday	-	-	Skin	Burden or frequency	Records, registry or codes	Broad infectio
 ad-records	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 ad-meta-mono	-	-	Skin	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
 ad-meta-eight	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+zoe-sets	-	Clinical decision or exposure	Whole person	-	-	-	-	-
+zoe-cells	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+zoe-cell-response	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+zoe-antibody-age	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+zoe-antibody-diagnosis	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+zoe-cell-diagnosis	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+zoe-diagnosis	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+zoe-all	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+zoe-review	-	Clinical course	Clinical follow-up	-	-	-	-	-
+zoe-neuralgia	-	-	Clinical follow-up	Organ complication	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+zoe-admissions	-	-	Clinical follow-up	Health care use	Defined study endpoint	Viral	Assigned prevention or vaccine	Randomized groups
+zoe-background	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Observational groups
+zoe-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Viral	Assigned prevention or vaccine	Randomized groups
+zoe-course	-	-	Clinical follow-up	Course after diagnosis	Clinical assessment	Viral	Course in diagnosed cases	Within a randomized group
+zoe-donor	-	-	Clinical follow-up	Reactivation	Records, registry or codes	Viral	Care after immune reconstitution	Observational groups
+transplant-early	Vaccine probe	Multiple readouts	Blood or serum	-	-	-	-	-
+transplant-early-igg	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+v212-titre	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+v212-spots	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+v212-zoster	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+v212-cancer-marker	Response linked to later events	Clinical association	Blood with paired assessment	-	-	-	-	-
+v212-cancer-illness	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+bmt-proliferation	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+bmt-reactivation	-	-	Clinical follow-up	Reactivation	Clinical and laboratory criteria	Viral	Care after immune reconstitution	Marker-defined groups
+zoe-older-antibody	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+zoe-older-cells	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+zoe-fifty	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+zoe-seventy	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+zoe-clones	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-

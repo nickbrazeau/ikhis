@@ -385,5 +385,19 @@
       "ad-pool-severe",
       "adrn-intact"
     ]
+  },
+  {
+    "id": "zoster-cases",
+    "name": "Pain after shingles in a transplant recipient",
+    "entry": "zoster-populations",
+    "start": "Start with the course among people who developed zoster. For registry safety reporting, each serious term is counted separately.",
+    "reading": "The placebo case report includes more people than the primary efficacy analysis. The trial’s blood measurements cover a smaller subset again. The published tables do not connect these outcomes person by person.",
+    "observations": [
+      "zoe-course",
+      "P04-P1",
+      "zoe-all",
+      "zoe-serious",
+      "zoe-antibody-age"
+    ]
   }
 ]
