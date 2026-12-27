@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-215 questions across 12 families · 1195 observations · 647 source records · 953 terms
+219 questions across 12 families · 1219 observations · 651 source records · 960 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 647 source records, 211 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 651 source records, 211 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -22,8 +22,8 @@ Of the 647 source records, 211 rely on abstracts alone. Shared study populations
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
-| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Two vaccine probes during treatment](#tralo-vaccines) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
@@ -3718,7 +3718,7 @@ Shared study labels · ERASMUS-TAC
 
 Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Mycophenolate mofetil](DICTIONARY.md#drug.mmf) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Mycophenolic acid](DICTIONARY.md#drug.mpa) · [Tetanus toxoid vaccination](DICTIONARY.md#pt.tetanus) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody) · [Antibiotic use](DICTIONARY.md#ev.antibiotic-use) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
 
-Related questions · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [Antibody response and inflammatory disease](#methotrexate-response) · [Costimulation after kidney transplant](#transplant-costimulation)
+Related questions · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [Antibody response and inflammatory disease](#methotrexate-response) · [Costimulation after kidney transplant](#transplant-costimulation) · [A cell count, a first response and recall](#transplant-probes) · [Antibodies against the graft](#transplant-dsa)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -3746,6 +3746,83 @@ Follow-up · [Antibiotics may precede the vaccine result](FOLLOWUP.md#tac-use-wi
 Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Mycophenolate mofetil](DICTIONARY.md#drug.mmf) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Response to either of two vaccines](DICTIONARY.md#read.paired-vaccines) · [Antibiotic use](DICTIONARY.md#ev.antibiotic-use) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
 
 Related questions · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Antibody results before a diagnosis](#dialysis-followup) · [Cell response and later disease](#transplant-response)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="transplant-dsa"></a>
+### Antibodies against the graft
+
+**How does restricting analysis to people still on treatment change the apparent antibody difference?**
+
+**HOST** — The numerical ordering of new donor-specific antibody detection reversed between all evaluable recipients and those still receiving study treatment. Neither contrast established a clear difference. Drug discontinuation differed between arms.
+
+Evidence · [Antibody against donor HLA at two years](EVIDENCE.md#transform-dsa) · [New donor-specific antibodies among all evaluable recipients](EVIDENCE.md#transform-new) · [New donor-specific antibodies in those remaining on treatment](EVIDENCE.md#transform-on)
+
+**PATHOGEN** — In the first year fewer viral events but more fungal events were reported under the everolimus combination. The bacterial comparison was uncertain.
+
+Evidence · [Any infection recorded as an adverse event](EVIDENCE.md#transform-all) · [Bacterial infection in adverse event reports](EVIDENCE.md#transform-bacterial) · [Fungal infection in adverse event reports](EVIDENCE.md#transform-fungal) · [Viral infection in adverse event reports](EVIDENCE.md#transform-viral)
+
+Supporting context · [Study drug discontinuation after an adverse event or infection](EVIDENCE.md#transform-stop)
+
+Shared study labels · TRANSFORM
+
+**Shared trial** — A broad infection count can hide differences across its components. Donor recognition and recognition of infectious agents also concern different targets.
+
+**Limits** — This trial changed two components of maintenance therapy. The antibody subsets at two years were much smaller than the safety population. The results cannot assign the earlier infections to the later antibody findings.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Everolimus](DICTIONARY.md#drug.everolimus) · [Mycophenolic acid](DICTIONARY.md#drug.mpa) · [Donor-specific antibody](DICTIONARY.md#read.dsa) · [Treatment discontinuation after an adverse event](DICTIONARY.md#read.stop) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+
+Related questions · [One trial, several CMV definitions](#transplant-reporting) · [Costimulation after kidney transplant](#transplant-costimulation) · [Vaccine responses after kidney transplantation](#graft-antibodies)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="transplant-reporting"></a>
+### One trial, several CMV definitions
+
+**How does the count change when the same recipients contribute to different CMV reporting forms?**
+
+**HOST** — The TRANSFORM trial assessed new donor-specific antibodies in a subset. Results depend on who provided paired samples and who remained on treatment.
+
+Evidence · [New donor-specific antibodies among all evaluable recipients](EVIDENCE.md#transform-new) · [New donor-specific antibodies in those remaining on treatment](EVIDENCE.md#transform-on)
+
+**PATHOGEN** — In year one, general safety reports recorded 36 and 135 CMV infections. Dedicated forms recorded 82 and 203. The syndrome percentages among those with clinical signs use smaller denominators.
+
+Evidence · [CMV as a recorded adverse event](EVIDENCE.md#transform-cmv-ae) · [Any CMV infection on the dedicated form](EVIDENCE.md#transform-cmv-form) · [CMV syndrome among people with clinical signs](EVIDENCE.md#transform-syndrome) · [CMV disease among people undergoing biopsy](EVIDENCE.md#transform-biopsy) · [CMV infection as a preferred safety term at two years](EVIDENCE.md#transform-cmv-term) · [Clinical signs of CMV in the two-year registry results](EVIDENCE.md#transform-cmv-signs) · [CMV syndrome among all treated recipients at two years](EVIDENCE.md#transform-cmv-syndrome)
+
+Shared study labels · TRANSFORM
+
+**Shared trial** — Separate what was sought, who was tested, and who entered the denominator. The two-year registry count for clinical signs also appears in the publication.
+
+**Limits** — Do not sum overlapping reports. Some percentages in the article narrative differ from its preferred-term table. Neither the antibody assay nor any one viral event represents overall graft health.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Everolimus](DICTIONARY.md#drug.everolimus) · [Mycophenolic acid](DICTIONARY.md#drug.mpa) · [Donor-specific antibody](DICTIONARY.md#read.dsa) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV syndrome](DICTIONARY.md#event.cmv-syndrome)
+
+Related questions · [Antibodies against the graft](#transplant-dsa) · [A cell count, a first response and recall](#transplant-probes) · [A cellular test in a clinical decision](#cmv-strategy) · [A treatment name across three transplant studies](#graft-regimen) · [Detection and injury in the graft](#bk-organ)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="bk-organ"></a>
+### Detection and injury in the graft
+
+**Does a difference in BK virus detection extend to biopsy-confirmed organ injury?**
+
+**HOST** — The antibody comparison after transplantation addressed recognition of donor antigens. The trial could assess new antibodies at two years in 430 recipients.
+
+Evidence · [New donor-specific antibodies among all evaluable recipients](EVIDENCE.md#transform-new)
+
+**PATHOGEN** — In the first year, there were fewer detections in blood or urine on the everolimus regimen. Biopsy-confirmed nephropathy was rarer. Its interval included no treatment difference.
+
+Evidence · [BK virus in urine or blood](EVIDENCE.md#transform-bk-urine) · [BK virus in blood](EVIDENCE.md#transform-bk-blood) · [Biopsy-confirmed BK nephropathy](EVIDENCE.md#transform-bk-organ) · [Any BK virus infection at two years](EVIDENCE.md#transform-bk-any) · [BK virus infection with organ involvement at two years](EVIDENCE.md#transform-bk-signs)
+
+Shared study labels · TRANSFORM
+
+**Shared trial** — A positive blood or urine measurement and a diagnosis in a biopsy describe different events. The antibody assessment asks about the graft as the target of a host response.
+
+**Limits** — Only a subset had paired antibody data. None of these comparisons links donor-specific antibody to individual viral findings or establishes the cause of graft injury.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Everolimus](DICTIONARY.md#drug.everolimus) · [Mycophenolic acid](DICTIONARY.md#drug.mpa) · [Donor-specific antibody](DICTIONARY.md#read.dsa) · [BK polyomavirus](DICTIONARY.md#og.bk) · [BK virus nephropathy](DICTIONARY.md#event.bk-kidney) · [Kidney](DICTIONARY.md#site.kidney)
+
+Related questions · [One trial, several CMV definitions](#transplant-reporting) · [Antibodies against the graft](#transplant-dsa) · [A cell count, a first response and recall](#transplant-probes)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -4478,6 +4555,29 @@ Follow-up · [Influenza after the Cambridge vaccine assessment](FOLLOWUP.md#srl-
 Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Sirolimus](DICTIONARY.md#drug.sirolimus) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Ciclosporin](DICTIONARY.md#drug.ciclosporin) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Antibody at or above a set threshold](DICTIONARY.md#hm.antibody-threshold-attainment) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Influenza](DICTIONARY.md#event.influenza)
 
 Related questions · [When does the booster comparison start?](#organ-booster) · [Vaccine responses after an organ transplant](#organ-flu) · [A treatment name across three transplant studies](#graft-regimen) · [Vaccine responses after kidney transplantation](#graft-antibodies)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="transplant-probes"></a>
+### A cell count, a first response and recall
+
+**Do primary antibody production, recall and cellular activity change together in kidney recipients?**
+
+**HOST** — In Amsterdam, one group had particularly low B-cell counts even with similar total lymphocyte counts. Recipients taking everolimus had a measurable tetanus antibody rise, yet changes in cytokine-producing cells were smaller than in controls.
+
+Evidence · [Absolute B-cell count in the vaccine substudy](EVIDENCE.md#amc-b) · [Antibody change after immunocyanin vaccination](EVIDENCE.md#amc-primary) · [Tetanus antibody change in the vaccine substudy](EVIDENCE.md#amc-tt) · [Cytokine-producing blood cells in the tetanus recall assessment](EVIDENCE.md#amc-tt-cells) · [Tetanus antibody response on maintenance therapy](EVIDENCE.md#tac-tetanus)
+
+**PATHOGEN** — The larger TRANSFORM trial reported fewer viral events with an everolimus combination. The interval for biopsy-confirmed BK nephropathy included no difference.
+
+Evidence · [Any infection recorded as an adverse event](EVIDENCE.md#transform-all) · [Viral infection in adverse event reports](EVIDENCE.md#transform-viral) · [Biopsy-confirmed BK nephropathy](EVIDENCE.md#transform-bk-organ)
+
+**Related observations** — A small vaccine study distinguishes primary and recall responses. The larger clinical trial asks about outcomes during different combinations of maintenance treatment.
+
+**Limits** — The Amsterdam substudy used different accompanying treatment than TRANSFORM. Neither tetanus antibody nor circulating B-cell number was tested as a predictor of BK nephropathy in these comparisons.
+
+Dictionary · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Everolimus](DICTIONARY.md#drug.everolimus) · [Mycophenolic acid](DICTIONARY.md#drug.mpa) · [Ciclosporin](DICTIONARY.md#drug.ciclosporin) · [Tetanus toxoid vaccination](DICTIONARY.md#pt.tetanus) · [Vaccination with a new antigen](DICTIONARY.md#pt.new-antigen-vaccination) · [B cell](DICTIONARY.md#cell.b) · [Antibody response to a vaccine probe](DICTIONARY.md#read.vaccine-antibody) · [Interferon gamma spots in a cellular assay](DICTIONARY.md#read.ifng-spot) · [BK virus nephropathy](DICTIONARY.md#event.bk-kidney)
+
+Related questions · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [One trial, several CMV definitions](#transplant-reporting)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 

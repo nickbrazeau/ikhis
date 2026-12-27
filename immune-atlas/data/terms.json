@@ -6676,5 +6676,80 @@
       "Combined vaccine response",
       "Response to at least one vaccine"
     ]
+  },
+  {
+    "id": "drug.everolimus",
+    "label": "Everolimus",
+    "definition": "An inhibitor of the mTOR signaling pathway. Kidney transplant studies evaluated it in combination with other maintenance treatments.",
+    "apart": "Several trial regimens also change exposure to a calcineurin inhibitor, so the contrast can involve more than replacing one drug.",
+    "type": "perturbation",
+    "aliases": [
+      "Everolimus maintenance therapy"
+    ]
+  },
+  {
+    "id": "read.dsa",
+    "label": "Donor-specific antibody",
+    "definition": "An antibody detected in a recipient that recognizes an antigen of the donor. Transplant studies often test for antibodies against donor HLA molecules.",
+    "apart": "An antibody found at a follow-up visit may have been present before transplantation. New detection requires a suitable baseline. Neither result diagnoses rejection on its own.",
+    "type": "host measurement",
+    "aliases": [
+      "Donor-specific HLA antibody",
+      "DSA",
+      "De novo donor-specific antibody",
+      "dnDSA"
+    ]
+  },
+  {
+    "id": "og.bk",
+    "label": "BK polyomavirus",
+    "definition": "A human polyomavirus identified in kidney transplant studies through urine, blood or tissue findings.",
+    "apart": "Detection in a sample and disease involving the graft have separate definitions.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "BK virus",
+      "BKV",
+      "BKPyV"
+    ]
+  },
+  {
+    "id": "event.bk",
+    "label": "BK virus event",
+    "definition": "A record of BK polyomavirus infection under a study’s reporting rules. Tests can be scheduled or prompted by clinical findings.",
+    "apart": "The number reported on a general adverse event form can differ from the count obtained by reviewing specific virology results.",
+    "type": "clinical event",
+    "aliases": [
+      "BK virus infection"
+    ]
+  },
+  {
+    "id": "event.bk-kidney",
+    "label": "BK virus nephropathy",
+    "definition": "Injury involving a kidney attributed to BK polyomavirus. These trials used biopsy findings to distinguish organ involvement from detection.",
+    "apart": "A positive urine or blood test alone cannot establish the tissue diagnosis. Biopsy decisions select who can meet this definition.",
+    "type": "clinical event",
+    "aliases": [
+      "BK polyomavirus nephropathy"
+    ]
+  },
+  {
+    "id": "event.cmv-syndrome",
+    "label": "CMV syndrome",
+    "definition": "A study-defined illness combining evidence of cytomegalovirus infection with a specified set of clinical or laboratory findings.",
+    "apart": "Check whether the denominator includes all recipients or only people with clinical signs. Organ involvement may be assessed separately.",
+    "type": "clinical event",
+    "aliases": [
+      "Cytomegalovirus syndrome"
+    ]
+  },
+  {
+    "id": "read.stop",
+    "label": "Treatment discontinuation after an adverse event",
+    "definition": "Stopping the study drug after a recorded adverse event, as classified in the study.",
+    "apart": "Someone who stopped the assigned treatment may still contribute follow-up. This measure can include noninfectious reasons.",
+    "type": "host measurement",
+    "aliases": [
+      "Study drug discontinuation"
+    ]
   }
 ]

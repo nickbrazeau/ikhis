@@ -726,6 +726,39 @@
     "limit": "The interventions, clinical rules and eligibility criteria differ. A treatment change can result from clinical suspicion or toxicity as well as confirmed disease."
   },
   {
+    "id": "transform",
+    "name": "Kidney graft regimens and the definition of infection",
+    "group": "Transplantation and cell therapy",
+    "observations": [
+      "transform-all",
+      "transform-bacterial",
+      "transform-fungal",
+      "transform-viral",
+      "transform-cmv-ae",
+      "transform-cmv-form",
+      "transform-syndrome",
+      "transform-biopsy",
+      "transform-bk-urine",
+      "transform-bk-blood",
+      "transform-bk-organ",
+      "transform-cmv-term",
+      "transform-cmv-signs",
+      "transform-cmv-syndrome",
+      "transform-bk-any",
+      "transform-bk-signs"
+    ],
+    "terms": [
+      "state.kidney",
+      "drug.everolimus",
+      "drug.mpa",
+      "og.bk",
+      "og.cytomegalovirus"
+    ],
+    "who": "The TRANSFORM trial enrolled adult kidney recipients. Reports at one and two years included a safety population of 2,026 treated recipients.",
+    "comparison": "General adverse event terms, virus-specific records and posted registry outcomes can describe the same event in one person. The CMV syndrome denominator changes between reports.",
+    "limit": "The regimens also differed in accompanying treatment. Restriction to people with a biopsy or a follow-up antibody sample can change the apparent comparison."
+  },
+  {
     "id": "kidney-course",
     "name": "Kidney recipients after COVID-19 diagnosis",
     "group": "Transplantation and cell therapy",

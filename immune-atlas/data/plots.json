@@ -867,5 +867,27 @@
       "71",
       "20"
     ]
+  },
+  "transform-new": {
+    "label": "Recipients with new donor-specific antibody (%)",
+    "groups": [
+      "Everolimus regimen",
+      "MPA regimen"
+    ],
+    "values": [
+      "22.4",
+      "17.7"
+    ]
+  },
+  "transform-on": {
+    "label": "Recipients with new donor-specific antibody (%)",
+    "groups": [
+      "Everolimus regimen",
+      "MPA regimen"
+    ],
+    "values": [
+      "12.3",
+      "17.6"
+    ]
   }
 }

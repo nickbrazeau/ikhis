@@ -862,5 +862,32 @@
       "tac-two",
       "tac-use"
     ]
+  },
+  {
+    "id": "bk",
+    "name": "BK virus detection and graft injury",
+    "entry": "bk-organ",
+    "start": "Did the study count detection, organ damage, or anyone listed in a safety report?",
+    "reading": "Begin with all treated recipients and successively narrower BK findings. Then check who had paired antibody data. The sampled recipients are a subset and the antibody target is the donor.",
+    "observations": [
+      "transform-bk-urine",
+      "transform-bk-blood",
+      "transform-bk-organ",
+      "transform-new"
+    ]
+  },
+  {
+    "id": "cmv-forms",
+    "name": "CMV across reporting forms",
+    "entry": "transplant-reporting",
+    "start": "How many cases appear in the general safety table compared with the CMV form?",
+    "reading": "Compare forms within one time window before examining the syndrome and tissue subsets. The separate antibody study in this trial concerns the donor.",
+    "observations": [
+      "transform-cmv-ae",
+      "transform-cmv-form",
+      "transform-syndrome",
+      "transform-biopsy",
+      "transform-on"
+    ]
   }
 ]

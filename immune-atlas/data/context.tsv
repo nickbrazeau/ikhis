@@ -1194,3 +1194,27 @@ tac-mortality	-	-	Clinical follow-up	Death or survival	Records, registry or code
 tac-infection-deaths	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Broad infection grouping	Earlier immune marker	Marker-defined groups
 recovac-positive	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 recovac-new	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+amc-b	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+amc-primary	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+amc-tt	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+amc-tt-cells	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+transform-dsa	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+transform-new	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+transform-on	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+transform-stop	-	Clinical decision or exposure	Whole person	-	-	-	-	-
+transform-all	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
+transform-bacterial	-	-	Clinical follow-up	Any infection	Trial adverse event	Bacterial	Therapy or care strategy	Randomized regimens or strategies
+transform-fungal	-	-	Clinical follow-up	Any infection	Trial adverse event	Fungal	Therapy or care strategy	Randomized regimens or strategies
+transform-viral	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-cmv-ae	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-cmv-form	-	-	Clinical follow-up	Any infection	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-syndrome	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-biopsy	-	-	Clinical follow-up	Organ complication	Clinical and laboratory criteria	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-bk-urine	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-bk-blood	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-bk-organ	-	-	Clinical follow-up	Organ complication	Clinical and laboratory criteria	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-cmv-term	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-cmv-signs	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-cmv-syndrome	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-bk-any	-	-	Clinical follow-up	Any infection	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+transform-bk-signs	-	-	Clinical follow-up	Organ complication	Clinical and laboratory criteria	Viral	Therapy or care strategy	Randomized regimens or strategies

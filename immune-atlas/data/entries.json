@@ -3977,7 +3977,9 @@
       "graft-response-outcomes",
       "maintenance-vaccine",
       "methotrexate-response",
-      "transplant-costimulation"
+      "transplant-costimulation",
+      "transplant-probes",
+      "transplant-dsa"
     ]
   },
   {
@@ -4012,6 +4014,115 @@
       "graft-antibodies",
       "dialysis-followup",
       "transplant-response"
+    ]
+  },
+  {
+    "id": "transplant-dsa",
+    "family": "F09",
+    "name": "Antibodies against the graft",
+    "question": "How does restricting analysis to people still on treatment change the apparent antibody difference?",
+    "link": "Shared trial",
+    "observations": [
+      "transform-dsa",
+      "transform-new",
+      "transform-on",
+      "transform-stop",
+      "transform-all",
+      "transform-bacterial",
+      "transform-fungal",
+      "transform-viral"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.kidney",
+      "state.sot",
+      "drug.everolimus",
+      "drug.mpa",
+      "read.dsa",
+      "read.stop",
+      "ev.infection-adverse-event"
+    ],
+    "host": "The numerical ordering of new donor-specific antibody detection reversed between all evaluable recipients and those still receiving study treatment. Neither contrast established a clear difference. Drug discontinuation differed between arms.",
+    "clinical": "In the first year fewer viral events but more fungal events were reported under the everolimus combination. The bacterial comparison was uncertain.",
+    "reading": "A broad infection count can hide differences across its components. Donor recognition and recognition of infectious agents also concern different targets.",
+    "boundary": "This trial changed two components of maintenance therapy. The antibody subsets at two years were much smaller than the safety population. The results cannot assign the earlier infections to the later antibody findings.",
+    "related": [
+      "transplant-reporting",
+      "transplant-costimulation",
+      "graft-antibodies"
+    ]
+  },
+  {
+    "id": "transplant-reporting",
+    "family": "F09",
+    "name": "One trial, several CMV definitions",
+    "question": "How does the count change when the same recipients contribute to different CMV reporting forms?",
+    "link": "Shared trial",
+    "observations": [
+      "transform-new",
+      "transform-on",
+      "transform-cmv-ae",
+      "transform-cmv-form",
+      "transform-syndrome",
+      "transform-biopsy",
+      "transform-cmv-term",
+      "transform-cmv-signs",
+      "transform-cmv-syndrome"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.kidney",
+      "state.sot",
+      "drug.everolimus",
+      "drug.mpa",
+      "read.dsa",
+      "og.cytomegalovirus",
+      "event.cmv-syndrome"
+    ],
+    "host": "The TRANSFORM trial assessed new donor-specific antibodies in a subset. Results depend on who provided paired samples and who remained on treatment.",
+    "clinical": "In year one, general safety reports recorded 36 and 135 CMV infections. Dedicated forms recorded 82 and 203. The syndrome percentages among those with clinical signs use smaller denominators.",
+    "reading": "Separate what was sought, who was tested, and who entered the denominator. The two-year registry count for clinical signs also appears in the publication.",
+    "boundary": "Do not sum overlapping reports. Some percentages in the article narrative differ from its preferred-term table. Neither the antibody assay nor any one viral event represents overall graft health.",
+    "related": [
+      "transplant-dsa",
+      "transplant-probes",
+      "cmv-strategy",
+      "graft-regimen",
+      "bk-organ"
+    ]
+  },
+  {
+    "id": "bk-organ",
+    "family": "F09",
+    "name": "Detection and injury in the graft",
+    "question": "Does a difference in BK virus detection extend to biopsy-confirmed organ injury?",
+    "link": "Shared trial",
+    "observations": [
+      "transform-new",
+      "transform-bk-urine",
+      "transform-bk-blood",
+      "transform-bk-organ",
+      "transform-bk-any",
+      "transform-bk-signs"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.kidney",
+      "drug.everolimus",
+      "drug.mpa",
+      "read.dsa",
+      "og.bk",
+      "event.bk-kidney",
+      "site.kidney"
+    ],
+    "host": "The antibody comparison after transplantation addressed recognition of donor antigens. The trial could assess new antibodies at two years in 430 recipients.",
+    "clinical": "In the first year, there were fewer detections in blood or urine on the everolimus regimen. Biopsy-confirmed nephropathy was rarer. Its interval included no treatment difference.",
+    "reading": "A positive blood or urine measurement and a diagnosis in a biopsy describe different events. The antibody assessment asks about the graft as the target of a host response.",
+    "boundary": "Only a subset had paired antibody data. None of these comparisons links donor-specific antibody to individual viral findings or establishes the cause of graft injury.",
+    "related": [
+      "transplant-reporting",
+      "transplant-dsa",
+      "transplant-probes"
     ]
   },
   {
@@ -4875,6 +4986,46 @@
       "organ-flu",
       "graft-regimen",
       "graft-antibodies"
+    ]
+  },
+  {
+    "id": "transplant-probes",
+    "family": "F10",
+    "name": "A cell count, a first response and recall",
+    "question": "Do primary antibody production, recall and cellular activity change together in kidney recipients?",
+    "link": "Related observations",
+    "observations": [
+      "amc-b",
+      "amc-primary",
+      "amc-tt",
+      "amc-tt-cells",
+      "tac-tetanus",
+      "transform-all",
+      "transform-viral",
+      "transform-bk-organ"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "state.sot",
+      "state.kidney",
+      "drug.everolimus",
+      "drug.mpa",
+      "drug.ciclosporin",
+      "pt.tetanus",
+      "pt.new-antigen-vaccination",
+      "cell.b",
+      "read.vaccine-antibody",
+      "read.ifng-spot",
+      "event.bk-kidney"
+    ],
+    "host": "In Amsterdam, one group had particularly low B-cell counts even with similar total lymphocyte counts. Recipients taking everolimus had a measurable tetanus antibody rise, yet changes in cytokine-producing cells were smaller than in controls.",
+    "clinical": "The larger TRANSFORM trial reported fewer viral events with an everolimus combination. The interval for biopsy-confirmed BK nephropathy included no difference.",
+    "reading": "A small vaccine study distinguishes primary and recall responses. The larger clinical trial asks about outcomes during different combinations of maintenance treatment.",
+    "boundary": "The Amsterdam substudy used different accompanying treatment than TRANSFORM. Neither tetanus antibody nor circulating B-cell number was tested as a predictor of BK nephropathy in these comparisons.",
+    "related": [
+      "graft-antibodies",
+      "maintenance-vaccine",
+      "transplant-reporting"
     ]
   },
   {

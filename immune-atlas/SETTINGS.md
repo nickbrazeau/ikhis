@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 89 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 90 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -20,7 +20,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Transplantation and cell therapy
 
-[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
+[Blood-forming cell transplantation](#hematopoietic) · [CD19-directed cellular therapy](#cart) · [CMV follow-up after donor cell transplantation](#hct-cmv) · [CMV prevention after kidney, liver or lung transplantation](#organ-cmv) · [Early preventive care after transplantation](#hct-prevent) · [Kidney graft regimens and the definition of infection](#transform) · [Kidney recipients after COVID-19 diagnosis](#kidney-course) · [Maintenance therapy and CMV after kidney transplantation](#organ-regimen) · [Maintenance treatment after kidney transplantation](#kidney-care) · [Mucosal injury during intensive treatment](#conditioning) · [Solid organ transplantation and respiratory illness](#organ) · [Treatment of graft-versus-host disease](#gvhd) · [Vaccination during recovery from transplantation](#hct-vaccination)
 
 ## Immune-directed treatment
 
@@ -731,6 +731,36 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 - PARK2016 · [Deaths in the first 100 days](EVIDENCE.md#park-survival)
 - PMID-26392095 · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal)
 - PMID-26392095 · [Deaths attributed to invasive fungal disease](EVIDENCE.md#wan-mortality)
+
+<a id="transform"></a>
+### Kidney graft regimens and the definition of infection
+
+The TRANSFORM trial enrolled adult kidney recipients. Reports at one and two years included a safety population of 2,026 treated recipients.
+
+**Comparison** — General adverse event terms, virus-specific records and posted registry outcomes can describe the same event in one person. The CMV syndrome denominator changes between reports.
+
+**Limits** — The regimens also differed in accompanying treatment. Restriction to people with a biopsy or a follow-up antibody sample can change the apparent comparison.
+
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Everolimus](DICTIONARY.md#drug.everolimus) · [Mycophenolic acid](DICTIONARY.md#drug.mpa) · [BK polyomavirus](DICTIONARY.md#og.bk) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [A cell count, a first response and recall](ATLAS.md#transplant-probes) · [One trial, several CMV definitions](ATLAS.md#transplant-reporting) · [Detection and injury in the graft](ATLAS.md#bk-organ)
+
+- TRANSFORM · [Any infection recorded as an adverse event](EVIDENCE.md#transform-all)
+- TRANSFORM · [Bacterial infection in adverse event reports](EVIDENCE.md#transform-bacterial)
+- TRANSFORM · [Fungal infection in adverse event reports](EVIDENCE.md#transform-fungal)
+- TRANSFORM · [Viral infection in adverse event reports](EVIDENCE.md#transform-viral)
+- TRANSFORM · [CMV as a recorded adverse event](EVIDENCE.md#transform-cmv-ae)
+- TRANSFORM · [Any CMV infection on the dedicated form](EVIDENCE.md#transform-cmv-form)
+- TRANSFORM · [CMV syndrome among people with clinical signs](EVIDENCE.md#transform-syndrome)
+- TRANSFORM · [CMV disease among people undergoing biopsy](EVIDENCE.md#transform-biopsy)
+- TRANSFORM · [BK virus in urine or blood](EVIDENCE.md#transform-bk-urine)
+- TRANSFORM · [BK virus in blood](EVIDENCE.md#transform-bk-blood)
+- TRANSFORM · [Biopsy-confirmed BK nephropathy](EVIDENCE.md#transform-bk-organ)
+- TRANSFORM · [CMV infection as a preferred safety term at two years](EVIDENCE.md#transform-cmv-term)
+- TRANSFORM · [Clinical signs of CMV in the two-year registry results](EVIDENCE.md#transform-cmv-signs)
+- TRANSFORM · [CMV syndrome among all treated recipients at two years](EVIDENCE.md#transform-cmv-syndrome)
+- TRANSFORM · [Any BK virus infection at two years](EVIDENCE.md#transform-bk-any)
+- TRANSFORM · [BK virus infection with organ involvement at two years](EVIDENCE.md#transform-bk-signs)
 
 <a id="kidney-course"></a>
 ### Kidney recipients after COVID-19 diagnosis

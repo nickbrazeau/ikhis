@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-570 HOST · 514 PATHOGEN · 111 CONTEXT
+577 HOST · 530 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11920,7 +11920,7 @@ Article and tables · Tetanus response results and Figure 3B
 
 > Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
 
-Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
 [Measurement index and dictionary terms](MEASURES.md#tac-tetanus)
 
@@ -12009,6 +12009,152 @@ Article and tables · Results after Figure 2, exclusion of baseline-positive rec
 Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#recovac-new)
+
+<a id="amc-b"></a>
+### amc-b · Absolute B-cell count in the vaccine substudy
+
+**Mean B-cell counts were 0.07, 0.02 and 0.07, respectively, versus 0.14 in healthy controls, in billions per liter. Total lymphocyte counts showed no clear group difference.** SDs 0.06, 0.02, 0.05 and 0.08. Mycophenolate group versus healthy controls P &lt; 0.0005.
+
+- Volunteer substudy from one center of a randomized maintenance trial, with a separate healthy group · Stable kidney recipients in the second year after transplantation in Amsterdam and healthy controls matched for age and sex · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Prednisolone plus ciclosporin, mycophenolate sodium or everolimus compared with one another and with healthy controls
+- Denominator — 12 recipients per maintenance regimen and 13 healthy controls
+- Window — Substudy assessment in the second post-transplant year
+- Limits — The absolute numbers of several B-cell subsets were lower in the mycophenolate group. Their relative proportions among B cells showed no clear difference.
+
+[Struijk 2010](SOURCES.md#20703211) · AMC-TRANSPLANT-VACCINES · [PMID 20703211](https://pubmed.ncbi.nlm.nih.gov/20703211/)
+
+Article and tables · Table 3 and B-cell phenotype results
+
+Questions · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#amc-b)
+
+<a id="amc-primary"></a>
+### amc-primary · Antibody change after immunocyanin vaccination
+
+**An IgG rise was detectable in controls and the everolimus group. All three transplant groups showed smaller changes than healthy controls. The study found no clear differences in change between patient groups.** Within everolimus P &lt; 0.05. Transplant groups compared with controls P &lt; 0.0005.
+
+- Volunteer substudy from one center of a randomized maintenance trial, with a separate healthy group · Stable kidney recipients in the second year after transplantation in Amsterdam and healthy controls matched for age and sex · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Prednisolone plus ciclosporin, mycophenolate sodium or everolimus compared with one another and with healthy controls
+- Denominator — 12 recipients per maintenance regimen and 13 healthy controls
+- Window — Before vaccination and 14 days afterward
+- Limits — A detectable change in one group alongside an inconclusive change in another does not demonstrate a difference between them.
+
+[Struijk 2010](SOURCES.md#20703211) · AMC-TRANSPLANT-VACCINES · [PMID 20703211](https://pubmed.ncbi.nlm.nih.gov/20703211/)
+
+Article and tables · Figure 1a and primary humoral response results
+
+Questions · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#amc-primary)
+
+<a id="amc-tt"></a>
+### amc-tt · Tetanus antibody change in the vaccine substudy
+
+**IgG rose in controls and the ciclosporin and everolimus groups. The increase in the mycophenolate group was smaller than in the everolimus group.** Between the latter two regimens P &lt; 0.005. The report gives no interval for this difference.
+
+- Volunteer substudy from one center of a randomized maintenance trial, with a separate healthy group · Stable kidney recipients in the second year after transplantation in Amsterdam and healthy controls matched for age and sex · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Prednisolone plus ciclosporin, mycophenolate sodium or everolimus compared with one another and with healthy controls
+- Denominator — 12 recipients per maintenance regimen and 13 healthy controls
+- Window — Before vaccination and 14 days afterward
+- Limits — This comparison concerns a recall antigen. The report does not measure the occurrence of tetanus in this substudy.
+
+[Struijk 2010](SOURCES.md#20703211) · AMC-TRANSPLANT-VACCINES · [PMID 20703211](https://pubmed.ncbi.nlm.nih.gov/20703211/)
+
+Article and tables · Figure 1b, secondary humoral response to tetanus toxoid
+
+Questions · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#amc-tt)
+
+<a id="amc-tt-cells"></a>
+### amc-tt-cells · Cytokine-producing blood cells in the tetanus recall assessment
+
+**Increases in interferon gamma and IL-2 spot counts were smaller in all three transplant groups than in controls. Within the everolimus group, the IL-2 increase was discernible but the interferon gamma change was uncertain.** The report gives P &lt; 0.05 for the within-group IL-2 change on everolimus. No interval accompanies that comparison.
+
+- Volunteer substudy from one center of a randomized maintenance trial, with a separate healthy group · Stable kidney recipients in the second year after transplantation in Amsterdam and healthy controls matched for age and sex · Blood mononuclear cells
+- Index · Immunomodulatory therapy · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Prednisolone plus ciclosporin, mycophenolate sodium or everolimus compared with one another and with healthy controls
+- Denominator — 12 recipients per maintenance regimen and 13 healthy controls
+- Window — Before vaccination and 14 days afterward
+- Limits — Cells releasing different cytokines need not change together. Measurable antibody recall in a group does not imply that every cellular response resembles the healthy comparison.
+
+[Struijk 2010](SOURCES.md#20703211) · AMC-TRANSPLANT-VACCINES · [PMID 20703211](https://pubmed.ncbi.nlm.nih.gov/20703211/)
+
+Article and tables · Cellular immune response results, IL-2 and interferon gamma comparisons
+
+Questions · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#amc-tt-cells)
+
+<a id="transform-dsa"></a>
+### transform-dsa · Antibody against donor HLA at two years
+
+**117/445 (26.3%) versus 103/438 (23.5%) had detectable donor-specific antibody.** Reported P = 0.7122. No interval is shown for this contrast.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 883 evaluable recipients, 445 and 438 by randomized group
+- Window — Month 24
+- Limits — A positive test includes antibody already present at transplantation. Only a subset of the trial had evaluable samples.
+
+[Berger 2019](SOURCES.md#31152476) · TRANSFORM · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/)
+
+Article and tables · Table 5, month 24 DSA in the overall population
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-dsa)
+
+<a id="transform-new"></a>
+### transform-new · New donor-specific antibodies among all evaluable recipients
+
+**47/210 (22.4%) versus 39/220 (17.7%) developed detectable new donor-specific antibody.** Table 5 reports P = 0.5047. No interval for the contrast is shown.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 430 recipients evaluable for new antibodies, 210 versus 220
+- Window — From baseline to month 24
+- Limits — Only those evaluable for a new antibody enter this comparison. Missing baseline or follow-up results can alter the composition of each group.
+
+[Berger 2019](SOURCES.md#31152476) · TRANSFORM · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/)
+
+Article and tables · Table 5, de novo DSA, overall population
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [One trial, several CMV definitions](ATLAS.md#transplant-reporting) · [Detection and injury in the graft](ATLAS.md#bk-organ)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-new)
+
+<a id="transform-on"></a>
+### transform-on · New donor-specific antibodies in those remaining on treatment
+
+**7/57 (12.3%) versus 13/74 (17.6%) had a new donor-specific antibody.** Table 5 reports P = 0.6801. Neither analysis gives a precise between-group contrast.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 131 evaluable recipients in the on-treatment analysis, 57 and 74 respectively
+- Window — From baseline to month 24
+- Limits — The numerical ordering reverses relative to the broader comparison. Remaining on treatment selects a subgroup after randomization. These analyses overlap.
+
+[Berger 2019](SOURCES.md#31152476) · TRANSFORM · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/)
+
+Article and tables · Table 5, de novo DSA, on-treatment population
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-on)
 
 ## PATHOGEN
 
@@ -23960,6 +24106,390 @@ Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-respo
 
 [Measurement index and dictionary terms](MEASURES.md#tac-infection-deaths)
 
+<a id="transform-all"></a>
+### transform-all · Any infection recorded as an adverse event
+
+**527/1,014 (52.0%) versus 605/1,012 (59.8%) had an infection recorded.** Risk ratio 0.87, 95% CI 0.80 to 0.94.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety surveillance
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — This broad comparison includes several causes. A single recipient can contribute to more than one specific category.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, any infection in adverse event reporting
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-all)
+
+<a id="transform-bacterial"></a>
+### transform-bacterial · Bacterial infection in adverse event reports
+
+**353/1,014 (34.8%) versus 381/1,012 (37.6%) had a reported bacterial infection.** Risk ratio 0.92, 95% CI 0.82 to 1.04.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety surveillance
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Bacterial · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — The interval includes no difference. The report groups bacterial diagnoses across sites.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, bacterial infection in adverse event reporting
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-bacterial)
+
+<a id="transform-fungal"></a>
+### transform-fungal · Fungal infection in adverse event reports
+
+**69/1,014 (6.8%) versus 46/1,012 (4.5%) had a reported fungal infection.** Risk ratio 1.50, 95% CI 1.04 to 2.15.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety surveillance
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Fungal · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — This includes fungal events of varied severity. There were many safety comparisons. The category is broader than invasive fungal disease.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, any fungal infection in adverse event reporting
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-fungal)
+
+<a id="transform-viral"></a>
+### transform-viral · Viral infection in adverse event reports
+
+**174/1,014 (17.2%) versus 296/1,012 (29.2%) had a reported viral infection.** Risk ratio 0.59, 95% CI 0.50 to 0.69.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety surveillance
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — Viral and fungal event categories show different numerical directions. Neither comparison isolates one ingredient of the assigned regimen.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, viral infection in adverse event reporting
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-viral)
+
+<a id="transform-cmv-ae"></a>
+### transform-cmv-ae · CMV as a recorded adverse event
+
+**36/1,014 (3.6%) versus 135/1,012 (13.3%) had CMV reported as an adverse event.** Risk ratio 0.27, 95% CI 0.19 to 0.38.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety surveillance
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — This row uses investigator safety reports. The dedicated CMV form yielded other counts in the same people.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, first CMV row with footnote a
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-cmv-ae)
+
+<a id="transform-cmv-form"></a>
+### transform-cmv-form · Any CMV infection on the dedicated form
+
+**82/1,014 (8.1%) versus 203/1,012 (20.1%) had CMV reported on the specific form.** Risk ratio 0.40, 95% CI 0.32 to 0.51.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Clinical report forms
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — This comparison and the adverse event row cover the same safety groups. Individual overlap is not tabulated. Do not add their counts.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, any CMV infection with footnote b
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-cmv-form)
+
+<a id="transform-syndrome"></a>
+### transform-syndrome · CMV syndrome among people with clinical signs
+
+**15/110 (13.6%) versus 50/217 (23.0%) had CMV syndrome.** Risk ratio 0.59, 95% CI 0.35 to 1.00 as printed.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Clinical report forms
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 327 recipients with clinical signs in the safety analysis, 110 versus 217
+- Window — First 12 months after transplantation
+- Limits — The denominator in footnote c differs from the entire safety group and from people with any CMV infection on the form. Selection on signs can differ by arm.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, CMV syndrome with footnote c
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-syndrome)
+
+<a id="transform-biopsy"></a>
+### transform-biopsy · CMV disease among people undergoing biopsy
+
+**1/71 (1.4%) versus 6/123 (4.9%) had CMV disease.** Risk ratio 0.29, 95% CI 0.04 to 2.35.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Tissue and clinical assessment
+- Index · Immunomodulatory therapy · Clinical follow-up · Organ complication · Clinical and laboratory criteria · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 194 biopsy recipients, 71 and 123 by regimen
+- Window — First 12 months after transplantation
+- Limits — The small subgroup was selected for biopsy. The estimate is imprecise and cannot describe all treated recipients.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, CMV disease and footnote d
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-biopsy)
+
+<a id="transform-bk-urine"></a>
+### transform-bk-urine · BK virus in urine or blood
+
+**77/1,014 (7.6%) versus 126/1,012 (12.5%) had a positive result.** Risk ratio 0.61, 95% CI 0.47 to 0.80.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Urine and blood
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — Results could come from screening or clinical testing. The analysis did not require a minimum quantity.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, BK viruria or viremia, all testing
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-bk-urine)
+
+<a id="transform-bk-blood"></a>
+### transform-bk-blood · BK virus in blood
+
+**58/1,014 (5.7%) versus 104/1,012 (10.3%) had BK viremia.** Risk ratio 0.55, 95% CI 0.40 to 0.75.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Blood
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — Blood detections also count toward the broader urine or blood definition. They are not additional infections.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, BK viremia, all testing
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-bk-blood)
+
+<a id="transform-bk-organ"></a>
+### transform-bk-organ · Biopsy-confirmed BK nephropathy
+
+**12/1,014 (1.2%) versus 21/1,012 (2.1%) had biopsy-confirmed nephropathy.** Risk ratio 0.57, 95% CI 0.28 to 1.15.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Kidney graft
+- Index · Immunomodulatory therapy · Clinical follow-up · Organ complication · Clinical and laboratory criteria · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — First 12 months after transplantation
+- Limits — The estimate is compatible with no difference. The denominator is all treated recipients, unlike the CMV disease row restricted to biopsied patients.
+
+[Tedesco-Silva 2019](SOURCES.md#30801548) · TRANSFORM · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/)
+
+Article and tables · Table 3, biopsy-confirmed BK nephropathy
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Detection and injury in the graft](ATLAS.md#bk-organ) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-bk-organ)
+
+<a id="transform-cmv-term"></a>
+### transform-cmv-term · CMV infection as a preferred safety term at two years
+
+**28/1,014 (2.8%) versus 137/1,012 (13.5%) had this adverse event term.** Risk ratio 0.20, 95% CI 0.14 to 0.30.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — Through month 24
+- Limits — The first count is below the first-year investigator total. The text also gives 4.3% versus 15.6% in its infection analysis. These definitions cannot be treated as a single cumulative series.
+
+[Berger 2019](SOURCES.md#31152476) · TRANSFORM · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/)
+
+Article and tables · Table 6, CMV preferred term. Compare the text before Table 7.
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-cmv-term)
+
+<a id="transform-cmv-signs"></a>
+### transform-cmv-signs · Clinical signs of CMV in the two-year registry results
+
+**53/1,014 versus 132/1,012 had the posted clinical-sign endpoint.** No interval for this comparison is posted.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — Through month 24
+- Limits — The counts also appear in Table 7 of the two-year paper. They differ from its adverse event terms. They do not count only biopsy-confirmed disease.
+
+[TRANSFORM](SOURCES.md#nct01950819) · TRANSFORM · [NCT01950819](https://clinicaltrials.gov/study/NCT01950819?tab=results)
+
+Registry results · Posted outcome 12, clinical signs of CMV infection, safety set
+
+> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-cmv-signs)
+
+<a id="transform-cmv-syndrome"></a>
+### transform-cmv-syndrome · CMV syndrome among all treated recipients at two years
+
+**18/1,014 (1.8%) versus 59/1,012 (5.8%) met the syndrome definition.** Table 7 gives no comparative interval.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — Through month 24
+- Limits — These percentages use the whole safety set. The one-year safety analysis reported a syndrome fraction among patients with clinical signs. Their difference cannot measure a change in incidence.
+
+[Berger 2019](SOURCES.md#31152476) · TRANSFORM · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/)
+
+Article and tables · Table 7, CMV syndrome
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-cmv-syndrome)
+
+<a id="transform-bk-any"></a>
+### transform-bk-any · Any BK virus infection at two years
+
+**103/1,014 versus 154/1,012 had the posted endpoint.** The registry gives counts without a comparative interval.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — Through month 24
+- Limits — The same counts appear in Table 7 of the two-year publication. They exceed the subset listed under a general safety term.
+
+[TRANSFORM](SOURCES.md#nct01950819) · TRANSFORM · [NCT01950819](https://clinicaltrials.gov/study/NCT01950819?tab=results)
+
+Registry results · Posted outcome 12, any BKV infection, safety set
+
+> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-bk-any)
+
+<a id="transform-bk-signs"></a>
+### transform-bk-signs · BK virus infection with organ involvement at two years
+
+**17/1,014 (1.7%) versus 25/1,012 (2.5%) had histologic evidence of organ involvement.** Table 7 gives no comparative interval.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Organ complication · Clinical and laboratory criteria · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — Through month 24
+- Limits — The organ finding belongs to the BK virus outcome family. It cannot be added to the broader count of all BK virus events.
+
+[Berger 2019](SOURCES.md#31152476) · TRANSFORM · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/)
+
+Article and tables · Table 7, histological evidence of organ involvement
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-bk-signs)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -26241,3 +26771,25 @@ Article and tables · Table 6, day 100 T-cell rows, two outcome columns
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
 [Measurement index and dictionary terms](MEASURES.md#was-post-autoimmune)
+
+<a id="transform-stop"></a>
+### transform-stop · Study drug discontinuation after an adverse event or infection
+
+**276/1,014 (27.2%) versus 152/1,012 (15.0%) stopped study drug for an adverse event or infection.** Risk ratio 1.81, 95% CI 1.52 to 2.16.
+
+- Randomized comparison of two combination regimens, both including induction and corticosteroids · Adult kidney recipients in an international transplant trial · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical decision or exposure · Whole person
+- Comparison — Everolimus with reduced calcineurin inhibitor exposure versus mycophenolic acid with standard exposure
+- Denominator — 2,026 treated recipients among 2,037 randomized. The safety groups included 1,014 and 1,012 recipients.
+- Window — Through month 24
+- Limits — This count includes other adverse events. It helps interpret who remained on treatment, without explaining every missing antibody measurement.
+
+[Berger 2019](SOURCES.md#31152476) · TRANSFORM · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/)
+
+Article and tables · Table 6, discontinuation row, month 24 column
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa)
+
+[Measurement index and dictionary terms](MEASURES.md#transform-stop)

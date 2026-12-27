@@ -284,7 +284,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
 | [Intestinal mucosa](DICTIONARY.md#site.intestine) | 14 | 18 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
-| [Kidney](DICTIONARY.md#site.kidney) | 3 | 5 | 0 |
+| [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |
 | [Lung](DICTIONARY.md#site.lung) | 3 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 0 | 1 | 3 |
@@ -316,7 +316,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
-| [B cell](DICTIONARY.md#cell.b) | 31 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 32 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
 | [CD4 T cell](DICTIONARY.md#cell.cd4) | 49 | 8 | 8 |
@@ -345,7 +345,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Marginal zone B cell](DICTIONARY.md#cell.mzb) | 1 | 0 | 1 |
 | [Mast cell](DICTIONARY.md#cell.mast) | 4 | 1 | 0 |
 | [Melanocyte](DICTIONARY.md#cell.melanocyte) | 1 | 0 | 0 |
-| [Memory B cell](DICTIONARY.md#cell.memory-b) | 8 | 2 | 7 |
+| [Memory B cell](DICTIONARY.md#cell.memory-b) | 9 | 2 | 7 |
 | [Memory T cell](DICTIONARY.md#cell.memory-t) | 0 | 0 | 2 |
 | [Monocyte](DICTIONARY.md#cell.monocyte) | 15 | 1 | 4 |
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |

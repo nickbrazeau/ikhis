@@ -81,6 +81,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
+| TRANSFORM | [31152476](#31152476) · [30801548](#30801548) · [NCT01950819](#nct01950819) |
 | TRANSGRIPE-1-2 | [28362949](#28362949) · [EUDRACT-2011-003243-21](#eudract-2011-003243-21) |
 | TRAUMA-UTRECHT | [23603769](#23603769) · [28665985](#28665985) |
 | US-RENAL-CARE | [34904856](#34904856) · [35973733](#35973733) |
@@ -592,6 +593,21 @@ Clin Exp Allergy · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/) �
 - Study · PMID-22092594 · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus) · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv)
 - Participant groups · Infants and toddlers (study description)
 - PubMed age headings · Infant
+
+<a id="31152476"></a>
+### Berger 2019 · 31152476
+
+**Two-year outcomes in de novo renal transplant recipients receiving everolimus-facilitated calcineurin inhibitor reduction regimen from the TRANSFORM study.**
+
+Am J Transplant · [PMID 31152476](https://pubmed.ncbi.nlm.nih.gov/31152476/) · [DOI](https://doi.org/10.1111/ajt.15480) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.15480) · Article and tables
+
+> Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
+
+- Study · TRANSFORM · [Antibody against donor HLA at two years](EVIDENCE.md#transform-dsa) · [New donor-specific antibodies among all evaluable recipients](EVIDENCE.md#transform-new) · [New donor-specific antibodies in those remaining on treatment](EVIDENCE.md#transform-on) · [Study drug discontinuation after an adverse event or infection](EVIDENCE.md#transform-stop) · [CMV infection as a preferred safety term at two years](EVIDENCE.md#transform-cmv-term) · [CMV syndrome among all treated recipients at two years](EVIDENCE.md#transform-cmv-syndrome) · [BK virus infection with organ involvement at two years](EVIDENCE.md#transform-bk-signs)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Middle Aged
+- Registered studies · [NCT01950819](#reg-nct01950819)
 
 <a id="34805494"></a>
 ### Bertrand 2021 · 34805494
@@ -6815,6 +6831,18 @@ Cancer Immunol Immunother · [PMID 16001163](https://pubmed.ncbi.nlm.nih.gov/160
 - Study · PMID-16001163 · [Receptor overlap and antigen recognition in paired tissue](EVIDENCE.md#melanoma-pair)
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="20703211"></a>
+### Struijk 2010 · 20703211
+
+**Maintenance immunosuppressive therapy with everolimus preserves humoral immune responses.**
+
+Kidney Int · [PMID 20703211](https://pubmed.ncbi.nlm.nih.gov/20703211/) · [DOI](https://doi.org/10.1038/ki.2010.269) · [Reviewed copy](https://www.kidney-international.org/article/S0085253815546620/pdf) · Article and tables
+
+- Study · AMC-TRANSPLANT-VACCINES · [Absolute B-cell count in the vaccine substudy](EVIDENCE.md#amc-b) · [Antibody change after immunocyanin vaccination](EVIDENCE.md#amc-primary) · [Tetanus antibody change in the vaccine substudy](EVIDENCE.md#amc-tt) · [Cytokine-producing blood cells in the tetanus recall assessment](EVIDENCE.md#amc-tt-cells)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="33592205"></a>
 ### Suarez-Farinas 2021 · 33592205
 
@@ -6951,6 +6979,21 @@ Aliment Pharmacol Ther · [PMID 25060167](https://pubmed.ncbi.nlm.nih.gov/250601
 - Study · PMID-25060167 · [Neutrophil uptake in participants with cirrhosis](EVIDENCE.md#liver-patient-uptake) · [Survival in relation to phagocytic capacity](EVIDENCE.md#liver-uptake-course)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="30801548"></a>
+### Tedesco-Silva 2019 · 30801548
+
+**Safety of Everolimus With Reduced Calcineurin Inhibitor Exposure in De Novo Kidney Transplants: An Analysis From the Randomized TRANSFORM Study.**
+
+Transplantation · [PMID 30801548](https://pubmed.ncbi.nlm.nih.gov/30801548/) · [DOI](https://doi.org/10.1097/tp.0000000000002626) · [Reviewed copy](https://boris-portal.unibe.ch/bitstreams/3e4c7dac-22c6-48a1-8d74-0a6faa69022d/download) · Article and tables
+
+> Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
+
+- Study · TRANSFORM · [Any infection recorded as an adverse event](EVIDENCE.md#transform-all) · [Bacterial infection in adverse event reports](EVIDENCE.md#transform-bacterial) · [Fungal infection in adverse event reports](EVIDENCE.md#transform-fungal) · [Viral infection in adverse event reports](EVIDENCE.md#transform-viral) · [CMV as a recorded adverse event](EVIDENCE.md#transform-cmv-ae) · [Any CMV infection on the dedicated form](EVIDENCE.md#transform-cmv-form) · [CMV syndrome among people with clinical signs](EVIDENCE.md#transform-syndrome) · [CMV disease among people undergoing biopsy](EVIDENCE.md#transform-biopsy) · [BK virus in urine or blood](EVIDENCE.md#transform-bk-urine) · [BK virus in blood](EVIDENCE.md#transform-bk-blood) · [Biopsy-confirmed BK nephropathy](EVIDENCE.md#transform-bk-organ)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT01950819](#reg-nct01950819)
+
 <a id="36385701"></a>
 ### Terhorst-Molawi 2023 · 36385701
 
@@ -6998,6 +7041,19 @@ Clin Infect Dis · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) ·
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Mali
 - PubMed age headings · Adult · Child
+
+<a id="nct01950819"></a>
+### TRANSFORM · NCT01950819
+
+**TRANSFORM trial results after kidney transplantation**
+
+ClinicalTrials.gov · [NCT01950819](https://clinicaltrials.gov/study/NCT01950819?tab=results) · Registry results
+
+> Catalog note · The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report.
+
+- Study · TRANSFORM · [Clinical signs of CMV in the two-year registry results](EVIDENCE.md#transform-cmv-signs) · [Any BK virus infection at two years](EVIDENCE.md#transform-bk-any)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT01950819](#reg-nct01950819)
 
 <a id="eudract-2011-003243-21"></a>
 ### TRANSGRIPE · EUDRACT-2011-003243-21
@@ -8591,6 +8647,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 12 Years
 - Registry location summary · Multi-country
 - Linked reports · [28328347](#28328347) · [NCT01912456](#nct01912456)
+
+<a id="reg-nct01950819"></a>
+### [NCT01950819](https://clinicaltrials.gov/study/NCT01950819) · Advancing Renal TRANSplant eFficacy and Safety Outcomes With an eveRolimus-based regiMen (TRANSFORM)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [30801548](#30801548) · [31152476](#31152476) · [NCT01950819](#nct01950819)
 
 <a id="reg-nct01964989"></a>
 ### [NCT01964989](https://clinicaltrials.gov/study/NCT01964989) · Clinical Study to Evaluate the Safety, Immunogenicity and Efficacy of Investigational Flu Vaccine Compared to Approved Flu Vaccine in Children.

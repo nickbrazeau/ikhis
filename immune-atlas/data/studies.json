@@ -1107,6 +1107,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Maintenance immunosuppressive therapy with everolimus preserves humoral immune responses.",
+    "author": "Struijk",
+    "year": "2010",
+    "journal": "Kidney Int",
+    "doi": "10.1038/ki.2010.269",
+    "pmc": "",
+    "id": "20703211",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20703211/",
+    "access": "Article and tables",
+    "reading": "https://www.kidney-international.org/article/S0085253815546620/pdf"
+  },
+  {
     "title": "Regulatory T cell defect in APECED patients is associated with loss of naive FOXP3(+) precursors and impaired activated population.",
     "author": "Laakso",
     "year": "2010",
@@ -3559,6 +3571,19 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6561727/"
   },
   {
+    "title": "Safety of Everolimus With Reduced Calcineurin Inhibitor Exposure in De Novo Kidney Transplants: An Analysis From the Randomized TRANSFORM Study.",
+    "author": "Tedesco-Silva",
+    "year": "2019",
+    "journal": "Transplantation",
+    "doi": "10.1097/tp.0000000000002626",
+    "pmc": "",
+    "id": "30801548",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30801548/",
+    "access": "Article and tables",
+    "reading": "https://boris-portal.unibe.ch/bitstreams/3e4c7dac-22c6-48a1-8d74-0a6faa69022d/download",
+    "catalog_note": "The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators."
+  },
+  {
     "title": "Precipitation of Soluble Uric Acid Is Necessary for In Vitro Activation of the NLRP3 Inflammasome in Primary Human Monocytes.",
     "author": "Alberts",
     "year": "2019",
@@ -3626,6 +3651,19 @@
     "access": "Article and tables",
     "reading": "https://eprints.whiterose.ac.uk/id/eprint/146972/9/Yusof_et_al-2019-Arthritis_%26_Rheumatology.pdf",
     "notice": "The text gives 281 serious infections. The four IgG columns of Table 4 do not sum to that total. Each rate is shown as published. No overall rate is reconstructed from the columns."
+  },
+  {
+    "title": "Two-year outcomes in de novo renal transplant recipients receiving everolimus-facilitated calcineurin inhibitor reduction regimen from the TRANSFORM study.",
+    "author": "Berger",
+    "year": "2019",
+    "journal": "Am J Transplant",
+    "doi": "10.1111/ajt.15480",
+    "pmc": "",
+    "id": "31152476",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31152476/",
+    "access": "Article and tables",
+    "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.15480",
+    "catalog_note": "Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile."
   },
   {
     "title": "Clinical, genetic and immunological characteristics of 40 Chinese patients with CD40 ligand deficiency.",
@@ -7313,6 +7351,18 @@
     "url": "https://clinicaltrials.gov/study/NCT01912456?tab=results",
     "doi": "",
     "pmc": ""
+  },
+  {
+    "id": "NCT01950819",
+    "title": "TRANSFORM trial results after kidney transplantation",
+    "author": "TRANSFORM",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01950819?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The same participants appear in the journal analyses. Outcome 12 corresponds to the CMV clinical sign and any BK event categories in the two-year report."
   },
   {
     "id": "NCT01964989",
