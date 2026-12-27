@@ -707,10 +707,15 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 - UK-MYELOMA-IVIG · [Serious infection episodes](EVIDENCE.md#myeloma-serious)
 - UK-MYELOMA-IVIG · [Episodes of septicemia or pneumonia](EVIDENCE.md#myeloma-invasive)
-- RAANANI-2009-META · [Major and documented infections and mortality](EVIDENCE.md#ig-meta-earlier)
-- COCHRANE-2026-HAEM · [People with at least one documented or serious infection](EVIDENCE.md#ig-meta-current)
-- COCHRANE-2026-HAEM · [People with documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
+- RAANANI-2009-META · [Clinically documented infection in the earlier review](EVIDENCE.md#ig-meta-earlier)
+- COCHRANE-2026-HAEM · [People with at least one clinically documented infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current)
+- COCHRANE-2026-HAEM · [People with clinically documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
 - UK-MYELOMA-COHORT · [Serious infection rates across periods of disease activity](EVIDENCE.md#myeloma-cohort-stage)
+- RAANANI-2009-META · [Death from any cause in the earlier review](EVIDENCE.md#ig-meta-earlier-mortality)
+- RAANANI-2009-META · [Major infection in the earlier review](EVIDENCE.md#ig-meta-earlier-serious)
+- COCHRANE-2026-HAEM · [All-cause mortality without an allogeneic transplant](EVIDENCE.md#ig-meta-current-mortality)
+- COCHRANE-2026-HAEM · [People with at least one serious infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current-serious)
+- COCHRANE-2026-HAEM · [All-cause mortality after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant-mortality)
 
 <a id="thymus-surgery"></a>
 ### Thymus removal during cardiac surgery

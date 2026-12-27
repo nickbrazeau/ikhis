@@ -812,8 +812,8 @@
   {
     "id": "event.oi",
     "label": "Opportunistic disease",
-    "definition": "A prespecified clinical condition considered an opportunistic event in the study population.",
-    "apart": "A composite of opportunistic disease and death also includes deaths from unrelated causes.",
+    "definition": "A condition on a study’s list of opportunistic diseases. Depending on the protocol this may include malignancies as well as infections.",
+    "apart": "Check which diagnoses qualified. Removing deaths from a combined endpoint can still leave several kinds of illness.",
     "type": "clinical event",
     "aliases": [
       "Opportunistic illness"
@@ -8061,6 +8061,16 @@
     "aliases": [
       "IGRA reversion",
       "TST reversion"
+    ]
+  },
+  {
+    "id": "event.opportunistic-infection",
+    "label": "Opportunistic infection",
+    "definition": "An infection the study specifically classifies as opportunistic. Reporting and lists of qualifying infections vary among studies.",
+    "apart": "Some studies group malignancies and infections together as opportunistic disease.",
+    "type": "clinical event",
+    "aliases": [
+      "Opportunistic infection report"
     ]
   }
 ]

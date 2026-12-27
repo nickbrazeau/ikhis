@@ -677,7 +677,12 @@
       "ig-meta-earlier",
       "ig-meta-current",
       "ig-meta-transplant",
-      "myeloma-cohort-stage"
+      "myeloma-cohort-stage",
+      "ig-meta-earlier-mortality",
+      "ig-meta-earlier-serious",
+      "ig-meta-current-mortality",
+      "ig-meta-current-serious",
+      "ig-meta-transplant-mortality"
     ],
     "terms": [
       "is.multiple-myeloma",

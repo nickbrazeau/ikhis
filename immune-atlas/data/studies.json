@@ -1168,7 +1168,8 @@
     "pmc": "PMC2869083",
     "id": "19828532",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19828532/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses."
   },
   {
     "title": "Immunization responses in rheumatoid arthritis patients treated with rituximab: results from a controlled clinical trial.",

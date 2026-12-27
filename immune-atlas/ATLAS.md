@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-277 questions across 12 families · 1562 observations · 794 source records · 1087 terms
+277 questions across 12 families · 1567 observations · 794 source records · 1088 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
@@ -234,7 +234,7 @@ Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitme
 
 Evidence · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4)
 
-**PATHOGEN** — Neither trial established a reduction in the primary outcome of opportunistic disease or death. The hazard ratios were 0.91 and 0.94. The separate illness results were also imprecise.
+**PATHOGEN** — Neither trial established a reduction in opportunistic disease or death. The hazard ratios were 0.91 and 0.94. Removing all-cause deaths from this analysis still leaves illnesses that include lymphoma as well as infections.
 
 Evidence · [Opportunistic disease or death in SILCAAT](EVIDENCE.md#silcaat-events) · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness) · [Opportunistic disease or death in ESPRIT](EVIDENCE.md#esprit-events) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
 
@@ -4474,7 +4474,7 @@ Evidence · [Mean trough IgG](EVIDENCE.md#p05-h1)
 
 **PATHOGEN** — In a recent review of blood cancers without donor transplants, four trials contributed documented infections, but just one with 42 participants contributed serious infections at twelve months.
 
-Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion) · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough) · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Major and documented infections and mortality](EVIDENCE.md#ig-meta-earlier) · [People with at least one documented or serious infection](EVIDENCE.md#ig-meta-current) · [People with documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
+Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion) · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough) · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Clinically documented infection in the earlier review](EVIDENCE.md#ig-meta-earlier) · [Major infection in the earlier review](EVIDENCE.md#ig-meta-earlier-serious) · [Death from any cause in the earlier review](EVIDENCE.md#ig-meta-earlier-mortality) · [People with at least one clinically documented infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current) · [People with at least one serious infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current-serious) · [All-cause mortality without an allogeneic transplant](EVIDENCE.md#ig-meta-current-mortality) · [People with clinically documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant) · [All-cause mortality after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant-mortality)
 
 Shared study labels · DUTCH-IVIG-DOSE
 
@@ -7237,7 +7237,7 @@ Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [
 
 Evidence · [Proliferation of CD4 cells during an increase in circulating counts](EVIDENCE.md#il2-proliferation) · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Suppressive activity of an expanded naive-like population](EVIDENCE.md#il2-selected) · [Effect of the expanded CD25-positive compartment on responder proliferation](EVIDENCE.md#il2-functional) · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4)
 
-**PATHOGEN** — SILCAAT and ESPRIT both found higher counts with additional interleukin-2. The confidence intervals for the separate opportunistic illness outcomes both included no difference.
+**PATHOGEN** — SILCAAT and ESPRIT both found higher counts with additional interleukin-2. The intervals for opportunistic disease both included no difference. The case lists included cancers.
 
 Evidence · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
 

@@ -67,6 +67,35 @@ class AtlasTests(unittest.TestCase):
             self.assertEqual(rows[key]["comparison"], "Marker association")
         self.assertEqual(self.obs["kilifi-severe"]["context"]["frame"], "Course in diagnosed cases")
 
+    def test_opportunistic_disease_can_include_cancer(self):
+        for study in ("esprit", "silcaat"):
+            for component in ("illness", "events"):
+                row = self.obs[study + "-" + component]
+                self.assertIn("lymphoma", row["qualification"])
+                self.assertEqual(row["context"]["endpoint"], "Composite or mixed endpoints")
+                self.assertEqual(row["context"]["etiology"], "Infectious and noninfectious conditions")
+        self.assertEqual(self.obs["xla-periods"]["context"]["etiology"], "Bacterial")
+
+    def test_association_and_chronology_are_distinct(self):
+        for key in ("ms-ig-classes", "cvid-trough"):
+            self.assertNotEqual(self.obs[key]["context"]["frame"], "Earlier immune marker")
+        self.assertEqual(self.obs["adcc-children"]["context"]["comparison"], "Selected cases")
+
+    def test_replacement_syntheses_keep_denominators_by_outcome(self):
+        for prefix, n, denominators in (("current", 3, [353, 42, 439]),
+                                        ("transplant", 2, [441, 560]),
+                                        ("earlier", 3, [])):
+            key = "ig-meta-" + prefix
+            rows = [self.obs[key + suffix] for suffix in
+                    (("", "-serious", "-mortality") if n == 3 else ("", "-mortality"))]
+            self.assertEqual(len({r["context"]["endpoint"] for r in rows}), n)
+            self.assertEqual(len({r["source"] for r in rows}), 1)
+            self.assertEqual(len({r.get("prior") for r in rows}), 1)
+            for row, number in zip(rows, denominators):
+                self.assertTrue(row["denominator"].startswith(str(number)))
+            for row in rows:
+                self.assertEqual(len([t for t in row["terms"] if t.startswith("ev.")]), 1)
+
     def test_prior_extractions_preserved(self):
         old = build.table("pilot-v2/results/evidence.csv")
         self.assertEqual(len(old), 24)
@@ -347,11 +376,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (277, 1562, 794, 1087))
+                         (277, 1567, 794, 1088))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 773, "PATHOGEN": 675, "CONTEXT": 114})
+                         {"HOST": 773, "PATHOGEN": 680, "CONTEXT": 114})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 250)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 365)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 370)
         self.assertEqual(len(self.data["registrations"]), 251)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 317)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

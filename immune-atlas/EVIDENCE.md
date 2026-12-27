@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-773 HOST · 675 PATHOGEN · 114 CONTEXT
+773 HOST · 680 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1112,6 +1112,8 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 Article and tables · Results, CD4 cell count and Figure 1, SILCAAT
 
+> Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#silcaat-cd4)
@@ -1131,6 +1133,8 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [R
 [INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
 Article and tables · Results, CD4 cell count and Figure 1, ESPRIT
+
+> Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
 
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
@@ -17086,15 +17090,17 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and
 **110 vs 119 participants reached the endpoint. Hazard ratio 0.91.** 95% CI 0.70–1.18. P = .47.
 
 - Randomized trial · Adults living with HIV in SILCAAT, median baseline CD4 count 202 cells/µL · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Therapy or care strategy · Randomized groups
 - Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
 - Denominator — 849 vs 846 participants assigned
 - Window — Median follow-up 7.6 years
-- Limits — Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.
+- Limits — The protocol included Hodgkin lymphoma. All-cause deaths enter this endpoint. The interval permits differences in either direction.
 
 [INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
-Article and tables · Table 2, primary endpoint, SILCAAT
+Article and tables · Table 2, primary endpoint, SILCAAT. Definition in NCT00013611, outcomes 1 and 3
+
+> Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
@@ -17108,15 +17114,17 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [R
 **49 vs 66 participants had a qualifying illness. Hazard ratio 0.73.** 95% CI 0.51–1.06.
 
 - Randomized trial · Adults living with HIV in SILCAAT, median baseline CD4 count 202 cells/µL · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Therapy or care strategy · Randomized groups
 - Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
 - Denominator — 849 vs 846 participants assigned
 - Window — Median follow-up 7.6 years
-- Limits — These illnesses already contribute to the composite. They do not form another independent trial.
+- Limits — The protocol included Hodgkin lymphoma. Even with deaths counted separately, this is a mixture of diagnoses. The same illnesses contribute to the primary endpoint.
 
 [INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · SILCAAT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
-Article and tables · Table 2 and results for opportunistic disease, SILCAAT
+Article and tables · Table 2 and results for opportunistic disease, SILCAAT. Definition in NCT00013611, outcomes 1 and 3
+
+> Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
@@ -17130,15 +17138,17 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [W
 **159 vs 165 participants reached the endpoint. Hazard ratio 0.94.** 95% CI 0.75–1.16. P = .55.
 
 - Randomized trial · Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Therapy or care strategy · Randomized groups
 - Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
 - Denominator — 2,071 vs 2,040 participants assigned
 - Window — Median follow-up 7.0 years
-- Limits — Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.
+- Limits — The protocol included both Hodgkin and non-Hodgkin lymphoma. All-cause deaths enter this endpoint. The interval permits differences in either direction.
 
 [INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
-Article and tables · Table 2, primary endpoint, ESPRIT
+Article and tables · Table 2, primary endpoint, ESPRIT. Definition in NCT00004978, outcome 1
+
+> Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
@@ -17152,15 +17162,17 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [R
 **68 vs 63 participants had a qualifying illness. Hazard ratio 1.05.** 95% CI 0.75–1.48.
 
 - Randomized trial · Adults living with HIV in ESPRIT, median baseline CD4 count 457 cells/µL · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Therapy or care strategy · Randomized groups
 - Comparison — Interleukin-2 plus antiretroviral therapy vs antiretroviral therapy alone
 - Denominator — 2,071 vs 2,040 participants assigned
 - Window — Median follow-up 7.0 years
-- Limits — These illnesses already contribute to the composite. They do not form another independent trial.
+- Limits — The protocol included both Hodgkin and non-Hodgkin lymphoma. Even with deaths counted separately, this is a mixture of diagnoses. The same illnesses contribute to the primary endpoint.
 
 [INSIGHT-ESPRIT 2009](SOURCES.md#19828532) · ESPRIT · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/)
 
-Article and tables · Table 2 and results for opportunistic disease, ESPRIT
+Article and tables · Table 2 and results for opportunistic disease, ESPRIT. Definition in NCT00004978, outcome 1
+
+> Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
@@ -18580,7 +18592,7 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 **The authors found no association with protection from clinical illness. Detectable activity was more frequent among clinical than subclinical cases.** The abstract reports no interval for this comparison.
 
 - Longitudinal serum and clinical analysis · Young children in an existing prospective cohort during the 2009 H1N1 pandemic · Serum and clinical follow-up
-- Index · Mixed populations · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
+- Index · Mixed populations · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Selected cases
 - Comparison — Clinical versus subclinical influenza
 - Denominator — 34 confirmed symptomatic cases, 38 sampled seroconverters without confirmed symptomatic illness, and 35 sampled nonconverters
 - Window — Pre-existing activity and subsequent pandemic influenza
@@ -19418,11 +19430,11 @@ Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 **Reported values varied from 5 to 17 g/L in CVID and from 8 to 13 g/L in X-linked agammaglobulinemia.** Descriptive result. No interval was extracted.
 
 - Longitudinal single-center cohort with treatment adjusted according to clinical events · Patients with common variable immunodeficiency and a smaller comparison group with X-linked agammaglobulinemia · Serum and clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Clinical history · Clinical assessment · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Clinical assessment · Bacterial · Established immune alteration · Descriptive follow-up
 - Comparison — Individual infection-free periods during replacement
 - Denominator — 90 people with CVID. Comparison group size unavailable in abstract.
 - Window — Observation program spanning 22 years
-- Limits — Treatment was explicitly changed in response to infections. These observed ranges do not establish clinical targets or isolate a protective threshold.
+- Limits — CVID periods were defined by freedom from breakthrough bacterial infections. The abstract calls the smaller comparison group infection-free without repeating that definition. Neither range supplies a rate denominator or a protective threshold.
 
 [Lucas 2010](SOURCES.md#20471071) · OXFORD-IG · [PMID 20471071](https://pubmed.ncbi.nlm.nih.gov/20471071/)
 
@@ -21034,7 +21046,7 @@ Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 **86 events in 74 children versus 109 events in 85. Adjusted protective efficacy 31%.** 95% CI 5% to 50%.
 
 - Multicenter randomized placebo-controlled trial · Children discharged after treatment for severe malarial anemia and transfusion in Malawi · Hospital readmission and mortality surveillance
-- Index · Disease cohort · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Parasitic · Assigned prevention or vaccine · Randomized groups
+- Index · Disease cohort · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Assigned prevention or vaccine · Randomized groups
 - Comparison — Post-discharge malaria chemoprevention versus placebo
 - Denominator — 1,414 randomized, 706 versus 708
 - Window — Months 1–6 following enrollment
@@ -22278,7 +22290,7 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 **For IgG the event rates per 100 person-years were 4.55 versus 4.52. For IgM the rates were 6.76 versus 3.39. The nine people with low IgA had no recorded serious infection.** P = .9939 for IgG and .123 for IgM. Table 3 prints an interval inconsistent with the low-IgG rate, so that interval is omitted.
 
 - Single-center chart review · People with multiple sclerosis receiving ocrelizumab in Québec City · Serum and clinical records
-- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Marker-defined groups
 - Comparison — At least one low value during therapy versus none for each immunoglobulin class
 - Denominator — 259 of 266 participants with laboratory values. Low versus other groups included 11 versus 248 for IgG, 85 versus 174 for IgM and 9 versus 250 for IgA.
 - Window — January 2017 to August 2021, average follow-up 2.05 years
@@ -24590,7 +24602,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 **The reported pneumonia incidence rate ratio was 0.726 per 100 mg/dL difference in trough IgG.** 95% CI 0.658–0.801. Heterogeneity absent from the abstract.
 
 - Meta-analysis of clinical studies · People with primary immunodeficiency and low IgG receiving intravenous replacement · Blood and clinical follow-up
-- Index · Inborn antibody deficiency · Clinical follow-up · Burden or frequency · Pooled or reviewed reports · Syndrome without specified cause · Earlier immune marker · Marker association
+- Index · Inborn antibody deficiency · Clinical follow-up · Burden or frequency · Pooled or reviewed reports · Syndrome without specified cause · Established immune alteration · Marker association
 - Comparison — Modelled incidence per 100 mg/dL greater trough IgG
 - Denominator — 17 studies, 676 people and 2,127 patient-years
 - Window — Follow-up across included studies
@@ -24609,16 +24621,16 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 [Measurement index and dictionary terms](MEASURES.md#cvid-trough)
 
 <a id="ig-meta-earlier"></a>
-### ig-meta-earlier · Major and documented infections and mortality
+### ig-meta-earlier · Clinically documented infection in the earlier review
 
-**Risk ratios were 0.45 for major infection, 0.49 for clinically documented infection and 1.36 for death from any cause.** 95% CI 0.27–0.75, 0.39–0.61 and 0.58–3.19, respectively.
+**Risk ratio 0.49.** 95% CI 0.39–0.61.
 
 - Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Immunoglobulin vs control
-- Denominator — Nine trials included. Three trials in each infection estimate and two in the mortality estimate.
+- Denominator — Three of nine trials. Participant count unavailable in the abstract.
 - Window — Follow-up of the included trials, durations absent from the abstract
-- Limits — The studies behind each outcome are not listed in the abstract. They may overlap the component trials here and the later review. Death from any cause is a separate endpoint.
+- Limits — The abstract does not name the trials behind this endpoint. Participants may recur in other outcomes and in the later review.
 
 [Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
 
@@ -24632,17 +24644,65 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 [Measurement index and dictionary terms](MEASURES.md#ig-meta-earlier)
 
-<a id="ig-meta-current"></a>
-### ig-meta-current · People with at least one documented or serious infection
+<a id="ig-meta-earlier-serious"></a>
+### ig-meta-earlier-serious · Major infection in the earlier review
 
-**Risk ratios were 0.91 for documented infection, 0.38 for serious infection and 1.47 for all-cause mortality.** 95% CI 0.78–1.06, 0.16–0.91 and 0.65–3.33, respectively.
+**Risk ratio 0.45.** 95% CI 0.27–0.75.
+
+- Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Serious or severe illness · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs control
+- Denominator — Three of nine trials. Participant count unavailable in the abstract.
+- Window — Follow-up of the included trials, durations absent from the abstract
+- Limits — The abstract does not give a common definition of major infection. The later review applies separate eligibility criteria.
+
+[Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
+
+Abstract · Abstract, meta-analysis of nine trials
+
+Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Earlier record · P05-P15](INVENTORY.md#p05-p15)
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-earlier-serious)
+
+<a id="ig-meta-earlier-mortality"></a>
+### ig-meta-earlier-mortality · Death from any cause in the earlier review
+
+**Risk ratio 1.36.** 95% CI 0.58–3.19.
+
+- Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Death or survival · Pooled or reviewed reports · No organism assigned · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs control
+- Denominator — Two of nine trials. Participant count unavailable in the abstract.
+- Window — Follow-up of the included trials, durations absent from the abstract
+- Limits — Death includes causes other than infection. The interval spans a substantial difference in either direction.
+
+[Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
+
+Abstract · Abstract, meta-analysis of nine trials
+
+Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Earlier record · P05-P15](INVENTORY.md#p05-p15)
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-earlier-mortality)
+
+<a id="ig-meta-current"></a>
+### ig-meta-current · People with at least one clinically documented infection without an allogeneic transplant
+
+**Risk ratio 0.91.** 95% CI 0.78–1.06. The review rated the evidence as low certainty.
 
 - Systematic review and random-effects meta-analysis · Randomized trials in blood cancers without allogeneic stem cell transplantation · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Immunoglobulin vs placebo or standard care
-- Denominator — Documented infection, 353 people in four studies. Serious infection, 42 people in one. Mortality, 439 people in four.
-- Window — Last follow-up for documented infection and mortality. Twelve months for serious infection.
-- Limits — Review authors rated certainty low for infection and very low for mortality. Only one trial informed the serious outcome. People with any event and all recurrent episodes are different quantities.
+- Denominator — 353 participants in four studies
+- Window — Last follow-up in each trial
+- Limits — People with any event and all recurrent episodes are different quantities. The earlier review and the trials cited here may include some of the same participants.
 
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
@@ -24656,17 +24716,65 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 [Measurement index and dictionary terms](MEASURES.md#ig-meta-current)
 
-<a id="ig-meta-transplant"></a>
-### ig-meta-transplant · People with documented infection after allogeneic transplantation
+<a id="ig-meta-current-serious"></a>
+### ig-meta-current-serious · People with at least one serious infection without an allogeneic transplant
 
-**Risk ratios were 1.00 for documented infection and 1.13 for death from any cause. No study assessed serious infection in this comparison.** 95% CI 0.92–1.09 and 0.96–1.34. Certainty low and very low, respectively.
+**Risk ratio 0.38.** 95% CI 0.16–0.91. The review rated the evidence as low certainty.
+
+- Systematic review and random-effects meta-analysis · Randomized trials in blood cancers without allogeneic stem cell transplantation · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Serious or severe illness · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs placebo or standard care
+- Denominator — 42 participants in one study
+- Window — Twelve months
+- Limits — Only one trial contributed. Its estimate cannot stand for all the studies of documented infection and does not describe recurrent episodes.
+
+[Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
+
+Abstract · Abstract, synthesis for participants without allogeneic transplantation
+
+Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Earlier record · P05-P14](INVENTORY.md#p05-p14)
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-current-serious)
+
+<a id="ig-meta-current-mortality"></a>
+### ig-meta-current-mortality · All-cause mortality without an allogeneic transplant
+
+**Risk ratio 1.47.** 95% CI 0.65–3.33. The review rated the evidence as very low certainty.
+
+- Systematic review and random-effects meta-analysis · Randomized trials in blood cancers without allogeneic stem cell transplantation · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Death or survival · Pooled or reviewed reports · No organism assigned · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs placebo or standard care
+- Denominator — 439 participants in four studies
+- Window — Last follow-up in each trial
+- Limits — The studies contributing mortality data need not be the same four as for documented infection. The interval is wide.
+
+[Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
+
+Abstract · Abstract, synthesis for participants without allogeneic transplantation
+
+Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Earlier record · P05-P14](INVENTORY.md#p05-p14)
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-current-mortality)
+
+<a id="ig-meta-transplant"></a>
+### ig-meta-transplant · People with clinically documented infection after allogeneic transplantation
+
+**Risk ratio 1.00.** 95% CI 0.92–1.09. The review rated the evidence as low certainty.
 
 - Systematic review and random-effects meta-analysis · Randomized trials in blood cancers following allogeneic stem cell transplantation · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Immunoglobulin vs placebo or standard care
-- Denominator — 441 participants in two studies for infection and 560 in five for mortality
+- Denominator — 441 participants in two studies
 - Window — Last follow-up in each trial
-- Limits — These participants were reviewed separately from people without an allogeneic transplant. Absence of serious infection data cannot be read as zero serious infections.
+- Limits — The review analysed this setting separately. No trial in this comparison assessed serious infection, leaving that outcome unknown.
 
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
@@ -24677,6 +24785,28 @@ Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myelo
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#ig-meta-transplant)
+
+<a id="ig-meta-transplant-mortality"></a>
+### ig-meta-transplant-mortality · All-cause mortality after allogeneic transplantation
+
+**Risk ratio 1.13.** 95% CI 0.96–1.34. The review rated the evidence as very low certainty.
+
+- Systematic review and random-effects meta-analysis · Randomized trials in blood cancers following allogeneic stem cell transplantation · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Death or survival · Pooled or reviewed reports · No organism assigned · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs placebo or standard care
+- Denominator — 560 participants in five studies
+- Window — Last follow-up in each trial
+- Limits — The endpoint includes causes other than infection. Five trials supplied deaths and only two supplied clinically documented infection.
+
+[Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
+
+Abstract · Abstract, synthesis following allogeneic transplantation
+
+Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-transplant-mortality)
 
 <a id="fi-kt-admission"></a>
 ### fi-kt-admission · Admissions with a main or secondary diagnosis of influenza
@@ -25704,7 +25834,7 @@ Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 **The adjusted hazard ratio for a new condition was 1.61. Among the 212 new diagnoses, 106 were pulmonary and 38 were extrapulmonary tuberculosis. The outcome also included cancers.** 95% CI 1.21–2.15. Median follow-up 23 months, interquartile range 21.5–23.5.
 
 - Prospective cohort analysis beginning clinical follow-up after viral suppression at six months · Adults starting first-line antiretroviral therapy in Johannesburg in 2004–2007 · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Earlier immune marker · Marker-defined groups
 - Comparison — CD4 count below 200 at six months versus 200 or above, using the article’s categories
 - Denominator — 4,129 participants with two counts and viral suppression. There were 212 new conditions, 154 deaths and 555 people lost to follow-up.
 - Window — From the six-month visit for up to 24 further months
@@ -25730,7 +25860,7 @@ Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 **Adjusted hazard ratios were 1.75, 1.42, 1.68 and 0.86 across the four starting groups. The lowest starting group had 70 events among 813 versus 87 among 1,838 in the two gain categories.** Respective 95% CIs 1.27–2.42, 1.04–1.95, 1.07–2.62 and 0.48–1.53.
 
 - Pooled cohort analysis among people with viral suppression at six months · People starting combination antiretroviral therapy in Canadian, European and US cohorts in 1998–2005 · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Earlier immune marker · Marker-defined groups
 - Comparison — Gain of 0–50 versus over 100 cells/µL, within four starting groups below 50, 50–199, 200–349 and at least 350 cells/µL
 - Denominator — 23,649 participants in the AIDS analysis and 797 new events. The mortality analysis has 30 more participants.
 - Window — Outcome follow-up after the month-six measurement
@@ -25756,7 +25886,7 @@ Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 **Hazard ratios for later AIDS were 0.85, 0.78, 0.75 and 1.02 across the four starting groups.** Respective 95% CIs 0.71–1.01, 0.70–0.88, 0.66–0.85 and 0.95–1.10.
 
 - Pooled cohort analysis among people with viral suppression at six months · People starting combination antiretroviral therapy in Canadian, European and US cohorts in 1998–2005 · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker association
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Earlier immune marker · Marker association
 - Comparison — Per 100 cells/µL higher absolute count at six months. Starting counts below 50, 50–199, 200–349 and at least 350 cells/µL, in that order
 - Denominator — The collaboration included 23,679 participants. Table 2 lists 23,649 for the AIDS endpoint.
 - Window — Clinical events after month six
@@ -25972,7 +26102,7 @@ Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 **The group with either event had lower induced interferon gamma secretion and higher circulating IL-6 at entry. Ten patients survived without a second infection.** The text reports two infections after discharge. Table 1 separately gives five nosocomial infections.
 
 - Prospective intensive care cohort with functional testing at enrollment · Adults receiving mechanical ventilation during severe sepsis and control volunteers in St Louis · Hospital course and readmissions
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Clinical and laboratory criteria · Broad infection grouping · Earlier immune marker · Marker association
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Clinical and laboratory criteria · Infectious and noninfectious conditions · Earlier immune marker · Marker association
 - Comparison — Patients who died or had a second infection versus those who survived without another infection
 - Denominator — 24 enrolled patients. The outcome paragraph lists 10 deaths and 6 second infections with 2 people in both groups.
 - Window — Entry blood samples, hospital course and readmission for infection within 28 days of enrollment

@@ -1339,7 +1339,7 @@ Front Immunol · [PMID 37705978](https://pubmed.ncbi.nlm.nih.gov/37705978/) · [
 
 Cochrane Database Syst Rev · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/) · [DOI](https://doi.org/10.1002/14651858.cd015719.pub2) · Abstract
 
-- Study · COCHRANE-2026-HAEM · [People with at least one documented or serious infection](EVIDENCE.md#ig-meta-current) · [People with documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
+- Study · COCHRANE-2026-HAEM · [People with at least one clinically documented infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current) · [People with at least one serious infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current-serious) · [All-cause mortality without an allogeneic transplant](EVIDENCE.md#ig-meta-current-mortality) · [People with clinically documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant) · [All-cause mortality after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant-mortality)
 
 <a id="38429096"></a>
 ### Chandrakasan 2024 · 38429096
@@ -3972,6 +3972,8 @@ Clin Kidney J · [PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/) · [
 **Interleukin-2 therapy in patients with HIV infection.**
 
 N Engl J Med · [PMID 19828532](https://pubmed.ncbi.nlm.nih.gov/19828532/) · [DOI](https://doi.org/10.1056/nejmoa0903175) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2869083/) · Article and tables
+
+> Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
 
 - Study · SILCAAT · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Opportunistic disease or death in SILCAAT](EVIDENCE.md#silcaat-events) · [Opportunistic disease alone in SILCAAT](EVIDENCE.md#silcaat-illness)
 - Study · ESPRIT · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4) · [Opportunistic disease or death in ESPRIT](EVIDENCE.md#esprit-events) · [Opportunistic disease alone in ESPRIT](EVIDENCE.md#esprit-illness)
@@ -7090,7 +7092,7 @@ J Clin Immunol · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · 
 
 Leuk Lymphoma · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/) · [DOI](https://doi.org/10.1080/10428190902856824) · Abstract
 
-- Study · RAANANI-2009-META · [Major and documented infections and mortality](EVIDENCE.md#ig-meta-earlier)
+- Study · RAANANI-2009-META · [Clinically documented infection in the earlier review](EVIDENCE.md#ig-meta-earlier) · [Major infection in the earlier review](EVIDENCE.md#ig-meta-earlier-serious) · [Death from any cause in the earlier review](EVIDENCE.md#ig-meta-earlier-mortality)
 
 <a id="12973284"></a>
 ### Radfar 2003 · 12973284

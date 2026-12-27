@@ -151,7 +151,7 @@
       "event.oi"
     ],
     "host": "Two randomized trials increased circulating CD4 counts with interleukin-2 alongside antiretroviral therapy. The average differences were 53 cells/µL in SILCAAT and 159 cells/µL in ESPRIT.",
-    "clinical": "Neither trial established a reduction in the primary outcome of opportunistic disease or death. The hazard ratios were 0.91 and 0.94. The separate illness results were also imprecise.",
+    "clinical": "Neither trial established a reduction in opportunistic disease or death. The hazard ratios were 0.91 and 0.94. Removing all-cause deaths from this analysis still leaves illnesses that include lymphoma as well as infections.",
     "reading": "A count can describe prognosis and still fail to predict the clinical effect of an intervention that raises it. These two trial populations appear together in one publication.",
     "boundary": "The treatment could change cell composition, function or other clinical processes alongside the count. The study does not settle whether CD4 recovery by a different route has the same consequences.",
     "related": [
@@ -4908,8 +4908,13 @@
       "cvid-trough",
       "myeloma-serious",
       "ig-meta-earlier",
+      "ig-meta-earlier-serious",
+      "ig-meta-earlier-mortality",
       "ig-meta-current",
-      "ig-meta-transplant"
+      "ig-meta-current-serious",
+      "ig-meta-current-mortality",
+      "ig-meta-transplant",
+      "ig-meta-transplant-mortality"
     ],
     "terms": [
       "fn.supplement",
@@ -8364,7 +8369,7 @@
       "mol.foxp3"
     ],
     "host": "Increased counts coexisted with lower measured proliferation. One experiment found limited suppression in a selected naive-like population. A broader CD25-positive fraction showed suppressive activity in another study.",
-    "clinical": "SILCAAT and ESPRIT both found higher counts with additional interleukin-2. The confidence intervals for the separate opportunistic illness outcomes both included no difference.",
+    "clinical": "SILCAAT and ESPRIT both found higher counts with additional interleukin-2. The intervals for opportunistic disease both included no difference. The case lists included cancers.",
     "reading": "Studies that select different subsets can find different degrees of suppression even when the cells share a marker. The trial totals alone cannot identify which subpopulations expanded.",
     "boundary": "Only the trial counts and illness outcomes share assignments. The smaller functional comparisons cannot establish why the randomized clinical results differed from expectations. Participant overlap between laboratory reports is unresolved.",
     "related": [

@@ -1792,8 +1792,8 @@
     "outcome": "Opportunistic disease or death in SILCAAT",
     "estimate": "110 vs 119 participants reached the endpoint. Hazard ratio 0.91.",
     "uncertainty": "95% CI 0.70–1.18. P = .47.",
-    "qualification": "Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.",
-    "locator": "Table 2, primary endpoint, SILCAAT"
+    "qualification": "The protocol included Hodgkin lymphoma. All-cause deaths enter this endpoint. The interval permits differences in either direction.",
+    "locator": "Table 2, primary endpoint, SILCAAT. Definition in NCT00013611, outcomes 1 and 3"
   },
   {
     "source": "19828532",
@@ -1819,8 +1819,8 @@
     "outcome": "Opportunistic disease alone in SILCAAT",
     "estimate": "49 vs 66 participants had a qualifying illness. Hazard ratio 0.73.",
     "uncertainty": "95% CI 0.51–1.06.",
-    "qualification": "These illnesses already contribute to the composite. They do not form another independent trial.",
-    "locator": "Table 2 and results for opportunistic disease, SILCAAT"
+    "qualification": "The protocol included Hodgkin lymphoma. Even with deaths counted separately, this is a mixture of diagnoses. The same illnesses contribute to the primary endpoint.",
+    "locator": "Table 2 and results for opportunistic disease, SILCAAT. Definition in NCT00013611, outcomes 1 and 3"
   },
   {
     "source": "19828532",
@@ -1874,8 +1874,8 @@
     "outcome": "Opportunistic disease or death in ESPRIT",
     "estimate": "159 vs 165 participants reached the endpoint. Hazard ratio 0.94.",
     "uncertainty": "95% CI 0.75–1.16. P = .55.",
-    "qualification": "Deaths from any cause enter the primary endpoint. The interval permits differences in either direction.",
-    "locator": "Table 2, primary endpoint, ESPRIT"
+    "qualification": "The protocol included both Hodgkin and non-Hodgkin lymphoma. All-cause deaths enter this endpoint. The interval permits differences in either direction.",
+    "locator": "Table 2, primary endpoint, ESPRIT. Definition in NCT00004978, outcome 1"
   },
   {
     "source": "19828532",
@@ -1901,8 +1901,8 @@
     "outcome": "Opportunistic disease alone in ESPRIT",
     "estimate": "68 vs 63 participants had a qualifying illness. Hazard ratio 1.05.",
     "uncertainty": "95% CI 0.75–1.48.",
-    "qualification": "These illnesses already contribute to the composite. They do not form another independent trial.",
-    "locator": "Table 2 and results for opportunistic disease, ESPRIT"
+    "qualification": "The protocol included both Hodgkin and non-Hodgkin lymphoma. Even with deaths counted separately, this is a mixture of diagnoses. The same illnesses contribute to the primary endpoint.",
+    "locator": "Table 2 and results for opportunistic disease, ESPRIT. Definition in NCT00004978, outcome 1"
   },
   {
     "source": "38643510",
@@ -3143,7 +3143,8 @@
       "drug.canakinumab",
       "state.fmf",
       "mol.il1b",
-      "event.oi"
+      "ev.serious-or-severe-infection",
+      "event.opportunistic-infection"
     ],
     "id": "fmf-extension-infection",
     "arm": "PATHOGEN",
@@ -8294,7 +8295,7 @@
     "outcome": "Trough IgG observed during periods without breakthrough bacterial infections",
     "estimate": "Reported values varied from 5 to 17 g/L in CVID and from 8 to 13 g/L in X-linked agammaglobulinemia.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Treatment was explicitly changed in response to infections. These observed ranges do not establish clinical targets or isolate a protective threshold.",
+    "qualification": "CVID periods were defined by freedom from breakthrough bacterial infections. The abstract calls the smaller comparison group infection-free without repeating that definition. Neither range supplies a rate denominator or a protective threshold.",
     "locator": "Abstract, follow-up results"
   },
   {
@@ -22590,24 +22591,74 @@
     "population": "Trial participants with chronic lymphocytic leukemia or multiple myeloma",
     "design": "Meta-analysis of randomized trials",
     "compartment": "Clinical follow-up",
-    "denominator": "Nine trials included. Three trials in each infection estimate and two in the mortality estimate.",
+    "denominator": "Three of nine trials. Participant count unavailable in the abstract.",
     "contrast": "Immunoglobulin vs control",
     "window": "Follow-up of the included trials, durations absent from the abstract",
     "terms": [
       "is.chronic-lymphocytic-leukaemia",
       "is.multiple-myeloma",
       "pt.immunoglobulin-replacement",
-      "ev.serious-or-severe-infection",
-      "ev.clinically-documented-infection",
-      "ev.death-any-cause"
+      "ev.clinically-documented-infection"
     ],
     "id": "ig-meta-earlier",
     "arm": "PATHOGEN",
     "role": "Trial synthesis",
-    "outcome": "Major and documented infections and mortality",
-    "estimate": "Risk ratios were 0.45 for major infection, 0.49 for clinically documented infection and 1.36 for death from any cause.",
-    "uncertainty": "95% CI 0.27–0.75, 0.39–0.61 and 0.58–3.19, respectively.",
-    "qualification": "The studies behind each outcome are not listed in the abstract. They may overlap the component trials here and the later review. Death from any cause is a separate endpoint.",
+    "outcome": "Clinically documented infection in the earlier review",
+    "estimate": "Risk ratio 0.49.",
+    "uncertainty": "95% CI 0.39–0.61.",
+    "qualification": "The abstract does not name the trials behind this endpoint. Participants may recur in other outcomes and in the later review.",
+    "locator": "Abstract, meta-analysis of nine trials",
+    "prior": "P05-P15"
+  },
+  {
+    "source": "19330654",
+    "study": "RAANANI-2009-META",
+    "setting": "Acquired antibody deficiency",
+    "population": "Trial participants with chronic lymphocytic leukemia or multiple myeloma",
+    "design": "Meta-analysis of randomized trials",
+    "compartment": "Clinical follow-up",
+    "denominator": "Three of nine trials. Participant count unavailable in the abstract.",
+    "contrast": "Immunoglobulin vs control",
+    "window": "Follow-up of the included trials, durations absent from the abstract",
+    "terms": [
+      "is.chronic-lymphocytic-leukaemia",
+      "is.multiple-myeloma",
+      "pt.immunoglobulin-replacement",
+      "ev.serious-or-severe-infection"
+    ],
+    "id": "ig-meta-earlier-serious",
+    "arm": "PATHOGEN",
+    "role": "Trial synthesis",
+    "outcome": "Major infection in the earlier review",
+    "estimate": "Risk ratio 0.45.",
+    "uncertainty": "95% CI 0.27–0.75.",
+    "qualification": "The abstract does not give a common definition of major infection. The later review applies separate eligibility criteria.",
+    "locator": "Abstract, meta-analysis of nine trials",
+    "prior": "P05-P15"
+  },
+  {
+    "source": "19330654",
+    "study": "RAANANI-2009-META",
+    "setting": "Acquired antibody deficiency",
+    "population": "Trial participants with chronic lymphocytic leukemia or multiple myeloma",
+    "design": "Meta-analysis of randomized trials",
+    "compartment": "Clinical follow-up",
+    "denominator": "Two of nine trials. Participant count unavailable in the abstract.",
+    "contrast": "Immunoglobulin vs control",
+    "window": "Follow-up of the included trials, durations absent from the abstract",
+    "terms": [
+      "is.chronic-lymphocytic-leukaemia",
+      "is.multiple-myeloma",
+      "pt.immunoglobulin-replacement",
+      "ev.death-any-cause"
+    ],
+    "id": "ig-meta-earlier-mortality",
+    "arm": "PATHOGEN",
+    "role": "Trial synthesis",
+    "outcome": "Death from any cause in the earlier review",
+    "estimate": "Risk ratio 1.36.",
+    "uncertainty": "95% CI 0.58–3.19.",
+    "qualification": "Death includes causes other than infection. The interval spans a substantial difference in either direction.",
     "locator": "Abstract, meta-analysis of nine trials",
     "prior": "P05-P15"
   },
@@ -22618,24 +22669,73 @@
     "population": "Randomized trials in blood cancers without allogeneic stem cell transplantation",
     "design": "Systematic review and random-effects meta-analysis",
     "compartment": "Clinical follow-up",
-    "denominator": "Documented infection, 353 people in four studies. Serious infection, 42 people in one. Mortality, 439 people in four.",
+    "denominator": "353 participants in four studies",
     "contrast": "Immunoglobulin vs placebo or standard care",
-    "window": "Last follow-up for documented infection and mortality. Twelve months for serious infection.",
+    "window": "Last follow-up in each trial",
     "terms": [
       "is.haematological-malignancy",
       "pt.immunoglobulin-replacement",
       "ev.clinically-documented-infection",
-      "ev.serious-or-severe-infection",
-      "ev.death-any-cause",
       "da.person-with-event"
     ],
     "id": "ig-meta-current",
     "arm": "PATHOGEN",
     "role": "Trial synthesis",
-    "outcome": "People with at least one documented or serious infection",
-    "estimate": "Risk ratios were 0.91 for documented infection, 0.38 for serious infection and 1.47 for all-cause mortality.",
-    "uncertainty": "95% CI 0.78–1.06, 0.16–0.91 and 0.65–3.33, respectively.",
-    "qualification": "Review authors rated certainty low for infection and very low for mortality. Only one trial informed the serious outcome. People with any event and all recurrent episodes are different quantities.",
+    "outcome": "People with at least one clinically documented infection without an allogeneic transplant",
+    "estimate": "Risk ratio 0.91.",
+    "uncertainty": "95% CI 0.78–1.06. The review rated the evidence as low certainty.",
+    "qualification": "People with any event and all recurrent episodes are different quantities. The earlier review and the trials cited here may include some of the same participants.",
+    "locator": "Abstract, synthesis for participants without allogeneic transplantation",
+    "prior": "P05-P14"
+  },
+  {
+    "source": "43152433",
+    "study": "COCHRANE-2026-HAEM",
+    "setting": "Acquired antibody deficiency",
+    "population": "Randomized trials in blood cancers without allogeneic stem cell transplantation",
+    "design": "Systematic review and random-effects meta-analysis",
+    "compartment": "Clinical follow-up",
+    "denominator": "42 participants in one study",
+    "contrast": "Immunoglobulin vs placebo or standard care",
+    "window": "Twelve months",
+    "terms": [
+      "is.haematological-malignancy",
+      "pt.immunoglobulin-replacement",
+      "ev.serious-or-severe-infection",
+      "da.person-with-event"
+    ],
+    "id": "ig-meta-current-serious",
+    "arm": "PATHOGEN",
+    "role": "Trial synthesis",
+    "outcome": "People with at least one serious infection without an allogeneic transplant",
+    "estimate": "Risk ratio 0.38.",
+    "uncertainty": "95% CI 0.16–0.91. The review rated the evidence as low certainty.",
+    "qualification": "Only one trial contributed. Its estimate cannot stand for all the studies of documented infection and does not describe recurrent episodes.",
+    "locator": "Abstract, synthesis for participants without allogeneic transplantation",
+    "prior": "P05-P14"
+  },
+  {
+    "source": "43152433",
+    "study": "COCHRANE-2026-HAEM",
+    "setting": "Acquired antibody deficiency",
+    "population": "Randomized trials in blood cancers without allogeneic stem cell transplantation",
+    "design": "Systematic review and random-effects meta-analysis",
+    "compartment": "Clinical follow-up",
+    "denominator": "439 participants in four studies",
+    "contrast": "Immunoglobulin vs placebo or standard care",
+    "window": "Last follow-up in each trial",
+    "terms": [
+      "is.haematological-malignancy",
+      "pt.immunoglobulin-replacement",
+      "ev.death-any-cause"
+    ],
+    "id": "ig-meta-current-mortality",
+    "arm": "PATHOGEN",
+    "role": "Trial synthesis",
+    "outcome": "All-cause mortality without an allogeneic transplant",
+    "estimate": "Risk ratio 1.47.",
+    "uncertainty": "95% CI 0.65–3.33. The review rated the evidence as very low certainty.",
+    "qualification": "The studies contributing mortality data need not be the same four as for documented infection. The interval is wide.",
     "locator": "Abstract, synthesis for participants without allogeneic transplantation",
     "prior": "P05-P14"
   },
@@ -22646,7 +22746,7 @@
     "population": "Randomized trials in blood cancers following allogeneic stem cell transplantation",
     "design": "Systematic review and random-effects meta-analysis",
     "compartment": "Clinical follow-up",
-    "denominator": "441 participants in two studies for infection and 560 in five for mortality",
+    "denominator": "441 participants in two studies",
     "contrast": "Immunoglobulin vs placebo or standard care",
     "window": "Last follow-up in each trial",
     "terms": [
@@ -22654,16 +22754,40 @@
       "is.after-allogeneic-hsct",
       "is.haematological-malignancy",
       "ev.clinically-documented-infection",
-      "ev.death-any-cause",
       "da.person-with-event"
     ],
     "id": "ig-meta-transplant",
     "arm": "PATHOGEN",
     "role": "Trial synthesis",
-    "outcome": "People with documented infection after allogeneic transplantation",
-    "estimate": "Risk ratios were 1.00 for documented infection and 1.13 for death from any cause. No study assessed serious infection in this comparison.",
-    "uncertainty": "95% CI 0.92–1.09 and 0.96–1.34. Certainty low and very low, respectively.",
-    "qualification": "These participants were reviewed separately from people without an allogeneic transplant. Absence of serious infection data cannot be read as zero serious infections.",
+    "outcome": "People with clinically documented infection after allogeneic transplantation",
+    "estimate": "Risk ratio 1.00.",
+    "uncertainty": "95% CI 0.92–1.09. The review rated the evidence as low certainty.",
+    "qualification": "The review analysed this setting separately. No trial in this comparison assessed serious infection, leaving that outcome unknown.",
+    "locator": "Abstract, synthesis following allogeneic transplantation"
+  },
+  {
+    "source": "43152433",
+    "study": "COCHRANE-2026-HAEM",
+    "setting": "Acquired antibody deficiency",
+    "population": "Randomized trials in blood cancers following allogeneic stem cell transplantation",
+    "design": "Systematic review and random-effects meta-analysis",
+    "compartment": "Clinical follow-up",
+    "denominator": "560 participants in five studies",
+    "contrast": "Immunoglobulin vs placebo or standard care",
+    "window": "Last follow-up in each trial",
+    "terms": [
+      "pt.immunoglobulin-replacement",
+      "is.after-allogeneic-hsct",
+      "is.haematological-malignancy",
+      "ev.death-any-cause"
+    ],
+    "id": "ig-meta-transplant-mortality",
+    "arm": "PATHOGEN",
+    "role": "Trial synthesis",
+    "outcome": "All-cause mortality after allogeneic transplantation",
+    "estimate": "Risk ratio 1.13.",
+    "uncertainty": "95% CI 0.96–1.34. The review rated the evidence as very low certainty.",
+    "qualification": "The endpoint includes causes other than infection. Five trials supplied deaths and only two supplied clinically documented infection.",
     "locator": "Abstract, synthesis following allogeneic transplantation"
   },
   {
