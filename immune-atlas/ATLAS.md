@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-172 questions across 12 families · 941 observations · 541 source records · 866 terms
+173 questions across 12 families · 947 observations · 543 source records · 869 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 541 source records, 174 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 543 source records, 174 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -18,7 +18,7 @@ Of the 541 source records, 174 rely on abstracts alone. Shared study populations
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
-| [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
+| [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
@@ -1668,6 +1668,12 @@ After vaccination, the fractions without a detectable T-cell response to supplie
 
 Read the comparisons · [Participants without a detectable peptide-specific T-cell response](EVIDENCE.md#clarity-cell) · [Participants with neither detectable antibody nor detectable cellular response](EVIDENCE.md#clarity-both) · [Participants not meeting the antibody response criterion](EVIDENCE.md#clarity-serology) · [First positive SARS-CoV-2 PCR test after vaccination](EVIDENCE.md#clarity-test)
 
+**Which part of the test changed?**
+
+Two assay formats gave different classifications in ten of 39 paired measurements. A comparison between formats asks a different question from clinical follow-up after a treated episode. Both analyses came from the same transplant program.
+
+Read the comparisons · [Agreement of overall protein and peptide response classifications](EVIDENCE.md#cmv-format) · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course) · [Cellular response in those with and without later recurrence](EVIDENCE.md#allo-later-cells) · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat)
+
 **Open question** — In which human studies can the same presentation event be traced through recognition to a later clinical outcome?
 
 Start here · [Antigen display and recognition](#antigen-display) · Across families · [Organization of a follicle](#follicular-contact)
@@ -1752,19 +1758,48 @@ Related questions · [Antigen display and recognition](#antigen-display) · [Int
 
 **HOST** — Skin cells could elicit recall responses to an intact protein. Separate class I work assessed responses to acquired antigen. A tumor vaccine study measured downstream T-cell recognition in people.
 
-Evidence · [T-cell proliferation in response to tetanus toxoid presented by epidermal cells](EVIDENCE.md#langerhans-recall) · [Recognition of externally acquired protein by class I-restricted T cells](EVIDENCE.md#cross-skin) · [Detectable tumor antigen-specific T-cell responses](EVIDENCE.md#melanoma-recall)
+Evidence · [T-cell proliferation in response to tetanus toxoid presented by epidermal cells](EVIDENCE.md#langerhans-recall) · [Recognition of externally acquired protein by class I-restricted T cells](EVIDENCE.md#cross-skin) · [Detectable tumor antigen-specific T-cell responses](EVIDENCE.md#melanoma-recall) · [Agreement of overall protein and peptide response classifications](EVIDENCE.md#cmv-format)
 
-**PATHOGEN** — The tumor studies address human antigen recognition. This set has no paired infection outcome.
+**PATHOGEN** — A transplant substudy compared protein and peptide responses in the same blood samples. Ten of the 15 analyzed participants had a reactivation requiring treatment. One had CMV disease.
+
+Evidence · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course)
 
 Supporting context · [Receptor overlap and antigen recognition in paired tissue](EVIDENCE.md#melanoma-pair)
 
-**HOST only** — A response to an externally supplied protein and a response measured after vaccination provide different evidence for processing. Matching receptors in a node and a lesion locate the responding cells.
+Shared study labels · NCT02156479
 
-**Limits** — None of the patient observations alone identifies the route by which the antigen was acquired, the original presenting cell or the site of first activation.
+**Shared cohort** — In the transplant study, the two formats gave the same overall classification in 29 of 39 paired measurements. Testing fragments and testing intact proteins place different demands on presenting cells. Repeated measurements and the clinical follow-up do not identify the cause of disagreement.
+
+**Limits** — The two tests were compared within samples, while the clinical outcomes describe people. The study does not establish that either format better predicts disease or that a particular antigen-processing step explained the results.
 
 Dictionary · [Process captured material for presentation](DICTIONARY.md#fn.process) · [Present external material through class I](DICTIONARY.md#fn.cross-present) · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci)
 
-Related questions · [Antigen display and recognition](#antigen-display) · [Selection in a lymph node](#b-cell-selection) · [Recognition of supplied fragments](#peptide-readout)
+Related questions · [Antigen display and recognition](#antigen-display) · [Selection in a lymph node](#b-cell-selection) · [Recognition of supplied fragments](#peptide-readout) · [Test agreement and later illness](#cmv-assay-pairs)
+
+[Back to Presentation](#f05) · [All questions](ATLAS.md)
+
+<a id="cmv-assay-pairs"></a>
+### Test agreement and later illness
+
+**Did two assays agree on the same sample, and did anyone follow the people after treatment?**
+
+**HOST** — The paired comparison gave 16 concordant positive and 13 concordant negative results. In the parent cohort, a separate analysis compared responses after a first treatment by whether another episode followed.
+
+Evidence · [Agreement of overall protein and peptide response classifications](EVIDENCE.md#cmv-format) · [Cellular response in those with and without later recurrence](EVIDENCE.md#allo-later-cells) · [Positive CMV-specific blood assay over time](EVIDENCE.md#cmv-reactivity)
+
+**PATHOGEN** — Of 154 analyzed recipients, 101 had at least one treated reactivation. Of those 101, 40 had a recurrence. The blood analysis after treatment involved 76 people. Eight people met the separate disease definition.
+
+Evidence · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course) · [Patients with reactivation requiring treatment after transplantation](EVIDENCE.md#allo-first) · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat) · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease) · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
+
+Shared study labels · NCT02156479 · NCT03443869
+
+**Individual follow-up** — A sample-level comparison and a person-level association answer different questions. The parent study supplies follow-up within individuals. The small assay study shares the same recruitment program.
+
+**Limits** — A measure after a first event does not test prediction of a first event. The kidney transplant comparison concerns another setting. Different definitions of reactivation and disease limit comparison across studies.
+
+Dictionary · [Process captured material for presentation](DICTIONARY.md#fn.process) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot) · [T-cell response to supplied peptides](DICTIONARY.md#read.peptide-response) · [Agreement between two tests](DICTIONARY.md#design.agreement) · [CMV reactivation requiring treatment](DICTIONARY.md#event.cmv-treated) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+
+Related questions · [From protein to T-cell recognition](#protein-processing) · [Recognition of supplied fragments](#peptide-readout) · [Cell response and later disease](#transplant-response) · [A cellular test in a clinical decision](#cmv-strategy)
 
 [Back to Presentation](#f05) · [All questions](ATLAS.md)
 
@@ -2568,7 +2603,7 @@ Shared study labels · NCT03443869
 
 Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [QuantiFERON-CMV](DICTIONARY.md#read.cmv-qft)
 
-Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall after transplantation](#zoster-recall) · [Recovery after illness](#clinical-recovery) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv)
+Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall after transplantation](#zoster-recall) · [Recovery after illness](#clinical-recovery) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Test agreement and later illness](#cmv-assay-pairs)
 
 [Back to Cellular control](#f08) · [All questions](ATLAS.md)
 

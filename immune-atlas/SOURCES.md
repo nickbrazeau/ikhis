@@ -55,6 +55,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT01964989 | [NCT01964989](#nct01964989) · [29631857](#29631857) |
 | NCT01979016 | [NCT01979016](#nct01979016) · [30194992](#30194992) · [31252032](#31252032) |
 | NCT02059291 | [NCT02059291](#nct02059291) · [29768139](#29768139) · [32571870](#32571870) |
+| NCT02156479 | [33671952](#33671952) · [31879324](#31879324) |
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
 | NCT02297542 | [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156) |
 | NCT02435849 | [29385370](#29385370) · [36399695](#36399695) · [42525896](#42525896) |
@@ -6093,6 +6094,34 @@ N Engl J Med · [PMID 25354103](https://pubmed.ncbi.nlm.nih.gov/25354103/) · [D
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant · Young Adult
 - Registered studies · [NCT00412360](#reg-nct00412360)
 
+<a id="31879324"></a>
+### Wagner-Drouet 2021 · 31879324
+
+**Standardized monitoring of cytomegalovirus-specific immunity can improve risk stratification of recurrent cytomegalovirus reactivation after hematopoietic stem cell transplantation.**
+
+Haematologica · [PMID 31879324](https://pubmed.ncbi.nlm.nih.gov/31879324/) · [DOI](https://doi.org/10.3324/haematol.2019.229252) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7849569/) · Article and tables
+
+> [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
+
+- Study · NCT02156479 · [Patients with reactivation requiring treatment after transplantation](EVIDENCE.md#allo-first) · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat) · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease) · [Cellular response in those with and without later recurrence](EVIDENCE.md#allo-later-cells)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Germany
+- Registered studies · [NCT02156479](#reg-nct02156479)
+
+<a id="33671952"></a>
+### Wagner-Drouet 2021 · 33671952
+
+**Comparison of Cytomegalovirus-Specific Immune Cell Response to Proteins versus Peptides Using an IFN-γ ELISpot Assay after Hematopoietic Stem Cell Transplantation.**
+
+Diagnostics (Basel) · [PMID 33671952](https://pubmed.ncbi.nlm.nih.gov/33671952/) · [DOI](https://doi.org/10.3390/diagnostics11020312) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7919014/) · Article and tables
+
+> Source note · Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study.
+
+- Study · NCT02156479 · [Agreement of overall protein and peptide response classifications](EVIDENCE.md#cmv-format) · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Germany
+- Registered studies · [NCT02156479](#reg-nct02156479)
+
 <a id="7770303"></a>
 ### Wald 1995 · 7770303
 
@@ -7157,6 +7186,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [30645203](#30645203)
+
+<a id="reg-nct02156479"></a>
+### [NCT02156479](https://clinicaltrials.gov/study/NCT02156479) · Clinical Validation of Lophius Biosciences Kit T-Track® CMV in Allo-HSCT Recipients
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Germany
+- Linked reports · [31879324](#31879324) · [33671952](#33671952)
 
 <a id="reg-nct02210780"></a>
 ### [NCT02210780](https://clinicaltrials.gov/study/NCT02210780) · Study of Dupilumab and Immune Responses in Adults With Atopic Dermatitis (AD)

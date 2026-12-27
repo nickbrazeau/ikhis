@@ -427,6 +427,16 @@
           "clarity-serology",
           "clarity-test"
         ]
+      },
+      {
+        "heading": "Which part of the test changed?",
+        "text": "Two assay formats gave different classifications in ten of 39 paired measurements. A comparison between formats asks a different question from clinical follow-up after a treated episode. Both analyses came from the same transplant program.",
+        "observations": [
+          "cmv-format",
+          "cmv-format-course",
+          "allo-later-cells",
+          "allo-repeat"
+        ]
       }
     ]
   },

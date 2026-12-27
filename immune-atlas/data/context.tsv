@@ -940,3 +940,9 @@ injury-counts	-	Cell abundance	Blood or serum	-	-	-	-	-
 injury-late	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	New event after illness	Descriptive follow-up
 critical-monocytes	-	Cell abundance	Blood or serum	-	-	-	-	-
 critical-sepsis	-	-	Clinical follow-up	Composite or mixed endpoints	Clinical assessment	Broad infection grouping	New event after illness	Descriptive follow-up
+cmv-format	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
+cmv-format-course	-	-	Clinical follow-up	Clinical history	Clinical and laboratory criteria	Viral	Care after immune reconstitution	Descriptive follow-up
+allo-first	-	-	Clinical follow-up	Reactivation	Clinical and laboratory criteria	Viral	Care after immune reconstitution	Descriptive follow-up
+allo-repeat	-	-	Clinical follow-up	Recurrence or reinfection	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Descriptive follow-up
+allo-disease	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Viral	Care after immune reconstitution	Descriptive follow-up
+allo-later-cells	Response linked to later events	Cellular activity	Blood or serum	-	-	-	-	-

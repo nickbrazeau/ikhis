@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-451 HOST · 402 PATHOGEN · 88 CONTEXT
+453 HOST · 406 PATHOGEN · 88 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -740,7 +740,7 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 Prior full-text extraction · Abstract, serial QFT-CMV results
 
-Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-reactivity)
 
@@ -9370,6 +9370,50 @@ Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#trauma-response-b)
 
+<a id="cmv-format"></a>
+### cmv-format · Agreement of overall protein and peptide response classifications
+
+**29 of 39 paired classifications agreed (74.4%). Both were positive in 16 and both negative in 13.** Descriptive agreement. No patient-clustered interval reported for this proportion.
+
+- Within-person comparison of two assay formats · Adult allogeneic hematopoietic transplant recipients in the German AlloProtectCMV assay substudy · Blood cells
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — Cell responses to protein vs peptide preparations in the same sample
+- Denominator — 49 test pairs from 16 recipients, ten pairs excluded for missing measurements. The remaining 39 pairs came from 15 people.
+- Window — One to five valid comparisons per person after transplant
+- Limits — Agreement concerns test pairs. It does not measure diagnostic accuracy. Discordance cannot isolate which part of antigen handling or recognition accounts for a difference.
+
+[Wagner-Drouet 2021](SOURCES.md#33671952) · NCT02156479 · [PMID 33671952](https://pubmed.ncbi.nlm.nih.gov/33671952/)
+
+Article and tables · Results 3.1 and 3.2, Tables 1 and 2 and Figure 1
+
+> Source note · Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study.
+
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-format)
+
+<a id="allo-later-cells"></a>
+### allo-later-cells · Cellular response in those with and without later recurrence
+
+**The median cell response was higher among participants without subsequent reactivation on both antigen readouts.** P &lt; .001 for each in the overall comparison. No common effect interval.
+
+- Prospective multicenter observational study · Adults followed at ten German transplant centers in the parent AlloProtectCMV study · Blood cells
+- Index · Acquired dysfunction · Response linked to later events · Cellular activity · Blood or serum
+- Comparison — No subsequent reactivation vs a later recurrence
+- Denominator — 76 participants had an available measurement in the post-treatment analysis. The parent report counted 101 people with an initial episode.
+- Window — First available measurement at the end of treatment or within the following two weeks
+- Limits — A subset contributed a post-treatment assay. Measurement timing differed among participants. This analysis did not compare the clinical performance of protein and peptide formats head to head.
+
+[Wagner-Drouet 2021](SOURCES.md#31879324) · NCT02156479 · [PMID 31879324](https://pubmed.ncbi.nlm.nih.gov/31879324/)
+
+Article and tables · Results on follow-up after first treatment, Figure 2A–B
+
+> [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+[Measurement index and dictionary terms](MEASURES.md#allo-later-cells)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -9860,7 +9904,7 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 Prior full-text extraction · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
 
-Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-disease)
 
@@ -17755,6 +17799,94 @@ Abstract · Abstract, Results on secondary sepsis
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#critical-sepsis)
+
+<a id="cmv-format-course"></a>
+### cmv-format-course · Episodes requiring treatment and clinical CMV disease in the assay substudy
+
+**Ten of 15 had a reactivation requiring treatment. One of 15 had CMV disease.** Counts from Table 1. These outcomes may overlap.
+
+- Within-person comparison of two assay formats · Adult allogeneic hematopoietic transplant recipients in the German AlloProtectCMV assay substudy · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Clinical history · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Descriptive follow-up
+- Comparison — People with at least one qualifying episode in the analyzed subset
+- Denominator — 15 analyzed recipients aged 29–70, the source of 39 paired measurements
+- Window — Post-transplant observation, individual visit counts varied
+- Limits — The denominator counts patients. Repeated measurements could occur before or after an event. No comparison here assigns a clinical consequence to a discordant test pair.
+
+[Wagner-Drouet 2021](SOURCES.md#33671952) · NCT02156479 · [PMID 33671952](https://pubmed.ncbi.nlm.nih.gov/33671952/)
+
+Article and tables · Table 1 and Methods, definition of treatment-requiring reactivation
+
+> Source note · Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study.
+
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-format-course)
+
+<a id="allo-first"></a>
+### allo-first · Patients with reactivation requiring treatment after transplantation
+
+**101 of 154 had at least one treatment-requiring CMV reactivation.** Counts. The study reports 65.5% in the text and 65.6% in Table 1.
+
+- Prospective multicenter observational study · Adults followed at ten German transplant centers in the parent AlloProtectCMV study · Clinical assessment and blood testing
+- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Descriptive follow-up
+- Comparison — Clinical follow-up of the analyzed population
+- Denominator — 175 enrolled. Eight protocol exclusions and 13 lacking valid tests left 154 recipients aged 20–75.
+- Window — Through day 225 after transplantation
+- Limits — Treatment decisions contribute to the endpoint. Twenty-seven participants ended observation early, including 21 deaths. The assay substudy samples people in this cohort.
+
+[Wagner-Drouet 2021](SOURCES.md#31879324) · NCT02156479 · [PMID 31879324](https://pubmed.ncbi.nlm.nih.gov/31879324/)
+
+Article and tables · Results on patient characteristics, Table 1, supplemental Methods and Figure S2
+
+> [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+[Measurement index and dictionary terms](MEASURES.md#allo-first)
+
+<a id="allo-repeat"></a>
+### allo-repeat · Recurrent CMV reactivation after an initial treated episode
+
+**40 of 101 (39.6%) had recurrent episodes. Sixty-one had one, 24 had two and 16 had three.** Descriptive counts. Participants entered this group at different times.
+
+- Prospective multicenter observational study · Adults followed at ten German transplant centers in the parent AlloProtectCMV study · Clinical assessment and blood testing
+- Index · Acquired dysfunction · Clinical follow-up · Recurrence or reinfection · Clinical and laboratory criteria · Viral · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Number of qualifying episodes per person
+- Denominator — 101 people with at least one episode in the parent study
+- Window — Through day 225 after transplantation
+- Limits — The opportunity to observe recurrence depends on survival and time from first episode to the end of follow-up. These numbers do not represent another cohort.
+
+[Wagner-Drouet 2021](SOURCES.md#31879324) · NCT02156479 · [PMID 31879324](https://pubmed.ncbi.nlm.nih.gov/31879324/)
+
+Article and tables · Results describing Table 2, supplemental Figure S3
+
+> [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+[Measurement index and dictionary terms](MEASURES.md#allo-repeat)
+
+<a id="allo-disease"></a>
+### allo-disease · Patients with CMV disease rather than reactivation alone
+
+**The supplement reports eight people with CMV disease. Seven had biopsy evidence with organ involvement. One person experienced a second episode.** The reported percentage of 4.6% does not agree with an analysis population of 154. The count is retained.
+
+- Prospective multicenter observational study · Adults followed at ten German transplant centers in the parent AlloProtectCMV study · Clinical assessment including biopsy where available
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Descriptive follow-up
+- Comparison — Clinical disease under the stated study definition
+- Denominator — Eight people with a first disease episode. Table 1 describes 154 analyzed, 175 originally enrolled.
+- Window — Follow-up after hematopoietic transplantation
+- Limits — Disease required its own assessment and was much less common than a treatment decision. The second episode does not add a ninth person.
+
+[Wagner-Drouet 2021](SOURCES.md#31879324) · NCT02156479 · [PMID 31879324](https://pubmed.ncbi.nlm.nih.gov/31879324/)
+
+Article and tables · Table 1 and supplemental Table 2, including footnotes
+
+> [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+[Measurement index and dictionary terms](MEASURES.md#allo-disease)
 
 ## CONTEXT
 

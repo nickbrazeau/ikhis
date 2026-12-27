@@ -527,5 +527,20 @@
       "injury-counts",
       "critical-sepsis"
     ]
+  },
+  {
+    "id": "reactivation-again",
+    "name": "Reactivation after a first treated episode",
+    "entry": "cmv-assay-pairs",
+    "start": "Why do the clinical report and its paired laboratory analysis give several different denominators?",
+    "reading": "Start with recipients, then people with a first event and those contributing a follow-up sample. The 39 paired test results are repeated observations in 15 people, drawn from this same clinical program.",
+    "observations": [
+      "allo-first",
+      "allo-repeat",
+      "allo-later-cells",
+      "allo-disease",
+      "cmv-format",
+      "cmv-format-course"
+    ]
   }
 ]

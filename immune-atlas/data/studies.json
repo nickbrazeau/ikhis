@@ -3352,6 +3352,20 @@
     "reading": "https://iris.uniupo.it/retrieve/dcd208cb-2d2a-4176-8dc5-b325fd111478/Rabbone-IPEX.pdf"
   },
   {
+    "title": "Standardized monitoring of cytomegalovirus-specific immunity can improve risk stratification of recurrent cytomegalovirus reactivation after hematopoietic stem cell transplantation.",
+    "author": "Wagner-Drouet",
+    "year": "2021",
+    "journal": "Haematologica",
+    "doi": "10.3324/haematol.2019.229252",
+    "pmc": "PMC7849569",
+    "id": "31879324",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31879324/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7849569/",
+    "notice": "Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.",
+    "notice_url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf"
+  },
+  {
     "title": "Oral lesions in patients with primary Sjögren's syndrome. A case-control cross-sectional study.",
     "author": "Serrano",
     "year": "2020",
@@ -3866,6 +3880,19 @@
     "id": "33640480",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33640480/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Comparison of Cytomegalovirus-Specific Immune Cell Response to Proteins versus Peptides Using an IFN-γ ELISpot Assay after Hematopoietic Stem Cell Transplantation.",
+    "author": "Wagner-Drouet",
+    "year": "2021",
+    "journal": "Diagnostics (Basel)",
+    "doi": "10.3390/diagnostics11020312",
+    "pmc": "PMC7919014",
+    "id": "33671952",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33671952/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7919014/",
+    "notice": "Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study."
   },
   {
     "title": "Correlation of protection against varicella in a randomized Phase III varicella-containing vaccine efficacy trial in healthy infants.",

@@ -5754,5 +5754,36 @@
       "Activated FcγRII",
       "CD32 response"
     ]
+  },
+  {
+    "id": "design.agreement",
+    "label": "Agreement between two tests",
+    "definition": "The fraction of paired observations in which two test results are classified the same way. Agreement can occur when both are positive or both are negative.",
+    "apart": "The tests may agree and both be wrong. Repeated pairs from the same participant do not supply independent evidence about clinical accuracy.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Overall concordance",
+      "Paired agreement"
+    ]
+  },
+  {
+    "id": "read.protein-response",
+    "label": "T-cell response to supplied protein",
+    "definition": "A cellular response elicited with a protein that presenting cells can take up and process into smaller fragments.",
+    "apart": "The output combines antigen handling with recognition and downstream cell activity. A contrast with supplied peptides does not isolate the contribution of each step.",
+    "type": "host measurement",
+    "aliases": [
+      "Protein recall response"
+    ]
+  },
+  {
+    "id": "event.cmv-treated",
+    "label": "CMV reactivation requiring treatment",
+    "definition": "An episode of cytomegalovirus reactivation for which the care team started antiviral treatment under the study’s definition.",
+    "apart": "Treatment practices can vary by center. Detection in blood, a treatment decision and organ disease can give different event counts.",
+    "type": "clinical event",
+    "aliases": [
+      "Treated CMV reactivation"
+    ]
   }
 ]

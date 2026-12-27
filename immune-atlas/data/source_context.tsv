@@ -294,6 +294,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 31763042	Children and adolescents|Adults	Study description	Hong Kong	-	-
 31772297	-	-	-	Adolescent|Adult|Aged|Child|Child, Preschool|Infant|Infant, Newborn|Middle Aged|Young Adult	-
 31874182	Children and adolescents	Study description	-	Child	-
+31879324	Adults|Older adults	Study description	Germany	-	NCT02156479
 31880282	Adults	Study description	Spain	Adult|Aged|Middle Aged	-
 31932845	Children and adolescents	Study description	United Kingdom	Child|Child, Preschool|Infant|Infant, Newborn	-
 31959757	Pregnancy or postpartum	Study description	-	Pregnancy	-
@@ -339,6 +340,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 33538775	Infants and toddlers|Children and adolescents|Adults|Older adults	Study description	-	Adolescent|Adult|Aged|Aged, 80 and over|Middle Aged|Child|Child, Preschool|Infant|Infant, Newborn|Young Adult	-
 33592205	Infants and toddlers|Children and adolescents	Study description	United Kingdom	Child, Preschool|Infant	NCT00329784
 33640480	-	-	United States	Adult|Middle Aged	-
+33671952	Adults|Older adults	Study description	Germany	-	NCT02156479
 33736915	Infants and toddlers|Children and adolescents	Study description	Ten European countries	Child|Infant	NCT00226499
 33763062	Children and adolescents|Adults	Study description	-	-	-
 33846960	-	-	Japan	Adult|Middle Aged|Young Adult	-

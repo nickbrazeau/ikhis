@@ -1821,12 +1821,14 @@
     "family": "F05",
     "name": "From protein to T-cell recognition",
     "question": "Which human experiments distinguish processing an intact protein from recognition of a displayed fragment?",
-    "link": "HOST only",
+    "link": "Shared cohort",
     "observations": [
       "langerhans-recall",
       "cross-skin",
       "melanoma-recall",
-      "melanoma-pair"
+      "melanoma-pair",
+      "cmv-format",
+      "cmv-format-course"
     ],
     "terms": [
       "fn.process",
@@ -1837,13 +1839,49 @@
       "mol.mhci"
     ],
     "host": "Skin cells could elicit recall responses to an intact protein. Separate class I work assessed responses to acquired antigen. A tumor vaccine study measured downstream T-cell recognition in people.",
-    "clinical": "The tumor studies address human antigen recognition. This set has no paired infection outcome.",
-    "reading": "A response to an externally supplied protein and a response measured after vaccination provide different evidence for processing. Matching receptors in a node and a lesion locate the responding cells.",
-    "boundary": "None of the patient observations alone identifies the route by which the antigen was acquired, the original presenting cell or the site of first activation.",
+    "clinical": "A transplant substudy compared protein and peptide responses in the same blood samples. Ten of the 15 analyzed participants had a reactivation requiring treatment. One had CMV disease.",
+    "reading": "In the transplant study, the two formats gave the same overall classification in 29 of 39 paired measurements. Testing fragments and testing intact proteins place different demands on presenting cells. Repeated measurements and the clinical follow-up do not identify the cause of disagreement.",
+    "boundary": "The two tests were compared within samples, while the clinical outcomes describe people. The study does not establish that either format better predicts disease or that a particular antigen-processing step explained the results.",
     "related": [
       "antigen-display",
       "b-cell-selection",
-      "peptide-readout"
+      "peptide-readout",
+      "cmv-assay-pairs"
+    ]
+  },
+  {
+    "id": "cmv-assay-pairs",
+    "family": "F05",
+    "name": "Test agreement and later illness",
+    "question": "Did two assays agree on the same sample, and did anyone follow the people after treatment?",
+    "link": "Individual follow-up",
+    "observations": [
+      "cmv-format",
+      "cmv-format-course",
+      "allo-first",
+      "allo-repeat",
+      "allo-later-cells",
+      "allo-disease",
+      "cmv-reactivity",
+      "cmv-disease"
+    ],
+    "terms": [
+      "fn.process",
+      "read.cmv-spot",
+      "read.peptide-response",
+      "design.agreement",
+      "event.cmv-treated",
+      "event.cmv"
+    ],
+    "host": "The paired comparison gave 16 concordant positive and 13 concordant negative results. In the parent cohort, a separate analysis compared responses after a first treatment by whether another episode followed.",
+    "clinical": "Of 154 analyzed recipients, 101 had at least one treated reactivation. Of those 101, 40 had a recurrence. The blood analysis after treatment involved 76 people. Eight people met the separate disease definition.",
+    "reading": "A sample-level comparison and a person-level association answer different questions. The parent study supplies follow-up within individuals. The small assay study shares the same recruitment program.",
+    "boundary": "A measure after a first event does not test prediction of a first event. The kidney transplant comparison concerns another setting. Different definitions of reactivation and disease limit comparison across studies.",
+    "related": [
+      "protein-processing",
+      "peptide-readout",
+      "transplant-response",
+      "cmv-strategy"
     ]
   },
   {
@@ -2690,7 +2728,8 @@
       "clinical-recovery",
       "adoptive-recovery",
       "cmv-strategy",
-      "liver-cmv"
+      "liver-cmv",
+      "cmv-assay-pairs"
     ]
   },
   {
