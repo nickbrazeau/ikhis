@@ -1221,7 +1221,9 @@
       "ambition-serious",
       "pawar-serious",
       "pawar-bacterial",
-      "visara-sinus"
+      "visara-sinus",
+      "oral-surveillance-serious",
+      "oral-surveillance-zoster"
     ],
     "terms": [
       "state.ra",
@@ -1230,7 +1232,10 @@
       "pt.methotrexate",
       "drug.anakinra",
       "drug.tocilizumab",
-      "pt.systemic-steroid"
+      "pt.systemic-steroid",
+      "drug.tofacitinib",
+      "drug.etanercept",
+      "pt.jak-inhibitor"
     ],
     "who": "Trials followed arthritis treatment, including changes during extension periods. Cohorts compared new treatment starts, repeated courses or outcomes across treatment histories.",
     "comparison": "Compare new treatment strategies, prior immunoglobulin values or a randomized change around vaccination only within the corresponding study. Check the type of infection surveillance.",

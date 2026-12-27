@@ -6824,5 +6824,55 @@
       "I-FABP",
       "FABP2"
     ]
+  },
+  {
+    "id": "drug.etanercept",
+    "label": "Etanercept",
+    "definition": "A TNF inhibitor studied in inflammatory arthritis.",
+    "apart": "In a trial with a regional choice of TNF inhibitor, a pooled result cannot isolate etanercept.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.tofacitinib",
+    "label": "Tofacitinib",
+    "definition": "A Janus kinase inhibitor studied in rheumatoid arthritis.",
+    "apart": "Starting treatment, comparing ongoing regimens and temporarily interrupting treatment answer different questions.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.baricitinib",
+    "label": "Baricitinib",
+    "definition": "A Janus kinase inhibitor represented here in rheumatoid arthritis and atopic dermatitis.",
+    "apart": "A selected long-term extension and a clinical registry can differ in previous treatment and underlying disease.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.upadacitinib",
+    "label": "Upadacitinib",
+    "definition": "A Janus kinase inhibitor represented in arthritis vaccine studies and clinical dermatology follow-up.",
+    "apart": "A response during ongoing therapy cannot identify what would have happened without it.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.abrocitinib",
+    "label": "Abrocitinib",
+    "definition": "A Janus kinase inhibitor studied in people with atopic dermatitis.",
+    "apart": "Barrier measurements on apparently unaffected skin differ from events recorded as infections in routine care.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "state.psa",
+    "label": "Psoriatic arthritis",
+    "definition": "An inflammatory arthritis associated with psoriasis.",
+    "apart": "The population in an arthritis trial can differ from participants enrolled by severity of skin disease.",
+    "type": "immune state",
+    "aliases": [
+      "PsA"
+    ]
   }
 ]

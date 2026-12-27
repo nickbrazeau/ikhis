@@ -299,6 +299,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Pneumococcal vaccine response in psoriatic arthritis patients during treatment with etanercept.",
+    "author": "Mease",
+    "year": "2004",
+    "journal": "J Rheumatol",
+    "doi": "",
+    "pmc": "",
+    "id": "15229957",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15229957/",
+    "access": "Abstract"
+  },
+  {
     "title": "Omalizumab-induced reductions in mast cell Fce psilon RI expression and function.",
     "author": "Beck",
     "year": "2004",
@@ -2265,6 +2276,19 @@
     "access": "Abstract"
   },
   {
+    "title": "The effect of tofacitinib on pneumococcal and influenza vaccine responses in rheumatoid arthritis.",
+    "author": "Winthrop",
+    "year": "2016",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2014-207191",
+    "pmc": "PMC4819610",
+    "id": "25795907",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25795907/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4819610/",
+    "catalog_note": "The paper covers two separate randomized questions. NCT01359150 studied starting therapy. NCT00413699 included a separate withdrawal substudy. Parent trial locations need not be the sites contributing vaccine samples."
+  },
+  {
     "title": "Safety and efficacy of pimecrolimus in atopic dermatitis: a 5-year randomized trial.",
     "author": "Sigurgeirsson",
     "year": "2015",
@@ -3702,6 +3726,19 @@
     "id": "30963177",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30963177/",
     "access": "Abstract"
+  },
+  {
+    "title": "Evaluation of pneumococcal and tetanus vaccine responses in patients with rheumatoid arthritis receiving baricitinib: results from a long-term extension trial substudy.",
+    "author": "Winthrop",
+    "year": "2019",
+    "journal": "Arthritis Res Ther",
+    "doi": "10.1186/s13075-019-1883-1",
+    "pmc": "PMC6471863",
+    "id": "30999933",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30999933/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6471863/",
+    "catalog_note": "The vaccine substudy recruited in the US, including Puerto Rico. The parent extension included other countries."
   },
   {
     "title": "Infections in Dupilumab Clinical Trials in Atopic Dermatitis: A Comprehensive Pooled Analysis.",
@@ -5143,6 +5180,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Evaluation of response to 13-valent conjugated pneumococcal vaccination in patients with rheumatoid arthritis receiving upadacitinib: results from a phase 2 open-label extension study.",
+    "author": "Winthrop",
+    "year": "2022",
+    "journal": "RMD Open",
+    "doi": "10.1136/rmdopen-2021-002110",
+    "pmc": "PMC8900062",
+    "id": "35246470",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35246470/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8900062/",
+    "catalog_note": "The report identifies a multicenter extension. The parent registration lists countries. The sites contributing to this vaccine substudy are not specified here."
+  },
+  {
     "title": "Efficacy of BCG Vaccination Against Respiratory Tract Infections in Older Adults During the Coronavirus Disease 2019 Pandemic.",
     "author": "Moorlag",
     "year": "2022",
@@ -5387,6 +5437,20 @@
     "access": "Article and tables",
     "notice": "A corrigendum corrects reversed dates on the axis in Figure 1. The analysis here uses the corrected article and the results tables.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/36160808/"
+  },
+  {
+    "title": "Infections in patients with rheumatoid arthritis receiving tofacitinib versus tumour necrosis factor inhibitors: results from the open-label, randomised controlled ORAL Surveillance trial.",
+    "author": "Balanescu",
+    "year": "2022",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/ard-2022-222405",
+    "pmc": "PMC9606533",
+    "id": "35922124",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35922124/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9606533/",
+    "notice": "A correction changed the upper confidence limit in a separate model of prior extra-articular disease in Table 3. The treatment contrasts and adverse-event counts used here come from Figure 2 and Table 2.",
+    "notice_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10511951/"
   },
   {
     "title": "Impaired antigen-specific B-cell responses after Influenza vaccination in kidney transplant recipients receiving co-stimulation blockade with Belatacept.",

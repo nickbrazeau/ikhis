@@ -889,5 +889,27 @@
       "12.3",
       "17.6"
     ]
+  },
+  "tofa-start-ppv": {
+    "label": "Met the pneumococcal criterion (%)",
+    "groups": [
+      "Starting tofacitinib",
+      "Placebo"
+    ],
+    "values": [
+      "45.1",
+      "68.4"
+    ]
+  },
+  "tofa-continue-ppv": {
+    "label": "Met the pneumococcal criterion (%)",
+    "groups": [
+      "Continuing",
+      "Temporary interruption"
+    ],
+    "values": [
+      "75.0",
+      "84.6"
+    ]
   }
 }

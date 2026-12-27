@@ -3873,7 +3873,79 @@
     "related": [
       "toci-arthritis",
       "tralo-vaccines",
-      "graft-antibodies"
+      "graft-antibodies",
+      "jak-timing"
+    ]
+  },
+  {
+    "id": "jak-timing",
+    "family": "F09",
+    "name": "Starting treatment and interrupting treatment",
+    "question": "Does a smaller vaccine response after starting therapy imply that briefly interrupting it restores the response?",
+    "link": "Related observations",
+    "observations": [
+      "tofa-start-ppv",
+      "tofa-start-flu",
+      "tofa-continue-ppv",
+      "tofa-continue-flu",
+      "oral-surveillance-serious",
+      "oral-surveillance-zoster"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.ra",
+      "pt.jak-inhibitor",
+      "drug.tofacitinib",
+      "pt.methotrexate",
+      "pt.anti-tnf-therapy",
+      "read.hai"
+    ],
+    "host": "Starting tofacitinib reduced the proportion meeting the pneumococcal response criterion relative to placebo. In established users, the comparison of continuation with temporary interruption was less precise. Both influenza intervals included no difference.",
+    "clinical": "A separate safety trial in older adults with an additional cardiovascular risk factor compared two initial treatment assignments with a TNF inhibitor. The serious infection estimates differed in precision. Counting a broader set of zoster diagnoses changed the number of affected people.",
+    "reading": "The starting trial changes exposure in previously untreated participants. The interruption study asks whether a short change alters responses in people who have already continued therapy. The latter estimate cannot be deduced by reversing the former.",
+    "boundary": "None of the vaccine studies linked measured responses to the later safety events. The safety trial had a different comparator, a selected population and a treatment change during follow-up.",
+    "related": [
+      "jak-responses",
+      "visara",
+      "methotrexate-response",
+      "toci-arthritis"
+    ]
+  },
+  {
+    "id": "jak-responses",
+    "family": "F09",
+    "name": "Which definition makes someone a responder?",
+    "question": "Can similar response percentages from two treatment studies be read as similar immunity?",
+    "link": "Related observations",
+    "observations": [
+      "balance-pcv",
+      "beyond-pcv",
+      "beyond-opa",
+      "beyond-tt",
+      "psa-vaccine",
+      "abatacept-comparators",
+      "oral-surveillance-serious"
+    ],
+    "terms": [
+      "fn.bind",
+      "fn.coat",
+      "state.ra",
+      "state.psa",
+      "drug.baricitinib",
+      "drug.upadacitinib",
+      "drug.etanercept",
+      "pt.pneumococcal-conjugate-vaccine",
+      "read.opa"
+    ],
+    "host": "In two arthritis extensions, roughly two thirds met a pneumococcal binding criterion in the larger upadacitinib group and in the baricitinib cohort. One study assessed 12 serotypes and the other 13. The baricitinib study also measured antibody function for four types. In psoriatic arthritis, changing the fold-rise requirement shifted the observed proportion.",
+    "clinical": "Matched records compared abatacept with individual TNF inhibitors. A separate trial used a regional choice of TNF inhibitor as its comparator. Neither estimates the relative protection of the two extension cohorts.",
+    "reading": "Changing the test or the response definition changes who qualifies. The tetanus result illustrates how much the definition alone matters even with the same people and samples.",
+    "boundary": "The extensions selected continuing users with available samples. Enrollment, background therapy, sampling week and the set of targets differ. Cross-trial percentages cannot rank treatments.",
+    "related": [
+      "jak-timing",
+      "visara",
+      "antibody-function",
+      "rituximab-responses"
     ]
   },
   {
@@ -4523,7 +4595,8 @@
       "treatment-antibodies",
       "antibody-after-cart",
       "b-cell-memory",
-      "recovered-recall"
+      "recovered-recall",
+      "jak-responses"
     ]
   },
   {

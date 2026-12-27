@@ -1242,3 +1242,14 @@ costop-fabp	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-
 skin-difference	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
 cll-nonbacterial	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Assigned prevention or vaccine	Randomized groups
 gut-trajectory	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+psa-vaccine	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+balance-pcv	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+beyond-pcv	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+beyond-tt	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+beyond-opa	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+tofa-start-ppv	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tofa-start-flu	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+tofa-continue-ppv	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tofa-continue-flu	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+oral-surveillance-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+oral-surveillance-zoster	-	-	Clinical follow-up	Reactivation	Trial adverse event	Viral	Therapy or care strategy	Randomized groups

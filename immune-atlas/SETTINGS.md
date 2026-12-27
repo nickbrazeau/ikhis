@@ -1168,9 +1168,9 @@ Trials followed arthritis treatment, including changes during extension periods.
 
 **Limits** — Disease severity, previous courses and concurrent treatments influence clinical comparisons. Serologic surveillance and admission records can classify different events.
 
-Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Anakinra](DICTIONARY.md#drug.anakinra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid)
+Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Anakinra](DICTIONARY.md#drug.anakinra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Tofacitinib](DICTIONARY.md#drug.tofacitinib) · [Etanercept](DICTIONARY.md#drug.etanercept) · [Janus kinase inhibitor](DICTIONARY.md#pt.jak-inhibitor)
 
-Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis) · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation) · [Which definition makes someone a responder?](ATLAS.md#jak-responses) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis) · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara) · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
 
 - CHEN-MARKETSCAN · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions)
 - CHEN-MARKETSCAN · [Hospitalized infection by individual comparison drug](EVIDENCE.md#abatacept-comparators)
@@ -1188,6 +1188,8 @@ Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · 
 - PAWAR-US-RA · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious)
 - PAWAR-US-RA · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial)
 - VISARA · [Nonserious sinusitis over full VISARA follow-up](EVIDENCE.md#visara-sinus)
+- NCT02092467 · [Patients with at least one serious infection event](EVIDENCE.md#oral-surveillance-serious)
+- NCT02092467 · [Patients with herpes zoster using a single term or an expanded event definition](EVIDENCE.md#oral-surveillance-zoster)
 
 <a id="topical"></a>
 ### Topical care in eczema and vitiligo

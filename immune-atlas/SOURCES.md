@@ -420,6 +420,20 @@ J Infect Dis · [PMID 25977264](https://pubmed.ncbi.nlm.nih.gov/25977264/) · [D
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
+<a id="35922124"></a>
+### Balanescu 2022 · 35922124
+
+**Infections in patients with rheumatoid arthritis receiving tofacitinib versus tumour necrosis factor inhibitors: results from the open-label, randomised controlled ORAL Surveillance trial.**
+
+Ann Rheum Dis · [PMID 35922124](https://pubmed.ncbi.nlm.nih.gov/35922124/) · [DOI](https://doi.org/10.1136/ard-2022-222405) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9606533/) · Article and tables
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10511951/) · A correction changed the upper confidence limit in a separate model of prior extra-articular disease in Table 3. The treatment contrasts and adverse-event counts used here come from Figure 2 and Table 2.
+
+- Study · NCT02092467 · [Patients with at least one serious infection event](EVIDENCE.md#oral-surveillance-serious) · [Patients with herpes zoster using a single term or an expanded event definition](EVIDENCE.md#oral-surveillance-zoster)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT02092467](#reg-nct02092467)
+
 <a id="nct04447417"></a>
 ### BALISTAD · NCT04447417
 
@@ -4819,6 +4833,16 @@ Arthritis Rheumatol · [PMID 31131994](https://pubmed.ncbi.nlm.nih.gov/31131994/
 - Reported setting · United Kingdom
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="15229957"></a>
+### Mease 2004 · 15229957
+
+**Pneumococcal vaccine response in psoriatic arthritis patients during treatment with etanercept.**
+
+J Rheumatol · [PMID 15229957](https://pubmed.ncbi.nlm.nih.gov/15229957/) · Abstract
+
+- Study · MEASE-PSA · [Response to at least two of five measured pneumococcal antigens](EVIDENCE.md#psa-vaccine)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged
+
 <a id="nct00120523"></a>
 ### MEDA Pharma GmbH &amp; Co. KG · NCT00120523
 
@@ -7760,6 +7784,49 @@ Lancet · [PMID 29856344](https://pubmed.ncbi.nlm.nih.gov/29856344/) · [DOI](ht
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT01229267](#reg-nct01229267) · [EUDRACT-2010-020150-34](#reg-eudract-2010-020150-34)
 
+<a id="25795907"></a>
+### Winthrop 2016 · 25795907
+
+**The effect of tofacitinib on pneumococcal and influenza vaccine responses in rheumatoid arthritis.**
+
+Ann Rheum Dis · [PMID 25795907](https://pubmed.ncbi.nlm.nih.gov/25795907/) · [DOI](https://doi.org/10.1136/annrheumdis-2014-207191) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4819610/) · Article and tables
+
+> Catalog note · The paper covers two separate randomized questions. NCT01359150 studied starting therapy. NCT00413699 included a separate withdrawal substudy. Parent trial locations need not be the sites contributing vaccine samples.
+
+- Study · NCT01359150 · [At least a twofold rise for six or more of twelve pneumococcal serotypes](EVIDENCE.md#tofa-start-ppv) · [Fourfold rise in hemagglutination inhibition for at least two of three influenza antigens](EVIDENCE.md#tofa-start-flu)
+- Study · NCT00413699 · [At least a twofold rise for six or more of twelve pneumococcal serotypes](EVIDENCE.md#tofa-continue-ppv) · [Fourfold rise in hemagglutination inhibition for at least two of three influenza antigens](EVIDENCE.md#tofa-continue-flu)
+- Participant groups · Adults, Older adults (study description)
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
+- Registered studies · [NCT01359150](#reg-nct01359150) · [NCT00413699](#reg-nct00413699)
+
+<a id="30999933"></a>
+### Winthrop 2019 · 30999933
+
+**Evaluation of pneumococcal and tetanus vaccine responses in patients with rheumatoid arthritis receiving baricitinib: results from a long-term extension trial substudy.**
+
+Arthritis Res Ther · [PMID 30999933](https://pubmed.ncbi.nlm.nih.gov/30999933/) · [DOI](https://doi.org/10.1186/s13075-019-1883-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6471863/) · Article and tables
+
+> Catalog note · The vaccine substudy recruited in the US, including Puerto Rico. The parent extension included other countries.
+
+- Study · NCT01885078 · [Twofold rise in IgG to at least six of thirteen pneumococcal serotypes](EVIDENCE.md#beyond-pcv) · [Tetanus IgG rise after vaccination under two definitions](EVIDENCE.md#beyond-tt) · [At least twofold increase in opsonization index by pneumococcal serotype](EVIDENCE.md#beyond-opa)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [NCT01885078](#reg-nct01885078)
+
+<a id="35246470"></a>
+### Winthrop 2022 · 35246470
+
+**Evaluation of response to 13-valent conjugated pneumococcal vaccination in patients with rheumatoid arthritis receiving upadacitinib: results from a phase 2 open-label extension study.**
+
+RMD Open · [PMID 35246470](https://pubmed.ncbi.nlm.nih.gov/35246470/) · [DOI](https://doi.org/10.1136/rmdopen-2021-002110) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8900062/) · Article and tables
+
+> Catalog note · The report identifies a multicenter extension. The parent registration lists countries. The sites contributing to this vaccine substudy are not specified here.
+
+- Study · NCT02049138 · [Twofold rise to at least six of twelve measured serotypes after conjugate vaccination](EVIDENCE.md#balance-pcv)
+- Participant groups · Adults, Older adults (study description)
+- Registered studies · [NCT02049138](#reg-nct02049138)
+
 <a id="11703350"></a>
 ### Wolf 2001 · 11703350
 
@@ -8358,6 +8425,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [25354103](#25354103)
 
+<a id="reg-nct00413699"></a>
+### [NCT00413699](https://clinicaltrials.gov/study/NCT00413699) · Long-Term Effectiveness And Safety Of CP-690,550 For The Treatment Of Rheumatoid Arthritis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [25795907](#25795907)
+
 <a id="reg-nct00465985"></a>
 ### [NCT00465985](https://clinicaltrials.gov/study/NCT00465985) · Efficacy, Safety, and Tolerability of ACZ885 in Patients With Muckle-Wells Syndrome
 
@@ -8621,6 +8696,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [28196255](#28196255)
 
+<a id="reg-nct01359150"></a>
+### [NCT01359150](https://clinicaltrials.gov/study/NCT01359150) · A Study To Assess the Immune Response Following Administration Of Influenza and Pneumococcal Vaccines To Subjects With Rheumatoid Arthritis Receiving CP-690,550 Or Placebo
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [25795907](#25795907)
+
 <a id="reg-nct01366846"></a>
 ### [NCT01366846](https://clinicaltrials.gov/study/NCT01366846) · Persistence of Oral Tolerance to Peanut
 
@@ -8771,6 +8854,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [31066001](#31066001)
 
+<a id="reg-nct01885078"></a>
+### [NCT01885078](https://clinicaltrials.gov/study/NCT01885078) · An Extension Study in Participants With Moderate to Severe Rheumatoid Arthritis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [30999933](#30999933)
+
 <a id="reg-nct01905033"></a>
 ### [NCT01905033](https://clinicaltrials.gov/study/NCT01905033) · Molecular Diagnosis and Risk Stratification of Sepsis
 
@@ -8819,6 +8910,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [24763133](#24763133) · [NCT01981616](#nct01981616)
 
+<a id="reg-nct02049138"></a>
+### [NCT02049138](https://clinicaltrials.gov/study/NCT02049138) · An Open-label Extension Study Evaluating the Safety and Efficacy of Upadacitinib (ABT-494) in Adults With Rheumatoid Arthritis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 100 Years
+- Registry location summary · Multi-country
+- Linked reports · [35246470](#35246470)
+
 <a id="reg-nct02059291"></a>
 ### [NCT02059291](https://clinicaltrials.gov/study/NCT02059291) · Study of Efficacy and Safety of Canakinumab in Patients With Hereditary Periodic Fevers
 
@@ -8840,6 +8939,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Registry location summary · Multi-country
 - Linked reports · [32374962](#32374962) · [34935183](#34935183)
+
+<a id="reg-nct02092467"></a>
+### [NCT02092467](https://clinicaltrials.gov/study/NCT02092467) · Safety Study Of Tofacitinib Versus Tumor Necrosis Factor (TNF) Inhibitor In Subjects With Rheumatoid Arthritis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 50 Years
+- Registry location summary · Multi-country
+- Linked reports · [35922124](#35922124)
 
 <a id="reg-nct02103270"></a>
 ### [NCT02103270](https://clinicaltrials.gov/study/NCT02103270) · The Peanut Oral Immunotherapy Study: Safety, Efficacy and Discovery

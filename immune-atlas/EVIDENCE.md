@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-590 HOST · 541 PATHOGEN · 112 CONTEXT
+599 HOST · 543 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -12428,6 +12428,202 @@ Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#gut-trajectory)
 
+<a id="psa-vaccine"></a>
+### psa-vaccine · Response to at least two of five measured pneumococcal antigens
+
+**Overall, 67% met a twofold rise criterion and 47% met a fourfold criterion. About 20% in each group had no twofold rise to any tested antigen.** The abstract describes similar responses by assignment but supplies no group difference interval.
+
+- Randomized placebo-controlled trial · People with psoriatic arthritis in a randomized study stratified by use of methotrexate · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Etanercept versus placebo, with both groups combined for the published response percentages
+- Denominator — 184 with paired measurements out of 205 randomized
+- Window — Four weeks after polysaccharide vaccination
+- Limits — Only five antigens were assessed. The overall percentages cannot establish equivalent responses by treatment. Age and concomitant methotrexate were also related to responses.
+
+[Mease 2004](SOURCES.md#15229957) · MEASE-PSA · [PMID 15229957](https://pubmed.ncbi.nlm.nih.gov/15229957/)
+
+Abstract · Abstract, Methods and Results, vaccine analysis
+
+Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#psa-vaccine)
+
+<a id="balance-pcv"></a>
+### balance-pcv · Twofold rise to at least six of twelve measured serotypes after conjugate vaccination
+
+**At four weeks 67.5% vs 56.5% responded. At twelve weeks the proportions were 64.6% vs 54.5%.** Week 4 group 95% CIs 57.4–77.5% and 36.3–76.8%. Week 12 intervals 54.0–75.1% and 33.7–75.4%.
+
+- Vaccine substudy during open-label extension · Adults with rheumatoid arthritis in BALANCE-EXTEND. All but three used background methotrexate. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Lower versus higher ongoing upadacitinib exposure at the vaccine visit
+- Denominator — 111 enrolled. At week four, 83 vs 23 evaluable. At week twelve, 79 vs 22.
+- Window — Weeks 4 and 12 after vaccination
+- Limits — Participants had remained on treatment for a median of 3.9 years. This is a comparison among continuing patients with samples, without an untreated group.
+
+[Winthrop 2022](SOURCES.md#35246470) · NCT02049138 · [PMID 35246470](https://pubmed.ncbi.nlm.nih.gov/35246470/)
+
+Article and tables · Results, participant disposition and Figure 1A. Methods, response definition.
+
+> Catalog note · The report identifies a multicenter extension. The parent registration lists countries. The sites contributing to this vaccine substudy are not specified here.
+
+Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#balance-pcv)
+
+<a id="beyond-pcv"></a>
+### beyond-pcv · Twofold rise in IgG to at least six of thirteen pneumococcal serotypes
+
+**70/103 (68%) met the criterion.** 95% CI 58.4–76.2%.
+
+- Vaccine substudy during long-term extension · Adults with rheumatoid arthritis in RA-BEYOND. Of 106 participants, 94 took background methotrexate. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Response relative to the prevaccination measurement during baricitinib treatment
+- Denominator — 103 evaluable of 106 enrolled
+- Window — Five weeks after conjugate vaccination
+- Limits — All were participating in a long-term extension. These proportions describe antibody responses among treated participants.
+
+[Winthrop 2019](SOURCES.md#30999933) · NCT01885078 · [PMID 30999933](https://pubmed.ncbi.nlm.nih.gov/30999933/)
+
+Article and tables · Results, vaccine evaluation and Table 2. Figure 2 and abstract for interval.
+
+> Catalog note · The vaccine substudy recruited in the US, including Puerto Rico. The parent extension included other countries.
+
+Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#beyond-pcv)
+
+<a id="beyond-tt"></a>
+### beyond-tt · Tetanus IgG rise after vaccination under two definitions
+
+**44/102 (43%) had a fourfold rise. With a twofold rise criterion 74% responded.** 95% CIs 34.0–52.8% and 64.2–81.1%, respectively.
+
+- Vaccine substudy during long-term extension · Adults with rheumatoid arthritis in RA-BEYOND. Of 106 participants, 94 took background methotrexate. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Fourfold primary criterion and twofold alternative in the same baricitinib extension
+- Denominator — 102 evaluable of 106 enrolled
+- Window — Five weeks after vaccination
+- Limits — Everyone had at least 0.1 IU/mL before vaccination. A modest increase can coexist with a substantial starting concentration. The two groups of responders overlap.
+
+[Winthrop 2019](SOURCES.md#30999933) · NCT01885078 · [PMID 30999933](https://pubmed.ncbi.nlm.nih.gov/30999933/)
+
+Article and tables · Results on tetanus, Table 2 and Figure 2. Abstract for intervals.
+
+> Catalog note · The vaccine substudy recruited in the US, including Puerto Rico. The parent extension included other countries.
+
+Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#beyond-tt)
+
+<a id="beyond-opa"></a>
+### beyond-opa · At least twofold increase in opsonization index by pneumococcal serotype
+
+**The proportion ranged from 47% for serotype 14 to 76% for serotype 6B. The other reported values were 76% for type 4 and 73% for type 23F.** The range describes differences across targets. Figure 5 shows intervals by target.
+
+- Vaccine substudy during long-term extension · Adults with rheumatoid arthritis in RA-BEYOND. Of 106 participants, 94 took background methotrexate. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Change from baseline during baricitinib treatment, separately for each serotype
+- Denominator — 106 enrolled. Each of the four serotype analyses used available samples.
+- Window — Five weeks after conjugate vaccination
+- Limits — Four functional measurements cannot reconstruct the thirteen-serotype binding criterion. The paper lists 74 responders at 76% for type 4 and 76 at 76% for 6B.
+
+[Winthrop 2019](SOURCES.md#30999933) · NCT01885078 · [PMID 30999933](https://pubmed.ncbi.nlm.nih.gov/30999933/)
+
+Article and tables · Results, opsonophagocytic activity. Figure 5 and Table 3, overall row.
+
+> Catalog note · The vaccine substudy recruited in the US, including Puerto Rico. The parent extension included other countries.
+
+Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#beyond-opa)
+
+<a id="tofa-start-ppv"></a>
+### tofa-start-ppv · At least a twofold rise for six or more of twelve pneumococcal serotypes
+
+**46/102 (45.1%) vs 67/98 (68.4%). Difference −23.3 percentage points.** 95% CI −36.6 to −9.6 points. With background methotrexate the difference was −30.2 points (−47.3 to −11.4) and without it −14.5 points (−34.8 to 6.2).
+
+- Randomized placebo-controlled vaccine study · Adults with rheumatoid arthritis starting study treatment · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Starting tofacitinib versus placebo
+- Denominator — 200 evaluable of 223 enrolled, 102 vs 98
+- Window — 35 days after polysaccharide vaccination
+- Limits — The analysis required evaluable paired samples. Background methotrexate was a stratification factor. Comparing stratum estimates alone cannot establish effect modification.
+
+[Winthrop 2016](SOURCES.md#25795907) · NCT01359150 · [PMID 25795907](https://pubmed.ncbi.nlm.nih.gov/25795907/)
+
+Article and tables · Study A, Table 2, PPSV-23 rows and Methods, primary endpoint.
+
+> Catalog note · The paper covers two separate randomized questions. NCT01359150 studied starting therapy. NCT00413699 included a separate withdrawal substudy. Parent trial locations need not be the sites contributing vaccine samples.
+
+Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#tofa-start-ppv)
+
+<a id="tofa-start-flu"></a>
+### tofa-start-flu · Fourfold rise in hemagglutination inhibition for at least two of three influenza antigens
+
+**58/102 (56.9%) vs 61/98 (62.2%). Difference −5.4 percentage points.** 95% CI −19.3 to 8.5 points. Baseline seroprotection differed between groups.
+
+- Randomized placebo-controlled vaccine study · Adults with rheumatoid arthritis starting study treatment · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Starting tofacitinib versus placebo
+- Denominator — 200 evaluable of 223 enrolled, 102 vs 98
+- Window — 35 days after influenza vaccination
+- Limits — The same volunteers contributed the pneumococcal result under a different response definition. The study did not use this endpoint to establish protection from illness.
+
+[Winthrop 2016](SOURCES.md#25795907) · NCT01359150 · [PMID 25795907](https://pubmed.ncbi.nlm.nih.gov/25795907/)
+
+Article and tables · Study A, Table 2, influenza rows. Table 1 and Methods, primary endpoint.
+
+> Catalog note · The paper covers two separate randomized questions. NCT01359150 studied starting therapy. NCT00413699 included a separate withdrawal substudy. Parent trial locations need not be the sites contributing vaccine samples.
+
+Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#tofa-start-flu)
+
+<a id="tofa-continue-ppv"></a>
+### tofa-continue-ppv · At least a twofold rise for six or more of twelve pneumococcal serotypes
+
+**69/92 (75.0%) vs 77/91 (84.6%). Difference −9.6 percentage points.** 95% CI −24.0 to 4.7 points.
+
+- Randomized withdrawal vaccine substudy · Adults with rheumatoid arthritis already taking tofacitinib in a long-term extension · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Continuing tofacitinib versus temporarily interrupting it
+- Denominator — 183 evaluable of 199 enrolled, 92 vs 91
+- Window — 35 days after polysaccharide vaccination
+- Limits — The interval includes a potentially important decrease and a small increase. The trial enrolled established users. Study A recruited a different group.
+
+[Winthrop 2016](SOURCES.md#25795907) · NCT00413699 · [PMID 25795907](https://pubmed.ncbi.nlm.nih.gov/25795907/)
+
+Article and tables · Study B, Table 3, PPSV-23 rows and Methods, primary endpoint.
+
+> Catalog note · The paper covers two separate randomized questions. NCT01359150 studied starting therapy. NCT00413699 included a separate withdrawal substudy. Parent trial locations need not be the sites contributing vaccine samples.
+
+Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#tofa-continue-ppv)
+
+<a id="tofa-continue-flu"></a>
+### tofa-continue-flu · Fourfold rise in hemagglutination inhibition for at least two of three influenza antigens
+
+**61/92 (66.3%) vs 58/91 (63.7%). Difference 2.6 percentage points.** 95% CI −12.2 to 16.6 points.
+
+- Randomized withdrawal vaccine substudy · Adults with rheumatoid arthritis already taking tofacitinib in a long-term extension · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Continuing tofacitinib versus temporarily interrupting it
+- Denominator — 183 evaluable of 199 enrolled, 92 vs 91
+- Window — 35 days after influenza vaccination
+- Limits — The same volunteers contributed the pneumococcal result under a different response definition. The study did not use this endpoint to establish protection from illness.
+
+[Winthrop 2016](SOURCES.md#25795907) · NCT00413699 · [PMID 25795907](https://pubmed.ncbi.nlm.nih.gov/25795907/)
+
+Article and tables · Study B, Table 3, influenza rows. Table 1 and Methods, primary endpoint.
+
+> Catalog note · The paper covers two separate randomized questions. NCT01359150 studied starting therapy. NCT00413699 included a separate withdrawal substudy. Parent trial locations need not be the sites contributing vaccine samples.
+
+Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#tofa-continue-flu)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -14138,7 +14334,7 @@ Article and tables · Table 4, matched sensitivity comparisons
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
-Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Which definition makes someone a responder?](ATLAS.md#jak-responses) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#abatacept-comparators)
 
@@ -25015,6 +25211,54 @@ Clinical setting · [Chronic lymphocytic leukemia](SETTINGS.md#cll)
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 [Measurement index and dictionary terms](MEASURES.md#cll-nonbacterial)
+
+<a id="oral-surveillance-serious"></a>
+### oral-surveillance-serious · Patients with at least one serious infection event
+
+**141 (9.7%), 169 (11.6%) and 119 (8.2%). Hazard ratios for a first event versus the TNF group were 1.17 and 1.48, respectively.** 95% CIs 0.92–1.50 and 1.17–1.87.
+
+- Open-label randomized safety trial · Participants aged 50 or older with active rheumatoid arthritis despite methotrexate and at least one additional cardiovascular risk factor · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Lower and higher initial tofacitinib assignments, each versus a TNF inhibitor selected by region
+- Denominator — 4,362 randomized and treated. Groups of 1,455, 1,456 and 1,451.
+- Window — Median follow-up four years. Treatment window extends up to 28 days beyond the last treatment or until earlier final contact.
+- Limits — The higher assigned dose was reduced after a safety amendment. The control group used adalimumab in North America and etanercept elsewhere. Their individual effects cannot be separated here.
+
+[Balanescu 2022](SOURCES.md#35922124) · NCT02092467 · [PMID 35922124](https://pubmed.ncbi.nlm.nih.gov/35922124/)
+
+Article and tables · ORAL Surveillance, Methods, Table 2 and Figure 2B, overall serious infections.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10511951/) · A correction changed the upper confidence limit in a separate model of prior extra-articular disease in Table 3. The treatment contrasts and adverse-event counts used here come from Figure 2 and Table 2.
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing) · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#oral-surveillance-serious)
+
+<a id="oral-surveillance-zoster"></a>
+### oral-surveillance-zoster · Patients with herpes zoster using a single term or an expanded event definition
+
+**A single adverse-event term identified 176, 167 and 55 people. The expanded definition identified 180 (12.4%), 178 (12.2%) and 58 (4.0%).** These are overlapping patient counts. The expanded set included 10, 17 and 2 people with serious events, respectively.
+
+- Open-label randomized safety trial · Participants aged 50 or older with active rheumatoid arthritis despite methotrexate and at least one additional cardiovascular risk factor · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Reactivation · Trial adverse event · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Lower and higher initial tofacitinib assignments, each versus a TNF inhibitor selected by region
+- Denominator — 4,362 randomized and treated. Groups of 1,455, 1,456 and 1,451.
+- Window — Median follow-up four years. Treatment window extends up to 28 days beyond the last treatment or until earlier final contact.
+- Limits — The expanded set includes reports with other diagnostic terms and adjudicated cases. The same participant may appear in both definitions and in the serious infection analysis.
+
+[Balanescu 2022](SOURCES.md#35922124) · NCT02092467 · [PMID 35922124](https://pubmed.ncbi.nlm.nih.gov/35922124/)
+
+Article and tables · ORAL Surveillance, Table 2, HZ preferred term and all HZ, footnotes †, § and ¶.
+
+> [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10511951/) · A correction changed the upper confidence limit in a separate model of prior extra-articular disease in Table 3. The treatment contrasts and adverse-event counts used here come from Figure 2 and Table 2.
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
+
+[Measurement index and dictionary terms](MEASURES.md#oral-surveillance-zoster)
 
 ## CONTEXT
 

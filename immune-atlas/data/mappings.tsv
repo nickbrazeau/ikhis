@@ -53,11 +53,13 @@ cell.thymocyte	Concept	CL:0000893	thymocyte	2026-12-22	2026-12-27	-	-
 cell.treg	Concept	CL:0000815	regulatory T cell	2026-12-22	2026-12-27	-	-
 cell.trm	Broader category	CL:0000813	memory T cell	2026-12-22	2026-12-27	The reference class includes memory T cells outside tissue-resident populations.	-
 drug.abatacept	Ingredient	RxNorm:614391	abatacept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.abrocitinib	Ingredient	RxNorm:2591476	abrocitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.acetaminophen	Ingredient	RxNorm:161	acetaminophen	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.adalimumab	Ingredient	RxNorm:327361	adalimumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.alemtuzumab	Ingredient	RxNorm:117055	alemtuzumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.anakinra	Ingredient	RxNorm:72435	anakinra	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.azacitidine	Ingredient	RxNorm:1251	azacitidine	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.baricitinib	Ingredient	RxNorm:2047232	baricitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.belatacept	Ingredient	RxNorm:1112973	belatacept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.bimekizumab	Ingredient	RxNorm:2668041	bimekizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.canakinumab	Ingredient	RxNorm:853491	canakinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -65,6 +67,7 @@ drug.ciclosporin	Ingredient	RxNorm:3008	cyclosporine	07-Dec-2026	2026-12-27	Ingr
 drug.dexamethasone	Ingredient	RxNorm:3264	dexamethasone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.eculizumab	Ingredient	RxNorm:591781	eculizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.emapalumab	Ingredient	RxNorm:2104604	emapalumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.etanercept	Ingredient	RxNorm:214555	etanercept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.everolimus	Ingredient	RxNorm:141704	everolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.fingolimod	Ingredient	RxNorm:1012892	fingolimod	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.hydroxyurea	Ingredient	RxNorm:5552	hydroxyurea	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -89,6 +92,8 @@ drug.sirolimus	Ingredient	RxNorm:35302	sirolimus	07-Dec-2026	2026-12-27	Ingredie
 drug.tacrolimus	Ingredient	RxNorm:42316	tacrolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tisa	Ingredient	RxNorm:1986438	tisagenlecleucel	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tocilizumab	Ingredient	RxNorm:612865	tocilizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.tofacitinib	Ingredient	RxNorm:1357536	tofacitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.upadacitinib	Ingredient	RxNorm:2196092	upadacitinib	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 fn.activate-complement	Concept	GO:0006956	complement activation	2026-07-26	2026-12-27	-	-
 fn.after-uptake	Related process	GO:0090382	phagosome maturation	2026-07-26	2026-12-27	Maturation of a phagosome is one step following uptake.	-
 fn.antibody-cell	Example	GO:0001788	antibody-dependent cellular cytotoxicity	2026-07-26	2026-12-27	Cytotoxicity is one possible result of effector recruitment.	-
