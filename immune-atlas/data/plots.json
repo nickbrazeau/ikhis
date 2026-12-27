@@ -438,5 +438,27 @@
       "14.8",
       "22.8"
     ]
+  },
+  "capsil-disease": {
+    "label": "CMV disease by one year · %",
+    "groups": [
+      "Preemptive strategy",
+      "Prophylaxis"
+    ],
+    "values": [
+      "9",
+      "19"
+    ]
+  },
+  "aster-support": {
+    "label": "Days alive without support · days",
+    "groups": [
+      "Acetaminophen",
+      "Placebo"
+    ],
+    "values": [
+      "20.2",
+      "19.6"
+    ]
   }
 }

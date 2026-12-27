@@ -654,7 +654,8 @@
     "related": [
       "early-signals",
       "gut-vaccines",
-      "b-cell-selection"
+      "b-cell-selection",
+      "dialysis-persistence"
     ]
   },
   {
@@ -987,7 +988,8 @@
       "b-cell-selection",
       "resident-cells",
       "influenza-hiv",
-      "node-immunization"
+      "node-immunization",
+      "older-influenza"
     ]
   },
   {
@@ -1238,7 +1240,43 @@
       "gut-vaccines",
       "treatment-antibodies",
       "islet-regulation",
-      "synovial-regulation"
+      "synovial-regulation",
+      "transplant-costimulation"
+    ]
+  },
+  {
+    "id": "transplant-costimulation",
+    "family": "F05",
+    "name": "Costimulation after kidney transplant",
+    "question": "Does the response of all plasmablasts describe how well antigen-specific memory develops?",
+    "link": "Related observations",
+    "observations": [
+      "bela-donor",
+      "bela-blasts",
+      "bela-memory",
+      "bela-serum",
+      "bela-surveillance",
+      "bela-pooled"
+    ],
+    "terms": [
+      "fn.costimulate",
+      "fn.prime",
+      "drug.belatacept",
+      "drug.tacrolimus",
+      "state.kidney",
+      "cell.tfh",
+      "cell.memory-b",
+      "cell.plasmablast"
+    ],
+    "host": "Donor-responsive cells formed plasmablasts in both randomized treatment groups. In a different cohort, total plasmablast frequency rose in both groups after vaccination while influenza-specific memory and serum responses differed.",
+    "clinical": "A selected observational cohort reported more CMV detection with belatacept. A synthesis of randomized comparisons had broad intervals spanning no difference.",
+    "reading": "Donor reactivity, influenza responses and CMV outcomes concern different antigens. The clinical contrast also changes with the prior immune history of recipients and the comparator regimen.",
+    "boundary": "Neither a donor-cell test nor an influenza titer explains later CMV disease in these data. The synthesis can include trial populations represented elsewhere and is not an additional independent cohort.",
+    "related": [
+      "costimulation",
+      "cmv-strategy",
+      "node-immunization",
+      "older-influenza"
     ]
   },
   {
@@ -1437,6 +1475,41 @@
     ]
   },
   {
+    "id": "older-influenza",
+    "family": "F06",
+    "name": "Expansion and activation in later life",
+    "question": "Do early changes in responding cell populations parallel persistent serum responses and prevention of influenza in older adults?",
+    "link": "Shared trial",
+    "observations": [
+      "flu-age-activated",
+      "flu-age-plasma",
+      "flu-age-persist",
+      "flu-age-clones",
+      "flu-age-serum",
+      "flu-age-illness",
+      "flu-age-pneumonia"
+    ],
+    "terms": [
+      "fn.select-clones",
+      "fn.differentiate",
+      "pt.influenza-vaccine",
+      "event.influenza",
+      "cell.ctfh",
+      "cell.memory-b",
+      "cell.plasmablast"
+    ],
+    "host": "An activated subset increased while the broader circulating helper-like population changed little. Early plasmablast and serum differences were more evident than later memory differences. A separate study tracked recalled T-cell sequences.",
+    "clinical": "In the larger trial, laboratory-confirmed illness was less frequent with the higher-antigen formulation. A secondary analysis examined serious pneumonia using a broader clinical definition.",
+    "reading": "The main clinical trial also reported serum responses. Smaller cellular studies illuminate different phases without establishing which cell response explained later clinical outcomes.",
+    "boundary": "Nashville reports may overlap and are grouped. The larger trial took place in different seasons. The UK sequencing cohort was selected by HLA type. None of the cellular studies independently replicates the clinical comparison.",
+    "related": [
+      "tracking-clones",
+      "influenza-recall",
+      "follicular-contact",
+      "transplant-costimulation"
+    ]
+  },
+  {
     "id": "clearing-debris",
     "family": "F07",
     "name": "Removal of dying cells",
@@ -1549,7 +1622,8 @@
     "related": [
       "coat-and-ingest",
       "complex-clearance",
-      "terminal-complement"
+      "terminal-complement",
+      "plasma-regulation"
     ]
   },
   {
@@ -1787,7 +1861,9 @@
       "nk-recovery",
       "zoster-recall",
       "clinical-recovery",
-      "adoptive-recovery"
+      "adoptive-recovery",
+      "cmv-strategy",
+      "liver-cmv"
     ]
   },
   {
@@ -1943,6 +2019,70 @@
       "transplant-response",
       "class-ii-recovery",
       "clinical-recovery"
+    ]
+  },
+  {
+    "id": "cmv-strategy",
+    "family": "F08",
+    "name": "A cellular test in a clinical decision",
+    "question": "What does a randomized test of immune monitoring add to an association between a cellular response and later disease?",
+    "link": "Shared trial",
+    "observations": [
+      "cmv-action",
+      "cmv-days",
+      "cmv-meaningful",
+      "cmv-component",
+      "cmv-kidney-monitor",
+      "cmv-reactivity",
+      "cmv-disease"
+    ],
+    "terms": [
+      "fn.monitor-cellular",
+      "read.cmv",
+      "pt.monitoring",
+      "pt.antiviral-prophylaxis",
+      "event.cmv",
+      "ev.cmv-blood",
+      "design.noninferiority"
+    ],
+    "host": "In the Swiss trial, a positive response accounted for 38 of 87 prophylaxis stops in the monitoring group. The monitoring strategy shortened drug exposure.",
+    "clinical": "The adjusted difference in the combined infection outcome was close to zero, but the upper confidence limit exceeded the trial margin. A separate kidney trial counted both clinical disease and replication.",
+    "reading": "Measuring an immune response and testing a strategy based on that response answer different questions. In the Swiss comparison, most first qualifying events were asymptomatic infections that were treated.",
+    "boundary": "Differences in prior immune history, transplanted organ, assays and endpoint definitions preclude reading these studies as a single test-performance estimate. The studies do not establish a generally safe stopping rule.",
+    "related": [
+      "transplant-response",
+      "liver-cmv",
+      "adoptive-recovery"
+    ]
+  },
+  {
+    "id": "liver-cmv",
+    "family": "F08",
+    "name": "Timing of cellular recovery after liver transplant",
+    "question": "Which CMV events can a day 100 blood measurement help explain?",
+    "link": "Individual follow-up",
+    "observations": [
+      "capsil-cells",
+      "capsil-marker",
+      "capsil-disease"
+    ],
+    "terms": [
+      "state.liver-graft",
+      "cell.cd4",
+      "cell.cd8",
+      "fn.monitor-cellular",
+      "read.polyfunction",
+      "og.cytomegalovirus",
+      "event.cmv"
+    ],
+    "host": "In a nested immune study, the randomized groups differed in two T-cell responses on day 100. The CD4 difference was less apparent at later visits.",
+    "clinical": "The main trial found fewer cases of CMV disease with a preemptive strategy during the whole first year. Among sampled participants, a day 100 marker was associated with subsequent disease.",
+    "reading": "The day 100 comparison can address late events in the participants measured then. It cannot account for earlier cases. Random assignment concerned a management strategy, while the marker comparison was observational.",
+    "boundary": "Only 152 of 205 randomized participants contributed samples. The study-derived marker division can make the observed association look stronger than it would be in new recipients.",
+    "related": [
+      "cmv-strategy",
+      "transplant-response",
+      "nk-recovery"
     ]
   },
   {
@@ -2349,7 +2489,40 @@
     "related": [
       "antibody-response",
       "replacement",
-      "selective-iga"
+      "selective-iga",
+      "subclass-response"
+    ]
+  },
+  {
+    "id": "subclass-response",
+    "family": "F09",
+    "name": "Specific antibody response and recurrent illness",
+    "question": "Can a child have an inadequate antibody response by a laboratory criterion and still improve clinically?",
+    "link": "Shared cohort",
+    "observations": [
+      "subclass-early",
+      "subclass-clinical",
+      "subclass-late",
+      "subclass-igg",
+      "subclass-crossover",
+      "subclass-severe"
+    ],
+    "terms": [
+      "fn.bind",
+      "fn.supplement",
+      "state.sad",
+      "is.igg-subclass-deficiency",
+      "pt.immunoglobulin-replacement",
+      "mol.igg"
+    ],
+    "host": "An initially adequate response did not guarantee persistence at one year. In a different pediatric series, some children who improved clinically did not meet the serologic criterion.",
+    "clinical": "The pediatric comparison lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.",
+    "reading": "The pediatric series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.",
+    "boundary": "Antibody panels, age, prior conjugate vaccination and clinical definitions differ. A level maintained during replacement cannot be interpreted as an endogenous vaccine response.",
+    "related": [
+      "antibody-response",
+      "xla-followup",
+      "opsonic-vaccine"
     ]
   },
   {
@@ -2591,7 +2764,8 @@
     "related": [
       "malaria-memory-cohort",
       "effector-memory",
-      "inflammation-followup"
+      "inflammation-followup",
+      "disease-tolerance"
     ]
   },
   {
@@ -2620,7 +2794,8 @@
     "related": [
       "malaria-memory-trial",
       "post-measles",
-      "inflammation-followup"
+      "inflammation-followup",
+      "disease-tolerance"
     ]
   },
   {
@@ -2802,6 +2977,39 @@
       "recovered-recall",
       "zoster-recall",
       "infant-spleen"
+    ]
+  },
+  {
+    "id": "dialysis-persistence",
+    "family": "F10",
+    "name": "Antibody persistence during dialysis",
+    "question": "How do transfusions, a response threshold and availability for follow-up affect apparent hepatitis B immunity?",
+    "link": "Shared trial",
+    "observations": [
+      "dialysis-passive",
+      "dialysis-hbv",
+      "dialysis-as04",
+      "dialysis-as02",
+      "dialysis-attrition",
+      "dialysis-incident"
+    ],
+    "terms": [
+      "fn.persist",
+      "state.dialysis",
+      "pt.hepatitis-b-vaccine",
+      "read.hbs",
+      "read.adjuvant",
+      "event.hbv"
+    ],
+    "host": "Accounting for passive antibody changed the estimated response in a historical trial. Later comparisons show how the choice of cutoff and analysis population changes the proportion still classified as responding.",
+    "clinical": "The historical trial found fewer infections than expected in both groups. No new events were reported in a later cohort, although only nine people provided the final antibody assessment.",
+    "reading": "An assay result has three distinct uncertainties here. Where did the antibody come from, what cutoff was applied, and who was still measured?",
+    "boundary": "The randomized clinical endpoint used a different vaccine in another era. Comparing later serum response percentages with those historical infection rates would conflate formulation, clinical care and exposure.",
+    "related": [
+      "adjuvant-response",
+      "hepb-decades",
+      "hepb-hiv",
+      "complement-circulation"
     ]
   },
   {
@@ -3202,6 +3410,36 @@
     ]
   },
   {
+    "id": "plasma-regulation",
+    "family": "F11",
+    "name": "Plasma regulation and tissue swelling",
+    "question": "How do circulating inhibitor activity, episodes of swelling and reports of respiratory illness differ?",
+    "link": "Shared trial",
+    "observations": [
+      "hae-protein",
+      "hae-attacks",
+      "hae-respiratory",
+      "hae-recombinant",
+      "hae-rhinitis"
+    ],
+    "terms": [
+      "fn.protease-control",
+      "state.hae",
+      "mol.c1inh",
+      "mol.c4",
+      "pt.c1inh"
+    ],
+    "host": "An early study reported recovery of functional inhibitor levels. Two crossover trials documented fewer swelling attacks during replacement periods.",
+    "clinical": "The trial registries list few participants with respiratory adverse events. Several labels can apply to one episode, and the same people contributed to active and control periods.",
+    "reading": "The biochemical and clinical observations explain why an episode of swelling should have its own outcome definition. Registry event tables permit separate inspection of respiratory complaints.",
+    "boundary": "C1 inhibitor regulates multiple plasma systems. A change in C4 does not establish which mediator changed swelling. The adverse-event listings support neither a comparative infection estimate nor a conclusion about absence of unlisted events.",
+    "related": [
+      "mast-cell-response",
+      "complement-circulation",
+      "coat-and-ingest"
+    ]
+  },
+  {
     "id": "wound-repair",
     "family": "F12",
     "name": "Wound repair",
@@ -3579,7 +3817,8 @@
     "related": [
       "malaria-memory-cohort",
       "sepsis-recovery",
-      "infant-spleen"
+      "infant-spleen",
+      "kidney-injury"
     ]
   },
   {
@@ -3642,6 +3881,74 @@
       "enteric-growth",
       "gut-injury",
       "gut-regulation"
+    ]
+  },
+  {
+    "id": "kidney-injury",
+    "family": "F12",
+    "name": "Organ injury during acute illness",
+    "question": "Do early changes in blood markers correspond to fewer complications or more days alive without organ support?",
+    "link": "Shared trial",
+    "observations": [
+      "falciparum-creatinine",
+      "falciparum-aki",
+      "knowlesi-creatinine",
+      "knowlesi-aki",
+      "sepsis-oxidation",
+      "sepsis-creatinine",
+      "aster-support"
+    ],
+    "terms": [
+      "fn.limit-damage",
+      "read.creatinine",
+      "site.kidney",
+      "event.aki",
+      "read.free-hgb",
+      "event.free-support",
+      "drug.acetaminophen"
+    ],
+    "host": "Creatinine fell more in the treated group in a small falciparum trial. The broader knowlesi trial found very similar mean falls. In a sepsis pilot, the day 3 oxidation marker and the secondary creatinine result gave different signals.",
+    "clinical": "Both malaria trials tracked acute kidney injury. In a larger sepsis trial the interval for days alive without organ support included benefit and harm.",
+    "reading": "The malaria definitions of injury use the same marker as the blood analysis. Agreement inside a trial therefore supplies little independent confirmation of preserved organ function. The broader clinical endpoint in sepsis asks another question.",
+    "boundary": "The trials differed in illness, severity and eligibility. Loss of measurements through death can change an estimate among survivors. These results do not establish an effect on acquiring infection or justify a treatment choice.",
+    "related": [
+      "sepsis-recovery",
+      "anemia-recovery",
+      "disease-tolerance"
+    ]
+  },
+  {
+    "id": "disease-tolerance",
+    "family": "F12",
+    "name": "Illness at a given infection burden",
+    "question": "Does experiencing less illness mean that less infection was present?",
+    "link": "Related observations",
+    "observations": [
+      "rtss-tcells",
+      "rtss-clinical",
+      "uganda-density",
+      "uganda-temperature",
+      "uganda-illness",
+      "mali-detection",
+      "mali-illness"
+    ],
+    "terms": [
+      "fn.disease-tolerance",
+      "fn.limit-damage",
+      "read.parasite-density",
+      "read.temperature",
+      "og.plasmodium",
+      "ev.clinical-malaria"
+    ],
+    "host": "A malaria vaccine study measured memory T cells in a selected subgroup. That experiment did not compare health at the same parasite density.",
+    "clinical": "In Uganda, age tracked both density at positive visits and temperature at a given density. In Mali, age patterns for detected infection and clinical malaria differed. The vaccination trial counted illness episodes.",
+    "reading": "The Ugandan analyses separate two associations that can each lower the number of febrile episodes. Looking only at a clinical case count would conceal the difference.",
+    "boundary": "Age carries exposure history and other differences. A conditional temperature model cannot establish a causal tolerance mechanism, organ protection or the pathway through which a vaccine works. Antigen-specific immune tolerance is a different question.",
+    "related": [
+      "malaria-memory-trial",
+      "malaria-memory-cohort",
+      "kidney-injury",
+      "food-tolerance"
     ]
   }
 ]

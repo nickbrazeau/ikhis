@@ -247,6 +247,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Immunogenicity and safety of an adjuvanted hepatitis B vaccine in pre-hemodialysis and hemodialysis patients.",
+    "author": "Tong",
+    "year": "2005",
+    "journal": "Kidney Int",
+    "doi": "10.1111/j.1523-1755.2005.00689.x",
+    "pmc": "",
+    "id": "16221232",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16221232/",
+    "access": "Abstract"
+  },
+  {
     "title": "Effect of age on wound healing in healthy human beings.",
     "author": "Holt",
     "year": "1992",
@@ -835,6 +846,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Anti-HBs antibody persistence following primary vaccination with an investigational AS02(v)-adjuvanted hepatitis B vaccine in patients with renal insufficiency.",
+    "author": "Surquin",
+    "year": "2011",
+    "journal": "Hum Vaccin",
+    "doi": "10.4161/hv.7.9.16225",
+    "pmc": "",
+    "id": "21892006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21892006/",
+    "access": "Abstract"
+  },
+  {
     "title": "Effect of rituximab on human in vivo antibody immune responses.",
     "author": "Pescovitz",
     "year": "2011",
@@ -978,6 +1000,17 @@
     "access": "Abstract"
   },
   {
+    "title": "An intensive longitudinal cohort study of Malian children and adults reveals no evidence of acquired immunity to Plasmodium falciparum infection.",
+    "author": "Tran",
+    "year": "2013",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/cit174",
+    "pmc": "PMC3669526",
+    "id": "23487390",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23487390/",
+    "access": "Abstract"
+  },
+  {
     "title": "Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.",
     "author": "Leen",
     "year": "2013",
@@ -1088,6 +1121,17 @@
     "access": "Abstract and prior registry extraction"
   },
   {
+    "title": "Efficacy of high-dose versus standard-dose influenza vaccine in older adults.",
+    "author": "DiazGranados",
+    "year": "2014",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1315727",
+    "pmc": "",
+    "id": "25119609",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25119609/",
+    "access": "Abstract"
+  },
+  {
     "title": "Relationship of preexisting influenza hemagglutination inhibition, complement-dependent lytic, and antibody-dependent cellular cytotoxicity antibodies to the development of clinical illness in a prospective study of A(H1N1)pdm09 Influenza in children.",
     "author": "Co",
     "year": "2014",
@@ -1110,6 +1154,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Randomized, placebo-controlled trial of acetaminophen for the reduction of oxidative injury in severe sepsis: the Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis trial.",
+    "author": "Janz",
+    "year": "2015",
+    "journal": "Crit Care Med",
+    "doi": "10.1097/ccm.0000000000000718",
+    "pmc": "PMC4336619",
+    "id": "25474535",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25474535/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Assessing complement blockade in patients with paroxysmal nocturnal hemoglobinuria receiving eculizumab.",
     "author": "Peffault de Latour",
     "year": "2015",
@@ -1130,6 +1185,17 @@
     "id": "25478189",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25478189/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Specific antibody deficiency with normal immunoglobulin concentration in children with recurrent respiratory infections.",
+    "author": "Quezada",
+    "year": "2015",
+    "journal": "Allergol Immunopathol (Madr)",
+    "doi": "10.1016/j.aller.2014.07.009",
+    "pmc": "",
+    "id": "25498324",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25498324/",
+    "access": "Abstract"
   },
   {
     "title": "Common severe infections in chronic granulomatous disease.",
@@ -1292,6 +1358,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Prevention of serious events in adults 65 years of age or older: A comparison between high-dose and standard-dose inactivated influenza vaccines.",
+    "author": "DiazGranados",
+    "year": "2015",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2015.07.006",
+    "pmc": "",
+    "id": "26212007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26212007/",
+    "access": "Abstract"
+  },
+  {
     "title": "Infection-Related Hospitalizations in Home Hemodialysis Patients.",
     "author": "Bi",
     "year": "2015",
@@ -1300,6 +1377,17 @@
     "pmc": "",
     "id": "26445218",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26445218/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Clinical and Serologic Response to the 23-valent Polysaccharide Pneumococcal Vaccine in Children and Teens with Recurrent Upper Respiratory Tract Infections and Selective Antibody Deficiency.",
+    "author": "Estrada",
+    "year": "2016",
+    "journal": "Pediatr Infect Dis J",
+    "doi": "10.1097/inf.0000000000000964",
+    "pmc": "",
+    "id": "26517331",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26517331/",
     "access": "Abstract"
   },
   {
@@ -1440,6 +1528,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "High-dose influenza vaccine favors acute plasmablast responses rather than long-term cellular responses.",
+    "author": "Kim",
+    "year": "2016",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2016.07.018",
+    "pmc": "PMC4996724",
+    "id": "27473306",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27473306/",
+    "access": "Article and tables"
+  },
+  {
     "title": "The Spectrum of Serious Infections Among Patients Receiving Immune Checkpoint Blockade for the Treatment of Melanoma.",
     "author": "Del Castillo",
     "year": "2016",
@@ -1485,6 +1584,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Greater activation of peripheral T follicular helper cells following high dose influenza vaccine in older adults forecasts seroconversion.",
+    "author": "Pilkinton",
+    "year": "2017",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2016.11.059",
+    "pmc": "PMC5191956",
+    "id": "27919633",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27919633/",
+    "access": "Article and tables",
+    "notice": "This study and the 105-person vaccination report share a city, season, age range and vaccine comparison. They are grouped for dependence. Exact participant overlap has not been verified.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/27473306/"
+  },
+  {
     "title": "Effect of 2 Years of Treatment With Sublingual Grass Pollen Immunotherapy on Nasal Response to Allergen Challenge at 3 Years Among Patients With Moderate to Severe Seasonal Allergic Rhinitis: The GRASS Randomized Clinical Trial.",
     "author": "Scadding",
     "year": "2017",
@@ -1504,6 +1616,17 @@
     "pmc": "PMC5766842",
     "id": "28270454",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28270454/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Prevention of Hereditary Angioedema Attacks with a Subcutaneous C1 Inhibitor.",
+    "author": "Longhurst",
+    "year": "2017",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1613627",
+    "pmc": "",
+    "id": "28328347",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28328347/",
     "access": "Abstract"
   },
   {
@@ -1562,6 +1685,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Belatacept Does Not Inhibit Follicular T Cell-Dependent B-Cell Differentiation in Kidney Transplantation.",
+    "author": "de Graav",
+    "year": "2017",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2017.00641",
+    "pmc": "PMC5450507",
+    "id": "28620390",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28620390/",
+    "access": "Article and tables"
+  },
+  {
     "title": "High Risk for Invasive Meningococcal Disease Among Patients Receiving Eculizumab (Soliris) Despite Receipt of Meningococcal Vaccine.",
     "author": "McNamara",
     "year": "2017",
@@ -1582,6 +1716,17 @@
     "id": "28734862",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28734862/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Recombinant human C1 esterase inhibitor for prophylaxis of hereditary angio-oedema: a phase 2, multicentre, randomised, double-blind, placebo-controlled crossover trial.",
+    "author": "Riedl",
+    "year": "2017",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(17)31963-3",
+    "pmc": "",
+    "id": "28754491",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28754491/",
+    "access": "Abstract"
   },
   {
     "title": "Different Adjuvants Induce Common Innate Pathways That Are Associated with Enhanced Adaptive Responses against a Model Antigen in Humans.",
@@ -1766,6 +1911,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Acetaminophen as a Renoprotective Adjunctive Treatment in Patients With Severe and Moderately Severe Falciparum Malaria: A Randomized, Controlled, Open-Label Trial.",
+    "author": "Plewes",
+    "year": "2018",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciy213",
+    "pmc": "PMC6137116",
+    "id": "29538635",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29538635/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Canakinumab for the Treatment of Autoinflammatory Recurrent Fever Syndromes.",
     "author": "De Benedetti",
     "year": "2018",
@@ -1797,6 +1953,17 @@
     "id": "30029846",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30029846/",
     "access": "Abstract"
+  },
+  {
+    "title": "Quantification of anti-parasite and anti-disease immunity to malaria as a function of age and exposure.",
+    "author": "Rodriguez-Barraquer",
+    "year": "2018",
+    "journal": "Elife",
+    "doi": "10.7554/elife.35832",
+    "pmc": "PMC6103767",
+    "id": "30044224",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30044224/",
+    "access": "Article and tables"
   },
   {
     "title": "Transcriptional signature primes human oral mucosa for rapid wound healing.",
@@ -2149,6 +2316,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Adjuvanted recombinant HBV vaccine (HBV-AS04) is effective over extended follow-up in dialysis population. An open-label non randomized trial.",
+    "author": "Fabrizi",
+    "year": "2020",
+    "journal": "Clin Res Hepatol Gastroenterol",
+    "doi": "10.1016/j.clinre.2020.01.010",
+    "pmc": "",
+    "id": "32144074",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32144074/",
+    "access": "Abstract"
+  },
+  {
     "title": "Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.",
     "author": "Tang",
     "year": "2020",
@@ -2171,6 +2349,17 @@
     "access": "Article and tables",
     "notice": "The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32303726/"
+  },
+  {
+    "title": "Effect of Preemptive Therapy vs Antiviral Prophylaxis on Cytomegalovirus Disease in Seronegative Liver Transplant Recipients With Seropositive Donors: A Randomized Clinical Trial.",
+    "author": "Singh",
+    "year": "2020",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2020.3138",
+    "pmc": "PMC7157180",
+    "id": "32286644",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32286644/",
+    "access": "Abstract"
   },
   {
     "title": "Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.",
@@ -2215,6 +2404,17 @@
     "id": "32519092",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32519092/",
     "access": "Article and tables"
+  },
+  {
+    "title": "CMV high-risk status and posttransplant outcomes in kidney transplant recipients treated with belatacept.",
+    "author": "Karadkhele",
+    "year": "2021",
+    "journal": "Am J Transplant",
+    "doi": "10.1111/ajt.16132",
+    "pmc": "",
+    "id": "32519434",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32519434/",
+    "access": "Abstract"
   },
   {
     "title": "Long-term efficacy and safety of canakinumab in patients with colchicine-resistant familial Mediterranean fever: results from the randomised phase III CLUSTER trial.",
@@ -2366,6 +2566,18 @@
     "id": "33130104",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33130104/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Immunoglobulin Replacement Therapy Versus Antibiotic Prophylaxis as Treatment for Incomplete Primary Antibody Deficiency.",
+    "author": "Smits",
+    "year": "2021",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-020-00841-3",
+    "pmc": "PMC7858555",
+    "id": "33206257",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33206257/",
+    "access": "Article and tables",
+    "notice": "The abstract gives P=0.58 for the overall comparison. Table 2 gives P=0.56 in the intention-to-treat columns and P=0.58 in the per-protocol columns. The atlas labels the two analyses separately."
   },
   {
     "title": "Epidemiology of laboratory-confirmed influenza among kidney transplant recipients compared to the general population-A nationwide cohort study.",
@@ -2540,6 +2752,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Immunoguided Discontinuation of Prophylaxis for Cytomegalovirus Disease in Kidney Transplant Recipients Treated With Antithymocyte Globulin: A Randomized Clinical Trial.",
+    "author": "Páez-Vega",
+    "year": "2022",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciab574",
+    "pmc": "",
+    "id": "34228099",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34228099/",
+    "access": "Abstract"
+  },
+  {
     "title": "Pooled safety analysis of tisagenlecleucel in children and young adults with B cell acute lymphoblastic leukemia.",
     "author": "Levine",
     "year": "2021",
@@ -2585,6 +2808,17 @@
     "pmc": "PMC9303624",
     "id": "34687214",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34687214/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Impaired HA-specific T follicular helper cell and antibody responses to influenza vaccination are linked to inflammation in humans.",
+    "author": "Hill",
+    "year": "2021",
+    "journal": "Elife",
+    "doi": "10.7554/elife.70554",
+    "pmc": "PMC8562996",
+    "id": "34726156",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34726156/",
     "access": "Article and tables"
   },
   {
@@ -2693,6 +2927,17 @@
     "id": "3513817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3513817/",
     "access": "Abstract"
+  },
+  {
+    "title": "The Effect of Regularly Dosed Acetaminophen vs No Acetaminophen on Renal Function in Plasmodium knowlesi Malaria (PACKNOW): A Randomized, Controlled Trial.",
+    "author": "Cooper",
+    "year": "2022",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciac152",
+    "pmc": "PMC9555834",
+    "id": "35180298",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35180298/",
+    "access": "Article and tables"
   },
   {
     "title": "Germinal center responses to SARS-CoV-2 mRNA vaccines in healthy and immunocompromised individuals.",
@@ -2831,6 +3076,19 @@
     "access": "Article and tables",
     "notice": "A corrigendum corrects reversed dates on the axis in Figure 1. The analysis here uses the corrected article and the results tables.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/36160808/"
+  },
+  {
+    "title": "Impaired antigen-specific B-cell responses after Influenza vaccination in kidney transplant recipients receiving co-stimulation blockade with Belatacept.",
+    "author": "Pernin",
+    "year": "2022",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2022.918887",
+    "pmc": "PMC9374104",
+    "id": "35967428",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35967428/",
+    "access": "Article and tables",
+    "notice": "The correction to Table 1 identifies the formulation received by three belatacept recipients as Vaxigrip. Vaccines and time since transplantation were not balanced between the small groups. Outcome assignments use the group names in the results text.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/39011046/"
   },
   {
     "title": "Celiac Disease and Serious Infections: A Nationwide Cohort Study From 2002 to 2017.",
@@ -3058,6 +3316,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prophylaxis Against Cytomegalovirus in Solid-Organ Transplant Recipients: A Multicenter, Randomized Clinical Trial.",
+    "author": "Manuel",
+    "year": "2024",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciad575",
+    "pmc": "PMC10874264",
+    "id": "37738676",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37738676/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Vedolizumab Efficacy Is Associated With Decreased Intracolonic Dendritic Cells, Not Memory T Cells.",
     "author": "Boden",
     "year": "2024",
@@ -3243,6 +3512,17 @@
     ]
   },
   {
+    "title": "Acetaminophen for Prevention and Treatment of Organ Dysfunction in Critically Ill Patients With Sepsis: The ASTER Randomized Clinical Trial.",
+    "author": "Ware",
+    "year": "2024",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2024.8772",
+    "pmc": "PMC11304120",
+    "id": "38762798",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38762798/",
+    "access": "Abstract"
+  },
+  {
     "title": "Follow-up to Adolescence after Early Peanut Introduction for Allergy Prevention.",
     "author": "Du Toit",
     "year": "2024",
@@ -3283,6 +3563,17 @@
     "id": "38996837",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38996837/",
     "access": "Abstract"
+  },
+  {
+    "title": "Cytomegalovirus immunity in high-risk liver transplant recipients following preemptive antiviral therapy versus prophylaxis.",
+    "author": "Zamora",
+    "year": "2024",
+    "journal": "JCI Insight",
+    "doi": "10.1172/jci.insight.180115",
+    "pmc": "PMC11457861",
+    "id": "39099206",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39099206/",
+    "access": "Article and tables"
   },
   {
     "title": "Functional dependence following intensive care unit-treated sepsis: three-year follow-up results from the prospective Mid-German Sepsis Cohort (MSC).",
@@ -3580,6 +3871,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Belatacept and the Risk of Cytomegalovirus, BK Polyomavirus, and Epstein-Barr Virus Post-transplant Lymphoproliferative Disease After Kidney Transplantation: A Meta-Analysis and Systematic Review.",
+    "author": "Abad",
+    "year": "2026",
+    "journal": "J Transplant",
+    "doi": "10.1155/joot/3256272",
+    "pmc": "PMC13570610",
+    "id": "42732395",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42732395/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Long-term immunological impairment after early thymectomy in congenital heart disease.",
     "author": "Pegler",
     "year": "2026",
@@ -3611,6 +3913,17 @@
     "pmc": "",
     "id": "42999988",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42999988/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Hepatitis B vaccine in patients receiving hemodialysis. Immunogenicity and efficacy.",
+    "author": "Stevens",
+    "year": "1984",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejm198408233110803",
+    "pmc": "",
+    "id": "6235453",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6235453/",
     "access": "Abstract"
   },
   {
@@ -3725,6 +4038,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Treatment of hereditary angioedema with a vapor-heated C1 inhibitor concentrate.",
+    "author": "Waytes",
+    "year": "1996",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejm199606203342503",
+    "pmc": "",
+    "id": "8628358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8628358/",
+    "access": "Abstract"
+  },
+  {
     "title": "Cutaneous injection of RANTES causes eosinophil recruitment: comparison of nonallergic and allergic human subjects.",
     "author": "Beck",
     "year": "1997",
@@ -3780,6 +4104,17 @@
     "pmc": ""
   },
   {
+    "id": "NCT01912456",
+    "title": "Hereditary angioedema prevention with subcutaneous C1 inhibitor, safety results",
+    "author": "COMPACT",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "access": "Registry results",
+    "url": "https://clinicaltrials.gov/study/NCT01912456?tab=results",
+    "doi": "",
+    "pmc": ""
+  },
+  {
     "id": "NCT02059291",
     "title": "Recurrent fever syndromes, randomized flare outcomes by diagnosis",
     "author": "CLUSTER",
@@ -3787,6 +4122,17 @@
     "journal": "ClinicalTrials.gov",
     "access": "Registry results",
     "url": "https://clinicaltrials.gov/study/NCT02059291?tab=results",
+    "doi": "",
+    "pmc": ""
+  },
+  {
+    "id": "NCT02247739",
+    "title": "Recombinant C1 inhibitor crossover study, adverse-event results",
+    "author": "Recombinant C1 inhibitor study",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "access": "Registry results",
+    "url": "https://clinicaltrials.gov/study/NCT02247739?tab=results",
     "doi": "",
     "pmc": ""
   },

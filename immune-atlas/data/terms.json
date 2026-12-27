@@ -3809,5 +3809,214 @@
     "aliases": [
       "UAS7"
     ]
+  },
+  {
+    "id": "state.liver-graft",
+    "label": "After liver transplantation",
+    "definition": "An acquired clinical setting in which a recipient has received a donor liver and is treated to prevent graft rejection.",
+    "apart": "Donor and recipient immune histories, time since transplant and the strategy used to prevent infection all affect comparisons.",
+    "type": "immune state",
+    "aliases": [
+      "liver transplant recipient",
+      "liver allograft"
+    ]
+  },
+  {
+    "id": "pt.monitoring",
+    "label": "Immune monitoring strategy",
+    "definition": "Use of a measured immune response as part of a prespecified decision in a clinical study.",
+    "apart": "A marker can be associated with later events yet fail to improve outcomes when used to make decisions.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "pt.preemptive",
+    "label": "Preemptive antiviral strategy",
+    "definition": "A trial policy in which surveillance for evidence of infection informs the decision to start treatment.",
+    "apart": "It differs from routine prophylaxis and from treatment begun after symptoms. The effects of a policy include testing and follow-up as well as drug exposure.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "read.polyfunction",
+    "label": "Polyfunctional cellular response",
+    "definition": "The number or proportion of cells meeting a study definition for multiple measured functions in the same cell.",
+    "apart": "The definition depends on the panel and cell subset. It does not directly demonstrate target removal or clinical protection.",
+    "type": "host measurement",
+    "aliases": [
+      "polyfunctionality",
+      "multifunctional T cells"
+    ]
+  },
+  {
+    "id": "design.noninferiority",
+    "label": "Noninferiority comparison",
+    "definition": "A comparison asking whether the data rule out a prespecified amount of disadvantage on a particular outcome scale.",
+    "apart": "Similar point estimates or a nonsignificant difference cannot establish noninferiority when the confidence limit crosses the margin.",
+    "type": "design or analysis term",
+    "aliases": [
+      "non-inferiority margin"
+    ]
+  },
+  {
+    "id": "state.sad",
+    "label": "Specific antibody deficiency",
+    "definition": "Impaired antibody responses to selected antigens despite preserved overall immunoglobulin concentrations in the classic presentation. Study criteria commonly include recurrent respiratory infections.",
+    "apart": "A single low measurement, an IgG subclass deficiency and loss of an initially measurable response are distinct findings.",
+    "type": "immune state",
+    "aliases": [
+      "impaired polysaccharide responsiveness",
+      "SPAD",
+      "specific polysaccharide antibody deficiency"
+    ]
+  },
+  {
+    "id": "drug.belatacept",
+    "label": "Belatacept",
+    "definition": "A CTLA4-based fusion protein that competes for costimulatory ligands. It is studied in kidney transplantation.",
+    "apart": "Transplant regimens include several agents. A between-regimen comparison does not isolate every downstream consequence of this interaction.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.tacrolimus",
+    "label": "Tacrolimus",
+    "definition": "A calcineurin inhibitor used in studies of transplant immunosuppression.",
+    "apart": "Indication, concurrent drugs and treatment history affect interpretation. Topical use is distinct from systemic maintenance therapy.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "cell.ctfh",
+    "label": "Circulating follicular helper-like T cell",
+    "definition": "A blood CD4 population identified by markers shared with T cells that help B cells in follicles. Definitions vary between studies.",
+    "apart": "A circulating phenotype does not establish residence, physical contact or activity in a lymph node.",
+    "type": "cell or cell state",
+    "aliases": [
+      "cTfh",
+      "pTfh",
+      "peripheral T follicular helper cell"
+    ],
+    "parent": "cell.cd4"
+  },
+  {
+    "id": "fn.protease-control",
+    "label": "Limit activation of circulating protease systems",
+    "definition": "Regulate enzyme cascades in plasma, including complement and contact activation, that can influence inflammation and tissue swelling.",
+    "apart": "A complement measurement is not a direct measurement of the mediator responsible for an episode of swelling.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F11"
+  },
+  {
+    "id": "state.hae",
+    "label": "Hereditary angioedema with C1 inhibitor deficiency",
+    "definition": "An inherited disorder associated with insufficient C1 inhibitor quantity or function and episodic swelling that involves bradykinin.",
+    "apart": "The mechanism differs from wheals in chronic urticaria. Other forms of hereditary angioedema can have normal C1 inhibitor measurements.",
+    "type": "immune state",
+    "aliases": [
+      "HAE",
+      "hereditary angio-oedema"
+    ]
+  },
+  {
+    "id": "mol.c1inh",
+    "label": "C1 inhibitor",
+    "definition": "A circulating regulator of proteases in both complement and contact activation systems.",
+    "apart": "It differs from C1q, a recognition molecule of the classical complement pathway. Protein concentration and functional activity can diverge.",
+    "type": "molecule or complex",
+    "aliases": [
+      "C1 esterase inhibitor",
+      "C1-INH",
+      "SERPING1"
+    ]
+  },
+  {
+    "id": "mol.c4",
+    "label": "Complement C4",
+    "definition": "A component of the classical and lectin pathways of complement activation.",
+    "apart": "A circulating C4 concentration is different from C1 inhibitor activity and whole-pathway functional capacity.",
+    "type": "molecule or complex",
+    "aliases": []
+  },
+  {
+    "id": "pt.c1inh",
+    "label": "C1 inhibitor replacement",
+    "definition": "An intervention supplying functional C1 inhibitor in hereditary angioedema studies.",
+    "apart": "Trials differ in product, observation period, population and outcome. A swelling episode and a reported infection are separate events.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.acetaminophen",
+    "label": "Acetaminophen",
+    "definition": "A medicine used for fever and pain, studied here during established illness.",
+    "apart": "A comparison of organ outcomes gives no information on acquisition of the infection.",
+    "type": "perturbation",
+    "aliases": [
+      "Paracetamol"
+    ]
+  },
+  {
+    "id": "read.free-hgb",
+    "label": "Cell-free hemoglobin",
+    "definition": "Hemoglobin circulating outside red cells. Some studies stratify participants by its concentration in plasma.",
+    "apart": "Whole-blood hemoglobin reflects a different pool. A difference in plasma concentration alone cannot establish the cause of organ injury.",
+    "type": "host measurement",
+    "aliases": [
+      "Cell-free haemoglobin",
+      "CFH"
+    ]
+  },
+  {
+    "id": "read.f2isop",
+    "label": "F2-isoprostanes",
+    "definition": "Compounds formed during lipid oxidation. Their plasma concentration can serve as a marker of oxidative injury.",
+    "apart": "A circulating marker cannot locate the affected tissue. A secondary time point can differ from the prespecified one.",
+    "type": "host measurement",
+    "aliases": [
+      "F2-IsoP"
+    ]
+  },
+  {
+    "id": "read.parasite-density",
+    "label": "Blood parasite density",
+    "definition": "A measure of the quantity of parasites in a blood sample at a particular visit.",
+    "apart": "A positive test is a binary observation. Density at one visit need not capture the cumulative burden or the burden in other tissues.",
+    "type": "host measurement",
+    "aliases": [
+      "Parasitemia",
+      "Parasitaemia"
+    ]
+  },
+  {
+    "id": "read.temperature",
+    "label": "Measured body temperature",
+    "definition": "The numerical temperature observed at a visit, with the measurement site and time defined by the study.",
+    "apart": "The reading can differ from a report of recent fever. Neither establishes the cause of a fever.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "event.free-support",
+    "label": "Days alive without organ support",
+    "definition": "Days during a defined period that a participant both survives and meets the study definition of freedom from organ support.",
+    "apart": "Survival and duration of support both contribute. Check the scoring of deaths and the types of support included.",
+    "type": "clinical event",
+    "aliases": [
+      "Organ support–free days"
+    ]
+  },
+  {
+    "id": "fn.disease-tolerance",
+    "label": "Preserve health at a given burden of infection",
+    "definition": "Limit illness or injury while carrying a comparable burden of infection. The relevant measure of health depends on the organ and time of observation.",
+    "apart": "Lower infection burden and reduced injury at a given burden can coexist. Immune tolerance to an antigen is a separate concept.",
+    "type": "function",
+    "aliases": [
+      "Disease tolerance",
+      "Anti-disease immunity"
+    ],
+    "parent": "F12"
   }
 ]

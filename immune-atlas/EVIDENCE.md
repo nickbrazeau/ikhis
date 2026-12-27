@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-292 HOST · 226 PATHOGEN · 39 CONTEXT
+318 HOST · 249 PATHOGEN · 40 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -681,7 +681,7 @@ Limaye 2026 · *Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Predic
 
 [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/) · [DOI](https://doi.org/10.1093/cid/ciaf632) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13016965/) · Prior full-text extraction · Abstract, serial QFT-CMV results
 
-Questions · [Cell response and later disease](ATLAS.md#transplant-response)
+Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
 
@@ -3665,7 +3665,7 @@ Moncunill 2017 · *RTS,S/AS01E Malaria Vaccine Induces Memory and Polyfunctional
 
 [PMID 28878775](https://pubmed.ncbi.nlm.nih.gov/28878775/) · [DOI](https://doi.org/10.3389/fimmu.2017.01008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5572329/) · Article and tables · Study population and Figure 2A
 
-Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
 Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Central memory T cell](DICTIONARY.md#cell.tcm) · [Effector memory T cell](DICTIONARY.md#cell.tem) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Interleukin-2](DICTIONARY.md#mol.il2) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf)
 
@@ -5614,6 +5614,510 @@ Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-sourc
 
 Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [BDCA2](DICTIONARY.md#mol.bdca2)
 
+<a id="cmv-action"></a>
+### cmv-action · Positive cellular response as the recorded reason for stopping prophylaxis
+
+**38/87 (43.7%) stopped because of a positive test. For 37 the planned period ended, and 12 stopped for other reasons.** Descriptive result. No interval was extracted.
+
+- Open-label randomized noninferiority trial · Kidney or liver recipients at six Swiss centers with different prior CMV immune histories · Serial blood tests and treatment records
+- Comparison — Reasons for stopping within the immune monitoring arm
+- Denominator — 87 recipients in the immune monitoring analysis
+- Window — First year after transplantation
+- Limits — This post hoc count records how often the result affected management. It is not the proportion of all participants capable of mounting a response.
+
+Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prophylaxis Against Cytomegalovirus in Solid-Organ Transplant Recipients: A Multicenter, Randomized Clinical Trial.* · Clin Infect Dis
+
+[PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/) · Article and tables · Results preceding Figure 4 and assay results by serostatus
+
+Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Peripheral blood](DICTIONARY.md#site.blood) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot)
+
+<a id="capsil-cells"></a>
+### capsil-cells · Numbers of multifunctional CMV-responsive CD4 and CD8 cells
+
+**Counts in both subsets were higher with the preemptive strategy at day 100. The CD8 difference persisted at months 6 and 12. The CD4 difference was less clear at those visits.** P&lt;0.001 at day 100 for both. P=0.005 and P=0.003 for later CD8 comparisons.
+
+- CAPSIL randomized trial, longitudinal immune substudy · US liver recipients initially seronegative for CMV who received an organ from a seropositive donor · Blood
+- Comparison — Preemptive strategy versus routine prophylaxis
+- Denominator — 152 of 205 randomized participants contributed samples at day 100, 73 versus 79
+- Window — Day 100 and months 6 and 12
+- Limits — Prior antigen exposure can differ between strategies. Cell counts in a subset cannot establish which aspect of the strategy affected disease.
+
+Zamora 2024 · *Cytomegalovirus immunity in high-risk liver transplant recipients following preemptive antiviral therapy versus prophylaxis.* · JCI Insight
+
+[PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DOI](https://doi.org/10.1172/jci.insight.180115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11457861/) · Article and tables · Figure 2 and results on polyfunctional T cells
+
+Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
+
+Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Polyfunctional cellular response](DICTIONARY.md#read.polyfunction) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Peripheral blood](DICTIONARY.md#site.blood) · [CD8 T cell](DICTIONARY.md#cell.cd8)
+
+<a id="capsil-marker"></a>
+### capsil-marker · Association of the day 100 CD4 response with later CMV disease
+
+**A higher versus lower polyfunctional CD4 response at the study-derived cutoff was associated with an adjusted hazard ratio of 0.18.** 95% CI 0.04 to 0.82.
+
+- CAPSIL randomized trial, longitudinal immune substudy · US liver recipients initially seronegative for CMV who received an organ from a seropositive donor · Blood
+- Comparison — Within the sampled recipients by measured response, irrespective of assignment
+- Denominator — Day 100 immune substudy of 152, with available measurements varying by marker
+- Window — Day 100 to 12 months
+- Limits — Investigators selected the cutoff using the outcome data. The prognostic contrast is observational, imprecise and in need of independent validation.
+
+Zamora 2024 · *Cytomegalovirus immunity in high-risk liver transplant recipients following preemptive antiviral therapy versus prophylaxis.* · JCI Insight
+
+[PMID 39099206](https://pubmed.ncbi.nlm.nih.gov/39099206/) · [DOI](https://doi.org/10.1172/jci.insight.180115) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11457861/) · Article and tables · Table 2, multivariable analysis of late disease
+
+Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
+
+Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Polyfunctional cellular response](DICTIONARY.md#read.polyfunction) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+
+<a id="subclass-late"></a>
+### subclass-late · Children meeting age-specific definitions at two time points
+
+**19/20 met the initial response definition. At one year 8/20 had a deficient response.** Descriptive result. No interval was extracted.
+
+- Prospective vaccine response study · Children aged 3–14 with recurrent respiratory illness under evaluation for impaired antibody responses · Serum antibody to ten pneumococcal serotypes
+- Comparison — Age-dependent response criteria after polysaccharide vaccination
+- Denominator — 20 children
+- Window — Day 45 and one year after immunization
+- Limits — The two visit totals alone do not give every transition. The authors use age-specific criteria, which limit comparisons across studies.
+
+Quezada 2015 · *Specific antibody deficiency with normal immunoglobulin concentration in children with recurrent respiratory infections.* · Allergol Immunopathol (Madr)
+
+[PMID 25498324](https://pubmed.ncbi.nlm.nih.gov/25498324/) · [DOI](https://doi.org/10.1016/j.aller.2014.07.009) · Abstract · Abstract, results
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+
+<a id="subclass-early"></a>
+### subclass-early · Serologic response in children classified as clinically improved
+
+**The clinical response group included 12 participants classified as having inadequate antibody responses.** Descriptive result. No interval was extracted.
+
+- Uncontrolled follow-up after polysaccharide vaccination · Children and adolescents with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity · Serum and clinical follow-up
+- Comparison — Antibody response in relation to the clinical course
+- Denominator — 72 participants. 45 previously received a conjugate vaccine.
+- Window — Approximately one, three and six months after immunization
+- Limits — The abstract does not give the complete cross-tabulation or the assay criteria. This overlap cannot yield a test-performance estimate.
+
+Estrada 2016 · *Clinical and Serologic Response to the 23-valent Polysaccharide Pneumococcal Vaccine in Children and Teens with Recurrent Upper Respiratory Tract Infections and Selective Antibody Deficiency.* · Pediatr Infect Dis J
+
+[PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/) · [DOI](https://doi.org/10.1097/inf.0000000000000964) · Abstract · Abstract, results
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+
+<a id="subclass-igg"></a>
+### subclass-igg · Mean trough IgG while receiving replacement
+
+**Mean 11.77 g/L.** 95% CI 10.8 to 12.7 g/L.
+
+- Multicenter randomized crossover trial · Dutch participants with IgG subclass deficiency, impaired specific polysaccharide response or both and recurrent infection · Serum
+- Comparison — Trough during the replacement period
+- Denominator — 64 participants, 55 adults and nine children. 58 contributed replacement periods and 56 prophylaxis periods.
+- Window — Two twelve-month periods with a three-month interval
+- Limits — A pooled trough level during replacement cannot distinguish infused from endogenous antibodies. It is not a comparison of infection frequency.
+
+Smits 2021 · *Immunoglobulin Replacement Therapy Versus Antibiotic Prophylaxis as Treatment for Incomplete Primary Antibody Deficiency.* · J Clin Immunol
+
+[PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · [DOI](https://doi.org/10.1007/s10875-020-00841-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7858555/) · Article and tables · Results, baseline characteristics and serum immunoglobulins
+
+> Correction · The abstract gives P=0.58 for the overall comparison. Table 2 gives P=0.56 in the intention-to-treat columns and P=0.58 in the per-protocol columns. The atlas labels the two analyses separately.
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Serum immunoglobulin concentration](DICTIONARY.md#hm.serum-immunoglobulin-concentration) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+<a id="dialysis-passive"></a>
+### dialysis-passive · Measured antibody positivity versus inferred vaccine response
+
+**63% of vaccine recipients had detectable antibody. After allowance for possible passive transfer through transfusions, 50% were classified as responders.** No contrast interval reported in the abstract.
+
+- Double-blind randomized placebo-controlled vaccine trial · US patients receiving hemodialysis in a historical trial · Serum antibodies
+- Comparison — Vaccinated group before and after accounting for passive antibody from transfusions
+- Denominator — 1,311 trial participants. The abstract does not report separate arm denominators.
+- Window — Following the vaccination series
+- Limits — These are two classifications of the treated population, not separate randomized groups. Products and transfusion practices have changed since this trial.
+
+Stevens 1984 · *Hepatitis B vaccine in patients receiving hemodialysis. Immunogenicity and efficacy.* · N Engl J Med
+
+[PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI](https://doi.org/10.1056/nejm198408233110803) · Abstract · Abstract, immunogenicity results
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
+
+<a id="dialysis-as04"></a>
+### dialysis-as04 · Proportion above the study seroprotection threshold
+
+**74% versus 52% at month three, 91% versus 84% after the series, and 73% versus 52% at month 36.** No contrast interval reported in the abstract.
+
+- Randomized open-label vaccine comparison · Participants older than 15 with advanced kidney disease before or during hemodialysis, without prior hepatitis B immunization or infection by study criteria · Serum
+- Comparison — AS04-adjuvanted hepatitis B vaccine versus a standard recombinant comparator
+- Denominator — Group sizes not given in the abstract
+- Window — Month 3, series completion and month 36
+- Limits — The formulations and antigen amounts differed. This is a serum criterion. Incident disease was not the endpoint reported here.
+
+Tong 2005 · *Immunogenicity and safety of an adjuvanted hepatitis B vaccine in pre-hemodialysis and hemodialysis patients.* · Kidney Int
+
+[PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/) · [DOI](https://doi.org/10.1111/j.1523-1755.2005.00689.x) · Abstract · Abstract, results
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+
+<a id="dialysis-as02"></a>
+### dialysis-as02 · Proportions above two anti-HBs cutoffs in the long-term analysis
+
+**89.5% versus 72.6% were at or above 10 mIU/mL. At or above 100 mIU/mL the corresponding values were 82.9% versus 35.5%.** No contrast interval reported in the abstract.
+
+- Open international follow-up of a vaccine comparison · People at least 15 years old with advanced kidney disease before or during dialysis, mean age 65.6 years in the analysis cohort · Serum
+- Comparison — AS02-adjuvanted versus AS04-adjuvanted immunization
+- Denominator — 151 versus 149 in the original groups, 99 versus 80 returned and 76 versus 62 were in the long-term analysis
+- Window — Month 36
+- Limits — The choice of cutoff alters the separation between groups. Less than half of the original participants contributed to the specified analysis.
+
+Surquin 2011 · *Anti-HBs antibody persistence following primary vaccination with an investigational AS02(v)-adjuvanted hepatitis B vaccine in patients with renal insufficiency.* · Hum Vaccin
+
+[PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/) · [DOI](https://doi.org/10.4161/hv.7.9.16225) · Abstract · Abstract, results
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Per-protocol immunogenicity cohort](DICTIONARY.md#da.per-protocol-immunogenicity-cohort)
+
+<a id="dialysis-attrition"></a>
+### dialysis-attrition · Anti-HBs at least 10 mIU/mL
+
+**202/248 met the criterion after the series and 7/9 at month 72.** Descriptive result. No interval was extracted.
+
+- Open nonrandomized follow-up across two schedules · People on long-term dialysis enrolled in a prospective vaccine study · Serum
+- Comparison — Response after the primary series and at the final observed visit
+- Denominator — 272 enrolled, 248 completed the schedule and nine contributed at month 72
+- Window — Up to 72 months
+- Limits — The final observation describes nine people. It cannot estimate six-year persistence in everyone who originally responded.
+
+Fabrizi 2020 · *Adjuvanted recombinant HBV vaccine (HBV-AS04) is effective over extended follow-up in dialysis population. An open-label non randomized trial.* · Clin Res Hepatol Gastroenterol
+
+[PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/) · [DOI](https://doi.org/10.1016/j.clinre.2020.01.010) · Abstract · Abstract, results
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+
+<a id="bela-donor"></a>
+### bela-donor · Plasmablast formation in response to donor antigen
+
+**Cells from both treatment groups formed plasmablasts. The reported proportions were 8.8% versus 13.1%.** P=0.10 for the between-group comparison.
+
+- Randomized treatment cohort with primary human cell substudy · Kidney recipients randomized to belatacept-based or tacrolimus-based maintenance therapy in the Netherlands · Blood mononuclear cells
+- Comparison — Donor antigen responses in cells from belatacept versus tacrolimus recipients
+- Denominator — 40 randomized recipients and their donors, with assay-specific subsets
+- Window — About three months after transplantation
+- Limits — The cells were obtained after combined immunosuppression. The paper also tested adding drugs to the assay, which is a different contrast.
+
+de Graav 2017 · *Belatacept Does Not Inhibit Follicular T Cell-Dependent B-Cell Differentiation in Kidney Transplantation.* · Front Immunol
+
+[PMID 28620390](https://pubmed.ncbi.nlm.nih.gov/28620390/) · [DOI](https://doi.org/10.3389/fimmu.2017.00641) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5450507/) · Article and tables · Figure 4B, donor response by assigned regimen
+
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [CTLA-4](DICTIONARY.md#mol.ctla4) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="bela-blasts"></a>
+### bela-blasts · Frequency of total circulating plasmablasts
+
+**Frequencies increased from 0.17% to 0.40% with belatacept and from 0.28% to 0.60% with tacrolimus by day ten.** Within-group P=0.006 and P=0.04 respectively.
+
+- Prospective influenza immunization study during maintenance therapy · Adult kidney recipients in Barcelona and Toulouse at least a year after transplantation · Blood lymphocytes and serum
+- Comparison — Belatacept versus tacrolimus regimens
+- Denominator — 23 participants, 9 receiving belatacept and 14 tacrolimus. Available tests varied across visits.
+- Window — Baseline to day 10
+- Limits — Total plasmablasts include cells with other specificities. Two within-group tests do not test the difference in change between groups.
+
+Pernin 2022 · *Impaired antigen-specific B-cell responses after Influenza vaccination in kidney transplant recipients receiving co-stimulation blockade with Belatacept.* · Front Immunol
+
+[PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/) · [DOI](https://doi.org/10.3389/fimmu.2022.918887) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9374104/) · Article and tables · Figure 3A and results on total plasmablasts
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/39011046/) · The correction to Table 1 identifies the formulation received by three belatacept recipients as Vaxigrip. Vaccines and time since transplantation were not balanced between the small groups. Outcome assignments use the group names in the results text.
+
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmablast](DICTIONARY.md#cell.plasmablast)
+
+<a id="bela-memory"></a>
+### bela-memory · Influenza hemagglutinin-binding memory B cells as a share of CD19-positive cells
+
+**The groups did not clearly differ at baseline or the first two visits. At month three the reported frequencies were 0.27% versus 0.56%.** P=0.04 at month three.
+
+- Prospective influenza immunization study during maintenance therapy · Adult kidney recipients in Barcelona and Toulouse at least a year after transplantation · Blood lymphocytes and serum
+- Comparison — Belatacept versus tacrolimus regimens
+- Denominator — 23 participants, 9 receiving belatacept and 14 tacrolimus. Available tests varied across visits.
+- Window — Before immunization and at day 10, one month and three months
+- Limits — The proportion does not measure total antigen-specific cell number. Multiple times and subsets were examined in a small cohort.
+
+Pernin 2022 · *Impaired antigen-specific B-cell responses after Influenza vaccination in kidney transplant recipients receiving co-stimulation blockade with Belatacept.* · Front Immunol
+
+[PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/) · [DOI](https://doi.org/10.3389/fimmu.2022.918887) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9374104/) · Article and tables · Figure 3B and results on antigen-specific memory cells
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/39011046/) · The correction to Table 1 identifies the formulation received by three belatacept recipients as Vaxigrip. Vaccines and time since transplantation were not balanced between the small groups. Outcome assignments use the group names in the results text.
+
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Peripheral blood](DICTIONARY.md#site.blood) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+
+<a id="bela-serum"></a>
+### bela-serum · Seroconversion to the H1N1 component
+
+**No belatacept recipients met the seroconversion criterion during follow-up. The tacrolimus group had reported proportions of 50%, 63.6% and 63.6% at the three visits.** Descriptive result. No interval was extracted.
+
+- Prospective influenza immunization study during maintenance therapy · Adult kidney recipients in Barcelona and Toulouse at least a year after transplantation · Blood lymphocytes and serum
+- Comparison — Belatacept versus tacrolimus regimens
+- Denominator — 23 participants, 9 receiving belatacept and 14 tacrolimus. Available tests varied across visits.
+- Window — Before immunization and at day 10, one month and three months
+- Limits — The groups differed in the proportion above the seroprotection threshold before vaccination, 44.4% versus 84.6%. Recipients were not assigned to their regimen for this study.
+
+Pernin 2022 · *Impaired antigen-specific B-cell responses after Influenza vaccination in kidney transplant recipients receiving co-stimulation blockade with Belatacept.* · Front Immunol
+
+[PMID 35967428](https://pubmed.ncbi.nlm.nih.gov/35967428/) · [DOI](https://doi.org/10.3389/fimmu.2022.918887) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9374104/) · Article and tables · Figure 4A–C and text identifying the group order
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/39011046/) · The correction to Table 1 identifies the formulation received by three belatacept recipients as Vaxigrip. Vaccines and time since transplantation were not balanced between the small groups. Outcome assignments use the group names in the results text.
+
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Peripheral blood](DICTIONARY.md#site.blood) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Seroconversion](DICTIONARY.md#read.seroconversion)
+
+<a id="flu-age-activated"></a>
+### flu-age-activated · Change in frequency of circulating helper-like cells expressing ICOS
+
+**Mean increase 3.9 versus 1.7 percentage points. The overall frequency of the helper-like population did not clearly change.** P=0.028 for the activation contrast in the results text.
+
+- Randomized vaccination comparison with blood sampling · Community-dwelling adults aged at least 65 in Nashville before the 2010–11 influenza season · Circulating helper-like T cells
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 50 older adults in the immune analysis
+- Window — Baseline to day seven
+- Limits — The activated fraction can change within a population of similar overall size. Blood cells do not directly demonstrate activity in a follicle.
+
+Pilkinton 2017 · *Greater activation of peripheral T follicular helper cells following high dose influenza vaccine in older adults forecasts seroconversion.* · Vaccine
+
+[PMID 27919633](https://pubmed.ncbi.nlm.nih.gov/27919633/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.11.059) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5191956/) · Article and tables · Figure 2A and results on ICOS expression
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/27473306/) · This study and the 105-person vaccination report share a city, season, age range and vaccine comparison. They are grouped for dependence. Exact participant overlap has not been verified.
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate)
+
+<a id="flu-age-plasma"></a>
+### flu-age-plasma · Plasmablast rise and subsequent memory B-cell responses
+
+**The rise in plasmablast frequency was larger at day seven with the higher antigen amount. IgG memory B cells increased in both groups at day 28 without a clear between-group difference.** Descriptive result. No interval was extracted.
+
+- Randomized vaccination study with immune subgroups · Community adults 65 and over in Nashville enrolled before the 2010–11 season · Blood and serum
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 105 randomized, 53 versus 52. Cellular analyses included subsets of 12–26 per group.
+- Window — Days 7 and 28, with later antibody follow-up
+- Limits — Different subsets contributed at each time. The day 28 memory assessment does not establish long-term maintenance.
+
+Kim 2016 · *High-dose influenza vaccine favors acute plasmablast responses rather than long-term cellular responses.* · Vaccine
+
+[PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.07.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4996724/) · Article and tables · Table 1, Figure 2A and results on memory cells
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+
+<a id="flu-age-persist"></a>
+### flu-age-persist · Serum antibody responses at four weeks and one year
+
+**The higher-antigen formulation produced larger antibody responses at day 28. The groups had similar responses at day 365.** Descriptive result. No interval was extracted.
+
+- Randomized vaccination study with immune subgroups · Community adults 65 and over in Nashville enrolled before the 2010–11 season · Blood and serum
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 105 randomized, 53 versus 52. Cellular analyses included subsets of 12–26 per group.
+- Window — Days 28 and 365
+- Limits — Later responses may also reflect intervening exposures. A failure to detect separation in this study is not a test of equivalence.
+
+Kim 2016 · *High-dose influenza vaccine favors acute plasmablast responses rather than long-term cellular responses.* · Vaccine
+
+[PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](https://doi.org/10.1016/j.vaccine.2016.07.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4996724/) · Article and tables · Figure 1B and results on serum titers
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+
+<a id="flu-age-clones"></a>
+### flu-age-clones · Shared hemagglutinin-specific T-cell receptor sequences
+
+**In 10/15 paired samples, a pre-vaccination memory clonotype reappeared in the responding helper-like population. Recalled clones accounted for a median 25% of the day seven repertoire.** Descriptive result. No interval was extracted.
+
+- Paired influenza immunization and receptor sequencing · Healthy UK adults aged 18–36 and 66–98 selected by HLA type in two seasonal vaccination cohorts · Peripheral blood
+- Comparison — Previously sampled memory CD4 clonotypes and circulating helper-like responses after immunization
+- Denominator — 15 individuals with paired receptor data from two cohorts totaling 76
+- Window — Before immunization and day seven
+- Limits — Sequence sharing supports lineage continuity. It does not track an individual cell. Absence from a baseline sample can reflect incomplete sampling.
+
+Hill 2021 · *Impaired HA-specific T follicular helper cell and antibody responses to influenza vaccination are linked to inflammation in humans.* · Elife
+
+[PMID 34726156](https://pubmed.ncbi.nlm.nih.gov/34726156/) · [DOI](https://doi.org/10.7554/elife.70554) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8562996/) · Article and tables · Figure 3E–G and results on repertoire overlap
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Peptide–HLA multimer binding](DICTIONARY.md#read.tetramer) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine)
+
+<a id="flu-age-serum"></a>
+### flu-age-serum · Hemagglutination inhibition and proportion reaching the prespecified titer
+
+**The higher-antigen vaccine group had higher titers and larger proportions reaching the titer criterion.** No contrast interval reported in the abstract.
+
+- Randomized double-blind active-comparator trial · Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · Serum
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 31,989 enrolled, 15,991 versus 15,998. The abstract does not give a separate immune analysis count.
+- Window — After immunization in each study season
+- Limits — The immune analysis does not establish a person-level pathway from the earlier cellular observations to clinical protection.
+
+DiazGranados 2014 · *Efficacy of high-dose versus standard-dose influenza vaccine in older adults.* · N Engl J Med
+
+[PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/) · [DOI](https://doi.org/10.1056/nejmoa1315727) · Abstract · Abstract, results
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+
+<a id="hae-protein"></a>
+### hae-protein · Functional C1 inhibitor, C4 and swelling scores
+
+**The investigators reported near-normal functional C1 inhibitor and C4 after replacement. Several site-specific daily swelling scores were lower during prevention.** No contrast interval reported in the abstract.
+
+- Placebo-controlled studies of prevention and acute attacks · Patients with hereditary angioedema and reduced functional C1 inhibitor · Plasma and swelling symptoms
+- Comparison — C1 inhibitor replacement versus placebo
+- Denominator — Six people in the prevention crossover study. The separate attack study counted infusions.
+- Window — Two 17-day periods in the prevention comparison
+- Limits — The abstract reports biochemical findings across the study report and symptoms for the prevention comparison. The small study cannot establish mediation by a measured protein.
+
+Waytes 1996 · *Treatment of hereditary angioedema with a vapor-heated C1 inhibitor concentrate.* · N Engl J Med
+
+[PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/) · [DOI](https://doi.org/10.1056/nejm199606203342503) · Abstract · Abstract, results
+
+Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor](DICTIONARY.md#mol.c1inh) · [Complement C4](DICTIONARY.md#mol.c4) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control)
+
+<a id="hae-attacks"></a>
+### hae-attacks · Change in attack frequency relative to placebo periods
+
+**Mean differences of −2.42 and −3.51 attacks per month in the two study comparisons.** 95% CIs −3.38 to −1.46 and −4.21 to −2.81, respectively.
+
+- COMPACT randomized double-blind crossover trial · People with type I or II hereditary angioedema and frequent recent attacks · Clinical attack surveillance
+- Comparison — Two active replacement groups compared with their matched placebo periods
+- Denominator — 90 randomized, 79 completed
+- Window — Two treatment periods of 16 weeks
+- Limits — Participants crossed between active and placebo periods. Treatment periods are dependent observations. The outcome is swelling.
+
+Longhurst 2017 · *Prevention of Hereditary Angioedema Attacks with a Subcutaneous C1 Inhibitor.* · N Engl J Med
+
+[PMID 28328347](https://pubmed.ncbi.nlm.nih.gov/28328347/) · [DOI](https://doi.org/10.1056/nejmoa1613627) · Abstract · Abstract, results
+
+Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [C1 inhibitor](DICTIONARY.md#mol.c1inh) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control)
+
+<a id="hae-recombinant"></a>
+### hae-recombinant · Mean attack count over four weeks
+
+**2.7 and 4.4 attacks during the two active schedules versus 7.2 during placebo.** SD 2.4, 3.2 and 3.6 respectively.
+
+- Randomized crossover trial of recombinant C1 inhibitor · Patients with hereditary angioedema and repeated attacks · Clinical attack diary
+- Comparison — Two active treatment schedules versus placebo in the same crossover study
+- Denominator — 32 randomized, 26 completed
+- Window — Four-week periods
+- Limits — The two contrasts share participants. A four-week count should not be combined with a monthly rate across different trial designs.
+
+Riedl 2017 · *Recombinant human C1 esterase inhibitor for prophylaxis of hereditary angio-oedema: a phase 2, multicentre, randomised, double-blind, placebo-controlled crossover trial.* · Lancet
+
+[PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](https://doi.org/10.1016/s0140-6736(17)31963-3) · Abstract · Abstract, results
+
+Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [C1 inhibitor](DICTIONARY.md#mol.c1inh) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control)
+
+<a id="falciparum-creatinine"></a>
+### falciparum-creatinine · Median proportional reduction in serum creatinine
+
+**Median falls of 23% with acetaminophen and 14% in controls.** P = 0.043. The report gives distributions within groups.
+
+- Open randomized adjunctive treatment trial · Patients with severe or moderately severe falciparum malaria at two hospitals in Bangladesh · Serum
+- Comparison — Acetaminophen versus no acetaminophen alongside antimalarial care
+- Denominator — 62 participants randomized, 31 per group. The primary analysis used available 72-hour results.
+- Window — Admission to 72 hours
+- Limits — Deaths accounted for many missing values at 72 hours. A serum marker can change without demonstrating preserved tissue.
+
+Plewes 2018 · *Acetaminophen as a Renoprotective Adjunctive Treatment in Patients With Severe and Moderately Severe Falciparum Malaria: A Randomized, Controlled, Open-Label Trial.* · Clin Infect Dis
+
+[PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/) · [DOI](https://doi.org/10.1093/cid/ciy213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6137116/) · Article and tables · Results, Outcomes, initial paragraph and statistical analysis
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine)
+
+<a id="knowlesi-creatinine"></a>
+### knowlesi-creatinine · Mean reduction in creatinine from baseline
+
+**Mean falls of 14.9% with acetaminophen and 14.6% in controls.** SDs 18.1 and 16.0 percentage points. P = 0.81 for the primary log-scale comparison.
+
+- Open randomized adjunctive treatment trial (PACKNOW) · Malaysian patients aged 12–96 with knowlesi malaria of any severity · Serum
+- Comparison — Acetaminophen versus no acetaminophen alongside antimalarial care
+- Denominator — 396 randomized. The primary analysis included 365 participants, 181 versus 184.
+- Window — Enrollment to 72 hours
+- Limits — The cohort included milder illness. Estimates restricted to subgroups with hemolysis address a different question.
+
+Cooper 2022 · *The Effect of Regularly Dosed Acetaminophen vs No Acetaminophen on Renal Function in Plasmodium knowlesi Malaria (PACKNOW): A Randomized, Controlled Trial.* · Clin Infect Dis
+
+[PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/) · [DOI](https://doi.org/10.1093/cid/ciac152) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9555834/) · Article and tables · Figure 1, Results, primary outcome and Table 3, entire cohort
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine)
+
+<a id="sepsis-oxidation"></a>
+### sepsis-oxidation · Plasma F2-isoprostanes at the primary time point
+
+**Median 30 pg/mL with acetaminophen and 36 pg/mL with placebo.** IQRs 24–41 and 25–80 pg/mL. P = 0.35 unadjusted, P = 0.21 adjusted for baseline.
+
+- Double-blind randomized pilot · Critically ill adults with severe sepsis and detectable cell-free hemoglobin · Plasma
+- Comparison — Acetaminophen versus placebo
+- Denominator — 45 randomized. Of 40 meeting the protocol definition, 31 provided day 3 plasma.
+- Window — Study day 3
+- Limits — An earlier contrast on day 2 had P = 0.047. The time points had different sample availability.
+
+Janz 2015 · *Randomized, placebo-controlled trial of acetaminophen for the reduction of oxidative injury in severe sepsis: the Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis trial.* · Crit Care Med
+
+[PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/) · [DOI](https://doi.org/10.1097/ccm.0000000000000718) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336619/) · Article and tables · Results, Efficacy of Acetaminophen on Oxidative Injury and Figure 2
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Cell-free hemoglobin](DICTIONARY.md#read.free-hgb) · [F2-isoprostanes](DICTIONARY.md#read.f2isop)
+
+<a id="sepsis-creatinine"></a>
+### sepsis-creatinine · Serum creatinine as a secondary outcome
+
+**Median 1.04 mg/dL with acetaminophen and 1.36 mg/dL with placebo. Adjusted coefficient −0.48 mg/dL.** 95% CI −0.86 to −0.10 for the coefficient adjusted for baseline creatinine.
+
+- Double-blind randomized pilot · Critically ill adults with severe sepsis and detectable cell-free hemoglobin · Serum
+- Comparison — Acetaminophen versus placebo
+- Denominator — 40 in the protocol population, 18 versus 22. The exact count for this clinical laboratory measurement was not specified in the paragraph.
+- Window — Study day 3
+- Limits — The placebo group had higher baseline creatinine. This secondary comparison in a selected pilot does not isolate the proposed oxidation pathway.
+
+Janz 2015 · *Randomized, placebo-controlled trial of acetaminophen for the reduction of oxidative injury in severe sepsis: the Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis trial.* · Crit Care Med
+
+[PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/) · [DOI](https://doi.org/10.1097/ccm.0000000000000718) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4336619/) · Article and tables · Results, serum creatinine paragraph and Figure 3
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Cell-free hemoglobin](DICTIONARY.md#read.free-hgb) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [Kidney](DICTIONARY.md#site.kidney)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -6051,7 +6555,7 @@ Limaye 2026 · *Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Predic
 
 [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/) · [DOI](https://doi.org/10.1093/cid/ciaf632) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13016965/) · Prior full-text extraction · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
 
-Questions · [Cell response and later disease](ATLAS.md#transplant-response)
+Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis)
 
@@ -8511,7 +9015,7 @@ RTS,S 2015 · *Efficacy and safety of RTS,S/AS01 malaria vaccine with or without
 
 > [Correction](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
 
-Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
+Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
 Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
 
@@ -9954,6 +10458,447 @@ Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-sourc
 
 Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Respiratory tract](DICTIONARY.md#site.airway) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold)
 
+<a id="cmv-meaningful"></a>
+### cmv-meaningful · At least one episode of CMV disease or treated asymptomatic infection
+
+**26/87 versus 32/98, adjusted proportions 30.9% versus 31.1%. Adjusted risk difference −0.1 percentage points.** 95% CI −13.0 to 12.7 percentage points. P=0.064 for noninferiority.
+
+- Open-label randomized noninferiority trial · Kidney or liver recipients at six Swiss centers with different prior CMV immune histories · Clinical follow-up and viral surveillance
+- Comparison — CMV immune monitoring strategy versus fixed-duration antiviral prophylaxis
+- Denominator — 193 randomized. The modified analysis included 87 versus 98 recipients.
+- Window — First year after transplantation
+- Limits — The upper limit exceeded the 12-point margin. Similar estimates do not establish noninferiority. The definition includes treatment decisions as well as overt illness.
+
+Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prophylaxis Against Cytomegalovirus in Solid-Organ Transplant Recipients: A Multicenter, Randomized Clinical Trial.* · Clin Infect Dis
+
+[PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/) · Article and tables · Table 2 and Figure 2A
+
+Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority)
+
+<a id="cmv-component"></a>
+### cmv-component · First events classified as treated asymptomatic replication, viral syndrome or tissue-invasive disease
+
+**First qualifying events comprised 18 versus 22 with asymptomatic replication treated, 6 versus 8 with viral syndrome and 2 versus 2 with tissue-invasive disease.** Descriptive result. No interval was extracted.
+
+- Open-label randomized noninferiority trial · Kidney or liver recipients at six Swiss centers with different prior CMV immune histories · Clinical follow-up and viral surveillance
+- Comparison — CMV immune monitoring strategy versus fixed-duration antiviral prophylaxis
+- Denominator — 193 randomized. The modified analysis included 87 versus 98 recipients.
+- Window — First year after transplantation
+- Limits — Small event counts limit component estimates. Table 2 also counts repeat episodes in a different analysis.
+
+Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prophylaxis Against Cytomegalovirus in Solid-Organ Transplant Recipients: A Multicenter, Randomized Clinical Trial.* · Clin Infect Dis
+
+[PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/) · Article and tables · Table 2, patients with an event, above the incidence-rate rows
+
+Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+
+<a id="cmv-kidney-monitor"></a>
+### cmv-kidney-monitor · CMV disease and replication as distinct endpoints
+
+**Disease occurred in 0% versus 2.7% and replication in 17.1% versus 13.5%.** P=0.149 for disease and P=0.422 for replication. No contrast interval in the abstract.
+
+- Open-label randomized noninferiority study · CMV-seropositive kidney transplant recipients receiving antithymocyte globulin induction · Transplant follow-up and viral surveillance
+- Comparison — Immune-guided versus fixed-duration prophylaxis
+- Denominator — 150 randomized participants
+- Window — First 12 months after transplant
+- Limits — The two endpoints have different frequencies. The disease comparison has few events. An observed zero does not imply zero underlying probability.
+
+Páez-Vega 2022 · *Immunoguided Discontinuation of Prophylaxis for Cytomegalovirus Disease in Kidney Transplant Recipients Treated With Antithymocyte Globulin: A Randomized Clinical Trial.* · Clin Infect Dis
+
+[PMID 34228099](https://pubmed.ncbi.nlm.nih.gov/34228099/) · [DOI](https://doi.org/10.1093/cid/ciab574) · Abstract · Abstract, results
+
+Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+
+<a id="capsil-disease"></a>
+### capsil-disease · CMV disease within one year
+
+**9/100 (9%) versus 20/105 (19%). The reported difference of 10 percentage points subtracts the preemptive group from the prophylaxis group.** 95% CI 0.5 to 19.6 percentage points.
+
+- CAPSIL multicenter randomized trial · Adult CMV-seronegative liver recipients with a seropositive donor at six US centers · Clinical follow-up
+- Comparison — Preemptive strategy versus routine prophylaxis
+- Denominator — 205 randomized and followed, 100 versus 105
+- Window — Through 12 months after transplant
+- Limits — The randomized outcome includes events before day 100. Only a subset was available for the later immune analyses.
+
+Singh 2020 · *Effect of Preemptive Therapy vs Antiviral Prophylaxis on Cytomegalovirus Disease in Seronegative Liver Transplant Recipients With Seropositive Donors: A Randomized Clinical Trial.* · JAMA
+
+[PMID 32286644](https://pubmed.ncbi.nlm.nih.gov/32286644/) · [DOI](https://doi.org/10.1001/jama.2020.3138) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7157180/) · Abstract · Abstract, results
+
+Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
+
+Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis)
+
+<a id="subclass-clinical"></a>
+### subclass-clinical · Improvement in a group with recurrent respiratory illness
+
+**69/72 had a favorable clinical response by the authors’ assessment, including 42/45 previously given a conjugate vaccine.** Descriptive result. No interval was extracted.
+
+- Uncontrolled follow-up after polysaccharide vaccination · Children and adolescents with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity · Serum and clinical follow-up
+- Comparison — Antibody response in relation to the clinical course
+- Denominator — 72 participants. 45 previously received a conjugate vaccine.
+- Window — Approximately one, three and six months after immunization
+- Limits — There is no untreated group and the abstract does not state an episode threshold for improvement. A recurrent illness can improve over time regardless of intervention.
+
+Estrada 2016 · *Clinical and Serologic Response to the 23-valent Polysaccharide Pneumococcal Vaccine in Children and Teens with Recurrent Upper Respiratory Tract Infections and Selective Antibody Deficiency.* · Pediatr Infect Dis J
+
+[PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/) · [DOI](https://doi.org/10.1097/inf.0000000000000964) · Abstract · Abstract, results
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+
+<a id="subclass-crossover"></a>
+### subclass-crossover · Infections per participant-year
+
+**Mean 1.76 versus 1.55 in the intention-to-treat columns. Per-protocol means were 1.77 versus 1.57.** SD 1.92 versus 1.94 for the intention-to-treat estimates. Table 2 gives P=0.56 there and P=0.58 per protocol.
+
+- Multicenter randomized crossover trial · Dutch participants with IgG subclass deficiency, impaired specific polysaccharide response or both and recurrent infection · Clinical follow-up
+- Comparison — Immunoglobulin replacement versus prophylactic antibiotics
+- Denominator — 64 participants, 55 adults and nine children. 58 contributed replacement periods and 56 prophylaxis periods.
+- Window — Two twelve-month periods with a three-month interval
+- Limits — The same people can contribute to each period. Missing periods and censoring matter. A nonsignificant test does not establish equal effectiveness.
+
+Smits 2021 · *Immunoglobulin Replacement Therapy Versus Antibiotic Prophylaxis as Treatment for Incomplete Primary Antibody Deficiency.* · J Clin Immunol
+
+[PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · [DOI](https://doi.org/10.1007/s10875-020-00841-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7858555/) · Article and tables · Table 2, infections per patient per year
+
+> Correction · The abstract gives P=0.58 for the overall comparison. Table 2 gives P=0.56 in the intention-to-treat columns and P=0.58 in the per-protocol columns. The atlas labels the two analyses separately.
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="subclass-severe"></a>
+### subclass-severe · Severe infections per participant-year
+
+**Mean 0.11 versus 0.09.** SD 0.60 versus 0.36. P=0.83.
+
+- Multicenter randomized crossover trial · Dutch participants with IgG subclass deficiency, impaired specific polysaccharide response or both and recurrent infection · Clinical follow-up
+- Comparison — Immunoglobulin replacement versus prophylactic antibiotics
+- Denominator — 64 participants, 55 adults and nine children. 58 contributed replacement periods and 56 prophylaxis periods.
+- Window — Two twelve-month periods with a three-month interval
+- Limits — Few severe events contribute, so precision is limited. These events are a subset of all infections.
+
+Smits 2021 · *Immunoglobulin Replacement Therapy Versus Antibiotic Prophylaxis as Treatment for Incomplete Primary Antibody Deficiency.* · J Clin Immunol
+
+[PMID 33206257](https://pubmed.ncbi.nlm.nih.gov/33206257/) · [DOI](https://doi.org/10.1007/s10875-020-00841-3) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7858555/) · Article and tables · Table 2, severe infections per patient per year
+
+> Correction · The abstract gives P=0.58 for the overall comparison. Table 2 gives P=0.56 in the intention-to-treat columns and P=0.58 in the per-protocol columns. The atlas labels the two analyses separately.
+
+Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
+
+Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+
+<a id="dialysis-hbv"></a>
+### dialysis-hbv · Hepatitis B infection during follow-up
+
+**6.4% versus 5.4%.** No contrast interval reported in the abstract.
+
+- Double-blind randomized placebo-controlled vaccine trial · US patients receiving hemodialysis in a historical trial · Infection surveillance
+- Comparison — Historical hepatitis B vaccine versus placebo
+- Denominator — 1,311 trial participants. The abstract does not report separate arm denominators.
+- Window — 25 months
+- Limits — The incidence was much lower than anticipated. The small observed difference is insufficient to establish equivalence or infer performance of later vaccines.
+
+Stevens 1984 · *Hepatitis B vaccine in patients receiving hemodialysis. Immunogenicity and efficacy.* · N Engl J Med
+
+[PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI](https://doi.org/10.1056/nejm198408233110803) · Abstract · Abstract, infection follow-up
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+
+<a id="dialysis-incident"></a>
+### dialysis-incident · Reported new hepatitis B infections
+
+**No new episodes were reported.** Descriptive result. No interval was extracted.
+
+- Open nonrandomized follow-up across two schedules · People on long-term dialysis enrolled in a prospective vaccine study · Clinical follow-up
+- Comparison — Events observed in a vaccinated cohort with no control group
+- Denominator — 272 enrolled, 248 completed the schedule and nine contributed at month 72
+- Window — Up to 72 months
+- Limits — Observation times differed, person-time was not given in the abstract and few reached the final visit. A zero event report cannot establish complete protection.
+
+Fabrizi 2020 · *Adjuvanted recombinant HBV vaccine (HBV-AS04) is effective over extended follow-up in dialysis population. An open-label non randomized trial.* · Clin Res Hepatol Gastroenterol
+
+[PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/) · [DOI](https://doi.org/10.1016/j.clinre.2020.01.010) · Abstract · Abstract, results
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+
+<a id="bela-surveillance"></a>
+### bela-surveillance · CMV in blood during follow-up
+
+**The authors reported a higher incidence of detectable CMV in the belatacept group in this selected subgroup.** No contrast interval reported in the abstract.
+
+- Observational transplant cohort · CMV-seronegative kidney recipients in an observational study, including a subgroup with seropositive donors · CMV surveillance in blood
+- Comparison — Belatacept versus tacrolimus in initially seronegative recipients of seropositive grafts
+- Denominator — 308 recipients included, 168 in the higher-risk subgroup. Group-specific counts for this comparison are absent from the abstract.
+- Window — Post-transplant follow-up, exact interval not stated in the abstract
+- Limits — Drug choice, follow-up testing, prior management and co-therapy may differ. The endpoint is detection in blood.
+
+Karadkhele 2021 · *CMV high-risk status and posttransplant outcomes in kidney transplant recipients treated with belatacept.* · Am J Transplant
+
+[PMID 32519434](https://pubmed.ncbi.nlm.nih.gov/32519434/) · [DOI](https://doi.org/10.1111/ajt.16132) · Abstract · Abstract, results
+
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
+
+Terms · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+
+<a id="bela-pooled"></a>
+### bela-pooled · Reported CMV infection across trial definitions
+
+**Risk ratio 1.25 within two years and 0.95 at three to five years.** 95% CIs 0.86 to 1.84 and 0.62 to 1.44 respectively.
+
+- Systematic review, selected randomized trial meta-analyses · Kidney transplant recipients included in randomized comparisons of maintenance therapy · Clinical and laboratory follow-up as defined in the component trials
+- Comparison — Belatacept versus calcineurin inhibitor regimens
+- Denominator — Six short-term studies with 2,089 recipients and three medium-term studies with 1,098. Follow-up groups can overlap.
+- Window — Within two years and at three to five years
+- Limits — The review includes repeat reports of trials, different comparators and broader populations than the seronegative cohort. Both intervals permit differences. Count this as a synthesis.
+
+Abad 2026 · *Belatacept and the Risk of Cytomegalovirus, BK Polyomavirus, and Epstein-Barr Virus Post-transplant Lymphoproliferative Disease After Kidney Transplantation: A Meta-Analysis and Systematic Review.* · J Transplant
+
+[PMID 42732395](https://pubmed.ncbi.nlm.nih.gov/42732395/) · [DOI](https://doi.org/10.1155/joot/3256272) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13570610/) · Article and tables · Figure 2, analyses A1.1.1 and A1.1.2
+
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
+
+Terms · [Belatacept](DICTIONARY.md#drug.belatacept) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+
+<a id="flu-age-illness"></a>
+### flu-age-illness · Protocol-defined influenza-like illness with laboratory-confirmed influenza
+
+**228/15,991 (1.4%) versus 301/15,998 (1.9%). Relative efficacy 24.2%.** 95% CI 9.7% to 36.5% for relative efficacy.
+
+- Randomized double-blind active-comparator trial · Adults aged at least 65 enrolled at 126 US and Canadian centers across the 2011–12 and 2012–13 seasons · Illness surveillance
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 31,989 enrolled, 15,991 versus 15,998
+- Window — Surveillance during the 2011–12 and 2012–13 seasons
+- Limits — The reference group received an active vaccine. Relative efficacy is a proportional change, not a 24-point absolute difference.
+
+DiazGranados 2014 · *Efficacy of high-dose versus standard-dose influenza vaccine in older adults.* · N Engl J Med
+
+[PMID 25119609](https://pubmed.ncbi.nlm.nih.gov/25119609/) · [DOI](https://doi.org/10.1056/nejmoa1315727) · Abstract · Abstract, results
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Organism-confirmed infection](DICTIONARY.md#ev.organism-confirmed-infection)
+
+<a id="flu-age-pneumonia"></a>
+### flu-age-pneumonia · Serious pneumonia classified during review of adverse events
+
+**Reported relative efficacy 39.8%.** 95% CI 19.3% to 55.1%.
+
+- Secondary assessment of reported serious adverse events · Participants aged at least 65 in the same US and Canadian influenza vaccine trial · Clinical follow-up
+- Comparison — High-dose versus standard-dose inactivated influenza vaccine
+- Denominator — 31,989 participants in the parent trial, 15,991 versus 15,998
+- Window — Six to eight months after vaccination
+- Limits — Serious pneumonia does not require laboratory confirmation of influenza. This secondary report reuses the trial participants.
+
+DiazGranados 2015 · *Prevention of serious events in adults 65 years of age or older: A comparison between high-dose and standard-dose inactivated influenza vaccines.* · Vaccine
+
+[PMID 26212007](https://pubmed.ncbi.nlm.nih.gov/26212007/) · [DOI](https://doi.org/10.1016/j.vaccine.2015.07.006) · Abstract · Abstract, results
+
+Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+
+<a id="hae-respiratory"></a>
+### hae-respiratory · Participants with reported upper respiratory tract infection and nasopharyngitis
+
+**Upper respiratory infection was listed for three participants in each of four groups. Nasopharyngitis occurred in 1/43 versus 3/42 and 8/43 versus 3/44 in the two comparisons.** Descriptive result. No interval was extracted.
+
+- Crossover trial adverse-event registry · Treated participants with hereditary angioedema in the COMPACT trial · Reported nonserious events
+- Comparison — Active periods versus corresponding placebo periods
+- Denominator — 43 contributed to each active group, 42 to the matched lower-volume placebo and 44 to the matched higher-volume placebo
+- Window — During treatment over up to 32 weeks
+- Limits — The same participant can appear in two periods or under both terms. The registry has a 5% reporting threshold for nonserious events. These are small unpaired tabulations.
+
+COMPACT  · *Hereditary angioedema prevention with subcutaneous C1 inhibitor, safety results* · ClinicalTrials.gov
+
+[NCT01912456](https://clinicaltrials.gov/study/NCT01912456?tab=results) · Registry results · Other adverse events, EG000 versus EG003 and EG001 versus EG002
+
+Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+
+<a id="hae-rhinitis"></a>
+### hae-rhinitis · Participants with nasopharyngitis
+
+**0/29 and 3/29 during active periods versus 2/28 with placebo.** Descriptive result. No interval was extracted.
+
+- Registry safety report · Participants receiving recombinant C1 inhibitor or placebo during a crossover study · Reported nonserious adverse events
+- Comparison — Two active treatment periods and placebo
+- Denominator — 29 participants in each active period and 28 in the placebo period
+- Window — Registry safety window of 20 weeks
+- Limits — There is a reported zero in one group. Categories absent from the listing may instead fall below the 5% threshold. The counts do not provide a paired contrast.
+
+Recombinant C1 inhibitor study  · *Recombinant C1 inhibitor crossover study, adverse-event results* · ClinicalTrials.gov
+
+[NCT02247739](https://clinicaltrials.gov/study/NCT02247739?tab=results) · Registry results · Other adverse events, nasopharyngitis, EG000–EG002
+
+Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+
+Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold)
+
+<a id="falciparum-aki"></a>
+### falciparum-aki · Progression to kidney injury defined by a further rise in creatinine during admission
+
+**17 of 62 met the criterion. The subdistribution hazard ratio for control versus acetaminophen was 3.0.** 95% CI 1.1–8.5, P = 0.034. Site-adjusted analysis with death as a competing event.
+
+- Open randomized adjunctive treatment trial · Patients with severe or moderately severe falciparum malaria at two hospitals in Bangladesh · Hospital follow-up
+- Comparison — Control versus acetaminophen
+- Denominator — All 62 randomized patients
+- Window — During admission
+- Limits — The hazard contrast uses the reverse group order to the marker summary. The figure caption has inconsistent group fractions. This record uses the total and the reported model.
+
+Plewes 2018 · *Acetaminophen as a Renoprotective Adjunctive Treatment in Patients With Severe and Moderately Severe Falciparum Malaria: A Randomized, Controlled, Open-Label Trial.* · Clin Infect Dis
+
+[PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/) · [DOI](https://doi.org/10.1093/cid/ciy213) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6137116/) · Article and tables · Results, Outcomes, paragraph before Figure 3 and Figure 3 caption
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [Acute kidney injury](DICTIONARY.md#event.aki)
+
+<a id="knowlesi-aki"></a>
+### knowlesi-aki · Acute kidney injury developing after enrollment
+
+**10 participants (5%) with acetaminophen and 15 (8%) in the control group developed kidney injury.** P = 0.22. No contrast interval extracted.
+
+- Open randomized adjunctive treatment trial (PACKNOW) · Malaysian patients aged 12–96 with knowlesi malaria of any severity · Clinical follow-up
+- Comparison — Acetaminophen versus no acetaminophen alongside antimalarial care
+- Denominator — 396 randomized, 199 versus 197. Reported counts and rounded percentages.
+- Window — After enrollment during acute illness
+- Limits — The percentages are reported against allocated groups. Persistent injury among those affected at baseline is analyzed separately.
+
+Cooper 2022 · *The Effect of Regularly Dosed Acetaminophen vs No Acetaminophen on Renal Function in Plasmodium knowlesi Malaria (PACKNOW): A Randomized, Controlled Trial.* · Clin Infect Dis
+
+[PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/) · [DOI](https://doi.org/10.1093/cid/ciac152) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9555834/) · Article and tables · Results, paragraph reporting acute kidney injury after enrollment
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [Acute kidney injury](DICTIONARY.md#event.aki)
+
+<a id="aster-support"></a>
+### aster-support · Days alive without mechanical ventilation, vasopressors or kidney replacement
+
+**20.2 days with acetaminophen versus 19.6 with placebo. Reported difference 0.6 days.** 95% CI −1.4 to 2.6 days, P = 0.56.
+
+- Double-blind randomized trial (ASTER) · US adults with sepsis and respiratory or circulatory dysfunction at 40 hospitals · Hospital follow-up
+- Comparison — Acetaminophen versus placebo
+- Denominator — 447 randomized, 227 versus 220
+- Window — Through day 28
+- Limits — The composite can mask differences in individual organs. The trial did not require detectable cell-free hemoglobin. This interval allows both shorter and longer support-free survival.
+
+Ware 2024 · *Acetaminophen for Prevention and Treatment of Organ Dysfunction in Critically Ill Patients With Sepsis: The ASTER Randomized Clinical Trial.* · JAMA
+
+[PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/) · [DOI](https://doi.org/10.1001/jama.2024.8772) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11304120/) · Abstract · Abstract, primary outcome and results
+
+Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
+Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Days alive without organ support](DICTIONARY.md#event.free-support)
+
+<a id="uganda-density"></a>
+### uganda-density · Relative blood parasite density at positive visits
+
+**Estimated density ratio per year of age 0.78.** 95% CI 0.77–0.79.
+
+- Three longitudinal cohorts with active and illness-triggered ascertainment. Linear summaries of age and household exposure. · Ugandan children aged 6 months to 10 years at enrollment across three sites · Blood and clinical visits
+- Comparison — Association per additional year of age, accounting for estimated household exposure
+- Denominator — 773 of 1,021 children had at least one patent infection. The models use repeated positive visits.
+- Window — Visits with detected falciparum infection during 2011–2014
+- Limits — This model is conditional on detection. It cannot estimate the probability of remaining uninfected. Associations varied with the exposure setting.
+
+Rodriguez-Barraquer 2018 · *Quantification of anti-parasite and anti-disease immunity to malaria as a function of age and exposure.* · Elife
+
+[PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](https://doi.org/10.7554/elife.35832) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6103767/) · Article and tables · Table 2, all data, parasite density and Statistical analyses
+
+Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
+
+Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Blood parasite density](DICTIONARY.md#read.parasite-density)
+
+<a id="uganda-temperature"></a>
+### uganda-temperature · Measured temperature conditional on concurrent parasite density
+
+**Estimated mean difference per year of age −0.07 °C at a given density.** 95% CI −0.08 to −0.06 °C. Bounds in the source are printed in descending order.
+
+- Three longitudinal cohorts with active and illness-triggered ascertainment. Linear summaries of age and household exposure. · Ugandan children aged 6 months to 10 years at enrollment across three sites · Blood and clinical visits
+- Comparison — Association per additional year of age, accounting for exposure and log parasite density
+- Denominator — 773 of 1,021 children had at least one patent infection. The models use repeated positive visits.
+- Window — Visits with detected falciparum infection during 2011–2014
+- Limits — The analysis conditions on a variable that age and prior exposure may both influence. A temperature measurement gives no direct estimate of tissue injury.
+
+Rodriguez-Barraquer 2018 · *Quantification of anti-parasite and anti-disease immunity to malaria as a function of age and exposure.* · Elife
+
+[PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](https://doi.org/10.7554/elife.35832) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6103767/) · Article and tables · Table 2, all data, objective temperature and footnote
+
+Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
+
+Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Blood parasite density](DICTIONARY.md#read.parasite-density) · [Measured body temperature](DICTIONARY.md#read.temperature) · [Fever](DICTIONARY.md#ev.fever) · [Preserve health at a given burden of infection](DICTIONARY.md#fn.disease-tolerance)
+
+<a id="uganda-illness"></a>
+### uganda-illness · Fever given detected infection
+
+**Estimated odds ratio for symptomatic disease per year of age 0.78.** 95% CI 0.75–0.82.
+
+- Three longitudinal cohorts with active and illness-triggered ascertainment. Linear summaries of age and household exposure. · Ugandan children aged 6 months to 10 years at enrollment across three sites · Blood and clinical visits
+- Comparison — Association per additional year of age, accounting for estimated household exposure
+- Denominator — 773 of 1,021 children had at least one patent infection. The models use repeated positive visits.
+- Window — Visits with detected falciparum infection during 2011–2014
+- Limits — The same point estimate as the density ratio has a different meaning here. This model concerns symptoms among positive visits.
+
+Rodriguez-Barraquer 2018 · *Quantification of anti-parasite and anti-disease immunity to malaria as a function of age and exposure.* · Elife
+
+[PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](https://doi.org/10.7554/elife.35832) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6103767/) · Article and tables · Table 2, all data, symptomatic disease and Statistical analyses
+
+Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
+
+Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Blood parasite density](DICTIONARY.md#read.parasite-density) · [Fever](DICTIONARY.md#ev.fever) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+<a id="mali-detection"></a>
+### mali-detection · Time to detected blood-stage falciparum infection
+
+**The PCR analysis did not show a clear difference across age groups.** Log-rank P = 0.37. No effect size or equivalence margin in the abstract.
+
+- Longitudinal cohort across a transmission season · Malian children and young adults aged 4–25 without blood-stage infection by PCR at enrollment · Surveillance visits
+- Comparison — Time to the first event across age groups
+- Denominator — 251 participants enrolled before the season
+- Window — Six-month season with repeat blood sampling over seven months
+- Limits — Testing at intervals can miss brief infections. Similar observed times alone cannot establish equal rates or exposure.
+
+Tran 2013 · *An intensive longitudinal cohort study of Malian children and adults reveals no evidence of acquired immunity to Plasmodium falciparum infection.* · Clin Infect Dis
+
+[PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) · [DOI](https://doi.org/10.1093/cid/cit174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3669526/) · Abstract · Abstract, Methods and Results
+
+Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
+
+Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="mali-illness"></a>
+### mali-illness · Time to clinical malaria under active follow-up and self-referral
+
+**Older groups experienced less clinical malaria.** Log-rank P = 0.0038. No group-specific risk contrast in the abstract.
+
+- Longitudinal cohort across a transmission season · Malian children and young adults aged 4–25 without blood-stage infection by PCR at enrollment · Surveillance visits
+- Comparison — Time to the first event across age groups
+- Denominator — 251 participants enrolled before the season
+- Window — Six-month season with repeat blood sampling over seven months
+- Limits — A difference in illness can reflect lower burden, less illness at a given burden, or both. Comparing two P values does not distinguish those explanations.
+
+Tran 2013 · *An intensive longitudinal cohort study of Malian children and adults reveals no evidence of acquired immunity to Plasmodium falciparum infection.* · Clin Infect Dis
+
+[PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) · [DOI](https://doi.org/10.1093/cid/cit174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3669526/) · Abstract · Abstract, Methods and Results
+
+Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
+
+Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Malaria](DICTIONARY.md#ev.malaria)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -10700,3 +11645,22 @@ Psarras 2020 · *Functionally impaired plasmacytoid dendritic cells and non-haem
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
 Terms · [Skin](DICTIONARY.md#site.skin) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+
+<a id="cmv-days"></a>
+### cmv-days · Duration of antiviral prophylaxis
+
+**Observed means 113.7 versus 145.5 days. Adjusted mean difference −26.0 days.** 95% CI −41.1 to −10.8 days.
+
+- Open-label randomized noninferiority trial · Kidney or liver recipients at six Swiss centers with different prior CMV immune histories · Serial blood tests and treatment records
+- Comparison — CMV immune monitoring strategy versus fixed-duration antiviral prophylaxis
+- Denominator — 193 randomized. The modified analysis included 87 versus 98 recipients.
+- Window — First year after transplantation
+- Limits — The adjusted contrast takes account of serostatus and differs from subtraction of the unadjusted means. Time on medication was a separate primary endpoint.
+
+Manuel 2024 · *Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prophylaxis Against Cytomegalovirus in Solid-Organ Transplant Recipients: A Multicenter, Randomized Clinical Trial.* · Clin Infect Dis
+
+[PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) · [DOI](https://doi.org/10.1093/cid/ciad575) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10874264/) · Article and tables · Table 2, days of prophylaxis
+
+Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+
+Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft)
