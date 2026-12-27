@@ -66,12 +66,17 @@ ONTOLOGIES = {
     "GO": ("Gene Ontology Consortium", "https://geneontology.org/docs/go-citation-policy/"),
     "UniProtKB": ("UniProt Consortium", "https://www.uniprot.org/help/license"),
     "HGNC": ("HGNC", "https://www.genenames.org/"),
+    "MONDO": ("Mondo Disease Ontology", "https://mondo.monarchinitiative.org/pages/download/"),
+    "RxNorm": ("RxNorm", "https://www.nlm.nih.gov/research/umls/rxnorm/docs/termsofservice.html"),
 }
 
 
 def external_id(identifier):
     db, _, key = identifier.partition(":")
     require(db in ONTOLOGIES, f"Unknown identifier system {db}")
+    if db == "RxNorm":
+        require(re.fullmatch("[1-9][0-9]*", key), f"Invalid RxCUI {identifier}")
+        return f"https://rxnav.nlm.nih.gov/REST/rxcui/{key}/properties.json"
     if db == "HGNC":
         require(re.fullmatch("[1-9][0-9]*", key), f"Invalid HGNC identifier {identifier}")
         return "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/" + identifier
@@ -110,10 +115,12 @@ def validate_mappings(t):
         ids.add(code)
         require(external_id(code) == r["url"], f"{t['id']} mismatched identifier URL")
         start = {"cell or cell state": {"CL"}, "tissue or compartment": {"UBERON", "GO"},
-                 "molecule or complex": {"GO", "HGNC", "UniProtKB"}, "function": {"GO"}}
+                 "molecule or complex": {"GO", "HGNC", "UniProtKB"}, "function": {"GO"},
+                 "immune state": {"MONDO"}, "perturbation": {"RxNorm"}}
         require(db in start.get(t["type"], set()), f"{t['id']} invalid identifier type")
         relations = {"UniProtKB": {"Human protein", "Example protein"},
-                     "HGNC": {"Encoding gene", "Example gene"}}
+                     "HGNC": {"Encoding gene", "Example gene"}, "RxNorm": {"Ingredient"},
+                     "MONDO": {"Concept", "Broader category", "Example"}}
         allowed = relations.get(db, {"Concept", "Example", "Related process", "Related structure",
                                      "Broader category"})
         require(r["relation"] in allowed, f"{t['id']} invalid mapping relation")
@@ -1220,7 +1227,10 @@ def markdown(data):
              "includes other meanings. An example is one part of a wider term. Related processes "
              "and structures provide context. Protein records and the genes that encode them "
              "are indexed separately. None of these links asserts that a study measured the "
-             "whole concept or establishes a clinical effect.", "",
+             "whole concept or establishes a clinical effect. A Mondo entry can cover more than one "
+             "clinical setting. An RxNorm identifier names the ingredient independently of its product "
+             "or administration schedule.", "",
+             data["edition"]["terminology"], "",
              "Identifier and label credits · " + " · ".join(
                  f"[{r['name']}]({r['url']})" for r in data["vocabularies"]), "",
              "Release or record basis is shown with each link. Gene symbols and identifiers "

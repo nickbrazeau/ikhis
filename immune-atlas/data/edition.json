@@ -29,6 +29,20 @@
       "date": "2024 published classification",
       "url": "https://iuis.org/committees/iei/",
       "role": "Reference for the classification of inborn errors of immunity. The atlas includes selected diagnoses and broader congenital conditions. Its clinical setting labels do not constitute a diagnostic classification."
+    },
+    {
+      "id": "iuis-genes",
+      "title": "IUIS classification of human inborn errors of immunity",
+      "date": "2024 update, published 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/",
+      "role": "Reference tables distinguish genetic diagnoses, clinical phenotypes and acquired phenocopies. A family name does not establish a molecular diagnosis in a study participant."
+    },
+    {
+      "id": "iuis-clinical",
+      "title": "IUIS phenotypic classification",
+      "date": "2024 update, published 2025",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829316/",
+      "role": "The clinical classification uses presentation and laboratory findings. A cohort meeting a clinical definition can include several underlying disorders."
     }
   ],
   "timing": {
@@ -37,5 +51,6 @@
     "Among later cases": "The initial measurement preceded the illness assessment. The association concerns people or seasons meeting a later infection criterion. It does not describe acquisition in everyone enrolled.",
     "Uncertain order": "The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.",
     "Group results only": "The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event."
-  }
+  },
+  "terminology": "Mondo labels and identifiers are credited to the Mondo Disease Ontology project (CC BY 4.0). RxNorm data come from the US National Library of Medicine, part of the National Institutes of Health, Department of Health and Human Services. NLM bears no responsibility for IKHIS and does not endorse or recommend it or any other product."
 }

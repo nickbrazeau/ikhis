@@ -186,8 +186,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 197)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 252)
+        self.assertEqual(len(mapped), 293)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 348)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -203,6 +203,22 @@ class AtlasTests(unittest.TestCase):
             t["mappings"][0][field] = val
             with self.assertRaisesRegex(ValueError, message):
                 build.validate_mappings(t)
+
+    def test_disease_and_ingredient_scope(self):
+        def ref(k):
+            return self.terms[k]["mappings"][0]
+        self.assertEqual(ref("drug.abatacept")["identifier"], "RxNorm:614391")
+        self.assertEqual(ref("pt.methotrexate")["relation"], "Ingredient")
+        self.assertEqual(ref("state.hlh")["identifier"], "MONDO:0015541")
+        self.assertEqual(ref("is.haemophagocytic-lymphohistiocytosis")["identifier"], "MONDO:0015540")
+        self.assertEqual(ref("state.dialysis")["relation"], "Broader category")
+        for k in ("pt.jak-inhibitor", "pt.anti-tnf-therapy", "drug.barzolvolimab", "drug.litifilimab"):
+            self.assertFalse(self.terms[k]["mappings"])
+        with self.assertRaisesRegex(ValueError, "invalid identifier type"):
+            build.validate_mappings(dict(self.terms["state.dialysis"], mappings=[ref("drug.abatacept")]))
+        with self.assertRaisesRegex(ValueError, "invalid mapping relation"):
+            build.validate_mappings(dict(self.terms["drug.abatacept"],
+                                         mappings=[dict(ref("drug.abatacept"), relation="Concept")]))
 
     def test_multiple_gene_products_keep_their_qualifications_and_pairs(self):
         for term, codes in (("mol.cd16", {"UniProtKB:P08637", "UniProtKB:O75015"}),

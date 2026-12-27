@@ -52,6 +52,32 @@ cell.tfr	Concept	CL:0009113	T follicular regulatory cell	2026-12-22	2026-12-27	-
 cell.thymocyte	Concept	CL:0000893	thymocyte	2026-12-22	2026-12-27	-	-
 cell.treg	Concept	CL:0000815	regulatory T cell	2026-12-22	2026-12-27	-	-
 cell.trm	Broader category	CL:0000813	memory T cell	2026-12-22	2026-12-27	The reference class includes memory T cells outside tissue-resident populations.	-
+drug.abatacept	Ingredient	RxNorm:614391	abatacept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.acetaminophen	Ingredient	RxNorm:161	acetaminophen	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.alemtuzumab	Ingredient	RxNorm:117055	alemtuzumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.belatacept	Ingredient	RxNorm:1112973	belatacept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.bimekizumab	Ingredient	RxNorm:2668041	bimekizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.canakinumab	Ingredient	RxNorm:853491	canakinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.dexamethasone	Ingredient	RxNorm:3264	dexamethasone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.eculizumab	Ingredient	RxNorm:591781	eculizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.fingolimod	Ingredient	RxNorm:1012892	fingolimod	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.hydroxyurea	Ingredient	RxNorm:5552	hydroxyurea	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.infliximab	Ingredient	RxNorm:191831	infliximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.ipilimumab	Ingredient	RxNorm:1094833	ipilimumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.methylprednisolone	Ingredient	RxNorm:6902	methylprednisolone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.nirsevimab	Ingredient	RxNorm:2642401	nirsevimab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.ocrelizumab	Ingredient	RxNorm:1876366	ocrelizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.omalizumab	Ingredient	RxNorm:302379	omalizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.palifermin	Ingredient	RxNorm:196319	palifermin	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.pegfilgrastim	Ingredient	RxNorm:338036	pegfilgrastim	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.pilocarpine	Ingredient	RxNorm:8328	pilocarpine	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.prednisone	Ingredient	RxNorm:8640	prednisone	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.rituximab	Ingredient	RxNorm:121191	rituximab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.rux-cream	Ingredient	RxNorm:1193326	ruxolitinib	07-Dec-2026	2026-12-27	The intervention specifies a topical product. The code identifies its active ingredient.	-
+drug.secukinumab	Ingredient	RxNorm:1599788	secukinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.sirolimus	Ingredient	RxNorm:35302	sirolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.tacrolimus	Ingredient	RxNorm:42316	tacrolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.tisa	Ingredient	RxNorm:1986438	tisagenlecleucel	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 fn.activate-complement	Concept	GO:0006956	complement activation	2026-07-26	2026-12-27	-	-
 fn.after-uptake	Related process	GO:0090382	phagosome maturation	2026-07-26	2026-12-27	Maturation of a phagosome is one step following uptake.	-
 fn.antibody-cell	Example	GO:0001788	antibody-dependent cellular cytotoxicity	2026-07-26	2026-12-27	Cytotoxicity is one possible result of effector recruitment.	-
@@ -105,6 +131,26 @@ fn.terminal-complement	Related structure	GO:0005579	membrane attack complex	2026
 fn.thymic-output	Related process	GO:0033077	T cell differentiation in thymus	2026-07-26	2026-12-27	T cells can differentiate in the thymus before they appear in the circulation.	-
 fn.transfer	Example	GO:0002416	IgG immunoglobulin transcytosis in epithelial cells mediated by FcRn immunoglobulin receptor	2026-07-26	2026-12-27	This process concerns IgG transport. Transfer in milk also includes other molecules.	-
 fn.trigger-inflammation	Related process	GO:0006954	inflammatory response	2026-07-26	2026-12-27	The atlas isolates the initiation of the response from its subsequent course.	-
+is.atopic-dermatitis	Concept	MONDO:0004980	atopic eczema	2026-12-01	2026-12-27	-	-
+is.chronic-lymphocytic-leukaemia	Concept	MONDO:0004948	B-cell chronic lymphocytic leukemia	2026-12-01	2026-12-27	-	-
+is.common-variable-immunodeficiency	Concept	MONDO:0015517	common variable immunodeficiency	2026-12-01	2026-12-27	-	-
+is.crohns-disease	Concept	MONDO:0005011	Crohn disease	2026-12-01	2026-12-27	-	-
+is.cyclic-neutropenia	Concept	MONDO:0008090	cyclic neutropenia	2026-12-01	2026-12-27	-	-
+is.elane-related-neutropenia	Concept	MONDO:1060165	ELANE-related neutropenia	2026-12-01	2026-12-27	-	-
+is.haematological-malignancy	Broader category	MONDO:0002334	hematopoietic and lymphoid system neoplasm	2026-12-01	2026-12-27	The atlas requires malignant disease. The reference includes a broader group of neoplasms.	-
+is.haemophagocytic-lymphohistiocytosis	Concept	MONDO:0015540	hemophagocytic syndrome	2026-12-01	2026-12-27	The syndrome alone does not identify an inherited etiology.	-
+is.igg-subclass-deficiency	Concept	MONDO:0001901	selective IgG subclass deficiency	2026-12-01	2026-12-27	-	-
+is.inflammatory-bowel-disease	Concept	MONDO:0005265	inflammatory bowel disease	2026-12-01	2026-12-27	-	-
+is.lymphoma	Concept	MONDO:0005062	lymphoma	2026-12-01	2026-12-27	-	-
+is.malignancy	Concept	MONDO:0004992	cancer	2026-12-01	2026-12-27	-	-
+is.multiple-myeloma	Concept	MONDO:0009693	plasma cell myeloma	2026-12-01	2026-12-27	Human plasma cell myeloma.	-
+is.severe-chronic-neutropenia	Concept	MONDO:1060264	severe chronic neutropenia	2026-12-01	2026-12-27	-	-
+is.severe-congenital-neutropenia	Concept	MONDO:0018542	severe congenital neutropenia	2026-12-01	2026-12-27	-	-
+is.systemic-lupus-erythematosus	Concept	MONDO:0007915	systemic lupus erythematosus	2026-12-01	2026-12-27	-	-
+is.treated-hiv-infection	Broader category	MONDO:0005109	HIV infectious disease	2026-12-01	2026-12-27	The reference identifies HIV infection. This atlas entry also specifies current antiretroviral therapy.	-
+is.ulcerative-colitis	Concept	MONDO:0005101	ulcerative colitis	2026-12-01	2026-12-27	-	-
+is.whim-syndrome	Concept	MONDO:0023880	WHIM syndrome	2026-12-01	2026-12-27	-	-
+is.x-linked-agammaglobulinaemia	Concept	MONDO:0010421	Bruton-type agammaglobulinemia	2026-12-01	2026-12-27	-	-
 mol.aire	Encoding gene	HGNC:360	AIRE	UniProtKB cross-reference	2026-12-27	-	UniProtKB:O43918
 mol.aire	Human protein	UniProtKB:O43918	Autoimmune regulator	Reviewed human record	2026-12-27	-	HGNC:360
 mol.antibody	Concept	GO:0019814	immunoglobulin complex	2026-07-26	2026-12-27	-	-
@@ -213,6 +259,14 @@ mol.tryptase	Example gene	HGNC:12019	TPSAB1	UniProtKB cross-reference	2026-12-27
 mol.tryptase	Example gene	HGNC:14120	TPSB2	UniProtKB cross-reference	2026-12-27	Encodes the linked example P20231.	UniProtKB:P20231
 mol.tryptase	Example protein	UniProtKB:P20231	Tryptase beta-2	Reviewed human record	2026-12-27	Example of a human mast-cell tryptase. Interpretation of a total concentration does not require resolution to one form.	HGNC:14120
 mol.tryptase	Example protein	UniProtKB:Q15661	Tryptase alpha/beta-1	Reviewed human record	2026-12-27	Example of a human mast-cell tryptase. Interpretation of a total concentration does not require resolution to one form.	HGNC:12019
+pt.aspirin	Ingredient	RxNorm:1191	aspirin	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+pt.dupilumab	Ingredient	RxNorm:1876376	dupilumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+pt.mavorixafor	Ingredient	RxNorm:2684021	mavorixafor	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+pt.methotrexate	Ingredient	RxNorm:6851	methotrexate	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+pt.pimecrolimus	Ingredient	RxNorm:321952	pimecrolimus	07-Dec-2026	2026-12-27	The intervention specifies a topical product. The code identifies its active ingredient.	-
+pt.tralokinumab	Ingredient	RxNorm:2589225	tralokinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+pt.ustekinumab	Ingredient	RxNorm:847083	ustekinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+pt.vedolizumab	Ingredient	RxNorm:1538097	vedolizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 site.airway	Concept	UBERON:0000065	respiratory tract	2026-11-05	2026-12-27	-	-
 site.alveoli	Broader category	UBERON:0002299	alveolus of lung	2026-11-05	2026-12-27	The atlas specifies the airspace within the alveolus.	-
 site.blood	Broader category	UBERON:0000178	blood	2026-11-05	2026-12-27	The reference includes blood sampled outside the peripheral circulation.	-
@@ -251,3 +305,45 @@ site.thymic-cortex	Concept	UBERON:0002123	cortex of thymus	2026-11-05	2026-12-27
 site.thymic-medulla	Concept	UBERON:0002124	medulla of thymus	2026-11-05	2026-12-27	-	-
 site.thymus	Concept	UBERON:0002370	thymus	2026-11-05	2026-12-27	-	-
 site.tonsil	Concept	UBERON:0002372	tonsil	2026-11-05	2026-12-27	-	-
+state.apeced	Concept	MONDO:0009411	autoimmune polyendocrine syndrome type 1	2026-12-01	2026-12-27	-	-
+state.asthma	Concept	MONDO:0004784	allergic asthma	2026-12-01	2026-12-27	-	-
+state.ball	Concept	MONDO:0004947	B-cell acute lymphoblastic leukemia	2026-12-01	2026-12-27	-	-
+state.c1q	Concept	MONDO:0013343	C1Q deficiency	2026-12-01	2026-12-27	-	-
+state.caps	Concept	MONDO:0016168	cryopyrin-associated periodic syndrome	2026-12-01	2026-12-27	-	-
+state.cd19	Concept	MONDO:0013283	immunodeficiency, common variable, 3	2026-12-01	2026-12-27	The external name uses CVID3 for the CD19 disorder. A general CVID diagnosis does not establish this subtype.	-
+state.cd40l	Concept	MONDO:0010626	hyper-IgM syndrome type 1	2026-12-01	2026-12-27	This is the X-linked form due to CD40 ligand deficiency.	-
+state.celiac	Concept	MONDO:0005130	celiac disease	2026-12-01	2026-12-27	-	-
+state.cf	Concept	MONDO:0009061	cystic fibrosis	2026-12-01	2026-12-27	-	-
+state.cgd	Concept	MONDO:0018305	chronic granulomatous disease	2026-12-01	2026-12-27	-	-
+state.cirrhosis	Concept	MONDO:0005155	cirrhosis of liver	2026-12-01	2026-12-27	-	-
+state.copd	Concept	MONDO:0005002	chronic obstructive pulmonary disease	2026-12-01	2026-12-27	-	-
+state.ctcl	Concept	MONDO:0000607	primary cutaneous T-cell non-Hodgkin lymphoma	2026-12-01	2026-12-27	-	-
+state.dialysis	Broader category	MONDO:0004375	end stage renal failure	2026-12-01	2026-12-27	The disease term omits current dialysis treatment.	-
+state.fcas	Concept	MONDO:0018768	familial cold autoinflammatory syndrome	2026-12-01	2026-12-27	-	-
+state.fmf	Concept	MONDO:0018088	familial Mediterranean fever	2026-12-01	2026-12-27	-	-
+state.food-allergy	Broader category	MONDO:0700226	food allergy	2026-12-01	2026-12-27	The atlas term specifies clinical reactivity to peanut.	-
+state.gout	Concept	MONDO:0005393	gout	2026-12-01	2026-12-27	-	-
+state.gvhd	Concept	MONDO:0013730	graft versus host disease	2026-12-01	2026-12-27	-	-
+state.hae	Concept	MONDO:0033946	hereditary angioedema with C1Inh deficiency	2026-12-01	2026-12-27	-	-
+state.hiv	Concept	MONDO:0005109	HIV infectious disease	2026-12-01	2026-12-27	-	-
+state.hlh	Concept	MONDO:0015541	hereditary hemophagocytic lymphohistiocytosis	2026-12-01	2026-12-27	This term specifies an inherited disorder. The broader hemophagocytic syndrome has a separate entry.	-
+state.ipex	Concept	MONDO:0010580	immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome	2026-12-01	2026-12-27	-	-
+state.lad	Concept	MONDO:0007293	leukocyte adhesion deficiency 1	2026-12-01	2026-12-27	-	-
+state.lad2	Concept	MONDO:0009953	leukocyte adhesion deficiency type II	2026-12-01	2026-12-27	-	-
+state.mhc-def	Concept	MONDO:0008855	MHC class II deficiency	2026-12-01	2026-12-27	-	-
+state.mkd	Concept	MONDO:0017708	mevalonate kinase deficiency	2026-12-01	2026-12-27	-	-
+state.ms	Concept	MONDO:0005301	multiple sclerosis	2026-12-01	2026-12-27	-	-
+state.pcd	Concept	MONDO:0016575	primary ciliary dyskinesia	2026-12-01	2026-12-27	-	-
+state.pnh	Concept	MONDO:0100244	paroxysmal nocturnal hemoglobinuria	2026-12-01	2026-12-27	-	-
+state.psoriasis	Broader category	MONDO:0005083	psoriasis	2026-12-01	2026-12-27	The studies here specify plaque psoriasis.	-
+state.ra	Concept	MONDO:0008383	rheumatoid arthritis	2026-12-01	2026-12-27	-	-
+state.rhinitis	Concept	MONDO:0011786	allergic rhinitis	2026-12-01	2026-12-27	-	-
+state.sad	Example	MONDO:0019093	immunodeficiency due to selective anti-polysaccharide antibody deficiency	2026-12-01	2026-12-27	This identifier specifies impaired responses to polysaccharides. Study definitions and the antigens tested can differ.	-
+state.sca	Broader category	MONDO:0011382	sickle cell disease	2026-12-01	2026-12-27	This term names sickle cell anemia. The external code covers several sickling disorders.	-
+state.scid	Concept	MONDO:0015974	severe combined immunodeficiency	2026-12-01	2026-12-27	-	-
+state.siga	Concept	MONDO:0001341	selective IgA deficiency disease	2026-12-01	2026-12-27	-	-
+state.sjogren	Concept	MONDO:0010030	Sjogren syndrome	2026-12-01	2026-12-27	-	-
+state.t1d	Concept	MONDO:0005147	type 1 diabetes mellitus	2026-12-01	2026-12-27	-	-
+state.traps	Concept	MONDO:0007727	TNF receptor 1-associated periodic fever syndrome	2026-12-01	2026-12-27	-	-
+state.urticaria	Concept	MONDO:0850230	chronic urticaria	2026-12-01	2026-12-27	-	-
+state.vitiligo	Concept	MONDO:0008661	vitiligo	2026-12-01	2026-12-27	-	-

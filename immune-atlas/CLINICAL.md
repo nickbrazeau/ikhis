@@ -14,6 +14,10 @@ Begin with the event, its definition and the people under observation. Ask when 
 
 [IUIS Inborn Errors of Immunity Committee](https://iuis.org/committees/iei/) · 2024 published classification. Reference for the classification of inborn errors of immunity. The atlas includes selected diagnoses and broader congenital conditions. Its clinical setting labels do not constitute a diagnostic classification.
 
+[IUIS classification of human inborn errors of immunity](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/) · 2024 update, published 2025. Reference tables distinguish genetic diagnoses, clinical phenotypes and acquired phenocopies. A family name does not establish a molecular diagnosis in a study participant.
+
+[IUIS phenotypic classification](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829316/) · 2024 update, published 2025. The clinical classification uses presentation and laboratory findings. A cohort meeting a clinical definition can include several underlying disorders.
+
 <a id="cases"></a>
 ## Starting from a clinical event
 

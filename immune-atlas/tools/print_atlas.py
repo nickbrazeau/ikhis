@@ -1203,14 +1203,8 @@ class Book:
         for ref in self.info["references"]:
             p.para(ref["title"], BOLD, 10.5, GREEN, link=ref["url"], after=4)
             p.para(ref["date"] + "   /   " + ref["role"], SANS, 10.2, after=12)
-        p.rule(pad=9)
-        p.para("Reference vocabularies", SERIF, 15, after=7)
-        p.para("Selected cross-references use Cell Ontology for cell identity, Uberon for anatomy "
-               "and Gene Ontology for processes. Molecular references distinguish the HGNC gene from "
-               "the reviewed human protein in UniProtKB. The electronic dictionary records the "
-               "relationship and the basis for each mapping.", SANS, 10.2, after=8)
-        p.tokens(((v["name"], v["url"], GREEN) for v in self.data["vocabularies"]), 8.75)
-        p.rule(pad=11)
+        p.line("vocabularies", "Vocabulary credits and interpretation", BOLD, 10.2, GREEN, after=4)
+        p.rule(pad=7)
         p.para("Companion materials", SERIF, 15, after=6)
         p.para("The self-contained reader, immune-atlas/index.html, supports search, comparisons and "
                "filtered exports. Its dictionary also links to the earlier inventory. Each earlier "
@@ -1228,6 +1222,38 @@ class Book:
                "report when citing an interpretation.", SERIF, 11.25, after=9)
         b.para("Catalog SHA-256   " + self.digest, SANS, 8.45, SUB)
         p.shade(b, PALE, 14)
+        self.store(p)
+
+        p = Page("Scope and credits", "Terminology")
+        p.mark("vocabularies", "Vocabulary credits", 1)
+        p.heading("Definition and reference", "Vocabulary credits",
+                  "These references help locate concepts across resources. A vocabulary match tells us "
+                  "what a term denotes. It does not supply evidence for the clinical interpretation.")
+        notes = {
+            "CL": "A cell identity may be broader than the state or tissue location in a report.",
+            "UBERON": "An anatomical site identifies a structure. Assay material and specimen collection remain separate.",
+            "GO": "A process, structure or function can describe part of the observation. A related process need not be measured directly.",
+            "UniProtKB": "Reviewed human protein records are separate from encoding genes. An example is one member of a broader group.",
+            "HGNC": "The gene identified in the human protein record. Expression, protein quantity and function are distinct measurements.",
+            "MONDO": "The Mondo Disease Ontology identifies diagnoses. A broader code can omit treatment, subtype or study eligibility.",
+            "RxNorm": "The ingredient identifier is independent of product, formulation and schedule. An ingredient cannot stand for an entire drug class."
+        }
+        rows = []
+        for v in self.data["vocabularies"]:
+            row = Panel()
+            mappings = [m for t in self.T.values() for m in t["mappings"]
+                        if m["identifier"].startswith(v["id"] + ":")]
+            row.rule(pad=4)
+            row.para(f"{v['name']}   /   {len(mappings)} links", BOLD, 10.6, GREEN,
+                     link=v["url"], after=4)
+            row.para(notes[v["id"]], SANS, 10, after=3)
+            row.para("Reference   /   " + " · ".join(sorted({m["basis"] for m in mappings})),
+                     SANS, 8.6, SUB)
+            rows.append(row)
+        credit = Panel()
+        credit.para(self.info["terminology"], SANS, 9, SUB)
+        p.gap(12)
+        p.distribute(rows + [credit], minimum=5, maximum=23)
         self.store(p)
 
     def layout(self):

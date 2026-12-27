@@ -6,7 +6,7 @@ const fold = value => String(value).normalize("NFKD").toLowerCase()
   .replace(/\b(il\d+)\s+(alpha|beta|gamma)\b/g,"$1$2");
 const address = r => [r.url,r.id,r.author,r.journal,r.year,r.doi,r.pmc,r.title,
   ...r.registrations,r.study_setting,...r.population_groups].join(" ");
-const termWords = t => [t.label,...t.aliases,...t.mappings.filter(m=>["Concept","Encoding gene","Human protein"].includes(m.relation))
+const termWords = t => [t.label,...t.aliases,...t.mappings.filter(m=>["Concept","Encoding gene","Human protein","Ingredient"].includes(m.relation))
   .flatMap(m=>[m.label,m.identifier])];
 const termIndex = keys => keys.flatMap(k=>termWords(T.get(k))).join(" ");
 const includesWord = (text,word) => (word.length<4 || /^(il|cd|igg)\d/.test(word)) && /^[a-z0-9]+$/.test(word)

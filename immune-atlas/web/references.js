@@ -125,6 +125,7 @@ function vocabularyPage() {
     ${summaryFields([["Concept","Names the intended biological concept."],["Broader category","Leaves out a distinction specified in the atlas."],
       ["Example","Names one case within the atlas concept."],["Related process or structure","Provides biological context without asserting equivalence."],
       ["Human protein","A reviewed human UniProtKB record."],["Encoding gene","The gene identified by its HGNC symbol and identifier in the protein record."],
+      ["Ingredient","An active ingredient in RxNorm. The formulation, indication and regimen belong to the study."],
       ["Example protein or gene","One qualified pair within a broader group. The study may have measured several products at once."]])}
     <h2>Credits and release dates</h2>
     <p>Local interpretations and scope notes are separate from source labels. The terminology file records a release or record basis and the date checked for every link.</p>
@@ -134,6 +135,7 @@ function vocabularyPage() {
       return `<div class="source-guide">${ext(v.url,v.name)} · ${esc(basis)}
         <small><a href="#dictionary?vocabulary=${v.id}">${total(mapped.length,"term")} indexed ${icon("right")}</a></small></div>`;
     })}
+    <p>${esc(edition.terminology)}</p>
     <p>Refer to the individual providers for terms of reuse, including ${ext("https://creativecommons.org/licenses/by/4.0/","CC BY 4.0")} where applicable.</p>
   </div>`;
 }
