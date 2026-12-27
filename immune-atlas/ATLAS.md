@@ -6,18 +6,18 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-167 questions across 12 families · 896 observations · 523 source records · 856 terms
+168 questions across 12 families · 906 observations · 525 source records · 856 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 523 source records, 166 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 525 source records, 166 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
-| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
+| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
@@ -1015,7 +1015,7 @@ Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
 
 Dictionary · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Critical illness](DICTIONARY.md#state.icu) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [HLA-DR](DICTIONARY.md#mol.hladr)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses)
+Related questions · [Early inflammatory signals](#early-signals) · [Antigen display and recognition](#antigen-display) · [Monocyte class II expression](#monocyte-expression) · [Changing innate responsiveness](#trained-responses) · [Variation across people](#response-spread)
 
 [Back to Sensing](#f03) · [All questions](ATLAS.md)
 
@@ -1248,6 +1248,12 @@ In the second exercise trial, 84 of 137 exercise participants and 82 of 138 cont
 
 Read the comparisons · [Immediate changes in circulating cell counts](EVIDENCE.md#exercise-lymphocytes) · [Number of people affected and number of respiratory episodes](EVIDENCE.md#mepari2-events) · [Viral detection in sampled respiratory episodes](EVIDENCE.md#mepari2-tested)
 
+**Which differences persist between people?**
+
+Repeated cells help describe each donor. They leave the number of donors unchanged. In a separate comparison, cytokine measurements varied more between volunteers after stimulation. A study that links a measurement to later illness asks a further question.
+
+Read the comparisons · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
+
 **Open question** — When a signal in blood changes with treatment, does the affected tissue change first, in parallel, or independently?
 
 Start here · [Recruitment into tissue](#cell-recruitment) · Across families · [Resolving sterile inflammation](#skin-resolution)
@@ -1309,7 +1315,7 @@ Related questions · [Early inflammatory signals](#early-signals) · [Inflammati
 
 **HOST** — In healthy adults, neutrophils decreased between two skin samples. A patient with type II adhesion deficiency had very low recruitment into skin despite rapid estimated turnover in blood.
 
-Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Local monocyte and macrophage numbers](EVIDENCE.md#skin-monocytes) · [Directed cell migration](EVIDENCE.md#p01-h6) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics)
+Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Local monocyte and macrophage numbers](EVIDENCE.md#skin-monocytes) · [Total local leukocytes and fractions by cell type](EVIDENCE.md#skin-composition) · [Directed cell migration](EVIDENCE.md#p01-h6) · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics)
 
 **PATHOGEN** — Egyptian and Indian referral series describe skin and respiratory disease in type I adhesion deficiency. The Indian table separates skin infections from other features. The Egyptian skin category mixes infection with other lesions.
 
@@ -1334,7 +1340,7 @@ Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound rep
 
 **HOST** — After the same interferon-β stimulus, one gene cluster increased across leukocyte groups and another increased only in myeloid cells. The paired comparison involved eight donors with lupus.
 
-Evidence · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted)
+Evidence · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation)
 
 **PATHOGEN** — The Swedish registry also indexed under clearance counted hospital admissions for infection in lupus. It did not measure these donor-specific cellular responses.
 
@@ -1346,7 +1352,32 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 
 Dictionary · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Ex vivo stimulation with interferon beta](DICTIONARY.md#pt.ex-vivo-interferon-beta) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Removal of dying cells](#clearing-debris) · [Sources of a tissue interferon response](#interferon-source)
+Related questions · [Early inflammatory signals](#early-signals) · [Removal of dying cells](#clearing-debris) · [Sources of a tissue interferon response](#interferon-source) · [Variation across people](#response-spread)
+
+[Back to Coordination](#f04) · [All questions](ATLAS.md)
+
+<a id="response-spread"></a>
+### Variation across people
+
+**Do large differences between donors tell us who will go on to develop illness?**
+
+**HOST** — The lupus study measured thousands of cells from eight people. In another cohort, stimulation made differences in cytokine output between volunteers more apparent. The number of independent donors differs from the number of cells, visits and readouts.
+
+Evidence · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation) · [Number of people with cytokine measurements and linked genotype data](EVIDENCE.md#hfgp-rounds) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Covariation of measured cytokines across participants](EVIDENCE.md#hfgp-groups) · [Correlation of cytokine output with circulating cell numbers](EVIDENCE.md#hfgp-counts) · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output)
+
+**PATHOGEN** — Two intensive care cohorts measured blood-cell responses and recorded later infections. In one, patients differed from healthy controls but their responses did not clearly distinguish the ten who developed the clinical endpoint. The other found substantial overlap in responses.
+
+Evidence · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
+
+Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
+
+**Shared cohort** — Variation across people is measurable without knowing whether those differences precede or predict illness. The intensive care studies addressed this second question in a different population.
+
+**Limits** — The two volunteer investigations and the clinical cohorts used different assays. Within intensive care, length of stay affects opportunities to observe infection. None of these studies validates a general threshold.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Inter-individual variability](DICTIONARY.md#da.inter-individual-variability) · [Cytokine production by stimulated blood cells](DICTIONARY.md#hm.stimulated-cytokine-production) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression)
+
+Related questions · [Cell-specific signal reception](#interferon-response) · [Blood responses in critical illness](#blood-responsiveness) · [Early inflammatory signals](#early-signals)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -1357,7 +1388,7 @@ Related questions · [Early inflammatory signals](#early-signals) · [Removal of
 
 **HOST** — Eotaxin exposure was followed by multiple cell types in skin. Neutrophil receptor detection and a cell response test gave different answers. A CCL5 study found different early kinetics despite similar late numbers.
 
-Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic)
+Evidence · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor) · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5) · [Dendritic cells inside lymphatic channels in a tissue assay](EVIDENCE.md#dermal-lymphatic) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins)
 
 **PATHOGEN** — Neither human challenge measured subsequent infection. These experiments address recruitment at an exposed skin site.
 
@@ -4524,11 +4555,11 @@ Related questions · [Recovery after illness](#clinical-recovery) · [Early infl
 
 **HOST** — Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.
 
-Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
+Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course) · [Total local leukocytes and fractions by cell type](EVIDENCE.md#skin-composition) · [Cells expressing CD14 and CD163 together in the skin infiltrate](EVIDENCE.md#skin-phenotype) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
 
 **PATHOGEN** — These sterile challenges did not follow infections. The related question on infected wounds gives a clinical comparison in a different population without a paired clearance assay.
 
-**HOST only** — Fewer cells late in a response might reflect reduced recruitment or more rapid removal. Pairing counts with a functional assay helps distinguish possible explanations.
+**HOST only** — In one study, total cells rose even as the neutrophil percentage fell. More cells expressed both CD14 and CD163 later in the response. Neither a percentage nor a surface marker establishes faster removal of dying cells.
 
 **Limits** — Several observations come from small volunteer samples, with different assay denominators. The age comparison was observational. Results do not establish how long a person will take to heal.
 

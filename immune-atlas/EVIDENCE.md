@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-429 HOST · 385 PATHOGEN · 82 CONTEXT
+439 HOST · 385 PATHOGEN · 82 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1282,7 +1282,7 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 Article and tables · Table 3, TNF-α, sample A
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-output)
 
@@ -1302,7 +1302,7 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 
 Article and tables · Author thesis, chapter 4, Figure 1 and Table 1
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#icu-output)
 
@@ -8750,6 +8750,214 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 [Measurement index and dictionary terms](MEASURES.md#lenograstim-anc)
 
+<a id="ifnb-donors"></a>
+### ifnb-donors · People contributing to each side of a paired expression study
+
+**All eight donors contributed cells to both conditions. Each condition had one pooled sample.** Design counts. No effect estimate for this comparison.
+
+- Paired blood-cell study with single-cell expression measurements · Eight donors with systemic lupus erythematosus in the paired interferon study · Blood mononuclear cells
+- Index · Disease cohort · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Interferon-β response vs matched control from each donor
+- Denominator — Eight participants, two conditions per person
+- Window — Paired laboratory comparison
+- Limits — Donors supply the independent biological units. Since a different pool represented each condition, effects specific to a pool could follow the condition.
+
+[Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
+
+Article results and figures · Results on the interferon study and Methods on donor sampling
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Variation across people](ATLAS.md#response-spread)
+
+[Measurement index and dictionary terms](MEASURES.md#ifnb-donors)
+
+<a id="ifnb-cells"></a>
+### ifnb-cells · Droplets classified as containing cells from one donor
+
+**12,138 control droplets (83%) and 12,167 stimulated droplets (84%) were classified as singlets.** Reported classification counts. They do not quantify uncertainty in a treatment effect.
+
+- Paired blood-cell study with single-cell expression measurements · Eight donors with systemic lupus erythematosus in the paired interferon study · Blood mononuclear cells
+- Index · Disease cohort · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Control then interferon-β pool from the same eight people
+- Denominator — 14,619 cell-containing droplets in the control pool and 14,446 in the stimulated pool
+- Window — Same paired experiment
+- Limits — Many cells from one donor can improve resolution within that person. They do not increase the number of donors. A predicted singlet is an analytical assignment.
+
+[Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
+
+Article results and figures · Results on cell-containing droplets, Figure 1 for the classification method
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Variation across people](ATLAS.md#response-spread)
+
+[Measurement index and dictionary terms](MEASURES.md#ifnb-cells)
+
+<a id="ifnb-variation"></a>
+### ifnb-variation · Number of genes with detectable differences across donors within cell types
+
+**Across cell types, 15–827 genes in controls and 7–613 after stimulation showed detectable between-person variation. Classical monocytes and CD4 T cells contributed the largest counts.** False discovery rate below 0.05. Ranges describe cell types, not uncertainty intervals.
+
+- Paired blood-cell study with single-cell expression measurements · Eight donors with systemic lupus erythematosus in the paired interferon study · Blood mononuclear cells
+- Index · Disease cohort · Cell or tissue assay · Gene expression · Blood or serum
+- Comparison — Variation between donors vs variation from sampling their own cells
+- Denominator — Eight donors. Each donor and cell type supplied two subsets for estimating sampling variability.
+- Window — Same paired experiment
+- Limits — Genes counted within a condition need not differ in their response to stimulation. The cell subsets are generated from the same donors. Detectability depends on the number of cells sampled.
+
+[Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
+
+Article results and figures · Results and Figure 3e–f, Methods on within-cell-type variation
+
+Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Variation across people](ATLAS.md#response-spread)
+
+[Measurement index and dictionary terms](MEASURES.md#ifnb-variation)
+
+<a id="hfgp-rounds"></a>
+### hfgp-rounds · Number of people with cytokine measurements and linked genotype data
+
+**107 people contributed both types of data. The yearly counts for that subset were 30, 78 and 79.** Descriptive counts. Some people returned across years.
+
+- Multi-year functional genomics cohort · Forestry workers aged 23–73 in the Netherlands · Blood mononuclear cells
+- Index · Healthy volunteers · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Full cohort vs subset with both genetic and cytokine measurements
+- Denominator — 197 people sampled in the wider cohort across three years
+- Window — Sampling rounds in 2009, 2011 and 2013
+- Limits — The three yearly counts cannot be added to estimate independent donors. A cytokine-only analysis can use a different group from the linked analysis.
+
+[Li 2016](SOURCES.md#27376574) · HFGP-200FG · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/)
+
+Article results and figures · Results on interindividual variability and genetic analyses, Methods on the study population
+
+> [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
+
+Questions · [Variation across people](ATLAS.md#response-spread)
+
+[Measurement index and dictionary terms](MEASURES.md#hfgp-rounds)
+
+<a id="hfgp-spread"></a>
+### hfgp-spread · Spread of cytokine measurements across volunteers
+
+**The investigators observed greater variation across donors after stimulation than at baseline. Several distributions were asymmetric or had two peaks.** Levene test, reported P &lt; .01. The study evaluated multiple readouts. No common variance ratio or interval.
+
+- Multi-year functional genomics cohort · Forestry workers aged 23–73 in the Netherlands · Blood mononuclear cells
+- Index · Healthy volunteers · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Variation across donors in stimulated vs control samples
+- Denominator — 73 participants in the 2009 sample. The authors retained 62 combinations of stimulus and cytokine after quality checks.
+- Window — 2009 sampling round
+- Limits — A change in spread does not specify the mean response or establish fixed classes of people. Each volunteer contributed multiple measurements.
+
+[Li 2016](SOURCES.md#27376574) · HFGP-200FG · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/)
+
+Article results and figures · Results on variation after stimulation, Figure 1e–f and variance analysis in Methods
+
+> [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
+
+Questions · [Variation across people](ATLAS.md#response-spread)
+
+[Measurement index and dictionary terms](MEASURES.md#hfgp-spread)
+
+<a id="hfgp-groups"></a>
+### hfgp-groups · Covariation of measured cytokines across participants
+
+**The measurements grouped into two main clusters, which the authors interpreted in terms of monocyte and T-cell responses.** No single correlation coefficient represents both clusters.
+
+- Multi-year functional genomics cohort · Forestry workers aged 23–73 in the Netherlands · Mixed blood cells
+- Index · Healthy volunteers · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Correlations among outputs attributed to predominantly monocyte or T-cell sources
+- Denominator — 73 participants in the 2009 sample. Pairwise numbers unavailable.
+- Window — 2009 sampling round
+- Limits — The assay measured material from a mixture of cells. Different measurement conditions may also separate the groups. The authors did not observe the cell of origin for each secreted molecule.
+
+[Li 2016](SOURCES.md#27376574) · HFGP-200FG · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/)
+
+Article results and figures · Results and Figure 2b, Methods on cytokine correlations
+
+> [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
+
+Questions · [Variation across people](ATLAS.md#response-spread)
+
+[Measurement index and dictionary terms](MEASURES.md#hfgp-groups)
+
+<a id="hfgp-counts"></a>
+### hfgp-counts · Correlation of cytokine output with circulating cell numbers
+
+**Mean correlation across five cell categories was 0.062 in the reported comparison.** No interval for the average or estimates for every subset in the text.
+
+- Multi-year functional genomics cohort · Healthy volunteers in the companion 500FG cohort in the Netherlands · Whole blood counts and mixed-cell responses
+- Index · Healthy volunteers · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Leukocyte subset counts vs two cytokine measurements
+- Denominator — 487 people with cell counts in the separate 500FG cohort. The number with both measures is unspecified.
+- Window — Companion cohort assessment
+- Limits — An average can conceal different signs and magnitudes. This limited comparison cannot assign a cellular source, exclude effects of cell composition elsewhere or be treated as a repeat sample of the 200FG cohort.
+
+[Li 2016](SOURCES.md#27376574) · HFGP-500FG · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/)
+
+Article results and figures · Results on cell composition and Methods on cell counts in the 500FG cohort
+
+> [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
+
+Questions · [Variation across people](ATLAS.md#response-spread)
+
+[Measurement index and dictionary terms](MEASURES.md#hfgp-counts)
+
+<a id="skin-phenotype"></a>
+### skin-phenotype · Cells expressing CD14 and CD163 together in the skin infiltrate
+
+**Double-positive cells rose from 3.4% to 47.6%. The reported blood value was 4.0%.** SDs 1.1, 7.6 and 1.1 percentage points. P &lt; .01 for the local comparison.
+
+- Noninfectious challenge with repeated skin sampling · Ten healthy volunteers in a study of local, sterile skin inflammation · Skin blister fluid with a circulating comparator
+- Index · Healthy volunteers · Noninfectious challenge · Cell state or expression · Skin
+- Comparison — Earlier vs later local samples, with a separate blood value
+- Denominator — Ten people enrolled. The number contributing to this marker comparison was unspecified.
+- Window — 16 and 40 hours
+- Limits — The authors used an unpaired test despite repeated collection from each person. Marker expression alone does not establish uptake of dying cells or completion of repair.
+
+[Evans 2013](SOURCES.md#23738227) · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER · [PMID 23738227](https://pubmed.ncbi.nlm.nih.gov/23738227/)
+
+Article and tables · Methods 2.2–2.4 and 2.8, Results 3.3
+
+Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+[Measurement index and dictionary terms](MEASURES.md#skin-phenotype)
+
+<a id="skin-composition"></a>
+### skin-composition · Total local leukocytes and fractions by cell type
+
+**Total cell numbers increased. The neutrophil share fell from 68.9% to 56.5%, while monocytes rose from 16.8% to 29.7%.** P &lt; .05 for total leukocytes. No intervals or tests for the proportions in Table 1.
+
+- Noninfectious challenge with repeated skin sampling · Ten healthy volunteers in a study of local, sterile skin inflammation · Skin blister fluid
+- Index · Healthy volunteers · Noninfectious challenge · Cell abundance · Skin
+- Comparison — Earlier vs later samples from the same people
+- Denominator — Ten people for total counts, seven in the differential subset. Table 1 does not specify its own denominator.
+- Window — 16 and 40 hours
+- Limits — The authors report no detectable change in fluid volume. A lower proportion can accompany a higher absolute number when total cellularity increases. Separate sites provided the two samples.
+
+[Evans 2013](SOURCES.md#23738227) · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER · [PMID 23738227](https://pubmed.ncbi.nlm.nih.gov/23738227/)
+
+Article and tables · Methods 2.3 and 2.8, Results 3.1, Table 1 and Figure 1
+
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+[Measurement index and dictionary terms](MEASURES.md#skin-composition)
+
+<a id="skin-late-proteins"></a>
+### skin-late-proteins · Time course of soluble mediators in skin fluid
+
+**IL-8 and MCP-1 concentrations were higher at the earlier visit. IL-6 showed no clear difference and IP-10 trended in the opposite direction.** P &lt; .05 for IL-8 and MCP-1, P = .235 for IL-6 and P = .073 for IP-10. Multiple comparisons.
+
+- Noninfectious challenge with repeated skin sampling · Ten healthy volunteers in a study of local, sterile skin inflammation · Skin blister fluid
+- Index · Healthy volunteers · Noninfectious challenge · Soluble marker · Skin
+- Comparison — Early vs later samples
+- Denominator — Ten participants enrolled. Assay-specific sample counts may differ.
+- Window — 16 and 40 hours
+- Limits — Local protein concentrations and the total number of cells changed in different directions. Neither measurement alone identifies the cell producing a particular protein.
+
+[Evans 2013](SOURCES.md#23738227) · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER · [PMID 23738227](https://pubmed.ncbi.nlm.nih.gov/23738227/)
+
+Article and tables · Results describing Figure 5a–h and Methods 2.8
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+[Measurement index and dictionary terms](MEASURES.md#skin-late-proteins)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -9758,7 +9966,7 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 Article and tables · Methods, secondary outcome, and Results before Table 3
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-secondary)
 
@@ -9778,7 +9986,7 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 
 Article and tables · Author thesis, chapter 4, Patients and ICU-acquired infections, Table 1
 
-Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#icu-secondary)
 

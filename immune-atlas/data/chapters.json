@@ -334,6 +334,16 @@
           "mepari2-events",
           "mepari2-tested"
         ]
+      },
+      {
+        "heading": "Which differences persist between people?",
+        "text": "Repeated cells help describe each donor. They leave the number of donors unchanged. In a separate comparison, cytokine measurements varied more between volunteers after stimulation. A study that links a measurement to later illness asks a further question.",
+        "observations": [
+          "ifnb-donors",
+          "hfgp-spread",
+          "icu-output",
+          "icu-secondary"
+        ]
       }
     ]
   },

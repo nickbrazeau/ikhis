@@ -1428,6 +1428,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Evolution of the Macrophage CD163 Phenotype and Cytokine Profiles in a Human Model of Resolving Inflammation.",
+    "author": "Evans",
+    "year": "2013",
+    "journal": "Int J Inflam",
+    "doi": "10.1155/2013/780502",
+    "pmc": "PMC3659484",
+    "id": "23738227",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23738227/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3659484/"
+  },
+  {
     "title": "Age-associated cross-reactive antibody-dependent cellular cytotoxicity toward 2009 pandemic influenza A virus subtype H1N1.",
     "author": "Jegaskanda",
     "year": "2013",
@@ -2164,6 +2176,20 @@
     "id": "27367877",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27367877/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Inter-individual variability and genetic influences on cytokine responses to bacteria and fungi.",
+    "author": "Li",
+    "year": "2016",
+    "journal": "Nat Med",
+    "doi": "10.1038/nm.4139",
+    "pmc": "PMC5084084",
+    "id": "27376574",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27376574/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5084084/",
+    "notice": "The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.",
+    "notice_url": "https://www.nature.com/articles/nm1016-1192b"
   },
   {
     "title": "Randomized trial of micafungin versus fluconazole as prophylaxis against invasive fungal infections in hematopoietic stem cell transplant recipients.",

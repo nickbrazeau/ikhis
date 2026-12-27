@@ -895,3 +895,13 @@ lenograstim-anc	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	
 lenograstim-illness	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
 wan-fungal	-	-	Clinical follow-up	New event	Defined study endpoint	Fungal	Care after immune reconstitution	Randomized groups
 wan-mortality	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Fungal	Care after immune reconstitution	Randomized groups
+ifnb-donors	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+ifnb-cells	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+ifnb-variation	Cell or tissue assay	Gene expression	Blood or serum	-	-	-	-	-
+hfgp-rounds	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+hfgp-spread	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+hfgp-groups	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+hfgp-counts	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+skin-phenotype	Noninfectious challenge	Cell state or expression	Skin	-	-	-	-	-
+skin-composition	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
+skin-late-proteins	Noninfectious challenge	Soluble marker	Skin	-	-	-	-	-

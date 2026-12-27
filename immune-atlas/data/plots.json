@@ -680,5 +680,16 @@
       "37",
       "57"
     ]
+  },
+  "skin-composition": {
+    "label": "Neutrophil share of local cells (%)",
+    "groups": [
+      "16 hours",
+      "40 hours"
+    ],
+    "values": [
+      "68.9",
+      "56.5"
+    ]
   }
 }

@@ -1701,6 +1701,15 @@ Pediatr Infect Dis J · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
 
+<a id="23738227"></a>
+### Evans 2013 · 23738227
+
+**Evolution of the Macrophage CD163 Phenotype and Cytokine Profiles in a Human Model of Resolving Inflammation.**
+
+Int J Inflam · [PMID 23738227](https://pubmed.ncbi.nlm.nih.gov/23738227/) · [DOI](https://doi.org/10.1155/2013/780502) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3659484/) · Article and tables
+
+- Study · EVANS2013-IMPERIAL-CANTHARIDIN-BLISTER · [Cells expressing CD14 and CD163 together in the skin infiltrate](EVIDENCE.md#skin-phenotype) · [Total local leukocytes and fractions by cell type](EVIDENCE.md#skin-composition) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins)
+
 <a id="nct01979016"></a>
 ### EXPLORE · NCT01979016
 
@@ -2744,7 +2753,7 @@ N Engl J Med · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [D
 
 Nat Biotechnol · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/) · Prior full-text extraction
 
-- Study · KANG2018-SLE-PBMC-IFNB · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted)
+- Study · KANG2018-SLE-PBMC-IFNB · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation)
 
 <a id="32519434"></a>
 ### Karadkhele 2021 · 32519434
@@ -3205,6 +3214,21 @@ J Immunother Cancer · [PMID 34353848](https://pubmed.ncbi.nlm.nih.gov/34353848/
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Child · Child, Preschool
 - Registered studies · [NCT02228096](#reg-nct02228096) · [NCT02435849](#reg-nct02435849)
+
+<a id="27376574"></a>
+### Li 2016 · 27376574
+
+**Inter-individual variability and genetic influences on cytokine responses to bacteria and fungi.**
+
+Nat Med · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/) · [DOI](https://doi.org/10.1038/nm.4139) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5084084/) · Article results and figures
+
+> [Source notice](https://www.nature.com/articles/nm1016-1192b) · The journal correction (PMID 27711068) replaces the online database address in Methods. It leaves the reported results unchanged.
+
+- Study · HFGP-200FG · [Number of people with cytokine measurements and linked genotype data](EVIDENCE.md#hfgp-rounds) · [Spread of cytokine measurements across volunteers](EVIDENCE.md#hfgp-spread) · [Covariation of measured cytokines across participants](EVIDENCE.md#hfgp-groups)
+- Study · HFGP-500FG · [Correlation of cytokine output with circulating cell numbers](EVIDENCE.md#hfgp-counts)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
 <a id="39975482"></a>
 ### Li 2025 · 39975482

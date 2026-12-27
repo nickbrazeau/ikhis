@@ -1006,7 +1006,8 @@
       "early-signals",
       "antigen-display",
       "monocyte-expression",
-      "trained-responses"
+      "trained-responses",
+      "response-spread"
     ]
   },
   {
@@ -1315,6 +1316,7 @@
     "observations": [
       "skin-neutrophils",
       "skin-monocytes",
+      "skin-composition",
       "P01-H6",
       "lad-count",
       "lad-skin",
@@ -1350,8 +1352,11 @@
     "question": "Which parts of a blood-cell response are shared across cell types?",
     "link": "Related observations",
     "observations": [
+      "ifnb-donors",
+      "ifnb-cells",
       "interferon-shared",
       "interferon-restricted",
+      "ifnb-variation",
       "lupus-admission",
       "lupus-adjustment"
     ],
@@ -1368,7 +1373,43 @@
     "related": [
       "early-signals",
       "clearing-debris",
-      "interferon-source"
+      "interferon-source",
+      "response-spread"
+    ]
+  },
+  {
+    "id": "response-spread",
+    "family": "F04",
+    "name": "Variation across people",
+    "question": "Do large differences between donors tell us who will go on to develop illness?",
+    "link": "Shared cohort",
+    "observations": [
+      "ifnb-donors",
+      "ifnb-cells",
+      "ifnb-variation",
+      "hfgp-rounds",
+      "hfgp-spread",
+      "hfgp-groups",
+      "hfgp-counts",
+      "icu-output",
+      "icu-secondary",
+      "sepsis-output",
+      "sepsis-secondary"
+    ],
+    "terms": [
+      "fn.release-mediators",
+      "da.inter-individual-variability",
+      "hm.stimulated-cytokine-production",
+      "hm.single-cell-rna-expression"
+    ],
+    "host": "The lupus study measured thousands of cells from eight people. In another cohort, stimulation made differences in cytokine output between volunteers more apparent. The number of independent donors differs from the number of cells, visits and readouts.",
+    "clinical": "Two intensive care cohorts measured blood-cell responses and recorded later infections. In one, patients differed from healthy controls but their responses did not clearly distinguish the ten who developed the clinical endpoint. The other found substantial overlap in responses.",
+    "reading": "Variation across people is measurable without knowing whether those differences precede or predict illness. The intensive care studies addressed this second question in a different population.",
+    "boundary": "The two volunteer investigations and the clinical cohorts used different assays. Within intensive care, length of stay affects opportunities to observe infection. None of these studies validates a general threshold.",
+    "related": [
+      "interferon-response",
+      "blood-responsiveness",
+      "early-signals"
     ]
   },
   {
@@ -1382,7 +1423,8 @@
       "skin-eotaxin-receptor",
       "skin-ccl5",
       "dermal-depth",
-      "dermal-lymphatic"
+      "dermal-lymphatic",
+      "skin-late-proteins"
     ],
     "terms": [
       "fn.respond-chemokine",
@@ -4903,6 +4945,9 @@
     "observations": [
       "skin-neutrophils",
       "skin-time-course",
+      "skin-composition",
+      "skin-phenotype",
+      "skin-late-proteins",
       "skin-volume",
       "skin-age-clearance",
       "skin-age-uptake"
@@ -4917,7 +4962,7 @@
     ],
     "host": "Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.",
     "clinical": "These sterile challenges did not follow infections. The related question on infected wounds gives a clinical comparison in a different population without a paired clearance assay.",
-    "reading": "Fewer cells late in a response might reflect reduced recruitment or more rapid removal. Pairing counts with a functional assay helps distinguish possible explanations.",
+    "reading": "In one study, total cells rose even as the neutrophil percentage fell. More cells expressed both CD14 and CD163 later in the response. Neither a percentage nor a surface marker establishes faster removal of dying cells.",
     "boundary": "Several observations come from small volunteer samples, with different assay denominators. The age comparison was observational. Results do not establish how long a person will take to heal.",
     "related": [
       "wound-repair",
