@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 61 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 65 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -28,17 +28,23 @@ The measurement preceded the event. The analysis concerns a subset such as peopl
 
 [Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Lysis before and during CMV in kidney recipients](#kidney-peaks)
 
-## Uncertain order · 10
+## Illness before testing · 1
+
+The reported clinical episode began before the linked immune assessment. The later test may reflect that episode.
+
+[Immune tests after suspected shingles](#rzv-cll-time)
+
+## Uncertain order · 11
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time)
 
-## Group results only · 12
+## Group results only · 14
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -1015,3 +1021,67 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 - PATHOGEN · [Refractory and recurrent CMV reactivation as defined in the study](EVIDENCE.md#cmv-central-event) · Association reported here
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
+
+<a id="ibr-time"></a>
+### IgA after a year on ibrutinib
+
+**Uncertain order** · NIH-IBR
+
+**Who and when** — The laboratory analysis required paired samples and at least one year on therapy. Infection surveillance included early treatment.
+
+**Finding** — Patients grouped by their IgA rise had different infection rates.
+
+**Limits** — The reported comparison does not set a new time origin at the second sample. It cannot make that result an earlier test for every infection.
+
+- HOST · [Relative change in IgA](EVIDENCE.md#ibr-iga)
+- PATHOGEN · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events) · Association reported here
+
+Questions · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+<a id="cap-assignment"></a>
+### Cell counts after the leukemia response assessment
+
+**Group results only** · CAPTIVATE-MRD
+
+**Who and when** — Initial therapy preceded two separate randomizations according to residual disease. Cytometry was reported for a subset.
+
+**Finding** — B-cell counts varied after assignment. The clinical table describes new or worsening events during a fixed interval.
+
+**Limits** — Clinical denominators differ from those for blood profiles. The investigators do not link the count at cycle 29 to the next infection in each person.
+
+- HOST · [Nonmalignant B cells after assignment to continued therapy or placebo](EVIDENCE.md#cap-count)
+- PATHOGEN · [New or worsened infections or infestations](EVIDENCE.md#cap-inc)
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+<a id="rzv-cll-time"></a>
+### Immune tests after suspected shingles
+
+**Illness before testing** · RZV-CLL
+
+**Who and when** — The case occurred two weeks after the second dose. The reported immune classification came three months after that dose.
+
+**Finding** — The participant later met one of two immune response definitions.
+
+**Limits** — The later test cannot predict the earlier illness. An intervening episode may itself change the test result.
+
+- HOST · [CD4 response with and without antibody response](EVIDENCE.md#rzv-cll-cell)
+- PATHOGEN · [Clinically suspected shingles after vaccination](EVIDENCE.md#rzv-cll-history) · Association reported here
+
+Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
+
+<a id="improve"></a>
+### Booster responses in established therapy
+
+**Group results only** · IMPROVE
+
+**Who and when** — The primary binding assessment was at week three. The reported serious event occurred two months after randomization.
+
+**Finding** — The study reported group antibody concentrations and one COVID-19 death.
+
+**Limits** — The event followed the scheduled visit, but the article does not relate the individual test result to that event.
+
+- HOST · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#improve-binding)
+- PATHOGEN · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
+
+Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)

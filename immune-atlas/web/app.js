@@ -330,11 +330,11 @@ function settingPage(item) {
 function followupPage(item) {
   if (!item) {
     const groups=grouped(followup,r=>[r.timing]);
-    const measured=unique(followup.filter(r=>r.association && r.timing!=="Uncertain order").flatMap(r=>r.questions));
+    const measured=unique(followup.filter(r=>edition.earlier.includes(r.timing)).flatMap(r=>r.questions));
     return `<div class="page narrow">
       <a class="return" href="#coverage">${icon("left")} Coverage and limits</a>
       ${sectionHead("Study design","From measurement to follow-up","Which result came first? Who was still under observation? Did the researchers relate a person’s earlier measurement to that person’s later outcome?")}
-      <div class="notice">These ${followup.length} comparisons include earlier results linked to outcomes in ${total(measured.length,"question")}, along with examples where the link is incomplete. A study can appear more than once. The date an illness was detected may follow its onset.</div>
+      <div class="notice">These ${followup.length} comparisons include earlier results linked to outcomes in ${total(measured.length,"question")}, along with examples of earlier illness or incomplete linkage. A study can appear more than once. The date an illness was detected may follow its onset.</div>
       ${join(Object.entries(edition.timing),([name,text])=>{
         const rows=groups.get(name)||[];
         return `<h2>${esc(name)} · ${rows.length}</h2><p>${esc(text)}</p>

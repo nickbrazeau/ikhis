@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-707 HOST · 604 PATHOGEN · 114 CONTEXT
+719 HOST · 616 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -14864,6 +14864,258 @@ Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccin
 
 [Measurement index and dictionary terms](MEASURES.md#baff-breadth)
 
+<a id="ibr-iga"></a>
+### ibr-iga · Relative change in IgA
+
+**Median IgA increased by 45% at month 12 and 64% at month 24.** IQR 29–102% and 21–100%, respectively. Both P &lt; 0.0001.
+
+- Phase 2 cohort with paired laboratory subsets · People with chronic lymphocytic leukemia in the NIH ibrutinib study · Serum
+- Index · Immunomodulatory therapy · Treatment in clinical care · Antibody amount or binding · Blood or serum
+- Comparison — Relative to pretherapy in patients with paired samples
+- Denominator — 84 evaluable patients. Paired IgA available for 43 at 12 months and 28 at 24 months.
+- Window — Months 12 and 24
+- Limits — Laboratory analyses required a year on therapy and excluded replacement recipients and relevant monoclonal proteins. These are selected samples from a longer clinical series.
+
+[Sun 2015](SOURCES.md#26337493) · NIH-IBR · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/)
+
+Article result excerpt · Figure 1B and Table 1, paired IgA results
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
+
+Follow-up · [IgA after a year on ibrutinib](FOLLOWUP.md#ibr-time)
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#ibr-iga)
+
+<a id="ibr-blood"></a>
+### ibr-blood · Detection and absolute counts of nonmalignant B cells
+
+**The proportion of B cells classified as normal increased. They remained undetectable in 25/67 at month 12 and 6/38 at month 24. Only three people had counts in the reference range at month 12.** Descriptive measurements with shrinking denominators.
+
+- Phase 2 cohort with paired laboratory subsets · People with chronic lymphocytic leukemia in the NIH ibrutinib study · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Relative and absolute measures in the same study
+- Denominator — Paired proportions in 45 and 16 patients, absolute counts available in 67 and 38 at the two visits
+- Window — Months 12 and 24
+- Limits — Detection, a larger proportion and a normal absolute count need not agree. The people with later samples can differ.
+
+[Sun 2015](SOURCES.md#26337493) · NIH-IBR · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/)
+
+Article result excerpt · Figure 3A–D and text on normal B cells in blood
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#ibr-blood)
+
+<a id="btk-iga"></a>
+### btk-iga · IgA changes in two treatment cohorts
+
+**Median IgA rose 41% in the ibrutinib cohort and 42% in the acalabrutinib cohort.** P &lt; 0.0001 for each within-cohort change.
+
+- Extended analysis across two phase 2 cohorts with different case mix · CLL patients in separate ibrutinib and acalabrutinib trials, including the earlier NIH study · Serum
+- Index · Immunomodulatory therapy · Treatment in clinical care · Antibody amount or binding · Blood or serum
+- Comparison — Within-person changes from baseline in each study
+- Denominator — 81 ibrutinib and 41 acalabrutinib participants. Available paired measurements vary by test.
+- Window — Six months after treatment started
+- Limits — Age, prior treatment and follow-up differed across studies. Similar percentage changes do not demonstrate equivalent effects.
+
+[Pleyer 2020](SOURCES.md#32508208) · NIH-BTK-EXT · [PMID 32508208](https://pubmed.ncbi.nlm.nih.gov/32508208/)
+
+Article and tables · Figure 1A, change in immunoglobulins
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#btk-iga)
+
+<a id="btk-count"></a>
+### btk-count · Absolute polyclonal B cells and their proportion
+
+**Median polyclonal counts fell from 9 to 1 cell/µL with ibrutinib and from 37 to 2 cells/µL with acalabrutinib. Median proportions at two years were 0.3% and 0.1%.** P &lt; 0.0001 for each within-cohort count change. P = 0.58 for the two-year proportion comparison.
+
+- Extended analysis across two phase 2 cohorts with different case mix · CLL patients in separate ibrutinib and acalabrutinib trials, including the earlier NIH study · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Baseline compared with two years of therapy in each cohort
+- Denominator — 81 ibrutinib and 41 acalabrutinib participants. Available paired measurements vary by test.
+- Window — 24 months
+- Limits — Longer observation did not confirm broad recovery of polyclonal counts. The ibrutinib cohort and the earlier report overlap.
+
+[Pleyer 2020](SOURCES.md#32508208) · NIH-BTK-EXT · [PMID 32508208](https://pubmed.ncbi.nlm.nih.gov/32508208/)
+
+Article and tables · Figure 3 and results on changes in polyclonal B cells
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#btk-count)
+
+<a id="cap-count"></a>
+### cap-count · Nonmalignant B cells after assignment to continued therapy or placebo
+
+**In the confirmed group the median normal B-cell count on placebo was 90.6/µL, 332% above baseline. With ibrutinib it was 89% below baseline. In the other stratum counts were 94% and 99% below baseline, respectively.** The article reports P &lt; 0.0001 for continued ibrutinib versus continued combination at cycle 29. The individual visit sample sizes can be smaller.
+
+- Combination treatment followed by randomization within response strata · Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — After initial combination therapy, placebo versus ibrutinib in the confirmed group and ibrutinib versus continued combination in the other group
+- Denominator — 79 profiled. With confirmed undetectable disease, 20 per group. Without confirmation, 20 continued ibrutinib and 19 the combination.
+- Window — Cycle 29, with changes relative to pretreatment baseline
+- Limits — Placebo followed active treatment and was available only after confirmed undetectable residual disease. Cross-stratum contrasts are not randomized.
+
+[Moreno 2023](SOURCES.md#37315225) · CAPTIVATE-MRD · [PMID 37315225](https://pubmed.ncbi.nlm.nih.gov/37315225/)
+
+Article and tables · Table 1, Figure 2B and results on B-cell recovery
+
+Follow-up · [Cell counts after the leukemia response assessment](FOLLOWUP.md#cap-assignment)
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+[Measurement index and dictionary terms](MEASURES.md#cap-count)
+
+<a id="cap-mrd"></a>
+### cap-mrd · Confirmed undetectable residual disease
+
+**148/164 completed planned treatment before randomization. The subsequent randomized groups contained 43 and 43 people after confirmation, and 31 and 32 without confirmation.** The trial describes treatment completion and eligibility separately. These counts need not coincide.
+
+- Combination treatment followed by randomization within response strata · Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · Blood and bone marrow
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Blood with paired assessment
+- Comparison — Serial assessment in both compartments before assignment
+- Denominator — 164 began therapy. 86 had confirmed undetectable disease and 63 others entered the second randomized comparison.
+- Window — Before randomization after combination therapy
+- Limits — The marker describes the malignant population. It does not indicate the number or function of other B cells.
+
+[Wierda 2021](SOURCES.md#34618601) · CAPTIVATE-MRD · [PMID 34618601](https://pubmed.ncbi.nlm.nih.gov/34618601/)
+
+Article results and figures · Figures 1 and 2, patient disposition and response assessment
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+[Measurement index and dictionary terms](MEASURES.md#cap-mrd)
+
+<a id="rzv-cll-antibody"></a>
+### rzv-cll-antibody · At least fourfold increase in antibody against glycoprotein E
+
+**43/56 (76.8%) and 20/50 (40.0%) met the antibody criterion.** 95% CIs 65.7–87.8% and 26.4–53.6%. P = 0.0002.
+
+- Prospective vaccination study comparing treatment histories · People with CLL under observation or receiving continuous ibrutinib or acalabrutinib · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — No previous leukemia treatment versus ongoing BTK inhibitor therapy
+- Denominator — 106 evaluable for antibody of 116 in the safety population
+- Window — Six months after first vaccination, three months after the second
+- Limits — Disease duration and earlier treatments differed between groups. A fourfold rise is a response definition and does not specify protection.
+
+[Pleyer 2022](SOURCES.md#35157769) · RZV-CLL · [PMID 35157769](https://pubmed.ncbi.nlm.nih.gov/35157769/)
+
+Article and tables · Table 2, antibody row and study disposition
+
+Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
+
+[Measurement index and dictionary terms](MEASURES.md#rzv-cll-antibody)
+
+<a id="rzv-cll-cell"></a>
+### rzv-cll-cell · CD4 response with and without antibody response
+
+**35/50 (70.0%) and 19/46 (41.3%) met the CD4 criterion. Among those without a fourfold antibody rise, 16/41 (39.0%) met the cellular criterion.** 95% CIs for the two group responses 57.3–82.7% and 27.1–55.5%. P = 0.0072.
+
+- Prospective vaccination study comparing treatment histories · People with CLL under observation or receiving continuous ibrutinib or acalabrutinib · Peripheral blood
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — No previous leukemia treatment versus ongoing BTK inhibitor therapy
+- Denominator — 96 with cellular assessment, including 41 who missed the antibody criterion
+- Window — Six months after first vaccination, three months after the second
+- Limits — The methods require both a twofold rise and at least 320 qualifying cells per million CD4 cells. The cellular subset omits ten people with antibody results.
+
+[Pleyer 2022](SOURCES.md#35157769) · RZV-CLL · [PMID 35157769](https://pubmed.ncbi.nlm.nih.gov/35157769/)
+
+Article and tables · Methods on cellular response and Tables 2–3
+
+Follow-up · [Immune tests after suspected shingles](FOLLOWUP.md#rzv-cll-time)
+
+Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
+
+[Measurement index and dictionary terms](MEASURES.md#rzv-cll-cell)
+
+<a id="rzv-cll-both"></a>
+### rzv-cll-both · Both antibody and cellular criteria met
+
+**29/50 (58.0%) and 9/46 (19.6%) met both criteria. Of 55 antibody responders with cellular data, 38 also had a qualifying cellular response.** 95% CIs 44.3–71.7% and 8.1–31.0%. P = 0.0002.
+
+- Prospective vaccination study comparing treatment histories · People with CLL under observation or receiving continuous ibrutinib or acalabrutinib · Serum and peripheral blood cells
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — No previous leukemia treatment versus ongoing BTK inhibitor therapy
+- Denominator — 96 with paired response assessments
+- Window — Six months after first vaccination, three months after the second
+- Limits — The 55 antibody responders with both tests are a subset of the 63 who responded among all 106 with antibody data.
+
+[Pleyer 2022](SOURCES.md#35157769) · RZV-CLL · [PMID 35157769](https://pubmed.ncbi.nlm.nih.gov/35157769/)
+
+Article and tables · Tables 2–3, joint responses
+
+Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
+
+[Measurement index and dictionary terms](MEASURES.md#rzv-cll-both)
+
+<a id="improve-binding"></a>
+### improve-binding · Antibody binding to the spike receptor-binding domain
+
+**Group geometric means were 133.0 and 76.8 U/mL at baseline, 218.8 and 153.4 at week 3, and 177.6 and 122.4 at week 12.** Adjusted week 3 ratio 1.104 (95% CI 0.565–2.158, P = 0.77). Week 12 ratio 1.037 (0.529–2.035).
+
+- Randomized open trial of treatment timing around a COVID-19 booster · People with CLL on sustained BTK inhibition in 11 hospitals in England and Wales · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Continued versus interrupted therapy, pooling the two BTK inhibitors
+- Denominator — 49 and 50 randomized. Week 3 samples from 48 and 47. Week 12 samples from 46 and 47.
+- Window — Before vaccination and at weeks 3 and 12
+- Limits — The adjusted ratios come from a model accounting for baseline and other factors. Dividing the two observed means does not recover them.
+
+[Cook 2025](SOURCES.md#40175001) · IMPROVE · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/)
+
+Article and tables · Table 3 and footnote, mixed-effects model
+
+Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
+
+Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#improve-binding)
+
+<a id="improve-function"></a>
+### improve-function · Neutralization against the ancestral B.1 comparator
+
+**Geometric means for the B.1 comparison were 377 and 359 in the table’s units. The adjusted ratio was 1.073.** 95% CI 0.626–1.837.
+
+- Randomized open trial of treatment timing around a COVID-19 booster · People with CLL on sustained BTK inhibition in 11 hospitals in England and Wales · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody activity · Blood or serum
+- Comparison — Continued versus interrupted therapy, pooling the two BTK inhibitors
+- Denominator — 46 and 47 with neutralization data at week 3, from 99 randomized
+- Window — Three weeks after the booster
+- Limits — A single comparator is shown here. The assay and analysis set differ from those for the primary binding measurement.
+
+[Cook 2025](SOURCES.md#40175001) · IMPROVE · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/)
+
+Article and tables · Table 4, B.1 rows and model footnote
+
+Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#improve-function)
+
+<a id="improve-cells"></a>
+### improve-cells · Interferon gamma response to the ancestral antigen panel
+
+**The study reported 454 and 433 spot-forming cell units per million cells for the B.1 comparison. The model ratio was 1.366.** 95% CI 0.898–1.988, P = 0.15.
+
+- Randomized open trial of treatment timing around a COVID-19 booster · People with CLL on sustained BTK inhibition in 11 hospitals in England and Wales · Blood mononuclear cells
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cellular activity · Blood or serum
+- Comparison — Continued versus interrupted therapy, pooling the two BTK inhibitors
+- Denominator — 99 randomized. The text reports cellular measurements separately from the binding analysis and does not give the exact subset here.
+- Window — Three weeks after the booster
+- Limits — The test counts cells releasing a cytokine. The result cannot be compared numerically with antibody units per milliliter.
+
+[Cook 2025](SOURCES.md#40175001) · IMPROVE · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/)
+
+Article and tables · Results on cellular responses preceding Table 3, appendix page 5 cited in text
+
+Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#improve-cells)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -28883,6 +29135,282 @@ Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
 Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 [Measurement index and dictionary terms](MEASURES.md#bilag-adjusted)
+
+<a id="ibr-rate"></a>
+### ibr-rate · Infections per observed time during therapy
+
+**Infection rates were 16.3 and 6.9 per 100 patient-months, respectively. The 25 grade 3–4 episodes occurred in 20 people.** No interval for the period contrast in the result excerpt.
+
+- Phase 2 cohort with paired laboratory subsets · People with chronic lymphocytic leukemia in the NIH ibrutinib study · Clinical adverse-event records
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — First six months and remaining observation on treatment
+- Denominator — 84 evaluable of 86 enrolled. 69 experienced 177 infections.
+- Window — Median follow-up 27.8 months
+- Limits — The risk set changes. People who continue treatment have already passed through the first six months. These counts reappear in the later report.
+
+[Sun 2015](SOURCES.md#26337493) · NIH-IBR · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/)
+
+Article result excerpt · Infection results and supplementary Figure 4A as described in the text
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#ibr-rate)
+
+<a id="ibr-iga-events"></a>
+### ibr-iga-events · Recurrent infections by IgA change at one year
+
+**The reported risk ratio was 0.61 for infections in the larger-rise group.** P = 0.03, also P = 0.03 after adjustment for prior therapy.
+
+- Phase 2 cohort with paired laboratory subsets · People with chronic lymphocytic leukemia in the NIH ibrutinib study · Clinical follow-up linked to serum
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · Marker-defined groups
+- Comparison — Increase of at least 50% versus smaller increase or no increase
+- Denominator — Paired month 12 IgA in 43 of the 84 evaluable participants. The figure text does not give separate group sizes.
+- Window — Groups defined at month 12, compared with infection histories on treatment
+- Limits — The analysis does not establish a new follow-up window beginning at month 12. Infection and the change in IgA may cover the same period.
+
+[Sun 2015](SOURCES.md#26337493) · NIH-IBR · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/)
+
+Article result excerpt · Figure 4B and text comparing fold-change groups
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+Follow-up · [IgA after a year on ibrutinib](FOLLOWUP.md#ibr-time)
+
+Questions · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#ibr-iga-events)
+
+<a id="acal-rate"></a>
+### acal-rate · Infection episodes in the acalabrutinib cohort
+
+**The rate was 12.5 infections per 100 patient-months early and 6.1 thereafter. Of the 66 episodes, 58 were grade 1–2, seven grade 3 and one grade 4.** Descriptive contrast within one treatment series.
+
+- Extended analysis across two phase 2 cohorts with different case mix · CLL patients in separate ibrutinib and acalabrutinib trials, including the earlier NIH study · Clinical adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — First six months compared with subsequent time on treatment
+- Denominator — 30 of 41 participants contributed 66 infections
+- Window — Median observation of 24.5 months
+- Limits — The risk set, disease control and concurrent treatments may change over time. The article repeats the earlier ibrutinib rates.
+
+[Pleyer 2020](SOURCES.md#32508208) · NIH-BTK-EXT · [PMID 32508208](https://pubmed.ncbi.nlm.nih.gov/32508208/)
+
+Article and tables · Infection risk results, first paragraph
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#acal-rate)
+
+<a id="btk-association"></a>
+### btk-association · Infections classified by change in serum IgA
+
+**The reported relative risk was 0.67 in the group with the larger IgA increase.** 95% CI 0.47–0.96, P = 0.031, using a recurrent-event analysis.
+
+- Extended analysis across two phase 2 cohorts with different case mix · CLL patients in separate ibrutinib and acalabrutinib trials, including the earlier NIH study · Clinical follow-up linked to blood measurements
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · Marker-defined groups
+- Comparison — At least 50% increase in IgA by month 12 versus a smaller change
+- Denominator — Two cohorts totaling 122 participants. The text does not give a denominator for the 12-month contrast.
+- Window — Infections on therapy, with a response group defined after one year
+- Limits — This extends the earlier comparison and reuses an ibrutinib trial. Both reports leave the order of response and all included events uncertain.
+
+[Pleyer 2020](SOURCES.md#32508208) · NIH-BTK-EXT · [PMID 32508208](https://pubmed.ncbi.nlm.nih.gov/32508208/)
+
+Article and tables · Methods on recurrent events and results on infection risk, Figure 4
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+Questions · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#btk-association)
+
+<a id="elevate-high"></a>
+### elevate-high · Grade 3 or higher infections
+
+**82/266 (30.8%) and 79/263 (30.0%) experienced at least one grade 3 or higher infection.** Reported safety proportions without an equivalence margin for infection.
+
+- Open randomized comparison with safety groups defined by exposure · Adults with previously treated higher-risk CLL in 15 countries · Treatment-emergent adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · As treated after randomization
+- Comparison — Acalabrutinib versus ibrutinib
+- Denominator — 533 randomized. Safety population of 266 acalabrutinib and 263 ibrutinib recipients.
+- Window — Trial median follow-up 40.9 months
+- Limits — One person assigned to ibrutinib received both agents and was included with acalabrutinib for safety. The primary noninferiority question concerned progression or death.
+
+[Byrd 2021](SOURCES.md#34310172) · ELEVATE-RR · [PMID 34310172](https://pubmed.ncbi.nlm.nih.gov/34310172/)
+
+Article results and figures · Figure 1 footnote, safety analysis set and infection results
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#elevate-high)
+
+<a id="elevate-density"></a>
+### elevate-density · People affected and events per time exposed
+
+**78% versus 81% reported an infection of any grade. Episode rates were 8.9 versus 10.4 per 100 person-months and 1.6 versus 2.0 for grade 3 or higher.** Rounded percentages and event rates from a post hoc analysis.
+
+- Open randomized comparison with safety groups defined by exposure · Adults with previously treated higher-risk CLL in 15 countries · Treatment-emergent adverse events
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · As treated after randomization
+- Comparison — Acalabrutinib versus ibrutinib
+- Denominator — 533 randomized. Safety population of 266 acalabrutinib and 263 ibrutinib recipients.
+- Window — First dose through 30 days after last dose or new leukemia therapy, whichever came first
+- Limits — Recurrent events can contribute to the rates. These are the same safety populations as the primary report.
+
+[Seymour 2023](SOURCES.md#37390310) · ELEVATE-RR · [PMID 37390310](https://pubmed.ncbi.nlm.nih.gov/37390310/)
+
+Article and tables · Statistical methods and Table 2, infections row
+
+Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#elevate-density)
+
+<a id="cap-before"></a>
+### cap-before · Infections of grade 3 or higher before randomization
+
+**14/164 (9%) experienced a grade 3 or higher infection in the initial period.** Descriptive count before randomization.
+
+- Combination treatment followed by randomization within response strata · Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · Trial safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
+- Comparison — Events before subsequent treatment assignment
+- Denominator — 164 began ibrutinib, 159 received the combination during the initial period
+- Window — Median initial treatment duration 14.7 months
+- Limits — The later randomized comparisons omit some people who started therapy. Do not assign earlier events to the subsequent treatment decision.
+
+[Wierda 2021](SOURCES.md#34618601) · CAPTIVATE-MRD · [PMID 34618601](https://pubmed.ncbi.nlm.nih.gov/34618601/)
+
+Article results and figures · Safety results before randomization and Figure 1
+
+Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+[Measurement index and dictionary terms](MEASURES.md#cap-before)
+
+<a id="cap-prev"></a>
+### cap-prev · Existing or new infections or infestations
+
+**15/41 (37%) with placebo and 20/41 (49%) with continued ibrutinib had an existing or new event.** Descriptive proportions. The clinical denominator is larger than the cytometry subset.
+
+- Combination treatment followed by randomization within response strata · Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Within the confirmed residual disease response stratum, placebo after combination therapy versus continued ibrutinib
+- Denominator — 43 randomized to each strategy, with 41 in each denominator for months 13–24
+- Window — Months 13–24 after randomization
+- Limits — An episode continuing into another interval is counted there as well. This outcome includes ongoing illness.
+
+[Moreno 2023](SOURCES.md#37315225) · CAPTIVATE-MRD · [PMID 37315225](https://pubmed.ncbi.nlm.nih.gov/37315225/)
+
+Article and tables · Supplementary Table S7, infections and infestations, months 13–24 and prevalence footnote
+
+Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+[Measurement index and dictionary terms](MEASURES.md#cap-prev)
+
+<a id="cap-inc"></a>
+### cap-inc · New or worsened infections or infestations
+
+**14/41 (34%) with placebo and 17/41 (41%) with continued ibrutinib had a new or worsening event.** Descriptive proportions in one interval.
+
+- Combination treatment followed by randomization within response strata · Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Composite or mixed endpoints · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Within the confirmed residual disease response stratum, placebo after combination therapy versus continued ibrutinib
+- Denominator — 43 randomized to each strategy, with 41 in each denominator for months 13–24
+- Window — Months 13–24 after randomization
+- Limits — A stable event that persisted from an earlier period contributes to prevalence but need not meet this definition. Worsening of existing illness can still qualify.
+
+[Moreno 2023](SOURCES.md#37315225) · CAPTIVATE-MRD · [PMID 37315225](https://pubmed.ncbi.nlm.nih.gov/37315225/)
+
+Article and tables · Supplementary Table S8, infections and infestations, months 13–24 and incidence footnote
+
+Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
+
+Follow-up · [Cell counts after the leukemia response assessment](FOLLOWUP.md#cap-assignment)
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+[Measurement index and dictionary terms](MEASURES.md#cap-inc)
+
+<a id="cap-resolve"></a>
+### cap-resolve · Complete resolution of upper respiratory tract infection
+
+**Complete resolution was recorded in 25/25 (100%) and 26/28 (93%) affected people, respectively.** Small denominators selected by occurrence of infection.
+
+- Combination treatment followed by randomization within response strata · Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Recovery or persistent effects · Trial adverse event · Syndrome without specified cause · Course in diagnosed cases · Observational groups
+- Comparison — Within the confirmed residual disease response stratum, placebo after combination therapy versus continued ibrutinib
+- Denominator — 25 and 28 affected patients in the confirmed stratum
+- Window — Resolution status in the treatment-emergent event analysis
+- Limits — This comparison is conditional on having an event and gives no time to recovery. The affected subgroups need not remain comparable after randomization.
+
+[Moreno 2023](SOURCES.md#37315225) · CAPTIVATE-MRD · [PMID 37315225](https://pubmed.ncbi.nlm.nih.gov/37315225/)
+
+Article and tables · Supplementary Table S9, upper respiratory tract infections
+
+Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+[Measurement index and dictionary terms](MEASURES.md#cap-resolve)
+
+<a id="rzv-cll-history"></a>
+### rzv-cll-history · Clinically suspected shingles after vaccination
+
+**One suspected grade 2 episode was reported, without virologic confirmation. The participant later met the antibody criterion but missed the cellular criterion.** Single suspected event. The authors judged it unrelated to vaccination.
+
+- Prospective vaccination study comparing treatment histories · People with CLL under observation or receiving continuous ibrutinib or acalabrutinib · Clinical safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Reactivation · Clinical assessment · Viral · Assigned prevention or vaccine · One series or uncontrolled exposure
+- Comparison — One event in a vaccinated cohort without an unvaccinated comparison
+- Denominator — 116 patients in the safety analysis
+- Window — Fourteen days after the second dose, before the scheduled immune assessment
+- Limits — The test followed the illness. Neither vaccine effectiveness nor individual susceptibility can be derived from this observation.
+
+[Pleyer 2022](SOURCES.md#35157769) · RZV-CLL · [PMID 35157769](https://pubmed.ncbi.nlm.nih.gov/35157769/)
+
+Article and tables · Safety results after Table 5, suspected reactivation
+
+Clinical setting · [Shingles vaccination in leukemia](SETTINGS.md#cll-zoster)
+
+Follow-up · [Immune tests after suspected shingles](FOLLOWUP.md#rzv-cll-time)
+
+Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
+
+[Measurement index and dictionary terms](MEASURES.md#rzv-cll-history)
+
+<a id="improve-clinical"></a>
+### improve-clinical · Reported COVID-19 death
+
+**The investigators reported one serious adverse event, a death attributed to COVID-19 in the interruption group.** A single death without a reliable estimate of the difference between strategies.
+
+- Randomized open trial of treatment timing around a COVID-19 booster · People with CLL on sustained BTK inhibition in 11 hospitals in England and Wales · Safety follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Death or survival · Trial adverse event · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Continued versus interrupted therapy, pooling the two BTK inhibitors
+- Denominator — 99 randomized, 49 continuing therapy and 50 assigned to the interruption
+- Window — Twelve weeks, with the event two months after randomization
+- Limits — A report of serious adverse events cannot supply the number of all infections. The individual immune results were not linked to the death.
+
+[Cook 2025](SOURCES.md#40175001) · IMPROVE · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/)
+
+Article and tables · Results on serious adverse events, after the booster response analyses
+
+Clinical setting · [Booster vaccination during leukemia treatment](SETTINGS.md#improve)
+
+Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
+
+Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#improve-clinical)
 
 ## CONTEXT
 

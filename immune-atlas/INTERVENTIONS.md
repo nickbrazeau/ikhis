@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 145 interventions. 122 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 148 interventions. 125 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -21,7 +21,7 @@ These labels describe the highlighted results only. Two results can come from di
 
 ## Coverage against a clinical reference
 
-The atlas has named entries matching **39 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 195 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
+The atlas has named entries matching **42 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 192 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
 
 [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) includes agent-specific assessments. The row links below identify names in the classification table. They carry no risk grade, recommendation or assertion about a particular route or indication.
 
@@ -29,7 +29,7 @@ The atlas has named entries matching **39 of 234 agents** in [IDSA 2026, Part 1,
 
 - **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
-- **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
+- **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Acalabrutinib](#tx-drug.acalabrutinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Ibrutinib](#tx-drug.ibrutinib) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib) · [Venetoclax](#tx-drug.venetoclax)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
 - **Replacement, antibodies and tissue support** — [C1 inhibitor replacement](#tx-pt.c1inh) · [CFTR modulation](#tx-pt.cftr) · [Danicopan](#tx-drug.danicopan) · [Eculizumab](#tx-drug.eculizumab) · [Granulocyte colony-stimulating factor (G-CSF)](#tx-pt.g-csf) · [Granulocyte-macrophage colony-stimulating factor](#tx-drug.gmcsf) · [Immunoglobulin (IgG) replacement](#tx-pt.immunoglobulin-replacement) · [Iptacopan](#tx-drug.iptacopan) · [Nirsevimab](#tx-drug.nirsevimab) · [Omalizumab](#tx-drug.omalizumab) · [Palifermin](#tx-drug.palifermin) · [Pegcetacoplan](#tx-drug.pegcetacoplan) · [Pegfilgrastim](#tx-drug.pegfilgrastim) · [Ravulizumab](#tx-drug.ravulizumab) · [Sutimlimab](#tx-drug.sutimlimab)
 - **Cell therapies, grafts and surgery** — [Autologous cell therapy for X-linked CGD](#tx-pt.cgd-autologous) · [Autologous hematopoietic cell transplantation](#tx-pt.autograft) · [Cardiac surgery with cardiopulmonary bypass](#tx-pt.cardiac-bypass) · [CD19-directed cellular therapy](#tx-pt.cd19-care) · [Dendritic cell immunotherapy](#tx-pt.dc-immunotherapy) · [Marnetegragene autotemcel](#tx-pt.marne-cel) · [Omidubicel](#tx-pt.expanded-cord) · [Sipuleucel-T](#tx-drug.sipuleucel) · [Source of donor blood-forming cells](#tx-pt.graft-source) · [Thymectomy](#tx-pt.thymectomy) · [Thymus tissue implantation](#tx-pt.thymus-graft) · [Tisagenlecleucel](#tx-drug.tisa) · [Transfer of antigen-specific T cells](#tx-pt.transfer-tcells) · [Umbilical cord blood transplantation](#tx-pt.cord-graft)
@@ -530,6 +530,20 @@ A small randomized study measured water loss on apparently unaffected skin. The 
 
 [All indexed observations](DICTIONARY.md#drug.abrocitinib) · 1 HOST · 1 PATHOGEN · 0 context
 
+<a id="tx-drug.acalabrutinib"></a>
+### Acalabrutinib
+
+The two early IgA cohorts differ in previous therapy and length of follow-up. Use ELEVATE-RR for the direct clinical comparison.
+
+- **HOST** · Treated series · [IgA changes in two treatment cohorts](EVIDENCE.md#btk-iga) · NIH-BTK-EXT
+  - CLL patients in separate ibrutinib and acalabrutinib trials, including the earlier NIH study · Within-person changes from baseline in each study
+- **PATHOGEN** · Direct comparison · [Grade 3 or higher infections](EVIDENCE.md#elevate-high) · ELEVATE-RR
+  - Adults with previously treated higher-risk CLL in 15 countries · Acalabrutinib versus ibrutinib
+- Population · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+- IDSA · Supplementary Table 2, row 180 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.acalabrutinib) · 8 HOST · 5 PATHOGEN · 0 context
+
 <a id="tx-drug.azacitidine"></a>
 ### Azacitidine
 
@@ -609,6 +623,20 @@ The infant trial measured splenic uptake using paired scans. Few sepsis or bacte
 - Population · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
 [All indexed observations](DICTIONARY.md#drug.hydroxyurea) · 1 HOST · 1 PATHOGEN · 0 context
+
+<a id="tx-drug.ibrutinib"></a>
+### Ibrutinib
+
+Paired IgA responses were selected by time on treatment. The randomized drug comparison reported infections in its safety groups. These are different trials.
+
+- **HOST** · Treated series · [Relative change in IgA](EVIDENCE.md#ibr-iga) · NIH-IBR
+  - People with chronic lymphocytic leukemia in the NIH ibrutinib study · Relative to pretherapy in patients with paired samples
+- **PATHOGEN** · Direct comparison · [Grade 3 or higher infections](EVIDENCE.md#elevate-high) · ELEVATE-RR
+  - Adults with previously treated higher-risk CLL in 15 countries · Acalabrutinib versus ibrutinib
+- Population · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+- IDSA · Supplementary Table 2, row 181 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.ibrutinib) · 12 HOST · 10 PATHOGEN · 0 context
 
 <a id="tx-pt.jak-inhibitor"></a>
 ### Janus kinase inhibitor
@@ -743,6 +771,20 @@ The extension study classified ongoing use at the vaccine visit in rheumatoid ar
 - IDSA · Supplementary Table 2, row 215 (ingredient name)
 
 [All indexed observations](DICTIONARY.md#drug.upadacitinib) · 1 HOST · 1 PATHOGEN · 0 context
+
+<a id="tx-drug.venetoclax"></a>
+### Venetoclax
+
+In CAPTIVATE, both groups with confirmed response had first received the combination. Their later comparison concerned continued ibrutinib versus placebo. The cell profiles also cover the other response stratum.
+
+- **HOST** · Regimen comparison · [Nonmalignant B cells after assignment to continued therapy or placebo](EVIDENCE.md#cap-count) · CAPTIVATE-MRD
+  - Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · After initial combination therapy, placebo versus ibrutinib in the confirmed group and ibrutinib versus continued combination in the other group
+- **PATHOGEN** · Shared background · [New or worsened infections or infestations](EVIDENCE.md#cap-inc) · CAPTIVATE-MRD
+  - Previously untreated CLL or small lymphocytic lymphoma in the CAPTIVATE residual disease cohort · Within the confirmed residual disease response stratum, placebo after combination therapy versus continued ibrutinib
+- Population · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
+- IDSA · Supplementary Table 2, row 167 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.venetoclax) · 2 HOST · 4 PATHOGEN · 0 context
 
 
 ## Steroids and skin treatments
@@ -1335,7 +1377,7 @@ The hemodialysis study compared two vaccine products for antibody response but c
   - People receiving hemodialysis at nine units in northwest London · Vaccinated versus unvaccinated participants
 - Population · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
-[All indexed observations](DICTIONARY.md#pt.covid-vaccine) · 16 HOST · 10 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.covid-vaccine) · 19 HOST · 11 PATHOGEN · 0 context
 
 <a id="tx-pt.enhanced-flu"></a>
 ### High-dose influenza vaccine
@@ -1663,7 +1705,7 @@ The transplant trial measured serum antibody and counted first confirmed cases. 
   - Autologous stem cell transplant recipients in ZOE-HSCT · Recombinant vaccine vs placebo
 - Population · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
-[All indexed observations](DICTIONARY.md#pt.recombinant-zoster-vaccine) · 11 HOST · 10 PATHOGEN · 2 context
+[All indexed observations](DICTIONARY.md#pt.recombinant-zoster-vaccine) · 14 HOST · 11 PATHOGEN · 2 context
 
 <a id="tx-pt.rtss"></a>
 ### RTS,S malaria vaccination

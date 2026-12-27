@@ -7707,5 +7707,91 @@
     "aliases": [
       "Serious infection adverse event"
     ]
+  },
+  {
+    "id": "drug.ibrutinib",
+    "label": "Ibrutinib",
+    "definition": "A small molecule that inhibits Bruton tyrosine kinase. The leukemia studies include both continuous treatment and combinations followed by a new assignment.",
+    "apart": "A fall in malignant B cells can raise the proportion of other B cells while their absolute count stays low.",
+    "type": "perturbation",
+    "aliases": [
+      "Imbruvica",
+      "PCI-32765"
+    ]
+  },
+  {
+    "id": "drug.acalabrutinib",
+    "label": "Acalabrutinib",
+    "definition": "An inhibitor of Bruton tyrosine kinase studied in B-cell malignancies.",
+    "apart": "Two separate treated series do not provide the randomized comparison available in ELEVATE-RR.",
+    "type": "perturbation",
+    "aliases": [
+      "Calquence",
+      "ACP-196"
+    ]
+  },
+  {
+    "id": "drug.venetoclax",
+    "label": "Venetoclax",
+    "definition": "An inhibitor of BCL2 used in treatment regimens for some blood cancers.",
+    "apart": "In a combination study, an effect after stopping both agents cannot be attributed to stopping one alone.",
+    "type": "perturbation",
+    "aliases": [
+      "Venclexta",
+      "ABT-199"
+    ]
+  },
+  {
+    "id": "mol.btk",
+    "label": "Bruton tyrosine kinase",
+    "definition": "An intracellular kinase involved in signaling from the B-cell antigen receptor and other receptors.",
+    "apart": "Exposure to an inhibitor in adulthood and inherited impairment during B-cell development have different histories.",
+    "type": "molecule or complex",
+    "aliases": [
+      "BTK",
+      "Bruton’s tyrosine kinase"
+    ]
+  },
+  {
+    "id": "mol.bcl2",
+    "label": "BCL2",
+    "definition": "A protein that can restrain mitochondrial apoptosis. Some leukemia regimens target its survival signal.",
+    "apart": "A BCL2 inhibitor in a combination regimen is one of several changes in the comparison.",
+    "type": "molecule or complex",
+    "aliases": [
+      "B-cell lymphoma 2",
+      "Bcl-2"
+    ]
+  },
+  {
+    "id": "read.polyclonal",
+    "label": "Nonmalignant B-cell count",
+    "definition": "The number of B cells outside a study’s malignant population per volume of blood. Assays use markers or clonality to identify the two populations.",
+    "apart": "The fraction of remaining cells classified as normal can rise when tumor burden falls even if few normal cells return.",
+    "type": "host measurement",
+    "aliases": [
+      "Polyclonal B-cell count",
+      "Normal B-cell count"
+    ]
+  },
+  {
+    "id": "design.period-prevalence",
+    "label": "Period prevalence",
+    "definition": "The proportion with the outcome at any time in a defined period, including cases already present at its start.",
+    "apart": "An episode lasting into the next period can contribute again. Incidence addresses onset, sometimes including worsening under a trial rule.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Interval prevalence"
+    ]
+  },
+  {
+    "id": "event.suspected-zoster",
+    "label": "Clinically suspected zoster",
+    "definition": "An episode considered compatible with shingles during clinical assessment without confirmatory testing in the report.",
+    "apart": "Keep this separate from episodes confirmed by a laboratory test or adjudicated by a trial review committee.",
+    "type": "clinical event",
+    "aliases": [
+      "Suspected shingles"
+    ]
   }
 ]

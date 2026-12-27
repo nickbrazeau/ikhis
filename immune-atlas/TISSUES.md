@@ -271,7 +271,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar space](DICTIONARY.md#site.alveoli) | 2 | 2 | 2 |
-| [Bone marrow](DICTIONARY.md#site.marrow) | 11 | 0 | 4 |
+| [Bone marrow](DICTIONARY.md#site.marrow) | 12 | 0 | 4 |
 | [Bronchial mucosa](DICTIONARY.md#site.bronchial) | 6 | 0 | 0 |
 | [Cerebrospinal fluid](DICTIONARY.md#site.csf) | 1 | 0 | 0 |
 | [Colon](DICTIONARY.md#site.colon) | 8 | 1 | 2 |
@@ -294,7 +294,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 191 | 19 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 203 | 19 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 58 | 8 |
@@ -319,11 +319,11 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 2 | 2 | 2 |
-| [B cell](DICTIONARY.md#cell.b) | 41 | 2 | 11 |
+| [B cell](DICTIONARY.md#cell.b) | 44 | 2 | 11 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 53 | 9 | 8 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 55 | 9 | 8 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 20 | 3 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
@@ -367,7 +367,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Red blood cell](DICTIONARY.md#cell.red) | 9 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 28 | 2 | 8 |
+| [T cell](DICTIONARY.md#cell.t) | 29 | 2 | 8 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 0 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 5 | 0 | 3 |

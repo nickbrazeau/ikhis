@@ -22,6 +22,7 @@ EUDRACT-2021-004558-44	RECOVAC · Repeat vaccination in kidney transplant recipi
 ISRCTN10980107	PHOSP-COVID · Outcomes after hospital admission for COVID-19	From 18 Years	United Kingdom
 ISRCTN11466448	REGAIN · Physical and mental health rehabilitation after COVID-19	From 18 Years	United Kingdom
 ISRCTN12680338	ALTO · Long-term follow-up of APIPPRA	18 Years – 100 Years	United Kingdom and Netherlands
+ISRCTN14197181	The impact of pausing BTKi therapy and responsiveness of vaccination in blood cancer patients: A randomised controlled study – the IMPROVE study	-	-
 ISRCTN18256843	Pulmonary rehabilitation after treatment for tuberculosis	From 18 Years	Uganda
 ISRCTN44723643	COSTOP · Follow-up after stopping cotrimoxazole in adults receiving antiretroviral therapy	18 Years – 59 Years	Uganda
 ISRCTN45176516	CLARITY IBD · Infection and antibody responses during biologic treatment	From 5 Years	United Kingdom
@@ -100,6 +101,7 @@ NCT01430689	Maternal Flu Vaccine Trial in Bamako, Mali	-	Mali
 NCT01446289	Immune Response Induced by a Vaccine Against Group B Streptococcus and Safety in Pregnant Women and Their Offsprings	18 Years – 40 Years	Multi-country
 NCT01459562	First in Human Study of an Anti-IFN Gamma Monoclonal Antibody in Healthy Volunteers	18 Years – 50 Years	United Kingdom
 NCT01484496	A Study of Belimumab Administered Subcutaneously in Subjects With Systemic Lupus Erythematosus (SLE)	From 18 Years	Multi-country
+NCT01500733	PCI-32765 for Special Cases of Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma	From 18 Years	United States
 NCT01548404	Study of Dupilumab in Adult Patients With Extrinsic Moderate-to-Severe Atopic Dermatitis	From 18 Years	Multi-country
 NCT01552369	"CMV Antiviral Prevention Strategies in D+R-Liver Transplants (""CAPSIL"")"	18 Years – 99 Years	United States
 NCT01590095	WASH Benefits Bangladesh	1 Day – 63 Years	Bangladesh
@@ -108,6 +110,7 @@ NCT01610414	Study to Evaluate Efficacy, Safety, and Immunogenicity of GlaxoSmith
 NCT01641289	Paracetamol Effect on Oxidative Stress and Renal Function in Severe Malaria	From 12 Years	Bangladesh
 NCT01654289	University of Wisconsin Meditation & Exercise Cold Study	30 Years – 69 Years	United States
 NCT01705977	Belimumab Assessment of Safety in SLE	From 18 Years	Multi-country
+NCT01722487	Open-label Phase 3 BTK Inhibitor Ibrutinib vs Chlorambucil Patients 65 Years or Older With Treatment-naive CLL or SLL	From 65 Years	Multi-country
 NCT01739361	Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis	From 18 Years	United States
 NCT01761435	Clinical Trial Evaluating Efficacy and Safety of One Dose Versus Two Doses of Influenza Vaccination	From 16 Years	Spain
 NCT01818492	Study to Investigate Safety, Efficacy of an Anti-IFNγ mAb in Children With Primary Haemophagocytic Lymphohistiocytosis	18 Years	Multi-country
@@ -142,10 +145,12 @@ NCT02260986	Study to Assess the Efficacy and Long-term Safety of Dupilumab (REGN
 NCT02277743	Study of Dupilumab Monotherapy Administered to Adult Patients With Moderate-to-Severe Atopic Dermatitis	From 18 Years	Multi-country
 NCT02277769	Study of Dupilumab (REGN668/SAR231893) Monotherapy Administered to Adult Patients With Moderate-to-Severe Atopic Dermatitis	From 18 Years	Multi-country
 NCT02297542	Immune Response to High-Dose vs. Standard Dose Influenza Vaccine	From 20 Years	Multi-country
+NCT02337829	Acalabrutinib in Patients With Relapsed/Refractory and Treatment naïve Deletion 17p CLL/SLL	From 18 Years	United States
 NCT02347176	Phase 2 Study to Evaluate the Efficacy and Safety of Tralokinumab in Adults With Atopic Dermatitis	18 Years – 75 Years	Multi-country
 NCT02361528	GM-CSF to Decrease ICU Acquired Infections	From 18 Years	France
 NCT02435849	Study of Efficacy and Safety of CTL019 in Pediatric ALL Patients	25 Years	Multi-country
 NCT02445222	CAR-T Long Term Follow Up (LTFU) Study	0 Years – 100 Years	Multi-country
+NCT02477696	Study of Acalabrutinib (ACP-196) Versus Ibrutinib in Previously Treated Participants With High Risk Chronic Lymphocytic Leukemia (CLL)	From 18 Years	Multi-country
 NCT02497469	An Efficacy and Safety Study of Vedolizumab Intravenous (IV) Compared to Adalimumab Subcutaneous (SC) in Participants With Ulcerative Colitis	18 Years – 85 Years	Multi-country
 NCT02538172	Cell-mediated Immunity for Prevention of CMV Disease	From 18 Years	Switzerland
 NCT02545868	A Study to Evaluate the Effects of Ocrelizumab on Immune Responses In Participants With Relapsing Forms of Multiple Sclerosis	18 Years – 55 Years	Multi-country
@@ -161,6 +166,7 @@ NCT02755649	A Study to Assess the Efficacy and Safety of Dupilumab in Participan
 NCT02755948	Cell Mediated Immunity Against RSV and Influenza in a Human Experimental Challenge	18 Years – 55 Years	United Kingdom
 NCT02847598	Study to Evaluate BIIB059 (Litifilimab) in Cutaneous Lupus Erythematosus (CLE) With or Without Systemic Lupus Erythematosus (SLE)	18 Years – 75 Years	Multi-country
 NCT02878330	A Study to Evaluate the Safety and Efficacy of MEDI8897 for the Prevention of Medically Attended RSV LRTI in Healthy Preterm Infants.	365 Days	Multi-country
+NCT02910583	Ibrutinib Plus Venetoclax in Subjects With Treatment-naive Chronic Lymphocytic Leukemia /Small Lymphocytic Lymphoma (CLL/SLL)	18 Years – 70 Years	Multi-country
 NCT02913261	Safety and Efficacy of Ruxolitinib Versus Best Available Therapy in Patients With Corticosteroid-refractory Acute Graft vs. Host Disease After Allogeneic Stem Cell Transplantation	From 12 Years	Multi-country
 NCT02927067	A Study of Maribavir Compared to Valganciclovir to Treat Cytomegalovirus Infections in People Who Have Received Stem Cell Transplants	From 16 Years	Multi-country
 NCT02993315	Melanoma Patients Immunized with Natural DenDritic Cells	From 18 Years	Netherlands
@@ -185,6 +191,7 @@ NCT03363854	Tralokinumab in Combination With Topical Corticosteroids for Moderat
 NCT03389893	Effect of Dupilumab (Anti-IL4Rα) on the Host-Microbe Interface in Atopic Dermatitis	18 Years – 75 Years	United States
 NCT03409796	Assessment of Immune Activation and Tolerance in Celiac Disease During Gluten Challenge	18 Years – 75 Years	United States
 NCT03443869	Letermovir Versus Valganciclovir to Prevent Human Cytomegalovirus Disease in Kidney Transplant Recipients (MK-8228-002)	From 18 Years	Multi-country
+NCT03462719	A Study of the Combination of Ibrutinib Plus Venetoclax Versus Chlorambucil Plus Obinutuzumab for the First-line Treatment of Participants With Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)	From 18 Years	Multi-country
 NCT03464136	Safety and Efficacy of Adalimumab Versus Ustekinumab for One Year	From 18 Years	Multi-country
 NCT03500549	Study to Evaluate the Efficacy and Safety of APL-2 in Patients With Paroxysmal Nocturnal Hemoglobinuria (PNH)	From 18 Years	Multi-country
 NCT03525444	A Phase 3 Study of VX-445 Combination Therapy in Subjects With Cystic Fibrosis Heterozygous for the F508del Mutation and a Minimal Function Mutation (F/MF)	From 12 Years	Multi-country
@@ -195,6 +202,7 @@ NCT03587805	Long-term Extension Trial in Subjects With Atopic Dermatitis Who Par
 NCT03621930	RESCEU Study, Defining the Burden of Disease of RSV in Older Adults	From 60 Years	Multi-country
 NCT03688074	Study to Evaluate Tezepelumab on Airway Inflammation in Adults With Uncontrolled Asthma (CASCADE)	18 Years – 75 Years	Multi-country
 NCT03699839	Reducing the Burden of Influenza After Solid-Organ Transplantation	From 18 Years	Multi-country
+NCT03702231	Response to the SHINGRIX Varicella Zoster Virus (VZV) Vaccine in Chronic Lymphocytic Leukemia (CLL) and CLL Treated With Bruton's Tyrosine Kinase Inhibitor (BTK-I)	18 Years – 99 Years	United States
 NCT03765073	Trial To Evaluate The Safety, Tolerability, And Immunogenicity Of A Multivalent Group B Streptococcus Vaccine In Healthy Nonpregnant Women And Pregnant Women And Their Infants	0 Years – 40 Years	Multi-country
 NCT03812263	A Clinical Trial to Evaluate the Safety and Efficacy of RP-L201 in Subjects With Leukocyte Adhesion Deficiency-I	From 3 Months	Multi-country
 NCT03979313	A Study to Evaluate the Safety and Efficacy of MEDI8897 for the Prevention of Medically Attended Lower Respiratory Tract Infection Due to Respiratory Syncytial Virus in Healthy Late Preterm and Term Infants (MELODY)	0 Years – 1 Year	Multi-country

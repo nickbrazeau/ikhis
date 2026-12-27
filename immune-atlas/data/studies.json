@@ -2699,6 +2699,20 @@
     "access": "Abstract"
   },
   {
+    "title": "Partial reconstitution of humoral immunity and fewer infections in patients with chronic lymphocytic leukemia treated with ibrutinib.",
+    "author": "Sun",
+    "year": "2015",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2015-04-639203",
+    "pmc": "PMC4635117",
+    "id": "26337493",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26337493/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4635117/",
+    "notice": "The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/31265506/"
+  },
+  {
     "title": "Clinical Outcomes and Cost-effectiveness of Primary Prophylaxis of Febrile Neutropenia During Adjuvant Docetaxel and Cyclophosphamide Chemotherapy for Breast Cancer.",
     "author": "Yu",
     "year": "2015",
@@ -4651,6 +4665,18 @@
     "catalog_note": "The cohort comprised 246 distinct older adults contributing 106, 175, 174 and 157 seasonal enrollments. Both 2021 analyses by Verschoor and colleagues use this same study."
   },
   {
+    "title": "Reconstitution of humoral immunity and decreased risk of infections in patients with chronic lymphocytic leukemia treated with Bruton tyrosine kinase inhibitors.",
+    "author": "Pleyer",
+    "year": "2020",
+    "journal": "Leuk Lymphoma",
+    "doi": "10.1080/10428194.2020.1772477",
+    "pmc": "PMC9482427",
+    "id": "32508208",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32508208/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9482427/"
+  },
+  {
     "title": "Measuring the cellular memory B cell response after vaccination in patients after allogeneic stem cell transplantation.",
     "author": "Winkler",
     "year": "2020",
@@ -5299,6 +5325,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Acalabrutinib Versus Ibrutinib in Previously Treated Chronic Lymphocytic Leukemia: Results of the First Randomized Phase III Trial.",
+    "author": "Byrd",
+    "year": "2021",
+    "journal": "J Clin Oncol",
+    "doi": "10.1200/jco.21.01210",
+    "pmc": "PMC8547923",
+    "id": "34310172",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34310172/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547923/"
+  },
+  {
     "title": "Recurrent bacterial infections, but not fungal infections, characterise patients with ELANE-related neutropenia: a French Severe Chronic Neutropenia Registry study.",
     "author": "Rotulo",
     "year": "2021",
@@ -5382,6 +5420,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/34597920/",
     "access": "Article results and figures",
     "catalog_note": "The article describes the Gambian cohort. The study registration also covers Papua New Guinea. The age range on the registration concerns enrollment."
+  },
+  {
+    "title": "Ibrutinib Plus Venetoclax for First-Line Treatment of Chronic Lymphocytic Leukemia: Primary Analysis Results From the Minimal Residual Disease Cohort of the Randomized Phase II CAPTIVATE Study.",
+    "author": "Wierda",
+    "year": "2021",
+    "journal": "J Clin Oncol",
+    "doi": "10.1200/jco.21.00807",
+    "pmc": "PMC8713593",
+    "id": "34618601",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34618601/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8713593/"
   },
   {
     "title": "SARS-CoV-2 Vaccine Induced Atypical Immune Responses in Antibody Defects: Everybody Does their Best.",
@@ -5611,6 +5661,18 @@
     "id": "3513817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/3513817/",
     "access": "Abstract"
+  },
+  {
+    "title": "BTK inhibitors impair humoral and cellular responses to recombinant zoster vaccine in CLL.",
+    "author": "Pleyer",
+    "year": "2022",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2021006574",
+    "pmc": "PMC8941484",
+    "id": "35157769",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35157769/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8941484/"
   },
   {
     "title": "Adaptive NK cells undergo a dynamic modulation in response to human cytomegalovirus and recruit T cells in in vitro migration assays.",
@@ -6408,6 +6470,18 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/30247316/"
   },
   {
+    "title": "Immune restoration with ibrutinib plus venetoclax in first-line chronic lymphocytic leukemia: the phase 2 CAPTIVATE study.",
+    "author": "Moreno",
+    "year": "2023",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2023010236",
+    "pmc": "PMC10506056",
+    "id": "37315225",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37315225/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10506056/"
+  },
+  {
     "title": "Rapid reduction in Staphylococcus aureus in atopic dermatitis subjects following dupilumab treatment.",
     "author": "Simpson",
     "year": "2023",
@@ -6429,6 +6503,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/37362086/",
     "access": "Article and tables",
     "notice": "The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections."
+  },
+  {
+    "title": "Detailed safety profile of acalabrutinib vs ibrutinib in previously treated chronic lymphocytic leukemia in the ELEVATE-RR trial.",
+    "author": "Seymour",
+    "year": "2023",
+    "journal": "Blood",
+    "doi": "10.1182/blood.2022018818",
+    "pmc": "PMC10644206",
+    "id": "37390310",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37390310/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10644206/"
   },
   {
     "title": "Impaired Seroconversion After Severe Acute Respiratory Syndrome Coronavirus 2 mRNA Vaccine in Patients With Thymic Epithelial Tumors.",
@@ -7333,6 +7419,18 @@
     "id": "39998305",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39998305/",
     "access": "Abstract"
+  },
+  {
+    "title": "A 3-week pause versus continued Bruton tyrosine kinase inhibitor use during COVID-19 vaccination in individuals with chronic lymphocytic leukaemia (IMPROVE trial): a randomised, open-label, superiority trial.",
+    "author": "Cook",
+    "year": "2025",
+    "journal": "Lancet Haematol",
+    "doi": "10.1016/s2352-3026(25)00008-0",
+    "pmc": "",
+    "id": "40175001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40175001/",
+    "access": "Article and tables",
+    "reading": "https://ora.ox.ac.uk/objects/uuid%3A21616a9b-677b-49c3-b57d-84799516ccf6/files/szk51vk18c"
   },
   {
     "title": "Infection risk in atopic dermatitis patients treated with biologics and JAK inhibitors: BioDay results.",

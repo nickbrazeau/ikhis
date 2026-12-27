@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 105 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 109 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,7 +24,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [BTK inhibitor treatment in leukemia](#btki) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Residual disease and continued treatment](#cap-leukemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
@@ -32,7 +32,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Prevention and community follow-up
 
-[Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
+[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
 
 ## Course during or after illness
 
@@ -1097,6 +1097,26 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 - NCT01405963 · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
 - NCT04851964 · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory)
 
+<a id="btki"></a>
+### BTK inhibitor treatment in leukemia
+
+People with CLL in two phase 2 series and a separate randomized comparison.
+
+**Comparison** — The series compare periods or groups defined by a later measurement. ELEVATE-RR compares drugs and uses a treated safety population.
+
+**Limits** — The early ibrutinib study recurs in the extension. The two ELEVATE-RR reports also share patients. Count each study population once.
+
+Dictionary · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia)
+
+Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+
+- NIH-IBR · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate)
+- NIH-IBR · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events)
+- NIH-BTK-EXT · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate)
+- NIH-BTK-EXT · [Infections classified by change in serum IgA](EVIDENCE.md#btk-association)
+- ELEVATE-RR · [Grade 3 or higher infections](EVIDENCE.md#elevate-high)
+- ELEVATE-RR · [People affected and events per time exposed](EVIDENCE.md#elevate-density)
+
 <a id="baff-trials"></a>
 ### Belimumab trials in lupus
 
@@ -1300,6 +1320,24 @@ Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival) ·
 - ALPHA-PNH · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
 - APPLY-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway)
 - APPOINT-PNH · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
+
+<a id="cap-leukemia"></a>
+### Residual disease and continued treatment
+
+CAPTIVATE participants who started therapy and smaller subsets that qualified for later assignment.
+
+**Comparison** — Events before assignment use all starters. Later comparisons stay within one response stratum and distinguish existing from new events.
+
+**Limits** — People with complete resolution already had the illness. The separate blood study analyzed a subset of participants.
+
+Dictionary · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Venetoclax](DICTIONARY.md#drug.venetoclax) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia)
+
+Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+
+- CAPTIVATE-MRD · [Infections of grade 3 or higher before randomization](EVIDENCE.md#cap-before)
+- CAPTIVATE-MRD · [Existing or new infections or infestations](EVIDENCE.md#cap-prev)
+- CAPTIVATE-MRD · [New or worsened infections or infestations](EVIDENCE.md#cap-inc)
+- CAPTIVATE-MRD · [Complete resolution of upper respiratory tract infection](EVIDENCE.md#cap-resolve)
 
 <a id="chemotherapy"></a>
 ### Supportive care during chemotherapy for breast cancer
@@ -1678,6 +1716,21 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after in
 
 ## Prevention and community follow-up · Study populations
 
+<a id="improve"></a>
+### Booster vaccination during leukemia treatment
+
+UK participants with established BTK inhibitor use in a vaccination trial.
+
+**Comparison** — Timing was randomized among people on treatment. The primary analysis concerned antibody binding.
+
+**Limits** — Safety follow-up identified a death but cannot estimate a clinical treatment effect from one event.
+
+Dictionary · [COVID-19 vaccination](DICTIONARY.md#pt.covid-vaccine) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia)
+
+Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
+
+- IMPROVE · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
+
 <a id="varicella"></a>
 ### Childhood vaccination against varicella
 
@@ -1928,6 +1981,21 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [E
 - NCT02297542 · [Laboratory-confirmed influenza during four seasons](EVIDENCE.md#four-season-illness)
 - NCT02297542 · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases)
 - NCT02297542 · [Change in granzyme B activity in relation to later influenza](EVIDENCE.md#four-season-granzyme)
+
+<a id="cll-zoster"></a>
+### Shingles vaccination in leukemia
+
+People with chronic lymphocytic leukemia who received a recombinant vaccine.
+
+**Comparison** — A single suspected episode was described before the immune assessment.
+
+**Limits** — There was no virologic confirmation or unvaccinated comparison. The case cannot determine a protective threshold.
+
+Dictionary · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md#pt.recombinant-zoster-vaccine) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia)
+
+Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
+
+- RZV-CLL · [Clinically suspected shingles after vaccination](EVIDENCE.md#rzv-cll-history)
 
 <a id="maternal"></a>
 ### Vaccination in pregnancy and early life

@@ -855,5 +855,61 @@
     "sequence": "The phenotype was measured at day 30. The abstract does not show whether all participants were event-free then.",
     "finding": "The study associated lower central memory measurements with refractory and recurrent CMV.",
     "limit": "This may describe the evolution of an existing episode. It does not establish prediction of the first event."
+  },
+  {
+    "id": "ibr-time",
+    "name": "IgA after a year on ibrutinib",
+    "questions": [
+      "cll-iga"
+    ],
+    "measurement": "ibr-iga",
+    "clinical": "ibr-iga-events",
+    "association": "ibr-iga-events",
+    "timing": "Uncertain order",
+    "sequence": "The laboratory analysis required paired samples and at least one year on therapy. Infection surveillance included early treatment.",
+    "finding": "Patients grouped by their IgA rise had different infection rates.",
+    "limit": "The reported comparison does not set a new time origin at the second sample. It cannot make that result an earlier test for every infection."
+  },
+  {
+    "id": "cap-assignment",
+    "name": "Cell counts after the leukemia response assessment",
+    "questions": [
+      "cll-strata"
+    ],
+    "measurement": "cap-count",
+    "clinical": "cap-inc",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Initial therapy preceded two separate randomizations according to residual disease. Cytometry was reported for a subset.",
+    "finding": "B-cell counts varied after assignment. The clinical table describes new or worsening events during a fixed interval.",
+    "limit": "Clinical denominators differ from those for blood profiles. The investigators do not link the count at cycle 29 to the next infection in each person."
+  },
+  {
+    "id": "rzv-cll-time",
+    "name": "Immune tests after suspected shingles",
+    "questions": [
+      "rzv-cll"
+    ],
+    "measurement": "rzv-cll-cell",
+    "clinical": "rzv-cll-history",
+    "association": "rzv-cll-history",
+    "timing": "Illness before testing",
+    "sequence": "The case occurred two weeks after the second dose. The reported immune classification came three months after that dose.",
+    "finding": "The participant later met one of two immune response definitions.",
+    "limit": "The later test cannot predict the earlier illness. An intervening episode may itself change the test result."
+  },
+  {
+    "id": "improve",
+    "name": "Booster responses in established therapy",
+    "questions": [
+      "improve-booster"
+    ],
+    "measurement": "improve-binding",
+    "clinical": "improve-clinical",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The primary binding assessment was at week three. The reported serious event occurred two months after randomization.",
+    "finding": "The study reported group antibody concentrations and one COVID-19 death.",
+    "limit": "The event followed the scheduled visit, but the article does not relate the individual test result to that event."
   }
 ]

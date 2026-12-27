@@ -1424,3 +1424,27 @@ baff-breadth	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 base-infections	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	As treated after randomization
 bilag-infection	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 bilag-adjusted	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+ibr-iga	Treatment in clinical care	Antibody amount or binding	Blood or serum	-	-	-	-	-
+ibr-blood	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+ibr-rate	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+ibr-iga-events	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Marker-defined groups
+btk-iga	Treatment in clinical care	Antibody amount or binding	Blood or serum	-	-	-	-	-
+btk-count	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+acal-rate	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+btk-association	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Marker-defined groups
+elevate-high	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	As treated after randomization
+elevate-density	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	As treated after randomization
+cap-count	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+cap-mrd	Treatment in clinical care	Response classification	Blood with paired assessment	-	-	-	-	-
+cap-before	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+cap-prev	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
+cap-inc	-	-	Clinical follow-up	Composite or mixed endpoints	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
+cap-resolve	-	-	Clinical follow-up	Recovery or persistent effects	Trial adverse event	Syndrome without specified cause	Course in diagnosed cases	Observational groups
+rzv-cll-antibody	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+rzv-cll-cell	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+rzv-cll-both	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+rzv-cll-history	-	-	Clinical follow-up	Reactivation	Clinical assessment	Viral	Assigned prevention or vaccine	One series or uncontrolled exposure
+improve-binding	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+improve-function	Assigned treatment or comparison	Antibody activity	Blood or serum	-	-	-	-	-
+improve-cells	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
+improve-clinical	-	-	Clinical follow-up	Death or survival	Trial adverse event	Viral	Therapy or care strategy	Randomized regimens or strategies

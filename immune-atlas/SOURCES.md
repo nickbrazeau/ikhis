@@ -33,9 +33,11 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | BLISS-76 | [22275291](#22275291) · [22707609](#22707609) · [22127708](#22127708) |
 | BMT-CTN-0201 | [23075175](#23075175) · [26409243](#26409243) · [31345792](#31345792) · [24982459](#24982459) · [27532508](#27532508) |
 | CADENZA | [35687757](#35687757) · [39091672](#39091672) |
+| CAPTIVATE-MRD | [37315225](#37315225) · [34618601](#34618601) |
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
+| ELEVATE-RR | [34310172](#34310172) · [37390310](#37390310) |
 | ERASMUS-TAC | [38432583](#38432583) · [36353052](#36353052) |
 | FR-SNDS-RSV-2023 | [39998305](#39998305) · [42573985](#42573985) |
 | FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) · [31992846](#31992846) |
@@ -1033,6 +1035,19 @@ J Clin Immunol · [PMID 39470951](https://pubmed.ncbi.nlm.nih.gov/39470951/) · 
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
 
+<a id="34310172"></a>
+### Byrd 2021 · 34310172
+
+**Acalabrutinib Versus Ibrutinib in Previously Treated Chronic Lymphocytic Leukemia: Results of the First Randomized Phase III Trial.**
+
+J Clin Oncol · [PMID 34310172](https://pubmed.ncbi.nlm.nih.gov/34310172/) · [DOI](https://doi.org/10.1200/jco.21.01210) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8547923/) · Article results and figures
+
+- Study · ELEVATE-RR · [Grade 3 or higher infections](EVIDENCE.md#elevate-high)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+- Registered studies · [NCT02477696](#reg-nct02477696)
+
 <a id="21319275"></a>
 ### Bélard 2011 · 21319275
 
@@ -1482,6 +1497,19 @@ Intensive Care Med · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/)
 - Reported setting · United Kingdom
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [NCT02186522](#reg-nct02186522)
+
+<a id="40175001"></a>
+### Cook 2025 · 40175001
+
+**A 3-week pause versus continued Bruton tyrosine kinase inhibitor use during COVID-19 vaccination in individuals with chronic lymphocytic leukaemia (IMPROVE trial): a randomised, open-label, superiority trial.**
+
+Lancet Haematol · [PMID 40175001](https://pubmed.ncbi.nlm.nih.gov/40175001/) · [DOI](https://doi.org/10.1016/s2352-3026%2825%2900008-0) · [Reviewed copy](https://ora.ox.ac.uk/objects/uuid%3A21616a9b-677b-49c3-b57d-84799516ccf6/files/szk51vk18c) · Article and tables
+
+- Study · IMPROVE · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#improve-binding) · [Neutralization against the ancestral B.1 comparator](EVIDENCE.md#improve-function) · [Interferon gamma response to the ancestral antigen panel](EVIDENCE.md#improve-cells) · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [ISRCTN14197181](#reg-isrctn14197181)
 
 <a id="21512577"></a>
 ### Cooper 2011 · 21512577
@@ -5713,6 +5741,18 @@ Clin Infect Dis · [PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) ·
 - PubMed age headings · Aged
 - Registered studies · [NCT04417335](#reg-nct04417335)
 
+<a id="37315225"></a>
+### Moreno 2023 · 37315225
+
+**Immune restoration with ibrutinib plus venetoclax in first-line chronic lymphocytic leukemia: the phase 2 CAPTIVATE study.**
+
+Blood Adv · [PMID 37315225](https://pubmed.ncbi.nlm.nih.gov/37315225/) · [DOI](https://doi.org/10.1182/bloodadvances.2023010236) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10506056/) · Article and tables
+
+- Study · CAPTIVATE-MRD · [Nonmalignant B cells after assignment to continued therapy or placebo](EVIDENCE.md#cap-count) · [Existing or new infections or infestations](EVIDENCE.md#cap-prev) · [New or worsened infections or infestations](EVIDENCE.md#cap-inc) · [Complete resolution of upper respiratory tract infection](EVIDENCE.md#cap-resolve)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT02910583](#reg-nct02910583) · [NCT03462719](#reg-nct03462719) · [NCT01722487](#reg-nct01722487)
+
 <a id="19597002"></a>
 ### Morris 2009 · 19597002
 
@@ -6449,6 +6489,30 @@ Clin Infect Dis · [PMID 29538635](https://pubmed.ncbi.nlm.nih.gov/29538635/) ·
 - Reported setting · Bangladesh
 - PubMed age headings · Adolescent · Adult · Young Adult
 - Registered studies · [NCT01641289](#reg-nct01641289)
+
+<a id="32508208"></a>
+### Pleyer 2020 · 32508208
+
+**Reconstitution of humoral immunity and decreased risk of infections in patients with chronic lymphocytic leukemia treated with Bruton tyrosine kinase inhibitors.**
+
+Leuk Lymphoma · [PMID 32508208](https://pubmed.ncbi.nlm.nih.gov/32508208/) · [DOI](https://doi.org/10.1080/10428194.2020.1772477) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9482427/) · Article and tables
+
+- Study · NIH-BTK-EXT · [IgA changes in two treatment cohorts](EVIDENCE.md#btk-iga) · [Absolute polyclonal B cells and their proportion](EVIDENCE.md#btk-count) · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · [Infections classified by change in serum IgA](EVIDENCE.md#btk-association)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT01500733](#reg-nct01500733) · [NCT02337829](#reg-nct02337829)
+
+<a id="35157769"></a>
+### Pleyer 2022 · 35157769
+
+**BTK inhibitors impair humoral and cellular responses to recombinant zoster vaccine in CLL.**
+
+Blood Adv · [PMID 35157769](https://pubmed.ncbi.nlm.nih.gov/35157769/) · [DOI](https://doi.org/10.1182/bloodadvances.2021006574) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8941484/) · Article and tables
+
+- Study · RZV-CLL · [At least fourfold increase in antibody against glycoprotein E](EVIDENCE.md#rzv-cll-antibody) · [CD4 response with and without antibody response](EVIDENCE.md#rzv-cll-cell) · [Both antibody and cellular criteria met](EVIDENCE.md#rzv-cll-both) · [Clinically suspected shingles after vaccination](EVIDENCE.md#rzv-cll-history)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- Registered studies · [NCT03702231](#reg-nct03702231)
 
 <a id="30459272"></a>
 ### Pogorelyy 2018 · 30459272
@@ -7368,6 +7432,18 @@ Med Oral Patol Oral Cir Bucal · [PMID 31880282](https://pubmed.ncbi.nlm.nih.gov
 - Reported setting · Spain
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="37390310"></a>
+### Seymour 2023 · 37390310
+
+**Detailed safety profile of acalabrutinib vs ibrutinib in previously treated chronic lymphocytic leukemia in the ELEVATE-RR trial.**
+
+Blood · [PMID 37390310](https://pubmed.ncbi.nlm.nih.gov/37390310/) · [DOI](https://doi.org/10.1182/blood.2022018818) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10644206/) · Article and tables
+
+- Study · ELEVATE-RR · [People affected and events per time exposed](EVIDENCE.md#elevate-density)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT02477696](#reg-nct02477696)
+
 <a id="15948899"></a>
 ### Sfikakis 2005 · 15948899
 
@@ -7869,6 +7945,19 @@ J Allergy Clin Immunol · [PMID 22460071](https://pubmed.ncbi.nlm.nih.gov/224600
 - Participant groups · Infants and toddlers (study description)
 - Reported setting · United States
 - PubMed age headings · Pregnancy · Adolescent · Adult · Child · Infant · Infant, Newborn · Young Adult
+
+<a id="26337493"></a>
+### Sun 2015 · 26337493
+
+**Partial reconstitution of humoral immunity and fewer infections in patients with chronic lymphocytic leukemia treated with ibrutinib.**
+
+Blood · [PMID 26337493](https://pubmed.ncbi.nlm.nih.gov/26337493/) · [DOI](https://doi.org/10.1182/blood-2015-04-639203) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4635117/) · Article result excerpt
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
+
+- Study · NIH-IBR · [Relative change in IgA](EVIDENCE.md#ibr-iga) · [Detection and absolute counts of nonmalignant B cells](EVIDENCE.md#ibr-blood) · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events)
+- PubMed age headings · Aged · Aged, 80 and over
+- Registered studies · [NCT01500733](#reg-nct01500733)
 
 <a id="11595993"></a>
 ### Sung 2001 · 11595993
@@ -8650,6 +8739,19 @@ Transplantation · [PMID 30247316](https://pubmed.ncbi.nlm.nih.gov/30247316/) ·
 - Reported setting · Australia
 - PubMed age headings · Aged · Middle Aged
 
+<a id="34618601"></a>
+### Wierda 2021 · 34618601
+
+**Ibrutinib Plus Venetoclax for First-Line Treatment of Chronic Lymphocytic Leukemia: Primary Analysis Results From the Minimal Residual Disease Cohort of the Randomized Phase II CAPTIVATE Study.**
+
+J Clin Oncol · [PMID 34618601](https://pubmed.ncbi.nlm.nih.gov/34618601/) · [DOI](https://doi.org/10.1200/jco.21.00807) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8713593/) · Article results and figures
+
+- Study · CAPTIVATE-MRD · [Confirmed undetectable residual disease](EVIDENCE.md#cap-mrd) · [Infections of grade 3 or higher before randomization](EVIDENCE.md#cap-before)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT02910583](#reg-nct02910583)
+
 <a id="37095249"></a>
 ### Wilkins 2023 · 37095249
 
@@ -9201,6 +9303,12 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 100 Years
 - Registry location summary · United Kingdom and Netherlands
 - Linked reports · [41576971](#41576971)
+
+<a id="reg-isrctn14197181"></a>
+### [ISRCTN14197181](https://www.isrctn.com/ISRCTN14197181) · The impact of pausing BTKi therapy and responsiveness of vaccination in blood cancer patients: A randomised controlled study – the IMPROVE study
+
+- Register · ISRCTN
+- Linked reports · [40175001](#40175001)
 
 <a id="reg-isrctn18256843"></a>
 ### [ISRCTN18256843](https://www.isrctn.com/ISRCTN18256843) · Pulmonary rehabilitation after treatment for tuberculosis
@@ -9813,6 +9921,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [35572992](#35572992)
 
+<a id="reg-nct01500733"></a>
+### [NCT01500733](https://clinicaltrials.gov/study/NCT01500733) · PCI-32765 for Special Cases of Chronic Lymphocytic Leukemia or Small Lymphocytic Lymphoma
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [26337493](#26337493) · [32508208](#32508208)
+
 <a id="reg-nct01548404"></a>
 ### [NCT01548404](https://clinicaltrials.gov/study/NCT01548404) · Study of Dupilumab in Adult Patients With Extrinsic Moderate-to-Severe Atopic Dermatitis
 
@@ -9876,6 +9992,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [38279368](#38279368)
+
+<a id="reg-nct01722487"></a>
+### [NCT01722487](https://clinicaltrials.gov/study/NCT01722487) · Open-label Phase 3 BTK Inhibitor Ibrutinib vs Chlorambucil Patients 65 Years or Older With Treatment-naive CLL or SLL
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 65 Years
+- Registry location summary · Multi-country
+- Linked reports · [37315225](#37315225)
 
 <a id="reg-nct01739361"></a>
 ### [NCT01739361](https://clinicaltrials.gov/study/NCT01739361) · Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis
@@ -10146,6 +10270,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156)
 
+<a id="reg-nct02337829"></a>
+### [NCT02337829](https://clinicaltrials.gov/study/NCT02337829) · Acalabrutinib in Patients With Relapsed/Refractory and Treatment naïve Deletion 17p CLL/SLL
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [32508208](#32508208)
+
 <a id="reg-nct02347176"></a>
 ### [NCT02347176](https://clinicaltrials.gov/study/NCT02347176) · Phase 2 Study to Evaluate the Efficacy and Safety of Tralokinumab in Adults With Atopic Dermatitis
 
@@ -10177,6 +10309,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 0 Years – 100 Years
 - Registry location summary · Multi-country
 - Linked reports · [42525896](#42525896)
+
+<a id="reg-nct02477696"></a>
+### [NCT02477696](https://clinicaltrials.gov/study/NCT02477696) · Study of Acalabrutinib (ACP-196) Versus Ibrutinib in Previously Treated Participants With High Risk Chronic Lymphocytic Leukemia (CLL)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [34310172](#34310172) · [37390310](#37390310)
 
 <a id="reg-nct02497469"></a>
 ### [NCT02497469](https://clinicaltrials.gov/study/NCT02497469) · An Efficacy and Safety Study of Vedolizumab Intravenous (IV) Compared to Adalimumab Subcutaneous (SC) in Participants With Ulcerative Colitis
@@ -10296,6 +10436,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 365 Days
 - Registry location summary · Multi-country
 - Linked reports · [37095249](#37095249)
+
+<a id="reg-nct02910583"></a>
+### [NCT02910583](https://clinicaltrials.gov/study/NCT02910583) · Ibrutinib Plus Venetoclax in Subjects With Treatment-naive Chronic Lymphocytic Leukemia /Small Lymphocytic Lymphoma (CLL/SLL)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 70 Years
+- Registry location summary · Multi-country
+- Linked reports · [34618601](#34618601) · [37315225](#37315225)
 
 <a id="reg-nct02913261"></a>
 ### [NCT02913261](https://clinicaltrials.gov/study/NCT02913261) · Safety and Efficacy of Ruxolitinib Versus Best Available Therapy in Patients With Corticosteroid-refractory Acute Graft vs. Host Disease After Allogeneic Stem Cell Transplantation
@@ -10489,6 +10637,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [41321121](#41321121)
 
+<a id="reg-nct03462719"></a>
+### [NCT03462719](https://clinicaltrials.gov/study/NCT03462719) · A Study of the Combination of Ibrutinib Plus Venetoclax Versus Chlorambucil Plus Obinutuzumab for the First-line Treatment of Participants With Chronic Lymphocytic Leukemia (CLL)/Small Lymphocytic Lymphoma (SLL)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [37315225](#37315225)
+
 <a id="reg-nct03464136"></a>
 ### [NCT03464136](https://clinicaltrials.gov/study/NCT03464136) · Safety and Efficacy of Adalimumab Versus Ustekinumab for One Year
 
@@ -10568,6 +10724,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [37584344](#37584344)
+
+<a id="reg-nct03702231"></a>
+### [NCT03702231](https://clinicaltrials.gov/study/NCT03702231) · Response to the SHINGRIX Varicella Zoster Virus (VZV) Vaccine in Chronic Lymphocytic Leukemia (CLL) and CLL Treated With Bruton's Tyrosine Kinase Inhibitor (BTK-I)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 99 Years
+- Registry location summary · United States
+- Linked reports · [35157769](#35157769)
 
 <a id="reg-nct03765073"></a>
 ### [NCT03765073](https://clinicaltrials.gov/study/NCT03765073) · Trial To Evaluate The Safety, Tolerability, And Immunogenicity Of A Multivalent Group B Streptococcus Vaccine In Healthy Nonpregnant Women And Pregnant Women And Their Infants

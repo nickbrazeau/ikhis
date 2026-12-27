@@ -341,6 +341,16 @@
     "clinical_role": "Direct comparison"
   },
   {
+    "id": "drug.acalabrutinib",
+    "group": "Drugs acting within cells",
+    "note": "The two early IgA cohorts differ in previous therapy and length of follow-up. Use ELEVATE-RR for the direct clinical comparison.",
+    "reference_row": 180,
+    "host": "btk-iga",
+    "host_role": "Treated series",
+    "clinical": "elevate-high",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.azacitidine",
     "group": "Drugs acting within cells",
     "note": "Follow-up hemoglobin was available for a subset. The clinical report counts treatment courses, and the same person could receive other therapies for VEXAS.",
@@ -394,6 +404,16 @@
     "host": "baby-change",
     "host_role": "Direct comparison",
     "clinical": "baby-sepsis",
+    "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.ibrutinib",
+    "group": "Drugs acting within cells",
+    "note": "Paired IgA responses were selected by time on treatment. The randomized drug comparison reported infections in its safety groups. These are different trials.",
+    "reference_row": 181,
+    "host": "ibr-iga",
+    "host_role": "Treated series",
+    "clinical": "elevate-high",
     "clinical_role": "Direct comparison"
   },
   {
@@ -489,6 +509,16 @@
     "host_role": "Direct comparison",
     "clinical": "ad-bioday",
     "clinical_role": "Direct comparison"
+  },
+  {
+    "id": "drug.venetoclax",
+    "group": "Drugs acting within cells",
+    "note": "In CAPTIVATE, both groups with confirmed response had first received the combination. Their later comparison concerned continued ibrutinib versus placebo. The cell profiles also cover the other response stratum.",
+    "reference_row": 167,
+    "host": "cap-count",
+    "host_role": "Regimen comparison",
+    "clinical": "cap-inc",
+    "clinical_role": "Shared background"
   },
   {
     "id": "drug.dexamethasone",

@@ -1092,5 +1092,31 @@
       "base-infections",
       "bliss-igg"
     ]
+  },
+  {
+    "id": "cap-counting",
+    "name": "Ongoing, new and resolved infections",
+    "entry": "cll-strata",
+    "start": "Why does the same trial give different counts for one interval?",
+    "reading": "The prevalence table carries existing infections forward. The other table needs onset or worsening. A third uses only people who developed a particular illness. Compare these groups with the smaller cytometry subset.",
+    "observations": [
+      "cap-prev",
+      "cap-inc",
+      "cap-resolve",
+      "cap-count"
+    ]
+  },
+  {
+    "id": "iga-time",
+    "name": "Infection before the one-year blood test",
+    "entry": "cll-iga",
+    "start": "Did the one-year blood test precede every infection?",
+    "reading": "The early rates describe the first six months. An association defined by the change at one year can include time before the response was known.",
+    "observations": [
+      "ibr-rate",
+      "ibr-iga",
+      "ibr-iga-events",
+      "btk-association"
+    ]
   }
 ]

@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-256 questions across 12 families · 1425 observations · 743 source records · 1054 terms
+261 questions across 12 families · 1449 observations · 751 source records · 1062 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 743 source records, 235 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 751 source records, 235 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Normal B cells during leukemia treatment](#cll-recovery) · [Recovery after a second treatment assignment](#cll-strata) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Water loss, skin RNA and treated infections](#skin-il13) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Bronchial inflammation and epithelial integrity](#airway-cells) · [Airway signals, asthma attacks and respiratory illness](#airway-attacks) · [Airflow early and late in an allergic response](#allergen-time) · [Peak symptoms and the full response](#nasal-time) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -22,8 +22,8 @@ Of the 743 source records, 235 rely on abstracts alone. Shared study populations
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Counting helper cells and testing their function](#follicle-help) · [Which B cells change during BAFF inhibition?](#baff-subsets) · [Tracking T-cell clones](#tracking-clones) · [A changing repertoire in blood and tissue](#prostate-clones) · [Class switching and selection](#switch-selection) · [Antibody class and sequence diversity](#switch-diversity) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Dying cells in the alveolar space](#alveolar-uptake) · [Macrophage measurements across compartments](#airway-uptake) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Red cell survival beyond a serum marker](#red-survival) · [Complement on red cells during add-on treatment](#add-on-complement) · [Observed and estimated responses in PNH](#pnh-response) · [Complement consumption and recovery](#cad-pathway) · [Activity after ingestion](#after-engulfment) · [Mixed neutrophil populations and clinical history](#carrier-function) · [Functional recovery after cell therapy](#oxidative-recovery) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Counting cells before and after a CMV episode](#nk-cmv-order) · [First detection, persistence and immune recovery](#cmv-central-memory) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell numbers and antibody-dependent killing](#myeloma-nk) · [Reconstructing a pooled myeloma analysis](#myeloma-pool) · [Response to regimens sharing a therapeutic antibody](#myeloma-isatuximab) · [Antibody engagement, marrow recovery and clinical exposure](#myeloma-slamf7) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [One cell therapy trial, three reports](#carnk-followup) · [Tracking treatment and patient response](#carnk-denominators) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [Pretransplant function and later antigen binding](#liver-polyfunction) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Existing antibody and a new vaccine response](#baff-vaccine) · [Serious infections in lupus trials and clinical care](#baff-safety) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
-| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Antibody recovery and overlapping illness](#cll-iga) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Existing antibody and a new vaccine response](#baff-vaccine) · [Serious infections in lupus trials and clinical care](#baff-safety) · [Two vaccine probes during treatment](#tralo-vaccines) · [Two vaccine probes during IL-6 receptor treatment](#visara) · [Starting treatment and interrupting treatment](#jak-timing) · [Which definition makes someone a responder?](#jak-responses) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Vaccine responses after kidney transplantation](#graft-antibodies) · [Who responded, who was treated and who died?](#graft-response-outcomes) · [Antibodies against the graft](#transplant-dsa) · [One trial, several CMV definitions](#transplant-reporting) · [Detection and injury in the graft](#bk-organ) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [Normal plasma cells and vaccination during treatment](#myeloma-vaccines) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Two measures of recall in leukemia](#rzv-cll) · [A randomized comparison among treated patients](#improve-booster) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Vaccine responses after an organ transplant](#organ-flu) · [When does the booster comparison start?](#organ-booster) · [Antibody breadth during maintenance treatment](#maintenance-vaccine) · [A cell count, a first response and recall](#transplant-probes) · [A treatment name across three transplant studies](#graft-regimen) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Recall in 22q11.2 deletion syndrome](#deletion-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Clinical and endoscopic remission in Crohn’s disease](#crohn-therapy) · [What counts as mucosal healing?](#crohn-monitoring) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Measures of response in primary HLH](#hlh-activation) · [Control of acute graft-versus-host disease](#acute-gvhd) · [Whose assessment, and which visit?](#chronic-gvhd) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Different signs of improvement in arthritis](#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Cell changes and cancer treatment courses](#checkpoint-courses) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Regaining the sense of smell](#nasal-course) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
@@ -430,6 +430,58 @@ Shared study labels · MS-CULL-AUTO
 Dictionary · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Recent thymic emigrant phenotype](DICTIONARY.md#read.rte) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms)
 
 Related questions · [New T cells and survival](#thymus-replacement) · [Tracking T-cell clones](#tracking-clones) · [Cell turnover](#cell-turnover) · [Revaccination after transplantation](#post-transplant-recall)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="cll-recovery"></a>
+### Normal B cells during leukemia treatment
+
+**Does an increasing proportion of nonmalignant B cells establish recovery of their numbers?**
+
+**HOST** — The initial series described a larger proportion of normal cells, but most counts remained low. Extended observation found low absolute polyclonal counts with either drug even as serum IgA rose.
+
+Evidence · [Detection and absolute counts of nonmalignant B cells](EVIDENCE.md#ibr-blood) · [Relative change in IgA](EVIDENCE.md#ibr-iga) · [Absolute polyclonal B cells and their proportion](EVIDENCE.md#btk-count) · [IgA changes in two treatment cohorts](EVIDENCE.md#btk-iga)
+
+**PATHOGEN** — In both treatment series, infections were more frequent per unit of time early than later. A separate randomized comparison reported similar proportions experiencing high-grade infection with the two agents.
+
+Evidence · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · [Grade 3 or higher infections](EVIDENCE.md#elevate-high) · [People affected and events per time exposed](EVIDENCE.md#elevate-density)
+
+Shared study labels · NIH-BTK-EXT · NIH-IBR
+
+**Shared cohort** — The denominator for a cell proportion includes the malignant population. A reduction in that population can raise the relative share of normal cells without expanding their numbers. Serum antibody follows its own time course.
+
+**Limits** — The longer study includes the first trial and uses different subsets. The randomized comparison was separate. Differences over time in a treated cohort do not estimate the outcome without treatment.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Bruton tyrosine kinase](DICTIONARY.md#mol.btk) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Nonmalignant B-cell count](DICTIONARY.md#read.polyclonal)
+
+Related questions · [Antibody recovery and overlapping illness](#cll-iga) · [Recovery after a second treatment assignment](#cll-strata) · [Starting and continuing replacement](#cll-cycles)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="cll-strata"></a>
+### Recovery after a second treatment assignment
+
+**Which counts can be compared after a shared course of leukemia treatment?**
+
+**HOST** — After initial treatment, the group with a confirmed response entered a placebo versus continued treatment comparison. Among those profiled, the median nonmalignant B-cell count reached the healthy reference group’s range after treatment ended.
+
+Evidence · [Confirmed undetectable residual disease](EVIDENCE.md#cap-mrd) · [Nonmalignant B cells after assignment to continued therapy or placebo](EVIDENCE.md#cap-count)
+
+**PATHOGEN** — The initial safety population had 164 people. Later tables compare smaller groups, with separate counts for any event, onset or worsening, and resolution among cases.
+
+Evidence · [Infections of grade 3 or higher before randomization](EVIDENCE.md#cap-before) · [Existing or new infections or infestations](EVIDENCE.md#cap-prev) · [New or worsened infections or infestations](EVIDENCE.md#cap-inc) · [Complete resolution of upper respiratory tract infection](EVIDENCE.md#cap-resolve)
+
+Shared study labels · CAPTIVATE-MRD
+
+Follow-up · [Cell counts after the leukemia response assessment](FOLLOWUP.md#cap-assignment)
+
+**Shared trial** — Two selections matter. Residual disease determines which treatments can be compared, then specimen availability determines who contributes a cell measurement. The clinical tables answer questions for a larger group.
+
+**Limits** — The assays covered 79 participants. No table connects a given person’s count to later illness. Placebo participants had already received active therapy.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Nonmalignant B-cell count](DICTIONARY.md#read.polyclonal) · [Measurable residual disease](DICTIONARY.md#read.mrd) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Venetoclax](DICTIONARY.md#drug.venetoclax) · [Period prevalence](DICTIONARY.md#design.period-prevalence)
+
+Related questions · [Normal B cells during leukemia treatment](#cll-recovery) · [Antibody recovery and overlapping illness](#cll-iga) · [Starting and continuing replacement](#cll-cycles)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -2595,7 +2647,7 @@ Shared study labels · BEL-PHASE2 · BLISS-76
 
 Dictionary · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [B-cell activating factor](DICTIONARY.md#mol.baff) · [Belimumab](DICTIONARY.md#drug.belimumab) · [Naive B cell](DICTIONARY.md#cell.naive-b) · [Transitional B cell](DICTIONARY.md#cell.transitional-b) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
-Related questions · [Counting helper cells and testing their function](#follicle-help) · [Existing antibody and a new vaccine response](#baff-vaccine) · [Serious infections in lupus trials and clinical care](#baff-safety)
+Related questions · [Counting helper cells and testing their function](#follicle-help) · [Existing antibody and a new vaccine response](#baff-vaccine) · [Serious infections in lupus trials and clinical care](#baff-safety) · [Normal B cells during leukemia treatment](#cll-recovery)
 
 [Back to Selection](#f06) · [All questions](ATLAS.md)
 
@@ -4201,7 +4253,34 @@ Shared study labels · MGB-RPDR-CLL-NHL
 
 Dictionary · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Treatment choice after illness](DICTIONARY.md#design.treatment-selection) · [Regression to the mean](DICTIONARY.md#design.regression-mean)
 
-Related questions · [Replacement antibodies](#replacement) · [Replacement in myeloma](#myeloma-replacement) · [Episodes, people and observation time](#replacement-endpoints)
+Related questions · [Replacement antibodies](#replacement) · [Replacement in myeloma](#myeloma-replacement) · [Episodes, people and observation time](#replacement-endpoints) · [Antibody recovery and overlapping illness](#cll-iga)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="cll-iga"></a>
+### Antibody recovery and overlapping illness
+
+**Can an IgA change defined at month 12 anticipate all infections during treatment?**
+
+**HOST** — Both clinical series found a rise in serum IgA. The original 12-month analysis used paired samples from 43 people in a clinical group of 84.
+
+Evidence · [Relative change in IgA](EVIDENCE.md#ibr-iga) · [IgA changes in two treatment cohorts](EVIDENCE.md#btk-iga)
+
+**PATHOGEN** — A larger rise was associated with fewer infections in the original analysis and its extension. Both studies describe a substantial burden in the first six months.
+
+Evidence · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · [Recurrent infections by IgA change at one year](EVIDENCE.md#ibr-iga-events) · [Infection episodes in the acalabrutinib cohort](EVIDENCE.md#acal-rate) · [Infections classified by change in serum IgA](EVIDENCE.md#btk-association)
+
+Shared study labels · NIH-BTK-EXT · NIH-IBR
+
+Follow-up · [IgA after a year on ibrutinib](FOLLOWUP.md#ibr-time)
+
+**Shared cohort** — A measurement defined by a year of treatment cannot precede an episode in the first six months. The association describes groups with different courses during therapy.
+
+**Limits** — The reports overlap and do not establish that every event followed the second sample. A prospective estimate would need a later risk period and a denominator limited to those still under observation at that time.
+
+Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Measurement after an event](DICTIONARY.md#design.reverse-time)
+
+Related questions · [Normal B cells during leukemia treatment](#cll-recovery) · [Starting and continuing replacement](#cll-cycles) · [Recovery after a second treatment assignment](#cll-strata)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -5306,7 +5385,61 @@ Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata) · [Cellul
 
 Dictionary · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Subclinical reactivation (detection only)](DICTIONARY.md#ev.subclinical-reactivation) · [Lymphocyte proliferation stimulation index](DICTIONARY.md#hm.t-cell-proliferation-index) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
-Related questions · [Vaccine effect and immune markers](#zoster-comparisons) · [Recall after transplantation](#zoster-recall) · [Revaccination after transplantation](#post-transplant-recall)
+Related questions · [Vaccine effect and immune markers](#zoster-comparisons) · [Recall after transplantation](#zoster-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Two measures of recall in leukemia](#rzv-cll)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="rzv-cll"></a>
+### Two measures of recall in leukemia
+
+**If antibody does not rise fourfold, is a vaccine response absent?**
+
+**HOST** — Sixteen of 41 people who missed the antibody threshold had a qualifying cellular response. The two tests were available together in 96 of the 116 people evaluated for safety.
+
+Evidence · [At least fourfold increase in antibody against glycoprotein E](EVIDENCE.md#rzv-cll-antibody) · [CD4 response with and without antibody response](EVIDENCE.md#rzv-cll-cell) · [Both antibody and cellular criteria met](EVIDENCE.md#rzv-cll-both)
+
+**PATHOGEN** — One person had suspected shingles after vaccination but before immune testing. The later blood tests disagreed in the other direction, with an antibody response only.
+
+Evidence · [Clinically suspected shingles after vaccination](EVIDENCE.md#rzv-cll-history)
+
+Shared study labels · RZV-CLL
+
+Follow-up · [Immune tests after suspected shingles](FOLLOWUP.md#rzv-cll-time)
+
+**Shared cohort** — An antibody-only threshold misses some cellular responses. A joint endpoint answers a stricter question and requires data on both tests.
+
+**Limits** — The comparison by treatment history was observational. A single unconfirmed case before testing cannot establish which assay is more informative for later clinical protection.
+
+Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md#pt.recombinant-zoster-vaccine) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib)
+
+Related questions · [Timing of reactivation](#zoster-order) · [Recall after transplantation](#zoster-recall) · [Normal B cells during leukemia treatment](#cll-recovery) · [A randomized comparison among treated patients](#improve-booster)
+
+[Back to Memory](#f10) · [All questions](ATLAS.md)
+
+<a id="improve-booster"></a>
+### A randomized comparison among treated patients
+
+**Does the timing comparison tell us the effect of ever receiving treatment?**
+
+**HOST** — In previously treated patients, the trial found no clear difference in binding antibody, neutralization or cellular response by assigned strategy. The baseline antibody concentrations differed even after randomization.
+
+Evidence · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#improve-binding) · [Neutralization against the ancestral B.1 comparator](EVIDENCE.md#improve-function) · [Interferon gamma response to the ancestral antigen panel](EVIDENCE.md#improve-cells)
+
+**PATHOGEN** — One COVID-19 death occurred during follow-up. The report does not compare all infections or connect the individual’s test results to that outcome.
+
+Evidence · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
+
+Shared study labels · IMPROVE
+
+Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
+
+**Shared trial** — Randomizing a short change during established therapy addresses timing. Comparing people who have or have never received leukemia treatment addresses treatment history, with differences in the underlying disease.
+
+**Limits** — The confidence intervals allow differences in both directions. This trial used a different vaccine and population from the shingles cohort, and tested no untreated control.
+
+Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [COVID-19 vaccination](DICTIONARY.md#pt.covid-vaccine) · [Ibrutinib](DICTIONARY.md#drug.ibrutinib) · [Acalabrutinib](DICTIONARY.md#drug.acalabrutinib) · [Geometric mean titer ratio](DICTIONARY.md#design.gmt-ratio)
+
+Related questions · [Two measures of recall in leukemia](#rzv-cll) · [Timing of reactivation](#zoster-order) · [Normal B cells during leukemia treatment](#cll-recovery)
 
 [Back to Memory](#f10) · [All questions](ATLAS.md)
 

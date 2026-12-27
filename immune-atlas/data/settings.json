@@ -1122,6 +1122,27 @@
     "limit": "Airway symptoms can reflect the underlying condition. The trials used different reporting periods and case definitions. The pooled analysis reuses NAVIGATOR participants."
   },
   {
+    "id": "btki",
+    "name": "BTK inhibitor treatment in leukemia",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "ibr-rate",
+      "ibr-iga-events",
+      "acal-rate",
+      "btk-association",
+      "elevate-high",
+      "elevate-density"
+    ],
+    "terms": [
+      "drug.ibrutinib",
+      "drug.acalabrutinib",
+      "is.chronic-lymphocytic-leukaemia"
+    ],
+    "who": "People with CLL in two phase 2 series and a separate randomized comparison.",
+    "comparison": "The series compare periods or groups defined by a later measurement. ELEVATE-RR compares drugs and uses a treated safety population.",
+    "limit": "The early ibrutinib study recurs in the extension. The two ELEVATE-RR reports also share patients. Count each study population once."
+  },
+  {
     "id": "baff-trials",
     "name": "Belimumab trials in lupus",
     "group": "Immune-directed treatment",
@@ -1340,6 +1361,25 @@
     "who": "The controlled periods in these trials enrolled people with residual anemia during C5 treatment. A separate series began treatment without previous complement inhibitors.",
     "comparison": "Separate the randomized period, extension and pooled exposed population. Each safety term counts people within its own window.",
     "limit": "Follow-up length and prior therapy differ. Events selected from safety tables are examples and cannot rank treatments."
+  },
+  {
+    "id": "cap-leukemia",
+    "name": "Residual disease and continued treatment",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "cap-before",
+      "cap-prev",
+      "cap-inc",
+      "cap-resolve"
+    ],
+    "terms": [
+      "drug.ibrutinib",
+      "drug.venetoclax",
+      "is.chronic-lymphocytic-leukaemia"
+    ],
+    "who": "CAPTIVATE participants who started therapy and smaller subsets that qualified for later assignment.",
+    "comparison": "Events before assignment use all starters. Later comparisons stay within one response stratum and distinguish existing from new events.",
+    "limit": "People with complete resolution already had the illness. The separate blood study analyzed a subset of participants."
   },
   {
     "id": "chemotherapy",
@@ -1737,6 +1777,21 @@
     "limit": "Injury severity, early mortality and discharge affect who remains. The two reports of 36 people may share participants. A later sample cannot substitute for an admission result."
   },
   {
+    "id": "improve",
+    "name": "Booster vaccination during leukemia treatment",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "improve-clinical"
+    ],
+    "terms": [
+      "pt.covid-vaccine",
+      "is.chronic-lymphocytic-leukaemia"
+    ],
+    "who": "UK participants with established BTK inhibitor use in a vaccination trial.",
+    "comparison": "Timing was randomized among people on treatment. The primary analysis concerned antibody binding.",
+    "limit": "Safety follow-up identified a death but cannot estimate a clinical treatment effect from one event."
+  },
+  {
     "id": "varicella",
     "name": "Childhood vaccination against varicella",
     "group": "Prevention and community follow-up",
@@ -1985,6 +2040,21 @@
     "who": "Children and older adults entered different vaccination studies. Some individuals participated in more than one season.",
     "comparison": "Compare children within their assigned formulation groups. In older adults, distinguish the randomized vaccine comparison from analyses of later illness by a measured response.",
     "limit": "A seasonal enrollment can represent a returning participant. All-cause pneumonia, laboratory-confirmed influenza and immune measurements in a selected substudy must retain their own denominators."
+  },
+  {
+    "id": "cll-zoster",
+    "name": "Shingles vaccination in leukemia",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "rzv-cll-history"
+    ],
+    "terms": [
+      "pt.recombinant-zoster-vaccine",
+      "is.chronic-lymphocytic-leukaemia"
+    ],
+    "who": "People with chronic lymphocytic leukemia who received a recombinant vaccine.",
+    "comparison": "A single suspected episode was described before the immune assessment.",
+    "limit": "There was no virologic confirmation or unvaccinated comparison. The case cannot determine a protective threshold."
   },
   {
     "id": "maternal",

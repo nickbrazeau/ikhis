@@ -278,7 +278,7 @@ def validate_context(data, entries, obs, sources, terms):
 
 
 FOLLOWUP = ("Earlier measurement", "Updated measurement", "Among later cases")
-LIMITS = ("Uncertain order", "Group results only")
+LIMITS = ("Illness before testing", "Uncertain order", "Group results only")
 
 
 def followup_index(data):
@@ -518,7 +518,8 @@ def collection():
                 registrations=regs, review=curated("review"), followup=curated("followup"),
                 settings=curated("settings"), disorders=curated("disorders"),
                 interventions=curated("interventions"),
-                edition=curated("edition"), families=families(), entries=curated("entries"),
+                edition=dict(curated("edition"), earlier=list(FOLLOWUP)),
+                families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
 
@@ -1279,7 +1280,7 @@ def followup_md(data, questions, obs):
     total = sum(r["timing"] in FOLLOWUP for r in rows)
     out += [f"These {len(rows)} comparisons trace who was measured and who contributed an event. "
             f"In {total}, an earlier measurement is related to a later outcome in the same people. "
-            "Others show where the order or linkage is unresolved. One study can contribute several "
+            "Others show earlier illness or limits of timing and linkage. One study can contribute several "
             "comparisons. This guide counts comparisons, not independent cohorts.", "",
             "The association link identifies the result that reports the relationship. The accompanying "
             "record can describe the larger study population. The date of detection may follow the start "

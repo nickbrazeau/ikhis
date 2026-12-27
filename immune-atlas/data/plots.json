@@ -981,5 +981,38 @@
       "3.75",
       "4.10"
     ]
+  },
+  "rzv-cll-antibody": {
+    "label": "Antibody response (%)",
+    "groups": [
+      "Untreated",
+      "BTK inhibitor"
+    ],
+    "values": [
+      "76.8",
+      "40.0"
+    ]
+  },
+  "rzv-cll-cell": {
+    "label": "Cellular response (%)",
+    "groups": [
+      "Untreated",
+      "BTK inhibitor"
+    ],
+    "values": [
+      "70.0",
+      "41.3"
+    ]
+  },
+  "rzv-cll-both": {
+    "label": "Both criteria (%)",
+    "groups": [
+      "Untreated",
+      "BTK inhibitor"
+    ],
+    "values": [
+      "58.0",
+      "19.6"
+    ]
   }
 }
