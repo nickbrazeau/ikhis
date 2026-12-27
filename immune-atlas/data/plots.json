@@ -636,5 +636,16 @@
       "0.9",
       "9.2"
     ]
+  },
+  "reims-fold": {
+    "label": "Met the response criterion · %",
+    "groups": [
+      "Binding",
+      "Functional"
+    ],
+    "values": [
+      "35.7",
+      "10.7"
+    ]
   }
 }

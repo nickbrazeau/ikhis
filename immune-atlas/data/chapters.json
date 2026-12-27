@@ -714,6 +714,15 @@
           "varicella-phase-b",
           "varicella-marker"
         ]
+      },
+      {
+        "heading": "Which clock starts the comparison?",
+        "text": "Among people starting replacement, recorded infections were less frequent after the first treatment. In another registry, serious admissions were more frequent during treatment than during breaks. The timing of illness affects which people start treatment and which continue. The two estimates address different decisions.",
+        "observations": [
+          "cll-serum",
+          "cll-before-after",
+          "cll-periods"
+        ]
       }
     ]
   },

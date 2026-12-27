@@ -399,5 +399,31 @@
       "zoe-serious",
       "zoe-antibody-age"
     ]
+  },
+  {
+    "id": "replacement-periods",
+    "name": "Infection admissions during antibody replacement",
+    "entry": "cll-cycles",
+    "start": "Start with the time periods in which hospital admissions were counted, then compare the smaller study of people starting treatment.",
+    "reading": "An infection can trigger the decision to continue therapy. Look at who stopped and when the study clock began before relating the observed difference to measured IgG.",
+    "observations": [
+      "cll-periods",
+      "cll-before-after",
+      "cll-serum",
+      "P05-P7"
+    ]
+  },
+  {
+    "id": "replacement-testing",
+    "name": "Respiratory episodes despite detectable antibody",
+    "entry": "antibody-function",
+    "start": "The household series records episodes. In a separate cohort, the same blood samples were assessed by binding and functional tests.",
+    "reading": "A high starting value can leave little room for a rise. The laboratory criteria describe the samples tested. The household series cannot say which people would have met them.",
+    "observations": [
+      "turku-respiratory",
+      "reims-threshold",
+      "reims-fold",
+      "vienna-new"
+    ]
   }
 ]

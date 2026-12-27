@@ -291,9 +291,9 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 11 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 111 | 8 | 21 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 118 | 9 | 21 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 13 | 44 | 8 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 13 | 45 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 54 | 21 | 6 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
@@ -359,7 +359,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Red blood cell](DICTIONARY.md#cell.red) | 6 | 0 | 0 |
 | [Regulatory T cell](DICTIONARY.md#cell.treg) | 7 | 2 | 4 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
-| [T cell](DICTIONARY.md#cell.t) | 11 | 2 | 7 |
+| [T cell](DICTIONARY.md#cell.t) | 12 | 2 | 7 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |
 | [Thymocyte](DICTIONARY.md#cell.thymocyte) | 0 | 0 | 1 |
 | [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) | 5 | 0 | 3 |

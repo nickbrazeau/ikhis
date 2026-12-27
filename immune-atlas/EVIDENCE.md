@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-413 HOST · 354 PATHOGEN · 80 CONTEXT
+420 HOST · 365 PATHOGEN · 81 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -172,7 +172,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 
 Prior full-text extraction · Eijkhout Table 4, p 170, month 9, total IgG
 
-Questions · [Replacement antibodies](ATLAS.md#replacement)
+Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#p05-h1)
 
@@ -778,7 +778,7 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
 Abstract · Abstract, results
 
-Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibody concentration and function](ATLAS.md#antibody-function) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-blasts)
 
@@ -8430,6 +8430,146 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-clones)
 
+<a id="pad-serology"></a>
+### pad-serology · New binding antibodies after vaccination
+
+**7/34 with common variable immunodeficiency developed both measured spike-specific antibody classes and one more developed IgG alone. No new spike or receptor-binding domain antibodies were detected in the six with X-linked disease.** In the X-linked group, the median spike IgG optical density ratio was 0.15 before and 0.12 after. No interval for the responder count.
+
+- Before-and-after vaccination study in diagnostic groups · Adults with primary antibody deficiency receiving replacement and healthy comparators in Rome and Naples · Serum
+- Index · Inborn antibody deficiency · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Responses by diagnosis after an mRNA vaccine
+- Denominator — 34 previously uninfected patients with common variable immunodeficiency, 6 with X-linked agammaglobulinemia and 28 controls
+- Window — Before vaccination and one week after the second dose
+- Limits — An early negative blood result does not describe the cellular response. The small groups and timing limit comparisons of durability.
+
+[Salinas 2021](SOURCES.md#34669144) · ROME-NAPLES-PAD · [PMID 34669144](https://pubmed.ncbi.nlm.nih.gov/34669144/)
+
+Article and tables · Patient groups and Results, antibody responses in previously uninfected participants
+
+Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
+
+[Measurement index and dictionary terms](MEASURES.md#pad-serology)
+
+<a id="pad-cellular"></a>
+### pad-cellular · Vaccine-specific T-cell responses in antibody deficiency
+
+**5 of 6 with X-linked disease had a specific cellular response. The median increased from 37.5 to 152.5 spots per million cells. The abstract describes an impaired response in 30% with common variable immunodeficiency.** Paired comparison in X-linked disease P = .041. No exact numerator accompanies the 30% summary.
+
+- Before-and-after vaccination study in diagnostic groups · Adults with primary antibody deficiency receiving replacement and healthy comparators in Rome and Naples · Blood mononuclear cells
+- Index · Inborn antibody deficiency · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Before vs after an mRNA vaccine, separately by diagnosis
+- Denominator — Cellular studies in 26 with common variable immunodeficiency, 6 with X-linked disease and 28 controls
+- Window — Before vaccination and one week after the second dose
+- Limits — The cellular group is smaller than the serology group. The authors’ qualitative classification cannot be reconstructed from the group mean or median.
+
+[Salinas 2021](SOURCES.md#34669144) · ROME-NAPLES-PAD · [PMID 34669144](https://pubmed.ncbi.nlm.nih.gov/34669144/)
+
+Article and tables · Table of immune responses and Results, cellular response. Abstract for the 30% summary.
+
+Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
+
+[Measurement index and dictionary terms](MEASURES.md#pad-cellular)
+
+<a id="reims-threshold"></a>
+### reims-threshold · Binding and functional antibody thresholds across pneumococcal types
+
+**14/29 vs 1/29 met the respective thresholds at baseline and 20/28 vs 8/28 at one month.** The paper provides counts without intervals for these comparisons.
+
+- Prospective vaccine study with two laboratory readouts · Adults with common variable immunodeficiency or IgG subclass deficiency at one French center · Serum
+- Index · Inborn antibody deficiency · Vaccine probe · Multiple readouts · Blood or serum
+- Comparison — Binding concentration vs functional activity after conjugate vaccination
+- Denominator — 29 at baseline, 28 at one month. Twenty-three were receiving immunoglobulin replacement.
+- Window — Baseline and one month
+- Limits — The study classified a person by reaching a threshold for at least five types. The assays covered eight and seven types, respectively. This is a laboratory category without a corresponding clinical event.
+
+[Robbins 2021](SOURCES.md#34290713) · REIMS-PCV13 · [PMID 34290713](https://pubmed.ncbi.nlm.nih.gov/34290713/)
+
+Article and tables · Methods, global thresholds. Results, baseline and one-month assessments.
+
+Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
+
+[Measurement index and dictionary terms](MEASURES.md#reims-threshold)
+
+<a id="reims-fold"></a>
+### reims-fold · Rise from baseline on binding and functional assays
+
+**10/28 (35.7%) met the binding response criterion and 3/28 (10.7%) the functional criterion.** No confidence interval or person-by-person cross-tabulation in the reported comparison.
+
+- Prospective vaccine study with two laboratory readouts · Adults with common variable immunodeficiency or IgG subclass deficiency at one French center · Serum
+- Index · Inborn antibody deficiency · Vaccine probe · Response classification · Blood or serum
+- Comparison — Binding vs functional response criteria
+- Denominator — 28 with complete one-month results, from 15 patients with common variable immunodeficiency and 14 with subclass deficiency
+- Window — One month after vaccination
+- Limits — The two criteria required different relative increases. Someone can exceed an absolute threshold at baseline and have little further rise, particularly during replacement.
+
+[Robbins 2021](SOURCES.md#34290713) · REIMS-PCV13 · [PMID 34290713](https://pubmed.ncbi.nlm.nih.gov/34290713/)
+
+Article and tables · Methods, response definitions. Results, global responders by assay.
+
+Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
+
+[Measurement index and dictionary terms](MEASURES.md#reims-fold)
+
+<a id="vienna-new"></a>
+### vienna-new · Response to a new vaccine antigen during replacement
+
+**Only 1 of 10 showed a modest elevation above treated unvaccinated comparators. All 10 remained below the lowest value in the healthy vaccinated group.** Descriptive comparison. No interval or formal test for that count.
+
+- Retrospective assessment including a vaccine substudy · People with low circulating IgG, including patients on replacement for common variable immunodeficiency · Serum
+- Index · Inborn antibody deficiency · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Vaccinated participants on replacement vs unvaccinated recipients and vaccinated healthy comparators
+- Denominator — 10 vaccinated participants with common variable immunodeficiency in a series of 49 people with low IgG
+- Window — Two months after the third vaccination
+- Limits — Circulating donor antibody can affect the reference level. Previous testing helped determine treatment, so group selection was not independent of antibody function.
+
+[Wolf 2015](SOURCES.md#25699049) · VIENNA-HYPOGAMMA · [PMID 25699049](https://pubmed.ncbi.nlm.nih.gov/25699049/)
+
+Article results and figures · Results, IgG response to a primary antigen and Figure 3
+
+Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
+
+[Measurement index and dictionary terms](MEASURES.md#vienna-new)
+
+<a id="nz-response"></a>
+### nz-response · Pneumococcal response across symptoms and subsequent treatment
+
+**The reported criterion across more than 17 of 23 types was met by 9/33 vs 0/2 initially asymptomatic people and 10/25 vs 1/8 symptomatic people.** The two subsequently treated groups were small. Denominators differed by antigen.
+
+- Prospective clinical cohort with vaccine testing and later treatment decisions · Participants with primary hypogammaglobulinemia followed in New Zealand before starting replacement · Serum
+- Index · Inborn antibody deficiency · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — No later replacement vs subsequently accepted for replacement within each symptom group
+- Denominator — 43 of 59 initially asymptomatic and 54 of 61 symptomatic participants had vaccine testing. Specific results available in 68.
+- Window — About one month after the vaccine challenge
+- Limits — These results helped inform treatment decisions. Grouping people by a later decision that used the same test can make an association partly circular.
+
+[Ameratunga 2019](SOURCES.md#31379811) · NZHS · [PMID 31379811](https://pubmed.ncbi.nlm.nih.gov/31379811/)
+
+Article and tables · Table 2, serotype response row and footnotes
+
+Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
+
+[Measurement index and dictionary terms](MEASURES.md#nz-response)
+
+<a id="cll-serum"></a>
+### cll-serum · Measured IgG around treatment initiation
+
+**Median IgG rose from 342.5 to 494.0 mg/dL. Values below 500 mg/dL occurred in 82/96 before and 63/96 after.** IQR 214.0–409.5 before and 385.0–586.0 after. Both comparisons P &lt; .0001.
+
+- Clinical records before and after the first replacement treatment · Adults with chronic lymphocytic leukemia in a Massachusetts health system · Serum
+- Index · Acquired antibody deficiency · Reconstitution or replacement · Antibody amount or binding · Blood or serum
+- Comparison — Before vs after starting replacement
+- Denominator — 96 with testing on both sides of initiation, among 259 recipients with chronic lymphocytic leukemia
+- Window — Three-month periods around initiation
+- Limits — Testing was selective. The post-treatment measurement includes donor antibody and does not isolate the patient’s own production.
+
+[Soumerai 2024](SOURCES.md#38904477) · MGB-RPDR-CLL-NHL · [PMID 38904477](https://pubmed.ncbi.nlm.nih.gov/38904477/)
+
+Article and tables · Table 4, chronic lymphocytic leukemia, three-month column
+
+Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
+
+[Measurement index and dictionary terms](MEASURES.md#cll-serum)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -8630,7 +8770,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 
 Prior full-text extraction · Eijkhout Table 1 including paired footnote, p 169
 
-Questions · [Replacement antibodies](ATLAS.md#replacement)
+Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#p05-p9)
 
@@ -8650,7 +8790,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement)
 
 Abstract · Abstract, full study period
 
-Questions · [Replacement antibodies](ATLAS.md#replacement)
+Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 [Measurement index and dictionary terms](MEASURES.md#p05-p7)
 
@@ -8672,7 +8812,7 @@ Prior full-text extraction · Methods, Tables 1 and 2A
 
 > Catalog note · The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal.
 
-Questions · [Replacement antibodies](ATLAS.md#replacement)
+Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
 [Measurement index and dictionary terms](MEASURES.md#p05-p6)
 
@@ -11032,7 +11172,7 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 Abstract · Abstract, serious infection results
 
-Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints) · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 [Measurement index and dictionary terms](MEASURES.md#myeloma-serious)
 
@@ -11194,7 +11334,7 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 Abstract · Abstract, overall infection burden
 
-Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
+Questions · [Antibody concentration and function](ATLAS.md#antibody-function) · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#xla-followup)
 
@@ -15672,6 +15812,226 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-seventy)
 
+<a id="xla-usid"></a>
+### xla-usid · Ever having a recorded infection and reported sites
+
+**222/240 (92.5%) had an infection recorded, with 1,054 infection records. Pneumonia was reported for 56.2%, sinusitis 54.6% and otitis media 54.2%.** No intervals for the proportions. Multiple diagnoses could apply to one patient.
+
+- Registry summary of clinical histories · People with X-linked agammaglobulinemia in the USIDNET registry · Clinical records
+- Index · Inborn antibody deficiency · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — Registry totals by person and diagnosis
+- Denominator — 240 participants, 222 with an infection history
+- Window — History through the last entry
+- Limits — The total combines different lengths of observation and periods before and after diagnosis. It cannot be read as an annual rate on replacement.
+
+[Hernandez-Trujillo 2023](SOURCES.md#37219739) · USIDNET-XLA · [PMID 37219739](https://pubmed.ncbi.nlm.nih.gov/37219739/)
+
+Article and tables · Results, infections and Figure 1. Supplementary Table 2 is cited for the total.
+
+Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
+
+[Measurement index and dictionary terms](MEASURES.md#xla-usid)
+
+<a id="xla-earlier"></a>
+### xla-earlier · Initial presentation and lifetime infection history
+
+**Infection was the presenting problem in 85%. Reported histories included otitis in 70%, pneumonia in 62% and sinusitis in 60%.** No intervals in the abstract. Site categories can overlap.
+
+- Physician-reported histories in a national registry · US residents with X-linked agammaglobulinemia in an earlier national registry · Clinical records
+- Index · Inborn antibody deficiency · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Established immune alteration · Descriptive follow-up
+- Comparison — Presenting problem vs history by site
+- Denominator — 201 registered, including 80 living participants followed prospectively
+- Window — History available at registration
+- Limits — The prospective subset is smaller than the historical cohort. Possible overlap with later US registries and different ascertainment prevent a trend estimate.
+
+[Winkelstein 2006](SOURCES.md#16862044) · US-XLA-2006 · [PMID 16862044](https://pubmed.ncbi.nlm.nih.gov/16862044/)
+
+Abstract · Abstract, registry description and infection history
+
+Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
+
+[Measurement index and dictionary terms](MEASURES.md#xla-earlier)
+
+<a id="turku-respiratory"></a>
+### turku-respiratory · Acute respiratory illnesses and detections during episodes
+
+**Patients had 65 episodes and spouses 12. The reported paired difference was 4.4 episodes. Among the 65 patient episodes, viruses were detected in 35 and bacteria in 39.** Difference 95% CI 2.6–6.1. P &lt; .001.
+
+- Prospective household comparison with symptom diaries · Adults on antibody replacement, ten with common variable immunodeficiency and two with X-linked disease, and their spouses · Airway and clinical observation
+- Index · Inborn antibody deficiency · Airway · Burden or frequency · Symptoms or diary · Several specified classes · Established immune alteration · Observational groups
+- Comparison — Patients vs spouses
+- Denominator — 12 patients and 11 spouses. All patients had bronchiectasis.
+- Window — Twelve months of observation
+- Limits — Viral and bacterial detections can overlap. Lung structure and sampling differed between groups. A shared household does not control for these differences.
+
+[Kainulainen 2010](SOURCES.md#20541246) · TURKU-HYPOGAMMA · [PMID 20541246](https://pubmed.ncbi.nlm.nih.gov/20541246/)
+
+Article and tables · Table I and Results, respiratory episodes and comparison with spouses
+
+Questions · [Antibody concentration and function](ATLAS.md#antibody-function)
+
+[Measurement index and dictionary terms](MEASURES.md#turku-respiratory)
+
+<a id="nz-pneumonia"></a>
+### nz-pneumonia · Recorded pneumonia in groups defined by symptoms and subsequent care
+
+**The table lists 2 vs 0 participants with pneumonia in the initially asymptomatic groups and 8 vs 5 in the symptomatic groups.** Counts only in small strata. No common incidence window.
+
+- Prospective clinical cohort with vaccine testing and later treatment decisions · Participants with primary hypogammaglobulinemia followed in New Zealand before starting replacement · Clinical history
+- Index · Inborn antibody deficiency · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Established immune alteration · Observational groups
+- Comparison — No later replacement vs accepted for replacement, within symptom groups
+- Denominator — 55 and 4 initially asymptomatic, 48 and 13 symptomatic
+- Window — Clinical history summarized with cohort characteristics
+- Limits — A clinical history can affect subsequent care. These are characteristics of the groups, not incident cases attributed to the later treatment decision.
+
+[Ameratunga 2019](SOURCES.md#31379811) · NZHS · [PMID 31379811](https://pubmed.ncbi.nlm.nih.gov/31379811/)
+
+Article and tables · Table 1, group sizes and pneumonia row
+
+Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
+
+[Measurement index and dictionary terms](MEASURES.md#nz-pneumonia)
+
+<a id="cll-before-after"></a>
+### cll-before-after · Odds of a coded infection and of severe infection
+
+**Odds ratios were 0.52 for any infection and 0.48 for severe infection.** 95% CI 0.38–0.71 and 0.35–0.67, respectively. Both P &lt; .0001.
+
+- Clinical records before and after the first replacement treatment · Adults with chronic lymphocytic leukemia in a Massachusetts health system · Clinical records
+- Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Within-person change
+- Comparison — After vs before first replacement
+- Denominator — 196 people in the three-month comparison. The paired IgG analysis used only 96.
+- Window — Three months on either side of initiation
+- Limits — A recent episode may have prompted treatment. Event counts can then fall even without an effect. No concurrent untreated group identifies that contribution.
+
+[Soumerai 2024](SOURCES.md#38904477) · MGB-RPDR-CLL-NHL · [PMID 38904477](https://pubmed.ncbi.nlm.nih.gov/38904477/)
+
+Article and tables · Table 5 and Results, chronic lymphocytic leukemia at three months
+
+Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
+
+[Measurement index and dictionary terms](MEASURES.md#cll-before-after)
+
+<a id="cll-periods"></a>
+### cll-periods · Infection-related hospital stays over multiple days
+
+**Serious infection rates were 0.056 vs 0.038 per person-month. Adjusted hazard ratio 1.30.** 95% CI 0.052–0.060 vs 0.035–0.042 for rates and 1.12–1.50 for the hazard ratio.
+
+- Linked population cohort with time-varying exposure and recurrent admissions · People with chronic lymphocytic leukemia in Victoria, Australia · Hospital records
+- Index · Acquired antibody deficiency · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Continuing replacement vs a period of cessation
+- Denominator — 6,217 diagnosed, 753 received replacement and 524 had regular treatment periods
+- Window — After the first replacement treatment, with exposure evaluated in 30-day periods
+- Limits — Illness can lead to continuing or resuming therapy. Recent infection and cancer therapy entered the model, but residual differences in the need for treatment may remain.
+
+[Carrillo de Albornoz 2025](SOURCES.md#40742276) · VICTORIA-CLL-IGRT · [PMID 40742276](https://pubmed.ncbi.nlm.nih.gov/40742276/)
+
+Article and tables · Figure 5 and Results, regular recipients and adjusted recurrent-event model
+
+Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
+
+[Measurement index and dictionary terms](MEASURES.md#cll-periods)
+
+<a id="cvid-per-infusion"></a>
+### cvid-per-infusion · Recorded infections per infusion of replacement immunoglobulin
+
+**484, 205 and 436 infectious episodes corresponded to 1.59, 1.21 and 1.77 episodes per infusion.** The abstract reports no significant difference and gives no confidence interval.
+
+- Randomized double-blind crossover trial · Adults with common variable immunodeficiency at one Toronto clinic · Clinical follow-up
+- Index · Inborn antibody deficiency · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Crossover periods
+- Comparison — Lower, intermediate and higher replacement amounts
+- Denominator — 21 adults contributed 305, 170 and 247 infusions across the three periods
+- Window — At least six months per regimen
+- Limits — The denominator counts infusions and the number differs by regimen. With 21 people, the lack of a significant comparison cannot establish equivalence.
+
+[Pruzanski 1996](SOURCES.md#8872499) · TORONTO-CVID-DOSE · [PMID 8872499](https://pubmed.ncbi.nlm.nih.gov/8872499/)
+
+Abstract · Abstract, three crossover periods and morbidity scores
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#cvid-per-infusion)
+
+<a id="cvid-trough"></a>
+### cvid-trough · Pneumonia incidence in relation to the trough IgG concentration
+
+**The reported pneumonia incidence rate ratio was 0.726 per 100 mg/dL difference in trough IgG.** 95% CI 0.658–0.801. Heterogeneity absent from the abstract.
+
+- Meta-analysis of clinical studies · People with primary immunodeficiency and low IgG receiving intravenous replacement · Blood and clinical follow-up
+- Index · Inborn antibody deficiency · Clinical follow-up · Burden or frequency · Pooled or reviewed reports · Syndrome without specified cause · Earlier immune marker · Marker association
+- Comparison — Modelled incidence per 100 mg/dL greater trough IgG
+- Denominator — 17 studies, 676 people and 2,127 patient-years
+- Window — Follow-up across included studies
+- Limits — The abstract does not resolve within-person and between-study effects or list case definitions. A study-level association cannot determine an individual treatment target.
+
+[Orange 2010](SOURCES.md#20675197) · ORANGE-2010-META · [PMID 20675197](https://pubmed.ncbi.nlm.nih.gov/20675197/)
+
+Abstract · Abstract, pooled incidence model
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#cvid-trough)
+
+<a id="ig-meta-earlier"></a>
+### ig-meta-earlier · Major and documented infections and mortality
+
+**Risk ratios were 0.45 for major infection, 0.49 for clinically documented infection and 1.36 for death from any cause.** 95% CI 0.27–0.75, 0.39–0.61 and 0.58–3.19, respectively.
+
+- Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs control
+- Denominator — Nine trials included. Three trials in each infection estimate and two in the mortality estimate.
+- Window — Follow-up of the included trials, durations absent from the abstract
+- Limits — The studies behind each outcome are not listed in the abstract. They may overlap the component trials here and the later review. Death from any cause is a separate endpoint.
+
+[Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
+
+Abstract · Abstract, meta-analysis of nine trials
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-earlier)
+
+<a id="ig-meta-current"></a>
+### ig-meta-current · People with at least one documented or serious infection
+
+**Risk ratios were 0.91 for documented infection, 0.38 for serious infection and 1.47 for all-cause mortality.** 95% CI 0.78–1.06, 0.16–0.91 and 0.65–3.33, respectively.
+
+- Systematic review and random-effects meta-analysis · Randomized trials in blood cancers without allogeneic stem cell transplantation · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs placebo or standard care
+- Denominator — Documented infection, 353 people in four studies. Serious infection, 42 people in one. Mortality, 439 people in four.
+- Window — Last follow-up for documented infection and mortality. Twelve months for serious infection.
+- Limits — Review authors rated certainty low for infection and very low for mortality. Only one trial informed the serious outcome. People with any event and all recurrent episodes are different quantities.
+
+[Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
+
+Abstract · Abstract, synthesis for participants without allogeneic transplantation
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-current)
+
+<a id="ig-meta-transplant"></a>
+### ig-meta-transplant · People with documented infection after allogeneic transplantation
+
+**Risk ratios were 1.00 for documented infection and 1.13 for death from any cause. No study assessed serious infection in this comparison.** 95% CI 0.92–1.09 and 0.96–1.34. Certainty low and very low, respectively.
+
+- Systematic review and random-effects meta-analysis · Randomized trials in blood cancers following allogeneic stem cell transplantation · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs placebo or standard care
+- Denominator — 441 participants in two studies for infection and 560 in five for mortality
+- Window — Last follow-up in each trial
+- Limits — These participants were reviewed separately from people without an allogeneic transplant. Absence of serious infection data cannot be read as zero serious infections.
+
+[Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
+
+Abstract · Abstract, synthesis following allogeneic transplantation
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-transplant)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -17297,3 +17657,23 @@ Regulatory review · FDA clinical review, efficacy summary for Zoster-002, parag
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-review)
+
+<a id="nz-decision"></a>
+### nz-decision · Offer or approval of immunoglobulin replacement
+
+**4 of 59 vs 13 of 61 were offered replacement. The figure describes these participants as accepted for treatment.** Reported P = .022. The text prints 6.6% for the first group. Four divided by 59 rounds to 6.8%.
+
+- Prospective clinical cohort with vaccine testing and later treatment decisions · Participants with primary hypogammaglobulinemia followed in New Zealand before starting replacement · Clinical follow-up
+- Index · Inborn antibody deficiency · Clinical decision or exposure · Clinical follow-up
+- Comparison — Initially asymptomatic vs symptomatic
+- Denominator — 59 initially asymptomatic and 61 symptomatic participants
+- Window — Clinical follow-up after enrollment
+- Limits — Clinical decisions incorporate symptoms, laboratory results and prior infections. A treatment offer cannot be counted as a new infection or proof of receiving therapy.
+
+[Ameratunga 2019](SOURCES.md#31379811) · NZHS · [PMID 31379811](https://pubmed.ncbi.nlm.nih.gov/31379811/)
+
+Article and tables · Treatment results, Figure 1 and Table 1
+
+Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
+
+[Measurement index and dictionary terms](MEASURES.md#nz-decision)

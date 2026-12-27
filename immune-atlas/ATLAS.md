@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-159 questions across 12 families · 847 observations · 500 source records · 844 terms
+163 questions across 12 families · 866 observations · 513 source records · 847 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 500 source records, 155 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 513 source records, 160 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -22,7 +22,7 @@ Of the 500 source records, 155 rely on abstracts alone. Shared study populations
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
@@ -2673,6 +2673,12 @@ At ten years, most tested children in both varicella vaccine groups had antibody
 
 Read the comparisons · [Varicella-zoster-specific plasma cells in marrow](EVIDENCE.md#marrow-varicella) · [Measurable antibody above the trial criterion at ten years](EVIDENCE.md#varicella-positive) · [Participants with confirmed varicella in the second follow-up phase](EVIDENCE.md#varicella-phase-b) · [Whether antibody concentration captured the clinical vaccine effect](EVIDENCE.md#varicella-marker)
 
+**Which clock starts the comparison?**
+
+Among people starting replacement, recorded infections were less frequent after the first treatment. In another registry, serious admissions were more frequent during treatment than during breaks. The timing of illness affects which people start treatment and which continue. The two estimates address different decisions.
+
+Read the comparisons · [Measured IgG around treatment initiation](EVIDENCE.md#cll-serum) · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods)
+
 **Open question** — When binding and activity change together, which measurement adds information about illness beyond prior exposure and the source of antibody?
 
 Start here · [Replacement antibodies](#replacement) · Across families · [Selection in a lymph node](#b-cell-selection)
@@ -2698,7 +2704,57 @@ Shared study labels · DUTCH-IVIG-DOSE
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Replacement in myeloma](#myeloma-replacement) · [T cells and supplied antibodies](#xla-followup)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Replacement in myeloma](#myeloma-replacement) · [T cells and supplied antibodies](#xla-followup) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="cll-cycles"></a>
+### Starting and continuing replacement
+
+**Why might infections fall after treatment starts yet be more common during treatment periods?**
+
+**HOST** — Of 259 recipients in one health system, 96 had IgG measured on both sides of treatment initiation. Median IgG rose. The paired clinical comparison included 196 people.
+
+Evidence · [Measured IgG around treatment initiation](EVIDENCE.md#cll-serum)
+
+**PATHOGEN** — The US study recorded fewer infections after therapy began. An Australian cohort counted more multi-day infection admissions during treatment than during breaks. The randomized trial had a different comparator again.
+
+Evidence · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6)
+
+Shared study labels · MGB-RPDR-CLL-NHL
+
+**Shared cohort** — Illness may prompt starting or continuing therapy. A person who stops may already be doing well. These two observational comparisons select different periods in the course of the disease.
+
+**Limits** — The estimates use different eligibility rules, outcomes and effect measures. They cannot establish opposite biological effects, or show that a change in IgG caused a change in infection frequency.
+
+Dictionary · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Treatment choice after illness](DICTIONARY.md#design.treatment-selection) · [Regression to the mean](DICTIONARY.md#design.regression-mean)
+
+Related questions · [Replacement antibodies](#replacement) · [Replacement in myeloma](#myeloma-replacement) · [Episodes, people and observation time](#replacement-endpoints)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="replacement-endpoints"></a>
+### Episodes, people and observation time
+
+**Which infection endpoint did a replacement study count?**
+
+**HOST** — A crossover trial compared trough IgG and illnesses under two replacement regimens. Another used the number of infusions as its denominator. A synthesis related trough concentrations to pneumonia incidence.
+
+Evidence · [Mean trough IgG](EVIDENCE.md#p05-h1)
+
+**PATHOGEN** — In a recent review of blood cancers without donor transplants, four trials contributed documented infections, but just one with 42 participants contributed serious infections at twelve months.
+
+Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion) · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough) · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Major and documented infections and mortality](EVIDENCE.md#ig-meta-earlier) · [People with at least one documented or serious infection](EVIDENCE.md#ig-meta-current) · [People with documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
+
+Shared study labels · DUTCH-IVIG-DOSE
+
+**Shared trial** — Repeated illness can change the number of episodes without changing how many people ever had one. Pooling people, episodes and infusions would lose that distinction.
+
+**Limits** — The reviews use different populations, endpoints and inclusion rules and may share trials. The concentration analysis concerned primary antibody deficiency. It cannot define a treatment target for blood cancer.
+
+Dictionary · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Infections per infusion (morbidity score)](DICTIONARY.md#da.infections-per-infusion) · [Person with at least one event](DICTIONARY.md#da.person-with-event) · [Trough IgG](DICTIONARY.md#hm.trough-igg)
+
+Related questions · [Starting and continuing replacement](#cll-cycles) · [Replacement antibodies](#replacement) · [Replacement in myeloma](#myeloma-replacement)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -2723,7 +2779,57 @@ Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.m
 
 Dictionary · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [T cell](DICTIONARY.md#cell.t) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
 
-Related questions · [Replacement antibodies](#replacement) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Airway clearance](#airway-clearance) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup)
+Related questions · [Replacement antibodies](#replacement) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Airway clearance](#airway-clearance) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Antibody concentration and function](#antibody-function)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="antibody-function"></a>
+### Antibody concentration and function
+
+**How often do binding, functional activity and a rise after vaccination agree?**
+
+**HOST** — At one month, 10 of 28 people met the binding response rule and 3 the functional rule. In another study, five of six people with X-linked agammaglobulinemia showed cellular responses despite no new detectable antibody.
+
+Evidence · [Binding and functional antibody thresholds across pneumococcal types](EVIDENCE.md#reims-threshold) · [Rise from baseline on binding and functional assays](EVIDENCE.md#reims-fold) · [Response to a new vaccine antigen during replacement](EVIDENCE.md#vienna-new) · [New binding antibodies after vaccination](EVIDENCE.md#pad-serology) · [Vaccine-specific T-cell responses in antibody deficiency](EVIDENCE.md#pad-cellular) · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts)
+
+**PATHOGEN** — A household study followed 12 people receiving replacement and 11 spouses. It recorded more respiratory episodes in the patient group. All 12 patients also had bronchiectasis.
+
+Evidence · [Acute respiratory illnesses and detections during episodes](EVIDENCE.md#turku-respiratory) · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup)
+
+**Separate studies** — A concentration above a threshold, a rise from baseline and functional activity classify different features. Antibody supplied by a donor can contribute to the measured concentration.
+
+**Limits** — The studies used different antigens and patients. The counts do not identify the joint distribution of test responses. They cannot show which measurement explains the respiratory episodes.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Functional antibody activity](DICTIONARY.md#hm.functional-antibody-activity) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration) · [Own antibody production](DICTIONARY.md#hm.own-antibody-production)
+
+Related questions · [Responses in antibody deficiency](#antibody-response) · [T cells and supplied antibodies](#xla-followup) · [Clinical history and later care](#antibody-histories) · [Specific antibody response and recurrent illness](#subclass-response)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="antibody-histories"></a>
+### Clinical history and later care
+
+**What can a history of infection tell us about a later decision to replace antibodies?**
+
+**HOST** — In a New Zealand cohort, antibody responses were available for different numbers of people depending on the antigen. The tests helped guide decisions about replacement.
+
+Evidence · [Pneumococcal response across symptoms and subsequent treatment](EVIDENCE.md#nz-response)
+
+**PATHOGEN** — Pneumonia was part of the recorded history. The study also reported acceptance for treatment. US registries of X-linked disease counted people who had ever experienced an infection.
+
+Evidence · [Recorded pneumonia in groups defined by symptoms and subsequent care](EVIDENCE.md#nz-pneumonia) · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier) · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid)
+
+Supporting context · [Offer or approval of immunoglobulin replacement](EVIDENCE.md#nz-decision)
+
+Shared study labels · NZHS
+
+**Shared cohort** — A lifetime history, a new episode and a decision to offer therapy are three different endpoints. The time at risk for a registry history varies from one participant to the next.
+
+**Limits** — The clinical decision incorporated the measurements under study. It cannot independently validate them. The US registries covered a different disorder and may share participants.
+
+Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Own antibody production](DICTIONARY.md#hm.own-antibody-production) · [Offer of antibody replacement](DICTIONARY.md#event.replacement-offer)
+
+Related questions · [Antibody concentration and function](#antibody-function) · [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 
@@ -2996,7 +3102,7 @@ Evidence · [Participants with no reported infection during the study](EVIDENCE.
 
 Dictionary · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement) · [Variation within IgA deficiency](#selective-iga) · [Specific antibody response and recurrent illness](#subclass-response)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement) · [Variation within IgA deficiency](#selective-iga) · [Specific antibody response and recurrent illness](#subclass-response) · [Clinical history and later care](#antibody-histories) · [Antibody concentration and function](#antibody-function)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 

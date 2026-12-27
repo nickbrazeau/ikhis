@@ -127,6 +127,18 @@ Pediatrics · [PMID 30683812](https://pubmed.ncbi.nlm.nih.gov/30683812/) · [DOI
 - Reported setting · United States
 - PubMed age headings · Infant, Newborn
 
+<a id="31379811"></a>
+### Ameratunga 2019 · 31379811
+
+**The Natural History of Untreated Primary Hypogammaglobulinemia in Adults: Implications for the Diagnosis and Treatment of Common Variable Immunodeficiency Disorders (CVID).**
+
+Front Immunol · [PMID 31379811](https://pubmed.ncbi.nlm.nih.gov/31379811/) · [DOI](https://doi.org/10.3389/fimmu.2019.01541) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6652801/) · Article and tables
+
+- Study · NZHS · [Pneumococcal response across symptoms and subsequent treatment](EVIDENCE.md#nz-response) · [Offer or approval of immunoglobulin replacement](EVIDENCE.md#nz-decision) · [Recorded pneumonia in groups defined by symptoms and subsequent care](EVIDENCE.md#nz-pneumonia)
+- Participant groups · Adults (study description)
+- Reported setting · New Zealand
+- PubMed age headings · Adult · Middle Aged
+
 <a id="32868130"></a>
 ### Amin 2020 · 32868130
 
@@ -687,6 +699,17 @@ Arthritis Rheum · [PMID 15934089](https://pubmed.ncbi.nlm.nih.gov/15934089/) ·
 - Reported setting · Spain
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="40742276"></a>
+### Carrillo de Albornoz 2025 · 40742276
+
+**Immunoglobulin use, survival, and infection outcomes in patients with chronic lymphocytic leukemia.**
+
+Blood Adv · [PMID 40742276](https://pubmed.ncbi.nlm.nih.gov/40742276/) · [DOI](https://doi.org/10.1182/bloodadvances.2025015867) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12597636/) · Article and tables
+
+- Study · VICTORIA-CLL-IGRT · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods)
+- Reported setting · Australia
+- PubMed age headings · Aged · Aged, 80 and over · Middle Aged
+
 <a id="40938812"></a>
 ### Carrillo Infante 2025 · 40938812
 
@@ -709,6 +732,15 @@ Clin Cancer Res · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) ·
 - Study · PMID-20460488 · [CD4 cells with high ICOS expression](EVIDENCE.md#ipi-icos)
 - Participant groups · Adults (study description)
 - PubMed age headings · Aged · Middle Aged
+
+<a id="43152433"></a>
+### Chai 2026 · 43152433
+
+**Immunoglobulin replacement to prevent infections in people with haematological malignancies and haematopoietic stem cell transplantation.**
+
+Cochrane Database Syst Rev · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/) · [DOI](https://doi.org/10.1002/14651858.cd015719.pub2) · Abstract
+
+- Study · COCHRANE-2026-HAEM · [People with at least one documented or serious infection](EVIDENCE.md#ig-meta-current) · [People with documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant)
 
 <a id="40246083"></a>
 ### Chang 2025 · 40246083
@@ -2263,6 +2295,18 @@ Bone Marrow Transplant · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/185874
 - Study · HERBERS-2008 · [Citrulline trajectory during intensive treatment](EVIDENCE.md#gut-citrulline) · [Bacteremia during fever after conditioning](EVIDENCE.md#gut-bloodstream)
 - PubMed age headings · Adult · Aged · Middle Aged
 
+<a id="37219739"></a>
+### Hernandez-Trujillo 2023 · 37219739
+
+**A Registry Study of 240 Patients with X-Linked Agammaglobulinemia Living in the USA.**
+
+J Clin Immunol · [PMID 37219739](https://pubmed.ncbi.nlm.nih.gov/37219739/) · [DOI](https://doi.org/10.1007/s10875-023-01502-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10354121/) · Article and tables
+
+- Study · USIDNET-XLA · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Infant · Young Adult
+
 <a id="37468586"></a>
 ### Hickey 2023 · 37468586
 
@@ -2582,6 +2626,18 @@ BMJ Open Respir Res · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/
 
 - Study · JONES-RESECTION · [Stimulated monocyte TNF release normalized to protein content](EVIDENCE.md#resection-tnf) · [Share of tested neutrophils ingesting at least two particles](EVIDENCE.md#resection-uptake) · [Stimulated monocyte IL-6 release normalized to protein by later pneumonia status](EVIDENCE.md#resection-il6) · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
 - Participant groups · Adults (study description)
+
+<a id="20541246"></a>
+### Kainulainen 2010 · 20541246
+
+**Recurrent and persistent respiratory tract viral infections in patients with primary hypogammaglobulinemia.**
+
+J Allergy Clin Immunol · [PMID 20541246](https://pubmed.ncbi.nlm.nih.gov/20541246/) · [DOI](https://doi.org/10.1016/j.jaci.2010.04.016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7112312/) · Article and tables
+
+- Study · TURKU-HYPOGAMMA · [Acute respiratory illnesses and detections during episodes](EVIDENCE.md#turku-respiratory)
+- Participant groups · Adults (study description)
+- Reported setting · Finland
+- PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="33391282"></a>
 ### Kambli 2020 · 33391282
@@ -4007,6 +4063,16 @@ Br J Dermatol · [PMID 34687214](https://pubmed.ncbi.nlm.nih.gov/34687214/) · [
 - Reported setting · Multi-country
 - Registered studies · [NCT03025542](#reg-nct03025542)
 
+<a id="20675197"></a>
+### Orange 2010 · 20675197
+
+**Impact of trough IgG on pneumonia incidence in primary immunodeficiency: A meta-analysis of clinical studies.**
+
+Clin Immunol · [PMID 20675197](https://pubmed.ncbi.nlm.nih.gov/20675197/) · [DOI](https://doi.org/10.1016/j.clim.2010.06.012) · Abstract
+
+- Study · ORANGE-2010-META · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough)
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant · Young Adult
+
 <a id="21719096"></a>
 ### Orban 2011 · 21719096
 
@@ -4352,6 +4418,18 @@ Blood · [PMID 8704192](https://pubmed.ncbi.nlm.nih.gov/8704192/) · [DOI](https
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over
 
+<a id="8872499"></a>
+### Pruzanski 1996 · 8872499
+
+**Relationship of the dose of intravenous gammaglobulin to the prevention of infections in adults with common variable immunodeficiency.**
+
+Inflammation · [PMID 8872499](https://pubmed.ncbi.nlm.nih.gov/8872499/) · [DOI](https://doi.org/10.1007/bf01486738) · Abstract
+
+- Study · TORONTO-CVID-DOSE · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion)
+- Participant groups · Adults (study description)
+- Reported setting · Canada
+- PubMed age headings · Adult
+
 <a id="33262343"></a>
 ### Psarras 2020 · 33262343
 
@@ -4416,6 +4494,15 @@ J Clin Immunol · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · 
 
 - Study · ITALY-IG · [Participants with no reported infection during the study](EVIDENCE.md#xla-followup) · [Pneumonia during replacement follow-up](EVIDENCE.md#xla-pneumonia)
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Infant · Middle Aged
+
+<a id="19330654"></a>
+### Raanani 2009 · 19330654
+
+**Immunoglobulin prophylaxis in chronic lymphocytic leukemia and multiple myeloma: systematic review and meta-analysis.**
+
+Leuk Lymphoma · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/) · [DOI](https://doi.org/10.1080/10428190902856824) · Abstract
+
+- Study · RAANANI-2009-META · [Major and documented infections and mortality](EVIDENCE.md#ig-meta-earlier)
 
 <a id="12973284"></a>
 ### Radfar 2003 · 12973284
@@ -4536,6 +4623,18 @@ Lancet · [PMID 28754491](https://pubmed.ncbi.nlm.nih.gov/28754491/) · [DOI](ht
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Young Adult
 - Registered studies · [NCT02247739](#reg-nct02247739)
+
+<a id="34290713"></a>
+### Robbins 2021 · 34290713
+
+**The 13-Valent Pneumococcal Conjugate Vaccine Elicits Serological Response and Lasting Protection in Selected Patients With Primary Humoral Immunodeficiency.**
+
+Front Immunol · [PMID 34290713](https://pubmed.ncbi.nlm.nih.gov/34290713/) · [DOI](https://doi.org/10.3389/fimmu.2021.697128) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8287634/) · Article and tables
+
+- Study · REIMS-PCV13 · [Binding and functional antibody thresholds across pneumococcal types](EVIDENCE.md#reims-threshold) · [Rise from baseline on binding and functional assays](EVIDENCE.md#reims-fold)
+- Participant groups · Adults (study description)
+- Reported setting · France
+- PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
 <a id="30044224"></a>
 ### Rodriguez-Barraquer 2018 · 30044224
@@ -4782,6 +4881,17 @@ Blood · [PMID 22510876](https://pubmed.ncbi.nlm.nih.gov/22510876/) · [DOI](htt
 - Study · PMID-22510876 · [Splenic retention of red cells with altered deformability](EVIDENCE.md#spleen-filter)
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Aged · Middle Aged
+
+<a id="34669144"></a>
+### Salinas 2021 · 34669144
+
+**SARS-CoV-2 Vaccine Induced Atypical Immune Responses in Antibody Defects: Everybody Does their Best.**
+
+J Clin Immunol · [PMID 34669144](https://pubmed.ncbi.nlm.nih.gov/34669144/) · [DOI](https://doi.org/10.1007/s10875-021-01133-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8527979/) · Article and tables
+
+- Study · ROME-NAPLES-PAD · [New binding antibodies after vaccination](EVIDENCE.md#pad-serology) · [Vaccine-specific T-cell responses in antibody deficiency](EVIDENCE.md#pad-cellular)
+- Participant groups · Adults (study description)
+- Reported setting · Italy
 
 <a id="23983183"></a>
 ### Sande 2013 · 23983183
@@ -5144,6 +5254,18 @@ Clin Infect Dis · [PMID 17083009](https://pubmed.ncbi.nlm.nih.gov/17083009/) ·
 - Study · PMID-17083009 · [Serum bactericidal antibody before and after immunization](EVIDENCE.md#menc-adolescent)
 - Participant groups · Children and adolescents (study description)
 - PubMed age headings · Adolescent
+
+<a id="38904477"></a>
+### Soumerai 2024 · 38904477
+
+**IgG testing, immunoglobulin replacement therapy, and infection outcomes in patients with CLL or NHL: real-world evidence.**
+
+Blood Adv · [PMID 38904477](https://pubmed.ncbi.nlm.nih.gov/38904477/) · [DOI](https://doi.org/10.1182/bloodadvances.2024013073) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11372570/) · Article and tables
+
+- Study · MGB-RPDR-CLL-NHL · [Measured IgG around treatment initiation](EVIDENCE.md#cll-serum) · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 
 <a id="20842051"></a>
 ### Speiser 2010 · 20842051
@@ -5784,6 +5906,17 @@ J Infect Dis · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/) · [DOI
 - Study · WILSON-BMT · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation) · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool
 
+<a id="16862044"></a>
+### Winkelstein 2006 · 16862044
+
+**X-linked agammaglobulinemia: report on a United States registry of 201 patients.**
+
+Medicine (Baltimore) · [PMID 16862044](https://pubmed.ncbi.nlm.nih.gov/16862044/) · [DOI](https://doi.org/10.1097/01.md.0000229482.27398.ad) · Abstract
+
+- Study · US-XLA-2006 · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier)
+- Reported setting · United States
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Infant
+
 <a id="32519092"></a>
 ### Winkler 2020 · 32519092
 
@@ -5817,6 +5950,16 @@ Br J Haematol · [PMID 11703350](https://pubmed.ncbi.nlm.nih.gov/11703350/) · [
 
 - Study · PMID-11703350 · [Residual HLA-DR by cell lineage](EVIDENCE.md#mhc-lineage) · [Response to dermal microvascular endothelial cells after stimulation](EVIDENCE.md#mhc-recognition)
 - PubMed age headings · Child
+
+<a id="25699049"></a>
+### Wolf 2015 · 25699049
+
+**Detection of impaired IgG antibody formation facilitates the decision on early immunoglobulin replacement in hypogammaglobulinemic patients.**
+
+Front Immunol · [PMID 25699049](https://pubmed.ncbi.nlm.nih.gov/25699049/) · [DOI](https://doi.org/10.3389/fimmu.2015.00032) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4313720/) · Article results and figures
+
+- Study · VIENNA-HYPOGAMMA · [Response to a new vaccine antigen during replacement](EVIDENCE.md#vienna-new)
+- Reported setting · Austria
 
 <a id="24763133"></a>
 ### Wyant 2015 · 24763133

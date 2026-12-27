@@ -435,6 +435,17 @@
     "access": "Abstract"
   },
   {
+    "title": "X-linked agammaglobulinemia: report on a United States registry of 201 patients.",
+    "author": "Winkelstein",
+    "year": "2006",
+    "journal": "Medicine (Baltimore)",
+    "doi": "10.1097/01.md.0000229482.27398.ad",
+    "pmc": "",
+    "id": "16862044",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16862044/",
+    "access": "Abstract"
+  },
+  {
     "title": "A unique dendritic cell subset accumulates in the celiac lesion and efficiently activates gluten-reactive T cells.",
     "author": "Ráki",
     "year": "2006",
@@ -650,6 +661,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Immunoglobulin prophylaxis in chronic lymphocytic leukemia and multiple myeloma: systematic review and meta-analysis.",
+    "author": "Raanani",
+    "year": "2009",
+    "journal": "Leuk Lymphoma",
+    "doi": "10.1080/10428190902856824",
+    "pmc": "",
+    "id": "19330654",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19330654/",
+    "access": "Abstract"
+  },
+  {
     "title": "Granzyme B: Correlates with protection and enhanced CTL response to influenza vaccination in older adults.",
     "author": "McElhaney",
     "year": "2009",
@@ -848,6 +870,28 @@
     "pmc": "",
     "id": "20506353",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20506353/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Recurrent and persistent respiratory tract viral infections in patients with primary hypogammaglobulinemia.",
+    "author": "Kainulainen",
+    "year": "2010",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2010.04.016",
+    "pmc": "PMC7112312",
+    "id": "20541246",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20541246/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Impact of trough IgG on pneumonia incidence in primary immunodeficiency: A meta-analysis of clinical studies.",
+    "author": "Orange",
+    "year": "2010",
+    "journal": "Clin Immunol",
+    "doi": "10.1016/j.clim.2010.06.012",
+    "pmc": "",
+    "id": "20675197",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20675197/",
     "access": "Abstract"
   },
   {
@@ -1684,6 +1728,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25653453/",
     "access": "Article and tables",
     "notice": "The abstract gives a 5–6% summary. Table 3 and the results paragraph assign the same three percentages to different memory subsets. The entry therefore uses only the unambiguous count in neither subset. It makes no allocation to the separate subsets."
+  },
+  {
+    "title": "Detection of impaired IgG antibody formation facilitates the decision on early immunoglobulin replacement in hypogammaglobulinemic patients.",
+    "author": "Wolf",
+    "year": "2015",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2015.00032",
+    "pmc": "PMC4313720",
+    "id": "25699049",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25699049/",
+    "access": "Article results and figures"
   },
   {
     "title": "Randomized trial of peanut consumption in infants at risk for peanut allergy.",
@@ -2911,6 +2966,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "The Natural History of Untreated Primary Hypogammaglobulinemia in Adults: Implications for the Diagnosis and Treatment of Common Variable Immunodeficiency Disorders (CVID).",
+    "author": "Ameratunga",
+    "year": "2019",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2019.01541",
+    "pmc": "PMC6652801",
+    "id": "31379811",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31379811/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Lymphocyte counts and infection rates: Long-term fingolimod treatment in primary progressive MS.",
     "author": "Fox",
     "year": "2019",
@@ -3686,6 +3752,17 @@
     "catalog_note": "Table 3 and the text give the same disease and replication counts. A test of proportions and a comparison of time-to-event curves answer different questions. The two disease cases are included in the replication count."
   },
   {
+    "title": "The 13-Valent Pneumococcal Conjugate Vaccine Elicits Serological Response and Lasting Protection in Selected Patients With Primary Humoral Immunodeficiency.",
+    "author": "Robbins",
+    "year": "2021",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2021.697128",
+    "pmc": "PMC8287634",
+    "id": "34290713",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34290713/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Recurrent bacterial infections, but not fungal infections, characterise patients with ELANE-related neutropenia: a French Severe Chronic Neutropenia Registry study.",
     "author": "Rotulo",
     "year": "2021",
@@ -3769,6 +3846,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/34597920/",
     "access": "Article results and figures",
     "catalog_note": "The article describes the Gambian cohort. The study registration also covers Papua New Guinea. The age range on the registration concerns enrollment."
+  },
+  {
+    "title": "SARS-CoV-2 Vaccine Induced Atypical Immune Responses in Antibody Defects: Everybody Does their Best.",
+    "author": "Salinas",
+    "year": "2021",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-021-01133-0",
+    "pmc": "PMC8527979",
+    "id": "34669144",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34669144/",
+    "access": "Article and tables"
   },
   {
     "title": "Bimekizumab for the treatment of moderate-to-severe plaque psoriasis: efficacy, safety, pharmacokinetics, pharmacodynamics and transcriptomics from a phase IIa, randomized, double-blind multicentre study.",
@@ -4385,6 +4473,17 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/38649782/"
   },
   {
+    "title": "A Registry Study of 240 Patients with X-Linked Agammaglobulinemia Living in the USA.",
+    "author": "Hernandez-Trujillo",
+    "year": "2023",
+    "journal": "J Clin Immunol",
+    "doi": "10.1007/s10875-023-01502-x",
+    "pmc": "PMC10354121",
+    "id": "37219739",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37219739/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Granulocyte-macrophage colony-stimulating factor (GM-CSF) in patients presenting sepsis-induced immunosuppression: The GRID randomized controlled trial.",
     "author": "Vacheron",
     "year": "2023",
@@ -4764,6 +4863,17 @@
     "catalog_note": "The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis."
   },
   {
+    "title": "IgG testing, immunoglobulin replacement therapy, and infection outcomes in patients with CLL or NHL: real-world evidence.",
+    "author": "Soumerai",
+    "year": "2024",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2024013073",
+    "pmc": "PMC11372570",
+    "id": "38904477",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38904477/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Maturation of germinal center B cells after influenza virus vaccination in humans.",
     "author": "McIntire",
     "year": "2024",
@@ -5040,6 +5150,17 @@
     "access": "Article results and figure legend",
     "notice": "At week 72, group A in the registry uses 159, 161 and 153 available observations, compared with 173, 177 and 174 in the paper. The second percentage differs by 0.3 percentage points. The exact handling of visit windows and missing measurements remains unresolved.",
     "notice_url": "https://clinicaltrials.gov/study/NCT04193189?tab=results"
+  },
+  {
+    "title": "Immunoglobulin use, survival, and infection outcomes in patients with chronic lymphocytic leukemia.",
+    "author": "Carrillo de Albornoz",
+    "year": "2025",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2025015867",
+    "pmc": "PMC12597636",
+    "id": "40742276",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40742276/",
+    "access": "Article and tables"
   },
   {
     "title": "Eculizumab and ravulizumab clinical trial and real-world pharmacovigilance of meningococcal infections across indications.",
@@ -5333,6 +5454,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Immunoglobulin replacement to prevent infections in people with haematological malignancies and haematopoietic stem cell transplantation.",
+    "author": "Chai",
+    "year": "2026",
+    "journal": "Cochrane Database Syst Rev",
+    "doi": "10.1002/14651858.cd015719.pub2",
+    "pmc": "",
+    "id": "43152433",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152433/",
+    "access": "Abstract"
+  },
+  {
     "title": "Hepatitis B vaccine in patients receiving hemodialysis. Immunogenicity and efficacy.",
     "author": "Stevens",
     "year": "1984",
@@ -5486,6 +5618,17 @@
     "pmc": "",
     "id": "8704192",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8704192/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Relationship of the dose of intravenous gammaglobulin to the prevention of infections in adults with common variable immunodeficiency.",
+    "author": "Pruzanski",
+    "year": "1996",
+    "journal": "Inflammation",
+    "doi": "10.1007/bf01486738",
+    "pmc": "",
+    "id": "8872499",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8872499/",
     "access": "Abstract"
   },
   {

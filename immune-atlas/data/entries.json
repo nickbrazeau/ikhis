@@ -2777,7 +2777,70 @@
       "treatment-antibodies",
       "infant-antibody",
       "myeloma-replacement",
-      "xla-followup"
+      "xla-followup",
+      "cll-cycles",
+      "replacement-endpoints"
+    ]
+  },
+  {
+    "id": "cll-cycles",
+    "family": "F09",
+    "name": "Starting and continuing replacement",
+    "question": "Why might infections fall after treatment starts yet be more common during treatment periods?",
+    "link": "Shared cohort",
+    "observations": [
+      "cll-serum",
+      "cll-before-after",
+      "cll-periods",
+      "P05-P7",
+      "P05-P6"
+    ],
+    "terms": [
+      "fn.supplement",
+      "is.chronic-lymphocytic-leukaemia",
+      "design.treatment-selection",
+      "design.regression-mean"
+    ],
+    "host": "Of 259 recipients in one health system, 96 had IgG measured on both sides of treatment initiation. Median IgG rose. The paired clinical comparison included 196 people.",
+    "clinical": "The US study recorded fewer infections after therapy began. An Australian cohort counted more multi-day infection admissions during treatment than during breaks. The randomized trial had a different comparator again.",
+    "reading": "Illness may prompt starting or continuing therapy. A person who stops may already be doing well. These two observational comparisons select different periods in the course of the disease.",
+    "boundary": "The estimates use different eligibility rules, outcomes and effect measures. They cannot establish opposite biological effects, or show that a change in IgG caused a change in infection frequency.",
+    "related": [
+      "replacement",
+      "myeloma-replacement",
+      "replacement-endpoints"
+    ]
+  },
+  {
+    "id": "replacement-endpoints",
+    "family": "F09",
+    "name": "Episodes, people and observation time",
+    "question": "Which infection endpoint did a replacement study count?",
+    "link": "Shared trial",
+    "observations": [
+      "P05-H1",
+      "P05-P9",
+      "cvid-per-infusion",
+      "cvid-trough",
+      "myeloma-serious",
+      "ig-meta-earlier",
+      "ig-meta-current",
+      "ig-meta-transplant"
+    ],
+    "terms": [
+      "fn.supplement",
+      "da.infections-per-infusion",
+      "da.person-with-event",
+      "hm.trough-igg"
+    ],
+    "host": "A crossover trial compared trough IgG and illnesses under two replacement regimens. Another used the number of infusions as its denominator. A synthesis related trough concentrations to pneumonia incidence.",
+    "clinical": "In a recent review of blood cancers without donor transplants, four trials contributed documented infections, but just one with 42 participants contributed serious infections at twelve months.",
+    "reading": "Repeated illness can change the number of episodes without changing how many people ever had one. Pooling people, episodes and infusions would lose that distinction.",
+    "boundary": "The reviews use different populations, endpoints and inclusion rules and may share trials. The concentration analysis concerned primary antibody deficiency. It cannot define a treatment target for blood cancer.",
+    "related": [
+      "cll-cycles",
+      "replacement",
+      "myeloma-replacement"
     ]
   },
   {
@@ -2814,7 +2877,70 @@
       "b-cell-memory",
       "airway-clearance",
       "selective-iga",
+      "xla-followup",
+      "antibody-function"
+    ]
+  },
+  {
+    "id": "antibody-function",
+    "family": "F09",
+    "name": "Antibody concentration and function",
+    "question": "How often do binding, functional activity and a rise after vaccination agree?",
+    "link": "Separate studies",
+    "observations": [
+      "reims-threshold",
+      "reims-fold",
+      "vienna-new",
+      "pad-serology",
+      "pad-cellular",
+      "cvid-blasts",
+      "turku-respiratory",
       "xla-followup"
+    ],
+    "terms": [
+      "fn.bind",
+      "hm.functional-antibody-activity",
+      "hm.binding-antibody-concentration",
+      "hm.own-antibody-production"
+    ],
+    "host": "At one month, 10 of 28 people met the binding response rule and 3 the functional rule. In another study, five of six people with X-linked agammaglobulinemia showed cellular responses despite no new detectable antibody.",
+    "clinical": "A household study followed 12 people receiving replacement and 11 spouses. It recorded more respiratory episodes in the patient group. All 12 patients also had bronchiectasis.",
+    "reading": "A concentration above a threshold, a rise from baseline and functional activity classify different features. Antibody supplied by a donor can contribute to the measured concentration.",
+    "boundary": "The studies used different antigens and patients. The counts do not identify the joint distribution of test responses. They cannot show which measurement explains the respiratory episodes.",
+    "related": [
+      "antibody-response",
+      "xla-followup",
+      "antibody-histories",
+      "subclass-response"
+    ]
+  },
+  {
+    "id": "antibody-histories",
+    "family": "F09",
+    "name": "Clinical history and later care",
+    "question": "What can a history of infection tell us about a later decision to replace antibodies?",
+    "link": "Shared cohort",
+    "observations": [
+      "nz-response",
+      "nz-pneumonia",
+      "nz-decision",
+      "xla-earlier",
+      "xla-usid"
+    ],
+    "terms": [
+      "fn.produce-and-deploy-antibodies",
+      "is.hypogammaglobulinaemia",
+      "hm.own-antibody-production",
+      "event.replacement-offer"
+    ],
+    "host": "In a New Zealand cohort, antibody responses were available for different numbers of people depending on the antigen. The tests helped guide decisions about replacement.",
+    "clinical": "Pneumonia was part of the recorded history. The study also reported acceptance for treatment. US registries of X-linked disease counted people who had ever experienced an infection.",
+    "reading": "A lifetime history, a new episode and a decision to offer therapy are three different endpoints. The time at risk for a registry history varies from one participant to the next.",
+    "boundary": "The clinical decision incorporated the measurements under study. It cannot independently validate them. The US registries covered a different disorder and may share participants.",
+    "related": [
+      "antibody-function",
+      "replacement",
+      "cll-cycles"
     ]
   },
   {
@@ -3175,7 +3301,9 @@
       "antibody-response",
       "replacement",
       "selective-iga",
-      "subclass-response"
+      "subclass-response",
+      "antibody-histories",
+      "antibody-function"
     ]
   },
   {

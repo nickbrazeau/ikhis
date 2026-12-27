@@ -5521,5 +5521,37 @@
       "Evaluable population",
       "Analysis denominator"
     ]
+  },
+  {
+    "id": "design.treatment-selection",
+    "label": "Treatment choice after illness",
+    "definition": "An illness or a laboratory finding can influence who starts, stops or restarts therapy. This can create a difference in outcomes between observed treatment periods even without a treatment effect.",
+    "apart": "Comparing the same person over time reduces differences between people. It cannot remove a change in health that led to treatment.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Confounding by indication",
+      "Treatment selection",
+      "Time-varying confounding"
+    ]
+  },
+  {
+    "id": "design.regression-mean",
+    "label": "Regression to the mean",
+    "definition": "When a noisy measurement or a temporarily high event count prompts inclusion, a repeat measurement will often be less extreme.",
+    "apart": "A decline after treatment starts can include this effect. Without a suitable comparison, the contribution of treatment is uncertain.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Regression toward the mean"
+    ]
+  },
+  {
+    "id": "event.replacement-offer",
+    "label": "Offer of antibody replacement",
+    "definition": "A documented decision to offer or approve immunoglobulin replacement during follow-up. Symptoms, prior infections, antibody measurements and local eligibility rules may all contribute.",
+    "apart": "A treatment decision does not establish that a new infection occurred. It is also different from administering the treatment.",
+    "type": "clinical event",
+    "aliases": [
+      "Approval for immunoglobulin replacement"
+    ]
   }
 ]

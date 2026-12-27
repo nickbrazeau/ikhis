@@ -846,3 +846,22 @@ zoe-older-cells	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
 zoe-fifty	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
 zoe-seventy	-	-	Clinical follow-up	Reactivation	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
 zoe-clones	Vaccine probe	Clonal composition	Blood or serum	-	-	-	-	-
+xla-usid	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Broad infection grouping	Established immune alteration	Descriptive follow-up
+xla-earlier	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Established immune alteration	Descriptive follow-up
+turku-respiratory	-	-	Airway	Burden or frequency	Symptoms or diary	Several specified classes	Established immune alteration	Observational groups
+pad-serology	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+pad-cellular	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+reims-threshold	Vaccine probe	Multiple readouts	Blood or serum	-	-	-	-	-
+reims-fold	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+vienna-new	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+nz-response	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+nz-decision	-	Clinical decision or exposure	Clinical follow-up	-	-	-	-	-
+nz-pneumonia	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Established immune alteration	Observational groups
+cll-serum	Reconstitution or replacement	Antibody amount or binding	Blood or serum	-	-	-	-	-
+cll-before-after	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Within-person change
+cll-periods	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+cvid-per-infusion	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Therapy or care strategy	Crossover periods
+cvid-trough	-	-	Clinical follow-up	Burden or frequency	Pooled or reviewed reports	Syndrome without specified cause	Earlier immune marker	Marker association
+ig-meta-earlier	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+ig-meta-current	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+ig-meta-transplant	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
