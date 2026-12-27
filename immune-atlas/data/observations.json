@@ -9,7 +9,8 @@
     "terms": [
       "cell.neutrophil",
       "site.blood",
-      "read.turnover"
+      "read.turnover",
+      "fn.renew-cells"
     ],
     "study": "PMID-20410504",
     "id": "turnover-mean",
@@ -33,7 +34,8 @@
     "terms": [
       "cell.neutrophil",
       "site.blood",
-      "read.turnover"
+      "read.turnover",
+      "fn.renew-cells"
     ],
     "study": "PMID-27136946",
     "id": "turnover-half",
@@ -57,7 +59,8 @@
     "terms": [
       "cell.monocyte",
       "site.blood",
-      "read.turnover"
+      "read.turnover",
+      "fn.renew-cells"
     ],
     "study": "PMID-28606987",
     "id": "monocyte-return",
@@ -81,7 +84,8 @@
     "terms": [
       "state.cf",
       "site.airway",
-      "read.mucus"
+      "read.mucus",
+      "fn.clear-surfaces"
     ],
     "study": "PMID-16421365",
     "id": "airway-transport",
@@ -253,7 +257,8 @@
     "terms": [
       "state.caps",
       "drug.canakinumab",
-      "read.withdrawal"
+      "da.randomized-withdrawal",
+      "fn.limit-activation"
     ],
     "study": "PMID-19494217",
     "id": "caps-activity",
@@ -277,7 +282,8 @@
     "terms": [
       "state.caps",
       "drug.canakinumab",
-      "read.withdrawal"
+      "da.randomized-withdrawal",
+      "ev.suspected-infection"
     ],
     "study": "PMID-19494217",
     "id": "caps-suspected",
@@ -718,7 +724,8 @@
       "is.systemic-lupus-erythematosus",
       "site.blood",
       "read.complex",
-      "mol.complement"
+      "mol.complement",
+      "fn.complex-disposal"
     ],
     "study": "PMID-1430231",
     "id": "complex-blood",
@@ -744,7 +751,8 @@
       "site.blood",
       "read.complex",
       "mol.complement",
-      "site.spleen"
+      "site.spleen",
+      "fn.complex-disposal"
     ],
     "study": "PMID-1430231",
     "id": "complex-spleen",
@@ -768,7 +776,8 @@
     "terms": [
       "is.systemic-lupus-erythematosus",
       "site.liver",
-      "read.complex"
+      "read.complex",
+      "fn.complex-disposal"
     ],
     "study": "PMID-11953981",
     "id": "complex-liver",
@@ -936,7 +945,8 @@
       "state.kidney",
       "og.cytomegalovirus",
       "read.cmv",
-      "mol.ifng"
+      "mol.ifng",
+      "fn.monitor-cellular"
     ],
     "study": "NCT03443869",
     "id": "cmv-reactivity",
@@ -1216,7 +1226,8 @@
     "terms": [
       "drug.ocrelizumab",
       "state.ms",
-      "is.hypogammaglobulinaemia"
+      "is.hypogammaglobulinaemia",
+      "ev.serious-or-severe-infection"
     ],
     "study": "PMID-38343112",
     "id": "ms-ig",
@@ -2030,16 +2041,17 @@
     "terms": [
       "state.scid",
       "read.trec",
-      "cell.t"
+      "cell.t",
+      "fn.thymic-output"
     ],
     "id": "trec-screen",
     "arm": "CONTEXT",
     "role": "Screening",
     "outcome": "Identification of severe combined immunodeficiency at birth",
-    "estimate": "The program identified 50 cases, about one per 65,000 births.",
+    "estimate": "562 newborns underwent further testing after an abnormal screen. Screening identified 50 cases of SCID, about one per 65,000 births. A further 162 had low T-cell counts from other causes.",
     "uncertainty": "95% CI one per 51,000 to one per 90,000 births.",
     "qualification": "Two later-onset cases had normal newborn screens. Screening yield differs from sensitivity for all causes of impaired immunity.",
-    "locator": "Abstract, results"
+    "locator": "Results, California screening from August 2010 through March 2017, and abstract"
   },
   {
     "source": "29021228",
@@ -2079,7 +2091,8 @@
     "terms": [
       "state.scid",
       "is.after-allogeneic-hsct",
-      "state.hct"
+      "state.hct",
+      "ev.death-any-cause"
     ],
     "id": "scid-survival",
     "arm": "PATHOGEN",
@@ -2297,7 +2310,7 @@
     "population": "People with moderate to severe atopic dermatitis in ADRN-09",
     "design": "Randomized treatment follow-up",
     "compartment": "Skin surface",
-    "denominator": "71 in the report",
+    "denominator": "72 randomized, 71 adults in the analysis (45 receiving dupilumab and 26 placebo)",
     "contrast": "Clinical and surface assessments before treatment",
     "window": "Baseline, before randomized treatment",
     "terms": [
@@ -2313,7 +2326,7 @@
     "estimate": "All participants in the report had detectable S. aureus on the skin surface.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "This selected baseline sample and the registered day-28 result come from the same study. Detection alone does not assign a clinical diagnosis.",
-    "locator": "Abstract, baseline colonization"
+    "locator": "Results, study population and Table 1, with baseline colonization in the abstract"
   },
   {
     "source": "38267692",
@@ -2509,7 +2522,8 @@
       "event.secondary",
       "site.blood",
       "mol.hladr",
-      "cell.monocyte"
+      "cell.monocyte",
+      "fn.display"
     ],
     "id": "sepsis-dr",
     "arm": "CONTEXT",
@@ -2536,7 +2550,8 @@
       "event.secondary",
       "site.blood",
       "mol.hladr",
-      "cell.monocyte"
+      "cell.monocyte",
+      "fn.display"
     ],
     "id": "sepsis-dr-change",
     "arm": "CONTEXT",
@@ -2893,7 +2908,9 @@
     "terms": [
       "drug.canakinumab",
       "mol.il1b",
-      "state.fmf"
+      "state.fmf",
+      "ev.serious-or-severe-infection",
+      "ev.infection-any"
     ],
     "id": "fmf-infections",
     "arm": "PATHOGEN",
@@ -2943,7 +2960,9 @@
     "terms": [
       "drug.canakinumab",
       "mol.il1b",
-      "state.mkd"
+      "state.mkd",
+      "ev.serious-or-severe-infection",
+      "ev.infection-any"
     ],
     "id": "mkd-infections",
     "arm": "PATHOGEN",
@@ -2993,7 +3012,9 @@
     "terms": [
       "drug.canakinumab",
       "mol.il1b",
-      "state.traps"
+      "state.traps",
+      "ev.serious-or-severe-infection",
+      "ev.infection-any"
     ],
     "id": "traps-infections",
     "arm": "PATHOGEN",
@@ -3169,7 +3190,8 @@
     "terms": [
       "state.lad",
       "mol.integrin",
-      "site.airway"
+      "site.airway",
+      "ev.respiratory-illness"
     ],
     "id": "lad-india-chest",
     "arm": "PATHOGEN",
@@ -3369,7 +3391,8 @@
     "terms": [
       "state.ms",
       "drug.fingolimod",
-      "fn.circulate"
+      "fn.circulate",
+      "ev.infection-any"
     ],
     "id": "informs-all",
     "arm": "PATHOGEN",
@@ -3394,7 +3417,8 @@
       "state.ms",
       "drug.fingolimod",
       "fn.circulate",
-      "site.airway"
+      "site.airway",
+      "ev.respiratory-illness"
     ],
     "id": "informs-respiratory",
     "arm": "PATHOGEN",
@@ -3418,7 +3442,8 @@
     "terms": [
       "state.ms",
       "drug.fingolimod",
-      "fn.circulate"
+      "fn.circulate",
+      "ev.infection-any"
     ],
     "id": "informs-steroids",
     "arm": "PATHOGEN",
@@ -3466,7 +3491,9 @@
     "window": "Trial-specific follow-up",
     "terms": [
       "state.ms",
-      "drug.fingolimod"
+      "drug.fingolimod",
+      "ev.serious-or-severe-infection",
+      "ev.infection-any"
     ],
     "id": "fingolimod-synthesis",
     "arm": "PATHOGEN",
@@ -3570,8 +3597,9 @@
       "state.ctcl",
       "drug.alemtuzumab",
       "site.skin",
-      "event.cmv",
-      "og.pneumonia"
+      "og.pneumonia",
+      "og.cytomegalovirus",
+      "ev.reactivation"
     ],
     "id": "skin-series-infection",
     "arm": "PATHOGEN",
@@ -3598,7 +3626,8 @@
       "cell.trm",
       "site.skin",
       "site.blood",
-      "fn.retain-and-organize-cells-at-a-site"
+      "fn.retain-and-organize-cells-at-a-site",
+      "read.chimerism"
     ],
     "id": "skin-origin",
     "arm": "HOST",
@@ -3778,7 +3807,8 @@
     "window": "Diagnoses from 2002–2017, follow-up through 2019",
     "terms": [
       "state.celiac",
-      "site.intestine"
+      "site.intestine",
+      "ev.infection-code"
     ],
     "id": "celiac-register",
     "arm": "PATHOGEN",
@@ -3802,7 +3832,8 @@
     "terms": [
       "state.celiac",
       "read.villus",
-      "site.intestine"
+      "site.intestine",
+      "ev.infection-code"
     ],
     "id": "celiac-healing",
     "arm": "PATHOGEN",
@@ -4031,8 +4062,10 @@
       "state.mhc-def",
       "state.hct",
       "event.cmv",
-      "read.cmv",
-      "site.blood"
+      "site.blood",
+      "og.cytomegalovirus",
+      "ev.cmv-blood",
+      "ev.reactivation"
     ],
     "id": "mhc-post-cmv",
     "arm": "PATHOGEN",
@@ -4081,7 +4114,8 @@
     "window": "Transplants from 1995–2018, median follow-up 2.9 years",
     "terms": [
       "state.mhc-def",
-      "state.hct"
+      "state.hct",
+      "ev.reported-history"
     ],
     "id": "mhc-survivors",
     "arm": "PATHOGEN",
@@ -4687,7 +4721,9 @@
     "terms": [
       "state.cd40l",
       "mol.cd40l",
-      "site.airway"
+      "site.airway",
+      "ev.respiratory-illness",
+      "ev.reported-history"
     ],
     "id": "cd40-history",
     "arm": "PATHOGEN",
@@ -4861,7 +4897,8 @@
     "terms": [
       "site.thymus",
       "fn.select-thymus",
-      "pt.thymectomy"
+      "pt.thymectomy",
+      "ev.infection-any"
     ],
     "id": "neonate-thymus-illness",
     "arm": "PATHOGEN",
@@ -5093,7 +5130,7 @@
     "compartment": "Blood and draining lymph node",
     "denominator": "11 participants. Two received an mRNA series, nine an adenovirus-vectored vaccine and six of the latter had evaluable node samples.",
     "contrast": "Blood and node recognition by received vaccine",
-    "window": "Paired visits before and after vaccination",
+    "window": "Serial visits before and after vaccination, including follow-up through three months in a subset",
     "terms": [
       "is.treated-hiv-infection",
       "site.node",
@@ -5108,9 +5145,9 @@
     "role": "Compartment comparison",
     "outcome": "Spike-specific germinal center B-cell and helper responses",
     "estimate": "Node responses were detected in both mRNA recipients and 1/6 sampled vector vaccine recipients. All nine vector vaccine recipients had detectable blood antibody.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "Group size and selection preclude a vaccine comparison. A serum response can be observed even when a particular node sample lacks a measurable response.",
-    "locator": "Abstract, vaccine-specific findings"
+    "locator": "Figures 1 and 4, paired blood and draining node results, and abstract for the nine blood responses"
   },
   {
     "source": "37362086",
@@ -5282,7 +5319,8 @@
     "terms": [
       "state.c1q",
       "mol.c1q",
-      "is.systemic-lupus-erythematosus"
+      "is.systemic-lupus-erythematosus",
+      "ev.reported-history"
     ],
     "id": "c1q-history",
     "arm": "PATHOGEN",
@@ -5474,7 +5512,7 @@
     "population": "Infants with sickle cell anemia at BABY HUG entry",
     "design": "Comparison of blood markers with an imaging reference",
     "compartment": "Red cells and spleen",
-    "denominator": "193 infants aged 8–18 months",
+    "denominator": "193 children aged 8–18 months with scans. Table 1 reports pit categories for 186 and inclusion categories for 182.",
     "contrast": "Pitted red cell and Howell–Jolly body counts versus splenic uptake",
     "window": "At trial entry",
     "terms": [
@@ -5488,10 +5526,10 @@
     "arm": "CONTEXT",
     "role": "Marker agreement",
     "outcome": "Association of red cell inclusions with splenic uptake",
-    "estimate": "Higher pit and inclusion counts tracked reduced splenic function. The two blood measures were correlated.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "estimate": "With normal, reduced and absent splenic uptake, mean pitted red cell percentages were 1.1%, 4.1% and 10.1%. Mean Howell–Jolly body counts per million red cells were 49, 501 and 1,491.",
+    "uncertainty": "SD 0.9, 4.6 and 5.3 percentage points for pitted cells and 59, 683 and 707 for inclusions. P<0.001 for each comparison across scan groups.",
     "qualification": "The proposed classification cutoffs were developed in this population. A cross-sectional marker comparison does not establish infection risk.",
-    "locator": "Abstract, biomarker and scan correlation"
+    "locator": "Table 1, scan categories and blood biomarkers"
   },
   {
     "source": "21571150",
@@ -5754,7 +5792,8 @@
       "drug.eculizumab",
       "mol.c5",
       "read.ch50",
-      "read.ldh"
+      "read.ldh",
+      "fn.terminal-complement"
     ],
     "id": "pnh-activity",
     "arm": "HOST",
@@ -5926,7 +5965,8 @@
     "window": "Up to one year",
     "terms": [
       "state.cgd",
-      "drug.ifng"
+      "drug.ifng",
+      "ev.serious-or-severe-infection"
     ],
     "id": "cgd-repeats",
     "arm": "PATHOGEN",
@@ -5975,7 +6015,10 @@
     "terms": [
       "state.cgd",
       "site.liver",
-      "site.airway"
+      "site.airway",
+      "ev.respiratory-illness",
+      "ev.reported-history",
+      "site.lung"
     ],
     "id": "cgd-sites",
     "arm": "PATHOGEN",
@@ -6053,7 +6096,7 @@
       "state.hlh",
       "is.haemophagocytic-lymphohistiocytosis",
       "event.ebv",
-      "event.cmv"
+      "og.cytomegalovirus"
     ],
     "id": "hlh-concurrent",
     "arm": "PATHOGEN",
@@ -6076,7 +6119,8 @@
     "window": "15-year series",
     "terms": [
       "state.hlh",
-      "is.haemophagocytic-lymphohistiocytosis"
+      "is.haemophagocytic-lymphohistiocytosis",
+      "ev.infection-any"
     ],
     "id": "hlh-timing",
     "arm": "PATHOGEN",
@@ -6221,7 +6265,7 @@
     "population": "Young children in an existing prospective cohort during the 2009 H1N1 pandemic",
     "design": "Longitudinal serum and clinical analysis",
     "compartment": "Serum and clinical follow-up",
-    "denominator": "Child count unavailable in abstract",
+    "denominator": "34 confirmed symptomatic cases, 38 sampled seroconverters without confirmed symptomatic illness, and 35 sampled nonconverters",
     "contrast": "Clinical versus subclinical influenza",
     "window": "Pre-existing activity and subsequent pandemic influenza",
     "terms": [
@@ -6234,9 +6278,9 @@
     "role": "Marker–event association",
     "outcome": "Pre-existing antibody-dependent cellular activity in relation to clinical illness",
     "estimate": "The authors found no association with protection from clinical illness. Detectable activity was more frequent among clinical than subclinical cases.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Activity was also related to age. The comparison addresses illness among children and uses a different assay and exposure history from adult studies.",
-    "locator": "Abstract, clinical and subclinical cases"
+    "uncertainty": "The abstract reports no interval for this comparison.",
+    "qualification": "The groups were selected by outcome. Group counts cannot yield incidence in the original cohort. Activity also varied with age, and assay and exposure history differ from the adult study.",
+    "locator": "Results, surveillance groups and serum selection, and abstract for the clinical association"
   },
   {
     "source": "19242513",
@@ -6452,7 +6496,8 @@
     "terms": [
       "state.ball",
       "drug.tisa",
-      "cell.cart"
+      "cell.cart",
+      "ev.infection-any"
     ],
     "id": "eliana-early",
     "arm": "PATHOGEN",
@@ -6476,7 +6521,8 @@
     "terms": [
       "state.ball",
       "drug.tisa",
-      "cell.cart"
+      "cell.cart",
+      "ev.serious-or-severe-infection"
     ],
     "id": "eliana-late",
     "arm": "PATHOGEN",
@@ -6502,7 +6548,8 @@
       "cell.ctl",
       "pt.transfer-tcells",
       "site.blood",
-      "fn.recognize-cell"
+      "fn.recognize-cell",
+      "fn.monitor-cellular"
     ],
     "id": "transfer-frequency",
     "arm": "HOST",
@@ -6528,8 +6575,8 @@
       "cell.ctl",
       "pt.transfer-tcells",
       "event.ebv",
-      "event.cmv",
-      "event.adeno"
+      "event.adeno",
+      "og.cytomegalovirus"
     ],
     "id": "transfer-response",
     "arm": "PATHOGEN",
@@ -6552,8 +6599,8 @@
     "window": "After transplantation, with cell transfer starting later in follow-up",
     "terms": [
       "is.after-allogeneic-hsct",
-      "event.cmv",
-      "pt.transfer-tcells"
+      "pt.transfer-tcells",
+      "og.cytomegalovirus"
     ],
     "id": "cmv-treatment-use",
     "arm": "PATHOGEN",
@@ -6576,9 +6623,9 @@
     "window": "After transplantation, with cell transfer starting later in follow-up",
     "terms": [
       "is.after-allogeneic-hsct",
-      "event.cmv",
       "pt.transfer-tcells",
-      "read.cmv"
+      "og.cytomegalovirus",
+      "ev.reactivation"
     ],
     "id": "cmv-transfer-timing",
     "arm": "PATHOGEN",
@@ -6601,8 +6648,9 @@
     "window": "Primary endpoint at week 8",
     "terms": [
       "state.hct",
-      "event.cmv",
-      "read.cmv"
+      "og.cytomegalovirus",
+      "ev.cmv-blood",
+      "site.blood"
     ],
     "id": "cmv-clearance-first",
     "arm": "PATHOGEN",
@@ -6625,8 +6673,10 @@
     "window": "Week 8 with maintenance through week 16",
     "terms": [
       "state.hct",
-      "event.cmv",
-      "read.cmv"
+      "og.cytomegalovirus",
+      "ev.cmv-blood",
+      "site.blood",
+      "event.cmv"
     ],
     "id": "cmv-maintained",
     "arm": "PATHOGEN",
@@ -7950,7 +8000,8 @@
       "is.common-variable-immunodeficiency",
       "pt.immunoglobulin-replacement",
       "mol.igg",
-      "ev.infection-any"
+      "ev.infection-any",
+      "fn.supplement"
     ],
     "id": "xla-followup",
     "arm": "PATHOGEN",
@@ -8001,7 +8052,8 @@
       "is.x-linked-agammaglobulinaemia",
       "is.common-variable-immunodeficiency",
       "pt.immunoglobulin-replacement",
-      "mol.igg"
+      "mol.igg",
+      "ev.bacterial-infection"
     ],
     "id": "xla-periods",
     "arm": "PATHOGEN",
@@ -8333,10 +8385,10 @@
     "arm": "HOST",
     "role": "Antibody response",
     "outcome": "Proportion reaching the anti-HBs criterion at the primary visit",
-    "estimate": "93.1%, 99.4% and 80.6%, respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.",
+    "estimate": "162/174 (93.1%), 168/169 (99.4%) and 133/165 (80.6%), respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.",
     "uncertainty": "97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points.",
     "qualification": "The primary visits occurred at different times. The trial assessed antibody in people with a previous nonresponse and cannot establish clinical efficacy against incident disease.",
-    "locator": "Abstract, primary endpoint. Analysis counts checked in the registry primary outcome table."
+    "locator": "Figure 2A and primary efficacy analysis"
   },
   {
     "source": "40601334",
@@ -9239,7 +9291,8 @@
     "terms": [
       "pt.bcg",
       "fn.innate-recall",
-      "site.airway"
+      "site.airway",
+      "ev.respiratory-illness"
     ],
     "id": "bcg-respiratory",
     "arm": "PATHOGEN",
@@ -9535,7 +9588,7 @@
     "estimate": "IgG4 increased in both study groups, with a larger increase in the consumption group. The IgG4 to IgE ratio rose during the first 30 months in this group.",
     "uncertainty": "P < 0.001 for the difference in IgG4 changes.",
     "qualification": "The ratio combines two changing quantities. The group-level antibody pattern cannot identify whether a particular child was clinically tolerant.",
-    "locator": "Figure 3B, longitudinal immunoglobulin results"
+    "locator": "Figure 3B and longitudinal immunoglobulin results. See the corrected legend for units and ratio."
   },
   {
     "source": "25705822",
@@ -10778,9 +10831,9 @@
     "role": "Treatment toxicity",
     "outcome": "Colitis requiring systemic steroid therapy",
     "estimate": "30 of 937 (3.2%) versus 79 of 324 (24.4%) had clinically relevant colitis by this definition.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "Treatment assignment was observational. Defining colitis by the treatment given can miss milder illness and couples the outcome to prescribing practice.",
-    "locator": "Abstract, incidence and case definition"
+    "locator": "Results, incidence in the screened cohort, and abstract for the systemic steroid criterion"
   },
   {
     "source": "40341188",
@@ -11931,7 +11984,7 @@
       "drug.prednisone",
       "pt.systemic-steroid",
       "fn.regain",
-      "ev.infection-adverse-event"
+      "ev.infection-any"
     ],
     "id": "step-later",
     "arm": "PATHOGEN",
@@ -12670,5 +12723,1041 @@
     "uncertainty": "Coefficient −0.11, 95% CI −0.19 to −0.03.",
     "qualification": "Completeness of measurements selects a subset. The analysis does not test whether infection caused this change through altered absorption.",
     "locator": "Table 3, lactulose to mannitol z score, and abstract interval"
+  },
+  {
+    "source": "34362576",
+    "study": "DUKE-ATHYMIA",
+    "setting": "Inborn disorder",
+    "population": "Children receiving thymus tissue implantation at one US center in a series of open-label studies",
+    "design": "Pooled single-arm clinical studies",
+    "compartment": "Peripheral blood",
+    "denominator": "105 treated, 95 in the treatment-naive congenital athymia efficacy analysis. The number with measurements varies by visit.",
+    "contrast": "Change from implantation during immune reconstitution",
+    "window": "Through two years",
+    "terms": [
+      "state.athymia",
+      "pt.thymus-graft",
+      "site.thymus",
+      "fn.thymic-output",
+      "cell.naive",
+      "site.blood"
+    ],
+    "id": "thymus-new",
+    "arm": "HOST",
+    "role": "Developmental response",
+    "outcome": "Naive T cells in peripheral blood",
+    "estimate": "Naive T cells increased from initially undetectable numbers and reached the highest reported values in year two.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Later samples are available only for children who survived to those visits. A blood count does not measure all aspects of selection in the thymus.",
+    "locator": "Figure 3E–F and results on T-cell development"
+  },
+  {
+    "source": "34362576",
+    "study": "DUKE-ATHYMIA",
+    "setting": "Inborn disorder",
+    "population": "Children receiving thymus tissue implantation at one US center in a series of open-label studies",
+    "design": "Pooled single-arm clinical studies",
+    "compartment": "Clinical follow-up",
+    "denominator": "Comparisons restricted to children alive at one and two years respectively, from the treated cohort",
+    "contrast": "Successive intervals after treatment among survivors",
+    "window": "Through two years",
+    "terms": [
+      "state.athymia",
+      "pt.thymus-graft",
+      "site.thymus",
+      "fn.thymic-output",
+      "ev.infection-any"
+    ],
+    "id": "thymus-illness",
+    "arm": "PATHOGEN",
+    "role": "Illness over time",
+    "outcome": "Infections in successive follow-up periods",
+    "estimate": "Fewer infections were reported during months 6–12 than months 0–6, and in the second year than the first.",
+    "uncertainty": "P<0.001 for each within-survivor comparison.",
+    "qualification": "Both comparisons require survival through the end of the later period. The early deaths are excluded by design. Care and exposure may change with age.",
+    "locator": "Table III and results on infection over time"
+  },
+  {
+    "source": "34362576",
+    "study": "DUKE-ATHYMIA",
+    "setting": "Inborn disorder",
+    "population": "Children receiving thymus tissue implantation at one US center in a series of open-label studies",
+    "design": "Pooled single-arm clinical studies",
+    "compartment": "Vital status",
+    "denominator": "95 children in the efficacy analysis",
+    "contrast": "Observed survival over time, single treated group",
+    "window": "Through two years",
+    "terms": [
+      "state.athymia",
+      "pt.thymus-graft",
+      "site.thymus",
+      "fn.thymic-output",
+      "ev.death-any-cause"
+    ],
+    "id": "thymus-survival",
+    "arm": "PATHOGEN",
+    "role": "Survival",
+    "outcome": "Estimated survival after implantation",
+    "estimate": "Kaplan–Meier estimates were 77% at one year and 76% at two years.",
+    "uncertainty": "95% CIs 67.0–84.4% and 65.7–83.4%, respectively.",
+    "qualification": "The full treated group and the efficacy group differ. This survival curve lacks a concurrent untreated comparison.",
+    "locator": "Figure 2 and abstract for intervals"
+  },
+  {
+    "source": "34362576",
+    "study": "DUKE-ATHYMIA",
+    "setting": "Inborn disorder",
+    "population": "Children receiving thymus tissue implantation at one US center in a series of open-label studies",
+    "design": "Pooled single-arm clinical studies",
+    "compartment": "Clinical follow-up and vital status",
+    "denominator": "105 treated children in the full analysis, including 10 outside the efficacy set",
+    "contrast": "Timing among recorded deaths",
+    "window": "First year and subsequent observed follow-up",
+    "terms": [
+      "state.athymia",
+      "pt.thymus-graft",
+      "site.thymus",
+      "fn.thymic-output",
+      "ev.death-from-infection"
+    ],
+    "id": "thymus-early-deaths",
+    "arm": "PATHOGEN",
+    "role": "Timing of deaths",
+    "outcome": "Deaths attributed to infection",
+    "estimate": "Of 28 deaths during follow-up, 13 were attributed to infection. Twelve of those 13 occurred in the first year.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "This summarizes attributed causes among deaths in the full series. It cannot establish how many deaths a specific immune measurement would have prevented.",
+    "locator": "Table IV and results on deaths"
+  },
+  {
+    "source": "42205539",
+    "study": "DUKE-ATHYMIA",
+    "setting": "Inborn disorder",
+    "population": "Children surviving one year after thymus tissue implantation in the US program",
+    "design": "Retrospective analysis across ten single-arm studies",
+    "compartment": "Peripheral blood",
+    "denominator": "76 one-year survivors in this report. The multivariable analysis included 44.",
+    "contrast": "Per 30 days older at implantation",
+    "window": "One year after implantation",
+    "terms": [
+      "state.athymia",
+      "pt.thymus-graft",
+      "fn.thymic-output",
+      "cell.naive",
+      "cell.cd4",
+      "site.blood"
+    ],
+    "id": "thymus-age",
+    "arm": "CONTEXT",
+    "role": "Response heterogeneity",
+    "outcome": "Odds of more than 100 naive CD4 cells per cubic millimeter",
+    "estimate": "Adjusted odds ratio 0.89 per 30 days older at implantation.",
+    "uncertainty": "95% CI 0.79 to 0.98.",
+    "qualification": "Age was not assigned. The model is restricted to survivors with available data. This later analysis substantially overlaps the original program.",
+    "locator": "Table 3 and results defining naive CD4 reconstitution"
+  },
+  {
+    "source": "28400115",
+    "study": "EUROPE-ATHYMIA",
+    "setting": "Inborn disorder",
+    "population": "Children with complete DiGeorge syndrome treated in a European series",
+    "design": "Single-center longitudinal case series",
+    "compartment": "Peripheral blood",
+    "denominator": "12 children received implants. Cell counts describe the subset alive with measurements at each visit.",
+    "contrast": "Serial observations after thymus tissue implantation",
+    "window": "12 and 24 months after implantation",
+    "terms": [
+      "state.athymia",
+      "pt.thymus-graft",
+      "fn.thymic-output",
+      "cell.cd4",
+      "cell.naive",
+      "read.trec",
+      "site.blood"
+    ],
+    "id": "thymus-europe-counts",
+    "arm": "HOST",
+    "role": "Developmental response",
+    "outcome": "Naive CD4 cells in blood",
+    "estimate": "Median 44 cells/μL at 12 months and 200 cells/μL at 24 months. T-cell receptor excision circles and naive cell counts were only weakly correlated.",
+    "uncertainty": "Ranges 11–440 and 5–310 cells/μL, respectively.",
+    "qualification": "Few children were observed and the ranges overlap. An increasing cell count does not establish age-normal function.",
+    "locator": "Figures 2–3, results on immune development and abstract for medians"
+  },
+  {
+    "source": "28400115",
+    "study": "EUROPE-ATHYMIA",
+    "setting": "Inborn disorder",
+    "population": "Children with complete DiGeorge syndrome treated in a European series",
+    "design": "Single-center longitudinal case series",
+    "compartment": "Clinical follow-up",
+    "denominator": "All 12 treated children",
+    "contrast": "Serial observations after thymus tissue implantation",
+    "window": "Median reported follow-up 49 months in those alive",
+    "terms": [
+      "state.athymia",
+      "pt.thymus-graft",
+      "fn.thymic-output",
+      "ev.death-any-cause",
+      "ev.death-from-infection"
+    ],
+    "id": "thymus-europe-deaths",
+    "arm": "PATHOGEN",
+    "role": "Survival and timing",
+    "outcome": "Deaths and infections already present at implantation",
+    "estimate": "Nine of 12 children were alive at reported follow-up. Two died of pre-existing viral infections before evidence of new T-cell development. A third death occurred later in association with autoimmune thrombocytopenia.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Pre-existing infection differs from new illness after treatment. Mortality reflects both immune and nonimmune complications.",
+    "locator": "Clinical outcomes and Table II"
+  },
+  {
+    "source": "28607754",
+    "study": "MS-CULL-AUTO",
+    "setting": "Acquired dysfunction",
+    "population": "People receiving autologous transplantation for progressive multiple sclerosis",
+    "design": "Longitudinal treatment cohort",
+    "compartment": "Peripheral blood",
+    "denominator": "13 recipients with serial sampling",
+    "contrast": "Recovery relative to the pre-transplant baseline",
+    "window": "First year after transplantation",
+    "terms": [
+      "pt.autograft",
+      "state.ms",
+      "is.after-autologous-hsct",
+      "fn.thymic-output",
+      "site.blood",
+      "cell.naive",
+      "cell.cd4",
+      "read.rte"
+    ],
+    "id": "adult-rte",
+    "arm": "HOST",
+    "role": "Absolute and relative counts",
+    "outcome": "Time for two T-cell phenotypes to return to baseline",
+    "estimate": "Absolute counts returned to baseline by nine months for recent thymic emigrants and twelve months for naive T cells. As fractions of CD4 cells the corresponding times were six and nine months.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Total CD4 numbers remained below baseline. The same phenotype can look restored sooner if expressed as a share of a smaller pool.",
+    "locator": "Figures 1–2 and accompanying text on relative frequencies"
+  },
+  {
+    "source": "28607754",
+    "study": "MS-CULL-AUTO",
+    "setting": "Acquired dysfunction",
+    "population": "People receiving autologous transplantation for progressive multiple sclerosis",
+    "design": "Longitudinal treatment cohort",
+    "compartment": "Clinical course",
+    "denominator": "13 recipients with serial sampling",
+    "contrast": "Complications recorded in the treated series",
+    "window": "Transplantation and follow-up",
+    "terms": [
+      "pt.autograft",
+      "state.ms",
+      "is.after-autologous-hsct",
+      "fn.thymic-output",
+      "event.fn",
+      "og.cytomegalovirus",
+      "ev.reactivation"
+    ],
+    "id": "adult-fever",
+    "arm": "PATHOGEN",
+    "role": "Clinical complications",
+    "outcome": "Febrile neutropenia requiring antibiotics and recorded viral events",
+    "estimate": "12/13 recipients developed febrile neutropenia. The investigators also reported one case each of viral cystitis and CMV reactivation.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Fever under a low-count criterion is distinct from organism-confirmed disease. The report does not link each event to an individual’s later thymic measurements.",
+    "locator": "Results on transplantation complications"
+  },
+  {
+    "source": "15948899",
+    "study": "PMID-15948899",
+    "setting": "Acquired dysfunction",
+    "population": "Adults with cancer aged 18–49 or 70–91 undergoing chemotherapy",
+    "design": "Age-stratified longitudinal imaging study",
+    "compartment": "Thymic imaging and blood lymphocytes",
+    "denominator": "21 younger and 15 older adults",
+    "contrast": "Younger versus older adults after treatment",
+    "window": "Around treatment completion and during recovery",
+    "terms": [
+      "site.thymus",
+      "fn.thymic-output",
+      "cell.naive",
+      "cell.cd4",
+      "is.malignancy"
+    ],
+    "id": "adult-thymus",
+    "arm": "HOST",
+    "role": "Anatomic recovery",
+    "outcome": "Enlargement of previously involuted thymic tissue",
+    "estimate": "The authors reported enlargement in 63% of younger adults and none of the older adults. The average falls in lymphocyte counts were 45% and 49%, respectively.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "Age groups were not assigned. Cancer, therapy and follow-up can differ. Structural enlargement alone cannot quantify thymic export.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "15776111",
+    "study": "PMID-15776111",
+    "setting": "Acquired dysfunction",
+    "population": "Adults followed after autologous transplantation",
+    "design": "Longitudinal cohort with paired imaging and blood tests",
+    "compartment": "Thymus and peripheral blood",
+    "denominator": "Cohort size not specified in the abstract",
+    "contrast": "Change in thymus size in relation to lymphocyte recovery",
+    "window": "Serial post-transplant follow-up",
+    "terms": [
+      "pt.autograft",
+      "is.after-autologous-hsct",
+      "site.thymus",
+      "site.blood",
+      "fn.thymic-output",
+      "read.trec",
+      "cell.cd4",
+      "cell.naive",
+      "read.repertoire"
+    ],
+    "id": "adult-thymus-markers",
+    "arm": "HOST",
+    "role": "Paired marker recovery",
+    "outcome": "Thymic enlargement and reconstitution of CD4 populations",
+    "estimate": "Enlargement tracked recovery of naive and excision-circle-bearing CD4 cells and broader receptor representation.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "Several measures of renewal moved together. The study does not determine protection against infection from any single measurement.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "36322629",
+    "study": "MS-RUDER-AUTO",
+    "setting": "Acquired dysfunction",
+    "population": "Adults receiving autologous transplantation for multiple sclerosis",
+    "design": "Longitudinal receptor repertoire study",
+    "compartment": "Peripheral blood T cells",
+    "denominator": "27 transplant recipients, with assay-specific subsets",
+    "contrast": "Receptor repertoire before and after transplantation",
+    "window": "Early follow-up and month 12",
+    "terms": [
+      "pt.autograft",
+      "state.ms",
+      "is.after-autologous-hsct",
+      "cell.tem",
+      "cell.naive",
+      "cell.cd4",
+      "read.repertoire",
+      "read.clonotype",
+      "fn.maintain-repertoire"
+    ],
+    "id": "adult-overlap",
+    "arm": "HOST",
+    "role": "Clonal overlap",
+    "outcome": "Overlap of effector memory CD4 receptor repertoires with the earlier sample",
+    "estimate": "Median overlap was 26% early and 15% at month 12. The investigators described extensive renewal of the naive repertoire.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "Sampling depth, the definition of overlap and redistribution affect the detectable fraction. A shared receptor sequence does not identify a specific surviving cell.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "9927101",
+    "study": "PMID-9927101",
+    "setting": "Disease cohort",
+    "population": "Patients with primary or secondary Sjögren syndrome and dryness",
+    "design": "Multicenter double-blind placebo-controlled trial",
+    "compartment": "Saliva and patient-reported symptoms",
+    "denominator": "373 patients across the study arms",
+    "contrast": "Pilocarpine versus placebo, focusing on the active arm with reported benefit",
+    "window": "Initial measurement through 12 weeks",
+    "terms": [
+      "state.sjogren",
+      "drug.pilocarpine",
+      "site.saliva",
+      "site.mouth",
+      "read.saliva",
+      "fn.secrete-surface"
+    ],
+    "id": "saliva-flow",
+    "arm": "HOST",
+    "role": "Gland function",
+    "outcome": "Salivary flow and reported mouth dryness",
+    "estimate": "Flow increased twofold to threefold after initial treatment and the increase persisted through week 12. More treated participants reported global improvement in mouth dryness.",
+    "uncertainty": "P<0.001 for flow. P≤0.01 for improvement in dry mouth.",
+    "qualification": "Fold change in secretion is distinct from the between-group symptom comparison. The result describes gland output during treatment.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "29432648",
+    "study": "PMID-29432648",
+    "setting": "Disease cohort",
+    "population": "People with Sjögren syndrome",
+    "design": "Randomized comparison with an active symptom treatment",
+    "compartment": "Salivary and lacrimal secretion",
+    "denominator": "72 participants",
+    "contrast": "Pilocarpine versus artificial saliva",
+    "window": "Twelve weeks",
+    "terms": [
+      "state.sjogren",
+      "drug.pilocarpine",
+      "site.saliva",
+      "read.saliva",
+      "fn.secrete-surface"
+    ],
+    "id": "saliva-tears",
+    "arm": "HOST",
+    "role": "Gland function",
+    "outcome": "Changes in flow of saliva and tears",
+    "estimate": "Both measurements improved more in the pilocarpine group. Self-reported improvement also favored that group.",
+    "uncertainty": "P<0.001 for each comparison. No size of the flow difference in the abstract.",
+    "qualification": "Artificial saliva is a symptomatic comparator. The trial does not establish changes in oral infection rates.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "12973284",
+    "study": "PMID-12973284",
+    "setting": "Disease cohort",
+    "population": "People with Sjögren syndrome, 91 primary and 12 secondary cases",
+    "design": "Cross-sectional study of salivary gland function and oral carriage",
+    "compartment": "Oral rinse and saliva",
+    "denominator": "103 participants",
+    "contrast": "Oral Candida burden in relation to stimulated salivary flow",
+    "window": "Cross-sectional oral assessment",
+    "terms": [
+      "state.sjogren",
+      "site.mouth",
+      "site.saliva",
+      "read.saliva",
+      "og.candida",
+      "ev.colonization-or-carriage"
+    ],
+    "id": "saliva-carriage",
+    "arm": "PATHOGEN",
+    "role": "Carriage",
+    "outcome": "Oral Candida detection and its association with salivary flow",
+    "estimate": "77% had positive oral rinse cultures. Higher stimulated flow correlated with lower fungal burden, r=−0.47.",
+    "uncertainty": "P≤0.0001 for the correlation.",
+    "qualification": "The proportions detected depended on the method. Carriage is common and does not establish symptomatic disease.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "31880282",
+    "study": "PMID-31880282",
+    "setting": "Disease cohort",
+    "population": "People with primary Sjögren syndrome and comparison participants at a Spanish oral medicine clinic",
+    "design": "Case-control cross-sectional study",
+    "compartment": "Clinical oral examination",
+    "denominator": "61 with primary Sjögren syndrome and 122 controls",
+    "contrast": "Primary Sjögren syndrome versus comparison participants",
+    "window": "Examination visit",
+    "terms": [
+      "state.sjogren",
+      "site.mouth",
+      "og.candida",
+      "event.thrush"
+    ],
+    "id": "saliva-disease",
+    "arm": "PATHOGEN",
+    "role": "Clinical presentation",
+    "outcome": "Oral candidiasis on examination",
+    "estimate": "13.1% versus 2.5% had clinical findings of candidiasis. Denture stomatitis was the most common presentation.",
+    "uncertainty": "P=0.007 for candidiasis.",
+    "qualification": "The odds ratio of 3.95 in this report covers all oral lesions, including those unrelated to infection. It cannot be applied to candidiasis alone.",
+    "locator": "Table 3 and results on individual oral lesions"
+  },
+  {
+    "source": "31697873",
+    "study": "NCT03525444",
+    "setting": "Inborn disorder",
+    "population": "People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries",
+    "design": "Randomized placebo-controlled phase 3 trial",
+    "compartment": "Sweat ducts and respiratory function",
+    "denominator": "405 randomized, 403 treated in the analysis, 200 versus 203",
+    "contrast": "Elexacaftor, tezacaftor and ivacaftor versus placebo",
+    "window": "Through week 24",
+    "terms": [
+      "state.cf",
+      "mol.cftr",
+      "pt.cftr",
+      "cell.epithelium",
+      "fn.hydrate",
+      "read.sweat"
+    ],
+    "id": "cftr-sweat",
+    "arm": "HOST",
+    "role": "Channel-related marker",
+    "outcome": "Mean difference in change in sweat chloride",
+    "estimate": "−41.8 mmol/L relative to placebo.",
+    "uncertainty": "P<0.001.",
+    "qualification": "The measurement reflects channel function in sweat ducts. It does not directly measure airway surface hydration.",
+    "locator": "Table 2 and Figure 2A"
+  },
+  {
+    "source": "31697873",
+    "study": "NCT03525444",
+    "setting": "Inborn disorder",
+    "population": "People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries",
+    "design": "Randomized placebo-controlled phase 3 trial",
+    "compartment": "Sweat ducts and respiratory function",
+    "denominator": "405 randomized, 403 treated in the analysis, 200 versus 203",
+    "contrast": "Elexacaftor, tezacaftor and ivacaftor versus placebo",
+    "window": "Through week 24",
+    "terms": [
+      "state.cf",
+      "mol.cftr",
+      "pt.cftr",
+      "cell.epithelium",
+      "fn.hydrate",
+      "read.spirometry",
+      "site.lung"
+    ],
+    "id": "cftr-volume",
+    "arm": "HOST",
+    "role": "Organ function",
+    "outcome": "Mean difference in change in percent predicted forced expiratory volume in one second",
+    "estimate": "13.8 percentage points at week four and 14.3 through week 24.",
+    "uncertainty": "P<0.001 for each.",
+    "qualification": "The primary comparison was made at week four. Airflow reflects several tissue and airway processes.",
+    "locator": "Table 2 and Figure 1A"
+  },
+  {
+    "source": "31697873",
+    "study": "NCT03525444",
+    "setting": "Inborn disorder",
+    "population": "People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries",
+    "design": "Randomized placebo-controlled phase 3 trial",
+    "compartment": "Respiratory follow-up",
+    "denominator": "405 randomized, 403 treated in the analysis, 200 versus 203",
+    "contrast": "Elexacaftor, tezacaftor and ivacaftor versus placebo",
+    "window": "Through week 24",
+    "terms": [
+      "state.cf",
+      "mol.cftr",
+      "pt.cftr",
+      "cell.epithelium",
+      "fn.hydrate",
+      "event.exacerbation",
+      "site.lung"
+    ],
+    "id": "cftr-flares",
+    "arm": "PATHOGEN",
+    "role": "Clinical exacerbations",
+    "outcome": "Annualized pulmonary exacerbation rate",
+    "estimate": "Rate ratio 0.37.",
+    "uncertainty": "95% CI 0.25 to 0.55.",
+    "qualification": "An annualized rate over 24 weeks does not imply a full year of observation. A pulmonary flare need not have an organism-confirmed cause.",
+    "locator": "Table 2, pulmonary exacerbations"
+  },
+  {
+    "source": "37845149",
+    "study": "PMID-37845149",
+    "setting": "Inborn disorder",
+    "population": "People aged at least 12 with cystic fibrosis starting triple CFTR modulation",
+    "design": "Prospective before-and-after study",
+    "compartment": "Lung clearance and sputum characteristics",
+    "denominator": "44 enrolled, 52% previously receiving dual modulation. Endpoint-specific numbers are absent from the abstract.",
+    "contrast": "Before versus after initiation of triple modulation",
+    "window": "One month",
+    "terms": [
+      "state.cf",
+      "pt.cftr",
+      "mol.cftr",
+      "fn.hydrate",
+      "fn.clear-surfaces",
+      "site.airway",
+      "read.mucus"
+    ],
+    "id": "cftr-transport",
+    "arm": "HOST",
+    "role": "Surface transport",
+    "outcome": "Mean whole-lung mucociliary clearance over one hour and proportion of sputum solids",
+    "estimate": "Clearance increased from 14.8% to 22.8%. Modeled mean sputum solids fell from 3.4% to 2.2%.",
+    "uncertainty": "P=0.0002 for clearance and P<0.0001 for solids.",
+    "qualification": "The study had no concurrent comparison. Changes in other physical properties of sputum were less clear.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "40210411",
+    "study": "PMID-40210411",
+    "setting": "Inborn disorder",
+    "population": "People with cystic fibrosis carrying an F508del variant and receiving CFTR modulators",
+    "design": "Paired primary nasal epithelial and clinical response study",
+    "compartment": "Nasal epithelium and clinical follow-up",
+    "denominator": "58 paired observations. This is a count of laboratory–clinical pairs.",
+    "contrast": "Association of measured epithelial response with change after therapy",
+    "window": "Baseline to within three months of treatment",
+    "terms": [
+      "state.cf",
+      "mol.cftr",
+      "pt.cftr",
+      "site.airway",
+      "cell.epithelium",
+      "fn.hydrate",
+      "read.sweat",
+      "read.spirometry"
+    ],
+    "id": "cftr-nasal",
+    "arm": "HOST",
+    "role": "Paired physiological response",
+    "outcome": "Association with lung measurements, sweat chloride and respiratory quality of life",
+    "estimate": "The nasal cell response correlated with change in airflow, lung clearance index and sweat chloride. No clear correlation was reported for respiratory quality of life.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "The study combined modulator settings. Agreement with a composite of several physiological outcomes cannot be transferred to the symptom score or to an infection endpoint.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "15356552",
+    "study": "PMID-15356552",
+    "setting": "Disease cohort",
+    "population": "People with allergic rhinitis in a serial skin study",
+    "design": "Small longitudinal treatment study with untreated controls",
+    "compartment": "Skin biopsy and immediate skin response",
+    "denominator": "Three treated and five untreated participants",
+    "contrast": "Omalizumab versus untreated controls over time",
+    "window": "Days 70 and 196 relative to baseline",
+    "terms": [
+      "state.rhinitis",
+      "drug.omalizumab",
+      "fn.recognize-allergen",
+      "site.skin",
+      "cell.mast",
+      "mol.fcer1",
+      "mol.ige",
+      "mol.tryptase",
+      "read.allergy-test"
+    ],
+    "id": "mast-receptor",
+    "arm": "HOST",
+    "role": "Receptor and cell abundance",
+    "outcome": "High-affinity IgE receptor staining, tryptase-positive cells and wheal response",
+    "estimate": "Receptor staining and the immediate skin response fell in treated participants. The investigators did not see a fall in the number of tryptase-positive cells.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "The small comparison distinguishes expression per tissue sample from a change in the number of recognizable mast cells. It cannot quantify an average clinical benefit.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "18269927",
+    "study": "PMID-18269927",
+    "setting": "Disease cohort",
+    "population": "People with perennial allergic rhinitis",
+    "design": "Open-label study with randomized initial schedules and subsequent withdrawal",
+    "compartment": "Serum and skin",
+    "denominator": "40 participants at enrollment",
+    "contrast": "During treatment, after reduction and after withdrawal of omalizumab",
+    "window": "Days 98, 322 and 378",
+    "terms": [
+      "state.rhinitis",
+      "drug.omalizumab",
+      "fn.recognize-allergen",
+      "site.skin",
+      "mol.ige",
+      "read.allergy-test"
+    ],
+    "id": "mast-return",
+    "arm": "HOST",
+    "role": "Reversibility",
+    "outcome": "Free IgE and immediate skin test reactivity",
+    "estimate": "Free IgE fell by 96–99% by day 98. Skin reactions diminished and then rose with falling treatment exposure. Both returned to baseline after cessation.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "A reversible change during therapy does not establish durable tolerance. The endpoint here is an immediate skin test.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "20678148",
+    "study": "PMID-20678148",
+    "setting": "Disease cohort",
+    "population": "Patients with atopic dermatitis",
+    "design": "Placebo-controlled intervention study",
+    "compartment": "Serum, skin and clinical dermatitis assessment",
+    "denominator": "20 participants",
+    "contrast": "Omalizumab versus placebo",
+    "window": "16 weeks",
+    "terms": [
+      "drug.omalizumab",
+      "is.atopic-dermatitis",
+      "site.skin",
+      "mol.ige",
+      "mol.fcer1",
+      "fn.recognize-allergen",
+      "read.allergy-test"
+    ],
+    "id": "mast-dermatitis",
+    "arm": "HOST",
+    "role": "Sensitivity and symptoms",
+    "outcome": "Immediate skin response and clinical disease activity",
+    "estimate": "Free IgE fell and a larger stimulus was needed for an immediate skin response. The authors reported no clear change in clinical disease measures.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "A small study has limited precision. Eczema activity and a short-lived local reaction reflect different processes.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "36385701",
+    "study": "PMID-36385701",
+    "setting": "Disease cohort",
+    "population": "Participants with cold urticaria or symptomatic dermographism despite antihistamines",
+    "design": "Open-label study of inducible urticaria",
+    "compartment": "Skin mast cells, blood tryptase and clinical provocation test",
+    "denominator": "21 in the safety set. Ten participants with each condition contributed to the response analysis.",
+    "contrast": "Within-person change after barzolvolimab",
+    "window": "Twelve-week follow-up",
+    "terms": [
+      "drug.barzolvolimab",
+      "state.urticaria",
+      "cell.mast",
+      "mol.tryptase",
+      "site.skin",
+      "fn.trigger-inflammation"
+    ],
+    "id": "mast-inducible",
+    "arm": "HOST",
+    "role": "Tissue response",
+    "outcome": "Skin mast cells, circulating tryptase and loss of an inducible skin response",
+    "estimate": "Fewer skin mast cells and lower tryptase accompanied a negative provocation test in 19/20 participants, including 10/10 with cold urticaria and 9/10 with symptomatic dermographism.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "The assessments were secondary to safety in a small open-label study. Reproducible physical triggers distinguish this setting from spontaneous urticaria.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "40415544",
+    "study": "NCT04538794",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with chronic spontaneous urticaria despite antihistamines",
+    "design": "Phase 1b randomized double-blind placebo-controlled study",
+    "compartment": "Blood and symptom diary",
+    "denominator": "35 participants pooled across active schedules versus 10 receiving placebo",
+    "contrast": "Barzolvolimab versus placebo",
+    "window": "Through week 12",
+    "terms": [
+      "drug.barzolvolimab",
+      "state.urticaria",
+      "cell.mast",
+      "fn.trigger-inflammation",
+      "mol.tryptase",
+      "read.uas"
+    ],
+    "id": "mast-spontaneous",
+    "arm": "HOST",
+    "role": "Mast cell marker and symptoms",
+    "outcome": "Serum tryptase and weekly urticaria activity",
+    "estimate": "Tryptase fell across treated groups. A score of six or less was reached by 71.4% versus 30.0%, and a score of zero by 57.1% versus 20.0%.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Response proportions pool treatment schedules in a small early trial. A serum result alone cannot distinguish a change in cell abundance from activation.",
+    "locator": "Figures 1C–D and 2B"
+  },
+  {
+    "source": "40415544",
+    "study": "NCT04538794",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with chronic spontaneous urticaria despite antihistamines",
+    "design": "Phase 1b randomized double-blind placebo-controlled study",
+    "compartment": "Clinical adverse-event follow-up",
+    "denominator": "35 participants pooled across active schedules versus 10 receiving placebo",
+    "contrast": "Barzolvolimab versus placebo",
+    "window": "Through week 24",
+    "terms": [
+      "drug.barzolvolimab",
+      "state.urticaria",
+      "cell.mast",
+      "fn.trigger-inflammation",
+      "ev.infection-adverse-event"
+    ],
+    "id": "mast-events",
+    "arm": "PATHOGEN",
+    "role": "Reported adverse event",
+    "outcome": "Participants with events coded under infections and infestations",
+    "estimate": "14/35 (40%) versus 2/10 (20%).",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "A broad adverse-event category with only ten controls. Sparse counts cannot support an agent-specific risk estimate or show that any event was mediated by mast cells.",
+    "locator": "Table 2, system organ class"
+  },
+  {
+    "source": "41747871",
+    "study": "NCT05368285",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with ongoing chronic spontaneous urticaria despite antihistamines",
+    "design": "Phase 2 randomized double-blind dose-finding study",
+    "compartment": "Symptom diary",
+    "denominator": "207 assigned across three active groups and placebo (53, 52, 51 and 51)",
+    "contrast": "Three barzolvolimab schedules in order of nominal amount versus the shared placebo group",
+    "window": "Baseline to week 12",
+    "terms": [
+      "drug.barzolvolimab",
+      "state.urticaria",
+      "cell.mast",
+      "fn.trigger-inflammation",
+      "read.uas"
+    ],
+    "id": "mast-phase2",
+    "arm": "HOST",
+    "role": "Clinical activity",
+    "outcome": "Difference in mean change in weekly urticaria activity score",
+    "estimate": "Differences of −6.60, −12.55 and −13.41 points for the three active schedules versus placebo.",
+    "uncertainty": "Respective 95% CIs −10.71 to −2.49, −16.56 to −8.55 and −17.47 to −9.34.",
+    "qualification": "The three comparisons reuse one control group. Different schedules prevent a simple biological gradient from being inferred.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "28870461",
+    "study": "NCT01430403",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children with allergic asthma at two US sites of the PROSE trial",
+    "design": "Nested mechanistic study within a randomized trial",
+    "compartment": "Blood plasmacytoid dendritic cells and mononuclear cells",
+    "denominator": "92 in the two-site blood study. Availability varied by measurement.",
+    "contrast": "Participants before and after omalizumab with placebo as a comparison",
+    "window": "Before treatment and 12–16 weeks after initiation",
+    "terms": [
+      "drug.omalizumab",
+      "state.asthma",
+      "mol.fcer1",
+      "mol.ige",
+      "cell.pdc",
+      "site.blood"
+    ],
+    "id": "prose-surface",
+    "arm": "HOST",
+    "role": "Receptor abundance",
+    "outcome": "IgE receptor alpha chain at the cell surface and in RNA",
+    "estimate": "Surface receptor expression on plasmacytoid dendritic cells fell during treatment. RNA for the same subunit showed no clear parallel change.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "These are different biological layers. RNA abundance alone would not have captured the surface response.",
+    "locator": "Figure 2A and Table IV"
+  },
+  {
+    "source": "28870461",
+    "study": "NCT01430403",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children with allergic asthma at two US sites of the PROSE trial",
+    "design": "Nested mechanistic study within a randomized trial",
+    "compartment": "Blood and asthma follow-up",
+    "denominator": "Treated participants with paired measurements in the 92-person substudy. The study points to supplemental Table E6 for endpoint counts.",
+    "contrast": "Larger versus smaller reduction in receptor expression within the treated group",
+    "window": "Study outcome period relative to paired measurements",
+    "terms": [
+      "drug.omalizumab",
+      "state.asthma",
+      "mol.fcer1",
+      "mol.ige",
+      "cell.pdc",
+      "site.blood"
+    ],
+    "id": "prose-flares",
+    "arm": "CONTEXT",
+    "role": "Marker–event association",
+    "outcome": "Odds of an asthma exacerbation by change in surface receptor abundance",
+    "estimate": "Within treated participants, a larger drop in surface expression was associated with fewer exacerbations, odds ratio 0.17.",
+    "uncertainty": "95% CI 0.02 to 0.74.",
+    "qualification": "The change was split at its median and was not itself assigned. An asthma flare need not represent an infection. The sampling and outcome periods can overlap.",
+    "locator": "Figure 2C, results on surface expression and statistical methods"
+  },
+  {
+    "source": "28608756",
+    "study": "NCT01430403",
+    "setting": "Immunomodulatory therapy",
+    "population": "Children aged 6–17 with allergic asthma in eight US cities",
+    "design": "PROSE randomized trial, respiratory follow-up in two study groups",
+    "compartment": "Weekly nasal samples and respiratory symptoms",
+    "denominator": "348 children in the selected groups, 259 versus 89, from 478 in the study",
+    "contrast": "Omalizumab added to usual asthma care versus usual care",
+    "window": "90 days during the fall season",
+    "terms": [
+      "drug.omalizumab",
+      "state.asthma",
+      "og.rhinovirus",
+      "site.airway"
+    ],
+    "id": "prose-illness",
+    "arm": "PATHOGEN",
+    "role": "Symptomatic infection",
+    "outcome": "Rhinovirus-associated illnesses in respiratory surveillance",
+    "estimate": "Adjusted ratio of illness frequencies 0.64.",
+    "uncertainty": "95% CI 0.49 to 0.84.",
+    "qualification": "The analysis used illnesses per sample. It does not provide a risk per child or per contact. Not all contributors had a paired cellular assay.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "30645203",
+    "study": "NCT02106897",
+    "setting": "Immunomodulatory therapy",
+    "population": "Participants with systemic lupus and active skin involvement in an early trial also enrolling healthy volunteers",
+    "design": "First-in-human placebo-controlled randomized study",
+    "compartment": "Blood and lesional skin",
+    "denominator": "12 people with lupus and 54 healthy volunteers. The tissue result concerns the lupus subset.",
+    "contrast": "Litifilimab versus placebo in the lupus group",
+    "window": "After a single administration, serial follow-up",
+    "terms": [
+      "drug.litifilimab",
+      "mol.bdca2",
+      "cell.pdc",
+      "is.systemic-lupus-erythematosus",
+      "site.skin",
+      "site.blood",
+      "fn.release-mediators",
+      "read.ifngs"
+    ],
+    "id": "lilac-skin",
+    "arm": "HOST",
+    "role": "Receptor and tissue response",
+    "outcome": "Receptor localization, blood response genes and tissue inflammation",
+    "estimate": "The study observed receptor internalization, lower interferon-responsive gene expression in blood and less inflammatory infiltration in sampled lesions.",
+    "uncertainty": "No contrast interval reported in the abstract.",
+    "qualification": "The skin comparison comes from a small group. Tissues contain several potential sources and recipients of a cytokine signal.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "40488251",
+    "study": "NCT02847598-A",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with systemic lupus in the principal LILAC part A groups who had a high baseline interferon signature and follow-up samples",
+    "design": "Biomarker analysis within a randomized trial",
+    "compartment": "Blood RNA and serum proteins",
+    "denominator": "94 with a high signature for the RNA comparison (49 versus 45) and 89 for serum interferon (48 versus 41)",
+    "contrast": "Principal litifilimab group versus placebo, comparing geometric mean fold changes from baseline",
+    "window": "Week 24",
+    "terms": [
+      "drug.litifilimab",
+      "mol.bdca2",
+      "is.systemic-lupus-erythematosus",
+      "site.blood",
+      "cell.pdc",
+      "fn.release-mediators",
+      "mol.ifna",
+      "read.ifngs"
+    ],
+    "id": "lilac-rna",
+    "arm": "HOST",
+    "role": "Transcript and protein response",
+    "outcome": "Whole blood interferon gene score and circulating interferon alpha",
+    "estimate": "The ratio of geometric mean fold changes was 0.66 for the score and 0.22 for the protein.",
+    "uncertainty": "Respective 95% CIs 0.48 to 0.89 and 0.11 to 0.44.",
+    "qualification": "These two ratios characterize different quantities. Results apply to the selected high-signature group. The article includes other biomarkers and a separate cutaneous lupus group.",
+    "locator": "Table 1, part A, week 24"
+  },
+  {
+    "source": "40488251",
+    "study": "NCT02847598-A",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with systemic lupus in the principal LILAC part A groups who had a high baseline interferon signature and follow-up samples",
+    "design": "Biomarker analysis within a randomized trial",
+    "compartment": "Blood RNA and serum proteins",
+    "denominator": "Treated subgroup with available paired data, from 48 high-signature participants in the serum analysis",
+    "contrast": "Concurrent changes within the principal treatment group",
+    "window": "Week 24",
+    "terms": [
+      "drug.litifilimab",
+      "mol.bdca2",
+      "is.systemic-lupus-erythematosus",
+      "site.blood",
+      "cell.pdc",
+      "fn.release-mediators",
+      "mol.ifna",
+      "read.ifngs"
+    ],
+    "id": "lilac-correlation",
+    "arm": "CONTEXT",
+    "role": "Concurrent marker",
+    "outcome": "Correlation of serum interferon alpha change with changes in active joint count and skin activity score",
+    "estimate": "Spearman correlations 0.34 with joint count change and 0.35 with skin activity change.",
+    "uncertainty": "95% CIs 0.07 to 0.55 and 0.10 to 0.58.",
+    "qualification": "Changes were measured over the same interval. These correlations among treated participants do not establish mediation.",
+    "locator": "Table 2, part A, final column"
+  },
+  {
+    "source": "36069871",
+    "study": "NCT02847598-A",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with systemic lupus and joint involvement in LILAC, part A",
+    "design": "Phase 2 randomized study",
+    "compartment": "Clinical joint examination",
+    "denominator": "132 randomized in part A. The primary analysis included 102 in the main comparison meeting the joint-count criteria.",
+    "contrast": "Principal litifilimab group versus placebo",
+    "window": "Baseline through week 24",
+    "terms": [
+      "drug.litifilimab",
+      "is.systemic-lupus-erythematosus",
+      "mol.bdca2"
+    ],
+    "id": "lilac-joints",
+    "arm": "HOST",
+    "role": "Disease activity",
+    "outcome": "Change in active joint count",
+    "estimate": "Mean adjusted change −15.0 versus −11.6 joints. Difference −3.4.",
+    "uncertainty": "95% CI −6.7 to −0.2.",
+    "qualification": "Most secondary endpoints did not corroborate the primary result. Eligibility for this comparison differs from eligibility for the biomarker analysis.",
+    "locator": "Abstract, results"
+  },
+  {
+    "source": "36069871",
+    "study": "NCT02847598-A",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with systemic lupus and joint involvement in LILAC, part A",
+    "design": "Phase 2 randomized study",
+    "compartment": "Adverse-event reports",
+    "denominator": "132 randomized in part A. The abstract does not allocate these cases to the individual active schedules.",
+    "contrast": "Reported cases with active treatment",
+    "window": "Trial safety follow-up",
+    "terms": [
+      "drug.litifilimab",
+      "is.systemic-lupus-erythematosus",
+      "mol.bdca2",
+      "ev.herpes-zoster",
+      "og.varicella-zoster-virus",
+      "ev.infection-adverse-event"
+    ],
+    "id": "lilac-infections",
+    "arm": "PATHOGEN",
+    "role": "Clinical safety reports",
+    "outcome": "Selected herpes-related adverse events",
+    "estimate": "Two cases of herpes zoster and one case of herpes keratitis were described with litifilimab.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "The abstract gives no matched event count for placebo in this description. A case listing cannot estimate a relative frequency.",
+    "locator": "Abstract, selected adverse events"
+  },
+  {
+    "source": "NCT02847598",
+    "study": "NCT02847598-A",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with systemic lupus in part A of LILAC",
+    "design": "Registry safety report for the randomized trial",
+    "compartment": "Reported nonserious adverse events",
+    "denominator": "64 versus 56 in safety groups EG003 and EG000",
+    "contrast": "Principal litifilimab group versus placebo by treatment received",
+    "window": "Through week 36 in part A",
+    "terms": [
+      "drug.litifilimab",
+      "is.systemic-lupus-erythematosus",
+      "ev.infection-adverse-event",
+      "site.airway",
+      "og.upper-respiratory-tract-infection",
+      "event.nasopharyngitis",
+      "da.adverse-event-listing-threshold"
+    ],
+    "id": "lilac-registry",
+    "arm": "PATHOGEN",
+    "role": "Reported adverse event",
+    "outcome": "Two separately coded respiratory event terms",
+    "estimate": "Upper respiratory tract infection was listed in 2/64 versus 6/56 participants. Nasopharyngitis was listed in 3/64 versus 2/56.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Participants may contribute to both terms. The registry lists other adverse events using a 5% threshold across groups. A term missing from this list cannot be counted as zero.",
+    "locator": "ClinicalTrials.gov results, Other adverse events, groups EG003 and EG000"
+  },
+  {
+    "source": "33262343",
+    "study": "PMID-33262343",
+    "setting": "Mixed populations",
+    "population": "Participants with lupus, people with features preceding clinical autoimmunity and healthy comparison participants",
+    "design": "Cross-sectional tissue substudy",
+    "compartment": "Epidermal RNA localization",
+    "denominator": "Six participants with lupus, four with early autoimmune features and four controls in the localization analysis",
+    "contrast": "Clinically inflamed and apparently uninflamed skin in different groups",
+    "window": "At biopsy",
+    "terms": [
+      "site.skin",
+      "cell.keratinocyte",
+      "cell.pdc",
+      "is.systemic-lupus-erythematosus",
+      "read.ifngs"
+    ],
+    "id": "lupus-sources",
+    "arm": "CONTEXT",
+    "role": "Tissue localization",
+    "outcome": "Cellular distribution of interferon kappa RNA in skin",
+    "estimate": "The investigators found epidermal expression in active lesions and in clinically uninflamed skin from participants with early autoimmune features and high blood scores.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Expression in epidermis supplies another possible source of local interferon signaling. This does not quantify the contribution of each cell type to circulating protein.",
+    "locator": "Figure 7F–H and results on RNA localization"
   }
 ]

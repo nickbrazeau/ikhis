@@ -1,0 +1,13 @@
+[
+  {
+    "id": "tractiss",
+    "source": "28296257",
+    "entry": "salivary-flow",
+    "status": "Withheld",
+    "title": "TRACTISS randomized trial of rituximab in primary Sjögren syndrome",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28296257/",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/33460295/",
+    "reason": "The journal reports errors in tables and an omitted author. The material available for this reading did not identify the corrected values. No result from this article contributes to the entry or totals.",
+    "resolve": "Reconcile the corrected tables with the primary response and salivary measurements before adding a comparison."
+  }
+]

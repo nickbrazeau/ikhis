@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-270 HOST · 214 PATHOGEN · 35 CONTEXT
+292 HOST · 226 PATHOGEN · 39 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -183,7 +183,7 @@ Papargyris 2026 · *Innate immune responsiveness predicts enhanced cellular immu
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
-Terms · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Outcome following controlled exposure](DICTIONARY.md#v2.challenge-outcome) · [Stimulated blood-cell IL-1β response](DICTIONARY.md#v2.cell-response) · [Symptoms among infected participants](DICTIONARY.md#v2.symptom-subset) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Peripheral blood](DICTIONARY.md#site.blood) · [Influenza](DICTIONARY.md#event.influenza)
+Terms · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Outcome following controlled exposure](DICTIONARY.md#v2.challenge-outcome) · [Stimulated blood-cell IL-1β response](DICTIONARY.md#v2.cell-response) · [Symptoms among infected participants](DICTIONARY.md#v2.symptom-subset) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Peripheral blood](DICTIONARY.md#site.blood) · [Influenza](DICTIONARY.md#event.influenza) · [Release mediators](DICTIONARY.md#fn.release-mediators)
 
 <a id="turnover-mean"></a>
 ### turnover-mean · Mean time in circulation
@@ -202,7 +202,7 @@ Pillay 2010 · *In vivo labeling with 2H2O reveals a human neutrophil lifespan o
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
-Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover)
+Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
 
 <a id="turnover-half"></a>
 ### turnover-half · Blood neutrophil half-life
@@ -221,7 +221,7 @@ Lahoz-Beneytez 2016 · *Human neutrophil kinetics: modeling of stable isotope la
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
-Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover)
+Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
 
 <a id="monocyte-return"></a>
 ### monocyte-return · Order of monocyte return after a temporary fall
@@ -240,7 +240,7 @@ Patel 2017 · *The fate and lifespan of human monocyte subsets in steady state a
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
-Terms · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover)
+Terms · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
 
 <a id="airway-transport"></a>
 ### airway-transport · One-hour mucus clearance
@@ -259,7 +259,7 @@ Donaldson 2006 · *Mucus clearance and lung function in cystic fibrosis with hyp
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIONARY.md#site.airway) · [Mucus clearance](DICTIONARY.md#read.mucus)
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIONARY.md#site.airway) · [Mucus clearance](DICTIONARY.md#read.mucus) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces)
 
 <a id="cold-symptoms"></a>
 ### cold-symptoms · Onset of symptoms after cold exposure
@@ -335,7 +335,7 @@ Lachmann 2009 · *Use of canakinumab in the cryopyrin-associated periodic syndro
 
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
-Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#read.withdrawal)
+Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#da.randomized-withdrawal) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
 
 <a id="skin-neutrophils"></a>
 ### skin-neutrophils · Local neutrophil numbers over time
@@ -569,7 +569,7 @@ Davies 1992 · *Immune complex processing in patients with systemic lupus erythe
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immune complex handling](DICTIONARY.md#read.complex) · [Complement](DICTIONARY.md#mol.complement)
+Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immune complex handling](DICTIONARY.md#read.complex) · [Complement](DICTIONARY.md#mol.complement) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
 
 <a id="complex-spleen"></a>
 ### complex-spleen · Splenic uptake and retention of model complexes
@@ -588,7 +588,7 @@ Davies 1992 · *Immune complex processing in patients with systemic lupus erythe
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic filtration](ATLAS.md#splenic-filter)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immune complex handling](DICTIONARY.md#read.complex) · [Complement](DICTIONARY.md#mol.complement) · [Spleen](DICTIONARY.md#site.spleen)
+Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immune complex handling](DICTIONARY.md#read.complex) · [Complement](DICTIONARY.md#mol.complement) · [Spleen](DICTIONARY.md#site.spleen) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
 
 <a id="complex-liver"></a>
 ### complex-liver · Liver signal retained relative to the peak
@@ -607,7 +607,7 @@ Davies 2002 · *Defective Fc-dependent processing of immune complexes in patient
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Liver](DICTIONARY.md#site.liver) · [Immune complex handling](DICTIONARY.md#read.complex)
+Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Liver](DICTIONARY.md#site.liver) · [Immune complex handling](DICTIONARY.md#read.complex) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
 
 <a id="nk-lysis"></a>
 ### nk-lysis · Time course of natural killer cell activity
@@ -683,7 +683,7 @@ Limaye 2026 · *Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Predic
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Interferon-γ](DICTIONARY.md#mol.ifng)
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
 
 <a id="cvid-serology"></a>
 ### cvid-serology · Serum response to at least one influenza vaccine strain
@@ -1671,7 +1671,7 @@ Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blo
 
 Clark 2012 · *Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.* · Sci Transl Med
 
-[PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Abstract · Figure 2A–C and results on remaining skin T cells
+[PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Article and figures · Figure 2A–C and results on remaining skin T cells
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
@@ -1694,7 +1694,7 @@ de Almeida 2022 · *Human skin-resident host T cells can persist long term after
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site)
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site) · [Donor chimerism](DICTIONARY.md#read.chimerism)
 
 <a id="gut-integrin-t"></a>
 ### gut-integrin-t · Share of mucosal CD4 and CD8 T cells expressing α4β7
@@ -2402,17 +2402,17 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Draining 
 <a id="hiv-node-vaccines"></a>
 ### hiv-node-vaccines · Spike-specific germinal center B-cell and helper responses
 
-**Node responses were detected in both mRNA recipients and 1/6 sampled vector vaccine recipients. All nine vector vaccine recipients had detectable blood antibody.** No contrast interval reported in the abstract.
+**Node responses were detected in both mRNA recipients and 1/6 sampled vector vaccine recipients. All nine vector vaccine recipients had detectable blood antibody.** Descriptive result. No interval was extracted.
 
 - Longitudinal, nonrandomized vaccination study · People living with HIV receiving antiretroviral therapy · Blood and draining lymph node
 - Comparison — Blood and node recognition by received vaccine
 - Denominator — 11 participants. Two received an mRNA series, nine an adenovirus-vectored vaccine and six of the latter had evaluable node samples.
-- Window — Paired visits before and after vaccination
+- Window — Serial visits before and after vaccination, including follow-up through three months in a subset
 - Limits — Group size and selection preclude a vaccine comparison. A serum response can be observed even when a particular node sample lacks a measurable response.
 
 Quinn 2023 · *Persons with HIV Develop Spike-Specific Lymph Node Germinal Center Responses following SARS-CoV-2 Vaccination.* · J Immunol
 
-[PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/) · [DOI](https://doi.org/10.4049/jimmunol.2200920) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/) · Abstract · Abstract, vaccine-specific findings
+[PMID 36779802](https://pubmed.ncbi.nlm.nih.gov/36779802/) · [DOI](https://doi.org/10.4049/jimmunol.2200920) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10038880/) · Article and figures · Figures 1 and 4, paired blood and draining node results, and abstract for the nine blood responses
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
@@ -2646,7 +2646,7 @@ Peffault de Latour 2015 · *Assessing complement blockade in patients with parox
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh)
+Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Complete the terminal complement response](DICTIONARY.md#fn.terminal-complement)
 
 <a id="pnh-stable"></a>
 ### pnh-stable · Hemoglobin stability without transfusion
@@ -2952,7 +2952,7 @@ Leen 2013 · *Multicenter study of banked third-party virus-specific T cells to 
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell)
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
 
 <a id="matisse-transfer"></a>
 ### matisse-transfer · Ratio of newborn to maternal neutralizing titer for combined RSV subtypes
@@ -3556,7 +3556,7 @@ Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Ser
 <a id="bee-primary"></a>
 ### bee-primary · Proportion reaching the anti-HBs criterion at the primary visit
 
-**93.1%, 99.4% and 80.6%, respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.** 97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points.
+**162/174 (93.1%), 168/169 (99.4%) and 133/165 (80.6%), respectively. Stratified differences versus the alum group were 12.5 and 18.4 percentage points.** 97.5% CIs 4.1–20.9 and 10.4–26.2 percentage points.
 
 - BEe-HIVe randomized immunization trial, group A · Adults with treated HIV and prior nonresponse to hepatitis B vaccine at 41 sites in ten countries · Serum
 - Comparison — Two-dose CpG-adjuvanted, three-dose CpG-adjuvanted and three-dose alum-adjuvanted vaccine groups, respectively
@@ -3566,7 +3566,7 @@ Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Ser
 
 Marks 2025 · *HepB-CpG vs HepB-Alum Vaccine in People With HIV and Prior Vaccine Nonresponse: The BEe-HIVe Randomized Clinical Trial.* · JAMA
 
-[PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/) · [DOI](https://doi.org/10.1001/jama.2024.24490) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11610526/) · Abstract · Abstract, primary endpoint. Analysis counts checked in the registry primary outcome table.
+[PMID 39616603](https://pubmed.ncbi.nlm.nih.gov/39616603/) · [DOI](https://doi.org/10.1001/jama.2024.24490) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11610526/) · Article and figures · Figure 2A and primary efficacy analysis
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
@@ -3948,9 +3948,9 @@ Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.aft
 
 Du Toit 2015 · *Randomized trial of peanut consumption in infants at risk for peanut allergy.* · N Engl J Med
 
-[PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/) · Article and tables · Figure 3B, longitudinal immunoglobulin results
+[PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/) · Article and tables · Figure 3B and longitudinal immunoglobulin results. See the corrected legend for units and ratio.
 
-> [Correction](https://pubmed.ncbi.nlm.nih.gov/27464222/) · An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.
+> [Correction](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -3971,7 +3971,7 @@ Du Toit 2015 · *Randomized trial of peanut consumption in infants at risk for p
 
 [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/) · Article and tables · Figure 2 and Results, negative stratum. Counts checked against NCT00329784 outcome 1.
 
-> [Correction](https://pubmed.ncbi.nlm.nih.gov/27464222/) · An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.
+> [Correction](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -3992,7 +3992,7 @@ Du Toit 2015 · *Randomized trial of peanut consumption in infants at risk for p
 
 [PMID 25705822](https://pubmed.ncbi.nlm.nih.gov/25705822/) · [DOI](https://doi.org/10.1056/nejmoa1414850) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4416404/) · Article and tables · Figure 2 and Results, positive stratum. Counts checked against NCT00329784 outcome 1.
 
-> [Correction](https://pubmed.ncbi.nlm.nih.gov/27464222/) · An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.
+> [Correction](https://www.nejm.org/doi/10.1056/NEJMx150044) · The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -5196,6 +5196,424 @@ Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [
 
 Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Length or height for age](DICTIONARY.md#read.length) · [Regain everyday function](DICTIONARY.md#fn.regain)
 
+<a id="thymus-new"></a>
+### thymus-new · Naive T cells in peripheral blood
+
+**Naive T cells increased from initially undetectable numbers and reached the highest reported values in year two.** Descriptive result. No interval was extracted.
+
+- Pooled single-arm clinical studies · Children receiving thymus tissue implantation at one US center in a series of open-label studies · Peripheral blood
+- Comparison — Change from implantation during immune reconstitution
+- Denominator — 105 treated, 95 in the treatment-naive congenital athymia efficacy analysis. The number with measurements varies by visit.
+- Window — Through two years
+- Limits — Later samples are available only for children who survived to those visits. A blood count does not measure all aspects of selection in the thymus.
+
+Markert 2022 · *Experience with cultured thymus tissue in 105 children.* · J Allergy Clin Immunol
+
+[PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/) · Article and tables · Figure 3E–F and results on T-cell development
+
+Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Naive T cell](DICTIONARY.md#cell.naive) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="thymus-europe-counts"></a>
+### thymus-europe-counts · Naive CD4 cells in blood
+
+**Median 44 cells/μL at 12 months and 200 cells/μL at 24 months. T-cell receptor excision circles and naive cell counts were only weakly correlated.** Ranges 11–440 and 5–310 cells/μL, respectively.
+
+- Single-center longitudinal case series · Children with complete DiGeorge syndrome treated in a European series · Peripheral blood
+- Comparison — Serial observations after thymus tissue implantation
+- Denominator — 12 children received implants. Cell counts describe the subset alive with measurements at each visit.
+- Window — 12 and 24 months after implantation
+- Limits — Few children were observed and the ranges overlap. An increasing cell count does not establish age-normal function.
+
+Davies 2017 · *Thymus transplantation for complete DiGeorge syndrome: European experience.* · J Allergy Clin Immunol
+
+[PMID 28400115](https://pubmed.ncbi.nlm.nih.gov/28400115/) · [DOI](https://doi.org/10.1016/j.jaci.2017.03.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5716670/) · Article and tables · Figures 2–3, results on immune development and abstract for medians
+
+Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Naive T cell](DICTIONARY.md#cell.naive) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="adult-rte"></a>
+### adult-rte · Time for two T-cell phenotypes to return to baseline
+
+**Absolute counts returned to baseline by nine months for recent thymic emigrants and twelve months for naive T cells. As fractions of CD4 cells the corresponding times were six and nine months.** Descriptive result. No interval was extracted.
+
+- Longitudinal treatment cohort · People receiving autologous transplantation for progressive multiple sclerosis · Peripheral blood
+- Comparison — Recovery relative to the pre-transplant baseline
+- Denominator — 13 recipients with serial sampling
+- Window — First year after transplantation
+- Limits — Total CD4 numbers remained below baseline. The same phenotype can look restored sooner if expressed as a share of a smaller pool.
+
+Cull 2017 · *Lymphocyte reconstitution following autologous stem cell transplantation for progressive MS.* · Mult Scler J Exp Transl Clin
+
+[PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/28607754/) · [DOI](https://doi.org/10.1177/2055217317700167) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5415040/) · Article and tables · Figures 1–2 and accompanying text on relative frequencies
+
+Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
+
+Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Peripheral blood](DICTIONARY.md#site.blood) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Recent thymic emigrant phenotype](DICTIONARY.md#read.rte)
+
+<a id="adult-thymus"></a>
+### adult-thymus · Enlargement of previously involuted thymic tissue
+
+**The authors reported enlargement in 63% of younger adults and none of the older adults. The average falls in lymphocyte counts were 45% and 49%, respectively.** No contrast interval reported in the abstract.
+
+- Age-stratified longitudinal imaging study · Adults with cancer aged 18–49 or 70–91 undergoing chemotherapy · Thymic imaging and blood lymphocytes
+- Comparison — Younger versus older adults after treatment
+- Denominator — 21 younger and 15 older adults
+- Window — Around treatment completion and during recovery
+- Limits — Age groups were not assigned. Cancer, therapy and follow-up can differ. Structural enlargement alone cannot quantify thymic export.
+
+Sfikakis 2005 · *Age-related thymic activity in adults following chemotherapy-induced lymphopenia.* · Eur J Clin Invest
+
+[PMID 15948899](https://pubmed.ncbi.nlm.nih.gov/15948899/) · [DOI](https://doi.org/10.1111/j.1365-2362.2005.01499.x) · Abstract · Abstract, results
+
+Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
+
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Malignancy](DICTIONARY.md#is.malignancy)
+
+<a id="adult-thymus-markers"></a>
+### adult-thymus-markers · Thymic enlargement and reconstitution of CD4 populations
+
+**Enlargement tracked recovery of naive and excision-circle-bearing CD4 cells and broader receptor representation.** No contrast interval reported in the abstract.
+
+- Longitudinal cohort with paired imaging and blood tests · Adults followed after autologous transplantation · Thymus and peripheral blood
+- Comparison — Change in thymus size in relation to lymphocyte recovery
+- Denominator — Cohort size not specified in the abstract
+- Window — Serial post-transplant follow-up
+- Limits — Several measures of renewal moved together. The study does not determine protection against infection from any single measurement.
+
+Hakim 2005 · *Age-dependent incidence, time course, and consequences of thymic renewal in adults.* · J Clin Invest
+
+[PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/) · [DOI](https://doi.org/10.1172/jci22492) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1064981/) · Abstract · Abstract, results
+
+Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
+
+Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Thymus](DICTIONARY.md#site.thymus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Naive T cell](DICTIONARY.md#cell.naive) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+
+<a id="adult-overlap"></a>
+### adult-overlap · Overlap of effector memory CD4 receptor repertoires with the earlier sample
+
+**Median overlap was 26% early and 15% at month 12. The investigators described extensive renewal of the naive repertoire.** No contrast interval reported in the abstract.
+
+- Longitudinal receptor repertoire study · Adults receiving autologous transplantation for multiple sclerosis · Peripheral blood T cells
+- Comparison — Receptor repertoire before and after transplantation
+- Denominator — 27 transplant recipients, with assay-specific subsets
+- Window — Early follow-up and month 12
+- Limits — Sampling depth, the definition of overlap and redistribution affect the detectable fraction. A shared receptor sequence does not identify a specific surviving cell.
+
+Ruder 2022 · *Dynamics of T cell repertoire renewal following autologous hematopoietic stem cell transplantation in multiple sclerosis.* · Sci Transl Med
+
+[PMID 36322629](https://pubmed.ncbi.nlm.nih.gov/36322629/) · [DOI](https://doi.org/10.1126/scitranslmed.abq1693) · Abstract · Abstract, results
+
+Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
+
+Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Effector memory T cell](DICTIONARY.md#cell.tem) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+
+<a id="saliva-flow"></a>
+### saliva-flow · Salivary flow and reported mouth dryness
+
+**Flow increased twofold to threefold after initial treatment and the increase persisted through week 12. More treated participants reported global improvement in mouth dryness.** P&lt;0.001 for flow. P≤0.01 for improvement in dry mouth.
+
+- Multicenter double-blind placebo-controlled trial · Patients with primary or secondary Sjögren syndrome and dryness · Saliva and patient-reported symptoms
+- Comparison — Pilocarpine versus placebo, focusing on the active arm with reported benefit
+- Denominator — 373 patients across the study arms
+- Window — Initial measurement through 12 weeks
+- Limits — Fold change in secretion is distinct from the between-group symptom comparison. The result describes gland output during treatment.
+
+Vivino 1999 · *Pilocarpine tablets for the treatment of dry mouth and dry eye symptoms in patients with Sjögren syndrome: a randomized, placebo-controlled, fixed-dose, multicenter trial. P92-01 Study Group.* · Arch Intern Med
+
+[PMID 9927101](https://pubmed.ncbi.nlm.nih.gov/9927101/) · [DOI](https://doi.org/10.1001/archinte.159.2.174) · Abstract · Abstract, results
+
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
+
+Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Pilocarpine](DICTIONARY.md#drug.pilocarpine) · [Saliva](DICTIONARY.md#site.saliva) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Salivary flow](DICTIONARY.md#read.saliva) · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface)
+
+<a id="saliva-tears"></a>
+### saliva-tears · Changes in flow of saliva and tears
+
+**Both measurements improved more in the pilocarpine group. Self-reported improvement also favored that group.** P&lt;0.001 for each comparison. No size of the flow difference in the abstract.
+
+- Randomized comparison with an active symptom treatment · People with Sjögren syndrome · Salivary and lacrimal secretion
+- Comparison — Pilocarpine versus artificial saliva
+- Denominator — 72 participants
+- Window — Twelve weeks
+- Limits — Artificial saliva is a symptomatic comparator. The trial does not establish changes in oral infection rates.
+
+Cifuentes 2018 · *Pilocarpine and artificial saliva for the treatment of xerostomia and xerophthalmia in Sjögren syndrome: a double-blind randomized controlled trial.* · Br J Dermatol
+
+[PMID 29432648](https://pubmed.ncbi.nlm.nih.gov/29432648/) · [DOI](https://doi.org/10.1111/bjd.16442) · Abstract · Abstract, results
+
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
+
+Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Pilocarpine](DICTIONARY.md#drug.pilocarpine) · [Saliva](DICTIONARY.md#site.saliva) · [Salivary flow](DICTIONARY.md#read.saliva) · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface)
+
+<a id="cftr-sweat"></a>
+### cftr-sweat · Mean difference in change in sweat chloride
+
+**−41.8 mmol/L relative to placebo.** P&lt;0.001.
+
+- Randomized placebo-controlled phase 3 trial · People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries · Sweat ducts and respiratory function
+- Comparison — Elexacaftor, tezacaftor and ivacaftor versus placebo
+- Denominator — 405 randomized, 403 treated in the analysis, 200 versus 203
+- Window — Through week 24
+- Limits — The measurement reflects channel function in sweat ducts. It does not directly measure airway surface hydration.
+
+Middleton 2019 · *Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.* · N Engl J Med
+
+[PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/) · Article and tables · Table 2 and Figure 2A
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Sweat chloride concentration](DICTIONARY.md#read.sweat)
+
+<a id="cftr-volume"></a>
+### cftr-volume · Mean difference in change in percent predicted forced expiratory volume in one second
+
+**13.8 percentage points at week four and 14.3 through week 24.** P&lt;0.001 for each.
+
+- Randomized placebo-controlled phase 3 trial · People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries · Sweat ducts and respiratory function
+- Comparison — Elexacaftor, tezacaftor and ivacaftor versus placebo
+- Denominator — 405 randomized, 403 treated in the analysis, 200 versus 203
+- Window — Through week 24
+- Limits — The primary comparison was made at week four. Airflow reflects several tissue and airway processes.
+
+Middleton 2019 · *Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.* · N Engl J Med
+
+[PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/) · Article and tables · Table 2 and Figure 1A
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Spirometry](DICTIONARY.md#read.spirometry) · [Lung](DICTIONARY.md#site.lung)
+
+<a id="cftr-transport"></a>
+### cftr-transport · Mean whole-lung mucociliary clearance over one hour and proportion of sputum solids
+
+**Clearance increased from 14.8% to 22.8%. Modeled mean sputum solids fell from 3.4% to 2.2%.** P=0.0002 for clearance and P&lt;0.0001 for solids.
+
+- Prospective before-and-after study · People aged at least 12 with cystic fibrosis starting triple CFTR modulation · Lung clearance and sputum characteristics
+- Comparison — Before versus after initiation of triple modulation
+- Denominator — 44 enrolled, 52% previously receiving dual modulation. Endpoint-specific numbers are absent from the abstract.
+- Window — One month
+- Limits — The study had no concurrent comparison. Changes in other physical properties of sputum were less clear.
+
+Donaldson 2024 · *Effect of elexacaftor/tezacaftor/ivacaftor on mucus and mucociliary clearance in cystic fibrosis.* · J Cyst Fibros
+
+[PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/) · [DOI](https://doi.org/10.1016/j.jcf.2023.10.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948316/) · Abstract · Abstract, results
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [CFTR](DICTIONARY.md#mol.cftr) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Respiratory tract](DICTIONARY.md#site.airway) · [Mucus clearance](DICTIONARY.md#read.mucus)
+
+<a id="cftr-nasal"></a>
+### cftr-nasal · Association with lung measurements, sweat chloride and respiratory quality of life
+
+**The nasal cell response correlated with change in airflow, lung clearance index and sweat chloride. No clear correlation was reported for respiratory quality of life.** No contrast interval reported in the abstract.
+
+- Paired primary nasal epithelial and clinical response study · People with cystic fibrosis carrying an F508del variant and receiving CFTR modulators · Nasal epithelium and clinical follow-up
+- Comparison — Association of measured epithelial response with change after therapy
+- Denominator — 58 paired observations. This is a count of laboratory–clinical pairs.
+- Window — Baseline to within three months of treatment
+- Limits — The study combined modulator settings. Agreement with a composite of several physiological outcomes cannot be transferred to the symptom score or to an infection endpoint.
+
+Ratjen 2025 · *Relationship between theratyping in nasal epithelial cells and clinical outcomes in people with cystic fibrosis.* · Eur Respir J
+
+[PMID 40210411](https://pubmed.ncbi.nlm.nih.gov/40210411/) · [DOI](https://doi.org/10.1183/13993003.01855-2024) · Abstract · Abstract, results
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Sweat chloride concentration](DICTIONARY.md#read.sweat) · [Spirometry](DICTIONARY.md#read.spirometry)
+
+<a id="mast-receptor"></a>
+### mast-receptor · High-affinity IgE receptor staining, tryptase-positive cells and wheal response
+
+**Receptor staining and the immediate skin response fell in treated participants. The investigators did not see a fall in the number of tryptase-positive cells.** No contrast interval reported in the abstract.
+
+- Small longitudinal treatment study with untreated controls · People with allergic rhinitis in a serial skin study · Skin biopsy and immediate skin response
+- Comparison — Omalizumab versus untreated controls over time
+- Denominator — Three treated and five untreated participants
+- Window — Days 70 and 196 relative to baseline
+- Limits — The small comparison distinguishes expression per tissue sample from a change in the number of recognizable mast cells. It cannot quantify an average clinical benefit.
+
+Beck 2004 · *Omalizumab-induced reductions in mast cell Fce psilon RI expression and function.* · J Allergy Clin Immunol
+
+[PMID 15356552](https://pubmed.ncbi.nlm.nih.gov/15356552/) · [DOI](https://doi.org/10.1016/j.jaci.2004.06.032) · Abstract · Abstract, results
+
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
+
+Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Skin](DICTIONARY.md#site.skin) · [Mast cell](DICTIONARY.md#cell.mast) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Tryptase](DICTIONARY.md#mol.tryptase) · [Skin test reactivity](DICTIONARY.md#read.allergy-test)
+
+<a id="mast-return"></a>
+### mast-return · Free IgE and immediate skin test reactivity
+
+**Free IgE fell by 96–99% by day 98. Skin reactions diminished and then rose with falling treatment exposure. Both returned to baseline after cessation.** No contrast interval reported in the abstract.
+
+- Open-label study with randomized initial schedules and subsequent withdrawal · People with perennial allergic rhinitis · Serum and skin
+- Comparison — During treatment, after reduction and after withdrawal of omalizumab
+- Denominator — 40 participants at enrollment
+- Window — Days 98, 322 and 378
+- Limits — A reversible change during therapy does not establish durable tolerance. The endpoint here is an immediate skin test.
+
+Corren 2008 · *Allergen skin tests and free IgE levels during reduction and cessation of omalizumab therapy.* · J Allergy Clin Immunol
+
+[PMID 18269927](https://pubmed.ncbi.nlm.nih.gov/18269927/) · [DOI](https://doi.org/10.1016/j.jaci.2007.11.026) · Abstract · Abstract, results
+
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
+
+Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Skin](DICTIONARY.md#site.skin) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Skin test reactivity](DICTIONARY.md#read.allergy-test)
+
+<a id="mast-dermatitis"></a>
+### mast-dermatitis · Immediate skin response and clinical disease activity
+
+**Free IgE fell and a larger stimulus was needed for an immediate skin response. The authors reported no clear change in clinical disease measures.** No contrast interval reported in the abstract.
+
+- Placebo-controlled intervention study · Patients with atopic dermatitis · Serum, skin and clinical dermatitis assessment
+- Comparison — Omalizumab versus placebo
+- Denominator — 20 participants
+- Window — 16 weeks
+- Limits — A small study has limited precision. Eczema activity and a short-lived local reaction reflect different processes.
+
+Heil 2010 · *Omalizumab therapy in atopic dermatitis: depletion of IgE does not improve the clinical course - a randomized, placebo-controlled and double blind pilot study.* · J Dtsch Dermatol Ges
+
+[PMID 20678148](https://pubmed.ncbi.nlm.nih.gov/20678148/) · [DOI](https://doi.org/10.1111/j.1610-0387.2010.07497.x) · Abstract · Abstract, results
+
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
+
+Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Skin](DICTIONARY.md#site.skin) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Skin test reactivity](DICTIONARY.md#read.allergy-test)
+
+<a id="mast-inducible"></a>
+### mast-inducible · Skin mast cells, circulating tryptase and loss of an inducible skin response
+
+**Fewer skin mast cells and lower tryptase accompanied a negative provocation test in 19/20 participants, including 10/10 with cold urticaria and 9/10 with symptomatic dermographism.** No contrast interval reported in the abstract.
+
+- Open-label study of inducible urticaria · Participants with cold urticaria or symptomatic dermographism despite antihistamines · Skin mast cells, blood tryptase and clinical provocation test
+- Comparison — Within-person change after barzolvolimab
+- Denominator — 21 in the safety set. Ten participants with each condition contributed to the response analysis.
+- Window — Twelve-week follow-up
+- Limits — The assessments were secondary to safety in a small open-label study. Reproducible physical triggers distinguish this setting from spontaneous urticaria.
+
+Terhorst-Molawi 2023 · *Anti-KIT antibody, barzolvolimab, reduces skin mast cells and disease activity in chronic inducible urticaria.* · Allergy
+
+[PMID 36385701](https://pubmed.ncbi.nlm.nih.gov/36385701/) · [DOI](https://doi.org/10.1111/all.15585) · Abstract · Abstract, results
+
+Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
+
+Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Tryptase](DICTIONARY.md#mol.tryptase) · [Skin](DICTIONARY.md#site.skin) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation)
+
+<a id="mast-spontaneous"></a>
+### mast-spontaneous · Serum tryptase and weekly urticaria activity
+
+**Tryptase fell across treated groups. A score of six or less was reached by 71.4% versus 30.0%, and a score of zero by 57.1% versus 20.0%.** Descriptive result. No interval was extracted.
+
+- Phase 1b randomized double-blind placebo-controlled study · Adults with chronic spontaneous urticaria despite antihistamines · Blood and symptom diary
+- Comparison — Barzolvolimab versus placebo
+- Denominator — 35 participants pooled across active schedules versus 10 receiving placebo
+- Window — Through week 12
+- Limits — Response proportions pool treatment schedules in a small early trial. A serum result alone cannot distinguish a change in cell abundance from activation.
+
+Maurer 2025 · *Anti-KIT Barzolvolimab for Chronic Spontaneous Urticaria.* · Allergy
+
+[PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/) · [DOI](https://doi.org/10.1111/all.16598) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368744/) · Article and tables · Figures 1C–D and 2B
+
+Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
+
+Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Tryptase](DICTIONARY.md#mol.tryptase) · [Weekly urticaria activity score](DICTIONARY.md#read.uas)
+
+<a id="mast-phase2"></a>
+### mast-phase2 · Difference in mean change in weekly urticaria activity score
+
+**Differences of −6.60, −12.55 and −13.41 points for the three active schedules versus placebo.** Respective 95% CIs −10.71 to −2.49, −16.56 to −8.55 and −17.47 to −9.34.
+
+- Phase 2 randomized double-blind dose-finding study · Adults with ongoing chronic spontaneous urticaria despite antihistamines · Symptom diary
+- Comparison — Three barzolvolimab schedules in order of nominal amount versus the shared placebo group
+- Denominator — 207 assigned across three active groups and placebo (53, 52, 51 and 51)
+- Window — Baseline to week 12
+- Limits — The three comparisons reuse one control group. Different schedules prevent a simple biological gradient from being inferred.
+
+Metz 2026 · *Randomized dose-finding study of anti-KIT barzolvolimab in patients with chronic spontaneous urticaria.* · J Allergy Clin Immunol
+
+[PMID 41747871](https://pubmed.ncbi.nlm.nih.gov/41747871/) · [DOI](https://doi.org/10.1016/j.jaci.2026.02.018) · Abstract · Abstract, results
+
+Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
+
+Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Weekly urticaria activity score](DICTIONARY.md#read.uas)
+
+<a id="prose-surface"></a>
+### prose-surface · IgE receptor alpha chain at the cell surface and in RNA
+
+**Surface receptor expression on plasmacytoid dendritic cells fell during treatment. RNA for the same subunit showed no clear parallel change.** Descriptive result. No interval was extracted.
+
+- Nested mechanistic study within a randomized trial · Children with allergic asthma at two US sites of the PROSE trial · Blood plasmacytoid dendritic cells and mononuclear cells
+- Comparison — Participants before and after omalizumab with placebo as a comparison
+- Denominator — 92 in the two-site blood study. Availability varied by measurement.
+- Window — Before treatment and 12–16 weeks after initiation
+- Limits — These are different biological layers. RNA abundance alone would not have captured the surface response.
+
+Gill 2018 · *Enhanced plasmacytoid dendritic cell antiviral responses after omalizumab.* · J Allergy Clin Immunol
+
+[PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/28870461/) · [DOI](https://doi.org/10.1016/j.jaci.2017.07.035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013066/) · Article and tables · Figure 2A and Table IV
+
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
+
+Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIONARY.md#state.asthma) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="lilac-skin"></a>
+### lilac-skin · Receptor localization, blood response genes and tissue inflammation
+
+**The study observed receptor internalization, lower interferon-responsive gene expression in blood and less inflammatory infiltration in sampled lesions.** No contrast interval reported in the abstract.
+
+- First-in-human placebo-controlled randomized study · Participants with systemic lupus and active skin involvement in an early trial also enrolling healthy volunteers · Blood and lesional skin
+- Comparison — Litifilimab versus placebo in the lupus group
+- Denominator — 12 people with lupus and 54 healthy volunteers. The tissue result concerns the lupus subset.
+- Window — After a single administration, serial follow-up
+- Limits — The skin comparison comes from a small group. Tissues contain several potential sources and recipients of a cytokine signal.
+
+Furie 2019 · *Monoclonal antibody targeting BDCA2 ameliorates skin lesions in systemic lupus erythematosus.* · J Clin Invest
+
+[PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [DOI](https://doi.org/10.1172/jci124466) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391094/) · Abstract · Abstract, results
+
+Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+
+<a id="lilac-rna"></a>
+### lilac-rna · Whole blood interferon gene score and circulating interferon alpha
+
+**The ratio of geometric mean fold changes was 0.66 for the score and 0.22 for the protein.** Respective 95% CIs 0.48 to 0.89 and 0.11 to 0.44.
+
+- Biomarker analysis within a randomized trial · Adults with systemic lupus in the principal LILAC part A groups who had a high baseline interferon signature and follow-up samples · Blood RNA and serum proteins
+- Comparison — Principal litifilimab group versus placebo, comparing geometric mean fold changes from baseline
+- Denominator — 94 with a high signature for the RNA comparison (49 versus 45) and 89 for serum interferon (48 versus 41)
+- Window — Week 24
+- Limits — These two ratios characterize different quantities. Results apply to the selected high-signature group. The article includes other biomarkers and a separate cutaneous lupus group.
+
+Furie 2025 · *Pharmacodynamic Effects of Litifilimab in Lupus in a Randomized, Placebo-Controlled Phase 2 Study: Rapid and Sustained Reductions in Type I Interferon-Associated Gene Expression and Cytokines.* · Arthritis Rheumatol
+
+[PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/) · [DOI](https://doi.org/10.1002/art.43271) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12750138/) · Article and tables · Table 1, part A, week 24
+
+Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+
+<a id="lilac-joints"></a>
+### lilac-joints · Change in active joint count
+
+**Mean adjusted change −15.0 versus −11.6 joints. Difference −3.4.** 95% CI −6.7 to −0.2.
+
+- Phase 2 randomized study · Adults with systemic lupus and joint involvement in LILAC, part A · Clinical joint examination
+- Comparison — Principal litifilimab group versus placebo
+- Denominator — 132 randomized in part A. The primary analysis included 102 in the main comparison meeting the joint-count criteria.
+- Window — Baseline through week 24
+- Limits — Most secondary endpoints did not corroborate the primary result. Eligibility for this comparison differs from eligibility for the biomarker analysis.
+
+Furie 2022 · *Trial of Anti-BDCA2 Antibody Litifilimab for Systemic Lupus Erythematosus.* · N Engl J Med
+
+[PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/) · [DOI](https://doi.org/10.1056/nejmoa2118025) · Abstract · Abstract, results
+
+Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [BDCA2](DICTIONARY.md#mol.bdca2)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -5521,7 +5939,7 @@ Lachmann 2009 · *Use of canakinumab in the cryopyrin-associated periodic syndro
 
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
-Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#read.withdrawal)
+Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#da.randomized-withdrawal) · [Suspected infection](DICTIONARY.md#ev.suspected-infection)
 
 <a id="lad-skin"></a>
 ### lad-skin · Reported skin infections within a broader category of skin and soft tissue disease
@@ -5711,7 +6129,7 @@ Nobile 2024 · *Hypogammaglobulinemia and Infection Risk in an Ocrelizumab-treat
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia)
+Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
 
 <a id="recovery-survival"></a>
 ### recovery-survival · Survival three months after COVID-19
@@ -6036,7 +6454,7 @@ Heimall 2017 · *Immune reconstitution and survival of 100 SCID patients post-he
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct)
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
 
 <a id="gut-bloodstream"></a>
 ### gut-bloodstream · Bacteremia during fever after conditioning
@@ -6264,7 +6682,7 @@ De Benedetti 2018 · *Canakinumab for the Treatment of Autoinflammatory Recurren
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf)
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="mkd-infections"></a>
 ### mkd-infections · Infections and serious infections during active treatment
@@ -6283,7 +6701,7 @@ De Benedetti 2018 · *Canakinumab for the Treatment of Autoinflammatory Recurren
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd)
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="traps-infections"></a>
 ### traps-infections · Infections and serious infections during active treatment
@@ -6302,7 +6720,7 @@ De Benedetti 2018 · *Canakinumab for the Treatment of Autoinflammatory Recurren
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps)
+Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="fmf-extension-infection"></a>
 ### fmf-extension-infection · Investigator-reported serious infection events
@@ -6378,7 +6796,7 @@ Kambli 2020 · *Clinical and Genetic Spectrum of a Large Cohort of Patients With
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin](DICTIONARY.md#mol.integrin) · [Respiratory tract](DICTIONARY.md#site.airway)
+Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin](DICTIONARY.md#mol.integrin) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
 
 <a id="lupus-adjustment"></a>
 ### lupus-adjustment · First admission for serious infection
@@ -6416,7 +6834,7 @@ Fox 2019 · *Lymphocyte counts and infection rates: Long-term fingolimod treatme
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="informs-respiratory"></a>
 ### informs-respiratory · Respiratory infections during follow-up
@@ -6435,7 +6853,7 @@ Fox 2019 · *Lymphocyte counts and infection rates: Long-term fingolimod treatme
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Respiratory tract](DICTIONARY.md#site.airway)
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
 
 <a id="informs-steroids"></a>
 ### informs-steroids · Odds of reported infection by systemic corticosteroid use
@@ -6454,7 +6872,7 @@ Fox 2019 · *Lymphocyte counts and infection rates: Long-term fingolimod treatme
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate)
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="fingolimod-synthesis"></a>
 ### fingolimod-synthesis · Relative risk of infection across randomized trials
@@ -6475,7 +6893,7 @@ Zhao 2021 · *Incidence and Risk of Infection Associated With Fingolimod in Pati
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod)
+Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="skin-series-infection"></a>
 ### skin-series-infection · Serious infectious complications during observation
@@ -6490,11 +6908,11 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 
 Clark 2012 · *Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.* · Sci Transl Med
 
-[PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Abstract · Clinical response and infections surrounding Table I
+[PMID 22261031](https://pubmed.ncbi.nlm.nih.gov/22261031/) · [DOI](https://doi.org/10.1126/scitranslmed.3003008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3373186/) · Article and figures · Clinical response and infections surrounding Table I
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
-Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Skin](DICTIONARY.md#site.skin) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Skin](DICTIONARY.md#site.skin) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
 
 <a id="celiac-register"></a>
 ### celiac-register · Infection coded during hospital-based care
@@ -6513,7 +6931,7 @@ Röckert Tjernberg 2022 · *Celiac Disease and Serious Infections: A Nationwide 
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
 
 <a id="celiac-healing"></a>
 ### celiac-healing · Recorded infection after the follow-up biopsy
@@ -6532,7 +6950,7 @@ Emilsson 2018 · *Mucosal healing and the risk of serious infections in patients
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Villus height to crypt depth ratio](DICTIONARY.md#read.villus) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Villus height to crypt depth ratio](DICTIONARY.md#read.villus) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
 
 <a id="mhc-initial"></a>
 ### mhc-initial · Pneumonia as an initial manifestation
@@ -6570,7 +6988,7 @@ Haskologlu 2026 · *Clinical, immunological, treatment characteristics, and outc
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Peripheral blood](DICTIONARY.md#site.blood)
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
 
 <a id="mhc-survivors"></a>
 ### mhc-survivors · Significant infections at survivor follow-up
@@ -6589,7 +7007,7 @@ Lum 2020 · *Improved transplant survival and long-term disease outcome in child
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct)
+Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Infection history](DICTIONARY.md#ev.reported-history)
 
 <a id="grid-acquisition"></a>
 ### grid-acquisition · People with at least one ICU-acquired infection
@@ -6665,7 +7083,7 @@ Du 2019 · *Clinical, genetic and immunological characteristics of 40 Chinese pa
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [Respiratory tract](DICTIONARY.md#site.airway)
+Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Infection history](DICTIONARY.md#ev.reported-history)
 
 <a id="xhigm-pneumocystis"></a>
 ### xhigm-pneumocystis · Pneumocystis as a presenting feature
@@ -6745,7 +7163,7 @@ Rojas 2026 · *Thymectomy Extent, Immune Recovery, and Infectious Burden After N
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Thymectomy](DICTIONARY.md#pt.thymectomy) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="nkr-breakthrough"></a>
 ### nkr-breakthrough · Documented SARS-CoV-2 infection after at least two vaccine doses
@@ -6806,7 +7224,7 @@ van Schaarenburg 2015 · *Marked variability in clinical presentation and outcom
 
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
-Terms · [Inherited C1q deficiency](DICTIONARY.md#state.c1q) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
+Terms · [Inherited C1q deficiency](DICTIONARY.md#state.c1q) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection history](DICTIONARY.md#ev.reported-history)
 
 <a id="home-dialysis"></a>
 ### home-dialysis · Admissions attributable to infection
@@ -7053,7 +7471,7 @@ International Chronic Granulomatous Disease Cooperative Study Group 1991 · *A c
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
-Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng)
+Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
 
 <a id="cgd-sites"></a>
 ### cgd-sites · Reported clinical sites of infection
@@ -7072,7 +7490,7 @@ Marciano 2015 · *Common severe infections in chronic granulomatous disease.* ·
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
-Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Liver](DICTIONARY.md#site.liver) · [Respiratory tract](DICTIONARY.md#site.airway)
+Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Liver](DICTIONARY.md#site.liver) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Infection history](DICTIONARY.md#ev.reported-history) · [Lung](DICTIONARY.md#site.lung)
 
 <a id="hlh-concurrent"></a>
 ### hlh-concurrent · Clinical or laboratory signs of infection at presentation
@@ -7091,7 +7509,7 @@ Henter 1993 · *Familial hemophagocytic lymphohistiocytosis and viral infections
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
-Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
 
 <a id="hlh-timing"></a>
 ### hlh-timing · Identified infection at onset and significant illness during therapy
@@ -7110,7 +7528,7 @@ Sung 2001 · *The role of infections in primary hemophagocytic lymphohistiocytos
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
-Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis)
+Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="hlh-fatal"></a>
 ### hlh-fatal · Fatal invasive infection among deaths
@@ -7155,17 +7573,17 @@ Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellu
 <a id="adcc-children"></a>
 ### adcc-children · Pre-existing antibody-dependent cellular activity in relation to clinical illness
 
-**The authors found no association with protection from clinical illness. Detectable activity was more frequent among clinical than subclinical cases.** No contrast interval reported in the abstract.
+**The authors found no association with protection from clinical illness. Detectable activity was more frequent among clinical than subclinical cases.** The abstract reports no interval for this comparison.
 
 - Longitudinal serum and clinical analysis · Young children in an existing prospective cohort during the 2009 H1N1 pandemic · Serum and clinical follow-up
 - Comparison — Clinical versus subclinical influenza
-- Denominator — Child count unavailable in abstract
+- Denominator — 34 confirmed symptomatic cases, 38 sampled seroconverters without confirmed symptomatic illness, and 35 sampled nonconverters
 - Window — Pre-existing activity and subsequent pandemic influenza
-- Limits — Activity was also related to age. The comparison addresses illness among children and uses a different assay and exposure history from adult studies.
+- Limits — The groups were selected by outcome. Group counts cannot yield incidence in the original cohort. Activity also varied with age, and assay and exposure history differ from the adult study.
 
 Co 2014 · *Relationship of preexisting influenza hemagglutination inhibition, complement-dependent lytic, and antibody-dependent cellular cytotoxicity antibodies to the development of clinical illness in a prospective study of A(H1N1)pdm09 Influenza in children.* · Viral Immunol
 
-[PMID 25141276](https://pubmed.ncbi.nlm.nih.gov/25141276/) · [DOI](https://doi.org/10.1089/vim.2014.0061) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4183906/) · Abstract · Abstract, clinical and subclinical cases
+[PMID 25141276](https://pubmed.ncbi.nlm.nih.gov/25141276/) · [DOI](https://doi.org/10.1089/vim.2014.0061) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4183906/) · Article results and abstract · Results, surveillance groups and serum selection, and abstract for the clinical association
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
@@ -7226,7 +7644,7 @@ Levine 2021 · *Pooled safety analysis of tisagenlecleucel in children and young
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart)
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="eliana-late"></a>
 ### eliana-late · Grade 3 or 4 infections at least a year after infusion without leukemia relapse
@@ -7245,7 +7663,7 @@ Levine 2021 · *Pooled safety analysis of tisagenlecleucel in children and young
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart)
+Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
 
 <a id="transfer-response"></a>
 ### transfer-response · Cumulative complete or partial clinical study response
@@ -7264,7 +7682,7 @@ Leen 2013 · *Multicenter study of banked third-party virus-specific T cells to 
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Adenovirus infection](DICTIONARY.md#event.adeno)
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Adenovirus infection](DICTIONARY.md#event.adeno) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
 
 <a id="cmv-treatment-use"></a>
 ### cmv-treatment-use · Need for CMV-directed medication
@@ -7283,7 +7701,7 @@ Blyth 2013 · *Donor-derived CMV-specific T cells reduce the requirement for CMV
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells)
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
 
 <a id="cmv-transfer-timing"></a>
 ### cmv-transfer-timing · Timing of CMV reactivation in the cellular treatment group
@@ -7302,7 +7720,7 @@ Blyth 2013 · *Donor-derived CMV-specific T cells reduce the requirement for CMV
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
 
 <a id="cmv-clearance-first"></a>
 ### cmv-clearance-first · Confirmed clearance of CMV from blood
@@ -7323,7 +7741,7 @@ Papanicolaou 2024 · *Treatment for First Cytomegalovirus Infection Post-Hematop
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Peripheral blood](DICTIONARY.md#site.blood)
 
 <a id="cmv-maintained"></a>
 ### cmv-maintained · Confirmed clearance maintained through follow-up without tissue-invasive disease
@@ -7344,7 +7762,7 @@ Papanicolaou 2024 · *Treatment for First Cytomegalovirus Infection Post-Hematop
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
 
 <a id="matisse-severe-90"></a>
 ### matisse-severe-90 · Adjudicated severe medically attended RSV lower respiratory tract illness
@@ -7844,7 +8262,7 @@ Quinti 2011 · *Effectiveness of immunoglobulin replacement therapy on clinical 
 
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Any infection](DICTIONARY.md#ev.infection-any)
+Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Any infection](DICTIONARY.md#ev.infection-any) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement)
 
 <a id="xla-pneumonia"></a>
 ### xla-pneumonia · Pneumonia during replacement follow-up
@@ -7882,7 +8300,7 @@ Lucas 2010 · *Infection outcomes in patients with common variable immunodeficie
 
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
 
 <a id="myeloma-cohort-stage"></a>
 ### myeloma-cohort-stage · Serious infection rates across periods of disease activity
@@ -8306,7 +8724,7 @@ Moorlag 2022 · *Efficacy of BCG Vaccination Against Respiratory Tract Infection
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Respiratory tract](DICTIONARY.md#site.airway)
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
 
 <a id="prime-covid"></a>
 ### prime-covid · COVID-19 events
@@ -9017,7 +9435,7 @@ Blum 2023 · *Adjunct prednisone in community-acquired pneumonia: 180-day outcom
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Any infection](DICTIONARY.md#ev.infection-any)
 
 <a id="step-mortality"></a>
 ### step-mortality · Time to death from any cause
@@ -9308,6 +9726,234 @@ Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
 Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Laboratory detection](DICTIONARY.md#read.detection) · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Length or height for age](DICTIONARY.md#read.length) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
 
+<a id="thymus-illness"></a>
+### thymus-illness · Infections in successive follow-up periods
+
+**Fewer infections were reported during months 6–12 than months 0–6, and in the second year than the first.** P&lt;0.001 for each within-survivor comparison.
+
+- Pooled single-arm clinical studies · Children receiving thymus tissue implantation at one US center in a series of open-label studies · Clinical follow-up
+- Comparison — Successive intervals after treatment among survivors
+- Denominator — Comparisons restricted to children alive at one and two years respectively, from the treated cohort
+- Window — Through two years
+- Limits — Both comparisons require survival through the end of the later period. The early deaths are excluded by design. Care and exposure may change with age.
+
+Markert 2022 · *Experience with cultured thymus tissue in 105 children.* · J Allergy Clin Immunol
+
+[PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/) · Article and tables · Table III and results on infection over time
+
+Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Any infection](DICTIONARY.md#ev.infection-any)
+
+<a id="thymus-survival"></a>
+### thymus-survival · Estimated survival after implantation
+
+**Kaplan–Meier estimates were 77% at one year and 76% at two years.** 95% CIs 67.0–84.4% and 65.7–83.4%, respectively.
+
+- Pooled single-arm clinical studies · Children receiving thymus tissue implantation at one US center in a series of open-label studies · Vital status
+- Comparison — Observed survival over time, single treated group
+- Denominator — 95 children in the efficacy analysis
+- Window — Through two years
+- Limits — The full treated group and the efficacy group differ. This survival curve lacks a concurrent untreated comparison.
+
+Markert 2022 · *Experience with cultured thymus tissue in 105 children.* · J Allergy Clin Immunol
+
+[PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/) · Article and tables · Figure 2 and abstract for intervals
+
+Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="thymus-early-deaths"></a>
+### thymus-early-deaths · Deaths attributed to infection
+
+**Of 28 deaths during follow-up, 13 were attributed to infection. Twelve of those 13 occurred in the first year.** Descriptive result. No interval was extracted.
+
+- Pooled single-arm clinical studies · Children receiving thymus tissue implantation at one US center in a series of open-label studies · Clinical follow-up and vital status
+- Comparison — Timing among recorded deaths
+- Denominator — 105 treated children in the full analysis, including 10 outside the efficacy set
+- Window — First year and subsequent observed follow-up
+- Limits — This summarizes attributed causes among deaths in the full series. It cannot establish how many deaths a specific immune measurement would have prevented.
+
+Markert 2022 · *Experience with cultured thymus tissue in 105 children.* · J Allergy Clin Immunol
+
+[PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/34362576/) · [DOI](https://doi.org/10.1016/j.jaci.2021.06.028) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8810898/) · Article and tables · Table IV and results on deaths
+
+Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+
+<a id="thymus-europe-deaths"></a>
+### thymus-europe-deaths · Deaths and infections already present at implantation
+
+**Nine of 12 children were alive at reported follow-up. Two died of pre-existing viral infections before evidence of new T-cell development. A third death occurred later in association with autoimmune thrombocytopenia.** Descriptive result. No interval was extracted.
+
+- Single-center longitudinal case series · Children with complete DiGeorge syndrome treated in a European series · Clinical follow-up
+- Comparison — Serial observations after thymus tissue implantation
+- Denominator — All 12 treated children
+- Window — Median reported follow-up 49 months in those alive
+- Limits — Pre-existing infection differs from new illness after treatment. Mortality reflects both immune and nonimmune complications.
+
+Davies 2017 · *Thymus transplantation for complete DiGeorge syndrome: European experience.* · J Allergy Clin Immunol
+
+[PMID 28400115](https://pubmed.ncbi.nlm.nih.gov/28400115/) · [DOI](https://doi.org/10.1016/j.jaci.2017.03.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5716670/) · Article and tables · Clinical outcomes and Table II
+
+Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+
+<a id="adult-fever"></a>
+### adult-fever · Febrile neutropenia requiring antibiotics and recorded viral events
+
+**12/13 recipients developed febrile neutropenia. The investigators also reported one case each of viral cystitis and CMV reactivation.** Descriptive result. No interval was extracted.
+
+- Longitudinal treatment cohort · People receiving autologous transplantation for progressive multiple sclerosis · Clinical course
+- Comparison — Complications recorded in the treated series
+- Denominator — 13 recipients with serial sampling
+- Window — Transplantation and follow-up
+- Limits — Fever under a low-count criterion is distinct from organism-confirmed disease. The report does not link each event to an individual’s later thymic measurements.
+
+Cull 2017 · *Lymphocyte reconstitution following autologous stem cell transplantation for progressive MS.* · Mult Scler J Exp Transl Clin
+
+[PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/28607754/) · [DOI](https://doi.org/10.1177/2055217317700167) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5415040/) · Article and tables · Results on transplantation complications
+
+Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
+
+Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
+
+<a id="saliva-carriage"></a>
+### saliva-carriage · Oral Candida detection and its association with salivary flow
+
+**77% had positive oral rinse cultures. Higher stimulated flow correlated with lower fungal burden, r=−0.47.** P≤0.0001 for the correlation.
+
+- Cross-sectional study of salivary gland function and oral carriage · People with Sjögren syndrome, 91 primary and 12 secondary cases · Oral rinse and saliva
+- Comparison — Oral Candida burden in relation to stimulated salivary flow
+- Denominator — 103 participants
+- Window — Cross-sectional oral assessment
+- Limits — The proportions detected depended on the method. Carriage is common and does not establish symptomatic disease.
+
+Radfar 2003 · *Fungal load and candidiasis in Sjögren's syndrome.* · Oral Surg Oral Med Oral Pathol Oral Radiol Endod
+
+[PMID 12973284](https://pubmed.ncbi.nlm.nih.gov/12973284/) · [DOI](https://doi.org/10.1016/s1079-2104(03)00224-5) · Abstract · Abstract, results
+
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
+
+Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Saliva](DICTIONARY.md#site.saliva) · [Salivary flow](DICTIONARY.md#read.saliva) · [Candida](DICTIONARY.md#og.candida) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage)
+
+<a id="saliva-disease"></a>
+### saliva-disease · Oral candidiasis on examination
+
+**13.1% versus 2.5% had clinical findings of candidiasis. Denture stomatitis was the most common presentation.** P=0.007 for candidiasis.
+
+- Case-control cross-sectional study · People with primary Sjögren syndrome and comparison participants at a Spanish oral medicine clinic · Clinical oral examination
+- Comparison — Primary Sjögren syndrome versus comparison participants
+- Denominator — 61 with primary Sjögren syndrome and 122 controls
+- Window — Examination visit
+- Limits — The odds ratio of 3.95 in this report covers all oral lesions, including those unrelated to infection. It cannot be applied to candidiasis alone.
+
+Serrano 2020 · *Oral lesions in patients with primary Sjögren's syndrome. A case-control cross-sectional study.* · Med Oral Patol Oral Cir Bucal
+
+[PMID 31880282](https://pubmed.ncbi.nlm.nih.gov/31880282/) · [DOI](https://doi.org/10.4317/medoral.23254) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6982992/) · Article and tables · Table 3 and results on individual oral lesions
+
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
+
+Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush)
+
+<a id="cftr-flares"></a>
+### cftr-flares · Annualized pulmonary exacerbation rate
+
+**Rate ratio 0.37.** 95% CI 0.25 to 0.55.
+
+- Randomized placebo-controlled phase 3 trial · People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries · Respiratory follow-up
+- Comparison — Elexacaftor, tezacaftor and ivacaftor versus placebo
+- Denominator — 405 randomized, 403 treated in the analysis, 200 versus 203
+- Window — Through week 24
+- Limits — An annualized rate over 24 weeks does not imply a full year of observation. A pulmonary flare need not have an organism-confirmed cause.
+
+Middleton 2019 · *Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.* · N Engl J Med
+
+[PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/) · Article and tables · Table 2, pulmonary exacerbations
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Lung](DICTIONARY.md#site.lung)
+
+<a id="mast-events"></a>
+### mast-events · Participants with events coded under infections and infestations
+
+**14/35 (40%) versus 2/10 (20%).** Descriptive result. No interval was extracted.
+
+- Phase 1b randomized double-blind placebo-controlled study · Adults with chronic spontaneous urticaria despite antihistamines · Clinical adverse-event follow-up
+- Comparison — Barzolvolimab versus placebo
+- Denominator — 35 participants pooled across active schedules versus 10 receiving placebo
+- Window — Through week 24
+- Limits — A broad adverse-event category with only ten controls. Sparse counts cannot support an agent-specific risk estimate or show that any event was mediated by mast cells.
+
+Maurer 2025 · *Anti-KIT Barzolvolimab for Chronic Spontaneous Urticaria.* · Allergy
+
+[PMID 40415544](https://pubmed.ncbi.nlm.nih.gov/40415544/) · [DOI](https://doi.org/10.1111/all.16598) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12368744/) · Article and tables · Table 2, system organ class
+
+Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
+
+Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+
+<a id="prose-illness"></a>
+### prose-illness · Rhinovirus-associated illnesses in respiratory surveillance
+
+**Adjusted ratio of illness frequencies 0.64.** 95% CI 0.49 to 0.84.
+
+- PROSE randomized trial, respiratory follow-up in two study groups · Children aged 6–17 with allergic asthma in eight US cities · Weekly nasal samples and respiratory symptoms
+- Comparison — Omalizumab added to usual asthma care versus usual care
+- Denominator — 348 children in the selected groups, 259 versus 89, from 478 in the study
+- Window — 90 days during the fall season
+- Limits — The analysis used illnesses per sample. It does not provide a risk per child or per contact. Not all contributors had a paired cellular assay.
+
+Esquivel 2017 · *Effects of Omalizumab on Rhinovirus Infections, Illnesses, and Exacerbations of Asthma.* · Am J Respir Crit Care Med
+
+[PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/28608756/) · [DOI](https://doi.org/10.1164/rccm.201701-0120oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5649984/) · Abstract · Abstract, results
+
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
+
+Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway)
+
+<a id="lilac-infections"></a>
+### lilac-infections · Selected herpes-related adverse events
+
+**Two cases of herpes zoster and one case of herpes keratitis were described with litifilimab.** Descriptive result. No interval was extracted.
+
+- Phase 2 randomized study · Adults with systemic lupus and joint involvement in LILAC, part A · Adverse-event reports
+- Comparison — Reported cases with active treatment
+- Denominator — 132 randomized in part A. The abstract does not allocate these cases to the individual active schedules.
+- Window — Trial safety follow-up
+- Limits — The abstract gives no matched event count for placebo in this description. A case listing cannot estimate a relative frequency.
+
+Furie 2022 · *Trial of Anti-BDCA2 Antibody Litifilimab for Systemic Lupus Erythematosus.* · N Engl J Med
+
+[PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/) · [DOI](https://doi.org/10.1056/nejmoa2118025) · Abstract · Abstract, selected adverse events
+
+Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+
+<a id="lilac-registry"></a>
+### lilac-registry · Two separately coded respiratory event terms
+
+**Upper respiratory tract infection was listed in 2/64 versus 6/56 participants. Nasopharyngitis was listed in 3/64 versus 2/56.** Descriptive result. No interval was extracted.
+
+- Registry safety report for the randomized trial · Adults with systemic lupus in part A of LILAC · Reported nonserious adverse events
+- Comparison — Principal litifilimab group versus placebo by treatment received
+- Denominator — 64 versus 56 in safety groups EG003 and EG000
+- Window — Through week 36 in part A
+- Limits — Participants may contribute to both terms. The registry lists other adverse events using a 5% threshold across groups. A term missing from this list cannot be counted as zero.
+
+LILAC  · *Litifilimab in lupus, part A safety tables* · ClinicalTrials.gov
+
+[NCT02847598](https://clinicaltrials.gov/study/NCT02847598?tab=results) · Registry results · ClinicalTrials.gov results, Other adverse events, groups EG003 and EG000
+
+Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Respiratory tract](DICTIONARY.md#site.airway) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -9408,7 +10054,7 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DIC
 <a id="trec-screen"></a>
 ### trec-screen · Identification of severe combined immunodeficiency at birth
 
-**The program identified 50 cases, about one per 65,000 births.** 95% CI one per 51,000 to one per 90,000 births.
+**562 newborns underwent further testing after an abnormal screen. Screening identified 50 cases of SCID, about one per 65,000 births. A further 162 had low T-cell counts from other causes.** 95% CI one per 51,000 to one per 90,000 births.
 
 - Population screening · Newborns in the California screening program · Newborn blood spots
 - Comparison — Screening with clinical and cellular assessment of abnormal results
@@ -9418,11 +10064,11 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DIC
 
 Amatuni 2019 · *Newborn Screening for Severe Combined Immunodeficiency and T-cell Lymphopenia in California, 2010-2017.* · Pediatrics
 
-[PMID 30683812](https://pubmed.ncbi.nlm.nih.gov/30683812/) · [DOI](https://doi.org/10.1542/peds.2018-2300) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6361357/) · Abstract · Abstract, results
+[PMID 30683812](https://pubmed.ncbi.nlm.nih.gov/30683812/) · [DOI](https://doi.org/10.1542/peds.2018-2300) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6361357/) · Article results · Results, California screening from August 2010 through March 2017, and abstract
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [T cell](DICTIONARY.md#cell.t)
+Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [T cell](DICTIONARY.md#cell.t) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
 
 <a id="scid-diversity"></a>
 ### scid-diversity · Receptor repertoire breadth and survival without repeat transplant
@@ -9469,13 +10115,13 @@ Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline]
 
 - Randomized treatment follow-up · People with moderate to severe atopic dermatitis in ADRN-09 · Skin surface
 - Comparison — Clinical and surface assessments before treatment
-- Denominator — 71 in the report
+- Denominator — 72 randomized, 71 adults in the analysis (45 receiving dupilumab and 26 placebo)
 - Window — Baseline, before randomized treatment
 - Limits — This selected baseline sample and the registered day-28 result come from the same study. Detection alone does not assign a clinical diagnosis.
 
 Simpson 2023 · *Rapid reduction in Staphylococcus aureus in atopic dermatitis subjects following dupilumab treatment.* · J Allergy Clin Immunol
 
-[PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/) · [DOI](https://doi.org/10.1016/j.jaci.2023.05.026) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/) · Abstract · Abstract, baseline colonization
+[PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/37315812/) · [DOI](https://doi.org/10.1016/j.jaci.2023.05.026) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10716365/) · Article and tables · Results, study population and Table 1, with baseline colonization in the abstract
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
@@ -9498,7 +10144,7 @@ Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte)
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
 <a id="sepsis-dr-change"></a>
 ### sepsis-dr-change · Change in monocyte HLA-DR from the first to the second visit
@@ -9517,7 +10163,7 @@ Drewry 2016 · *Comparison of monocyte human leukocyte antigen-DR expression and
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte)
+Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
 <a id="melanoma-pair"></a>
 ### melanoma-pair · T cells recognizing tumor-related antigen in two sites
@@ -9674,17 +10320,17 @@ Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md
 <a id="baby-filtration"></a>
 ### baby-filtration · Association of red cell inclusions with splenic uptake
 
-**Higher pit and inclusion counts tracked reduced splenic function. The two blood measures were correlated.** No contrast interval reported in the abstract.
+**With normal, reduced and absent splenic uptake, mean pitted red cell percentages were 1.1%, 4.1% and 10.1%. Mean Howell–Jolly body counts per million red cells were 49, 501 and 1,491.** SD 0.9, 4.6 and 5.3 percentage points for pitted cells and 59, 683 and 707 for inclusions. P&lt;0.001 for each comparison across scan groups.
 
 - Comparison of blood markers with an imaging reference · Infants with sickle cell anemia at BABY HUG entry · Red cells and spleen
 - Comparison — Pitted red cell and Howell–Jolly body counts versus splenic uptake
-- Denominator — 193 infants aged 8–18 months
+- Denominator — 193 children aged 8–18 months with scans. Table 1 reports pit categories for 186 and inclusion categories for 182.
 - Window — At trial entry
 - Limits — The proposed classification cutoffs were developed in this population. A cross-sectional marker comparison does not establish infection risk.
 
 Rogers 2011 · *Biomarkers of splenic function in infants with sickle cell anemia: baseline data from the BABY HUG Trial.* · Blood
 
-[PMID 21217080](https://pubmed.ncbi.nlm.nih.gov/21217080/) · [DOI](https://doi.org/10.1182/blood-2010-04-278747) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3062353/) · Abstract · Abstract, biomarker and scan correlation
+[PMID 21217080](https://pubmed.ncbi.nlm.nih.gov/21217080/) · [DOI](https://doi.org/10.1182/blood-2010-04-278747) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3062353/) · Article and tables · Table 1, scan categories and blood biomarkers
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
@@ -9921,7 +10567,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 <a id="colitis-care"></a>
 ### colitis-care · Colitis requiring systemic steroid therapy
 
-**30 of 937 (3.2%) versus 79 of 324 (24.4%) had clinically relevant colitis by this definition.** No contrast interval reported in the abstract.
+**30 of 937 (3.2%) versus 79 of 324 (24.4%) had clinically relevant colitis by this definition.** Descriptive result. No interval was extracted.
 
 - Retrospective clinical toxicity cohort · People treated for advanced melanoma at eight academic centers · Gastrointestinal clinical history
 - Comparison — Anti-PD-1 alone versus addition of ipilimumab
@@ -9931,7 +10577,7 @@ Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [
 
 Wang 2019 · *Clinical characterization of colitis arising from anti-PD-1 based therapy.* · Oncoimmunology
 
-[PMID 30546965](https://pubmed.ncbi.nlm.nih.gov/30546965/) · [DOI](https://doi.org/10.1080/2162402x.2018.1524695) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6287774/) · Abstract · Abstract, incidence and case definition
+[PMID 30546965](https://pubmed.ncbi.nlm.nih.gov/30546965/) · [DOI](https://doi.org/10.1080/2162402x.2018.1524695) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6287774/) · Article results and abstract · Results, incidence in the screened cohort, and abstract for the systemic steroid criterion
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
@@ -9976,3 +10622,81 @@ Richard 2019 · *Enteric dysfunction and other factors associated with attained 
 Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
 Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Lactulose to mannitol ratio](DICTIONARY.md#read.lm) · [Length or height for age](DICTIONARY.md#read.length) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
+
+<a id="thymus-age"></a>
+### thymus-age · Odds of more than 100 naive CD4 cells per cubic millimeter
+
+**Adjusted odds ratio 0.89 per 30 days older at implantation.** 95% CI 0.79 to 0.98.
+
+- Retrospective analysis across ten single-arm studies · Children surviving one year after thymus tissue implantation in the US program · Peripheral blood
+- Comparison — Per 30 days older at implantation
+- Denominator — 76 one-year survivors in this report. The multivariable analysis included 44.
+- Window — One year after implantation
+- Limits — Age was not assigned. The model is restricted to survivors with available data. This later analysis substantially overlaps the original program.
+
+Cresoe-Ortiz 2026 · *Rebooting immunity in congenital athymia: Factors impacting reconstitution with thymus implantation.* · J Hum Immun
+
+[PMID 42205539](https://pubmed.ncbi.nlm.nih.gov/42205539/) · [DOI](https://doi.org/10.70962/jhi.20260016) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13205136/) · Article and tables · Table 3 and results defining naive CD4 reconstitution
+
+> Correction · The later study uses one-year survivors and a smaller model subset. Its source program overlaps the earlier US report. The article describes 97 in its efficacy outcome cohort, whereas the earlier paper reports an efficacy set of 95.
+
+Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
+
+Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="prose-flares"></a>
+### prose-flares · Odds of an asthma exacerbation by change in surface receptor abundance
+
+**Within treated participants, a larger drop in surface expression was associated with fewer exacerbations, odds ratio 0.17.** 95% CI 0.02 to 0.74.
+
+- Nested mechanistic study within a randomized trial · Children with allergic asthma at two US sites of the PROSE trial · Blood and asthma follow-up
+- Comparison — Larger versus smaller reduction in receptor expression within the treated group
+- Denominator — Treated participants with paired measurements in the 92-person substudy. The study points to supplemental Table E6 for endpoint counts.
+- Window — Study outcome period relative to paired measurements
+- Limits — The change was split at its median and was not itself assigned. An asthma flare need not represent an infection. The sampling and outcome periods can overlap.
+
+Gill 2018 · *Enhanced plasmacytoid dendritic cell antiviral responses after omalizumab.* · J Allergy Clin Immunol
+
+[PMID 28870461](https://pubmed.ncbi.nlm.nih.gov/28870461/) · [DOI](https://doi.org/10.1016/j.jaci.2017.07.035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6013066/) · Article and tables · Figure 2C, results on surface expression and statistical methods
+
+Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
+
+Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIONARY.md#state.asthma) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="lilac-correlation"></a>
+### lilac-correlation · Correlation of serum interferon alpha change with changes in active joint count and skin activity score
+
+**Spearman correlations 0.34 with joint count change and 0.35 with skin activity change.** 95% CIs 0.07 to 0.55 and 0.10 to 0.58.
+
+- Biomarker analysis within a randomized trial · Adults with systemic lupus in the principal LILAC part A groups who had a high baseline interferon signature and follow-up samples · Blood RNA and serum proteins
+- Comparison — Concurrent changes within the principal treatment group
+- Denominator — Treated subgroup with available paired data, from 48 high-signature participants in the serum analysis
+- Window — Week 24
+- Limits — Changes were measured over the same interval. These correlations among treated participants do not establish mediation.
+
+Furie 2025 · *Pharmacodynamic Effects of Litifilimab in Lupus in a Randomized, Placebo-Controlled Phase 2 Study: Rapid and Sustained Reductions in Type I Interferon-Associated Gene Expression and Cytokines.* · Arthritis Rheumatol
+
+[PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/) · [DOI](https://doi.org/10.1002/art.43271) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12750138/) · Article and tables · Table 2, part A, final column
+
+Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+
+<a id="lupus-sources"></a>
+### lupus-sources · Cellular distribution of interferon kappa RNA in skin
+
+**The investigators found epidermal expression in active lesions and in clinically uninflamed skin from participants with early autoimmune features and high blood scores.** Descriptive result. No interval was extracted.
+
+- Cross-sectional tissue substudy · Participants with lupus, people with features preceding clinical autoimmunity and healthy comparison participants · Epidermal RNA localization
+- Comparison — Clinically inflamed and apparently uninflamed skin in different groups
+- Denominator — Six participants with lupus, four with early autoimmune features and four controls in the localization analysis
+- Window — At biopsy
+- Limits — Expression in epidermis supplies another possible source of local interferon signaling. This does not quantify the contribution of each cell type to circulating protein.
+
+Psarras 2020 · *Functionally impaired plasmacytoid dendritic cells and non-haematopoietic sources of type I interferon characterize human autoimmunity.* · Nat Commun
+
+[PMID 33262343](https://pubmed.ncbi.nlm.nih.gov/33262343/) · [DOI](https://doi.org/10.1038/s41467-020-19918-z) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7708979/) · Article and tables · Figure 7F–H and results on RNA localization
+
+Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)

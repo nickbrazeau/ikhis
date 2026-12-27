@@ -91,6 +91,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Fungal load and candidiasis in Sjögren's syndrome.",
+    "author": "Radfar",
+    "year": "2003",
+    "journal": "Oral Surg Oral Med Oral Pathol Oral Radiol Endod",
+    "doi": "10.1016/s1079-2104(03)00224-5",
+    "pmc": "",
+    "id": "12973284",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12973284/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune complex processing in patients with systemic lupus erythematosus. In vivo imaging and clearance studies.",
     "author": "Davies",
     "year": "1992",
@@ -137,6 +148,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Omalizumab-induced reductions in mast cell Fce psilon RI expression and function.",
+    "author": "Beck",
+    "year": "2004",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2004.06.032",
+    "pmc": "",
+    "id": "15356552",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15356552/",
+    "access": "Abstract"
+  },
+  {
     "title": "Prevention of cold-associated acute inflammation in familial cold autoinflammatory syndrome by interleukin-1 receptor antagonist.",
     "author": "Hoffman",
     "year": "2004",
@@ -156,6 +178,17 @@
     "pmc": "",
     "id": "15602019",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15602019/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Age-dependent incidence, time course, and consequences of thymic renewal in adults.",
+    "author": "Hakim",
+    "year": "2005",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci22492",
+    "pmc": "PMC1064981",
+    "id": "15776111",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15776111/",
     "access": "Abstract"
   },
   {
@@ -189,6 +222,17 @@
     "pmc": "",
     "id": "15934089",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15934089/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Age-related thymic activity in adults following chemotherapy-induced lymphopenia.",
+    "author": "Sfikakis",
+    "year": "2005",
+    "journal": "Eur J Clin Invest",
+    "doi": "10.1111/j.1365-2362.2005.01499.x",
+    "pmc": "",
+    "id": "15948899",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15948899/",
     "access": "Abstract"
   },
   {
@@ -358,6 +402,17 @@
     "id": "17425783",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17425783/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Allergen skin tests and free IgE levels during reduction and cessation of omalizumab therapy.",
+    "author": "Corren",
+    "year": "2008",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2007.11.026",
+    "pmc": "",
+    "id": "18269927",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18269927/",
+    "access": "Abstract"
   },
   {
     "title": "Varicella-zoster virus-specific immune responses in elderly recipients of a herpes zoster vaccine.",
@@ -582,6 +637,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Omalizumab therapy in atopic dermatitis: depletion of IgE does not improve the clinical course - a randomized, placebo-controlled and double blind pilot study.",
+    "author": "Heil",
+    "year": "2010",
+    "journal": "J Dtsch Dermatol Ges",
+    "doi": "10.1111/j.1610-0387.2010.07497.x",
+    "pmc": "",
+    "id": "20678148",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20678148/",
+    "access": "Abstract"
+  },
+  {
     "title": "Regulatory T cell defect in APECED patients is associated with loss of naive FOXP3(+) precursors and impaired activated population.",
     "author": "Laakso",
     "year": "2010",
@@ -656,7 +722,7 @@
     "pmc": "PMC3062353",
     "id": "21217080",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21217080/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Long-term tolerance after allergen immunotherapy is accompanied by selective persistence of blocking antibodies.",
@@ -799,7 +865,7 @@
     "pmc": "PMC3373186",
     "id": "22261031",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22261031/",
-    "access": "Abstract"
+    "access": "Article and figures"
   },
   {
     "title": "Demethylation analysis of the FOXP3 locus shows quantitative defects of regulatory T cells in IPEX-like syndrome.",
@@ -1030,7 +1096,7 @@
     "pmc": "PMC4183906",
     "id": "25141276",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25141276/",
-    "access": "Abstract"
+    "access": "Article results and abstract"
   },
   {
     "title": "Influenza vaccination of pregnant women and protection of their infants.",
@@ -1132,8 +1198,8 @@
     "id": "25705822",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25705822/",
     "access": "Article and tables",
-    "notice": "An indexed 2016 correction has no text in PubMed. The primary stratum counts agree with outcome 1 in the trial registry. The scope of the correction remains unverified.",
-    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/27464222/"
+    "notice": "The journal corrected the units used in converting peanut-specific IgG4 and the expression for the IgG4 to IgE ratio in the Figure 3 legend. The atlas reports the direction of change. Clinical allergy counts in Figure 2 also agree with the registry.",
+    "notice_url": "https://www.nejm.org/doi/10.1056/NEJMx150044"
   },
   {
     "title": "Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.",
@@ -1441,6 +1507,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Thymus transplantation for complete DiGeorge syndrome: European experience.",
+    "author": "Davies",
+    "year": "2017",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2017.03.020",
+    "pmc": "PMC5716670",
+    "id": "28400115",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28400115/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Infections in Hematopoietic Cell Transplant Recipients: Results From the Organ Transplant Infection Project, a Multicenter, Prospective, Cohort Study.",
     "author": "Schuster",
     "year": "2017",
@@ -1461,6 +1538,28 @@
     "id": "28606987",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28606987/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Lymphocyte reconstitution following autologous stem cell transplantation for progressive MS.",
+    "author": "Cull",
+    "year": "2017",
+    "journal": "Mult Scler J Exp Transl Clin",
+    "doi": "10.1177/2055217317700167",
+    "pmc": "PMC5415040",
+    "id": "28607754",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28607754/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Effects of Omalizumab on Rhinovirus Infections, Illnesses, and Exacerbations of Asthma.",
+    "author": "Esquivel",
+    "year": "2017",
+    "journal": "Am J Respir Crit Care Med",
+    "doi": "10.1164/rccm.201701-0120oc",
+    "pmc": "PMC5649984",
+    "id": "28608756",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28608756/",
+    "access": "Abstract"
   },
   {
     "title": "High Risk for Invasive Meningococcal Disease Among Patients Receiving Eculizumab (Soliris) Despite Receipt of Meningococcal Vaccine.",
@@ -1493,6 +1592,17 @@
     "pmc": "PMC5557780",
     "id": "28855902",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28855902/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Enhanced plasmacytoid dendritic cell antiviral responses after omalizumab.",
+    "author": "Gill",
+    "year": "2018",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2017.07.035",
+    "pmc": "PMC6013066",
+    "id": "28870461",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28870461/",
     "access": "Article and tables"
   },
   {
@@ -1609,6 +1719,17 @@
     "id": "29396217",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29396217/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Pilocarpine and artificial saliva for the treatment of xerostomia and xerophthalmia in Sjögren syndrome: a double-blind randomized controlled trial.",
+    "author": "Cifuentes",
+    "year": "2018",
+    "journal": "Br J Dermatol",
+    "doi": "10.1111/bjd.16442",
+    "pmc": "",
+    "id": "29432648",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29432648/",
+    "access": "Abstract"
   },
   {
     "title": "Mucosal healing and the risk of serious infections in patients with celiac disease.",
@@ -1743,7 +1864,7 @@
     "pmc": "PMC6287774",
     "id": "30546965",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30546965/",
-    "access": "Abstract"
+    "access": "Article results and abstract"
   },
   {
     "title": "Risk of Hospitalized Infection and Initiation of Abatacept Versus Tumor Necrosis Factor Inhibitors Among Patients With Rheumatoid Arthritis: A Propensity Score-Matched Cohort Study.",
@@ -1768,6 +1889,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Monoclonal antibody targeting BDCA2 ameliorates skin lesions in systemic lupus erythematosus.",
+    "author": "Furie",
+    "year": "2019",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci124466",
+    "pmc": "PMC6391094",
+    "id": "30645203",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30645203/",
+    "access": "Abstract"
+  },
+  {
     "title": "Newborn Screening for Severe Combined Immunodeficiency and T-cell Lymphopenia in California, 2010-2017.",
     "author": "Amatuni",
     "year": "2019",
@@ -1776,7 +1908,7 @@
     "pmc": "PMC6361357",
     "id": "30683812",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30683812/",
-    "access": "Abstract"
+    "access": "Article results"
   },
   {
     "title": "Precipitation of Soluble Uric Acid Is Necessary for In Vitro Activation of the NLRP3 Inflammasome in Primary Human Monocytes.",
@@ -1939,6 +2071,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.",
+    "author": "Middleton",
+    "year": "2019",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1908639",
+    "pmc": "PMC7282384",
+    "id": "31697873",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31697873/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Effect of Stopping Cotrimoxazole Preventive Therapy on Microbial Translocation and Inflammatory Markers Among Human Immunodeficiency Virus-Infected Ugandan Adults on Antiretroviral Therapy: The COSTOP Trial Immunology Substudy.",
     "author": "Kyosiimire-Lugemwa",
     "year": "2020",
@@ -1971,6 +2114,17 @@
     "id": "31874182",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31874182/",
     "access": "Abstract"
+  },
+  {
+    "title": "Oral lesions in patients with primary Sjögren's syndrome. A case-control cross-sectional study.",
+    "author": "Serrano",
+    "year": "2020",
+    "journal": "Med Oral Patol Oral Cir Bucal",
+    "doi": "10.4317/medoral.23254",
+    "pmc": "PMC6982992",
+    "id": "31880282",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31880282/",
+    "access": "Article and tables"
   },
   {
     "title": "Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.",
@@ -2226,6 +2380,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Functionally impaired plasmacytoid dendritic cells and non-haematopoietic sources of type I interferon characterize human autoimmunity.",
+    "author": "Psarras",
+    "year": "2020",
+    "journal": "Nat Commun",
+    "doi": "10.1038/s41467-020-19918-z",
+    "pmc": "PMC7708979",
+    "id": "33262343",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33262343/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Malaria Chemoprevention in the Postdischarge Management of Severe Anemia.",
     "author": "Kwambai",
     "year": "2020",
@@ -2388,6 +2553,17 @@
     "includes": [
       "NCT02435849"
     ]
+  },
+  {
+    "title": "Experience with cultured thymus tissue in 105 children.",
+    "author": "Markert",
+    "year": "2022",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2021.06.028",
+    "pmc": "PMC8810898",
+    "id": "34362576",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34362576/",
+    "access": "Article and tables"
   },
   {
     "title": "Infection hospitalisation in systemic lupus in Sweden.",
@@ -2668,6 +2844,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Trial of Anti-BDCA2 Antibody Litifilimab for Systemic Lupus Erythematosus.",
+    "author": "Furie",
+    "year": "2022",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2118025",
+    "pmc": "",
+    "id": "36069871",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36069871/",
+    "access": "Abstract"
+  },
+  {
     "title": "Anti-Spike Mucosal IgA Protection against SARS-CoV-2 Omicron Infection.",
     "author": "Havervall",
     "year": "2022",
@@ -2709,6 +2896,28 @@
     "pmc": "",
     "id": "36260792",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36260792/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Dynamics of T cell repertoire renewal following autologous hematopoietic stem cell transplantation in multiple sclerosis.",
+    "author": "Ruder",
+    "year": "2022",
+    "journal": "Sci Transl Med",
+    "doi": "10.1126/scitranslmed.abq1693",
+    "pmc": "",
+    "id": "36322629",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36322629/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Anti-KIT antibody, barzolvolimab, reduces skin mast cells and disease activity in chronic inducible urticaria.",
+    "author": "Terhorst-Molawi",
+    "year": "2023",
+    "journal": "Allergy",
+    "doi": "10.1111/all.15585",
+    "pmc": "",
+    "id": "36385701",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36385701/",
     "access": "Abstract"
   },
   {
@@ -2754,7 +2963,7 @@
     "pmc": "PMC10038880",
     "id": "36779802",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36779802/",
-    "access": "Abstract"
+    "access": "Article and figures"
   },
   {
     "title": "Abatacept for Delay of Type 1 Diabetes Progression in Stage 1 Relatives at Risk: A Randomized, Double-Masked, Controlled Trial.",
@@ -2823,7 +3032,7 @@
     "pmc": "PMC10716365",
     "id": "37315812",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37315812/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Humoral vaccine response and breakthrough infections in kidney transplant recipients during the COVID-19 pandemic: a nationwide cohort study.",
@@ -2858,6 +3067,17 @@
     "id": "37837660",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37837660/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Effect of elexacaftor/tezacaftor/ivacaftor on mucus and mucociliary clearance in cystic fibrosis.",
+    "author": "Donaldson",
+    "year": "2024",
+    "journal": "J Cyst Fibros",
+    "doi": "10.1016/j.jcf.2023.10.010",
+    "pmc": "PMC10948316",
+    "id": "37845149",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37845149/",
+    "access": "Abstract"
   },
   {
     "title": "Bimekizumab safety in patients with moderate-to-severe plaque psoriasis: pooled data from up to 3 years of treatment in randomized phase III trials.",
@@ -3106,7 +3326,7 @@
     "pmc": "PMC11610526",
     "id": "39616603",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39616603/",
-    "access": "Abstract"
+    "access": "Article and figures"
   },
   {
     "title": "Respiratory viruses were frequently detected in young children with cystic fibrosis but had limited clinical significance.",
@@ -3135,6 +3355,17 @@
     ]
   },
   {
+    "title": "Relationship between theratyping in nasal epithelial cells and clinical outcomes in people with cystic fibrosis.",
+    "author": "Ratjen",
+    "year": "2025",
+    "journal": "Eur Respir J",
+    "doi": "10.1183/13993003.01855-2024",
+    "pmc": "",
+    "id": "40210411",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40210411/",
+    "access": "Abstract"
+  },
+  {
     "title": "Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.",
     "author": "Magahis",
     "year": "2025",
@@ -3143,6 +3374,28 @@
     "pmc": "PMC12476593",
     "id": "40341188",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40341188/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Anti-KIT Barzolvolimab for Chronic Spontaneous Urticaria.",
+    "author": "Maurer",
+    "year": "2025",
+    "journal": "Allergy",
+    "doi": "10.1111/all.16598",
+    "pmc": "PMC12368744",
+    "id": "40415544",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40415544/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Pharmacodynamic Effects of Litifilimab in Lupus in a Randomized, Placebo-Controlled Phase 2 Study: Rapid and Sustained Reductions in Type I Interferon-Associated Gene Expression and Cytokines.",
+    "author": "Furie",
+    "year": "2025",
+    "journal": "Arthritis Rheumatol",
+    "doi": "10.1002/art.43271",
+    "pmc": "PMC12750138",
+    "id": "40488251",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40488251/",
     "access": "Article and tables"
   },
   {
@@ -3237,6 +3490,17 @@
     ]
   },
   {
+    "title": "Randomized dose-finding study of anti-KIT barzolvolimab in patients with chronic spontaneous urticaria.",
+    "author": "Metz",
+    "year": "2026",
+    "journal": "J Allergy Clin Immunol",
+    "doi": "10.1016/j.jaci.2026.02.018",
+    "pmc": "",
+    "id": "41747871",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41747871/",
+    "access": "Abstract"
+  },
+  {
     "title": "Clinical Effectiveness and Cost-Effectiveness of Pulmonary Rehabilitation for People in Uganda With Post-TB Lung Disease: A Randomized Controlled Trial.",
     "author": "Katagira",
     "year": "2026",
@@ -3257,6 +3521,18 @@
     "id": "42099591",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42099591/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Rebooting immunity in congenital athymia: Factors impacting reconstitution with thymus implantation.",
+    "author": "Cresoe-Ortiz",
+    "year": "2026",
+    "journal": "J Hum Immun",
+    "doi": "10.70962/jhi.20260016",
+    "pmc": "PMC13205136",
+    "id": "42205539",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42205539/",
+    "access": "Article and tables",
+    "notice": "The later study uses one-year survivors and a smaller model subset. Its source program overlaps the earlier US report. The article describes 97 in its efficacy outcome cohort, whereas the earlier paper reports an efficacy set of 95."
   },
   {
     "title": "Long-term protection following a primary series of hepatitis B vaccine in Alaska Native children and adults.",
@@ -3471,6 +3747,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Pilocarpine tablets for the treatment of dry mouth and dry eye symptoms in patients with Sjögren syndrome: a randomized, placebo-controlled, fixed-dose, multicenter trial. P92-01 Study Group.",
+    "author": "Vivino",
+    "year": "1999",
+    "journal": "Arch Intern Med",
+    "doi": "10.1001/archinte.159.2.174",
+    "pmc": "",
+    "id": "9927101",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9927101/",
+    "access": "Abstract"
+  },
+  {
     "id": "NCT00267046",
     "title": "Palifermin in multicycle sarcoma chemotherapy, participant-reported outcomes",
     "author": "MD Anderson",
@@ -3511,6 +3798,17 @@
     "journal": "ClinicalTrials.gov",
     "url": "https://clinicaltrials.gov/study/NCT02497469?tab=results",
     "access": "Registry results",
+    "doi": "",
+    "pmc": ""
+  },
+  {
+    "id": "NCT02847598",
+    "title": "Litifilimab in lupus, part A safety tables",
+    "author": "LILAC",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "access": "Registry results",
+    "url": "https://clinicaltrials.gov/study/NCT02847598?tab=results",
     "doi": "",
     "pmc": ""
   },

@@ -491,7 +491,8 @@
     "apart": "Evidence of prior exposure, a reactive immune assay or detection alone cannot define clinical disease.",
     "aliases": [
       "CMV disease"
-    ]
+    ],
+    "parent": "og.cytomegalovirus"
   },
   {
     "id": "event.covid",
@@ -558,16 +559,6 @@
     "aliases": [
       "Return to baseline",
       "Functional status"
-    ]
-  },
-  {
-    "id": "read.withdrawal",
-    "label": "Randomized withdrawal",
-    "type": "design or analysis term",
-    "definition": "A trial stage in which participants who have already received an intervention are assigned to continue it or switch comparison group.",
-    "apart": "Selection into that stage can restrict conclusions to initial responders. Relapse may change time at risk.",
-    "aliases": [
-      "Withdrawal study"
     ]
   },
   {
@@ -2016,7 +2007,8 @@
       "familial HLH",
       "FHL",
       "familial haemophagocytic lymphohistiocytosis"
-    ]
+    ],
+    "parent": "is.haemophagocytic-lymphohistiocytosis"
   },
   {
     "id": "state.vitiligo",
@@ -2839,7 +2831,8 @@
     "type": "organism or syndrome",
     "aliases": [
       "CMC"
-    ]
+    ],
+    "parent": "og.candida"
   },
   {
     "id": "event.thrush",
@@ -2850,7 +2843,8 @@
     "aliases": [
       "oropharyngeal candidiasis",
       "oral thrush"
-    ]
+    ],
+    "parent": "og.candida"
   },
   {
     "id": "drug.sirolimus",
@@ -3098,7 +3092,8 @@
     "aliases": [
       "PTLD",
       "post-TB lung disease"
-    ]
+    ],
+    "parent": "og.mycobacterium-tuberculosis"
   },
   {
     "id": "event.long-covid",
@@ -3444,6 +3439,375 @@
     "aliases": [
       "WASH",
       "WSH"
+    ]
+  },
+  {
+    "id": "ev.cmv-blood",
+    "label": "CMV detected in blood",
+    "definition": "A study-defined blood result indicating current cytomegalovirus infection or reactivation. The threshold, test and follow-up time belong with the observation.",
+    "apart": "Blood detection can occur without symptoms or tissue disease. A cellular immune response to CMV antigens is a different test.",
+    "type": "clinical event",
+    "aliases": [
+      "CMV DNAemia",
+      "CMV viremia"
+    ],
+    "parent": "og.cytomegalovirus"
+  },
+  {
+    "id": "ev.reported-history",
+    "label": "Infection history",
+    "definition": "A clinical history of earlier infections reported or recorded in a cohort. The stated study defines the observation period.",
+    "apart": "Ascertainment can be retrospective and incomplete. The number with a history cannot give an incidence rate.",
+    "type": "clinical event",
+    "aliases": []
+  },
+  {
+    "id": "ev.respiratory-illness",
+    "label": "Respiratory infection reported in clinical follow-up",
+    "definition": "An illness attributed to infection of the respiratory tract. The case definition may involve symptoms, a diagnosis or need for care.",
+    "apart": "A positive respiratory test, an exacerbation and an episode prompting care have distinct definitions.",
+    "type": "clinical event",
+    "aliases": [
+      "respiratory tract infection",
+      "sinopulmonary infection"
+    ]
+  },
+  {
+    "id": "ev.suspected-infection",
+    "label": "Suspected infection",
+    "definition": "An event considered possibly infectious under a study’s reporting criteria, without requiring confirmation.",
+    "apart": "Fever, use of medication or a decision to test may have other causes.",
+    "type": "clinical event",
+    "aliases": []
+  },
+  {
+    "id": "ev.infection-code",
+    "label": "Recorded infection diagnosis",
+    "definition": "An event found through diagnosis codes in clinical records. Ascertainment depends on the care setting, coding practices and study case list.",
+    "apart": "The code alone does not establish organism confirmation or the true date of onset.",
+    "type": "clinical event",
+    "aliases": [
+      "coded infection",
+      "hospital infection diagnosis"
+    ]
+  },
+  {
+    "id": "fn.renew-cells",
+    "label": "Renew a circulating cell population",
+    "definition": "Replace cells leaving a circulating pool with cells entering from production or other compartments.",
+    "apart": "A cell’s total lifespan, the time it spends in blood and the turnover time of a labeled population differ.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F01"
+  },
+  {
+    "id": "fn.thymic-output",
+    "label": "Supply newly formed T cells",
+    "definition": "Support development and release of new T cells from the thymus into the peripheral pool.",
+    "apart": "Expansion of existing cells can restore a blood count without the same repertoire or developmental history.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F01"
+  },
+  {
+    "id": "fn.trigger-inflammation",
+    "label": "Initiate an inflammatory response",
+    "definition": "Translate a change in the tissue environment into recruitment, mediator release or an inflammatory symptom.",
+    "apart": "Detecting a downstream cytokine or controlling symptoms need not identify the initiating sensor.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F03"
+  },
+  {
+    "id": "fn.recognize-allergen",
+    "label": "Detect an allergen at a tissue surface",
+    "definition": "Recognize an environmental antigen through a sensitized effector response in a particular tissue.",
+    "apart": "The level of circulating IgE alone cannot establish which tissue will respond or how severe symptoms will be.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F03"
+  },
+  {
+    "id": "fn.prime",
+    "label": "Initiate an antigen-specific lymphocyte response",
+    "definition": "Make sampled antigen available to lymphocytes in a setting that supports recognition and subsequent activation.",
+    "apart": "A later serum antibody response also depends on many downstream processes. It does not isolate uptake, display or costimulation.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F05"
+  },
+  {
+    "id": "fn.complex-disposal",
+    "label": "Transport and remove immune complexes",
+    "definition": "Handle aggregates of bound antigen and antibody across blood, liver, spleen and other tissues.",
+    "apart": "Disappearance from plasma can reflect redistribution and need not represent destruction.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F07"
+  },
+  {
+    "id": "fn.terminal-complement",
+    "label": "Complete the terminal complement response",
+    "definition": "Assemble a membrane-associated complex after upstream complement activation.",
+    "apart": "A change in red cell breakdown and an infection event reflect different biological consequences of this system.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F07"
+  },
+  {
+    "id": "fn.monitor-cellular",
+    "label": "Respond to cells bearing a recognized antigen",
+    "definition": "Identify and respond to antigen associated with abnormal or infected cells through an antigen-specific cellular response.",
+    "apart": "Cytokine release measured after antigen exposure supports recognition. Direct removal of a target requires a different measurement.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F08"
+  },
+  {
+    "id": "fn.limit-activation",
+    "label": "Restrain an ongoing inflammatory response",
+    "definition": "Control the duration or intensity of immune activation during a continuing stimulus or after it subsides.",
+    "apart": "Falling blood markers can accompany direct drug effects, changes in cell populations or recovery. They do not by themselves demonstrate tissue protection.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F11"
+  },
+  {
+    "id": "state.athymia",
+    "label": "Congenital athymia",
+    "definition": "Developmental absence of effective thymic tissue, with very limited generation of new T cells. Several genetic or developmental conditions can underlie it.",
+    "apart": "The complete form of DiGeorge syndrome is one presentation. Many people with a 22q11.2 deletion retain some thymic function.",
+    "type": "immune state",
+    "aliases": [
+      "complete DiGeorge syndrome",
+      "complete DiGeorge anomaly",
+      "cDGS"
+    ]
+  },
+  {
+    "id": "pt.thymus-graft",
+    "label": "Thymus tissue implantation",
+    "definition": "A restorative intervention studied in children born without functioning thymic tissue. Donor tissue provides a setting for T-cell development.",
+    "apart": "This differs from transplantation of blood-forming stem cells or transfer of mature lymphocytes.",
+    "type": "perturbation",
+    "aliases": [
+      "thymus transplantation"
+    ]
+  },
+  {
+    "id": "pt.autograft",
+    "label": "Autologous hematopoietic cell transplantation",
+    "definition": "Return of a person’s own blood-forming cells after intensive treatment. Used in studies of immune recovery in cancer and autoimmunity.",
+    "apart": "The conditioning regimen, prior treatment and persistence of existing lymphocytes all influence recovery.",
+    "type": "perturbation",
+    "aliases": [
+      "autologous stem cell transplant",
+      "aHSCT",
+      "ASCT"
+    ]
+  },
+  {
+    "id": "read.rte",
+    "label": "Recent thymic emigrant phenotype",
+    "definition": "A surface-marker pattern used to estimate the contribution of newly exported T cells to the peripheral pool.",
+    "apart": "A phenotype is an indirect indicator of developmental history. Relative frequency can recover before the absolute number.",
+    "type": "host measurement",
+    "aliases": [
+      "RTE",
+      "recent thymic emigrants"
+    ]
+  },
+  {
+    "id": "fn.secrete-surface",
+    "label": "Maintain protective surface fluids",
+    "definition": "Produce and move fluids that hydrate a surface, carry soluble protective factors and permit removal of material.",
+    "apart": "A measurement of flow does not measure fluid composition, microbial burden or clinical disease.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F02"
+  },
+  {
+    "id": "fn.hydrate",
+    "label": "Regulate hydration of airway mucus",
+    "definition": "Maintain fluid and ion movement that permits mucus transport over the airway surface.",
+    "apart": "A measure of ion transport at another body site is an indirect indicator of events in the airway.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F02"
+  },
+  {
+    "id": "state.sjogren",
+    "label": "Sjögren disease",
+    "definition": "A systemic autoimmune disorder that often reduces secretion from salivary and lacrimal glands.",
+    "apart": "Dryness is a symptom with several possible causes. It can differ from a measured reduction in flow.",
+    "type": "immune state",
+    "aliases": [
+      "Sjögren syndrome",
+      "Sjögren’s syndrome",
+      "Sjogren",
+      "primary Sjogren syndrome",
+      "sicca"
+    ]
+  },
+  {
+    "id": "read.saliva",
+    "label": "Salivary flow",
+    "definition": "Volume of saliva produced per unit time under specified conditions, either resting or stimulated.",
+    "apart": "A symptom of dry mouth and an objective change in flow need separate assessment.",
+    "type": "host measurement",
+    "aliases": [
+      "salivary secretion",
+      "xerostomia"
+    ]
+  },
+  {
+    "id": "read.sweat",
+    "label": "Sweat chloride concentration",
+    "definition": "Chloride in sweat, used in cystic fibrosis research to assess a physiological effect of altered epithelial ion transport.",
+    "apart": "The test samples sweat ducts. Lung mucus transport and respiratory symptoms are separate measurements.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "mol.cftr",
+    "label": "CFTR",
+    "definition": "An epithelial chloride and bicarbonate channel that contributes to fluid movement at mucosal surfaces.",
+    "apart": "Channel function depends on the tissue, genotype and treatment. Sweat duct measurements and airway clearance are related but distinct.",
+    "type": "molecule or complex",
+    "aliases": [
+      "cystic fibrosis transmembrane conductance regulator"
+    ]
+  },
+  {
+    "id": "drug.pilocarpine",
+    "label": "Pilocarpine",
+    "definition": "A muscarinic receptor agonist used in studies of gland secretion.",
+    "apart": "Increased flow during treatment does not establish repair of the gland or prevention of oral disease.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "pt.cftr",
+    "label": "CFTR modulation",
+    "definition": "Treatment aimed at improving the activity of CFTR in people with responsive forms of cystic fibrosis.",
+    "apart": "Formulations and eligible populations change across studies. A response in a nasal sample need not predict all clinical outcomes.",
+    "type": "perturbation",
+    "aliases": [
+      "CFTR modulators",
+      "ivacaftor",
+      "elexacaftor",
+      "tezacaftor",
+      "ETI"
+    ]
+  },
+  {
+    "id": "mol.fcer1",
+    "label": "High-affinity IgE receptor",
+    "definition": "A receptor complex that binds IgE. Studies assess its abundance on individual cell types and the consequences of receptor engagement.",
+    "apart": "Surface receptor abundance, transcript abundance and the amount of free IgE are separate measurements.",
+    "type": "molecule or complex",
+    "aliases": [
+      "FcεRI",
+      "Fc epsilon RI",
+      "FceRI"
+    ]
+  },
+  {
+    "id": "mol.tryptase",
+    "label": "Tryptase",
+    "definition": "A family of proteases abundant in mast cell granules. Blood measurements are used to investigate mast cell burden or activation in context.",
+    "apart": "Baseline concentration, a transient increase during an event and the number of cells in a particular skin sample are distinct.",
+    "type": "molecule or complex",
+    "aliases": []
+  },
+  {
+    "id": "mol.ifna",
+    "label": "Interferon alpha",
+    "definition": "A family of type I interferons. Several assays measure the concentration of these proteins or a downstream pattern of response in other cells.",
+    "apart": "An interferon-responsive transcript pattern can have more than one cellular source and can reflect other interferons.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IFN-α",
+      "IFN alpha",
+      "IFNα"
+    ]
+  },
+  {
+    "id": "mol.bdca2",
+    "label": "BDCA2",
+    "definition": "A cell-surface lectin expressed by plasmacytoid dendritic cells and studied as a target in lupus.",
+    "apart": "Receptor abundance, cell number, cytokine production and activity in recipient cells require separate measurements.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD303",
+      "CLEC4C"
+    ]
+  },
+  {
+    "id": "state.urticaria",
+    "label": "Chronic urticaria",
+    "definition": "Recurrent wheals, swelling or both over an extended period. Symptoms may occur spontaneously or follow a reproducible physical trigger.",
+    "apart": "Cold-induced wheals, spontaneous disease and a systemic inherited cold-associated inflammatory syndrome are different clinical presentations.",
+    "type": "immune state",
+    "aliases": [
+      "hives",
+      "dermographism",
+      "CSU"
+    ]
+  },
+  {
+    "id": "state.asthma",
+    "label": "Allergic asthma",
+    "definition": "A form of variable airway disease associated with sensitization to allergens.",
+    "apart": "Allergic sensitization, symptoms, lung function and exacerbations have distinct definitions. A respiratory infection may occur without an exacerbation.",
+    "type": "immune state",
+    "aliases": []
+  },
+  {
+    "id": "drug.omalizumab",
+    "label": "Omalizumab",
+    "definition": "A monoclonal antibody directed against free IgE. Studies examine effects on free antibody, receptor expression and allergic disease.",
+    "apart": "The change in receptor expression can depend on which cell and tissue are sampled.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.barzolvolimab",
+    "label": "Barzolvolimab",
+    "definition": "An antibody studied in chronic urticaria that targets KIT, a receptor involved in mast cell maintenance.",
+    "apart": "Clinical symptoms, a measured skin response and serum tryptase reflect different features of mast cell biology.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.litifilimab",
+    "label": "Litifilimab",
+    "definition": "An antibody targeting BDCA2 studied in systemic and cutaneous lupus.",
+    "apart": "The drug comparison and a correlation between changes in biomarkers are different analyses.",
+    "type": "perturbation",
+    "aliases": [
+      "BIIB059"
+    ]
+  },
+  {
+    "id": "read.ifngs",
+    "label": "Type I interferon gene expression score",
+    "definition": "A summary of expression across a study-defined set of genes that respond to interferons.",
+    "apart": "It does not quantify a single secreted interferon or identify the cell that made it.",
+    "type": "host measurement",
+    "aliases": [
+      "IFNGS",
+      "interferon signature"
+    ]
+  },
+  {
+    "id": "read.uas",
+    "label": "Weekly urticaria activity score",
+    "definition": "A seven-day summary of itch and wheals, ranging from 0 to 42 in these trials. Lower values indicate less activity.",
+    "apart": "A score at or below six, a score of zero and a negative physical provocation test describe different outcomes.",
+    "type": "host measurement",
+    "aliases": [
+      "UAS7"
     ]
   }
 ]

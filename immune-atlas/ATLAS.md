@@ -6,18 +6,18 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-112 questions across 12 families · 519 observations · 311 source records · 630 terms
+119 questions across 12 families · 557 observations · 338 source records · 666 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 311 source records, 158 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 338 source records, 166 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| F01 · Renewal | [Circulating neutrophils](#neutrophil-supply) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) |
-| F02 · Interfaces | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) |
-| F03 · Sensing | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) |
-| F04 · Coordination | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Rapid shifts in blood cells](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) |
+| F01 · Renewal | [Circulating neutrophils](#neutrophil-supply) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) |
+| F02 · Interfaces | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Epithelial ion transport and breathing](#airway-hydration) |
+| F03 · Sensing | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) |
+| F04 · Coordination | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Rapid shifts in blood cells](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) |
 | F05 · Presentation | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) |
 | F06 · Selection | [Selection in a lymph node](#b-cell-selection) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) |
 | F07 · Extracellular clearance | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) |
@@ -81,7 +81,7 @@ Evidence · [Mean time in circulation](EVIDENCE.md#turnover-mean) · [Blood neut
 
 **Limits** — Mean lifespan and half-life are different quantities. Part of the later work reanalyzed earlier data. The monocyte study concerns another cell lineage and a response to perturbation.
 
-Dictionary · [Cell turnover](DICTIONARY.md#read.turnover) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONARY.md#site.blood)
+Dictionary · [Cell turnover](DICTIONARY.md#read.turnover) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONARY.md#site.blood) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
 
 Related questions · [Circulating neutrophils](#neutrophil-supply) · [Recruitment into tissue](#cell-recruitment)
 
@@ -167,9 +167,53 @@ Supporting context · [Identification of severe combined immunodeficiency at bir
 
 **Limits** — A later count cannot explain who was infected at transplant. The two cohorts may overlap, and treatment assignment in the recovery analysis was observational. The shared evidence here comes from one transplant cohort.
 
-Dictionary · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+Dictionary · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
 
-Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Cell response and later disease](#transplant-response) · [Thymic output after early surgery](#thymic-selection) · [Revaccination after transplantation](#post-transplant-recall)
+Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Cell response and later disease](#transplant-response) · [Thymic output after early surgery](#thymic-selection) · [Revaccination after transplantation](#post-transplant-recall) · [New T cells and survival](#thymus-replacement)
+
+<a id="thymus-replacement"></a>
+### New T cells and survival
+
+**How does delayed production of new T cells change the interpretation of infection counts after thymus tissue implantation?**
+
+**HOST** — Both programs documented increasing naive T-cell numbers over many months. In Europe, two indicators of thymic activity tracked one another only weakly.
+
+Evidence · [Naive T cells in peripheral blood](EVIDENCE.md#thymus-new) · [Naive CD4 cells in blood](EVIDENCE.md#thymus-europe-counts)
+
+**PATHOGEN** — Infections declined across successive intervals among US survivors. Most deaths attributed to infection occurred during the first year. In the European series, two children died with infection already present at implantation.
+
+Evidence · [Infections in successive follow-up periods](EVIDENCE.md#thymus-illness) · [Estimated survival after implantation](EVIDENCE.md#thymus-survival) · [Deaths attributed to infection](EVIDENCE.md#thymus-early-deaths) · [Deaths and infections already present at implantation](EVIDENCE.md#thymus-europe-deaths)
+
+Supporting context · [Odds of more than 100 naive CD4 cells per cubic millimeter](EVIDENCE.md#thymus-age)
+
+**Shared cohort** — A child must survive long enough to contribute a later cell measurement or a second observation interval. The full series shows the early events omitted by the paired comparison.
+
+**Limits** — These are single-arm observations. The later US age analysis draws from the same program. The two geographic series differ in case mix and care, and cannot be pooled as if all participants faced identical follow-up.
+
+Dictionary · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [Thymus](DICTIONARY.md#site.thymus)
+
+Related questions · [New T cells in infancy](#infant-reconstitution) · [Thymic output after early surgery](#thymic-selection) · [Rebuilding the adult T-cell pool](#adult-renewal)
+
+<a id="adult-renewal"></a>
+### Rebuilding the adult T-cell pool
+
+**When the fraction of naive cells returns to baseline, has the population been rebuilt?**
+
+**HOST** — After transplantation for multiple sclerosis, frequencies returned before absolute cell counts. Another series detected persistence of some pre-treatment receptors. Adult imaging studies associated thymic enlargement with age and new cell markers.
+
+Evidence · [Time for two T-cell phenotypes to return to baseline](EVIDENCE.md#adult-rte) · [Enlargement of previously involuted thymic tissue](EVIDENCE.md#adult-thymus) · [Thymic enlargement and reconstitution of CD4 populations](EVIDENCE.md#adult-thymus-markers) · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
+
+**PATHOGEN** — In the small series with paired counts and proportions, febrile neutropenia was common during treatment. The investigators also documented specific viral events.
+
+Evidence · [Febrile neutropenia requiring antibiotics and recorded viral events](EVIDENCE.md#adult-fever)
+
+**Shared cohort** — Restoration of a percentage, expansion of an existing clone and generation of a new repertoire are separate observations. Measuring the denominator changes the apparent timing of recovery.
+
+**Limits** — Clinical and cell outcomes coexist in one series. The timing of each event relative to each patient’s new T cells is unresolved. Age, prior therapy and diagnosis differ across the other reports.
+
+Dictionary · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire) · [Recent thymic emigrant phenotype](DICTIONARY.md#read.rte) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms)
+
+Related questions · [New T cells and survival](#thymus-replacement) · [Tracking T-cell clones](#tracking-clones) · [Cell turnover](#cell-turnover) · [Revaccination after transplantation](#post-transplant-recall)
 
 
 <a id="f02"></a>
@@ -219,9 +263,9 @@ Supporting context · [Proportion free of pulmonary exacerbation](EVIDENCE.md#ai
 
 **Limits** — The designs differ in age, comparison and time. A positive sample can occur without symptoms. A flare may have several causes. Cystic fibrosis is included here for its inherited barrier physiology.
 
-Dictionary · [Mucus clearance](DICTIONARY.md#read.mucus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Laboratory detection](DICTIONARY.md#read.detection) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation)
+Dictionary · [Mucus clearance](DICTIONARY.md#read.mucus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Laboratory detection](DICTIONARY.md#read.detection) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces)
 
-Related questions · [Responses in antibody deficiency](#antibody-response) · [Recovery after illness](#clinical-recovery) · [Ciliary transport](#ciliary-transport) · [Antibodies at a mucosal surface](#surface-antibodies)
+Related questions · [Responses in antibody deficiency](#antibody-response) · [Recovery after illness](#clinical-recovery) · [Ciliary transport](#ciliary-transport) · [Antibodies at a mucosal surface](#surface-antibodies) · [Epithelial ion transport and breathing](#airway-hydration)
 
 <a id="gut-injury"></a>
 ### Intestinal injury during treatment
@@ -309,7 +353,49 @@ Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#commu
 
 Dictionary · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Saliva](DICTIONARY.md#site.saliva) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Laboratory detection](DICTIONARY.md#read.detection)
 
-Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response) · [Antibody in human milk](#milk-antibodies)
+Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response) · [Antibody in human milk](#milk-antibodies) · [Saliva and oral health](#salivary-flow)
+
+<a id="salivary-flow"></a>
+### Saliva and oral health
+
+**When salivary flow improves, which parts of oral health have actually been measured?**
+
+**HOST** — In two trials, people receiving a gland stimulant had increased salivary flow. Reported symptoms improved as well. One trial used placebo and one compared treatment with artificial saliva.
+
+Evidence · [Salivary flow and reported mouth dryness](EVIDENCE.md#saliva-flow) · [Changes in flow of saliva and tears](EVIDENCE.md#saliva-tears)
+
+**PATHOGEN** — Flow correlated with oral fungal burden in one cohort. An examination study recorded candidiasis in 13.1% of people with primary Sjögren syndrome and 2.5% of comparison participants.
+
+Evidence · [Oral Candida detection and its association with salivary flow](EVIDENCE.md#saliva-carriage) · [Oral candidiasis on examination](EVIDENCE.md#saliva-disease)
+
+**Separate studies** — Salivary flow is a physical function. Carriage, clinical lesions and a person’s perception of dryness are distinct measures that can overlap.
+
+**Limits** — The clinical studies did not randomly change salivary flow or follow the trial participants. Dental appliances, medications, disease severity and the methods used to detect carriage may affect the comparison.
+
+Dictionary · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface) · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Saliva](DICTIONARY.md#site.saliva) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Salivary flow](DICTIONARY.md#read.saliva) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Candida](DICTIONARY.md#og.candida)
+
+Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [Limiting mucosal injury during treatment](#oral-recovery) · [Variation within IgA deficiency](#selective-iga)
+
+<a id="airway-hydration"></a>
+### Epithelial ion transport and breathing
+
+**How far can a channel measurement in one tissue explain changes in another?**
+
+**HOST** — A randomized trial measured changes in sweat chloride and lung function. A separate study measured faster mucus transport and a lower proportion of solids. A third linked nasal cell responses to several physiological outcomes.
+
+Evidence · [Mean difference in change in sweat chloride](EVIDENCE.md#cftr-sweat) · [Mean difference in change in percent predicted forced expiratory volume in one second](EVIDENCE.md#cftr-volume) · [Mean whole-lung mucociliary clearance over one hour and proportion of sputum solids](EVIDENCE.md#cftr-transport) · [Association with lung measurements, sweat chloride and respiratory quality of life](EVIDENCE.md#cftr-nasal)
+
+**PATHOGEN** — Pulmonary exacerbations were less frequent in the trial. Exacerbations can occur for several reasons and are distinct from a newly detected infection.
+
+Evidence · [Annualized pulmonary exacerbation rate](EVIDENCE.md#cftr-flares)
+
+**Shared trial** — The trial links several outcomes to assignment, while the smaller studies address tissue function more directly. Agreement depends on whether the outcome measures transport, airflow or symptoms.
+
+**Limits** — The mucus measurements were not obtained in the randomized comparison summarized here. Mediation of the exacerbation result by the measured clearance change remains unresolved.
+
+Dictionary · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Sweat chloride concentration](DICTIONARY.md#read.sweat) · [Mucus clearance](DICTIONARY.md#read.mucus)
+
+Related questions · [Airway clearance](#airway-clearance) · [Ciliary transport](#ciliary-transport) · [Lung function after tuberculosis](#lung-after-tb)
 
 
 <a id="f03"></a>
@@ -336,9 +422,9 @@ Evidence · [Infection adverse events](EVIDENCE.md#caps-followup)
 
 **Limits** — The clinical series spans several phenotypes and has no untreated comparison. It cannot tell whether the cold response predicts infection. The cell study measures a downstream response to the stimulus.
 
-Dictionary · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Interleukin-1](DICTIONARY.md#mol.il1) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Monocyte](DICTIONARY.md#cell.monocyte)
+Dictionary · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Interleukin-1](DICTIONARY.md#mol.il1) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation)
 
-Related questions · [Control of inflammatory flares](#fever-control) · [Early inflammatory signals](#early-signals)
+Related questions · [Control of inflammatory flares](#fever-control) · [Early inflammatory signals](#early-signals) · [Mast cells in chronic urticaria](#mast-cell-response)
 
 <a id="blood-responsiveness"></a>
 ### Blood responses in critical illness
@@ -422,7 +508,7 @@ Evidence · [Infections and serious infections during active treatment](EVIDENCE
 
 **Limits** — The registry and publication describe one trial. Their P values differ slightly. Randomized efficacy, safety during exposure and a selected extension cannot be substituted for one another.
 
-Dictionary · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [C-reactive protein](DICTIONARY.md#mol.crp)
+Dictionary · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation)
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [Urate and sterile inflammation](#urate-form) · [Control of inflammatory flares](#fever-control)
 
@@ -444,6 +530,50 @@ Evidence · [Serum IL-6 and TNF-α fold changes](EVIDENCE.md#adjuvant-signal) ·
 Dictionary · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-6](DICTIONARY.md#mol.il6)
 
 Related questions · [Early inflammatory signals](#early-signals) · [Responses to oral and injected antigens](#gut-vaccines) · [Selection in a lymph node](#b-cell-selection)
+
+<a id="mast-cell-response"></a>
+### Mast cells in chronic urticaria
+
+**How closely do skin mast cell numbers, a blood marker and the disappearance of wheals agree?**
+
+**HOST** — In inducible urticaria, fewer mast cells in skin accompanied loss of the provoked reaction in most participants. In spontaneous disease, treated participants had lower weekly symptom scores. A smaller randomized study also found falling tryptase.
+
+Evidence · [Skin mast cells, circulating tryptase and loss of an inducible skin response](EVIDENCE.md#mast-inducible) · [Serum tryptase and weekly urticaria activity](EVIDENCE.md#mast-spontaneous) · [Difference in mean change in weekly urticaria activity score](EVIDENCE.md#mast-phase2)
+
+**PATHOGEN** — The smaller randomized study recorded infections as adverse events through week 24. Only ten participants received placebo.
+
+Evidence · [Participants with events coded under infections and infestations](EVIDENCE.md#mast-events)
+
+**Shared trial** — A provoked skin outcome, a week of symptoms and an adverse-event category capture different biological and clinical questions. Only the early spontaneous urticaria trial contributed the selected safety comparison.
+
+**Limits** — The studies distinguish inducible and spontaneous disease. The infection data are sparse and the tissue observations do not establish why an individual’s symptoms changed.
+
+Dictionary · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Mast cell](DICTIONARY.md#cell.mast) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Tryptase](DICTIONARY.md#mol.tryptase) · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Weekly urticaria activity score](DICTIONARY.md#read.uas)
+
+Related questions · [Sensing a change in temperature](#cold-sensing) · [IgE and tissue sensitivity](#allergen-sensing) · [Skin permeability](#skin-barrier)
+
+<a id="allergen-sensing"></a>
+### IgE and tissue sensitivity
+
+**Can an immediate allergic response change without removing the cells that produce it?**
+
+**HOST** — In skin, receptor staining and immediate reactivity fell without a detectable reduction in tryptase-positive cells. In the asthma trial, the receptor changed at the cell surface without a clear parallel change in RNA.
+
+Evidence · [High-affinity IgE receptor staining, tryptase-positive cells and wheal response](EVIDENCE.md#mast-receptor) · [Free IgE and immediate skin test reactivity](EVIDENCE.md#mast-return) · [Immediate skin response and clinical disease activity](EVIDENCE.md#mast-dermatitis) · [IgE receptor alpha chain at the cell surface and in RNA](EVIDENCE.md#prose-surface)
+
+**PATHOGEN** — In the asthma trial, treatment was associated with fewer rhinovirus illnesses. A substudy associated larger receptor changes with fewer asthma flares.
+
+Evidence · [Rhinovirus-associated illnesses in respiratory surveillance](EVIDENCE.md#prose-illness)
+
+Supporting context · [Odds of an asthma exacerbation by change in surface receptor abundance](EVIDENCE.md#prose-flares)
+
+**Shared trial** — A response can change through receptor availability on a similar number of cells. The PROSE results also distinguish a clinical flare from illness associated with detection of a respiratory virus.
+
+**Limits** — The receptor analysis concerns a subset from two sites. The association with flares does not show that this marker explained the randomized contrast in viral illnesses. The skin studies sampled different diseases and cells.
+
+Dictionary · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Mast cell](DICTIONARY.md#cell.mast) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Allergic asthma](DICTIONARY.md#state.asthma)
+
+Related questions · [Mast cells in chronic urticaria](#mast-cell-response) · [Allergic responses across tissues](#grass-pollen) · [Skin permeability](#skin-barrier) · [Sources of a tissue interferon response](#interferon-source)
 
 
 <a id="f04"></a>
@@ -472,7 +602,7 @@ Supporting context · [Discrimination of bacterial illness severity at presentat
 
 **Limits** — Different testing practices, care settings and selection into admission can change these comparisons. A blood signature measured during bacterial illness also has a different time origin.
 
-Dictionary · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Influenza](DICTIONARY.md#event.influenza)
+Dictionary · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Influenza](DICTIONARY.md#event.influenza) · [Release mediators](DICTIONARY.md#fn.release-mediators)
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [Cell response and later disease](#transplant-response) · [Recovery after illness](#clinical-recovery) · [Early signals after vaccination](#adjuvant-response)
 
@@ -518,7 +648,7 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 
 Dictionary · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Ex vivo stimulation with interferon beta](DICTIONARY.md#pt.ex-vivo-interferon-beta) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
-Related questions · [Early inflammatory signals](#early-signals) · [Removal of dying cells](#clearing-debris)
+Related questions · [Early inflammatory signals](#early-signals) · [Removal of dying cells](#clearing-debris) · [Sources of a tissue interferon response](#interferon-source)
 
 <a id="local-signals"></a>
 ### Local signals and cell arrival
@@ -642,6 +772,29 @@ Dictionary · [Bring potential partners together in tissue](DICTIONARY.md#fn.org
 
 Related questions · [Selection in a lymph node](#b-cell-selection) · [Persistence in skin](#resident-cells) · [Vaccination in adults living with HIV](#influenza-hiv) · [Vaccination in different immune states](#node-immunization)
 
+<a id="interferon-source"></a>
+### Sources of a tissue interferon response
+
+**Does a change in an interferon-responsive gene score identify the cell that made the signal?**
+
+**HOST** — After targeting a dendritic-cell receptor, the blood gene score and a serum cytokine fell by different proportions. In skin, a separate study localized another type I interferon transcript to the epidermis.
+
+Evidence · [Receptor localization, blood response genes and tissue inflammation](EVIDENCE.md#lilac-skin) · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Change in active joint count](EVIDENCE.md#lilac-joints)
+
+**PATHOGEN** — The LILAC investigators reported selected infectious events. Registry terms for respiratory illness have different counts and a longer observation window than the main joint assessment.
+
+Evidence · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry)
+
+Supporting context · [Correlation of serum interferon alpha change with changes in active joint count and skin activity score](EVIDENCE.md#lilac-correlation) · [Cellular distribution of interferon kappa RNA in skin](EVIDENCE.md#lupus-sources)
+
+**Shared trial** — A response score can identify cells receiving a signal without identifying all its sources. A receptor intervention adds evidence about one contributor. The whole-blood and serum results come from overlapping subsets.
+
+**Limits** — The inflammatory phenotype, gene score and safety outcomes use distinct analysis sets. No individual-level comparison links the change in the score to infection in these reports.
+
+Dictionary · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Respond to a type I interferon signal](DICTIONARY.md#fn.respond-to-type-i-interferon) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Litifilimab](DICTIONARY.md#drug.litifilimab)
+
+Related questions · [Cell-specific signal reception](#interferon-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Early inflammatory signals](#early-signals)
+
 
 <a id="f05"></a>
 ## F05 · Presentation
@@ -669,7 +822,7 @@ Supporting context · [Detection of a specific gluten peptide–HLA complex](EVI
 
 **Limits** — The clinical series concerns a systemic disorder and a different organ. It cannot assign pneumonia to a particular gut cell or resolve which cell is most effective in living tissue.
 
-Dictionary · [Functional antigen presentation](DICTIONARY.md#read.presentation) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Plasma cell](DICTIONARY.md#cell.plasma) · [MHC class II deficiency](DICTIONARY.md#state.mhc-def)
+Dictionary · [Functional antigen presentation](DICTIONARY.md#read.presentation) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Plasma cell](DICTIONARY.md#cell.plasma) · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
 Related questions · [Selection in a lymph node](#b-cell-selection) · [Intestinal inflammation](#gut-regulation) · [Recognizing a dietary antigen](#gluten-recognition)
 
@@ -690,7 +843,7 @@ Evidence · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1)
 
 **Limits** — The probes differ in route, antigen and response definition. The clinical cohort had a different underlying condition, treatment history and endpoint. Its clinical results cannot validate either probe.
 
-Dictionary · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Oral cholera vaccine](DICTIONARY.md#pt.oral-cholera-vaccine) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+Dictionary · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Oral cholera vaccine](DICTIONARY.md#pt.oral-cholera-vaccine) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Initiate an antigen-specific lymphocyte response](DICTIONARY.md#fn.prime)
 
 Related questions · [Antigen display and recognition](#antigen-display) · [Intestinal inflammation](#gut-regulation) · [Antibody responses during therapy](#treatment-antibodies) · [Immune cells in the colon](#gut-trafficking)
 
@@ -780,7 +933,7 @@ Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.m
 
 **Limits** — The trials selected patients at different times and treated them for different durations. Neither links the change in an individual to prevention of that person’s infection.
 
-Dictionary · [HLA-DR](DICTIONARY.md#mol.hladr) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [Critical illness](DICTIONARY.md#state.icu) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+Dictionary · [HLA-DR](DICTIONARY.md#mol.hladr) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [Critical illness](DICTIONARY.md#state.icu) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
 Related questions · [Blood responses in critical illness](#blood-responsiveness) · [Class II function after transplantation](#class-ii-recovery) · [Recovery after illness](#clinical-recovery)
 
@@ -828,7 +981,7 @@ Evidence · [CD38 signal on germinal center follicular helper T cells](EVIDENCE.
 
 **Limits** — The two influenza B-cell reports extend one cohort of eight volunteers. Seven provided analyzable node samples, three contributed to the overlap comparison and two to the longer lineage analysis.
 
-Dictionary · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Clonal overlap](DICTIONARY.md#read.clone)
+Dictionary · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Clonal overlap](DICTIONARY.md#read.clone) · [Select responding clones](DICTIONARY.md#fn.select-clones)
 
 Related questions · [Responses in antibody deficiency](#antibody-response) · [Persistence in blood](#b-cell-memory) · [Antigen display and recognition](#antigen-display) · [Organization of a follicle](#follicular-contact)
 
@@ -839,7 +992,7 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 **HOST** — After vaccination many receptor sequences increased in frequency and some later contracted. One donor had additional assays of specificity. A different recall study documented increased repertoire diversity.
 
-Evidence · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Expanded sequences also supported by a response assay](EVIDENCE.md#tcr-specificity) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Diversity of antigen-reactive receptor sequences](EVIDENCE.md#vz-diversity) · [Early changes in T-cell receptor diversity](EVIDENCE.md#graft-repertoire)
+Evidence · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Expanded sequences also supported by a response assay](EVIDENCE.md#tcr-specificity) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Diversity of antigen-reactive receptor sequences](EVIDENCE.md#vz-diversity) · [Early changes in T-cell receptor diversity](EVIDENCE.md#graft-repertoire) · [Overlap of effector memory CD4 receptor repertoires with the earlier sample](EVIDENCE.md#adult-overlap)
 
 **PATHOGEN** — The repertoire cohorts did not directly estimate rates of subsequent clinical disease. The linked shingles trial used another population and vaccine setting.
 
@@ -849,7 +1002,7 @@ Evidence · [Receptor sequences increasing in frequency after vaccination](EVIDE
 
 Dictionary · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
 
-Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall after transplantation](#zoster-recall) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory)
+Related questions · [Selection in a lymph node](#b-cell-selection) · [Recall after transplantation](#zoster-recall) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Rebuilding the adult T-cell pool](#adult-renewal)
 
 <a id="switch-selection"></a>
 ### Class switching and selection
@@ -891,7 +1044,7 @@ Evidence · [Admissions associated with infectious diseases](EVIDENCE.md#infant-
 
 **Limits** — Removal was not randomized. Severity, bypass, co-interventions and the small number of events in the partial-removal group limit causal interpretation.
 
-Dictionary · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+Dictionary · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
 
 Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracking T-cell clones](#tracking-clones) · [Self-tolerance and mucosal disease](#central-tolerance) · [Counting regulatory cells and testing function](#regulatory-function)
 
@@ -960,7 +1113,7 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 
 **Limits** — The studies used different target material, preparations and disease states. Hospital contact, medications and underlying disease can influence clinical outcomes. These observations do not identify a route from debris uptake to infection.
 
-Dictionary · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Complement](DICTIONARY.md#mol.complement) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
+Dictionary · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Complement](DICTIONARY.md#mol.complement) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis)
 
 Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Resolving sterile inflammation](#skin-resolution)
 
@@ -981,7 +1134,7 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 
 **Limits** — The tracer preparations differ. Early clearance estimates are not interchangeable, and retention cannot establish final degradation. The clinical records cannot attribute an event to this process.
 
-Dictionary · [Immune complex handling](DICTIONARY.md#read.complex) · [Peripheral blood](DICTIONARY.md#site.blood) · [Liver](DICTIONARY.md#site.liver) · [Spleen](DICTIONARY.md#site.spleen) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
+Dictionary · [Immune complex handling](DICTIONARY.md#read.complex) · [Peripheral blood](DICTIONARY.md#site.blood) · [Liver](DICTIONARY.md#site.liver) · [Spleen](DICTIONARY.md#site.spleen) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
 
 Related questions · [Removal of dying cells](#clearing-debris)
 
@@ -1090,7 +1243,7 @@ Supporting context · [Association of red cell inclusions with splenic uptake](E
 
 **Limits** — The clinical trials did not select children using the same individual imaging criterion. These historical comparisons cannot specify a current care plan.
 
-Dictionary · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Spleen](DICTIONARY.md#site.spleen) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+Dictionary · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Spleen](DICTIONARY.md#site.spleen) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter)
 
 Related questions · [Size and function of the spleen](#infant-spleen) · [Splenic filtration](#splenic-filter)
 
@@ -1111,7 +1264,7 @@ Evidence · [First episode of community-acquired pneumonia due to a vaccine sero
 
 **Limits** — The clinical trial and immunogenicity subset share a registration. Their group results do not identify an individual protective titer or isolate mediation.
 
-Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Opsonophagocytic activity](DICTIONARY.md#read.opa) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine)
+Dictionary · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Opsonophagocytic activity](DICTIONARY.md#read.opa) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
 
 Related questions · [Prevention at different ages](#spleen-prevention) · [Responses in antibody deficiency](#antibody-response) · [Passive antibody in infancy](#infant-antibody)
 
@@ -1132,7 +1285,7 @@ Evidence · [Documented meningococcal disease during treatment](EVIDENCE.md#c5-u
 
 **Limits** — A rate of reports per exposure year cannot be read as a causal risk difference. The sources may overlap, and these summaries do not estimate protection from vaccination.
 
-Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
+Dictionary · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Meningococcal disease](DICTIONARY.md#event.meningococcal) · [Complete the terminal complement response](DICTIONARY.md#fn.terminal-complement)
 
 Related questions · [Complement during dialysis](#complement-circulation) · [Coating and engulfment](#coat-and-ingest) · [Recall and breakthrough illness](#meningococcal-recall)
 
@@ -1182,7 +1335,7 @@ Evidence · [At least one infection recorded after transplantation](EVIDENCE.md#
 
 **Limits** — These cohorts differ by era, graft type, preventive care and follow-up. They lack a common pre-event measurement and a matched clinical endpoint.
 
-Dictionary · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis) · [Degranulation](DICTIONARY.md#read.degranulation) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct)
+Dictionary · [Natural killer cell](DICTIONARY.md#cell.nk) · [Target cell lysis](DICTIONARY.md#read.lysis) · [Degranulation](DICTIONARY.md#read.degranulation) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell)
 
 Related questions · [Cell response and later disease](#transplant-response) · [Recall after transplantation](#zoster-recall) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector)
 
@@ -1203,7 +1356,7 @@ Evidence · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE
 
 **Limits** — The blood test measures cytokine release. It does not directly measure target-cell removal. Assignment to preventive therapy was randomized, assay status was observational, and earlier disease changed eligibility.
 
-Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
 
 Related questions · [Natural killer cell recovery](#nk-recovery) · [Recall after transplantation](#zoster-recall) · [Recovery after illness](#clinical-recovery) · [Cell transfer and clinical response](#adoptive-recovery)
 
@@ -1308,7 +1461,7 @@ Evidence · [Cumulative complete or partial clinical study response](EVIDENCE.md
 
 **Limits** — These settings range from first asymptomatic infection to refractory illness. Only the first study supplies both a cellular measurement and clinical response. None compares the three strategies directly.
 
-Dictionary · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv)
+Dictionary · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
 
 Related questions · [Cell response and later disease](#transplant-response) · [Class II function after transplantation](#class-ii-recovery) · [Recovery after illness](#clinical-recovery)
 
@@ -1358,7 +1511,7 @@ Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-dia
 
 **Limits** — These are small vaccine samples and separate clinical cohorts. Group counts do not identify each person’s joint test results. Respiratory symptoms and repeated detection cannot establish influenza vaccine efficacy.
 
-Dictionary · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [T cell](DICTIONARY.md#cell.t) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+Dictionary · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [T cell](DICTIONARY.md#cell.t) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
 
 Related questions · [Replacement antibodies](#replacement) · [Selection in a lymph node](#b-cell-selection) · [Persistence in blood](#b-cell-memory) · [Airway clearance](#airway-clearance) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup)
 
@@ -1379,7 +1532,7 @@ Evidence · [Serious infection requiring emergency care or admission](EVIDENCE.m
 
 **Limits** — The cohort comparison was imprecisely reported. The pooled treated group has no concurrent untreated comparator in this analysis. No individual vaccine response was linked to a later event here.
 
-Dictionary · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [B cell](DICTIONARY.md#cell.b) · [Antibody](DICTIONARY.md#mol.antibody)
+Dictionary · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [B cell](DICTIONARY.md#cell.b) · [Antibody](DICTIONARY.md#mol.antibody) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
 
 Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [New and familiar antigens during B-cell therapy](#rituximab-responses)
 
@@ -1400,7 +1553,7 @@ Evidence · [Hospital admission for RSV-associated lower respiratory tract infec
 
 **Limits** — The serum series and admission trial used different populations. The trial publication and registry counts differ. Selection into testing affects surveillance. Both admission estimates here rely on abstracts.
 
-Dictionary · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization)
+Dictionary · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize)
 
 Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody transfer before birth](#placental-rsv)
 
@@ -1545,7 +1698,7 @@ Evidence · [Severe infections and their relation to pretreatment IgG](EVIDENCE.
 
 **Limits** — The vaccine response criteria differ. Only a small selected subset of the mixed cohort had vaccine tests, and neither cohort tested the controlled study’s response markers against individual outcomes.
 
-Dictionary · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen)
+Dictionary · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies)
 
 Related questions · [Antibody responses during therapy](#treatment-antibodies) · [Antibody after cellular therapy](#antibody-after-cart) · [Persistence in blood](#b-cell-memory) · [Recall during B-cell recovery](#recovered-recall)
 
@@ -1568,7 +1721,7 @@ Supporting context · [Local immunoglobulin-producing cell patterns](EVIDENCE.md
 
 **Limits** — The surveys use retrospectively ascertained histories and selected groups. Differences in who was referred and how a response was defined could explain the discrepancy.
 
-Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Respiratory tract](DICTIONARY.md#site.airway)
+Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Respiratory tract](DICTIONARY.md#site.airway) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies)
 
 Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement)
 
@@ -1589,7 +1742,7 @@ Evidence · [Participants with no reported infection during the study](EVIDENCE.
 
 **Limits** — The cohorts did not test whether a participant’s vaccine-induced T-cell response predicted their later influenza episodes. Changes in therapy responded to the evolving illness history.
 
-Dictionary · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+Dictionary · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement)
 
 Related questions · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement) · [Variation within IgA deficiency](#selective-iga)
 
@@ -1639,7 +1792,7 @@ Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-dia
 
 **Limits** — The three experiments involve different participants and cell types. A low blood signal cannot rule out tissue memory. The diary population provides no direct test of whether the later response predicts illness.
 
-Dictionary · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency)
+Dictionary · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
 
 Related questions · [Selection in a lymph node](#b-cell-selection) · [Responses in antibody deficiency](#antibody-response) · [Recall after transplantation](#zoster-recall) · [Sustaining antibody production](#secretion-persistence)
 
@@ -1660,7 +1813,7 @@ Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
 
 **Limits** — The trial included people with different treatment histories. The available summary does not link each participant’s serum response to a later event. This study alone cannot resolve the broader question of effectiveness across settings.
 
-Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
 
 Related questions · [Early inflammatory signals](#early-signals) · [Responses in antibody deficiency](#antibody-response) · [Inflammation during preventive care](#inflammation-followup) · [Cellular memory and symptoms](#influenza-recall)
 
@@ -1970,7 +2123,7 @@ Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-
 
 **Limits** — Relapse could end follow-up in the randomized period. Infection confirmation and group-specific person-time are unclear, and prior participants may reappear in the longer study.
 
-Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#read.withdrawal)
+Dictionary · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#da.randomized-withdrawal) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
 
 Related questions · [Sensing a change in temperature](#cold-sensing) · [Early inflammatory signals](#early-signals) · [Inherited inflammatory flares](#periodic-fevers) · [Urate and sterile inflammation](#urate-form)
 
@@ -1991,7 +2144,7 @@ Evidence · [Clinical malaria episodes with fever and microscopy evidence](EVIDE
 
 **Limits** — The prevention strategy can affect clinical events independently of the biomarkers. No analysis here tests whether the marker in a given person preceded or mediated a later event.
 
-Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Interleukin-6](DICTIONARY.md#mol.il6)
+Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
 
 Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination in adults living with HIV](#influenza-hiv)
 
@@ -2178,7 +2331,7 @@ Evidence · [Tuberculosis diagnosed during rheumatology follow-up](EVIDENCE.md#t
 
 **Limits** — Neither screening strategy was randomly assigned. The data cannot isolate the effect of testing from prevention, disease severity or co-therapy. Historical comparisons do not set current screening practice.
 
-Dictionary · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+Dictionary · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
 
 Related questions · [Cell-specific signal reception](#interferon-response) · [Inflammation before clinical arthritis](#synovial-regulation) · [Intestinal inflammation](#gut-regulation)
 
@@ -2230,7 +2383,7 @@ Evidence · [Reported skin infections within a broader category of skin and soft
 
 **Limits** — The studies differ in tissue, age, wound type and selection. They cannot determine whether a molecular change or a cell count caused the observed difference in healing time.
 
-Dictionary · [Wound repair](DICTIONARY.md#read.repair) · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth)
+Dictionary · [Wound repair](DICTIONARY.md#read.repair) · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
 
 Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery)
 
@@ -2249,7 +2402,7 @@ Evidence · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival
 
 **Limits** — Hospital admission, illness severity, baseline graft function and availability of laboratory data differ across cohorts. Group averages cannot recover missing individual outcomes. These early-pandemic observations do not establish a mechanism.
 
-Dictionary · [Functional recovery](DICTIONARY.md#read.recovery) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19](DICTIONARY.md#event.covid)
+Dictionary · [Functional recovery](DICTIONARY.md#read.recovery) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
 
 Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation)
 
@@ -2480,7 +2633,7 @@ Evidence · [Seven-day diarrhea prevalence in children](EVIDENCE.md#wash-symptom
 
 **Limits** — The stool sample, the survey population and the children measured for length overlap incompletely. Group effects cannot show whether a biomarker change mediated a child’s later growth.
 
-Dictionary · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Stool markers of mucosal inflammation](DICTIONARY.md#read.enteric) · [Length or height for age](DICTIONARY.md#read.length) · [Diarrheal illness](DICTIONARY.md#event.diarrhea)
+Dictionary · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Stool markers of mucosal inflammation](DICTIONARY.md#read.enteric) · [Length or height for age](DICTIONARY.md#read.length) · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Regain everyday function](DICTIONARY.md#fn.regain)
 
 Related questions · [Growth without recorded diarrhea](#enteric-course) · [Intestinal injury during treatment](#gut-injury) · [Responses to oral and injected antigens](#gut-vaccines)
 
@@ -2503,6 +2656,6 @@ Supporting context · [Adjusted difference in height-for-age z score](EVIDENCE.m
 
 **Limits** — The studies do not identify a sequence in which a particular detection altered the barrier and thereby affected growth. Site mix, follow-up and availability of measurements differ between analyses.
 
-Dictionary · [Lactulose to mannitol ratio](DICTIONARY.md#read.lm) · [Length or height for age](DICTIONARY.md#read.length) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
+Dictionary · [Lactulose to mannitol ratio](DICTIONARY.md#read.lm) · [Length or height for age](DICTIONARY.md#read.length) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Regain everyday function](DICTIONARY.md#fn.regain)
 
 Related questions · [Mucosal health and childhood growth](#enteric-growth) · [Intestinal injury during treatment](#gut-injury) · [Intestinal inflammation](#gut-regulation)

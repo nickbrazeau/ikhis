@@ -416,5 +416,27 @@
       "26.3",
       "33.7"
     ]
+  },
+  "saliva-disease": {
+    "label": "Clinical candidiasis · %",
+    "groups": [
+      "Sjögren disease",
+      "Controls"
+    ],
+    "values": [
+      "13.1",
+      "2.5"
+    ]
+  },
+  "cftr-transport": {
+    "label": "Whole-lung clearance over one hour · %",
+    "groups": [
+      "Before",
+      "One month"
+    ],
+    "values": [
+      "14.8",
+      "22.8"
+    ]
   }
 }
