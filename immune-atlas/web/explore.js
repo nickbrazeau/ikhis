@@ -83,7 +83,9 @@ function browse(path) {
     questions: ["Function index","All questions","Choose a family or a relationship between the two arms.",
       entries,[["family","All families",familyOptions],["link","All relationships",options(setFor(entries,"link"))],
         ["support","Reading level",[["any","Any arm based on abstracts alone"],["both","Both arms based on abstracts alone"],
-          ["HOST","HOST based on abstracts alone"],["PATHOGEN","Clinical arm based on abstracts alone"]]]]],
+          ["HOST","HOST based on abstracts alone"],["PATHOGEN","Clinical arm based on abstracts alone"]]],
+        ["clinicalScope","Clinical evidence",[["trial","Trial adverse events only"],
+          ["safety","Any safety reports only"],["course","Follow-up of diagnosed cases only"]]]]],
     dictionary: ["Definitions and distinctions","Dictionary","Find an atlas definition, related observations and selected source wording. A definition can precede a study.",
       terms,[["type","All term types",options(setFor(terms,"type"))],
         ["current","Evidence links",[["yes","With an observation"],["no","Without a direct observation"]]],
@@ -130,6 +132,7 @@ function browse(path) {
 function matches(row,field,val,params) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
+  if (field==="clinicalScope") return val==="safety"?["trial","safety"].includes(row.clinical_limit):row.clinical_limit===val;
   if (field==="support") return val==="any"?row.abstract_arms.length>0:
     val==="both"?row.abstract_arms.length===2:row.abstract_arms.includes(val);
   if (field==="scope") return ({both:!!(row.host && row.clinical),host:!row.clinical,clinical:!row.host,idsa:!!row.reference_row})[val];

@@ -50,6 +50,11 @@ function checkPages() {
     jump("questions?support=both");
     check(main.innerText.includes(entries.filter(r=>r.abstract_arms.length===2).length+" of "+entries.length+" records"),
       "abstract arm filter");
+    for(const category of ["trial","safety","course"]) {
+      jump("questions?clinicalScope="+category);
+      const total=entries.filter(r=>r.clinical_limit===category || (category==="safety" && r.clinical_limit==="trial")).length;
+      check(total>0 && main.innerText.includes(total+" of "+entries.length+" records"),"clinical scope "+category);
+    }
     jump("tissues");
     check(all(".cases a").length===12 && all("#all-sites .chip").length===terms.filter(t=>t.type==="tissue or compartment").length &&
       all("#all-cells .chip").length===terms.filter(t=>t.type==="cell or cell state").length,"tissue directory");

@@ -486,6 +486,12 @@ function coverage() {
           <td><div class="mix" aria-hidden="true">${join(a,n=>`<i style="flex:${n}"></i>`)}</div></td></tr>`;
       })}</tbody></table></div>
     <div class="legend">${join(["HOST","PATHOGEN","CONTEXT"],role)}</div>
+    <h2>What was observed clinically?</h2>
+    <p><a href="#questions?clinicalScope=safety">${entries.filter(q=>["trial","safety"].includes(q.clinical_limit)).length} questions</a>
+      draw their clinical evidence entirely from safety reports. Of those, <a href="#questions?clinicalScope=trial">${entries.filter(q=>q.clinical_limit==="trial").length} use trial adverse events alone</a>.
+      Reporting and time under observation vary.</p>
+    <p><a href="#questions?clinicalScope=course">${entries.filter(q=>q.clinical_limit==="course").length} questions</a>
+      follow people who already have a diagnosis. They describe what happened after illness began.</p>
     <h2>How much depends on abstracts?</h2>
     <p>In <a href="#questions?support=any">${entries.filter(q=>q.abstract_arms.length).length} questions</a>,
       one or both arms draw only on abstracts. In <a href="#questions?support=both">${entries.filter(q=>q.abstract_arms.length===2).length} of these</a>,

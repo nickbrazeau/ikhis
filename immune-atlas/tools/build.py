@@ -516,6 +516,27 @@ def validate_pilot(rows, obs, sources):
             require(source["id"] == item["pmid"], f"{item['id']} wrong pilot source")
 
 
+CLINICAL_LIMITS = {
+    "trial": "The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.",
+    "safety": "The clinical arm here consists of safety reports. Detection and reporting can vary across sources.",
+    "course": "Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.",
+}
+
+
+def clinical_limit(rows):
+    clinical = [o["context"] for o in rows if o["arm"] == "PATHOGEN"]
+    if not clinical:
+        return ""
+    methods = {c["ascertainment"] for c in clinical}
+    if methods == {"Trial adverse event"}:
+        return "trial"
+    if methods <= {"Trial adverse event", "Spontaneous or safety reports"}:
+        return "safety"
+    if all(c["frame"] == "Course in diagnosed cases" for c in clinical):
+        return "course"
+    return ""
+
+
 def reading_notes(items, obs, studies, by_arm):
     """Summarize the support attached to this reading, including reused observations."""
     rows = [obs[i] for i in items["observations"]]
@@ -529,6 +550,9 @@ def reading_notes(items, obs, studies, by_arm):
             notes.append(subject + " on abstracts alone for this question.")
     elif rows and all(o["access"] == "Abstract" for o in rows):
         notes.append("This comparison draws on abstracts alone.")
+    items["clinical_limit"] = clinical_limit(rows)
+    if items["clinical_limit"]:
+        notes.append(CLINICAL_LIMITS[items["clinical_limit"]])
     pending = sorted({o["source"] for o in rows if studies[o["source"]].get("pending_correction")})
     if pending:
         notes.append("The scope of a published correction remains unverified for "
@@ -1133,10 +1157,20 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         out += ["| " + link("ATLAS.md", f["id"], f["name"]) + " | " +
                 " | ".join(map(str, (len(qs), both, *(counts[a] for a in ARMS), len(srcs),
                                      sum(studies[s]["access"] == "Abstract" for s in srcs)))) + " |"]
+    out += ["", anchor("clinical-scope"), "## What was observed clinically?", "",
+            "These lists flag questions for which all clinical observations share a limitation. "
+            "A mixed collection can still include adverse events or outcomes after diagnosis. "
+            "Check [individual outcome roles](EVENTS.md) and [the sequence of measurements](FOLLOWUP.md)."]
+    for key, title in (("trial", "Trial adverse events only"),
+                       ("safety", "Safety reporting beyond the trial tables"),
+                       ("course", "Follow-up of diagnosed cases only")):
+        subset = [q for q in questions.values() if q["clinical_limit"] == key]
+        out += ["", f"### {title} · {len(subset)}", "", CLINICAL_LIMITS[key], ""]
+        out += [f"- {q['family']} · " + link("ATLAS.md", q["id"], q["name"]) for q in subset]
     abstract = [q for q in questions.values() if q["abstract_arms"]]
     out += ["", anchor("abstract-arms"), "## Questions relying on abstracts", "",
             f"For {len(abstract)} of {len(questions)} questions, at least one arm draws entirely on abstracts. "
-            f"This applies to both arms in {sum(len(q['abstract_arms']) == 2 for q in abstract)}. "
+            f"Both arms draw entirely on abstracts in {sum(len(q['abstract_arms']) == 2 for q in abstract)} questions. "
             "The count uses the access recorded for each observation. A result excerpt or a registry "
             "table can supply other evidence without providing a full article.", "",
             "| Family | Question | Arm supported by abstracts alone |", "|---|---|---|"]

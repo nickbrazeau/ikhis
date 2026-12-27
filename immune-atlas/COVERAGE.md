@@ -25,10 +25,79 @@ The denominator is this dated edition, a purposive selection of public human stu
 | [Regulation](ATLAS.md#f11) | 35 | 35 | 110 | 127 | 12 | 124 | 32 |
 | [Recovery](ATLAS.md#f12) | 25 | 25 | 72 | 85 | 12 | 85 | 22 |
 
+<a id="clinical-scope"></a>
+## What was observed clinically?
+
+These lists flag questions for which all clinical observations share a limitation. A mixed collection can still include adverse events or outcomes after diagnosis. Check [individual outcome roles](EVENTS.md) and [the sequence of measurements](FOLLOWUP.md).
+
+### Trial adverse events only · 30
+
+The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
+- F01 · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
+- F02 · [Symptoms and gland function](ATLAS.md#gland-response)
+- F03 · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
+- F03 · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
+- F03 · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
+- F03 · [Peak symptoms and the full response](ATLAS.md#nasal-time)
+- F04 · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
+- F05 · [First response or recall?](ATLAS.md#new-antigen)
+- F05 · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
+- F05 · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
+- F06 · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
+- F07 · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
+- F07 · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
+- F07 · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
+- F07 · [Complement consumption and recovery](ATLAS.md#cad-pathway)
+- F08 · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
+- F08 · [Cell loss and visible recovery](ATLAS.md#skin-targets)
+- F08 · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
+- F08 · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
+- F09 · [Antibodies against the graft](ATLAS.md#transplant-dsa)
+- F10 · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
+- F11 · [Definitions of remission](ATLAS.md#bowel-remission)
+- F11 · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
+- F11 · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
+- F11 · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
+- F11 · [Allergic responses across tissues](ATLAS.md#grass-pollen)
+- F11 · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
+- F11 · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
+- F11 · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
+- F12 · [Regaining the sense of smell](ATLAS.md#nasal-course)
+
+### Safety reporting beyond the trial tables · 4
+
+The clinical arm here consists of safety reports. Detection and reporting can vary across sources.
+
+- F03 · [Sensing a change in temperature](ATLAS.md#cold-sensing)
+- F03 · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
+- F05 · [From a cell product to a response in blood](ATLAS.md#cellular-product)
+- F11 · [Control of inflammatory flares](ATLAS.md#fever-control)
+
+### Follow-up of diagnosed cases only · 15
+
+Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
+- F04 · [Local signals and cell arrival](ATLAS.md#local-signals)
+- F07 · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+- F09 · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
+- F10 · [Persistence in blood](ATLAS.md#b-cell-memory)
+- F12 · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+- F12 · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+- F12 · [Recovery after illness](ATLAS.md#clinical-recovery)
+- F12 · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+- F12 · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+- F12 · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
+- F12 · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+- F12 · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+- F12 · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
+- F12 · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- F12 · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+
 <a id="abstract-arms"></a>
 ## Questions relying on abstracts
 
-For 24 of 285 questions, at least one arm draws entirely on abstracts. This applies to both arms in 0. The count uses the access recorded for each observation. A result excerpt or a registry table can supply other evidence without providing a full article.
+For 24 of 285 questions, at least one arm draws entirely on abstracts. Both arms draw entirely on abstracts in 0 questions. The count uses the access recorded for each observation. A result excerpt or a registry table can supply other evidence without providing a full article.
 
 | Family | Question | Arm supported by abstracts alone |
 |---|---|---|

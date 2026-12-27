@@ -340,6 +340,23 @@ class AtlasTests(unittest.TestCase):
                 if self.sources[o["source"]].get("pending_correction"):
                     self.assertIn(o["source"], section["source_limit"])
 
+    def test_clinical_capture_and_selection_notes(self):
+        for q in self.entries.values():
+            ctx = [self.obs[k]["context"] for k in q["observations"] if self.obs[k]["arm"] == "PATHOGEN"]
+            self.assertTrue(ctx)
+            safety = {"Trial adverse event", "Spontaneous or safety reports"}
+            trial = all(x["ascertainment"] == "Trial adverse event" for x in ctx)
+            self.assertEqual(q["clinical_limit"] == "trial", trial, q["id"])
+            self.assertEqual(q["clinical_limit"] in ("trial", "safety"),
+                             all(x["ascertainment"] in safety for x in ctx), q["id"])
+            self.assertEqual(q["clinical_limit"] == "course",
+                             all(x["frame"] == "Course in diagnosed cases" for x in ctx), q["id"])
+            if q["clinical_limit"]:
+                self.assertIn(build.CLINICAL_LIMITS[q["clinical_limit"]], q["source_limit"])
+        self.assertEqual(self.entries["crohn-monitoring"]["clinical_limit"], "trial")
+        self.assertEqual(self.entries["measles-paired"]["clinical_limit"], "")
+        self.assertEqual(build.clinical_limit([]), "")
+
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
         self.assertEqual(len(pairs), 91)

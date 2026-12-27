@@ -639,6 +639,8 @@ Evidence · [Confirmed undetectable residual disease](EVIDENCE.md#cap-mrd) · [N
 
 Evidence · [Infections of grade 3 or higher before randomization](EVIDENCE.md#cap-before) · [Existing or new infections or infestations](EVIDENCE.md#cap-prev) · [New or worsened infections or infestations](EVIDENCE.md#cap-inc) · [Complete resolution of upper respiratory tract infection](EVIDENCE.md#cap-resolve)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · CAPTIVATE-MRD
 
 Follow-up · [Cell counts after the leukemia response assessment](FOLLOWUP.md#cap-assignment)
@@ -1244,6 +1246,8 @@ Evidence · [At least 30% improvement in fatigue or oral dryness](EVIDENCE.md#tr
 
 Evidence · [Serious events listed under infections and infestations](EVIDENCE.md#tractiss-events)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · TRACTISS
 
 **Shared trial** — The comparison separates secretion from perceived dryness within one trial. The flow finding was secondary and arose among many comparisons. The primary response could be met by improvement in fatigue alone.
@@ -1391,6 +1395,8 @@ Evidence · [Onset of symptoms after cold exposure](EVIDENCE.md#cold-symptoms) �
 
 Evidence · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infection in the familial cold syndrome subgroup](EVIDENCE.md#fcas-registry-serious) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
 
+> The clinical arm here consists of safety reports. Detection and reporting can vary across sources.
+
 **Related observations** — The challenge gives a concrete example of fever following a noninfectious trigger. It also shows why the compartment and type of cytokine measurement matter.
 
 **Limits** — The clinical series spans several phenotypes and has no untreated comparison. It cannot tell whether the cold response predicts infection. The cell study measures a downstream response to the stimulus.
@@ -1526,6 +1532,8 @@ Evidence · [Resolution of the initial flare without a new flare during the rand
 
 Evidence · [Infections and serious infections during active treatment](EVIDENCE.md#fmf-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#mkd-infections) · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · [Investigator-reported serious infection events](EVIDENCE.md#fmf-extension-infection) · [Infection among adverse event reports for familial Mediterranean fever](EVIDENCE.md#jir-fmf) · [Infection among adverse event reports for mevalonate kinase deficiency](EVIDENCE.md#jir-mkd) · [Infection among adverse event reports for TNF receptor-associated periodic syndrome](EVIDENCE.md#jir-traps)
 
+> The clinical arm here consists of safety reports. Detection and reporting can vary across sources.
+
 Shared study labels · NCT02059291
 
 **Shared trial** — An inherited tendency to recurrent inflammation can be studied separately from infection episodes. A downstream response to treatment does not identify the initiating signal.
@@ -1575,6 +1583,8 @@ Evidence · [Skin mast cells, circulating tryptase and loss of an inducible skin
 **PATHOGEN** — The smaller randomized study recorded infections as adverse events through week 24. Only ten participants received placebo.
 
 Evidence · [Participants with events coded under infections and infestations](EVIDENCE.md#mast-events)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT04538794
 
@@ -1628,6 +1638,8 @@ Evidence · [Change in eosinophil density below the bronchial epithelium](EVIDEN
 
 Evidence · [Participants with reported nasopharyngitis](EVIDENCE.md#cascade-nose)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · NCT03688074
 
 **Shared trial** — A large relative change in one cell population can coexist with little separation in the average integrity measure. Cell counts and epithelial appearance answer different questions even at one site.
@@ -1678,6 +1690,8 @@ Evidence · [Early change in FEV₁ during a controlled allergen assessment](EVI
 
 Evidence · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · NCT01405963
 
 **Shared trial** — The relative attenuation in the paper and the adjusted difference in percentage points in the registry describe the same response. The reported intervals do not test whether effects differed by phase.
@@ -1702,6 +1716,8 @@ Evidence · [Integrated nasal symptom score during the first hour](EVIDENCE.md#c
 **PATHOGEN** — The trial recorded upper respiratory illness and nasopharyngitis over two years. Participants could appear under both headings.
 
 Evidence · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#cat-respiratory)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT02237196
 
@@ -2066,7 +2082,7 @@ Evidence · [Skin fluid IL-10 in people who survived and those who died](EVIDENC
 
 Supporting context · [Position of dendritic cells and T cells by depth](EVIDENCE.md#dermal-depth) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
 
-> PATHOGEN relies on abstracts alone for this question.
+> PATHOGEN relies on abstracts alone for this question. Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 **Related observations** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
 
@@ -2219,6 +2235,8 @@ Evidence · [Receptor localization, blood response genes and tissue inflammation
 Evidence · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry)
 
 Supporting context · [Correlation of serum interferon alpha change with changes in active joint count and skin activity score](EVIDENCE.md#lilac-correlation) · [Cellular distribution of interferon kappa RNA in skin](EVIDENCE.md#lupus-sources)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT02847598-A
 
@@ -2436,6 +2454,8 @@ Evidence · [Proliferation of CD4 T cells responding to an unfamiliar protein](E
 
 Evidence · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 **Related observations** — An initially undetectable response followed by recognition of an unfamiliar antigen supports priming in this small experiment. Finding cells near lymphocytes supplies anatomical context but cannot establish which responses began there.
 
 **Limits** — The healthy cohort, cell-tracking study and postoperative trial used different populations and materials. A short control period leaves some late changes unobserved.
@@ -2458,6 +2478,8 @@ Evidence · [Participants with enough material for functional assessment after a
 **PATHOGEN** — The safety group started with people who underwent apheresis. Some had wound infections reported in that window. The larger randomized analysis did not show an improvement in two-year recurrence-free survival.
 
 Evidence · [Wound infection within the apheresis reporting window](EVIDENCE.md#mind-safety)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT02993315
 
@@ -2483,6 +2505,8 @@ Evidence · [CD54 activation index in antigen-presenting cells in successive pro
 **PATHOGEN** — IMPACT compared urinary and catheter events by trial group. A second report compared people with and without a catheter and found more potentially associated infections among catheter recipients.
 
 Evidence · [Infections judged potentially related to central venous access](EVIDENCE.md#sip-access) · [Serious events recorded under catheter-related terms](EVIDENCE.md#sip-line) · [Participants with a nonserious urinary tract infection](EVIDENCE.md#sip-infections)
+
+> The clinical arm here consists of safety reports. Detection and reporting can vary across sources.
 
 Shared study labels · NCT00065442
 
@@ -2664,6 +2688,8 @@ Evidence · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-di
 Evidence · [Eczema infected during five years](EVIDENCE.md#petite-eczema) · [Impetigo during five years](EVIDENCE.md#petite-impetigo) · [Nasopharyngitis during five years](EVIDENCE.md#petite-nose)
 
 Supporting context · [Class II and CD86 expression by Langerhans cells](EVIDENCE.md#epidermal-contact) · [Days with topical corticosteroid use](EVIDENCE.md#petite-coexposure)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT00120523
 
@@ -2979,6 +3005,8 @@ Evidence · [CD3-positive cell density at the tumor boundary after treatment](EV
 **PATHOGEN** — The registry reported respiratory events by later booster group. The event window is unspecified and the clinical table does not identify which participants contributed to the sequencing study.
 
 Evidence · [Participants with upper respiratory tract infection listed as nonserious](EVIDENCE.md#neo-respiratory)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT00715104
 
@@ -3409,6 +3437,8 @@ Evidence · [Freedom from mechanical ventilation](EVIDENCE.md#am-ventilation) ·
 
 Supporting context · [Apoptotic fraction of airspace neutrophils](EVIDENCE.md#am-apoptosis)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 Worked comparison · [Dying cells and their removal](SYNTHESIS.md#f07)
 
 Shared study labels · AM-ARDS
@@ -3665,6 +3695,8 @@ Evidence · [C3 on red cells with the PNH phenotype](EVIDENCE.md#pnh-coating) ·
 
 Evidence · [Participants with a nonserious upper respiratory infection report](EVIDENCE.md#pegasus-airway)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · PEGASUS-PNH
 
 **Related observations** — A surface mark, the location of labeled material and a serum enzyme describe different parts of red cell loss. The trial quantifies a treatment contrast in patients with residual anemia.
@@ -3689,6 +3721,8 @@ Evidence · [Change in hemoglobin](EVIDENCE.md#alpha-interim) · [Change in hemo
 **PATHOGEN** — The initial safety comparison covered 86 people, with four participants reporting the selected urinary event. The later report counts 84 people ever exposed to active treatment.
 
 Evidence · [Participants with a nonserious urinary tract infection report](EVIDENCE.md#alpha-uti) · [Patients and reports of urinary tract infection](EVIDENCE.md#alpha-extension)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · ALPHA-PNH
 
@@ -3715,6 +3749,8 @@ Evidence · [Hemoglobin increase of at least 2 g/dL without transfusion](EVIDENC
 
 Evidence · [Participants with nonserious upper respiratory infection](EVIDENCE.md#apply-airway) · [Participants with nonserious upper respiratory infection](EVIDENCE.md#appoint-airway)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · APPLY-PNH · APPOINT-PNH
 
 **Shared trial** — The modeled percentages are compatible with the observed counts because they answer a population question with assumptions about incomplete measurements. They are not extra observations.
@@ -3739,6 +3775,8 @@ Evidence · [Classical complement pathway activity](EVIDENCE.md#cadenza-path) ·
 **PATHOGEN** — The same number of people in each arm reported infection, with different group sizes. CARDINAL reported on a specific event among people with recent transfusion.
 
 Evidence · [Infections recorded as treatment-emergent adverse events](EVIDENCE.md#cadenza-events) · [Participants with a serious infection event](EVIDENCE.md#cadenza-later) · [Reported meningococcal infection](EVIDENCE.md#cardinal-events)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · CADENZA · CARDINAL-CAD
 
@@ -4209,6 +4247,8 @@ Evidence · [NK cells displaying a granule-associated surface marker](EVIDENCE.m
 
 Evidence · [Upper respiratory infection during an autologous transplant regimen](EVIDENCE.md#elo-upper) · [Infections across all categories](EVIDENCE.md#elo-infection) · [Pneumonia adverse events](EVIDENCE.md#elo-pneumonia)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · NCT02655458
 
 **Related observations** — The donor experiment measures a cellular response. The larger trial counts events over different amounts of exposure. A person with several events contributes differently to each summary.
@@ -4233,6 +4273,8 @@ Evidence · [Melanocyte loss and associated keratinocyte injury](EVIDENCE.md#vit
 **PATHOGEN** — A pooled report including the two trials and an extension followed infectious events. A difference in crude nasopharyngitis percentages largely disappeared when exposure time was included.
 
 Evidence · [Nasopharyngitis reported during treatment](EVIDENCE.md#vitiligo-nose) · [Serious infections during treatment](EVIDENCE.md#vitiligo-serious)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Study overlap · NCT04052425 · NCT04057573
 
@@ -4284,6 +4326,8 @@ Evidence · [Objective response in the first treated cohort](EVIDENCE.md#carnk-i
 
 Evidence · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early) · [Participants with the nonserious adverse-event term for infections and infestations](EVIDENCE.md#carnk-registered-events)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · NCT03056339
 
 Follow-up · [B-cell counts and early reports in a cellular therapy trial](FOLLOWUP.md#carnk-cells)
@@ -4310,6 +4354,8 @@ Evidence · [Time to peak and duration of a therapy-specific marker](EVIDENCE.md
 **PATHOGEN** — The FT596 safety analysis included 86 recipients, including 18 outside the main response table. The cord blood report described a 40-day safety period.
 
 Evidence · [Participants with an infection of grade 3 or higher](EVIDENCE.md#ft-events) · [Bacterial and viral adverse reactions by severity grade](EVIDENCE.md#carnk-early)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT03056339 · NCT04245722
 
@@ -4520,6 +4566,8 @@ Read the comparisons · [Mean trough IgG](EVIDENCE.md#p05-h1) · [Mean immunodef
 In a small vaccine study, one of eight participants with common variable immunodeficiency met a serum antibody response criterion. Seven of eight had responding T-cell frequencies described as similar to controls. The clinical studies used symptom diaries and respiratory samples. They cannot assign later episodes to an individual vaccine response.
 
 Read the comparisons · [Serum response to at least one influenza vaccine strain](EVIDENCE.md#cvid-serology) · [Frequency of vaccine-responsive T cells producing cytokines](EVIDENCE.md#cvid-tcells) · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary) · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 **Why antibody can outlast circulating B cells**
 
@@ -5103,6 +5151,8 @@ Evidence · [Any infection recorded as an adverse event](EVIDENCE.md#transform-a
 
 Supporting context · [Study drug discontinuation after an adverse event or infection](EVIDENCE.md#transform-stop)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · TRANSFORM
 
 **Shared trial** — A broad infection count can hide differences across its components. Donor recognition and recognition of infectious agents also concern different targets.
@@ -5559,6 +5609,8 @@ Evidence · [Duration of influenza-like illness among confirmed infections](EVID
 
 Supporting context · [Nasal secretory IgA and circulating IgG trajectories](EVIDENCE.md#influenza-surface)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 **Separate studies** — The clinical comparison concerns antibody present around the start of an episode. The later cellular and mucosal responses arise during follow-up. These observations cannot be put together as a single individual time course.
 
 **Limits** — The studies measured different antibody targets, compartments and populations. Duration among people classified as infected cannot establish how much illness was prevented.
@@ -5814,7 +5866,7 @@ Evidence · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#
 
 Evidence · [Reported COVID-19 death](EVIDENCE.md#improve-clinical)
 
-> The scope of a published correction remains unverified for PMID 40175001.
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began. The scope of a published correction remains unverified for PMID 40175001.
 
 Shared study labels · IMPROVE
 
@@ -5844,6 +5896,8 @@ Evidence · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts) · [Infl
 Evidence · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria)
 
 Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 **Separate studies** — The studies distinguish an early wave of responding cells from persistence of a measurable response. A node sample and a circulating memory B-cell assay also interrogate different populations.
 
@@ -6652,6 +6706,8 @@ In a randomized withdrawal trial, inflammatory flares were less frequent on cont
 
 Read the comparisons · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activity) · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code) · [Infection adverse events](EVIDENCE.md#caps-followup)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 **A test and a clinical case give different estimates**
 
 In the same ulcerative colitis cohort, the adjusted hazard ratio was 1.40 for any positive C. difficile test and 0.95 for symptomatic infection. Both intervals were wide and included one. The change illustrates sensitivity to the definition. It offers no clear evidence of a difference in either direction.
@@ -6681,6 +6737,8 @@ Read the comparisons · [Positive C. difficile tests split by symptoms](EVIDENCE
 The LEAP and GAP trials provide both immune measurements and adverse-event counts. The allergy endpoints relied on planned evaluations. A listed respiratory event can reflect a report without a diagnostic test, and several reports can concern one child.
 
 Read the comparisons · [Peanut allergy at age five, initially skin-test negative](EVIDENCE.md#leap-negative) · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Grass pollen antibodies and skin-test responses during and after treatment](EVIDENCE.md#gap-markers) · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 **A fraction and a functional effect**
 
@@ -6742,6 +6800,8 @@ Evidence · [Early histologic remission under two scoring rules](EVIDENCE.md#var
 
 Evidence · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse) · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · VARSITY
 
 **Shared trial** — Choosing a stricter response can change both who qualifies and who enters the denominator. The steroid-free comparison was imprecise and its interval includes no difference.
@@ -6791,6 +6851,8 @@ Evidence · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stard
 **PATHOGEN** — Investigators recorded nasopharyngitis in 29 people in each STARDUST group, with 48 vs 39 events. Reporting began before strategy assignment. There is no breakdown by endoscopic outcome.
 
 Evidence · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT03107793
 
@@ -6996,6 +7058,8 @@ Evidence · [Recurrence of inflammatory disease activity](EVIDENCE.md#caps-activ
 
 Evidence · [Suspected infection during the randomized period](EVIDENCE.md#caps-suspected) · [Any coded infectious adverse event during withdrawal](EVIDENCE.md#caps-infection-code) · [Infection adverse events](EVIDENCE.md#caps-followup) · [Reported serious infections during registry follow-up](EVIDENCE.md#caps-registry-serious)
 
+> The clinical arm here consists of safety reports. Detection and reporting can vary across sources.
+
 Shared study labels · BETA-CONFIDENT · PMID-19494217
 
 **Shared trial** — Counting flares and suspected infections separately preserves an important clinical distinction. The randomized comparison begins after a complete initial response.
@@ -7075,6 +7139,8 @@ Evidence · [Peanut-specific IgG4 over time](EVIDENCE.md#leap-serum) · [Peanut 
 
 Evidence · [Children with an upper respiratory tract infection report](EVIDENCE.md#leap-uri) · [Children with a lower respiratory tract infection report](EVIDENCE.md#leap-lri) · [Children with a gastroenteritis report](EVIDENCE.md#leap-ge)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · NCT00329784
 
 **Shared trial** — The trial measured peanut allergy with a planned evaluation. It collected illnesses through adverse-event reporting. A durable difference in reactivity to peanut does not imply a general change in resistance to infection.
@@ -7100,7 +7166,7 @@ Evidence · [Participants tolerating the prespecified challenge threshold withou
 
 Evidence · [Upper respiratory tract infection as a nonserious adverse event](EVIDENCE.md#palisade-uri) · [Gastroenteritis as a nonserious adverse event](EVIDENCE.md#palisade-ge)
 
-> The scope of a published correction remains unverified for PMID 31522849.
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began. The scope of a published correction remains unverified for PMID 31522849.
 
 Shared study labels · NCT02635776
 
@@ -7126,6 +7192,8 @@ Evidence · [Time-averaged nasal symptom score at year three](EVIDENCE.md#grass-
 **PATHOGEN** — In the pediatric GAP trial, the register lists nasopharyngitis and upper respiratory infection under separate terms. The direction of the group difference depended on the term. The reports span treatment and follow-up.
 
 Evidence · [Nonserious nasopharyngitis reports](EVIDENCE.md#gap-nose) · [Nonserious upper respiratory tract infection reports](EVIDENCE.md#gap-uri)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT01061203
 
@@ -7283,6 +7351,8 @@ Evidence · [Activated follicular helper, naive and regulatory CD4 T cells](EVID
 
 Evidence · [Participants with an infection during the trial](EVIDENCE.md#newdiabetes-infection)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · NCT00505375
 
 **Shared trial** — Cell phenotype, progression, organ function and recall respond on different scales. The trial after diagnosis connects these at the trial level, without showing that a cell change explained a clinical result.
@@ -7330,6 +7400,8 @@ Evidence · [Swollen and tender joint counts during add-on therapy](EVIDENCE.md#
 **PATHOGEN** — Both arms of the add-on trial reported 0.8% serious infection. The larger safety trial reported 2.1% versus 0.4%. In extended follow-up the rate varied with baseline corticosteroid use.
 
 Evidence · [Infections during added anakinra or placebo](EVIDENCE.md#ana-infections) · [Serious infections during added anakinra or placebo](EVIDENCE.md#ana-severe) · [Serious infection during the blinded safety comparison](EVIDENCE.md#ana-safety) · [Serious infection events per year of exposure](EVIDENCE.md#ana-rate) · [Serious infection rates by baseline corticosteroid use](EVIDENCE.md#ana-background)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · COHEN-ANAKINRA
 
@@ -7556,6 +7628,8 @@ Evidence · [Functional C1 inhibitor, C4 and swelling scores](EVIDENCE.md#hae-pr
 
 Evidence · [Participants with reported upper respiratory tract infection and nasopharyngitis](EVIDENCE.md#hae-respiratory) · [Participants with nasopharyngitis](EVIDENCE.md#hae-rhinitis)
 
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
+
 Shared study labels · NCT01912456 · NCT02247739
 
 **Shared trial** — The biochemical and clinical observations explain why an episode of swelling should have its own outcome definition. Registry event tables permit separate inspection of respiratory complaints.
@@ -7633,11 +7707,15 @@ Forty transplant recipients entered one COVID-19 cohort. Eight died and six surv
 
 Read the comparisons · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors) · [Blood T-cell response in convalescence on a defined antigen panel](EVIDENCE.md#renal-recall) · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 **An improving average can hide decline**
 
 After tuberculosis treatment in Blantyre, mean forced vital capacity improved over three years. Among 246 people with paired results, 52 nevertheless lost more than 100 mL of vital capacity. Following a group average and following changes in the same individuals answer complementary questions.
 
 Read the comparisons · [Mean forced vital capacity z score](EVIDENCE.md#blantyre-average) · [Paired decline in expiratory volume or vital capacity of more than 100 mL](EVIDENCE.md#blantyre-individual)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 **Control of burden and tolerance of illness**
 
@@ -7645,17 +7723,23 @@ In a Ugandan malaria cohort, older age was associated both with lower measured p
 
 Read the comparisons · [Relative blood parasite density at positive visits](EVIDENCE.md#uganda-density) · [Measured temperature conditional on concurrent parasite density](EVIDENCE.md#uganda-temperature) · [Fever given detected infection](EVIDENCE.md#uganda-illness)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 **Which wound healed?**
 
 Of 299 people with an infected diabetic foot ulcer, 136 had recorded healing and 52 had an amputation on the same foot. Twelve people belonged to both groups because the operation involved a different wound. The proportion with documented healing was 45.5%. Accounting for competing events gave a twelve-month estimate of 44.5%.
 
 Read the comparisons · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-healing) · [Amputation on the index foot](EVIDENCE.md#ulcer-amputation) · [Cumulative incidence of healing with competing events](EVIDENCE.md#ulcer-competing) · [Reappearance of the index ulcer after healing](EVIDENCE.md#ulcer-recurrence)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 **Which tissue property recovered?**
 
 Healthy skin approached visual closure in days, regained its water barrier over weeks and still showed mechanical changes at two months. During severe sepsis even a change in wound permeability and the blood flow measured at that wound could point in different directions.
 
 Read the comparisons · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 **Changing the time horizon**
 
@@ -7711,6 +7795,8 @@ Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu
 
 Supporting context · [Water loss at an intact site](EVIDENCE.md#oulu-intact) · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 Shared study labels · OULU-SKIN
 
 **Shared cohort** — Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.
@@ -7735,6 +7821,8 @@ Evidence · [Change in skin perfusion after a vasodilator test by later survival
 **PATHOGEN** — The investigators observed eight deaths by day 14 among 37 participants. The site comparison by survival used only the 26 people with shock. The Oulu wound study had a separate 30-day outcome.
 
 Evidence · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 Worked comparison · [Skin blood flow depends on the site and task](SYNTHESIS.md#f12)
 
@@ -7766,6 +7854,8 @@ Evidence · [Blood T-cell response in convalescence on a defined antigen panel](
 Evidence · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival) · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function) · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms) · [Median creatinine before and after infection](EVIDENCE.md#graft-mild) · [Acute kidney injury among hospitalized survivors](EVIDENCE.md#graft-acute) · [Serum creatinine over the hospital and follow-up period](EVIDENCE.md#graft-course) · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors)
 
 Supporting context · [Serum reactivity in the same convalescent sample](EVIDENCE.md#renal-binding)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 Shared study labels · PMID-34805494
 
@@ -7844,6 +7934,8 @@ Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) �
 
 Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 Shared study labels · OULU-SKIN
 
 **Shared cohort** — In one study, total cells rose even as the neutrophil percentage fell. More cells expressed both CD14 and CD163 later in the response. Neither a percentage nor a surface marker establishes faster removal of dying cells.
@@ -7896,6 +7988,8 @@ Evidence · [Change in incremental shuttle walk distance](EVIDENCE.md#uganda-wal
 
 Evidence · [Participants reporting one or more respiratory symptoms](EVIDENCE.md#blantyre-symptoms) · [Bronchiectasis in at least one lobe at treatment completion](EVIDENCE.md#blantyre-imaging) · [Mean forced vital capacity z score](EVIDENCE.md#blantyre-average) · [Paired decline in expiratory volume or vital capacity of more than 100 mL](EVIDENCE.md#blantyre-individual)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 **Separate studies** — A clinical cohort makes persistent impairment visible. A trial in a different population tests whether a particular aspect of function can improve. Neither walking distance nor symptoms substitute for spirometry.
 
 **Limits** — The two Malawi reports follow the same cohort. Availability of paired high-quality measurements limits the group that can be assessed for individual change.
@@ -7921,6 +8015,8 @@ Evidence · [Participants reporting that they felt fully recovered](EVIDENCE.md#
 
 Supporting context · [Circulating proteins associated with recovery profiles](EVIDENCE.md#phosp-proteins)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 **Separate studies** — A continuous health score can improve while a person still reports incomplete recovery. A contemporaneous blood marker adds another description of health at a visit.
 
 **Limits** — The trial did not assign participants by the cohort’s protein profiles or test whether changes in those markers explained benefit. The studies have different enrollment criteria and follow-up clocks.
@@ -7943,6 +8039,8 @@ Evidence · [Between-group differences in circulating chemokines](EVIDENCE.md#me
 **PATHOGEN** — Metcovid found no clear overall mortality difference. Absolute lung volume was higher in a subset of treated survivors, with no clear difference in percent predicted. RECOVERY found a mortality benefit overall that varied by initial respiratory support. PHOSP assessed quality of life among survivors.
 
 Evidence · [All-cause mortality](EVIDENCE.md#metcovid-survival) · [Forced vital capacity in liters and as a percentage of predicted volume](EVIDENCE.md#metcovid-volume) · [All-cause mortality](EVIDENCE.md#recovery-mortality) · [All-cause mortality by initial level of respiratory support](EVIDENCE.md#recovery-support) · [EQ-5D-5L utility index, higher values indicating better health](EVIDENCE.md#phosp-steroids)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 Shared study labels · NCT04343729
 
@@ -7994,7 +8092,7 @@ Evidence · [Change in circulating IL-10](EVIDENCE.md#sepsis-exercise) · [Physi
 
 Evidence · [Prevalence of moderate or severe cognitive impairment among survivors](EVIDENCE.md#sepsis-cognitive) · [Estimated new limitations in daily activities beyond the earlier trajectory](EVIDENCE.md#sepsis-adl) · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
 
-> HOST relies on abstracts alone for this question.
+> HOST relies on abstracts alone for this question. Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 **Separate studies** — A benefit relative to a control group need not mean return to a person’s pre-illness level. Baseline, assessment method and survival determine which changes can be observed.
 
@@ -8019,6 +8117,8 @@ Evidence · [Change in the SF-36 mental component score](EVIDENCE.md#smooth-prim
 
 Evidence · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
 
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
 **Separate studies** — A broad measure can conceal change in a narrower symptom domain. The later questionnaire and the primary comparison answer different questions.
 
 **Limits** — Long-term follow-up is incomplete, and the symptom contrast is secondary. Two publications on SMOOTH represent one randomized comparison.
@@ -8042,7 +8142,7 @@ Evidence · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid
 
 Evidence · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors)
 
-> HOST relies on abstracts alone for this question.
+> HOST relies on abstracts alone for this question. Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 Shared study labels · SWISS-MENINGITIS
 
@@ -8068,6 +8168,8 @@ Evidence · [Endoscopic nasal polyp score on an eight-point scale](EVIDENCE.md#w
 **PATHOGEN** — The trial recorded nasopharyngitis and upper respiratory tract infections during longer follow-up. Those categories can include symptoms resembling the underlying condition.
 
 Evidence · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory)
+
+> The clinical arm here consists of trial adverse events. Check who reported them and when monitoring began.
 
 Shared study labels · NCT04851964
 
@@ -8218,6 +8320,8 @@ Evidence · [Median proportional reduction in serum creatinine](EVIDENCE.md#falc
 **PATHOGEN** — Both malaria trials tracked acute kidney injury. In a larger sepsis trial the interval for days alive without organ support included benefit and harm.
 
 Evidence · [Progression to kidney injury defined by a further rise in creatinine during admission](EVIDENCE.md#falciparum-aki) · [Acute kidney injury developing after enrollment](EVIDENCE.md#knowlesi-aki) · [Days alive without mechanical ventilation, vasopressors or kidney replacement](EVIDENCE.md#aster-support)
+
+> Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
 
 Shared study labels · NCT01641289 · NCT03056391
 
