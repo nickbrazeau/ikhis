@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 114 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 115 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -32,7 +32,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Prevention and community follow-up
 
-[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
+[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
 
 ## Course during or after illness
 
@@ -2067,6 +2067,31 @@ Dictionary · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md
 Questions · [Two measures of recall in leukemia](ATLAS.md#rzv-cll)
 
 - RZV-CLL · [Clinically suspected shingles after vaccination](EVIDENCE.md#rzv-cll-history)
+
+<a id="kilifi"></a>
+### Two vaccine sites and one continuing cohort
+
+The first comparison included 894 children in Kenya and Tanzania. Only the Kenyan site, 447 children in total, continued into the four- and seven-year analyses.
+
+**Comparison** — Compare the first episode with recurrent illness within the same analysis population. The later surveys of antibody levels use a smaller selection from the same Kenyan children.
+
+**Limits** — The two registrations distinguish original and extended follow-up. They are not independent trials. A neighborhood subgroup in the fifth year was exploratory. The larger phase 3 trial has a different registration.
+
+Dictionary · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Rabies vaccination as an immune probe](DICTIONARY.md#pt.rabies-vaccine) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer) · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+- NCT00380393 · [Time to first malaria episode at two sites](EVIDENCE.md#kilifi-early-clinical)
+- NCT00380393 · [First episode from initial vaccination](EVIDENCE.md#kilifi-early-all)
+- NCT00380393 · [Post-series titer and clinical malaria in vaccine recipients](EVIDENCE.md#kilifi-early-link)
+- NCT00872963 · [Modeled antibody level and clinical malaria](EVIDENCE.md#kilifi-four-link)
+- NCT00872963 · [Time to first clinical malaria in the extension](EVIDENCE.md#kilifi-four-first)
+- NCT00872963 · [Efficacy against all clinical episodes over four years](EVIDENCE.md#kilifi-four-repeat)
+- NCT00872963 · [Parasites detected without symptoms](EVIDENCE.md#kilifi-four-screen)
+- NCT00872963 · [First qualifying malaria episode over seven years](EVIDENCE.md#kilifi-seven-first)
+- NCT00872963 · [Repeated episodes during extended follow-up](EVIDENCE.md#kilifi-seven-all)
+- NCT00872963 · [Clinical episodes early and late in follow-up](EVIDENCE.md#kilifi-years)
+- NCT00872963 · [Year-five clinical malaria within an exposure subgroup](EVIDENCE.md#kilifi-fifth)
 
 <a id="maternal"></a>
 ### Vaccination in pregnancy and early life

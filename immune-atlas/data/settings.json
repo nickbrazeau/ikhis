@@ -2131,6 +2131,33 @@
     "limit": "There was no virologic confirmation or unvaccinated comparison. The case cannot determine a protective threshold."
   },
   {
+    "id": "kilifi",
+    "name": "Two vaccine sites and one continuing cohort",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "kilifi-early-clinical",
+      "kilifi-early-all",
+      "kilifi-early-link",
+      "kilifi-four-link",
+      "kilifi-four-first",
+      "kilifi-four-repeat",
+      "kilifi-four-screen",
+      "kilifi-seven-first",
+      "kilifi-seven-all",
+      "kilifi-years",
+      "kilifi-fifth"
+    ],
+    "terms": [
+      "pt.rtss",
+      "pt.rabies-vaccine",
+      "og.plasmodium",
+      "ev.clinical-malaria"
+    ],
+    "who": "The first comparison included 894 children in Kenya and Tanzania. Only the Kenyan site, 447 children in total, continued into the four- and seven-year analyses.",
+    "comparison": "Compare the first episode with recurrent illness within the same analysis population. The later surveys of antibody levels use a smaller selection from the same Kenyan children.",
+    "limit": "The two registrations distinguish original and extended follow-up. They are not independent trials. A neighborhood subgroup in the fifth year was exploratory. The larger phase 3 trial has a different registration."
+  },
+  {
     "id": "maternal",
     "name": "Vaccination in pregnancy and early life",
     "group": "Prevention and community follow-up",

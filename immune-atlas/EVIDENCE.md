@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-748 HOST · 639 PATHOGEN · 114 CONTEXT
+754 HOST · 650 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -15714,6 +15714,144 @@ Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-recovery)
 
+<a id="kilifi-early"></a>
+### kilifi-early · Antibody levels after the primary series
+
+**Geometric means were 539.6 vs 0.3 EU/mL at the first assessment, then 71.9 vs 0.3 EU/mL at the survey.** First 95% CIs 500.7–581.6 vs 0.3–0.3. Later 66–79 vs 0.2–0.3 EU/mL.
+
+- Randomized masked vaccine comparison at two sites · Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · Blood
+- Index · Childhood immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 402 vs 407 in the protocol cohort. The narrative does not give exact numbers by blood draw.
+- Window — One month after the third vaccination and at a survey 4.5–10.5 months later in follow-up
+- Limits — The assay detection limit was 0.5 EU/mL. Values below that limit reflect the analysis convention, without resolving very low concentrations.
+
+[Bejon 2008](SOURCES.md#19064627) · NCT00380393 · [PMID 19064627](https://pubmed.ncbi.nlm.nih.gov/19064627/)
+
+Article and tables · Figure 3 and Results on anticircumsporozoite antibodies
+
+> Catalog note · This two-site comparison includes Kenya and Tanzania. Kilifi, Kenya contributed the 447 children in the later extension reports. The trial at issue here preceded the larger phase 3 study.
+
+Follow-up · [Early antibody level in a two-site trial](FOLLOWUP.md#kilifi-early)
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-early)
+
+<a id="kilifi-four-bind"></a>
+### kilifi-four-bind · Later circulating antibody titer
+
+**Geometric mean titers were 17.2 vs 2.1 assay units/mL.** P = .001. No group intervals in the results paragraph.
+
+- Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Blood
+- Index · Childhood immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 223 vs 224 assigned in Kilifi, 320 completed four years. The number sampled at this visit can differ.
+- Window — 38 months after the final vaccination
+- Limits — These samples came from the Kenyan extension. The initial combined two-site results therefore cannot supply the starting value for a paired decline.
+
+[Olotu 2013](SOURCES.md#23514288) · NCT00872963 · [PMID 23514288](https://pubmed.ncbi.nlm.nih.gov/23514288/)
+
+Article and tables · Results, antibody titers and protection, Figure 3A
+
+> Catalog note · This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children.
+
+Follow-up · [Intermittent blood samples in the Kenyan extension](FOLLOWUP.md#kilifi-model)
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-four-bind)
+
+<a id="kilifi-igg"></a>
+### kilifi-igg · IgG binding to circumsporozoite protein
+
+**Binding peaked about a month after the series, fell rapidly at first and then more slowly. The vaccine group remained above controls through follow-up.** Figure 2 gives median curves with 95% intervals. No slope is used because the coefficient and interval in Table 1 disagree.
+
+- Retrospective sample selection within the seven-year vaccine extension · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Stored plasma
+- Index · Childhood immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 75 per group selected. Figure 2 shows 75 vs 74.
+- Window — Baseline to month 93
+- Limits — Selection required stored samples across ten time points. The selected participants need not represent all who contributed clinical surveillance.
+
+[Mugo 2021](SOURCES.md#34856981) · NCT00872963 · [PMID 34856981](https://pubmed.ncbi.nlm.nih.gov/34856981/)
+
+Article results and figures · Sample selection and Figure 2A, observed IgG trajectory
+
+> Catalog note · The methods describe selection of 75 per group from the 447-child cohort. Figure 2 labels 75 and 74. The two groups of children are reused across visits. Table 1 places two time coefficients outside their stated intervals and lists years where the text uses months. Those slopes are omitted.
+
+Follow-up · [Antibody series and cumulative malaria in Kenya](FOLLOWUP.md#kilifi-selection)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-igg)
+
+<a id="kilifi-igm"></a>
+### kilifi-igm · IgM binding in the same longitudinal specimens
+
+**The early IgM difference narrowed as levels rose in the control group. The authors describe similar levels by month 21.** Median curves with 95% intervals in Figure 2. No formal equivalence test.
+
+- Retrospective sample selection within the seven-year vaccine extension · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Stored plasma
+- Index · Childhood immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 75 per group selected. Figure 2 shows 75 vs 74.
+- Window — Baseline to month 93, including the month 21 comparison
+- Limits — IgM and IgG trajectories differ in these same children. A similar IgM level does not establish comparable clinical immunity.
+
+[Mugo 2021](SOURCES.md#34856981) · NCT00872963 · [PMID 34856981](https://pubmed.ncbi.nlm.nih.gov/34856981/)
+
+Article results and figures · Results for Figure 2B, IgM trajectory
+
+> Catalog note · The methods describe selection of 75 per group from the 447-child cohort. Figure 2 labels 75 and 74. The two groups of children are reused across visits. Table 1 places two time coefficients outside their stated intervals and lists years where the text uses months. Those slopes are omitted.
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-igm)
+
+<a id="kilifi-subclass"></a>
+### kilifi-subclass · IgG subclasses over time
+
+**IgG1, IgG3 and IgG2 were prominent early. IgG2 predominated later.** Descriptive comparison of median curves. No numerical contrast interval extracted.
+
+- Retrospective sample selection within the seven-year vaccine extension · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Stored plasma
+- Index · Childhood immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Early vs later time points among RTS,S recipients
+- Denominator — 50 children in the vaccine group for the subclass curves
+- Window — Month 3 through the later surveys
+- Limits — Relative prominence can change while total IgG falls. The assay did not determine which subclass accounted for any clinical difference.
+
+[Mugo 2021](SOURCES.md#34856981) · NCT00872963 · [PMID 34856981](https://pubmed.ncbi.nlm.nih.gov/34856981/)
+
+Article results and figures · Methods, Sample selection, and Figure 3
+
+> Catalog note · The methods describe selection of 75 per group from the 447-child cohort. Figure 2 labels 75 and 74. The two groups of children are reused across visits. Table 1 places two time coefficients outside their stated intervals and lists years where the text uses months. Those slopes are omitted.
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-subclass)
+
+<a id="kilifi-control"></a>
+### kilifi-control · Tetanus antibody as a comparison
+
+**The authors found no significant difference between groups in the tetanus IgG pattern except at month 3.** The main results text gives no contrast interval for the exception.
+
+- Retrospective sample selection within the seven-year vaccine extension · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Stored plasma
+- Index · Childhood immunization · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 50 selected children per group
+- Window — Same longitudinal collection through month 93
+- Limits — An unrelated antigen helps assess whether the patterns extend beyond the study antigen. It is not a control for later malaria exposure or for missing samples.
+
+[Mugo 2021](SOURCES.md#34856981) · NCT00872963 · [PMID 34856981](https://pubmed.ncbi.nlm.nih.gov/34856981/)
+
+Article results and figures · Methods, control antigen and sample selection, and Results referring to Additional file 2
+
+> Catalog note · The methods describe selection of 75 per group from the 447-child cohort. Figure 2 labels 75 and 74. The two groups of children are reused across visits. Table 1 places two time coefficients outside their stated intervals and lists years where the text uses months. Those slopes are omitted.
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-control)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -30533,6 +30671,276 @@ Clinical setting · [Recovery, iron status and later illness in Kampala](SETTING
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-severity)
+
+<a id="kilifi-early-clinical"></a>
+### kilifi-early-clinical · Time to first malaria episode at two sites
+
+**Adjusted efficacy against a first or only qualifying episode was 53%.** 95% CI 28–69%, P &lt; .001.
+
+- Randomized masked vaccine comparison at two sites · Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · Active and passive clinical follow-up
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 32/402 vs 66/407 participants in the protocol analysis
+- Window — Mean eight months beginning two weeks after final vaccination
+- Limits — The primary analysis begins after the series. Cases required fever with P. falciparum density above 2,500/µL. The alternative analysis started earlier and included more children.
+
+[Bejon 2008](SOURCES.md#19064627) · NCT00380393 · [PMID 19064627](https://pubmed.ncbi.nlm.nih.gov/19064627/)
+
+Article and tables · Figure 2A, Results on first or only episodes, and Table 2
+
+> Catalog note · This two-site comparison includes Kenya and Tanzania. Kilifi, Kenya contributed the 447 children in the later extension reports. The trial at issue here preceded the larger phase 3 study.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-early-clinical)
+
+<a id="kilifi-early-all"></a>
+### kilifi-early-all · First episode from initial vaccination
+
+**42/447 (9%) vs 78/447 (17%) had a first qualifying episode. Unadjusted efficacy was 49%.** 95% CI 26–65%, P &lt; .001.
+
+- Randomized masked vaccine comparison at two sites · Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · Clinical follow-up at both sites
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 447 assigned per group
+- Window — Mean 10.5 months from the first vaccination
+- Limits — This is a secondary intention-to-treat comparison. The 447 participants per group across two sites should not be confused with the 447 total in the Kenyan extension.
+
+[Bejon 2008](SOURCES.md#19064627) · NCT00380393 · [PMID 19064627](https://pubmed.ncbi.nlm.nih.gov/19064627/)
+
+Article and tables · Results, intention-to-treat comparison and Figure 2B
+
+> Catalog note · This two-site comparison includes Kenya and Tanzania. Kilifi, Kenya contributed the 447 children in the later extension reports. The trial at issue here preceded the larger phase 3 study.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-early-all)
+
+<a id="kilifi-early-link"></a>
+### kilifi-early-link · Post-series titer and clinical malaria in vaccine recipients
+
+**The authors estimated a 9% increase in efficacy per tenfold higher titer.** 95% CI −25% to 34%, P = .58.
+
+- Randomized masked vaccine comparison at two sites · Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · Blood paired to clinical surveillance
+- Index · Childhood immunization · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Marker association
+- Comparison — Tenfold higher measured antibody titer among recipients
+- Denominator — 402 RTS,S recipients in the protocol cohort. Exact number with usable paired data not specified in this result.
+- Window — Titer one month after third vaccination, during the initial clinical follow-up
+- Limits — Randomization did not assign the titer. Protocol surveillance began two weeks after the series, before the blood draw. The marker paragraph does not specify a new start for event counting.
+
+[Bejon 2008](SOURCES.md#19064627) · NCT00380393 · [PMID 19064627](https://pubmed.ncbi.nlm.nih.gov/19064627/)
+
+Article and tables · Methods, adjusted titer analysis, and Results after Figure 3
+
+> Catalog note · This two-site comparison includes Kenya and Tanzania. Kilifi, Kenya contributed the 447 children in the later extension reports. The trial at issue here preceded the larger phase 3 study.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Follow-up · [Early antibody level in a two-site trial](FOLLOWUP.md#kilifi-early)
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-early-link)
+
+<a id="kilifi-four-link"></a>
+### kilifi-four-link · Modeled antibody level and clinical malaria
+
+**The authors described a nonlinear association between the estimated antibody level and protection from clinical malaria.** The figure presents a fitted relationship. No single constant contrast is given in the text.
+
+- Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Periodic blood draws with clinical follow-up
+- Index · Childhood immunization · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Marker association
+- Comparison — Clinical malaria over differing modeled antibody levels
+- Denominator — 447 randomized in Kenya. No separate sample count for the fitted relationship in the results paragraph.
+- Window — Weekly estimates interpolated from intermittent specimens over four years
+- Limits — The weekly titers were imputed. Measurements contributing to an interpolation can fall after the week it describes. No prospective cutoff follows.
+
+[Olotu 2013](SOURCES.md#23514288) · NCT00872963 · [PMID 23514288](https://pubmed.ncbi.nlm.nih.gov/23514288/)
+
+Article and tables · Methods on weekly imputation and Results, Figure 3B
+
+> Catalog note · This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Follow-up · [Intermittent blood samples in the Kenyan extension](FOLLOWUP.md#kilifi-model)
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-four-link)
+
+<a id="kilifi-four-first"></a>
+### kilifi-four-first · Time to first clinical malaria in the extension
+
+**118 vs 138 children had a first or only qualifying episode over 501.9 vs 404.9 person-years at risk. Estimated efficacy was 29.9%.** 95% CI 10.3–45.3%, P = .005.
+
+- Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 223 vs 224 assigned in Kilifi, 320 completed four years
+- Window — Four years of follow-up
+- Limits — The unadjusted intention-to-treat model ends observation at the first qualifying episode or censoring. Cases required fever with P. falciparum density above 2,500/µL.
+
+[Olotu 2013](SOURCES.md#23514288) · NCT00872963 · [PMID 23514288](https://pubmed.ncbi.nlm.nih.gov/23514288/)
+
+Article and tables · Table 2, first or only episode in the intention-to-treat cohort
+
+> Catalog note · This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-four-first)
+
+<a id="kilifi-four-repeat"></a>
+### kilifi-four-repeat · Efficacy against all clinical episodes over four years
+
+**551 vs 618 episodes. Estimated efficacy was 16.8% by the Andersen–Gill model and 18.6% by negative binomial regression.** 95% CIs −8.6 to 36.3% and −7.2 to 38.3%, respectively.
+
+- Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 223 vs 224 assigned in Kilifi, 320 completed four years
+- Window — Four years including repeat events
+- Limits — Two analyses of the same events. Follow-up after a first episode contributes here. The seven-year cumulative estimate also includes these years.
+
+[Olotu 2013](SOURCES.md#23514288) · NCT00872963 · [PMID 23514288](https://pubmed.ncbi.nlm.nih.gov/23514288/)
+
+Article and tables · Table 2 and Results, all episodes in the intention-to-treat cohort
+
+> Catalog note · This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-four-repeat)
+
+<a id="kilifi-four-screen"></a>
+### kilifi-four-screen · Parasites detected without symptoms
+
+**Prevalence was 9% vs 24% at 12 months, 4% vs 7% at 25 months, 9% vs 20% at 38 months and 7% vs 5% at 49 months.** Reported P values .005, .21, .008 and .47. Several visits were compared.
+
+- Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Blood during scheduled surveys
+- Index · Childhood immunization · Clinical follow-up · Detection or carriage · Surveillance · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 223 vs 224 assigned in Kilifi, 320 completed four years. Survey-specific denominators absent from the main paragraph.
+- Window — Surveys at 12, 25, 38 and 49 months
+- Limits — Point prevalence at a scheduled visit differs from the number of illness episodes over an interval. These surveys do not count every new infection.
+
+[Olotu 2013](SOURCES.md#23514288) · NCT00872963 · [PMID 23514288](https://pubmed.ncbi.nlm.nih.gov/23514288/)
+
+Article and tables · Results, Cross-Sectional Survey Analysis, text citing Supplemental Table S3
+
+> Catalog note · This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-four-screen)
+
+<a id="kilifi-seven-first"></a>
+### kilifi-seven-first · First qualifying malaria episode over seven years
+
+**150 vs 157 children had a first qualifying episode over 668.0 vs 501.6 person-years at risk. Estimated efficacy was 27.0%.** 95% CI 8.5–41.8%, P = .006.
+
+- Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 223 vs 224 assigned in Kenya. Of 447, 312 completed all extensions.
+- Window — Up to seven years
+- Limits — Time at risk for the first episode ends at that episode or censoring. The control group lost more participants during follow-up. Cases required fever with P. falciparum density above 2,500/µL.
+
+[Olotu 2016](SOURCES.md#27355532) · NCT00872963 · [PMID 27355532](https://pubmed.ncbi.nlm.nih.gov/27355532/)
+
+Article and tables · Table 1, intention-to-treat, first episode by Cox regression
+
+> Catalog note · Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-seven-first)
+
+<a id="kilifi-seven-all"></a>
+### kilifi-seven-all · Repeated episodes during extended follow-up
+
+**1,002 vs 992 episodes over 1,372.8 vs 1,282.5 person-years. Estimated efficacy was 4.4%.** 95% CI −17.0 to 21.9%, P = .66.
+
+- Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 223 vs 224 assigned in Kenya. Of 447, 312 completed all extensions.
+- Window — Up to seven years
+- Limits — The negative binomial model accounts for observed person-time. Event totals alone obscure the different observation times in the two groups.
+
+[Olotu 2016](SOURCES.md#27355532) · NCT00872963 · [PMID 27355532](https://pubmed.ncbi.nlm.nih.gov/27355532/)
+
+Article and tables · Table 1, intention-to-treat, multiple episodes by negative binomial regression
+
+> Catalog note · Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Follow-up · [Antibody series and cumulative malaria in Kenya](FOLLOWUP.md#kilifi-selection)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-seven-all)
+
+<a id="kilifi-years"></a>
+### kilifi-years · Clinical episodes early and late in follow-up
+
+**Estimated efficacy against episodes was 35.9% in year 1 and 3.6% in year 7.** 95% CIs 8.1 to 55.3% and −29.5 to 28.2%, respectively. Interaction between assignment and time, P = .006 in the adjusted negative binomial model.
+
+- Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control
+- Denominator — 223 vs 224 assigned in Kenya. Of 447, 312 completed all extensions.
+- Window — Year 1 and year 7, analyzed separately
+- Limits — An annual estimate differs from a cumulative estimate. Retention and background exposure can change as children age.
+
+[Olotu 2016](SOURCES.md#27355532) · NCT00872963 · [PMID 27355532](https://pubmed.ncbi.nlm.nih.gov/27355532/)
+
+Article and tables · Results, Waning in Vaccine Efficacy, and Figure 2, intention-to-treat cohort
+
+> Catalog note · Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-years)
+
+<a id="kilifi-fifth"></a>
+### kilifi-fifth · Year-five clinical malaria within an exposure subgroup
+
+**Estimated efficacy was −43.5% in this subgroup, meaning a higher modeled rate in the vaccinated group that year.** 95% CI −100.3 to −2.8%, nominal P = .03. The corresponding estimate across all children that year was −27.6%, 95% CI −74.8 to 6.8%.
+
+- Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance and an estimated neighborhood exposure index
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Comparison — RTS,S vs rabies vaccine control within a subgroup defined by above-average estimated exposure
+- Denominator — 447 originally randomized in Kenya. The estimate concerns only the higher exposure subgroup contributing in year five.
+- Window — Fifth year after the original series
+- Limits — This exposure analysis was not prespecified. Attrition, changes in exposure and multiple time points weaken any claim about rebound. The result concerns this initial series and setting.
+
+[Olotu 2016](SOURCES.md#27355532) · NCT00872963 · [PMID 27355532](https://pubmed.ncbi.nlm.nih.gov/27355532/)
+
+Article and tables · Abstract, exposure index in Methods, Table 2 and discussion of exploratory subgroups
+
+> Catalog note · Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory.
+
+Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
+
+[Measurement index and dictionary terms](MEASURES.md#kilifi-fifth)
 
 ## CONTEXT
 

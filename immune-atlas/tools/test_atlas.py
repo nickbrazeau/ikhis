@@ -162,7 +162,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 66)
+        self.assertEqual(len(pairs), 69)
         self.assertEqual(tuple(self.data["edition"]["earlier"]), build.FOLLOWUP)
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
@@ -334,13 +334,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (269, 1501, 776, 1077))
+                         (271, 1518, 780, 1079))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 748, "PATHOGEN": 639, "CONTEXT": 114})
+                         {"HOST": 754, "PATHOGEN": 650, "CONTEXT": 114})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 245)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 354)
-        self.assertEqual(len(self.data["registrations"]), 246)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 309)
+        self.assertEqual(len(self.data["registrations"]), 248)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 313)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

@@ -893,6 +893,19 @@
     "notice": "PubMed records a correction to the middle initial of an author in 2009 (N Engl J Med 360, p. 648)."
   },
   {
+    "title": "Efficacy of RTS,S/AS01E vaccine against malaria in children 5 to 17 months of age.",
+    "author": "Bejon",
+    "year": "2008",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa0807381",
+    "pmc": "PMC2655100",
+    "id": "19064627",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19064627/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2655100/",
+    "catalog_note": "This two-site comparison includes Kenya and Tanzania. Kilifi, Kenya contributed the 447 children in the later extension reports. The trial at issue here preceded the larger phase 3 study."
+  },
+  {
     "title": "Complement fraction 3 binding on erythrocytes as additional mechanism of disease in paroxysmal nocturnal hemoglobinuria patients treated by eculizumab.",
     "author": "Risitano",
     "year": "2009",
@@ -2005,6 +2018,19 @@
     "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/1469-0691.12193"
   },
   {
+    "title": "Four-year efficacy of RTS,S/AS01E and its interaction with malaria exposure.",
+    "author": "Olotu",
+    "year": "2013",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1207564",
+    "pmc": "PMC5156295",
+    "id": "23514288",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23514288/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5156295/",
+    "catalog_note": "This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children."
+  },
+  {
     "title": "Kinetics of the innate immune response after trauma: implications for the development of late onset sepsis.",
     "author": "Hietbrink",
     "year": "2013",
@@ -3070,6 +3096,19 @@
     "id": "27311748",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27311748/",
     "access": "Abstract"
+  },
+  {
+    "title": "Seven-Year Efficacy of RTS,S/AS01 Malaria Vaccine among Young African Children.",
+    "author": "Olotu",
+    "year": "2016",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1515257",
+    "pmc": "PMC4962898",
+    "id": "27355532",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27355532/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4962898/",
+    "catalog_note": "Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory."
   },
   {
     "title": "Delaying Iron Therapy until 28 Days after Antimalarial Treatment Is Associated with Greater Iron Incorporation and Equivalent Hematologic Recovery after 56 Days in Children: A Randomized Controlled Trial.",
@@ -5695,6 +5734,19 @@
     "id": "34805494",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34805494/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Seven-year kinetics of RTS, S/AS01-induced anti-CSP antibodies in young Kenyan children.",
+    "author": "Mugo",
+    "year": "2021",
+    "journal": "Malar J",
+    "doi": "10.1186/s12936-021-03961-2",
+    "pmc": "PMC8641151",
+    "id": "34856981",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34856981/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8641151/",
+    "catalog_note": "The methods describe selection of 75 per group from the 447-child cohort. Figure 2 labels 75 and 74. The two groups of children are reused across visits. Table 1 places two time coefficients outside their stated intervals and lists years where the text uses months. Those slopes are omitted."
   },
   {
     "title": "Cytomegalovirus specific polyfunctional T-cell responses expressing CD107a predict control of CMV infection after liver transplantation.",

@@ -1500,3 +1500,20 @@ iron-recovery	Assigned treatment or comparison	Multiple readouts	Blood or serum	
 iron-visits	-	-	Clinical follow-up	Health care use	Clinical assessment	No organism assigned	Therapy or care strategy	Randomized groups
 iron-fever	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
 iron-severity	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-early	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+kilifi-early-clinical	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-early-all	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-early-link	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Marker association
+kilifi-four-bind	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+kilifi-four-link	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Marker association
+kilifi-four-first	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-four-repeat	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-four-screen	-	-	Clinical follow-up	Detection or carriage	Surveillance	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-seven-first	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-seven-all	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-years	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-fifth	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-igg	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+kilifi-igm	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+kilifi-subclass	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+kilifi-control	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-

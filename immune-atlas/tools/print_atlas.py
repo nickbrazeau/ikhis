@@ -1377,8 +1377,27 @@ class Book:
                "When a group was never tested, its outcome remains unknown. No observed events and "
                "an unreported event count have different meanings. This edition does not pool estimates "
                "or grade individual risk.", SANS, 10.35, after=13)
-        p.para("Reports withheld pending reconciliation", SERIF, 15.6, after=6)
+        p.para("How much of each report was read?", SERIF, 15.6, after=6)
+        p.para("These labels describe the material used for extraction. They do not grade study quality. "
+               "A report can supply several results with different reading depths. Check the source "
+               "line on the observation before citing a number.", SANS, 10.35, after=8)
+        for label, count in Counter(s["access"] for s in self.S.values()).most_common():
+            p.pair(f"{count:,}", label, col=49, size=9.9, after=3.6)
+        p.rule(pad=9)
+        p.para("Withheld reports contribute no observations. Notes in the source register identify "
+               "other corrections, ambiguities and overlapping analyses. Consult the source and "
+               "any subsequent notice before reuse.", SANS, 10.1, SUB)
+        self.store(p)
+
+        def heading(page):
+            page.mark("withheld", "Withheld reports", 1)
+            page.heading("Review decisions", "Reports awaiting reconciliation",
+                         "Each entry links to a primary report, a notice and the related question. "
+                         "The final paragraph gives the check needed before inclusion.")
+
+        items = []
         for v in self.data["review"]:
+            p = Panel()
             p.rule()
             p.para(v["title"], BOLD, 10.3, link=v["url"], after=5)
             p.para(v["reason"], SANS, 9.9, after=4)
@@ -1387,11 +1406,10 @@ class Book:
                       ("Published notice", v["notice_url"], ORANGE),
                       (self.question_codes[v["entry"]] + "   " + self.Q[v["entry"]]["name"],
                        "q." + v["entry"], GREEN)))
-        p.rule(pad=10)
-        p.para("Withheld reports contribute no observation to the totals. Source notes in the register "
-               "identify other corrections, ambiguities and overlapping analyses. Consult the source "
-               "and any subsequent notice before reuse.", SANS, 9.65, SUB)
-        self.store(p)
+            items.append((v["id"], p))
+        if items:
+            self.pack("Scope and credits", items, heading,
+                      lambda a, b: "Reports awaiting reconciliation")
         self.populations()
         p = Page("Scope and credits", "Edition " + self.info["version"])
         p.mark("credits", "References and citation", 1)

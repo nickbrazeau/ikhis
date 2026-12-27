@@ -7953,5 +7953,27 @@
       "Attrition",
       "Follow-up denominator"
     ]
+  },
+  {
+    "id": "read.anti-csp",
+    "label": "Antibodies to malaria circumsporozoite protein",
+    "definition": "An assay of antibodies binding a specified malaria antigen in studies of vaccination and natural exposure.",
+    "apart": "IgG and IgM can show different patterns. A binding result does not give the number of subsequent clinical episodes.",
+    "type": "host measurement",
+    "aliases": [
+      "Anti-CSP",
+      "Anticircumsporozoite antibody"
+    ]
+  },
+  {
+    "id": "design.time-subgroup",
+    "label": "Exploratory subgroup at one follow-up time",
+    "definition": "A comparison within part of the study population, at a particular visit or period, chosen outside a prespecified analysis.",
+    "apart": "A single contrast among many can appear unusual by chance. Its direction need not describe the whole study.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Post hoc subgroup",
+      "Exploratory time window"
+    ]
   }
 ]

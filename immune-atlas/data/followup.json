@@ -925,5 +925,47 @@
     "sequence": "The pooled analysis divided participants by infections beginning in the interval around each measurement. The annual event table covers broader follow-up.",
     "finding": "Median subset counts were similar with and without an infection during the sampling interval.",
     "limit": "A blood draw can follow onset within a window. The treatment groups also differed in their treatment and prophylaxis histories."
+  },
+  {
+    "id": "kilifi-early",
+    "name": "Early antibody level in a two-site trial",
+    "questions": [
+      "kilifi-titer"
+    ],
+    "measurement": "kilifi-early",
+    "clinical": "kilifi-early-link",
+    "association": "kilifi-early-link",
+    "timing": "Uncertain order",
+    "sequence": "The protocol outcome clock started two weeks after the series. The blood draw occurred a month after the series.",
+    "finding": "The study tested whether clinical outcomes differed with the response level among recipients. The interval around the association was wide.",
+    "limit": "The reported marker comparison does not state that earlier cases were excluded from a new period of observation. Random assignment concerned the vaccine."
+  },
+  {
+    "id": "kilifi-model",
+    "name": "Intermittent blood samples in the Kenyan extension",
+    "questions": [
+      "kilifi-titer"
+    ],
+    "measurement": "kilifi-four-bind",
+    "clinical": "kilifi-four-link",
+    "association": "kilifi-four-link",
+    "timing": "Uncertain order",
+    "sequence": "The investigators modeled weekly titers using intermittent samples across four years. The 38-month measurement summarizes a single survey.",
+    "finding": "The authors described a nonlinear relationship between modeled titers and clinical malaria.",
+    "limit": "The fitted trajectory can use future measurements. A weekly estimate assigned by the model need not be a blood test available before illness."
+  },
+  {
+    "id": "kilifi-selection",
+    "name": "Antibody series and cumulative malaria in Kenya",
+    "questions": [
+      "kilifi-years"
+    ],
+    "measurement": "kilifi-igg",
+    "clinical": "kilifi-seven-all",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Stored plasma covered a selection from the same 447 participants followed for clinical events.",
+    "finding": "Persistent differences between groups in IgG coexisted with an imprecise difference in recurrent episodes.",
+    "limit": "These reports did not link the individual IgG curve in the sampled subset to the episode count for that child."
   }
 ]

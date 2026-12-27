@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 66 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 69 comparisons trace who was measured and who contributed an event. In 39, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -34,17 +34,17 @@ The reported clinical episode began before the linked immune assessment. The lat
 
 [Immune tests after suspected shingles](#rzv-cll-time)
 
-## Uncertain order · 12
+## Uncertain order · 14
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model)
 
-## Group results only · 14
+## Group results only · 15
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -1101,3 +1101,51 @@ Questions · [A randomized comparison among treated patients](ATLAS.md#improve-b
 - PATHOGEN · [Any infection by trial year](EVIDENCE.md#care-years)
 
 Questions · [Populations that return at different times](ATLAS.md#care-recovery)
+
+<a id="kilifi-early"></a>
+### Early antibody level in a two-site trial
+
+**Uncertain order** · NCT00380393
+
+**Who and when** — The protocol outcome clock started two weeks after the series. The blood draw occurred a month after the series.
+
+**Finding** — The study tested whether clinical outcomes differed with the response level among recipients. The interval around the association was wide.
+
+**Limits** — The reported marker comparison does not state that earlier cases were excluded from a new period of observation. Random assignment concerned the vaccine.
+
+- HOST · [Antibody levels after the primary series](EVIDENCE.md#kilifi-early)
+- PATHOGEN · [Post-series titer and clinical malaria in vaccine recipients](EVIDENCE.md#kilifi-early-link) · Association reported here
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+<a id="kilifi-model"></a>
+### Intermittent blood samples in the Kenyan extension
+
+**Uncertain order** · NCT00872963
+
+**Who and when** — The investigators modeled weekly titers using intermittent samples across four years. The 38-month measurement summarizes a single survey.
+
+**Finding** — The authors described a nonlinear relationship between modeled titers and clinical malaria.
+
+**Limits** — The fitted trajectory can use future measurements. A weekly estimate assigned by the model need not be a blood test available before illness.
+
+- HOST · [Later circulating antibody titer](EVIDENCE.md#kilifi-four-bind)
+- PATHOGEN · [Modeled antibody level and clinical malaria](EVIDENCE.md#kilifi-four-link) · Association reported here
+
+Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
+
+<a id="kilifi-selection"></a>
+### Antibody series and cumulative malaria in Kenya
+
+**Group results only** · NCT00872963
+
+**Who and when** — Stored plasma covered a selection from the same 447 participants followed for clinical events.
+
+**Finding** — Persistent differences between groups in IgG coexisted with an imprecise difference in recurrent episodes.
+
+**Limits** — These reports did not link the individual IgG curve in the sampled subset to the episode count for that child.
+
+- HOST · [IgG binding to circumsporozoite protein](EVIDENCE.md#kilifi-igg)
+- PATHOGEN · [Repeated episodes during extended follow-up](EVIDENCE.md#kilifi-seven-all)
+
+Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)

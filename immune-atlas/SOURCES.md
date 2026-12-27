@@ -61,6 +61,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00715104 | [25255802](#25255802) · [NCT00715104](#nct00715104) · [27216195](#27216195) |
 | NCT00744263 | [29017280](#29017280) · [25785969](#25785969) |
 | NCT00866619 | [28878775](#28878775) · [25913272](#25913272) |
+| NCT00872963 | [23514288](#23514288) · [27355532](#27355532) · [34856981](#34856981) |
 | NCT00920218 | [25237196](#25237196) · [NCT00920218](#nct00920218) |
 | NCT00967785 | [21890643](#21890643) · [24523241](#24523241) |
 | NCT00973154 | [34031890](#34031890) · [25608756](#25608756) · [38082273](#38082273) |
@@ -690,6 +691,21 @@ ClinicalTrials.gov · [NCT04193189](https://clinicaltrials.gov/study/NCT04193189
 - Participant groups · Adults (registry baseline)
 - Reported setting · Multi-country
 - Registered studies · [NCT04193189](#reg-nct04193189)
+
+<a id="19064627"></a>
+### Bejon 2008 · 19064627
+
+**Efficacy of RTS,S/AS01E vaccine against malaria in children 5 to 17 months of age.**
+
+N Engl J Med · [PMID 19064627](https://pubmed.ncbi.nlm.nih.gov/19064627/) · [DOI](https://doi.org/10.1056/nejmoa0807381) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2655100/) · Article and tables
+
+> Catalog note · This two-site comparison includes Kenya and Tanzania. Kilifi, Kenya contributed the 447 children in the later extension reports. The trial at issue here preceded the larger phase 3 study.
+
+- Study · NCT00380393 · [Antibody levels after the primary series](EVIDENCE.md#kilifi-early) · [Time to first malaria episode at two sites](EVIDENCE.md#kilifi-early-clinical) · [First episode from initial vaccination](EVIDENCE.md#kilifi-early-all) · [Post-series titer and clinical malaria in vaccine recipients](EVIDENCE.md#kilifi-early-link)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Infant
+- Registered studies · [NCT00380393](#reg-nct00380393)
 
 <a id="22092594"></a>
 ### Belderbos 2012 · 22092594
@@ -6051,6 +6067,21 @@ J Clin Invest · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [
 - Study · PMID-29911996 · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Follicular helper T-cell frequency after vaccination](EVIDENCE.md#hiv-node-change)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="34856981"></a>
+### Mugo 2021 · 34856981
+
+**Seven-year kinetics of RTS, S/AS01-induced anti-CSP antibodies in young Kenyan children.**
+
+Malar J · [PMID 34856981](https://pubmed.ncbi.nlm.nih.gov/34856981/) · [DOI](https://doi.org/10.1186/s12936-021-03961-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8641151/) · Article results and figures
+
+> Catalog note · The methods describe selection of 75 per group from the 447-child cohort. Figure 2 labels 75 and 74. The two groups of children are reused across visits. Table 1 places two time coefficients outside their stated intervals and lists years where the text uses months. Those slopes are omitted.
+
+- Study · NCT00872963 · [IgG binding to circumsporozoite protein](EVIDENCE.md#kilifi-igg) · [IgM binding in the same longitudinal specimens](EVIDENCE.md#kilifi-igm) · [IgG subclasses over time](EVIDENCE.md#kilifi-subclass) · [Tetanus antibody as a comparison](EVIDENCE.md#kilifi-control)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Kenya
+- PubMed age headings · Infant
+- Registered studies · [NCT00380393](#reg-nct00380393) · [NCT00872963](#reg-nct00872963)
+
 <a id="41493192"></a>
 ### Mullol 2026 · 41493192
 
@@ -6336,6 +6367,36 @@ Br J Dermatol · [PMID 34687214](https://pubmed.ncbi.nlm.nih.gov/34687214/) · [
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT03025542](#reg-nct03025542)
+
+<a id="23514288"></a>
+### Olotu 2013 · 23514288
+
+**Four-year efficacy of RTS,S/AS01E and its interaction with malaria exposure.**
+
+N Engl J Med · [PMID 23514288](https://pubmed.ncbi.nlm.nih.gov/23514288/) · [DOI](https://doi.org/10.1056/nejmoa1207564) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5156295/) · Article and tables
+
+> Catalog note · This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children.
+
+- Study · NCT00872963 · [Later circulating antibody titer](EVIDENCE.md#kilifi-four-bind) · [Modeled antibody level and clinical malaria](EVIDENCE.md#kilifi-four-link) · [Time to first clinical malaria in the extension](EVIDENCE.md#kilifi-four-first) · [Efficacy against all clinical episodes over four years](EVIDENCE.md#kilifi-four-repeat) · [Parasites detected without symptoms](EVIDENCE.md#kilifi-four-screen)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Kenya
+- PubMed age headings · Child · Infant
+- Registered studies · [NCT00380393](#reg-nct00380393) · [NCT00872963](#reg-nct00872963)
+
+<a id="27355532"></a>
+### Olotu 2016 · 27355532
+
+**Seven-Year Efficacy of RTS,S/AS01 Malaria Vaccine among Young African Children.**
+
+N Engl J Med · [PMID 27355532](https://pubmed.ncbi.nlm.nih.gov/27355532/) · [DOI](https://doi.org/10.1056/nejmoa1515257) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4962898/) · Article and tables
+
+> Catalog note · Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory.
+
+- Study · NCT00872963 · [First qualifying malaria episode over seven years](EVIDENCE.md#kilifi-seven-first) · [Repeated episodes during extended follow-up](EVIDENCE.md#kilifi-seven-all) · [Clinical episodes early and late in follow-up](EVIDENCE.md#kilifi-years) · [Year-five clinical malaria within an exposure subgroup](EVIDENCE.md#kilifi-fifth)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Kenya
+- PubMed age headings · Infant
+- Registered studies · [NCT00380393](#reg-nct00380393) · [NCT00872963](#reg-nct00872963)
 
 <a id="20675197"></a>
 ### Orange 2010 · 20675197
@@ -9804,6 +9865,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [25705822](#25705822) · [29097103](#29097103) · [33592205](#33592205) · [NCT00329784](#nct00329784)
 
+<a id="reg-nct00380393"></a>
+### [NCT00380393](https://clinicaltrials.gov/study/NCT00380393) · Efficacy of RTS,S/AS01 Vaccine Against Episodes of Malaria Due to P. Falciparum Infection in Children.
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 5 Months – 17 Months
+- Registry location summary · Multi-country
+- Linked reports · [19064627](#19064627) · [23514288](#23514288) · [27355532](#27355532) · [34856981](#34856981)
+
 <a id="reg-nct00410384"></a>
 ### [NCT00410384](https://clinicaltrials.gov/study/NCT00410384) · A Study of Belimumab in Subjects With Systemic Lupus Erythematosus
 
@@ -9983,6 +10052,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 6 Weeks – 17 Months
 - Registry location summary · Multi-country
 - Linked reports · [25913272](#25913272) · [28878775](#28878775)
+
+<a id="reg-nct00872963"></a>
+### [NCT00872963](https://clinicaltrials.gov/study/NCT00872963) · An Extended Follow up of a RTS,S/AS01E Malaria Vaccine Trial
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 19 Months – 35 Months
+- Registry location summary · Kenya
+- Linked reports · [23514288](#23514288) · [27355532](#27355532) · [34856981](#34856981)
 
 <a id="reg-nct00920218"></a>
 ### [NCT00920218](https://clinicaltrials.gov/study/NCT00920218) · Safety &amp; Immunogenicity of GlaxoSmithKline Biologicals' Herpes Zoster Vaccine 1437173A
@@ -11391,3 +11468,11 @@ The journal lists a corrigendum on page 220 of volume 113. Its scope could not b
 Check the original article against the full corrigendum and identify any patients shared with the other series before adding counts.
 
 [Notice](https://doi.org/10.1016/j.clim.2004.06.010) · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+
+### [Interim antibody analysis in the Kenya and Tanzania trial](https://pubmed.ncbi.nlm.nih.gov/21237715/)
+
+The publisher links a correction on page 159 of the March 2011 issue to this interim report. The affected passages remain unverified. Its numbers are excluded. The parent and later extension reports have separate records.
+
+Compare the correction with the interim analysis, especially the time windows and denominators for antibody results.
+
+[Notice](https://doi.org/10.1016/S1473-3099(11)70041-X) · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)

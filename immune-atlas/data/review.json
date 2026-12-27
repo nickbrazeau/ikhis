@@ -20,5 +20,16 @@
     "notice_url": "https://doi.org/10.1016/j.clim.2004.06.010",
     "reason": "The journal lists a corrigendum on page 220 of volume 113. Its scope could not be verified. No result from this paper enters the family comparison.",
     "resolve": "Check the original article against the full corrigendum and identify any patients shared with the other series before adding counts."
+  },
+  {
+    "id": "kilifi-interim",
+    "source": "21237715",
+    "entry": "kilifi-titer",
+    "status": "Withheld",
+    "title": "Interim antibody analysis in the Kenya and Tanzania trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21237715/",
+    "notice_url": "https://doi.org/10.1016/S1473-3099(11)70041-X",
+    "reason": "The publisher links a correction on page 159 of the March 2011 issue to this interim report. The affected passages remain unverified. Its numbers are excluded. The parent and later extension reports have separate records.",
+    "resolve": "Compare the correction with the interim analysis, especially the time windows and denominators for antibody results."
   }
 ]

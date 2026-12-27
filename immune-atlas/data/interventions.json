@@ -1143,9 +1143,11 @@
   {
     "id": "pt.rabies-vaccine",
     "group": "Other vaccines",
-    "note": "Four relatives from two families with CD19 deficiency contributed responses to a repeat antigen probe. The study used an external control range.",
+    "note": "A rabies vaccine tested recall in relatives with CD19 deficiency. It served as the assigned comparator in a malaria trial. That trial followed malaria outcomes and cannot estimate protection against rabies.",
     "host": "cd19-recall",
-    "host_role": "Measurement probe"
+    "host_role": "Measurement probe",
+    "clinical": "kilifi-early-all",
+    "clinical_role": "Direct comparison"
   },
   {
     "id": "pt.recombinant-zoster-vaccine",

@@ -6734,6 +6734,77 @@
       "malaria-memory-cohort",
       "effector-memory",
       "inflammation-followup",
+      "disease-tolerance",
+      "kilifi-titer",
+      "kilifi-years"
+    ]
+  },
+  {
+    "id": "kilifi-titer",
+    "family": "F10",
+    "name": "A vaccine comparison and an antibody comparison",
+    "question": "Is the difference between vaccines also visible between people with higher and lower antibody levels?",
+    "link": "Shared trial",
+    "observations": [
+      "kilifi-early",
+      "kilifi-early-clinical",
+      "kilifi-early-all",
+      "kilifi-early-link",
+      "kilifi-four-bind",
+      "kilifi-four-link"
+    ],
+    "terms": [
+      "fn.persist",
+      "pt.rtss",
+      "pt.rabies-vaccine",
+      "read.anti-csp",
+      "design.first-event"
+    ],
+    "host": "The malaria vaccine produced a much larger antibody response than the control at the two trial sites. Binding fell over time. In the Kenyan extension the groups still differed at 38 months.",
+    "clinical": "Children assigned to the malaria vaccine had fewer first episodes early on. Among recipients, the early titer comparison was imprecise. A later analysis modeled changing titers and described a nonlinear association.",
+    "reading": "One analysis compares randomized vaccines. Another compares people who responded differently to the same vaccine. The third estimates antibody levels between blood draws. They answer distinct questions.",
+    "boundary": "Surveillance started before the early titer measurement. Interpolation adds assumptions to the longer analysis. Neither result establishes a threshold of protection or an antibody-mediated effect.",
+    "related": [
+      "kilifi-years",
+      "malaria-memory-trial",
+      "malaria-memory-cohort"
+    ]
+  },
+  {
+    "id": "kilifi-years",
+    "family": "F10",
+    "name": "First episodes and cumulative burden",
+    "question": "Do persistent antibody differences imply fewer total episodes through seven years?",
+    "link": "Shared trial",
+    "observations": [
+      "kilifi-igg",
+      "kilifi-igm",
+      "kilifi-subclass",
+      "kilifi-control",
+      "kilifi-four-first",
+      "kilifi-four-repeat",
+      "kilifi-four-screen",
+      "kilifi-seven-first",
+      "kilifi-seven-all",
+      "kilifi-years",
+      "kilifi-fifth"
+    ],
+    "terms": [
+      "fn.persist",
+      "read.anti-csp",
+      "pt.rtss",
+      "ev.clinical-malaria",
+      "ev.asymptomatic-parasitaemia",
+      "ev.malaria-rebound"
+    ],
+    "host": "The selected children retained different IgG patterns, while IgM levels converged. The tetanus comparison largely lacked the same separation.",
+    "clinical": "At four and seven years the time to a first episode still favored the malaria vaccine. Comparisons including later episodes were less clear. A year-five excess came from an exploratory exposure analysis.",
+    "reading": "Delaying a first event and reducing the total burden over childhood are different outcomes. Clinical surveillance covered more people than the series of stored blood samples.",
+    "boundary": "The follow-up periods overlap. Exposure, selection and attrition complicate the late comparisons. A possible rebound in one subgroup cannot be assumed for the full cohort or other schedules.",
+    "related": [
+      "kilifi-titer",
+      "malaria-memory-trial",
+      "malaria-memory-cohort",
       "disease-tolerance"
     ]
   },
@@ -6764,7 +6835,8 @@
       "malaria-memory-trial",
       "post-measles",
       "inflammation-followup",
-      "disease-tolerance"
+      "disease-tolerance",
+      "kilifi-years"
     ]
   },
   {

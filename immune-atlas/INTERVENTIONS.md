@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 150 interventions. 128 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 150 interventions. 129 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -1712,13 +1712,15 @@ The investigators measured breadth of antibody recognition across childhood visi
 <a id="tx-pt.rabies-vaccine"></a>
 ### Rabies vaccination as an immune probe
 
-Four relatives from two families with CD19 deficiency contributed responses to a repeat antigen probe. The study used an external control range.
+A rabies vaccine tested recall in relatives with CD19 deficiency. It served as the assigned comparator in a malaria trial. That trial followed malaria outcomes and cannot estimate protection against rabies.
 
 - **HOST** · Measurement probe · [Specific IgG after repeat vaccination](EVIDENCE.md#cd19-recall) · CD19-TWO-FAMILIES
   - Four people from two families with CD19 deficiency, one child and three adults · Secondary IgG response relative to the published control band
-- **PATHOGEN** · No directly indexed observation in this edition.
+- **PATHOGEN** · Direct comparison · [First episode from initial vaccination](EVIDENCE.md#kilifi-early-all) · NCT00380393
+  - Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · RTS,S vs rabies vaccine control
+- Population · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
-[All indexed observations](DICTIONARY.md#pt.rabies-vaccine) · 2 HOST · 0 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.rabies-vaccine) · 7 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-pt.recombinant-zoster-vaccine"></a>
 ### Recombinant zoster vaccine (adjuvanted gE subunit)
@@ -1744,7 +1746,7 @@ Cellular measurements came from a subset. The trial counted recurrent episodes i
   - Children aged 5–17 months at enrollment in the African phase 3 trial · Primary series with booster and primary series without booster, each versus the control group
 - Population · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
-[All indexed observations](DICTIONARY.md#pt.rtss) · 1 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.rtss) · 7 HOST · 13 PATHOGEN · 0 context
 
 <a id="tx-pt.tick-borne-encephalitis-vaccine"></a>
 ### Tick-borne encephalitis vaccine
