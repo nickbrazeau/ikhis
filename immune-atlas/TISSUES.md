@@ -155,7 +155,7 @@ Macrophages from four tissues had more CD16 staining than macrophages derived fr
 |---|---|---|---|
 | CONTEXT · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites) | Splenic red pulp, bone marrow, liver, lung and monocyte-derived macrophages · Tissue macrophages versus macrophages derived from circulating monocytes | Receptor series with 83 red pulp, 14 marrow, five liver and five lung preparations. Blood-derived groups ranged from nine to 39 by marker and group. | [Bruggeman 2019](SOURCES.md#31613876) |
 | CONTEXT · [Hepatic IgG receptor staining outside macrophages](EVIDENCE.md#liver-signal) | Liver sections · Kupffer cells and neighboring cells in sections | Sections from two liver donors | [Bruggeman 2019](SOURCES.md#31613876) |
-| HOST · [Initial half-time of circulating model immune complexes](EVIDENCE.md#complex-blood) | Blood and abdominal organs · Lupus vs healthy comparison group | 10 vs 12 participants | [Davies 1992](SOURCES.md#1430231) |
+| HOST · [Initial half-time of circulating model immune complexes](EVIDENCE.md#complex-blood) | Blood and abdominal organs · Lupus vs healthy comparison group | 10 adults with lupus and 12 adult controls. Two patients also had repeat studies. | [Davies 1992](SOURCES.md#1430231) |
 | HOST · [Liver signal retained relative to the peak](EVIDENCE.md#complex-liver) | Liver · Active lupus vs healthy comparison group | 10 vs 12 participants | [Davies 2002](SOURCES.md#11953981) |
 
 An organ signal can combine several cell types. Receptor detection gives no direct rate of clearance or destruction.
@@ -216,7 +216,7 @@ In early life, memory T cells were more prominent at some mucosal sites than in 
 | Observation | Specimen and comparison | Who contributed | Report |
 |---|---|---|---|
 | CONTEXT · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) | Lungs, bowel, blood and lymphoid tissues · Frequency of memory populations by tissue in the first two years versus later ages | 15 donors aged 0–2 and nine aged 15–25 in the memory subset comparison. Other analyses use other subsets. | [Thome 2016](SOURCES.md#26657141) |
-| CONTEXT · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) | Intestine, lungs, lymphoid sites and blood · Memory T-cell representation in mucosal sites versus blood and lymphoid organs | 96 pediatric donors across all study components. Each site did not necessarily contribute 96 samples. | [Connors 2023](SOURCES.md#37421943) |
+| CONTEXT · [Anatomic distribution of T-cell memory in childhood](EVIDENCE.md#childhood-memory) | Intestine, lungs, lymphoid sites and blood · Memory T-cell representation in mucosal sites versus blood and lymphoid organs | 68 pediatric organ donors including 30 under two years. Another 28 children provided outpatient blood samples, including 12 under two. | [Connors 2023](SOURCES.md#37421943) |
 | CONTEXT · [Gamma delta T-cell frequency by childhood age and site](EVIDENCE.md#childhood-lineage) | Blood, spleen, lung, jejunum and lymph nodes · Tissue-specific patterns in the proportion of gamma delta T cells | 124 organ donors (70 children and 54 adults) and 52 additional blood samples. Tissue availability varied by participant. | [Gray 2024](SOURCES.md#38848342) |
 
 The three reports draw from related donation programs. None of these general tissue maps identifies a response to a particular vaccine.

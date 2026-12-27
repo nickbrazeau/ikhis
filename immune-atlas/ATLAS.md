@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 448 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 448 source records, 159 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -1145,7 +1145,7 @@ Related questions · [Responses to oral and injected antigens](#gut-vaccines) ·
 
 **HOST** — Paired node samples locate a vaccine response. Imaging describes the network where cells might meet. A separate experiment measured how regulatory cells affected antibody secretion.
 
-Evidence · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#node-yield) · [Germinal center B-cell yield in the two nodes](EVIDENCE.md#node-b-yield) · [Follicular helper T-cell numbers after vaccination](EVIDENCE.md#hiv-node-change) · [IgG secretion by B cells receiving helper T-cell support](EVIDENCE.md#tfr-igg)
+Evidence · [Follicular helper cells recovered in needle biopsies](EVIDENCE.md#node-yield) · [Germinal center B-cell yield in the two nodes](EVIDENCE.md#node-b-yield) · [Follicular helper T-cell frequency after vaccination](EVIDENCE.md#hiv-node-change) · [IgG secretion by B cells receiving helper T-cell support](EVIDENCE.md#tfr-igg)
 
 **PATHOGEN** — Some participants had HIV. These particular studies contributed immune measurements and no follow-up of new infections for this question.
 
@@ -1349,7 +1349,7 @@ Evidence · [T-cell proliferation in response to tetanus toxoid presented by epi
 
 **PATHOGEN** — The tumor studies address human antigen recognition. This set has no paired infection outcome.
 
-Supporting context · [T cells recognizing tumor-related antigen in two sites](EVIDENCE.md#melanoma-pair)
+Supporting context · [Receptor overlap and antigen recognition in paired tissue](EVIDENCE.md#melanoma-pair)
 
 **HOST only** — A response to an externally supplied protein and a response measured after vaccination provide different evidence for processing. Matching receptors in a node and a lesion locate the responding cells.
 
@@ -1541,7 +1541,7 @@ Read the comparisons · [Shared clones between node B cells and early circulatin
 
 Many sequences that contracted after vaccination had expanded earlier. The reverse comparison recovered a smaller share of expanding sequences. Later sampling showed that individual clones favored different memory states. The denominator changes when counting responding sequences instead of the cells carrying them.
 
-Read the comparisons · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Early responding clones also found in the memory sample](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state)
+Read the comparisons · [Receptor sequences increasing in frequency after vaccination](EVIDENCE.md#tcr-expansion) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state)
 
 **What a surgical comparison reveals**
 
@@ -1559,7 +1559,7 @@ Read the comparisons · [Vaccinated recipients meeting the study definition of r
 
 A receptor sequence can identify relatives of an early responding cell in a later sample. In the prospective influenza cohort, an earlier CD8 response was associated with less illness among infected adults. This second finding concerns a phenotype measured before illness. It does not identify the ancestry of the cells or explain which clones persisted.
 
-Read the comparisons · [Early responding clones also found in the memory sample](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state) · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells) · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
+Read the comparisons · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state) · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells) · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness)
 
 **Open question** — Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?
 
@@ -1672,7 +1672,7 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Tracki
 
 **HOST** — Vaccine studies followed early responding CD8 clones into later blood samples, identified favored cell states within clones and measured contraction using relative abundance. A separate prospective study measured a pre-existing CD8 response before influenza illness.
 
-Evidence · [Early responding clones also found in the memory sample](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells)
+Evidence · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share) · [Cell states within tracked T-cell clones](EVIDENCE.md#tcell-state) · [Overlap of the sets expanding and contracting](EVIDENCE.md#tcr-contraction) · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells)
 
 **PATHOGEN** — In the influenza study, the earlier response was associated with symptom scores among infected adults. The studies tracking clones after vaccination did not measure clinical protection for those clones.
 
@@ -2270,9 +2270,9 @@ Related questions · [Delivery and target loss](#granule-release) · [Class II f
 
 **Do an increase in reactive cells, a lower need for medication and durable recovery coincide?**
 
-**HOST** — A prospective study in severe refractory illness measured circulating antigen-specific cells after cellular therapy. Frequency rose during the period of observed clinical improvement.
+**HOST** — After cellular therapy for refractory infection, 10 of the 17 clinical responders in the CMV cohort also showed a rise in circulating CMV-specific T cells.
 
-Evidence · [Circulating antigen-specific T cells following transfer](EVIDENCE.md#transfer-frequency)
+Evidence · [CMV-specific cellular responses after transfer](EVIDENCE.md#transfer-frequency)
 
 **PATHOGEN** — A separate transplant cohort reported less need for concurrent medication with little change in reactivation. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.
 
@@ -2403,7 +2403,7 @@ Read the comparisons · [Serum response to at least one influenza vaccine strain
 
 After cell therapy, circulating B cells became undetectable early, while IgM and IgA changed over different timescales. A separate study found antibody-secreting plasma cells in people with B-cell aplasia. The findings help explain why existing antibody and the capacity for a new response need separate assessments.
 
-Read the comparisons · [Time to undetectable B cells](EVIDENCE.md#cart-b-loss) · [Loss of detectable IgM and IgA](EVIDENCE.md#cart-isotypes) · [Persistence of marrow plasma cells and pre-existing antibodies](EVIDENCE.md#cart-residual)
+Read the comparisons · [Time to undetectable B cells](EVIDENCE.md#cart-b-loss) · [Loss of detectable IgM and IgA](EVIDENCE.md#cart-isotypes) · [Persistence of marrow plasma cell markers during B-cell aplasia](EVIDENCE.md#cart-residual)
 
 **Transfer and clinical benefit have different denominators**
 
@@ -2549,7 +2549,7 @@ Related questions · [Passive antibody in infancy](#infant-antibody) · [Antibod
 
 **HOST** — Serum inhibition titers in infants declined after birth in Mali. A pooled analysis including South Africa distinguished an increase in infant titer from efficiency of transfer. Nepal provided a separate timing comparison.
 
-Evidence · [Infant hemagglutination-inhibition antibody to the studied influenza A antigen](EVIDENCE.md#mali-titer) · [Cord-to-maternal titer ratio by gestational timing group](EVIDENCE.md#nepal-cord) · [Maternal response and newborn antibody titer](EVIDENCE.md#sa-titers) · [Antibody levels in infants and efficiency of transfer](EVIDENCE.md#pooled-flu-pair) · [Antibody-dependent uptake and complement deposition at one month](EVIDENCE.md#sa-fc-activity)
+Evidence · [Infant hemagglutination-inhibition antibody to the studied influenza A antigen](EVIDENCE.md#mali-titer) · [Cord-to-maternal titer ratio by gestational timing group](EVIDENCE.md#nepal-cord) · [Maternal response and newborn antibody titer](EVIDENCE.md#sa-titers) · [Antibody levels in infants and efficiency of transfer](EVIDENCE.md#pooled-flu-pair) · [Antibody-dependent uptake and complement deposition by subsequent illness](EVIDENCE.md#sa-fc-activity)
 
 **PATHOGEN** — Laboratory-confirmed illness and a broader symptom definition yielded different estimates in Mali. South African trials distinguished maternal from infant illness. The Nepal timing estimates were imprecise.
 
@@ -2611,7 +2611,7 @@ Shared study labels · NCT00226499 · VARICELLA-1991
 
 **Shared trial** — The marrow samples identify antibody-secreting cells at one moment. Serum concentrations reflect production and loss over time. A clinical history can include events before a late blood draw.
 
-**Limits** — The trials link antibody measurements and illness within study populations. Neither marrow study linked each cell measurement to later clinical events. Persistent detection cannot establish the lifespan of an individual cell.
+**Limits** — The trials link antibody measurements and illness within study populations. The marrow studies did not link each cell measurement to later clinical events. Persistent detection cannot establish the lifespan of an individual cell.
 
 Dictionary · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Bone marrow](DICTIONARY.md#site.marrow) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Childhood varicella vaccination](DICTIONARY.md#pt.varicella) · [Varicella](DICTIONARY.md#event.varicella) · [Surrogate endpoint](DICTIONARY.md#design.surrogate)
 
@@ -2626,7 +2626,7 @@ Related questions · [Tracking T-cell clones](#tracking-clones) · [Persistence 
 
 **HOST** — B cells disappeared rapidly from blood in the pediatric cohort. Detectable IgA often persisted longer than IgM. A separate study directly observed plasma cells in marrow during B-cell aplasia.
 
-Evidence · [Time to undetectable B cells](EVIDENCE.md#cart-b-loss) · [Loss of detectable IgM and IgA](EVIDENCE.md#cart-isotypes) · [Detectable IgA in saliva](EVIDENCE.md#cart-saliva) · [Persistence of marrow plasma cells and pre-existing antibodies](EVIDENCE.md#cart-residual)
+Evidence · [Time to undetectable B cells](EVIDENCE.md#cart-b-loss) · [Loss of detectable IgM and IgA](EVIDENCE.md#cart-isotypes) · [Detectable IgA in saliva](EVIDENCE.md#cart-saliva) · [Persistence of marrow plasma cell markers during B-cell aplasia](EVIDENCE.md#cart-residual)
 
 **PATHOGEN** — Early infections included catheter-associated events. Two participants required hospitalization for infections during later follow-up.
 
@@ -2649,7 +2649,7 @@ Related questions · [Early remission and later follow-up](#target-remission) ·
 
 **What did a pretrial vaccine test add to a replacement trial in acquired antibody deficiency?**
 
-**HOST** — Specific IgG production was assessed in a subset before replacement.
+**HOST** — A subset underwent specific IgG testing before the replacement trial. A second report measured responses to three vaccine antigens in a group selected for clinical stability.
 
 Evidence · [Pneumococcal antibody response and subsequent clinical subgroup](EVIDENCE.md#myeloma-challenge) · [Specific antibody response in the immunized subgroup](EVIDENCE.md#myeloma-cohort-response)
 
@@ -2661,7 +2661,7 @@ Shared study labels · UK-MYELOMA-COHORT · UK-MYELOMA-IVIG
 
 **Shared trial** — The randomized comparison addresses supplied antibody. The pretrial test addresses endogenous production and generates a separate question about variation in benefit.
 
-**Limits** — A subgroup observation without an interaction estimate cannot establish who benefits. The trial population had stable disease in an older treatment era. The cohort and trial may share participants.
+**Limits** — The trial supplies no interaction estimate establishing who benefits. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events in those records. The two populations may overlap.
 
 Dictionary · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
 
@@ -3090,7 +3090,7 @@ Related questions · [Memory after malaria immunization](#malaria-memory-trial) 
 
 Evidence · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall)
 
-**PATHOGEN** — The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. An analysis at illness onset linked cellular responses to morbidity. Later antibody levels were higher after more severe illness.
+**PATHOGEN** — The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. Among placebo recipients with zoster, stronger first-week cellular responses accompanied less severe illness. At week three, higher antibody levels accompanied greater severity.
 
 Evidence · [Confirmed herpes zoster in the efficacy analysis](EVIDENCE.md#sps-zoster) · [Postherpetic neuralgia in the trial efficacy analysis](EVIDENCE.md#sps-neuralgia)
 
@@ -3817,7 +3817,7 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin perme
 
 Evidence · [Blood T-cell response in convalescence on a defined antigen panel](EVIDENCE.md#renal-recall)
 
-**PATHOGEN** — Among 40 transplant recipients in the assay study, eight died and six surviving recipients were outside the tested group. A separate registry distinguished survival from return to prior function. Other reports described persistent symptoms or graft function.
+**PATHOGEN** — Of 40 transplant recipients in the assay study, eight died and six survivors were outside the tested group. In a separate registry, 751 of 912 recipients survived three months. Only 450 contributed to the functional and mental assessment set.
 
 Evidence · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival) · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function) · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms) · [Median creatinine before and after infection](EVIDENCE.md#graft-mild) · [Acute kidney injury among hospitalized survivors](EVIDENCE.md#graft-acute) · [Serum creatinine over the hospital and follow-up period](EVIDENCE.md#graft-course) · [Deaths among diagnosed patients before post-illness testing](EVIDENCE.md#renal-survivors)
 
@@ -3842,7 +3842,7 @@ Related questions · [Wound repair](#wound-repair) · [Early inflammatory signal
 
 **HOST** — Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.
 
-Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation and mediator changes](EVIDENCE.md#skin-time-course) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
+Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
 
 **PATHOGEN** — These sterile challenges did not follow infections. The related question on infected wounds gives a clinical comparison in a different population without a paired clearance assay.
 
@@ -4159,9 +4159,9 @@ Related questions · [Independence after sepsis](#sepsis-recovery) · [Recovery 
 
 Evidence · [Antigen-responsive CD4 memory subsets](EVIDENCE.md#rtss-tcells)
 
-**PATHOGEN** — In Uganda, age tracked both density at positive visits and temperature at a given density. In Mali, age patterns for detected infection and clinical malaria differed. The vaccination trial counted illness episodes.
+**PATHOGEN** — In Uganda, age tracked both density at positive visits and temperature at a given density. In Mali, age differences were clearer for clinical malaria and microscopy than for first PCR detection. The vaccination trial counted illnesses.
 
-Evidence · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical) · [Relative blood parasite density at positive visits](EVIDENCE.md#uganda-density) · [Measured temperature conditional on concurrent parasite density](EVIDENCE.md#uganda-temperature) · [Fever given detected infection](EVIDENCE.md#uganda-illness) · [Time to detected blood-stage falciparum infection](EVIDENCE.md#mali-detection) · [Time to clinical malaria under active follow-up and self-referral](EVIDENCE.md#mali-illness)
+Evidence · [Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria](EVIDENCE.md#rtss-clinical) · [Relative blood parasite density at positive visits](EVIDENCE.md#uganda-density) · [Measured temperature conditional on concurrent parasite density](EVIDENCE.md#uganda-temperature) · [Fever given detected infection](EVIDENCE.md#uganda-illness) · [Time to first blood-stage detection by PCR or microscopy](EVIDENCE.md#mali-detection) · [Time to clinical malaria under active follow-up and self-referral](EVIDENCE.md#mali-illness)
 
 Shared study labels · NCT00866619
 

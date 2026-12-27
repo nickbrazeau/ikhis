@@ -186,9 +186,11 @@ Cell · [PMID 38714197](https://pubmed.ncbi.nlm.nih.gov/38714197/) · [DOI](http
 
 **Effect of ocrelizumab on vaccine responses in patients with multiple sclerosis: The VELOCE study.**
 
-Neurology · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/) · [DOI](https://doi.org/10.1212/wnl.0000000000010380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7843152/) · Abstract
+Neurology · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/) · [DOI](https://doi.org/10.1212/wnl.0000000000010380) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7843152/) · Article results and figures
 
 - Study · NCT02545868 · [Response to tetanus toxoid vaccination](EVIDENCE.md#ms-toxoid) · [Response to at least five pneumococcal vaccine serotypes](EVIDENCE.md#ms-polysaccharide)
+- Participant groups · Adults (study description)
+- Reported setting · United States and Canada
 - PubMed age headings · Adult
 - Registered studies · [NCT02545868](#reg-nct02545868)
 
@@ -197,7 +199,7 @@ Neurology · [PMID 32727835](https://pubmed.ncbi.nlm.nih.gov/32727835/) · [DOI]
 
 **Meditation or exercise for preventing acute respiratory infection: a randomized controlled trial.**
 
-Ann Fam Med · [PMID 22778122](https://pubmed.ncbi.nlm.nih.gov/22778122/) · [DOI](https://doi.org/10.1370/afm.1376) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3392293/) · Abstract
+Ann Fam Med · [PMID 22778122](https://pubmed.ncbi.nlm.nih.gov/22778122/) · [DOI](https://doi.org/10.1370/afm.1376) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3392293/) · Article and tables
 
 - Study · NCT01057771 · [Episodes, days and global severity of acute respiratory illness](EVIDENCE.md#mepari-illness)
 - Participant groups · Adults (study description)
@@ -337,9 +339,9 @@ Transplant Direct · [PMID 34805494](https://pubmed.ncbi.nlm.nih.gov/34805494/) 
 
 **Persistence of long-lived plasma cells and humoral immunity in individuals responding to CD19-directed CAR T-cell therapy.**
 
-Blood · [PMID 27166358](https://pubmed.ncbi.nlm.nih.gov/27166358/) · [DOI](https://doi.org/10.1182/blood-2016-01-694356) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4957161/) · Abstract
+Blood · [PMID 27166358](https://pubmed.ncbi.nlm.nih.gov/27166358/) · [DOI](https://doi.org/10.1182/blood-2016-01-694356) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4957161/) · Article result excerpt
 
-- Study · PMID-27166358 · [Persistence of marrow plasma cells and pre-existing antibodies](EVIDENCE.md#cart-residual)
+- Study · PMID-27166358 · [Persistence of marrow plasma cell markers during B-cell aplasia](EVIDENCE.md#cart-residual)
 - Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Middle Aged
 
@@ -741,7 +743,7 @@ ClinicalTrials.gov · [NCT01912456](https://clinicaltrials.gov/study/NCT01912456
 
 **Site-specific development and progressive maturation of human tissue-resident memory T cells over infancy and childhood.**
 
-Immunity · [PMID 37421943](https://pubmed.ncbi.nlm.nih.gov/37421943/) · [DOI](https://doi.org/10.1016/j.immuni.2023.06.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10527943/) · Abstract
+Immunity · [PMID 37421943](https://pubmed.ncbi.nlm.nih.gov/37421943/) · [DOI](https://doi.org/10.1016/j.immuni.2023.06.008) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10527943/) · Article result excerpt
 
 > Catalog note · The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis.
 
@@ -855,7 +857,9 @@ Mult Scler J Exp Transl Clin · [PMID 28607754](https://pubmed.ncbi.nlm.nih.gov/
 
 **Comparison of iron status 28 d after provision of antimalarial treatment with iron therapy compared with antimalarial treatment alone in Ugandan children with severe malaria.**
 
-Am J Clin Nutr · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · [DOI](https://doi.org/10.3945/ajcn.115.117820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4763490/) · Abstract
+Am J Clin Nutr · [PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · [DOI](https://doi.org/10.3945/ajcn.115.117820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4763490/) · Article and tables
+
+> Catalog note · Table 3 reports adjusted geometric means for ferritin and hepcidin, although the abstract describes these values as medians. The hemoglobin contrast uses arithmetic means. Table 2 gives the group sizes for the descriptive comparison.
 
 - Study · NCT01093989 · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb)
 - Participant groups · Children and adolescents (study description)
@@ -899,9 +903,10 @@ Lancet Reg Health Eur · [PMID 34950923](https://pubmed.ncbi.nlm.nih.gov/3495092
 
 **Immune complex processing in patients with systemic lupus erythematosus. In vivo imaging and clearance studies.**
 
-J Clin Invest · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/) · [DOI](https://doi.org/10.1172/jci116090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC443274/) · Abstract
+J Clin Invest · [PMID 1430231](https://pubmed.ncbi.nlm.nih.gov/1430231/) · [DOI](https://doi.org/10.1172/jci116090) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC443274/) · [Reviewed copy](https://content-assets.jci.org/manuscripts/116000/116090/JCI92116090.pdf) · Article results and figures
 
 - Study · PMID-1430231 · [Initial half-time of circulating model immune complexes](EVIDENCE.md#complex-blood) · [Splenic uptake and retention of model complexes](EVIDENCE.md#complex-spleen)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged
 
 <a id="11953981"></a>
@@ -1032,9 +1037,11 @@ Cureus · [PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/) · [DOI](ht
 
 **The Spectrum of Serious Infections Among Patients Receiving Immune Checkpoint Blockade for the Treatment of Melanoma.**
 
-Clin Infect Dis · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/) · [DOI](https://doi.org/10.1093/cid/ciw539) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5106605/) · Abstract
+Clin Infect Dis · [PMID 27501841](https://pubmed.ncbi.nlm.nih.gov/27501841/) · [DOI](https://doi.org/10.1093/cid/ciw539) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5106605/) · Article and tables
 
 - Study · MELANOMA-SAFETY · [People with serious infections during checkpoint therapy](EVIDENCE.md#melanoma-infection)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Child · Child, Preschool · Middle Aged · Young Adult
 
 <a id="32726565"></a>
@@ -1063,9 +1070,11 @@ Ther Adv Neurol Disord · [PMID 39399100](https://pubmed.ncbi.nlm.nih.gov/393991
 
 **Dynamics of the cytotoxic T cell response to a model of acute viral infection.**
 
-J Virol · [PMID 25653453](https://pubmed.ncbi.nlm.nih.gov/25653453/) · [DOI](https://doi.org/10.1128/jvi.03474-14) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4442358/) · Abstract
+J Virol · [PMID 25653453](https://pubmed.ncbi.nlm.nih.gov/25653453/) · [DOI](https://doi.org/10.1128/jvi.03474-14) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4442358/) · Article and tables
 
-- Study · PMID-25653453 · [Early responding clones also found in the memory sample](EVIDENCE.md#tcell-memory-share)
+> Source note · The abstract gives a 5–6% summary. Table 3 and the results paragraph assign the same three percentages to different memory subsets. The entry therefore uses only the unambiguous count in neither subset. It makes no allocation to the separate subsets.
+
+- Study · PMID-25653453 · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share)
 
 <a id="32801317"></a>
 ### Deyà-Martínez 2021 · 32801317
@@ -1267,7 +1276,7 @@ NEJM Evid · [PMID 38804779](https://pubmed.ncbi.nlm.nih.gov/38804779/) · [DOI]
 
 **Clinical, Functional, and Mental Health Outcomes in Kidney Transplant Recipients 3 Months After a Diagnosis of COVID-19.**
 
-Transplantation · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/) · [DOI](https://doi.org/10.1097/tp.0000000000004075) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9038249/) · Abstract
+Transplantation · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/) · [DOI](https://doi.org/10.1097/tp.0000000000004075) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9038249/) · [Reviewed copy](https://pure.rug.nl/ws/portalfiles/portal/209057668/Clinical_Functional_and_Mental_Health_Outcomes.95047.pdf) · Article and tables
 
 - Study · PMID-35320154 · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival) · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function)
 - Participant groups · Adults (study description)
@@ -1279,7 +1288,7 @@ Transplantation · [PMID 35320154](https://pubmed.ncbi.nlm.nih.gov/35320154/) ·
 
 **Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.**
 
-J Virol · [PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/) · [DOI](https://doi.org/10.1128/jvi.02127-19) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7307153/) · Abstract
+J Virol · [PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/) · [DOI](https://doi.org/10.1128/jvi.02127-19) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7307153/) · Article results and figures
 
 - Study · PMID-32321817 · [Varicella-zoster-specific plasma cells in marrow](EVIDENCE.md#marrow-varicella)
 - Participant groups · Adults (study description)
@@ -1350,7 +1359,9 @@ N Engl J Med · [PMID 16421364](https://pubmed.ncbi.nlm.nih.gov/16421364/) · [D
 
 **Mucosal healing and the risk of serious infections in patients with celiac disease.**
 
-United European Gastroenterol J · [PMID 29435314](https://pubmed.ncbi.nlm.nih.gov/29435314/) · [DOI](https://doi.org/10.1177/2050640617707868) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5802675/) · Abstract
+United European Gastroenterol J · [PMID 29435314](https://pubmed.ncbi.nlm.nih.gov/29435314/) · [DOI](https://doi.org/10.1177/2050640617707868) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5802675/) · Article and tables
+
+> Source note · The narrative gives 579 infections after mucosal healing. Tables 1 and 2 give 597, consistent with the three follow-up strata in Table 2 (81, 230 and 286). The adjusted estimate is reported as published. No new rate was calculated from these counts.
 
 - Study · SWEDEN-CELIAC-REBIOPSY · [Recorded infection after the follow-up biopsy](EVIDENCE.md#celiac-healing)
 - Reported setting · Sweden
@@ -1371,7 +1382,7 @@ Arch Surg · [PMID 17178961](https://pubmed.ncbi.nlm.nih.gov/17178961/) · [DOI]
 
 **Effects of Omalizumab on Rhinovirus Infections, Illnesses, and Exacerbations of Asthma.**
 
-Am J Respir Crit Care Med · [PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/28608756/) · [DOI](https://doi.org/10.1164/rccm.201701-0120oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5649984/) · Abstract
+Am J Respir Crit Care Med · [PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/28608756/) · [DOI](https://doi.org/10.1164/rccm.201701-0120oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5649984/) · Article results and figures
 
 - Study · NCT01430403 · [Rhinovirus-associated illnesses in respiratory surveillance](EVIDENCE.md#prose-illness)
 - Participant groups · Children and adolescents (study description)
@@ -1533,7 +1544,7 @@ J Allergy Clin Immunol Pract · [PMID 32330665](https://pubmed.ncbi.nlm.nih.gov/
 
 **Induction and maintenance of anti-influenza antigen-specific nasal secretory IgA levels and serum IgG levels after influenza infection in adults.**
 
-Influenza Other Respir Viruses · [PMID 22226319](https://pubmed.ncbi.nlm.nih.gov/22226319/) · [DOI](https://doi.org/10.1111/j.1750-2659.2011.00330.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4941696/) · Abstract
+Influenza Other Respir Viruses · [PMID 22226319](https://pubmed.ncbi.nlm.nih.gov/22226319/) · [DOI](https://doi.org/10.1111/j.1750-2659.2011.00330.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4941696/) · Article and tables
 
 - Study · PMID-22226319 · [Nasal secretory IgA and circulating IgG trajectories](EVIDENCE.md#influenza-surface)
 - Participant groups · Adults (study description)
@@ -1544,7 +1555,7 @@ Influenza Other Respir Viruses · [PMID 22226319](https://pubmed.ncbi.nlm.nih.go
 
 **Monoclonal antibody targeting BDCA2 ameliorates skin lesions in systemic lupus erythematosus.**
 
-J Clin Invest · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [DOI](https://doi.org/10.1172/jci124466) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391094/) · Abstract
+J Clin Invest · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [DOI](https://doi.org/10.1172/jci124466) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391094/) · Article results and figures
 
 - Study · NCT02106897 · [Receptor localization, blood response genes and tissue inflammation](EVIDENCE.md#lilac-skin)
 - PubMed age headings · Adolescent · Adult · Middle Aged
@@ -1746,7 +1757,7 @@ Vaccine · [PMID 33736915](https://pubmed.ncbi.nlm.nih.gov/33736915/) · [DOI](h
 
 **Impaired Antibody-mediated Protection and Defective IgA B-Cell Memory in Experimental Infection of Adults with Respiratory Syncytial Virus.**
 
-Am J Respir Crit Care Med · [PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/) · [DOI](https://doi.org/10.1164/rccm.201412-2256oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435460/) · Abstract
+Am J Respir Crit Care Med · [PMID 25730467](https://pubmed.ncbi.nlm.nih.gov/25730467/) · [DOI](https://doi.org/10.1164/rccm.201412-2256oc) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4435460/) · Article results and figures
 
 - Study · PMID-25730467 · [Laboratory detection and symptoms under assigned exposure](EVIDENCE.md#rsv-challenge-illness) · [Circulating antibody-secreting cells and class-specific memory](EVIDENCE.md#rsv-challenge-b)
 - Participant groups · Adults (study description)
@@ -1822,9 +1833,11 @@ Acta Med Scand · [PMID 717062](https://pubmed.ncbi.nlm.nih.gov/717062/) · [DOI
 
 **Immunological factors and risk of infection in plateau phase myeloma.**
 
-J Clin Pathol · [PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/) · [DOI](https://doi.org/10.1136/jcp.48.3.260) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC502468/) · Abstract
+J Clin Pathol · [PMID 7730490](https://pubmed.ncbi.nlm.nih.gov/7730490/) · [DOI](https://doi.org/10.1136/jcp.48.3.260) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC502468/) · [Reviewed copy](https://jcp.bmj.com/content/jclinpath/48/3/260.full.pdf) · Article and tables
 
 - Study · UK-MYELOMA-COHORT · [Specific antibody response in the immunized subgroup](EVIDENCE.md#myeloma-cohort-response) · [Serious infection rates across periods of disease activity](EVIDENCE.md#myeloma-cohort-stage)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
 - PubMed age headings · Aged · Aged, 80 and over · Middle Aged
 
 <a id="42099591"></a>
@@ -1903,10 +1916,11 @@ J Dtsch Dermatol Ges · [PMID 20678148](https://pubmed.ncbi.nlm.nih.gov/20678148
 
 **Immune reconstitution and survival of 100 SCID patients post-hematopoietic cell transplant: a PIDTC natural history study.**
 
-Blood · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/) · Abstract
+Blood · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](https://doi.org/10.1182/blood-2017-05-781849) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5746165/) · Article and tables
 
 - Study · NCT01186913 · [CD4 recovery following transplantation](EVIDENCE.md#scid-rebuild) · [Survival according to infection status at transplantation](EVIDENCE.md#scid-survival) · [Receptor repertoire breadth and survival without repeat transplant](EVIDENCE.md#scid-diversity)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · North America
 - PubMed age headings · Child, Preschool · Infant · Infant, Newborn
 - Registered studies · [NCT01186913](#reg-nct01186913)
 
@@ -2021,9 +2035,11 @@ J Allergy Clin Immunol · [PMID 15940147](https://pubmed.ncbi.nlm.nih.gov/159401
 
 **Prevention of cold-associated acute inflammation in familial cold autoinflammatory syndrome by interleukin-1 receptor antagonist.**
 
-Lancet · [PMID 15541451](https://pubmed.ncbi.nlm.nih.gov/15541451/) · [DOI](https://doi.org/10.1016/s0140-6736%2804%2917401-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4321997/) · Abstract
+Lancet · [PMID 15541451](https://pubmed.ncbi.nlm.nih.gov/15541451/) · [DOI](https://doi.org/10.1016/s0140-6736%2804%2917401-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4321997/) · Article results and figures
 
 - Study · PMID-15541451 · [Onset of symptoms after cold exposure](EVIDENCE.md#cold-symptoms) · [Interleukin-1 signal across compartments](EVIDENCE.md#cold-sites)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Aged · Middle Aged
 
 <a id="1641768"></a>
@@ -2164,7 +2180,7 @@ JAMA · [PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/) · [DOI](http
 
 **Impact of an Acute Bout of Submaximal Aerobic Exercise on Circulating Leukocytes in Individuals with Spinal Cord Injury.**
 
-Int J Exerc Sci · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) · [DOI](https://doi.org/10.70252/ypev5212) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9458291/) · Abstract
+Int J Exerc Sci · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) · [DOI](https://doi.org/10.70252/ypev5212) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9458291/) · Article and tables
 
 - Study · PMID-36158229 · [Immediate changes in circulating cell counts](EVIDENCE.md#exercise-lymphocytes) · [Change in the CD16-positive CD14-dim monocyte subset during recovery](EVIDENCE.md#exercise-monocytes)
 - Participant groups · Adults (study description)
@@ -2230,7 +2246,7 @@ PLoS One · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/) · [DOI](
 
 **Methylprednisolone as Adjunctive Therapy for Patients Hospitalized With Coronavirus Disease 2019 (COVID-19; Metcovid): A Randomized, Double-blind, Phase IIb, Placebo-controlled Trial.**
 
-Clin Infect Dis · [PMID 32785710](https://pubmed.ncbi.nlm.nih.gov/32785710/) · [DOI](https://doi.org/10.1093/cid/ciaa1177) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454320/) · Abstract
+Clin Infect Dis · [PMID 32785710](https://pubmed.ncbi.nlm.nih.gov/32785710/) · [DOI](https://doi.org/10.1093/cid/ciaa1177) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454320/) · [Reviewed copy](https://academic.oup.com/cid/article-pdf/72/9/e373/37795299/ciaa1177.pdf) · Article and tables
 
 - Study · NCT04343729 · [All-cause mortality](EVIDENCE.md#metcovid-survival)
 - Participant groups · Adults (study description)
@@ -2643,9 +2659,9 @@ Cell · [PMID 35202565](https://pubmed.ncbi.nlm.nih.gov/35202565/) · [DOI](http
 
 **Multicenter study of banked third-party virus-specific T cells to treat severe viral infections after hematopoietic stem cell transplantation.**
 
-Blood · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](https://doi.org/10.1182/blood-2013-02-486324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3695359/) · Abstract
+Blood · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](https://doi.org/10.1182/blood-2013-02-486324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3695359/) · Article and tables
 
-- Study · NCT00711035 · [Circulating antigen-specific T cells following transfer](EVIDENCE.md#transfer-frequency) · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response)
+- Study · NCT00711035 · [CMV-specific cellular responses after transfer](EVIDENCE.md#transfer-frequency) · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response)
 - PubMed age headings · Adolescent · Adult
 - Registered studies · [NCT00711035](#reg-nct00711035)
 
@@ -3294,7 +3310,7 @@ Cell Rep · [PMID 34038736](https://pubmed.ncbi.nlm.nih.gov/34038736/) · [DOI](
 
 **Effectiveness and Impact of Maternal RSV Immunization and Nirsevimab on Medically Attended RSV in US Children.**
 
-JAMA Pediatr · [PMID 41428480](https://pubmed.ncbi.nlm.nih.gov/41428480/) · [DOI](https://doi.org/10.1001/jamapediatrics.2025.5778) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12723591/) · Abstract
+JAMA Pediatr · [PMID 41428480](https://pubmed.ncbi.nlm.nih.gov/41428480/) · [DOI](https://doi.org/10.1001/jamapediatrics.2025.5778) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12723591/) · Article and tables
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/41770556/) · A correction addresses shading and an axis label in figure 2B. The estimate here comes from the abstract.
 
@@ -3322,9 +3338,9 @@ Lancet · [PMID 12133656](https://pubmed.ncbi.nlm.nih.gov/12133656/) · [DOI](ht
 
 **The effect of HIV infection on paediatric bacterial meningitis in Blantyre, Malawi.**
 
-Arch Dis Child · [PMID 14670782](https://pubmed.ncbi.nlm.nih.gov/14670782/) · [DOI](https://doi.org/10.1136/adc.88.12.1112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1719398/) · Abstract
+Arch Dis Child · [PMID 14670782](https://pubmed.ncbi.nlm.nih.gov/14670782/) · [DOI](https://doi.org/10.1136/adc.88.12.1112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1719398/) · [Reviewed copy](https://adc.bmj.com/content/archdischild/88/12/1112.full.pdf) · Article and tables
 
-> [Source notice](https://adc.bmj.com/content/89/4/395.3) · The journal correction deletes the claim that the two groups had similar numbers of survivors. The comparison here keeps mortality and hearing among survivors separate.
+> [Source notice](https://adc.bmj.com/content/89/4/395.3) · The published correction withdraws the statement that the two groups had similar survivor counts. The results give 55 and 193 survivors overall but use 55 and 107 for the hearing comparison. The discrepancy in the second denominator remains unresolved.
 
 - Study · BLANTYRE-MENINGITIS · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
@@ -3370,9 +3386,10 @@ J Immunol · [PMID 19597002](https://pubmed.ncbi.nlm.nih.gov/19597002/) · [DOI]
 
 **Dichotomy in duration and severity of acute inflammatory responses in humans arising from differentially expressed proresolution pathways.**
 
-Proc Natl Acad Sci U S A · [PMID 20421472](https://pubmed.ncbi.nlm.nih.gov/20421472/) · [DOI](https://doi.org/10.1073/pnas.1000373107) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2889345/) · Abstract
+Proc Natl Acad Sci U S A · [PMID 20421472](https://pubmed.ncbi.nlm.nih.gov/20421472/) · [DOI](https://doi.org/10.1073/pnas.1000373107) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2889345/) · Article result excerpt
 
-- Study · PMID-20421472 · [Timing of inflammatory cell accumulation and mediator changes](EVIDENCE.md#skin-time-course)
+- Study · PMID-20421472 · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged
 
 <a id="38743692"></a>
@@ -3380,9 +3397,9 @@ Proc Natl Acad Sci U S A · [PMID 20421472](https://pubmed.ncbi.nlm.nih.gov/2042
 
 **Hemagglutinin Stalk-Specific Fc-Mediated Functions Are Associated With Protection Against Influenza Illness After Seasonal Influenza Vaccination.**
 
-J Infect Dis · [PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/) · [DOI](https://doi.org/10.1093/infdis/jiae241) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12102481/) · Abstract
+J Infect Dis · [PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/) · [DOI](https://doi.org/10.1093/infdis/jiae241) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12102481/) · Article and tables
 
-- Study · SA-MATERNAL-FC · [Antibody-dependent uptake and complement deposition at one month](EVIDENCE.md#sa-fc-activity) · [Influenza in relation to post-vaccination complement deposition](EVIDENCE.md#sa-fc-disease)
+- Study · SA-MATERNAL-FC · [Antibody-dependent uptake and complement deposition by subsequent illness](EVIDENCE.md#sa-fc-activity) · [Influenza in relation to post-vaccination complement deposition](EVIDENCE.md#sa-fc-disease)
 - Overlap identified with · NCT01306669 · NCT01306682
 - Participant groups · Pregnancy or postpartum (study description)
 - Reported setting · South Africa
@@ -3394,9 +3411,9 @@ J Infect Dis · [PMID 38743692](https://pubmed.ncbi.nlm.nih.gov/38743692/) · [D
 
 **Altered immune cell follicular dynamics in HIV infection following influenza vaccination.**
 
-J Clin Invest · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [DOI](https://doi.org/10.1172/jci99884) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025971/) · Abstract
+J Clin Invest · [PMID 29911996](https://pubmed.ncbi.nlm.nih.gov/29911996/) · [DOI](https://doi.org/10.1172/jci99884) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6025971/) · Article results and figures
 
-- Study · PMID-29911996 · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Follicular helper T-cell numbers after vaccination](EVIDENCE.md#hiv-node-change)
+- Study · PMID-29911996 · [Relationship between the follicular stromal network and helper T cells](EVIDENCE.md#hiv-follicle) · [Follicular helper T-cell frequency after vaccination](EVIDENCE.md#hiv-node-change)
 - PubMed age headings · Adult · Middle Aged
 
 <a id="26179226"></a>
@@ -4117,9 +4134,10 @@ Br J Haematol · [PMID 20456363](https://pubmed.ncbi.nlm.nih.gov/20456363/) · [
 
 **Monocytes from familial cold autoinflammatory syndrome patients are activated by mild hypothermia.**
 
-J Allergy Clin Immunol · [PMID 17320940](https://pubmed.ncbi.nlm.nih.gov/17320940/) · [DOI](https://doi.org/10.1016/j.jaci.2006.12.649) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4322003/) · Abstract
+J Allergy Clin Immunol · [PMID 17320940](https://pubmed.ncbi.nlm.nih.gov/17320940/) · [DOI](https://doi.org/10.1016/j.jaci.2006.12.649) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4322003/) · Article results and figures
 
 - Study · PMID-17320940 · [Early release of interleukin-1β](EVIDENCE.md#cold-secretion)
+- Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 
 <a id="36260792"></a>
@@ -4197,7 +4215,7 @@ Lancet · [PMID 25913272](https://pubmed.ncbi.nlm.nih.gov/25913272/) · [DOI](ht
 
 **Perforin and CD107a testing is superior to NK cell function testing for screening patients for genetic HLH.**
 
-Blood · [PMID 28270454](https://pubmed.ncbi.nlm.nih.gov/28270454/) · [DOI](https://doi.org/10.1182/blood-2016-12-753830) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5766842/) · Abstract
+Blood · [PMID 28270454](https://pubmed.ncbi.nlm.nih.gov/28270454/) · [DOI](https://doi.org/10.1182/blood-2016-12-753830) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5766842/) · Article results and figures
 
 - Study · PMID-28270454 · [Target-cell cytotoxicity, perforin abundance and CD107a response](EVIDENCE.md#hlh-assays)
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Infant · Infant, Newborn · Middle Aged · Young Adult
@@ -4264,9 +4282,10 @@ J Clin Immunol · [PMID 38578558](https://pubmed.ncbi.nlm.nih.gov/38578558/) · 
 
 **Quantitative assessment of sensing and sequestration of spherocytic erythrocytes by the human spleen.**
 
-Blood · [PMID 22510876](https://pubmed.ncbi.nlm.nih.gov/22510876/) · [DOI](https://doi.org/10.1182/blood-2012-01-404103) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3398764/) · Abstract
+Blood · [PMID 22510876](https://pubmed.ncbi.nlm.nih.gov/22510876/) · [DOI](https://doi.org/10.1182/blood-2012-01-404103) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3398764/) · Article results and figures
 
 - Study · PMID-22510876 · [Splenic retention of red cells with altered deformability](EVIDENCE.md#spleen-filter)
+- Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Aged · Middle Aged
 
 <a id="23983183"></a>
@@ -4657,9 +4676,9 @@ N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI
 
 **Identification of identical TCRs in primary melanoma lesions and tumor free corresponding sentinel lymph nodes.**
 
-Cancer Immunol Immunother · [PMID 16001163](https://pubmed.ncbi.nlm.nih.gov/16001163/) · [DOI](https://doi.org/10.1007/s00262-005-0023-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11030910/) · Abstract
+Cancer Immunol Immunother · [PMID 16001163](https://pubmed.ncbi.nlm.nih.gov/16001163/) · [DOI](https://doi.org/10.1007/s00262-005-0023-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11030910/) · Article results and figures
 
-- Study · PMID-16001163 · [T cells recognizing tumor-related antigen in two sites](EVIDENCE.md#melanoma-pair)
+- Study · PMID-16001163 · [Receptor overlap and antigen recognition in paired tissue](EVIDENCE.md#melanoma-pair)
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="33592205"></a>
@@ -4801,9 +4820,9 @@ Kidney Int · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/) · [DOI
 
 **An intensive longitudinal cohort study of Malian children and adults reveals no evidence of acquired immunity to Plasmodium falciparum infection.**
 
-Clin Infect Dis · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) · [DOI](https://doi.org/10.1093/cid/cit174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3669526/) · Abstract
+Clin Infect Dis · [PMID 23487390](https://pubmed.ncbi.nlm.nih.gov/23487390/) · [DOI](https://doi.org/10.1093/cid/cit174) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3669526/) · Article and tables
 
-- Study · PMID-23487390 · [Time to detected blood-stage falciparum infection](EVIDENCE.md#mali-detection) · [Time to clinical malaria under active follow-up and self-referral](EVIDENCE.md#mali-illness)
+- Study · PMID-23487390 · [Time to first blood-stage detection by PCR or microscopy](EVIDENCE.md#mali-detection) · [Time to clinical malaria under active follow-up and self-referral](EVIDENCE.md#mali-illness)
 - Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Mali
 - PubMed age headings · Adult · Child
@@ -5071,7 +5090,7 @@ Oncoimmunology · [PMID 30546965](https://pubmed.ncbi.nlm.nih.gov/30546965/) · 
 
 **Acetaminophen for Prevention and Treatment of Organ Dysfunction in Critically Ill Patients With Sepsis: The ASTER Randomized Clinical Trial.**
 
-JAMA · [PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/) · [DOI](https://doi.org/10.1001/jama.2024.8772) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11304120/) · Abstract
+JAMA · [PMID 38762798](https://pubmed.ncbi.nlm.nih.gov/38762798/) · [DOI](https://doi.org/10.1001/jama.2024.8772) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11304120/) · Article and tables
 
 - Study · NCT04291508 · [Days alive without mechanical ventilation, vasopressors or kidney replacement](EVIDENCE.md#aster-support)
 - Participant groups · Adults (study description)
@@ -5093,7 +5112,7 @@ N Engl J Med · [PMID 8628358](https://pubmed.ncbi.nlm.nih.gov/8628358/) · [DOI
 
 **Varicella-zoster virus-specific immune responses to herpes zoster in elderly participants in a trial of a clinically effective zoster vaccine.**
 
-J Infect Dis · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/) · [DOI](https://doi.org/10.1086/605611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014851/) · Abstract
+J Infect Dis · [PMID 19712037](https://pubmed.ncbi.nlm.nih.gov/19712037/) · [DOI](https://doi.org/10.1086/605611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014851/) · Article results and figures
 
 - Study · SHINGLES-PREVENTION · [Cellular responses and antibody in relation to zoster morbidity](EVIDENCE.md#sps-course)
 - Participant groups · Older adults (study description)

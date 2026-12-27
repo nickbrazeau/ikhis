@@ -12,18 +12,18 @@ The denominator is this dated edition, a purposive selection of public human stu
 
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract only |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](ATLAS.md#f01) | 9 | 8 | 24 | 17 | 6 | 26 | 9 |
+| [Renewal](ATLAS.md#f01) | 9 | 8 | 24 | 17 | 6 | 26 | 8 |
 | [Interfaces](ATLAS.md#f02) | 9 | 9 | 15 | 19 | 10 | 30 | 14 |
-| [Sensing](ATLAS.md#f03) | 9 | 9 | 31 | 17 | 4 | 28 | 15 |
-| [Coordination](ATLAS.md#f04) | 11 | 9 | 33 | 24 | 9 | 41 | 15 |
-| [Presentation](ATLAS.md#f05) | 10 | 9 | 28 | 18 | 9 | 33 | 14 |
-| [Selection](ATLAS.md#f06) | 7 | 6 | 33 | 11 | 12 | 35 | 14 |
-| [Extracellular clearance](ATLAS.md#f07) | 11 | 11 | 26 | 20 | 5 | 34 | 19 |
-| [Cellular control](ATLAS.md#f08) | 10 | 10 | 22 | 25 | 4 | 32 | 11 |
-| [Antibody function](ATLAS.md#f09) | 15 | 15 | 41 | 47 | 4 | 51 | 28 |
-| [Memory](ATLAS.md#f10) | 18 | 18 | 43 | 40 | 13 | 56 | 23 |
-| [Regulation](ATLAS.md#f11) | 15 | 12 | 47 | 29 | 8 | 57 | 17 |
-| [Recovery](ATLAS.md#f12) | 17 | 16 | 44 | 53 | 5 | 61 | 24 |
+| [Sensing](ATLAS.md#f03) | 9 | 9 | 31 | 17 | 4 | 28 | 12 |
+| [Coordination](ATLAS.md#f04) | 11 | 9 | 33 | 24 | 9 | 41 | 11 |
+| [Presentation](ATLAS.md#f05) | 10 | 9 | 28 | 18 | 9 | 33 | 12 |
+| [Selection](ATLAS.md#f06) | 7 | 6 | 33 | 11 | 12 | 35 | 12 |
+| [Extracellular clearance](ATLAS.md#f07) | 11 | 11 | 26 | 20 | 5 | 34 | 17 |
+| [Cellular control](ATLAS.md#f08) | 10 | 10 | 22 | 25 | 4 | 32 | 9 |
+| [Antibody function](ATLAS.md#f09) | 15 | 15 | 41 | 47 | 4 | 51 | 21 |
+| [Memory](ATLAS.md#f10) | 18 | 18 | 43 | 40 | 13 | 56 | 20 |
+| [Regulation](ATLAS.md#f11) | 15 | 12 | 47 | 29 | 8 | 57 | 16 |
+| [Recovery](ATLAS.md#f12) | 17 | 16 | 44 | 53 | 5 | 61 | 17 |
 
 ## What connects the two arms
 
@@ -259,13 +259,13 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 200 |
-| Children and adolescents | 117 |
+| Adults | 208 |
+| Children and adolescents | 118 |
 | Infants and toddlers | 72 |
-| Older adults | 58 |
+| Older adults | 63 |
 | Pregnancy or postpartum | 17 |
 | Prenatal tissue | 2 |
-| Unspecified in this extraction | 139 |
+| Unspecified in this extraction | 131 |
 
 ### Study locations
 
@@ -310,6 +310,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Netherlands | 8 |
 | Nicaragua | 1 |
 | Nine countries | 2 |
+| North America | 1 |
 | North America and Europe | 4 |
 | North America, Europe and Asia-Pacific | 1 |
 | Norway | 1 |
@@ -323,11 +324,11 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | The Gambia | 1 |
 | Türkiye | 3 |
 | Uganda | 5 |
-| United Kingdom | 22 |
+| United Kingdom | 23 |
 | United Kingdom and the Netherlands | 2 |
-| United States | 42 |
-| United States and Canada | 3 |
-| Unspecified in this extraction | 221 |
+| United States | 44 |
+| United States and Canada | 4 |
+| Unspecified in this extraction | 216 |
 
 ## Reading depth
 
@@ -335,15 +336,15 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 192 | 271 |
+| Abstract | 159 | 225 |
 | Abstract and prior registry extraction | 1 | 2 |
 | Article and figures | 4 | 5 |
-| Article and tables | 181 | 362 |
-| Article result excerpt | 7 | 10 |
+| Article and tables | 198 | 388 |
+| Article result excerpt | 10 | 13 |
 | Article results | 2 | 2 |
 | Article results and abstract | 2 | 2 |
 | Article results and figure legend | 1 | 1 |
-| Article results and figures | 25 | 39 |
+| Article results and figures | 38 | 56 |
 | Author manuscript | 3 | 7 |
 | Prior full-text extraction | 15 | 20 |
 | Prior indexed extraction | 3 | 4 |

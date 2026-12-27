@@ -228,7 +228,7 @@ Early testing can show that a deficit was present before the later hearing asses
 
 **Host measurement** · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid)
 
-The Swiss trial also measured cerebrospinal fluid changes. In Malawi the serology comparison reused trial participants. Mortality differed between groups, so a smaller percentage with hearing loss among survivors need not mean a better outcome overall.
+The Malawi serology analysis reused trial participants. In the seronegative group the report counts 193 survivors but uses 107 in the hearing comparison. Comparing hearing only among those evaluated also leaves out children who died. The Swiss trial measured a separate change in cerebrospinal fluid.
 
 Return to function · [How closely does an early change in cerebrospinal fluid track later hearing and neurologic function?](ATLAS.md#meningitis-hearing)
 
@@ -855,7 +855,7 @@ Each result appears once below under its main endpoint. The evidence ledger prov
 | [Samples reported positive for Pseudomonas aeruginosa](EVIDENCE.md#pcd-detections) | 408 adults, 57 adolescents and 195 children from 49 countries. Most reported a physician-confirmed diagnosis of primary ciliary dyskinesia. | Symptoms or diary | [Ciliary transport](ATLAS.md#ciliary-transport) |
 | [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria) | Adults with primary antibody deficiency on replacement and controls, including household pairs | Laboratory detection | [Responses in antibody deficiency](ATLAS.md#antibody-response) |
 | [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) | Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort | Laboratory detection | [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) |
-| [Time to detected blood-stage falciparum infection](EVIDENCE.md#mali-detection) | Malian children and young adults aged 4–25 without blood-stage infection by PCR at enrollment | Laboratory detection | [Illness at a given infection burden](ATLAS.md#disease-tolerance) |
+| [Time to first blood-stage detection by PCR or microscopy](EVIDENCE.md#mali-detection) | Malian children and young adults aged 4–25 without blood-stage infection by PCR at enrollment | Laboratory detection | [Illness at a given infection burden](ATLAS.md#disease-tolerance) |
 | [Viral detection in sampled respiratory episodes](EVIDENCE.md#mepari2-tested) | Adults aged 30–69 years with a history of colds in Madison, Wisconsin | Laboratory detection | [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution) |
 | [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs) | Adults with primary antibody deficiency and age-matched controls | Laboratory detection | [Responses in antibody deficiency](ATLAS.md#antibody-response) |
 

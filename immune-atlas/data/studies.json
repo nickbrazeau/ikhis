@@ -121,7 +121,8 @@
     "pmc": "PMC443274",
     "id": "1430231",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1430231/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://content-assets.jci.org/manuscripts/116000/116090/JCI92116090.pdf"
   },
   {
     "title": "Impact of zinc supplementation on intestinal permeability in Bangladeshi children with acute diarrhoea and persistent diarrhoea syndrome.",
@@ -144,9 +145,10 @@
     "pmc": "PMC1719398",
     "id": "14670782",
     "url": "https://pubmed.ncbi.nlm.nih.gov/14670782/",
-    "access": "Abstract",
-    "notice": "The journal correction deletes the claim that the two groups had similar numbers of survivors. The comparison here keeps mortality and hearing among survivors separate.",
-    "notice_url": "https://adc.bmj.com/content/89/4/395.3"
+    "access": "Article and tables",
+    "notice": "The published correction withdraws the statement that the two groups had similar survivor counts. The results give 55 and 193 survivors overall but use 55 and 107 for the hearing comparison. The discrepancy in the second denominator remains unresolved.",
+    "notice_url": "https://adc.bmj.com/content/89/4/395.3",
+    "reading": "https://adc.bmj.com/content/archdischild/88/12/1112.full.pdf"
   },
   {
     "title": "Ten year follow-up of healthy children who received one or two injections of varicella vaccine.",
@@ -213,7 +215,7 @@
     "pmc": "PMC4321997",
     "id": "15541451",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15541451/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Palifermin for oral mucositis after intensive therapy for hematologic cancers.",
@@ -327,7 +329,7 @@
     "pmc": "PMC11030910",
     "id": "16001163",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16001163/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Immunogenicity and safety of an adjuvanted hepatitis B vaccine in pre-hemodialysis and hemodialysis patients.",
@@ -486,7 +488,7 @@
     "pmc": "PMC4322003",
     "id": "17320940",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17320940/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Clonotypic analysis of T cell reconstitution after haematopoietic stem cell transplantation (HSCT) in patients with severe combined immunodeficiency.",
@@ -665,7 +667,7 @@
     "pmc": "PMC4014851",
     "id": "19712037",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19712037/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Interleukin-2 therapy in patients with HIV infection.",
@@ -720,7 +722,7 @@
     "pmc": "PMC2889345",
     "id": "20421472",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20421472/",
-    "access": "Abstract"
+    "access": "Article result excerpt"
   },
   {
     "title": "Acquisition of adult-like TLR4 and TLR9 responses during the first year of life.",
@@ -1041,7 +1043,7 @@
     "pmc": "PMC4941696",
     "id": "22226319",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22226319/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.",
@@ -1130,7 +1132,7 @@
     "pmc": "PMC3398764",
     "id": "22510876",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22510876/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Human epidermal Langerhans cells maintain immune homeostasis in skin by activating skin resident regulatory T cells.",
@@ -1163,7 +1165,7 @@
     "pmc": "PMC3392293",
     "id": "22778122",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22778122/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Human tissues contain CD141hi cross-presenting dendritic cells with functional homology to mouse CD103+ nonlymphoid dendritic cells.",
@@ -1240,7 +1242,7 @@
     "pmc": "PMC3669526",
     "id": "23487390",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23487390/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Virus shedding after human rhinovirus infection in children, adults and patients with hypogammaglobulinaemia.",
@@ -1262,7 +1264,7 @@
     "pmc": "PMC3695359",
     "id": "23610374",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23610374/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Comparative effectiveness of acellular versus whole-cell pertussis vaccines in teenagers.",
@@ -1586,7 +1588,8 @@
     "pmc": "PMC4442358",
     "id": "25653453",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25653453/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "notice": "The abstract gives a 5–6% summary. Table 3 and the results paragraph assign the same three percentages to different memory subsets. The entry therefore uses only the unambiguous count in neither subset. It makes no allocation to the separate subsets."
   },
   {
     "title": "Randomized trial of peanut consumption in infants at risk for peanut allergy.",
@@ -1610,7 +1613,7 @@
     "pmc": "PMC4435460",
     "id": "25730467",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25730467/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Polysaccharide conjugate vaccine against pneumococcal pneumonia in adults.",
@@ -1826,7 +1829,8 @@
     "pmc": "PMC4763490",
     "id": "26843153",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26843153/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "catalog_note": "Table 3 reports adjusted geometric means for ferritin and hepcidin, although the abstract describes these values as medians. The hemoglobin contrast uses arithmetic means. Table 2 gives the group sizes for the descriptive comparison."
   },
   {
     "title": "The safety of vedolizumab for ulcerative colitis and Crohn's disease.",
@@ -1909,7 +1913,7 @@
     "pmc": "PMC4957161",
     "id": "27166358",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27166358/",
-    "access": "Abstract"
+    "access": "Article result excerpt"
   },
   {
     "title": "Maternal immunisation with trivalent inactivated influenza vaccine for prevention of influenza in infants in Mali: a prospective, active-controlled, observer-blind, randomised phase 4 trial.",
@@ -1953,7 +1957,7 @@
     "pmc": "PMC5106605",
     "id": "27501841",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27501841/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Redefined clinical features and diagnostic criteria in autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy.",
@@ -2035,7 +2039,7 @@
     "pmc": "PMC5766842",
     "id": "28270454",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28270454/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Prevention of Hereditary Angioedema Attacks with a Subcutaneous C1 Inhibitor.",
@@ -2101,7 +2105,7 @@
     "pmc": "PMC5649984",
     "id": "28608756",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28608756/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Belatacept Does Not Inhibit Follicular T Cell-Dependent B-Cell Differentiation in Kidney Transplantation.",
@@ -2211,7 +2215,7 @@
     "pmc": "PMC5746165",
     "id": "29021228",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29021228/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Prognosis of the infected diabetic foot ulcer: a 12-month prospective observational study.",
@@ -2339,7 +2343,8 @@
     "pmc": "PMC5802675",
     "id": "29435314",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29435314/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "notice": "The narrative gives 579 infections after mucosal healing. Tables 1 and 2 give 597, consistent with the three follow-up strata in Table 2 (81, 230 and 286). The adjusted estimate is reported as published. No new rate was calculated from these counts."
   },
   {
     "title": "Impact of Timing of Influenza Vaccination in Pregnancy on Transplacental Antibody Transfer, Influenza Incidence, and Birth Outcomes: A Randomized Trial in Rural Nepal.",
@@ -2408,7 +2413,7 @@
     "pmc": "PMC6025971",
     "id": "29911996",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29911996/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Meditation or exercise for preventing acute respiratory infection (MEPARI-2): A randomized controlled trial.",
@@ -2543,7 +2548,7 @@
     "pmc": "PMC6391094",
     "id": "30645203",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30645203/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Newborn Screening for Severe Combined Immunodeficiency and T-cell Lymphopenia in California, 2010-2017.",
@@ -2905,7 +2910,7 @@
     "pmc": "PMC7307153",
     "id": "32321817",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32321817/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Preserved Cellular Immunity Upon Influenza Vaccination in Most Patients with Common Variable Immunodeficiency.",
@@ -3028,7 +3033,7 @@
     "pmc": "PMC7843152",
     "id": "32727835",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32727835/",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "title": "Methylprednisolone as Adjunctive Therapy for Patients Hospitalized With Coronavirus Disease 2019 (COVID-19; Metcovid): A Randomized, Double-blind, Phase IIb, Placebo-controlled Trial.",
@@ -3039,7 +3044,8 @@
     "pmc": "PMC7454320",
     "id": "32785710",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32785710/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://academic.oup.com/cid/article-pdf/72/9/e373/37795299/ciaa1177.pdf"
   },
   {
     "title": "Influenza vaccine-induced human bone marrow plasma cells decline within a year after vaccination.",
@@ -3651,7 +3657,8 @@
     "pmc": "PMC9038249",
     "id": "35320154",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35320154/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://pure.rug.nl/ws/portalfiles/portal/209057668/Clinical_Functional_and_Mental_Health_Outcomes.95047.pdf"
   },
   {
     "title": "Protection and antibody levels 35 years after primary series with hepatitis B vaccine and response to a booster dose.",
@@ -3848,7 +3855,7 @@
     "pmc": "PMC9458291",
     "id": "36158229",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36158229/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Distinct pretreatment innate immune landscape and posttreatment T cell responses underlie immunotherapy-induced colitis.",
@@ -4053,7 +4060,7 @@
     "pmc": "PMC10527943",
     "id": "37421943",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37421943/",
-    "access": "Abstract",
+    "access": "Article result excerpt",
     "catalog_note": "The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis."
   },
   {
@@ -4309,7 +4316,7 @@
     "pmc": "PMC12102481",
     "id": "38743692",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38743692/",
-    "access": "Abstract",
+    "access": "Article and tables",
     "kind": "Pooled analysis",
     "includes": [
       "NCT01306669",
@@ -4325,7 +4332,7 @@
     "pmc": "PMC11304120",
     "id": "38762798",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38762798/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Follow-up to Adolescence after Early Peanut Introduction for Allergy Prevention.",
@@ -4623,7 +4630,7 @@
     "pmc": "PMC12723591",
     "id": "41428480",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41428480/",
-    "access": "Abstract",
+    "access": "Article and tables",
     "notice": "A correction addresses shading and an axis label in figure 2B. The estimate here comes from the abstract.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41770556/"
   },
@@ -4865,7 +4872,8 @@
     "pmc": "PMC502468",
     "id": "7730490",
     "url": "https://pubmed.ncbi.nlm.nih.gov/7730490/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://jcp.bmj.com/content/jclinpath/48/3/260.full.pdf"
   },
   {
     "title": "Dexamethasone therapy for children with bacterial meningitis. Meningitis Study Group.",

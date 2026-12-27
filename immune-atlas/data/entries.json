@@ -2321,7 +2321,7 @@
       "fn.recognize-cell",
       "fn.monitor-cellular"
     ],
-    "host": "A prospective study in severe refractory illness measured circulating antigen-specific cells after cellular therapy. Frequency rose during the period of observed clinical improvement.",
+    "host": "After cellular therapy for refractory infection, 10 of the 17 clinical responders in the CMV cohort also showed a rise in circulating CMV-specific T cells.",
     "clinical": "A separate transplant cohort reported less need for concurrent medication with little change in reactivation. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.",
     "reading": "Timing matters. Events before cell transfer and those after it describe different exposure states. Control in blood and absence of tissue disease are separate tests.",
     "boundary": "These settings range from first asymptomatic infection to refractory illness. Only the first study supplies both a cellular measurement and clinical response. None compares the three strategies directly.",
@@ -2689,7 +2689,7 @@
     "host": "Influenza-specific plasma cells increased in marrow, then the group increase faded. Other investigators detected varicella-specific cells years after vaccination. Randomized trials in children also measured serum antibody over time.",
     "clinical": "The European study and an earlier trial recorded varicella despite long-term antibody detection in the groups. In the European study, early antibody levels were associated with later disease, but they did not satisfy all criteria for a surrogate endpoint.",
     "reading": "The marrow samples identify antibody-secreting cells at one moment. Serum concentrations reflect production and loss over time. A clinical history can include events before a late blood draw.",
-    "boundary": "The trials link antibody measurements and illness within study populations. Neither marrow study linked each cell measurement to later clinical events. Persistent detection cannot establish the lifespan of an individual cell.",
+    "boundary": "The trials link antibody measurements and illness within study populations. The marrow studies did not link each cell measurement to later clinical events. Persistent detection cannot establish the lifespan of an individual cell.",
     "related": [
       "tracking-clones",
       "b-cell-memory",
@@ -2750,10 +2750,10 @@
       "fn.supplement",
       "pt.diagnostic-vaccine-challenge"
     ],
-    "host": "Specific IgG production was assessed in a subset before replacement.",
+    "host": "A subset underwent specific IgG testing before the replacement trial. A second report measured responses to three vaccine antigens in a group selected for clinical stability.",
     "clinical": "The trial recorded fewer serious infection episodes with immunoglobulin. A prospective cohort found substantially different rates during active and plateau phases of myeloma.",
     "reading": "The randomized comparison addresses supplied antibody. The pretrial test addresses endogenous production and generates a separate question about variation in benefit.",
-    "boundary": "A subgroup observation without an interaction estimate cannot establish who benefits. The trial population had stable disease in an older treatment era. The cohort and trial may share participants.",
+    "boundary": "The trial supplies no interaction estimate establishing who benefits. In the cohort, infection monitoring stopped at immunization, so its vaccine test cannot predict later events in those records. The two populations may overlap.",
     "related": [
       "replacement",
       "antibody-response"
@@ -3216,7 +3216,7 @@
       "ev.postherpetic-neuralgia"
     ],
     "host": "The immune substudy showed responses to vaccination before illness, with smaller increases at older ages.",
-    "clinical": "The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. An analysis at illness onset linked cellular responses to morbidity. Later antibody levels were higher after more severe illness.",
+    "clinical": "The parent trial observed fewer confirmed episodes and fewer cases of persistent pain. Among placebo recipients with zoster, stronger first-week cellular responses accompanied less severe illness. At week three, higher antibody levels accompanied greater severity.",
     "reading": "The same trial permits three readings of immunity, from the randomized vaccine effect through the change in immune function to the response during illness. Only the first comparison randomizes the clinical exposure to vaccine.",
     "boundary": "The immune analyses use different samples. A response after onset may reflect disease severity, and the historical live vaccine differs from recombinant vaccination after transplantation.",
     "related": [
@@ -4011,7 +4011,7 @@
       "hm.ifn-gamma-elispot"
     ],
     "host": "An antigen response test detected reactive T cells in all 26 transplant recipients sampled after recovery in one cohort. This assay addresses immune recall in survivors. It does not measure repair of the kidney.",
-    "clinical": "Among 40 transplant recipients in the assay study, eight died and six surviving recipients were outside the tested group. A separate registry distinguished survival from return to prior function. Other reports described persistent symptoms or graft function.",
+    "clinical": "Of 40 transplant recipients in the assay study, eight died and six survivors were outside the tested group. In a separate registry, 751 of 912 recipients survived three months. Only 450 contributed to the functional and mental assessment set.",
     "reading": "Starting at diagnosis reveals who is missing from the later immune sample. Cellular recall, creatinine, breathing symptoms and return to daily activities each answer a different recovery question.",
     "boundary": "Hospital admission, illness severity, baseline graft function and availability of laboratory data differ across cohorts. Group averages cannot recover missing individual outcomes. These early-pandemic observations do not establish a mechanism.",
     "related": [
@@ -4461,7 +4461,7 @@
       "ev.clinical-malaria"
     ],
     "host": "A malaria vaccine study measured memory T cells in a selected subgroup. That experiment did not compare health at the same parasite density.",
-    "clinical": "In Uganda, age tracked both density at positive visits and temperature at a given density. In Mali, age patterns for detected infection and clinical malaria differed. The vaccination trial counted illness episodes.",
+    "clinical": "In Uganda, age tracked both density at positive visits and temperature at a given density. In Mali, age differences were clearer for clinical malaria and microscopy than for first PCR detection. The vaccination trial counted illnesses.",
     "reading": "The Ugandan analyses separate two associations that can each lower the number of febrile episodes. Looking only at a clinical case count would conceal the difference.",
     "boundary": "Age carries exposure history and other differences. A conditional temperature model cannot establish a causal tolerance mechanism, organ protection or the pathway through which a vaccine works. Antigen-specific immune tolerance is a different question.",
     "related": [

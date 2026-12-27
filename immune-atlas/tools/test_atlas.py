@@ -122,8 +122,8 @@ class AtlasTests(unittest.TestCase):
                          (141, 750, 448, 772))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 369, "PATHOGEN": 304, "CONTEXT": 77})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 192)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 271)
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 159)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 225)
         self.assertEqual(len(self.data["registrations"]), 108)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 133)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)
@@ -170,6 +170,42 @@ class AtlasTests(unittest.TestCase):
             self.assertEqual(self.obs[one]["source"], self.obs[two]["source"])
             self.assertNotEqual(self.obs[one]["context"]["endpoint"],
                                 self.obs[two]["context"]["endpoint"])
+
+    def test_source_conflicts_remain_visible(self):
+        for source, issue, oid, evidence in (
+            ("14670782", "193", "meningitis-survivors", "71/107"),
+            ("29435314", "579", "celiac-healing", "597"),
+            ("26843153", "medians", "iron-markers", "geometric means"),
+            ("25653453", "5–6%", "tcell-memory-share", "8,507"),
+        ):
+            with self.subTest(source=source):
+                report = self.sources[source]
+                self.assertIn(issue, report.get("notice", "") + report.get("catalog_note", ""))
+                self.assertEqual(self.obs[oid]["source"], source)
+                self.assertIn(evidence, self.obs[oid]["estimate"])
+                self.assertIn(issue, self.markdown["SOURCES.md"])
+
+    def test_denominators_and_observation_order(self):
+        for oid, field, text in (
+            ("ms-toxoid", "denominator", "16/67 vs 18/33"),
+            ("recovery-function", "denominator", "450 assessed among 751"),
+            ("hlh-assays", "denominator", "276 had all three"),
+            ("myeloma-cohort-response", "qualification", "monitoring ended at immunization"),
+            ("mepari-illness", "qualification", ".025 cutoff"),
+            ("mali-detection", "denominator", "251 of 547"),
+            ("hiv-node-change", "outcome", "frequency"),
+            ("transfer-frequency", "denominator", "19 evaluable"),
+            ("prose-illness", "qualification", "counts per child"),
+            ("rsv-surveillance", "denominator", "860"),
+            ("cold-symptoms", "denominator", "Three affected adults returned"),
+        ):
+            with self.subTest(observation=oid):
+                self.assertIn(text, self.obs[oid][field])
+        self.assertEqual(self.obs["rsv-challenge-illness"]["access"], "Abstract")
+        self.assertNotEqual(self.obs["rsv-challenge-illness"]["access"],
+                            self.obs["rsv-challenge-b"]["access"])
+        self.assertEqual(self.obs["rsv-challenge-illness"]["source"],
+                         self.obs["rsv-challenge-b"]["source"])
 
     def test_clinical_ascertainment_and_registry_scope(self):
         for key in ("cilia-exacerbations", "cftr-flares", "cvid-diary"):

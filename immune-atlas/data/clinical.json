@@ -173,7 +173,7 @@
     "name": "Hearing loss after meningitis",
     "entry": "meningitis-hearing",
     "start": "Early testing can show that a deficit was present before the later hearing assessment. Only survivors can contribute a hearing test at that visit.",
-    "reading": "The Swiss trial also measured cerebrospinal fluid changes. In Malawi the serology comparison reused trial participants. Mortality differed between groups, so a smaller percentage with hearing loss among survivors need not mean a better outcome overall.",
+    "reading": "The Malawi serology analysis reused trial participants. In the seronegative group the report counts 193 survivors but uses 107 in the hearing comparison. Comparing hearing only among those evaluated also leaves out children who died. The Swiss trial measured a separate change in cerebrospinal fluid.",
     "observations": [
       "meningitis-late",
       "meningitis-audio",
