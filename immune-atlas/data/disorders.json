@@ -1,0 +1,314 @@
+[
+  {
+    "id": "iuis-01",
+    "table": 1,
+    "name": "Combined immune deficiencies",
+    "reading": "Both T-cell and antibody responses can be affected. Compare the measured step in each study, from antigen recognition to class switching or cell recovery. Check whether the infection began before treatment.",
+    "topics": [
+      {
+        "term": "state.scid",
+        "relation": "Clinical group",
+        "host": "scid-rebuild",
+        "clinical": "scid-survival",
+        "note": "SCID encompasses several diagnoses. The graft study grouped recovery by conditioning and survival by infection status at transplant. It did not test the later count as a cause of that earlier infection."
+      },
+      {
+        "term": "state.cd40l",
+        "relation": "Named condition",
+        "host": "switch-test",
+        "clinical": "cd40-history",
+        "note": "The class-switching report included several diagnoses. Retain the CD40 ligand subgroup and distinguish the probe response from infections that led to referral."
+      },
+      {
+        "term": "state.mhc-def",
+        "relation": "Clinical group",
+        "host": "mhc-recognition",
+        "clinical": "mhc-pneumonia",
+        "note": "Several molecular causes can give this phenotype. Recognition of stimulated endothelial cells from two brothers cannot describe every tissue or explain pneumonia histories in a separate series."
+      }
+    ]
+  },
+  {
+    "id": "iuis-02",
+    "table": 2,
+    "name": "Combined deficiencies with other features",
+    "reading": "These studies start with a syndrome or an absent thymus. Separate the underlying diagnosis from the cell populations measured after transplantation. The 22q11.2 deletion also appears in the chromosome table.",
+    "topics": [
+      {
+        "term": "state.was",
+        "relation": "Named condition",
+        "host": "was-chimerism",
+        "clinical": "was-infections",
+        "note": "Donor contribution after transplantation varies by cell lineage. A severe infection recorded before the graft cannot be an outcome of that later measurement."
+      },
+      {
+        "term": "state.athymia",
+        "relation": "Overlapping population",
+        "host": "thymus-new",
+        "clinical": "thymus-illness",
+        "note": "Athymia can occur with several congenital syndromes. The appearance of naive T cells and changes in infection counts occur during follow-up of survivors, with differing time at risk."
+      }
+    ]
+  },
+  {
+    "id": "iuis-03",
+    "table": 3,
+    "name": "Predominantly antibody deficiencies",
+    "reading": "A blood concentration, binding strength, response to a vaccine and illness record are different measurements. Distinguish antibody made by the participant from antibody received during replacement.",
+    "topics": [
+      {
+        "term": "is.x-linked-agammaglobulinaemia",
+        "relation": "Named condition",
+        "host": "xla-response",
+        "clinical": "xla-usid",
+        "note": "A measurable T-cell response to vaccination can coexist with an antibody disorder. The registry describes a longer clinical history in a different population."
+      },
+      {
+        "term": "is.common-variable-immunodeficiency",
+        "relation": "Clinical group",
+        "host": "cvid-tcells",
+        "clinical": "cvid-viral",
+        "note": "CVID is a clinical category. A responsive T-cell subset in a small vaccine study does not establish a uniform phenotype for patients undergoing respiratory testing."
+      },
+      {
+        "term": "state.cd19",
+        "relation": "Named condition",
+        "host": "cd19-avidity",
+        "clinical": "cd19-history",
+        "note": "In two families, recurrent illness preceded testing of antibody binding strength. The sequence supports a clinical description but cannot show that the assay predicted the earlier events."
+      },
+      {
+        "term": "is.igg-subclass-deficiency",
+        "relation": "Clinical group",
+        "host": "subclass-igg",
+        "clinical": "subclass-crossover",
+        "note": "Subclass deficiency can occur alone or with other antibody findings. During replacement, the trough measurement includes administered IgG. The crossover trial enrolled more than one diagnosis."
+      },
+      {
+        "term": "state.siga",
+        "relation": "Named condition",
+        "host": "siga-response",
+        "clinical": "siga-history",
+        "note": "The study used a vaccine response criterion and also collected infection histories. The comparison group had a different disorder, and referral can select for more severe illness."
+      },
+      {
+        "term": "state.sad",
+        "relation": "Overlapping population",
+        "host": "subclass-early",
+        "clinical": "subclass-clinical",
+        "note": "The table describes a specific diagnostic phenotype. A study of children with recurrent illness classified serologic and clinical response separately. An inadequate vaccine response alone does not establish the full diagnosis."
+      }
+    ]
+  },
+  {
+    "id": "iuis-04",
+    "table": 4,
+    "name": "Immune dysregulation",
+    "reading": "Failure to restrain inflammation, altered killing by immune cells and antibodies against signaling proteins can present differently. Look at the assay target, its cellular source and when the clinical history was taken.",
+    "topics": [
+      {
+        "term": "state.hlh",
+        "relation": "Clinical group",
+        "host": "hlh-release",
+        "clinical": "hlh-timing",
+        "note": "Different familial forms affect different steps in cytotoxic activity. A release assay can miss defects downstream of release. Clinical series may include suspected cases and concurrent infection."
+      },
+      {
+        "term": "state.ipex",
+        "relation": "Named condition",
+        "host": "ipex-suppression",
+        "clinical": "ipex-transplant",
+        "note": "A cell assay gave different results with donor and autologous responders. The transplant series followed patients through changes in treatment and cannot isolate that cellular mechanism."
+      },
+      {
+        "term": "state.apeced",
+        "relation": "Named condition",
+        "host": "apeced-activity",
+        "clinical": "apeced-exceptions",
+        "note": "Some participants with no detectable neutralizing activity at testing had a prior clinical history. Timing matters when interpreting the apparent exceptions."
+      }
+    ]
+  },
+  {
+    "id": "iuis-05",
+    "table": 5,
+    "name": "Phagocyte number and function",
+    "reading": "The number of circulating cells gives a different answer from a test of movement or oxidative activity. Clinical reports also vary in whether they count episodes, death, oral disease or admissions.",
+    "topics": [
+      {
+        "term": "is.severe-congenital-neutropenia",
+        "relation": "Clinical group",
+        "host": "P01-H6",
+        "clinical": "scn-dental",
+        "note": "A migration experiment after treatment and oral examinations in a single family address different features of congenital neutropenia. Neither series represents all causes."
+      },
+      {
+        "term": "is.elane-related-neutropenia",
+        "relation": "Clinical group",
+        "host": "elane-graft-count",
+        "clinical": "elane-graft-course",
+        "note": "ELANE-associated disease can have severe persistent or cyclic presentations. The graft recipients are a selected subgroup of a national registry."
+      },
+      {
+        "term": "state.lad",
+        "relation": "Named condition",
+        "host": "lad-cd18",
+        "clinical": "lad-admissions",
+        "note": "The regulator could interpret the measured cell markers but found the reported change in admission rates unreliable. Check the separate analysis sets for CD18 and CD11a."
+      },
+      {
+        "term": "state.lad2",
+        "relation": "Named condition",
+        "host": "lad2-skin",
+        "clinical": "lad2-lifetime",
+        "note": "Recruitment was measured at a skin site in one person. Another clinical history spanned different ages. Type I and type II are separate diagnoses."
+      },
+      {
+        "term": "state.cgd",
+        "relation": "Clinical group",
+        "host": "cgd-function",
+        "clinical": "cgd-serious",
+        "note": "Several inherited disorders can produce this phenotype. The trial reported fewer serious infections without a detectable change in its superoxide measurement."
+      }
+    ]
+  },
+  {
+    "id": "iuis-06",
+    "table": 6,
+    "name": "Intrinsic and innate immunity",
+    "reading": "The studies cover two distinct presentations. One follows circulating leukocytes in WHIM syndrome. The other concerns people with absent or impaired spleen function. A shared table does not imply one biological mechanism.",
+    "topics": [
+      {
+        "term": "is.whim-syndrome",
+        "relation": "Named condition",
+        "host": "whim-count",
+        "clinical": "whim-episodes",
+        "note": "The randomized comparison measured time above a blood-count threshold and annualized infection frequency. Separate treatment contrasts cannot establish mediation by the count."
+      },
+      {
+        "term": "state.congenital-asplenia",
+        "relation": "Overlapping population",
+        "host": "spleen-hib-birth",
+        "clinical": "spleen-ica-history",
+        "note": "The IUIS entry covers isolated congenital asplenia. The vaccine subgroup also included functional loss from birth. The clinical survey admitted both definite and probable cases."
+      }
+    ]
+  },
+  {
+    "id": "iuis-07",
+    "table": 7,
+    "name": "Autoinflammatory disorders",
+    "reading": "Read the definitions of inflammatory attacks and suspected infections side by side. A trial may assign treatment for a flare but combine periods of drug exposure when reporting infections.",
+    "topics": [
+      {
+        "term": "state.fmf",
+        "relation": "Named condition",
+        "host": "fmf-control",
+        "clinical": "fmf-infections",
+        "note": "The randomized flare response and infection reports during active therapy use different observation periods. The same trial studied two other fever disorders."
+      },
+      {
+        "term": "state.mkd",
+        "relation": "Named condition",
+        "host": "mkd-control",
+        "clinical": "mkd-infections",
+        "note": "Retain the syndrome-specific denominator. A participant who entered an extension could contribute more time to the infection report than to the randomized flare assessment."
+      },
+      {
+        "term": "state.caps",
+        "relation": "Clinical group",
+        "host": "caps-activity",
+        "clinical": "caps-suspected",
+        "note": "This spectrum includes several phenotypes. The withdrawal trial selected initial responders before comparing flare recurrence and suspected infections."
+      },
+      {
+        "term": "state.fcas",
+        "relation": "Overlapping population",
+        "host": "cold-symptoms",
+        "clinical": "fcas-registry-serious",
+        "note": "The atlas focuses on the type 1 phenotype within the cryopyrin spectrum. The broader label can have other causes. The registry subgroup is included in the CAPS total."
+      },
+      {
+        "term": "state.traps",
+        "relation": "Named condition",
+        "host": "traps-control",
+        "clinical": "traps-infections",
+        "note": "Read the attack endpoint within the assigned groups. The treated infection rate cannot serve as a placebo comparison or an independent replication of the other fever cohorts."
+      }
+    ]
+  },
+  {
+    "id": "iuis-08",
+    "table": 8,
+    "name": "Complement deficiencies",
+    "reading": "Compare a pathway assay in C1q deficiency with restoration of inhibitor activity in angioedema. Different proteins and clinical questions are involved, even when both studies report complement measurements.",
+    "topics": [
+      {
+        "term": "state.c1q",
+        "relation": "Clinical group",
+        "host": "c1q-classical",
+        "clinical": "c1q-prehistory",
+        "note": "Several subunit defects can affect C1q. A pathway test and a history collected in transplant candidates do not share one denominator."
+      },
+      {
+        "term": "state.hae",
+        "relation": "Named condition",
+        "host": "hae-protein",
+        "clinical": "hae-rhinitis",
+        "note": "These reports concern C1 inhibitor deficiency. Changes in complement activity or swelling and the reporting of nasopharyngitis are different outcomes."
+      }
+    ]
+  },
+  {
+    "id": "iuis-09",
+    "table": 9,
+    "name": "Bone marrow failure",
+    "reading": "The studies here concern Fanconi anemia. Distinguish a response to immunization from a later positive mucosal test. Transplant history and age at sampling can affect which observations are comparable.",
+    "topics": [
+      {
+        "term": "state.fanconi",
+        "relation": "Clinical group",
+        "host": "fa-vaccine-follow",
+        "clinical": "fa-oral-new",
+        "note": "Fanconi anemia includes several genetic forms. Vaccine antibody persistence and a first positive oral test concern different study populations and do not establish individual protection."
+      }
+    ]
+  },
+  {
+    "id": "iuis-10",
+    "table": 10,
+    "name": "Chromosomal anomalies",
+    "reading": "The 2026 update gives chromosomal conditions a separate table. The 22q11.2 deletion is also discussed with syndromic thymic disorders in table 2. This guide indexes the studies once.",
+    "topics": [
+      {
+        "term": "state.22q",
+        "relation": "Named condition",
+        "host": "deletion-pneumo",
+        "clinical": "deletion-history",
+        "note": "The antibody study reports a threshold across pneumococcal types. Histories of recurrent illness in a separate series cannot be assigned to that response. Complete athymia is a narrower presentation."
+      }
+    ]
+  },
+  {
+    "id": "iuis-11",
+    "table": 11,
+    "name": "Acquired phenocopies",
+    "reading": "The 2026 classification separates somatic and acquired disorders that can resemble inherited immune defects. The two examples here have different clinical definitions and treatment histories. Neither represents an inherited disorder in every cell.",
+    "topics": [
+      {
+        "term": "state.vexas",
+        "relation": "Named condition",
+        "host": "vexas-crp-il6",
+        "clinical": "vexas-uk-safety",
+        "note": "VEXAS is an acquired somatic disorder. The UK series includes repeat treatment courses. Inflammatory marker changes and clinical events can have different denominators."
+      },
+      {
+        "term": "state.good",
+        "relation": "Named condition",
+        "host": "good-response",
+        "clinical": "good-history",
+        "note": "The studies distinguish thymic tumors with and without associated immunodeficiency. Referral criteria and timing of antibody measurements vary. A tumor alone does not identify this syndrome."
+      }
+    ]
+  }
+]

@@ -7,6 +7,8 @@ const F = byId(families), Q = byId(entries), T = byId(terms), O = byId(observati
 const S = byId(studies), H = byId(inventory);
 const {chapters,clinical,registrations,pilot,followup}=data;
 const profiles=data.settings, Profiles=byId(profiles);
+const disorders=data.disorders, Disorders=byId(disorders);
+const disorderByTerm=new Map(disorders.flatMap(g=>g.topics.map(r=>[r.term,g])));
 const profilesByTerm=grouped(profiles,p=>p.terms);
 const profileByObs=new Map(profiles.flatMap(p=>p.observations.map(id=>[id,p])));
 const Followup=byId(followup);
@@ -211,6 +213,7 @@ function termPage(t) {
       <dt>Record</dt><dd>${t.id} · ${esc(t.origin)}</dd>
     </dl>
     ${mappingList(t)}
+    ${disorderByTerm.has(t.id)?`<h2>Immune disorders · IUIS 2026</h2>${disorderLink(disorderByTerm.get(t.id))}`:""}
     ${profilesByTerm.has(t.id)?`<h2>Clinical settings</h2>${join(profilesByTerm.get(t.id),profileLink)}`:""}
     ${tissues.length ? `<h2>Tissue guide</h2>${join(tissues,tissueLink)}`:""}
     ${qs.length ? `<h2>Questions</h2>${join(qs,questionLink)}`:""}
@@ -229,6 +232,36 @@ function termRow(t) {
 const historyRow = h => rowLink("archive/"+h.id,h.id+" · "+h.measure,h.study+" · "+(h.reference?.role||h.use));
 const profileLink = p => rowLink("settings/"+p.id,p.name,p.group+" · "+total(p.observations.length,"observation"));
 
+const disorderLink = g => rowLink("disorders/"+g.id, g.table+" · "+g.name,
+  g.topics.map(t=>T.get(t.term).label).join(" · "));
+const disorderReference = () => ext(edition.references.find(r=>r.id==="iuis-2026").url,
+  "2026 IUIS classification");
+
+function disorderPage(group) {
+  return `<div class="page narrow">
+    <a class="return" href="#disorders">${icon("left")} All 11 groups</a>
+    ${sectionHead("IUIS 2026 · Table "+group.table,group.name,group.reading)}
+    <p class="fine">Each pair offers two starting points. The studies and participants may differ.
+      The dictionary links to all directly indexed records. Consult the ${disorderReference()} for the full table.</p>
+    ${join(group.topics,r=>{
+      const a=O.get(r.host), b=O.get(r.clinical), label=T.get(r.term).label;
+      const profile=profileByObs.get(r.clinical);
+      return `<section class="reading condition">
+        <div class="eyebrow">${esc(r.relation)}</div>
+        <h2><a href="#term/${r.term}">${esc(label)}</a></h2>
+        <p>${esc(r.note)}</p>
+        ${rowLink("o/"+a.id,"HOST · "+a.outcome,studyTitle(a.source))}
+        ${rowLink("o/"+b.id,"PATHOGEN · "+b.outcome,studyTitle(b.source))}
+        <p class="fine">${a.study===b.study?"Same study family. Check the analysis groups and timing.":"Different study identifiers. Check population overlap."}</p>
+        <div class="tokens"><a class="chip" href="#compare/${a.id},${b.id}">Compare records</a>
+          <a class="chip" href="#settings/${profile.id}">Study population</a>
+          <a class="chip" href="#term/${r.term}">All records for this term</a></div>
+      </section>`;
+    })}
+    ${rowLink("settings","All clinical settings","Compare who entered each study and what investigators counted.")}
+  </div>`;
+}
+
 function settingPage(item) {
   const rows=item.observations.map(id=>O.get(id));
   const qs=unique(rows.flatMap(relatedTo));
@@ -239,6 +272,7 @@ function settingPage(item) {
     <section class="reading"><h2>What can be compared?</h2>
       <p>${esc(item.comparison)}</p><p class="limit"><b>Limits</b> ${esc(item.limit)}</p></section>
     ${chips(item.terms)}
+    ${join(unique(item.terms.map(t=>disorderByTerm.get(t)).filter(Boolean)),disorderLink)}
     ${traces.length?`<h2>Measurement and follow-up</h2>
       ${join(traces,t=>rowLink("followup/"+t.id,t.name,t.timing))}`:""}
     <h2>Read both arms</h2>${join(qs,questionLink)}
@@ -379,6 +413,7 @@ function coverage() {
     <h2>What links the observations?</h2>
     <p>A shared drug, disease or paper does not by itself establish a mechanism. The labels describe the main comparison in a question. Additional studies can have other designs.</p>
     ${rowLink("settings","Clinical settings · "+profiles.length+" profiles","Start with a diagnosis or a treatment and check who was included.")}
+    ${rowLink("disorders","Immune disorders · "+disorderByTerm.size+" topics","Explore the 11 tables of the 2026 IUIS classification through selected studies.")}
     ${rowLink("followup","From measurement to follow-up · "+followup.length+" comparisons","Check which results came first and which participants contributed to the comparison.")}
     ${join(Object.entries(edition.links).filter(([kind])=>entries.some(q=>q.link===kind)),([kind,note])=>rowLink("questions?link="+encodeURIComponent(kind),
       kind+" · "+entries.filter(q=>q.link===kind).length,note))}

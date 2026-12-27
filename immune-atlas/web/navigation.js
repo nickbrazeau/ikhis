@@ -7,7 +7,7 @@ function route(fragment=location.hash) {
   const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
     ({family:"functions",tissues:"functions",term:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
       registries:"sources",questions:"functions",archive:"coverage",followup:"coverage",pilot:"coverage",inventory:"coverage",context:"coverage",
-      case:"pathogen",clinical:"pathogen",settings:"pathogen"})[path]||path;
+      case:"pathogen",clinical:"pathogen",settings:"pathogen",disorders:"pathogen"})[path]||path;
   document.querySelector("#nav").innerHTML = join(routes,([id,name])=>
     `<a href="#${id}" ${active===id?'aria-current="page"':""}>${esc(name)}</a>`);
   lookup.elements.q.value = path==="search"?params.get("q")||"":"";
@@ -15,6 +15,7 @@ function route(fragment=location.hash) {
   else if (path==="functions") main.innerHTML=home();
   else if (path==="family" && F.has(key)) main.innerHTML=familyPage(F.get(key));
   else if (path==="tissues" && (!key || F.has(key))) main.innerHTML=tissuePage(key);
+  else if (path==="disorders" && Disorders.has(key)) main.innerHTML=disorderPage(Disorders.get(key));
   else if (path==="settings" && Profiles.has(key)) main.innerHTML=settingPage(Profiles.get(key));
   else if (path==="clinical") main.innerHTML=clinicalPage();
   else if (path==="case" && Cases.has(key)) main.innerHTML=casePage(Cases.get(key));
@@ -33,7 +34,7 @@ function route(fragment=location.hash) {
       ${sectionHead(obs.role+" · "+obs.id,obs.outcome)}${observation(obs,true)}</div>`;
   } else if (path==="source" && S.has(key)) main.innerHTML=sourcePage(S.get(key));
   else if (path==="registry" && R.has(key)) main.innerHTML=regPage(R.get(key));
-  else if (["settings","questions","host","pathogen","dictionary","sources","registries","context","inventory","search"].includes(path)) {
+  else if (["disorders","settings","questions","host","pathogen","dictionary","sources","registries","context","inventory","search"].includes(path)) {
     renderListing(path,params);
   } else {
     main.innerHTML = '<div class="page"><h1>Record unavailable</h1><a href="#functions">Return to the atlas</a></div>';

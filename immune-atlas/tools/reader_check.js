@@ -17,7 +17,7 @@ function checkPages() {
     pages++;
   }
   { // record
-    for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["pilot",pilot],["settings",profiles],["followup",followup],["registry",registrations]]) {
+    for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["pilot",pilot],["settings",profiles],["disorders",disorders],["followup",followup],["registry",registrations]]) {
       for(const item of list)jump(prefix+"/"+item.id);
     }
   }
@@ -74,6 +74,14 @@ function checkPages() {
       const count=Number($("#result-list [role=status]").innerText.split(" ")[0]);
       check(count>0,"no results "+s);
     }
+    jump("disorders");
+    check(all("a[href^='#disorders/']").length===11,"disorders index");
+    jump("disorders/iuis-05");
+    check(all(".condition").length===5 && $("a[href='#compare/lad-cd18,lad-admissions']"),"phagocyte readings");
+    jump("term/state.22q");
+    check($("a[href='#disorders/iuis-10']"),"chromosomal disorders reference");
+    jump("search?q=VEXAS");
+    check($("a[href='#disorders/iuis-11']"),"search includes phenocopies");
     jump("settings");
     check($("#result-list [role=status]").innerText.startsWith(profiles.length+" "),"profile count");
     const profile=Profiles.get("tonsil-history");
@@ -135,8 +143,8 @@ function checkPages() {
   for(const hash of links){
     const [prefix,key] = hash.slice(1).split("?")[0].split("/");
     if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
-    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,settings:Profiles,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R})[prefix]?.has(key),"bad target "+hash);
-    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","followup"].includes(prefix),"unknown index "+hash);
+    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,settings:Profiles,disorders:Disorders,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R})[prefix]?.has(key),"bad target "+hash);
+    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","disorders","followup"].includes(prefix),"unknown index "+hash);
   }
   jump("functions");
   check(errors.length===0,errors.slice(0,9).join(", "));

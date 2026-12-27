@@ -350,6 +350,40 @@ def validate_settings(data, obs, terms):
     require(placed == expected, f"Missing clinical placements {sorted(expected - placed)}")
 
 
+DISORDER_SCOPE = {
+    "Named condition": "The study names the condition. Diagnostic criteria can still vary.",
+    "Clinical group": "The study label can include several forms or molecular diagnoses.",
+    "Overlapping population": "The study population and the classification entry match only in part.",
+}
+
+
+def disorder_terms(data):
+    return {r["term"]: group for group in data["disorders"] for r in group["topics"]}
+
+
+def validate_disorders(data, obs, terms):
+    """Check classification links without inferring diagnoses from related events."""
+    groups = index(data["disorders"])
+    require(list(groups) == [f"iuis-{i:02}" for i in range(1, 12)], "Expected 11 IUIS 2026 tables")
+    ref = index(data["edition"]["references"]).get("iuis-2026", {})
+    require(ref.get("url") == "https://doi.org/10.70962/jhi.20260225", "Missing 2026 IUIS reference")
+    placed = set()
+    for i, (k, g) in enumerate(groups.items(), 1):
+        nonempty(g, ("name", "reading"))
+        require(g["table"] == i and g["topics"], f"{k} missing or misplaced table")
+        for item in g["topics"]:
+            t = item["term"]
+            nonempty(dict(item, id=t), ("note", "relation", "host", "clinical"))
+            require(t not in placed and terms.get(t, {}).get("type") == "immune state",
+                    f"{k} invalid or duplicate condition {t}")
+            require(item["relation"] in DISORDER_SCOPE, f"{t} invalid classification scope")
+            for key, arm in (("host", "HOST"), ("clinical", "PATHOGEN")):
+                row = obs.get(item[key], {})
+                require(row.get("arm") == arm and t in row["terms"],
+                        f"{k} needs direct {arm} evidence for {t}")
+            placed.add(t)
+
+
 def earlier_pilot():
     """Keep the six historical questions in their own identifier namespace."""
     claims = index(table("pilot-v3/protocol/claims.tsv"))
@@ -441,7 +475,7 @@ def collection():
     return dict(vocabularies=vocabulary_credit(),
                 chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
                 registrations=regs, review=curated("review"), followup=curated("followup"),
-                settings=curated("settings"),
+                settings=curated("settings"), disorders=curated("disorders"),
                 edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
@@ -568,6 +602,7 @@ def validate(data):
     validate_pilot(data["pilot"], obs, sources)
     validate_followup(data, entries, obs)
     validate_settings(data, obs, terms)
+    validate_disorders(data, obs, terms)
     for route in index(data["clinical"]).values():
         nonempty(route, ("name", "entry", "start", "reading"))
         require(route["entry"] in entries, f"{route['id']} unknown clinical question")
@@ -637,7 +672,7 @@ def start(data, title):
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
-            "[Clinical settings](SETTINGS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
+            "[Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
             "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · "
             "[Six-question pilot](PILOT.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
@@ -1057,6 +1092,42 @@ def shared_labels(q, obs, studies):
     return sorted(shared), sorted((members & direct["HOST"]) - shared)
 
 
+def disorders_md(data, obs, terms, term_obs):
+    out = start(data, "IKHIS · Inborn immune disorders and acquired phenocopies")
+    ref = index(data["edition"]["references"])["iuis-2026"]
+    out += [f"These {len(disorder_terms(data))} selected topics follow the 11 tables of the "
+            f"[2026 IUIS classification]({ref['url']}). Each pair gives two starting points. "
+            "A shared condition does not imply that the same participants contributed both records. "
+            "Open the dictionary term for every directly indexed result.", "",
+            "Table 10 now covers chromosomal anomalies. Phenocopies moved from table 10 in "
+            "the 2024 classification to table 11. The atlas indexes 22q11.2 deletion once, "
+            "under table 10. This is a reading guide, with no diagnostic criteria or risk scores.", ""]
+    for relation, meaning in DISORDER_SCOPE.items():
+        out += [f"- **{relation}** — {md(meaning)}"]
+    out += ["", "| IUIS table | Selected topics in this edition |", "|---|---|"]
+    for g in data["disorders"]:
+        topics = [link("", "dx-" + r["term"], terms[r["term"]]["label"]) for r in g["topics"]]
+        out.append(f"| {g['table']} · {link('', g['id'], g['name'])} | {' · '.join(topics)} |")
+    out.append("")
+    placements, _ = setting_index(data)
+    profiles = index(data["settings"])
+    for g in data["disorders"]:
+        out += [anchor(g["id"]), f"## {g['table']} · {md(g['name'])}", "", md(g["reading"]), ""]
+        for item in g["topics"]:
+            t = item["term"]
+            a, b = item["host"], item["clinical"]
+            counts = Counter(obs[k]["arm"] for k in term_obs[t])
+            profile = placements[b]
+            out += [anchor("dx-" + t), "### " + md(terms[t]["label"]), "",
+                    f"*{item['relation']}* · " + md(item["note"]), "",
+                    "- HOST · " + link("EVIDENCE.md", a, obs[a]["outcome"]) + " · " + md(obs[a]["study"]),
+                    "- PATHOGEN · " + link("EVIDENCE.md", b, obs[b]["outcome"]) + " · " + md(obs[b]["study"]),
+                    "- Population · " + link("SETTINGS.md", profile, profiles[profile]["name"]), "",
+                    link("DICTIONARY.md", t, "All indexed observations") +
+                    f" · {counts['HOST']} HOST · {counts['PATHOGEN']} PATHOGEN · {counts['CONTEXT']} context", ""]
+    return out
+
+
 def settings_md(data, questions, obs, terms, obs_entries):
     out = start(data, "IKHIS · Clinical settings")
     groups = setting_groups(data)
@@ -1194,6 +1265,7 @@ def markdown(data):
     access = Counter(r["access"] for r in studies.values())
     profiles = index(data["settings"])
     by_record, by_term = setting_index(data)
+    disorders_by_term = disorder_terms(data)
     followups = index(data["followup"])
     trace_questions, trace_evidence = followup_index(data)
     atlas = start(data, "IKHIS · Human immune atlas")
@@ -1325,6 +1397,9 @@ def markdown(data):
                     text += " · paired with " + md(r["paired"])
                 book += [text + (" · " + md(r["note"]) if r["note"] else "")]
             book.append("")
+        if k in disorders_by_term:
+            group = disorders_by_term[k]
+            book += ["IUIS 2026 · " + link("CONDITIONS.md", "dx-" + k, group["name"]), ""]
         if k in by_term:
             book += ["Clinical settings · " + joinlinks("SETTINGS.md", by_term[k], profiles, "name"), ""]
         if term_entries[k]:
@@ -1341,6 +1416,7 @@ def markdown(data):
         "INVENTORY.md": inventory_md(data, questions, obs),
         "PILOT.md": pilot_md(data, questions, obs, obs_entries),
         "FOLLOWUP.md": followup_md(data, questions, obs),
+        "CONDITIONS.md": disorders_md(data, obs, terms, term_obs),
         "SETTINGS.md": settings_md(data, questions, obs, terms, obs_entries),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),

@@ -26,16 +26,23 @@
     {
       "id": "iuis",
       "title": "IUIS Inborn Errors of Immunity Committee",
-      "date": "2024 published classification",
+      "date": "Committee reference",
       "url": "https://iuis.org/committees/iei/",
       "role": "Reference for the classification of inborn errors of immunity. The atlas includes selected diagnoses and broader congenital conditions. Its clinical setting labels do not constitute a diagnostic classification."
+    },
+    {
+      "id": "iuis-2026",
+      "title": "IUIS classification of human inborn errors of immunity",
+      "date": "2026 update, published 24 December 2026",
+      "url": "https://doi.org/10.70962/jhi.20260225",
+      "role": "The condition guide follows the 11 tables in this update. Chromosomal anomalies have a separate table. Phenocopies are in table 11. The guide highlights selected human studies and does not reproduce the classification."
     },
     {
       "id": "iuis-genes",
       "title": "IUIS classification of human inborn errors of immunity",
       "date": "2024 update, published 2025",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/",
-      "role": "Reference tables distinguish genetic diagnoses, clinical phenotypes and acquired phenocopies. A family name does not establish a molecular diagnosis in a study participant."
+      "role": "Earlier edition with ten tables. Use it for historical terminology, including phenocopies in table 10."
     },
     {
       "id": "iuis-clinical",

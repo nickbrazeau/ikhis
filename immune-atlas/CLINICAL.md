@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -12,9 +12,11 @@ Begin with the event, its definition and the people under observation. Ask when 
 
 [IDSA guidance on infections associated with immunomodulatory therapies](https://www.idsociety.org/practice-guideline/immunomodulators/) · 22 December 2026. Part 1 addresses viral, fungal and mycobacterial infections for covered targeted therapies. Consult the current agent-specific assessment with its qualifications. A comparative observation here does not assign a risk category.
 
-[IUIS Inborn Errors of Immunity Committee](https://iuis.org/committees/iei/) · 2024 published classification. Reference for the classification of inborn errors of immunity. The atlas includes selected diagnoses and broader congenital conditions. Its clinical setting labels do not constitute a diagnostic classification.
+[IUIS Inborn Errors of Immunity Committee](https://iuis.org/committees/iei/) · Committee reference. Reference for the classification of inborn errors of immunity. The atlas includes selected diagnoses and broader congenital conditions. Its clinical setting labels do not constitute a diagnostic classification.
 
-[IUIS classification of human inborn errors of immunity](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/) · 2024 update, published 2025. Reference tables distinguish genetic diagnoses, clinical phenotypes and acquired phenocopies. A family name does not establish a molecular diagnosis in a study participant.
+[IUIS classification of human inborn errors of immunity](https://doi.org/10.70962/jhi.20260225) · 2026 update, published 24 December 2026. The condition guide follows the 11 tables in this update. Chromosomal anomalies have a separate table. Phenocopies are in table 11. The guide highlights selected human studies and does not reproduce the classification.
+
+[IUIS classification of human inborn errors of immunity](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829761/) · 2024 update, published 2025. Earlier edition with ten tables. Use it for historical terminology, including phenocopies in table 10.
 
 [IUIS phenotypic classification](https://pmc.ncbi.nlm.nih.gov/articles/PMC12829316/) · 2024 update, published 2025. The clinical classification uses presentation and laboratory findings. A cohort meeting a clinical definition can include several underlying disorders.
 

@@ -27,6 +27,8 @@ for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...obse
 for (const h of inventory) addSearch(h,[h.id,h.measure,h.scope,h.study,h.reference?.reason,h.reference?.role,h.identifiers.join(" "),...h.current,termIndex(h.terms)]);
 for (const r of registrations) addSearch(r,[r.id,r.name,r.register,r.sites,r.eligibility]);
 for (const p of profiles) addSearch(p,[p.name,p.group,p.who,p.comparison,p.limit,termIndex(p.terms)]);
+for (const g of disorders) addSearch(g,[g.id,"IUIS 2026 IEI inborn errors phenocopies",g.table,g.name,g.reading,
+  termIndex(g.topics.map(t=>t.term)),...g.topics.flatMap(t=>[t.relation,t.note])]);
 for (const c of clinical) addSearch(c,[c.name,c.start,c.reading]);
 for (const f of families) {
   const ch=C.get(f.id);
@@ -46,11 +48,14 @@ const reportFamilies = new Map(studies.map(s=>[s.id,new Set(
 const areaFilter = ["location","Reported study location",[...options(setFor(studies,"study_setting").filter(Boolean)),missing]];
 const sourceFilters = [groupFilter,areaFilter,
   ["registered","Registration link",[["yes","With a trial link"],["no","Without a trial link"]]]];
-const allRecords = [...families,...entries,...clinical,...profiles,...observations,...terms,...studies,...registrations];
+const allRecords = [...families,...entries,...clinical,...profiles,...disorders,...observations,...terms,...studies,...registrations];
 
 function browse(path) {
   const arm = path.toUpperCase();
   const shared = {
+    disorders:["IUIS · 2026","Immune disorders",
+      "Start with a diagnosis. These "+disorderByTerm.size+" topics span 11 tables, including acquired phenocopies. Each topic links to one host measurement and one clinical observation. The studies cover selected conditions and cannot establish a diagnosis.",
+      disorders,[]],
     settings: ["Arm 02 · PATHOGEN","Clinical settings",
       "Start with a condition, treatment or stage of illness. Check who entered the studies and which comparisons the participants support. Each clinical observation appears once here. People and study populations can overlap.",
       profiles,[["group","All clinical groups",options(unique(profiles.map(p=>p.group)))],
@@ -72,7 +77,7 @@ function browse(path) {
     inventory: ["Earlier work","Prior inventory","Follow earlier records to current observations or see why a definition, guideline or product label remains a reference. These records do not add to evidence totals.",
       inventory,[["use","All prior uses",options(setFor(inventory,"use"))],
         ["mapped","All records",[["yes","Linked to current observations"],["no","Reference material only"]]]]],
-    search: ["Whole atlas","Search","Search chapters, questions, clinical settings and examples, observations, terms, sources and trial registrations.",
+    search: ["Whole atlas","Search","Search chapters, questions, disorders, clinical settings and examples, observations, terms, sources and trial registrations.",
       allRecords,[]]
   };
   if (shared[path]) return shared[path];
@@ -119,7 +124,7 @@ function matches(row,field,val) {
 function listingLinks(path) {
   const links = {
     questions:["functions","Browse by family"],pathogen:["settings","Browse clinical settings"],
-    settings:["clinical","Clinical examples"],
+    settings:["clinical","Clinical examples"],disorders:["settings","Clinical settings"],
     host:["questions","Read the questions"],dictionary:["vocabulary","About terminology links"],
     sources:["registries","Trial registrations"],registries:["sources","All cited reports"],
     context:["coverage","Coverage and limits"],inventory:["coverage","Coverage and limits"]
@@ -151,12 +156,14 @@ function renderListing(path,params) {
   main.innerHTML = `<div class="page listing">
     ${listingLinks(path)}${sectionHead(kicker,title,description)}${toolbar}
     ${path==="pathogen"?guidance():""}
+    ${path==="settings"?rowLink("disorders","Immune disorders · IUIS 2026","Read selected evidence for inborn conditions and acquired phenocopies."):""}
+    ${path==="disorders"?`<p class="notice">A named condition can have different study definitions. A clinical group can include several diagnoses. An overlapping population fits the classification only in part. In the ${disorderReference()}, chromosomal anomalies occupy table 10 and phenocopies table 11.</p>`:""}
     <div id="result-list"></div></div>`;
   const tools = main.querySelector(".tools");
   const results = main.querySelector("#result-list");
   const controls = [...tools.querySelectorAll("input,select")];
   const drawn = {
-    settings: items=>join(items,profileLink),
+    settings: items=>join(items,profileLink),disorders: items=>join(items,disorderLink),
     dictionary: items=>join(items,termRow), questions: items=>join(items,questionLink),
     sources: items=>join(items,studyRow), inventory: items=>join(items,historyRow), registries:items=>join(items,regRow)
   };
@@ -191,7 +198,7 @@ function renderListing(path,params) {
       body = empty("No matches in this collection.","#"+path);
     } else if (path==="search") {
       const groups = [["Chapters",F,items=>join(items,familyLink)],["Questions",Q,drawn.questions],
-        ["Clinical examples",Cases,items=>join(items,caseLink)],["Clinical settings",Profiles,drawn.settings],["Terms",T,drawn.dictionary],
+        ["Clinical examples",Cases,items=>join(items,caseLink)],["Clinical settings",Profiles,drawn.settings],["Immune disorders",Disorders,drawn.disorders],["Terms",T,drawn.dictionary],
         ["Observations",O,evidence],["Sources",S,drawn.sources],["Registrations",R,drawn.registries]];
       body = join(groups,([name,idx,fn])=>{
         const matched = found.filter(o=>idx.get(o.id)===o);

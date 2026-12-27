@@ -304,6 +304,8 @@ class Book:
                                          "terms", "chapters", "registrations")]
         self.oq, self.to, self.tq, _ = build.linked(data)
         self.profiles = idx(data["settings"])
+        self.disorders = idx(data["disorders"])
+        self.disorder_terms = build.disorder_terms(data)
         self.profile_obs, self.profile_terms = build.setting_index(data)
         self.followups = idx(data["followup"])
         self.traces, _ = build.followup_index(data)
@@ -338,7 +340,7 @@ class Book:
         expected = {prefix + k for prefix, rows in (
             ("q.", self.Q), ("o.", self.O), ("t.", self.T),
             ("s.", self.S), ("r.", self.R), ("f.", self.F), ("case.", idx(self.data["clinical"])),
-            ("seq.", self.followups), ("setting.", self.profiles)) for k in rows}
+            ("seq.", self.followups), ("setting.", self.profiles), ("dx.", self.disorders)) for k in rows}
         if expected - self.pointers.keys():
             raise ValueError(f"Missing destinations {expected - self.pointers.keys()}")
 
@@ -448,6 +450,7 @@ class Book:
             ("families", "The twelve families", "A guide to anatomy, physiology and the questions in each chapter"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to start from an event and work back to an experiment"),
             ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
+            ("disorders", "Immune disorders", f"{len(self.disorder_terms)} selected conditions across 11 IUIS tables"),
             ("followup", "Measurement and follow-up", f"{len(self.followups)} comparisons tracing timing, participants and outcome definitions"),
             ("questions", "Questions", f"{len(self.Q)} entries with a reading of each arm and its limits"),
             ("evidence", "Evidence", f"{counts['HOST']} HOST · {counts['PATHOGEN']} PATHOGEN · {counts['CONTEXT']} supporting observations"),
@@ -459,7 +462,7 @@ class Book:
         for key, title, detail in sections:
             page.line(key, title, SERIF, 14, after=1.5)
             page.para(detail, SANS, 9.5, SUB)
-            page.rule(pad=4.15)
+            page.rule(pad=2.72)
         page.gap(12)
         page.para("This is a research draft for education and review. It summarizes selected public "
                   "human studies. Clinical and methods review remain pending. It offers no treatment "
@@ -790,6 +793,69 @@ class Book:
             page.distribute(panels[start:end], minimum=10, maximum=48, edge=True)
             self.store(page)
 
+    def conditions(self):
+        section = "Part II   /   Immune disorders"
+        p = Page(section, "2026 classification")
+        p.mark("disorders", "Immune disorders", 1)
+        p.heading("Part II   /   Start with a condition", "Immune disorders",
+                  f"These {len(self.disorder_terms)} topics follow the 11 tables of the IUIS 2026 update. "
+                  "Each reading links a human measurement to a clinical observation. The people and "
+                  "study designs can differ. Open the term to find more evidence.")
+        p.para("IUIS classification   /   24 December 2026   /   doi:10.70962/jhi.20260225",
+               BOLD, 9.4, GREEN, link=idx(self.info["references"])["iuis-2026"]["url"])
+        p.gap(4)
+        for name, text in build.DISORDER_SCOPE.items():
+            p.para(name + "   /   " + text, SANS, 9.65, SUB, after=4)
+        p.gap(5)
+        rows = []
+        for group in self.disorders.values():
+            b = Panel()
+            b.line("dx." + group["id"], f"{group['table']:02}   {group['name']}", SERIF, 11.8, after=2)
+            b.para("   ·   ".join(self.T[r["term"]]["label"] for r in group["topics"]),
+                   SANS, 8.7, SUB, after=3)
+            rows.append(b)
+        p.distribute(rows, maximum=12)
+        self.store(p)
+
+        for group in self.disorders.values():
+            n = len(group["topics"])
+            p = Page(section, f"IUIS 2026   /   Table {group['table']}")
+            p.mark("dx." + group["id"], group["name"], 2)
+            p.heading(f"IUIS   /   Table {group['table']:02}", group["name"], group["reading"], size=22)
+            rows = []
+            for topic in group["topics"]:
+                t = topic["term"]
+                b = Panel()
+                b.rule(pad=3)
+                b.line("t." + t, self.T[t]["label"], SERIF, 12.4 if n > 4 else 15.3, after=3)
+                b.para(topic["relation"] + "   /   " + topic["note"], SANS,
+                       9.1 if n > 4 else 10.25, SUB, after=5)
+                for key in ("host", "clinical"):
+                    oid = topic[key]
+                    row = self.O[oid]
+                    arm = row["arm"]
+                    b.line("o." + oid, f"{arm}   {self.obs_codes[oid]}   /   {row['outcome']}",
+                           BOLD, 8.3 if n > 4 else 9.5, ARM_COLOR[arm], after=2)
+                    if n == 1:
+                        b.para(row["population"] + "   /   " + row["window"], SANS, 9.65, SUB, after=4)
+                    if n <= 2:
+                        b.para(row["denominator"] + "   /   " + row["estimate"], SANS, 9.6, after=4)
+                    if n == 1:
+                        b.para(row["uncertainty"] + "   " + row["qualification"], SANS, 9.3, SUB, after=8)
+                if n < 5:
+                    pid = self.profile_obs[topic["clinical"]]
+                    b.line("setting." + pid, "Study population   /   " + self.profiles[pid]["name"],
+                           SANS, 9, SLATE, after=3)
+                if n == 1:
+                    qs = ordered(q for k in (topic["host"], topic["clinical"]) for q in self.oq[k])
+                    b.gap(4)
+                    for q in qs:
+                        b.line("q." + q, self.question_codes[q] + "   /   " + self.Q[q]["question"],
+                               SANS, 9.5, GREEN, after=4)
+                rows.append(b)
+            p.distribute(rows, maximum=38, edge=True)
+            self.store(p)
+
     def followup(self):
         rows = list(self.followups.values())
         section = "Part II   /   Measurement and follow-up"
@@ -1063,6 +1129,9 @@ class Book:
             if len(obs) > 8 or len(qs) > 4:
                 tokens.append((f"Selection from {len(qs)} questions and {len(obs)} records", None, SUB))
             p.tokens(tokens, 7.9, after=0)
+        if k in self.disorder_terms:
+            group = self.disorder_terms[k]
+            p.line("dx." + group["id"], f"IUIS 2026   /   {group['name']}", SANS, 8.5, GREEN, after=2)
         for profile in self.profile_terms.get(k, []):
             p.line("setting." + profile, "Setting   /   " + self.profiles[profile]["name"],
                    SANS, 8.5, GREEN, after=2)
@@ -1255,10 +1324,10 @@ class Book:
         p.heading("Source roles", "References and citation",
                   "Cite primary reports for their findings. Use the atlas citation for the organization "
                   "of the evidence, editorial interpretations and definitions.")
-        p.gap(12)
+        p.gap(6)
         for ref in self.info["references"]:
-            p.para(ref["title"], BOLD, 10.5, GREEN, link=ref["url"], after=4)
-            p.para(ref["date"] + "   /   " + ref["role"], SANS, 10.2, after=12)
+            p.para(ref["title"], BOLD, 10.1, GREEN, link=ref["url"], after=3)
+            p.para(ref["date"] + "   /   " + ref["role"], SANS, 9.65, after=6.5)
         p.line("vocabularies", "Vocabulary credits and interpretation", BOLD, 10.2, GREEN, after=4)
         p.rule(pad=7)
         p.para("Companion materials", SERIF, 15, after=6)
@@ -1318,6 +1387,7 @@ class Book:
             self.chapter(k)
         self.clinical()
         self.settings()
+        self.conditions()
         self.followup()
         self.questions()
         self.evidence()

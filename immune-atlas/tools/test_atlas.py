@@ -64,6 +64,34 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("og.cytomegalovirus", self.obs["P02-P3"]["terms"])
         self.assertNotIn("ev.respiratory-virus-detection", self.obs["pad-swabs"]["terms"])
 
+    def test_disorder_guide_spans_the_2026_tables(self):
+        groups = build.disorder_terms(self.data)
+        self.assertEqual(len(groups), 32)
+        for key, number in [("state.22q", 10), ("state.good", 11), ("state.vexas", 11),
+                            ("state.athymia", 2), ("state.congenital-asplenia", 6)]:
+            self.assertEqual(groups[key]["table"], number)
+        for term in groups:
+            self.assertIn("(CONDITIONS.md#dx-" + term + ")", self.markdown["DICTIONARY.md"])
+        self.assertIn("https://doi.org/10.70962/jhi.20260225", self.markdown["CONDITIONS.md"])
+
+    def test_disorders_require_two_indexed_results_and_a_single_placement(self):
+        for field, value, message in [
+                ("host", "scid-survival", "direct HOST"),
+                ("host", "lad-cd18", "direct HOST"),
+                ("clinical", "lad-admissions", "direct PATHOGEN"),
+                ("relation", "Matched genes", "classification scope")]:
+            changed = dict(self.data, disorders=copy.deepcopy(self.data["disorders"]))
+            changed["disorders"][0]["topics"][0][field] = value
+            with self.assertRaisesRegex(ValueError, message):
+                build.validate_disorders(changed, self.obs, self.terms)
+        changed = dict(self.data, disorders=copy.deepcopy(self.data["disorders"]))
+        changed["disorders"][1]["topics"].append(changed["disorders"][9]["topics"][0])
+        with self.assertRaisesRegex(ValueError, "duplicate condition"):
+            build.validate_disorders(changed, self.obs, self.terms)
+        changed["disorders"].pop()
+        with self.assertRaisesRegex(ValueError, "11 IUIS"):
+            build.validate_disorders(changed, self.obs, self.terms)
+
     def test_settings_place_every_clinical_record_once(self):
         by_record, by_term = build.setting_index(self.data)
         self.assertEqual(len(build.setting_groups(self.data)), 7)

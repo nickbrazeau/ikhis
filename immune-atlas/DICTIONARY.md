@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -30,6 +30,8 @@ A chromosome deletion syndrome with variable developmental and immune findings. 
 Also indexed under · 22q11.2 microdeletion · 22q11.2DS · DiGeorge syndrome with 22q11.2 deletion · Velocardiofacial syndrome
 
 - Concept · [MONDO:0018923](https://purl.obolibrary.org/obo/MONDO_0018923) · 22q11.2 deletion syndrome (2026-12-01, checked 2026-12-27) · Refers to the deletion syndrome in the named cohorts, not all causes of athymia.
+
+IUIS 2026 · [Chromosomal anomalies](CONDITIONS.md#dx-state.22q)
 
 Clinical settings · [22q11.2 deletion and earlier illness](SETTINGS.md#deletion-22q)
 
@@ -949,6 +951,8 @@ A disorder of immune tolerance also called autoimmune polyendocrine syndrome typ
 Also indexed under · APS-1 · APS-I · autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy
 
 - Concept · [MONDO:0009411](https://purl.obolibrary.org/obo/MONDO_0009411) · autoimmune polyendocrine syndrome type 1 (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Immune dysregulation](CONDITIONS.md#dx-state.apeced)
 
 Clinical settings · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
@@ -1987,6 +1991,8 @@ An inborn disorder of B-cell signaling that can affect the selection of an antib
 
 - Concept · [MONDO:0013283](https://purl.obolibrary.org/obo/MONDO_0013283) · immunodeficiency, common variable, 3 (2026-12-01, checked 2026-12-27) · The external name uses CVID3 for the CD19 disorder. A general CVID diagnosis does not establish this subtype.
 
+IUIS 2026 · [Predominantly antibody deficiencies](CONDITIONS.md#dx-state.cd19)
+
 Clinical settings · [CD19 deficiency in two families](SETTINGS.md#cd19)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection) · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
@@ -2075,6 +2081,8 @@ An inherited immune disorder affecting T-cell help and other interactions. It is
 Also indexed under · XHIGM · X-linked hyper-IgM syndrome · CD40LG deficiency
 
 - Concept · [MONDO:0010626](https://purl.obolibrary.org/obo/MONDO_0010626) · hyper-IgM syndrome type 1 (2026-12-01, checked 2026-12-27) · This is the X-linked form due to CD40 ligand deficiency.
+
+IUIS 2026 · [Combined immune deficiencies](CONDITIONS.md#dx-state.cd40l)
 
 Clinical settings · [CD40 ligand deficiency and clinical histories](SETTINGS.md#cd40)
 
@@ -2536,6 +2544,8 @@ An inborn disorder of phagocyte oxidative function with both infectious and infl
 Also indexed under · CGD
 
 - Concept · [MONDO:0018305](https://purl.obolibrary.org/obo/MONDO_0018305) · chronic granulomatous disease (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Phagocyte number and function](CONDITIONS.md#dx-state.cgd)
 
 Clinical settings · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
@@ -3097,6 +3107,8 @@ Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
 
 - Concept · [MONDO:0015517](https://purl.obolibrary.org/obo/MONDO_0015517) · common variable immunodeficiency (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Predominantly antibody deficiencies](CONDITIONS.md#dx-is.common-variable-immunodeficiency)
+
 Clinical settings · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
 Questions · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
@@ -3281,6 +3293,8 @@ Also indexed under · Isolated congenital asplenia · ICA
 
 - Example · [MONDO:0010066](https://purl.obolibrary.org/obo/MONDO_0010066) · familial isolated congenital asplenia (2026-12-01, checked 2026-12-27) · The clinical series includes relatives and sporadic cases. The broader atlas term also indexes congenital absence without a documented family history.
 
+IUIS 2026 · [Intrinsic and innate immunity](CONDITIONS.md#dx-state.congenital-asplenia)
+
 Clinical settings · [Congenital absence of the spleen](SETTINGS.md#congenital-asplenia)
 
 Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
@@ -3297,6 +3311,8 @@ Developmental absence of effective thymic tissue, with very limited generation o
 **Distinguish** — The complete form of DiGeorge syndrome is one presentation. Many people with a 22q11.2 deletion retain some thymic function.
 
 Also indexed under · complete DiGeorge syndrome · complete DiGeorge anomaly · cDGS
+
+IUIS 2026 · [Combined deficiencies with other features](CONDITIONS.md#dx-state.athymia)
 
 Clinical settings · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
@@ -3474,6 +3490,8 @@ A group of inherited autoinflammatory conditions with recurrent or persistent in
 Also indexed under · CAPS
 
 - Concept · [MONDO:0016168](https://purl.obolibrary.org/obo/MONDO_0016168) · cryopyrin-associated periodic syndrome (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Autoinflammatory disorders](CONDITIONS.md#dx-state.caps)
 
 Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
@@ -4310,6 +4328,8 @@ Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 - Concept · [MONDO:1060165](https://purl.obolibrary.org/obo/MONDO_1060165) · ELANE-related neutropenia (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Phagocyte number and function](CONDITIONS.md#dx-is.elane-related-neutropenia)
+
 Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
 Evidence · [french-episodes](EVIDENCE.md#french-episodes) · [elane-graft-count](EVIDENCE.md#elane-graft-count) · [elane-graft-course](EVIDENCE.md#elane-graft-course)
@@ -4673,6 +4693,8 @@ Also indexed under · FCAS
 
 - Concept · [MONDO:0018768](https://purl.obolibrary.org/obo/MONDO_0018768) · familial cold autoinflammatory syndrome (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Autoinflammatory disorders](CONDITIONS.md#dx-state.fcas)
+
 Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
@@ -4694,6 +4716,8 @@ Broader concept · [Haemophagocytic lymphohistiocytosis](#is.haemophagocytic-lym
 
 - Concept · [MONDO:0015541](https://purl.obolibrary.org/obo/MONDO_0015541) · hereditary hemophagocytic lymphohistiocytosis (2026-12-01, checked 2026-12-27) · This term specifies an inherited disorder. The broader hemophagocytic syndrome has a separate entry.
 
+IUIS 2026 · [Immune dysregulation](CONDITIONS.md#dx-state.hlh)
+
 Clinical settings · [Familial hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
@@ -4713,6 +4737,8 @@ Also indexed under · FMF · crFMF
 
 - Concept · [MONDO:0018088](https://purl.obolibrary.org/obo/MONDO_0018088) · familial Mediterranean fever (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Autoinflammatory disorders](CONDITIONS.md#dx-state.fmf)
+
 Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
@@ -4731,6 +4757,8 @@ An inherited disorder of DNA repair with variable blood cell production, bone ma
 Also indexed under · Fanconi anaemia · FA marrow failure
 
 - Concept · [MONDO:0019391](https://purl.obolibrary.org/obo/MONDO_0019391) · Fanconi anemia (2026-12-01, checked 2026-12-27) · Includes several genetic forms. The studies use a clinical or laboratory diagnosis and report varying marrow status.
+
+IUIS 2026 · [Bone marrow failure](CONDITIONS.md#dx-state.fanconi)
 
 Clinical settings · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
 
@@ -5282,6 +5310,8 @@ Also indexed under · Good’s syndrome · Good's syndrome · Thymoma with hypog
 
 - Concept · [MONDO:0015696](https://purl.obolibrary.org/obo/MONDO_0015696) · Good syndrome (2026-12-01, checked 2026-12-27) · The clinical series used overlapping but distinct diagnostic criteria.
 
+IUIS 2026 · [Acquired phenocopies](CONDITIONS.md#dx-state.good)
+
 Clinical settings · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
 
 Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
@@ -5640,6 +5670,8 @@ Also indexed under · HAE · hereditary angio-oedema
 
 - Concept · [MONDO:0033946](https://purl.obolibrary.org/obo/MONDO_0033946) · hereditary angioedema with C1Inh deficiency (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Complement deficiencies](CONDITIONS.md#dx-state.hae)
+
 Clinical settings · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
@@ -5987,6 +6019,8 @@ A low serum level of one or more IgG subclasses with a normal or near-normal tot
 Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
 
 - Concept · [MONDO:0001901](https://purl.obolibrary.org/obo/MONDO_0001901) · selective IgG subclass deficiency (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Predominantly antibody deficiencies](CONDITIONS.md#dx-is.igg-subclass-deficiency)
 
 Clinical settings · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
@@ -6676,6 +6710,8 @@ Also indexed under · C1q deficiency
 
 - Concept · [MONDO:0013343](https://purl.obolibrary.org/obo/MONDO_0013343) · C1Q deficiency (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Complement deficiencies](CONDITIONS.md#dx-state.c1q)
+
 Clinical settings · [Inherited C1q deficiency](SETTINGS.md#c1q)
 
 Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
@@ -7210,6 +7246,8 @@ Also indexed under · immune dysregulation, polyendocrinopathy, enteropathy, X-l
 
 - Concept · [MONDO:0010580](https://purl.obolibrary.org/obo/MONDO_0010580) · immune dysregulation-polyendocrinopathy-enteropathy-X-linked syndrome (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Immune dysregulation](CONDITIONS.md#dx-state.ipex)
+
 Clinical settings · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
@@ -7480,6 +7518,8 @@ Also indexed under · LAD-I · LAD1 · CD18 deficiency
 
 - Concept · [MONDO:0007293](https://purl.obolibrary.org/obo/MONDO_0007293) · leukocyte adhesion deficiency 1 (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Phagocyte number and function](CONDITIONS.md#dx-state.lad)
+
 Clinical settings · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
@@ -7498,6 +7538,8 @@ An inherited disorder affecting fucosylated ligands involved in leukocyte intera
 Also indexed under · LAD-II · LAD2
 
 - Concept · [MONDO:0009953](https://purl.obolibrary.org/obo/MONDO_0009953) · leukocyte adhesion deficiency type II (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Phagocyte number and function](CONDITIONS.md#dx-state.lad2)
 
 Clinical settings · [Type II leukocyte adhesion deficiency](SETTINGS.md#adhesion-type-ii)
 
@@ -8390,6 +8432,8 @@ Also indexed under · MKD · HIDS
 
 - Concept · [MONDO:0017708](https://purl.obolibrary.org/obo/MONDO_0017708) · mevalonate kinase deficiency (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Autoinflammatory disorders](CONDITIONS.md#dx-state.mkd)
+
 Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
@@ -8442,6 +8486,8 @@ An inherited disorder with impaired expression of class II antigen-presenting mo
 Also indexed under · MHC-II deficiency · Bare lymphocyte syndrome type II
 
 - Concept · [MONDO:0008855](https://purl.obolibrary.org/obo/MONDO_0008855) · MHC class II deficiency (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Combined immune deficiencies](CONDITIONS.md#dx-state.mhc-def)
 
 Clinical settings · [Deficient expression of MHC class II](SETTINGS.md#presentation)
 
@@ -11997,6 +12043,8 @@ Also indexed under · SIgAD · selective immunoglobulin A deficiency
 
 - Concept · [MONDO:0001341](https://purl.obolibrary.org/obo/MONDO_0001341) · selective IgA deficiency disease (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Predominantly antibody deficiencies](CONDITIONS.md#dx-state.siga)
+
 Clinical settings · [Selective IgA deficiency](SETTINGS.md#iga)
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
@@ -12212,6 +12260,8 @@ Also indexed under · SCID
 
 - Concept · [MONDO:0015974](https://purl.obolibrary.org/obo/MONDO_0015974) · severe combined immunodeficiency (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Combined immune deficiencies](CONDITIONS.md#dx-state.scid)
+
 Clinical settings · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
@@ -12230,6 +12280,8 @@ Severe chronic neutropenia present from early life and caused by an inherited or
 Broader concept · [Severe chronic neutropenia](#is.severe-chronic-neutropenia)
 
 - Concept · [MONDO:0018542](https://purl.obolibrary.org/obo/MONDO_0018542) · severe congenital neutropenia (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Phagocyte number and function](CONDITIONS.md#dx-is.severe-congenital-neutropenia)
 
 Clinical settings · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
@@ -12584,6 +12636,8 @@ Impaired antibody responses to selected antigens despite preserved overall immun
 Also indexed under · impaired polysaccharide responsiveness · SPAD · specific polysaccharide antibody deficiency
 
 - Example · [MONDO:0019093](https://purl.obolibrary.org/obo/MONDO_0019093) · immunodeficiency due to selective anti-polysaccharide antibody deficiency (2026-12-01, checked 2026-12-27) · This identifier specifies impaired responses to polysaccharides. Study definitions and the antigens tested can differ.
+
+IUIS 2026 · [Predominantly antibody deficiencies](CONDITIONS.md#dx-state.sad)
 
 Clinical settings · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
@@ -13603,6 +13657,8 @@ Also indexed under · TRAPS · TNFRSF1A
 
 - Concept · [MONDO:0007727](https://purl.obolibrary.org/obo/MONDO_0007727) · TNF receptor 1-associated periodic fever syndrome (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Autoinflammatory disorders](CONDITIONS.md#dx-state.traps)
+
 Clinical settings · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
@@ -14387,6 +14443,8 @@ Also indexed under · Vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic s
 
 - Concept · [MONDO:0026777](https://purl.obolibrary.org/obo/MONDO_0026777) · VEXAS syndrome (2026-12-01, checked 2026-12-27) · Use for the confirmed clinical syndrome. The registry denominator also includes people who were only suspected of having it.
 
+IUIS 2026 · [Acquired phenocopies](CONDITIONS.md#dx-state.vexas)
+
 Clinical settings · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
 
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
@@ -14524,6 +14582,8 @@ An inborn error of immunity in which mature neutrophils and lymphocytes are held
 
 - Concept · [MONDO:0023880](https://purl.obolibrary.org/obo/MONDO_0023880) · WHIM syndrome (2026-12-01, checked 2026-12-27)
 
+IUIS 2026 · [Intrinsic and innate immunity](CONDITIONS.md#dx-is.whim-syndrome)
+
 Clinical settings · [WHIM syndrome](SETTINGS.md#whim)
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
@@ -14544,6 +14604,8 @@ An inherited disorder affecting immune function and platelets. Clinical expressi
 Also indexed under · Wiskott-Aldrich syndrome · WAS syndrome
 
 - Concept · [MONDO:0010518](https://purl.obolibrary.org/obo/MONDO_0010518) · Wiskott-Aldrich syndrome (2026-12-01, checked 2026-12-27) · The Italian registry also reported a distinct thrombocytopenia phenotype.
+
+IUIS 2026 · [Combined deficiencies with other features](CONDITIONS.md#dx-state.was)
 
 Clinical settings · [Wiskott–Aldrich syndrome before and after transplant](SETTINGS.md#wiskott)
 
@@ -14634,6 +14696,8 @@ An inborn error caused by variants in the BTK gene, in which B cells fail to mat
 Broader concept · [Inborn antibody deficiency](#is.inborn-antibody-deficiency)
 
 - Concept · [MONDO:0010421](https://purl.obolibrary.org/obo/MONDO_0010421) · Bruton-type agammaglobulinemia (2026-12-01, checked 2026-12-27)
+
+IUIS 2026 · [Predominantly antibody deficiencies](CONDITIONS.md#dx-is.x-linked-agammaglobulinaemia)
 
 Clinical settings · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
