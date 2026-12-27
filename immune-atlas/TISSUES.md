@@ -294,7 +294,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 3 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 13 | 13 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 266 | 33 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 268 | 33 | 34 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 68 | 9 |
@@ -325,7 +325,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR natural killer cell](DICTIONARY.md#cell.carnk) | 8 | 3 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 7 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 66 | 11 | 8 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 68 | 11 | 10 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 21 | 4 | 5 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 2 | 1 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 4 | 0 | 0 |
@@ -367,7 +367,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
 | [Professional antigen-presenting cell](DICTIONARY.md#cell.apc) | 1 | 0 | 0 |
 | [Red blood cell](DICTIONARY.md#cell.red) | 15 | 0 | 0 |
-| [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 7 | 5 |
+| [Regulatory T cell](DICTIONARY.md#cell.treg) | 10 | 7 | 7 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
 | [T cell](DICTIONARY.md#cell.t) | 31 | 2 | 8 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |

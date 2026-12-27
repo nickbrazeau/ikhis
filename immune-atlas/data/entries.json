@@ -5339,7 +5339,8 @@
       "care1-events",
       "care2-events",
       "care-serious",
-      "brazil-ms-count"
+      "brazil-ms-count",
+      "care-ifn-rise"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -5543,7 +5544,9 @@
       "beyond-tt",
       "psa-vaccine",
       "abatacept-comparators",
-      "oral-surveillance-serious"
+      "oral-surveillance-serious",
+      "psa-breadth",
+      "psa-background"
     ],
     "terms": [
       "fn.bind",
@@ -6711,7 +6714,12 @@
       "canada-hai",
       "canada-influenza",
       "uptake-antibodies",
+      "uptake-baseline-positive",
       "uptake-illness",
+      "uptake-stratified",
+      "uptake-cellular",
+      "uptake-before-illness",
+      "uptake-case-titers",
       "clinic-cd4",
       "clinic-symptoms",
       "clinic-influenza"
@@ -6724,9 +6732,9 @@
       "read.hai",
       "read.hai-double"
     ],
-    "host": "The Canadian trial compared active schedules and counted titer rises. A separate cohort described antibody responses by baseline antibody and CD4 count. The military clinic trial reported CD4 results but gave no titer result in its abstract.",
-    "clinical": "Canada reported six confirmed cases across active schedules. In the cohort, illness was less frequent among vaccine recipients. A review describes confirmation by serology or viral isolation. In the clinic trial, the ten confirmed symptomatic cases were in the saline group. Only 20 of 39 participants reporting symptoms presented for culture.",
-    "reading": "The Canadian study compares schedules. The observational study compares choices. Random assignment to saline in the clinic trial gives a concurrent unvaccinated comparator.",
+    "host": "The Canadian trial compared active schedules. In Japan, the results varied with prior antibody status, CD4 count and the response definition. Week 8 cellular and antibody comparisons included different participants.",
+    "clinical": "Canada recorded six confirmed illnesses. In Japan, 16/262 vaccinated and 14/66 unvaccinated participants became ill. In the clinic trial, the ten confirmed symptomatic cases occurred in the saline group. Only 20 of 39 reporting symptoms presented for culture.",
+    "reading": "Canada compared schedules. In Japan patients chose whether to be vaccinated, and four of five H1N1 illnesses preceded the week 8 assessment. The clinic trial randomized participants to vaccine or saline.",
     "boundary": "No comparison here identifies an individual titer that predicts protection. Sampling after illness and differences in prior immunity and HIV care complicate comparisons between studies.",
     "related": [
       "influenza-hiv",
@@ -8328,7 +8336,9 @@
       "ipex-transplant",
       "epidermal-division",
       "infant-treg-sites",
-      "infant-treg-activity"
+      "infant-treg-activity",
+      "aire-blood-suppression",
+      "aire-expanded-suppression"
     ],
     "terms": [
       "cell.treg",
@@ -8337,7 +8347,7 @@
       "read.inhibit",
       "state.ipex"
     ],
-    "host": "In IPEX, the result of suppression tests depended partly on the responding cells. In a small treated series, improved suppression tracked tissue improvement better than the number of regulatory cells alone.",
+    "host": "In IPEX, the result of suppression tests depended partly on the responding cells. In a small treated series, improved suppression tracked tissue improvement better than the number of regulatory cells alone. In APECED, results differed between direct testing and a separate study of expanded cells.",
     "clinical": "An international survey recorded gastrointestinal improvement, persistent autoimmunity and infections during care. Early transplant mortality included infection-related deaths.",
     "reading": "A marker can help identify cells without measuring what they accomplish. Separate observations are needed for autoimmune control and infection.",
     "boundary": "The IPEX-like group has a different diagnostic basis. The international cohort may include people described in smaller reports. Individual suppression measurements were not linked to its infection outcomes.",
@@ -8395,11 +8405,17 @@
     "link": "Shared cohort",
     "observations": [
       "aire-regulators",
+      "aire-recent-share",
+      "aire-activated-marker",
+      "aire-blood-suppression",
+      "aire-expanded-suppression",
       "apeced-activity",
       "apeced-exceptions",
       "apeced-cmc",
       "thymus-epithelium",
-      "aire-clinical"
+      "aire-first-history",
+      "aire-clinical",
+      "aire-later-history"
     ],
     "terms": [
       "fn.self-tolerance",
@@ -8408,10 +8424,10 @@
       "state.apeced",
       "event.cmc"
     ],
-    "host": "Circulating regulatory cell populations differed in APECED. Serum testing separately showed biological activity of some antibodies against the person’s own cytokines.",
-    "clinical": "All 12 adults in the regulatory-cell study had a history of chronic mucocutaneous candidiasis. The separate functional study recorded affected people without a particular autoantibody finding.",
+    "host": "Serum testing showed that some autoantibodies altered cytokine activity. Separate studies disagreed on the direction of FOXP3 expression in cells classified as activated. Suppression also differed between studies of cells taken directly from blood and cells expanded outside the body.",
+    "clinical": "Mucocutaneous candidiasis was recorded in all 26, 12 and 20 affected adults in three reports. The groups may overlap. The separate antibody study recorded affected people without a particular autoantibody finding.",
     "reading": "The observations link altered self-recognition with a clinical history while documenting exceptions. A serum marker alone does not capture the complete phenotype.",
-    "boundary": "Age at sampling, referral and the timing of prior disease obscure direction. The clinical subgroup and functional assay denominators differ. Genetic and treatment-associated findings should be kept distinct.",
+    "boundary": "All participants with APECED in the three blood studies shared this history. Those series cannot compare clinical outcomes by marker level. Cell definitions, selection and expansion differ, and the assays used different subsets of participants.",
     "related": [
       "regulatory-function",
       "thymic-selection",

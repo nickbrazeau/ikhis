@@ -293,6 +293,8 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 - APECED-MULTICENTER · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions)
 - APECED-AMERICAS · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc)
 - PMID-20805020 · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical)
+- Kekäläinen APECED · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-first-history)
+- Mattila APECED · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-later-history)
 
 <a id="subclasses"></a>
 ### IgG subclass and specific antibody deficiencies
@@ -888,6 +890,8 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · 
 - US-NHS-HBV · [Hepatitis B incidence by recorded vaccination status in the wider cohort](EVIDENCE.md#mil-hbv-overall)
 - NCT00757900 · [Influenza-like illness](EVIDENCE.md#hiv-ili)
 - NCT00757900 · [Acute respiratory illness](EVIDENCE.md#hiv-ari)
+- Yamanaka influenza cohort · [Influenza illness in two CD4 strata](EVIDENCE.md#uptake-stratified)
+- Yamanaka influenza cohort · [Order of illness and the week 8 measurement in vaccinated participants](EVIDENCE.md#uptake-case-titers)
 
 ## Transplantation and cell therapy · Study populations
 

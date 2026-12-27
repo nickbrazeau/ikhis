@@ -478,7 +478,7 @@ Definitions · [Influenza](DICTIONARY.md#event.influenza)
 
 Related · [Influenza-like illness](#flu-like) · [Respiratory detection and duration](#respiratory-detection)
 
-### Reported finding · 31
+### Reported finding · 33
 
 - **FI-KT** · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · Laboratory detection
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
@@ -570,7 +570,13 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
 - **CAMBRIDGE-GRAFT-VACCINE** · [Reported influenza in the following season](EVIDENCE.md#srl-flu-season) · Recorded clinical history
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
-- **Yamanaka influenza cohort** · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness) · Defined study endpoint
+- **Yamanaka influenza cohort** · [Order of illness and the week 8 measurement in vaccinated participants](EVIDENCE.md#uptake-case-titers) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+- **Yamanaka influenza cohort** · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness) · Clinical and laboratory criteria
+  - Matched · [Influenza](DICTIONARY.md#event.influenza)
+  - Both arms · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+- **Yamanaka influenza cohort** · [Influenza illness in two CD4 strata](EVIDENCE.md#uptake-stratified) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
@@ -1432,9 +1438,15 @@ Definitions · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTION
 
 Related · [Oral infections and periodontal disease](#mouth) · [Skin and soft tissue infection](#skin) · [Invasive fungal disease](#invasive-fungi)
 
-### Reported finding · 8
+### Reported finding · 10
 
 - **PMID-20805020** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical) · Recorded clinical history
+  - Matched · [Candida](DICTIONARY.md#og.candida) · [Mucosal Candida disease](DICTIONARY.md#event.mucosal-candida) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
+  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+- **Kekäläinen APECED** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-first-history) · Recorded clinical history
+  - Matched · [Candida](DICTIONARY.md#og.candida) · [Mucosal Candida disease](DICTIONARY.md#event.mucosal-candida) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
+  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+- **Mattila APECED** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-later-history) · Recorded clinical history
   - Matched · [Candida](DICTIONARY.md#og.candida) · [Mucosal Candida disease](DICTIONARY.md#event.mucosal-candida) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
   - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 - **APECED-AMERICAS** · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc) · Recorded clinical history
@@ -4267,12 +4279,18 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 39
+### Reported finding · 41
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 - **PMID-20805020** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+- **Kekäläinen APECED** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-first-history) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+- **Mattila APECED** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-later-history) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 - **APECED-AMERICAS** · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc) · Recorded clinical history

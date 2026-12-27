@@ -33,13 +33,13 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 15093556	Children and adolescents|Adults|Older adults	Study description	United States	Adolescent|Adult|Aged|Child|Child, Preschool|Middle Aged	-
 1512470	-	-	-	-	-
 15181569	Infants and toddlers|Children and adolescents	Study description	Uganda	Child, Preschool|Infant	-
-15229957	-	-	-	Adolescent|Adult|Aged|Middle Aged	-
+15229957	Adults|Older adults	Study description	United States	Adolescent|Adult|Aged|Middle Aged	-
 15356552	-	-	-	-	-
 15541451	Adults|Older adults	Study description	United States	Aged|Middle Aged	-
 15602019	Adults|Older adults	Study description	-	Adolescent|Adult|Aged|Middle Aged	-
 15642668	Infants and toddlers|Children and adolescents|Adults	Study description	France	Adolescent|Adult|Child|Child, Preschool|Infant|Infant, Newborn	-
 15776111	Adults	Study description	-	Adult|Aged|Middle Aged	-
-15905732	-	-	Japan	Adult|Aged|Middle Aged	-
+15905732	Adults|Older adults	Study description	Japan	Adult|Aged|Middle Aged	-
 15919679	Adults|Older adults	Study description	-	Adult|Aged|Middle Aged	-
 15930418	Older adults	Study description	United States	Aged|Middle Aged	NCT00007501
 15932386	Adults|Older adults	Study description	-	Adolescent|Adult|Aged|Middle Aged	-
@@ -50,7 +50,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 16001163	-	-	-	Adult|Aged|Middle Aged	-
 16221232	-	-	-	Aged|Middle Aged	-
 16323126	Infants and toddlers|Children and adolescents|Adults|Older adults	Study description	Uganda	Adolescent|Adult|Aged|Middle Aged|Child|Child, Preschool|Infant	-
-16380621	-	-	-	Adult|Middle Aged	-
+16380621	-	-	United States	Adult|Middle Aged	-
 16384931	-	-	-	Adult|Middle Aged|Child, Preschool	-
 16396977	-	-	-	Adult|Aged|Aged, 80 and over|Middle Aged	-
 1641768	Adults|Older adults	Study description	-	Adolescent|Adult|Aged|Middle Aged	-
@@ -80,7 +80,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 18419349	Older adults	Study description	-	Aged	NCT00007501
 1846940	Children and adolescents	Study description	Multi-country	Adolescent|Child	-
 18587437	Adults|Older adults	Study description	-	Adult|Aged|Middle Aged	-
-18658112	-	-	-	Adolescent|Young Adult	-
+18658112	Adults	Study description	-	Adolescent|Young Adult	-
 18799552	Pregnancy or postpartum|Infants and toddlers	Study description	Bangladesh	Adolescent|Adult|Infant|Infant, Newborn|Pregnancy	NCT00142389
 18975323	Adults	Study description	Netherlands	Middle Aged	-
 19064627	Infants and toddlers	Study description	Multi-country	Infant	NCT00380393
@@ -677,7 +677,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 38429096	Infants and toddlers|Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Child|Child, Preschool|Infant|Young Adult	-
 38432583	Adults|Older adults	Study description	Netherlands	Aged|Middle Aged	EUDRACT-2014-001372-66
 38477987	Adults	Study description	Multi-country	-	NCT04558918 NCT04820530
-38531691	-	-	-	Adult|Middle Aged|Young Adult	-
+38531691	Adults	Study description	-	Adult|Middle Aged|Young Adult	-
 38557723	Children and adolescents|Adults	Study description	-	-	-
 38563683	Adults	Study description	-	Adult|Middle Aged	NCT03131648 NCT03587805
 38578558	Children and adolescents	Study description	Egypt	Child	-
@@ -860,3 +860,6 @@ NCT04851964	Adults|Older adults	Registry baseline	Multi-country	-	NCT04851964
 17035500	Children and adolescents|Adults|Older adults	Study description	Japan	-	-
 43083805	Infants and toddlers	Study description	Italy	-	-
 41788029	Infants and toddlers	Study description	Spain	-	-
+17202386	Adults|Older adults	Study description	-	-	-
+38632993	Adults|Older adults	Study description	Finland and Norway	-	-
+42359980	Adults|Older adults	Study description	-	-	-

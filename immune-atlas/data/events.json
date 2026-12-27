@@ -321,7 +321,9 @@
         "sot-flu-symptoms",
         "sot-tran-cases",
         "srl-flu-season",
-        "uptake-illness"
+        "uptake-case-titers",
+        "uptake-illness",
+        "uptake-stratified"
       ],
       "Part of a broader result": [
         "canada-influenza",
@@ -864,6 +866,8 @@
     "uses": {
       "Reported finding": [
         "aire-clinical",
+        "aire-first-history",
+        "aire-later-history",
         "apeced-cmc",
         "apeced-exceptions",
         "psoriasis-cohort",
@@ -2393,6 +2397,8 @@
       "Reported finding": [
         "aid-otitis",
         "aire-clinical",
+        "aire-first-history",
+        "aire-later-history",
         "apeced-cmc",
         "apeced-exceptions",
         "ataxia-history",

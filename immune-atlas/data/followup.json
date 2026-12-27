@@ -1777,5 +1777,61 @@
     "sequence": "Participants reported symptoms for one year. The five confirmed illnesses arose three to six months after vaccination, following the week 10 measurement.",
     "finding": "Three of the five people who developed confirmed influenza had previously met the titer criterion.",
     "limit": "The report does not give a complete comparison of later illness in participants above and below the threshold. The register and article describe the same trial."
+  },
+  {
+    "id": "cmv-interval",
+    "name": "Recovery measured from a detected episode",
+    "questions": [
+      "cmv-central-memory"
+    ],
+    "measurement": "cmv-recovery",
+    "clinical": "cmv-recovery-event",
+    "association": "cmv-recovery",
+    "timing": "Illness before testing",
+    "sequence": "The cohort included 48 young transplant recipients. For the reported interval the investigators set the clock at detection of infection and followed cellular recovery.",
+    "finding": "The original abstract reports a median of 47 days from detection to cellular recovery. A later review confirms the one-year group estimates for each event.",
+    "limit": "The number with both events and the order for each participant are unavailable. A time to recovery measured from infection cannot establish a pre-infection predictor."
+  },
+  {
+    "id": "lee-history",
+    "name": "A persistent result before one diagnosis",
+    "questions": [
+      "tb-retesting"
+    ],
+    "measurement": "lee-conversion",
+    "clinical": "lee-course",
+    "association": "lee-course",
+    "timing": "Among later cases",
+    "sequence": "Of 90 participants initially classified as negative, 17 converted by the study criteria. The abstract describes a persistently positive blood test after preventive therapy in one person who later received a tuberculosis diagnosis.",
+    "finding": "The one clinical history places the persistent result before the diagnosis. A later paper corroborates the overall conversion count only.",
+    "limit": "The 17 conversions cover more than the blood test alone. The report gives no usable number at risk after a persistently positive blood test, so this account does not estimate that risk."
+  },
+  {
+    "id": "uptake-eight",
+    "name": "Week 8 antibody results among nine later cases",
+    "questions": [
+      "influenza-comparators"
+    ],
+    "measurement": "uptake-before-illness",
+    "clinical": "uptake-case-titers",
+    "association": "uptake-before-illness",
+    "timing": "Among later cases",
+    "sequence": "Of 13 vaccinated participants with influenza A illness, four had H1 illness before week 8. One H1 and eight H3 illnesses followed that visit.",
+    "finding": "Two of the nine later cases had the reported rise in antibody before illness. This comes from the case histories. The main antibody table excludes cases for the corresponding antigen.",
+    "limit": "These nine histories establish the order for the affected participants. The table of vaccine responses cannot provide infection rates by week 8 antibody result."
+  },
+  {
+    "id": "uptake-cells",
+    "name": "A cellular comparison that spans an illness",
+    "questions": [
+      "influenza-comparators"
+    ],
+    "measurement": "uptake-cellular",
+    "clinical": "uptake-case-titers",
+    "association": "uptake-cellular",
+    "timing": "Uncertain order",
+    "sequence": "Figure 3 includes cellular data for four of the five H1N1 cases. Four illnesses preceded week 8 and one followed it. The identity of the omitted case is unclear.",
+    "finding": "The mean week 8 cellular response was lower among the four cases than among 119 comparison participants.",
+    "limit": "At least three of the four cellular measurements came after illness. An association with case status in this subset cannot establish prediction of later illness."
   }
 ]

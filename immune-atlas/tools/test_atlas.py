@@ -412,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 126)
+        self.assertEqual(len(pairs), 130)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -420,7 +420,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(Counter(r["timing"] for r in eligible), {
-            "Earlier measurement": 49, "Among later cases": 10, "Updated measurement": 5})
+            "Earlier measurement": 49, "Among later cases": 12, "Updated measurement": 5})
         icu = build.index(pairs)["icu-changing-fraction"]
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
@@ -658,8 +658,10 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(len([o for o in self.obs.values() if o["source"] == "21237715"]), 4)
         self.assertEqual(self.obs["myeloma-challenge"]["source"], self.obs["myeloma-serious"]["source"])
         self.assertEqual(self.obs["uptake-antibodies"]["source"], self.obs["uptake-illness"]["source"])
-        self.assertEqual(v["records"]["uptake-antibodies"], "abstract")
-        self.assertEqual(v["records"]["uptake-illness"], "additional")
+        self.assertEqual(v["records"]["uptake-antibodies"], "article")
+        self.assertEqual(v["records"]["uptake-illness"], "article")
+        self.assertEqual(v["records"]["lee-conversion"], "additional")
+        self.assertEqual(v["records"]["lee-course"], "abstract")
         self.assertEqual(v["records"]["myeloma-serious"], "additional")
         self.assertEqual(v["records"]["uc-detection"], "article")
         self.assertIn(self.obs["P05-P7"]["corroboration"], self.markdown["EVIDENCE.md"])
@@ -851,6 +853,82 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("0.73–1.43", self.obs["snds-second"]["uncertainty"])
         self.assertIn("Between groups P = .0168", self.obs["barrier-active"]["uncertainty"])
 
+    def test_influenza_case_timing_and_comparison_sets(self):
+        timing = build.index(self.data["followup"])
+        self.assertEqual(timing["uptake-cells"]["timing"], "Uncertain order")
+        self.assertIn("At least three", timing["uptake-cells"]["limit"])
+        later = timing["uptake-eight"]
+        self.assertEqual(later["timing"], "Among later cases")
+        self.assertEqual(later["measurement"], "uptake-before-illness")
+        self.assertEqual(later["association"], later["measurement"])
+        self.assertIn("Two of the nine", self.obs[later["measurement"]]["estimate"])
+        cases = self.obs[later["clinical"]]
+        self.assertEqual(cases["context"]["comparison"], "Selected cases")
+        self.assertNotIn("subsequent", cases["contrast"])
+        self.assertIn("13 influenza A", cases["uncertainty"])
+        self.assertIn("16/262", self.obs["uptake-illness"]["estimate"])
+        for oid in ("care-ifn-flu", "care-ifn-rise"):
+            self.assertIn("Panama", self.obs[oid]["contrast"])
+        self.assertIn("80/86", self.obs["care-ifn-flu"]["estimate"])
+        self.assertIn("70/77", self.obs["care-ifn-flu"]["estimate"])
+
+    def test_paired_vaccine_participants_and_background_therapy(self):
+        by_assignment = self.obs["psa-breadth"]
+        by_exposure = self.obs["psa-background"]
+        self.assertEqual(by_assignment["study"], by_exposure["study"])
+        self.assertIn("184 of 205", self.obs["psa-vaccine"]["denominator"])
+        totals = []
+        for o, expected in ((by_assignment, [(56, 94), (45, 90)]),
+                            (by_exposure, [(64, 83), (37, 101)])):
+            for numerator, denominator in expected:
+                self.assertIn(f"{numerator}/{denominator}", o["estimate"])
+            totals.append(tuple(map(sum, zip(*expected))))
+        self.assertEqual(totals, [(101, 184)] * 2)
+        self.assertIn("approximate adjusted", by_exposure["estimate"])
+
+    def test_exam_findings_and_recovery_frames(self):
+        for k in ("saliva-disease", "saliva-carriage", "bowel-colonoscopy"):
+            self.assertEqual(self.obs[k]["context"]["frame"], "Cross-sectional assessment")
+        oral = self.obs["saliva-disease"]
+        self.assertEqual(oral["context"]["endpoint"], "Clinical finding on examination")
+        self.assertIn("8/61", oral["estimate"])
+        self.assertIn("3/122", oral["estimate"])
+        for k in ("marrow-fever", "thymus-early-deaths", "cmv-recovery-event"):
+            self.assertEqual(self.obs[k]["context"]["frame"],
+                             "Care around transplantation or immune recovery")
+
+    def test_source_discrepancies_remain_visible(self):
+        levels = self.data["verification"]["records"]
+        self.assertEqual(levels["cold-nasal-time"], "article")
+        self.assertIn("35 analyzed", self.obs["cold-nasal-time"]["denominator"])
+        self.assertIn("31 distinct participant labels", self.sources["18658112"]["catalog_note"])
+        self.assertIn("93 public sample titles", self.sources["18658112"]["catalog_note"])
+        self.assertIn("11,887 transcripts", self.obs["cold-nasal-time"]["estimate"])
+        for number in ("626", "628"):
+            self.assertIn(number, self.obs["bsi-class"]["denominator"])
+        for number in ("3,084", "919"):
+            self.assertIn(number, self.obs["ad-meta-mono"]["denominator"])
+        for number in ("seven", "nine"):
+            self.assertIn(number, self.sources["37837270"]["catalog_note"])
+        self.assertIn("15/20", self.obs["rsv-serum-decay"]["estimate"])
+
+    def test_tolerance_markers_and_function_are_distinct(self):
+        self.assertIn("Six participants per group", self.obs["aire-blood-suppression"]["denominator"])
+        self.assertIn("15 participants per group", self.obs["aire-expanded-suppression"]["denominator"])
+        self.assertIn("84.7%", self.obs["aire-expanded-suppression"]["estimate"])
+        for k in ("aire-blood-suppression", "aire-expanded-suppression"):
+            self.assertIn(k, self.entries["central-tolerance"]["observations"])
+            self.assertIn(k, self.entries["regulatory-function"]["observations"])
+            self.assertEqual(self.obs[k]["arm"], "HOST")
+        self.assertEqual(self.obs["aire-recent-share"]["arm"], "CONTEXT")
+        self.assertEqual(self.obs["aire-activated-marker"]["arm"], "CONTEXT")
+        self.assertIn("1.6%", self.obs["aire-recent-share"]["estimate"])
+        self.assertIn("6,903", self.obs["aire-activated-marker"]["estimate"])
+        for k, n in (("aire-first-history", 26), ("aire-later-history", 20)):
+            self.assertIn(f"{n}/{n}", self.obs[k]["estimate"])
+            self.assertIn("Overlap", self.obs[k]["qualification"])
+            self.assertEqual(self.obs[k]["arm"], "PATHOGEN")
+
     def test_recheck_retains_reported_and_inferred_counts(self):
         reading = self.data["verification"]["records"]
         for oid in ("siga-response", "siga-history"):
@@ -869,11 +947,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1834, 861, 1138))
+                         (286, 1848, 864, 1138))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 851, "PATHOGEN": 865, "CONTEXT": 118})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 69)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 100)
+                         {"HOST": 859, "PATHOGEN": 869, "CONTEXT": 120})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 54)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 79)
         self.assertEqual(len(self.data["registrations"]), 260)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 330)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

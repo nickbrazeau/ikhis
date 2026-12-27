@@ -246,7 +246,9 @@
       "ipex-transplant",
       "apeced-exceptions",
       "apeced-cmc",
-      "aire-clinical"
+      "aire-clinical",
+      "aire-first-history",
+      "aire-later-history"
     ],
     "terms": [
       "state.ipex",
@@ -863,7 +865,9 @@
       "mil-hbv-chronic",
       "mil-hbv-overall",
       "hiv-ili",
-      "hiv-ari"
+      "hiv-ari",
+      "uptake-stratified",
+      "uptake-case-titers"
     ],
     "terms": [
       "state.hiv",

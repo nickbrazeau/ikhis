@@ -2245,7 +2245,7 @@
     "population": "People receiving intensive hematology treatment or transplant conditioning",
     "design": "Retrospective cohort",
     "compartment": "Blood and clinical records",
-    "denominator": "626 central venous catheter episodes",
+    "denominator": "626 central venous catheter episodes in the original abstract. The later review describes 628 episodes in 508 patients.",
     "contrast": "Episodes classified by treatment regimen",
     "window": "During treatment-associated catheter episodes",
     "terms": [
@@ -2259,8 +2259,9 @@
     "outcome": "Laboratory-confirmed bloodstream infection by episode",
     "estimate": "268/626 episodes (42.8%) had laboratory-confirmed infection. The mucosal injury category accounted for 179/626 (28.6%).",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Catheter episodes can recur in one person. The infection classifications may overlap. Their names are surveillance categories and do not prove anatomical origin.",
-    "locator": "Abstract, results"
+    "qualification": "Episodes can recur in one person. The later denominator differs by two and the reason is unclear. The percentages use 626. The categories may overlap and do not prove where an infection began.",
+    "locator": "Abstract, results",
+    "access": "Abstract"
   },
   {
     "source": "35661156",
@@ -2269,7 +2270,7 @@
     "population": "People receiving intensive hematology treatment or transplant conditioning",
     "design": "Retrospective cohort",
     "compartment": "Blood and clinical records",
-    "denominator": "626 central venous catheter episodes",
+    "denominator": "The original abstract reports 626 catheter episodes, grouped by treatment regimen. The investigators’ later review describes 628 episodes.",
     "contrast": "Episodes classified by treatment regimen",
     "window": "During treatment-associated catheter episodes",
     "terms": [
@@ -2285,7 +2286,8 @@
     "estimate": "The reported correlations were 0.96 for duration of low citrulline and 0.42 for duration of neutropenia.",
     "uncertainty": "No contrast interval reported in the abstract.",
     "qualification": "A relationship across regimens need not hold within a regimen or for an individual. The number of points in the correlation is unclear in the abstract.",
-    "locator": "Abstract, comparison across regimens"
+    "locator": "Investigator review, discussion of catheter episodes and reference 86, for the association between mucositis and bacteremia. Article abstract for both correlations and the 626-episode denominator.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "26179226",
@@ -10470,9 +10472,9 @@
     "outcome": "Recent thymic emigrants and activated regulatory cells",
     "estimate": "The investigators found a smaller naive regulatory cell reservoir and lower FOXP3 expression in activated regulatory cells.",
     "uncertainty": "The accessible results give no interval for the subset comparisons.",
-    "qualification": "These findings concern cells circulating after thymic selection. They do not directly observe deletion of individual autoreactive cells in the thymus.",
-    "locator": "Abstract for both subset findings. The article’s study group and first Results paragraph verify the population and denominator only.",
-    "access": "Abstract"
+    "qualification": "The study assessed circulating cells. How an investigator defines an activated regulatory cell affects the comparison. Blood measurements cannot directly show deletion of self-reactive cells in the thymus.",
+    "locator": "Laakso et al., study group and first Results paragraph for the denominator. Abstract and review of APECED for both findings. Mattila et al. discuss the earlier report in their introduction and regulatory cell results.",
+    "access": "Article excerpts and secondary report"
   },
   {
     "source": "20123959",
@@ -11420,7 +11422,8 @@
     "estimate": "Epithelialization was delayed by 1.9 days in the older group. A separate measure of hydroxyproline accumulation showed no clear age difference.",
     "uncertainty": "No contrast interval reported in the abstract.",
     "qualification": "The connective tissue and surface experiments involved similar groups. Neither result measures subsequent wound strength or infection incidence.",
-    "locator": "Abstract, results"
+    "locator": "Holt abstract for the age groups and hydroxyproline. Singh et al., Discussion, reference 28, and University of Ghana thesis, discussion of age and wound healing, for the 1.9-day delay.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "20421472",
@@ -13564,7 +13567,8 @@
     "estimate": "77% had positive oral rinse cultures. Higher stimulated flow correlated with lower fungal burden, r=−0.47.",
     "uncertainty": "P≤0.0001 for the correlation.",
     "qualification": "The proportions detected depended on the method. Carriage is common and does not establish symptomatic disease.",
-    "locator": "Abstract, results"
+    "locator": "Oral yeast colonization study, Discussion, for 77%. Oral candidiasis study, Discussion, reference 26, for stimulated flow. Original abstract for r and P.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "31880282",
@@ -13588,10 +13592,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical presentation",
     "outcome": "Oral candidiasis on examination",
-    "estimate": "13.1% versus 2.5% had clinical findings of candidiasis. Denture stomatitis was the most common presentation.",
+    "estimate": "Examination identified oral candidiasis in 8/61 (13.1%) people with Sjögren syndrome and 3/122 (2.5%) controls. Denture stomatitis was the most common presentation in both groups.",
     "uncertainty": "P=0.007 for candidiasis.",
-    "qualification": "The odds ratio of 3.95 in this report covers all oral lesions, including those unrelated to infection. It cannot be applied to candidiasis alone.",
-    "locator": "Table 3 and results on individual oral lesions"
+    "qualification": "The study recorded oral symptoms separately. The odds ratio of 3.95 covers all oral lesions, including those unrelated to infection. It cannot be applied to candidiasis alone.",
+    "locator": "Serrano et al., Tables 2 and 3 and results for individual oral lesions. Methods and discussion distinguish reported symptoms from clinical findings."
   },
   {
     "source": "31697873",
@@ -16202,10 +16206,11 @@
     "arm": "CONTEXT",
     "role": "Antibody persistence",
     "outcome": "Serum antibody change after illness",
-    "estimate": "Mean titers rose roughly eightfold. By one year, 75% had a decline of at least fourfold. The comparison group was relatively stable.",
+    "estimate": "Mean titers rose roughly eightfold after infection. A review reports a decline of at least fourfold within a year in 15/20 (75%) infected adults. Titers in the ten uninfected adults remained relatively stable.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The abstract does not give a separate one-year denominator. An individual clinical endpoint was not linked to the decline in this analysis.",
-    "locator": "Abstract, results"
+    "qualification": "The later review supplies the numerator. Completeness of the one-year visit remains unclear. The authors did not link individual declines to subsequent clinical events.",
+    "locator": "Adult RSV reviews, references 20 and 97, for the rise, decline and comparison. Original abstract for follow-up duration.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "33060153",
@@ -21211,7 +21216,7 @@
     "population": "Chinese patients with atopic dermatitis attending a specialist center in Singapore",
     "design": "Retrospective history and genotype comparison",
     "compartment": "Skin",
-    "denominator": "228 patients. Group and event counts absent from the abstract.",
+    "denominator": "228 patients with at least one year of clinical follow-up. Counts by genotype and episode threshold were unavailable.",
     "contrast": "Carriers of any included filaggrin null variant vs noncarriers",
     "window": "Year before enrollment",
     "terms": [
@@ -21228,11 +21233,12 @@
     "arm": "PATHOGEN",
     "role": "Repeated illness",
     "outcome": "More than four skin infection episodes treated with antibiotics",
-    "estimate": "The reported odds ratio for crossing the episode threshold was 6.74.",
-    "uncertainty": "95% CI 2.29–19.79.",
-    "qualification": "The estimate is imprecise. Care seeking and antibiotic prescribing contribute to the definition. A history of repeated treated illness differs from a single confirmed episode.",
-    "locator": "Abstract, recurrent skin infection requiring antibiotics",
-    "prior": "P03-P10"
+    "estimate": "The adjusted odds ratio for more than four treated episodes in one year was 6.74.",
+    "uncertainty": "95% CI 2.29–19.79. The investigators report adjustment for age, sex, age at onset, eczema severity and oral steroid use.",
+    "qualification": "In a separate comparison restricted to those with infection, the authors report medians of five versus one episode. Neither this comparison nor the odds ratio gives an absolute probability. Care seeking and prescribing affect the outcome.",
+    "locator": "Journal abstract, recurrent skin infection requiring antibiotics. University thesis, reference 42, for the estimate and interval. Cai et al., 2011 conference results, for the adjustments and medians among those with infection.",
+    "prior": "P03-P10",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "40176741",
@@ -21310,7 +21316,7 @@
     "population": "Moderate to severe atopic dermatitis in monotherapy trials",
     "design": "Meta-analysis of randomized trials",
     "compartment": "Skin",
-    "denominator": "Trial and participant counts absent from the abstract",
+    "denominator": "The 2026 review reports 3,084 participants for any skin infection and 919 for nonherpetic skin infection. Its nine-trial total differs from seven in the earlier review.",
     "contrast": "Dupilumab monotherapy vs placebo",
     "window": "Trial treatment periods, lengths unavailable in the abstract",
     "terms": [
@@ -21326,9 +21332,10 @@
     "outcome": "Skin infection, with separate analysis of nonherpetic events",
     "estimate": "Pooled risk ratio 0.59 for any skin infection and 0.42 for nonherpetic skin infection. The phase 2b subgroup estimate for herpetic infection was 3.38.",
     "uncertainty": "95% CI 0.47–0.75, 0.27–0.66 and 1.98–5.76, respectively.",
-    "qualification": "The last result concerns a trial-phase subgroup. The abstract does not identify all contributing trials. Treat this synthesis as potentially overlapping the pooled report.",
-    "locator": "Abstract, pooled and phase-specific results",
-    "prior": "P03-P13"
+    "qualification": "The last estimate is restricted to phase 2b. It cannot be generalized to all trials or to eczema herpeticum alone. The individual trials may overlap those of the separate pooled analysis.",
+    "locator": "Meta-analysis abstract. Secondary review tables, reference 93 in 2024 and Table 3, reference 82 in 2026. The latter gives the outcome-specific sample sizes.",
+    "prior": "P03-P13",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "28987493",
@@ -23058,7 +23065,7 @@
     "population": "Participants in the human nasal sampling component",
     "design": "Human challenge with sham comparison",
     "compartment": "Nasal epithelium",
-    "denominator": "Participant count absent from the abstract. The reported count is transcripts.",
+    "denominator": "42 randomized and 35 analyzed, including 17 in the infected group and 18 controls. Mean ages were 20.2 and 21.1 years, respectively.",
     "contrast": "Epithelial profiles before and after exposure in a study with sham controls",
     "window": "Early and later nasal samples, 8 and 48 hours",
     "terms": [
@@ -23074,11 +23081,12 @@
     "arm": "HOST",
     "role": "Time of sampling",
     "outcome": "Changes in epithelial RNA after rhinovirus exposure",
-    "estimate": "No change was detected at the early assessment. The later analysis identified 11,887 altered transcripts.",
-    "uncertainty": "The abstract gives no transcript-level intervals or full testing rule.",
-    "qualification": "An early test with no detected change cannot exclude a response. The number of transcripts provides no measure of clinical severity.",
-    "locator": "Abstract, Measurements and main results, human nasal samples",
-    "prior": "P06-H7"
+    "estimate": "At 8 hours the differences were consistent with chance. At 48 hours the authors reported changes in 11,887 transcripts representing 6,530 genes.",
+    "uncertainty": "The analysis compared groups at each visit with adjustment for sex. The article describes a separate twofold cutoff for a smaller subset of transcripts. The transcript count is sensitive to the analysis rule.",
+    "qualification": "The 35 participants in Table 1 differ from the 31 labels in the deposited series. Selection after randomization affects interpretation. The gene count does not measure clinical severity or establish the absence of an early response.",
+    "locator": "Proud et al., p. 963, Statistical Analysis, Results and Table 1. Page 964 reports the separate change threshold and accession.",
+    "prior": "P06-H7",
+    "access": "Article and tables"
   },
   {
     "source": "40532705",
@@ -27065,8 +27073,8 @@
     "estimate": "299 immunized and 899 unimmunized infants had a hospitalization. The weighted effectiveness estimate was 66%.",
     "uncertainty": "95% CI 61–70%.",
     "qualification": "The cohort uses a different length of follow-up and selection from the earlier French report. Both draw on 2023 national records. Individual overlap is unresolved.",
-    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for matched pairs and weighting.",
-    "access": "Abstract"
+    "locator": "Figure 1 caption for the 2023 cohort. Chiavarini et al., reference 15, for the effectiveness estimate and interval. Article abstract for infants with admissions.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "42573985",
@@ -27116,8 +27124,8 @@
     "estimate": "Hospitalization occurred in 456 versus 1,711 infants. Estimated effectiveness was 72%.",
     "uncertainty": "95% CI 69–75%.",
     "qualification": "A new first year after immunization differs from the second year in the previous cohort. Both annual analyses use the same health data system.",
-    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for the separate 2024 matched cohort.",
-    "access": "Abstract"
+    "locator": "Figure 1 caption for the 2024 cohort. Chiavarini et al., reference 15, for the effectiveness estimate and interval. Article abstract for infants with admissions.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "42573985",
@@ -27538,25 +27546,26 @@
     "population": "People living with HIV, including treated and untreated participants.",
     "design": "Prospective study of uptake of seasonal influenza vaccination",
     "compartment": "Blood",
-    "denominator": "262 vaccinated. Numbers in each antibody and CD4 subgroup unavailable in the abstract.",
-    "contrast": "Higher and lower CD4 count among vaccinees, separately by baseline antibody status",
-    "window": "After vaccination in November–December 2002. Sampling interval unspecified.",
+    "denominator": "Of 262 vaccine recipients, 182 were initially negative in the H1 analysis and 167 in the H3 analysis. Table 3 gives separate groups for each antigen.",
+    "contrast": "CD4 counts below 200 versus at least 200 cells/µL among initially antibody-negative vaccine recipients",
+    "window": "Baseline and weeks 8 and 16 after vaccination in late 2002",
     "terms": [
       "state.hiv",
       "pt.influenza-vaccine",
       "read.vaccine-antibody",
       "read.cd4",
-      "site.blood"
+      "site.blood",
+      "read.hai"
     ],
     "id": "uptake-antibodies",
     "arm": "HOST",
     "role": "Baseline strata",
     "outcome": "Antibody response according to baseline antibody and CD4 count",
-    "estimate": "Among those initially antibody negative, the study reports stronger responses to both A components with higher CD4 counts. Responses were observed across CD4 strata in people already antibody positive.",
-    "uncertainty": "P < 0.05 for the comparison in initially negative participants. No numerical interaction estimate reported.",
-    "qualification": "Prior recognition may contribute to the response. The report does not compare illness across the same antibody strata.",
-    "locator": "Abstract, antibody response by baseline antibody and CD4 count.",
-    "access": "Abstract"
+    "estimate": "At week 8, geometric mean H1 titers were 26 versus 42 and H3 titers were 25 versus 34. H1 response counts were 12/43 versus 62/139 and H3 counts were 12/37 versus 61/130.",
+    "uncertainty": "P < .05 for each titer comparison at weeks 8 and 16. The authors give P = .05 for the H1 response proportions and P = .12 for H3. Mean titers and proportions meeting a rise criterion answer different questions.",
+    "qualification": "Table 3 excludes five vaccine recipients with H1 illness from the H1 comparison and eight with H3 illness from the H3 comparison. Eight others with late H3 rises without symptoms were excluded from the H3 comparison. These selected groups cannot estimate the incidence of illness.",
+    "locator": "Study pp. 169–171, antibody responses and Table 3. The two response fractions in each stratum refer to a rise in titer, separate from the week 8 geometric means.",
+    "access": "Article and tables"
   },
   {
     "source": "15905732",
@@ -27565,9 +27574,9 @@
     "population": "People living with HIV, including treated and untreated participants.",
     "design": "Prospective study of uptake of seasonal influenza vaccination",
     "compartment": "Clinical follow-up",
-    "denominator": "262 vaccine recipients and 66 unvaccinated participants.",
+    "denominator": "262 vaccine recipients and 66 unvaccinated participants aged 20–78. Figure 1 shows 55 of 317 and 21 of 87 consenting participants, respectively, were left out.",
     "contrast": "Vaccination versus no vaccination by observed uptake",
-    "window": "Vaccination in November–December 2002. End of follow-up unspecified.",
+    "window": "2002–03 influenza season in Japan. The study scheduled visits through week 16.",
     "terms": [
       "state.hiv",
       "pt.influenza-vaccine",
@@ -27577,11 +27586,11 @@
     "arm": "PATHOGEN",
     "role": "Observed vaccination status",
     "outcome": "Influenza illness by receipt of vaccine",
-    "estimate": "16/262 (6.1%) and 14/66 (21.2%) developed reported influenza illness. Relative risk 0.29.",
-    "uncertainty": "Reported relative risk 95% CI 0.14–0.55. The review estimates a risk difference of −0.151 (95% CI −0.255 to −0.048).",
-    "qualification": "The review describes symptoms with a fourfold antibody rise or viral isolation. The abstract does not separate confirmation methods or illness by HIV treatment. Vaccination was not randomly assigned. Differences in exposure and care could affect the comparison.",
-    "locator": "Abstract for reported illness and relative risk. Atashili Tables 1 and 2 for group counts, event definition and risk difference.",
-    "access": "Abstract and secondary assessment tables"
+    "estimate": "Influenza illness occurred in 16/262 (6.1%) versus 14/66 (21.2%). The reported relative risk was 0.29.",
+    "uncertainty": "Reported 95% CI 0.14–0.55. The review estimates a risk difference of −0.151 (95% CI −0.255 to −0.048).",
+    "qualification": "Illness required symptoms and laboratory evidence. Of 30 cases, 16 relied on an antibody rise for confirmation. Eight antibody rises without symptoms did not count as illness. Uptake was voluntary and only 100 of 294 unvaccinated patients were approached.",
+    "locator": "Study pp. 167–170, case definition, Figure 1 and Tables 1–2. Atashili et al., Table 2, for the risk difference.",
+    "access": "Article and tables"
   },
   {
     "source": "10498559",
@@ -29566,7 +29575,7 @@
     "population": "People with moderate-to-severe atopic dermatitis receiving tralokinumab.",
     "design": "Repeated measurements in a treatment series",
     "compartment": "Lesional skin",
-    "denominator": "16 patients in the study. The abstract gives no paired sample count for this measure.",
+    "denominator": "16 adults in one observed group. The number of paired measurements for this endpoint is unclear.",
     "contrast": "Target lesions at follow-up versus their own baseline",
     "window": "16 weeks",
     "terms": [
@@ -29584,7 +29593,8 @@
     "estimate": "Mean transepidermal water loss in target lesions declined by 33%.",
     "uncertainty": "P = 0.01. Absolute flux and an interval for change are absent from the abstract.",
     "qualification": "The study also sampled clinically unaffected and irritated skin. A within-lesion comparison cannot separate treatment from improvement over time or other care.",
-    "locator": "Abstract, Results, target lesion water loss"
+    "locator": "Biomarker review, Table 1, Sander row, and skin barrier review, reference 145, for direction. Sander abstract for the magnitude and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "38563683",
@@ -31311,7 +31321,8 @@
     "estimate": "No recurrence was reported among 35 recipients assigned to change, compared with 16 of 37 (43%) assigned to continue.",
     "uncertainty": "P < 0.0001. The abstract gives no interval. Zero recurrences in a group of 35 leaves sampling uncertainty.",
     "qualification": "The comparison starts after treatment for an initial event. Recurrence can include infection or disease. Several participants had repeated events, and some controls later changed treatment.",
-    "locator": "Abstract, eligibility and recurrence results"
+    "locator": "Transplant Trial Watch, study on recurrence and follow-up. Kidney transplant review, reference 85, for 0% and 43%. Trial abstract for group counts, P value and later episodes.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "38432583",
@@ -32983,7 +32994,7 @@
     "population": "People with psoriatic arthritis in a randomized study stratified by use of methotrexate",
     "design": "Randomized placebo-controlled trial",
     "compartment": "Serum",
-    "denominator": "184 with paired measurements out of 205 randomized",
+    "denominator": "184 of 205 enrolled had paired samples, 94 in the etanercept group and 90 in the placebo group, aged 18–76.",
     "contrast": "Etanercept versus placebo, with both groups combined for the published response percentages",
     "window": "Four weeks after polysaccharide vaccination",
     "terms": [
@@ -32999,10 +33010,11 @@
     "arm": "HOST",
     "role": "Antibody response",
     "outcome": "Response to at least two of five measured pneumococcal antigens",
-    "estimate": "Overall, 67% met a twofold rise criterion and 47% met a fourfold criterion. About 20% in each group had no twofold rise to any tested antigen.",
-    "uncertainty": "The abstract describes similar responses by assignment but supplies no group difference interval.",
-    "qualification": "Only five antigens were assessed. The overall percentages cannot establish equivalent responses by treatment. Age and concomitant methotrexate were also related to responses.",
-    "locator": "Abstract, Methods and Results, vaccine analysis"
+    "estimate": "Across both groups, 67% had at least a twofold rise for two or more antigens and 47% had a fourfold rise for two or more. No twofold rise for any antigen occurred in 19/94 with etanercept and 20/90 with placebo.",
+    "uncertainty": "The report gives no interval for the comparison of 19/94 versus 20/90. Table 4 uses a different criterion.",
+    "qualification": "Only five antigens were assessed. The overall percentages pool treatment groups. They cannot demonstrate equivalence between them.",
+    "locator": "Mease et al., pp. 1357–58, Results, Table 1 and text above Table 3.",
+    "access": "Article and tables"
   },
   {
     "source": "35246470",
@@ -34235,7 +34247,8 @@
     "estimate": "11.9% vs 1.3% had a potentially related infection.",
     "uncertainty": "P < .0001. No effect interval in the abstract.",
     "qualification": "The comparison used an observed feature of care. The trial assigned a product, while the need for a catheter could depend on clinical circumstances.",
-    "locator": "Abstract, methods and catheter-associated event comparison."
+    "locator": "Dores et al., Discussion, reference 30, for the rounded comparison. IMPACT abstract for the exact percentages, sample size and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "NCT00065442",
@@ -37186,8 +37199,9 @@
     "outcome": "Recovery of CMV-specific interferon-producing T cells",
     "estimate": "Cumulative incidence of a specific cellular response was 83% versus 8%. Median time from detected infection to cellular recovery was 47 days.",
     "uncertainty": "The serostatus comparison was reported with P < 0.01. These are cumulative incidences, not raw proportions.",
-    "qualification": "The 47-day interval concerns patients with relevant events. The abstract does not give a full timing table for all 48.",
-    "locator": "Abstract, one-year cumulative incidence and time to immune recovery"
+    "qualification": "The 47-day median starts at detection of infection in the group under study. The abstract also gives 47 days from transplantation in a different comparison group. The number contributing to the first interval is unclear.",
+    "locator": "Transplant review, text accompanying Table 1, reference 12, for the two cumulative incidences. Article abstract for the 47 days and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "19239337",
@@ -37212,7 +37226,8 @@
     "estimate": "Cumulative incidence of CMV infection was 83% versus 4%.",
     "uncertainty": "Reported P < 0.01. No group interval in the abstract.",
     "qualification": "The same percentage for infection and cellular recovery in the seropositive group does not prove the same individuals met both criteria.",
-    "locator": "Abstract, one-year cumulative incidence by pretransplant status"
+    "locator": "Transplant review, Table 1 and paragraph on Lilleri et al., reference 12. Original abstract for the P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "16384931",
@@ -39085,8 +39100,8 @@
     "design": "Prospective comparison of influenza vaccine responses",
     "compartment": "Blood",
     "denominator": "86 receiving interferon beta-1a and 77 not taking interferon",
-    "contrast": "Current therapy versus no interferon",
-    "window": "Samples on days 0, 21 and 28 relative to vaccination",
+    "contrast": "Current therapy versus no interferon, for the Panama strain",
+    "window": "Four weeks after vaccination. Serum was assessed at baseline and days 21 and 28.",
     "terms": [
       "state.ms",
       "drug.ifnb1a",
@@ -39095,16 +39110,18 @@
       "read.hai",
       "hm.antibody-threshold-attainment",
       "site.blood",
-      "fn.recall-antigen"
+      "fn.recall-antigen",
+      "design.odds"
     ],
     "id": "care-ifn-flu",
     "arm": "HOST",
     "role": "Vaccine response",
     "outcome": "Proportion reaching a hemagglutination inhibition threshold",
-    "estimate": "The authors described similar proportions reaching an inhibition titer of at least 40 in the two groups.",
-    "uncertainty": "The abstract does not give the response counts or confidence intervals.",
-    "qualification": "No equivalence margin or uniform untreated comparison is established. A titer threshold is not a clinical outcome.",
-    "locator": "Abstract, primary endpoint and comparison"
+    "estimate": "80/86 (93.0%) taking interferon beta-1a and 70/77 (90.9%) without interferon reached the reported titer threshold.",
+    "uncertainty": "95% CIs 85.4–97.4% and 82.2–96.3%. The review table gives an odds ratio of 1.3 (95% CI 0.4–4.1).",
+    "qualification": "The original abstract specifies a titer of at least 40. The supplement prints greater than 40. No counts at exactly 40 were available. The interval is too wide to establish equivalent responses.",
+    "locator": "ECTRIMS/EAN consensus supplement, Schwid row on p. 2171. Review of vaccine responses and primary abstract for the threshold wording.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "34929455",
@@ -41740,7 +41757,7 @@
     "population": "83 people with inflammatory bowel disease and 25 with rheumatic disease",
     "design": "Prospective screening and follow-up around biologic therapy",
     "compartment": "Blood, skin and radiographic assessment",
-    "denominator": "108 evaluated, 18 positive at baseline, 90 initially negative",
+    "denominator": "108 participants, including 83 with inflammatory bowel disease and 25 with rheumatic disorders. Of 108, 18 were positive and 90 negative at baseline.",
     "contrast": "Follow-up versus baseline classification",
     "window": "Three years of follow-up",
     "terms": [
@@ -41756,7 +41773,8 @@
     "estimate": "17/90 (18.9%) converted on the study screen. Fourteen of the 17 received preventive treatment.",
     "uncertainty": "No interval for the proportion in the abstract.",
     "qualification": "The screening strategy included more than one assessment. The overall conversion count cannot be assigned to the blood test alone.",
-    "locator": "Abstract, screening methods and follow-up"
+    "locator": "Case-control study, Discussion, reference 39, for 17/90. Original abstract for the baseline breakdown and preventive treatment.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "29757355",
@@ -41780,8 +41798,9 @@
     "outcome": "Persistent positive test followed by tuberculosis",
     "estimate": "The authors describe one person whose result remained elevated after preventive treatment and who subsequently developed active tuberculosis.",
     "uncertainty": "Single clinical history. No prospective rate or contrast.",
-    "qualification": "The narrative supplies a sequence in one person. It cannot establish the predictive value of persistent reactivity.",
-    "locator": "Abstract, final clinical finding among blood-test converters"
+    "qualification": "The complete comparison would require follow-up in people whose blood test normalized and in those whose test remained positive. One reported course cannot establish predictive value.",
+    "locator": "Abstract, final clinical finding among blood-test converters",
+    "access": "Abstract"
   },
   {
     "source": "31919575",
@@ -42103,7 +42122,8 @@
     "estimate": "Mean tenosynovitis scores were 1.3 vs 3.9, with medians of 0 vs 2.",
     "uncertainty": "Reported P < 0.035. No interval or visit denominator in the abstract.",
     "qualification": "This is one of multiple tissue scores. Imaging in a subset cannot explain the clinical treatment comparison in the full trial.",
-    "locator": "Abstract, month 6 tenosynovitis finding"
+    "locator": "Abstract, month 6 tenosynovitis finding",
+    "access": "Abstract"
   },
   {
     "source": "24412895",
@@ -42130,7 +42150,8 @@
     "estimate": "Mean change was −3.7 points and median change −3.0.",
     "uncertainty": "Reported P < 0.0001 for change over time. No interval in the abstract.",
     "qualification": "This pooled change does not compare additional adalimumab with placebo. The primary clinical endpoint concerned low disease activity across 28 joints.",
-    "locator": "Abstract, inflammation scores over one year"
+    "locator": "Methotrexate review, reference 135, for the direction of synovitis change. MRI Discussion, reference 14, for timing. Article abstract for the mean, median and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "35256729",
@@ -43695,7 +43716,7 @@
     "population": "People with moderate-to-severe atopic dermatitis receiving tralokinumab.",
     "design": "Repeated measurements in a treatment series",
     "compartment": "Lesional skin",
-    "denominator": "16 patients in the study. The abstract gives no paired sample count for this measure.",
+    "denominator": "16 adults in one observed group. The number of paired measurements for this endpoint is unclear.",
     "contrast": "Target lesions at follow-up versus their own baseline",
     "window": "16 weeks",
     "terms": [
@@ -43713,7 +43734,8 @@
     "estimate": "Mean hydration in the stratum corneum of target lesions increased by 58%.",
     "uncertainty": "P = .004. No interval for the change reported in the abstract.",
     "qualification": "The study measured hydration and water loss at the same lesions. The amount of water present and its rate of passage through skin describe separate properties.",
-    "locator": "Abstract, Results on water loss and stratum corneum hydration"
+    "locator": "Biomarker review, Table 1, Sander row, and skin barrier review, reference 145, for direction. Sander abstract for the magnitude and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "41321173",
@@ -48885,5 +48907,390 @@
     "uncertainty": "Unadjusted odds ratios and 95% CIs were 1.81 (1.009–3.24), 1.49 (0.87–2.54) and 1.78 (0.91–3.50), respectively.",
     "qualification": "We inferred each denominator from the numerator and rounded percentage in Table 2. Each has one integer solution within the group size. The trial reports different analyses for the adjusted models and per-protocol comparison.",
     "locator": "Figure 1 and Table 2, short-term seroconversion rows, with the booster arm shown first here."
+  },
+  {
+    "source": "15229957",
+    "study": "MEASE-PSA",
+    "setting": "Immunomodulatory therapy",
+    "population": "People with psoriatic arthritis in a randomized study stratified by use of methotrexate",
+    "design": "Randomized placebo-controlled trial",
+    "compartment": "Serum",
+    "denominator": "184 of 205 enrolled had paired samples, 94 in the etanercept group and 90 in the placebo group, aged 18–76.",
+    "contrast": "Etanercept versus placebo among participants with samples at both visits",
+    "window": "Four weeks after polysaccharide vaccination",
+    "terms": [
+      "state.psa",
+      "drug.etanercept",
+      "pt.anti-tnf-therapy",
+      "pt.methotrexate",
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "read.vaccine-antibody",
+      "fn.bind"
+    ],
+    "id": "psa-breadth",
+    "arm": "HOST",
+    "role": "Breadth of response",
+    "outcome": "Twofold rise against at most three of five antigens",
+    "estimate": "56/94 (60%) assigned etanercept and 45/90 (50%) assigned placebo met the study’s poor-response criterion. The reported unadjusted relative risk was 1.19.",
+    "uncertainty": "95% CI 0.91–1.55. P = .1932. The interval is compatible with either direction.",
+    "qualification": "A response to two or three antigens counts toward the pooled two-antigen result and still meets the study’s poor-response criterion. The two percentages are not complements.",
+    "locator": "Mease et al., p. 1359, paragraph above Table 4 and etanercept row.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "15229957",
+    "study": "MEASE-PSA",
+    "setting": "Immunomodulatory therapy",
+    "population": "People with psoriatic arthritis in a randomized study stratified by use of methotrexate",
+    "design": "Observational comparison within a trial that stratified randomization by methotrexate use",
+    "compartment": "Serum",
+    "denominator": "83 methotrexate users and 101 nonusers among the same 184 people with paired samples.",
+    "contrast": "Concurrent methotrexate users versus nonusers across both assigned groups",
+    "window": "Four weeks after polysaccharide vaccination",
+    "terms": [
+      "state.psa",
+      "drug.etanercept",
+      "pt.anti-tnf-therapy",
+      "pt.methotrexate",
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "read.vaccine-antibody",
+      "fn.bind"
+    ],
+    "id": "psa-background",
+    "arm": "HOST",
+    "role": "Background therapy",
+    "outcome": "Poor antibody response by prior methotrexate use",
+    "estimate": "64/83 users and 37/101 nonusers had a twofold rise for at most three antigens. The reported approximate adjusted risk ratio for methotrexate use was 2.11.",
+    "uncertainty": "95% CI 1.73–2.37. The final model also included age of at least 47 years.",
+    "qualification": "Participants already differed in methotrexate use when they entered the trial. Selection into these groups could account for some of the observed association.",
+    "locator": "Mease et al., p. 1357, methods for converting model odds ratios to approximate risk ratios, and p. 1359. Table 4 for counts and Table 5 for the adjusted result.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "15905732",
+    "study": "Yamanaka influenza cohort",
+    "setting": "Acquired dysfunction",
+    "population": "People living with HIV, including treated and untreated participants.",
+    "design": "Prospective study of uptake of seasonal influenza vaccination",
+    "compartment": "Blood",
+    "denominator": "75 participants contributed to the positive H1 group and 79 to the positive H3 group. These antigen-specific groups can overlap.",
+    "contrast": "CD4 counts below 200 versus at least 200 cells/µL among initially antibody-positive vaccine recipients",
+    "window": "Baseline and weeks 8 and 16 after vaccination in late 2002",
+    "terms": [
+      "state.hiv",
+      "pt.influenza-vaccine",
+      "read.vaccine-antibody",
+      "read.cd4",
+      "site.blood",
+      "read.hai"
+    ],
+    "id": "uptake-baseline-positive",
+    "arm": "HOST",
+    "role": "Pre-existing antibody",
+    "outcome": "Titer rises in participants with antibody at baseline",
+    "estimate": "The reported response counts were 5/8 versus 16/67 for H1 and 1/6 versus 19/73 for H3. The authors describe maintenance of titers across both CD4 strata.",
+    "uncertainty": "Only eight and six participants were in the respective lower CD4 groups. The study gives no precise interaction estimate by prior antibody status.",
+    "qualification": "An antibody level can remain high without rising fourfold. These counts address increases among those who already had detectable antibody.",
+    "locator": "Study pp. 170–171, Table 3 and results text on participants positive at baseline.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "15905732",
+    "study": "Yamanaka influenza cohort",
+    "setting": "Acquired dysfunction",
+    "population": "People living with HIV, including treated and untreated participants.",
+    "design": "Prospective study of uptake of seasonal influenza vaccination",
+    "compartment": "Clinical follow-up",
+    "denominator": "51 vaccinated and nine unvaccinated below 200 CD4 cells/µL. A further 211 and 57 had at least 200 cells/µL.",
+    "contrast": "Vaccination versus no vaccination by observed uptake",
+    "window": "2002–03 influenza season in Japan. The study scheduled visits through week 16.",
+    "terms": [
+      "state.hiv",
+      "pt.influenza-vaccine",
+      "event.influenza",
+      "read.cd4"
+    ],
+    "id": "uptake-stratified",
+    "arm": "PATHOGEN",
+    "role": "Illness by CD4 count",
+    "outcome": "Influenza illness in two CD4 strata",
+    "estimate": "In the lower stratum, illness occurred in 3/51 (5.9%) versus 2/9 (22.2%). In the higher stratum, it occurred in 13/211 (6.2%) versus 12/57 (21.0%).",
+    "uncertainty": "The table reports a nonsignificant difference in the smaller stratum and P < .001 in the larger. No interaction interval is given.",
+    "qualification": "Similar proportions in the two strata have very different precision. Only nine people in the lower stratum went unvaccinated. The two tests cannot establish that the association differs by CD4 count.",
+    "locator": "Table 2, p. 170, illness by CD4 count. Results, p. 169, discussion of the smaller stratum.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "15905732",
+    "study": "Yamanaka influenza cohort",
+    "setting": "Acquired dysfunction",
+    "population": "People living with HIV, including treated and untreated participants.",
+    "design": "Prospective study of uptake of seasonal influenza vaccination",
+    "compartment": "Blood",
+    "denominator": "Four of five participants with H1N1 illness and 119 comparison participants for the cellular measurement. The antibody panel included five and 249.",
+    "contrast": "Vaccinated participants with H1N1 illness during follow-up versus those classified as uninfected in the figure",
+    "window": "Week 8 after vaccination, with illness on either side of that visit",
+    "terms": [
+      "state.hiv",
+      "pt.influenza-vaccine",
+      "cell.cd4",
+      "hm.antigen-specific-t-cell-response",
+      "design.reverse-time",
+      "site.blood"
+    ],
+    "id": "uptake-cellular",
+    "arm": "HOST",
+    "role": "Cellular measurement",
+    "outcome": "Week 8 H1-specific cellular response by recorded illness",
+    "estimate": "The four cases with cellular data had a lower mean H1-specific CD4 response. The antibody comparison showed no clear separation.",
+    "uncertainty": "P < .05 for the cellular comparison. One of the five cases lacked a cellular measurement. The figure gives means with standard errors.",
+    "qualification": "Four of five illnesses preceded week 8. The paper does not identify which case had no cellular result. The cellular and antibody panels include different numbers of people.",
+    "locator": "Study pp. 171–172, section on H1N1 cases and Figure 3 panels A and B.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "15905732",
+    "study": "Yamanaka influenza cohort",
+    "setting": "Acquired dysfunction",
+    "population": "People living with HIV, including treated and untreated participants.",
+    "design": "Prospective study of uptake of seasonal influenza vaccination",
+    "compartment": "Clinical follow-up",
+    "denominator": "16 vaccinated cases included five H1N1, eight H3N2 and three influenza B illnesses. Nine influenza A cases had an interpretable pre-illness week 8 result.",
+    "contrast": "Order of influenza A illness relative to the week 8 antibody measurement in vaccinated cases",
+    "window": "Week 8 in relation to each reported influenza A episode",
+    "terms": [
+      "state.hiv",
+      "pt.influenza-vaccine",
+      "event.influenza",
+      "read.hai",
+      "design.reverse-time"
+    ],
+    "id": "uptake-case-titers",
+    "arm": "PATHOGEN",
+    "role": "Illness timing",
+    "outcome": "Order of illness and the week 8 measurement in vaccinated participants",
+    "estimate": "Four of five H1 illnesses began before week 8. One H1 and all eight H3 illnesses began afterward.",
+    "uncertainty": "Descriptive timing for 13 influenza A cases. No estimate of risk by earlier antibody response was reported.",
+    "qualification": "The three influenza B illnesses are outside the H1 and H3 comparison. The nine participants were selected on later illness. They cannot supply a denominator for risks among all vaccine recipients.",
+    "locator": "Study p. 171, antibody responses among vaccinated participants who developed influenza.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "15905732",
+    "study": "Yamanaka influenza cohort",
+    "setting": "Acquired dysfunction",
+    "population": "People living with HIV, including treated and untreated participants.",
+    "design": "Prospective study of uptake of seasonal influenza vaccination",
+    "compartment": "Blood",
+    "denominator": "Nine vaccinated participants whose influenza A illness began after week 8. The paper describes one H1 and eight H3 illnesses.",
+    "contrast": "Antibody change from baseline to week 8 among later cases only",
+    "window": "Week 8, before these nine illnesses",
+    "terms": [
+      "state.hiv",
+      "pt.influenza-vaccine",
+      "read.hai",
+      "event.influenza",
+      "design.analysis-set"
+    ],
+    "id": "uptake-before-illness",
+    "arm": "HOST",
+    "role": "Results before illness",
+    "outcome": "Week 8 antibody change in participants who became ill later",
+    "estimate": "Two of the nine met the reported rise criterion before illness. Both later had H3 illness.",
+    "uncertainty": "Descriptive count among nine cases without a comparison of risks by earlier antibody response.",
+    "qualification": "These are case histories. Table 3 excludes illnesses for the antigen under study. The text is inconsistent about the exact cutoff and the subtype label of one later H1 case.",
+    "locator": "Yamanaka et al., p. 171, antibody responses among vaccinated participants with illness, including the closing parenthesis."
+  },
+  {
+    "source": "16380621",
+    "study": "MS-IFN-INFLUENZA",
+    "setting": "Immunomodulatory therapy",
+    "population": "People with multiple sclerosis with or without concurrent interferon beta-1a",
+    "design": "Prospective comparison of influenza vaccine responses",
+    "compartment": "Blood",
+    "denominator": "86 receiving interferon beta-1a and 77 not taking interferon",
+    "contrast": "Current therapy versus no interferon, for the Panama strain",
+    "window": "Four weeks after vaccination. Serum was assessed at baseline and days 21 and 28.",
+    "terms": [
+      "state.ms",
+      "drug.ifnb1a",
+      "mol.ifnb",
+      "pt.influenza-vaccine",
+      "read.hai",
+      "read.hai-double",
+      "design.odds"
+    ],
+    "id": "care-ifn-rise",
+    "arm": "HOST",
+    "role": "Change from baseline",
+    "outcome": "Twofold and fourfold increases in inhibition titer",
+    "estimate": "65/86 taking interferon and 58/77 without interferon had a twofold rise. The corresponding fourfold counts were 43/86 and 45/77.",
+    "uncertainty": "Reported odds ratios and 95% CIs were 1.01 (0.5–2.07) and 0.7 (0.4–1.3).",
+    "qualification": "The same participants contribute to both thresholds. A rise depends on the baseline titer. Meeting a titer threshold at follow-up can occur without a large rise.",
+    "locator": "ECTRIMS/EAN consensus supplement, p. 2171, Schwid row, secondary endpoints. Beta-interferon review for corresponding percentages.",
+    "access": "Abstract and secondary assessment tables"
+  },
+  {
+    "source": "17202386",
+    "study": "Kekäläinen APECED",
+    "setting": "Inborn disorder",
+    "population": "Adults with APECED in the Kekäläinen APECED study",
+    "design": "Clinical history of patients in a comparative blood study",
+    "compartment": "Clinical examination and history",
+    "denominator": "26 participants with APECED. Controls were enrolled for the cell comparison.",
+    "contrast": "History in the patient group, without a parallel frequency in controls",
+    "window": "Clinical features recorded by study entry",
+    "terms": [
+      "state.apeced",
+      "mol.aire",
+      "event.cmc",
+      "og.candida",
+      "ev.reported-history",
+      "event.mucosal-candida"
+    ],
+    "id": "aire-first-history",
+    "arm": "PATHOGEN",
+    "role": "History at enrollment",
+    "outcome": "Chronic mucocutaneous candidiasis recorded in the blood-study cohort",
+    "estimate": "The authors recorded mucocutaneous candidiasis in 26/26 participants with APECED.",
+    "uncertainty": "Descriptive count in a selected group. There was no comparison of clinical risk by test result.",
+    "qualification": "A history shared by all participants with APECED cannot distinguish the clinical course of those with different test results. Overlap with other case series is unresolved.",
+    "locator": "Patients, p. 1209, disease components in the 26 adults."
+  },
+  {
+    "source": "42359980",
+    "study": "Mattila APECED",
+    "setting": "Inborn disorder",
+    "population": "Adults with APECED in the Mattila APECED study",
+    "design": "Clinical history of patients in a comparative blood study",
+    "compartment": "Clinical examination and history",
+    "denominator": "20 participants with APECED. Controls were enrolled for the cell comparison.",
+    "contrast": "History in the patient group, without a parallel frequency in controls",
+    "window": "Clinical features recorded by study entry",
+    "terms": [
+      "state.apeced",
+      "mol.aire",
+      "event.cmc",
+      "og.candida",
+      "ev.reported-history",
+      "event.mucosal-candida"
+    ],
+    "id": "aire-later-history",
+    "arm": "PATHOGEN",
+    "role": "History at enrollment",
+    "outcome": "Chronic mucocutaneous candidiasis recorded in the blood-study cohort",
+    "estimate": "The authors recorded mucocutaneous candidiasis in 20/20 participants with APECED.",
+    "uncertainty": "Descriptive count in a selected group. There was no comparison of clinical risk by test result.",
+    "qualification": "A history shared by all participants with APECED cannot distinguish the clinical course of those with different test results. Overlap with other case series is unresolved.",
+    "locator": "Section 2.1, subjects and frequencies of clinical manifestations."
+  },
+  {
+    "source": "17202386",
+    "study": "Kekäläinen APECED",
+    "setting": "Inborn disorder",
+    "population": "Adults with APECED and healthy controls",
+    "design": "Comparative test of regulatory activity in blood cells",
+    "compartment": "Blood-derived T cells",
+    "denominator": "Six participants per group in Figure 1, from 26 adults with APECED and 26 controls enrolled.",
+    "contrast": "Suppression of cell proliferation in APECED versus controls with cells taken directly from blood",
+    "window": "At immune assessment",
+    "terms": [
+      "state.apeced",
+      "cell.treg",
+      "fn.regulatory",
+      "read.inhibit",
+      "read.lymph-prolif",
+      "design.analysis-set"
+    ],
+    "id": "aire-blood-suppression",
+    "arm": "HOST",
+    "role": "Function in blood cells",
+    "outcome": "Suppression of a proliferative response",
+    "estimate": "The authors found less suppression with cells from adults with APECED on two general tests of proliferation. A separate antigen-specific test showed similar suppression across groups.",
+    "uncertainty": "Small comparisons. No confidence interval for the between-group difference was available in the text.",
+    "qualification": "The comparison depended on which response was measured. The investigators selected a cell fraction by a surface marker. Several later studies used different definitions or cells expanded outside the body.",
+    "locator": "Kekäläinen et al., p. 1210, functional results and Figure 1 legend. The 26 per group come from p. 1209."
+  },
+  {
+    "source": "38632993",
+    "study": "Sjøgren APECED",
+    "setting": "Inborn disorder",
+    "population": "Adults with APECED and healthy controls",
+    "design": "Comparative test of regulatory activity after cell expansion",
+    "compartment": "Blood-derived T cells",
+    "denominator": "15 participants per group in Figure 6. Figure 4 reports a different analysis with 17 participants with APECED and 14 controls.",
+    "contrast": "Suppression of CD4 cell proliferation by expanded regulatory cells in APECED versus controls",
+    "window": "Ex vivo assessment after cell expansion",
+    "terms": [
+      "state.apeced",
+      "cell.treg",
+      "fn.regulatory",
+      "read.inhibit",
+      "read.lymph-prolif",
+      "cell.cd4",
+      "design.analysis-set"
+    ],
+    "id": "aire-expanded-suppression",
+    "arm": "HOST",
+    "role": "Function after expansion",
+    "outcome": "Suppression of CD4 cell proliferation",
+    "estimate": "In the equal-cell comparison, mean suppression was 84.7% with APECED and 83.1% in controls.",
+    "uncertainty": "Individual ranges were 65.5–94.4% and 60.1–99.6%. The authors reported P > 0.05 across the tested comparisons. They did not establish equivalence.",
+    "qualification": "Cell expansion and selection distinguish this analysis from direct testing of blood cells. The authors did not compare the two preparations within each person. A similar mean after expansion cannot establish preserved regulation in tissue.",
+    "locator": "Sjøgren et al., results on suppression of responder cells and Figure 6. Figure 4 gives the separate phenotype sample."
+  },
+  {
+    "source": "42359980",
+    "study": "Mattila APECED",
+    "setting": "Inborn disorder",
+    "population": "Patients with APECED and unaffected controls",
+    "design": "Cross-sectional blood cell analysis with marker-defined populations",
+    "compartment": "Peripheral blood",
+    "denominator": "20 adults with APECED and 20 controls. Each group contributed 500,000 CD4 cells in equal numbers per person.",
+    "contrast": "Regulatory T-cell populations in APECED versus healthy controls",
+    "window": "At immune assessment",
+    "terms": [
+      "state.apeced",
+      "cell.cd4",
+      "cell.treg",
+      "read.rte",
+      "read.regulatory-share",
+      "site.blood"
+    ],
+    "id": "aire-recent-share",
+    "arm": "CONTEXT",
+    "role": "Recent thymic emigrants",
+    "outcome": "Share of total CD4 cells classified as recent regulatory emigrants",
+    "estimate": "The putative recent regulatory emigrant group accounted for 1.6% of CD4 cells in APECED and 1.9% in controls.",
+    "uncertainty": "Pooled cell fractions with no participant-level interval in the table. The independent unit is the person.",
+    "qualification": "This is the share of all CD4 cells with a particular marker pattern. It gives neither the absolute number of cells nor a direct measure of thymic output.",
+    "locator": "Mattila et al., section 2.1, analysis of pooled cells, Table 1 population 10 and Figure 1B,D."
+  },
+  {
+    "source": "42359980",
+    "study": "Mattila APECED",
+    "setting": "Inborn disorder",
+    "population": "Patients with APECED and unaffected controls",
+    "design": "Cross-sectional blood cell analysis with marker-defined populations",
+    "compartment": "Peripheral blood",
+    "denominator": "20 adults with APECED and 20 controls. Each group contributed 500,000 CD4 cells in equal numbers per person.",
+    "contrast": "Median fluorescence intensity in the activated group in APECED versus controls",
+    "window": "At immune assessment",
+    "terms": [
+      "state.apeced",
+      "cell.cd4",
+      "cell.treg",
+      "mol.foxp3",
+      "read.regulatory-share",
+      "site.blood"
+    ],
+    "id": "aire-activated-marker",
+    "arm": "CONTEXT",
+    "role": "Marker intensity",
+    "outcome": "FOXP3 signal in the group classified as activated regulatory T cells",
+    "estimate": "Median FOXP3 fluorescence was 6,903 versus 6,309 in study units. This activated group accounted for 0.4% versus 0.5% of all CD4 cells.",
+    "uncertainty": "Descriptive cell-level summaries. Table 1 gives no interval across participants. Fluorescence values are specific to the study.",
+    "qualification": "Laakso et al. reported lower FOXP3 in activated cells. The activated groups were defined differently. A group can have a higher median signal while contributing a smaller share of the CD4 population. Neither measurement directly tests suppression.",
+    "locator": "Mattila et al., Table 1 population 14, FOXP3 column and percentage of parent. Discussion compares the direction with prior work."
   }
 ]

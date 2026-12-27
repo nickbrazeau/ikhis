@@ -8,7 +8,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 The [v0.2.0 baseline](data/evidence_baseline.json) fixes the original observations, highlighted comparisons and correction notices at commit `527ec5e3a28338a1ba3d51426d575810016cf2a6`. New results cannot replace an earlier estimate in these counts.
 
-Of 245 observations previously supported by abstracts alone, 70 were checked in an article or author manuscript and 75 have additional material. Abstracts alone support the other 100.
+Of 245 observations previously supported by abstracts alone, 74 were checked in an article or author manuscript and 92 have additional material. Abstracts alone support the other 79.
 
 Additional material includes individual tables, excerpts, registry results, author theses, meeting reports and regulatory or secondary assessments. The linked record identifies what each source supports. Some exact estimates or intervals in this group appear only in the abstract. A denominator or baseline table alone cannot confirm an effect. These categories describe access. Study design, precision, potential bias and clinical relevance still require judgment.
 
@@ -21,18 +21,18 @@ Within each family an observation counts once. An observation can inform several
 | Family | Baseline | Article or manuscript | Additional material | Abstract only |
 |---|---:|---:|---:|---:|
 | [Renewal](ATLAS.md#f01) | 28 | 9 | 8 | 11 |
-| [Interfaces](ATLAS.md#f02) | 17 | 3 | 3 | 11 |
+| [Interfaces](ATLAS.md#f02) | 17 | 3 | 9 | 5 |
 | [Sensing](ATLAS.md#f03) | 9 | 2 | 3 | 4 |
-| [Coordination](ATLAS.md#f04) | 24 | 8 | 6 | 10 |
-| [Presentation](ATLAS.md#f05) | 11 | 5 | 0 | 6 |
+| [Coordination](ATLAS.md#f04) | 24 | 9 | 6 | 9 |
+| [Presentation](ATLAS.md#f05) | 11 | 5 | 1 | 5 |
 | [Selection](ATLAS.md#f06) | 10 | 3 | 2 | 5 |
 | [Extracellular clearance](ATLAS.md#f07) | 18 | 3 | 8 | 7 |
-| [Cellular control](ATLAS.md#f08) | 19 | 10 | 1 | 8 |
-| [Antibody function](ATLAS.md#f09) | 52 | 12 | 21 | 19 |
-| [Memory](ATLAS.md#f10) | 25 | 1 | 12 | 12 |
-| [Regulation](ATLAS.md#f11) | 28 | 13 | 8 | 7 |
-| [Recovery](ATLAS.md#f12) | 19 | 5 | 9 | 5 |
-| **All distinct** | 245 | 70 | 75 | 100 |
+| [Cellular control](ATLAS.md#f08) | 19 | 10 | 3 | 6 |
+| [Antibody function](ATLAS.md#f09) | 52 | 13 | 24 | 15 |
+| [Memory](ATLAS.md#f10) | 25 | 3 | 13 | 9 |
+| [Regulation](ATLAS.md#f11) | 28 | 13 | 11 | 4 |
+| [Recovery](ATLAS.md#f12) | 19 | 5 | 10 | 4 |
+| **All distinct** | 245 | 74 | 92 | 79 |
 
 <a id="highlights"></a>
 ## Highlighted comparisons
@@ -73,7 +73,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [PMID 21237715](SOURCES.md#21237715) | Restored | The erratum on p. 159 adds an omitted acknowledgment of support for PB from the NIHR Biomedical Centre in Oxford. The archive includes that sentence. The notice changes no analysis or result. |
 
 <a id="article"></a>
-## Article or author manuscript · 70
+## Article or author manuscript · 74
 
 | Observation | Arm | Outcome | Source | Material supporting this result |
 |---|---|---|---|---|
@@ -89,6 +89,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [carrier-history](EVIDENCE.md#carrier-history) | PATHOGEN | Illness history in relation to the proportion of responsive cells | [Marciano 2018](SOURCES.md#28528201) | Article results and figures |
 | [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) | PATHOGEN | Timing of CMV reactivation in the cellular treatment group | [Blyth 2013](SOURCES.md#23435462) | Article and tables |
 | [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) | PATHOGEN | Receipt of intravenous CMV-directed medication | [Blyth 2013](SOURCES.md#23435462) | Article and tables |
+| [cold-nasal-time](EVIDENCE.md#cold-nasal-time) | HOST | Changes in epithelial RNA after rhinovirus exposure | [Proud 2008](SOURCES.md#18658112) | Article and tables |
 | [cvid-trough](EVIDENCE.md#cvid-trough) | PATHOGEN | Pneumonia incidence in relation to the trough IgG concentration | [Orange 2010](SOURCES.md#20675197) | Article and tables |
 | [dara-month](EVIDENCE.md#dara-month) | HOST | Blood counts of natural killer, T, CD8 T and B cells | [Li 2023](SOURCES.md#36735513) | Article and tables |
 | [dara-virus](EVIDENCE.md#dara-virus) | PATHOGEN | CMV and EBV infection as reported in the study | [Li 2023](SOURCES.md#36735513) | Article and tables |
@@ -130,6 +131,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [periop-illness](EVIDENCE.md#periop-illness) | PATHOGEN | Postoperative infection in relation to circulating and induced signals | [Jacobs 2026](SOURCES.md#41718478) | Article results and figures |
 | [periop-paired](EVIDENCE.md#periop-paired) | HOST | Plasma cytokines alongside induced cytokine production | [Jacobs 2026](SOURCES.md#41718478) | Article results and figures |
 | [petite-coexposure](EVIDENCE.md#petite-coexposure) | CONTEXT | Days with topical corticosteroid use | [Sigurgeirsson 2015](SOURCES.md#25802354) | Article and tables |
+| [psa-vaccine](EVIDENCE.md#psa-vaccine) | HOST | Response to at least two of five measured pneumococcal antigens | [Mease 2004](SOURCES.md#15229957) | Article and tables |
 | [psoriasis-clear](EVIDENCE.md#psoriasis-clear) | HOST | Complete improvement in the psoriasis severity score | [Reich 2021](SOURCES.md#33891380) | Article and tables |
 | [psoriasis-oral](EVIDENCE.md#psoriasis-oral) | PATHOGEN | People reported to have oral candidiasis | [Reich 2021](SOURCES.md#33891380) | Article and tables |
 | [saliva-tears](EVIDENCE.md#saliva-tears) | HOST | Changes in flow of saliva and tears | [Cifuentes 2018](SOURCES.md#29432648) | Author manuscript |
@@ -145,17 +147,22 @@ The first group had a warning in the earlier edition. The second group was withh
 | [tb-controls](EVIDENCE.md#tb-controls) | HOST | Indeterminate interferon-gamma blood tests | [Bélard 2011](SOURCES.md#21319275) | Article and tables |
 | [tb-screens](EVIDENCE.md#tb-screens) | HOST | Positive blood and skin tests in the screening population | [Bélard 2011](SOURCES.md#21319275) | Article and tables |
 | [uc-detection](EVIDENCE.md#uc-detection) | PATHOGEN | Positive C. difficile nucleic acid test regardless of symptoms | [Huang 2026](SOURCES.md#42897030) | Article and tables |
+| [uptake-antibodies](EVIDENCE.md#uptake-antibodies) | HOST | Antibody response according to baseline antibody and CD4 count | [Yamanaka 2005](SOURCES.md#15905732) | Article and tables |
+| [uptake-illness](EVIDENCE.md#uptake-illness) | PATHOGEN | Influenza illness by receipt of vaccine | [Yamanaka 2005](SOURCES.md#15905732) | Article and tables |
 | [urate-monocytes](EVIDENCE.md#urate-monocytes) | HOST | IL-1β release and inflammasome measurements | [Alberts 2019](SOURCES.md#30824640) | Author manuscript |
 | [wound-time](EVIDENCE.md#wound-time) | HOST | Time to the study-defined skin healing endpoint | [Kiecolt-Glaser 1995](SOURCES.md#7475659) | Article results and figures |
 
 <a id="additional"></a>
-## Additional material · 75
+## Additional material · 92
 
 | Observation | Arm | Outcome | Source | Material supporting this result |
 |---|---|---|---|---|
 | [P05-P7](EVIDENCE.md#p05-p7) | PATHOGEN | Bacterial infection episodes in chronic lymphocytic leukemia | [Cooperative 1988](SOURCES.md#2901668) | Abstract and regulatory table |
+| [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) | PATHOGEN | More than four skin infection episodes treated with antibiotics | [Cai 2012](SOURCES.md#21790526) | Abstract and secondary review |
 | [ad-meta-eight](EVIDENCE.md#ad-meta-eight) | PATHOGEN | All infections, skin infections and selected viral outcomes | [Fleming 2018](SOURCES.md#28987493) | Abstract and article excerpts |
+| [ad-meta-mono](EVIDENCE.md#ad-meta-mono) | PATHOGEN | Skin infection, with separate analysis of nonherpetic events | [Marko 2024](SOURCES.md#37837270) | Abstract and secondary assessment tables |
 | [adcc-age](EVIDENCE.md#adcc-age) | HOST | Detectable antibody-dependent cellular activity by age | [Jegaskanda 2013](SOURCES.md#23812238) | Article results and abstract |
+| [aire-regulators](EVIDENCE.md#aire-regulators) | CONTEXT | Recent thymic emigrants and activated regulatory cells | [Laakso 2010](SOURCES.md#20805020) | Article excerpts and secondary report |
 | [alpha-interim](EVIDENCE.md#alpha-interim) | HOST | Change in hemoglobin | [Lee 2023](SOURCES.md#38030318) | Abstract and registry results |
 | [ana-safety](EVIDENCE.md#ana-safety) | PATHOGEN | Serious infection during the blinded safety comparison | [Fleischmann 2003](SOURCES.md#12687534) | Abstract and regulatory table |
 | [ariaa-mri](EVIDENCE.md#ariaa-mri) | HOST | Improvement in at least one MRI measure of synovitis, tenosynovitis or osteitis | [Rech 2024](SOURCES.md#38364841) | Article excerpts and secondary report |
@@ -165,13 +172,17 @@ The first group had a warning in the earlier edition. The second group was withh
 | [base-infections](EVIDENCE.md#base-infections) | PATHOGEN | Serious infections during treatment | [Sheikh 2021](SOURCES.md#38279368) | Abstract and registry results |
 | [bilag-adjusted](EVIDENCE.md#bilag-adjusted) | PATHOGEN | Relative hazards of serious infection in clinical care | [Rodziewicz 2023](SOURCES.md#38251591) | Article and table excerpts |
 | [bilag-infection](EVIDENCE.md#bilag-infection) | PATHOGEN | Serious infection episodes and people affected | [Rodziewicz 2023](SOURCES.md#38251591) | Article and table excerpts |
+| [bsi-duration](EVIDENCE.md#bsi-duration) | CONTEXT | Regimen-level correlation with bloodstream infection | [de Mooij 2022](SOURCES.md#35661156) | Abstract and secondary review |
 | [bsrbr-serious](EVIDENCE.md#bsrbr-serious) | PATHOGEN | Serious infection on new treatment courses | [Rutherford 2018](SOURCES.md#29592917) | Article abstract and dissertation tables |
 | [caps-followup](EVIDENCE.md#caps-followup) | PATHOGEN | Infection adverse events | [Kuemmerle-Deschner 2011](SOURCES.md#21859692) | Abstract and trial results |
 | [cardiac-reversing](EVIDENCE.md#cardiac-reversing) | HOST | Direction of multiple cytokine responses after bypass | [Justus 2019](SOURCES.md#28411047) | Abstract and article excerpts |
+| [care-ifn-flu](EVIDENCE.md#care-ifn-flu) | HOST | Proportion reaching a hemagglutination inhibition threshold | [Schwid 2005](SOURCES.md#16380621) | Abstract and secondary assessment tables |
 | [clinic-cd4](EVIDENCE.md#clinic-cd4) | HOST | CD4 cell count around vaccination | [Tasker 1999](SOURCES.md#10498559) | Abstract and secondary assessment tables |
 | [clinic-influenza](EVIDENCE.md#clinic-influenza) | PATHOGEN | Symptomatic influenza confirmed by the laboratory | [Tasker 1999](SOURCES.md#10498559) | Abstract and secondary assessment tables |
 | [clinic-symptoms](EVIDENCE.md#clinic-symptoms) | PATHOGEN | Participants with respiratory symptoms | [Tasker 1999](SOURCES.md#10498559) | Abstract and secondary assessment tables |
 | [cll-nonbacterial](EVIDENCE.md#cll-nonbacterial) | PATHOGEN | Nonbacterial infections during immunoglobulin replacement | [Cooperative 1988](SOURCES.md#2901668) | Abstract and regulatory table |
+| [cmv-recovery](EVIDENCE.md#cmv-recovery) | HOST | Recovery of CMV-specific interferon-producing T cells | [Lilleri 2009](SOURCES.md#19239337) | Abstract and secondary review |
+| [cmv-recovery-event](EVIDENCE.md#cmv-recovery-event) | PATHOGEN | Infection during T-cell recovery | [Lilleri 2009](SOURCES.md#19239337) | Abstract and secondary review |
 | [dialysis-hbv](EVIDENCE.md#dialysis-hbv) | PATHOGEN | Hepatitis B infection during follow-up | [Stevens 1984](SOURCES.md#6235453) | Abstract and secondary review |
 | [dialysis-passive](EVIDENCE.md#dialysis-passive) | HOST | Measured antibody positivity versus inferred vaccine response | [Stevens 1984](SOURCES.md#6235453) | Abstract and secondary review |
 | [felty-marrow](EVIDENCE.md#felty-marrow) | HOST | Release, disappearance and marrow reserve | [Joyce 1980](SOURCES.md#7435511) | Abstract and secondary review |
@@ -183,6 +194,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [kim-disease](EVIDENCE.md#kim-disease) | PATHOGEN | Active tuberculosis by conversion status | [Kim 2020](SOURCES.md#31919575) | Abstract and secondary review |
 | [kp-rate-ntm](EVIDENCE.md#kp-rate-ntm) | PATHOGEN | Nontuberculous mycobacterial disease after starting a TNF inhibitor | [Winthrop 2013](SOURCES.md#22523429) | Abstract and secondary assessment tables |
 | [kp-rate-tb](EVIDENCE.md#kp-rate-tb) | PATHOGEN | Tuberculosis after starting a TNF inhibitor | [Winthrop 2013](SOURCES.md#22523429) | Abstract and secondary assessment tables |
+| [lee-conversion](EVIDENCE.md#lee-conversion) | HOST | Change in study classification during treatment | [Lee 2018](SOURCES.md#29757355) | Abstract and secondary review |
 | [liver-patient-uptake](EVIDENCE.md#liver-patient-uptake) | HOST | Neutrophil uptake in participants with cirrhosis | [Taylor 2014](SOURCES.md#25060167) | Abstract and author thesis |
 | [liver-uptake-course](EVIDENCE.md#liver-uptake-course) | CONTEXT | Survival in relation to phagocytic capacity | [Taylor 2014](SOURCES.md#25060167) | Abstract and author thesis |
 | [mast-dermatitis](EVIDENCE.md#mast-dermatitis) | HOST | Immediate skin response and clinical disease activity | [Heil 2010](SOURCES.md#20678148) | Abstract and secondary review |
@@ -194,6 +206,7 @@ The first group had a warning in the earlier edition. The second group was withh
 | [myeloma-challenge](EVIDENCE.md#myeloma-challenge) | HOST | Pneumococcal antibody response and subsequent clinical subgroup | [Chapel 1994](SOURCES.md#7909099) | Abstract and secondary review |
 | [myeloma-invasive](EVIDENCE.md#myeloma-invasive) | PATHOGEN | Episodes of septicemia or pneumonia | [Chapel 1994](SOURCES.md#7909099) | Abstract and secondary assessment tables |
 | [myeloma-serious](EVIDENCE.md#myeloma-serious) | PATHOGEN | Serious infection episodes | [Chapel 1994](SOURCES.md#7909099) | Abstract and secondary assessment tables |
+| [opera-synovitis](EVIDENCE.md#opera-synovitis) | HOST | Change in hand synovitis on MRI | [Axelsen 2015](SOURCES.md#24412895) | Abstract and secondary review |
 | [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) | PATHOGEN | Deaths in the biopsy substudy | [Koskela 2015](SOURCES.md#26032240) | Article abstract and dissertation tables |
 | [oulu-collagen](EVIDENCE.md#oulu-collagen) | CONTEXT | Type I and III procollagen fragments in skin fluid | [Gäddnäs 2010](SOURCES.md#20484539) | Article abstract and dissertation tables |
 | [oulu-signals](EVIDENCE.md#oulu-signals) | CONTEXT | IL-10 and IL-6 in skin fluid and serum | [Koskela 2017](SOURCES.md#27514616) | Article abstract and dissertation tables |
@@ -211,37 +224,42 @@ The first group had a warning in the earlier edition. The second group was withh
 | [rheum-activity](EVIDENCE.md#rheum-activity) | HOST | Neutralizing antibody positivity after primary vaccination | [Araujo 2022](SOURCES.md#35193873) | Article abstract and preprint tables |
 | [rheum-conversion](EVIDENCE.md#rheum-conversion) | HOST | Study-defined IgG seroconversion after primary vaccination | [Araujo 2022](SOURCES.md#35193873) | Article abstract and preprint tables |
 | [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness) | HOST | Laboratory detection and symptoms under assigned exposure | [Habibi 2015](SOURCES.md#25730467) | Article table and abstract |
+| [rsv-serum-decay](EVIDENCE.md#rsv-serum-decay) | CONTEXT | Serum antibody change after illness | [Falsey 2006](SOURCES.md#16998887) | Abstract and secondary review |
+| [saliva-carriage](EVIDENCE.md#saliva-carriage) | PATHOGEN | Oral Candida detection and its association with salivary flow | [Radfar 2003](SOURCES.md#12973284) | Abstract and secondary review |
+| [sip-access](EVIDENCE.md#sip-access) | PATHOGEN | Infections judged potentially related to central venous access | [Flanigan 2013](SOURCES.md#23253957) | Abstract and secondary review |
 | [smooth-late](EVIDENCE.md#smooth-late) | HOST | Change in post-traumatic stress symptom score and mental health-related quality of life | [Schmidt 2020](SOURCES.md#31521666) | Abstract and article excerpts |
 | [snds-care](EVIDENCE.md#snds-care) | PATHOGEN | RSV-related lower respiratory admission requiring additional support | [Jabagi 2025](SOURCES.md#39998305) | Abstract and secondary assessment tables |
+| [snds-next-birth](EVIDENCE.md#snds-next-birth) | PATHOGEN | First-year hospitalization for RSV lower respiratory illness in a new annual cohort | [Gabet 2026](SOURCES.md#42573985) | Abstract and secondary review |
+| [snds-one-year](EVIDENCE.md#snds-one-year) | PATHOGEN | Hospitalization for RSV-associated lower respiratory illness during a full year | [Gabet 2026](SOURCES.md#42573985) | Abstract and secondary review |
 | [snds-rsv](EVIDENCE.md#snds-rsv) | PATHOGEN | Hospitalization attributed to lower respiratory illness with RSV | [Jabagi 2025](SOURCES.md#39998305) | Abstract and secondary assessment tables |
 | [snds-second](EVIDENCE.md#snds-second) | PATHOGEN | RSV-related lower respiratory admission during year two | [Gabet 2026](SOURCES.md#42573985) | Abstract and secondary review |
 | [sot-tran-response](EVIDENCE.md#sot-tran-response) | HOST | Seroconversion to individual influenza vaccine antigens | [Cordero 2017](SOURCES.md#28362949) | Article results and abstract |
+| [srl-recurrence](EVIDENCE.md#srl-recurrence) | PATHOGEN | Recurrence of CMV infection or disease | [Viana 2023](SOURCES.md#37046380) | Abstract and secondary review |
 | [stevens-cases](EVIDENCE.md#stevens-cases) | PATHOGEN | History of antibody response among patients with infection | [Stevens 1984](SOURCES.md#6235453) | Abstract and secondary review |
 | [subclass-clinical](EVIDENCE.md#subclass-clinical) | PATHOGEN | Improvement in a group with recurrent respiratory illness | [Estrada 2016](SOURCES.md#26517331) | Abstract and secondary assessment tables |
 | [synovial-death](EVIDENCE.md#synovial-death) | HOST | Evidence of programmed cell death in joint tissue | [Smeets 2003](SOURCES.md#12905468) | Abstract and secondary review |
 | [synovial-macrophages](EVIDENCE.md#synovial-macrophages) | HOST | Macrophages in the lining of an inflamed joint | [Smeets 2003](SOURCES.md#12905468) | Abstract and secondary review |
 | [tc-hk-admit](EVIDENCE.md#tc-hk-admit) | PATHOGEN | Hospital use among patients who developed febrile neutropenia | [Lee 2020](SOURCES.md#31832822) | Abstract and conference results |
 | [tc-hk-fever](EVIDENCE.md#tc-hk-fever) | PATHOGEN | Fever during neutropenia in a regimen subgroup | [Lee 2020](SOURCES.md#31832822) | Abstract and conference results |
-| [uptake-illness](EVIDENCE.md#uptake-illness) | PATHOGEN | Influenza illness by receipt of vaccine | [Yamanaka 2005](SOURCES.md#15905732) | Abstract and secondary assessment tables |
+| [tralo-hydration](EVIDENCE.md#tralo-hydration) | HOST | Water content in the outer skin layer | [Sander 2024](SOURCES.md#38531691) | Abstract and secondary review |
+| [tralo-tewl](EVIDENCE.md#tralo-tewl) | HOST | Water loss across target lesions during treatment | [Sander 2024](SOURCES.md#38531691) | Abstract and secondary review |
 | [varicella-clinical](EVIDENCE.md#varicella-clinical) | PATHOGEN | Varicella more than 42 days after vaccination | [Kuter 2004](SOURCES.md#14872179) | Abstract and secondary assessment tables |
 | [varicella-earlier](EVIDENCE.md#varicella-earlier) | HOST | Detectable serum antibody on long-term follow-up | [Kuter 2004](SOURCES.md#14872179) | Abstract and secondary assessment tables |
 | [wan-fungal](EVIDENCE.md#wan-fungal) | PATHOGEN | Cumulative incidence of proven or probable disease | [Wan 2015](SOURCES.md#26392095) | Abstract and registry results |
 | [wan-mortality](EVIDENCE.md#wan-mortality) | PATHOGEN | Deaths attributed to invasive fungal disease | [Wan 2015](SOURCES.md#26392095) | Abstract and registry results |
+| [wound-age-skin](EVIDENCE.md#wound-age-skin) | HOST | Time to epithelialization and connective tissue markers | [Holt 1992](SOURCES.md#1641768) | Abstract and secondary review |
 | [zoe-donor](EVIDENCE.md#zoe-donor) | PATHOGEN | Zoster after allogeneic transplantation | [Hall 2026](SOURCES.md#41167523) | Abstract and article excerpts |
 
 <a id="abstract"></a>
-## Abstract only · 100
+## Abstract only · 79
 
 | Observation | Arm | Outcome | Source | Material supporting this result |
 |---|---|---|---|---|
 | [P01-H6](EVIDENCE.md#p01-h6) | HOST | Directed cell migration | [Roesler 1991](SOURCES.md#1704852) | Abstract |
 | [P06-P3](EVIDENCE.md#p06-p3) | PATHOGEN | Outcomes after hospital admission with influenza | [Minnema 2011](SOURCES.md#21577178) | Abstract |
-| [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) | PATHOGEN | More than four skin infection episodes treated with antibiotics | [Cai 2012](SOURCES.md#21790526) | Abstract |
-| [ad-meta-mono](EVIDENCE.md#ad-meta-mono) | PATHOGEN | Skin infection, with separate analysis of nonherpetic events | [Marko 2024](SOURCES.md#37837270) | Abstract |
 | [adcc-older](EVIDENCE.md#adcc-older) | HOST | Antibody-dependent effector readouts relative to hemagglutination inhibition | [Vanderven 2017](SOURCES.md#29106590) | Abstract |
 | [adhesion-directed](EVIDENCE.md#adhesion-directed) | HOST | Directed movement of granulocytes | [Anderson 1985](SOURCES.md#3900232) | Abstract |
 | [adult-overlap](EVIDENCE.md#adult-overlap) | HOST | Overlap of effector memory CD4 receptor repertoires with the earlier sample | [Ruder 2022](SOURCES.md#36322629) | Abstract |
-| [aire-regulators](EVIDENCE.md#aire-regulators) | CONTEXT | Recent thymic emigrants and activated regulatory cells | [Laakso 2010](SOURCES.md#20805020) | Abstract |
 | [airway-swabs](EVIDENCE.md#airway-swabs) | PATHOGEN | Respiratory viral detection on routine sampling | [Cömert 2025](SOURCES.md#39739363) | Abstract |
 | [arthritis-indices](EVIDENCE.md#arthritis-indices) | HOST | Clinical remission among those meeting a DAS28 remission criterion | [Smolen 2011](SOURCES.md#21204103) | Abstract |
 | [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) | PATHOGEN | Standardized incidence of hospitalization for sepsis | [Edgren 2014](SOURCES.md#24374533) | Abstract |
@@ -249,13 +267,8 @@ The first group had a warning in the earlier edition. The second group was withh
 | [bmt-reactivation](EVIDENCE.md#bmt-reactivation) | PATHOGEN | Clinical or subclinical reactivation and a later response measurement | [Wilson 1992](SOURCES.md#1309369) | Abstract |
 | [bowel-quiescent](EVIDENCE.md#bowel-quiescent) | PATHOGEN | Carriage of toxigenic C. difficile in remission | [Clayton 2009](SOURCES.md#19319128) | Abstract |
 | [bsi-class](EVIDENCE.md#bsi-class) | PATHOGEN | Laboratory-confirmed bloodstream infection by episode | [de Mooij 2022](SOURCES.md#35661156) | Abstract |
-| [bsi-duration](EVIDENCE.md#bsi-duration) | CONTEXT | Regimen-level correlation with bloodstream infection | [de Mooij 2022](SOURCES.md#35661156) | Abstract |
-| [care-ifn-flu](EVIDENCE.md#care-ifn-flu) | HOST | Proportion reaching a hemagglutination inhibition threshold | [Schwid 2005](SOURCES.md#16380621) | Abstract |
 | [carrier-survey](EVIDENCE.md#carrier-survey) | PATHOGEN | Infections and inflammatory manifestations reported in a carrier registry | [Stewart-Bates 2026](SOURCES.md#42425271) | Abstract |
 | [celiac-register](EVIDENCE.md#celiac-register) | PATHOGEN | Infection coded during hospital-based care | [Röckert Tjernberg 2022](SOURCES.md#35973180) | Abstract |
-| [cmv-recovery](EVIDENCE.md#cmv-recovery) | HOST | Recovery of CMV-specific interferon-producing T cells | [Lilleri 2009](SOURCES.md#19239337) | Abstract |
-| [cmv-recovery-event](EVIDENCE.md#cmv-recovery-event) | PATHOGEN | Infection during T-cell recovery | [Lilleri 2009](SOURCES.md#19239337) | Abstract |
-| [cold-nasal-time](EVIDENCE.md#cold-nasal-time) | HOST | Changes in epithelial RNA after rhinovirus exposure | [Proud 2008](SOURCES.md#18658112) | Abstract |
 | [complex-liver](EVIDENCE.md#complex-liver) | HOST | Liver signal retained relative to the peak | [Davies 2002](SOURCES.md#11953981) | Abstract |
 | [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) | PATHOGEN | Recorded infections per infusion of replacement immunoglobulin | [Pruzanski 1996](SOURCES.md#8872499) | Abstract |
 | [desmyter-cases](EVIDENCE.md#desmyter-cases) | PATHOGEN | History of antibody response among patients with infection | [Desmyter 1983](SOURCES.md#6139668) | Abstract |
@@ -281,7 +294,6 @@ The first group had a warning in the earlier edition. The second group was withh
 | [injury-timing](EVIDENCE.md#injury-timing) | PATHOGEN | Septic shock during intensive care after major injury | [Hietbrink 2013](SOURCES.md#23603769) | Abstract |
 | [lad2-lifetime](EVIDENCE.md#lad2-lifetime) | PATHOGEN | History of severe infection after infancy | [Gazit 2010](SOURCES.md#20099014) | Abstract |
 | [langerhans-recall](EVIDENCE.md#langerhans-recall) | HOST | T-cell proliferation in response to tetanus toxoid presented by epidermal cells | [Cohen 1992](SOURCES.md#1512470) | Abstract |
-| [lee-conversion](EVIDENCE.md#lee-conversion) | HOST | Change in study classification during treatment | [Lee 2018](SOURCES.md#29757355) | Abstract |
 | [lee-course](EVIDENCE.md#lee-course) | PATHOGEN | Persistent positive test followed by tuberculosis | [Lee 2018](SOURCES.md#29757355) | Abstract |
 | [liver-tetramer](EVIDENCE.md#liver-tetramer) | HOST | CD8 T cells binding the selected CMV probe | [Singhal 2000](SOURCES.md#10868622) | Abstract |
 | [liver-tetramer-course](EVIDENCE.md#liver-tetramer-course) | PATHOGEN | Order of symptoms, treatment, test conversion and CD8 detection | [Singhal 2000](SOURCES.md#10868622) | Abstract |
@@ -296,41 +308,29 @@ The first group had a warning in the earlier edition. The second group was withh
 | [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) | HOST | Tracer-based estimate of turnover during illness | [Hansen 1978](SOURCES.md#717062) | Abstract |
 | [nk-lysis](EVIDENCE.md#nk-lysis) | HOST | Time course of natural killer cell activity | [Rooney 1986](SOURCES.md#3513817) | Abstract |
 | [opera-imaging](EVIDENCE.md#opera-imaging) | HOST | Inflammation around the tendons on hand MRI | [Axelsen 2015](SOURCES.md#24412895) | Abstract |
-| [opera-synovitis](EVIDENCE.md#opera-synovitis) | HOST | Change in hand synovitis on MRI | [Axelsen 2015](SOURCES.md#24412895) | Abstract |
 | [pcd-baseline](EVIDENCE.md#pcd-baseline) | PATHOGEN | Initial categories based on respiratory microbiology and illness | [Ferraro 2026](SOURCES.md#42910897) | Abstract |
 | [pcd-ever](EVIDENCE.md#pcd-ever) | PATHOGEN | Pseudomonas aeruginosa detection and chronic infection during follow-up | [Maglione 2014](SOURCES.md#24420929) | Abstract |
 | [pcd-state](EVIDENCE.md#pcd-state) | PATHOGEN | Persistence or change of category | [Ferraro 2026](SOURCES.md#42910897) | Abstract |
 | [pneumo-binding](EVIDENCE.md#pneumo-binding) | HOST | Serum antibody rise to the tested pneumococcal types | [Johansen 1982](SOURCES.md#7180463) | Abstract |
 | [pneumo-functional](EVIDENCE.md#pneumo-functional) | HOST | Functional comparison using type 3 | [Johansen 1982](SOURCES.md#7180463) | Abstract |
-| [psa-vaccine](EVIDENCE.md#psa-vaccine) | HOST | Response to at least two of five measured pneumococcal antigens | [Mease 2004](SOURCES.md#15229957) | Abstract |
 | [rsv-baseline-selection](EVIDENCE.md#rsv-baseline-selection) | HOST | Serum and nasal antibodies before RSV exposure | [Bagga 2015](SOURCES.md#25977264) | Abstract |
-| [rsv-serum-decay](EVIDENCE.md#rsv-serum-decay) | CONTEXT | Serum antibody change after illness | [Falsey 2006](SOURCES.md#16998887) | Abstract |
-| [saliva-carriage](EVIDENCE.md#saliva-carriage) | PATHOGEN | Oral Candida detection and its association with salivary flow | [Radfar 2003](SOURCES.md#12973284) | Abstract |
 | [sickle-ipd](EVIDENCE.md#sickle-ipd) | PATHOGEN | Invasive pneumococcal disease after transplant | [Hijano 2026](SOURCES.md#42411720) | Abstract |
 | [siga-nasal](EVIDENCE.md#siga-nasal) | CONTEXT | Local immunoglobulin-producing cell patterns | [Brandtzaeg 1987](SOURCES.md#3570518) | Abstract |
 | [siga-nasal-history](EVIDENCE.md#siga-nasal-history) | PATHOGEN | Upper respiratory infection history by tissue pattern | [Brandtzaeg 1987](SOURCES.md#3570518) | Abstract |
 | [siga-registry](EVIDENCE.md#siga-registry) | PATHOGEN | At least one coded infection in hospital care | [Ludvigsson 2016](SOURCES.md#26739713) | Abstract |
 | [siga-respiratory](EVIDENCE.md#siga-respiratory) | PATHOGEN | Respiratory infection codes | [Ludvigsson 2016](SOURCES.md#26739713) | Abstract |
-| [sip-access](EVIDENCE.md#sip-access) | PATHOGEN | Infections judged potentially related to central venous access | [Flanigan 2013](SOURCES.md#23253957) | Abstract |
 | [skin-eotaxin](EVIDENCE.md#skin-eotaxin) | HOST | Cells appearing in skin after local chemokine exposure | [Menzies-Gow 2002](SOURCES.md#12193745) | Abstract |
 | [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) | HOST | Neutrophil responsiveness in a separate cell test | [Menzies-Gow 2002](SOURCES.md#12193745) | Abstract |
 | [skin-origin](EVIDENCE.md#skin-origin) | HOST | Persistence of T cells of recipient origin | [de Almeida 2022](SOURCES.md#35089814) | Abstract |
-| [snds-next-birth](EVIDENCE.md#snds-next-birth) | PATHOGEN | First-year hospitalization for RSV lower respiratory illness in a new annual cohort | [Gabet 2026](SOURCES.md#42573985) | Abstract |
-| [snds-one-year](EVIDENCE.md#snds-one-year) | PATHOGEN | Hospitalization for RSV-associated lower respiratory illness during a full year | [Gabet 2026](SOURCES.md#42573985) | Abstract |
 | [snds-other](EVIDENCE.md#snds-other) | PATHOGEN | Admissions attributed to bacterial ear, nose or throat infection | [Gabet 2026](SOURCES.md#42573985) | Abstract |
 | [spleen-hib-infant](EVIDENCE.md#spleen-hib-infant) | HOST | Antibody concentration against the type b capsule | [Kristensen 1992](SOURCES.md#1465581) | Abstract |
-| [srl-recurrence](EVIDENCE.md#srl-recurrence) | PATHOGEN | Recurrence of CMV infection or disease | [Viana 2023](SOURCES.md#37046380) | Abstract |
 | [subclass-early](EVIDENCE.md#subclass-early) | HOST | Serologic response in children classified as clinically improved | [Estrada 2016](SOURCES.md#26517331) | Abstract |
 | [switch-phenotype](EVIDENCE.md#switch-phenotype) | CONTEXT | Memory phenotype in activation-induced deaminase deficiency | [Renner 2021](SOURCES.md#33276124) | Abstract |
 | [switch-test](EVIDENCE.md#switch-test) | HOST | Response to diagnostic immunization with a new antigen | [Renner 2021](SOURCES.md#33276124) | Abstract |
 | [tc-charts](EVIDENCE.md#tc-charts) | PATHOGEN | Patients with a recorded episode by preventive care group | [Yu 2015](SOURCES.md#26387577) | Abstract |
 | [tonsil-hypertrophy](EVIDENCE.md#tonsil-hypertrophy) | CONTEXT | Germinal center area in enlarged tonsils | [Gorfien 1999](SOURCES.md#10214789) | Abstract |
-| [tralo-hydration](EVIDENCE.md#tralo-hydration) | HOST | Water content in the outer skin layer | [Sander 2024](SOURCES.md#38531691) | Abstract |
-| [tralo-tewl](EVIDENCE.md#tralo-tewl) | HOST | Water loss across target lesions during treatment | [Sander 2024](SOURCES.md#38531691) | Abstract |
 | [ulcer-activity](EVIDENCE.md#ulcer-activity) | CONTEXT | Elevated combined protease activity | [Lockmann 2018](SOURCES.md#29346149) | Abstract |
-| [uptake-antibodies](EVIDENCE.md#uptake-antibodies) | HOST | Antibody response according to baseline antibody and CD4 count | [Yamanaka 2005](SOURCES.md#15905732) | Abstract |
 | [uptake-without-serum](EVIDENCE.md#uptake-without-serum) | HOST | Engulfment of apoptotic material in a serum-free assay | [Huang 2016](SOURCES.md#26692544) | Abstract |
 | [urate-history](EVIDENCE.md#urate-history) | HOST | Cytokine output on subsequent stimulation | [Crișan 2016](SOURCES.md#25649144) | Abstract |
 | [vitiligo-target](EVIDENCE.md#vitiligo-target) | HOST | Melanocyte loss and associated keratinocyte injury | [van den Boorn 2009](SOURCES.md#19242513) | Abstract |
-| [wound-age-skin](EVIDENCE.md#wound-age-skin) | HOST | Time to epithelialization and connective tissue markers | [Holt 1992](SOURCES.md#1641768) | Abstract |
 | [xla-earlier](EVIDENCE.md#xla-earlier) | PATHOGEN | Initial presentation and lifetime infection history | [Winkelstein 2006](SOURCES.md#16862044) | Abstract |

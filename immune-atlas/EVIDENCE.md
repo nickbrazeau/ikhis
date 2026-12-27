@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-851 HOST · 865 PATHOGEN · 118 CONTEXT
+859 HOST · 869 PATHOGEN · 120 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -5118,7 +5118,11 @@ Questions · [Wound repair](ATLAS.md#wound-repair)
 
 [Holt 1992](SOURCES.md#1641768) · PMID-1641768 · [PMID 1641768](https://pubmed.ncbi.nlm.nih.gov/1641768/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Holt abstract for the age groups and hydroxyproline. Singh et al., Discussion, reference 28, and University of Ghana thesis, discussion of age and wound healing, for the 1.9-day delay.
+
+> Catalog note · Singh et al. reproduce the delay of 1.9 days but describe an older group above age 70. We retain the original eligibility threshold of over 65. The thesis discussion also reproduces the delay and distinguishes surface healing from collagen synthesis.
+
+> Checked against · [Singh et al., Discussion, reference 28](https://www.ijsurgery.com/index.php/isj/article/download/5930/3724/22468#page=5) · [University of Ghana thesis, discussion of Holt et al. 1992](https://ugspace.ug.edu.gh/server/api/core/bitstreams/49a1f839-18ff-49b0-af7a-c08f17f4fb9a/content#page=51)
 
 Questions · [Wound repair](ATLAS.md#wound-repair)
 
@@ -9175,18 +9179,22 @@ Questions · [Local and circulating responses](ATLAS.md#airway-timing)
 <a id="cold-nasal-time"></a>
 ### cold-nasal-time · Changes in epithelial RNA after rhinovirus exposure
 
-**No change was detected at the early assessment. The later analysis identified 11,887 altered transcripts.** The abstract gives no transcript-level intervals or full testing rule.
+**At 8 hours the differences were consistent with chance. At 48 hours the authors reported changes in 11,887 transcripts representing 6,530 genes.** The analysis compared groups at each visit with adjustment for sex. The article describes a separate twofold cutoff for a smaller subset of transcripts. The transcript count is sensitive to the analysis rule.
 
 - Human challenge with sham comparison · Participants in the human nasal sampling component · Nasal epithelium
 - Index · Healthy volunteers · Controlled human infection · Gene expression · Airway
 - Comparison — Epithelial profiles before and after exposure in a study with sham controls
-- Denominator — Participant count absent from the abstract. The reported count is transcripts.
+- Denominator — 42 randomized and 35 analyzed, including 17 in the infected group and 18 controls. Mean ages were 20.2 and 21.1 years, respectively.
 - Window — Early and later nasal samples, 8 and 48 hours
-- Limits — An early test with no detected change cannot exclude a response. The number of transcripts provides no measure of clinical severity.
+- Limits — The 35 participants in Table 1 differ from the 31 labels in the deposited series. Selection after randomization affects interpretation. The gene count does not measure clinical severity or establish the absence of an early response.
 
 [Proud 2008](SOURCES.md#18658112) · HRV2008 · [PMID 18658112](https://pubmed.ncbi.nlm.nih.gov/18658112/)
 
-Abstract · Abstract, Measurements and main results, human nasal samples
+Article and tables · Proud et al., p. 963, Statistical Analysis, Results and Table 1. Page 964 reports the separate change threshold and accession.
+
+> Catalog note · Table 1 lists 35 participants after seven exclusions from 42 randomized. The GEO series cites this article. Its 93 public sample titles identify 31 distinct participant labels with three visits each. Neither source reconciles the four-person difference. The published analysis and the deposited samples have separate denominators.
+
+> Checked against · [GEO series GSE11348, citation and 93 sample titles](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE11348)
 
 [Earlier record · P06-H7](INVENTORY.md#p06-h7)
 
@@ -10553,22 +10561,22 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 <a id="uptake-antibodies"></a>
 ### uptake-antibodies · Antibody response according to baseline antibody and CD4 count
 
-**Among those initially antibody negative, the study reports stronger responses to both A components with higher CD4 counts. Responses were observed across CD4 strata in people already antibody positive.** P &lt; 0.05 for the comparison in initially negative participants. No numerical interaction estimate reported.
+**At week 8, geometric mean H1 titers were 26 versus 42 and H3 titers were 25 versus 34. H1 response counts were 12/43 versus 62/139 and H3 counts were 12/37 versus 61/130.** P &lt; .05 for each titer comparison at weeks 8 and 16. The authors give P = .05 for the H1 response proportions and P = .12 for H3. Mean titers and proportions meeting a rise criterion answer different questions.
 
 - Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Blood
-- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
-- Comparison — Higher and lower CD4 count among vaccinees, separately by baseline antibody status
-- Denominator — 262 vaccinated. Numbers in each antibody and CD4 subgroup unavailable in the abstract.
-- Window — After vaccination in November–December 2002. Sampling interval unspecified.
-- Limits — Prior recognition may contribute to the response. The report does not compare illness across the same antibody strata.
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — CD4 counts below 200 versus at least 200 cells/µL among initially antibody-negative vaccine recipients
+- Denominator — Of 262 vaccine recipients, 182 were initially negative in the H1 analysis and 167 in the H3 analysis. Table 3 gives separate groups for each antigen.
+- Window — Baseline and weeks 8 and 16 after vaccination in late 2002
+- Limits — Table 3 excludes five vaccine recipients with H1 illness from the H1 comparison and eight with H3 illness from the H3 comparison. Eight others with late H3 rises without symptoms were excluded from the H3 comparison. These selected groups cannot estimate the incidence of illness.
 
 [Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
 
-Abstract · Abstract, antibody response by baseline antibody and CD4 count.
+Article and tables · Study pp. 169–171, antibody responses and Table 3. The two response fractions in each stratum refer to a rise in titer, separate from the week 8 geometric means.
 
-> Catalog note · The review attributes a confirmation criterion to the cohort. The article abstract does not give a breakdown of cases by test. The antibody subgroup finding remains abstract-only.
+> Catalog note · The Japanese ministry archive contains journal pp. 167–172 on PDF pages 15–20. Figure 1 starts with 626 clinic patients. Of 332 vaccine recipients and 294 others, all 332 and only 100 of the 294 were approached. Of 317 and 87 who agreed, 262 and 66 entered the clinical analysis. Tables 2 and 3 and Figure 3 use different denominators. The two archive links are copies of one article. On p. 171 the case histories describe H1N1 but the summary parenthesis labels the single later H1 case H1N2. The text also alternates between a fourfold rise and a rise greater than fourfold. We retain the authors’ count without choosing a new cutoff.
 
-> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf)
+> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Second archive copy, journal pp. 169–172, Tables 1–3 and Figures 1–3](https://mhlw-grants.niph.go.jp/system/files/2005/057101/200500687B/200500687B0007.pdf)
 
 Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
@@ -11484,13 +11492,17 @@ Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 - Repeated measurements in a treatment series · People with moderate-to-severe atopic dermatitis receiving tralokinumab. · Lesional skin
 - Index · Immunomodulatory therapy · Treatment in clinical care · Organ function · Skin
 - Comparison — Target lesions at follow-up versus their own baseline
-- Denominator — 16 patients in the study. The abstract gives no paired sample count for this measure.
+- Denominator — 16 adults in one observed group. The number of paired measurements for this endpoint is unclear.
 - Window — 16 weeks
 - Limits — The study also sampled clinically unaffected and irritated skin. A within-lesion comparison cannot separate treatment from improvement over time or other care.
 
 [Sander 2024](SOURCES.md#38531691) · PMID-38531691 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
 
-Abstract · Abstract, Results, target lesion water loss
+Abstract and secondary review · Biomarker review, Table 1, Sander row, and skin barrier review, reference 145, for direction. Sander abstract for the magnitude and P value.
+
+> Catalog note · A review table identifies one group of 16 adults and 16 weeks of observation. Two reviews confirm less water loss and higher hydration. Paired sample counts, numerical changes and P values still depend on the primary report, available here as an abstract.
+
+> Checked against · [Biomarker review, Table 1, Sander et al., reference 77](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145](https://www.mdpi.com/2073-4409/15/12/1130)
 
 Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
@@ -12823,18 +12835,20 @@ Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 <a id="psa-vaccine"></a>
 ### psa-vaccine · Response to at least two of five measured pneumococcal antigens
 
-**Overall, 67% met a twofold rise criterion and 47% met a fourfold criterion. About 20% in each group had no twofold rise to any tested antigen.** The abstract describes similar responses by assignment but supplies no group difference interval.
+**Across both groups, 67% had at least a twofold rise for two or more antigens and 47% had a fourfold rise for two or more. No twofold rise for any antigen occurred in 19/94 with etanercept and 20/90 with placebo.** The report gives no interval for the comparison of 19/94 versus 20/90. Table 4 uses a different criterion.
 
 - Randomized placebo-controlled trial · People with psoriatic arthritis in a randomized study stratified by use of methotrexate · Serum
 - Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
 - Comparison — Etanercept versus placebo, with both groups combined for the published response percentages
-- Denominator — 184 with paired measurements out of 205 randomized
+- Denominator — 184 of 205 enrolled had paired samples, 94 in the etanercept group and 90 in the placebo group, aged 18–76.
 - Window — Four weeks after polysaccharide vaccination
-- Limits — Only five antigens were assessed. The overall percentages cannot establish equivalent responses by treatment. Age and concomitant methotrexate were also related to responses.
+- Limits — Only five antigens were assessed. The overall percentages pool treatment groups. They cannot demonstrate equivalence between them.
 
 [Mease 2004](SOURCES.md#15229957) · MEASE-PSA · [PMID 15229957](https://pubmed.ncbi.nlm.nih.gov/15229957/)
 
-Abstract · Abstract, Methods and Results, vaccine analysis
+Article and tables · Mease et al., pp. 1357–58, Results, Table 1 and text above Table 3.
+
+> Catalog note · The 17-site study enrolled 205 people and included paired serum samples from 184, aged 18–76. Table 3 gives increases against individual antigens. Tables 4 and 5 use a separate criterion for poor response. Participants were randomized to etanercept or placebo within strata of existing methotrexate use.
 
 Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
 
@@ -14960,11 +14974,17 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 - Comparison — Prior seropositive versus seronegative status
 - Denominator — 48 recipients, including 23 seropositive and 25 seronegative at baseline
 - Window — One year after transplantation
-- Limits — The 47-day interval concerns patients with relevant events. The abstract does not give a full timing table for all 48.
+- Limits — The 47-day median starts at detection of infection in the group under study. The abstract also gives 47 days from transplantation in a different comparison group. The number contributing to the first interval is unclear.
 
 [Lilleri 2009](SOURCES.md#19239337) · CMV-RECONSTITUTION · [PMID 19239337](https://pubmed.ncbi.nlm.nih.gov/19239337/)
 
-Abstract · Abstract, one-year cumulative incidence and time to immune recovery
+Abstract and secondary review · Transplant review, text accompanying Table 1, reference 12, for the two cumulative incidences. Article abstract for the 47 days and P value.
+
+> Catalog note · The review reports both one-year outcomes separately for 23 initially seropositive and 25 seronegative recipients. Its three-month summary in Table 1 describes a different window. The original abstract reports the interval after infection.
+
+> Checked against · [Review of transplant cohorts, Table 1 and paragraph on Lilleri et al., reference 12](https://pmc.ncbi.nlm.nih.gov/articles/PMC4017791/)
+
+Follow-up · [Recovery measured from a detected episode](FOLLOWUP.md#cmv-interval)
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
 
@@ -15729,18 +15749,22 @@ Questions · [Antibody response after changes in cell populations](ATLAS.md#care
 <a id="care-ifn-flu"></a>
 ### care-ifn-flu · Proportion reaching a hemagglutination inhibition threshold
 
-**The authors described similar proportions reaching an inhibition titer of at least 40 in the two groups.** The abstract does not give the response counts or confidence intervals.
+**80/86 (93.0%) taking interferon beta-1a and 70/77 (90.9%) without interferon reached the reported titer threshold.** 95% CIs 85.4–97.4% and 82.2–96.3%. The review table gives an odds ratio of 1.3 (95% CI 0.4–4.1).
 
 - Prospective comparison of influenza vaccine responses · People with multiple sclerosis with or without concurrent interferon beta-1a · Blood
 - Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
-- Comparison — Current therapy versus no interferon
+- Comparison — Current therapy versus no interferon, for the Panama strain
 - Denominator — 86 receiving interferon beta-1a and 77 not taking interferon
-- Window — Samples on days 0, 21 and 28 relative to vaccination
-- Limits — No equivalence margin or uniform untreated comparison is established. A titer threshold is not a clinical outcome.
+- Window — Four weeks after vaccination. Serum was assessed at baseline and days 21 and 28.
+- Limits — The original abstract specifies a titer of at least 40. The supplement prints greater than 40. No counts at exactly 40 were available. The interval is too wide to establish equivalent responses.
 
 [Schwid 2005](SOURCES.md#16380621) · MS-IFN-INFLUENZA · [PMID 16380621](https://pubmed.ncbi.nlm.nih.gov/16380621/)
 
-Abstract · Abstract, primary endpoint and comparison
+Abstract and secondary assessment tables · ECTRIMS/EAN consensus supplement, Schwid row on p. 2171. Review of vaccine responses and primary abstract for the threshold wording.
+
+> Catalog note · The European evidence table gives numerators and intervals for the four-week results in Schwid et al. Its objective column prints a strict threshold above 40, while the primary abstract and a separate review specify at least 40. The response rates are retained as printed. Nobody was reassigned at the cutoff.
+
+> Checked against · [ECTRIMS/EAN consensus, supplement, Schwid row, p. 2171](https://scientiasalut.gencat.cat/bitstream/handle/11351/10041/european_committee_treatment_research_multiple_sclerosis_european_academy_neurology_consensus_vaccination_people_multiple_sclerosis_improving_immunization_2023.pdf?isAllowed=y&sequence=1#page=28) · [Review of vaccine responses, beta interferons, Schwid et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7395588/)
 
 Questions · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
 
@@ -16732,13 +16756,19 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 - Prospective screening and follow-up around biologic therapy · 83 people with inflammatory bowel disease and 25 with rheumatic disease · Blood, skin and radiographic assessment
 - Index · Immune-mediated disease · Functional test on a sample · Response classification · Multiple sites
 - Comparison — Follow-up versus baseline classification
-- Denominator — 108 evaluated, 18 positive at baseline, 90 initially negative
+- Denominator — 108 participants, including 83 with inflammatory bowel disease and 25 with rheumatic disorders. Of 108, 18 were positive and 90 negative at baseline.
 - Window — Three years of follow-up
 - Limits — The screening strategy included more than one assessment. The overall conversion count cannot be assigned to the blood test alone.
 
 [Lee 2018](SOURCES.md#29757355) · LEE2018-SERIAL · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/)
 
-Abstract · Abstract, screening methods and follow-up
+Abstract and secondary review · Case-control study, Discussion, reference 39, for 17/90. Original abstract for the baseline breakdown and preventive treatment.
+
+> Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
+
+> Checked against · [Discussion of the earlier screening study, reference 39](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
+
+Follow-up · [A persistent result before one diagnosis](FOLLOWUP.md#lee-history)
 
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
@@ -16972,7 +17002,9 @@ Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 Abstract · Abstract, month 6 tenosynovitis finding
 
-> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol.
+> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
+
+> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14](https://link.springer.com/article/10.1007/s12325-019-01020-6)
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -16992,9 +17024,11 @@ Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Axelsen 2015](SOURCES.md#24412895) · NCT00660647 · [PMID 24412895](https://pubmed.ncbi.nlm.nih.gov/24412895/)
 
-Abstract · Abstract, inflammation scores over one year
+Abstract and secondary review · Methotrexate review, reference 135, for the direction of synovitis change. MRI Discussion, reference 14, for timing. Article abstract for the mean, median and P value.
 
-> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol.
+> Catalog note · OPERA imaging report. Its 85 participants are a subset of the 180 in the OPERA clinical comparison (PMID 23434570). The parent report identifies the protocol. Two reviews support the overall fall in inflammation on MRI. They do not give the synovitis change in points or verify the month-six contrast between the assigned groups.
+
+> Checked against · [Review of methotrexate trials, discussion of joint imaging, reference 135](https://www.mdpi.com/2077-0383/8/4/515) · [Review of MRI findings in the Discussion, reference 14](https://link.springer.com/article/10.1007/s12325-019-01020-6)
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -17138,13 +17172,17 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 - Repeated measurements in a treatment series · People with moderate-to-severe atopic dermatitis receiving tralokinumab. · Lesional skin
 - Index · Immunomodulatory therapy · Treatment in clinical care · Organ function · Skin
 - Comparison — Target lesions at follow-up versus their own baseline
-- Denominator — 16 patients in the study. The abstract gives no paired sample count for this measure.
+- Denominator — 16 adults in one observed group. The number of paired measurements for this endpoint is unclear.
 - Window — 16 weeks
 - Limits — The study measured hydration and water loss at the same lesions. The amount of water present and its rate of passage through skin describe separate properties.
 
 [Sander 2024](SOURCES.md#38531691) · PMID-38531691 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
 
-Abstract · Abstract, Results on water loss and stratum corneum hydration
+Abstract and secondary review · Biomarker review, Table 1, Sander row, and skin barrier review, reference 145, for direction. Sander abstract for the magnitude and P value.
+
+> Catalog note · A review table identifies one group of 16 adults and 16 weeks of observation. Two reviews confirm less water loss and higher hydration. Paired sample counts, numerical changes and P values still depend on the primary report, available here as an abstract.
+
+> Checked against · [Biomarker review, Table 1, Sander et al., reference 77](https://pmc.ncbi.nlm.nih.gov/articles/PMC12855363/) · [Review of skin barrier function, reference 145](https://www.mdpi.com/2073-4409/15/12/1130)
 
 Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
@@ -18602,6 +18640,194 @@ Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#sot-tran-crude)
 
+<a id="psa-breadth"></a>
+### psa-breadth · Twofold rise against at most three of five antigens
+
+**56/94 (60%) assigned etanercept and 45/90 (50%) assigned placebo met the study’s poor-response criterion. The reported unadjusted relative risk was 1.19.** 95% CI 0.91–1.55. P = .1932. The interval is compatible with either direction.
+
+- Randomized placebo-controlled trial · People with psoriatic arthritis in a randomized study stratified by use of methotrexate · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Etanercept versus placebo among participants with samples at both visits
+- Denominator — 184 of 205 enrolled had paired samples, 94 in the etanercept group and 90 in the placebo group, aged 18–76.
+- Window — Four weeks after polysaccharide vaccination
+- Limits — A response to two or three antigens counts toward the pooled two-antigen result and still meets the study’s poor-response criterion. The two percentages are not complements.
+
+[Mease 2004](SOURCES.md#15229957) · MEASE-PSA · [PMID 15229957](https://pubmed.ncbi.nlm.nih.gov/15229957/)
+
+Article and tables · Mease et al., p. 1359, paragraph above Table 4 and etanercept row.
+
+> Catalog note · The 17-site study enrolled 205 people and included paired serum samples from 184, aged 18–76. Table 3 gives increases against individual antigens. Tables 4 and 5 use a separate criterion for poor response. Participants were randomized to etanercept or placebo within strata of existing methotrexate use.
+
+Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#psa-breadth)
+
+<a id="psa-background"></a>
+### psa-background · Poor antibody response by prior methotrexate use
+
+**64/83 users and 37/101 nonusers had a twofold rise for at most three antigens. The reported approximate adjusted risk ratio for methotrexate use was 2.11.** 95% CI 1.73–2.37. The final model also included age of at least 47 years.
+
+- Observational comparison within a trial that stratified randomization by methotrexate use · People with psoriatic arthritis in a randomized study stratified by use of methotrexate · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Concurrent methotrexate users versus nonusers across both assigned groups
+- Denominator — 83 methotrexate users and 101 nonusers among the same 184 people with paired samples.
+- Window — Four weeks after polysaccharide vaccination
+- Limits — Participants already differed in methotrexate use when they entered the trial. Selection into these groups could account for some of the observed association.
+
+[Mease 2004](SOURCES.md#15229957) · MEASE-PSA · [PMID 15229957](https://pubmed.ncbi.nlm.nih.gov/15229957/)
+
+Article and tables · Mease et al., p. 1357, methods for converting model odds ratios to approximate risk ratios, and p. 1359. Table 4 for counts and Table 5 for the adjusted result.
+
+> Catalog note · The 17-site study enrolled 205 people and included paired serum samples from 184, aged 18–76. Table 3 gives increases against individual antigens. Tables 4 and 5 use a separate criterion for poor response. Participants were randomized to etanercept or placebo within strata of existing methotrexate use.
+
+Questions · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
+
+[Measurement index and dictionary terms](MEASURES.md#psa-background)
+
+<a id="uptake-baseline-positive"></a>
+### uptake-baseline-positive · Titer rises in participants with antibody at baseline
+
+**The reported response counts were 5/8 versus 16/67 for H1 and 1/6 versus 19/73 for H3. The authors describe maintenance of titers across both CD4 strata.** Only eight and six participants were in the respective lower CD4 groups. The study gives no precise interaction estimate by prior antibody status.
+
+- Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Blood
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — CD4 counts below 200 versus at least 200 cells/µL among initially antibody-positive vaccine recipients
+- Denominator — 75 participants contributed to the positive H1 group and 79 to the positive H3 group. These antigen-specific groups can overlap.
+- Window — Baseline and weeks 8 and 16 after vaccination in late 2002
+- Limits — An antibody level can remain high without rising fourfold. These counts address increases among those who already had detectable antibody.
+
+[Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
+
+Article and tables · Study pp. 170–171, Table 3 and results text on participants positive at baseline.
+
+> Catalog note · The Japanese ministry archive contains journal pp. 167–172 on PDF pages 15–20. Figure 1 starts with 626 clinic patients. Of 332 vaccine recipients and 294 others, all 332 and only 100 of the 294 were approached. Of 317 and 87 who agreed, 262 and 66 entered the clinical analysis. Tables 2 and 3 and Figure 3 use different denominators. The two archive links are copies of one article. On p. 171 the case histories describe H1N1 but the summary parenthesis labels the single later H1 case H1N2. The text also alternates between a fourfold rise and a rise greater than fourfold. We retain the authors’ count without choosing a new cutoff.
+
+> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Second archive copy, journal pp. 169–172, Tables 1–3 and Figures 1–3](https://mhlw-grants.niph.go.jp/system/files/2005/057101/200500687B/200500687B0007.pdf)
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#uptake-baseline-positive)
+
+<a id="uptake-cellular"></a>
+### uptake-cellular · Week 8 H1-specific cellular response by recorded illness
+
+**The four cases with cellular data had a lower mean H1-specific CD4 response. The antibody comparison showed no clear separation.** P &lt; .05 for the cellular comparison. One of the five cases lacked a cellular measurement. The figure gives means with standard errors.
+
+- Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Blood
+- Index · Acquired dysfunction · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Vaccinated participants with H1N1 illness during follow-up versus those classified as uninfected in the figure
+- Denominator — Four of five participants with H1N1 illness and 119 comparison participants for the cellular measurement. The antibody panel included five and 249.
+- Window — Week 8 after vaccination, with illness on either side of that visit
+- Limits — Four of five illnesses preceded week 8. The paper does not identify which case had no cellular result. The cellular and antibody panels include different numbers of people.
+
+[Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
+
+Article and tables · Study pp. 171–172, section on H1N1 cases and Figure 3 panels A and B.
+
+> Catalog note · The Japanese ministry archive contains journal pp. 167–172 on PDF pages 15–20. Figure 1 starts with 626 clinic patients. Of 332 vaccine recipients and 294 others, all 332 and only 100 of the 294 were approached. Of 317 and 87 who agreed, 262 and 66 entered the clinical analysis. Tables 2 and 3 and Figure 3 use different denominators. The two archive links are copies of one article. On p. 171 the case histories describe H1N1 but the summary parenthesis labels the single later H1 case H1N2. The text also alternates between a fourfold rise and a rise greater than fourfold. We retain the authors’ count without choosing a new cutoff.
+
+> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Second archive copy, journal pp. 169–172, Tables 1–3 and Figures 1–3](https://mhlw-grants.niph.go.jp/system/files/2005/057101/200500687B/200500687B0007.pdf)
+
+Follow-up · [A cellular comparison that spans an illness](FOLLOWUP.md#uptake-cells)
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#uptake-cellular)
+
+<a id="uptake-before-illness"></a>
+### uptake-before-illness · Week 8 antibody change in participants who became ill later
+
+**Two of the nine met the reported rise criterion before illness. Both later had H3 illness.** Descriptive count among nine cases without a comparison of risks by earlier antibody response.
+
+- Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Blood
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Antibody change from baseline to week 8 among later cases only
+- Denominator — Nine vaccinated participants whose influenza A illness began after week 8. The paper describes one H1 and eight H3 illnesses.
+- Window — Week 8, before these nine illnesses
+- Limits — These are case histories. Table 3 excludes illnesses for the antigen under study. The text is inconsistent about the exact cutoff and the subtype label of one later H1 case.
+
+[Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
+
+Article and tables · Yamanaka et al., p. 171, antibody responses among vaccinated participants with illness, including the closing parenthesis.
+
+> Catalog note · The Japanese ministry archive contains journal pp. 167–172 on PDF pages 15–20. Figure 1 starts with 626 clinic patients. Of 332 vaccine recipients and 294 others, all 332 and only 100 of the 294 were approached. Of 317 and 87 who agreed, 262 and 66 entered the clinical analysis. Tables 2 and 3 and Figure 3 use different denominators. The two archive links are copies of one article. On p. 171 the case histories describe H1N1 but the summary parenthesis labels the single later H1 case H1N2. The text also alternates between a fourfold rise and a rise greater than fourfold. We retain the authors’ count without choosing a new cutoff.
+
+> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Second archive copy, journal pp. 169–172, Tables 1–3 and Figures 1–3](https://mhlw-grants.niph.go.jp/system/files/2005/057101/200500687B/200500687B0007.pdf)
+
+Follow-up · [Week 8 antibody results among nine later cases](FOLLOWUP.md#uptake-eight)
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#uptake-before-illness)
+
+<a id="care-ifn-rise"></a>
+### care-ifn-rise · Twofold and fourfold increases in inhibition titer
+
+**65/86 taking interferon and 58/77 without interferon had a twofold rise. The corresponding fourfold counts were 43/86 and 45/77.** Reported odds ratios and 95% CIs were 1.01 (0.5–2.07) and 0.7 (0.4–1.3).
+
+- Prospective comparison of influenza vaccine responses · People with multiple sclerosis with or without concurrent interferon beta-1a · Blood
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Current therapy versus no interferon, for the Panama strain
+- Denominator — 86 receiving interferon beta-1a and 77 not taking interferon
+- Window — Four weeks after vaccination. Serum was assessed at baseline and days 21 and 28.
+- Limits — The same participants contribute to both thresholds. A rise depends on the baseline titer. Meeting a titer threshold at follow-up can occur without a large rise.
+
+[Schwid 2005](SOURCES.md#16380621) · MS-IFN-INFLUENZA · [PMID 16380621](https://pubmed.ncbi.nlm.nih.gov/16380621/)
+
+Abstract and secondary assessment tables · ECTRIMS/EAN consensus supplement, p. 2171, Schwid row, secondary endpoints. Beta-interferon review for corresponding percentages.
+
+> Catalog note · The European evidence table gives numerators and intervals for the four-week results in Schwid et al. Its objective column prints a strict threshold above 40, while the primary abstract and a separate review specify at least 40. The response rates are retained as printed. Nobody was reassigned at the cutoff.
+
+> Checked against · [ECTRIMS/EAN consensus, supplement, Schwid row, p. 2171](https://scientiasalut.gencat.cat/bitstream/handle/11351/10041/european_committee_treatment_research_multiple_sclerosis_european_academy_neurology_consensus_vaccination_people_multiple_sclerosis_improving_immunization_2023.pdf?isAllowed=y&sequence=1#page=28) · [Review of vaccine responses, beta interferons, Schwid et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7395588/)
+
+Questions · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#care-ifn-rise)
+
+<a id="aire-blood-suppression"></a>
+### aire-blood-suppression · Suppression of a proliferative response
+
+**The authors found less suppression with cells from adults with APECED on two general tests of proliferation. A separate antigen-specific test showed similar suppression across groups.** Small comparisons. No confidence interval for the between-group difference was available in the text.
+
+- Comparative test of regulatory activity in blood cells · Adults with APECED and healthy controls · Blood-derived T cells
+- Index · Inborn disorder · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Suppression of cell proliferation in APECED versus controls with cells taken directly from blood
+- Denominator — Six participants per group in Figure 1, from 26 adults with APECED and 26 controls enrolled.
+- Window — At immune assessment
+- Limits — The comparison depended on which response was measured. The investigators selected a cell fraction by a surface marker. Several later studies used different definitions or cells expanded outside the body.
+
+[Kekäläinen 2007](SOURCES.md#17202386) · Kekäläinen APECED · [PMID 17202386](https://pubmed.ncbi.nlm.nih.gov/17202386/)
+
+Article results and figure legend · Kekäläinen et al., p. 1210, functional results and Figure 1 legend. The 26 per group come from p. 1209.
+
+> Catalog note · The accessible article text includes the patient section, Table I and the legend for Figure 1. The investigators enrolled 26 adults aged 26–60 and 26 controls aged 23–65. Smaller groups contributed to individual analyses. Participant overlap with subsequent APECED cohorts is unresolved.
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function) · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#aire-blood-suppression)
+
+<a id="aire-expanded-suppression"></a>
+### aire-expanded-suppression · Suppression of CD4 cell proliferation
+
+**In the equal-cell comparison, mean suppression was 84.7% with APECED and 83.1% in controls.** Individual ranges were 65.5–94.4% and 60.1–99.6%. The authors reported P > 0.05 across the tested comparisons. They did not establish equivalence.
+
+- Comparative test of regulatory activity after cell expansion · Adults with APECED and healthy controls · Blood-derived T cells
+- Index · Inborn disorder · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Suppression of CD4 cell proliferation by expanded regulatory cells in APECED versus controls
+- Denominator — 15 participants per group in Figure 6. Figure 4 reports a different analysis with 17 participants with APECED and 14 controls.
+- Window — Ex vivo assessment after cell expansion
+- Limits — Cell expansion and selection distinguish this analysis from direct testing of blood cells. The authors did not compare the two preparations within each person. A similar mean after expansion cannot establish preserved regulation in tissue.
+
+[Sjøgren 2024](SOURCES.md#38632993) · Sjøgren APECED · [PMID 38632993](https://pubmed.ncbi.nlm.nih.gov/38632993/)
+
+Article results and figures · Sjøgren et al., results on suppression of responder cells and Figure 6. Figure 4 gives the separate phenotype sample.
+
+> Catalog note · The investigators describe a Finnish blood study with four participants per group and a Norwegian series for the expanded cells. The paper gives separate denominators for each result. Its methods refer to participant numbers 1–15 for responder cells despite assigning numbers 5–22 to the Norwegian group. The exact donor overlap across assays is uncertain.
+
+Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function) · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#aire-expanded-suppression)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -19744,7 +19970,7 @@ Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Co
 **Two-year survival was 95% vs 81%.** 95% CIs 84%–98% vs 64%–90%, P = .009.
 
 - Prospective clinical cohort · Children with severe combined immunodeficiency receiving allogeneic transplantation · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Death or survival · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Observational groups
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Observational groups
 - Comparison — Free of infection vs active infection at transplantation
 - Denominator — 100 recipients overall. Table 2 lists 37 with active infection among 98 after its specified exclusion. This count is separate from the survival analysis.
 - Window — Two years from transplantation
@@ -19798,13 +20024,17 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 - Retrospective cohort · People receiving intensive hematology treatment or transplant conditioning · Blood and clinical records
 - Index · Acquired dysfunction · Blood or serum · New event · Laboratory detection · No organism assigned · Therapy or care strategy · Observational groups
 - Comparison — Episodes classified by treatment regimen
-- Denominator — 626 central venous catheter episodes
+- Denominator — 626 central venous catheter episodes in the original abstract. The later review describes 628 episodes in 508 patients.
 - Window — During treatment-associated catheter episodes
-- Limits — Catheter episodes can recur in one person. The infection classifications may overlap. Their names are surveillance categories and do not prove anatomical origin.
+- Limits — Episodes can recur in one person. The later denominator differs by two and the reason is unclear. The percentages use 626. The categories may overlap and do not prove where an infection began.
 
 [de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
 
 Abstract · Abstract, results
+
+> Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
+
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86](https://www.mdpi.com/1422-0067/24/11/9592)
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
@@ -20470,7 +20700,7 @@ Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Cla
 **7/10 had CMV viremia, including 5 reactivations and 2 primary infections. One patient with a prior history developed retinitis.** Descriptive result. No interval was extracted.
 
 - Retrospective cohort from 19 unrelated families · Patients with class II deficiency diagnosed in a single center in Türkiye · Blood and ophthalmic clinical follow-up
-- Index · Inborn disorder · Blood or serum · Detection or carriage · Laboratory detection · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Inborn disorder · Blood or serum · Detection or carriage · Laboratory detection · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Detection during post-transplant surveillance
 - Denominator — 10 recipients transplanted at the center
 - Window — Follow-up after transplantation
@@ -20496,7 +20726,7 @@ Questions · [Class II function after transplantation](ATLAS.md#class-ii-recover
 **The long-term report describes no significant infection at survivor review. Six children died during the broader study, including one death attributed to infection in Table 3.** The authors provide no separate interval or person-time for infection at the later review.
 
 - Single-center historical transplant cohort · Children with class II deficiency receiving a first transplant in Newcastle, UK · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Care after immune reconstitution · Selected cases
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Care around transplantation or immune recovery · Selected cases
 - Comparison — Within transplant survivors
 - Denominator — Of 25 first transplants, 19 children survived. Table 4 describes 14 with long-term follow-up.
 - Window — First transplant in 1995–2018. Median follow-up 2.9 years among survivors and 3.5 years in the long-term table.
@@ -22986,7 +23216,7 @@ Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 **11 people had 13 episodes. Ten people developed disease before vaccination. The median time to the first episode was 686 days.** Time to first episode ranged from 10 to 3,040 days.
 
 - Retrospective cohort · Allogeneic transplant recipients at a Japanese hospital · Clinical records
-- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Records, registry or codes · Bacterial · Care after immune reconstitution · Selected cases
+- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Records, registry or codes · Bacterial · Care around transplantation or immune recovery · Selected cases
 - Comparison — Documented vaccination history among invasive cases
 - Denominator — 1,091 transplant recipients
 - Window — April 2005 through December 2018
@@ -23014,7 +23244,7 @@ Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-reca
 **Three participants had bacteremia with sepsis. None had received a post-transplant pneumococcal vaccine before illness. One also had meningitis and died.** Descriptive result. No interval was extracted.
 
 - Retrospective clinical cohort · Children and young adults with sickle cell disease undergoing first allogeneic transplantation at two centers · Clinical records and microbiology
-- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Documented invasive illness after transplantation
 - Denominator — 182 recipients of allogeneic transplantation
 - Window — First 365 days
@@ -23068,7 +23298,7 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 **The authors describe infections accounting for most early post-transplant deaths. Estimated overall survival was 73.2% at 15 years.** Descriptive result. No interval was extracted.
 
 - Multicenter retrospective review of disease course during care · Patients with genetically confirmed IPEX from 38 institutions · Post-transplant clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Death or survival · Recorded clinical history · Broad infection grouping · Care after immune reconstitution · Selected cases
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Recorded clinical history · Broad infection grouping · Care around transplantation or immune recovery · Selected cases
 - Comparison — Post-transplant follow-up within the selected group
 - Denominator — 58 transplanted patients among the same 96 reported individuals
 - Window — Early cause-of-death review and survival estimated to year 15
@@ -24304,7 +24534,7 @@ Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 **Fewer infections were reported during months 6–12 than months 0–6, and in the second year than the first.** P&lt;0.001 for each within-survivor comparison.
 
 - Pooled single-arm clinical studies · Children receiving thymus tissue implantation at one US center in a series of open-label studies · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Within-person change
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Within-person change
 - Comparison — Successive intervals after treatment among survivors
 - Denominator — Comparisons restricted to children alive at one and two years respectively, from the treated cohort
 - Window — Through two years
@@ -24328,7 +24558,7 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 **Kaplan–Meier estimates were 77% at one year and 76% at two years.** 95% CIs 67.0–84.4% and 65.7–83.4%, respectively.
 
 - Pooled single-arm clinical studies · Children receiving thymus tissue implantation at one US center in a series of open-label studies · Vital status
-- Index · Inborn disorder · Clinical follow-up · Death or survival · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Observed survival over time, single treated group
 - Denominator — 95 children in the efficacy analysis
 - Window — Through two years
@@ -24352,7 +24582,7 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 **Of 28 deaths during follow-up, 13 were attributed to infection. Twelve of those 13 occurred in the first year.** Descriptive result. No interval was extracted.
 
 - Pooled single-arm clinical studies · Children receiving thymus tissue implantation at one US center in a series of open-label studies · Clinical follow-up and vital status
-- Index · Inborn disorder · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Timing among recorded deaths
 - Denominator — 105 treated children in the full analysis, including 10 outside the efficacy set
 - Window — First year and subsequent observed follow-up
@@ -24376,7 +24606,7 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 **Nine of 12 children were alive at reported follow-up. Two died of pre-existing viral infections before evidence of new T-cell development. A third death occurred later in association with autoimmune thrombocytopenia.** Descriptive result. No interval was extracted.
 
 - Single-center longitudinal case series · Children with complete DiGeorge syndrome treated in a European series · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Serial observations after thymus tissue implantation
 - Denominator — All 12 treated children
 - Window — Median reported follow-up 49 months in those alive
@@ -24400,7 +24630,7 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 **12/13 recipients developed febrile neutropenia. The investigators also reported one case each of viral cystitis and CMV reactivation.** Descriptive result. No interval was extracted.
 
 - Longitudinal treatment cohort · People receiving autologous transplantation for progressive multiple sclerosis · Clinical course
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Clinical assessment · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Clinical assessment · Broad infection grouping · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Complications recorded in the treated series
 - Denominator — 13 recipients with serial sampling
 - Window — Transplantation and follow-up
@@ -24428,7 +24658,7 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 **77% had positive oral rinse cultures. Higher stimulated flow correlated with lower fungal burden, r=−0.47.** P≤0.0001 for the correlation.
 
 - Cross-sectional study of salivary gland function and oral carriage · People with Sjögren syndrome, 91 primary and 12 secondary cases · Oral rinse and saliva
-- Index · Disease cohort · Oral or salivary · Detection or carriage · Laboratory detection · Fungal · Disease cohort under follow-up · Observational groups
+- Index · Disease cohort · Oral or salivary · Detection or carriage · Laboratory detection · Fungal · Cross-sectional assessment · Observational groups
 - Comparison — Oral Candida burden in relation to stimulated salivary flow
 - Denominator — 103 participants
 - Window — Cross-sectional oral assessment
@@ -24436,7 +24666,11 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
 [Radfar 2003](SOURCES.md#12973284) · PMID-12973284 · [PMID 12973284](https://pubmed.ncbi.nlm.nih.gov/12973284/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Oral yeast colonization study, Discussion, for 77%. Oral candidiasis study, Discussion, reference 26, for stimulated flow. Original abstract for r and P.
+
+> Catalog note · Two later papers address separate parts of this result. One quotes the proportion with a positive oral culture. The other identifies stimulated flow as the associated measure. Neither documents the exact correlation coefficient.
+
+> Checked against · [Oral yeast colonization study, Discussion of Radfar et al. 2003](https://www.academia.edu/79579353/Oral_yeast_colonization_in_patients_with_primary_and_secondary_Sj%C3%B6grens_syndrome) · [Risk factors for oral candidiasis, Discussion, reference 26](https://pmc.ncbi.nlm.nih.gov/articles/PMC7473438/)
 
 Clinical setting · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
 
@@ -24451,18 +24685,18 @@ Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 <a id="saliva-disease"></a>
 ### saliva-disease · Oral candidiasis on examination
 
-**13.1% versus 2.5% had clinical findings of candidiasis. Denture stomatitis was the most common presentation.** P=0.007 for candidiasis.
+**Examination identified oral candidiasis in 8/61 (13.1%) people with Sjögren syndrome and 3/122 (2.5%) controls. Denture stomatitis was the most common presentation in both groups.** P=0.007 for candidiasis.
 
 - Case-control cross-sectional study · People with primary Sjögren syndrome and comparison participants at a Spanish oral medicine clinic · Clinical oral examination
-- Index · Disease cohort · Oral or salivary · Symptomatic illness · Clinical assessment · Fungal · Disease cohort under follow-up · Observational groups
+- Index · Disease cohort · Oral or salivary · Clinical finding on examination · Clinical assessment · Fungal · Cross-sectional assessment · Observational groups
 - Comparison — Primary Sjögren syndrome versus comparison participants
 - Denominator — 61 with primary Sjögren syndrome and 122 controls
 - Window — Examination visit
-- Limits — The odds ratio of 3.95 in this report covers all oral lesions, including those unrelated to infection. It cannot be applied to candidiasis alone.
+- Limits — The study recorded oral symptoms separately. The odds ratio of 3.95 covers all oral lesions, including those unrelated to infection. It cannot be applied to candidiasis alone.
 
 [Serrano 2020](SOURCES.md#31880282) · PMID-31880282 · [PMID 31880282](https://pubmed.ncbi.nlm.nih.gov/31880282/)
 
-Article and tables · Table 3 and results on individual oral lesions
+Article and tables · Serrano et al., Tables 2 and 3 and results for individual oral lesions. Methods and discussion distinguish reported symptoms from clinical findings.
 
 Clinical setting · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
 
@@ -25216,7 +25450,7 @@ Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Who return
 **13 of the 34 seropositive recipients had a recorded reactivation. The other 21 had none recorded.** Descriptive result. No interval was extracted.
 
 - Longitudinal transplant cohort stratified by recipient CMV status and observed reactivation · Recipients of allogeneic hematopoietic cell transplants at a center in Geneva · Post-transplant clinical monitoring
-- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Surveillance · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Surveillance · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Documented reactivation versus no recorded reactivation among seropositive recipients
 - Denominator — 54 donor–recipient pairs. Of the recipients, 20 were seronegative and 34 seropositive.
 - Window — First year after transplantation
@@ -25728,7 +25962,7 @@ Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 **201 of 220 (91%) had at least one infection, 120 (55%) had a severe infection and 32 (15%) had a life-threatening or fatal infection.** The authors reported no statistically significant group difference. No arm-specific interval was extracted.
 
 - Multicenter open-label randomized trial of cord blood transplantation · Children and young adults with hematologic cancers, ages 1.1–21.4 at transplantation · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Both groups combined for counts, with a separate comparison by randomized assignment
 - Denominator — 220 transplant recipients across both groups
 - Window — After transplantation, with median follow-up of 26.9 months among survivors
@@ -27054,7 +27288,7 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 **13 of 121 were positive, including 5 of 61 with ulcerative colitis and 8 of 60 with Crohn disease.** P = .395 by diagnosis and .741 by endoscopic score. Only 13 positive.
 
 - Cross-sectional clinical sample · Outpatients with inflammatory bowel disease undergoing colonoscopy · Colonic wash
-- Index · Inflammatory bowel disease · Intestine · Detection or carriage · Laboratory detection · Bacterial · Disease cohort under follow-up · Observational groups
+- Index · Inflammatory bowel disease · Intestine · Detection or carriage · Laboratory detection · Bacterial · Cross-sectional assessment · Observational groups
 - Comparison — Detection at a single examination by diagnosis
 - Denominator — 121 outpatients, 61 with ulcerative colitis and 60 with Crohn disease
 - Window — Colonoscopy visit
@@ -27653,18 +27887,22 @@ Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 <a id="ad-flg-recurrence"></a>
 ### ad-flg-recurrence · More than four skin infection episodes treated with antibiotics
 
-**The reported odds ratio for crossing the episode threshold was 6.74.** 95% CI 2.29–19.79.
+**The adjusted odds ratio for more than four treated episodes in one year was 6.74.** 95% CI 2.29–19.79. The investigators report adjustment for age, sex, age at onset, eczema severity and oral steroid use.
 
 - Retrospective history and genotype comparison · Chinese patients with atopic dermatitis attending a specialist center in Singapore · Skin
 - Index · Inherited barrier variation · Skin · Recurrence or reinfection · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Observational groups
 - Comparison — Carriers of any included filaggrin null variant vs noncarriers
-- Denominator — 228 patients. Group and event counts absent from the abstract.
+- Denominator — 228 patients with at least one year of clinical follow-up. Counts by genotype and episode threshold were unavailable.
 - Window — Year before enrollment
-- Limits — The estimate is imprecise. Care seeking and antibiotic prescribing contribute to the definition. A history of repeated treated illness differs from a single confirmed episode.
+- Limits — In a separate comparison restricted to those with infection, the authors report medians of five versus one episode. Neither this comparison nor the odds ratio gives an absolute probability. Care seeking and prescribing affect the outcome.
 
 [Cai 2012](SOURCES.md#21790526) · SINGAPORE-FLG · [PMID 21790526](https://pubmed.ncbi.nlm.nih.gov/21790526/)
 
-Abstract · Abstract, recurrent skin infection requiring antibiotics
+Abstract and secondary review · Journal abstract, recurrent skin infection requiring antibiotics. University thesis, reference 42, for the estimate and interval. Cai et al., 2011 conference results, for the adjustments and medians among those with infection.
+
+> Catalog note · The thesis cites the article for the odds ratio and interval. The investigators’ conference report supplies the adjustment variables and a separate comparison among people with infection. The report describes the same clinic, time period, sample size and estimate. It is treated as the same series.
+
+> Checked against · [University thesis, literature review, reference 42 and confidence interval](https://thesis.swu.ac.th/swuthesis/Der%28M.S.%29/Sunsern_H.pdf#page=23) · [Cai et al., Singapore Health &amp; Biomedical Congress 2011, filaggrin and recurrent skin infections](https://annals.edu.sg/pdf/40VolNo11Nov2011/SHBC2011-ConsolidatedAbstractsForAAMS_08112011-publish.pdf#page=123)
 
 Clinical setting · [Atopic dermatitis and inherited barrier variation](SETTINGS.md#eczema-history)
 
@@ -27746,13 +27984,17 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 - Meta-analysis of randomized trials · Moderate to severe atopic dermatitis in monotherapy trials · Skin
 - Index · Immunomodulatory therapy · Skin · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Dupilumab monotherapy vs placebo
-- Denominator — Trial and participant counts absent from the abstract
+- Denominator — The 2026 review reports 3,084 participants for any skin infection and 919 for nonherpetic skin infection. Its nine-trial total differs from seven in the earlier review.
 - Window — Trial treatment periods, lengths unavailable in the abstract
-- Limits — The last result concerns a trial-phase subgroup. The abstract does not identify all contributing trials. Treat this synthesis as potentially overlapping the pooled report.
+- Limits — The last estimate is restricted to phase 2b. It cannot be generalized to all trials or to eczema herpeticum alone. The individual trials may overlap those of the separate pooled analysis.
 
 [Marko 2024](SOURCES.md#37837270) · MARKO-META-2024 · [PMID 37837270](https://pubmed.ncbi.nlm.nih.gov/37837270/)
 
-Abstract · Abstract, pooled and phase-specific results
+Abstract and secondary assessment tables · Meta-analysis abstract. Secondary review tables, reference 93 in 2024 and Table 3, reference 82 in 2026. The latter gives the outcome-specific sample sizes.
+
+> Catalog note · The 2024 review lists seven trials. The 2026 review lists nine and gives different sample sizes by outcome. They agree on the three effect estimates. The primary abstract identifies PROSPERO CRD42023441346 but gives no trial list. The reason for the count discrepancy remains unresolved.
+
+> Checked against · [Review of biologics and JAK inhibitors, Marko row, reference 93](https://pmc.ncbi.nlm.nih.gov/articles/PMC11333430/) · [2026 review, Table 3, Marko and Pawliczak, reference 82](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1987092/full)
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -28006,7 +28248,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 **43 episodes were reported, 26 in the vaccinated group, 7 in the unvaccinated group and 10 with unknown status. Reported relative risk for two doses vs none was 0.90.** 95% CI 0.75–1.07. P = .22.
 
 - Retrospective registry and clinical record study · Adults after transplantation of cells from a donor at a Toronto center · Clinical follow-up
-- Index · Vaccination · Clinical follow-up · Reactivation · Records, registry or codes · Viral · Care after immune reconstitution · Observational groups
+- Index · Vaccination · Clinical follow-up · Reactivation · Records, registry or codes · Viral · Care around transplantation or immune recovery · Observational groups
 - Comparison — Vaccination recorded in clinical care vs none
 - Denominator — 445 people, median age 58 (IQR 42–65). 263 received at least one dose, 70 none and 112 had unknown status.
 - Window — Months 12–36 after transplantation, with earlier censoring
@@ -28094,7 +28336,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 **5 of 8 with a detectable response had a recorded reactivation, compared with 0 of 6 without a detectable response.** No interval or comparative test reported for these 14.
 
 - Longitudinal clinical series with antigen response testing · Bone marrow transplant recipients with post-transplant blood sampling · Clinical follow-up and peripheral blood
-- Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Marker-defined groups
+- Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Care around transplantation or immune recovery · Marker-defined groups
 - Comparison — Detectable vs undetectable cellular response at the later assessment
 - Denominator — 37 tested for viral detection. Fourteen assessed after day 100 in the comparison.
 - Window — Test after day 100. Timing of recorded reactivation relative to testing unclear.
@@ -28868,7 +29110,7 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 **The registry reports 24 vs 38 participants with a first grade 2–3 bacterial or invasive fungal infection.** Counts, with no interval in this registry result.
 
 - Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Several specified classes · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Several specified classes · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Omidubicel vs standard cord blood transplantation
 - Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
 - Window — By 100 days following transplantation
@@ -28894,7 +29136,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infe
 **37% vs 57% for first grade 2–3 bacterial or invasive fungal infection.** P = .027 in the abstract, rounded to .03 in Results. No difference interval extracted.
 
 - Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Several specified classes · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Several specified classes · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Omidubicel vs standard cord blood transplantation
 - Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
 - Window — Randomization through day 100 after transplantation
@@ -28920,7 +29162,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infe
 **Registry medians 60.5 vs 48 days.** Ranges 0–89 and 0–79 days.
 
 - Randomized phase 3 trial · People with hematologic cancers in an international cord blood transplant trial · Hospital records
-- Index · Acquired dysfunction · Clinical follow-up · Health care use · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Defined study endpoint · No organism assigned · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Omidubicel vs standard cord blood transplantation
 - Denominator — 62 vs 63 assigned, 125 in the intention-to-treat analysis
 - Window — First 100 days after transplantation
@@ -28944,7 +29186,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 **12/165 (7.3%) vs 7/85 (8.2%) met the endpoint, 19/250 overall.** P = 0.786. The table does not give an interval for the difference.
 
 - Randomized phase 2 active-comparator trial · Adults aged 20–64 after allogeneic or autologous stem cell transplantation at one South Korean center · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Fungal · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Fungal · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Micafungin (165) vs fluconazole (85) as prevention
 - Denominator — 168 vs 89 assigned. Three vs four received no study drug, leaving 165 vs 85 in the analysis. Of the 250 treated, 140 received allogeneic grafts and 110 autologous grafts.
 - Window — First 100 days after transplant
@@ -28974,7 +29216,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 **13/165 (7.9%) vs 8/85 (9.4%) needed a change in antifungal treatment before engraftment.** P = 0.824. The table does not give an interval for the difference.
 
 - Randomized phase 2 active-comparator trial · Adults aged 20–64 after allogeneic or autologous stem cell transplantation at one South Korean center · Treatment records
-- Index · Acquired dysfunction · Clinical follow-up · Indirect indicator · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Indirect indicator · Defined study endpoint · No organism assigned · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Micafungin vs fluconazole as prevention
 - Denominator — 168 vs 89 assigned. Three vs four received no study drug, leaving 165 vs 85 in the analysis.
 - Window — Before engraftment
@@ -29004,7 +29246,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 **15/165 (9.1%) vs 11/85 (12.9%) died within 100 days.** P = 0.345. The table does not give an interval for the difference.
 
 - Randomized phase 2 active-comparator trial · Adults aged 20–64 after allogeneic or autologous stem cell transplantation at one South Korean center · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · No organism assigned · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Micafungin vs fluconazole as prevention
 - Denominator — 168 vs 89 assigned. Three vs four received no study drug, leaving 165 vs 85 in the analysis.
 - Window — First 100 days after transplantation
@@ -29034,7 +29276,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 **Median five vs six days with neutropenic fever.** Ranges 0–16 and 0–18 days. P = .2214.
 
 - Randomized placebo-controlled trial · People receiving matched sibling marrow grafts for hematologic malignancies in five countries · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · No organism assigned · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Filgrastim vs placebo
 - Denominator — 25 vs 26 participants in the efficacy population
 - Window — Early recovery after transplantation
@@ -29058,7 +29300,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 **Median 11.5 vs 18 days of antibiotic treatment.** Ranges 0–42 and 0–43 days. P = .1791.
 
 - Randomized placebo-controlled trial · People receiving matched sibling marrow grafts for hematologic malignancies in five countries · Hospital treatment records
-- Index · Acquired dysfunction · Clinical follow-up · Indirect indicator · Defined study endpoint · No organism assigned · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Indirect indicator · Defined study endpoint · No organism assigned · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Filgrastim vs placebo
 - Denominator — 24 vs 26 with treatment data
 - Window — Early recovery after transplantation
@@ -29082,7 +29324,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 **Median duration was 10 vs 12 days.** P = 0.02. No interval in the assessment.
 
 - Multicenter randomized trial · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Lenograstim vs placebo
 - Denominator — 315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.
 - Window — Follow-up after marrow transplantation, exact infection window unavailable
@@ -29114,7 +29356,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 **By day 100, the registry reports 11.76%, 10.14% and 23.19% with proven or probable invasive fungal disease.** The paper reports no statistically significant three-group difference in the intention-to-treat analysis. The registry gives percentages without comparison intervals.
 
 - Three-group randomized prevention trial · Recipients of allogeneic hematopoietic stem cell transplants · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Fungal · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Fungal · Care around transplantation or immune recovery · Randomized groups
 - Comparison — GM-CSF, GM-CSF plus G-CSF and G-CSF alone
 - Denominator — 68 with GM-CSF, 69 with both factors and 69 with G-CSF alone
 - Window — First 100 days after transplant
@@ -29144,7 +29386,7 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 **Reported mortality attributed to fungal disease was 1.47%, 1.45% and 11.59%, respectively.** Three-group P = .016. No effect interval in the abstract.
 
 - Three-group randomized prevention trial · Recipients of allogeneic hematopoietic stem cell transplants · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · Fungal · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Defined study endpoint · Fungal · Care around transplantation or immune recovery · Randomized groups
 - Comparison — GM-CSF, GM-CSF plus G-CSF and G-CSF alone
 - Denominator — 68 with GM-CSF, 69 with both factors and 69 with G-CSF alone
 - Window — Median follow-up 600 days, with a reported range of 3–1,099 days
@@ -29648,7 +29890,7 @@ Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 **Ten of 15 had a reactivation requiring treatment. One of 15 had CMV disease.** Counts from Table 1. These outcomes may overlap.
 
 - Within-person comparison of two assay formats · Adult allogeneic hematopoietic transplant recipients in the German AlloProtectCMV assay substudy · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Clinical history · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Clinical history · Clinical and laboratory criteria · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — People with at least one qualifying episode in the analyzed subset
 - Denominator — 15 analyzed recipients aged 29–70, the source of 39 paired measurements
 - Window — Post-transplant observation, individual visit counts varied
@@ -29676,7 +29918,7 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) �
 **101 of 154 had at least one treatment-requiring CMV reactivation.** Counts. The study reports 65.5% in the text and 65.6% in Table 1.
 
 - Prospective multicenter observational study · Adults followed at ten German transplant centers in the parent AlloProtectCMV study · Clinical assessment and blood testing
-- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Clinical and laboratory criteria · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Clinical follow-up of the analyzed population
 - Denominator — 175 enrolled. Eight protocol exclusions and 13 lacking valid tests left 154 recipients aged 20–75.
 - Window — Through day 225 after transplantation
@@ -29730,7 +29972,7 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 **The supplement reports eight people with CMV disease. Seven had biopsy evidence with organ involvement. One person experienced a second episode.** The reported percentage of 4.6% does not agree with an analysis population of 154. The count is retained.
 
 - Prospective multicenter observational study · Adults followed at ten German transplant centers in the parent AlloProtectCMV study · Clinical assessment including biopsy where available
-- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Clinical disease under the stated study definition
 - Denominator — Eight people with a first disease episode. Table 1 describes 154 analyzed, 175 originally enrolled.
 - Window — Follow-up after hematopoietic transplantation
@@ -29918,7 +30160,7 @@ Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 **384 people (201 and 183) experienced 1,347 infections (710 and 637). The most serious infection was severe for 84 and 68 participants, respectively.** The authors report 373 severe episodes and 123 life-threatening or fatal episodes across the groups.
 
 - Secondary analysis of audited infection records in a randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
-- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Marrow versus mobilized peripheral blood from unrelated donors
 - Denominator — 499 audited recipients, 249 assigned to marrow and 250 to peripheral blood, from 526 transplanted according to the audit.
 - Window — Up to two years after transplant, with earlier censoring at relapse, second transplant or last contact
@@ -29944,7 +30186,7 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 **The estimated cumulative incidence was 84.7% with marrow and 79.7% with peripheral blood.** 95% CIs 79.6–89.8% and 73.9–85.5%. Gray’s test P = 0.013.
 
 - Secondary analysis of audited infection records in a randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
-- Index · Immune reconstitution · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Index · Immune reconstitution · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Marrow versus mobilized peripheral blood from unrelated donors
 - Denominator — 499 audited recipients, 249 assigned to marrow and 250 to peripheral blood, from 526 transplanted according to the audit.
 - Window — Up to two years after transplant, with earlier censoring at relapse, second transplant or last contact
@@ -29970,7 +30212,7 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Rec
 **All qualifying infections occurred at 0.67 versus 0.60 episodes per 100 patient-days at risk. Reported bacterial densities rounded to 0.4 in each group.** Descriptive rates from the text. The adjusted bacterial comparison did not show a clear difference.
 
 - Secondary analysis of audited infection records in a randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
-- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Marrow versus mobilized peripheral blood from unrelated donors
 - Denominator — 499 audited recipients, 249 assigned to marrow and 250 to peripheral blood, from 526 transplanted according to the audit.
 - Window — Up to two years after transplant, with earlier censoring at relapse, second transplant or last contact
@@ -29996,7 +30238,7 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 **Definite infection rates were 0.68 vs 0.40 per 100 patient-days (ratio 1.70). Hospital-treated definite infections occurred at 0.30 vs 0.13 per 100 patient-days (ratio 2.36).** Unadjusted 95% CIs were 1.24–2.34 and 1.39–4.02. With baseline adjustment the ratios were 1.79 (1.29–2.47) and 2.46 (1.44–4.21).
 
 - Randomized comparison of donor graft sources · Recipients randomized to marrow or mobilized blood stem cells in an earlier transplant study · Clinical follow-up
-- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Marrow versus mobilized blood stem cells
 - Denominator — 60 marrow and 55 blood graft recipients contributed 14,131 and 15,537 days at risk.
 - Window — Day 30 through day 365, death or relapse, whichever came first
@@ -30636,13 +30878,13 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract for infants with admissions and effectiveness. Figure 1 caption for matched pairs and weighting.
+Abstract and secondary review · Figure 1 caption for the 2023 cohort. Chiavarini et al., reference 15, for the effectiveness estimate and interval. Article abstract for infants with admissions.
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30672,9 +30914,9 @@ Abstract and secondary review · Abstract and Valent et al., Introduction, refer
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30700,13 +30942,13 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2024 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract for infants with admissions and effectiveness. Figure 1 caption for the separate 2024 matched cohort.
+Abstract and secondary review · Figure 1 caption for the 2024 cohort. Chiavarini et al., reference 15, for the effectiveness estimate and interval. Article abstract for infants with admissions.
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30736,9 +30978,9 @@ Abstract · Abstract, first-year ear, nose and throat result in 2024. Figure 1 c
 
 > Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · The public figure captions give 37,336 pairs in 2023 and 37,320 pairs in year two. Valent et al. cite this study in their introduction and give the year-two estimate and interval. Their own Italian cohort was separate. The coauthor summary corroborates first-year directions but does not replace the underlying tables. First-year event totals remain abstract-based. Public release of PMC13458943 is listed for August 2027.
+> Catalog note · Figure captions give the matched populations. Chiavarini et al. reproduce both first-year estimates and intervals. Valent et al. report the year-two hazard ratio and interval. Their Italian cohort is separate. The first-year admission counts and the additional bacterial outcome still rely on the original abstract. The archive lists August 2027 for public access to PMC13458943.
 
-> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ)
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811) · [Valent et al., Introduction, reference 17, second-year result](https://pmc.ncbi.nlm.nih.gov/articles/PMC13808247/) · [Study coauthor’s overview of both years in French](https://fr.linkedin.com/posts/mahmoud-zureik-92548b161_first-and-second-year-outcomes-after-nirsevimab-activity-7492602659435266048-NYxJ) · [Chiavarini et al., French first-year results, reference 15](https://journals.sagepub.com/doi/full/10.1177/20499361261507886)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30917,22 +31159,22 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 <a id="uptake-illness"></a>
 ### uptake-illness · Influenza illness by receipt of vaccine
 
-**16/262 (6.1%) and 14/66 (21.2%) developed reported influenza illness. Relative risk 0.29.** Reported relative risk 95% CI 0.14–0.55. The review estimates a risk difference of −0.151 (95% CI −0.255 to −0.048).
+**Influenza illness occurred in 16/262 (6.1%) versus 14/66 (21.2%). The reported relative risk was 0.29.** Reported 95% CI 0.14–0.55. The review estimates a risk difference of −0.151 (95% CI −0.255 to −0.048).
 
 - Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Established immune alteration · Observational groups
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Established immune alteration · Observational groups
 - Comparison — Vaccination versus no vaccination by observed uptake
-- Denominator — 262 vaccine recipients and 66 unvaccinated participants.
-- Window — Vaccination in November–December 2002. End of follow-up unspecified.
-- Limits — The review describes symptoms with a fourfold antibody rise or viral isolation. The abstract does not separate confirmation methods or illness by HIV treatment. Vaccination was not randomly assigned. Differences in exposure and care could affect the comparison.
+- Denominator — 262 vaccine recipients and 66 unvaccinated participants aged 20–78. Figure 1 shows 55 of 317 and 21 of 87 consenting participants, respectively, were left out.
+- Window — 2002–03 influenza season in Japan. The study scheduled visits through week 16.
+- Limits — Illness required symptoms and laboratory evidence. Of 30 cases, 16 relied on an antibody rise for confirmation. Eight antibody rises without symptoms did not count as illness. Uptake was voluntary and only 100 of 294 unvaccinated patients were approached.
 
 [Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
 
-Abstract and secondary assessment tables · Abstract for reported illness and relative risk. Atashili Tables 1 and 2 for group counts, event definition and risk difference.
+Article and tables · Study pp. 167–170, case definition, Figure 1 and Tables 1–2. Atashili et al., Table 2, for the risk difference.
 
-> Catalog note · The review attributes a confirmation criterion to the cohort. The article abstract does not give a breakdown of cases by test. The antibody subgroup finding remains abstract-only.
+> Catalog note · The Japanese ministry archive contains journal pp. 167–172 on PDF pages 15–20. Figure 1 starts with 626 clinic patients. Of 332 vaccine recipients and 294 others, all 332 and only 100 of the 294 were approached. Of 317 and 87 who agreed, 262 and 66 entered the clinical analysis. Tables 2 and 3 and Figure 3 use different denominators. The two archive links are copies of one article. On p. 171 the case histories describe H1N1 but the summary parenthesis labels the single later H1 case H1N2. The text also alternates between a fourfold rise and a rise greater than fourfold. We retain the authors’ count without choosing a new cutoff.
 
-> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf)
+> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Second archive copy, journal pp. 169–172, Tables 1–3 and Figures 1–3](https://mhlw-grants.niph.go.jp/system/files/2005/057101/200500687B/200500687B0007.pdf)
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
@@ -31606,7 +31848,7 @@ Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#w
 **17 vs 25 deaths. The adjusted hazard ratio was 3.66.** 95% CI 1.92–6.99.
 
 - Multicenter observational transplant study · 308 recipients with Wiskott–Aldrich syndrome at 37 centers, including 262 retrospective and 46 prospective participants · Post-transplant follow-up
-- Index · Inborn disorder · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · Observational groups
+- Index · Inborn disorder · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Care around transplantation or immune recovery · Observational groups
 - Comparison — Severe history vs no severe history, accounting for age and donor type
 - Denominator — 46 with and 208 without prior severe infection in the model. Matched related grafts were excluded because the study recorded no deaths in that group.
 - Window — Follow-up after transplant, median 5.3 years overall
@@ -31662,7 +31904,7 @@ Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#w
 **Two people died. One death was attributed to sepsis and one to graft-versus-host disease with microangiopathy. Five-year overall survival was 87.5%.** 95% CI for overall survival 58.7% to 96.7%. The paper gives no comparable interval for sepsis mortality.
 
 - Registry transplant series · French registry participants with ELANE-related neutropenia who underwent stem cell transplantation. Ages at transplant ranged from 0.6 to 20.4 years. · Clinical follow-up
-- Index · Chronic neutropenia · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Care after immune reconstitution · Descriptive follow-up
+- Index · Chronic neutropenia · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Causes reported among deaths in the transplant series
 - Denominator — 16 transplant recipients in the registry
 - Window — Median follow-up after transplantation 5.7 years
@@ -31772,7 +32014,7 @@ Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins
 **The paper reported a 74.45% lower annualized incidence of admissions. The FDA review found the infection comparison uninterpretable.** No interval for this comparison in the abstract. Missing records and inconsistent definitions prevent a reliable estimate.
 
 - Open-label phase 1–2 trial with longer follow-up · Nine children with severe type I leukocyte adhesion deficiency in a multinational single-group study. · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Inborn disorder · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Historical records before treatment versus later follow-up without a concurrent group
 - Denominator — Nine children received treatment. The abstract does not provide complete event counts or comparable person-time by period.
 - Window — From more than 90 days after engraftment through month 24 after infusion, compared with the pre-infusion period
@@ -32558,9 +32800,11 @@ Questions · [A treatment name across three transplant studies](ATLAS.md#graft-r
 
 [Viana 2023](SOURCES.md#37046380) · STOP-CMV · [PMID 37046380](https://pubmed.ncbi.nlm.nih.gov/37046380/)
 
-Abstract · Abstract, eligibility and recurrence results
+Abstract and secondary review · Transplant Trial Watch, study on recurrence and follow-up. Kidney transplant review, reference 85, for 0% and 43%. Trial abstract for group counts, P value and later episodes.
 
-> Catalog note · The register links to this paper. The planned enrollment of 250 in the unupdated registry record differs from the 72 people randomized in the report.
+> Catalog note · The register links to this paper. The planned enrollment of 250 in the unupdated registry record differs from the 72 people randomized in the report. The 12-month proportions agree with both the transplant trial commentary and a review of kidney transplant studies. The trial commentary also describes the selection of 72 from 1,309 recipients with treated episodes.
+
+> Checked against · [Transplant Trial Watch, follow-up and commentary on Viana et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10412810/) · [Kidney transplant review, reference 85](https://www.mdpi.com/2075-4426/13/12/1706)
 
 Clinical setting · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
 
@@ -33722,7 +33966,11 @@ Questions · [First response or recall?](ATLAS.md#new-antigen) · [Who had a mea
 
 [Flanigan 2013](SOURCES.md#23253957) · NCT00065442 · [PMID 23253957](https://pubmed.ncbi.nlm.nih.gov/23253957/)
 
-Abstract · Abstract, methods and catheter-associated event comparison.
+Abstract and secondary review · Dores et al., Discussion, reference 30, for the rounded comparison. IMPACT abstract for the exact percentages, sample size and P value.
+
+> Catalog note · A later safety analysis rounds this access comparison to 12% and 1% in its discussion. Its own adverse event reports have different denominators. The comparison in IMPACT is by venous access and combines randomized groups.
+
+> Checked against · [Adverse-event study, Discussion, reference 30](https://pmc.ncbi.nlm.nih.gov/articles/PMC6694390/)
 
 Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
 
@@ -34098,7 +34346,7 @@ Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrie
 **The five survivors had no post-transplant infections listed in Table 2. Two recipients died of transplant-related complications, one with disseminated adenovirus infection.** Only five survivors contributed longer histories.
 
 - International retrospective case series · Seven symptomatic female carriers of X-linked CGD who received an allogeneic transplant at four centers · Post-transplant records
-- Index · Inborn disorder · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Infections among survivors and outcomes in all recipients
 - Denominator — 7 recipients including 5 survivors with a median 3 years of follow-up
 - Window — From transplant through available follow-up
@@ -34126,7 +34374,7 @@ Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrie
 **Two participants died within three months. None of the seven survivors had a new CGD-related infection during the reported follow-up.** The report cites 2,036 patient-days. Follow-up differed among participants.
 
 - Initial combined report of two single-group autologous cell therapy studies · Nine patients with severe X-linked CGD treated in two early studies in the UK and United States · Clinical follow-up
-- Index · Inborn disorder · Clinical follow-up · New event · Clinical assessment · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Inborn disorder · Clinical follow-up · New event · Clinical assessment · Broad infection grouping · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Clinical course in a single treated series
 - Denominator — 9 treated in the initial analysis, 7 survivors
 - Window — Early deaths within three months, subsequent follow-up as reported
@@ -34152,7 +34400,7 @@ Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recover
 **Transplant recipients began with higher infection density. Survivors at three to five years had lower infection density than conventionally treated participants across the reported categories.** Reported P &lt; 0.001 for the late comparisons. No rate difference reconstructed.
 
 - Observational comparison with retrospective and prospective transplant data · Patients in a multicenter CGD consortium, treated conventionally or with allogeneic transplantation · Clinical histories and follow-up records
-- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · Observational groups
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Care around transplantation or immune recovery · Observational groups
 - Comparison — Transplant recipients at baseline and surviving recipients later, compared with conventional care
 - Denominator — 391 enrolled, 151 conventionally treated and 240 transplanted. Late data are restricted to surviving recipients.
 - Window — Before transplant and at three to five years
@@ -34178,7 +34426,7 @@ Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recover
 **CGD-related infections fell from 0.38 to 0.06 per person-year.** P = 0.038. The rate denominator is person-time.
 
 - Subtype analysis with prospective and retrospective follow-up · Thirty recipients with p47phox-deficient CGD in the North American PIDTC consortium, including 25 in an earlier report · Transplant and clinical records
-- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Several specified classes · Care after immune reconstitution · Descriptive follow-up
+- Index · Inborn disorder · Clinical follow-up · Burden or frequency · Records, registry or codes · Several specified classes · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Before versus after transplantation
 - Denominator — 30 enrolled, available time at risk at each assessment
 - Window — Year before transplant and two-year assessment
@@ -34504,7 +34752,7 @@ Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myel
 **8 of 15 participants had upper respiratory infection, including 3 with grade 3 or 4 events.** Small series and no comparator.
 
 - Single-center phase 1 combination trial · Adults with myeloma treated with autologous transplant, lymphocyte infusion, elotuzumab and later lenalidomide · Trial adverse-event records
-- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Care after immune reconstitution · One series or uncontrolled exposure
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Care around transplantation or immune recovery · One series or uncontrolled exposure
 - Comparison — Participants with an event of any grade and the subset graded 3 or 4
 - Denominator — 15 participants
 - Window — On-study safety surveillance
@@ -34666,7 +34914,7 @@ Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominato
 **36 had CMV alone, 9 EBV alone and 9 both. Two CMV infections were described as primary.** 54 of 116 had either event. Reported time ranges extend beyond the stated follow-up.
 
 - Prospective surveillance with serial cell measurements and time-dependent analyses · 116 allogeneic transplant recipients in Utrecht · Plasma
-- Index · Acquired dysfunction · Blood or serum · Detection or carriage · Laboratory detection · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Blood or serum · Detection or carriage · Laboratory detection · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — CMV alone, EBV alone or both counted by participant
 - Denominator — 116 recipients
 - Window — After transplant, median reported time to CMV detection five weeks
@@ -34724,7 +34972,7 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 **37 of 70 (52.9%) met the reactivation definition. The median day was 37.** Range of first observed days 17–63.
 
 - Longitudinal cohort with samples matched by time from transplantation · Adults followed after allogeneic transplantation in Hannover · Blood
-- Index · Acquired dysfunction · Blood or serum · Reactivation · Laboratory detection · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Blood or serum · Reactivation · Laboratory detection · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Patients meeting the antigen criterion during follow-up
 - Denominator — 70 recipients
 - Window — First 100 days
@@ -34832,7 +35080,7 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 **37/54 (68.5%) versus 7/53 (13.2%) had refractory or recurrent CMV reactivation. The two components overlapped.** P &lt; .001. The multivariable model reports a hazard ratio of 0.207 (95% CI 0.066–0.558, P = .002) for the day-30 marker. The model reference coding is not verified here.
 
 - Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Surveillance follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Care after immune reconstitution · Marker-defined groups
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Care around transplantation or immune recovery · Marker-defined groups
 - Comparison — Lower versus higher day 30 central memory measurement
 - Denominator — 107 recipients aged 2–57 who survived more than three months. Day-30 comparison of 54 in the lower group and 53 in the higher group.
 - Window — Day-30 groups with post-transplant observation, median follow-up 240 days
@@ -34864,7 +35112,7 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 **Cumulative incidence of CMV infection was 83% versus 4%.** Reported P &lt; 0.01. No group interval in the abstract.
 
 - Prospective study of CMV and specific cellular recovery · Young recipients of T-cell-depleted grafts from HLA-disparate relatives · Clinical and laboratory follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Viral · Care after immune reconstitution · Observational groups
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Viral · Care around transplantation or immune recovery · Observational groups
 - Comparison — Prior seropositive versus seronegative status
 - Denominator — 23 seropositive and 25 seronegative recipients
 - Window — One year
@@ -34872,11 +35120,17 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 
 [Lilleri 2009](SOURCES.md#19239337) · CMV-RECONSTITUTION · [PMID 19239337](https://pubmed.ncbi.nlm.nih.gov/19239337/)
 
-Abstract · Abstract, one-year cumulative incidence by pretransplant status
+Abstract and secondary review · Transplant review, Table 1 and paragraph on Lilleri et al., reference 12. Original abstract for the P value.
+
+> Catalog note · The review reports both one-year outcomes separately for 23 initially seropositive and 25 seronegative recipients. Its three-month summary in Table 1 describes a different window. The original abstract reports the interval after infection.
+
+> Checked against · [Review of transplant cohorts, Table 1 and paragraph on Lilleri et al., reference 12](https://pmc.ncbi.nlm.nih.gov/articles/PMC4017791/)
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
 [Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+Follow-up · [Recovery measured from a detected episode](FOLLOWUP.md#cmv-interval)
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
 
@@ -37026,15 +37280,21 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 - Comparison — Clinical course after persistent blood-test positivity
 - Denominator — One individual described among converters. The abstract does not state the number of blood-test converters.
 - Window — During three years of follow-up
-- Limits — The narrative supplies a sequence in one person. It cannot establish the predictive value of persistent reactivity.
+- Limits — The complete comparison would require follow-up in people whose blood test normalized and in those whose test remained positive. One reported course cannot establish predictive value.
 
 [Lee 2018](SOURCES.md#29757355) · LEE2018-SERIAL · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/)
 
 Abstract · Abstract, final clinical finding among blood-test converters
 
+> Catalog note · A later article gives 17 conversions among 90 initially negative participants in this series, distinct from its own study population. The single clinical history, preventive treatment counts and blood test exception rely on the original abstract.
+
+> Checked against · [Discussion of the earlier screening study, reference 39](https://pmc.ncbi.nlm.nih.gov/articles/PMC10331078/)
+
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
 [Tuberculosis](EVENTS.md#tb) · Reported finding
+
+Follow-up · [A persistent result before one diagnosis](FOLLOWUP.md#lee-history)
 
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
@@ -38098,7 +38358,7 @@ Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertai
 **Median duration was 8 vs 12 days.** P = 0.017. No interval in the assessment.
 
 - Multicenter randomized controlled trial, outcomes from the regulatory assessment · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Lenograstim vs placebo
 - Denominator — 315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.
 - Window — After marrow transplantation, exact window unavailable in the assessment
@@ -38128,7 +38388,7 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 **Median duration was 3 vs 5 days.** P = 0.014. No interval in the assessment.
 
 - Multicenter randomized controlled trial, outcomes from the regulatory assessment · Children and adults with neoplastic disease receiving autologous or allogeneic marrow transplants · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Syndrome without specified cause · Care after immune reconstitution · Randomized groups
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Syndrome without specified cause · Care around transplantation or immune recovery · Randomized groups
 - Comparison — Lenograstim vs placebo
 - Denominator — 315 randomized, 298 evaluable for efficacy according to the assessment. Counts by endpoint are unavailable.
 - Window — After marrow transplantation, exact window unavailable in the assessment
@@ -38530,7 +38790,7 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 **79/107 had a first reactivation. Among 39 with refractory reactivation and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.** First reactivation at median day 33 (range 9–76). Recurrence at median day 86 (range 66–187).
 
 - Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Clinical follow-up
-- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Defined study endpoint · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Reactivation · Defined study endpoint · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — First qualifying reactivation versus refractory or recurrent course in the cohort
 - Denominator — 107 recipients meeting survival and immunologic eligibility criteria
 - Window — After transplantation, median follow-up 240 days, range 112–372
@@ -41458,7 +41718,7 @@ Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baf
 **All 12 had a history of chronic mucocutaneous candidiasis.** Descriptive count in a selected group.
 
 - Clinical history of patients in a comparative blood study · The 12 adults with APECED in the blood-cell study · Clinical examination and history
-- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Fungal · Clinical history or selected cases · Descriptive follow-up
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Fungal · Clinical history or selected cases · One series or uncontrolled exposure
 - Comparison — History in the patient group, without a parallel frequency in controls
 - Denominator — 12 participants with APECED
 - Window — Clinical features recorded by study entry
@@ -41468,7 +41728,9 @@ Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baf
 
 Article result excerpt · Study group in the article preview, frequencies of disease components.
 
-> Catalog note · The participant description supplies clinical history and the early results identify the 12 versus 12 blood comparison. Subset-specific results are described in the abstract.
+> Catalog note · The journal preview gives the clinical history and group sizes. Later articles specifically attribute the two regulatory cell findings to this report. Comparisons in subsequent cohorts used different cell definitions and do not establish the same effect size.
+
+> Checked against · [Review of APECED, regulatory cell maturation, Laakso et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3410439/) · [Mattila et al., introduction and results for regulatory cells, reference 16](https://pmc.ncbi.nlm.nih.gov/articles/PMC13307629/)
 
 Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
@@ -41936,7 +42198,7 @@ Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-ar
 **One child developed shingles at month 23. The next reported cellular measurement came three months later, beyond the two-year surveillance window.** One event with variable observation time. No comparative estimate was reported.
 
 - Prospective pediatric transplant cohort with a smaller two-year extension · Children and adolescents receiving donor blood-forming cells in Seoul, median age 10.5 years · Clinical follow-up
-- Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical assessment · Viral · Care after immune reconstitution · Descriptive follow-up
+- Index · Immune reconstitution · Clinical follow-up · Reactivation · Clinical assessment · Viral · Care around transplantation or immune recovery · Descriptive follow-up
 - Comparison — Observed episode and the timing of that child’s blood tests
 - Denominator — 32 of 49 recipients entered follow-up. Exclusions included six with early engraftment failure.
 - Window — Surveillance to two years or earlier vaccination, recurrence of the underlying disease or death
@@ -42216,6 +42478,120 @@ Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#sot-tran-cases)
 
+<a id="uptake-stratified"></a>
+### uptake-stratified · Influenza illness in two CD4 strata
+
+**In the lower stratum, illness occurred in 3/51 (5.9%) versus 2/9 (22.2%). In the higher stratum, it occurred in 13/211 (6.2%) versus 12/57 (21.0%).** The table reports a nonsignificant difference in the smaller stratum and P &lt; .001 in the larger. No interaction interval is given.
+
+- Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Established immune alteration · Observational groups
+- Comparison — Vaccination versus no vaccination by observed uptake
+- Denominator — 51 vaccinated and nine unvaccinated below 200 CD4 cells/µL. A further 211 and 57 had at least 200 cells/µL.
+- Window — 2002–03 influenza season in Japan. The study scheduled visits through week 16.
+- Limits — Similar proportions in the two strata have very different precision. Only nine people in the lower stratum went unvaccinated. The two tests cannot establish that the association differs by CD4 count.
+
+[Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
+
+Article and tables · Table 2, p. 170, illness by CD4 count. Results, p. 169, discussion of the smaller stratum.
+
+> Catalog note · The Japanese ministry archive contains journal pp. 167–172 on PDF pages 15–20. Figure 1 starts with 626 clinic patients. Of 332 vaccine recipients and 294 others, all 332 and only 100 of the 294 were approached. Of 317 and 87 who agreed, 262 and 66 entered the clinical analysis. Tables 2 and 3 and Figure 3 use different denominators. The two archive links are copies of one article. On p. 171 the case histories describe H1N1 but the summary parenthesis labels the single later H1 case H1N2. The text also alternates between a fourfold rise and a rise greater than fourfold. We retain the authors’ count without choosing a new cutoff.
+
+> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Second archive copy, journal pp. 169–172, Tables 1–3 and Figures 1–3](https://mhlw-grants.niph.go.jp/system/files/2005/057101/200500687B/200500687B0007.pdf)
+
+Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#uptake-stratified)
+
+<a id="uptake-case-titers"></a>
+### uptake-case-titers · Order of illness and the week 8 measurement in vaccinated participants
+
+**Four of five H1 illnesses began before week 8. One H1 and all eight H3 illnesses began afterward.** Descriptive timing for 13 influenza A cases. No estimate of risk by earlier antibody response was reported.
+
+- Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Clinical history or selected cases · Selected cases
+- Comparison — Order of influenza A illness relative to the week 8 antibody measurement in vaccinated cases
+- Denominator — 16 vaccinated cases included five H1N1, eight H3N2 and three influenza B illnesses. Nine influenza A cases had an interpretable pre-illness week 8 result.
+- Window — Week 8 in relation to each reported influenza A episode
+- Limits — The three influenza B illnesses are outside the H1 and H3 comparison. The nine participants were selected on later illness. They cannot supply a denominator for risks among all vaccine recipients.
+
+[Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
+
+Article and tables · Study p. 171, antibody responses among vaccinated participants who developed influenza.
+
+> Catalog note · The Japanese ministry archive contains journal pp. 167–172 on PDF pages 15–20. Figure 1 starts with 626 clinic patients. Of 332 vaccine recipients and 294 others, all 332 and only 100 of the 294 were approached. Of 317 and 87 who agreed, 262 and 66 entered the clinical analysis. Tables 2 and 3 and Figure 3 use different denominators. The two archive links are copies of one article. On p. 171 the case histories describe H1N1 but the summary parenthesis labels the single later H1 case H1N2. The text also alternates between a fourfold rise and a rise greater than fourfold. We retain the authors’ count without choosing a new cutoff.
+
+> Checked against · [Atashili and colleagues, Tables 1 and 2, Yamanaka 2005](https://pmc.ncbi.nlm.nih.gov/articles/PMC1574329/) · [WHO evidence table 4b, note 2 on observational comparisons](https://www.who.int/docs/default-source/immunization/position_paper_documents/influenza/influenza-grad-efficacy-hiv.pdf) · [Second archive copy, journal pp. 169–172, Tables 1–3 and Figures 1–3](https://mhlw-grants.niph.go.jp/system/files/2005/057101/200500687B/200500687B0007.pdf)
+
+Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+Follow-up · [Week 8 antibody results among nine later cases](FOLLOWUP.md#uptake-eight) · [A cellular comparison that spans an illness](FOLLOWUP.md#uptake-cells)
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#uptake-case-titers)
+
+<a id="aire-first-history"></a>
+### aire-first-history · Chronic mucocutaneous candidiasis recorded in the blood-study cohort
+
+**The authors recorded mucocutaneous candidiasis in 26/26 participants with APECED.** Descriptive count in a selected group. There was no comparison of clinical risk by test result.
+
+- Clinical history of patients in a comparative blood study · Adults with APECED in the Kekäläinen APECED study · Clinical examination and history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Fungal · Clinical history or selected cases · One series or uncontrolled exposure
+- Comparison — History in the patient group, without a parallel frequency in controls
+- Denominator — 26 participants with APECED. Controls were enrolled for the cell comparison.
+- Window — Clinical features recorded by study entry
+- Limits — A history shared by all participants with APECED cannot distinguish the clinical course of those with different test results. Overlap with other case series is unresolved.
+
+[Kekäläinen 2007](SOURCES.md#17202386) · Kekäläinen APECED · [PMID 17202386](https://pubmed.ncbi.nlm.nih.gov/17202386/)
+
+Article results and figure legend · Patients, p. 1209, disease components in the 26 adults.
+
+> Catalog note · The accessible article text includes the patient section, Table I and the legend for Figure 1. The investigators enrolled 26 adults aged 26–60 and 26 controls aged 23–65. Smaller groups contributed to individual analyses. Participant overlap with subsequent APECED cohorts is unresolved.
+
+Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
+
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#aire-first-history)
+
+<a id="aire-later-history"></a>
+### aire-later-history · Chronic mucocutaneous candidiasis recorded in the blood-study cohort
+
+**The authors recorded mucocutaneous candidiasis in 20/20 participants with APECED.** Descriptive count in a selected group. There was no comparison of clinical risk by test result.
+
+- Clinical history of patients in a comparative blood study · Adults with APECED in the Mattila APECED study · Clinical examination and history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Fungal · Clinical history or selected cases · One series or uncontrolled exposure
+- Comparison — History in the patient group, without a parallel frequency in controls
+- Denominator — 20 participants with APECED. Controls were enrolled for the cell comparison.
+- Window — Clinical features recorded by study entry
+- Limits — A history shared by all participants with APECED cannot distinguish the clinical course of those with different test results. Overlap with other case series is unresolved.
+
+[Mattila 2026](SOURCES.md#42359980) · Mattila APECED · [PMID 42359980](https://pubmed.ncbi.nlm.nih.gov/42359980/)
+
+Article and tables · Section 2.1, subjects and frequencies of clinical manifestations.
+
+> Catalog note · The authors compared 20 adults with APECED aged 23–69 with 20 controls aged 22–65. Table 1 combines equal numbers of cells per person. Earlier reports of APECED may include some of the same participants.
+
+Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
+
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#aire-later-history)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -42392,13 +42768,17 @@ Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 - Retrospective cohort · People receiving intensive hematology treatment or transplant conditioning · Blood and clinical records
 - Index · Acquired dysfunction · Clinical association · Blood or serum
 - Comparison — Episodes classified by treatment regimen
-- Denominator — 626 central venous catheter episodes
+- Denominator — The original abstract reports 626 catheter episodes, grouped by treatment regimen. The investigators’ later review describes 628 episodes.
 - Window — During treatment-associated catheter episodes
 - Limits — A relationship across regimens need not hold within a regimen or for an individual. The number of points in the correlation is unclear in the abstract.
 
 [de Mooij 2022](SOURCES.md#35661156) · DE-MOOIJ-2022 · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/)
 
-Abstract · Abstract, comparison across regimens
+Abstract and secondary review · Investigator review, discussion of catheter episodes and reference 86, for the association between mucositis and bacteremia. Article abstract for both correlations and the 626-episode denominator.
+
+> Catalog note · The original abstract uses 626 central catheter episodes. A later review from the group describes 628 in 508 patients. The discrepancy is unresolved. The later text supports the association across treatment groups, without repeating the coefficients or case counts.
+
+> Checked against · [Investigator review, paragraph on 628 episodes and reference 86](https://www.mdpi.com/1422-0067/24/11/9592)
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
@@ -42872,13 +43252,15 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 - Comparison — Regulatory T-cell populations in APECED versus healthy controls
 - Denominator — 12 people with APECED aged 22–64 and 12 controls in the flow analysis
 - Window — At immune assessment
-- Limits — These findings concern cells circulating after thymic selection. They do not directly observe deletion of individual autoreactive cells in the thymus.
+- Limits — The study assessed circulating cells. How an investigator defines an activated regulatory cell affects the comparison. Blood measurements cannot directly show deletion of self-reactive cells in the thymus.
 
 [Laakso 2010](SOURCES.md#20805020) · PMID-20805020 · [PMID 20805020](https://pubmed.ncbi.nlm.nih.gov/20805020/)
 
-Abstract · Abstract for both subset findings. The article’s study group and first Results paragraph verify the population and denominator only.
+Article excerpts and secondary report · Laakso et al., study group and first Results paragraph for the denominator. Abstract and review of APECED for both findings. Mattila et al. discuss the earlier report in their introduction and regulatory cell results.
 
-> Catalog note · The participant description supplies clinical history and the early results identify the 12 versus 12 blood comparison. Subset-specific results are described in the abstract.
+> Catalog note · The journal preview gives the clinical history and group sizes. Later articles specifically attribute the two regulatory cell findings to this report. Comparisons in subsequent cohorts used different cell definitions and do not establish the same effect size.
+
+> Checked against · [Review of APECED, regulatory cell maturation, Laakso et al. (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3410439/) · [Mattila et al., introduction and results for regulatory cells, reference 16](https://pmc.ncbi.nlm.nih.gov/articles/PMC13307629/)
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
@@ -43191,18 +43573,22 @@ Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 <a id="rsv-serum-decay"></a>
 ### rsv-serum-decay · Serum antibody change after illness
 
-**Mean titers rose roughly eightfold. By one year, 75% had a decline of at least fourfold. The comparison group was relatively stable.** No contrast interval reported in the abstract.
+**Mean titers rose roughly eightfold after infection. A review reports a decline of at least fourfold within a year in 15/20 (75%) infected adults. Titers in the ten uninfected adults remained relatively stable.** No contrast interval reported in the abstract.
 
 - Serial serology · Adults followed with and without naturally acquired RSV infection · Serum
 - Index · Community cohort · Antibody amount or binding · Blood or serum
 - Comparison — Antibody change in infected and uninfected participants
 - Denominator — 20 with infection and 10 without detected infection
 - Window — 16–25 months of observation
-- Limits — The abstract does not give a separate one-year denominator. An individual clinical endpoint was not linked to the decline in this analysis.
+- Limits — The later review supplies the numerator. Completeness of the one-year visit remains unclear. The authors did not link individual declines to subsequent clinical events.
 
 [Falsey 2006](SOURCES.md#16998887) · PMID-16998887 · [PMID 16998887](https://pubmed.ncbi.nlm.nih.gov/16998887/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Adult RSV reviews, references 20 and 97, for the rise, decline and comparison. Original abstract for follow-up duration.
+
+> Catalog note · A subsequent review specifies 15 of 20 adults for the decline over one year. A second review describes the comparison group over about two years. The original abstract does not give a separate visit-completeness table.
+
+> Checked against · [Adult RSV review, discussion of the 20 adults, reference 20](https://pmc.ncbi.nlm.nih.gov/articles/PMC5846091/) · [Antibody persistence in adults, natural infection study, reference 97](https://www.tandfonline.com/doi/full/10.1080/1744666X.2025.2494658)
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
@@ -44727,3 +45113,47 @@ Dissertation results and table · Gäddnäs dissertation, section 5.2, Table 13 
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#oulu-protein-basis)
+
+<a id="aire-recent-share"></a>
+### aire-recent-share · Share of total CD4 cells classified as recent regulatory emigrants
+
+**The putative recent regulatory emigrant group accounted for 1.6% of CD4 cells in APECED and 1.9% in controls.** Pooled cell fractions with no participant-level interval in the table. The independent unit is the person.
+
+- Cross-sectional blood cell analysis with marker-defined populations · Patients with APECED and unaffected controls · Peripheral blood
+- Index · Inborn disorder · Cell abundance · Blood or serum
+- Comparison — Regulatory T-cell populations in APECED versus healthy controls
+- Denominator — 20 adults with APECED and 20 controls. Each group contributed 500,000 CD4 cells in equal numbers per person.
+- Window — At immune assessment
+- Limits — This is the share of all CD4 cells with a particular marker pattern. It gives neither the absolute number of cells nor a direct measure of thymic output.
+
+[Mattila 2026](SOURCES.md#42359980) · Mattila APECED · [PMID 42359980](https://pubmed.ncbi.nlm.nih.gov/42359980/)
+
+Article and tables · Mattila et al., section 2.1, analysis of pooled cells, Table 1 population 10 and Figure 1B,D.
+
+> Catalog note · The authors compared 20 adults with APECED aged 23–69 with 20 controls aged 22–65. Table 1 combines equal numbers of cells per person. Earlier reports of APECED may include some of the same participants.
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#aire-recent-share)
+
+<a id="aire-activated-marker"></a>
+### aire-activated-marker · FOXP3 signal in the group classified as activated regulatory T cells
+
+**Median FOXP3 fluorescence was 6,903 versus 6,309 in study units. This activated group accounted for 0.4% versus 0.5% of all CD4 cells.** Descriptive cell-level summaries. Table 1 gives no interval across participants. Fluorescence values are specific to the study.
+
+- Cross-sectional blood cell analysis with marker-defined populations · Patients with APECED and unaffected controls · Peripheral blood
+- Index · Inborn disorder · Cell state or expression · Blood or serum
+- Comparison — Median fluorescence intensity in the activated group in APECED versus controls
+- Denominator — 20 adults with APECED and 20 controls. Each group contributed 500,000 CD4 cells in equal numbers per person.
+- Window — At immune assessment
+- Limits — Laakso et al. reported lower FOXP3 in activated cells. The activated groups were defined differently. A group can have a higher median signal while contributing a smaller share of the CD4 population. Neither measurement directly tests suppression.
+
+[Mattila 2026](SOURCES.md#42359980) · Mattila APECED · [PMID 42359980](https://pubmed.ncbi.nlm.nih.gov/42359980/)
+
+Article and tables · Mattila et al., Table 1 population 14, FOXP3 column and percentage of parent. Discussion compares the direction with prior work.
+
+> Catalog note · The authors compared 20 adults with APECED aged 23–69 with 20 controls aged 22–65. Table 1 combines equal numbers of cells per person. Earlier reports of APECED may include some of the same participants.
+
+Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+
+[Measurement index and dictionary terms](MEASURES.md#aire-activated-marker)

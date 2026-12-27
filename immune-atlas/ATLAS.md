@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1834 observations · 861 source records · 1138 terms
+286 questions across 12 families · 1848 observations · 864 source records · 1138 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 861 source records, 69 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 864 source records, 54 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -5249,7 +5249,7 @@ The day-30 result can follow the first detection. An immune memory pattern in su
 
 Shared study labels · CMV-CENTRAL · CMV-RECONSTITUTION
 
-Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central)
+Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central) · [Recovery measured from a detected episode](FOLLOWUP.md#cmv-interval)
 
 **Shared cohort** — The clinical event can supply the stimulus for a subsequent immune measurement. A test at day 30 may reflect both early reconstitution and prior exposure.
 
@@ -6264,7 +6264,7 @@ Related questions · [Replacement antibodies](#replacement) · [Responses in ant
 
 **HOST** — The alemtuzumab pilot found retained viral antibody and new responses to conjugate vaccination. Separate studies during interferon treatment used an influenza titer cutoff and a post-vaccination spike-binding concentration.
 
-Evidence · [Detectable IgG during treatment follow-up](EVIDENCE.md#care-prior-igg) · [Meningococcal group C and Hib responses](EVIDENCE.md#care-men) · [Proportion reaching a hemagglutination inhibition threshold](EVIDENCE.md#care-ifn-flu) · [Spike-binding IgG after mRNA vaccination](EVIDENCE.md#care-ifn-spike)
+Evidence · [Detectable IgG during treatment follow-up](EVIDENCE.md#care-prior-igg) · [Meningococcal group C and Hib responses](EVIDENCE.md#care-men) · [Proportion reaching a hemagglutination inhibition threshold](EVIDENCE.md#care-ifn-flu) · [Spike-binding IgG after mRNA vaccination](EVIDENCE.md#care-ifn-spike) · [Twofold and fourfold increases in inhibition titer](EVIDENCE.md#care-ifn-rise)
 
 **PATHOGEN** — The randomized trials found between-group differences in the broad infection outcome. Serious infections were much less common in the pooled annual tables. Separate monthly follow-up associated a lower total lymphocyte count with concurrent infection.
 
@@ -6468,7 +6468,7 @@ Related questions · [Which definition makes someone a responder?](#jak-response
 
 **HOST** — In two arthritis extensions, roughly two thirds met a pneumococcal binding criterion in the larger upadacitinib group and in the baricitinib cohort. One study assessed 12 serotypes and the other 13. The baricitinib study also measured antibody function for four types. In psoriatic arthritis, changing the fold-rise requirement shifted the observed proportion.
 
-Evidence · [Twofold rise to at least six of twelve measured serotypes after conjugate vaccination](EVIDENCE.md#balance-pcv) · [Twofold rise in IgG to at least six of thirteen pneumococcal serotypes](EVIDENCE.md#beyond-pcv) · [At least twofold increase in opsonization index by pneumococcal serotype](EVIDENCE.md#beyond-opa) · [Tetanus IgG rise after vaccination under two definitions](EVIDENCE.md#beyond-tt) · [Response to at least two of five measured pneumococcal antigens](EVIDENCE.md#psa-vaccine)
+Evidence · [Twofold rise to at least six of twelve measured serotypes after conjugate vaccination](EVIDENCE.md#balance-pcv) · [Twofold rise in IgG to at least six of thirteen pneumococcal serotypes](EVIDENCE.md#beyond-pcv) · [At least twofold increase in opsonization index by pneumococcal serotype](EVIDENCE.md#beyond-opa) · [Tetanus IgG rise after vaccination under two definitions](EVIDENCE.md#beyond-tt) · [Response to at least two of five measured pneumococcal antigens](EVIDENCE.md#psa-vaccine) · [Twofold rise against at most three of five antigens](EVIDENCE.md#psa-breadth) · [Poor antibody response by prior methotrexate use](EVIDENCE.md#psa-background)
 
 **PATHOGEN** — Matched records compared abatacept with individual TNF inhibitors. A separate trial used a regional choice of TNF inhibitor as its comparator. Neither estimates the relative protection of the two extension cohorts.
 
@@ -7736,13 +7736,13 @@ Related questions · [Early inflammatory signals](#early-signals) · [Responses 
 
 **Which influenza vaccine comparisons in people living with HIV include an unvaccinated group?**
 
-**HOST** — The Canadian trial compared active schedules and counted titer rises. A separate cohort described antibody responses by baseline antibody and CD4 count. The military clinic trial reported CD4 results but gave no titer result in its abstract.
+**HOST** — The Canadian trial compared active schedules. In Japan, the results varied with prior antibody status, CD4 count and the response definition. Week 8 cellular and antibody comparisons included different participants.
 
-Evidence · [Doubling of hemagglutination inhibition titer from baseline](EVIDENCE.md#canada-hai) · [Antibody response according to baseline antibody and CD4 count](EVIDENCE.md#uptake-antibodies) · [CD4 cell count around vaccination](EVIDENCE.md#clinic-cd4)
+Evidence · [Doubling of hemagglutination inhibition titer from baseline](EVIDENCE.md#canada-hai) · [Antibody response according to baseline antibody and CD4 count](EVIDENCE.md#uptake-antibodies) · [Titer rises in participants with antibody at baseline](EVIDENCE.md#uptake-baseline-positive) · [Week 8 H1-specific cellular response by recorded illness](EVIDENCE.md#uptake-cellular) · [Week 8 antibody change in participants who became ill later](EVIDENCE.md#uptake-before-illness) · [CD4 cell count around vaccination](EVIDENCE.md#clinic-cd4)
 
-**PATHOGEN** — Canada reported six confirmed cases across active schedules. In the cohort, illness was less frequent among vaccine recipients. A review describes confirmation by serology or viral isolation. In the clinic trial, the ten confirmed symptomatic cases were in the saline group. Only 20 of 39 participants reporting symptoms presented for culture.
+**PATHOGEN** — Canada recorded six confirmed illnesses. In Japan, 16/262 vaccinated and 14/66 unvaccinated participants became ill. In the clinic trial, the ten confirmed symptomatic cases occurred in the saline group. Only 20 of 39 reporting symptoms presented for culture.
 
-Evidence · [Influenza-like symptoms and laboratory confirmation](EVIDENCE.md#canada-influenza) · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza)
+Evidence · [Influenza-like symptoms and laboratory confirmation](EVIDENCE.md#canada-influenza) · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness) · [Influenza illness in two CD4 strata](EVIDENCE.md#uptake-stratified) · [Order of illness and the week 8 measurement in vaccinated participants](EVIDENCE.md#uptake-case-titers) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza)
 
 **Two results in detail** · Same study
 
@@ -7755,7 +7755,9 @@ All Canadian schedules included vaccination. The six confirmed illnesses therefo
 
 Shared study labels · NCT00764998 · Tasker military clinic influenza trial · Yamanaka influenza cohort
 
-**Shared trial** — The Canadian study compares schedules. The observational study compares choices. Random assignment to saline in the clinic trial gives a concurrent unvaccinated comparator.
+Follow-up · [Week 8 antibody results among nine later cases](FOLLOWUP.md#uptake-eight) · [A cellular comparison that spans an illness](FOLLOWUP.md#uptake-cells)
+
+**Shared trial** — Canada compared schedules. In Japan patients chose whether to be vaccinated, and four of five H1N1 illnesses preceded the week 8 assessment. The clinic trial randomized participants to vaccine or saline.
 
 **Limits** — No comparison here identifies an individual titer that predicts protection. Sampling after illness and differences in prior immunity and HIV care complicate comparisons between studies.
 
@@ -9490,9 +9492,9 @@ Related questions · [Allergy, airflow and recorded illness](#rhinitis-outcomes)
 
 **Can regulatory T cells be present yet fail to restrain other cells?**
 
-**HOST** — In IPEX, the result of suppression tests depended partly on the responding cells. In a small treated series, improved suppression tracked tissue improvement better than the number of regulatory cells alone.
+**HOST** — In IPEX, the result of suppression tests depended partly on the responding cells. In a small treated series, improved suppression tracked tissue improvement better than the number of regulatory cells alone. In APECED, results differed between direct testing and a separate study of expanded cells.
 
-Evidence · [Regulation of effector T-cell proliferation](EVIDENCE.md#ipex-suppression) · [Change in suppressive function during therapy](EVIDENCE.md#ipex-treatment) · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-division) · [Cytokine response in cell mixtures from lymphoid tissue](EVIDENCE.md#infant-treg-activity)
+Evidence · [Regulation of effector T-cell proliferation](EVIDENCE.md#ipex-suppression) · [Change in suppressive function during therapy](EVIDENCE.md#ipex-treatment) · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-division) · [Cytokine response in cell mixtures from lymphoid tissue](EVIDENCE.md#infant-treg-activity) · [Suppression of a proliferative response](EVIDENCE.md#aire-blood-suppression) · [Suppression of CD4 cell proliferation](EVIDENCE.md#aire-expanded-suppression)
 
 **PATHOGEN** — An international survey recorded gastrointestinal improvement, persistent autoimmunity and infections during care. Early transplant mortality included infection-related deaths.
 
@@ -9562,15 +9564,15 @@ Related questions · [Counting regulatory cells and testing function](#regulator
 
 **What can a functional autoantibody test explain in a disorder of immune tolerance?**
 
-**HOST** — Circulating regulatory cell populations differed in APECED. Serum testing separately showed biological activity of some antibodies against the person’s own cytokines.
+**HOST** — Serum testing showed that some autoantibodies altered cytokine activity. Separate studies disagreed on the direction of FOXP3 expression in cells classified as activated. Suppression also differed between studies of cells taken directly from blood and cells expanded outside the body.
 
-Evidence · [Serum with detectable IL-22 neutralizing activity](EVIDENCE.md#apeced-activity)
+Evidence · [Suppression of a proliferative response](EVIDENCE.md#aire-blood-suppression) · [Suppression of CD4 cell proliferation](EVIDENCE.md#aire-expanded-suppression) · [Serum with detectable IL-22 neutralizing activity](EVIDENCE.md#apeced-activity)
 
-**PATHOGEN** — All 12 adults in the regulatory-cell study had a history of chronic mucocutaneous candidiasis. The separate functional study recorded affected people without a particular autoantibody finding.
+**PATHOGEN** — Mucocutaneous candidiasis was recorded in all 26, 12 and 20 affected adults in three reports. The groups may overlap. The separate antibody study recorded affected people without a particular autoantibody finding.
 
-Evidence · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc) · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical)
+Evidence · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc) · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-first-history) · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical) · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-later-history)
 
-Supporting context · [Recent thymic emigrants and activated regulatory cells](EVIDENCE.md#aire-regulators) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
+Supporting context · [Recent thymic emigrants and activated regulatory cells](EVIDENCE.md#aire-regulators) · [Share of total CD4 cells classified as recent regulatory emigrants](EVIDENCE.md#aire-recent-share) · [FOXP3 signal in the group classified as activated regulatory T cells](EVIDENCE.md#aire-activated-marker) · [Distribution of epithelial states in cortex and medulla](EVIDENCE.md#thymus-epithelium)
 
 **Two results in detail** · Same study
 
@@ -9581,11 +9583,11 @@ The 15 people classified as lacking autoantibodies in the history analysis canno
 
 **What would change this reading?** Individual assay results near the time of symptoms would distinguish a persistent exception from a change between childhood illness and later sampling.
 
-Shared study labels · APECED-MULTICENTER
+Shared study labels · APECED-MULTICENTER · Kekäläinen APECED
 
 **Shared cohort** — The observations link altered self-recognition with a clinical history while documenting exceptions. A serum marker alone does not capture the complete phenotype.
 
-**Limits** — Age at sampling, referral and the timing of prior disease obscure direction. The clinical subgroup and functional assay denominators differ. Genetic and treatment-associated findings should be kept distinct.
+**Limits** — All participants with APECED in the three blood studies shared this history. Those series cannot compare clinical outcomes by marker level. Cell definitions, selection and expansion differ, and the assays used different subsets of participants.
 
 Dictionary · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Autoimmune regulator](DICTIONARY.md#mol.aire) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [APECED](DICTIONARY.md#state.apeced) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc)
 
@@ -9859,7 +9861,7 @@ Fourteen of 119 converted. A later guideline counts two diagnoses among the 14. 
 
 Shared study labels · KIM2020-RESCREEN · LEE2018-SERIAL · PAPAY2012-RETEST · THOMAS2020-RESCREEN
 
-Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order)
+Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order) · [A persistent result before one diagnosis](FOLLOWUP.md#lee-history)
 
 **Shared cohort** — The studies show why a new positive result cannot be substituted for a count of disease. The test can influence follow-up, treatment and the probability that a clinical event is documented.
 

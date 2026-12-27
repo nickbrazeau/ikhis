@@ -233,7 +233,7 @@ Failure to restrain inflammation, altered killing by immune cells and antibodies
 - PATHOGEN · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · APECED-MULTICENTER
 - Population · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
-[All indexed observations](DICTIONARY.md#state.apeced) · 1 HOST · 3 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#state.apeced) · 3 HOST · 5 PATHOGEN · 3 context
 
 <a id="iuis-05"></a>
 ## 5 · Phagocyte number and function

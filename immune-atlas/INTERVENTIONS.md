@@ -82,7 +82,7 @@ The registry compares periods around the first course. Disease activity and care
   - People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · First year on treatment versus the preceding year
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
-[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 29 HOST · 37 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 31 HOST · 37 PATHOGEN · 0 context
 
 <a id="tx-drug.belimumab"></a>
 ### Belimumab
@@ -166,7 +166,7 @@ Psoriatic arthritis trial participants received etanercept or placebo. A separat
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 62 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.etanercept) · 1 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.etanercept) · 3 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-drug.infliximab"></a>
 ### Infliximab
@@ -188,12 +188,12 @@ The cohort compared existing treatments. Blood testing and subsequent PCR testin
 The influenza study compared people on and off interferon. CARE-MS I assigned interferon beta-1a or alemtuzumab and counted infections across causes.
 
 - **HOST** · Direct comparison · [Proportion reaching a hemagglutination inhibition threshold](EVIDENCE.md#care-ifn-flu) · MS-IFN-INFLUENZA
-  - People with multiple sclerosis with or without concurrent interferon beta-1a · Current therapy versus no interferon
+  - People with multiple sclerosis with or without concurrent interferon beta-1a · Current therapy versus no interferon, for the Panama strain
 - **PATHOGEN** · Direct comparison · [People with an infection in the first-line trial](EVIDENCE.md#care1-events) · CARE-MS-I
   - Previously untreated adults with relapsing-remitting multiple sclerosis in CARE-MS I · Alemtuzumab versus subcutaneous interferon beta-1a
 - Population · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 
-[All indexed observations](DICTIONARY.md#drug.ifnb1a) · 2 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.ifnb1a) · 3 HOST · 4 PATHOGEN · 0 context
 
 <a id="tx-pt.interferon-gamma-blockade"></a>
 ### Interferon gamma blockade
@@ -714,7 +714,7 @@ The trial assigned an interruption around vaccination. A rise in binding antibod
   - Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Assigned temporary interruption versus continuation of methotrexate
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
-[All indexed observations](DICTIONARY.md#pt.methotrexate) · 37 HOST · 11 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.methotrexate) · 39 HOST · 11 PATHOGEN · 0 context
 
 <a id="tx-drug.mmf"></a>
 ### Mycophenolate mofetil
@@ -1519,7 +1519,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 59 HOST · 27 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 63 HOST · 29 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1635,7 +1635,7 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
   - Patients with selective IgA deficiency referred for evaluation in Tehran · Inadequate versus adequate antibody response
 - Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 26 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 28 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine

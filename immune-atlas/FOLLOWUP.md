@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Of 126 comparisons, 49 use an earlier measurement, 10 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 30 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
+Of 130 comparisons, 49 use an earlier measurement, 12 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 30 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -22,17 +22,17 @@ The model updates the test result or response status during follow-up. Check eac
 
 [Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212) · [A cell fraction that changed during intensive care](#icu-changing-fraction) · [Updated cell counts during CMV surveillance](#utrecht-nk)
 
-## Among later cases · 10
+## Among later cases · 12
 
 The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five) · [Hepatitis after an apparent vaccine response](#stevens-cases) · [A child with measurements on both sides of illness](#asan-zoster) · [Pre-illness antibody and timing among cases](#hokkaido-zoster) · [Week 10 antibody status among later influenza cases](#transgripe-cases)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five) · [Hepatitis after an apparent vaccine response](#stevens-cases) · [A child with measurements on both sides of illness](#asan-zoster) · [Pre-illness antibody and timing among cases](#hokkaido-zoster) · [Week 10 antibody status among later influenza cases](#transgripe-cases) · [A persistent result before one diagnosis](#lee-history) · [Week 8 antibody results among nine later cases](#uptake-eight)
 
-## Illness before testing · 5
+## Illness before testing · 6
 
 The reported clinical episode began before the linked immune assessment. The later test may reflect that episode.
 
-[Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after) · [Earlier illness and response classification in a referral series](#siga-survey-time) · [Recurrent illness before assessment of antibody response](#siga-clinic-time) · [A different referral group in the same study](#ataxia-survey-time)
+[Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after) · [Earlier illness and response classification in a referral series](#siga-survey-time) · [Recurrent illness before assessment of antibody response](#siga-clinic-time) · [A different referral group in the same study](#ataxia-survey-time) · [Recovery measured from a detected episode](#cmv-interval)
 
 ## During illness · 2
 
@@ -40,11 +40,11 @@ Participants were selected because of a clinical episode. The comparison concern
 
 [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [A hearing test on the second sampling day](#luanda-ear)
 
-## Uncertain order · 25
+## Uncertain order · 26
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle) · [Cellular response measured over the course of follow-up](#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](#transfer-cmv-responder-time) · [Antibody classification and simultaneous clinical follow-up](#estrada-response)
+[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle) · [Cellular response measured over the course of follow-up](#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](#transfer-cmv-responder-time) · [Antibody classification and simultaneous clinical follow-up](#estrada-response) · [A cellular comparison that spans an illness](#uptake-cells)
 
 ## Group results only · 30
 
@@ -2067,3 +2067,67 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 - PATHOGEN · [Confirmed influenza during symptom-based follow-up](EVIDENCE.md#sot-tran-cases) · Association reported here
 
 Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
+
+<a id="cmv-interval"></a>
+### Recovery measured from a detected episode
+
+**Illness before testing** · CMV-RECONSTITUTION
+
+**Who and when** — The cohort included 48 young transplant recipients. For the reported interval the investigators set the clock at detection of infection and followed cellular recovery.
+
+**Finding** — The original abstract reports a median of 47 days from detection to cellular recovery. A later review confirms the one-year group estimates for each event.
+
+**Limits** — The number with both events and the order for each participant are unavailable. A time to recovery measured from infection cannot establish a pre-infection predictor.
+
+- HOST · [Recovery of CMV-specific interferon-producing T cells](EVIDENCE.md#cmv-recovery) · Association reported here
+- PATHOGEN · [Infection during T-cell recovery](EVIDENCE.md#cmv-recovery-event)
+
+Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
+
+<a id="lee-history"></a>
+### A persistent result before one diagnosis
+
+**Among later cases** · LEE2018-SERIAL
+
+**Who and when** — Of 90 participants initially classified as negative, 17 converted by the study criteria. The abstract describes a persistently positive blood test after preventive therapy in one person who later received a tuberculosis diagnosis.
+
+**Finding** — The one clinical history places the persistent result before the diagnosis. A later paper corroborates the overall conversion count only.
+
+**Limits** — The 17 conversions cover more than the blood test alone. The report gives no usable number at risk after a persistently positive blood test, so this account does not estimate that risk.
+
+- HOST · [Change in study classification during treatment](EVIDENCE.md#lee-conversion)
+- PATHOGEN · [Persistent positive test followed by tuberculosis](EVIDENCE.md#lee-course) · Association reported here
+
+Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
+
+<a id="uptake-eight"></a>
+### Week 8 antibody results among nine later cases
+
+**Among later cases** · Yamanaka influenza cohort
+
+**Who and when** — Of 13 vaccinated participants with influenza A illness, four had H1 illness before week 8. One H1 and eight H3 illnesses followed that visit.
+
+**Finding** — Two of the nine later cases had the reported rise in antibody before illness. This comes from the case histories. The main antibody table excludes cases for the corresponding antigen.
+
+**Limits** — These nine histories establish the order for the affected participants. The table of vaccine responses cannot provide infection rates by week 8 antibody result.
+
+- HOST · [Week 8 antibody change in participants who became ill later](EVIDENCE.md#uptake-before-illness) · Association reported here
+- PATHOGEN · [Order of illness and the week 8 measurement in vaccinated participants](EVIDENCE.md#uptake-case-titers)
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+<a id="uptake-cells"></a>
+### A cellular comparison that spans an illness
+
+**Uncertain order** · Yamanaka influenza cohort
+
+**Who and when** — Figure 3 includes cellular data for four of the five H1N1 cases. Four illnesses preceded week 8 and one followed it. The identity of the omitted case is unclear.
+
+**Finding** — The mean week 8 cellular response was lower among the four cases than among 119 comparison participants.
+
+**Limits** — At least three of the four cellular measurements came after illness. An association with case status in this subset cannot establish prediction of later illness.
+
+- HOST · [Week 8 H1-specific cellular response by recorded illness](EVIDENCE.md#uptake-cellular) · Association reported here
+- PATHOGEN · [Order of illness and the week 8 measurement in vaccinated participants](EVIDENCE.md#uptake-case-titers)
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)

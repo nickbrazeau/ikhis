@@ -82,6 +82,7 @@
     "values": [
       "Any infection",
       "Burden or frequency",
+      "Clinical finding on examination",
       "Clinical history",
       "Composite or mixed endpoints",
       "Course after diagnosis",
@@ -142,10 +143,11 @@
     "meaning": "How the immune state, intervention or preceding illness relates to clinical observation. Follow-up of cases concerns the course among cases.",
     "values": [
       "Assigned prevention or vaccine",
-      "Care after immune reconstitution",
+      "Care around transplantation or immune recovery",
       "Clinical history or selected cases",
       "Community or other follow-up",
       "Course in diagnosed cases",
+      "Cross-sectional assessment",
       "Disease cohort under follow-up",
       "Earlier immune marker",
       "Established immune alteration",
