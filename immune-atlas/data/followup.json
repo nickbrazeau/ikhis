@@ -1479,8 +1479,22 @@
     "clinical": "matic-upper",
     "association": "",
     "timing": "Group results only",
-    "sequence": "The safety table followed 1,458 treated children from consent to the last call. The final serum blocking result used 103 treated and 140 placebo recipients in Canada and Poland.",
+    "sequence": "The safety table counts events starting between the first dose and seven days after the last dose in 1,458 children. The final serum blocking result used 103 active and 140 placebo recipients in Canada and Poland.",
     "finding": "The active group showed greater inhibition of IgE binding. Fewer children in that group had the upper respiratory infection label. A separate category, nasopharyngitis, went in the other direction.",
     "limit": "A child could have a recorded event before the serum measurement. The group summaries cannot show how the change in each child related to later illness."
+  },
+  {
+    "id": "opera-window",
+    "name": "Remission at one year and infections during the year",
+    "questions": [
+      "joint-targets"
+    ],
+    "measurement": "opera-remission",
+    "clinical": "opera-serious",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The trial recorded events during the first year. The one-year analysis used the last available disease score for people who left early. Of 180 who started, 161 completed the year.",
+    "finding": "The stricter remission threshold separated the groups more clearly than the primary low disease activity target. Each group had three reported serious infections.",
+    "limit": "The report does not link a prior remission assessment to a later event in the same person. The number of infections need not equal the number of affected people."
   }
 ]

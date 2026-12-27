@@ -8,7 +8,7 @@
 
 The [12 function families](research/BLUEPRINT.md#the-first-function-map) cover **286 questions**. Each puts a measured human response beside a clinical observation. The [worked comparisons](immune-atlas/SYNTHESIS.md) examine one question per family. The [follow-up guide](immune-atlas/FOLLOWUP.md) shows when a study actually linked a measurement and an outcome in the same people.
 
-The [coverage report](immune-atlas/COVERAGE.md) accounts for 1,778 distinct observations, 854 source records and 1,135 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
+The [coverage report](immune-atlas/COVERAGE.md) accounts for 1,779 distinct observations, 854 source records and 1,135 dictionary terms. A report can contribute to several questions. The same participants can appear in multiple reports.
 
 Download [index.html](immune-atlas/index.html) and open it locally to search, compare observations, inspect the source behind a number or export a selected set. The file includes its data and works without a server. The PDF has a linked contents page. Use its bookmarks to move between family chapters, clinical readings, evidence and sources.
 

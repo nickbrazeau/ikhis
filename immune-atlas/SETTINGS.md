@@ -1746,9 +1746,9 @@ Trials followed arthritis treatment, including changes during extension periods.
 
 **Limits** — Disease severity, previous courses and concurrent treatments influence clinical comparisons. Serologic surveillance and admission records can classify different events.
 
-Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Anakinra](DICTIONARY.md#drug.anakinra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Tofacitinib](DICTIONARY.md#drug.tofacitinib) · [Etanercept](DICTIONARY.md#drug.etanercept) · [Janus kinase inhibitor](DICTIONARY.md#pt.jak-inhibitor)
+Dictionary · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Methotrexate treatment](DICTIONARY.md#pt.methotrexate) · [Anakinra](DICTIONARY.md#drug.anakinra) · [Tocilizumab](DICTIONARY.md#drug.tocilizumab) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Tofacitinib](DICTIONARY.md#drug.tofacitinib) · [Etanercept](DICTIONARY.md#drug.etanercept) · [Janus kinase inhibitor](DICTIONARY.md#pt.jak-inhibitor) · [Adalimumab](DICTIONARY.md#drug.adalimumab)
 
-Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation) · [Which definition makes someone a responder?](ATLAS.md#jak-responses) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis) · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara) · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
+Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation) · [Which definition makes someone a responder?](ATLAS.md#jak-responses) · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis) · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara) · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing) · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 - CHEN-MARKETSCAN · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions)
 - CHEN-MARKETSCAN · [Hospitalized infection by individual comparison drug](EVIDENCE.md#abatacept-comparators)
@@ -1770,6 +1770,7 @@ Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · 
 - NCT02092467 · [Patients with herpes zoster using a single term or an expanded event definition](EVIDENCE.md#oral-surveillance-zoster)
 - US-RA-CLAIMS · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster)
 - BSRBR-RA-BIOLOGICS · [Serious infection on new treatment courses](EVIDENCE.md#bsrbr-serious)
+- NCT00660647 · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious)
 
 <a id="topical"></a>
 ### Topical care in eczema and vitiligo

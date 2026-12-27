@@ -1574,6 +1574,7 @@ d2e7-systemic	Assigned treatment or comparison	Multiple readouts	Blood or serum	
 d2e7-local	Assigned treatment or comparison	Cell state or expression	Joint	-	-	-	-	-
 opera-low	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
 opera-remission	Assigned treatment or comparison	Response classification	Blood with paired assessment	-	-	-	-	-
+opera-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
 opera-imaging	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
 opera-synovitis	Assigned treatment or comparison	Tissue structure	Joint	-	-	-	-	-
 nhis-index-ntm	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups

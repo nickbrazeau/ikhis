@@ -1310,7 +1310,14 @@
     "id": "20039404",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20039404/",
     "access": "Article and tables",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2857977/"
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2857977/",
+    "catalog_note": "Figure 1 shows the age range of 25–69 years for the 17 participants retained in the analysis. Three of the original 21 withdrew early and one provided insufficient samples.",
+    "checks": [
+      {
+        "label": "Figure 1, participant flow and demographics",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2857977/#F1"
+      }
+    ]
   },
   {
     "title": "Leukocyte adhesion deficiency type II: long-term follow-up and review of the literature.",
@@ -2099,7 +2106,8 @@
     "pmc": "PMC3716276",
     "id": "22560445",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22560445/",
-    "access": "Article results and figures"
+    "access": "Article results and figures",
+    "catalog_note": "The tissue collection section identifies the skin donors as adults."
   },
   {
     "title": "Mechanisms involved in the development and healing of diabetic foot ulceration.",
@@ -2315,7 +2323,9 @@
     "pmc": "",
     "id": "23434570",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23434570/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://doi.org/10.1136/annrheumdis-2012-202735",
+    "catalog_note": "Table 1 gives median ages of 56.2 and 54.2 years. The limits are fifth and 95th percentiles. All 180 participants started treatment. Figure 1 shows 81 of 89 and 80 of 91 completing 12 months. The authors separately count 170 people attending the 12-month visit. Completing the study and attending this visit were different measures. The smaller imaging and plasma studies drew from this trial."
   },
   {
     "title": "Donor-derived CMV-specific T cells reduce the requirement for CMV-directed pharmacotherapy after allogeneic stem cell transplantation.",
@@ -2384,7 +2394,8 @@
     "pmc": "PMC3695359",
     "id": "23610374",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23610374/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "The results list the US centers that treated the 50 participants. Table 1 gives a mean age at infusion of 29.5 years (SD 23.0) overall and 36.6 years (SD 25.6) among the 23 in the CMV cohort. These summaries do not provide age bands."
   },
   {
     "title": "Comparative effectiveness of acellular versus whole-cell pertussis vaccines in teenagers.",
@@ -3194,7 +3205,8 @@
     "pmc": "PMC4432408",
     "id": "26019815",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26019815/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "Table 1 gives the ages of the five participants, ranging from 56 to 80 years."
   },
   {
     "title": "Dermal expression of laminin-332 and type IV collagen in humans with severe sepsis.",
@@ -4084,7 +4096,14 @@
     "pmc": "PMC5450507",
     "id": "28620390",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28620390/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "Supplementary Table S3 gives an age range of 21–76 years for the 40 randomized transplant recipients. This range does not describe the donors.",
+    "checks": [
+      {
+        "label": "Supplementary tables, baseline characteristics",
+        "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC5450507.1/table_1.docx"
+      }
+    ]
   },
   {
     "title": "Marked regional endothelial dysfunction in mottled skin area in patients with severe infections.",
@@ -4191,7 +4210,8 @@
     "pmc": "PMC5557780",
     "id": "28855902",
     "url": "https://pubmed.ncbi.nlm.nih.gov/28855902/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "The trial involved 14 centers. The transcript measurements came from a subset at one center in Gosselies, Belgium. The other measurements cover a broader group."
   },
   {
     "title": "14 Years after Discovery: Clinical Follow-up on 15 Patients with Inducible Co-Stimulator Deficiency.",
@@ -4897,7 +4917,14 @@
     "pmc": "PMC6391094",
     "id": "30645203",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30645203/",
-    "access": "Article results and figures"
+    "access": "Article results and figures",
+    "catalog_note": "Part 2 included 12 adults with lupus. Table 2 gives their mean age as 41.8 years (SD 12.3). Only 11 had evaluable skin assessments. The volunteers described in Table 1 are a different population.",
+    "checks": [
+      {
+        "label": "Trial report and Tables 1–2",
+        "url": "https://www.jci.org/articles/view/124466/files/pdf"
+      }
+    ]
   },
   {
     "title": "What causes symptoms suggestive of tuberculosis in HIV-positive people with negative initial investigations?",
@@ -5107,7 +5134,8 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/31279870/",
     "access": "Article results and figures",
     "notice": "The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants.",
-    "reading": "https://lirias.kuleuven.be/retrieve/c34110d0-3d68-427a-a44a-076472988831"
+    "reading": "https://lirias.kuleuven.be/retrieve/c34110d0-3d68-427a-a44a-076472988831",
+    "catalog_note": "Supplementary Table 2 gives a mean age of 40.4 years (SD 13.1) for 251 histology participants and 38.3 (SD 12.8) for 1,409 in the full cohort. These means do not establish the age range of either group."
   },
   {
     "title": "Effect of Recombinant Zoster Vaccine on Incidence of Herpes Zoster After Autologous Stem Cell Transplantation: A Randomized Clinical Trial.",
@@ -5229,7 +5257,14 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/31558675/",
     "access": "Article results and figures",
     "reading": "https://haematologica.org/article/view/9461",
-    "notice": "The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration."
+    "notice": "The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.",
+    "catalog_note": "The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.",
+    "checks": [
+      {
+        "label": "Supplemental Tables 1–3, baseline characteristics",
+        "url": "https://haematologica.org/article/download/9461/69276"
+      }
+    ]
   },
   {
     "title": "Tissue-specific expression of IgG receptors by human macrophages ex vivo.",
@@ -5263,7 +5298,8 @@
     "pmc": "PMC8590458",
     "id": "31672891",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31672891/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "The investigators recruited families during a measles outbreak in the Netherlands. This location refers to the outbreak cohort."
   },
   {
     "title": "Efficacy and Safety of Dupilumab in Adolescents With Uncontrolled Moderate to Severe Atopic Dermatitis: A Phase 3 Randomized Clinical Trial.",
@@ -7695,7 +7731,14 @@
     "pmc": "PMC10178839",
     "id": "36976651",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36976651/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "Supplemental Table S1 describes all 236 participants in the microbiology substudy. There were 85 aged 12–17, 79 aged 18–29 and 72 aged 30 or older. These counts differ from the numbers providing samples at individual visits.",
+    "checks": [
+      {
+        "label": "Supplemental Table S1, overall column",
+        "url": "https://doi.org/10.1172/JCI167957DS1"
+      }
+    ]
   },
   {
     "title": "Bivalent Prefusion F Vaccine in Pregnancy to Prevent RSV Illness in Infants.",
@@ -7914,7 +7957,8 @@
     "id": "37562003",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37562003/",
     "access": "Article result excerpt",
-    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10862239/"
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10862239/",
+    "catalog_note": "Table 1 uses different starting points. Among 151 people receiving conventional treatment the median age at enrollment was 15.7 years (range 0.3–29.9). Among 240 transplant recipients the median age at transplant was 5 years (range 0.3–28.1)."
   },
   {
     "title": "Immunogenicity of High-Dose Versus MF59-Adjuvanted Versus Standard Influenza Vaccine in Solid Organ Transplant Recipients: The Swiss/Spanish Trial in Solid Organ Transplantation on Prevention of Influenza (STOP-FLU Trial).",
@@ -8209,7 +8253,8 @@
     "pmc": "PMC11420794",
     "id": "38290045",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38290045/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers."
   },
   {
     "title": "Allogeneic hematopoietic cell transplantation is effective for p47phox chronic granulomatous disease: A Primary Immune Deficiency Treatment Consortium study.",
@@ -8232,7 +8277,8 @@
     "pmc": "PMC10869140",
     "id": "38301653",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38301653/",
-    "access": "Article results and figures"
+    "access": "Article results and figures",
+    "catalog_note": "The discovery cohort contributed ten tonsil samples in Pamplona and Barcelona, Spain. The validation cohort contributed four samples in Newcastle upon Tyne, United Kingdom, and three in Barcelona."
   },
   {
     "title": "Clinical effectiveness of an online supervised group physical and mental health rehabilitation programme for adults with post-covid-19 condition (REGAIN study): multicentre randomised controlled trial.",
@@ -9050,7 +9096,8 @@
     "id": "40532705",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40532705/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/",
-    "access": "Article results and figures"
+    "access": "Article results and figures",
+    "catalog_note": "The asthma analysis covered 16 centers in 11 European countries. Separate analyses included healthy adults and a comparison of people aged 60 or older with those aged 40 or younger. These details do not describe every infection cohort."
   },
   {
     "title": "Long-term outcome in Wiskott-Aldrich syndrome and X-linked thrombocytopenia patients: an observational -prospective multi-center study of the Italian Primary Immune Deficiency Network (IPINET).",
@@ -9521,7 +9568,8 @@
     "pmc": "PMC13570610",
     "id": "42732395",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42732395/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "The review includes trials in multiple countries. The 13 case reports describe people aged 41–89 years. This range applies to those reports alone."
   },
   {
     "title": "Long-term immunological impairment after early thymectomy in congenital heart disease.",
@@ -9567,7 +9615,8 @@
     "pmc": "PMC13695803",
     "id": "42928785",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42928785/",
-    "access": "Article results and figures"
+    "access": "Article results and figures",
+    "catalog_note": "Table 1 separates the age groups. Seven of 24 patients and four of 20 healthy volunteers were aged 12–17. The other participants were adults."
   },
   {
     "title": "Colonoscopy-based Clostridioides difficile screening for inflammatory bowel disease patients.",

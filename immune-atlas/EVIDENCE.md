@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-833 HOST · 830 PATHOGEN · 115 CONTEXT
+833 HOST · 831 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1648,6 +1648,8 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Article and tables · Table 1, Figure 3 and cytokine response text citing Figure S1B
 
+> Catalog note · The trial involved 14 centers. The transcript measurements came from a subset at one center in Gosselies, Belgium. The other measurements cover a broader group.
+
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Early inflammatory signals](ATLAS.md#early-signals)
 
 [Measurement index and dictionary terms](MEASURES.md#adjuvant-signal)
@@ -1667,6 +1669,8 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [E
 [Burny 2017](SOURCES.md#28855902) · NCT00805389 · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/)
 
 Article and tables · Figure 4B and following paragraph on Table S2
+
+> Catalog note · The trial involved 14 centers. The transcript measurements came from a subset at one center in Gosselies, Belgium. The other measurements cover a broader group.
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
@@ -2782,6 +2786,8 @@ Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Coating and 
 
 Article and tables · Figure 1A and results, complex formation
 
+> Catalog note · Table 1 gives the ages of the five participants, ranging from 56 to 80 years.
+
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
 [Measurement index and dictionary terms](MEASURES.md#dialysis-complex)
@@ -2801,6 +2807,8 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 [Inoshita 2012](SOURCES.md#26019815) · PMID-26019815 · [PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/)
 
 Article and tables · Figure 1B
+
+> Catalog note · Table 1 gives the ages of the five participants, ranging from 56 to 80 years.
 
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
@@ -3253,6 +3261,8 @@ Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 [Leen 2013](SOURCES.md#23610374) · NCT00711035 · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/)
 
 Article and tables · Results, CMV cohort, Table 2 and discussion of supplemental Figure 2
+
+> Catalog note · The results list the US centers that treated the 50 participants. Table 1 gives a mean age at infusion of 29.5 years (SD 23.0) overall and 36.6 years (SD 25.6) among the 23 in the CMV cohort. These summaries do not provide age bands.
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
@@ -3992,6 +4002,8 @@ Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
 Article and tables · Figure 1 and section on the MMR vaccine cohort
 
+> Catalog note · The investigators recruited families during a measles outbreak in the Netherlands. This location refers to the outbreak cohort.
+
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
 [Measurement index and dictionary terms](MEASURES.md#mmr-breadth)
@@ -4074,6 +4086,8 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 Article and tables · Figure 2A–B and tonsil results
 
+> Catalog note · The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers.
+
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#pertussis-tonsil)
@@ -4093,6 +4107,8 @@ Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 [McCarthy 2024](SOURCES.md#38290045) · PERTUSSIS-NASAL · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/)
 
 Article and tables · Figure 2C–D and nasal tissue results
+
+> Catalog note · The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers.
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
@@ -6068,6 +6084,10 @@ Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
 Article results and figures · Results and Figures 5–6, lupus cohort and skin comparisons
 
+> Catalog note · Part 2 included 12 adults with lupus. Table 2 gives their mean age as 41.8 years (SD 12.3). Only 11 had evaluable skin assessments. The volunteers described in Table 1 are a different population.
+
+> Checked against · [Trial report and Tables 1–2](https://www.jci.org/articles/view/124466/files/pdf)
+
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
 [Measurement index and dictionary terms](MEASURES.md#lilac-skin)
@@ -6341,6 +6361,10 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 [de Graav 2017](SOURCES.md#28620390) · EUDRACT-2012-003169-16 · [PMID 28620390](https://pubmed.ncbi.nlm.nih.gov/28620390/)
 
 Article and tables · Figure 4B, donor response by assigned regimen
+
+> Catalog note · Supplementary Table S3 gives an age range of 21–76 years for the 40 randomized transplant recipients. This range does not describe the donors.
+
+> Checked against · [Supplementary tables, baseline characteristics](https://pmc-oa-opendata.s3.amazonaws.com/PMC5450507.1/table_1.docx)
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
@@ -7566,6 +7590,8 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
 Article results and figures · Figures 2A–B and 3A–B
 
+> Catalog note · The tissue collection section identifies the skin donors as adults.
+
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation) · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
 [Measurement index and dictionary terms](MEASURES.md#epidermal-division)
@@ -8379,6 +8405,8 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 [Liu 2026](SOURCES.md#42928785) · NCT05624112 · [PMID 42928785](https://pubmed.ncbi.nlm.nih.gov/42928785/)
 
 Article results and figures · Results, water loss and Figure 2
+
+> Catalog note · Table 1 separates the age groups. Seven of 24 patients and four of 20 healthy volunteers were aged 12–17. The other participants were adults.
 
 [Earlier record · P03-H8](INVENTORY.md#p03-h8)
 
@@ -11418,6 +11446,8 @@ Article results and figures · Results on histologic improvement during inductio
 
 > Source note · The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants.
 
+> Catalog note · Supplementary Table 2 gives a mean age of 40.4 years (SD 13.1) for 251 histology participants and 38.3 (SD 12.8) for 1,409 in the full cohort. These means do not establish the age range of either group.
+
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
 
 [Measurement index and dictionary terms](MEASURES.md#uniti-biopsy)
@@ -14216,6 +14246,10 @@ Article results and figures · Results and Figure 1B–C
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
 
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
+
 Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#dara-plasma)
@@ -14237,6 +14271,10 @@ Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#mye
 Article results and figures · Figure 2A–E and discussion of the correction for therapeutic IgG
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
 
 Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
 
@@ -14260,6 +14298,10 @@ Article results and figures · Vaccination results and Figure 3A–B
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
 
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
+
 Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#dara-probe)
@@ -14281,6 +14323,10 @@ Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#mye
 Article results and figures · Figure 3E–F and influenza results
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
 
 Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
 
@@ -14403,6 +14449,10 @@ Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.
 Article results and figures · Vaccine response results and Figure 3C–D
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
 
 Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
 
@@ -14923,6 +14973,10 @@ Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 [Jacobi 2010](SOURCES.md#20039404) · BEL-PHASE2 · [PMID 20039404](https://pubmed.ncbi.nlm.nih.gov/20039404/)
 
 Article and tables · Methods on patients and statistical analyses, Figures 5–6 and B-cell subset results
+
+> Catalog note · Figure 1 shows the age range of 25–69 years for the 17 participants retained in the analysis. Three of the original 21 withdrew early and one provided insufficient samples.
+
+> Checked against · [Figure 1, participant flow and demographics](https://pmc.ncbi.nlm.nih.gov/articles/PMC2857977/#F1)
 
 Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets)
 
@@ -16651,18 +16705,20 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity)
 <a id="opera-low"></a>
 ### opera-low · Low disease activity by DAS28-CRP below 3.2
 
-**80% vs 76% reached the primary activity target.** P = 0.65. The abstract supplies no interval for the difference.
+**80% vs 76% reached the primary activity target.** P = 0.65. Table 2 gives no confidence interval for the difference in proportions.
 
 - Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Joint examination with laboratory assessment
 - Index · Rheumatic disease · Assigned treatment or comparison · Response classification · Blood with paired assessment
 - Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
 - Denominator — 89 assigned additional adalimumab and 91 placebo
 - Window — 12 months
-- Limits — The analysis carried forward last observations. Subsequent therapy could change with response, so the comparison concerns two strategies.
+- Limits — The primary analysis carried forward the last observation. A post hoc analysis classifying withdrawals as nonresponders gave 78% vs 71% (P = 0.44). Subsequent treatment could change with disease activity.
 
 [Hørslev-Petersen 2014](SOURCES.md#23434570) · NCT00660647 · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/)
 
-Abstract · Abstract, primary objective and 12-month results
+Article and tables · Statistical methods, Figure 1 and Table 2, treatment target
+
+> Catalog note · Table 1 gives median ages of 56.2 and 54.2 years. The limits are fifth and 95th percentiles. All 180 participants started treatment. Figure 1 shows 81 of 89 and 80 of 91 completing 12 months. The authors separately count 170 people attending the 12-month visit. Completing the study and attending this visit were different measures. The smaller imaging and plasma studies drew from this trial.
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -16671,18 +16727,22 @@ Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 <a id="opera-remission"></a>
 ### opera-remission · Remission by DAS28-CRP below 2.6
 
-**74% vs 49% met the lower threshold for remission.** Reported P values ranged from 0.0008 to 0.014 across the four remission criteria. No separate interval in the abstract.
+**74% vs 49% met the lower threshold for remission.** P = 0.0008 for this threshold. Table 2 gives no interval for the difference in proportions.
 
 - Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Joint examination with laboratory assessment
 - Index · Rheumatic disease · Assigned treatment or comparison · Response classification · Blood with paired assessment
 - Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
 - Denominator — 89 assigned additional adalimumab and 91 placebo
 - Window — 12 months
-- Limits — Remission was secondary. The two thresholds classify the same people. Results cannot be added or interpreted as replications.
+- Limits — Remission was secondary. This analysis carried forward the last observation. The two thresholds classify the same people and cannot count as independent replications.
 
 [Hørslev-Petersen 2014](SOURCES.md#23434570) · NCT00660647 · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/)
 
-Abstract · Abstract, first of four remission criteria
+Article and tables · Table 2, remission by DAS28-CRP below 2.6
+
+> Catalog note · Table 1 gives median ages of 56.2 and 54.2 years. The limits are fifth and 95th percentiles. All 180 participants started treatment. Figure 1 shows 81 of 89 and 80 of 91 completing 12 months. The authors separately count 170 people attending the 12-month visit. Completing the study and attending this visit were different measures. The smaller imaging and plasma studies drew from this trial.
+
+Follow-up · [Remission at one year and infections during the year](FOLLOWUP.md#opera-window)
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -20742,6 +20802,8 @@ Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
 Article and tables · Results, response by group, Figure 1 and Table 2
 
+> Catalog note · The results list the US centers that treated the 50 participants. Table 1 gives a mean age at infusion of 29.5 years (SD 23.0) overall and 36.6 years (SD 25.6) among the 23 in the CMV cohort. These summaries do not provide age bands.
+
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
 [Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses) · Part of a broader result
@@ -24062,6 +24124,8 @@ Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimu
 
 Article and tables · Figure 2, analyses A1.1.1 and A1.1.2
 
+> Catalog note · The review includes trials in multiple countries. The 13 case reports describe people aged 41–89 years. This range applies to those reports alone.
+
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
 [Cytomegalovirus](EVENTS.md#cmv) · Reported finding
@@ -24799,6 +24863,10 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 [Nichols 2023](SOURCES.md#36976651) · NCT04038047 · [PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/)
 
 Article and tables · Figure 3A–C and results, repeated negative cultures
+
+> Catalog note · Supplemental Table S1 describes all 236 participants in the microbiology substudy. There were 85 aged 12–17, 79 aged 18–29 and 72 aged 30 or older. These counts differ from the numbers providing samples at individual visits.
+
+> Checked against · [Supplemental Table S1, overall column](https://doi.org/10.1172/JCI167957DS1)
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
@@ -33200,6 +33268,8 @@ Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recover
 
 Article result excerpt · Abstract and article results for disease burden, Figures 1 and 2 and supplemental Table 10 reference
 
+> Catalog note · Table 1 uses different starting points. Among 151 people receiving conventional treatment the median age at enrollment was 15.7 years (range 0.3–29.9). Among 240 transplant recipients the median age at transplant was 5 years (range 0.3–28.1).
+
 Clinical setting · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
 
 [Broad groupings of infections](EVENTS.md#mixed) · Reported finding
@@ -33493,6 +33563,10 @@ Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 Article results and figures · Final clinical follow-up paragraph following Figure 3
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
+
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
@@ -36065,6 +36139,34 @@ Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
 [Measurement index and dictionary terms](MEASURES.md#kim-disease)
+
+<a id="opera-serious"></a>
+### opera-serious · Serious infections reported during treatment for early rheumatoid arthritis
+
+**Three serious infections in each group. The authors list empyema, pneumonia and bronchitis with adalimumab and pneumonia, bronchitis and dental abscess with placebo.** Six reported infections. No confidence interval for this comparison. The counts are too small to establish equivalent risks.
+
+- Randomized strategy trial with additional treatment permitted according to disease activity · People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial · Safety follow-up
+- Index · Rheumatic disease · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment
+- Denominator — 89 and 91 participants started the assigned treatments. The report counts serious infections without specifying the number of distinct people affected.
+- Window — First year of OPERA. Follow-up varied with withdrawal.
+- Limits — The authors separately describe one suspected joint infection and a pneumonia death after withdrawal. The report does not establish whether the death overlaps the listed pneumonia. Neither description is added to the event count.
+
+[Hørslev-Petersen 2014](SOURCES.md#23434570) · NCT00660647 · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/)
+
+Article and tables · Figure 1 and Results, Adverse events, first three paragraphs
+
+> Catalog note · Table 1 gives median ages of 56.2 and 54.2 years. The limits are fifth and 95th percentiles. All 180 participants started treatment. Figure 1 shows 81 of 89 and 80 of 91 completing 12 months. The authors separately count 170 people attending the 12-month visit. Completing the study and attending this visit were different measures. The smaller imaging and plasma studies drew from this trial.
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+Follow-up · [Remission at one year and infections during the year](FOLLOWUP.md#opera-window)
+
+Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
+
+[Measurement index and dictionary terms](MEASURES.md#opera-serious)
 
 <a id="nhis-index-ntm"></a>
 ### nhis-index-ntm · First principal diagnosis code for nontuberculous mycobacterial infection
@@ -40113,8 +40215,8 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
 - Comparison — Mite allergen immunotherapy tablet vs placebo
 - Denominator — 727 children who received active treatment and 731 who received placebo.
-- Window — From consent through the final follow-up call, about 54–59 weeks
-- Limits — The registry describes nonsystematic collection of nonserious events. An event category could appear if it reached the 5% reporting threshold in either arm. The two categories can include the same child. A report does not require a laboratory diagnosis.
+- Window — The table counts events starting from the first dose through seven days after the last dose. Monitoring ran from consent through the final call.
+- Limits — The registry describes nonsystematic assessment for this term. It lists nonserious events reaching 5% in either arm. A child can appear under both respiratory labels. A report does not require laboratory confirmation.
 
 [MATIC](SOURCES.md#nct04145219) · NCT04145219 · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results)
 
@@ -40141,8 +40243,8 @@ Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 - Index · Disease cohort · Clinical follow-up · Any infection · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
 - Comparison — Mite allergen immunotherapy tablet vs placebo
 - Denominator — 727 children who received active treatment and 731 who received placebo.
-- Window — From consent through the final follow-up call, about 54–59 weeks
-- Limits — The registry describes nonsystematic collection of nonserious events. An event category could appear if it reached the 5% reporting threshold in either arm. The two categories can include the same child. A report does not require a laboratory diagnosis.
+- Window — The table counts events starting from the first dose through seven days after the last dose. Monitoring ran from consent through the final call.
+- Limits — The registry describes nonsystematic assessment for this term. It lists nonserious events reaching 5% in either arm. A child can appear under both respiratory labels. A report does not require laboratory confirmation.
 
 [MATIC](SOURCES.md#nct04145219) · NCT04145219 · [NCT04145219](https://clinicaltrials.gov/study/NCT04145219?tab=results)
 
@@ -40205,6 +40307,8 @@ Questions · [Mite allergy and respiratory reports](ATLAS.md#mite-comparisons)
 [Ganesan 2025](SOURCES.md#40532705) · SOM · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/)
 
 Article results and figures · Results, Figure 1A–C
+
+> Catalog note · The asthma analysis covered 16 centers in 11 European countries. Separate analyses included healthy adults and a comparison of people aged 60 or older with those aged 40 or younger. These details do not describe every infection cohort.
 
 [Earlier record · P06-C2](INVENTORY.md#p06-c2)
 
@@ -40700,6 +40804,8 @@ Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
 Article and tables · Figure 2A and Figure S3
 
+> Catalog note · The investigators recruited families during a measles outbreak in the Netherlands. This location refers to the outbreak cohort.
+
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
 [Measurement index and dictionary terms](MEASURES.md#measles-breadth)
@@ -40719,6 +40825,8 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 [Mina 2019](SOURCES.md#31672891) · NETHERLANDS-MEASLES · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/)
 
 Article and tables · Results accompanying Figure 1
+
+> Catalog note · The investigators recruited families during a measles outbreak in the Netherlands. This location refers to the outbreak cohort.
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
@@ -41206,6 +41314,10 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 Article and tables · Results, sputum collection and reference to Supplemental Table 3
 
+> Catalog note · Supplemental Table S1 describes all 236 participants in the microbiology substudy. There were 85 aged 12–17, 79 aged 18–29 and 72 aged 30 or older. These counts differ from the numbers providing samples at individual visits.
+
+> Checked against · [Supplemental Table S1, overall column](https://doi.org/10.1172/JCI167957DS1)
+
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
 [Measurement index and dictionary terms](MEASURES.md#promise-samples)
@@ -41455,6 +41567,8 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Persis
 [Massoni-Badosa 2024](SOURCES.md#38301653) · PMID-38301653 · [PMID 38301653](https://pubmed.ncbi.nlm.nih.gov/38301653/)
 
 Article results and figures · Figures 1A and 2A–B, follicular helper T-cell states
+
+> Catalog note · The discovery cohort contributed ten tonsil samples in Pamplona and Barcelona, Spain. The validation cohort contributed four samples in Newcastle upon Tyne, United Kingdom, and three in Barcelona.
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
@@ -41877,6 +41991,8 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 [Ganesan 2025](SOURCES.md#40532705) · SOM · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/)
 
 Article results and figures · Abstract, Results on pre-existing risk factors and cohort descriptions
+
+> Catalog note · The asthma analysis covered 16 centers in 11 European countries. Separate analyses included healthy adults and a comparison of people aged 60 or older with those aged 40 or younger. These details do not describe every infection cohort.
 
 [Earlier record · P06-C1](INVENTORY.md#p06-c1)
 

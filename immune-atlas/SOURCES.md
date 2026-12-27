@@ -137,7 +137,11 @@ These identifiers connect reports in this edition. They do not guarantee identic
 
 J Transplant · [PMID 42732395](https://pubmed.ncbi.nlm.nih.gov/42732395/) · [DOI](https://doi.org/10.1155/joot/3256272) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13570610/) · Article and tables
 
+> Catalog note · The review includes trials in multiple countries. The 13 case reports describe people aged 41–89 years. This range applies to those reports alone.
+
 - Study · BELATACEPT-REVIEW · [Reported CMV infection across trial definitions](EVIDENCE.md#bela-pooled)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
 
 <a id="35772416"></a>
 ### Abhishek 2022 · 35772416
@@ -1268,6 +1272,8 @@ Influenza Other Respir Viruses · [PMID 21955319](https://pubmed.ncbi.nlm.nih.go
 
 Front Immunol · [PMID 28855902](https://pubmed.ncbi.nlm.nih.gov/28855902/) · [DOI](https://doi.org/10.3389/fimmu.2017.00943) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5557780/) · Article and tables
 
+> Catalog note · The trial involved 14 centers. The transcript measurements came from a subset at one center in Gosselies, Belgium. The other measurements cover a broader group.
+
 - Study · NCT00805389 · [Serum IL-6 and TNF-α fold changes](EVIDENCE.md#adjuvant-signal) · [Association of early inflammatory measurements with later antigen-specific responses](EVIDENCE.md#adjuvant-repeat)
 - Participant groups · Adults (study description)
 - Registered studies · [NCT00805389](#reg-nct00805389)
@@ -2350,7 +2356,12 @@ N Engl J Med · [PMID 29768139](https://pubmed.ncbi.nlm.nih.gov/29768139/) · [D
 
 Front Immunol · [PMID 28620390](https://pubmed.ncbi.nlm.nih.gov/28620390/) · [DOI](https://doi.org/10.3389/fimmu.2017.00641) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5450507/) · Article and tables
 
+> Catalog note · Supplementary Table S3 gives an age range of 21–76 years for the 40 randomized transplant recipients. This range does not describe the donors.
+
+> Checked against · [Supplementary tables, baseline characteristics](https://pmc-oa-opendata.s3.amazonaws.com/PMC5450507.1/table_1.docx)
+
 - Study · EUDRACT-2012-003169-16 · [Plasmablast formation in response to donor antigen](EVIDENCE.md#bela-donor)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Netherlands
 - Registered studies · [EUDRACT-2012-003169-16](#reg-eudract-2012-003169-16)
 
@@ -3280,9 +3291,14 @@ Haematologica · [PMID 31558675](https://pubmed.ncbi.nlm.nih.gov/31558675/) · [
 
 > Source note · The article uses inconsistent mass units across the pneumococcal text and Figure 3 legend. The record gives the investigators’ response proportions without inferring a common absolute concentration.
 
+> Catalog note · The marrow analysis included 25 people aged 43–75. The serum analysis included 30 aged 47–80. In the vaccination comparison the 17 treated patients were aged 55–81 and the ten comparison patients were aged 60–85. These are analysis groups and may overlap.
+
+> Checked against · [Supplemental Tables 1–3, baseline characteristics](https://haematologica.org/article/download/9461/69276)
+
 - Study · NCT00574288 · [Frequency of nonmalignant plasma cells](EVIDENCE.md#dara-plasma)
 - Study · NCT02751255 · [Polyclonal immunoglobulins outside the malignant component](EVIDENCE.md#dara-ig)
 - Study · DARA-VACCINES · [Antibody response to pneumococcal vaccines](EVIDENCE.md#dara-probe) · [Hemagglutination inhibition reaching the study threshold for multiple vaccine components](EVIDENCE.md#dara-flu) · [Participants with infectious complications after entering the vaccination comparison](EVIDENCE.md#dara-vax-course) · [Meeting the antibody response criterion after type b Haemophilus influenzae vaccination](EVIDENCE.md#dara-hib)
+- Participant groups · Adults, Older adults (study description)
 - Registered studies · [NCT00574288](#reg-nct00574288) · [NCT02751255](#reg-nct02751255)
 
 <a id="35074903"></a>
@@ -3343,7 +3359,12 @@ Arthritis Rheum · [PMID 22127708](https://pubmed.ncbi.nlm.nih.gov/22127708/) ·
 
 J Clin Invest · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [DOI](https://doi.org/10.1172/jci124466) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6391094/) · Article results and figures
 
+> Catalog note · Part 2 included 12 adults with lupus. Table 2 gives their mean age as 41.8 years (SD 12.3). Only 11 had evaluable skin assessments. The volunteers described in Table 1 are a different population.
+
+> Checked against · [Trial report and Tables 1–2](https://www.jci.org/articles/view/124466/files/pdf)
+
 - Study · NCT02106897 · [Receptor localization, blood response genes and tissue inflammation](EVIDENCE.md#lilac-skin)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged
 - Registered studies · [NCT02106897](#reg-nct02106897)
 
@@ -3419,7 +3440,11 @@ ClinicalTrials.gov · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299
 
 Immunity · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/) · [DOI](https://doi.org/10.1016/j.immuni.2025.05.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/) · Article results and figures
 
+> Catalog note · The asthma analysis covered 16 centers in 11 European countries. Separate analyses included healthy adults and a comparison of people aged 60 or older with those aged 40 or younger. These details do not describe every infection cohort.
+
 - Study · SOM · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2) · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="24637444"></a>
@@ -4348,9 +4373,12 @@ Nat Commun · [PMID 31959757](https://pubmed.ncbi.nlm.nih.gov/31959757/) · [DOI
 
 **Adalimumab added to a treat-to-target strategy with methotrexate and intra-articular triamcinolone in early rheumatoid arthritis increased remission rates, function and quality of life. The OPERA Study: an investigator-initiated, randomised, double-blind, parallel-group, placebo-controlled trial.**
 
-Ann Rheum Dis · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/) · [DOI](https://doi.org/10.1136/annrheumdis-2012-202735) · Abstract
+Ann Rheum Dis · [PMID 23434570](https://pubmed.ncbi.nlm.nih.gov/23434570/) · [DOI](https://doi.org/10.1136/annrheumdis-2012-202735) · [Reviewed copy](https://doi.org/10.1136/annrheumdis-2012-202735) · Article and tables
 
-- Study · NCT00660647 · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission)
+> Catalog note · Table 1 gives median ages of 56.2 and 54.2 years. The limits are fifth and 95th percentiles. All 180 participants started treatment. Figure 1 shows 81 of 89 and 80 of 91 completing 12 months. The authors separately count 170 people attending the 12-month visit. Completing the study and attending this visit were different measures. The smaller imaging and plasma studies drew from this trial.
+
+- Study · NCT00660647 · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission) · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Denmark
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT00660647](#reg-nct00660647)
@@ -4424,7 +4452,10 @@ ClinicalTrials.gov · [NCT01427309](https://clinicaltrials.gov/study/NCT01427309
 
 Clin Kidney J · [PMID 26019815](https://pubmed.ncbi.nlm.nih.gov/26019815/) · [DOI](https://doi.org/10.1093/ckj/sfs089) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4432408/) · Article and tables
 
+> Catalog note · Table 1 gives the ages of the five participants, ranging from 56 to 80 years.
+
 - Study · PMID-26019815 · [Terminal complex in plasma](EVIDENCE.md#dialysis-complex) · [Functional activity of three complement pathways](EVIDENCE.md#dialysis-capacity)
+- Participant groups · Adults, Older adults (study description)
 
 <a id="19828532"></a>
 ### INSIGHT-ESPRIT 2009 · 19828532
@@ -4497,7 +4528,12 @@ Int J Exerc Sci · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) ·
 
 Arthritis Rheum · [PMID 20039404](https://pubmed.ncbi.nlm.nih.gov/20039404/) · [DOI](https://doi.org/10.1002/art.27189) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2857977/) · Article and tables
 
+> Catalog note · Figure 1 shows the age range of 25–69 years for the 17 participants retained in the analysis. Three of the original 21 withdrew early and one provided insufficient samples.
+
+> Checked against · [Figure 1, participant flow and demographics](https://pmc.ncbi.nlm.nih.gov/articles/PMC2857977/#F1)
+
 - Study · BEL-PHASE2 · [Counts of transitional, naive and memory B cells](EVIDENCE.md#baff-long)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT00071487](#reg-nct00071487)
@@ -5474,7 +5510,10 @@ Lancet Haematol · [PMID 38030318](https://pubmed.ncbi.nlm.nih.gov/38030318/) ·
 
 Blood · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](https://doi.org/10.1182/blood-2013-02-486324) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3695359/) · Article and tables
 
+> Catalog note · The results list the US centers that treated the 50 participants. Table 1 gives a mean age at infusion of 29.5 years (SD 23.0) overall and 36.6 years (SD 25.6) among the 23 in the CMV cohort. These summaries do not provide age bands.
+
 - Study · NCT00711035 · [CMV-specific cellular responses after transfer](EVIDENCE.md#transfer-frequency) · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response)
+- Reported setting · United States
 - PubMed age headings · Adolescent · Adult
 - Registered studies · [NCT00711035](#reg-nct00711035)
 
@@ -5485,7 +5524,10 @@ Blood · [PMID 23610374](https://pubmed.ncbi.nlm.nih.gov/23610374/) · [DOI](htt
 
 Blood · [PMID 37562003](https://pubmed.ncbi.nlm.nih.gov/37562003/) · [DOI](https://doi.org/10.1182/blood.2022019586) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10862239/) · Article result excerpt
 
+> Catalog note · Table 1 uses different starting points. Among 151 people receiving conventional treatment the median age at enrollment was 15.7 years (range 0.3–29.9). Among 240 transplant recipients the median age at transplant was 5 years (range 0.3–28.1).
+
 - Study · PIDTC-CGD · [Frequency of total and CGD-related infections](EVIDENCE.md#pidtc-cgd)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT02082353](#reg-nct02082353)
 
@@ -5551,6 +5593,8 @@ Nat Med · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/) · [DOI](h
 Gastroenterology · [PMID 31279870](https://pubmed.ncbi.nlm.nih.gov/31279870/) · [DOI](https://doi.org/10.1053/j.gastro.2019.06.037) · [Reviewed copy](https://lirias.kuleuven.be/retrieve/c34110d0-3d68-427a-a44a-076472988831) · Article results and figures
 
 > Source note · The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants.
+
+> Catalog note · Supplementary Table 2 gives a mean age of 40.4 years (SD 13.1) for 251 histology participants and 38.3 (SD 12.8) for 1,409 in the full cohort. These means do not establish the age range of either group.
 
 - Study · UNITI-HISTOLOGY · [Microscopic activity during induction treatment](EVIDENCE.md#uniti-biopsy)
 - PubMed age headings · Adult · Middle Aged
@@ -5719,7 +5763,10 @@ Cell Stem Cell · [PMID 39729995](https://pubmed.ncbi.nlm.nih.gov/39729995/) · 
 
 MedComm (2020) · [PMID 42928785](https://pubmed.ncbi.nlm.nih.gov/42928785/) · [DOI](https://doi.org/10.1002/mco2.71091) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13695803/) · Article results and figures
 
+> Catalog note · Table 1 separates the age groups. Seven of 24 patients and four of 20 healthy volunteers were aged 12–17. The other participants were adults.
+
 - Study · NCT05624112 · [Median basal water loss in lesional skin](EVIDENCE.md#bali-china)
+- Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · China
 - Registered studies · [NCT05624112](#reg-nct05624112)
 
@@ -6214,8 +6261,11 @@ Lancet Reg Health Eur · [PMID 36105885](https://pubmed.ncbi.nlm.nih.gov/3610588
 
 Immunity · [PMID 38301653](https://pubmed.ncbi.nlm.nih.gov/38301653/) · [DOI](https://doi.org/10.1016/j.immuni.2024.01.006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10869140/) · Article results and figures
 
+> Catalog note · The discovery cohort contributed ten tonsil samples in Pamplona and Barcelona, Spain. The validation cohort contributed four samples in Newcastle upon Tyne, United Kingdom, and three in Barcelona.
+
 - Study · PMID-38301653 · [Follicular helper T-cell states in tonsil](EVIDENCE.md#tonsil-border)
 - Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adult
 
 <a id="27163951"></a>
@@ -6297,9 +6347,12 @@ Neurology · [PMID 23925762](https://pubmed.ncbi.nlm.nih.gov/23925762/) · [DOI]
 
 J Infect Dis · [PMID 38290045](https://pubmed.ncbi.nlm.nih.gov/38290045/) · [DOI](https://doi.org/10.1093/infdis/jiae034) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11420794/) · Article and tables
 
+> Catalog note · The investigators recruited the surgical cohort at the Royal Victoria Eye and Ear Hospital in Dublin. The nasal samples came from a separate group of volunteers.
+
 - Study · PERTUSSIS-TONSIL · [Resident-phenotype CD4 responses to pertussis antigens](EVIDENCE.md#pertussis-tonsil)
 - Study · PERTUSSIS-NASAL · [Nasal CD4 memory responses to pertussis antigens](EVIDENCE.md#pertussis-nasal)
 - Participant groups · Adults (study description)
+- Reported setting · Ireland
 - PubMed age headings · Adult · Child · Young Adult
 
 <a id="21606305"></a>
@@ -6619,9 +6672,12 @@ Eur J Clin Microbiol Infect Dis · [PMID 21874399](https://pubmed.ncbi.nlm.nih.g
 
 Science · [PMID 31672891](https://pubmed.ncbi.nlm.nih.gov/31672891/) · [DOI](https://doi.org/10.1126/science.aay6485) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590458/) · Article and tables
 
+> Catalog note · The investigators recruited families during a measles outbreak in the Netherlands. This location refers to the outbreak cohort.
+
 - Study · MMR-SERIES · [Overall diversity of recognized antibody targets](EVIDENCE.md#mmr-breadth)
 - Study · NETHERLANDS-MEASLES · [Previously recognized targets no longer detected after recovery](EVIDENCE.md#measles-breadth) · [Total immunoglobulin concentrations across the same interval](EVIDENCE.md#measles-total)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Netherlands
 - PubMed age headings · Adolescent · Child · Child, Preschool
 
 <a id="21577178"></a>
@@ -7077,7 +7133,12 @@ ClinicalTrials.gov · [NCT00329784](https://clinicaltrials.gov/study/NCT00329784
 
 J Clin Invest · [PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/) · [DOI](https://doi.org/10.1172/jci167957) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10178839/) · Article and tables
 
+> Catalog note · Supplemental Table S1 describes all 236 participants in the microbiology substudy. There were 85 aged 12–17, 79 aged 18–29 and 72 aged 30 or older. These counts differ from the numbers providing samples at individual visits.
+
+> Checked against · [Supplemental Table S1, overall column](https://doi.org/10.1172/JCI167957DS1)
+
 - Study · NCT04038047 · [Proportion providing sputum](EVIDENCE.md#promise-samples) · [Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline](EVIDENCE.md#promise-persistence)
+- Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · United States
 - Registered studies · [NCT04038047](#reg-nct04038047)
 
@@ -8725,7 +8786,10 @@ ClinicalTrials.gov · [NCT03464136](https://clinicaltrials.gov/study/NCT03464136
 
 Immunity · [PMID 22560445](https://pubmed.ncbi.nlm.nih.gov/22560445/) · [DOI](https://doi.org/10.1016/j.immuni.2012.03.018) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3716276/) · Article results and figures
 
+> Catalog note · The tissue collection section identifies the skin donors as adults.
+
 - Study · PMID-22560445 · [Identity of resident T cells that divided](EVIDENCE.md#epidermal-division)
+- Participant groups · Adults (study description)
 
 <a id="nct01964989"></a>
 ### Seqirus · NCT01964989

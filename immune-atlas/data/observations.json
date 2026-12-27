@@ -41873,9 +41873,9 @@
     "role": "Clinical target",
     "outcome": "Low disease activity by DAS28-CRP below 3.2",
     "estimate": "80% vs 76% reached the primary activity target.",
-    "uncertainty": "P = 0.65. The abstract supplies no interval for the difference.",
-    "qualification": "The analysis carried forward last observations. Subsequent therapy could change with response, so the comparison concerns two strategies.",
-    "locator": "Abstract, primary objective and 12-month results"
+    "uncertainty": "P = 0.65. Table 2 gives no confidence interval for the difference in proportions.",
+    "qualification": "The primary analysis carried forward the last observation. A post hoc analysis classifying withdrawals as nonresponders gave 78% vs 71% (P = 0.44). Subsequent treatment could change with disease activity.",
+    "locator": "Statistical methods, Figure 1 and Table 2, treatment target"
   },
   {
     "source": "23434570",
@@ -41900,9 +41900,36 @@
     "role": "More stringent response",
     "outcome": "Remission by DAS28-CRP below 2.6",
     "estimate": "74% vs 49% met the lower threshold for remission.",
-    "uncertainty": "Reported P values ranged from 0.0008 to 0.014 across the four remission criteria. No separate interval in the abstract.",
-    "qualification": "Remission was secondary. The two thresholds classify the same people. Results cannot be added or interpreted as replications.",
-    "locator": "Abstract, first of four remission criteria"
+    "uncertainty": "P = 0.0008 for this threshold. Table 2 gives no interval for the difference in proportions.",
+    "qualification": "Remission was secondary. This analysis carried forward the last observation. The two thresholds classify the same people and cannot count as independent replications.",
+    "locator": "Table 2, remission by DAS28-CRP below 2.6"
+  },
+  {
+    "source": "23434570",
+    "study": "NCT00660647",
+    "setting": "Rheumatic disease",
+    "population": "People with early rheumatoid arthritis without previous disease-modifying therapy in the Danish OPERA trial",
+    "design": "Randomized strategy trial with additional treatment permitted according to disease activity",
+    "compartment": "Safety follow-up",
+    "denominator": "89 and 91 participants started the assigned treatments. The report counts serious infections without specifying the number of distinct people affected.",
+    "contrast": "Adalimumab vs placebo on a background of methotrexate and local glucocorticoid treatment",
+    "window": "First year of OPERA. Follow-up varied with withdrawal.",
+    "terms": [
+      "fn.limit-activation",
+      "state.ra",
+      "drug.adalimumab",
+      "pt.anti-tnf-therapy",
+      "pt.methotrexate",
+      "ev.serious-infection-adverse-event"
+    ],
+    "id": "opera-serious",
+    "arm": "PATHOGEN",
+    "role": "Serious events",
+    "outcome": "Serious infections reported during treatment for early rheumatoid arthritis",
+    "estimate": "Three serious infections in each group. The authors list empyema, pneumonia and bronchitis with adalimumab and pneumonia, bronchitis and dental abscess with placebo.",
+    "uncertainty": "Six reported infections. No confidence interval for this comparison. The counts are too small to establish equivalent risks.",
+    "qualification": "The authors separately describe one suspected joint infection and a pneumonia death after withdrawal. The report does not establish whether the death overlaps the listed pneumonia. Neither description is added to the event count.",
+    "locator": "Figure 1 and Results, Adverse events, first three paragraphs"
   },
   {
     "source": "24412895",
@@ -47151,7 +47178,7 @@
     "compartment": "Respiratory illness reports",
     "denominator": "727 children who received active treatment and 731 who received placebo.",
     "contrast": "Mite allergen immunotherapy tablet vs placebo",
-    "window": "From consent through the final follow-up call, about 54–59 weeks",
+    "window": "The table counts events starting from the first dose through seven days after the last dose. Monitoring ran from consent through the final call.",
     "terms": [
       "pt.mite-allergen",
       "state.rhinitis",
@@ -47165,7 +47192,7 @@
     "outcome": "Children with reported nasopharyngitis",
     "estimate": "185/727 (25.4%) vs 164/731 (22.4%). The registry counted 250 vs 206 occurrences.",
     "uncertainty": "Descriptive safety table. No interval for the difference reported.",
-    "qualification": "The registry describes nonsystematic collection of nonserious events. An event category could appear if it reached the 5% reporting threshold in either arm. The two categories can include the same child. A report does not require a laboratory diagnosis.",
+    "qualification": "The registry describes nonsystematic assessment for this term. It lists nonserious events reaching 5% in either arm. A child can appear under both respiratory labels. A report does not require laboratory confirmation.",
     "locator": "Registry, Other adverse events, Infections and infestations. Compare the affected counts with supplementary Table S13 in the trial report."
   },
   {
@@ -47177,7 +47204,7 @@
     "compartment": "Respiratory illness reports",
     "denominator": "727 children who received active treatment and 731 who received placebo.",
     "contrast": "Mite allergen immunotherapy tablet vs placebo",
-    "window": "From consent through the final follow-up call, about 54–59 weeks",
+    "window": "The table counts events starting from the first dose through seven days after the last dose. Monitoring ran from consent through the final call.",
     "terms": [
       "pt.mite-allergen",
       "state.rhinitis",
@@ -47191,7 +47218,7 @@
     "outcome": "Children with reported upper respiratory tract infection",
     "estimate": "22/727 (3.0%) vs 37/731 (5.1%). The registry counted 29 vs 53 occurrences.",
     "uncertainty": "Descriptive safety table. No interval for the difference reported.",
-    "qualification": "The registry describes nonsystematic collection of nonserious events. An event category could appear if it reached the 5% reporting threshold in either arm. The two categories can include the same child. A report does not require a laboratory diagnosis.",
+    "qualification": "The registry describes nonsystematic assessment for this term. It lists nonserious events reaching 5% in either arm. A child can appear under both respiratory labels. A report does not require laboratory confirmation.",
     "locator": "Registry, Other adverse events, Infections and infestations. Compare the affected counts with supplementary Table S13 in the trial report."
   },
   {

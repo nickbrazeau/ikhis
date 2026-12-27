@@ -8548,8 +8548,8 @@
     "id": "joint-targets",
     "family": "F11",
     "name": "Which arthritis comparison is being made?",
-    "question": "Can less inflammation in an early arthritis trial explain different disease rates in national records?",
-    "link": "Separate studies",
+    "question": "Did the arthritis trial show better control of inflammation and fewer serious infections? How does that comparison differ from the national studies?",
+    "link": "Shared trial",
     "observations": [
       "opera-low",
       "opera-remission",
@@ -8558,6 +8558,7 @@
       "opera-ligand",
       "opera-score",
       "opera-boolean",
+      "opera-serious",
       "nhis-index-ntm",
       "nhis-same-date",
       "nhis-arthritis",
@@ -8571,12 +8572,13 @@
       "read.ra-remission",
       "read.joint-image",
       "design.index-date",
-      "ev.ntm-infection-or-disease"
+      "ev.ntm-infection-or-disease",
+      "ev.serious-infection-adverse-event"
     ],
     "host": "In OPERA, a low disease activity target and a stricter remission threshold gave different answers. The 76-person plasma study used a Boolean remission rule. Soluble OX40 ligand fell and then rose again while joint scores stayed low.",
-    "clinical": "Two insurance analyses of mycobacterial diagnoses gave different point estimates. One started untreated observation at arthritis diagnosis. The other used treated comparison patients on matched dates. A third study asked about arthritis itself.",
-    "reading": "A treatment effect on joint inflammation and a disease association during treatment are separate findings. Both the outcome threshold and the point at which follow-up begins matter.",
-    "boundary": "The plasma study, imaging study and original trial overlap. No participant-level link to infection appears in those comparisons. Differences in prescribing, observation start, lung disease and testing can affect the national comparisons.",
+    "clinical": "OPERA reported three serious infections per group. One national study tracked mycobacterial diagnoses from the first TNF inhibitor prescription for users and from arthritis diagnosis for people with no recorded TNF inhibitor use. Another used the same start date for users and matched patients taking conventional drugs. A third compared people with and without arthritis.",
+    "reading": "More people met the stricter remission threshold with added adalimumab. The trial recorded too few serious infections to compare risks precisely. The national studies addressed a narrower infectious outcome under different treatment histories.",
+    "boundary": "The plasma and imaging studies overlap the trial. The report does not link remission to later infection in each participant. Prescribing, baseline lung disease and differences in testing can affect the national comparisons.",
     "related": [
       "synovial-cellularity",
       "toci-arthritis",

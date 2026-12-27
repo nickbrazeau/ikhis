@@ -411,7 +411,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 105)
+        self.assertEqual(len(pairs), 106)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -424,7 +424,7 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("25 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("26 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
@@ -597,11 +597,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1778, 854, 1135))
+                         (286, 1779, 854, 1135))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 833, "PATHOGEN": 830, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 165)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 247)
+                         {"HOST": 833, "PATHOGEN": 831, "CONTEXT": 115})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 164)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 245)
         self.assertEqual(len(self.data["registrations"]), 256)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 326)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -716,13 +716,50 @@ class AtlasTests(unittest.TestCase):
             self.assertEqual(self.obs[key]["arm"], "CONTEXT")
             self.assertNotIn("endpoint", self.obs[key]["context"])
         self.assertEqual(self.obs["cvid-viral"]["context"]["endpoint"], "Detection or carriage")
-        self.assertEqual(self.sources["36976651"]["population_groups"], [])
+        microbiology = self.sources["36976651"]
+        self.assertEqual(microbiology["population_groups"], ["Children and adolescents", "Adults"])
+        self.assertEqual(microbiology["population_basis"], "Study description")
+        self.assertIn("85 aged 12–17", microbiology["catalog_note"])
+        self.assertIn("Table S1", microbiology["checks"][0]["label"])
         reg = build.index(self.data["registrations"])["NCT04038047"]
         self.assertTrue(reg["eligibility"])
         self.assertEqual(self.sources["36976651"]["registrations"], [reg["id"]])
         self.assertEqual(self.sources["37845149"]["registrations"], [reg["id"]])
         self.assertEqual(self.obs["cftr-transport"]["study"], self.obs["promise-persistence"]["study"])
         self.assertEqual(self.entries["airway-hydration"]["link"], "Shared cohort")
+
+    def test_opera_preserves_thresholds_and_serious_event_counts(self):
+        q = self.entries["joint-targets"]
+        self.assertEqual(q["link"], "Shared trial")
+        self.assertEqual(q["focus"]["trace"], "opera-window")
+        self.assertIn("no recorded TNF inhibitor use", q["clinical"])
+        self.assertNotIn("untreated", q["clinical"])
+        row = build.index(self.data["followup"])["opera-window"]
+        self.assertEqual(row["timing"], "Group results only")
+        self.assertEqual(row["measurement"], "opera-remission")
+        self.assertEqual(row["clinical"], "opera-serious")
+        for key in ["opera-low", "opera-remission", "opera-serious"]:
+            self.assertEqual(self.obs[key]["source"], "23434570")
+            self.assertEqual(self.obs[key]["access"], "Article and tables")
+        self.assertIn("78% vs 71%", self.obs["opera-low"]["qualification"])
+        self.assertIn("P = 0.0008", self.obs["opera-remission"]["uncertainty"])
+        safety = self.obs["opera-serious"]
+        self.assertIn("Three serious infections in each group", safety["estimate"])
+        self.assertIn("distinct people", safety["denominator"])
+        self.assertIn("after withdrawal", safety["qualification"])
+        self.assertEqual(safety["context"]["ascertainment"], "Trial adverse event")
+        self.assertIn("170 people attending", self.sources["23434570"]["catalog_note"])
+
+    def test_source_subgroups_keep_their_own_denominators_and_locations(self):
+        tonsils = self.sources["38301653"]
+        self.assertEqual(tonsils["study_setting"], "Multi-country")
+        self.assertIn("Newcastle upon Tyne", tonsils["catalog_note"])
+        self.assertIn("Barcelona", tonsils["catalog_note"])
+        self.assertIn("one center", self.sources["28855902"]["catalog_note"])
+        self.assertIn("seven of 24", self.sources["42928785"]["catalog_note"].lower())
+        graft = self.sources["28620390"]
+        self.assertEqual(graft["population_groups"], ["Adults", "Older adults"])
+        self.assertIn("does not describe the donors", graft["catalog_note"])
 
     def test_context_is_typed_and_missingness_is_explicit(self):
         for name, key, field, value, message in [
@@ -731,7 +768,8 @@ class AtlasTests(unittest.TestCase):
             ("observations", "cvid-diary", "context", {"site": "unknown", "readout": "Organ function"},
              "invalid context"),
             ("studies", "37845149", "registrations", ["NCT99999999"], "unknown registrations"),
-            ("studies", "36976651", "population_basis", "Study description", "age provenance"),
+            ("studies", "36976651", "population_basis", "", "age provenance"),
+            ("studies", "36976651", "population_groups", [], "age provenance"),
             ("studies", "37845149", "includes", ["HYPOTHETICAL"], "unknown includes"),
             ("review", "varicella-global", "source", "37845149", "withheld source"),
         ]:
@@ -973,6 +1011,10 @@ class AtlasTests(unittest.TestCase):
                                     ("matic-nose", "185/727", "250 vs 206")]:
             self.assertIn(people, self.obs[k]["estimate"])
             self.assertIn(episodes, self.obs[k]["estimate"])
+            self.assertIn("seven days after the last dose", self.obs[k]["window"])
+            self.assertIn("for this term", self.obs[k]["qualification"])
+        timeline = build.index(self.data["followup"])["matic-window"]
+        self.assertIn("seven days after the last dose", timeline["sequence"])
         self.assertIn("overlap", self.sources["26240793"]["catalog_note"])
         self.assertIn("32 and 33", self.obs["matic-brazil"]["denominator"])
         self.assertIn("34 active and 31", self.obs["matic-brazil"]["denominator"])

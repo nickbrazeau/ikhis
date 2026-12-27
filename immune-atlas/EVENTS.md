@@ -4264,7 +4264,7 @@ Definitions · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-
 
 Related · [Severity scales and lower-grade events](#clinical-score) · [Infections in safety reports](#safety) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 61
+### Reported finding · 62
 
 - **GEMINI programme** · [Serious infection of any type](EVIDENCE.md#p02-p12) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
@@ -4410,6 +4410,9 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **UK-MYELOMA-IVIG** · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · Defined study endpoint
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Episodes, people and observation time](ATLAS.md#replacement-endpoints) · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
+- **NCT00660647** · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious) · Trial adverse event
+  - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+  - Both arms · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 - **NCT02092467** · [Patients with at least one serious infection event](EVIDENCE.md#oral-surveillance-serious) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing) · [Which definition makes someone a responder?](ATLAS.md#jak-responses)

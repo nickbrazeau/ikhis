@@ -1765,10 +1765,10 @@
   },
   {
     "id": "joint-targets",
-    "host": "opera-boolean",
-    "clinical": "nhis-arthritis",
-    "reading": "Boolean remission was assessed in a selected group of 76 trial participants. The national comparison groups people by an arthritis diagnosis. Prior lung disease, treatment and contact with care can differ across those groups.",
-    "change": "Measured disease activity before illness with comparable treatment histories would help distinguish inflammatory activity from the wider effects of living with arthritis."
+    "host": "opera-remission",
+    "clinical": "opera-serious",
+    "reading": "The same 180 people entered the two treatment strategies. Remission was classified at 12 months, while infections could occur earlier. Three events per group cannot tell us whether the people who achieved remission were less likely to become ill.",
+    "change": "Remission measured before a common follow-up period, with subsequent infections linked to the same people, would help separate timing from treatment assignment."
   },
   {
     "id": "screening-context",

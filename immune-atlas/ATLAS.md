@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1778 observations · 854 source records · 1135 terms
+286 questions across 12 families · 1779 observations · 854 source records · 1135 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 854 source records, 165 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 854 source records, 164 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -9750,30 +9750,34 @@ Related questions · [Different signs of improvement in arthritis](#anakinra-art
 <a id="joint-targets"></a>
 ### Which arthritis comparison is being made?
 
-**Can less inflammation in an early arthritis trial explain different disease rates in national records?**
+**Did the arthritis trial show better control of inflammation and fewer serious infections? How does that comparison differ from the national studies?**
 
 **HOST** — In OPERA, a low disease activity target and a stricter remission threshold gave different answers. The 76-person plasma study used a Boolean remission rule. Soluble OX40 ligand fell and then rose again while joint scores stayed low.
 
 Evidence · [Low disease activity by DAS28-CRP below 3.2](EVIDENCE.md#opera-low) · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission) · [Inflammation around the tendons on hand MRI](EVIDENCE.md#opera-imaging) · [Change in hand synovitis on MRI](EVIDENCE.md#opera-synovitis) · [Soluble OX40 ligand over time](EVIDENCE.md#opera-ligand) · [Clinical disease activity score in the plasma study](EVIDENCE.md#opera-score) · [Boolean remission in the plasma analysis subset](EVIDENCE.md#opera-boolean)
 
-**PATHOGEN** — Two insurance analyses of mycobacterial diagnoses gave different point estimates. One started untreated observation at arthritis diagnosis. The other used treated comparison patients on matched dates. A third study asked about arthritis itself.
+**PATHOGEN** — OPERA reported three serious infections per group. One national study tracked mycobacterial diagnoses from the first TNF inhibitor prescription for users and from arthritis diagnosis for people with no recorded TNF inhibitor use. Another used the same start date for users and matched patients taking conventional drugs. A third compared people with and without arthritis.
 
-Evidence · [First principal diagnosis code for nontuberculous mycobacterial infection](EVIDENCE.md#nhis-index-ntm) · [First recorded nontuberculous mycobacterial infection using the A31 code family](EVIDENCE.md#nhis-same-date) · [Pulmonary nontuberculous mycobacterial disease by repeated diagnoses](EVIDENCE.md#nhis-arthritis) · [Pulmonary disease claims in two arthritis groups against a common reference](EVIDENCE.md#nhis-serology)
+Evidence · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious) · [First principal diagnosis code for nontuberculous mycobacterial infection](EVIDENCE.md#nhis-index-ntm) · [First recorded nontuberculous mycobacterial infection using the A31 code family](EVIDENCE.md#nhis-same-date) · [Pulmonary nontuberculous mycobacterial disease by repeated diagnoses](EVIDENCE.md#nhis-arthritis) · [Pulmonary disease claims in two arthritis groups against a common reference](EVIDENCE.md#nhis-serology)
 
-**Two results in detail** · Different study labels
+**Two results in detail** · [Group results only](FOLLOWUP.md#opera-window)
 
-- **HOST** · [Boolean remission in the plasma analysis subset](EVIDENCE.md#opera-boolean) · [Laustsen 2014](SOURCES.md#25359291) · Article and tables
-- **PATHOGEN** · [Pulmonary nontuberculous mycobacterial disease by repeated diagnoses](EVIDENCE.md#nhis-arthritis) · [Yang 2025](SOURCES.md#41314664) · Article and tables
+- **HOST** · [Remission by DAS28-CRP below 2.6](EVIDENCE.md#opera-remission) · [Hørslev-Petersen 2014](SOURCES.md#23434570) · Article and tables
+- **PATHOGEN** · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious) · [Hørslev-Petersen 2014](SOURCES.md#23434570) · Article and tables
 
-Boolean remission was assessed in a selected group of 76 trial participants. The national comparison groups people by an arthritis diagnosis. Prior lung disease, treatment and contact with care can differ across those groups.
+The same 180 people entered the two treatment strategies. Remission was classified at 12 months, while infections could occur earlier. Three events per group cannot tell us whether the people who achieved remission were less likely to become ill.
 
-**What would change this reading?** Measured disease activity before illness with comparable treatment histories would help distinguish inflammatory activity from the wider effects of living with arthritis.
+**What would change this reading?** Remission measured before a common follow-up period, with subsequent infections linked to the same people, would help separate timing from treatment assignment.
 
-**Separate studies** — A treatment effect on joint inflammation and a disease association during treatment are separate findings. Both the outcome threshold and the point at which follow-up begins matter.
+Shared study labels · NCT00660647
 
-**Limits** — The plasma study, imaging study and original trial overlap. No participant-level link to infection appears in those comparisons. Differences in prescribing, observation start, lung disease and testing can affect the national comparisons.
+Follow-up · [Remission at one year and infections during the year](FOLLOWUP.md#opera-window)
 
-Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Low disease activity by DAS28-CRP](DICTIONARY.md#read.ra-low) · [Remission by an arthritis activity index](DICTIONARY.md#read.ra-remission) · [Joint inflammation on imaging](DICTIONARY.md#read.joint-image) · [Start of observation](DICTIONARY.md#design.index-date) · [Non-tuberculous mycobacterial infection or disease](DICTIONARY.md#ev.ntm-infection-or-disease)
+**Shared trial** — More people met the stricter remission threshold with added adalimumab. The trial recorded too few serious infections to compare risks precisely. The national studies addressed a narrower infectious outcome under different treatment histories.
+
+**Limits** — The plasma and imaging studies overlap the trial. The report does not link remission to later infection in each participant. Prescribing, baseline lung disease and differences in testing can affect the national comparisons.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Low disease activity by DAS28-CRP](DICTIONARY.md#read.ra-low) · [Remission by an arthritis activity index](DICTIONARY.md#read.ra-remission) · [Joint inflammation on imaging](DICTIONARY.md#read.joint-image) · [Start of observation](DICTIONARY.md#design.index-date) · [Non-tuberculous mycobacterial infection or disease](DICTIONARY.md#ev.ntm-infection-or-disease) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
 
 Related questions · [Fewer cells in a joint lining](#synovial-cellularity) · [Measuring a change during IL-6 receptor blockade](#toci-arthritis) · [Inflammation before clinical arthritis](#synovial-regulation) · [Which records count as mycobacterial disease?](#mycobacterial-records)
 
