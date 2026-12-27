@@ -5086,9 +5086,9 @@
     "population": "Patients with severe combined immunodeficiency undergoing stem cell transplantation",
     "design": "Longitudinal receptor repertoire study",
     "compartment": "Blood T cells",
-    "denominator": "Four recipients, one with detailed clonotype analysis",
+    "denominator": "Four infants with severe combined immunodeficiency. Two donor–recipient pairs had detailed CD4 sequence comparisons. One pair had serial comparisons through month 9.",
     "contrast": "Before and after transplantation",
-    "window": "Early follow-up including one month after transplantation",
+    "window": "The first month after transplantation, with serial repertoire assessments through nine months",
     "terms": [
       "state.scid",
       "state.hct",
@@ -5100,10 +5100,10 @@
     "arm": "HOST",
     "role": "Repertoire diversity",
     "outcome": "Early changes in T-cell receptor diversity",
-    "estimate": "All four showed a transient expansion of diversity at one month. In one person, shared sequences became less frequent over follow-up.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Early expansion may include mature donor cells. The detailed clonal observation is from one person.",
-    "locator": "Abstract, serial and clonal analyses"
+    "estimate": "CD8 repertoire complexity increased at one month in all four. The CD4 score approached normal in three and recovered more slowly in one. In one pair, 8/56, 3/78 and 1/53 sampled recipient clones matched the donor at months 1, 4 and 9. No match was seen at month 1 in the other pair.",
+    "uncertainty": "These are counts of clones from a selected receptor family. They do not give an interval for the frequency of this pattern across children.",
+    "qualification": "The study tracked sampled sequences. Early expansion can include mature donor cells. A shared sequence does not establish antigen specificity.",
+    "locator": "Results on complexity and sequence sharing, Figures 3 and 5"
   },
   {
     "source": "16822903",
@@ -5112,7 +5112,7 @@
     "population": "Long-term survivors of allogeneic transplantation for severe combined immunodeficiency",
     "design": "Retrospective study of early and late immune assessments",
     "compartment": "Blood T cells",
-    "denominator": "19 recipients followed into a late assessment",
+    "denominator": "35 transplant recipients in Leiden, 21 alive at five years, 19 studied. Eight had poor and 11 good late T-cell recovery.",
     "contrast": "Early measurements grouped by long-term T-cell recovery",
     "window": "Years 1–4 compared with years 5–32 after transplantation",
     "terms": [
@@ -5126,10 +5126,10 @@
     "arm": "HOST",
     "role": "Reconstitution",
     "outcome": "Early thymic output in relation to long-term reconstitution",
-    "estimate": "8 had impaired and 11 had good late recovery. The impaired group already had poorer early recovery. The authors identified early excision-circle counts as informative.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "This long-term sample selects survivors. It does not validate a prospective threshold for prediction.",
-    "locator": "Abstract, follow-up groups and TRECs"
+    "estimate": "Median early naive CD4 counts were 86 vs 630/µL in the poor vs good late recovery groups. Median CD4 T-cell receptor excision circle content was 0.007 vs 0.11 per cell.",
+    "uncertainty": "P = .002 for naive CD4 counts and .005 for excision circle content. Multiple early markers were compared.",
+    "qualification": "The comparison conditions on survival and later testing. Age at transplantation also differed. Excision circles reflect proliferation as well as thymic output, and this study does not validate a predictive threshold.",
+    "locator": "Cohort of patients with SCID and Table 2, early lymphocyte counts and excision circles by later recovery"
   },
   {
     "source": "34787567",
@@ -5436,7 +5436,7 @@
     "population": "Serum from people with defined complement deficiencies tested with human macrophages",
     "design": "Functional comparison using patient-derived serum",
     "compartment": "Serum and a human cell system",
-    "denominator": "Donor counts unavailable in the abstract",
+    "denominator": "Normal sera came from two healthy people. Figure 1 reports three experiments and identifies individual serum samples for each deficiency. A separate ten-person pool was used for deposition.",
     "contrast": "Complement-deficient serum and reference comparisons",
     "window": "At the ex vivo assessment",
     "terms": [
@@ -5452,10 +5452,10 @@
     "arm": "HOST",
     "role": "Particle uptake",
     "outcome": "Phagocytosis of apoptotic material and contribution of classical pathway proteins",
-    "estimate": "Serum deficient in C1q, C4, C2 or C3 supported less uptake. The authors did not find a unique effect of C1q relative to the other classical components.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "This comparison uses serum and a cell model. It cannot localize clinical manifestations to one pathway or account for all functions of C1q.",
-    "locator": "Abstract, phagocytosis comparisons"
+    "estimate": "Relative to the healthy reference of 1, uptake was lower with C1q-, C4-, C2- or C3-deficient serum. The other serum comparisons in the figure did not show the same reduction.",
+    "uncertainty": "The figure shows means and SD across three experiments. This does not establish between-patient variability.",
+    "qualification": "The analytic units are experiments and serum samples. Neither the ranking of clinical manifestations nor a unique clinical role for C1q can be inferred from this comparison.",
+    "locator": "Serum sources, Table 1 and Figure 1, phagocytosis index"
   },
   {
     "source": "26119135",
@@ -10615,7 +10615,7 @@
     "population": "Trial participants exposed to bimekizumab in BE VIVID, BE READY and BE SURE plus the BE BRIGHT extension",
     "design": "Pooled phase 3 safety follow-up",
     "compartment": "Clinical adverse events",
-    "denominator": "1,495 exposed participants over 3,876.4 patient-years",
+    "denominator": "1,495 participants contributed 3,876.4 patient-years of exposure. The incidence calculation counts people with the event.",
     "contrast": "Exposure-adjusted incidence without a concurrent untreated reference",
     "window": "Up to three years",
     "terms": [
@@ -10631,10 +10631,10 @@
     "arm": "PATHOGEN",
     "role": "Treatment-emergent infection",
     "outcome": "Exposure-adjusted oral candidiasis reports",
-    "estimate": "10.1 per 100 patient-years. The authors classified 99.3% of events as mild or moderate and none as serious.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "A rate using exposure time differs from the proportion affected in a fixed trial. Continuation into an extension can select participants whose treatment was tolerable.",
-    "locator": "Abstract, pooled safety outcomes"
+    "estimate": "10.1 people with oral candidiasis per 100 patient-years. Of oral candidiasis episodes, 99.3% were mild or moderate, five were severe and none was classified as serious.",
+    "uncertainty": "95% CI 9.1–11.3 per 100 patient-years.",
+    "qualification": "The rate counts affected people relative to exposure time. Severity describes episodes. A serious esophageal event is outside the oral category. Extension follow-up selects people who continue treatment.",
+    "locator": "Statistical analysis, Table 2, overall three-year column, and Results on oral candidiasis"
   },
   {
     "source": "37950894",
@@ -10643,7 +10643,7 @@
     "population": "Trial participants exposed to bimekizumab in BE VIVID, BE READY and BE SURE plus the BE BRIGHT extension",
     "design": "Pooled phase 3 safety follow-up",
     "compartment": "Clinical adverse events",
-    "denominator": "1,495 exposed participants over 3,876.4 patient-years",
+    "denominator": "1,495 participants contributed 3,876.4 patient-years of exposure.",
     "contrast": "Exposure-adjusted incidence without a concurrent untreated reference",
     "window": "Up to three years",
     "terms": [
@@ -10655,10 +10655,10 @@
     "arm": "PATHOGEN",
     "role": "Serious infection",
     "outcome": "Reported exposure-adjusted serious infection incidence across sites",
-    "estimate": "1.2 per 100 patient-years.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "estimate": "1.2 people with a serious infection per 100 patient-years.",
+    "uncertainty": "95% CI 0.9–1.6 per 100 patient-years.",
     "qualification": "This is a broad safety classification. The pooled analysis gives no concurrent treatment comparison for this rate.",
-    "locator": "Abstract, events of special interest"
+    "locator": "Statistical analysis and Table 2, serious infections, overall three-year column"
   },
   {
     "source": "34950923",
@@ -11420,9 +11420,9 @@
     "population": "Healthy male volunteers with experimental sterile skin inflammation",
     "design": "Human intervention study",
     "compartment": "Skin blister fluid",
-    "denominator": "Number of volunteers unavailable in abstract",
+    "denominator": "26 healthy male volunteers had baseline responses characterized. Five had a repeat assessment without aspirin. The number contributing to each panel can differ.",
     "contrast": "Aspirin exposure compared with the study control condition",
-    "window": "During the acute local response",
+    "window": "Acute local responses at 24 and 72 hours, compared before and during aspirin exposure",
     "terms": [
       "pt.aspirin",
       "site.skin",
@@ -11435,10 +11435,10 @@
     "arm": "HOST",
     "role": "Inflammatory response",
     "outcome": "Local leukocyte accumulation and fluid volume",
-    "estimate": "The investigators reported less accumulation of polymorphonuclear cells and macrophages without a detectable change in fluid volume.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Reduced accumulation can reflect altered recruitment or faster clearance. Only the human response is described. Recruitment overlap with related skin studies is possible.",
-    "locator": "Abstract, human skin observations"
+    "estimate": "The authors describe about 65% less accumulation of polymorphonuclear cells and macrophages during aspirin exposure. They detected no corresponding change in fluid volume.",
+    "uncertainty": "Figures 1 and 2 show means and standard errors. The approximate percentage is the authors’ summary across cell measurements.",
+    "qualification": "Repeated measurements in a person are related. Reduced accumulation can reflect altered recruitment or faster clearance. Overlap with related skin studies is possible.",
+    "locator": "Human results on cell accumulation and edema, Figures 1A–C, 1G and 2J"
   },
   {
     "source": "32251403",
@@ -12950,7 +12950,7 @@
     "population": "Children born into the WASH Benefits Bangladesh cluster trial, four selected arms in the biomarker study",
     "design": "Biomarker substudy of a cluster-randomized trial",
     "compartment": "Stool and gut function indicators",
-    "denominator": "1,512 children assessed across four groups. Exact arm and visit counts are not given in the abstract.",
+    "denominator": "At three months 207 nutrition, 207 combined and 200 control children contributed neopterin results. At 14 months the corresponding counts were 358, 365 and 331.",
     "contrast": "Child nutrition support, with or without water, sanitation and hygiene support, versus control",
     "window": "Median ages 3 and 14 months",
     "terms": [
@@ -12965,10 +12965,10 @@
     "arm": "HOST",
     "role": "Mucosal response",
     "outcome": "Fecal neopterin concentration on a logarithmic scale",
-    "estimate": "At three months the differences versus control were −0.21 log nmol/L for nutrition and −0.20 for the combined program. The report describes similar reductions at 14 months.",
-    "uncertainty": "95% CIs −0.37 to −0.05 and −0.34 to −0.06 at three months.",
+    "estimate": "Mean differences from control at three months were −0.21 and −0.20 log nmol/L with nutrition and the combined program. At 14 months they were −0.19 and −0.18.",
+    "uncertainty": "95% CIs at three months −0.37 to −0.05 and −0.34 to −0.06. At 14 months −0.38 to −0.01 and −0.34 to −0.02.",
     "qualification": "This marker was one of several measured in a subset. Household assignment does not isolate a direct immune effect of a nutrient.",
-    "locator": "Abstract, results"
+    "locator": "Tables 2 and 3, log stool neopterin, nutrition and combined groups vs control"
   },
   {
     "source": "30963177",
@@ -12977,7 +12977,7 @@
     "population": "Children born into the WASH Benefits Bangladesh cluster trial, four selected arms in the biomarker study",
     "design": "Biomarker substudy of a cluster-randomized trial",
     "compartment": "Stool and gut function indicators",
-    "denominator": "1,512 children assessed across four groups. Exact arm and visit counts are not given in the abstract.",
+    "denominator": "Myeloperoxidase was measured in 392 children in the water, sanitation and hygiene group, 360 in nutrition and 338 controls. The lactulose comparison used 377 and 330 children.",
     "contrast": "Water, sanitation and hygiene package or nutrition alone versus control",
     "window": "Median age 28 months",
     "terms": [
@@ -12992,10 +12992,10 @@
     "arm": "HOST",
     "role": "Mucosal response",
     "outcome": "Fecal myeloperoxidase and urinary lactulose measurements",
-    "estimate": "Myeloperoxidase was higher in the hygiene package and nutrition groups by 0.23–0.27 log ng/mL. Lactulose was higher with the hygiene package by 0.30 log mmol/L.",
-    "uncertainty": "Lactulose difference 95% CI 0.07 to 0.53.",
+    "estimate": "Compared with control, mean myeloperoxidase was 0.23 log ng/mL higher with the hygiene package and 0.27 higher with nutrition. Lactulose was 0.30 log mmol/L higher with the hygiene package.",
+    "uncertainty": "Myeloperoxidase differences had 95% CIs 0.06–0.39 and 0.07–0.47. The lactulose difference had a 95% CI of 0.07–0.53.",
     "qualification": "The hygiene package here includes water and sanitation. The earlier comparison concerned a different marker. A higher lactulose value alone does not determine the paired sugar ratio.",
-    "locator": "Abstract, results"
+    "locator": "Table 4, log myeloperoxidase and log lactulose at 28 months"
   },
   {
     "source": "29396217",
@@ -14060,7 +14060,7 @@
     "population": "Adults with systemic lupus and joint involvement in LILAC, part A",
     "design": "Phase 2 randomized study",
     "compartment": "Clinical joint examination",
-    "denominator": "132 randomized in part A. The primary analysis included 102 in the main comparison meeting the joint-count criteria.",
+    "denominator": "132 randomized. The revised joint analysis included 56 on the main litifilimab schedule and 46 on placebo with qualifying baseline joint counts and a later assessment.",
     "contrast": "Principal litifilimab group versus placebo",
     "window": "Baseline through week 24",
     "terms": [
@@ -14073,10 +14073,10 @@
     "arm": "HOST",
     "role": "Disease activity",
     "outcome": "Change in active joint count",
-    "estimate": "Mean adjusted change −15.0 versus −11.6 joints. Difference −3.4.",
-    "uncertainty": "95% CI −6.7 to −0.2.",
+    "estimate": "Adjusted changes averaged −15.0 vs −11.6 active joints. The adjusted difference was −3.4 joints.",
+    "uncertainty": "Standard errors 1.2 and 1.3. The 95% CI for the difference was −6.7 to −0.2, P = .04.",
     "qualification": "Most secondary endpoints did not corroborate the primary result. Eligibility for this comparison differs from eligibility for the biomarker analysis.",
-    "locator": "Abstract, results"
+    "locator": "Part A, primary analysis population and Table 2, revised primary endpoint"
   },
   {
     "source": "36069871",
@@ -14085,8 +14085,8 @@
     "population": "Adults with systemic lupus and joint involvement in LILAC, part A",
     "design": "Phase 2 randomized study",
     "compartment": "Adverse-event reports",
-    "denominator": "132 randomized in part A. The abstract does not allocate these cases to the individual active schedules.",
-    "contrast": "Reported cases with active treatment",
+    "denominator": "All 132 randomized participants, 76 across three active schedules and 56 receiving placebo",
+    "contrast": "Pooled litifilimab groups vs placebo",
     "window": "Trial safety follow-up",
     "terms": [
       "drug.litifilimab",
@@ -14100,10 +14100,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical safety reports",
     "outcome": "Selected herpes-related adverse events",
-    "estimate": "Two cases of herpes zoster and one case of herpes keratitis were described with litifilimab.",
-    "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The abstract gives no matched event count for placebo in this description. A case listing cannot estimate a relative frequency.",
-    "locator": "Abstract, selected adverse events"
+    "estimate": "Herpes zoster occurred in 2/76 vs 2/56. Herpes keratitis occurred in 1/76 vs 0/56.",
+    "uncertainty": "The numbers are small and Table 3 provides no confidence intervals for the differences.",
+    "qualification": "The safety comparison pools three active schedules. The joint analysis used one active schedule and required qualifying joint counts. These results cannot relate infection to response in individuals.",
+    "locator": "Part A safety results and Table 3, pooled litifilimab column, herpes zoster and herpes keratitis rows"
   },
   {
     "source": "NCT02847598",
@@ -17779,12 +17779,12 @@
     "source": "15090457",
     "study": "IL2-EXPANSION",
     "setting": "Immunomodulatory therapy",
-    "population": "People with HIV receiving antiretroviral therapy",
+    "population": "People living with HIV in a cross-sectional study and a separate randomized treatment study",
     "design": "Human treatment comparison with proliferation and phenotype measurements",
     "compartment": "Peripheral blood",
-    "denominator": "Group sizes are unavailable in the abstract",
-    "contrast": "Additional interleukin-2 versus antiretrovirals alone",
-    "window": "During treatment, with paired observations also reported",
+    "denominator": "Cross-sectional analysis of 42 receiving interleukin-2 and 40 controls. In the separate randomized study 53 had stored samples. Table 2 includes 29 and 23 after one control exclusion.",
+    "contrast": "Interleukin-2 plus antiretroviral therapy vs controls without interleukin-2",
+    "window": "One cross-sectional assessment and a separate comparison from baseline to the visit labeled month 12",
     "terms": [
       "drug.il2",
       "state.hiv",
@@ -17798,10 +17798,10 @@
     "arm": "HOST",
     "role": "Expansion and proliferation",
     "outcome": "Proliferation of CD4 cells during an increase in circulating counts",
-    "estimate": "People receiving additional interleukin-2 showed lower measured CD4 proliferation. Counts rose for naive and recall memory phenotypes, with no corresponding increase reported for the effector memory phenotype.",
-    "uncertainty": "No interval for this comparison in the abstract.",
-    "qualification": "A count reflects the combined effects of cell division, survival and movement. A lower proliferation measurement cannot determine how much each process contributed.",
-    "locator": "Abstract, proliferation and population results"
+    "estimate": "Median percentages of CD4 cells incorporating the label were 0.141% vs 0.209%. In the longitudinal study median CD4 counts rose from 416 to 713/µL in the interleukin-2 group and changed from 378 to 349/µL in controls. The proportion expressing Ki-67 fell in the treated group.",
+    "uncertainty": "At month 12 the CD4 count comparison gave P = .002. Within the interleukin-2 group the decline in Ki-67 had P < .001.",
+    "qualification": "Five of the 40 cross-sectional controls had never received antiretroviral therapy. The two analyses used different proliferation measurements. Neither alone separates cell division from survival and redistribution.",
+    "locator": "Cohorts 1 and 2, Tables 1–2 and Figures 1–4, CD4 proliferation and phenotype"
   },
   {
     "source": "15937547",
@@ -19727,8 +19727,8 @@
     "population": "Adults with severe chronic primary neutropenia",
     "design": "Multicenter observational cohort with mixed treatment histories",
     "compartment": "Clinical follow-up",
-    "denominator": "108 adults. Fifty received G-CSF at some point.",
-    "contrast": "Cohort total across treatment histories",
+    "denominator": "108 adults included after review of 231 charts. Twenty-four contributed to the analysis of planned G-CSF.",
+    "contrast": "Whole cohort and a before-and-after comparison in 24 people selected for planned G-CSF treatment",
     "window": "Median follow-up 8.3 years",
     "terms": [
       "is.severe-chronic-neutropenia",
@@ -19743,10 +19743,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical episodes",
     "outcome": "Severe bacterial illness by event and by person",
-    "estimate": "44 severe bacterial infections occurred in 27 people. The study reported no deaths.",
-    "uncertainty": "No interval for the event rate in the abstract.",
-    "qualification": "Episodes and people give different numerators. Outcomes were not separated by treatment status, and the case definition differs from congenital neutropenia.",
-    "locator": "Abstract, infection and mortality outcomes",
+    "estimate": "27/108 had 44 severe bacterial infections, or 3.85 episodes per 100 patient-years. Fifteen people had one episode, seven had two and five had three. No deaths were reported.",
+    "uncertainty": "In the planned-treatment subgroup, nine episodes preceded treatment and seven followed it. Adjusted rates were 7.5 (95% CI 4–14) and 3.9 (1.8–8) per 100 patient-years, P = .2.",
+    "qualification": "The subgroup comparison is before and after treatment in selected patients. Severity and observation time could change. It cannot establish a treatment effect. Primary and congenital neutropenia have different case definitions.",
+    "locator": "French registry, Results on bacterial infections and planned G-CSF, Table 3",
     "prior": "P01-P10"
   },
   {
@@ -25817,7 +25817,7 @@
     "population": "Recipients randomized to marrow or mobilized blood stem cells in an earlier transplant study",
     "design": "Randomized comparison of donor graft sources",
     "compartment": "Peripheral blood",
-    "denominator": "115 randomized participants. Per-assay and per-group numbers are not given in the abstract.",
+    "denominator": "60 marrow and 55 blood graft recipients evaluated. Sample counts in that order were 43 and 45 at day 30, 40 and 40 at day 80, 29 and 26 at day 180 and 25 and 30 at day 365.",
     "contrast": "Marrow versus mobilized blood stem cells",
     "window": "Days 30–365 after transplantation",
     "terms": [
@@ -25832,10 +25832,10 @@
     "arm": "HOST",
     "role": "Cell recovery",
     "outcome": "Lymphocyte counts across the first year",
-    "estimate": "In blood graft recipients, CD4 counts were approximately fourfold higher in the CD45RA-high subset and twofold higher in the low or negative subset.",
-    "uncertainty": "P < 0.05 in the abstract. No intervals provided.",
+    "estimate": "Total, naive and memory or effector CD4 counts were higher among blood graft recipients at three or more of the four visits. The report summarizes the naive contrast as roughly fourfold and the memory or effector contrast as roughly twofold.",
+    "uncertainty": "Figure 1 shows medians and interquartile ranges. The indicated visit comparisons have P < .05.",
     "qualification": "The comparison is among sampled participants over time. It does not establish that a higher count translates into more activity per cell.",
-    "locator": "Abstract, serial lymphocyte subset counts"
+    "locator": "Patients and Methods, Table 1, lymphocyte subset results and Figure 1"
   },
   {
     "source": "11369627",
@@ -25844,9 +25844,9 @@
     "population": "Recipients randomized to marrow or mobilized blood stem cells in an earlier transplant study",
     "design": "Randomized comparison of donor graft sources",
     "compartment": "Blood and serum",
-    "denominator": "115 randomized participants. Per-assay and per-group numbers are not given in the abstract.",
+    "denominator": "41 marrow and 41 blood graft recipients with the day 30 mitogen assay. Serum IgG measurements were available for 44 and 44 at day 80 and 31 and 39 at day 365.",
     "contrast": "Marrow versus mobilized blood stem cells",
-    "window": "During post-transplant follow-up",
+    "window": "Proliferation on days 30, 80, 180 and 365. IgG on days 80 and 365.",
     "terms": [
       "state.hct",
       "pt.graft-source",
@@ -25858,10 +25858,10 @@
     "arm": "HOST",
     "role": "Cell function",
     "outcome": "T-cell proliferation and serum IgG after donor transplantation",
-    "estimate": "The investigators described similar T-cell proliferative responses and similar median serum IgG in the two groups.",
-    "uncertainty": "The abstract does not give group estimates, confidence intervals or an equivalence margin.",
-    "qualification": "The functional comparison used specific responses. Similar results there cannot establish equivalent immunity.",
-    "locator": "Abstract, proliferation and serum comparisons"
+    "estimate": "At day 30, median proliferation corrected for T-cell fraction was 1.5 times higher with blood grafts. The test found no clear difference at the three later visits. Median serum IgG was 5.70 vs 5.45 g/L at day 80 and 6.32 vs 5.65 g/L at day 365, marrow first.",
+    "uncertainty": "P = .04 for day 30 proliferation and .99 and .56 for the two IgG comparisons.",
+    "qualification": "The IgG analysis excluded myeloma and recent immunoglobulin treatment. The laboratory subsets and sampling dates differed. Lack of a clear difference at later visits does not establish equivalence.",
+    "locator": "Results on lymphoproliferation, Figure 2 and serum IgG results"
   },
   {
     "source": "11369627",
@@ -25870,9 +25870,9 @@
     "population": "Recipients randomized to marrow or mobilized blood stem cells in an earlier transplant study",
     "design": "Randomized comparison of donor graft sources",
     "compartment": "Clinical follow-up",
-    "denominator": "115 randomized participants. Per-assay and per-group numbers are not given in the abstract.",
+    "denominator": "60 marrow and 55 blood graft recipients contributed 14,131 and 15,537 days at risk.",
     "contrast": "Marrow versus mobilized blood stem cells",
-    "window": "After engraftment",
+    "window": "Day 30 through day 365, death or relapse, whichever came first",
     "terms": [
       "state.hct",
       "pt.graft-source",
@@ -25884,10 +25884,10 @@
     "arm": "PATHOGEN",
     "role": "Infection rates",
     "outcome": "Definite infections and those requiring inpatient treatment",
-    "estimate": "The rate of definite infections was 1.7 times as high after marrow. The rate of definite infections requiring inpatient treatment was 2.4 times as high.",
-    "uncertainty": "P = 0.001 and P = 0.002. Absolute event counts and person-time are unavailable in the abstract.",
-    "qualification": "The clock started after engraftment. Comparing these ratios directly with time from transplantation in a later trial would mix different periods at risk.",
-    "locator": "Abstract, rates after engraftment"
+    "estimate": "Definite infection rates were 0.68 vs 0.40 per 100 patient-days (ratio 1.70). Hospital-treated definite infections occurred at 0.30 vs 0.13 per 100 patient-days (ratio 2.36).",
+    "uncertainty": "Unadjusted 95% CIs were 1.24–2.34 and 1.39–4.02. With baseline adjustment the ratios were 1.79 (1.29–2.47) and 2.46 (1.44–4.21).",
+    "qualification": "The authors describe a tendency toward lower infection rates with higher CD4 counts within the marrow group, without coefficients. Counts at days 80, 180 and 365 came after surveillance began. The count could reflect earlier illness.",
+    "locator": "Table 4 and its exposure footnotes, infection definitions and Discussion on rank correlations within graft groups"
   },
   {
     "source": "25060167",
@@ -28386,7 +28386,7 @@
     "population": "Japanese registry of suspected VEXAS including 30 confirmed cases among 55 enrolled",
     "design": "Prospective registry",
     "compartment": "Blood and symptom assessment",
-    "denominator": "30 confirmed cases. The abstract gives no paired laboratory denominator.",
+    "denominator": "30 patients with confirmed VEXAS among 55 registered. Table 1 has missing follow-up values. Nine were observed to six months.",
     "contrast": "At enrollment vs the three-month visit",
     "window": "Three months",
     "terms": [
@@ -28398,10 +28398,10 @@
     "arm": "CONTEXT",
     "role": "Clinical course",
     "outcome": "Change in inflammatory activity at a registry visit",
-    "estimate": "Both CRP and the study symptom score decreased. Only two patients met the complete remission criterion.",
-    "uncertainty": "The abstract describes statistically significant decreases without effect sizes or intervals.",
-    "qualification": "Registry entry did not assign a uniform intervention. Clinical improvement, marker movement and meeting a remission definition are separate endpoints.",
-    "locator": "Abstract, Methods and Results, three-month review"
+    "estimate": "At three months the median symptom score fell from 3 to 1 and the reported median CRP from 32.5 to 4.2. Two people met the complete remission criterion.",
+    "uncertainty": "The symptom score ranged from 0 to 8 at entry and 0 to 5 at three months. Visit summaries do not give an interval for the paired change.",
+    "qualification": "Remission also required the absence of attributable symptoms and a steroid criterion. Some recorded follow-up values came from an earlier visit before death.",
+    "locator": "Disease activity and remission results, Table 1, median row and assessment footnotes"
   },
   {
     "source": "39340799",
@@ -28410,9 +28410,9 @@
     "population": "Japanese registry of suspected VEXAS including 30 confirmed cases among 55 enrolled",
     "design": "Prospective registry",
     "compartment": "Registry follow-up",
-    "denominator": "28 adverse events reported in a series with 30 confirmed cases. The number of people with infection is unavailable in the abstract.",
+    "denominator": "30 confirmed cases. The report lists 28 adverse events, with multiple events in some people.",
     "contrast": "Composition of events recorded in the registry",
-    "window": "Six months of observation",
+    "window": "Six months in the abstract. The Results refer to observation up to one year. Table 2 lists elapsed days by event.",
     "terms": [
       "state.vexas",
       "event.safety-record",
@@ -28422,10 +28422,10 @@
     "arm": "PATHOGEN",
     "role": "Clinical safety",
     "outcome": "Infections among reported adverse events",
-    "estimate": "The authors counted 13 infections among 28 adverse events.",
-    "uncertainty": "An interval for the number of people affected cannot be recovered.",
-    "qualification": "An event count cannot be divided by 30 to obtain a patient proportion. The three-month response and six-month event counts do not give individual ordering.",
-    "locator": "Abstract, Results, six-month safety report"
+    "estimate": "The abstract counts 13 infections. The article describes seven infectious episodes with proven pathogens. The clinical text also describes inflammatory presentations attributed to disease activity.",
+    "uncertainty": "The two counts differ in specificity and possibly observation period. Neither yields a patient proportion or a common annualized rate.",
+    "qualification": "Table 2 includes observations beyond six months. A diagnosis of inflammation alone does not establish infection. The event counts cannot be assigned to the people who met the three-month response criterion.",
+    "locator": "Abstract, Methods on event grading, Results on adverse events and Table 2"
   },
   {
     "source": "16672701",
@@ -30509,7 +30509,7 @@
     "population": "Adult solid organ recipients in a trial of two influenza vaccine formulations.",
     "design": "Double-blind randomized study",
     "compartment": "Serum",
-    "denominator": "172 vaccinated, 161 analyzed, with 84 in the high-dose group and 77 in the standard group",
+    "denominator": "87 high-dose and 85 standard-dose recipients vaccinated. After excluding ten without later serum and one with earlier illness, 84 and 77 remained.",
     "contrast": "High-dose versus standard vaccine",
     "window": "Four weeks after vaccination",
     "terms": [
@@ -30523,10 +30523,10 @@
     "arm": "HOST",
     "role": "Antibody response",
     "outcome": "Seroconversion to at least one influenza vaccine antigen",
-    "estimate": "78.6% versus 55.8% had seroconversion to one or more of the three antigens.",
-    "uncertainty": "P < 0.001 as reported. The abstract gives no confidence interval for the difference.",
-    "qualification": "The study compares two formulations. An antibody response to any one antigen cannot substitute for clinical follow-up.",
-    "locator": "Abstract, Methods and Results, serum analysis"
+    "estimate": "78.6% vs 55.8% seroconverted to one or more of the three vaccine antigens.",
+    "uncertainty": "Odds ratio 2.90 (95% CI 1.46–5.77), P = .002 in Results. The abstract gives P < .001.",
+    "qualification": "Excluding people without samples and a recipient who developed influenza before sampling can change the comparison. A serologic response cannot substitute for observation of clinical illness.",
+    "locator": "Results on seroconversion to at least one antigen, Figures 1–2 and Table 2 for individual antigens"
   },
   {
     "source": "28362949",
@@ -30857,7 +30857,7 @@
     "population": "Adolescents and adults with moderate or severe chronic graft-versus-host disease refractory to or dependent on steroids",
     "design": "Open-label randomized trial comparing systemic treatment with ten available control options",
     "compartment": "Whole person",
-    "denominator": "329 randomized recipients, 165 assigned ruxolitinib and 164 control",
+    "denominator": "329 randomized recipients at 149 centers in 28 countries, 165 assigned ruxolitinib and 164 control",
     "contrast": "Oral ruxolitinib versus investigator-selected therapy",
     "window": "At week 24 (cycle 7, day 1)",
     "terms": [
@@ -30871,10 +30871,10 @@
     "arm": "HOST",
     "role": "Symptoms",
     "outcome": "Patient-reported symptom response at week 24",
-    "estimate": "24.2% versus 11.0% met the modified Lee scale improvement criterion.",
-    "uncertainty": "Odds ratio 2.62. P = 0.001. The abstract gives no interval.",
-    "qualification": "Patients rated symptom burden. The denominators cover the full randomized groups and do not identify people whose organ score also improved.",
-    "locator": "Abstract, modified Lee symptom response"
+    "estimate": "24.2% vs 11.0% reported an improvement of at least seven points on the modified Lee symptom scale.",
+    "uncertainty": "Odds ratio 2.62 (95% CI 1.42–4.82), P = .001 at the primary analysis.",
+    "qualification": "The earlier interim analysis included fewer participants. This patient-reported measure and the organ assessment need not identify the same responders.",
+    "locator": "REACH3, endpoints and Figure 2C with the note on interim and primary analyses"
   },
   {
     "source": "35363318",
@@ -33827,7 +33827,7 @@
     "population": "People with metastatic melanoma scheduled for lymph node removal",
     "design": "Clinical cell tracking study",
     "compartment": "Regional lymph nodes",
-    "denominator": "25 participants. The localization percentage uses surviving cells as its denominator.",
+    "denominator": "25 people in the study. Nodal tissue came from eight and nine participants in the two groups. Quantification required sections with migrated cells.",
     "contrast": "Cell location among surviving cells versus the broader population tracked",
     "window": "Regional lymph node assessment after treatment",
     "terms": [
@@ -33841,10 +33841,10 @@
     "arm": "HOST",
     "role": "Tissue localization",
     "outcome": "Localization of surviving labeled dendritic cells in lymph node T-cell regions",
-    "estimate": "The study reported 87% of surviving dendritic cells in T-cell regions. Many tracked cells did not remain viable.",
-    "uncertainty": "Reported as 87 ± 10%. The abstract does not identify the dispersion convention.",
-    "qualification": "The fraction of surviving cells is different from the fraction of all administered cells reaching a lymph node. Cell position alone does not show which lymphocytes recognized antigen.",
-    "locator": "Abstract, patient series and localization results."
+    "estimate": "In the relevant sections 35% of label-positive cells were CD83-positive dendritic cells. Of that fraction 87% were in T-cell regions.",
+    "uncertainty": "The reported percentages were 35 ± 26% and 87 ± 10%. The accompanying text does not identify the dispersion convention.",
+    "qualification": "Some label was in macrophages. The second fraction concerns identified dendritic cells in the sampled nodes. It is not the proportion of all administered cells reaching a node.",
+    "locator": "Results on migration and tissue localization, Figure 3A and 3C"
   },
   {
     "source": "38395969",
@@ -34705,9 +34705,9 @@
     "population": "Patients with PNH and persistent anemia while receiving a C5 antibody",
     "design": "Randomized comparison of switching treatment with continuing the prior therapy",
     "compartment": "Blood and transfusion records",
-    "denominator": "60 and 35 in the reported response comparison",
+    "denominator": "62 assigned iptacopan vs 35 continuing C5 inhibition. Two of the 62 had incomplete hemoglobin data in the assessment window.",
     "contrast": "Switch to iptacopan versus continue C5 antibody",
-    "window": "24-week treatment period",
+    "window": "24 weeks. Response assessment used days 126–168.",
     "terms": [
       "mol.cfb",
       "state.pnh",
@@ -34720,10 +34720,10 @@
     "arm": "HOST",
     "role": "Observed responders",
     "outcome": "Hemoglobin increase of at least 2 g/dL without transfusion",
-    "estimate": "51 of 60 versus 0 of 35 reached the response endpoint.",
-    "uncertainty": "Raw counts in the abstract.",
-    "qualification": "The report separately assessed transfusion avoidance in 62 versus 35. That endpoint does not require a hemoglobin rise.",
-    "locator": "Abstract, first trial, hemoglobin and transfusion results"
+    "estimate": "51/60 vs 0/35 evaluable participants met the endpoint.",
+    "uncertainty": "The paper gives model estimates of 82% (95% CI 73–90) vs 2% (1–4). These intervals apply to estimates with missing data addressed, not the observed fractions.",
+    "qualification": "Transfusion avoidance was assessed in 62 vs 35. That endpoint does not require a hemoglobin rise.",
+    "locator": "APPLY-PNH, primary efficacy endpoint results and Figure 1A"
   },
   {
     "source": "NCT04558918",
@@ -34787,9 +34787,9 @@
     "population": "Patients with PNH and anemia without previous complement inhibitor treatment",
     "design": "Single-group prospective treatment study",
     "compartment": "Blood and transfusion records",
-    "denominator": "33 with the reported response assessment",
+    "denominator": "40 received iptacopan. Seven had incomplete hemoglobin data in the assessment window, leaving 33 evaluable.",
     "contrast": "After initiation of iptacopan versus own baseline",
-    "window": "24-week treatment period",
+    "window": "24 weeks. Response assessment used days 126–168.",
     "terms": [
       "mol.cfb",
       "state.pnh",
@@ -34801,10 +34801,10 @@
     "arm": "HOST",
     "role": "Observed responders",
     "outcome": "Hemoglobin increase of at least 2 g/dL without red cell transfusion",
-    "estimate": "31 of 33 met the endpoint.",
-    "uncertainty": "Observed count. No concurrent comparison group.",
-    "qualification": "This second study had different entry criteria from the randomized switch trial in the same article.",
-    "locator": "Abstract, second trial, response"
+    "estimate": "31/33 evaluable participants met the response endpoint.",
+    "uncertainty": "The paper reports 92% (95% CI 82–100) after imputation. This interval describes an estimate for the treated cohort.",
+    "qualification": "There was no concurrent control. Entry criteria differed from the randomized switch trial in the same article.",
+    "locator": "APPOINT-PNH, primary efficacy endpoint results and Figure 1C"
   },
   {
     "source": "NCT04820530",

@@ -1027,9 +1027,11 @@ N Engl J Med · [PMID 40305711](https://pubmed.ncbi.nlm.nih.gov/40305711/) · [D
 
 **Early determinants of long-term T-cell reconstitution after hematopoietic stem cell transplantation for severe combined immunodeficiency.**
 
-Blood · [PMID 16822903](https://pubmed.ncbi.nlm.nih.gov/16822903/) · [DOI](https://doi.org/10.1182/blood-2006-01-009241) · Abstract
+Blood · [PMID 16822903](https://pubmed.ncbi.nlm.nih.gov/16822903/) · [DOI](https://doi.org/10.1182/blood-2006-01-009241) · [Reviewed copy](https://ashpublications.org/blood/article-pdf/108/2/763/470761/zh801406000763.pdf) · Article and tables
 
 - Study · PMID-16822903 · [Early thymic output in relation to long-term reconstitution](EVIDENCE.md#graft-late)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Netherlands
 - PubMed age headings · Child, Preschool · Infant
 
 <a id="12402208"></a>
@@ -3283,7 +3285,7 @@ J Clin Invest · [PMID 30645203](https://pubmed.ncbi.nlm.nih.gov/30645203/) · [
 
 **Trial of Anti-BDCA2 Antibody Litifilimab for Systemic Lupus Erythematosus.**
 
-N Engl J Med · [PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/) · [DOI](https://doi.org/10.1056/nejmoa2118025) · Abstract
+N Engl J Med · [PMID 36069871](https://pubmed.ncbi.nlm.nih.gov/36069871/) · [DOI](https://doi.org/10.1056/nejmoa2118025) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2118025) · Article and tables
 
 - Study · NCT02847598-A · [Change in active joint count](EVIDENCE.md#lilac-joints) · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections)
 - Participant groups · Adults (study description)
@@ -3583,7 +3585,7 @@ Vaccines (Basel) · [PMID 33504093](https://pubmed.ncbi.nlm.nih.gov/33504093/) �
 
 **Bimekizumab safety in patients with moderate-to-severe plaque psoriasis: pooled data from up to 3 years of treatment in randomized phase III trials.**
 
-Br J Dermatol · [PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/) · [DOI](https://doi.org/10.1093/bjd/ljad429) · Abstract
+Br J Dermatol · [PMID 37950894](https://pubmed.ncbi.nlm.nih.gov/37950894/) · [DOI](https://doi.org/10.1093/bjd/ljad429) · [Reviewed copy](https://doi.org/10.1093/bjd/ljad429) · Article and tables
 
 - Study · BE-BRIGHT-POOL · [Exposure-adjusted oral candidiasis reports](EVIDENCE.md#psoriasis-long) · [Reported exposure-adjusted serious infection incidence across sites](EVIDENCE.md#psoriasis-serious)
 
@@ -3680,7 +3682,7 @@ J Allergy Clin Immunol Pract · [PMID 38996837](https://pubmed.ncbi.nlm.nih.gov/
 
 **Complement classical pathway components are all important in clearance of apoptotic and secondary necrotic cells.**
 
-Clin Exp Immunol · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) · [DOI](https://doi.org/10.1111/j.1365-2249.2009.03896.x) · Abstract
+Clin Exp Immunol · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) · [DOI](https://doi.org/10.1111/j.1365-2249.2009.03896.x) · Article and table excerpts
 
 - Study · PMID-19302245 · [Phagocytosis of apoptotic material and contribution of classical pathway proteins](EVIDENCE.md#complement-uptake)
 
@@ -4887,7 +4889,9 @@ Clin Gastroenterol Hepatol · [PMID 33387667](https://pubmed.ncbi.nlm.nih.gov/33
 
 **Low remission rates and high incidence of adverse events in a prospective VEXAS syndrome registry.**
 
-Rheumatology (Oxford) · [PMID 39340799](https://pubmed.ncbi.nlm.nih.gov/39340799/) · [DOI](https://doi.org/10.1093/rheumatology/keae530) · Abstract
+Rheumatology (Oxford) · [PMID 39340799](https://pubmed.ncbi.nlm.nih.gov/39340799/) · [DOI](https://doi.org/10.1093/rheumatology/keae530) · [Reviewed copy](https://academic.oup.com/rheumatology/article/64/6/3872/7789480) · Article and tables
+
+> Catalog note · The abstract describes 13 infections among 28 adverse events over six months. The Results describe 28 adverse events during observation up to one year and distinguish seven infections with proven pathogens. Table 2 includes events after six months. The broad count and the narrower count have different definitions and unclear time alignment.
 
 - Study · JAPAN-VEXAS-REGISTRY · [Change in inflammatory activity at a registry visit](EVIDENCE.md#vexas-japan-marker) · [Infections among reported adverse events](EVIDENCE.md#vexas-japan-events)
 - Participant groups · Adults, Older adults (study description)
@@ -5563,7 +5567,7 @@ Clin Infect Dis · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/) ·
 
 **Effects of Water, Sanitation, Handwashing, and Nutritional Interventions on Environmental Enteric Dysfunction in Young Children: A Cluster-randomized, Controlled Trial in Rural Bangladesh.**
 
-Clin Infect Dis · [PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/) · [DOI](https://doi.org/10.1093/cid/ciz291) · Abstract
+Clin Infect Dis · [PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/) · [DOI](https://doi.org/10.1093/cid/ciz291) · [Reviewed copy](https://academic.oup.com/cid/article/70/5/738/5432324) · Article and tables
 
 - Study · NCT01590095 · [Fecal neopterin concentration on a logarithmic scale](EVIDENCE.md#wash-early) · [Fecal myeloperoxidase and urinary lactulose measurements](EVIDENCE.md#wash-late)
 - Participant groups · Pregnancy or postpartum, Infants and toddlers, Children and adolescents (study description)
@@ -6680,9 +6684,10 @@ Blood Adv · [PMID 37315225](https://pubmed.ncbi.nlm.nih.gov/37315225/) · [DOI]
 
 **Effects of low-dose aspirin on acute inflammatory responses in humans.**
 
-J Immunol · [PMID 19597002](https://pubmed.ncbi.nlm.nih.gov/19597002/) · [DOI](https://doi.org/10.4049/jimmunol.0900477) · Abstract
+J Immunol · [PMID 19597002](https://pubmed.ncbi.nlm.nih.gov/19597002/) · [DOI](https://doi.org/10.4049/jimmunol.0900477) · [Reviewed copy](https://journals.aai.org/jimmunol/article-pdf/183/3/2089/1284830/zim01509002089.pdf) · Article results and figures
 
 - Study · PMID-19597002 · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume)
+- Reported setting · United Kingdom
 
 <a id="20421472"></a>
 ### Morris 2010 · 20421472
@@ -6840,10 +6845,13 @@ Hum Vaccin Immunother · [PMID 34435933](https://pubmed.ncbi.nlm.nih.gov/3443593
 
 **A Double-Blind, Randomized Trial of High-Dose vs Standard-Dose Influenza Vaccine in Adult Solid-Organ Transplant Recipients.**
 
-Clin Infect Dis · [PMID 29253089](https://pubmed.ncbi.nlm.nih.gov/29253089/) · [DOI](https://doi.org/10.1093/cid/cix1082) · Abstract
+Clin Infect Dis · [PMID 29253089](https://pubmed.ncbi.nlm.nih.gov/29253089/) · [DOI](https://doi.org/10.1093/cid/cix1082) · [Reviewed copy](https://academic.oup.com/cid/article-pdf/66/11/1698/24817942/cix1082.pdf) · Article and tables
+
+> Catalog note · The abstract gives P &lt; .001 for seroconversion to any of three antigens. The Results report P = .002 with an odds ratio and confidence interval. The reading follows the Results.
 
 - Study · NCT03139565 · [Seroconversion to at least one influenza vaccine antigen](EVIDENCE.md#sot-independent)
 - Participant groups · Adults (study description)
+- Reported setting · Canada
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
 - Registered studies · [NCT03139565](#reg-nct03139565)
 
@@ -7030,9 +7038,10 @@ JID Innov · [PMID 39803386](https://pubmed.ncbi.nlm.nih.gov/39803386/) · [DOI]
 
 **Clonotypic analysis of T cell reconstitution after haematopoietic stem cell transplantation (HSCT) in patients with severe combined immunodeficiency.**
 
-Clin Exp Immunol · [PMID 17374134](https://pubmed.ncbi.nlm.nih.gov/17374134/) · [DOI](https://doi.org/10.1111/j.1365-2249.2007.03378.x) · Abstract
+Clin Exp Immunol · [PMID 17374134](https://pubmed.ncbi.nlm.nih.gov/17374134/) · [DOI](https://doi.org/10.1111/j.1365-2249.2007.03378.x) · Article results and figure legend
 
 - Study · PMID-17374134 · [Early changes in T-cell receptor diversity](EVIDENCE.md#graft-repertoire)
+- Participant groups · Infants and toddlers (study description)
 - PubMed age headings · Infant
 
 <a id="34687214"></a>
@@ -7331,10 +7340,12 @@ Blood · [PMID 25477495](https://pubmed.ncbi.nlm.nih.gov/25477495/) · [DOI](htt
 
 **Oral Iptacopan Monotherapy in Paroxysmal Nocturnal Hemoglobinuria.**
 
-N Engl J Med · [PMID 38477987](https://pubmed.ncbi.nlm.nih.gov/38477987/) · [DOI](https://doi.org/10.1056/nejmoa2308695) · Abstract
+N Engl J Med · [PMID 38477987](https://pubmed.ncbi.nlm.nih.gov/38477987/) · [DOI](https://doi.org/10.1056/nejmoa2308695) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2308695) · Article results and figures
 
 - Study · APPLY-PNH · [Hemoglobin increase of at least 2 g/dL without transfusion](EVIDENCE.md#apply-observed)
 - Study · APPOINT-PNH · [Hemoglobin increase of at least 2 g/dL without red cell transfusion](EVIDENCE.md#appoint-observed)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
 - Registered studies · [NCT04558918](#reg-nct04558918) · [NCT04820530](#reg-nct04820530)
 
 <a id="nct03500549"></a>
@@ -8592,9 +8603,10 @@ ClinicalTrials.gov · [NCT01964989](https://clinicaltrials.gov/study/NCT01964989
 
 **IL-2-induced CD4+ T-cell expansion in HIV-infected patients is associated with long-term decreases in T-cell proliferation.**
 
-Blood · [PMID 15090457](https://pubmed.ncbi.nlm.nih.gov/15090457/) · [DOI](https://doi.org/10.1182/blood-2003-12-4355) · Abstract
+Blood · [PMID 15090457](https://pubmed.ncbi.nlm.nih.gov/15090457/) · [DOI](https://doi.org/10.1182/blood-2003-12-4355) · [Reviewed copy](https://ashpublications.org/blood/article-pdf/104/3/775/1700449/zh801504000775.pdf) · Article and tables
 
 - Study · IL2-EXPANSION · [Proliferation of CD4 cells during an increase in circulating counts](EVIDENCE.md#il2-proliferation)
+- Reported setting · United States
 
 <a id="15937547"></a>
 ### Sereti 2005 · 15937547
@@ -8690,10 +8702,11 @@ Lancet Rheumatol · [PMID 38279368](https://pubmed.ncbi.nlm.nih.gov/38279368/) �
 
 **Severe chronic primary neutropenia in adults: report on a series of 108 patients.**
 
-Blood · [PMID 26261239](https://pubmed.ncbi.nlm.nih.gov/26261239/) · [DOI](https://doi.org/10.1182/blood-2015-03-634493) · Abstract
+Blood · [PMID 26261239](https://pubmed.ncbi.nlm.nih.gov/26261239/) · [DOI](https://doi.org/10.1182/blood-2015-03-634493) · [Reviewed copy](https://ashpublications.org/blood/article-pdf/126/14/1643/1388857/1643.pdf) · Article and tables
 
 - Study · FRENCH-SCN-REGISTRY · [Severe bacterial illness by event and by person](EVIDENCE.md#french-adults)
 - Participant groups · Adults (study description)
+- Reported setting · France
 - PubMed age headings · Adult
 
 <a id="25802354"></a>
@@ -9139,9 +9152,13 @@ Arthritis Rheum · [PMID 22275291](https://pubmed.ncbi.nlm.nih.gov/22275291/) ·
 
 **Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.**
 
-Blood · [PMID 11369627](https://pubmed.ncbi.nlm.nih.gov/11369627/) · [DOI](https://doi.org/10.1182/blood.v97.11.3380) · Abstract
+Blood · [PMID 11369627](https://pubmed.ncbi.nlm.nih.gov/11369627/) · [DOI](https://doi.org/10.1182/blood.v97.11.3380) · [Reviewed copy](https://ashpublications.org/blood/article-pdf/97/11/3380/1674480/h8110103380.pdf) · Article and tables
+
+> Catalog note · Of 140 randomized at the center, 128 joined the immune substudy. One received a different graft source and 12 died by day 30. The 115 analyzed recipients contributed different sets of specimens by visit.
 
 - Study · PMID-11369627 · [Lymphocyte counts across the first year](EVIDENCE.md#graft-early-cells) · [T-cell proliferation and serum IgG after donor transplantation](EVIDENCE.md#graft-early-function) · [Definite infections and those requiring inpatient treatment](EVIDENCE.md#graft-early-illness)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 
 <a id="16001163"></a>
@@ -9744,7 +9761,7 @@ J Crohns Colitis · [PMID 32926095](https://pubmed.ncbi.nlm.nih.gov/32926095/) �
 
 **Limited amounts of dendritic cells migrate into the T-cell area of lymph nodes but have high immune activating potential in melanoma patients.**
 
-Clin Cancer Res · [PMID 19318472](https://pubmed.ncbi.nlm.nih.gov/19318472/) · [DOI](https://doi.org/10.1158/1078-0432.ccr-08-2729) · Abstract
+Clin Cancer Res · [PMID 19318472](https://pubmed.ncbi.nlm.nih.gov/19318472/) · [DOI](https://doi.org/10.1158/1078-0432.ccr-08-2729) · [Reviewed copy](https://aacrjournals.org/clincancerres/article-pdf/15/7/2531/1987540/2531.pdf) · Article results and figures
 
 - Study · VERDIJK-MELANOMA · [Localization of surviving labeled dendritic cells in lymph node T-cell regions](EVIDENCE.md#dc-localization)
 
@@ -10509,9 +10526,11 @@ N Engl J Med · [PMID 32320566](https://pubmed.ncbi.nlm.nih.gov/32320566/) · [D
 
 **Ruxolitinib for Glucocorticoid-Refractory Chronic Graft-versus-Host Disease.**
 
-N Engl J Med · [PMID 34260836](https://pubmed.ncbi.nlm.nih.gov/34260836/) · [DOI](https://doi.org/10.1056/nejmoa2033122) · Abstract
+N Engl J Med · [PMID 34260836](https://pubmed.ncbi.nlm.nih.gov/34260836/) · [DOI](https://doi.org/10.1056/nejmoa2033122) · [Reviewed copy](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2033122) · Article results and figures
 
 - Study · REACH3 · [Patient-reported symptom response at week 24](EVIDENCE.md#reach3-lee)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Young Adult
 - Registered studies · [NCT03112603](#reg-nct03112603)
 

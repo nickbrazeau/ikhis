@@ -12,18 +12,18 @@ The denominator is this dated edition, a purposive selection of public human stu
 
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract only |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](ATLAS.md#f01) | 25 | 25 | 69 | 92 | 11 | 84 | 24 |
+| [Renewal](ATLAS.md#f01) | 25 | 25 | 69 | 92 | 11 | 84 | 20 |
 | [Interfaces](ATLAS.md#f02) | 18 | 18 | 44 | 51 | 10 | 56 | 14 |
 | [Sensing](ATLAS.md#f03) | 14 | 14 | 47 | 34 | 6 | 42 | 9 |
-| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 18 |
-| [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 30 | 9 | 44 | 10 |
-| [Selection](ATLAS.md#f06) | 18 | 18 | 67 | 46 | 22 | 72 | 13 |
-| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 68 | 60 | 7 | 67 | 15 |
+| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 17 |
+| [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 30 | 9 | 44 | 9 |
+| [Selection](ATLAS.md#f06) | 18 | 18 | 67 | 46 | 22 | 72 | 12 |
+| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 68 | 60 | 7 | 67 | 13 |
 | [Cellular control](ATLAS.md#f08) | 20 | 20 | 51 | 63 | 5 | 60 | 13 |
 | [Antibody function](ATLAS.md#f09) | 40 | 40 | 109 | 136 | 8 | 122 | 32 |
-| [Memory](ATLAS.md#f10) | 37 | 37 | 110 | 107 | 15 | 100 | 16 |
-| [Regulation](ATLAS.md#f11) | 35 | 35 | 113 | 127 | 12 | 125 | 25 |
-| [Recovery](ATLAS.md#f12) | 25 | 25 | 78 | 95 | 12 | 88 | 19 |
+| [Memory](ATLAS.md#f10) | 37 | 37 | 110 | 107 | 15 | 100 | 15 |
+| [Regulation](ATLAS.md#f11) | 35 | 35 | 113 | 127 | 12 | 125 | 21 |
+| [Recovery](ATLAS.md#f12) | 25 | 25 | 78 | 95 | 12 | 88 | 17 |
 
 <a id="clinical-scope"></a>
 ## What was observed clinically?
@@ -147,9 +147,9 @@ Of 153 [indexed interventions](INTERVENTIONS.md), 134 have both arms, 17 have HO
 
 | Role in selected result | HOST | PATHOGEN |
 |---|---:|---:|
-| Direct comparison | 87 | 88 |
+| Direct comparison | 87 | 89 |
 | Regimen comparison | 13 | 13 |
-| Treated series | 27 | 18 |
+| Treated series | 27 | 17 |
 | Shared background | 5 | 10 |
 | Response groups | 4 | 7 |
 | Measurement probe | 15 | 0 |
@@ -161,19 +161,19 @@ Count each source once per family. A report can describe several participant gro
 
 | Family | Reports | Prenatal tissue | Pregnancy or postpartum | Infants and toddlers | Children and adolescents | Adults | Older adults | Group missing | Location missing |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](TISSUES.md#f01) | 84 | 2 | 0 | 13 | 24 | 47 | 14 | 28 | 36 |
+| [Renewal](TISSUES.md#f01) | 84 | 2 | 0 | 15 | 26 | 48 | 14 | 25 | 33 |
 | [Interfaces](TISSUES.md#f02) | 56 | 0 | 0 | 5 | 20 | 28 | 4 | 15 | 19 |
 | [Sensing](TISSUES.md#f03) | 42 | 0 | 0 | 6 | 11 | 30 | 9 | 5 | 17 |
 | [Coordination](TISSUES.md#f04) | 62 | 0 | 0 | 6 | 10 | 26 | 7 | 28 | 38 |
 | [Presentation](TISSUES.md#f05) | 44 | 0 | 0 | 4 | 3 | 23 | 8 | 17 | 19 |
-| [Selection](TISSUES.md#f06) | 72 | 1 | 0 | 10 | 18 | 48 | 14 | 11 | 26 |
-| [Extracellular clearance](TISSUES.md#f07) | 67 | 0 | 4 | 17 | 21 | 35 | 16 | 15 | 26 |
+| [Selection](TISSUES.md#f06) | 72 | 1 | 0 | 11 | 18 | 48 | 14 | 10 | 26 |
+| [Extracellular clearance](TISSUES.md#f07) | 67 | 0 | 4 | 17 | 21 | 36 | 16 | 14 | 25 |
 | [Cellular control](TISSUES.md#f08) | 60 | 0 | 2 | 3 | 16 | 36 | 23 | 15 | 20 |
 | [Antibody function](TISSUES.md#f09) | 122 | 0 | 9 | 20 | 21 | 81 | 22 | 20 | 33 |
-| [Memory](TISSUES.md#f10) | 100 | 0 | 0 | 21 | 28 | 60 | 26 | 13 | 30 |
-| [Regulation](TISSUES.md#f11) | 125 | 1 | 0 | 13 | 38 | 75 | 23 | 34 | 44 |
-| [Recovery](TISSUES.md#f12) | 88 | 0 | 2 | 22 | 29 | 53 | 13 | 10 | 20 |
-| All distinct reports | 850 | 2 | 17 | 129 | 225 | 496 | 164 | 194 | 297 |
+| [Memory](TISSUES.md#f10) | 100 | 0 | 0 | 21 | 28 | 60 | 26 | 13 | 29 |
+| [Regulation](TISSUES.md#f11) | 125 | 1 | 0 | 13 | 39 | 76 | 23 | 33 | 42 |
+| [Recovery](TISSUES.md#f12) | 88 | 0 | 2 | 22 | 29 | 53 | 13 | 10 | 19 |
+| All distinct reports | 850 | 2 | 17 | 131 | 228 | 499 | 164 | 189 | 289 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -459,11 +459,11 @@ The basis of comparison for this outcome. Randomization can assign a preventive 
 | Observational groups | 0 | 156 | 0 |
 | One series or uncontrolled exposure | 0 | 39 | 0 |
 | Pooled or mixed designs | 0 | 37 | 0 |
-| Randomized groups | 0 | 208 | 0 |
+| Randomized groups | 0 | 209 | 0 |
 | Randomized regimens or strategies | 0 | 49 | 0 |
 | Randomized start with extension | 0 | 9 | 0 |
 | Selected cases | 0 | 51 | 0 |
-| Within a randomized group | 0 | 2 | 0 |
+| Within a randomized group | 0 | 1 | 0 |
 | Within-person change | 0 | 17 | 0 |
 
 ## Population coverage
@@ -474,13 +474,13 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 496 |
-| Children and adolescents | 225 |
-| Infants and toddlers | 129 |
+| Adults | 499 |
+| Children and adolescents | 228 |
+| Infants and toddlers | 131 |
 | Older adults | 164 |
 | Pregnancy or postpartum | 17 |
 | Prenatal tissue | 2 |
-| Unspecified in this extraction | 194 |
+| Unspecified in this extraction | 189 |
 
 ### Study locations
 
@@ -498,7 +498,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Belgium (assay subset of a Belgian and Canadian trial) | 1 |
 | Belgium and Canada | 1 |
 | Brazil | 6 |
-| Canada | 9 |
+| Canada | 10 |
 | Canada and the United States | 5 |
 | China | 8 |
 | Croatia | 1 |
@@ -509,7 +509,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Egypt | 1 |
 | Europe | 3 |
 | Finland | 6 |
-| France | 13 |
+| France | 14 |
 | France and Spain | 1 |
 | France, Germany and the United Kingdom | 1 |
 | Germany | 13 |
@@ -527,9 +527,9 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Malaysia | 1 |
 | Mali | 2 |
 | Mozambique and Tanzania | 1 |
-| Multi-country | 124 |
+| Multi-country | 126 |
 | Nepal | 1 |
-| Netherlands | 17 |
+| Netherlands | 18 |
 | Netherlands (outpatient cohort) | 1 |
 | New Zealand | 1 |
 | Nicaragua | 1 |
@@ -552,11 +552,11 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Turkey | 1 |
 | Türkiye | 3 |
 | Uganda | 18 |
-| United Kingdom | 53 |
+| United Kingdom | 54 |
 | United Kingdom and the Netherlands | 2 |
-| United States | 113 |
+| United States | 115 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 297 |
+| Unspecified in this extraction | 289 |
 
 ## Reading depth
 
@@ -564,20 +564,20 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 194 | 292 |
+| Abstract | 179 | 270 |
 | Abstract and author synthesis | 1 | 2 |
 | Abstract and linked dissertations | 1 | 2 |
 | Abstract and prior indexed extraction | 1 | 1 |
 | Abstract and registry results | 3 | 4 |
 | Abstract and regulatory review | 3 | 6 |
 | Article and figures | 4 | 5 |
-| Article and table excerpts | 29 | 70 |
-| Article and tables | 434 | 1024 |
+| Article and table excerpts | 30 | 71 |
+| Article and tables | 443 | 1039 |
 | Article result excerpt | 27 | 55 |
 | Article results | 5 | 8 |
 | Article results and abstract | 3 | 3 |
-| Article results and figure legend | 3 | 3 |
-| Article results and figures | 90 | 170 |
+| Article results and figure legend | 4 | 4 |
+| Article results and figures | 94 | 175 |
 | Author manuscript | 5 | 13 |
 | Doctoral dissertation | 1 | 3 |
 | Registry results | 46 | 105 |

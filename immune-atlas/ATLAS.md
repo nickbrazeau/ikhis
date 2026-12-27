@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 850 source records, 194 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 850 source records, 179 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -948,11 +948,11 @@ Related questions · [Timing of neutrophil recovery](#engraftment-time) · [Reco
 
 **After transplant, do earlier cell recovery and fewer infections describe the same benefit?**
 
-**HOST** — A study of 115 participants found higher CD4 counts after a blood graft and similar proliferation results. In a larger unrelated-donor trial, neutrophils and several T-cell subsets recovered faster after a blood graft.
+**HOST** — Of 140 people randomized at one center, 115 contributed to the earlier study. Blood graft recipients had higher CD4 counts. Corrected proliferation differed at day 30 but showed no clear difference at later visits. A larger unrelated-donor trial also found faster recovery of several cell types after a blood graft.
 
 Evidence · [Lymphocyte counts across the first year](EVIDENCE.md#graft-early-cells) · [T-cell proliferation and serum IgG after donor transplantation](EVIDENCE.md#graft-early-function) · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Change in circulating cell populations after transplantation](EVIDENCE.md#bmt0201-lineages) · [CD4 cells bearing T-cell receptor excision circles](EVIDENCE.md#bmt0201-circles)
 
-**PATHOGEN** — The first study reported fewer infections after engraftment in the blood graft group. In the later trial the two-year estimate for a first qualifying infection was lower in that group. The difference in overall survival was uncertain.
+**PATHOGEN** — In the first study the rate of definite infections from day 30 onward was lower with blood grafts. In the later trial the estimated two-year incidence of a first qualifying infection was also lower in that group. The difference in overall survival was uncertain.
 
 Evidence · [Definite infections and those requiring inpatient treatment](EVIDENCE.md#graft-early-illness) · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [People and episodes with infections of at least moderate severity](EVIDENCE.md#bmt0201-episodes) · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density)
 
@@ -963,15 +963,17 @@ Supporting context · [Cell subsets in donated grafts and later overall survival
 - **HOST** · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Anasetti 2012](SOURCES.md#23075175) · Article and tables
 - **PATHOGEN** · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [Young 2016](SOURCES.md#26409243) · Article and tables
 
-Faster engraftment and fewer recipients with a first infection concern different analysis sets. The later audit also leaves out some transplant recipients.
+Faster engraftment and lower estimated two-year incidence of a first qualifying infection concern different analysis sets. The later infection audit omitted some transplant recipients.
 
 **What would change this reading?** An association within each graft group using the same audited recipients and infections after engraftment would support a closer connection.
 
 Shared study labels · BMT-CTN-0201 · PMID-11369627
 
+Follow-up · [Blood counts during the infection follow-up period](FOLLOWUP.md#graft-early)
+
 **Shared trial** — The tissue source changed several features of the graft. A comparison of first events can differ from one of episodes per patient-day.
 
-**Limits** — The trials started counting infections at different points. The later trial had 499 audited recipients and 410 with immune measurements. These analyses do not link an individual cell count to a particular infection.
+**Limits** — The earlier study correlated cell counts with an infection period that had already started. The later trial had 499 audited recipients and 410 with immune measurements. These comparisons do not show that faster recovery explained fewer infections.
 
 Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [Neutrophil engraftment](DICTIONARY.md#read.engraftment) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Infection density](DICTIONARY.md#design.infection-density)
 
@@ -2876,11 +2878,11 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Persiste
 
 **Does a change in an interferon-responsive gene score identify the cell that made the signal?**
 
-**HOST** — After targeting a dendritic-cell receptor, the blood gene score and a serum cytokine fell by different proportions. In skin, a separate study localized another type I interferon transcript to the epidermis.
+**HOST** — Among people with a high starting signature, the week 24 ratios of change with treatment to change with placebo were 0.66 for the blood gene score and 0.22 for serum interferon in overlapping subsets. A separate skin study localized another type I interferon transcript to the epidermis.
 
 Evidence · [Receptor localization, blood response genes and tissue inflammation](EVIDENCE.md#lilac-skin) · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Change in active joint count](EVIDENCE.md#lilac-joints)
 
-**PATHOGEN** — The LILAC investigators reported selected infectious events. Registry terms for respiratory illness have different counts and a longer observation window than the main joint assessment.
+**PATHOGEN** — The LILAC safety table records two people with zoster on each side, with different group sizes. The registry uses separate terms for respiratory illness and a longer window than the main joint assessment.
 
 Evidence · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry)
 
@@ -2891,7 +2893,7 @@ Supporting context · [Correlation of serum interferon alpha change with changes
 - **HOST** · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · [Furie 2025](SOURCES.md#40488251) · Article and tables
 - **PATHOGEN** · [Two separately coded respiratory event terms](EVIDENCE.md#lilac-registry) · [LILAC](SOURCES.md#nct02847598) · Registry results
 
-The blood comparison selected participants with a high starting signature. The registry counted respiratory reports among all treated participants. A falling score may reflect fewer responding cells or less signal per cell.
+The blood analysis selected people with a high starting signature. The registry comparison uses 64 on the principal schedule and 56 on placebo. A falling score may reflect fewer responding cells or less signal per cell.
 
 **What would change this reading?** Separate measures of cell abundance and signal production in the same participants would help localize the change.
 
@@ -9038,7 +9040,7 @@ Related questions · [Definitions of remission](#bowel-remission) · [Hospital r
 
 Evidence · [Circulating C-reactive protein during tocilizumab therapy](EVIDENCE.md#vexas-crp-il6) · [Circulating C-reactive protein during anakinra therapy](EVIDENCE.md#vexas-crp-il1) · [Clinical and biochemical response among people continuing anakinra](EVIDENCE.md#vexas-continuing) · [Hemoglobin during azacitidine therapy](EVIDENCE.md#vexas-hematology)
 
-**PATHOGEN** — In the UK the safety denominator was treatment courses. The Japanese registry counted infections among adverse events. Neither total identifies the number of distinct people with infection after a documented response.
+**PATHOGEN** — The UK safety analysis counted treatment courses. In Japan the abstract and main text use different infection definitions and time windows. Neither total identifies the number of distinct people with infection after a documented response.
 
 Evidence · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety) · [Recorded infection during tocilizumab treatment](EVIDENCE.md#vexas-tocilizumab) · [Recorded infection during anakinra treatment](EVIDENCE.md#vexas-anakinra) · [Recorded infection during azacitidine treatment](EVIDENCE.md#vexas-azacitidine) · [Infections among reported adverse events](EVIDENCE.md#vexas-japan-events)
 

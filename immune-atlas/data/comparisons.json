@@ -164,7 +164,7 @@
     "id": "graft-source",
     "host": "bmt0201-count",
     "clinical": "bmt0201-first",
-    "reading": "Faster engraftment and fewer recipients with a first infection concern different analysis sets. The later audit also leaves out some transplant recipients.",
+    "reading": "Faster engraftment and lower estimated two-year incidence of a first qualifying infection concern different analysis sets. The later infection audit omitted some transplant recipients.",
     "change": "An association within each graft group using the same audited recipients and infections after engraftment would support a closer connection."
   },
   {
@@ -507,7 +507,7 @@
     "id": "interferon-source",
     "host": "lilac-rna",
     "clinical": "lilac-registry",
-    "reading": "The blood comparison selected participants with a high starting signature. The registry counted respiratory reports among all treated participants. A falling score may reflect fewer responding cells or less signal per cell.",
+    "reading": "The blood analysis selected people with a high starting signature. The registry comparison uses 64 on the principal schedule and 56 on placebo. A falling score may reflect fewer responding cells or less signal per cell.",
     "change": "Separate measures of cell abundance and signal production in the same participants would help localize the change."
   },
   {

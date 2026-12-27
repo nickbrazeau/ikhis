@@ -800,10 +800,10 @@
       "read.cd4",
       "design.infection-density"
     ],
-    "host": "A study of 115 participants found higher CD4 counts after a blood graft and similar proliferation results. In a larger unrelated-donor trial, neutrophils and several T-cell subsets recovered faster after a blood graft.",
-    "clinical": "The first study reported fewer infections after engraftment in the blood graft group. In the later trial the two-year estimate for a first qualifying infection was lower in that group. The difference in overall survival was uncertain.",
+    "host": "Of 140 people randomized at one center, 115 contributed to the earlier study. Blood graft recipients had higher CD4 counts. Corrected proliferation differed at day 30 but showed no clear difference at later visits. A larger unrelated-donor trial also found faster recovery of several cell types after a blood graft.",
+    "clinical": "In the first study the rate of definite infections from day 30 onward was lower with blood grafts. In the later trial the estimated two-year incidence of a first qualifying infection was also lower in that group. The difference in overall survival was uncertain.",
     "reading": "The tissue source changed several features of the graft. A comparison of first events can differ from one of episodes per patient-day.",
-    "boundary": "The trials started counting infections at different points. The later trial had 499 audited recipients and 410 with immune measurements. These analyses do not link an individual cell count to a particular infection.",
+    "boundary": "The earlier study correlated cell counts with an infection period that had already started. The later trial had 499 audited recipients and 410 with immune measurements. These comparisons do not show that faster recovery explained fewer infections.",
     "related": [
       "engraftment-time",
       "post-graft-infection",
@@ -2440,8 +2440,8 @@
       "is.systemic-lupus-erythematosus",
       "drug.litifilimab"
     ],
-    "host": "After targeting a dendritic-cell receptor, the blood gene score and a serum cytokine fell by different proportions. In skin, a separate study localized another type I interferon transcript to the epidermis.",
-    "clinical": "The LILAC investigators reported selected infectious events. Registry terms for respiratory illness have different counts and a longer observation window than the main joint assessment.",
+    "host": "Among people with a high starting signature, the week 24 ratios of change with treatment to change with placebo were 0.66 for the blood gene score and 0.22 for serum interferon in overlapping subsets. A separate skin study localized another type I interferon transcript to the epidermis.",
+    "clinical": "The LILAC safety table records two people with zoster on each side, with different group sizes. The registry uses separate terms for respiratory illness and a longer window than the main joint assessment.",
     "reading": "A response score can identify cells receiving a signal without identifying all its sources. A receptor intervention adds evidence about one contributor. The whole-blood and serum results come from overlapping subsets.",
     "boundary": "The inflammatory phenotype, gene score and safety outcomes use distinct analysis sets. No individual-level comparison links the change in the score to infection in these reports.",
     "related": [
@@ -7881,7 +7881,7 @@
       "event.safety-record"
     ],
     "host": "The UK study described changes in CRP during two therapies and in hemoglobin during a third. Only three people contributed to one six-month response assessment despite 13 treatment starts.",
-    "clinical": "In the UK the safety denominator was treatment courses. The Japanese registry counted infections among adverse events. Neither total identifies the number of distinct people with infection after a documented response.",
+    "clinical": "The UK safety analysis counted treatment courses. In Japan the abstract and main text use different infection definitions and time windows. Neither total identifies the number of distinct people with infection after a documented response.",
     "reading": "A marker can be sensitive to the therapy itself. Requiring clinical improvement as well as a lower laboratory value changes the outcome. Requiring continued treatment also changes who is measured.",
     "boundary": "Prior illness, concurrent glucocorticoids and discontinuation affect the comparison. The reports do not establish a ranking of treatments or link the six-month response to subsequent illness in individuals.",
     "related": [

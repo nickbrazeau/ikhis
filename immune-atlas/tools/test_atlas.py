@@ -397,11 +397,17 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 102)
+        self.assertEqual(len(pairs), 103)
+        self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
+        self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
+        self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
         self.assertEqual(tuple(self.data["edition"]["earlier"]), build.FOLLOWUP)
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
-        self.assertEqual(len(eligible), 54)
+        self.assertEqual(Counter(r["timing"] for r in eligible), {
+            "Earlier measurement": 43, "Among later cases": 7, "Updated measurement": 4})
+        self.assertIn("24 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
         self.assertIn("9/15", self.obs["kidney-lysis"]["estimate"])
@@ -576,8 +582,8 @@ class AtlasTests(unittest.TestCase):
                          (285, 1770, 850, 1134))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 828, "PATHOGEN": 827, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 194)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 292)
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 179)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 270)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 324)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

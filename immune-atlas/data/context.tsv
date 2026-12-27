@@ -337,7 +337,7 @@ leap-serum	Assigned treatment or comparison	Antibody amount or binding	Blood or 
 leap-specificity	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
 leap-teen	Noninfectious challenge	Functional challenge outcome	Whole person	-	-	-	-	-
 lilac-correlation	-	Clinical association	Blood or serum	-	-	-	-	-
-lilac-infections	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Within a randomized group
+lilac-infections	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Randomized groups
 lilac-joints	Assigned treatment or comparison	Clinical course	Joint	-	-	-	-	-
 lilac-registry	-	-	Airway	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	As treated after randomization
 lilac-rna	Assigned treatment or comparison	Gene expression	Blood or serum	-	-	-	-	-

@@ -296,6 +296,16 @@ FOLLOWUP = ("Earlier measurement", "Updated measurement", "Among later cases")
 LIMITS = ("Illness before testing", "During illness", "Uncertain order", "Group results only")
 
 
+def timing_summary(rows):
+    counts = Counter(row["timing"] for row in rows)
+    return (f"Of {len(rows)} comparisons, {counts['Earlier measurement']} use an earlier measurement, "
+            f"{counts['Among later cases']} focus on people who later became cases and "
+            f"{counts['Updated measurement']} update measurements during follow-up. "
+            "An updated measurement can fall on the day of the event. "
+            f"Another {counts['Group results only']} report group results only. "
+            "The rest involve illness before or during testing, or unclear timing.")
+
+
 def followup_index(data):
     questions, evidence = defaultdict(list), defaultdict(list)
     for row in data["followup"]:
@@ -718,7 +728,7 @@ def collection():
                 registrations=regs, review=curated("review"), followup=followup,
                 topics=curated("events"), settings=curated("settings"), disorders=curated("disorders"),
                 interventions=curated("interventions"),
-                edition=dict(curated("edition"), earlier=list(FOLLOWUP)),
+                edition=dict(curated("edition"), earlier=list(FOLLOWUP), timing_summary=timing_summary(followup)),
                 families=families(), entries=entries,
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
@@ -1611,11 +1621,7 @@ def synthesis_md(data, questions, obs, studies):
 def followup_md(data, questions, obs):
     out = start(data, "IKHIS · From measurement to follow-up")
     rows = data["followup"]
-    total = sum(r["timing"] in FOLLOWUP for r in rows)
-    out += [f"These {len(rows)} comparisons trace who was measured and who contributed an event. "
-            f"In {total}, an earlier measurement is related to a later outcome in the same people. "
-            "Others show earlier illness or limits of timing and linkage. One study can contribute several "
-            "comparisons. This guide counts comparisons, not independent cohorts.", "",
+    out += [data["edition"]["timing_summary"] + " One study can contribute several comparisons.", "",
             "The association link identifies the result that reports the relationship. The accompanying "
             "record can describe the larger study population. The date of detection may follow the start "
             "of illness. A temporal association alone cannot establish causation.", ""]

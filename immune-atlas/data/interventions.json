@@ -293,11 +293,11 @@
   {
     "id": "drug.litifilimab",
     "group": "Cell activation, numbers and movement",
-    "note": "The lupus study compared blood measures against placebo. The highlighted adverse events describe recipients of active treatment.",
+    "note": "The blood measurements used a selected group. The infection table compares all three active schedules pooled against placebo.",
     "host": "lilac-rna",
     "host_role": "Direct comparison",
     "clinical": "lilac-infections",
-    "clinical_role": "Treated series"
+    "clinical_role": "Direct comparison"
   },
   {
     "id": "pt.mavorixafor",

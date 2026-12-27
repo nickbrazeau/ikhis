@@ -1043,9 +1043,8 @@ class Book:
         p = Page(section, "Comparison index")
         p.mark("followup", "Measurement and follow-up", 1)
         p.heading("Part II   /   Reading a sequence", "Measurement and follow-up",
-                  "Which people contributed to each measurement? When did follow-up start? "
-                  "Look for the observation marked Association. The other record may supply context "
-                  "from a larger cohort. One study can contribute more than one comparison.")
+                  self.info["timing_summary"] + " One study can contribute several comparisons. "
+                  "The record marked Association describes the link between the two results.")
         p.gap(7)
         parts = []
         for timing, description in self.info["timing"].items():
@@ -1054,7 +1053,7 @@ class Book:
                 row = Panel()
                 if not n:
                     row.gap(7)
-                    row.tag(timing, after=3)
+                    row.tag(f"{timing}   /   {len(group)}", after=3)
                     row.para(description, SANS, 9.8, SUB, after=6)
                 row.line("seq." + r["id"], r["name"], SANS, 10, after=3)
                 parts.append(row)

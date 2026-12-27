@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 102 comparisons trace who was measured and who contributed an event. In 54, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+Of 103 comparisons, 43 use an earlier measurement, 7 focus on people who later became cases and 4 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 24 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -40,11 +40,11 @@ Participants were selected because of a clinical episode. The comparison concern
 
 [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [A hearing test on the second sampling day](#luanda-ear)
 
-## Uncertain order · 20
+## Uncertain order · 21
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases)
+[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases)
 
 ## Group results only · 24
 
@@ -339,6 +339,22 @@ Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-imm
 - PATHOGEN · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup) · Association reported here
 
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+<a id="graft-early"></a>
+### Blood counts during the infection follow-up period
+
+**Uncertain order** · PMID-11369627
+
+**Who and when** — Observation of infections began on day 30 after transplant. CD4 measurements at days 30, 80, 180 and 365 were compared with infection rates over the whole period starting at day 30.
+
+**Finding** — Within the marrow group the authors described a tendency toward lower rates at higher CD4 counts. The discussion gives no coefficients for that comparison. The rate ratios in Table 4 compare graft sources.
+
+**Limits** — Illness could precede the blood draw. The sample fell from 43 marrow recipients at day 30 to 25 at day 365. A comparison restricted to subsequent events would ask a different question.
+
+- HOST · [Lymphocyte counts across the first year](EVIDENCE.md#graft-early-cells)
+- PATHOGEN · [Definite infections and those requiring inpatient treatment](EVIDENCE.md#graft-early-illness) · Association reported here
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 <a id="household"></a>
 ### Illness among exposed household contacts

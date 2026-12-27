@@ -256,6 +256,20 @@
     "limit": "Previous infection and acute deterioration could shape both the plasma sample and later illness. A donor-cell result cannot establish a defect intrinsic to the contributor’s cells."
   },
   {
+    "id": "graft-early",
+    "name": "Blood counts during the infection follow-up period",
+    "questions": [
+      "graft-source"
+    ],
+    "measurement": "graft-early-cells",
+    "clinical": "graft-early-illness",
+    "association": "graft-early-illness",
+    "timing": "Uncertain order",
+    "sequence": "Observation of infections began on day 30 after transplant. CD4 measurements at days 30, 80, 180 and 365 were compared with infection rates over the whole period starting at day 30.",
+    "finding": "Within the marrow group the authors described a tendency toward lower rates at higher CD4 counts. The discussion gives no coefficients for that comparison. The rate ratios in Table 4 compare graft sources.",
+    "limit": "Illness could precede the blood draw. The sample fell from 43 marrow recipients at day 30 to 25 at day 365. A comparison restricted to subsequent events would ask a different question."
+  },
+  {
     "id": "household",
     "name": "Illness among exposed household contacts",
     "questions": [

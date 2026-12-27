@@ -460,12 +460,12 @@ Both groups received isatuximab. They differed in dexamethasone treatment and me
 <a id="tx-drug.litifilimab"></a>
 ### Litifilimab
 
-The lupus study compared blood measures against placebo. The highlighted adverse events describe recipients of active treatment.
+The blood measurements used a selected group. The infection table compares all three active schedules pooled against placebo.
 
 - **HOST** · Direct comparison · [Whole blood interferon gene score and circulating interferon alpha](EVIDENCE.md#lilac-rna) · NCT02847598-A
   - Adults with systemic lupus in the principal LILAC part A groups who had a high baseline interferon signature and follow-up samples · Principal litifilimab group versus placebo, comparing geometric mean fold changes from baseline
-- **PATHOGEN** · Treated series · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · NCT02847598-A
-  - Adults with systemic lupus and joint involvement in LILAC, part A · Reported cases with active treatment
+- **PATHOGEN** · Direct comparison · [Selected herpes-related adverse events](EVIDENCE.md#lilac-infections) · NCT02847598-A
+  - Adults with systemic lupus and joint involvement in LILAC, part A · Pooled litifilimab groups vs placebo
 - Population · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
 [All indexed observations](DICTIONARY.md#drug.litifilimab) · 3 HOST · 2 PATHOGEN · 1 context

@@ -76,7 +76,9 @@
     "pmc": "",
     "id": "11369627",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11369627/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://ashpublications.org/blood/article-pdf/97/11/3380/1674480/h8110103380.pdf",
+    "catalog_note": "Of 140 randomized at the center, 128 joined the immune substudy. One received a different graft source and 12 died by day 30. The 115 analyzed recipients contributed different sets of specimens by visit."
   },
   {
     "title": "Effects of treatment with a fully human anti-tumour necrosis factor alpha monoclonal antibody on the local and systemic homeostasis of interleukin 1 and TNFalpha in patients with rheumatoid arthritis.",
@@ -373,7 +375,8 @@
     "pmc": "",
     "id": "15090457",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15090457/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://ashpublications.org/blood/article-pdf/104/3/775/1700449/zh801504000775.pdf"
   },
   {
     "title": "IgA deficiency: clinical correlates and responses to pneumococcal vaccine.",
@@ -729,7 +732,8 @@
     "pmc": "",
     "id": "16822903",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16822903/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://ashpublications.org/blood/article-pdf/108/2/763/470761/zh801406000763.pdf"
   },
   {
     "title": "X-linked agammaglobulinemia: report on a United States registry of 201 patients.",
@@ -858,7 +862,8 @@
     "pmc": "",
     "id": "17374134",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17374134/",
-    "access": "Abstract"
+    "access": "Article results and figure legend",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1941932/"
   },
   {
     "title": "Vaccination response to tetanus toxoid and 23-valent pneumococcal vaccines following administration of a single dose of abatacept: a randomized, open-label, parallel group study in healthy subjects.",
@@ -1070,7 +1075,8 @@
     "pmc": "",
     "id": "19302245",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19302245/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2759479/"
   },
   {
     "title": "Limited amounts of dendritic cells migrate into the T-cell area of lymph nodes but have high immune activating potential in melanoma patients.",
@@ -1081,7 +1087,8 @@
     "pmc": "",
     "id": "19318472",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19318472/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://aacrjournals.org/clincancerres/article-pdf/15/7/2531/1987540/2531.pdf"
   },
   {
     "title": "The vexed relationship between Clostridium difficile and inflammatory bowel disease: an assessment of carriage in an outpatient setting among patients in remission.",
@@ -1206,7 +1213,8 @@
     "pmc": "",
     "id": "19597002",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19597002/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://journals.aai.org/jimmunol/article-pdf/183/3/2089/1284830/zim01509002089.pdf"
   },
   {
     "title": "A Phase 3, Randomized, Placebo-controlled Trial of Filgrastim in Patients with Haematological Malignancies Undergoing Matched-related Allogeneic Bone Marrow Transplantation.",
@@ -3276,7 +3284,8 @@
     "pmc": "",
     "id": "26261239",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26261239/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://ashpublications.org/blood/article-pdf/126/14/1643/1388857/1643.pdf"
   },
   {
     "title": "Partial reconstitution of humoral immunity and fewer infections in patients with chronic lymphocytic leukemia treated with ibrutinib.",
@@ -4355,7 +4364,9 @@
     "pmc": "",
     "id": "29253089",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29253089/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://academic.oup.com/cid/article-pdf/66/11/1698/24817942/cix1082.pdf",
+    "catalog_note": "The abstract gives P < .001 for seroconversion to any of three antigens. The Results report P = .002 with an odds ratio and confidence interval. The reading follows the Results."
   },
   {
     "title": "Effects of daratumumab on natural killer cells and impact on clinical outcomes in relapsed or refractory multiple myeloma.",
@@ -4960,7 +4971,8 @@
     "pmc": "",
     "id": "30963177",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30963177/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://academic.oup.com/cid/article/70/5/738/5432324"
   },
   {
     "title": "Evaluation of pneumococcal and tetanus vaccine responses in patients with rheumatoid arthritis receiving baricitinib: results from a long-term extension trial substudy.",
@@ -6432,7 +6444,8 @@
     "pmc": "",
     "id": "34260836",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34260836/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2033122"
   },
   {
     "title": "The 13-Valent Pneumococcal Conjugate Vaccine Elicits Serological Response and Lasting Protection in Selected Patients With Primary Humoral Immunodeficiency.",
@@ -7318,7 +7331,8 @@
     "pmc": "",
     "id": "36069871",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36069871/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2118025"
   },
   {
     "title": "Safety of tralokinumab in adult patients with moderate-to-severe atopic dermatitis: pooled analysis of five randomized, double-blind, placebo-controlled phase II and phase III trials.",
@@ -7991,7 +8005,8 @@
     "pmc": "",
     "id": "37950894",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37950894/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://doi.org/10.1093/bjd/ljad429"
   },
   {
     "title": "Meet in the middle: Could cell mediated-immunity assays be the answer for ideal Cytomegalovirus prophylaxis after lung transplantation? Observational study from a single center with intermittent antiviral prophylaxis.",
@@ -8265,7 +8280,8 @@
     "pmc": "",
     "id": "38477987",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38477987/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.nejm.org/doi/pdf/10.1056/NEJMoa2308695"
   },
   {
     "title": "Blockade of interleukin-13 signalling improves skin barrier function and biology in patients with moderate-to-severe atopic dermatitis.",
@@ -8579,7 +8595,9 @@
     "pmc": "",
     "id": "39340799",
     "url": "https://pubmed.ncbi.nlm.nih.gov/39340799/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://academic.oup.com/rheumatology/article/64/6/3872/7789480",
+    "catalog_note": "The abstract describes 13 infections among 28 adverse events over six months. The Results describe 28 adverse events during observation up to one year and distinguish seven infections with proven pathogens. Table 2 includes events after six months. The broad count and the narrower count have different definitions and unclear time alignment."
   },
   {
     "title": "1-year health outcomes associated with systemic corticosteroids for COVID-19: a longitudinal cohort study.",
