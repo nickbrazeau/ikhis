@@ -95,6 +95,13 @@ article { padding:35px 0 64px; min-width:0; }
 .bar:nth-of-type(2) i i { opacity:.65; }
 .bar b { text-align:right; color:var(--ink); font-weight:650; }
 .reading { margin:27px 0 32px; }
+.trace-pair { margin-top:24px; }
+.trace-step { min-width:0; padding:16px 0 0; border-top:3px solid var(--ink); display:flex; flex-direction:column; }
+.trace-step.HOST { border-color:var(--teal); }
+.trace-step.PATHOGEN { border-color:var(--rust); }
+.trace-step h2 { font-size:21px; margin:8px 0; }
+.trace-step p { font-size:15px; margin:0 0 15px; }
+.trace-step .row-link { margin-top:auto; }
 .read-head { gap:10px; flex-wrap:wrap; margin-bottom:12px; }
 .read-head svg { width:24px; height:24px; color:var(--teal); }
 .tag { font-size:12px; font-weight:550; padding:3px 9px; color:#3c5a55; background:#e7ede6; border-radius:4px; }

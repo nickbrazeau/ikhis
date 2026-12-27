@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -29,6 +29,8 @@ The clinical context, event definition and denominator belong to the result. An 
 [Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
 Prior full-text extraction · Table 2, A and B, Methods
+
+Follow-up · [Count and infection-related illness](FOLLOWUP.md#scn-groups)
 
 [Earlier record · P01-H2](INVENTORY.md#p01-h2)
 
@@ -142,6 +144,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Counting
 
 Prior full-text extraction · Statistical analyses and Table 5, auto-HSCT, notes b and d
 
+Follow-up · [Updated binding results and zoster](FOLLOWUP.md#v212)
+
 [Earlier record · P04-H6](INVENTORY.md#p04-h6)
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
@@ -163,6 +167,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Vaccine 
 [Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/)
 
 Prior indexed extraction · Statistical Analysis, p 27, proliferation and zoster results, pp 30–31
+
+Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata)
 
 [Earlier record · P04-H7](INVENTORY.md#p04-h7)
 
@@ -740,6 +746,8 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 Prior full-text extraction · Abstract, serial QFT-CMV results
 
+Follow-up · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv)
+
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-reactivity)
@@ -1011,6 +1019,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 [Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
 Abstract · Abstract, results
+
+Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
 
 Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 
@@ -1304,6 +1314,8 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 Article and tables · Figure 1B and text on baseline detection
 
+Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway)
+
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#community-iga)
@@ -1324,6 +1336,8 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 Article and tables · Table 3, TNF-α, sample A
 
+Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early)
+
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-output)
@@ -1343,6 +1357,8 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 [van Vught 2015](SOURCES.md#25895151) · VAN-VUGHT-ICU · [PMID 25895151](https://pubmed.ncbi.nlm.nih.gov/25895151/)
 
 Article and tables · Author thesis, chapter 4, Figure 1 and Table 1
+
+Follow-up · [First morning in intensive care](FOLLOWUP.md#admission-blood)
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
@@ -1403,6 +1419,8 @@ Questions · [Responses after tissue injury](ATLAS.md#surgery-response) · [Pati
 [Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/)
 
 Article and tables · Table 4A, monocyte IL-6 at 24 hours
+
+Follow-up · [One day after lung surgery](FOLLOWUP.md#resection)
 
 Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
@@ -2614,6 +2632,8 @@ Article and tables · Results, vaccination program and Figure 2
 
 > Source note · The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections.
 
+Follow-up · [Vaccination and infection in kidney recipients](FOLLOWUP.md#norway) · [Antibody response and the course after diagnosis](FOLLOWUP.md#norway-course)
+
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#nkr-antibody)
@@ -2894,6 +2914,8 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 
 Abstract · Abstract, functional result
 
+Follow-up · [Laboratory activity and clinical benefit](FOLLOWUP.md#cgd-groups)
+
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
 [Measurement index and dictionary terms](MEASURES.md#cgd-function)
@@ -3017,6 +3039,8 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 Article and tables · Table 1 and Figure 2, baseline responses
 
 > Source note · The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.
+
+Follow-up · [Illness among exposed household contacts](FOLLOWUP.md#household)
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
@@ -3874,6 +3898,8 @@ Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
 Article and tables · Methods, vaccine response and Table 1 panel C
 
+Follow-up · [Response after hepatitis B vaccination](FOLLOWUP.md#hepb-response)
+
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
 [Measurement index and dictionary terms](MEASURES.md#mil-hbv-response)
@@ -3933,6 +3959,8 @@ Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) 
 [Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/)
 
 Article and tables · Figure 3D and Results, proportions responding by breadth
+
+Follow-up · [Breadth of memory B-cell recognition](FOLLOWUP.md#junju-cells)
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
@@ -4035,6 +4063,8 @@ Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 Author manuscript · Manuscript, Results and Figure 1D
 
 > Catalog note · The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season.
+
+Follow-up · [Illness in seasons with evidence of infection](FOLLOWUP.md#flu-watch)
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
@@ -6040,6 +6070,8 @@ Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver
 
 Article and tables · Table 2, multivariable analysis of late disease
 
+Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
+
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#capsil-marker)
@@ -6974,6 +7006,8 @@ Abstract · Abstract, cellular response and phenotype
 
 > Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
 
+Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
+
 Questions · [From effector to memory state](ATLAS.md#effector-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#pandemic-cells)
@@ -7084,6 +7118,8 @@ Article results and figures · Results, section 3.3 and Figure 1A
 
 > Catalog note · The 239 enrollments include 63 repeat participants. Five illnesses began before the four-week assessment and were excluded from the prospective comparison.
 
+Follow-up · [Enzyme activity before the influenza season ended](FOLLOWUP.md#hartford)
+
 Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
 [Measurement index and dictionary terms](MEASURES.md#granzyme-change)
@@ -7193,6 +7229,8 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 Abstract · Abstract, pre-exposure results by assay
 
 > Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+
+Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
 
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
@@ -7342,6 +7380,8 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response) · [Antigen 
 
 Article results and figures · Results, Table 3 and Figure 1A
 
+Follow-up · [Cord blood and the first year of life](FOLLOWUP.md#ureca)
+
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
 [Measurement index and dictionary terms](MEASURES.md#ureca-transcript)
@@ -7361,6 +7401,8 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 [Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
 
 Abstract · Abstract, Methods and Results
+
+Follow-up · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
 
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
@@ -8478,6 +8520,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 Abstract · Abstract, proliferation by time since transplantation
 
+Follow-up · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history)
+
 [Earlier record · P04-H11](INVENTORY.md#p04-h11)
 
 Questions · [Timing of reactivation](ATLAS.md#zoster-order)
@@ -9220,6 +9264,8 @@ Article and tables · Results on restoration of the epidermal barrier, Figure 1 
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
 
+Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
+
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 [Measurement index and dictionary terms](MEASURES.md#oulu-barrier)
@@ -9282,6 +9328,8 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) ·
 
 Article and tables · Results on endothelial function and outcome, Figures 4b–c and 5
 
+Follow-up · [Regional blood flow during septic shock](FOLLOWUP.md#perfusion)
+
 Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 
 [Measurement index and dictionary terms](MEASURES.md#perfused-knee)
@@ -9322,6 +9370,8 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 
 Abstract · Abstract, Methods and Results
 
+Follow-up · [Presentation after injury](FOLLOWUP.md#injury-early)
+
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#injury-receptor)
@@ -9343,6 +9393,8 @@ Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 Article results and figures · Results, Figures 1A and 2A, clinical definitions in Methods
 
 > Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
+
+Follow-up · [Trauma care in Utrecht](FOLLOWUP.md#utrecht)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
@@ -9366,6 +9418,8 @@ Article results and figures · Results, Figures 1B and 2B, clinical definitions 
 
 > Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
 
+Follow-up · [Trauma care in Cape Town](FOLLOWUP.md#cape-town)
+
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#trauma-response-b)
@@ -9388,6 +9442,8 @@ Article and tables · Results 3.1 and 3.2, Tables 1 and 2 and Figure 1
 
 > Source note · Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study.
 
+Follow-up · [Paired assays in transplant recipients](FOLLOWUP.md#antigen-pairs)
+
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-format)
@@ -9409,6 +9465,8 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) �
 Article and tables · Results on follow-up after first treatment, Figure 2A–B
 
 > [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
+
+Follow-up · [Response after a first treated episode](FOLLOWUP.md#allo-recurrence)
 
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
@@ -9472,6 +9530,8 @@ Article and tables · Cohort eligibility, initial results and Table 1 at viral s
 
 > Source note · The paper prints its CD4 unit as cells/ml. The categories and counts below follow the paper without converting units. Table 2 identifies the reference group for the split at 200.
 
+Follow-up · [CD4 count at viral suppression](FOLLOWUP.md#themba)
+
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 
 [Measurement index and dictionary terms](MEASURES.md#themba-count)
@@ -9493,6 +9553,8 @@ Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 Article and tables · Analysis population, Table 1 and results on median changes
 
 > Source note · The month-six analysis is conditional on having reached that visit. Results and Table 2 report 23,679 people for mortality and 23,649 for AIDS. The initial exclusions listed in the text do not fully reconcile with the intermediate count of 32,370.
+
+Follow-up · [CD4 gains and starting counts](FOLLOWUP.md#artcc)
 
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 
@@ -9678,6 +9740,8 @@ Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
 Abstract · Abstract, study groups and functional findings
 
+Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
+
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#liver-plasma-assay)
@@ -9699,6 +9763,8 @@ Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 Article and tables · Table 1, Figures 1 and 2, results on the timing of whole-blood assays
 
 > Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass)
 
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
@@ -9740,6 +9806,8 @@ Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 Abstract · Abstract, repeated plasma and whole-blood findings
 
+Follow-up · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
+
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 [Measurement index and dictionary terms](MEASURES.md#periop-paired)
@@ -9762,6 +9830,8 @@ Article and tables · Table 1 and Figure 6, cytokine secretion and proliferation
 
 > Source note · Table 1 reports five nosocomial infections. The outcome paragraph reports six secondary infections and includes post-discharge events. The paper does not fully reconcile the two counts.
 
+Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-course)
+
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 [Measurement index and dictionary terms](MEASURES.md#icu-secretion-division)
@@ -9781,6 +9851,8 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 [Mathias 2017](SOURCES.md#27163951) · UF-SEPSIS-MYEL · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/)
 
 Article and tables · Figure 2A–B, including its sample counts
+
+Follow-up · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing)
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
@@ -9824,6 +9896,8 @@ Article results · Journal report, longitudinal analysis methods and abstract re
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/34671782/) · Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.
 
+Follow-up · [Blood samples before a recorded infection during dialysis care](FOLLOWUP.md#renal-care)
+
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 [Measurement index and dictionary terms](MEASURES.md#renal-care-binding)
@@ -9845,6 +9919,8 @@ Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) �
 Article and tables · Table 1 and Figure 2, results on peak response after a third dose
 
 > Source note · Later observation period in the US Renal Care sampling program. The text reports 340 cases and 7%, which does not match the 3,576-person analysis denominator. The count and model contrasts are retained separately.
+
+Follow-up · [A fixed December sampling window](FOLLOWUP.md#december)
 
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 
@@ -9868,6 +9944,8 @@ Article and tables · Abstract, statistical methods, Table 4 and the Figure 1 re
 
 > Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
 
+Follow-up · [Tests in dialysis care and documented illness](FOLLOWUP.md#dci)
+
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#dci-binding)
@@ -9889,6 +9967,8 @@ Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 Article and tables · Table 1 and Figure 2A, infection-naive subgroup
 
 > Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
+
+Follow-up · [Calendar of dialysis screening](FOLLOWUP.md#imperial)
 
 Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
@@ -9955,6 +10035,8 @@ Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-
 Article and tables · Table 2, S1-RBD at four weeks, and model footnote. Figure 1, allocation.
 
 > [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
+
+Follow-up · [Serology at two different visits](FOLLOWUP.md#mtx-groups)
 
 [Triangulation pilot · F03a](PILOT.md#f03a)
 
@@ -10172,6 +10254,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 Abstract · Abstract, Methods and Results, serial QuantiFERON-CMV measurements.
 
+Follow-up · [A post-transplant test and a mixed endpoint](FOLLOWUP.md#lung-visit)
+
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#lung-assay-visits)
@@ -10194,6 +10278,8 @@ Article and tables · Study Population. Tables 1–2 and Figure 2 caption.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/30247316/) · Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).
 
+Follow-up · [Two assays on different dates](FOLLOWUP.md#lung-both)
+
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#lung-assay-agreement)
@@ -10215,6 +10301,8 @@ Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 [Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
 Prior full-text extraction · Clinical measurements and Table 4, A and B
+
+Follow-up · [Count and infection-related illness](FOLLOWUP.md#scn-groups)
 
 [Earlier record · P01-P1](INVENTORY.md#p01-p1)
 
@@ -10393,6 +10481,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who coun
 [Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/)
 
 Prior indexed extraction · Results, clinical zoster and exclusions
+
+Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata)
 
 [Earlier record · P04-P10](INVENTORY.md#p04-p10)
 
@@ -10688,6 +10778,8 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 Prior full-text extraction · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
 
+Follow-up · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv)
+
 [Triangulation pilot · F06a](PILOT.md#f06a)
 
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
@@ -10853,6 +10945,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 [Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
 Abstract · Abstract, results
+
+Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
 
 Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 
@@ -11210,6 +11304,8 @@ Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 Article and tables · Figure 1C and accompanying text
 
+Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway)
+
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#community-followup)
@@ -11250,6 +11346,8 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 Article and tables · Methods, secondary outcome, and Results before Table 3
 
+Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early)
+
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-secondary)
@@ -11270,6 +11368,8 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 
 Article and tables · Author thesis, chapter 4, Patients and ICU-acquired infections, Table 1
 
+Follow-up · [First morning in intensive care](FOLLOWUP.md#admission-blood)
+
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
 
 [Measurement index and dictionary terms](MEASURES.md#icu-secondary)
@@ -11289,6 +11389,8 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 [Jones 2014](SOURCES.md#25478189) · JONES-RESECTION · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/)
 
 Article and tables · Methods, definition of postoperative pneumonia, and Results preceding Table 4
+
+Follow-up · [One day after lung surgery](FOLLOWUP.md#resection)
 
 Questions · [Responses after tissue injury](ATLAS.md#surgery-response) · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
@@ -11866,6 +11968,8 @@ Article and tables · Results, infections, and Figure 2B
 
 > Source note · The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections.
 
+Follow-up · [Vaccination and infection in kidney recipients](FOLLOWUP.md#norway)
+
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
 [Measurement index and dictionary terms](MEASURES.md#nkr-breakthrough)
@@ -11887,6 +11991,8 @@ Questions · [Vaccination in different immune states](ATLAS.md#node-immunization
 Article and tables · Figure 3, accompanying Results and interval in the abstract
 
 > Source note · The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections.
+
+Follow-up · [Antibody response and the course after diagnosis](FOLLOWUP.md#norway-course)
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
@@ -12148,6 +12254,8 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 
 Abstract · Abstract, primary endpoint and participant counts
 
+Follow-up · [Laboratory activity and clinical benefit](FOLLOWUP.md#cgd-groups)
+
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
 [Measurement index and dictionary terms](MEASURES.md#cgd-serious)
@@ -12269,6 +12377,8 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 Article and tables · Figure 4A–D and accompanying text
 
 > Source note · The text accompanying Figure 4 gives a negative quantity labeled R². The atlas reports the stated direction and P value without reinterpreting that statistic.
+
+Follow-up · [Illness among exposed household contacts](FOLLOWUP.md#household)
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
@@ -13154,6 +13264,8 @@ Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
 Article and tables · Table 3 panel C and Figure 2
 
+Follow-up · [Response after hepatitis B vaccination](FOLLOWUP.md#hepb-response)
+
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
 [Measurement index and dictionary terms](MEASURES.md#mil-hbv-events)
@@ -13320,6 +13432,8 @@ Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
 
 Article and tables · Table 3, memory B-cell breadth and Figure 5
 
+Follow-up · [Breadth of memory B-cell recognition](FOLLOWUP.md#junju-cells)
+
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
 [Measurement index and dictionary terms](MEASURES.md#junju-mbc-event)
@@ -13339,6 +13453,8 @@ Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-co
 [Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/)
 
 Article and tables · Table 3, antibody breadth and Figure 5
+
+Follow-up · [Circulating antibody in the same children](FOLLOWUP.md#junju-serum)
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
@@ -13443,6 +13559,8 @@ Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 Author manuscript · Manuscript, Results and Table 1, symptomatic nasal detection
 
 > Catalog note · The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season.
+
+Follow-up · [Illness in seasons with evidence of infection](FOLLOWUP.md#flu-watch)
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
@@ -14858,6 +14976,8 @@ Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 Article result excerpt · Results, primary outcome and trial abstract
 
+Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
+
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#capsil-disease)
@@ -15932,6 +16052,8 @@ Abstract · Abstract, symptom score correlation
 
 > Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
 
+Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
+
 Questions · [From effector to memory state](ATLAS.md#effector-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#pandemic-illness)
@@ -16019,6 +16141,8 @@ Questions · [Antibody function at birth](ATLAS.md#cord-function)
 Article results and figures · Results, sections 3.1 and 3.3, and Figure 1A
 
 > Catalog note · The 239 enrollments include 63 repeat participants. Five illnesses began before the four-week assessment and were excluded from the prospective comparison.
+
+Follow-up · [Enzyme activity before the influenza season ended](FOLLOWUP.md#hartford)
 
 Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
@@ -16196,6 +16320,8 @@ Abstract · Abstract, clinical outcomes following pre-exposure testing
 
 > Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
 
+Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
+
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
 [Measurement index and dictionary terms](MEASURES.md#measles-donors)
@@ -16370,6 +16496,8 @@ Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 Article results and figures · Figure 1A–B and results on illness during year one
 
+Follow-up · [Cord blood and the first year of life](FOLLOWUP.md#ureca)
+
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
 [Measurement index and dictionary terms](MEASURES.md#ureca-colds)
@@ -16409,6 +16537,8 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 [Belderbos 2012](SOURCES.md#22092594) · PMID-22092594 · [PMID 22092594](https://pubmed.ncbi.nlm.nih.gov/22092594/)
 
 Abstract · Abstract, Methods and Results
+
+Follow-up · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
 
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
@@ -17492,6 +17622,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 Abstract · Abstract, efficacy population and confirmed cases
 
+Follow-up · [Updated binding results and zoster](FOLLOWUP.md#v212)
+
 [Earlier record · P04-P9](INVENTORY.md#p04-p9)
 
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
@@ -17533,6 +17665,8 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 [Wilson 1992](SOURCES.md#1309369) · WILSON-BMT · [PMID 1309369](https://pubmed.ncbi.nlm.nih.gov/1309369/)
 
 Abstract · Abstract, reactivation among people assessed after day 100
+
+Follow-up · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history)
 
 [Earlier record · P04-H11](INVENTORY.md#p04-h11)
 
@@ -18420,6 +18554,8 @@ Article and tables · Results, study participants and Table 2
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
 
+Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
+
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 [Measurement index and dictionary terms](MEASURES.md#oulu-course)
@@ -18484,6 +18620,8 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrie
 
 Article and tables · Results, baseline characteristics, Table 1 and Figure 4
 
+Follow-up · [Regional blood flow during septic shock](FOLLOWUP.md#perfusion)
+
 Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 
 [Measurement index and dictionary terms](MEASURES.md#perfused-course)
@@ -18503,6 +18641,8 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 [Hietbrink 2013](SOURCES.md#23603769) · TRAUMA-UTRECHT · [PMID 23603769](https://pubmed.ncbi.nlm.nih.gov/23603769/)
 
 Abstract · Abstract, Results on onset of shock
+
+Follow-up · [Presentation after injury](FOLLOWUP.md#injury-early)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
@@ -18526,6 +18666,8 @@ Article results and figures · Results, cohort description for Utrecht and Metho
 
 > Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
 
+Follow-up · [Trauma care in Utrecht](FOLLOWUP.md#utrecht)
+
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#trauma-shock-a)
@@ -18547,6 +18689,8 @@ Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 Article results and figures · Results, cohort description for Cape Town and Methods on complication definitions
 
 > Source note · The Dutch group matches Hietbrink et al. in size and event count. The atlas treats it as potentially overlapping. The South African cohort has its own observations.
+
+Follow-up · [Trauma care in Cape Town](FOLLOWUP.md#cape-town)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
@@ -18610,6 +18754,8 @@ Article and tables · Table 1 and Methods, definition of treatment-requiring rea
 
 > Source note · Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study.
 
+Follow-up · [Paired assays in transplant recipients](FOLLOWUP.md#antigen-pairs)
+
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-format-course)
@@ -18653,6 +18799,8 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 Article and tables · Results describing Table 2, supplemental Figure S3
 
 > [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
+
+Follow-up · [Response after a first treated episode](FOLLOWUP.md#allo-recurrence)
 
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
@@ -18758,6 +18906,8 @@ Article and tables · Methods on time zero, event breakdown and Table 2, first C
 
 > Source note · The paper prints its CD4 unit as cells/ml. The categories and counts below follow the paper without converting units. Table 2 identifies the reference group for the split at 200.
 
+Follow-up · [CD4 count at viral suppression](FOLLOWUP.md#themba)
+
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 
 [Measurement index and dictionary terms](MEASURES.md#themba-condition)
@@ -18779,6 +18929,8 @@ Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 Article and tables · Table 2, AIDS rows 0–50 and over 100, with baseline strata defined in Methods
 
 > Source note · The month-six analysis is conditional on having reached that visit. Results and Table 2 report 23,679 people for mortality and 23,649 for AIDS. The initial exclusions listed in the text do not fully reconcile with the intermediate count of 32,370.
+
+Follow-up · [CD4 gains and starting counts](FOLLOWUP.md#artcc)
 
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 
@@ -18908,6 +19060,8 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 Abstract · Abstract, subsequent infection results
 
+Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
+
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#liver-plasma-followup)
@@ -18929,6 +19083,8 @@ Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
 Article and tables · Methods on clinical data collection, Table 1 and infection results
 
 > Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
+
+Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass)
 
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
@@ -18972,6 +19128,8 @@ Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 Abstract · Abstract, postoperative infection results
 
+Follow-up · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
+
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 [Measurement index and dictionary terms](MEASURES.md#periop-illness)
@@ -18994,6 +19152,8 @@ Article and tables · Methods on clinical follow-up, Table 1 and Figure 7A–B w
 
 > Source note · Table 1 reports five nosocomial infections. The outcome paragraph reports six secondary infections and includes post-discharge events. The paper does not fully reconcile the two counts.
 
+Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-course)
+
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 [Measurement index and dictionary terms](MEASURES.md#icu-combined-course)
@@ -19013,6 +19173,8 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 [Mathias 2017](SOURCES.md#27163951) · UF-SEPSIS-MYEL · [PMID 27163951](https://pubmed.ncbi.nlm.nih.gov/27163951/)
 
 Article and tables · Table 1B and results on hospital course
+
+Follow-up · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing)
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
@@ -19198,6 +19360,8 @@ Article results · Statistical analysis on incidence density sampling, results o
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/34671782/) · Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.
 
+Follow-up · [Blood samples before a recorded infection during dialysis care](FOLLOWUP.md#renal-care)
+
 [Triangulation pilot · F04a](PILOT.md#f04a)
 
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
@@ -19222,6 +19386,8 @@ Article and tables · Study population, Figure 1, results on December sampling a
 
 > Source note · Later observation period in the US Renal Care sampling program. The text reports 340 cases and 7%, which does not match the 3,576-person analysis denominator. The count and model contrasts are retained separately.
 
+Follow-up · [A fixed December sampling window](FOLLOWUP.md#december)
+
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#renal-care-december)
@@ -19243,6 +19409,8 @@ Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 Article and tables · Table 4, diagnoses, first and reference rows
 
 > Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
+
+Follow-up · [Tests in dialysis care and documented illness](FOLLOWUP.md#dci)
 
 [Triangulation pilot · F04b](PILOT.md#f04b)
 
@@ -19311,6 +19479,8 @@ Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 Article and tables · Methods on first PCR positivity, binary comparison and Figure 5B
 
 > Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
+
+Follow-up · [Calendar of dialysis screening](FOLLOWUP.md#imperial)
 
 [Triangulation pilot · F04c](PILOT.md#f04c)
 
@@ -19530,6 +19700,8 @@ Article result excerpt · NIHR results, infections in weeks 13–26, referring t
 
 > Source note · VROOM funding report. The infection counts are also in the Results of PMID 38267107. This report gives the corresponding sample denominators.
 
+Follow-up · [Serology at two different visits](FOLLOWUP.md#mtx-groups)
+
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
 
 [Measurement index and dictionary terms](MEASURES.md#vroom-infections)
@@ -19658,6 +19830,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 Abstract · Abstract, disease definition and Results, day-90 analysis.
 
+Follow-up · [A post-transplant test and a mixed endpoint](FOLLOWUP.md#lung-visit)
+
 [Triangulation pilot · F06b](PILOT.md#f06b)
 
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
@@ -19749,6 +19923,8 @@ Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 Article and tables · Results, combining tests and Figure 4B. Discussion, effect of extended prophylaxis.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/30247316/) · Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).
+
+Follow-up · [Two assays on different dates](FOLLOWUP.md#lung-both)
 
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
@@ -20315,6 +20491,8 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 [Jahnmatz 2022](SOURCES.md#35355994) · JUNJU-2016 · [PMID 35355994](https://pubmed.ncbi.nlm.nih.gov/35355994/)
 
 Article and tables · Figure 3D and Table 2
+
+Follow-up · [Circulating antibody in the same children](FOLLOWUP.md#junju-serum)
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 

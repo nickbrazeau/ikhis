@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -138,6 +138,8 @@ Supporting context · [Relative abundance of myeloid progenitors](EVIDENCE.md#pr
 
 Shared study labels · DALE1993-SCN-RCT
 
+Follow-up · [Count and infection-related illness](FOLLOWUP.md#scn-groups)
+
 **Shared trial** — Randomization links the treatment to changes in both the blood count and the burden of illness. The migration assay asks whether the recovered cells can perform a particular task.
 
 **Limits** — The trial did not isolate how much of the clinical difference was explained by the count. The later registry grouped people by treatment response, which can also reflect disease severity.
@@ -262,6 +264,8 @@ Evidence · [CD4 measurements at treatment start and viral suppression](EVIDENCE
 Evidence · [New AIDS-defining condition after initial viral suppression](EVIDENCE.md#themba-condition) · [Later AIDS events in relation to the six-month gain](EVIDENCE.md#artcc-aids) · [Later AIDS events in relation to the count reached](EVIDENCE.md#artcc-current) · [Opportunistic disease or death in SILCAAT](EVIDENCE.md#silcaat-events) · [Opportunistic disease or death in ESPRIT](EVIDENCE.md#esprit-events)
 
 Shared study labels · ART-CC-1998 · ESPRIT · SILCAAT · THEMBA-LETHU-2004
+
+Follow-up · [CD4 count at viral suppression](FOLLOWUP.md#themba) · [CD4 gains and starting counts](FOLLOWUP.md#artcc)
 
 **Individual follow-up** — A measurement can describe how someone is recovering without establishing that a particular intervention to change it improves the outcome.
 
@@ -904,6 +908,8 @@ Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#commu
 
 Shared study labels · COMMUNITY-2022
 
+Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway)
+
 **Individual follow-up** — The Swedish measurements precede the outcome in the same individuals. The Japanese series helps interpret sampling time. A binding measurement can depend on both the chosen antigen and prior exposure.
 
 **Limits** — The analyses do not establish a protective cutoff, distinguish every source of mucosal antibody or show that raising the measured concentration prevents illness. Prior infection is an important alternative explanation.
@@ -1114,6 +1120,8 @@ Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.m
 
 Shared study labels · DREWRY-SEPSIS · VAN-VUGHT-ICU
 
+Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early) · [First morning in intensive care](FOLLOWUP.md#admission-blood)
+
 **Individual follow-up** — A comparison with healthy controls and a comparison among people in intensive care ask different questions. The second bears directly on discrimination.
 
 **Limits** — Few events, uneven sampling and overlapping follow-up limit interpretation of serial changes. Neither study establishes equivalence or a diagnostic threshold.
@@ -1138,6 +1146,8 @@ Evidence · [Stimulated monocyte TNF release normalized to protein content](EVID
 Evidence · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
 
 Shared study labels · JONES-RESECTION
+
+Follow-up · [One day after lung surgery](FOLLOWUP.md#resection)
 
 **Individual follow-up** — A single label such as immune suppression obscures the different directions of change even in the same surgical cohort.
 
@@ -1165,6 +1175,8 @@ Evidence · [Septic shock during intensive care after major injury](EVIDENCE.md#
 Supporting context · [Circulating leukocyte counts after injury](EVIDENCE.md#injury-counts) · [Monocyte number at presentation by later illness](EVIDENCE.md#critical-monocytes)
 
 Shared study labels · TRAUMA-CAPE · TRAUMA-UTRECHT
+
+Follow-up · [Presentation after injury](FOLLOWUP.md#injury-early) · [Trauma care in Utrecht](FOLLOWUP.md#utrecht) · [Trauma care in Cape Town](FOLLOWUP.md#cape-town)
 
 **Individual follow-up** — Early testing and later surveillance were linked within individuals at the two trauma centers. The other studies concern circulating cell counts, different populations and broader outcomes. A cell count cannot substitute for an activity measurement.
 
@@ -1319,6 +1331,8 @@ Evidence · [Number of reported upper respiratory illnesses in the first year](E
 Supporting context · [Plasma cytokines over the first week](EVIDENCE.md#neonatal-plasma)
 
 Shared study labels · PMID-22092594 · URECA-STLOUIS
+
+Follow-up · [Cord blood and the first year of life](FOLLOWUP.md#ureca) · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
 
 **Individual follow-up** — The first association concerns the frequency of a broad syndrome. The second cohort asked about a particular respiratory illness. An association with dermatitis in the same cohort helps distinguish the outcomes.
 
@@ -1541,6 +1555,8 @@ Evidence · [A positive culture with at least five days of antibiotic treatment]
 Supporting context · [Serum IL-10 in groups defined by the stimulated TNF result](EVIDENCE.md#mott-serum)
 
 Shared study labels · MOTT-CPB · SURGICAL-POOL-JACOBS
+
+Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass) · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
 
 **Individual follow-up** — A concentration in blood and the capacity of a sample to respond are distinct. Blood can contain more of a signal while cells produce less in a separate test.
 
@@ -1928,6 +1944,8 @@ Evidence · [Agreement of overall protein and peptide response classifications](
 Evidence · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course) · [Patients with reactivation requiring treatment after transplantation](EVIDENCE.md#allo-first) · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat) · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease) · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
 
 Shared study labels · NCT02156479 · NCT03443869
+
+Follow-up · [Response after a first treated episode](FOLLOWUP.md#allo-recurrence) · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv) · [Paired assays in transplant recipients](FOLLOWUP.md#antigen-pairs)
 
 **Individual follow-up** — A sample-level comparison and a person-level association answer different questions. The parent study supplies follow-up within individuals. The small assay study shares the same recruitment program.
 
@@ -2324,6 +2342,8 @@ Supporting context · [Memory T-cell fractions across early-life tissues](EVIDEN
 
 Shared study labels · UK-PANDEMIC-T-CELLS
 
+Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
+
 **Individual follow-up** — Repeated detection of a receptor supports a lineage relationship. A phenotype describes a cell state at sampling. An association with symptoms is a third observation that requires follow-up of the same people.
 
 **Limits** — The cellular association applies to the influenza cohort. It cannot be transferred to the traced vaccine clones. Declining frequency in blood can reflect both cell movement and changes in other populations.
@@ -2348,6 +2368,8 @@ Evidence · [Spike-binding germinal center B cells](EVIDENCE.md#mrna-node) · [V
 Evidence · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality)
 
 Shared study labels · NORWAY-KTR-COVID
+
+Follow-up · [Vaccination and infection in kidney recipients](FOLLOWUP.md#norway) · [Antibody response and the course after diagnosis](FOLLOWUP.md#norway-course)
 
 **Individual follow-up** — The individual link is between serum and events in Norway. The separate node studies show why serum and tissue evidence should be described independently.
 
@@ -2678,6 +2700,8 @@ Evidence · [People with infection requiring hospitalization and parenteral anti
 
 Shared study labels · CGD-IFNG
 
+Follow-up · [Laboratory activity and clinical benefit](FOLLOWUP.md#cgd-groups)
+
 **Shared trial** — Residual activity can distinguish people with different clinical histories without serving as a marker of how a treatment works.
 
 **Limits** — The cohorts may overlap. Overall survival and infection-related admissions have different causes. The trial does not identify the mediator of benefit.
@@ -2704,6 +2728,8 @@ Evidence · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasm
 Supporting context · [Survival in relation to phagocytic capacity](EVIDENCE.md#liver-uptake-course)
 
 Shared study labels · JONES-RESECTION · PMID-41321173
+
+Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma)
 
 **Individual follow-up** — The person followed clinically and the source of the cells need not be identical. The plasma comparison shows that the environment of a cell matters to the result.
 
@@ -2836,6 +2862,8 @@ Evidence · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE
 
 Shared study labels · NCT03443869
 
+Follow-up · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv)
+
 **Individual follow-up** — These measurements and events came from the same individuals in a defined order. The crude comparison of reactive and nonreactive groups was imprecise. The data leave substantially different associations possible.
 
 **Limits** — The blood test measures cytokine release. It does not directly measure target-cell removal. Assignment to preventive therapy was randomized, assay status was observational, and earlier disease changed eligibility.
@@ -2885,6 +2913,8 @@ Evidence · [Antibody-dependent effector readouts relative to hemagglutination i
 Evidence · [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms) · [Pre-existing antibody-dependent cellular activity in relation to clinical illness](EVIDENCE.md#adcc-children)
 
 Shared study labels · HK-HOUSEHOLDS
+
+Follow-up · [Illness among exposed household contacts](FOLLOWUP.md#household)
 
 **Individual follow-up** — Receptor engagement, effector activation, target killing and symptoms describe different parts of a possible response. Age and which outcome is studied matter.
 
@@ -2988,6 +3018,8 @@ Supporting context · [Duration of antiviral prophylaxis](EVIDENCE.md#cmv-days)
 
 Shared study labels · NCT02538172 · NCT03443869
 
+Follow-up · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv)
+
 **Shared trial** — Measuring an immune response and testing a strategy based on that response answer different questions. In the Swiss comparison, most first qualifying events were asymptomatic infections that were treated.
 
 **Limits** — Differences in prior immune history, transplanted organ, assays and endpoint definitions preclude reading these studies as a single test-performance estimate. The studies do not establish a generally safe stopping rule.
@@ -3012,6 +3044,8 @@ Evidence · [Joint classification by two cellular tests](EVIDENCE.md#lung-assay-
 Evidence · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy) · [Blood detection by cellular test result in recipients stopping prophylaxis at five months](EVIDENCE.md#lung-five-month) · [Detection in blood and in bronchoalveolar lavage](EVIDENCE.md#lung-paired-sites) · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test) · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
 
 Shared study labels · Campos lung cohort · Westall lung trial
+
+Follow-up · [A post-transplant test and a mixed endpoint](FOLLOWUP.md#lung-visit) · [Two assays on different dates](FOLLOWUP.md#lung-both)
 
 **Shared trial** — The 118-person trial studied what happened when the test informed care. Restricting analysis to people who stopped treatment at one time changes the comparison.
 
@@ -3038,6 +3072,8 @@ Evidence · [CMV disease within one year](EVIDENCE.md#capsil-disease)
 
 Shared study labels · NCT01552369
 
+Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
+
 **Individual follow-up** — The day 100 comparison can address late events in the participants measured then. It cannot account for earlier cases. Random assignment concerned a management strategy, while the marker comparison was observational.
 
 **Limits** — Only 152 of 205 randomized participants contributed samples. The study-derived marker division can make the observed association look stronger than it would be in new recipients.
@@ -3062,6 +3098,8 @@ Evidence · [Granzyme B activity after seasonal vaccination](EVIDENCE.md#granzym
 Evidence · [Earlier granzyme B activity in participants with and without subsequent influenza](EVIDENCE.md#granzyme-later) · [Laboratory-confirmed influenza during four seasons](EVIDENCE.md#four-season-illness) · [Odds of subsequent A/H3N2 illness in relation to the four-week titer](EVIDENCE.md#four-season-cases) · [Change in granzyme B activity in relation to later influenza](EVIDENCE.md#four-season-granzyme)
 
 Shared study labels · HARTFORD-FLU-2003 · NCT02297542
+
+Follow-up · [Enzyme activity before the influenza season ended](FOLLOWUP.md#hartford)
 
 **Individual follow-up** — A person may begin with high activity and change little. Comparing postvaccination levels and comparing increments asks different questions. Neither directly measures how much target cell death occurred.
 
@@ -3333,6 +3371,8 @@ Evidence · [New infection by anti-nucleocapsid serology](EVIDENCE.md#vroom-infe
 
 Shared study labels · VROOM · ISRCTN11442263
 
+Follow-up · [Serology at two different visits](FOLLOWUP.md#mtx-groups)
+
 **Shared trial** — The trial measured vaccine response, inflammatory disease and infection separately. The interim and final analyses overlap. A German cohort classified treatment from recall, and a Brazilian trial tested primary vaccination in selected participants.
 
 **Limits** — The clinical comparison was underpowered. Missing samples and the ability to make detectable antibody affect surveillance. No analysis here links a particular four-week titer to subsequent illness.
@@ -3358,6 +3398,8 @@ Evidence · [Recorded COVID-19 in relation to the last antibody result before di
 
 Shared study labels · DIALYSIS-CLINIC-INC · US-RENAL-CARE
 
+Follow-up · [Blood samples before a recorded infection during dialysis care](FOLLOWUP.md#renal-care) · [A fixed December sampling window](FOLLOWUP.md#december) · [Tests in dialysis care and documented illness](FOLLOWUP.md#dci)
+
 **Individual follow-up** — Sampling before the diagnosis establishes the order of recorded events. The results do not define a single antibody target for an individual.
 
 **Limits** — Two reports reuse the same US program. In the other provider’s analysis, the number of distinct tested people cannot be reconciled with the table. Testing opportunity, calendar time and prior infection matter.
@@ -3382,6 +3424,8 @@ Evidence · [Antibody detection and amount among people without evidence of earl
 Evidence · [First positive PCR test under weekly screening](EVIDENCE.md#imperial-illness) · [PCR detection by antibody category after vaccination](EVIDENCE.md#imperial-levels) · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched)
 
 Shared study labels · IMPERIAL-HD-2021 · US-RENAL-CARE
+
+Follow-up · [Calendar of dialysis screening](FOLLOWUP.md#imperial)
 
 **Shared cohort** — The order of measurements is crucial. Weekly screening could identify infection from day 14, before the typical blood draw. In the US matched analysis the comparison used a prediagnosis sample.
 
@@ -3797,6 +3841,8 @@ Evidence · [First confirmed zoster](EVIDENCE.md#p04-p1) · [Zoster by assignmen
 
 Shared study labels · Hata 2002 · ZOE-HSCT
 
+Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata)
+
 **Shared trial** — The randomized trial establishes a group difference in both measurements. A separate analysis linked pre-event cell proliferation to later disease, raising an individual-level question.
 
 **Limits** — The immune substudy and efficacy population differ. The proliferation analysis has unresolved risk-set selection. Another antibody model was consistent with no association. No assay here explains the vaccine effect on its own.
@@ -3876,6 +3922,8 @@ Evidence · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md
 
 Shared study labels · V212-001 · V212-011
 
+Follow-up · [Updated binding results and zoster](FOLLOWUP.md#v212)
+
 **Shared trial** — Random assignment addresses an average vaccine effect. The association of a measured response with subsequent illness is a second analysis, subject to selection and variation in the assay.
 
 **Limits** — The early subunit vaccine study, the inactivated vaccine trials and the recombinant vaccine trial enrolled different people. Their assay scales and populations differ.
@@ -3900,6 +3948,8 @@ Evidence · [Proliferative response before and after transplantation recovery](E
 Evidence · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
 
 Shared study labels · Hata 2002 · WILSON-BMT
+
+Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata) · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history)
 
 **Shared cohort** — A response measured after illness can reflect that illness. A time-varying analysis and a comparison using a single late sample have different interpretations.
 
@@ -3950,6 +4000,8 @@ Evidence · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai)
 Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
 
 Shared study labels · NCT00757900
+
+Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
 
 **Shared trial** — One assignment gives group-level evidence on a serum response and on illness. The laboratory endpoint does not separate a first response from recall of prior exposure.
 
@@ -4051,6 +4103,8 @@ Evidence · [New hepatitis B infection by paired or repeated serologic evidence]
 
 Shared study labels · US-NHS-HBV
 
+Follow-up · [Response after hepatitis B vaccination](FOLLOWUP.md#hepb-response)
+
 **Individual follow-up** — The cohort offers a direct link between antibody testing and later events. The trial addresses which study groups reached a marker, without testing their subsequent infection rates here.
 
 **Limits** — Vaccination history, response and treatment era select different groups. The week 72 registry and article use different denominators. Only a small number of cohort infections contributed to the chronic outcome.
@@ -4127,6 +4181,8 @@ Evidence · [First subsequent clinical malaria episode by baseline memory B-cell
 Supporting context · [Breadth of circulating antibody by age](EVIDENCE.md#junju-serum)
 
 Shared study labels · JUNJU-2016
+
+Follow-up · [Breadth of memory B-cell recognition](FOLLOWUP.md#junju-cells) · [Circulating antibody in the same children](FOLLOWUP.md#junju-serum)
 
 **Individual follow-up** — The same children contributed immune and follow-up data. The change with adjustment shows why earlier exposure must be considered alongside a measured response.
 
@@ -4229,6 +4285,8 @@ Evidence · [Influenza-responsive T cells in relation to symptoms after controll
 Evidence · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology) · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
 
 Shared study labels · FLU-WATCH
+
+Follow-up · [Illness in seasons with evidence of infection](FOLLOWUP.md#flu-watch)
 
 **Individual follow-up** — The household cohort connects the timing of a baseline functional assay and later illness in the same people. The experimental study provides a separate check on the relationship with symptoms.
 
@@ -4379,6 +4437,8 @@ Evidence · [Donors meeting the clinical case definition during follow-up](EVIDE
 Supporting context · [Fourfold antibody rise in donors with repeat measurements](EVIDENCE.md#measles-pairs) · [Neutralizing activity during convalescence](EVIDENCE.md#measles-convalescent)
 
 Shared study labels · MEASLES-DONORS
+
+Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
 
 **Individual follow-up** — Blood obtained in advance can address the state before illness. A sample collected during recovery can already reflect recall. Even paired results depend on which people returned and how clinical cases were defined.
 
@@ -4785,6 +4845,8 @@ Supporting context · [Course of the myeloid suppressor cell fraction](EVIDENCE.
 
 Shared study labels · PMID-22742734 · UF-SEPSIS-MYEL
 
+Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-course) · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing)
+
 **Individual follow-up** — The ability of cells to suppress a response, their abundance, and the date of testing are distinct. A result based on later specimens can differ from an admission comparison.
 
 **Limits** — The functional assays and the UK follow-up involved different patients. Some whole-stay profiles include measurements after clinical change. Nine early infections were omitted from one marker analysis.
@@ -5131,6 +5193,8 @@ Evidence · [Change in skin perfusion after a vasodilator test by later survival
 Evidence · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
 
 Shared study labels · OULU-SKIN · PMID-28641580
+
+Follow-up · [Regional blood flow during septic shock](FOLLOWUP.md#perfusion) · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
 
 **Individual follow-up** — The French study links early physiology and later outcome within people. In Finland the higher local blood flow was measured in a healing wound. A resting value, a response to a stimulus and a change with healing are different quantities.
 

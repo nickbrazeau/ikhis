@@ -270,6 +270,46 @@ def validate_context(data, entries, obs, sources, terms):
                 safe_url(r[k])
 
 
+FOLLOWUP = ("Earlier measurement", "Updated measurement", "Among later cases")
+LIMITS = ("Uncertain order", "Group results only")
+
+
+def followup_index(data):
+    questions, evidence = defaultdict(list), defaultdict(list)
+    for row in data["followup"]:
+        for key in row["questions"]:
+            questions[key].append(row["id"])
+        for key in (row["measurement"], row["clinical"]):
+            evidence[key].append(row["id"])
+    return questions, evidence
+
+
+def validate_followup(data, entries, obs):
+    rows = index(data["followup"])
+    categories = data["edition"]["timing"]
+    require(tuple(categories) == FOLLOWUP + LIMITS, "Unrecognized sequence of timing labels")
+    supported, pairs = set(), set()
+    for k, row in rows.items():
+        nonempty(row, ("name", "sequence", "finding", "limit", "timing", "measurement", "clinical"))
+        references(row, "questions", entries)
+        a, b = row["measurement"], row["clinical"]
+        require(a in obs and b in obs and obs[a]["arm"] in ("HOST", "CONTEXT")
+                and obs[b]["arm"] == "PATHOGEN", f"{k} invalid follow-up observations")
+        require(obs[a]["study"] == obs[b]["study"], f"{k} follow-up spans different studies")
+        require((a, b) not in pairs, f"{k} repeats a follow-up comparison")
+        pairs.add((a, b))
+        require(row["timing"] in categories, f"{k} unknown timing")
+        expected = {""} if row["timing"] == "Group results only" else {a, b}
+        require(row.get("association") in expected, f"{k} missing or inconsistent association")
+        for q in row["questions"]:
+            require({a, b} <= set(entries[q]["observations"]), f"{k} not in question {q}")
+            if row["timing"] in FOLLOWUP and obs[a]["arm"] == "HOST":
+                supported.add(q)
+    for k, q in entries.items():
+        if q["link"] == "Individual follow-up":
+            require(k in supported, f"{k} needs an earlier host measurement and individual follow-up")
+
+
 def earlier_pilot():
     """Keep the six historical questions in their own identifier namespace."""
     claims = index(table("pilot-v3/protocol/claims.tsv"))
@@ -360,7 +400,7 @@ def collection():
     regs = enrich(observations, studies, fields)
     return dict(vocabularies=vocabulary_credit(),
                 chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
-                registrations=regs, review=curated("review"),
+                registrations=regs, review=curated("review"), followup=curated("followup"),
                 edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, pilot=earlier_pilot(), plots=curated("plots"))
@@ -485,6 +525,7 @@ def validate(data):
     require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
     validate_context(data, entries, obs, sources, terms)
     validate_pilot(data["pilot"], obs, sources)
+    validate_followup(data, entries, obs)
     for route in index(data["clinical"]).values():
         nonempty(route, ("name", "entry", "start", "reading"))
         require(route["entry"] in entries, f"{route['id']} unknown clinical question")
@@ -553,7 +594,8 @@ def start(data, title):
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
-            "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
+            "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
+            "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
             "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · "
             "[Six-question pilot](PILOT.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
@@ -973,6 +1015,35 @@ def shared_labels(q, obs, studies):
     return sorted(shared), sorted((members & direct["HOST"]) - shared)
 
 
+def followup_md(data, questions, obs):
+    out = start(data, "IKHIS · From measurement to follow-up")
+    rows = data["followup"]
+    total = sum(r["timing"] in FOLLOWUP for r in rows)
+    out += [f"These {len(rows)} comparisons trace who was measured and who contributed an event. "
+            f"In {total}, an earlier measurement is related to a later outcome in the same people. "
+            "Others show where the order or linkage is unresolved. One study can contribute several "
+            "comparisons. This guide counts comparisons, not independent cohorts.", "",
+            "The association link identifies the result that reports the relationship. The accompanying "
+            "record can describe the larger study population. The date of detection may follow the start "
+            "of illness. A temporal association alone cannot establish causation.", ""]
+    for kind, description in data["edition"]["timing"].items():
+        group = [r for r in rows if r["timing"] == kind]
+        out += [f"## {kind} · {len(group)}", "", description, "",
+                " · ".join(link("", r["id"], r["name"]) for r in group), ""]
+    for r in rows:
+        a, b = r["measurement"], r["clinical"]
+        out += [anchor(r["id"]), f"### {md(r['name'])}", "",
+                f"**{r['timing']}** · {md(obs[a]['study'])}", "",
+                "**Who and when** — " + md(r["sequence"]), "",
+                "**Finding** — " + md(r["finding"]), "", "**Limits** — " + md(r["limit"]), ""]
+        for key in (a, b):
+            o = obs[key]
+            label = " · Association reported here" if r["association"] == key else ""
+            out += ["- " + o["arm"] + " · " + link("EVIDENCE.md", key, o["outcome"]) + label]
+        out += ["", "Questions · " + joinlinks("ATLAS.md", r["questions"], questions, "name"), ""]
+    return out
+
+
 def pilot_md(data, questions, obs, obs_entries):
     out = start(data, "IKHIS · Six earlier research questions")
     out += ["The [triangulation pilot](../research/pilot-v3/results/RESULTS.md) compared three "
@@ -1051,6 +1122,8 @@ def markdown(data):
     obs_entries, term_obs, term_entries, history = linked(data)
     counts = Counter(r["arm"] for r in obs.values())
     access = Counter(r["access"] for r in studies.values())
+    followups = index(data["followup"])
+    trace_questions, trace_evidence = followup_index(data)
     atlas = start(data, "IKHIS · Human immune atlas")
     atlas += [
         f"{len(questions)} questions across {len(data['families'])} families · "
@@ -1099,6 +1172,8 @@ def markdown(data):
                 atlas += ["Shared study labels · " + md(" · ".join(common)), ""]
             if reused:
                 atlas += ["Study overlap · " + md(" · ".join(reused)), ""]
+            if k in trace_questions:
+                atlas += ["Follow-up · " + joinlinks("FOLLOWUP.md", trace_questions[k], followups, "name"), ""]
             atlas += [f"**{q['link']}** — {q['reading']}", "", f"**Limits** — {q['boundary']}", "",
                       "Dictionary · " + joinlinks("DICTIONARY.md", q["terms"], terms, "label"), "",
                       "Related questions · " + joinlinks("", q["related"], questions, "name"), "",
@@ -1127,6 +1202,8 @@ def markdown(data):
                        " · " + md(o["study"]) + " · " + article_address(src, compact=True), "",
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             ledger += source_notice(src)
+            if k in trace_evidence:
+                ledger += ["Follow-up · " + joinlinks("FOLLOWUP.md", trace_evidence[k], followups, "name"), ""]
             if k in pilot:
                 slot = pilot[k]["id"]
                 ledger += [link("PILOT.md", slot, "Triangulation pilot · " + slot), ""]
@@ -1183,6 +1260,7 @@ def markdown(data):
         "SOURCES.md": sources_md(data, obs, studies),
         "INVENTORY.md": inventory_md(data, questions, obs),
         "PILOT.md": pilot_md(data, questions, obs, obs_entries),
+        "FOLLOWUP.md": followup_md(data, questions, obs),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),
     }

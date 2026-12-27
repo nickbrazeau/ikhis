@@ -299,6 +299,8 @@ class Book:
             idx(data[name]) for name in ("families", "entries", "observations", "studies",
                                          "terms", "chapters", "registrations")]
         self.oq, self.to, self.tq, _ = build.linked(data)
+        self.followups = idx(data["followup"])
+        self.traces, _ = build.followup_index(data)
         self.so, _, self.rs = build.source_index(data, self.O, self.S)
         self.family_questions = {k: [q for q in self.Q if self.Q[q]["family"] == k] for k in self.F}
         self.question_codes = {k: f"Q{i:03}" for i, k in enumerate(self.Q, 1)}
@@ -329,7 +331,8 @@ class Book:
                     self.pointers[key] = num
         expected = {prefix + k for prefix, rows in (
             ("q.", self.Q), ("o.", self.O), ("t.", self.T),
-            ("s.", self.S), ("r.", self.R), ("f.", self.F), ("case.", idx(self.data["clinical"]))) for k in rows}
+            ("s.", self.S), ("r.", self.R), ("f.", self.F), ("case.", idx(self.data["clinical"])),
+            ("seq.", self.followups)) for k in rows}
         if expected - self.pointers.keys():
             raise ValueError(f"Missing destinations {expected - self.pointers.keys()}")
 
@@ -438,6 +441,7 @@ class Book:
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", "The twelve families", "A guide to anatomy, physiology and the questions in each chapter"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to start from an event and work back to an experiment"),
+            ("followup", "Measurement and follow-up", f"{len(self.followups)} comparisons tracing timing, participants and outcome definitions"),
             ("questions", "Questions", f"{len(self.Q)} entries with a reading of each arm and its limits"),
             ("evidence", "Evidence", f"{counts['HOST']} HOST · {counts['PATHOGEN']} PATHOGEN · {counts['CONTEXT']} supporting observations"),
             ("dictionary", "Dictionary", f"{len(self.T)} terms with definitions, distinctions and selected external references"),
@@ -448,8 +452,8 @@ class Book:
         for key, title, detail in sections:
             page.line(key, title, SERIF, 14, after=1.5)
             page.para(detail, SANS, 9.5, SUB)
-            page.rule(pad=8)
-        page.gap(16)
+            page.rule(pad=6.35)
+        page.gap(12)
         page.para("This is a research draft for education and review. It summarizes selected public "
                   "human studies. Clinical and methods review remain pending. It offers no treatment "
                   "recommendations or individual risk estimates.", SERIF, 11, SUB)
@@ -737,6 +741,55 @@ class Book:
             p.distribute(rows, minimum=8, maximum=67, edge=True)
             self.store(p)
 
+    def followup(self):
+        rows = list(self.followups.values())
+        section = "Part II   /   Measurement and follow-up"
+        p = Page(section, "Comparison index")
+        p.mark("followup", "Measurement and follow-up", 1)
+        p.heading("Part II   /   Reading a sequence", "Measurement and follow-up",
+                  "Which people contributed to each measurement? When did follow-up start? "
+                  "Look for the observation marked Association. The other record may supply context "
+                  "from a larger cohort. One study can contribute more than one comparison.")
+        p.gap(7)
+        parts = []
+        for timing, description in self.info["timing"].items():
+            group = [r for r in rows if r["timing"] == timing]
+            for n, r in enumerate(group):
+                row = Panel()
+                if not n:
+                    row.gap(7)
+                    row.tag(timing, after=3)
+                    row.para(description, SANS, 9.8, SUB, after=6)
+                row.line("seq." + r["id"], r["name"], SANS, 10, after=3)
+                parts.append(row)
+        for start, end in self.divide([item.h for item in parts], BODY - p.h, BODY, 0):
+            page = p if start == 0 else Page(section, "Comparison index   /   continued")
+            page.distribute(parts[start:end], maximum=5)
+            self.store(page)
+        panels = []
+        for i, item in enumerate(rows, 1):
+            block = Panel()
+            block.mark("seq." + item["id"], item["name"], 2)
+            block.rule(pad=4)
+            block.tag(f"{i:02}   /   {item['timing']}")
+            block.para(item["name"], SERIF, 16.5, after=6)
+            block.para(item["sequence"], SANS, 10.15, after=5)
+            block.para(item["finding"], SANS, 10.15, after=5)
+            block.para(item["limit"], SANS, 9.8, SUB, after=8)
+            for key in (item["measurement"], item["clinical"]):
+                obs = self.O[key]
+                label = "Association" if key == item["association"] else ARM_SHORT[obs["arm"]]
+                entry = self.obs_codes[key] + "   /   " + label + "   /   " + obs["outcome"]
+                block.line("o." + key, entry, SANS, 9, ARM_COLOR[obs["arm"]], after=3)
+            for key in item["questions"]:
+                block.line("q." + key, self.question_codes[key] + "   /   " + self.Q[key]["name"],
+                           BOLD, 9, GREEN, after=1)
+            panels.append(block)
+        for start, end in self.divide([r.h for r in panels], BODY, BODY, 12):
+            page = Page(section, f"Comparisons   /   {start+1:02}–{end:02}")
+            page.distribute(panels[start:end], minimum=12, maximum=54, edge=True)
+            self.store(page)
+
     def questions(self):
         section = "Part III   /   Questions"
         for k, q in self.Q.items():
@@ -771,6 +824,10 @@ class Book:
                     if keys:
                         b.gap(3)
                         b.para(label + "   /   " + "  ·  ".join(keys), BOLD, size * .84, SUB)
+                for trace in self.traces.get(k, []):
+                    b.gap(2)
+                    b.line("seq." + trace, "Follow-up   /   " + self.followups[trace]["name"],
+                           SANS, size * .85, GREEN, after=0)
                 row.shade(b, PALE, 10)
                 rows.append(row)
                 row = Panel()
@@ -1178,6 +1235,7 @@ class Book:
         for k in self.F:
             self.chapter(k)
         self.clinical()
+        self.followup()
         self.questions()
         self.evidence()
         self.dictionary()

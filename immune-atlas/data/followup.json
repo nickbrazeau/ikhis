@@ -1,0 +1,635 @@
+[
+  {
+    "id": "themba",
+    "name": "CD4 count at viral suppression",
+    "questions": [
+      "cd4-landmark"
+    ],
+    "measurement": "themba-count",
+    "clinical": "themba-condition",
+    "association": "themba-condition",
+    "timing": "Earlier measurement",
+    "sequence": "Of 4,803 people retained at month six, 4,129 had viral suppression and both counts. Follow-up for new conditions started at month six and continued for up to two more years.",
+    "finding": "In the six-month analysis, a lower absolute CD4 count was associated with more subsequent AIDS-defining conditions.",
+    "limit": "The endpoint includes infection and cancer. Retention, suppression and availability of counts select the population. The treatment trials on this page ask a different question."
+  },
+  {
+    "id": "artcc",
+    "name": "CD4 gains and starting counts",
+    "questions": [
+      "cd4-landmark"
+    ],
+    "measurement": "artcc-gain",
+    "clinical": "artcc-aids",
+    "association": "artcc-aids",
+    "timing": "Earlier measurement",
+    "sequence": "The collaboration measured change over the first six months of treatment in 23,679 people. The analysis of later AIDS events included 23,649, with 797 new events.",
+    "finding": "The association with a smaller gain depended on the starting count. Grouping people by the absolute count reached gives another comparison in these same cohorts.",
+    "limit": "Separate a person’s six-month response from the effect of assigning a treatment that increases the count. The starting groups also differ in their opportunity to increase."
+  },
+  {
+    "id": "airway",
+    "name": "Mucosal antibody and scheduled tests",
+    "questions": [
+      "surface-antibodies"
+    ],
+    "measurement": "community-iga",
+    "clinical": "community-followup",
+    "association": "community-followup",
+    "timing": "Earlier measurement",
+    "sequence": "338 participants provided a baseline mucosal sample before four weeks of screening. The study compared the highest quarter of IgA values with the other three quarters.",
+    "finding": "A smaller proportion of the higher group had a subsequent positive PCR test. The parallel serum analysis has 347 participants and a different antibody measure.",
+    "limit": "Prior infection can affect both the measurement and later detection. The boundary is a percentile within this cohort. Detection need not mean symptomatic illness."
+  },
+  {
+    "id": "sepsis-early",
+    "name": "Early blood response and secondary infection",
+    "questions": [
+      "blood-responsiveness"
+    ],
+    "measurement": "sepsis-output",
+    "clinical": "sepsis-secondary",
+    "association": "sepsis-output",
+    "timing": "Earlier measurement",
+    "sequence": "Blood was tested on days one and two. Infections counted from day three through day 30. Of 83 people followed, 72 contributed to the early secretion comparison, including 19 of the 22 later cases.",
+    "finding": "Stimulated TNF production showed no clear separation between the later infection groups. The measured distributions overlapped.",
+    "limit": "This endpoint required a treatment decision. Availability of a later blood sample can depend on survival and length of stay."
+  },
+  {
+    "id": "admission-blood",
+    "name": "First morning in intensive care",
+    "questions": [
+      "blood-responsiveness"
+    ],
+    "measurement": "icu-output",
+    "clinical": "icu-secondary",
+    "association": "icu-output",
+    "timing": "Earlier measurement",
+    "sequence": "The first morning blood sample preceded the definition of new infection more than 48 hours after admission. Ten of 73 patients met the endpoint during their stay.",
+    "finding": "Output differed between patients and healthy controls but did not clearly distinguish the patients who later developed infection.",
+    "limit": "The 18 healthy comparators did not enter hospital surveillance. Ten events give little precision about differences within intensive care."
+  },
+  {
+    "id": "resection",
+    "name": "One day after lung surgery",
+    "questions": [
+      "surgery-response"
+    ],
+    "measurement": "resection-il6",
+    "clinical": "resection-pneumonia",
+    "association": "resection-il6",
+    "timing": "Earlier measurement",
+    "sequence": "The study compared the 24-hour monocyte response with pneumonia classification using a 72-hour chest image. Fourteen of 40 patients met the definition.",
+    "finding": "The group classified with pneumonia had higher induced IL-6 at 24 hours. Uptake and secretion were distinct tests.",
+    "limit": "The timing establishes order relative to classification. It cannot rule out lung changes already present at sampling. The authors examined several markers."
+  },
+  {
+    "id": "injury-early",
+    "name": "Presentation after injury",
+    "questions": [
+      "trauma-response"
+    ],
+    "measurement": "injury-receptor",
+    "clinical": "injury-timing",
+    "association": "injury-receptor",
+    "timing": "Earlier measurement",
+    "sequence": "36 people had assessment at presentation. Ten developed shock in the ten-day window, all on days eight to ten.",
+    "finding": "The initial functional receptor response was lower among those later classified with shock.",
+    "limit": "The Utrecht series in the subsequent two-center publication may overlap. Treat the matching counts as one possible population when considering replication."
+  },
+  {
+    "id": "utrecht",
+    "name": "Trauma care in Utrecht",
+    "questions": [
+      "trauma-response"
+    ],
+    "measurement": "trauma-response-a",
+    "clinical": "trauma-shock-a",
+    "association": "trauma-response-a",
+    "timing": "Earlier measurement",
+    "sequence": "Initial testing preceded daily inpatient assessment for shock. Of 40 eligible patients, 36 entered the analysis and ten reached the endpoint.",
+    "finding": "Initial induced receptor activation differed by later shock status. The same distinction was absent for the surface expression comparison.",
+    "limit": "The earlier 36-person report may include the same patients. Shock and uncomplicated infection are distinct outcomes."
+  },
+  {
+    "id": "cape-town",
+    "name": "Trauma care in Cape Town",
+    "questions": [
+      "trauma-response"
+    ],
+    "measurement": "trauma-response-b",
+    "clinical": "trauma-shock-b",
+    "association": "trauma-response-b",
+    "timing": "Earlier measurement",
+    "sequence": "Seventy-three of 76 eligible participants had initial measurements and follow-up in the second center. Eleven developed shock during hospitalization.",
+    "finding": "The association involved the functional receptor response and subsequent shock. The authors found no corresponding difference in CD11b expression.",
+    "limit": "The center has its own participants. Its definitions, comparisons and analysis come from the same study as Utrecht. The findings do not establish individual discrimination."
+  },
+  {
+    "id": "ureca",
+    "name": "Cord blood and the first year of life",
+    "questions": [
+      "neonatal-response"
+    ],
+    "measurement": "ureca-transcript",
+    "clinical": "ureca-colds",
+    "association": "ureca-colds",
+    "timing": "Earlier measurement",
+    "sequence": "Of 178 infants at this site, 82 had enough cord blood to enter the study. The association between an induced transcript at birth and cold counts in year one used 66 infants.",
+    "finding": "A larger induced response correlated with fewer reported colds. The remaining visit data describe sampling episodes rather than infants.",
+    "limit": "The clinical outcome was a symptom history. Separate tests during some visits do not identify a cause for every cold."
+  },
+  {
+    "id": "first-month",
+    "name": "Blood at one month and later respiratory illness",
+    "questions": [
+      "neonatal-response"
+    ],
+    "measurement": "neonatal-stimulus",
+    "clinical": "neonatal-rsv",
+    "association": "neonatal-rsv",
+    "timing": "Earlier measurement",
+    "sequence": "A cohort of 291 infants had neonatal blood measurements. Subsequent follow-up identified 41 infants with the study’s RSV lower respiratory illness endpoint.",
+    "finding": "The earlier cell and secretion measures showed no clear association with this respiratory outcome. A difference in IL-10 was reported for later dermatitis in the same study.",
+    "limit": "The abstract leaves the end of respiratory surveillance and contrast intervals unclear. The dermatitis finding should stay with that outcome."
+  },
+  {
+    "id": "bypass",
+    "name": "Blood sampled before bypass",
+    "questions": [
+      "signals-surgery"
+    ],
+    "measurement": "mott-output",
+    "clinical": "mott-illness",
+    "association": "mott-output",
+    "timing": "Earlier measurement",
+    "sequence": "Blood collection before surgery preceded inpatient surveillance through discharge. Sixteen of 92 children met the postoperative infection definition. Some visits lacked samples.",
+    "finding": "Before bypass, stimulated TNF production was lower in the children who went on to meet the infection definition.",
+    "limit": "The groups differed in age and time in hospital. Only the preoperative measurement has secure ordering here. The day-one subgroup counts disagree within the paper."
+  },
+  {
+    "id": "allo-recurrence",
+    "name": "Response after a first treated episode",
+    "questions": [
+      "cmv-assay-pairs"
+    ],
+    "measurement": "allo-later-cells",
+    "clinical": "allo-repeat",
+    "association": "allo-later-cells",
+    "timing": "Earlier measurement",
+    "sequence": "Of 154 analyzed recipients, 101 had a first treated CMV episode. The study compared 76 with a response measurement at treatment completion or up to two weeks later by subsequent recurrence.",
+    "finding": "Measured cell responses were higher among recipients without a subsequent reactivation. The 40 recurrences in the parent cohort use all 101 initially affected people.",
+    "limit": "This analysis begins after a first treated event. The first available specimen was collected on different days. The smaller assay agreement study counts paired tests."
+  },
+  {
+    "id": "kidney-cmv",
+    "name": "Week-28 cellular response and disease",
+    "questions": [
+      "cmv-assay-pairs",
+      "transplant-response",
+      "cmv-strategy"
+    ],
+    "measurement": "cmv-reactivity",
+    "clinical": "cmv-disease",
+    "association": "cmv-disease",
+    "timing": "Earlier measurement",
+    "sequence": "Of 467 kidney recipients tested at week 28, seven with earlier disease were excluded. The 460 remaining people were followed through week 52. The analysis retained 51 indeterminate results.",
+    "finding": "Disease occurred in four of 32 reactive, 66 of 377 nonreactive and 14 of 51 indeterminate recipients. Comparing only the two definite groups leaves substantial uncertainty.",
+    "limit": "The visit-level positivity results use different denominators. Investigator reports and committee confirmation are different definitions. The three atlas questions refer to one analysis."
+  },
+  {
+    "id": "pandemic",
+    "name": "Pre-existing cellular response and symptom burden",
+    "questions": [
+      "effector-memory"
+    ],
+    "measurement": "pandemic-cells",
+    "clinical": "pandemic-illness",
+    "association": "pandemic-illness",
+    "timing": "Among later cases",
+    "sequence": "Among 342 adults under surveillance, the authors examined baseline cellular responses and symptom scores among those subsequently infected. The abstract does not give the size of this subset.",
+    "finding": "In this group, a higher baseline frequency of the specified CD8 response correlated with a lower symptom score.",
+    "limit": "This association concerns severity conditional on becoming infected. It cannot say whether people with this response were less likely to acquire infection."
+  },
+  {
+    "id": "norway",
+    "name": "Vaccination and infection in kidney recipients",
+    "questions": [
+      "node-immunization"
+    ],
+    "measurement": "nkr-antibody",
+    "clinical": "nkr-breakthrough",
+    "association": "nkr-breakthrough",
+    "timing": "Updated measurement",
+    "sequence": "The registry followed 3,607 recipients. A person could enter a vaccine response state when a qualifying blood result became available before infection. The study counted 1,005 infections after two or more doses.",
+    "finding": "There was no clear separation in acquisition by the modeled criteria. An analysis after diagnosis addressed mortality among those infected.",
+    "limit": "This analysis concerns circulating antibody. The lymph node studies involved other participants. Testing policy and population exposure changed during surveillance."
+  },
+  {
+    "id": "norway-course",
+    "name": "Antibody response and the course after diagnosis",
+    "questions": [
+      "node-immunization"
+    ],
+    "measurement": "nkr-antibody",
+    "clinical": "nkr-mortality",
+    "association": "nkr-mortality",
+    "timing": "Among later cases",
+    "sequence": "The same registry assigned response status using tests before infection. The mortality analysis began at diagnosis and followed infected recipients with changing numbers at risk.",
+    "finding": "Models using different response criteria gave a difference in COVID-19 mortality at day 40. Earlier assessments did not show a clear difference.",
+    "limit": "The criteria are nested definitions applied to the same registry. They do not define mutually exclusive groups. The result is conditional on becoming a recorded case."
+  },
+  {
+    "id": "plasma",
+    "name": "A donor-cell assay and the plasma contributor",
+    "questions": [
+      "cirrhosis-uptake"
+    ],
+    "measurement": "liver-plasma-assay",
+    "clinical": "liver-plasma-followup",
+    "association": "liver-plasma-followup",
+    "timing": "Earlier measurement",
+    "sequence": "Plasma came from 160 people with acute deterioration of cirrhosis. The investigators related a response in donor cells exposed to that plasma to subsequent infection in the contributor.",
+    "finding": "One oxidative response was associated with later infection in the full group and in an overlapping subgroup. The separate uptake result concerns a different measurement.",
+    "limit": "The abstract gives no follow-up interval, infection count or effect size. This assay measures the influence of plasma on donor cells. It cannot isolate an intrinsic defect in the contributor’s cells."
+  },
+  {
+    "id": "household",
+    "name": "Illness among exposed household contacts",
+    "questions": [
+      "antibody-effector"
+    ],
+    "measurement": "adcc-household-test",
+    "clinical": "adcc-household-symptoms",
+    "association": "adcc-household-symptoms",
+    "timing": "Among later cases",
+    "sequence": "At recognition of a household case, investigators measured antibody-dependent activity in contacts. Subsequent symptom analyses concerned 13 and 29 confirmed contacts across two subtypes, with fewer complete pairs possible.",
+    "finding": "An inverse association with peak symptoms was described for one subtype. Results did not extend consistently to the other subtype or to shedding.",
+    "limit": "The sample preceded recorded illness and could follow exposure. The analysis is exploratory, and the paper’s signed statistic has an ambiguous label."
+  },
+  {
+    "id": "liver-day100",
+    "name": "Day 100 after liver transplantation",
+    "questions": [
+      "liver-cmv"
+    ],
+    "measurement": "capsil-marker",
+    "clinical": "capsil-disease",
+    "association": "capsil-marker",
+    "timing": "Earlier measurement",
+    "sequence": "152 of the 205 randomized recipients provided samples on day 100. Investigators related the measured response to disease after that day through month 12. Availability varied by marker.",
+    "finding": "The higher measured CD4 response category was associated with fewer later disease events. The trial’s comparison of prevention strategies covered all 205 participants and started earlier.",
+    "limit": "The investigators chose the marker cutoff in the outcome data. The counts in the parent trial do not supply the event denominator for this later comparison."
+  },
+  {
+    "id": "hartford",
+    "name": "Enzyme activity before the influenza season ended",
+    "questions": [
+      "cellular-readouts"
+    ],
+    "measurement": "granzyme-change",
+    "clinical": "granzyme-later",
+    "association": "granzyme-later",
+    "timing": "Earlier measurement",
+    "sequence": "The study recorded 239 seasonal enrollments, including 63 people who returned the next season. Twelve cases occurred after the four-week assessment. Five earlier illnesses were excluded.",
+    "finding": "Activity at the four-week visit was lower among people with later illness. The measurement at a visit differs from the change relative to baseline.",
+    "limit": "Repeated seasons do not supply 239 distinct participants. The publication does not give the exact number with paired measurements for the change analysis."
+  },
+  {
+    "id": "renal-care",
+    "name": "Blood samples before a recorded infection during dialysis care",
+    "questions": [
+      "dialysis-followup"
+    ],
+    "measurement": "renal-care-binding",
+    "clinical": "renal-care-matched",
+    "association": "renal-care-matched",
+    "timing": "Earlier measurement",
+    "sequence": "Monthly surveillance identified 56 cases among 2,563 vaccinated dialysis patients. Each case had five control selections from eligible people at that time. A median of 21 days separated the selected test and the diagnosis.",
+    "finding": "The published comparison of later diagnoses separated two lower antibody categories. The analysis of population-level decline is a separate descriptive result.",
+    "limit": "Controls were selected for each event time. The preprint reports the same cases using a single lower category. The clinical diagnosis could follow the start of infection."
+  },
+  {
+    "id": "december",
+    "name": "A fixed December sampling window",
+    "questions": [
+      "dialysis-followup"
+    ],
+    "measurement": "renal-care-later",
+    "clinical": "renal-care-december",
+    "association": "renal-care-december",
+    "timing": "Earlier measurement",
+    "sequence": "The study included 3,576 dialysis patients overall. The antibody analysis required a December 1–24 sample. New diagnoses counted from December 25 through January 31.",
+    "finding": "A lower December index was associated with more recorded diagnoses. The study recorded 340 diagnoses in the full analysis, which did not require a December sample.",
+    "limit": "A peak after vaccination and a test during the December window answer different questions. This dialysis network also appears in the earlier analysis. Do not assume independent populations."
+  },
+  {
+    "id": "dci",
+    "name": "Tests in dialysis care and documented illness",
+    "questions": [
+      "dialysis-followup"
+    ],
+    "measurement": "dci-binding",
+    "clinical": "dci-diagnoses",
+    "association": "dci-diagnoses",
+    "timing": "Earlier measurement",
+    "sequence": "The article describes 3,152 tested participants and 137 recorded cases in the antibody analysis. The nearest antibody measurement preceded diagnosis by a median of 25 days.",
+    "finding": "The lower category had more recorded diagnoses than the high reference category. A separate set of models addressed admission or death.",
+    "limit": "The authors permitted a different timing rule for an undetectable result. The paper’s abstract and main results give different population counts. The severe outcome is less precise."
+  },
+  {
+    "id": "hata",
+    "name": "Cellular response measured over time",
+    "questions": [
+      "zoster-recall",
+      "zoster-order"
+    ],
+    "measurement": "P04-H7",
+    "clinical": "P04-P10",
+    "association": "P04-H7",
+    "timing": "Updated measurement",
+    "sequence": "Of 119 enrolled, 111 underwent transplantation. The model considered serial measurements before recorded zoster and excluded results after each event. Clinical surveillance continued through 12 months.",
+    "finding": "A higher stimulation index was associated with lower subsequent event frequency in the model. The trial’s event count included two cases before transplantation.",
+    "limit": "The model denominator and membership of the comparison group at each visit are uncertain. A model using a changing marker differs from a randomized comparison of groups."
+  },
+  {
+    "id": "v212",
+    "name": "Updated binding results and zoster",
+    "questions": [
+      "zoster-comparisons"
+    ],
+    "measurement": "P04-H6",
+    "clinical": "v212-zoster",
+    "association": "P04-H6",
+    "timing": "Updated measurement",
+    "sequence": "The trial linked measurements made before each event to later confirmed zoster. The antibody analysis was restricted to a per-protocol subset. Its exact sample and event counts were not given.",
+    "finding": "The pooled estimate per log unit of antibody was close to one. The parent comparison still found fewer cases in the vaccine group.",
+    "limit": "The treatment interaction and the marker association are separate analyses. A clinical difference following vaccination does not validate a laboratory surrogate."
+  },
+  {
+    "id": "hepb-response",
+    "name": "Response after hepatitis B vaccination",
+    "questions": [
+      "hepb-hiv"
+    ],
+    "measurement": "mil-hbv-response",
+    "clinical": "mil-hbv-events",
+    "association": "mil-hbv-events",
+    "timing": "Earlier measurement",
+    "sequence": "626 of 972 vaccinees had a response measured three to nine months after the last recorded dose. For this analysis, follow-up began on the initial measurement date and covered 2,333 person-years.",
+    "finding": "There were 11 infections in 217 initial responders and 46 in 409 nonresponders. The adjusted hazard ratio interval reached one.",
+    "limit": "The entire cohort and the vaccinated cohort have different starting dates. The chronic disease comparison is limited to the 57 participants with an incident infection."
+  },
+  {
+    "id": "junju-cells",
+    "name": "Breadth of memory B-cell recognition",
+    "questions": [
+      "malaria-memory-cohort"
+    ],
+    "measurement": "junju-mbc",
+    "clinical": "junju-mbc-event",
+    "association": "junju-mbc-event",
+    "timing": "Earlier measurement",
+    "sequence": "90 children had a baseline memory B-cell test. Twelve were in the broadest category and 55 in the reference category. Weekly follow-up covered the next transmission season.",
+    "finding": "The association with time to a first clinical episode weakened when the analysis also allowed for asymptomatic parasitemia at the start. The interval then included no difference.",
+    "limit": "Recent exposure can influence the marker and the chance of another episode. These categories contain only some of the 90 children."
+  },
+  {
+    "id": "junju-serum",
+    "name": "Circulating antibody in the same children",
+    "questions": [
+      "malaria-memory-cohort"
+    ],
+    "measurement": "junju-serum",
+    "clinical": "junju-ab-event",
+    "association": "junju-ab-event",
+    "timing": "Earlier measurement",
+    "sequence": "The study selected 96 children and assessed antibody recognition in plasma before weekly surveillance for clinical malaria. Table 3 does not supply the exact number contributing to this model.",
+    "finding": "Broader antibody recognition was associated with fewer first episodes after adjustment for age and baseline parasitemia.",
+    "limit": "Circulating antibody and the memory cell readout use different assays. They concern overlapping children from one study and cannot serve as independent replications."
+  },
+  {
+    "id": "flu-watch",
+    "name": "Illness in seasons with evidence of infection",
+    "questions": [
+      "influenza-recall"
+    ],
+    "measurement": "flu-watch-t",
+    "clinical": "flu-watch-illness",
+    "association": "flu-watch-illness",
+    "timing": "Among later cases",
+    "sequence": "1,414 participants contributed 1,703 baseline observations. Of 1,431 with paired serum results, 205 had a rise meeting the infection definition. The study linked an earlier blood response to illness swabs in these 205.",
+    "finding": "35 observations met the swab endpoint. The specified baseline cellular response was associated with lower odds of detection during illness.",
+    "limit": "The comparison is conditional on a rise in antibody. Missed reports and missed swabs can change which illnesses are counted. People can appear in more than one season."
+  },
+  {
+    "id": "donors",
+    "name": "Archived samples before a measles outbreak",
+    "questions": [
+      "measles-paired"
+    ],
+    "measurement": "measles-before",
+    "clinical": "measles-donors",
+    "association": "measles-donors",
+    "timing": "Earlier measurement",
+    "sequence": "Serum collected before a school outbreak was available for 80 donors in the comparison. Nine were in the lower group and 71 in the higher group. Illness was assessed during the outbreak.",
+    "finding": "Eight of nine donors in the lower group and none in the higher group met the clinical definition. Seven of the eight cases had serologic confirmation.",
+    "limit": "The small lower group limits precision. The 18 donors with paired before-and-after results address another question. A later rise cannot replace a baseline measurement."
+  },
+  {
+    "id": "critical-course",
+    "name": "Entry measurements and a combined outcome",
+    "questions": [
+      "regulation-in-icu"
+    ],
+    "measurement": "icu-secretion-division",
+    "clinical": "icu-combined-course",
+    "association": "icu-combined-course",
+    "timing": "Earlier measurement",
+    "sequence": "24 patients had clinical follow-up after enrollment. Investigators counted death or new infection in hospital and infection-related readmission within 28 days. Ten deaths and six infections overlapped in two people.",
+    "finding": "Entry interferon gamma secretion was lower in people with either outcome than in the ten survivors without a second infection.",
+    "limit": "The association is with the combined outcome. Reported infection totals use different definitions. The healthy controls were outside follow-up, and cell division was a separate readout."
+  },
+  {
+    "id": "perfusion",
+    "name": "Regional blood flow during septic shock",
+    "questions": [
+      "sepsis-perfusion"
+    ],
+    "measurement": "perfused-knee",
+    "clinical": "perfused-course",
+    "association": "perfused-knee",
+    "timing": "Earlier measurement",
+    "sequence": "37 people with sepsis entered the study. The comparison by day-14 survival used 26 with shock. Eight died and 18 survived after early testing.",
+    "finding": "The early perfusion response around the knee was smaller among nonsurvivors. The same study did not find a clear difference at the forearm.",
+    "limit": "The shock subgroup and the full cohort have different denominators. A regional physiological response does not establish the cause of death or the extent of organ recovery."
+  },
+  {
+    "id": "scn-groups",
+    "name": "Count and infection-related illness",
+    "questions": [
+      "neutrophil-supply"
+    ],
+    "measurement": "P01-H2",
+    "clinical": "P01-P1",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The neutropenia trial reported outcomes for 62 treated participants and 60 controls in this comparison. Repeated counts and illness records came from the same trial period.",
+    "finding": "The treated group had a higher neutrophil count and fewer infection-related events per month. These are parallel summaries by assignment.",
+    "limit": "The trial summaries do not say how much of an individual’s change in illness was explained by their own count. A control’s subsequent treatment period is a repeat observation."
+  },
+  {
+    "id": "paired-pool",
+    "name": "Signals measured after surgery",
+    "questions": [
+      "signals-surgery"
+    ],
+    "measurement": "periop-paired",
+    "clinical": "periop-illness",
+    "association": "periop-illness",
+    "timing": "Uncertain order",
+    "sequence": "A multi-study analysis included 487 participants. It compared circulating signals on day one and induced production on day three with infection during the postoperative course.",
+    "finding": "Higher early circulating signals and lower day-three production were observed in the group with infection.",
+    "limit": "The abstract does not place each diagnosis relative to day three or give the number sampled at each visit. Infection could have influenced some measurements."
+  },
+  {
+    "id": "antigen-pairs",
+    "name": "Paired assays in transplant recipients",
+    "questions": [
+      "cmv-assay-pairs"
+    ],
+    "measurement": "cmv-format",
+    "clinical": "cmv-format-course",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "15 transplant recipients contributed 39 evaluable pairs of tests at different visits. The clinical summary describes the 15 people.",
+    "finding": "The study counted agreement in 29 test pairs and reported ten people with a treated reactivation.",
+    "limit": "An agreement count across samples is not a comparison of clinical outcomes by each person’s earlier result. Repeated visits give some participants more than one pair."
+  },
+  {
+    "id": "cgd-groups",
+    "name": "Laboratory activity and clinical benefit",
+    "questions": [
+      "after-engulfment"
+    ],
+    "measurement": "cgd-function",
+    "clinical": "cgd-serious",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The trial randomized 128 participants. The abstract leaves the size of the laboratory analysis unclear. Serious infections were counted in the two treatment groups.",
+    "finding": "The study reported fewer people with a serious infection in the treatment group. It did not detect a clear change in the assayed superoxide response.",
+    "limit": "The laboratory result does not establish equivalence. The group comparisons cannot show which biological change accounts for an individual clinical outcome."
+  },
+  {
+    "id": "lung-visit",
+    "name": "A post-transplant test and a mixed endpoint",
+    "questions": [
+      "lung-cmv"
+    ],
+    "measurement": "lung-assay-visits",
+    "clinical": "lung-mixed-cmv",
+    "association": "lung-mixed-cmv",
+    "timing": "Uncertain order",
+    "sequence": "38 recipients had scheduled tests during the year after lung transplantation. The report describes the day-90 test in relation to a total of 11 people meeting its disease definition.",
+    "finding": "The authors reported an association at day 90. Their definition also allowed a blood antigen result alone.",
+    "limit": "The abstract omits the direction, the number still event free at testing and the timing of individual events. This cannot support a conclusion about subsequent clinical disease."
+  },
+  {
+    "id": "lung-both",
+    "name": "Two assays on different dates",
+    "questions": [
+      "lung-cmv"
+    ],
+    "measurement": "lung-assay-agreement",
+    "clinical": "lung-dual-test",
+    "association": "lung-dual-test",
+    "timing": "Uncertain order",
+    "sequence": "32 lung recipients had both test results. The samples were taken a mean of 157 and 184 days after transplantation. The authors examined detection during 18 months of follow-up.",
+    "finding": "Fourteen had two positive responses. Among them, the higher detection threshold was met by one in blood and eight in lung lavage.",
+    "limit": "The paper does not put each event after both tests. Some test results also informed preventive care. The same participants contributed to the larger trial."
+  },
+  {
+    "id": "mtx-groups",
+    "name": "Serology at two different visits",
+    "questions": [
+      "methotrexate-response"
+    ],
+    "measurement": "vroom-binding",
+    "clinical": "vroom-infections",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "VROOM randomized 383 people. The publication lists 367 antibody results at four weeks and the later report describes 288 samples for infection surveillance during weeks 13–26.",
+    "finding": "The two reports compare the assigned treatment groups. The vaccine response and infection surveillance used different antibody targets.",
+    "limit": "The later visit occurs after the first but the counts are not broken down by the earlier result in each person. A date sequence on its own cannot establish individual linkage."
+  },
+  {
+    "id": "imperial",
+    "name": "Calendar of dialysis screening",
+    "questions": [
+      "dialysis-surveillance"
+    ],
+    "measurement": "imperial-response",
+    "clinical": "imperial-levels",
+    "association": "imperial-levels",
+    "timing": "Uncertain order",
+    "sequence": "The London dialysis study tested 1,021 people after two doses and related antibody categories to infection surveillance.",
+    "finding": "The magnitude of the reported association differed between the category comparisons. The authors also reported a binary classification.",
+    "limit": "The timing of surveillance and blood collection does not establish that every infection occurred after its corresponding blood sample. Category-specific event counts remain unclear."
+  },
+  {
+    "id": "zoster-history",
+    "name": "Cellular proliferation and earlier reactivation",
+    "questions": [
+      "zoster-order"
+    ],
+    "measurement": "bmt-proliferation",
+    "clinical": "bmt-reactivation",
+    "association": "bmt-reactivation",
+    "timing": "Uncertain order",
+    "sequence": "The older transplant report described 12 recipients tested before documented reactivation and a distinct comparison of 14 people evaluated after day 100.",
+    "finding": "The later comparison counted prior reactivations in five of eight with a detectable response and none of six without.",
+    "limit": "A detectable response may have arisen after reactivation. The abstract does not show how the two sets of participants overlap. The later comparison has no secure pre-event interpretation."
+  },
+  {
+    "id": "hiv-groups",
+    "name": "An antibody substudy and its parent trial",
+    "questions": [
+      "influenza-hiv"
+    ],
+    "measurement": "hiv-hai",
+    "clinical": "hiv-flu",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The trial included 506 people living with HIV. A subset had antibody responses assessed and the investigators monitored illness in the trial. The abstract gives no substudy count.",
+    "finding": "The vaccine and control group comparisons address both seroconversion and laboratory-confirmed illness.",
+    "limit": "The group results do not supply the subsequent number of cases among responders and nonresponders. An individual association cannot be recovered from the two summaries."
+  },
+  {
+    "id": "myeloid-timing",
+    "name": "A changing cell population during admission",
+    "questions": [
+      "regulation-in-icu"
+    ],
+    "measurement": "icu-myeloid-assay",
+    "clinical": "icu-myeloid-illness",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "67 selected patients contributed to the clinical trajectory analysis. An experiment on cells from four patients and four controls tested suppression of T-cell division.",
+    "finding": "The clinical association concerns serial cell proportions. The small experiment concerns function. Thirty-five of the 67 had a hospital-acquired infection.",
+    "limit": "The functional results are not linked to each subsequent event. The cell trajectory itself may include measurements taken after infection."
+  },
+  {
+    "id": "oulu-groups",
+    "name": "Healing and later availability for testing",
+    "questions": [
+      "sepsis-perfusion"
+    ],
+    "measurement": "oulu-barrier",
+    "clinical": "oulu-course",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "Of 44 people with consent, 35 entered the study. Only 27 were alive and hospitalized for the later assessment. A separate group of 15 healthy controls contributed to the physiology comparison.",
+    "finding": "The investigators reported slower recovery of the barrier during sepsis and described mortality in the clinical cohort.",
+    "limit": "Survival was not compared by earlier barrier recovery. Discharge and death can both prevent later measurement. Mortality at successive times counts some of the same people."
+  }
+]

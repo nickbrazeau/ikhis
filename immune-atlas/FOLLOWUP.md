@@ -1,0 +1,761 @@
+# IKHIS · From measurement to follow-up
+
+**Research draft · 2026-12-27 · v0.2.0**
+
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+
+Selected human studies. Independent clinical review is pending. This edition is for research and education.
+
+These 45 comparisons trace who was measured and who contributed an event. In 33, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+
+The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
+
+## Earlier measurement · 26
+
+People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
+
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion)
+
+## Updated measurement · 3
+
+The analysis changes a person’s measurement or response status as new results arrive. Only earlier results contribute to the comparison at an event.
+
+[Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212)
+
+## Among later cases · 4
+
+The initial measurement preceded the illness assessment. The association concerns people or seasons meeting a later infection criterion. It does not describe acquisition in everyone enrolled.
+
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch)
+
+## Uncertain order · 5
+
+The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
+
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history)
+
+## Group results only · 7
+
+The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
+
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups)
+
+<a id="themba"></a>
+### CD4 count at viral suppression
+
+**Earlier measurement** · THEMBA-LETHU-2004
+
+**Who and when** — Of 4,803 people retained at month six, 4,129 had viral suppression and both counts. Follow-up for new conditions started at month six and continued for up to two more years.
+
+**Finding** — In the six-month analysis, a lower absolute CD4 count was associated with more subsequent AIDS-defining conditions.
+
+**Limits** — The endpoint includes infection and cancer. Retention, suppression and availability of counts select the population. The treatment trials on this page ask a different question.
+
+- HOST · [CD4 measurements at treatment start and viral suppression](EVIDENCE.md#themba-count)
+- PATHOGEN · [New AIDS-defining condition after initial viral suppression](EVIDENCE.md#themba-condition) · Association reported here
+
+Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
+
+<a id="artcc"></a>
+### CD4 gains and starting counts
+
+**Earlier measurement** · ART-CC-1998
+
+**Who and when** — The collaboration measured change over the first six months of treatment in 23,679 people. The analysis of later AIDS events included 23,649, with 797 new events.
+
+**Finding** — The association with a smaller gain depended on the starting count. Grouping people by the absolute count reached gives another comparison in these same cohorts.
+
+**Limits** — Separate a person’s six-month response from the effect of assigning a treatment that increases the count. The starting groups also differ in their opportunity to increase.
+
+- HOST · [Change in CD4 count by starting count](EVIDENCE.md#artcc-gain)
+- PATHOGEN · [Later AIDS events in relation to the six-month gain](EVIDENCE.md#artcc-aids) · Association reported here
+
+Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
+
+<a id="airway"></a>
+### Mucosal antibody and scheduled tests
+
+**Earlier measurement** · COMMUNITY-2022
+
+**Who and when** — 338 participants provided a baseline mucosal sample before four weeks of screening. The study compared the highest quarter of IgA values with the other three quarters.
+
+**Finding** — A smaller proportion of the higher group had a subsequent positive PCR test. The parallel serum analysis has 347 participants and a different antibody measure.
+
+**Limits** — Prior infection can affect both the measurement and later detection. The boundary is a percentile within this cohort. Detection need not mean symptomatic illness.
+
+- HOST · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga)
+- PATHOGEN · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · Association reported here
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+<a id="sepsis-early"></a>
+### Early blood response and secondary infection
+
+**Earlier measurement** · DREWRY-SEPSIS
+
+**Who and when** — Blood was tested on days one and two. Infections counted from day three through day 30. Of 83 people followed, 72 contributed to the early secretion comparison, including 19 of the 22 later cases.
+
+**Finding** — Stimulated TNF production showed no clear separation between the later infection groups. The measured distributions overlapped.
+
+**Limits** — This endpoint required a treatment decision. Availability of a later blood sample can depend on survival and length of stay.
+
+- HOST · [TNF-α released by blood cells following a microbial signal](EVIDENCE.md#sepsis-output) · Association reported here
+- PATHOGEN · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+<a id="admission-blood"></a>
+### First morning in intensive care
+
+**Earlier measurement** · VAN-VUGHT-ICU
+
+**Who and when** — The first morning blood sample preceded the definition of new infection more than 48 hours after admission. Ten of 73 patients met the endpoint during their stay.
+
+**Finding** — Output differed between patients and healthy controls but did not clearly distinguish the patients who later developed infection.
+
+**Limits** — The 18 healthy comparators did not enter hospital surveillance. Ten events give little precision about differences within intensive care.
+
+- HOST · [Stimulated production of TNF-α, IL-1β and IL-6](EVIDENCE.md#icu-output) · Association reported here
+- PATHOGEN · [Acquisition of an infection during intensive care](EVIDENCE.md#icu-secondary)
+
+Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
+
+<a id="resection"></a>
+### One day after lung surgery
+
+**Earlier measurement** · JONES-RESECTION
+
+**Who and when** — The study compared the 24-hour monocyte response with pneumonia classification using a 72-hour chest image. Fourteen of 40 patients met the definition.
+
+**Finding** — The group classified with pneumonia had higher induced IL-6 at 24 hours. Uptake and secretion were distinct tests.
+
+**Limits** — The timing establishes order relative to classification. It cannot rule out lung changes already present at sampling. The authors examined several markers.
+
+- HOST · [Stimulated monocyte IL-6 release normalized to protein by later pneumonia status](EVIDENCE.md#resection-il6) · Association reported here
+- PATHOGEN · [New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings](EVIDENCE.md#resection-pneumonia)
+
+Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
+
+<a id="injury-early"></a>
+### Presentation after injury
+
+**Earlier measurement** · TRAUMA-UTRECHT
+
+**Who and when** — 36 people had assessment at presentation. Ten developed shock in the ten-day window, all on days eight to ten.
+
+**Finding** — The initial functional receptor response was lower among those later classified with shock.
+
+**Limits** — The Utrecht series in the subsequent two-center publication may overlap. Treat the matching counts as one possible population when considering replication.
+
+- HOST · [Neutrophil receptor response at presentation and subsequent clinical course](EVIDENCE.md#injury-receptor) · Association reported here
+- PATHOGEN · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing)
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+<a id="utrecht"></a>
+### Trauma care in Utrecht
+
+**Earlier measurement** · TRAUMA-UTRECHT
+
+**Who and when** — Initial testing preceded daily inpatient assessment for shock. Of 40 eligible patients, 36 entered the analysis and ten reached the endpoint.
+
+**Finding** — Initial induced receptor activation differed by later shock status. The same distinction was absent for the surface expression comparison.
+
+**Limits** — The earlier 36-person report may include the same patients. Shock and uncomplicated infection are distinct outcomes.
+
+- HOST · [Neutrophil measurements at admission in Utrecht](EVIDENCE.md#trauma-response-a) · Association reported here
+- PATHOGEN · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a)
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+<a id="cape-town"></a>
+### Trauma care in Cape Town
+
+**Earlier measurement** · TRAUMA-CAPE
+
+**Who and when** — Seventy-three of 76 eligible participants had initial measurements and follow-up in the second center. Eleven developed shock during hospitalization.
+
+**Finding** — The association involved the functional receptor response and subsequent shock. The authors found no corresponding difference in CD11b expression.
+
+**Limits** — The center has its own participants. Its definitions, comparisons and analysis come from the same study as Utrecht. The findings do not establish individual discrimination.
+
+- HOST · [Neutrophil measurements at admission in Cape Town](EVIDENCE.md#trauma-response-b) · Association reported here
+- PATHOGEN · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b)
+
+Questions · [Cell responses after injury](ATLAS.md#trauma-response)
+
+<a id="ureca"></a>
+### Cord blood and the first year of life
+
+**Earlier measurement** · URECA-STLOUIS
+
+**Who and when** — Of 178 infants at this site, 82 had enough cord blood to enter the study. The association between an induced transcript at birth and cold counts in year one used 66 infants.
+
+**Finding** — A larger induced response correlated with fewer reported colds. The remaining visit data describe sampling episodes rather than infants.
+
+**Limits** — The clinical outcome was a symptom history. Separate tests during some visits do not identify a cause for every cold.
+
+- HOST · [Interferon-γ RNA response in cord blood cells](EVIDENCE.md#ureca-transcript)
+- PATHOGEN · [Number of reported upper respiratory illnesses in the first year](EVIDENCE.md#ureca-colds) · Association reported here
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+<a id="first-month"></a>
+### Blood at one month and later respiratory illness
+
+**Earlier measurement** · PMID-22092594
+
+**Who and when** — A cohort of 291 infants had neonatal blood measurements. Subsequent follow-up identified 41 infants with the study’s RSV lower respiratory illness endpoint.
+
+**Finding** — The earlier cell and secretion measures showed no clear association with this respiratory outcome. A difference in IL-10 was reported for later dermatitis in the same study.
+
+**Limits** — The abstract leaves the end of respiratory surveillance and contrast intervals unclear. The dermatitis finding should stay with that outcome.
+
+- HOST · [Stimulated IL-10 response by later dermatitis status](EVIDENCE.md#neonatal-stimulus)
+- PATHOGEN · [RSV lower respiratory illness with symptoms and a positive respiratory test](EVIDENCE.md#neonatal-rsv) · Association reported here
+
+Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
+
+<a id="bypass"></a>
+### Blood sampled before bypass
+
+**Earlier measurement** · MOTT-CPB
+
+**Who and when** — Blood collection before surgery preceded inpatient surveillance through discharge. Sixteen of 92 children met the postoperative infection definition. Some visits lacked samples.
+
+**Finding** — Before bypass, stimulated TNF production was lower in the children who went on to meet the infection definition.
+
+**Limits** — The groups differed in age and time in hospital. Only the preoperative measurement has secure ordering here. The day-one subgroup counts disagree within the paper.
+
+- HOST · [Whole-blood TNF production before and after bypass](EVIDENCE.md#mott-output) · Association reported here
+- PATHOGEN · [A positive culture with at least five days of antibiotic treatment](EVIDENCE.md#mott-illness)
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+<a id="allo-recurrence"></a>
+### Response after a first treated episode
+
+**Earlier measurement** · NCT02156479
+
+**Who and when** — Of 154 analyzed recipients, 101 had a first treated CMV episode. The study compared 76 with a response measurement at treatment completion or up to two weeks later by subsequent recurrence.
+
+**Finding** — Measured cell responses were higher among recipients without a subsequent reactivation. The 40 recurrences in the parent cohort use all 101 initially affected people.
+
+**Limits** — This analysis begins after a first treated event. The first available specimen was collected on different days. The smaller assay agreement study counts paired tests.
+
+- HOST · [Cellular response in those with and without later recurrence](EVIDENCE.md#allo-later-cells) · Association reported here
+- PATHOGEN · [Recurrent CMV reactivation after an initial treated episode](EVIDENCE.md#allo-repeat)
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+<a id="kidney-cmv"></a>
+### Week-28 cellular response and disease
+
+**Earlier measurement** · NCT03443869
+
+**Who and when** — Of 467 kidney recipients tested at week 28, seven with earlier disease were excluded. The 460 remaining people were followed through week 52. The analysis retained 51 indeterminate results.
+
+**Finding** — Disease occurred in four of 32 reactive, 66 of 377 nonreactive and 14 of 51 indeterminate recipients. Comparing only the two definite groups leaves substantial uncertainty.
+
+**Limits** — The visit-level positivity results use different denominators. Investigator reports and committee confirmation are different definitions. The three atlas questions refer to one analysis.
+
+- HOST · [Positive CMV-specific blood assay over time](EVIDENCE.md#cmv-reactivity)
+- PATHOGEN · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease) · Association reported here
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
+
+<a id="pandemic"></a>
+### Pre-existing cellular response and symptom burden
+
+**Among later cases** · UK-PANDEMIC-T-CELLS
+
+**Who and when** — Among 342 adults under surveillance, the authors examined baseline cellular responses and symptom scores among those subsequently infected. The abstract does not give the size of this subset.
+
+**Finding** — In this group, a higher baseline frequency of the specified CD8 response correlated with a lower symptom score.
+
+**Limits** — This association concerns severity conditional on becoming infected. It cannot say whether people with this response were less likely to acquire infection.
+
+- HOST · [Phenotype of responding CD8 T cells in the pre-illness sample](EVIDENCE.md#pandemic-cells)
+- PATHOGEN · [Association of an earlier CD8 response with symptoms during subsequent influenza](EVIDENCE.md#pandemic-illness) · Association reported here
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory)
+
+<a id="norway"></a>
+### Vaccination and infection in kidney recipients
+
+**Updated measurement** · NORWAY-KTR-COVID
+
+**Who and when** — The registry followed 3,607 recipients. A person could enter a vaccine response state when a qualifying blood result became available before infection. The study counted 1,005 infections after two or more doses.
+
+**Finding** — There was no clear separation in acquisition by the modeled criteria. An analysis after diagnosis addressed mortality among those infected.
+
+**Limits** — This analysis concerns circulating antibody. The lymph node studies involved other participants. Testing policy and population exposure changed during surveillance.
+
+- HOST · [Vaccinated recipients meeting the study definition of response before breakthrough infection](EVIDENCE.md#nkr-antibody)
+- PATHOGEN · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough) · Association reported here
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+<a id="norway-course"></a>
+### Antibody response and the course after diagnosis
+
+**Among later cases** · NORWAY-KTR-COVID
+
+**Who and when** — The same registry assigned response status using tests before infection. The mortality analysis began at diagnosis and followed infected recipients with changing numbers at risk.
+
+**Finding** — Models using different response criteria gave a difference in COVID-19 mortality at day 40. Earlier assessments did not show a clear difference.
+
+**Limits** — The criteria are nested definitions applied to the same registry. They do not define mutually exclusive groups. The result is conditional on becoming a recorded case.
+
+- HOST · [Vaccinated recipients meeting the study definition of response before breakthrough infection](EVIDENCE.md#nkr-antibody)
+- PATHOGEN · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality) · Association reported here
+
+Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
+
+<a id="plasma"></a>
+### A donor-cell assay and the plasma contributor
+
+**Earlier measurement** · PMID-41321173
+
+**Who and when** — Plasma came from 160 people with acute deterioration of cirrhosis. The investigators related a response in donor cells exposed to that plasma to subsequent infection in the contributor.
+
+**Finding** — One oxidative response was associated with later infection in the full group and in an overlapping subgroup. The separate uptake result concerns a different measurement.
+
+**Limits** — The abstract gives no follow-up interval, infection count or effect size. This assay measures the influence of plasma on donor cells. It cannot isolate an intrinsic defect in the contributor’s cells.
+
+- HOST · [Uptake and oxidative activity measured in donor neutrophils](EVIDENCE.md#liver-plasma-assay)
+- PATHOGEN · [Infection recorded after the plasma sample](EVIDENCE.md#liver-plasma-followup) · Association reported here
+
+Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
+
+<a id="household"></a>
+### Illness among exposed household contacts
+
+**Among later cases** · HK-HOUSEHOLDS
+
+**Who and when** — At recognition of a household case, investigators measured antibody-dependent activity in contacts. Subsequent symptom analyses concerned 13 and 29 confirmed contacts across two subtypes, with fewer complete pairs possible.
+
+**Finding** — An inverse association with peak symptoms was described for one subtype. Results did not extend consistently to the other subtype or to shedding.
+
+**Limits** — The sample preceded recorded illness and could follow exposure. The analysis is exploratory, and the paper’s signed statistic has an ambiguous label.
+
+- HOST · [Antibody-dependent natural killer cell response in baseline samples](EVIDENCE.md#adcc-household-test)
+- PATHOGEN · [Peak symptom severity among contacts with confirmed influenza](EVIDENCE.md#adcc-household-symptoms) · Association reported here
+
+Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
+
+<a id="liver-day100"></a>
+### Day 100 after liver transplantation
+
+**Earlier measurement** · NCT01552369
+
+**Who and when** — 152 of the 205 randomized recipients provided samples on day 100. Investigators related the measured response to disease after that day through month 12. Availability varied by marker.
+
+**Finding** — The higher measured CD4 response category was associated with fewer later disease events. The trial’s comparison of prevention strategies covered all 205 participants and started earlier.
+
+**Limits** — The investigators chose the marker cutoff in the outcome data. The counts in the parent trial do not supply the event denominator for this later comparison.
+
+- HOST · [Association of the day 100 CD4 response with later CMV disease](EVIDENCE.md#capsil-marker) · Association reported here
+- PATHOGEN · [CMV disease within one year](EVIDENCE.md#capsil-disease)
+
+Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
+
+<a id="hartford"></a>
+### Enzyme activity before the influenza season ended
+
+**Earlier measurement** · HARTFORD-FLU-2003
+
+**Who and when** — The study recorded 239 seasonal enrollments, including 63 people who returned the next season. Twelve cases occurred after the four-week assessment. Five earlier illnesses were excluded.
+
+**Finding** — Activity at the four-week visit was lower among people with later illness. The measurement at a visit differs from the change relative to baseline.
+
+**Limits** — Repeated seasons do not supply 239 distinct participants. The publication does not give the exact number with paired measurements for the change analysis.
+
+- HOST · [Granzyme B activity after seasonal vaccination](EVIDENCE.md#granzyme-change)
+- PATHOGEN · [Earlier granzyme B activity in participants with and without subsequent influenza](EVIDENCE.md#granzyme-later) · Association reported here
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+<a id="renal-care"></a>
+### Blood samples before a recorded infection during dialysis care
+
+**Earlier measurement** · US-RENAL-CARE
+
+**Who and when** — Monthly surveillance identified 56 cases among 2,563 vaccinated dialysis patients. Each case had five control selections from eligible people at that time. A median of 21 days separated the selected test and the diagnosis.
+
+**Finding** — The published comparison of later diagnoses separated two lower antibody categories. The analysis of population-level decline is a separate descriptive result.
+
+**Limits** — Controls were selected for each event time. The preprint reports the same cases using a single lower category. The clinical diagnosis could follow the start of infection.
+
+- HOST · [Binding antibody index after vaccination](EVIDENCE.md#renal-care-binding)
+- PATHOGEN · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched) · Association reported here
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+<a id="december"></a>
+### A fixed December sampling window
+
+**Earlier measurement** · US-RENAL-CARE
+
+**Who and when** — The study included 3,576 dialysis patients overall. The antibody analysis required a December 1–24 sample. New diagnoses counted from December 25 through January 31.
+
+**Finding** — A lower December index was associated with more recorded diagnoses. The study recorded 340 diagnoses in the full analysis, which did not require a December sample.
+
+**Limits** — A peak after vaccination and a test during the December window answer different questions. This dialysis network also appears in the earlier analysis. Do not assume independent populations.
+
+- HOST · [Binding index after a third vaccination](EVIDENCE.md#renal-care-later)
+- PATHOGEN · [Recorded infection after the December observation window](EVIDENCE.md#renal-care-december) · Association reported here
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+<a id="dci"></a>
+### Tests in dialysis care and documented illness
+
+**Earlier measurement** · DIALYSIS-CLINIC-INC
+
+**Who and when** — The article describes 3,152 tested participants and 137 recorded cases in the antibody analysis. The nearest antibody measurement preceded diagnosis by a median of 25 days.
+
+**Finding** — The lower category had more recorded diagnoses than the high reference category. A separate set of models addressed admission or death.
+
+**Limits** — The authors permitted a different timing rule for an undetectable result. The paper’s abstract and main results give different population counts. The severe outcome is less precise.
+
+- HOST · [Proximity of the binding antibody test to diagnosis](EVIDENCE.md#dci-binding)
+- PATHOGEN · [COVID-19 diagnoses by prior antibody category](EVIDENCE.md#dci-diagnoses) · Association reported here
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+<a id="hata"></a>
+### Cellular response measured over time
+
+**Updated measurement** · Hata 2002
+
+**Who and when** — Of 119 enrolled, 111 underwent transplantation. The model considered serial measurements before recorded zoster and excluded results after each event. Clinical surveillance continued through 12 months.
+
+**Finding** — A higher stimulation index was associated with lower subsequent event frequency in the model. The trial’s event count included two cases before transplantation.
+
+**Limits** — The model denominator and membership of the comparison group at each visit are uncertain. A model using a changing marker differs from a randomized comparison of groups.
+
+- HOST · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7) · Association reported here
+- PATHOGEN · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
+
+Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order)
+
+<a id="v212"></a>
+### Updated binding results and zoster
+
+**Updated measurement** · V212-001
+
+**Who and when** — The trial linked measurements made before each event to later confirmed zoster. The antibody analysis was restricted to a per-protocol subset. Its exact sample and event counts were not given.
+
+**Finding** — The pooled estimate per log unit of antibody was close to one. The parent comparison still found fewer cases in the vaccine group.
+
+**Limits** — The treatment interaction and the marker association are separate analyses. A clinical difference following vaccination does not validate a laboratory surrogate.
+
+- HOST · [Confirmed zoster by time-updated antibody titre](EVIDENCE.md#p04-h6) · Association reported here
+- PATHOGEN · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md#v212-zoster)
+
+Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
+
+<a id="hepb-response"></a>
+### Response after hepatitis B vaccination
+
+**Earlier measurement** · US-NHS-HBV
+
+**Who and when** — 626 of 972 vaccinees had a response measured three to nine months after the last recorded dose. For this analysis, follow-up began on the initial measurement date and covered 2,333 person-years.
+
+**Finding** — There were 11 infections in 217 initial responders and 46 in 409 nonresponders. The adjusted hazard ratio interval reached one.
+
+**Limits** — The entire cohort and the vaccinated cohort have different starting dates. The chronic disease comparison is limited to the 57 participants with an incident infection.
+
+- HOST · [Participants reaching the study response criterion](EVIDENCE.md#mil-hbv-response)
+- PATHOGEN · [New hepatitis B infection by paired or repeated serologic evidence](EVIDENCE.md#mil-hbv-events) · Association reported here
+
+Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
+
+<a id="junju-cells"></a>
+### Breadth of memory B-cell recognition
+
+**Earlier measurement** · JUNJU-2016
+
+**Who and when** — 90 children had a baseline memory B-cell test. Twelve were in the broadest category and 55 in the reference category. Weekly follow-up covered the next transmission season.
+
+**Finding** — The association with time to a first clinical episode weakened when the analysis also allowed for asymptomatic parasitemia at the start. The interval then included no difference.
+
+**Limits** — Recent exposure can influence the marker and the chance of another episode. These categories contain only some of the 90 children.
+
+- HOST · [Breadth of the memory B-cell response in an ex vivo assay](EVIDENCE.md#junju-mbc)
+- PATHOGEN · [First subsequent clinical malaria episode by baseline memory B-cell breadth](EVIDENCE.md#junju-mbc-event) · Association reported here
+
+Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+<a id="junju-serum"></a>
+### Circulating antibody in the same children
+
+**Earlier measurement** · JUNJU-2016
+
+**Who and when** — The study selected 96 children and assessed antibody recognition in plasma before weekly surveillance for clinical malaria. Table 3 does not supply the exact number contributing to this model.
+
+**Finding** — Broader antibody recognition was associated with fewer first episodes after adjustment for age and baseline parasitemia.
+
+**Limits** — Circulating antibody and the memory cell readout use different assays. They concern overlapping children from one study and cannot serve as independent replications.
+
+- CONTEXT · [Breadth of circulating antibody by age](EVIDENCE.md#junju-serum)
+- PATHOGEN · [First subsequent clinical malaria episode by baseline circulating antibody breadth](EVIDENCE.md#junju-ab-event) · Association reported here
+
+Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
+
+<a id="flu-watch"></a>
+### Illness in seasons with evidence of infection
+
+**Among later cases** · FLU-WATCH
+
+**Who and when** — 1,414 participants contributed 1,703 baseline observations. Of 1,431 with paired serum results, 205 had a rise meeting the infection definition. The study linked an earlier blood response to illness swabs in these 205.
+
+**Finding** — 35 observations met the swab endpoint. The specified baseline cellular response was associated with lower odds of detection during illness.
+
+**Limits** — The comparison is conditional on a rise in antibody. Missed reports and missed swabs can change which illnesses are counted. People can appear in more than one season.
+
+- HOST · [Preseason influenza nucleoprotein-specific T-cell response](EVIDENCE.md#flu-watch-t)
+- PATHOGEN · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness) · Association reported here
+
+Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
+
+<a id="donors"></a>
+### Archived samples before a measles outbreak
+
+**Earlier measurement** · MEASLES-DONORS
+
+**Who and when** — Serum collected before a school outbreak was available for 80 donors in the comparison. Nine were in the lower group and 71 in the higher group. Illness was assessed during the outbreak.
+
+**Finding** — Eight of nine donors in the lower group and none in the higher group met the clinical definition. Seven of the eight cases had serologic confirmation.
+
+**Limits** — The small lower group limits precision. The 18 donors with paired before-and-after results address another question. A later rise cannot replace a baseline measurement.
+
+- HOST · [Pre-illness neutralization and binding antibody detection](EVIDENCE.md#measles-before)
+- PATHOGEN · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors) · Association reported here
+
+Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+<a id="critical-course"></a>
+### Entry measurements and a combined outcome
+
+**Earlier measurement** · PMID-22742734
+
+**Who and when** — 24 patients had clinical follow-up after enrollment. Investigators counted death or new infection in hospital and infection-related readmission within 28 days. Ten deaths and six infections overlapped in two people.
+
+**Finding** — Entry interferon gamma secretion was lower in people with either outcome than in the ten survivors without a second infection.
+
+**Limits** — The association is with the combined outcome. Reported infection totals use different definitions. The healthy controls were outside follow-up, and cell division was a separate readout.
+
+- HOST · [Cytokine secretion and division of blood cells during sepsis](EVIDENCE.md#icu-secretion-division)
+- PATHOGEN · [Second infection or death after enrollment with severe sepsis](EVIDENCE.md#icu-combined-course) · Association reported here
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+<a id="perfusion"></a>
+### Regional blood flow during septic shock
+
+**Earlier measurement** · PMID-28641580
+
+**Who and when** — 37 people with sepsis entered the study. The comparison by day-14 survival used 26 with shock. Eight died and 18 survived after early testing.
+
+**Finding** — The early perfusion response around the knee was smaller among nonsurvivors. The same study did not find a clear difference at the forearm.
+
+**Limits** — The shock subgroup and the full cohort have different denominators. A regional physiological response does not establish the cause of death or the extent of organ recovery.
+
+- HOST · [Change in skin perfusion after a vasodilator test by later survival](EVIDENCE.md#perfused-knee) · Association reported here
+- PATHOGEN · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course)
+
+Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+
+<a id="scn-groups"></a>
+### Count and infection-related illness
+
+**Group results only** · DALE1993-SCN-RCT
+
+**Who and when** — The neutropenia trial reported outcomes for 62 treated participants and 60 controls in this comparison. Repeated counts and illness records came from the same trial period.
+
+**Finding** — The treated group had a higher neutrophil count and fewer infection-related events per month. These are parallel summaries by assignment.
+
+**Limits** — The trial summaries do not say how much of an individual’s change in illness was explained by their own count. A control’s subsequent treatment period is a repeat observation.
+
+- HOST · [Median blood neutrophil count](EVIDENCE.md#p01-h2)
+- PATHOGEN · [Median monthly infection-related events](EVIDENCE.md#p01-p1)
+
+Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
+
+<a id="paired-pool"></a>
+### Signals measured after surgery
+
+**Uncertain order** · SURGICAL-POOL-JACOBS
+
+**Who and when** — A multi-study analysis included 487 participants. It compared circulating signals on day one and induced production on day three with infection during the postoperative course.
+
+**Finding** — Higher early circulating signals and lower day-three production were observed in the group with infection.
+
+**Limits** — The abstract does not place each diagnosis relative to day three or give the number sampled at each visit. Infection could have influenced some measurements.
+
+- HOST · [Plasma cytokines alongside induced cytokine production](EVIDENCE.md#periop-paired)
+- PATHOGEN · [Postoperative infection in relation to circulating and induced signals](EVIDENCE.md#periop-illness) · Association reported here
+
+Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
+
+<a id="antigen-pairs"></a>
+### Paired assays in transplant recipients
+
+**Group results only** · NCT02156479
+
+**Who and when** — 15 transplant recipients contributed 39 evaluable pairs of tests at different visits. The clinical summary describes the 15 people.
+
+**Finding** — The study counted agreement in 29 test pairs and reported ten people with a treated reactivation.
+
+**Limits** — An agreement count across samples is not a comparison of clinical outcomes by each person’s earlier result. Repeated visits give some participants more than one pair.
+
+- HOST · [Agreement of overall protein and peptide response classifications](EVIDENCE.md#cmv-format)
+- PATHOGEN · [Episodes requiring treatment and clinical CMV disease in the assay substudy](EVIDENCE.md#cmv-format-course)
+
+Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
+
+<a id="cgd-groups"></a>
+### Laboratory activity and clinical benefit
+
+**Group results only** · CGD-IFNG
+
+**Who and when** — The trial randomized 128 participants. The abstract leaves the size of the laboratory analysis unclear. Serious infections were counted in the two treatment groups.
+
+**Finding** — The study reported fewer people with a serious infection in the treatment group. It did not detect a clear change in the assayed superoxide response.
+
+**Limits** — The laboratory result does not establish equivalence. The group comparisons cannot show which biological change accounts for an individual clinical outcome.
+
+- HOST · [Phagocyte superoxide production during treatment](EVIDENCE.md#cgd-function)
+- PATHOGEN · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious)
+
+Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
+
+<a id="lung-visit"></a>
+### A post-transplant test and a mixed endpoint
+
+**Uncertain order** · Campos lung cohort
+
+**Who and when** — 38 recipients had scheduled tests during the year after lung transplantation. The report describes the day-90 test in relation to a total of 11 people meeting its disease definition.
+
+**Finding** — The authors reported an association at day 90. Their definition also allowed a blood antigen result alone.
+
+**Limits** — The abstract omits the direction, the number still event free at testing and the timing of individual events. This cannot support a conclusion about subsequent clinical disease.
+
+- HOST · [Proportion with a reactive cellular response](EVIDENCE.md#lung-assay-visits)
+- PATHOGEN · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv) · Association reported here
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+<a id="lung-both"></a>
+### Two assays on different dates
+
+**Uncertain order** · Westall lung trial
+
+**Who and when** — 32 lung recipients had both test results. The samples were taken a mean of 157 and 184 days after transplantation. The authors examined detection during 18 months of follow-up.
+
+**Finding** — Fourteen had two positive responses. Among them, the higher detection threshold was met by one in blood and eight in lung lavage.
+
+**Limits** — The paper does not put each event after both tests. Some test results also informed preventive care. The same participants contributed to the larger trial.
+
+- HOST · [Joint classification by two cellular tests](EVIDENCE.md#lung-assay-agreement)
+- PATHOGEN · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test) · Association reported here
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+<a id="mtx-groups"></a>
+### Serology at two different visits
+
+**Group results only** · VROOM · ISRCTN11442263
+
+**Who and when** — VROOM randomized 383 people. The publication lists 367 antibody results at four weeks and the later report describes 288 samples for infection surveillance during weeks 13–26.
+
+**Finding** — The two reports compare the assigned treatment groups. The vaccine response and infection surveillance used different antibody targets.
+
+**Limits** — The later visit occurs after the first but the counts are not broken down by the earlier result in each person. A date sequence on its own cannot establish individual linkage.
+
+- HOST · [Antibody binding after a booster](EVIDENCE.md#vroom-binding)
+- PATHOGEN · [New infection by anti-nucleocapsid serology](EVIDENCE.md#vroom-infections)
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+<a id="imperial"></a>
+### Calendar of dialysis screening
+
+**Uncertain order** · IMPERIAL-HD-2021
+
+**Who and when** — The London dialysis study tested 1,021 people after two doses and related antibody categories to infection surveillance.
+
+**Finding** — The magnitude of the reported association differed between the category comparisons. The authors also reported a binary classification.
+
+**Limits** — The timing of surveillance and blood collection does not establish that every infection occurred after its corresponding blood sample. Category-specific event counts remain unclear.
+
+- HOST · [Antibody detection and amount among people without evidence of earlier infection](EVIDENCE.md#imperial-response)
+- PATHOGEN · [PCR detection by antibody category after vaccination](EVIDENCE.md#imperial-levels) · Association reported here
+
+Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
+
+<a id="zoster-history"></a>
+### Cellular proliferation and earlier reactivation
+
+**Uncertain order** · WILSON-BMT
+
+**Who and when** — The older transplant report described 12 recipients tested before documented reactivation and a distinct comparison of 14 people evaluated after day 100.
+
+**Finding** — The later comparison counted prior reactivations in five of eight with a detectable response and none of six without.
+
+**Limits** — A detectable response may have arisen after reactivation. The abstract does not show how the two sets of participants overlap. The later comparison has no secure pre-event interpretation.
+
+- HOST · [Proliferative response before and after transplantation recovery](EVIDENCE.md#bmt-proliferation)
+- PATHOGEN · [Clinical or subclinical reactivation and a later response measurement](EVIDENCE.md#bmt-reactivation) · Association reported here
+
+Questions · [Timing of reactivation](ATLAS.md#zoster-order)
+
+<a id="hiv-groups"></a>
+### An antibody substudy and its parent trial
+
+**Group results only** · NCT00757900
+
+**Who and when** — The trial included 506 people living with HIV. A subset had antibody responses assessed and the investigators monitored illness in the trial. The abstract gives no substudy count.
+
+**Finding** — The vaccine and control group comparisons address both seroconversion and laboratory-confirmed illness.
+
+**Limits** — The group results do not supply the subsequent number of cases among responders and nonresponders. An individual association cannot be recovered from the two summaries.
+
+- HOST · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai)
+- PATHOGEN · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+<a id="myeloid-timing"></a>
+### A changing cell population during admission
+
+**Group results only** · UF-SEPSIS-MYEL
+
+**Who and when** — 67 selected patients contributed to the clinical trajectory analysis. An experiment on cells from four patients and four controls tested suppression of T-cell division.
+
+**Finding** — The clinical association concerns serial cell proportions. The small experiment concerns function. Thirty-five of the 67 had a hospital-acquired infection.
+
+**Limits** — The functional results are not linked to each subsequent event. The cell trajectory itself may include measurements taken after infection.
+
+- HOST · [T-cell division in the presence of a myeloid population](EVIDENCE.md#icu-myeloid-assay)
+- PATHOGEN · [Hospital-acquired infection by the course of the blood-cell fraction](EVIDENCE.md#icu-myeloid-illness)
+
+Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
+
+<a id="oulu-groups"></a>
+### Healing and later availability for testing
+
+**Group results only** · OULU-SKIN
+
+**Who and when** — Of 44 people with consent, 35 entered the study. Only 27 were alive and hospitalized for the later assessment. A separate group of 15 healthy controls contributed to the physiology comparison.
+
+**Finding** — The investigators reported slower recovery of the barrier during sepsis and described mortality in the clinical cohort.
+
+**Limits** — Survival was not compared by earlier barrier recovery. Discharge and death can both prevent later measurement. Mortality at successive times counts some of the same people.
+
+- HOST · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier)
+- PATHOGEN · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+
+Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)

@@ -5,7 +5,10 @@ const {edition, families, entries, terms, observations, studies, history: invent
 const byId = rows => new Map(rows.map(row => [row.id, row]));
 const F = byId(families), Q = byId(entries), T = byId(terms), O = byId(observations);
 const S = byId(studies), H = byId(inventory);
-const {chapters,clinical,registrations,pilot}=data;
+const {chapters,clinical,registrations,pilot,followup}=data;
+const Followup=byId(followup);
+const followupByQuestion=grouped(followup,r=>r.questions);
+const followupByObs=grouped(followup,r=>[r.measurement,r.clinical]);
 const Pilot=byId(pilot), pilotByObs=new Map(pilot.map(r=>[r.observation,r]));
 const C=byId(chapters), Cases=byId(clinical), R=byId(registrations);
 function grouped(list, keys) {
@@ -113,6 +116,8 @@ function reader(q) {
         <p>${esc(q.reading)}</p><p class="limit"><b>Limits</b> ${esc(q.boundary)}</p>
         ${linkage(q)}
       </section>
+      ${followupByQuestion.has(q.id)?`<div class="section-bar"><h2>Who was followed?</h2><a href="#followup">All comparisons ${icon("arrow")}</a></div>
+        ${join(followupByQuestion.get(q.id),r=>rowLink("followup/"+r.id,r.name,r.timing))}`:""}
       <div class="section-bar"><h2>Evidence</h2><button data-expand>Expand all</button></div>
       ${evidence(members(q))}
       ${join(data.review.filter(r=>r.entry===q.id),withheld)}
@@ -158,6 +163,7 @@ function observation(o, standalone=false) {
     <div class="identifiers"><a href="#o/${o.id}">Record · ${o.id}</a>
     ${o.prior ? `<a href="#archive/${o.prior}">Prior record · ${o.prior}</a>` : ""}
     ${priorPilot ? `<a href="#pilot/${priorPilot.id}">Pilot comparison · ${priorPilot.id}</a>` : ""}
+    ${join(followupByObs.get(o.id)||[],r=>`<a href="#followup/${r.id}">Follow-up · ${esc(r.name)}</a>`)}
     <span>Study · ${esc(o.study)}</span>${pick(o)}</div>
     ${chips(o.terms)}
     <div class="backlinks"><span>Read in</span> ${join(relatedTo(o), q =>
@@ -215,6 +221,41 @@ function termRow(t) {
 }
 
 const historyRow = h => rowLink("archive/"+h.id,h.id+" · "+h.measure,h.study+" · "+(h.reference?.role||h.use));
+function followupPage(item) {
+  if (!item) {
+    const groups=grouped(followup,r=>[r.timing]);
+    const measured=unique(followup.filter(r=>r.association && r.timing!=="Uncertain order").flatMap(r=>r.questions));
+    return `<div class="page narrow">
+      <a class="return" href="#coverage">${icon("left")} Coverage and limits</a>
+      ${sectionHead("Study design","From measurement to follow-up","Which result came first? Who was still under observation? Did the researchers relate a person’s earlier measurement to that person’s later outcome?")}
+      <div class="notice">These ${followup.length} comparisons include earlier results linked to outcomes in ${total(measured.length,"question")}, along with examples where the link is incomplete. A study can appear more than once. The date an illness was detected may follow its onset.</div>
+      ${join(Object.entries(edition.timing),([name,text])=>{
+        const rows=groups.get(name)||[];
+        return `<h2>${esc(name)} · ${rows.length}</h2><p>${esc(text)}</p>
+          ${join(rows,r=>rowLink("followup/"+r.id,r.name,
+            unique(r.questions.map(k=>F.get(Q.get(k).family).name)).join(" · ")+" · "+O.get(r.clinical).study))}`;
+      })}
+    </div>`;
+  }
+  const a=O.get(item.measurement), b=O.get(item.clinical);
+  const row=(o,heading)=>`<section class="trace-step ${o.arm}">
+    <div class="eyebrow">${esc(heading)} · ${esc(o.arm)}</div>
+    <h2>${esc(o.outcome)}</h2><p>${esc(o.window)}</p>
+    ${rowLink("o/"+o.id, o.id===item.association?"Reported association":"Observation and source",
+      sourceLabel(S.get(o.source))+" · "+o.access)}
+    </section>`;
+  return `<div class="page narrow">
+    <a class="return" href="#followup">${icon("left")} Measurement and follow-up</a>
+    ${sectionHead(item.timing,item.name,item.sequence)}
+    <div class="pair trace-pair">${row(a,"Measurement")}${row(b,"Clinical outcome")}</div>
+    <p class="fine">${esc(a.study)} · <a href="#compare/${a.id},${b.id}">Compare the two records ${icon("arrow")}</a></p>
+    <section class="reading"><h2>What the comparison shows</h2>
+      <p>${esc(item.finding)}</p><p class="limit"><b>Limits</b> ${esc(item.limit)}</p></section>
+    <div class="notice"><b>${esc(item.timing)}</b> ${esc(edition.timing[item.timing])}</div>
+    <h2>Read in context</h2>${join(item.questions.map(k=>Q.get(k)),questionLink)}
+  </div>`;
+}
+
 function pilotPage(item) {
   if (!item) return `<div class="page narrow">
     <a class="return" href="#coverage">${icon("left")} Coverage and limits</a>
@@ -309,6 +350,7 @@ function coverage() {
     ${populationTable()}
     <h2>What links the observations?</h2>
     <p>A shared drug, disease or paper does not by itself establish a mechanism. The labels describe the main comparison in a question. Additional studies can have other designs.</p>
+    ${rowLink("followup","From measurement to follow-up · "+followup.length+" comparisons","Check which results came first and which participants contributed to the comparison.")}
     ${join(Object.entries(edition.links).filter(([kind])=>entries.some(q=>q.link===kind)),([kind,note])=>rowLink("questions?link="+encodeURIComponent(kind),
       kind+" · "+entries.filter(q=>q.link===kind).length,note))}
     <h2>Source access</h2>

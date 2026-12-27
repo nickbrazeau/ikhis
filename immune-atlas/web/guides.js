@@ -75,7 +75,7 @@ function home() {
       <a class="anchor" href="#clinical">All ${clinical.length} clinical examples ${icon("arrow")}</a></div>
       <aside><h2>How to read an entry</h2>
         <p>Each question keeps the experimental response, clinical observation and interpretation separate. Check who was measured, when and against what comparison.</p>
-        <p>In <a href="#questions?link=Individual+follow-up">${entries.filter(q=>q.link==="Individual follow-up").length} questions</a>, a measurement preceded follow-up in the same people. Even a shared trial can report tests and events for different participants.</p>
+        <p>In ${entries.filter(q=>q.link==="Individual follow-up").length} questions, individual follow-up is the main comparison. <a href="#followup">Trace measurement and follow-up</a> to see who contributed to each result and where the sequence remains unclear.</p>
         <a class="anchor" href="#coverage">Coverage, limitations and downloads ${icon("arrow")}</a></aside>
     </section></div>`;
 }

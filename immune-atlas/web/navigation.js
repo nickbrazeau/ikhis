@@ -6,7 +6,7 @@ function route(fragment=location.hash) {
   const obs = path==="o" && O.get(key);
   const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
     ({family:"functions",tissues:"functions",term:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
-      registries:"sources",questions:"functions",archive:"coverage",pilot:"coverage",inventory:"coverage",context:"coverage",
+      registries:"sources",questions:"functions",archive:"coverage",followup:"coverage",pilot:"coverage",inventory:"coverage",context:"coverage",
       case:"pathogen",clinical:"pathogen"})[path]||path;
   document.querySelector("#nav").innerHTML = join(routes,([id,name])=>
     `<a href="#${id}" ${active===id?'aria-current="page"':""}>${esc(name)}</a>`);
@@ -20,6 +20,7 @@ function route(fragment=location.hash) {
   else if (path==="coverage") main.innerHTML=coverage();
   else if (path==="term" && T.has(key)) main.innerHTML=termPage(T.get(key));
   else if (path==="vocabulary") main.innerHTML=vocabularyPage();
+  else if (path==="followup" && (!key || Followup.has(key))) main.innerHTML=followupPage(Followup.get(key));
   else if (path==="pilot" && (!key || Pilot.has(key))) main.innerHTML=pilotPage(Pilot.get(key));
   else if (path==="archive" && H.has(key)) main.innerHTML=archivePage(H.get(key));
   else if (path==="compare" && key.split(",").length===2 && unique(key.split(",")).length===2 && key.split(",").every(k=>O.has(k))) {

@@ -64,6 +64,33 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("og.cytomegalovirus", self.obs["P02-P3"]["terms"])
         self.assertNotIn("ev.respiratory-virus-detection", self.obs["pad-swabs"]["terms"])
 
+    def test_followup_timing_and_question_coverage(self):
+        pairs = self.data["followup"]
+        self.assertEqual(len(pairs), 45)
+        eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
+        self.assertEqual(len(eligible), 33)
+        questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
+        self.assertEqual({self.entries[k]["family"] for k in questions}, set(build.index(self.data["families"])))
+        for row in pairs:
+            for oid in [row["measurement"], row["clinical"]]:
+                self.assertIn("(EVIDENCE.md#" + oid.lower() + ")", self.markdown["FOLLOWUP.md"])
+            self.assertIn("(FOLLOWUP.md#" + row["id"] + ")", self.markdown["ATLAS.md"])
+            self.assertIn("(FOLLOWUP.md#" + row["id"] + ")", self.markdown["EVIDENCE.md"])
+
+    def test_followup_needs_more_than_a_common_study_name(self):
+        for k, key, value, error in (
+                ("kidney-cmv", "timing", "Uncertain order", "needs an earlier host"),
+                ("kidney-cmv", "association", "allo-repeat", "inconsistent association"),
+                ("renal-care", "measurement", "dci-binding", "different studies"),
+                ("junju-cells", "measurement", "junju-ab-event", "invalid follow-up"),
+                ("artcc", "questions", ["measles-paired"], "not in question"),
+                ("mtx-groups", "association", "vroom-infections", "inconsistent association")):
+            with self.subTest(k=k, key=key):
+                changed = dict(self.data, followup=copy.deepcopy(self.data["followup"]))
+                build.index(changed["followup"])[k][key] = value
+                with self.assertRaisesRegex(ValueError, error):
+                    build.validate_followup(changed, self.entries, self.obs)
+
     def test_historical_pilot_labels_and_sources(self):
         pilot = build.index(self.data["pilot"])
         self.assertEqual(len(pilot), 18)
