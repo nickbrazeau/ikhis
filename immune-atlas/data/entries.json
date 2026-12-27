@@ -5101,7 +5101,41 @@
     "related": [
       "bowel-remission",
       "bowel-hospital",
-      "gut-regulation"
+      "gut-regulation",
+      "vexas-course"
+    ]
+  },
+  {
+    "id": "vexas-course",
+    "family": "F11",
+    "name": "Inflammation and treatment changes in VEXAS",
+    "question": "What happens to an apparent response when people who stop treatment are no longer assessed?",
+    "link": "Shared cohort",
+    "observations": [
+      "vexas-crp-il6",
+      "vexas-crp-il1",
+      "vexas-continuing",
+      "vexas-hematology",
+      "vexas-uk-safety",
+      "vexas-japan-marker",
+      "vexas-japan-events"
+    ],
+    "terms": [
+      "fn.limit-activation",
+      "state.vexas",
+      "mol.crp",
+      "read.on-treatment",
+      "da.treatment-episode",
+      "event.safety-record"
+    ],
+    "host": "The UK study described changes in CRP during two therapies and in hemoglobin during a third. Only three people contributed to one six-month response assessment despite 13 treatment starts.",
+    "clinical": "In the UK the safety denominator was treatment courses. The Japanese registry counted infections among adverse events. Neither total identifies the number of distinct people with infection after a documented response.",
+    "reading": "A marker can be sensitive to the therapy itself. Requiring clinical improvement as well as a lower laboratory value changes the outcome. Requiring continued treatment also changes who is measured.",
+    "boundary": "Prior illness, concurrent glucocorticoids and discontinuation affect the comparison. The reports do not establish a ranking of treatments or link the six-month response to subsequent illness in individuals.",
+    "related": [
+      "inflammation-intervals",
+      "fever-control",
+      "anemia-recovery"
     ]
   },
   {

@@ -161,6 +161,20 @@ ClinicalTrials.gov · [NCT02635776](https://clinicaltrials.gov/study/NCT02635776
 - Reported setting · Multi-country
 - Registered studies · [NCT02635776](#reg-nct02635776)
 
+<a id="40412417"></a>
+### Al-Hakim 2025 · 40412417
+
+**Treatment outcomes in patients with VEXAS syndrome: a retrospective cohort study.**
+
+Lancet Rheumatol · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/) · [DOI](https://doi.org/10.1016/s2665-9913%2825%2900034-7) · [Reviewed copy](https://eprints.whiterose.ac.uk/id/eprint/227406/1/PIIS2665991325000347.pdf) · Article and tables
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+- Study · UK-VEXAS-6-CENTERS · [Circulating C-reactive protein during tocilizumab therapy](EVIDENCE.md#vexas-crp-il6) · [Circulating C-reactive protein during anakinra therapy](EVIDENCE.md#vexas-crp-il1) · [Clinical and biochemical response among people continuing anakinra](EVIDENCE.md#vexas-continuing) · [Hemoglobin during azacitidine therapy](EVIDENCE.md#vexas-hematology) · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="30824640"></a>
 ### Alberts 2019 · 30824640
 
@@ -3310,6 +3324,18 @@ Clin Gastroenterol Hepatol · [PMID 33387667](https://pubmed.ncbi.nlm.nih.gov/33
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent
+
+<a id="39340799"></a>
+### Kirino 2025 · 39340799
+
+**Low remission rates and high incidence of adverse events in a prospective VEXAS syndrome registry.**
+
+Rheumatology (Oxford) · [PMID 39340799](https://pubmed.ncbi.nlm.nih.gov/39340799/) · [DOI](https://doi.org/10.1093/rheumatology/keae530) · Abstract
+
+- Study · JAPAN-VEXAS-REGISTRY · [Change in inflammatory activity at a registry visit](EVIDENCE.md#vexas-japan-marker) · [Infections among reported adverse events](EVIDENCE.md#vexas-japan-events)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Japan
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 
 <a id="20123959"></a>
 ### Kisand 2010 · 20123959

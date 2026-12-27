@@ -513,6 +513,19 @@ Also indexed under · Pulmonary alveolus
 
 Evidence · [macrophage-sites](EVIDENCE.md#macrophage-sites)
 
+<a id="drug.anakinra"></a>
+### Anakinra
+
+*Perturbation · Atlas draft* · `drug.anakinra`
+
+A therapeutic form of the interleukin-1 receptor antagonist.
+
+**Distinguish** — It is distinct from an antibody that binds a specific interleukin-1 ligand.
+
+- Ingredient · [RxNorm:72435](https://rxnav.nlm.nih.gov/REST/rxcui/72435/properties.json) · anakinra (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Evidence · [vexas-crp-il1](EVIDENCE.md#vexas-crp-il1) · [vexas-continuing](EVIDENCE.md#vexas-continuing)
+
 <a id="design.analysis-set"></a>
 ### Analysis population
 
@@ -1109,6 +1122,19 @@ The fraction of people or visits contributing a specimen suitable for the report
 
 Evidence · [promise-samples](EVIDENCE.md#promise-samples) · [dci-binding](EVIDENCE.md#dci-binding) · [imperial-repeats](EVIDENCE.md#imperial-repeats)
 
+<a id="drug.azacitidine"></a>
+### Azacitidine
+
+*Perturbation · Atlas draft* · `drug.azacitidine`
+
+A nucleoside analog used in some myeloid disorders. In VEXAS reports, blood counts and inflammatory activity are assessed separately.
+
+**Distinguish** — Receipt of this treatment can reflect a coexisting marrow disorder. People starting different therapies may differ before the first measurement.
+
+- Ingredient · [RxNorm:1251](https://rxnav.nlm.nih.gov/REST/rxcui/1251/properties.json) · azacitidine (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Evidence · [vexas-hematology](EVIDENCE.md#vexas-hematology)
+
 <a id="cell.b"></a>
 ### B cell
 
@@ -1614,7 +1640,7 @@ Also indexed under · Marker of inflammation; of T-cell activation
 
 Source wording · COSTOP: the substudy's labels for IL-6, TNF-α and CRP \[C2-O3\]
 
-Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [swibreg-crp](EVIDENCE.md#swibreg-crp)
+Evidence · [step-proteins](EVIDENCE.md#step-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [swibreg-crp](EVIDENCE.md#swibreg-crp) · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6) · [vexas-crp-il1](EVIDENCE.md#vexas-crp-il1) · [vexas-japan-marker](EVIDENCE.md#vexas-japan-marker)
 
 Prior inventory · [C2-O3](INVENTORY.md#c2-o3)
 
@@ -1733,9 +1759,9 @@ Also indexed under · CRP
 - Encoding gene · [HGNC:2367](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2367) · CRP (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P02741
 - Human protein · [UniProtKB:P02741](https://www.uniprot.org/uniprotkb/P02741/entry) · C-reactive protein (Reviewed human record, checked 2026-12-27) · paired with HGNC:2367
 
-Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [When the observation period begins](ATLAS.md#inflammation-intervals) · [Early stability and later illness](ATLAS.md#pneumonia-course)
+Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [When the observation period begins](ATLAS.md#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course) · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Evidence · [fmf-control](EVIDENCE.md#fmf-control) · [mkd-control](EVIDENCE.md#mkd-control) · [traps-control](EVIDENCE.md#traps-control) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [step-proteins](EVIDENCE.md#step-proteins) · [swibreg-crp](EVIDENCE.md#swibreg-crp)
+Evidence · [fmf-control](EVIDENCE.md#fmf-control) · [mkd-control](EVIDENCE.md#mkd-control) · [traps-control](EVIDENCE.md#traps-control) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [step-proteins](EVIDENCE.md#step-proteins) · [swibreg-crp](EVIDENCE.md#swibreg-crp) · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6) · [vexas-crp-il1](EVIDENCE.md#vexas-crp-il1) · [vexas-continuing](EVIDENCE.md#vexas-continuing) · [vexas-japan-marker](EVIDENCE.md#vexas-japan-marker)
 
 <a id="ev.c-difficile-coded-term"></a>
 ### C. difficile adverse-event or diagnosis code
@@ -4376,7 +4402,7 @@ Source wording · COSTOP: repeat episodes of clinical malaria counted after a no
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
-Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [zoe-donor](EVIDENCE.md#zoe-donor) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [costop-episodes](EVIDENCE.md#costop-episodes) · [allo-repeat](EVIDENCE.md#allo-repeat)
+Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [zoe-donor](EVIDENCE.md#zoe-donor) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [costop-episodes](EVIDENCE.md#costop-episodes) · [allo-repeat](EVIDENCE.md#allo-repeat) · [vexas-japan-events](EVIDENCE.md#vexas-japan-events)
 
 Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [P01-P4](INVENTORY.md#p01-p4), [P01-P5](INVENTORY.md#p01-p5), [P03-P10](INVENTORY.md#p03-p10), [P04-P11](INVENTORY.md#p04-p11), [P05-P4](INVENTORY.md#p05-p4), [P05-P12](INVENTORY.md#p05-p12)
 
@@ -5473,7 +5499,7 @@ Also indexed under · haemoglobin · hemoglobin · Hgb
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb)
+Evidence · [pnh-stable](EVIDENCE.md#pnh-stable) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [vexas-hematology](EVIDENCE.md#vexas-hematology)
 
 <a id="pt.hepatitis-b-vaccine"></a>
 ### Hepatitis B vaccine
@@ -6443,7 +6469,9 @@ A report in a trial, registry or surveillance system that collects suspected adv
 
 Also indexed under · Infectious adverse event
 
-Evidence · [caps-followup](EVIDENCE.md#caps-followup) · [gout-infection](EVIDENCE.md#gout-infection) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [c5-global](EVIDENCE.md#c5-global) · [vitiligo-nose](EVIDENCE.md#vitiligo-nose) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long)
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+Evidence · [caps-followup](EVIDENCE.md#caps-followup) · [gout-infection](EVIDENCE.md#gout-infection) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [c5-global](EVIDENCE.md#c5-global) · [vitiligo-nose](EVIDENCE.md#vitiligo-nose) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [vexas-uk-safety](EVIDENCE.md#vexas-uk-safety) · [vexas-japan-events](EVIDENCE.md#vexas-japan-events)
 
 <a id="mol.inflammasome"></a>
 ### Inflammasome
@@ -11313,6 +11341,21 @@ Questions · [Cell response and later disease](ATLAS.md#transplant-response) · 
 
 Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker)
 
+<a id="read.on-treatment"></a>
+### Response among people continuing treatment
+
+*Host measurement · Atlas draft* · `read.on-treatment`
+
+A result measured among the subset still receiving a particular therapy and assessed at a later visit. The study specifies which clinical and laboratory criteria are required.
+
+**Distinguish** — The number still evaluable can be much smaller than the number starting therapy. Reasons for stopping can be related to the outcome.
+
+Also indexed under · On-treatment response · Completer analysis
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+Evidence · [vexas-continuing](EVIDENCE.md#vexas-continuing)
+
 <a id="event.infection-response"></a>
 ### Response during treatment of established infection
 
@@ -11354,7 +11397,7 @@ Broader concept · [F11](ATLAS.md#f11)
 
 - Related process · [GO:0050728](https://www.ebi.ac.uk/QuickGO/term/GO:0050728) · negative regulation of inflammatory response (2026-07-26, checked 2026-12-27) · A reduction in activity need not identify the process responsible for it.
 
-Questions · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inflammation during preventive care](ATLAS.md#inflammation-followup) · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course) · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inflammation during preventive care](ATLAS.md#inflammation-followup) · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
 Evidence · [caps-activity](EVIDENCE.md#caps-activity)
 
@@ -12874,7 +12917,7 @@ Clinical settings · [Cancer therapy and treatment of inflammatory complications
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context) · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Inflammation, survival and lung function](ATLAS.md#acute-survival) · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Evidence · [tb-controls](EVIDENCE.md#tb-controls) · [tb-screens](EVIDENCE.md#tb-screens) · [tb-pair](EVIDENCE.md#tb-pair) · [colitis-care](EVIDENCE.md#colitis-care) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [phosp-steroids](EVIDENCE.md#phosp-steroids) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [step-relapse](EVIDENCE.md#step-relapse) · [step-later](EVIDENCE.md#step-later) · [step-mortality](EVIDENCE.md#step-mortality)
+Evidence · [tb-controls](EVIDENCE.md#tb-controls) · [tb-screens](EVIDENCE.md#tb-screens) · [tb-pair](EVIDENCE.md#tb-pair) · [colitis-care](EVIDENCE.md#colitis-care) · [melanoma-infection](EVIDENCE.md#melanoma-infection) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [phosp-steroids](EVIDENCE.md#phosp-steroids) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-proteins](EVIDENCE.md#step-proteins) · [step-cells](EVIDENCE.md#step-cells) · [step-stable](EVIDENCE.md#step-stable) · [step-relapse](EVIDENCE.md#step-relapse) · [step-later](EVIDENCE.md#step-later) · [step-mortality](EVIDENCE.md#step-mortality) · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6) · [vexas-continuing](EVIDENCE.md#vexas-continuing)
 
 <a id="is.systemic-lupus-erythematosus"></a>
 ### Systemic lupus erythematosus
@@ -13363,6 +13406,19 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Evidence · [traps-control](EVIDENCE.md#traps-control) · [traps-infections](EVIDENCE.md#traps-infections)
 
+<a id="drug.tocilizumab"></a>
+### Tocilizumab
+
+*Perturbation · Atlas draft* · `drug.tocilizumab`
+
+An antibody therapy that blocks signaling through the interleukin-6 receptor.
+
+**Distinguish** — An acute-phase protein affected by this pathway can change even when the clinical outcome of interest remains unresolved.
+
+- Ingredient · [RxNorm:612865](https://rxnav.nlm.nih.gov/REST/rxcui/612865/properties.json) · tocilizumab (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Evidence · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6)
+
 <a id="mol.tlr"></a>
 ### Toll-like receptor
 
@@ -13641,7 +13697,11 @@ A continuous period on one treatment, used as the unit of analysis. One person c
 
 Source wording · Karlqvist 2024 Swedish registers: unit of analysis; one person can contribute more than one \[P02-P9\]
 
-Evidence · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [ad-bioday](EVIDENCE.md#ad-bioday)
+Clinical settings · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+Evidence · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [ad-bioday](EVIDENCE.md#ad-bioday) · [vexas-continuing](EVIDENCE.md#vexas-continuing) · [vexas-uk-safety](EVIDENCE.md#vexas-uk-safety)
 
 Prior inventory · [P02-P9](INVENTORY.md#p02-p9), [P03-P11](INVENTORY.md#p03-p11)
 
@@ -14110,6 +14170,25 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 Evidence · [P02-H2](EVIDENCE.md#p02-h2) · [P02-P1](EVIDENCE.md#p02-p1) · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [gut-oral](EVIDENCE.md#gut-oral) · [gut-injected](EVIDENCE.md#gut-injected) · [uc-detection](EVIDENCE.md#uc-detection) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [gut-dendritic](EVIDENCE.md#gut-dendritic) · [clarity-serology](EVIDENCE.md#clarity-serology) · [clarity-cell](EVIDENCE.md#clarity-cell) · [clarity-both](EVIDENCE.md#clarity-both) · [clarity-test](EVIDENCE.md#clarity-test) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [varsity-early](EVIDENCE.md#varsity-early) · [varsity-scope](EVIDENCE.md#varsity-scope) · [varsity-remission](EVIDENCE.md#varsity-remission) · [varsity-withdrawal](EVIDENCE.md#varsity-withdrawal) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [bowel-b-cells](EVIDENCE.md#bowel-b-cells) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-weighting](EVIDENCE.md#bowel-weighting) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-multinational](EVIDENCE.md#bowel-multinational) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
 Prior inventory · [P02-H1](INVENTORY.md#p02-h1), [P02-H2](INVENTORY.md#p02-h2), [P02-H3](INVENTORY.md#p02-h3), [P02-H4](INVENTORY.md#p02-h4), [P02-H5](INVENTORY.md#p02-h5), [P02-H6](INVENTORY.md#p02-h6), [P02-H7](INVENTORY.md#p02-h7), [P02-P1](INVENTORY.md#p02-p1), [P02-P2](INVENTORY.md#p02-p2), [P02-P3](INVENTORY.md#p02-p3), [P02-P4](INVENTORY.md#p02-p4), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P7](INVENTORY.md#p02-p7), [P02-P8](INVENTORY.md#p02-p8), [P02-P9](INVENTORY.md#p02-p9), [P02-P10](INVENTORY.md#p02-p10), [P02-P11](INVENTORY.md#p02-p11), [P02-P12](INVENTORY.md#p02-p12)
+
+<a id="state.vexas"></a>
+### VEXAS syndrome
+
+*Immune state · Atlas draft* · `state.vexas`
+
+An acquired inflammatory disorder associated with a somatic change in blood-forming cells. Systemic inflammation and abnormal blood counts can occur together.
+
+**Distinguish** — The term refers to a clinical syndrome. A symptom score, a biochemical response and a blood count measure different parts of it.
+
+Also indexed under · Vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic syndrome
+
+- Concept · [MONDO:0026777](https://purl.obolibrary.org/obo/MONDO_0026777) · VEXAS syndrome (2026-12-01, checked 2026-12-27) · Use for the confirmed clinical syndrome. The registry denominator also includes people who were only suspected of having it.
+
+Clinical settings · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+Evidence · [vexas-crp-il6](EVIDENCE.md#vexas-crp-il6) · [vexas-crp-il1](EVIDENCE.md#vexas-crp-il1) · [vexas-continuing](EVIDENCE.md#vexas-continuing) · [vexas-hematology](EVIDENCE.md#vexas-hematology) · [vexas-uk-safety](EVIDENCE.md#vexas-uk-safety) · [vexas-japan-marker](EVIDENCE.md#vexas-japan-marker) · [vexas-japan-events](EVIDENCE.md#vexas-japan-events)
 
 <a id="read.villus"></a>
 ### Villus height to crypt depth ratio

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-500 HOST · 464 PATHOGEN · 108 CONTEXT
+504 HOST · 466 PATHOGEN · 109 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -2864,7 +2864,7 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 **21/43 (49%) versus 0/44 (0%) achieved the endpoint.** P &lt; 0.001.
 
 - Double-blind randomized phase III trial · Patients with paroxysmal nocturnal hemoglobinuria · Blood
-- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Blood or serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Eculizumab versus placebo
 - Denominator — 43 and 44 randomized
 - Window — 26 weeks
@@ -5474,7 +5474,7 @@ Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 **Adjusted arithmetic means 114.9 vs 113.4 g/L, a reported difference of 1.5 g/L.** 95% CI −3.5 to 6.5 g/L. Table 3 gives P = .73.
 
 - Randomized iron comparison across three enrollment groups · Children in Kampala with cerebral malaria, severe malarial anemia or community enrollment who met the study’s zinc protoporphyrin criterion · Blood
-- Index · Mixed populations · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Index · Mixed populations · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — No concurrent iron versus concurrent iron
 - Denominator — Table 2 lists 68 children with cerebral malaria, 72 with severe malarial anemia and 35 community children in the assigned groups. Marker-specific counts may differ.
 - Window — Day 28
@@ -5496,7 +5496,7 @@ Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 **Mean 11.0 g/dL in each group.** Descriptive result. No interval was extracted.
 
 - Multicenter randomized placebo-controlled post-discharge trial · Children under five recently hospitalized for severe anemia in Kenya or Uganda, including both malarial and other causes · Blood at follow-up
-- Index · Disease cohort · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Index · Disease cohort · Assigned treatment or comparison · Blood count or hemoglobin index · Blood or serum
 - Comparison — Post-discharge malaria chemoprevention versus placebo
 - Denominator — 1,049 randomized, 524 versus 525. The main text does not give a visit-specific blood sample count.
 - Window — Week 26
@@ -10505,6 +10505,96 @@ Article and tables · Evaluation of cellular response, Figure 2A
 Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#thymic-cellular)
+
+<a id="vexas-crp-il6"></a>
+### vexas-crp-il6 · Circulating C-reactive protein during tocilizumab therapy
+
+**Median CRP changed from 30 to 4 mg/L.** IQR 13–45 and 3–37 mg/L, respectively.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Soluble marker · Blood or serum
+- Comparison — At treatment initiation vs six months
+- Denominator — 19 courses at initiation. The article gives visit summaries without a separate paired CRP denominator in the text.
+- Window — First six months of therapy
+- Limits — The intervention affects pathways regulating CRP. Ongoing illness, concomitant glucocorticoids and early discontinuation complicate interpretation. The difference of medians is not a paired change.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Results, biochemical changes at six months and Table 2 for starting courses
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-crp-il6)
+
+<a id="vexas-crp-il1"></a>
+### vexas-crp-il1 · Circulating C-reactive protein during anakinra therapy
+
+**Median CRP changed from 18 to 2 mg/L.** IQR 11–52 and 1–28 mg/L, respectively.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Soluble marker · Blood or serum
+- Comparison — At treatment initiation vs six months
+- Denominator — 13 treatment starts. No separate paired CRP count is given in the main paragraph.
+- Window — First six months of therapy
+- Limits — The comparison describes available values. Early treatment discontinuation can change which people contribute the later samples.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Results, biochemical changes at six months and Table 2
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-crp-il1)
+
+<a id="vexas-continuing"></a>
+### vexas-continuing · Clinical and biochemical response among people continuing anakinra
+
+**All three met the response definition. One had a complete response.** Only three contributed to the six-month comparison. Eight of 13 treatment courses were discontinued within the first year.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Clinical and laboratory assessment
+- Index · Immunomodulatory therapy · Treatment in clinical care · Response classification · Blood with paired assessment
+- Comparison — Complete or partial response by study criteria among those evaluable
+- Denominator — 3 people in the six-month response assessment from 13 initial courses
+- Window — Six-month visit
+- Limits — The response definition combines clinical remission, CRP and glucocorticoid use. Neither the 12-month discontinuation total nor the response in three people resolves the missing six-month outcomes.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Figure 1, six-month response, and Table 2, treatment discontinuation
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Follow-up · [Treatment courses and patients](FOLLOWUP.md#vexas-uk)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-continuing)
+
+<a id="vexas-hematology"></a>
+### vexas-hematology · Hemoglobin during azacitidine therapy
+
+**Mean hemoglobin rose from 104 to 120 g/L.** SD 17.5 and 14.4 g/L, respectively.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Blood count or hemoglobin index · Blood or serum
+- Comparison — At treatment initiation vs six months
+- Denominator — 13 starting courses. A paired hemoglobin count is absent from the results paragraph.
+- Window — First six months of therapy
+- Limits — The group receiving this therapy differed in marrow disease and initial CRP. Changing composition at follow-up can affect either mean.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Results, six-month hematologic changes, and Table 2
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-hematology)
 
 ## PATHOGEN
 
@@ -21258,6 +21348,54 @@ Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
 
 [Measurement index and dictionary terms](MEASURES.md#good-selection)
 
+<a id="vexas-uk-safety"></a>
+### vexas-uk-safety · Infection in the adverse-event summary
+
+**Infection was recorded for 25 of 71 courses (35%).** No interval was reported for the total. Several courses could come from one person.
+
+- Retrospective study of treatment in clinical care · 59 people with genetically confirmed VEXAS among six UK referral centers. Some contributed more than one treatment course. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Descriptive follow-up
+- Comparison — All courses considered together
+- Denominator — 71 treatment courses contributed by 59 people, including courses beyond the five individually displayed groups
+- Window — Up to 12 months after a treatment start, 2014–2024
+- Limits — Treatment selection and duration varied. The table does not show which infections occurred after the six-month laboratory measurement.
+
+[Al-Hakim 2025](SOURCES.md#40412417) · UK-VEXAS-6-CENTERS · [PMID 40412417](https://pubmed.ncbi.nlm.nih.gov/40412417/)
+
+Article and tables · Table 2, Overall column, Infection row and notes
+
+> Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
+
+Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+Follow-up · [Treatment courses and patients](FOLLOWUP.md#vexas-uk)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-uk-safety)
+
+<a id="vexas-japan-events"></a>
+### vexas-japan-events · Infections among reported adverse events
+
+**The authors counted 13 infections among 28 adverse events.** An interval for the number of people affected cannot be recovered.
+
+- Prospective registry · Japanese registry of suspected VEXAS including 30 confirmed cases among 55 enrolled · Registry follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Descriptive follow-up
+- Comparison — Composition of events recorded in the registry
+- Denominator — 28 adverse events reported in a series with 30 confirmed cases. The number of people with infection is unavailable in the abstract.
+- Window — Six months of observation
+- Limits — An event count cannot be divided by 30 to obtain a patient proportion. The three-month response and six-month event counts do not give individual ordering.
+
+[Kirino 2025](SOURCES.md#39340799) · JAPAN-VEXAS-REGISTRY · [PMID 39340799](https://pubmed.ncbi.nlm.nih.gov/39340799/)
+
+Abstract · Abstract, Results, six-month safety report
+
+Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-japan-events)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -23475,3 +23613,23 @@ Article and tables · Table 3, IgG row and sampling note
 Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
 
 [Measurement index and dictionary terms](MEASURES.md#good-igg)
+
+<a id="vexas-japan-marker"></a>
+### vexas-japan-marker · Change in inflammatory activity at a registry visit
+
+**Both CRP and the study symptom score decreased. Only two patients met the complete remission criterion.** The abstract describes statistically significant decreases without effect sizes or intervals.
+
+- Prospective registry · Japanese registry of suspected VEXAS including 30 confirmed cases among 55 enrolled · Blood and symptom assessment
+- Index · Acquired dysfunction · Soluble marker · Blood with paired assessment
+- Comparison — At enrollment vs the three-month visit
+- Denominator — 30 confirmed cases. The abstract gives no paired laboratory denominator.
+- Window — Three months
+- Limits — Registry entry did not assign a uniform intervention. Clinical improvement, marker movement and meeting a remission definition are separate endpoints.
+
+[Kirino 2025](SOURCES.md#39340799) · JAPAN-VEXAS-REGISTRY · [PMID 39340799](https://pubmed.ncbi.nlm.nih.gov/39340799/)
+
+Abstract · Abstract, Methods and Results, three-month review
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+[Measurement index and dictionary terms](MEASURES.md#vexas-japan-marker)

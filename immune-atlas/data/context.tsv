@@ -309,7 +309,7 @@ ipex-suppression	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 ipex-transplant	-	-	Clinical follow-up	Death or survival	Recorded clinical history	Broad infection grouping	Care after immune reconstitution	Selected cases
 ipex-treatment	Treatment in clinical care	Cellular activity	Blood or serum	-	-	-	-	-
 ipi-icos	Treatment in clinical care	Cell state or expression	Blood with paired assessment	-	-	-	-	-
-iron-hgb	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+iron-hgb	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
 iron-markers	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 junju-ab-event	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Earlier immune marker	Marker-defined groups
 junju-mbc	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
@@ -477,7 +477,7 @@ pcd-detections	-	-	Airway	Detection or carriage	Symptoms or diary	Bacterial	Esta
 pcd-ever	-	-	Airway	Persistence or clearance	Laboratory detection	Bacterial	Established immune alteration	Descriptive follow-up
 pcd-state	-	-	Airway	Persistence or clearance	Clinical assessment	Syndrome without specified cause	Established immune alteration	Descriptive follow-up
 pdmc-events	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	No organism assigned	Assigned prevention or vaccine	Randomized groups
-pdmc-hgb	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
+pdmc-hgb	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
 pdmc-malawi	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Parasitic	Assigned prevention or vaccine	Randomized groups
 pdmc-periods	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	No organism assigned	Assigned prevention or vaccine	Randomized groups
 pdmc-status	-	-	Blood or serum	Detection or carriage	Laboratory detection	Parasitic	Assigned prevention or vaccine	Randomized groups
@@ -491,7 +491,7 @@ pneumo-binding	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 pneumo-functional	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
 pnh-activity	Functional test on a sample	Cellular activity	Blood or serum	-	-	-	-	-
 pnh-damage	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
-pnh-stable	Assigned treatment or comparison	Organ function	Blood or serum	-	-	-	-	-
+pnh-stable	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
 poised-basophils	Cell or tissue assay	Clinical association	Blood with paired assessment	-	-	-	-	-
 poised-early	Noninfectious challenge	Functional challenge outcome	Whole person	-	-	-	-	-
 poised-late	Noninfectious challenge	Functional challenge outcome	Whole person	-	-	-	-	-
@@ -1071,3 +1071,10 @@ good-clinical	-	-	Clinical follow-up	Course after diagnosis	Clinical and laborat
 good-igg	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
 good-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Selected cases
 good-selection	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Observational groups
+vexas-crp-il6	Treatment in clinical care	Soluble marker	Blood or serum	-	-	-	-	-
+vexas-crp-il1	Treatment in clinical care	Soluble marker	Blood or serum	-	-	-	-	-
+vexas-continuing	Treatment in clinical care	Response classification	Blood with paired assessment	-	-	-	-	-
+vexas-hematology	Treatment in clinical care	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
+vexas-uk-safety	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+vexas-japan-marker	-	Soluble marker	Blood with paired assessment	-	-	-	-	-
+vexas-japan-events	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Descriptive follow-up

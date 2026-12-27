@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 46 comparisons trace who was measured and who contributed an event. In 33, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 47 comparisons trace who was measured and who contributed an event. In 33, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -34,11 +34,11 @@ The study related test results to outcomes in individuals, but the timing leaves
 
 [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster)
 
-## Group results only · 7
+## Group results only · 8
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -775,3 +775,19 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 - PATHOGEN · [COVID-19 during vaccination follow-up](EVIDENCE.md#thymic-cases) · Association reported here
 
 Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+
+<a id="vexas-uk"></a>
+### Treatment courses and patients
+
+**Group results only** · UK-VEXAS-6-CENTERS
+
+**Who and when** — The UK study recorded 71 treatment courses in 59 people. One six-month response assessment included only three people still taking the treatment. The safety analysis included all courses for up to a year.
+
+**Finding** — All three met a composite response criterion. Infection was reported in 25 courses across the full study.
+
+**Limits** — An adverse event could precede the response assessment or end a course. The totals do not say how many of the three responders experienced an infection.
+
+- HOST · [Clinical and biochemical response among people continuing anakinra](EVIDENCE.md#vexas-continuing)
+- PATHOGEN · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)

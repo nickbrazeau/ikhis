@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 81 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 82 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -16,7 +16,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Acquired immune changes
 
-[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [Vaccination in people living with HIV](#hiv-vaccine)
+[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
 
 ## Transplantation and cell therapy
 
@@ -489,6 +489,22 @@ Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
 - PMID-23312343 · [Admissions associated with infectious diseases](EVIDENCE.md#infant-thymus-admission)
 - PMID-42999988 · [Patients with multiple recorded infections](EVIDENCE.md#neonate-thymus-illness)
+
+<a id="vexas"></a>
+### VEXAS and concurrent marrow disease
+
+A Japanese registry distinguished confirmed cases from suspected cases. In the UK referral cohort, people with the syndrome could have an additional marrow diagnosis and change treatments over time.
+
+**Comparison** — Read UK safety events by treatment course and the Japanese observations by event. Compare the laboratory visit dates with the start of clinical observation.
+
+**Limits** — A lower inflammatory marker need not coincide with remission. Continuing treatment until a scheduled visit selects a subset of the initial group.
+
+Dictionary · [VEXAS syndrome](DICTIONARY.md#state.vexas) · [Treatment episode](DICTIONARY.md#da.treatment-episode)
+
+Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
+
+- UK-VEXAS-6-CENTERS · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety)
+- JAPAN-VEXAS-REGISTRY · [Infections among reported adverse events](EVIDENCE.md#vexas-japan-events)
 
 <a id="hiv-vaccine"></a>
 ### Vaccination in people living with HIV

@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-193 questions across 12 families · 1072 observations · 596 source records · 912 terms
+194 questions across 12 families · 1079 observations · 598 source records · 917 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 596 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 598 source records, 193 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -24,7 +24,7 @@ Of the 596 source records, 192 rely on abstracts alone. Shared study populations
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
-| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
+| [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Inflammation and treatment changes in VEXAS](#vexas-course) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
@@ -4753,7 +4753,36 @@ Shared study labels · SWIBREG-FIVE
 
 Dictionary · [Regulate intestinal inflammation](DICTIONARY.md#fn.regulate-intestinal-inflammation) · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Histologic remission](DICTIONARY.md#hm.histologic-remission) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Follow-up period defined by a biopsy](DICTIONARY.md#design.biopsy-period) · [Infection recorded during a hospital admission](DICTIONARY.md#event.inpatient-code)
 
-Related questions · [Definitions of remission](#bowel-remission) · [Hospital records and infection](#bowel-hospital) · [Intestinal inflammation](#gut-regulation)
+Related questions · [Definitions of remission](#bowel-remission) · [Hospital records and infection](#bowel-hospital) · [Intestinal inflammation](#gut-regulation) · [Inflammation and treatment changes in VEXAS](#vexas-course)
+
+[Back to Regulation](#f11) · [All questions](ATLAS.md)
+
+<a id="vexas-course"></a>
+### Inflammation and treatment changes in VEXAS
+
+**What happens to an apparent response when people who stop treatment are no longer assessed?**
+
+**HOST** — The UK study described changes in CRP during two therapies and in hemoglobin during a third. Only three people contributed to one six-month response assessment despite 13 treatment starts.
+
+Evidence · [Circulating C-reactive protein during tocilizumab therapy](EVIDENCE.md#vexas-crp-il6) · [Circulating C-reactive protein during anakinra therapy](EVIDENCE.md#vexas-crp-il1) · [Clinical and biochemical response among people continuing anakinra](EVIDENCE.md#vexas-continuing) · [Hemoglobin during azacitidine therapy](EVIDENCE.md#vexas-hematology)
+
+**PATHOGEN** — In the UK the safety denominator was treatment courses. The Japanese registry counted infections among adverse events. Neither total identifies the number of distinct people with infection after a documented response.
+
+Evidence · [Infection in the adverse-event summary](EVIDENCE.md#vexas-uk-safety) · [Infections among reported adverse events](EVIDENCE.md#vexas-japan-events)
+
+Supporting context · [Change in inflammatory activity at a registry visit](EVIDENCE.md#vexas-japan-marker)
+
+Shared study labels · UK-VEXAS-6-CENTERS
+
+Follow-up · [Treatment courses and patients](FOLLOWUP.md#vexas-uk)
+
+**Shared cohort** — A marker can be sensitive to the therapy itself. Requiring clinical improvement as well as a lower laboratory value changes the outcome. Requiring continued treatment also changes who is measured.
+
+**Limits** — Prior illness, concurrent glucocorticoids and discontinuation affect the comparison. The reports do not establish a ranking of treatments or link the six-month response to subsequent illness in individuals.
+
+Dictionary · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [VEXAS syndrome](DICTIONARY.md#state.vexas) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Response among people continuing treatment](DICTIONARY.md#read.on-treatment) · [Treatment episode](DICTIONARY.md#da.treatment-episode) · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
+
+Related questions · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Recovery after severe anemia](#anemia-recovery)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 

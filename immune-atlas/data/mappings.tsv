@@ -55,6 +55,8 @@ cell.trm	Broader category	CL:0000813	memory T cell	2026-12-22	2026-12-27	The ref
 drug.abatacept	Ingredient	RxNorm:614391	abatacept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.acetaminophen	Ingredient	RxNorm:161	acetaminophen	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.alemtuzumab	Ingredient	RxNorm:117055	alemtuzumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.anakinra	Ingredient	RxNorm:72435	anakinra	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.azacitidine	Ingredient	RxNorm:1251	azacitidine	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.belatacept	Ingredient	RxNorm:1112973	belatacept	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.bimekizumab	Ingredient	RxNorm:2668041	bimekizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.canakinumab	Ingredient	RxNorm:853491	canakinumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
@@ -78,6 +80,7 @@ drug.secukinumab	Ingredient	RxNorm:1599788	secukinumab	07-Dec-2026	2026-12-27	In
 drug.sirolimus	Ingredient	RxNorm:35302	sirolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tacrolimus	Ingredient	RxNorm:42316	tacrolimus	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 drug.tisa	Ingredient	RxNorm:1986438	tisagenlecleucel	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+drug.tocilizumab	Ingredient	RxNorm:612865	tocilizumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 fn.activate-complement	Concept	GO:0006956	complement activation	2026-07-26	2026-12-27	-	-
 fn.after-uptake	Related process	GO:0090382	phagosome maturation	2026-07-26	2026-12-27	Maturation of a phagosome is one step following uptake.	-
 fn.antibody-cell	Example	GO:0001788	antibody-dependent cellular cytotoxicity	2026-07-26	2026-12-27	Cytotoxicity is one possible result of effector recruitment.	-
@@ -349,4 +352,5 @@ state.t1d	Concept	MONDO:0005147	type 1 diabetes mellitus	2026-12-01	2026-12-27	-
 state.thymic-tumor	Concept	MONDO:0018079	thymic epithelial neoplasm	2026-12-01	2026-12-27	The vaccination reports combined several histologic types. The hospital cohort was restricted to thymoma.	-
 state.traps	Concept	MONDO:0007727	TNF receptor 1-associated periodic fever syndrome	2026-12-01	2026-12-27	-	-
 state.urticaria	Concept	MONDO:0850230	chronic urticaria	2026-12-01	2026-12-27	-	-
+state.vexas	Concept	MONDO:0026777	VEXAS syndrome	2026-12-01	2026-12-27	Use for the confirmed clinical syndrome. The registry denominator also includes people who were only suspected of having it.	-
 state.vitiligo	Concept	MONDO:0008661	vitiligo	2026-12-01	2026-12-27	-	-

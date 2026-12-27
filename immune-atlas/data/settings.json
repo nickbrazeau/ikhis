@@ -460,6 +460,22 @@
     "limit": "The operations and underlying anatomy may differ. The amount removed does not establish the amount of functioning tissue that remains. These infants differ from those born without effective thymic tissue."
   },
   {
+    "id": "vexas",
+    "name": "VEXAS and concurrent marrow disease",
+    "group": "Acquired immune changes",
+    "observations": [
+      "vexas-uk-safety",
+      "vexas-japan-events"
+    ],
+    "terms": [
+      "state.vexas",
+      "da.treatment-episode"
+    ],
+    "who": "A Japanese registry distinguished confirmed cases from suspected cases. In the UK referral cohort, people with the syndrome could have an additional marrow diagnosis and change treatments over time.",
+    "comparison": "Read UK safety events by treatment course and the Japanese observations by event. Compare the laboratory visit dates with the start of clinical observation.",
+    "limit": "A lower inflammatory marker need not coincide with remission. Continuing treatment until a scheduled visit selects a subset of the initial group."
+  },
+  {
     "id": "hiv-vaccine",
     "name": "Vaccination in people living with HIV",
     "group": "Acquired immune changes",

@@ -5823,6 +5823,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Low remission rates and high incidence of adverse events in a prospective VEXAS syndrome registry.",
+    "author": "Kirino",
+    "year": "2025",
+    "journal": "Rheumatology (Oxford)",
+    "doi": "10.1093/rheumatology/keae530",
+    "pmc": "",
+    "id": "39340799",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39340799/",
+    "access": "Abstract"
+  },
+  {
     "title": "1-year health outcomes associated with systemic corticosteroids for COVID-19: a longitudinal cohort study.",
     "author": "Leavy",
     "year": "2024",
@@ -5995,6 +6006,19 @@
     "id": "40341188",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40341188/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Treatment outcomes in patients with VEXAS syndrome: a retrospective cohort study.",
+    "author": "Al-Hakim",
+    "year": "2025",
+    "journal": "Lancet Rheumatol",
+    "doi": "10.1016/s2665-9913(25)00034-7",
+    "pmc": "",
+    "id": "40412417",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40412417/",
+    "access": "Article and tables",
+    "reading": "https://eprints.whiterose.ac.uk/id/eprint/227406/1/PIIS2665991325000347.pdf",
+    "notice": "One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents."
   },
   {
     "title": "The real-world, long-term risk of infections associated with dupilumab in atopic dermatitis: A global cohort study.",

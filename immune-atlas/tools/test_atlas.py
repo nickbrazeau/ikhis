@@ -98,7 +98,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 46)
+        self.assertEqual(len(pairs), 47)
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(len(eligible), 33)
         questions = {k for x in eligible for k in x["questions"] if self.obs[x["measurement"]]["arm"] == "HOST"}
@@ -218,8 +218,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 296)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 351)
+        self.assertEqual(len(mapped), 300)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 355)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -268,11 +268,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (193, 1072, 596, 912))
+                         (194, 1079, 598, 917))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 500, "PATHOGEN": 464, "CONTEXT": 108})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 192)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 283)
+                         {"HOST": 504, "PATHOGEN": 466, "CONTEXT": 109})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 193)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 285)
         self.assertEqual(len(self.data["registrations"]), 156)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 195)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

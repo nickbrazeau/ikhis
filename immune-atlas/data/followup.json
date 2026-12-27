@@ -645,5 +645,19 @@
     "sequence": "Investigators followed 44 adults from enrollment through six months after boosting. Three of 19 affected people developed illness before the booster. Sixteen became ill afterward.",
     "finding": "Five affected people lacked an antibody response. The same 17 participants lacked a response after the initial vaccinations and after boosting.",
     "limit": "The report does not place the first illness of every participant after a specific response test. Combining all episodes cannot establish prediction by the final measurement."
+  },
+  {
+    "id": "vexas-uk",
+    "name": "Treatment courses and patients",
+    "questions": [
+      "vexas-course"
+    ],
+    "measurement": "vexas-continuing",
+    "clinical": "vexas-uk-safety",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The UK study recorded 71 treatment courses in 59 people. One six-month response assessment included only three people still taking the treatment. The safety analysis included all courses for up to a year.",
+    "finding": "All three met a composite response criterion. Infection was reported in 25 courses across the full study.",
+    "limit": "An adverse event could precede the response assessment or end a course. The totals do not say how many of the three responders experienced an infection."
   }
 ]

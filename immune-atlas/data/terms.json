@@ -6244,5 +6244,50 @@
     "aliases": [
       "COVID-19 severity score"
     ]
+  },
+  {
+    "id": "state.vexas",
+    "label": "VEXAS syndrome",
+    "definition": "An acquired inflammatory disorder associated with a somatic change in blood-forming cells. Systemic inflammation and abnormal blood counts can occur together.",
+    "apart": "The term refers to a clinical syndrome. A symptom score, a biochemical response and a blood count measure different parts of it.",
+    "type": "immune state",
+    "aliases": [
+      "Vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic syndrome"
+    ]
+  },
+  {
+    "id": "drug.tocilizumab",
+    "label": "Tocilizumab",
+    "definition": "An antibody therapy that blocks signaling through the interleukin-6 receptor.",
+    "apart": "An acute-phase protein affected by this pathway can change even when the clinical outcome of interest remains unresolved.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.anakinra",
+    "label": "Anakinra",
+    "definition": "A therapeutic form of the interleukin-1 receptor antagonist.",
+    "apart": "It is distinct from an antibody that binds a specific interleukin-1 ligand.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.azacitidine",
+    "label": "Azacitidine",
+    "definition": "A nucleoside analog used in some myeloid disorders. In VEXAS reports, blood counts and inflammatory activity are assessed separately.",
+    "apart": "Receipt of this treatment can reflect a coexisting marrow disorder. People starting different therapies may differ before the first measurement.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "read.on-treatment",
+    "label": "Response among people continuing treatment",
+    "definition": "A result measured among the subset still receiving a particular therapy and assessed at a later visit. The study specifies which clinical and laboratory criteria are required.",
+    "apart": "The number still evaluable can be much smaller than the number starting therapy. Reasons for stopping can be related to the outcome.",
+    "type": "host measurement",
+    "aliases": [
+      "On-treatment response",
+      "Completer analysis"
+    ]
   }
 ]
