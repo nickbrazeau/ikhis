@@ -24,7 +24,7 @@ for (const t of terms) addSearch(t,[...termWords(t),t.id,t.type,t.definition,t.w
   ...t.mappings.flatMap(m=>[m.identifier,m.label])]);
 for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...observationsBySource.get(s.id).map(o=>o.study)]);
 for (const h of inventory) addSearch(h,[h.id,h.measure,h.scope,h.study,termIndex(h.terms)]);
-for (const r of registrations) addSearch(r,[r.id,r.name,r.sites,r.eligibility]);
+for (const r of registrations) addSearch(r,[r.id,r.name,r.register,r.sites,r.eligibility]);
 for (const c of clinical) addSearch(c,[c.name,c.start,c.reading]);
 for (const f of families) {
   const ch=C.get(f.id);
@@ -56,7 +56,7 @@ function browse(path) {
       [["access","All reading levels",options(setFor(studies,"access"))],
        ["notice","Source notes",[["yes","With a note"],["no","Without a note"]]],...sourceFilters,
        ["mesh","PubMed age headings",options(unique(studies.flatMap(s=>s.age_headings)).sort())]]],
-    registries: ["Study metadata","Trial registrations","Search by registration number, title or listed sites. A registration contributes evidence only if a specific observation cites a registry result.",
+    registries: ["Study metadata","Trial registrations","Search by register, study number, title or listed sites. A registration contributes evidence only if a specific observation cites a registry result.",
       registrations,[["sites","All site summaries",options(setFor(registrations,"sites").filter(Boolean))]]],
     inventory: ["Earlier work","Prior inventory","Look up earlier measurement labels, source locations and definition exercises. These records are separate from the evidence totals.",
       inventory,[["use","All prior uses",options(setFor(inventory,"use"))],

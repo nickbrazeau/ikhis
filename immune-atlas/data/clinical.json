@@ -344,5 +344,18 @@
       "neonatal-rsv",
       "neonatal-stimulus"
     ]
+  },
+  {
+    "id": "secretion",
+    "name": "Serious events during treatment for Sjögren disease",
+    "entry": "gland-response",
+    "start": "A trial lists infections in both groups. It also measures saliva and asks patients how dry their mouths feel.",
+    "reading": "The safety table counts events at several sites. It gives no paired comparison of infection with a person’s salivary flow. The week 48 flow contrast and the symptom estimates address separate outcomes.",
+    "observations": [
+      "tractiss-events",
+      "tractiss-flow",
+      "tractiss-dryness",
+      "tractiss-response"
+    ]
   }
 ]

@@ -749,3 +749,8 @@ infant-treg-activity	Cell or tissue assay	Cellular activity	Lymph node	-	-	-	-	-
 childhood-memory	-	Cell abundance	Multiple sites	-	-	-	-	-
 childhood-lineage	-	Cell abundance	Multiple sites	-	-	-	-	-
 human-wound-map	Noninfectious challenge	Gene expression	Skin	-	-	-	-	-
+tractiss-response	Assigned treatment or comparison	Response classification	Whole person	-	-	-	-	-
+tractiss-dryness	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
+tractiss-flow	Assigned treatment or comparison	Organ function	Oral or salivary	-	-	-	-	-
+tractiss-systemic	Assigned treatment or comparison	Multiple readouts	Whole person	-	-	-	-	-
+tractiss-events	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups

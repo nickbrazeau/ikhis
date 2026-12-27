@@ -6,16 +6,16 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-141 questions across 12 families · 750 observations · 448 source records · 832 terms
+142 questions across 12 families · 755 observations · 449 source records · 835 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 448 source records, 134 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 449 source records, 134 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) |
-| [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
+| [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
@@ -547,7 +547,32 @@ Evidence · [Oral Candida detection and its association with salivary flow](EVID
 
 Dictionary · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface) · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Saliva](DICTIONARY.md#site.saliva) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Salivary flow](DICTIONARY.md#read.saliva) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Candida](DICTIONARY.md#og.candida)
 
-Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [Limiting mucosal injury during treatment](#oral-recovery) · [Variation within IgA deficiency](#selective-iga)
+Related questions · [Symptoms and gland function](#gland-response) · [Antibodies at a mucosal surface](#surface-antibodies) · [Limiting mucosal injury during treatment](#oral-recovery) · [Variation within IgA deficiency](#selective-iga)
+
+[Back to Interfaces](#f02) · [All questions](ATLAS.md)
+
+<a id="gland-response"></a>
+### Symptoms and gland function
+
+**Does preservation of resting saliva mean that a patient feels less dryness?**
+
+**HOST** — At 48 weeks, resting flow was higher with rituximab than with placebo. Neither the primary fatigue-or-dryness outcome nor the separate dryness score showed a clear difference. The corrected systemic activity estimate also had a wide interval.
+
+Evidence · [At least 30% improvement in fatigue or oral dryness](EVIDENCE.md#tractiss-response) · [Reported oral dryness on a visual analogue scale](EVIDENCE.md#tractiss-dryness) · [Unstimulated salivary flow](EVIDENCE.md#tractiss-flow) · [Corrected systemic disease activity score](EVIDENCE.md#tractiss-systemic)
+
+**PATHOGEN** — The trial listed serious infections in both groups. The reports concerned several sites and did not measure a participant’s risk of oral infection in relation to salivary flow.
+
+Evidence · [Serious events listed under infections and infestations](EVIDENCE.md#tractiss-events)
+
+Shared study labels · TRACTISS
+
+**Shared trial** — The comparison separates secretion from perceived dryness within one trial. The flow finding was secondary and arose among many comparisons. The primary response could be met by improvement in fatigue alone.
+
+**Limits** — The study does not show that the people who preserved flow had fewer infections. Sparse safety reports cannot establish equivalence. Use the corrected systemic score in place of the manuscript table.
+
+Dictionary · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface) · [Saliva](DICTIONARY.md#site.saliva) · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Perceived dry mouth](DICTIONARY.md#read.oral-dryness) · [Salivary flow](DICTIONARY.md#read.saliva) · [Systemic activity in Sjögren disease](DICTIONARY.md#read.essdai)
+
+Related questions · [Saliva and oral health](#salivary-flow) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Antibodies at a mucosal surface](#surface-antibodies)
 
 [Back to Interfaces](#f02) · [All questions](ATLAS.md)
 

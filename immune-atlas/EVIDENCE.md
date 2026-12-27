@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-369 HOST · 304 PATHOGEN · 77 CONTEXT
+373 HOST · 305 PATHOGEN · 77 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -7540,6 +7540,94 @@ Questions · [Wound repair](ATLAS.md#wound-repair)
 
 [Measurement index and dictionary terms](MEASURES.md#human-wound-map)
 
+<a id="tractiss-response"></a>
+### tractiss-response · At least 30% improvement in fatigue or oral dryness
+
+**After multiple imputation, 39.8% vs 36.8% met the response criterion. Adjusted odds ratio 1.13. Complete-case counts were 24/61 vs 21/56.** 95% CI for the odds ratio 0.50–2.55.
+
+- Multicenter randomized double-blind placebo-controlled trial · Adults with primary Sjögren disease, fatigue and oral dryness at 25 UK clinics · Patient-reported symptoms
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
+- Comparison — Rituximab vs placebo
+- Denominator — All 133 randomized, 67 vs 66. Complete symptom responses available for 61 vs 56.
+- Window — Week 48
+- Limits — The interval allows both lower and higher response odds. Either symptom could qualify.
+
+[Bowman 2017](SOURCES.md#28296257) · TRACTISS · [PMID 28296257](https://pubmed.ncbi.nlm.nih.gov/28296257/)
+
+Article and tables · Published primary result and Results, primary endpoint in the author manuscript
+
+> [Source notice](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41484) · The journal correction (PMID 33460295) replaces the ESSDAI disease activity rows in Tables 1–3 and adds Sue H. Pavitt to the author list. Use the corrected disease activity values. The primary symptom, salivary flow and serious event rows are outside the correction.
+
+Questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+[Measurement index and dictionary terms](MEASURES.md#tractiss-response)
+
+<a id="tractiss-dryness"></a>
+### tractiss-dryness · Reported oral dryness on a visual analogue scale
+
+**Adjusted mean scores were 66.4 vs 70.5. Estimated difference −4.06 points.** 95% CI −12.01 to 3.89, P = .3157.
+
+- Multicenter randomized double-blind placebo-controlled trial · Adults with primary Sjögren disease, fatigue and oral dryness at 25 UK clinics · Symptoms at the oral surface
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Oral or salivary
+- Comparison — Rituximab vs placebo
+- Denominator — 67 assigned rituximab and 66 placebo. Model estimates use available repeated measurements.
+- Window — Week 48
+- Limits — Lower scores mean less dryness. The visit-specific mean differs from the prespecified responder outcome.
+
+[Bowman 2017](SOURCES.md#28296257) · TRACTISS · [PMID 28296257](https://pubmed.ncbi.nlm.nih.gov/28296257/)
+
+Article and tables · Table 2, Oral Dryness, week 48
+
+> [Source notice](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41484) · The journal correction (PMID 33460295) replaces the ESSDAI disease activity rows in Tables 1–3 and adds Sue H. Pavitt to the author list. Use the corrected disease activity values. The primary symptom, salivary flow and serious event rows are outside the correction.
+
+Questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+[Measurement index and dictionary terms](MEASURES.md#tractiss-dryness)
+
+<a id="tractiss-flow"></a>
+### tractiss-flow · Unstimulated salivary flow
+
+**Back-transformed means were 1.0 vs 0.6 mL over 15 minutes. The ratio was 1.71.** 95% CI 1.23–2.37, P = .0015. Interaction with time P = .066.
+
+- Multicenter randomized double-blind placebo-controlled trial · Adults with primary Sjögren disease, fatigue and oral dryness at 25 UK clinics · Saliva
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Oral or salivary
+- Comparison — Rituximab vs placebo
+- Denominator — 67 assigned rituximab and 66 placebo. Model estimates use available repeated measurements.
+- Window — Week 48
+- Limits — This secondary comparison was one of many. The authors describe maintained flow with treatment and a decline with placebo. Stimulated flow showed no clear benefit.
+
+[Bowman 2017](SOURCES.md#28296257) · TRACTISS · [PMID 28296257](https://pubmed.ncbi.nlm.nih.gov/28296257/)
+
+Article and tables · Table 2, unstimulated flow, Figure 2C and Discussion
+
+> [Source notice](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41484) · The journal correction (PMID 33460295) replaces the ESSDAI disease activity rows in Tables 1–3 and adds Sue H. Pavitt to the author list. Use the corrected disease activity values. The primary symptom, salivary flow and serious event rows are outside the correction.
+
+Questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+[Measurement index and dictionary terms](MEASURES.md#tractiss-flow)
+
+<a id="tractiss-systemic"></a>
+### tractiss-systemic · Corrected systemic disease activity score
+
+**The corrected modeled ESSDAI scores were 3.2 vs 4.0. Relative estimate 0.79 after back-transformation.** 95% CI 0.59–1.07, P = .1263.
+
+- Multicenter randomized double-blind placebo-controlled trial · Adults with primary Sjögren disease, fatigue and oral dryness at 25 UK clinics · Clinical and laboratory domains
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Multiple readouts · Whole person
+- Comparison — Rituximab vs placebo
+- Denominator — 67 assigned rituximab and 66 placebo. Model estimates use available repeated measurements.
+- Window — Week 48
+- Limits — Use the journal correction for this measure. Changes in systemic activity cannot be inferred from gland output alone.
+
+[Bowman 2017](SOURCES.md#28296257) · TRACTISS · [PMID 28296257](https://pubmed.ncbi.nlm.nih.gov/28296257/)
+
+Article and tables · 2020 correction, PMID 33460295, corrected Table 2, ESSDAI at week 48
+
+> [Source notice](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41484) · The journal correction (PMID 33460295) replaces the ESSDAI disease activity rows in Tables 1–3 and adds Sue H. Pavitt to the author list. Use the corrected disease activity values. The primary symptom, salivary flow and serious event rows are outside the correction.
+
+Questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+[Measurement index and dictionary terms](MEASURES.md#tractiss-systemic)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -13769,6 +13857,28 @@ Registry results · Other adverse events, Nasopharyngitis and Participant Flow
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
 [Measurement index and dictionary terms](MEASURES.md#petite-nose)
+
+<a id="tractiss-events"></a>
+### tractiss-events · Serious events listed under infections and infestations
+
+**The rituximab column lists one sepsis and one urinary tract infection. The placebo column lists one pneumonia and one chest infection.** Isolated event counts. The table does not establish the number of distinct people with these events.
+
+- Multicenter randomized double-blind placebo-controlled trial · Adults with primary Sjögren disease, fatigue and oral dryness at 25 UK clinics · Multiple sites
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Rituximab vs placebo
+- Denominator — 67 vs 66 randomized. The safety table lists events.
+- Window — Throughout the 48-week trial
+- Limits — Includes entries from both the event and adverse reaction sections of the table. These listings cannot determine oral infection incidence or a comparative effect.
+
+[Bowman 2017](SOURCES.md#28296257) · TRACTISS · [PMID 28296257](https://pubmed.ncbi.nlm.nih.gov/28296257/)
+
+Article and tables · Table 4, Infections and infestations in both sections
+
+> [Source notice](https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41484) · The journal correction (PMID 33460295) replaces the ESSDAI disease activity rows in Tables 1–3 and adds Sue H. Pavitt to the author list. Use the corrected disease activity values. The primary symptom, salivary flow and serious event rows are outside the correction.
+
+Questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+[Measurement index and dictionary terms](MEASURES.md#tractiss-events)
 
 ## CONTEXT
 

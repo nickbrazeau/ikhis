@@ -172,6 +172,20 @@ def annotations(name, fields, key):
     return index(rows, key)
 
 
+def trial_register(key):
+    """Derive an external link from a validated public registration number."""
+    if re.fullmatch(r"NCT[0-9]{8}", key):
+        return "ClinicalTrials.gov", f"https://clinicaltrials.gov/study/{key}"
+    if re.fullmatch(r"ISRCTN[0-9]{8}", key):
+        return "ISRCTN", f"https://www.isrctn.com/{key}"
+    if re.fullmatch(r"EUDRACT-[0-9]{4}-[0-9]{6}-[0-9]{2}", key):
+        number = key.removeprefix("EUDRACT-")
+        return "EU Clinical Trials Register", f"https://www.clinicaltrialsregister.eu/ctr-search/search?query={number}"
+    if re.fullmatch(r"DRKS[0-9]{8}", key):
+        return "German Clinical Trials Register", f"https://drks.de/search/de/trial/{key}/details"
+    raise ValueError(f"Invalid trial identifier {key}")
+
+
 def enrich(observations, studies, fields):
     context = annotations("context", fields, "observation")
     profiles = annotations("source_context", ("population_groups", "population_basis",
@@ -189,7 +203,7 @@ def enrich(observations, studies, fields):
             row[col] = profile[col]
         row["registrations"] = profile["registrations"].split()
     for key, r in regs.items():
-        r["url"] = f"https://clinicaltrials.gov/study/{key}"
+        r["register"], r["url"] = trial_register(key)
     return list(regs.values())
 
 
@@ -218,7 +232,7 @@ def validate_context(data, entries, obs, sources, terms):
         require(kinds & endpoints[row["arm"]], f"{i} missing direct outcome or design definition")
     regs = index(data["registrations"])
     for k, r in regs.items():
-        require(re.fullmatch(r"NCT[0-9]{8}", k) and r["url"] == f"https://clinicaltrials.gov/study/{k}",
+        require((r["register"], r["url"]) == trial_register(k),
                 f"Invalid trial identifier {k}")
         nonempty(r, ("name",))
     groups = {"Prenatal tissue", "Pregnancy or postpartum", "Infants and toddlers", "Children and adolescents",
@@ -564,7 +578,8 @@ def sources_md(data, obs, studies):
             "A registration contributes evidence only when a specific result in the ledger "
             "cites that registry record. Other links provide context.", ""]
     for k, reg in regs.items():
-        out += [anchor("reg-" + k), f"### [{k}]({reg['url']}) · {md(reg['name'])}", ""]
+        out += [anchor("reg-" + k), f"### [{k}]({reg['url']}) · {md(reg['name'])}", "",
+                "- Register · " + md(reg["register"])]
         if reg["eligibility"]:
             out += ["- Age eligibility · " + md(reg["eligibility"])]
         if reg["sites"]:

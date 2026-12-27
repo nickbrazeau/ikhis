@@ -975,7 +975,7 @@ class Book:
             p.heading("Part VI   /   Publications and posted results", "Source register",
                       "Search by first author or registry sponsor. Select a title for the public record. "
                       "Select a source note for a linked notice when available. The E numbers return "
-                      "to observations. The NCT numbers lead to the trial register.")
+                      "to observations. The trial identifiers lead to their public registers.")
             p.para("A report can describe a subset, extension or pooled population. A registration may "
                    "have several reports. A MeSH age heading is a PubMed indexing term. Check it against "
                    "the study description before drawing a conclusion about age.", SANS, 9.7, SUB, after=4)

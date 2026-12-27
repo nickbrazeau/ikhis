@@ -119,13 +119,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (141, 750, 448, 832))
+                         (142, 755, 449, 835))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 369, "PATHOGEN": 304, "CONTEXT": 77})
+                         {"HOST": 373, "PATHOGEN": 305, "CONTEXT": 77})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 134)
         self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 193)
-        self.assertEqual(len(self.data["registrations"]), 112)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 139)
+        self.assertEqual(len(self.data["registrations"]), 128)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 156)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)
 
     def test_measurements_cover_each_observation_once(self):
@@ -229,7 +229,7 @@ class AtlasTests(unittest.TestCase):
             ("studies", "37845149", "registrations", ["NCT99999999"], "unknown registrations"),
             ("studies", "36976651", "population_basis", "Study description", "age provenance"),
             ("studies", "37845149", "includes", ["HYPOTHETICAL"], "unknown includes"),
-            ("review", "tractiss", "source", "37845149", "withheld source"),
+            ("review", "varicella-global", "source", "37845149", "withheld source"),
         ]:
             with self.subTest(key=key, field=field):
                 data = copy.deepcopy(self.data)
@@ -316,7 +316,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 26)
+        self.assertEqual(len(self.data["clinical"]), 27)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")
@@ -332,7 +332,27 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(set(reports), set(self.sources))
         self.assertEqual(set(groups["NCT04038047"]), {"36976651", "37845149"})
         self.assertIn("NCT04038047", registries)
-        self.assertNotIn("28296257", reports)
+        self.assertNotIn("30765242", reports)
+        self.assertCountEqual(reports["28296257"], self.entries["gland-response"]["observations"])
+        self.assertEqual(groups["TRACTISS"], ["28296257"])
+
+    def test_corrected_results_and_paired_study_registers(self):
+        self.assertIn("33460295", self.sources["28296257"]["notice"])
+        corrected = self.obs["tractiss-systemic"]
+        self.assertIn("0.79", corrected["estimate"])
+        self.assertIn("0.59–1.07", corrected["uncertainty"])
+        self.assertIn("33460295", corrected["locator"])
+        self.assertEqual(self.obs["tractiss-events"]["arm"], "PATHOGEN")
+        self.assertIn("1.71", self.obs["tractiss-flow"]["estimate"])
+        self.assertEqual(set(self.sources["28296257"]["registrations"]),
+                         {"ISRCTN65360827", "EUDRACT-2010-021430-64"})
+        for key, name in [("NCT04038047", "ClinicalTrials.gov"), ("ISRCTN65360827", "ISRCTN"),
+                          ("DRKS00010050", "German Clinical Trials Register"),
+                          ("EUDRACT-2010-021430-64", "EU Clinical Trials Register")]:
+            self.assertEqual(build.trial_register(key)[0], name)
+        for bad in ("ISRCTN123", "DRKS00010050/abc", "NCT0001234", "EUDRACT-2011"):
+            with self.assertRaisesRegex(ValueError, "Invalid trial identifier"):
+                build.trial_register(bad)
 
     def test_invalid_records_fail_closed(self):
         for name, field, value, reason in [

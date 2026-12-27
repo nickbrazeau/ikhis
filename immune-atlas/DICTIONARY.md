@@ -4028,6 +4028,19 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 Evidence · [fmf-control](EVIDENCE.md#fmf-control) · [fmf-infections](EVIDENCE.md#fmf-infections) · [fmf-extension](EVIDENCE.md#fmf-extension) · [fmf-extension-infection](EVIDENCE.md#fmf-extension-infection)
 
+<a id="read.fatigue-dryness"></a>
+### Fatigue or dryness response
+
+*Host measurement · Atlas draft* · `read.fatigue-dryness`
+
+A responder outcome that counts a specified improvement in either fatigue or oral dryness. TRACTISS used a reduction of at least 30% in either symptom.
+
+**Distinguish** — The response rate cannot be interpreted as the fraction who improved on both symptoms or on dryness alone.
+
+Also indexed under · TRACTISS response · Fatigue or oral dryness
+
+Evidence · [tractiss-response](EVIDENCE.md#tractiss-response)
+
 <a id="mol.fcg"></a>
 ### Fc gamma receptor
 
@@ -6534,9 +6547,9 @@ Produce and move fluids that hydrate a surface, carry soluble protective factors
 
 Broader concept · [F02](ATLAS.md#f02)
 
-Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Symptoms and gland function](ATLAS.md#gland-response)
 
-Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears)
+Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [tractiss-flow](EVIDENCE.md#tractiss-flow)
 
 <a id="fn.maintain-intestinal-barrier"></a>
 ### Maintain the intestinal barrier
@@ -7794,7 +7807,7 @@ Also indexed under · Buccal mucosa
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Wound repair](ATLAS.md#wound-repair) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Evidence · [wound-program](EVIDENCE.md#wound-program) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease)
+Evidence · [wound-program](EVIDENCE.md#wound-program) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness)
 
 <a id="event.mucositis"></a>
 ### Oral mucositis
@@ -8095,6 +8108,21 @@ Source wording · ZOE-HSCT: "adapted According-to-Protocol (ATP) cohort": receiv
 Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-H6](EVIDENCE.md#p04-h6) · [dialysis-as02](EVIDENCE.md#dialysis-as02)
 
 Prior inventory · P04-C2, P04-H1, P04-H2, P04-H3, P04-H4, P04-H5, P04-H6, P04-H8, P04-H9
+
+<a id="read.oral-dryness"></a>
+### Perceived dry mouth
+
+*Host measurement · Atlas draft* · `read.oral-dryness`
+
+A person’s rating of how dry the mouth feels on a specified symptom scale.
+
+**Distinguish** — Saliva volume and perceived dryness can change by different amounts. A combined endpoint that also counts relief of fatigue may improve without a change in dryness.
+
+Also indexed under · Xerostomia · Oral dryness · Dry mouth
+
+Questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [tractiss-response](EVIDENCE.md#tractiss-response) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness)
 
 <a id="mol.perforin"></a>
 ### Perforin
@@ -9991,9 +10019,9 @@ An antibody targeting CD20 that reduces many B-cell populations. Studies have ex
 
 Also indexed under · RTX · anti-CD20
 
-Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
+Questions · [Symptoms and gland function](ATLAS.md#gland-response) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Evidence · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count)
+Evidence · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [trialnet-existing](EVIDENCE.md#trialnet-existing) · [trialnet-recall](EVIDENCE.md#trialnet-recall) · [trialnet-b-count](EVIDENCE.md#trialnet-b-count) · [tractiss-response](EVIDENCE.md#tractiss-response) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness) · [tractiss-flow](EVIDENCE.md#tractiss-flow) · [tractiss-systemic](EVIDENCE.md#tractiss-systemic) · [tractiss-events](EVIDENCE.md#tractiss-events)
 
 <a id="pt.rtss"></a>
 ### RTS,S malaria vaccination
@@ -10021,9 +10049,9 @@ A mixture of glandular secretions and other material in the mouth. It can contai
 
 - Concept · [UBERON:0001836](https://purl.obolibrary.org/obo/UBERON_0001836) · saliva (2026-11-05, checked 2026-12-27)
 
-Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Saliva and oral health](ATLAS.md#salivary-flow)
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Saliva and oral health](ATLAS.md#salivary-flow) · [Symptoms and gland function](ATLAS.md#gland-response)
 
-Evidence · [saliva-iga](EVIDENCE.md#saliva-iga) · [cart-saliva](EVIDENCE.md#cart-saliva) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [saliva-carriage](EVIDENCE.md#saliva-carriage)
+Evidence · [saliva-iga](EVIDENCE.md#saliva-iga) · [cart-saliva](EVIDENCE.md#cart-saliva) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [tractiss-flow](EVIDENCE.md#tractiss-flow)
 
 <a id="read.saliva"></a>
 ### Salivary flow
@@ -10034,11 +10062,11 @@ Volume of saliva produced per unit time under specified conditions, either resti
 
 **Distinguish** — A symptom of dry mouth and an objective change in flow need separate assessment.
 
-Also indexed under · salivary secretion · xerostomia
+Also indexed under · salivary secretion · unstimulated salivary flow · stimulated salivary flow
 
-Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Symptoms and gland function](ATLAS.md#gland-response)
 
-Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [saliva-carriage](EVIDENCE.md#saliva-carriage)
+Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [tractiss-flow](EVIDENCE.md#tractiss-flow)
 
 <a id="da.sampling-round"></a>
 ### Sampling round of one cohort
@@ -10201,7 +10229,7 @@ Source wording · Adult seven-trial pool: regulatory seriousness, or investigato
 
 Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
 
-Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia)
+Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events)
 
 Prior inventory · P02-P3, P02-P4, P02-P7, P02-P12, P03-P4, P04-P8
 
@@ -10482,9 +10510,9 @@ A systemic autoimmune disorder that often reduces secretion from salivary and la
 
 Also indexed under · Sjögren syndrome · Sjögren’s syndrome · Sjogren · primary Sjogren syndrome · sicca
 
-Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
+Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Symptoms and gland function](ATLAS.md#gland-response)
 
-Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease)
+Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease) · [tractiss-response](EVIDENCE.md#tractiss-response) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness) · [tractiss-flow](EVIDENCE.md#tractiss-flow) · [tractiss-systemic](EVIDENCE.md#tractiss-systemic) · [tractiss-events](EVIDENCE.md#tractiss-events)
 
 <a id="site.skin"></a>
 ### Skin
@@ -11095,6 +11123,21 @@ A random subsample of one person's cells of one type, with counts summed into on
 Source wording · KANG2018-SLE-PBMC-IFNB: a random subsample of one person's cells of one type, with counts summed into one profile \[H1-O4\]
 
 Prior inventory · H1-O4
+
+<a id="read.essdai"></a>
+### Systemic activity in Sjögren disease
+
+*Host measurement · Atlas draft* · `read.essdai`
+
+The EULAR Sjögren’s Syndrome Disease Activity Index combines clinical assessments across organ and laboratory domains.
+
+**Distinguish** — A systemic activity score, the measured output of a gland and the symptoms a patient reports answer separate questions.
+
+Also indexed under · ESSDAI · EULAR Sjögren’s Syndrome Disease Activity Index
+
+Questions · [Symptoms and gland function](ATLAS.md#gland-response)
+
+Evidence · [tractiss-systemic](EVIDENCE.md#tractiss-systemic)
 
 <a id="pt.systemic-steroid"></a>
 ### Systemic glucocorticoid therapy

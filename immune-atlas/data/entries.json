@@ -483,9 +483,42 @@
     "reading": "Salivary flow is a physical function. Carriage, clinical lesions and a person’s perception of dryness are distinct measures that can overlap.",
     "boundary": "The clinical studies did not randomly change salivary flow or follow the trial participants. Dental appliances, medications, disease severity and the methods used to detect carriage may affect the comparison.",
     "related": [
+      "gland-response",
       "surface-antibodies",
       "oral-recovery",
       "selective-iga"
+    ]
+  },
+  {
+    "id": "gland-response",
+    "family": "F02",
+    "name": "Symptoms and gland function",
+    "question": "Does preservation of resting saliva mean that a patient feels less dryness?",
+    "link": "Shared trial",
+    "observations": [
+      "tractiss-response",
+      "tractiss-dryness",
+      "tractiss-flow",
+      "tractiss-systemic",
+      "tractiss-events"
+    ],
+    "terms": [
+      "fn.secrete-surface",
+      "site.saliva",
+      "state.sjogren",
+      "drug.rituximab",
+      "read.oral-dryness",
+      "read.saliva",
+      "read.essdai"
+    ],
+    "host": "At 48 weeks, resting flow was higher with rituximab than with placebo. Neither the primary fatigue-or-dryness outcome nor the separate dryness score showed a clear difference. The corrected systemic activity estimate also had a wide interval.",
+    "clinical": "The trial listed serious infections in both groups. The reports concerned several sites and did not measure a participant’s risk of oral infection in relation to salivary flow.",
+    "reading": "The comparison separates secretion from perceived dryness within one trial. The flow finding was secondary and arose among many comparisons. The primary response could be met by improvement in fatigue alone.",
+    "boundary": "The study does not show that the people who preserved flow had fewer infections. Sparse safety reports cannot establish equivalence. Use the corrected systemic score in place of the manuscript table.",
+    "related": [
+      "salivary-flow",
+      "rituximab-responses",
+      "surface-antibodies"
     ]
   },
   {

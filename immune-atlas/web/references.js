@@ -77,7 +77,7 @@ function regPage(r) {
   const sources=sourcesByReg.get(r.id);
   return `<div class="page narrow"><a class="return" href="#registries">${icon("left")} Trial registrations</a>
     ${sectionHead("Registration · "+r.id,r.name)}
-    ${ext(r.url,"ClinicalTrials.gov")}
+    ${ext(r.url,r.register)}
     ${summaryFields([["Age eligibility",r.eligibility],["Registry sites",r.sites]].filter(([,v])=>v))}
     <aside class="guide">Registry eligibility and site listings describe who could participate and where a trial was listed. Check the actual study population for each reported measurement.</aside>
     <h2>Linked reports</h2>${join(sources,studyRow)}

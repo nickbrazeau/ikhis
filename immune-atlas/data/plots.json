@@ -526,5 +526,16 @@
       "59.0",
       "58.9"
     ]
+  },
+  "tractiss-response": {
+    "label": "Imputed symptom response · %",
+    "groups": [
+      "Rituximab",
+      "Placebo"
+    ],
+    "values": [
+      "39.8",
+      "36.8"
+    ]
   }
 }

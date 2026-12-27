@@ -3658,7 +3658,8 @@
     "type": "host measurement",
     "aliases": [
       "salivary secretion",
-      "xerostomia"
+      "unstimulated salivary flow",
+      "stimulated salivary flow"
     ]
   },
   {
@@ -5380,6 +5381,40 @@
     "aliases": [
       "Co-treatment",
       "Concomitant therapy"
+    ]
+  },
+  {
+    "id": "read.oral-dryness",
+    "label": "Perceived dry mouth",
+    "definition": "A person’s rating of how dry the mouth feels on a specified symptom scale.",
+    "apart": "Saliva volume and perceived dryness can change by different amounts. A combined endpoint that also counts relief of fatigue may improve without a change in dryness.",
+    "type": "host measurement",
+    "aliases": [
+      "Xerostomia",
+      "Oral dryness",
+      "Dry mouth"
+    ]
+  },
+  {
+    "id": "read.essdai",
+    "label": "Systemic activity in Sjögren disease",
+    "definition": "The EULAR Sjögren’s Syndrome Disease Activity Index combines clinical assessments across organ and laboratory domains.",
+    "apart": "A systemic activity score, the measured output of a gland and the symptoms a patient reports answer separate questions.",
+    "type": "host measurement",
+    "aliases": [
+      "ESSDAI",
+      "EULAR Sjögren’s Syndrome Disease Activity Index"
+    ]
+  },
+  {
+    "id": "read.fatigue-dryness",
+    "label": "Fatigue or dryness response",
+    "definition": "A responder outcome that counts a specified improvement in either fatigue or oral dryness. TRACTISS used a reduction of at least 30% in either symptom.",
+    "apart": "The response rate cannot be interpreted as the fraction who improved on both symptoms or on dryness alone.",
+    "type": "host measurement",
+    "aliases": [
+      "TRACTISS response",
+      "Fatigue or oral dryness"
     ]
   }
 ]
