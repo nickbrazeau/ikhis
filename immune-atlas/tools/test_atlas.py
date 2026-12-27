@@ -123,6 +123,41 @@ class AtlasTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, message):
                     build.validate(data)
 
+    def test_chapters_cite_both_arms_in_each_family(self):
+        self.assertEqual(set(build.index(self.data["chapters"])), set(build.index(self.data["families"])))
+        for ch in self.data["chapters"]:
+            with self.subTest(chapter=ch["id"]):
+                refs = [i for s in ch["sections"] for i in s["observations"]]
+                self.assertTrue({"HOST", "PATHOGEN"} <= {self.obs[k]["arm"] for k in refs})
+                self.assertIn(ch["title"], self.markdown["ATLAS.md"])
+        d = copy.deepcopy(self.data)
+        d["chapters"][0]["sections"][0]["observations"] = ["cftr-flares"]
+        with self.assertRaisesRegex(ValueError, "unknown observations"):
+            build.validate(d)
+
+    def test_all_clinical_observations_have_a_reverse_path(self):
+        index = self.markdown["CLINICAL.md"].split('<a id="clinical"></a>')[-1]
+        found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
+        expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
+        self.assertCountEqual(found, expected)
+        self.assertEqual(len(self.data["clinical"]), 16)
+        for route in self.data["clinical"]:
+            ids = route["observations"]
+            self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")
+            self.assertIn("HOST", {self.obs[i]["arm"] for i in ids})
+            self.assertIn(route["id"], self.markdown["CLINICAL.md"])
+
+    def test_direct_study_and_overlapping_reporting(self):
+        for key, expected in [("airway-hydration", (["NCT04038047"], [])),
+                              ("ciliary-transport", ([], [])),
+                              ("target-remission", ([], ["NCT02435849"]))]:
+            self.assertEqual(build.shared_labels(self.entries[key], self.obs, self.sources), expected)
+        reports, groups, registries = build.source_index(self.data, self.obs, self.sources)
+        self.assertEqual(set(reports), set(self.sources))
+        self.assertEqual(set(groups["NCT04038047"]), {"36976651", "37845149"})
+        self.assertIn("NCT04038047", registries)
+        self.assertNotIn("28296257", reports)
+
     def test_invalid_records_fail_closed(self):
         for name, field, value, reason in [
             ("entries", "observations", ["unknown-id"], "unknown observations"),

@@ -1,0 +1,577 @@
+[
+  {
+    "id": "F01",
+    "title": "When does a higher count mean recovery?",
+    "lead": "A blood sample is a snapshot. New cells enter the circulation, existing cells divide, and cells leave for tissues or die. Each process can change the count. The studies below distinguish the size of that change from its clinical meaning.",
+    "start": "neutrophil-supply",
+    "across": "cell-recruitment",
+    "open": "Does a change in cell function explain the clinical effect among people whose circulating counts recover to similar levels?",
+    "sections": [
+      {
+        "heading": "One trial, two outcomes",
+        "text": "In severe chronic neutropenia, the group assigned immediate treatment had a higher median blood neutrophil count and fewer infection-related events per month. The clinical comparison carries information beyond the count. A separate study still found reduced directed migration in treated participants with congenital disease.",
+        "observations": [
+          "P01-H2",
+          "P01-P1",
+          "P01-H6"
+        ]
+      },
+      {
+        "heading": "A count can recover by different routes",
+        "text": "After cell transplantation, the share of CD4 cells classified as recent thymic emigrants returned to baseline earlier than their absolute count. In WHIM syndrome a trial instead measured hours above a threshold. The frequency of infection was lower in the treated group, while the estimate for a severity-weighted score was less precise and compatible with no difference.",
+        "observations": [
+          "adult-rte",
+          "whim-count",
+          "whim-episodes",
+          "whim-score"
+        ]
+      },
+      {
+        "heading": "A counterexample in HIV",
+        "text": "In two trials, adding interleukin-2 to antiretroviral therapy raised CD4 counts. Neither trial established an improvement in the combined outcome of opportunistic disease or death. A result about one intervention and one population cannot validate a count as a general substitute for clinical follow-up.",
+        "observations": [
+          "silcaat-cd4",
+          "silcaat-events",
+          "esprit-cd4",
+          "esprit-events"
+        ]
+      },
+      {
+        "heading": "Who remains for follow-up?",
+        "text": "After thymus tissue implantation, naive T-cell counts peaked in the second year. Later intervals also contained fewer recorded infections in paired comparisons. Twelve of thirteen deaths attributed to infection occurred in year one. Restricting the analysis to children with later measurements leaves much of that experience out.",
+        "observations": [
+          "thymus-new",
+          "thymus-illness",
+          "thymus-early-deaths"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F02",
+    "title": "What changes at a body surface?",
+    "lead": "An epithelial surface separates tissues from the outside world. Water movement, secretions, mechanical transport and local antibodies contribute different information. A symptom, a change in microbial abundance and an adjudicated illness can each tell a different story about that surface.",
+    "start": "skin-barrier",
+    "across": "secretion-persistence",
+    "open": "How much of the apparent change in detection remains when sampling site, frequency and availability are comparable?",
+    "sections": [
+      {
+        "heading": "Skin has several measurable properties",
+        "text": "A dermatitis trial followed water loss and the amount of Staphylococcus aureus on skin. Separate clinical analyses counted non-herpetic skin infections. In young children the estimate for these infections differed from the estimate for infections of any kind. The latter interval included no difference. None of these contrasts isolates a single mediator.",
+        "observations": [
+          "P03-H1",
+          "dermatitis-burden",
+          "P03-P3",
+          "child-skin-infections",
+          "child-all-infections"
+        ]
+      },
+      {
+        "heading": "The measurement can change with the illness",
+        "text": "In cystic fibrosis, average mucus transport improved in one PROMISE substudy. Fewer people could provide sputum afterward. The microbiology substudy could assess repeated negative cultures only in participants with enough samples. A separate center also reported a shift from sputum to throat specimens. Each change affects what a negative result means.",
+        "observations": [
+          "cftr-transport",
+          "cftr-correlation",
+          "promise-samples",
+          "promise-persistence",
+          "iowa-detection"
+        ]
+      },
+      {
+        "heading": "What counts as an episode?",
+        "text": "In primary ciliary dyskinesia, detecting an organism once was more common than meeting a chronic definition. Diary data show why a visit cannot stand in for every episode. Some symptom weeks involved no appointment, and participants reported positive samples even outside flares.",
+        "observations": [
+          "pcd-ever",
+          "pcd-care",
+          "pcd-detections"
+        ]
+      },
+      {
+        "heading": "What a prospective sample adds",
+        "text": "In a Swedish cohort, the group with the highest baseline mucosal IgA had fewer subsequent positive tests. Earlier infection was also associated with higher IgA. Sampling before follow-up establishes the order of the observations while leaving exposure history and other immunity as possible explanations.",
+        "observations": [
+          "community-iga",
+          "community-followup",
+          "community-serum"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F03",
+    "title": "Which part of a response has been measured?",
+    "lead": "A change can be registered at a tissue surface, relayed through a receptor and expressed as secretion or altered cell behavior. The signal detected in blood may differ from the one at the site of the response. These studies separate those steps.",
+    "start": "blood-responsiveness",
+    "across": "local-signals",
+    "open": "Which samples add information about a later clinical event beyond what illness severity and earlier responses already tell us?",
+    "sections": [
+      {
+        "heading": "A local signal can be missed in blood",
+        "text": "In a hereditary cold-triggered syndrome, participants developed fever, rash and joint pain after a noninfectious challenge. Affected skin contained a strong interleukin-1 signal. Serum interleukin-1 did not rise. The tissue result changes how we read the blood finding.",
+        "observations": [
+          "cold-symptoms",
+          "cold-sites"
+        ]
+      },
+      {
+        "heading": "Receptor abundance and cell number can diverge",
+        "text": "After an intervention affecting IgE, receptor staining and immediate skin reactivity fell while the count of cells marked by tryptase showed no clear fall. A separate withdrawal study showed that skin responsiveness could return. The comparison concerns a reversible cellular response.",
+        "observations": [
+          "mast-receptor",
+          "mast-return"
+        ]
+      },
+      {
+        "heading": "Different responses in one patient group",
+        "text": "After surgery, the median stimulated release of TNF from monocytes rose while the fraction of neutrophils reaching an uptake threshold fell. A separate comparison examined one cytokine response in patients who later did or did not meet the study definition of pneumonia. A single scale of immune activity would hide these distinctions.",
+        "observations": [
+          "resection-tnf",
+          "resection-uptake",
+          "resection-il6",
+          "resection-pneumonia"
+        ]
+      },
+      {
+        "heading": "The comparator changes the conclusion",
+        "text": "Blood cells from intensive care patients produced less of several cytokines than those from healthy volunteers. Within intensive care, the same comparison did not clearly separate people by subsequent infection. Only ten of 73 patients had such an event, which limits the precision of that second question.",
+        "observations": [
+          "icu-output",
+          "icu-secondary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F04",
+    "title": "Where are the cells, and who received the signal?",
+    "lead": "Immune cells can move between sites while a signal changes what cells already there are doing. A count locates cells at one time. Paired samples, measures of cell origin and measurements of the signal itself help distinguish movement from a change of state.",
+    "start": "cell-recruitment",
+    "across": "skin-resolution",
+    "open": "When a signal in blood changes with treatment, does the affected tissue change first, in parallel, or independently?",
+    "sections": [
+      {
+        "heading": "A changing population in skin",
+        "text": "After a local challenge, neutrophils predominated in early samples and declined by the later visit. Monocyte and macrophage numbers showed little change even as their markers shifted. A series of children with an adhesion disorder adds a clinical distinction. High blood counts coexisted with substantial skin disease, a category that included several kinds of lesion.",
+        "observations": [
+          "skin-neutrophils",
+          "skin-monocytes",
+          "lad-count",
+          "lad-skin"
+        ]
+      },
+      {
+        "heading": "Blood and skin can tell different stories",
+        "text": "In one treatment series, investigators still found viable memory T cells in skin after circulating T cells became undetectable. In a transplant study, some recipients retained their own skin T cells when the blood T cells were entirely of donor origin. Cell origin adds a way to distinguish local persistence from a snapshot of abundance.",
+        "observations": [
+          "skin-remains",
+          "skin-origin"
+        ]
+      },
+      {
+        "heading": "The interferon signal has several readouts",
+        "text": "In a lupus trial, serum interferon and a blood gene score both changed. Each had its own scale. The serum changes correlated only modestly with concurrent joint and skin changes. The response of cells to a signal cannot by itself identify the cells that produced it or explain a clinical effect.",
+        "observations": [
+          "lilac-skin",
+          "lilac-rna",
+          "lilac-correlation",
+          "lilac-joints"
+        ]
+      },
+      {
+        "heading": "A trial and its pooled analysis",
+        "text": "Lymphocyte counts fell during fingolimod treatment in INFORMS. Its overall infection rates were similar between groups. A pooled analysis including the trial estimated a higher relative risk across a broader set of comparators. One estimate counts events per person-time, the other compares risks. Their participants overlap.",
+        "observations": [
+          "informs-count",
+          "informs-all",
+          "fingolimod-synthesis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F05",
+    "title": "What did an antigen-presenting cell actually show?",
+    "lead": "Cells can express presentation molecules, carry particular fragments of antigen and elicit a response in another cell. Each step needs its own evidence. Serum antibodies provide a later readout that also depends on events downstream of presentation.",
+    "start": "antigen-display",
+    "across": "follicular-contact",
+    "open": "In which human studies can the same presentation event be traced through recognition to a later clinical outcome?",
+    "sections": [
+      {
+        "heading": "From a molecule to recognition",
+        "text": "Intestinal biopsies in celiac disease showed class II molecules on a subset of plasma cells. A more specific measurement detected a particular gluten peptide bound to HLA. In a separate study, enriched cell fractions differed in the T-cell response they elicited. The fraction with detectable machinery cannot substitute for either of the other results.",
+        "observations": [
+          "gut-machinery",
+          "gut-display",
+          "gut-activation"
+        ]
+      },
+      {
+        "heading": "Two vaccine routes, two definitions",
+        "text": "In one trial, a smaller share of vedolizumab recipients met the response criterion after an oral vaccine. The corresponding groups looked more similar after an injected vaccine. The probes also differed in antigen and in whether they required a fold increase or a fixed concentration. Route alone cannot explain the contrast.",
+        "observations": [
+          "gut-oral",
+          "gut-injected"
+        ]
+      },
+      {
+        "heading": "Normalization leaves a clinical question",
+        "text": "In a small randomized study of GM-CSF, the monocyte marker used to select patients returned to the target range more often with treatment. A separate trial reported intensive care infections in 11% of each group and ended early. Equal rounded percentages leave uncertainty about any clinical difference.",
+        "observations": [
+          "gm-expression",
+          "grid-acquisition"
+        ]
+      },
+      {
+        "heading": "Choose the right comparison",
+        "text": "A registry study compared people with celiac disease to population controls. A repeat-biopsy study compared persistent tissue injury with healing among selected patients. The first found more recorded infections, while the second found similar annual rates. The studies ask distinct questions and draw on overlapping national registers.",
+        "observations": [
+          "celiac-register",
+          "celiac-healing"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F06",
+    "title": "Which cells account for a response?",
+    "lead": "A response can grow through expansion of a few lineages or participation by many. A receptor sequence helps trace related cells across samples. Its frequency, the number of participating cells and the function of a later descendant answer different questions.",
+    "start": "b-cell-selection",
+    "across": "b-cell-memory",
+    "open": "Which changes observed in a sampled lineage also hold across participants, and which persist long enough to matter during follow-up?",
+    "sections": [
+      {
+        "heading": "Blood captures part of selection",
+        "text": "After influenza vaccination, the overlap between early blood plasmablasts and lymph-node cells varied markedly across three people. The estimate also changed when the analysis was restricted to vaccine-binding cells. Later antibodies from one lineage showed stronger binding. A comparison across 13 lineages in two participants did not show a clear overall shift.",
+        "observations": [
+          "node-overlap",
+          "node-affinity",
+          "node-all-lineages"
+        ]
+      },
+      {
+        "heading": "A sequence can recur in a different state",
+        "text": "Many sequences that contracted after vaccination had expanded earlier. The reverse comparison recovered a smaller share of expanding sequences. Later sampling showed that individual clones favored different memory states. The denominator changes when counting responding sequences instead of the cells carrying them.",
+        "observations": [
+          "tcr-expansion",
+          "tcr-contraction",
+          "tcell-memory-share",
+          "tcell-state"
+        ]
+      },
+      {
+        "heading": "What a surgical comparison reveals",
+        "text": "In one pediatric cardiac surgery cohort, complete thymic removal was followed by sustained reductions in circulating CD4 and CD8 counts and more infection-related admissions. B-cell counts followed a different pattern. The comparison cannot show which individual T-cell lineages would otherwise have survived selection.",
+        "observations": [
+          "infant-thymus-count",
+          "infant-thymus-antibody",
+          "infant-thymus-admission"
+        ]
+      },
+      {
+        "heading": "A threshold changes who counts as a responder",
+        "text": "In Norwegian kidney transplant recipients, changing the antibody criterion changed the fraction classified as responding from 70% to 32%. Follow-up did not clearly distinguish who acquired infection across the modeled thresholds. An analysis of mortality after infection addresses a different population and uses overlapping response definitions.",
+        "observations": [
+          "nkr-antibody",
+          "nkr-breakthrough",
+          "nkr-mortality"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F07",
+    "title": "Where does the material go?",
+    "lead": "Circulating proteins can coat particles or dying cells. Other cells can then take them up. Removal from blood, retention by an organ and the fate of material after uptake are separate steps. Paired measurements reveal where an apparent explanation is incomplete.",
+    "start": "complex-clearance",
+    "across": "antibody-effector",
+    "open": "Which step in clearance accounts for the difference between an early blood measurement and a later organ or clinical outcome?",
+    "sections": [
+      {
+        "heading": "The fluid around a cell matters",
+        "text": "One lupus study found little difference in uptake by macrophage origin but lower uptake in patient serum. Another detected less uptake by patient-derived cells in a serum-free comparison. These results leave room for contributions from both the surrounding fluid and the cells. The selected patients and assays differed.",
+        "observations": [
+          "uptake-cells",
+          "uptake-serum",
+          "uptake-without-serum"
+        ]
+      },
+      {
+        "heading": "Disappearance from blood is only one step",
+        "text": "In a tracer study, model complexes disappeared from blood faster in the lupus group, yet splenic uptake and retention were lower. An additional study found differences in liver retention despite similar early blood clearance. Imaging changes the interpretation of a short blood half-time.",
+        "observations": [
+          "complex-blood",
+          "complex-spleen",
+          "complex-liver"
+        ]
+      },
+      {
+        "heading": "Organ size and filtration diverge",
+        "text": "Infants with sickle cell anemia often had enlarged spleens with reduced tracer uptake. Red cell findings varied with the scan classification. In the intervention trial, fewer participants had paired scans than entered the study. The interval for change in scan category included no difference, and only a few sepsis or bacteremia episodes were observed.",
+        "observations": [
+          "baby-imaging",
+          "baby-filtration",
+          "baby-change",
+          "baby-sepsis"
+        ]
+      },
+      {
+        "heading": "Activity can be informative without explaining treatment",
+        "text": "In chronic granulomatous disease, residual activity was associated with survival. In a different randomized comparison, fewer participants assigned interferon gamma had serious infections despite no detectable improvement in the chosen activity measure. A prognostic association and a treatment mechanism require different evidence.",
+        "observations": [
+          "cgd-function",
+          "cgd-serious",
+          "cgd-residual"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F08",
+    "title": "What counts as restored cellular control?",
+    "lead": "A cell may recognize a target, release stored material, secrete a signal or alter a target cell’s fate. Different tests capture different steps. In a recovering immune system those steps can return on different schedules.",
+    "start": "transplant-response",
+    "across": "antibody-after-cart",
+    "open": "What does a cellular test add to the clinical information already available at the same visit, including the events that came before it?",
+    "sections": [
+      {
+        "heading": "Functions recover at different rates",
+        "text": "Following transplantation, the timing of measured natural killer cell activity varied with the target used. A later study found that release of granule contents depended on the graft setting while interferon production was diminished across settings. One recovered readout cannot establish recovery of all these functions.",
+        "observations": [
+          "nk-lysis",
+          "nk-release",
+          "nk-cytokine"
+        ]
+      },
+      {
+        "heading": "Clinical timing changes the interpretation",
+        "text": "In a study of familial hemophagocytic lymphohistiocytosis, abnormal granule release was common in some genetic forms, while several people with another form had normal release. A separate clinical series counted infections present at diagnosis and those during treatment. The second interval includes exposure to therapy as well as the underlying illness.",
+        "observations": [
+          "hlh-release",
+          "hlh-assays",
+          "hlh-timing"
+        ]
+      },
+      {
+        "heading": "Keep the indeterminate results",
+        "text": "A kidney transplant study recorded later cytomegalovirus disease in 4 of 32 participants with a reactive test, 66 of 377 with a nonreactive test and 14 of 51 with an indeterminate result. Even with a test preceding the outcome in the same people, the comparison of the first two groups was imprecise.",
+        "observations": [
+          "cmv-reactivity",
+          "cmv-disease"
+        ]
+      },
+      {
+        "heading": "Two comparisons in the same trial",
+        "text": "A liver transplant trial randomized prevention strategies. A substudy related the day 100 cellular response to disease afterward. The strategy comparison includes earlier events. The marker comparison selects people available for testing and no longer has the protection of random assignment to the marker groups.",
+        "observations": [
+          "capsil-cells",
+          "capsil-marker",
+          "capsil-disease"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F09",
+    "title": "Who made the antibody, and what can it do?",
+    "lead": "An antibody can persist after the cells that first responded have disappeared from blood. It can also come from replacement treatment or a parent. The origin, amount, binding and measured activity of that antibody each affect how a clinical observation can be interpreted.",
+    "start": "replacement",
+    "across": "b-cell-selection",
+    "open": "When binding and activity change together, which measurement adds information about illness beyond prior exposure and the source of antibody?",
+    "sections": [
+      {
+        "heading": "Passive supply changes what a blood test means",
+        "text": "In a crossover trial of replacement immunoglobulin, mean trough IgG was higher and participants averaged fewer infections in the higher replacement period. The same people contributed to both periods. This comparison addresses supplied antibody. It cannot tell us whether recipients regained the ability to make antibody.",
+        "observations": [
+          "P05-H1",
+          "P05-P9"
+        ]
+      },
+      {
+        "heading": "Responses can diverge within one diagnosis",
+        "text": "In a small vaccine study, one of eight participants with common variable immunodeficiency met a serum antibody response criterion. Seven of eight had responding T-cell frequencies described as similar to controls. The clinical studies used symptom diaries and respiratory samples. They cannot assign later episodes to an individual vaccine response.",
+        "observations": [
+          "cvid-serology",
+          "cvid-tcells",
+          "cvid-diary",
+          "cvid-viral",
+          "cvid-bacteria"
+        ]
+      },
+      {
+        "heading": "Why antibody can outlast circulating B cells",
+        "text": "After cell therapy, circulating B cells became undetectable early, while IgM and IgA changed over different timescales. A separate study found antibody-secreting plasma cells in people with B-cell aplasia. The findings help explain why existing antibody and the capacity for a new response need separate assessments.",
+        "observations": [
+          "cart-b-loss",
+          "cart-isotypes",
+          "cart-residual"
+        ]
+      },
+      {
+        "heading": "Transfer and clinical benefit have different denominators",
+        "text": "In the maternal RSV vaccine trial, transfer ratios varied with the interval before birth. In the first 90 days, the severe illness endpoint met its prespecified success criterion. The broader medically attended illness endpoint did not. The two endpoints include overlapping cases, and the transfer ratio alone cannot establish a threshold for protection.",
+        "observations": [
+          "matisse-transfer",
+          "matisse-primary-severe",
+          "matisse-primary"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F10",
+    "title": "What survives between encounters?",
+    "lead": "Memory can appear as persisting antibody, a population of cells or a response that returns on re-exposure. The three need not be visible at the same visit. Clinical follow-up adds a fourth question about the outcome when an encounter occurs.",
+    "start": "hepb-decades",
+    "across": "secretion-persistence",
+    "open": "Which clinical outcomes track the amount present before exposure, and which track the speed or magnitude of recall?",
+    "sections": [
+      {
+        "heading": "Waning antibody and retained recall",
+        "text": "Thirty-five years after hepatitis B vaccination in Alaska, 53 of 112 participants met a surface antibody threshold. Among 38 below the threshold who were tested after boosting, 28 reached it. Later follow-up distinguished evidence of infection from clinical hepatitis. The selected booster sample cannot establish the response of everyone originally vaccinated.",
+        "observations": [
+          "alaska-35",
+          "alaska-35-boost",
+          "alaska-core",
+          "alaska-disease"
+        ]
+      },
+      {
+        "heading": "Recall can be visible after illness",
+        "text": "In a meningococcal disease series, vaccinated people developed illness despite evidence consistent with earlier priming. Responses during convalescence describe what happened after symptoms began. Those measurements cannot reconstruct how much functional antibody was present at the moment of exposure.",
+        "observations": [
+          "menc-breakthrough",
+          "menc-recall",
+          "menc-child",
+          "menc-adolescent"
+        ]
+      },
+      {
+        "heading": "Breadth and total amount can diverge",
+        "text": "After measles, children lost recognition of some previously detected antibody targets without a clear fall in total immunoglobulin concentrations. A separate matched cohort recorded more non-measles infections during subsequent months. The biological and clinical findings come from different studies and do not trace an individual lost response to a later illness.",
+        "observations": [
+          "measles-breadth",
+          "measles-total",
+          "measles-later"
+        ]
+      },
+      {
+        "heading": "Who enters the symptom comparison?",
+        "text": "In Flu Watch, participants with evidence of infection were the denominator for the symptom analysis. A baseline cellular response was associated with lower odds of symptomatic, PCR-positive influenza A in that group. The result does not tell us whether the same response prevented acquisition in everyone under surveillance.",
+        "observations": [
+          "flu-watch-t",
+          "flu-watch-serology",
+          "flu-watch-illness"
+        ]
+      },
+      {
+        "heading": "A sample taken after follow-up",
+        "text": "In a trial of older adults, investigators measured cellular responses to unrelated stimuli at month 12 in 105 people. The trial had already followed over 2,000 participants for respiratory illness. The two comparisons share assignment, but a late sample cannot be treated as a measurement made before illness.",
+        "observations": [
+          "bcg-responses",
+          "bcg-respiratory"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F11",
+    "title": "What type of regulation changed?",
+    "lead": "The body can limit responses to an antigen, dampen inflammation in a tissue or restrain the activity of other cells. These effects can coexist with infection. Distinguishing them depends on the challenge, the time since treatment and the definition of an event.",
+    "start": "gut-regulation",
+    "across": "disease-tolerance",
+    "open": "Does an apparent improvement persist after treatment stops, and does it extend beyond the antigen or tissue that was tested?",
+    "sections": [
+      {
+        "heading": "Recognition can coexist with tolerance",
+        "text": "In LEAP, the groups differed in peanut allergy after a year of planned avoidance and again in adolescence. The trial also measured recognition of peanut components. Follow-up did not show a corresponding reduction in asthma or total allergic disease burden. The durable clinical finding has an antigen-specific scope.",
+        "observations": [
+          "leap-specificity",
+          "leap-avoidance",
+          "leap-teen",
+          "leap-other"
+        ]
+      },
+      {
+        "heading": "A flare can resemble an infection",
+        "text": "In a withdrawal trial for a periodic fever syndrome, continued therapy limited inflammatory relapses among initial responders. Suspected infections were recorded separately. A count that combines all febrile episodes would erase the distinction between control of the syndrome and illness recorded during follow-up.",
+        "observations": [
+          "caps-activity",
+          "caps-suspected",
+          "caps-followup"
+        ]
+      },
+      {
+        "heading": "A test and a clinical case give different estimates",
+        "text": "In the same ulcerative colitis cohort, the adjusted hazard ratio was 1.40 for any positive C. difficile test and 0.95 for symptomatic infection. Both intervals were wide and included one. The change illustrates sensitivity to the definition. It offers no clear evidence of a difference in either direction.",
+        "observations": [
+          "uc-detection",
+          "P02-P1"
+        ]
+      },
+      {
+        "heading": "Two processes may occur together",
+        "text": "Among 605 patients evaluated for diarrhea during checkpoint treatment, 111 tested positive for C. difficile. Of these, 27 also received immunosuppression for concurrent inflammatory enterocolitis. Histology supported ten of the 27 diagnoses. A positive test need not account for the entire clinical presentation.",
+        "observations": [
+          "checkpoint-cdi",
+          "checkpoint-overlap",
+          "checkpoint-recurrence"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "F12",
+    "title": "When has someone recovered?",
+    "lead": "An inflammatory signal can fall before a tissue heals. Organ function can improve while a person still has symptoms or needs help with everyday activities. Follow-up that begins among survivors captures a different population from follow-up beginning at diagnosis.",
+    "start": "clinical-recovery",
+    "across": "gut-regulation",
+    "open": "How often does early improvement translate into sustained return to a person’s own function when early deaths, missed visits and recurrent illness are counted?",
+    "sections": [
+      {
+        "heading": "Closure and repair have separate clocks",
+        "text": "In paired oral and skin wounds, the oral surface was almost covered by day three while deeper tissue was still healing. In a different skin study, fewer cells from older donors bound or ingested material. Among cells that made contact, the proportion internalizing it was similar. A single aggregate measure can conceal which step differs.",
+        "observations": [
+          "wound-cover",
+          "wound-program",
+          "skin-age-uptake"
+        ]
+      },
+      {
+        "heading": "Earlier stability and later events",
+        "text": "In a pneumonia trial, prednisone recipients had lower early C-reactive protein and reached the study’s stability criteria sooner. Follow-up through day 180 recorded more secondary infections in that group. The mortality comparison was imprecise. Choosing the time horizon changes the clinical question.",
+        "observations": [
+          "step-proteins",
+          "step-stable",
+          "step-later",
+          "step-mortality"
+        ]
+      },
+      {
+        "heading": "Start before the survivor sample",
+        "text": "Forty transplant recipients entered one COVID-19 cohort. Eight died and six survivors did not contribute later immune tests. All 26 tested survivors showed cellular recall by the study criterion. A different registry followed persistent respiratory symptoms. Cellular recall alone cannot establish recovery of breathing or graft function.",
+        "observations": [
+          "renal-survivors",
+          "renal-recall",
+          "recovery-symptoms"
+        ]
+      },
+      {
+        "heading": "An improving average can hide decline",
+        "text": "After tuberculosis treatment in Blantyre, mean forced vital capacity improved over three years. Among 246 people with paired results, 52 nevertheless lost more than 100 mL of vital capacity. Following a group average and following changes in the same individuals answer complementary questions.",
+        "observations": [
+          "blantyre-average",
+          "blantyre-individual"
+        ]
+      },
+      {
+        "heading": "Control of burden and tolerance of illness",
+        "text": "In a Ugandan malaria cohort, older age was associated both with lower measured parasite density and with a lower temperature at a given density. The second association illustrates the idea of disease tolerance. Fever is one manifestation of illness, so the study cannot establish preservation of every organ or a specific mechanism.",
+        "observations": [
+          "uganda-density",
+          "uganda-temperature",
+          "uganda-illness"
+        ]
+      }
+    ]
+  }
+]

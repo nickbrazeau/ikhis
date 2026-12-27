@@ -1,0 +1,211 @@
+[
+  {
+    "id": "tested",
+    "name": "A respiratory flare in antibody deficiency",
+    "entry": "antibody-response",
+    "start": "A diary records an episode. A swab asks whether viral material was present. Sputum cultures require a person able to provide a sample.",
+    "reading": "Do the 54 swabs and 43 cultures represent all 170 reported flares? The sampled episodes and the diary episodes have different denominators. The separate vaccine study cannot identify what caused any one illness.",
+    "observations": [
+      "cvid-viral",
+      "cvid-bacteria",
+      "cvid-diary",
+      "cvid-serology",
+      "cvid-tcells"
+    ]
+  },
+  {
+    "id": "new",
+    "name": "Diarrhea during treatment for ulcerative colitis",
+    "entry": "gut-regulation",
+    "start": "A positive test, a symptomatic case after a negative baseline test and a serious event in a registry are three different definitions.",
+    "reading": "The two cohort definitions use the same patients. In the trial, histologic remission and the adverse event share treatment assignment. A zero in one registry arm does not resolve a comparison with very few events.",
+    "observations": [
+      "uc-detection",
+      "P02-P1",
+      "P02-P3",
+      "P02-H2"
+    ]
+  },
+  {
+    "id": "admission",
+    "name": "Influenza detected after transplantation",
+    "entry": "early-signals",
+    "start": "Population surveillance begins with recipients at risk. A hospital series begins with people who are already ill enough to be admitted.",
+    "reading": "The controlled challenge measured a pre-illness response among infected volunteers. It cannot explain a registry comparison in transplant recipients without evidence linking those populations and their tests.",
+    "observations": [
+      "P06-P1",
+      "P06-P3",
+      "P06-H2"
+    ]
+  },
+  {
+    "id": "serious",
+    "name": "Bloodstream infection after intensive treatment",
+    "entry": "gut-injury",
+    "start": "The first cohort took the onset of fever as the point of comparison. The second classified bloodstream infections across treatment episodes.",
+    "reading": "A circulating marker may reflect injury to the intestine. A correlation across treatment regimens cannot determine whether that marker explains one person’s illness.",
+    "observations": [
+      "gut-bloodstream",
+      "bsi-class",
+      "bsi-duration",
+      "gut-citrulline"
+    ]
+  },
+  {
+    "id": "skin",
+    "name": "A skin infection reported during dermatitis treatment",
+    "entry": "skin-carriage",
+    "start": "The registry counted a specific lesion. Pooled trials adjudicated non-herpetic skin infections. A pediatric trial also counted infections across sites.",
+    "reading": "The registry and surface measurement share a trial. The other reports use broader outcomes. Evidence about a surface measurement requires its own link to adjudicated illness.",
+    "observations": [
+      "P03-P8",
+      "P03-P3",
+      "child-skin-infections",
+      "child-all-infections",
+      "dermatitis-burden"
+    ]
+  },
+  {
+    "id": "recurrent",
+    "name": "A second respiratory sample in ciliary disease",
+    "entry": "ciliary-transport",
+    "start": "People can remain in a colonization category even when the organism changes. A positive sample can occur outside a symptomatic flare.",
+    "reading": "The referral study investigated physical transport. The cohorts with repeated samples involved people already followed for ciliary disease. Their test results cannot be joined person by person.",
+    "observations": [
+      "pcd-state",
+      "pcd-ever",
+      "pcd-detections",
+      "pcd-care",
+      "cilia-function"
+    ]
+  },
+  {
+    "id": "latent",
+    "name": "Shingles after a stem cell transplant",
+    "entry": "zoster-recall",
+    "start": "Two trials counted shingles. In one, an antibody analysis and the efficacy analysis used different participant sets. The other related earlier cellular responses to events.",
+    "reading": "Treatment assignment and measured immune response are different comparisons. The latter analysis included events before transplantation and used an exploratory marker. It cannot supply a post-transplant threshold.",
+    "observations": [
+      "P04-P1",
+      "P04-P10",
+      "P04-H1",
+      "P04-H7"
+    ]
+  },
+  {
+    "id": "screen",
+    "name": "Tuberculosis during rheumatology follow-up",
+    "entry": "screening-context",
+    "start": "The number of subsequent cases depends on who had a screening test, how the result was interpreted and what care followed.",
+    "reading": "A blood or skin response records reactivity. The screening comparison also changed preventive care and the people observed. It cannot isolate a biological effect of a positive test.",
+    "observations": [
+      "tb-incident",
+      "tb-era",
+      "tb-screens",
+      "tb-pair"
+    ]
+  },
+  {
+    "id": "vaccinated",
+    "name": "Serologic evidence of hepatitis B after vaccination",
+    "entry": "hepb-hiv",
+    "start": "The HIV cohort compared people with and without a measured response after vaccination and followed them for new evidence of infection.",
+    "reading": "These were the same people over time. The marker groups could differ in exposure and prior health. A separate revaccination trial measured response to assignment. It cannot replace the cohort’s event analysis.",
+    "observations": [
+      "mil-hbv-events",
+      "mil-hbv-chronic",
+      "mil-hbv-response",
+      "bee-primary"
+    ]
+  },
+  {
+    "id": "infant",
+    "name": "An infant admitted with RSV",
+    "entry": "infant-antibody",
+    "start": "Admission is a defined outcome in the first season. The published trial and its registry differ in event totals. The atlas identifies the version used.",
+    "reading": "Separate infant trials measured neutralizing activity over time following passive antibody. Agreement at group level cannot identify a concentration that protected an individual infant.",
+    "observations": [
+      "rsv-admissions",
+      "rsv-surveillance",
+      "rsv-neutralization"
+    ]
+  },
+  {
+    "id": "burden",
+    "name": "Repeated clinical malaria over several years",
+    "entry": "malaria-memory-trial",
+    "start": "One child can contribute multiple episodes. Severe illness and an episode count have different denominators, and the vaccine comparisons share controls.",
+    "reading": "The cellular analysis selected children without reported malaria during a specified period. It cannot compare the measured responses of children with and without clinical episodes, even though the participants came from the same trial.",
+    "observations": [
+      "rtss-clinical",
+      "rtss-severe",
+      "rtss-tcells"
+    ]
+  },
+  {
+    "id": "severity",
+    "name": "Serious infections reported during multiple sclerosis care",
+    "entry": "treatment-antibodies",
+    "start": "A person may contribute more than one serious infection. Emergency care, hospitalization and the definition of a serious event select different sets of episodes.",
+    "reading": "The vaccine trial measured responses to particular antigens. The clinical reports followed total immunoglobulins or counted events. The contrast between these readouts leaves the cause of individual events open.",
+    "observations": [
+      "ms-ig",
+      "ms-serious",
+      "ms-toxoid",
+      "ms-polysaccharide"
+    ]
+  },
+  {
+    "id": "oral",
+    "name": "Oral candidiasis in a psoriasis trial",
+    "entry": "psoriasis-balance",
+    "start": "Oral candidiasis was a specific reported adverse event. It has a different denominator and observation period from a skin response or a pooled serious event.",
+    "reading": "The lesion study examined a molecular response. Improvement in skin cannot establish what changed in the mouth, and the adverse-event summary does not give confirmation criteria for every case.",
+    "observations": [
+      "psoriasis-oral",
+      "psoriasis-serious",
+      "psoriasis-skin",
+      "psoriasis-clear"
+    ]
+  },
+  {
+    "id": "hearing",
+    "name": "Hearing loss after meningitis",
+    "entry": "meningitis-hearing",
+    "start": "Early testing can show that a deficit was present before the later hearing assessment. Only survivors can contribute a hearing test at that visit.",
+    "reading": "The Swiss trial also measured cerebrospinal fluid changes. In Malawi the serology comparison reused trial participants. Mortality differed between groups, so a smaller percentage with hearing loss among survivors need not mean a better outcome overall.",
+    "observations": [
+      "meningitis-late",
+      "meningitis-audio",
+      "meningitis-malawi",
+      "meningitis-survivors",
+      "meningitis-fluid"
+    ]
+  },
+  {
+    "id": "survival",
+    "name": "Persistent symptoms after COVID-19",
+    "entry": "clinical-recovery",
+    "start": "The denominator changes between diagnosis, survival, availability for immune testing and symptom assessment.",
+    "reading": "The convalescent assay measured recall among available survivors. The symptom comparison came from a different registry. Neither response alone establishes recovery of the transplanted organ.",
+    "observations": [
+      "renal-survivors",
+      "recovery-symptoms",
+      "renal-binding",
+      "renal-recall"
+    ]
+  },
+  {
+    "id": "aftercare",
+    "name": "Returning to daily activities after sepsis",
+    "entry": "sepsis-recovery",
+    "start": "A survivor’s earlier level of function changes what a later limitation means. An interview after discharge and a performance test in acute care ask different questions.",
+    "reading": "An early rehabilitation study also measured a blood marker. Its short-term comparison cannot account for longer-term changes reported in the separate survivor cohort.",
+    "observations": [
+      "sepsis-cognitive",
+      "sepsis-adl",
+      "sepsis-physical",
+      "sepsis-exercise"
+    ]
+  }
+]

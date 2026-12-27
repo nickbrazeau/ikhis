@@ -14,5 +14,21 @@
     "Clinical only": "The collection has clinical follow-up for this question and no corresponding host experiment.",
     "Shared cohort": "At least one cohort measured a response to a defined intervention and observed clinical events. Treatment choice, timing and subgroup selection can differ.",
     "Overlapping trials": "The results share one or more trial populations. A pooled or extension analysis changes the denominator or observation period. Count the people only within the stated analysis."
-  }
+  },
+  "references": [
+    {
+      "id": "idsa",
+      "title": "IDSA guidance on infections associated with immunomodulatory therapies",
+      "date": "22 December 2026",
+      "url": "https://www.idsociety.org/practice-guideline/immunomodulators/",
+      "role": "Part 1 addresses viral, fungal and mycobacterial infections for covered targeted therapies. Consult the current agent-specific assessment with its qualifications. A comparative observation here does not assign a risk category."
+    },
+    {
+      "id": "iuis",
+      "title": "IUIS Inborn Errors of Immunity Committee",
+      "date": "2024 published classification",
+      "url": "https://iuis.org/committees/iei/",
+      "role": "Reference for the classification of inborn errors of immunity. The atlas includes selected diagnoses and broader congenital conditions. Its clinical setting labels do not constitute a diagnostic classification."
+    }
+  ]
 }

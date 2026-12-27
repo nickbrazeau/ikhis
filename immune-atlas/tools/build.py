@@ -7,7 +7,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT.parent / "research"
@@ -198,7 +198,8 @@ def collection():
         o.setdefault("access", sources[o["source"]]["access"])
     fields = curated("context_fields")
     regs = enrich(observations, studies, fields)
-    return dict(context_fields=fields, registrations=regs, review=curated("review"),
+    return dict(chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
+                registrations=regs, review=curated("review"),
                 edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, plots=curated("plots"))
@@ -228,6 +229,9 @@ def validate(data):
     fam, entries, obs, sources, terms, history = (
         index(data[k]) for k in ("families", "entries", "observations", "studies", "terms", "history"))
     safe_url(data["edition"]["guidance"])
+    for guide in index(data["edition"]["references"]).values():
+        nonempty(guide, ("title", "date", "role"))
+        safe_url(guide["url"])
     for t in terms.values():
         nonempty(t, ("label", "type", "definition"))
         if t.get("parent"):
@@ -304,6 +308,28 @@ def validate(data):
             require(not overlap, f"{k} has overlapping studies")
     require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
     validate_context(data, entries, obs, sources, terms)
+    for route in index(data["clinical"]).values():
+        nonempty(route, ("name", "entry", "start", "reading"))
+        require(route["entry"] in entries, f"{route['id']} unknown clinical question")
+        references(route, "observations", entries[route["entry"]]["observations"])
+        arms = [obs[key]["arm"] for key in route["observations"]]
+        require(arms[0] == "PATHOGEN" and "HOST" in arms, f"{route['id']} clinical route lacks both arms")
+    chapters = index(data["chapters"])
+    require(set(chapters) == set(fam), "Each family needs its own chapter")
+    for k, chapter in chapters.items():
+        nonempty(chapter, ("title", "lead", "start", "across", "open"))
+        require(chapter["start"] in entries and entries[chapter["start"]]["family"] == k,
+                f"{k} missing starting question")
+        require(chapter["across"] in entries and entries[chapter["across"]]["family"] != k,
+                f"{k} missing connection to another family")
+        pool = {i for q in entries.values() if q["family"] == k for i in q["observations"]}
+        covered = set()
+        for section in chapter["sections"]:
+            item = dict(section, id=k)
+            nonempty(item, ("heading", "text"))
+            references(item, "observations", pool)
+            covered.update(obs[i]["arm"] for i in item["observations"])
+        require({"HOST", "PATHOGEN"} <= covered, f"{k} chapter must cite both arms")
     return data
 
 
@@ -334,7 +360,8 @@ def start(data, title):
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
-            "[Dictionary](DICTIONARY.md) · [Offline edition](index.html)", "",
+            "[Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
+            "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
             "This edition is for research and education.", ""]
 
@@ -356,7 +383,7 @@ def article_address(src):
     text = f"PMID {key}" if key.isdigit() else key
     parts = [f"[{text}]({src['url']})"]
     if src.get("doi"):
-        parts.append(f"[DOI](https://doi.org/{src['doi']})")
+        parts.append(f"[DOI](https://doi.org/{quote(src['doi'], safe='/.:_-')})")
     if src.get("pmc"):
         parts.append(f"[PMC](https://pmc.ncbi.nlm.nih.gov/articles/{src['pmc']}/)")
     if src.get("reading") and "pmc.ncbi.nlm.nih.gov" not in src["reading"]:
@@ -364,7 +391,261 @@ def article_address(src):
     return " · ".join(parts)
 
 
+def source_index(data, obs, studies):
+    """Index publication, registration and population independently."""
+    source_obs, study_sources, registration_sources = (defaultdict(list) for _ in range(3))
+    for key, o in obs.items():
+        source_obs[o["source"]].append(key)
+        if o["source"] not in study_sources[o["study"]]:
+            study_sources[o["study"]].append(o["source"])
+    for key, source in studies.items():
+        for reg in source["registrations"]:
+            registration_sources[reg].append(key)
+    return source_obs, study_sources, registration_sources
+
+
+def source_notice(src):
+    out = []
+    if src.get("notice"):
+        label = f"[Source notice]({src['notice_url']})" if src.get("notice_url") else "Source note"
+        out += [f"> {label} · {md(src['notice'])}", ""]
+    if src.get("catalog_note"):
+        out += ["> Catalog note · " + md(src["catalog_note"]), ""]
+    return out
+
+
+def sources_md(data, obs, studies):
+    source_obs, study_sources, registration_sources = source_index(data, obs, studies)
+    regs = index(data["registrations"])
+    out = start(data, "IKHIS · Sources and shared populations")
+    out += ["[Reports](#reports) · [Shared study labels](#shared) · "
+            "[Trial registrations](#registrations) · [Withheld reports](#withheld)", "",
+            "Each report has one entry. A report may describe several trials. Multiple reports "
+            "may follow the same people. A registration identifies a study record and may link "
+            "to multiple reports, including substudies and analyses of selected participants.", "",
+            "Age groups refer to the report or registry baseline. PubMed age headings are "
+            "indexing terms. Eligibility and locations listed by a registry describe its scope. "
+            "None identifies the size of a particular subgroup. A missing field means that "
+            "detail was unavailable or was not extracted.", "", anchor("shared"),
+            "## Reports with a shared study label", "",
+            "These identifiers connect reports in this edition. They do not guarantee identical "
+            "participants. Other overlap may exist. Some pooled reports identify component "
+            "studies separately in their report records.", "",
+            "| Study label | Source records |", "|---|---|"]
+    for label, keys in sorted(study_sources.items()):
+        if len(keys) > 1:
+            out.append(f"| {md(label)} | {joinlinks('', keys, studies, 'id')} |")
+    out += ["", anchor("reports"), "## Reports", ""]
+    for k in sorted(studies, key=lambda i: (studies[i]["author"].casefold(), studies[i]["year"], i)):
+        s = studies[k]
+        out += [anchor(k), f"### {md(s['author'])} {s['year']} · {k}".replace("  ·", " ·"), "",
+                f"**{md(s['title'])}**", "",
+                f"{md(s['journal'])} · {article_address(s)} · {md(s['access'])}", ""]
+        out += source_notice(s)
+        groups = defaultdict(list)
+        for i in source_obs[k]:
+            groups[obs[i]["study"]].append(i)
+        for study, ids in groups.items():
+            out += [f"- Study · {md(study)} · " + joinlinks("EVIDENCE.md", ids, obs, "outcome")]
+        if s.get("includes"):
+            out += ["- Overlap identified with · " + md(" · ".join(s["includes"]))]
+        if s["population_groups"]:
+            out += ["- Participant groups · " + md(", ".join(s["population_groups"])) +
+                    " (" + md(s["population_basis"].lower()) + ")"]
+        if s["study_setting"]:
+            out += ["- Reported setting · " + md(s["study_setting"])]
+        if s["age_headings"]:
+            out += ["- PubMed age headings · " + md(" · ".join(s["age_headings"]))]
+        if s["registrations"]:
+            out += ["- Registered studies · " + " · ".join(
+                link("", "reg-" + r, r) for r in s["registrations"])]
+        out.append("")
+    out += [anchor("registrations"), "## Trial registrations", "",
+            "A registration contributes evidence only when a specific result in the ledger "
+            "cites that registry record. Other links provide context.", ""]
+    for k, reg in regs.items():
+        out += [anchor("reg-" + k), f"### [{k}]({reg['url']}) · {md(reg['name'])}", ""]
+        if reg["eligibility"]:
+            out += ["- Age eligibility · " + md(reg["eligibility"])]
+        if reg["sites"]:
+            out += ["- Registry location summary · " + md(reg["sites"])]
+        out += ["- Linked reports · " + joinlinks("", registration_sources[k], studies, "id"), ""]
+    out += [anchor("withheld"), "## Withheld reports", "",
+            "Excluded from the evidence and source totals.", ""]
+    for r in data["review"]:
+        out += [f"### [{md(r['title'])}]({r['url']})", "", md(r["reason"]), "",
+                md(r["resolve"]), "", f"[Notice]({r['notice_url']}) · " +
+                link("ATLAS.md", r["entry"], index(data["entries"])[r["entry"]]["name"]), ""]
+    return out
+
+
+def clinical_md(data, questions, obs, terms, obs_entries, term_obs):
+    primary = {k: v for k, v in obs.items() if v["arm"] == "PATHOGEN"}
+    out = start(data, "IKHIS · Clinical index")
+    out += ["[Examples](#cases) · [Organisms and syndromes](#organisms) · [Event definitions](#events) · "
+            "[Immune states](#states) · [Interventions](#interventions) · [All clinical observations](#clinical)", "",
+            "Begin with the event, its definition and the people under observation. "
+            "Ask when the immune state was documented. Follow the link to the host measurement "
+            "only after checking who contributed to each comparison.", ""]
+    for r in data["edition"]["references"]:
+        out += [f"[{md(r['title'])}]({r['url']}) · {md(r['date'])}. {md(r['role'])}", ""]
+    out += [anchor("cases"), "## Starting from a clinical event", ""]
+    for route in data["clinical"]:
+        out += ["- " + link("", route["id"], route["name"])]
+    for route in data["clinical"]:
+        q = questions[route["entry"]]
+        out += ["", anchor(route["id"]), "### " + md(route["name"]), "", md(route["start"]), ""]
+        for arm, label in [("PATHOGEN", "Clinical observation"), ("CONTEXT", "Supporting context"),
+                           ("HOST", "Host measurement")]:
+            ids = [i for i in route["observations"] if obs[i]["arm"] == arm]
+            if ids:
+                out += ["**" + label + "** · " + joinlinks("EVIDENCE.md", ids, obs, "outcome"), ""]
+        out += [md(route["reading"]), "", "Return to function · " + link("ATLAS.md", q["id"], q["question"])]
+    for key, heading, kind in [("organisms", "Organisms and syndromes", "organism or syndrome"),
+                               ("events", "Event definitions", "clinical event"),
+                               ("states", "Immune states", "immune state"),
+                               ("interventions", "Interventions and probes", "perturbation")]:
+        out += ["", anchor(key), "## " + heading, "",
+                "Terms explicitly attached to clinical observations. They can identify the study "
+                "population, comparator or outcome. A term alone does not establish causation.", "",
+                "| Dictionary | Clinical records | Related questions |", "|---|---|---|"]
+        for t, term in terms.items():
+            if term["type"] != kind:
+                continue
+            ids = [i for i in term_obs[t] if i in primary]
+            if ids:
+                qids = dict.fromkeys(q for i in ids for q in obs_entries[i])
+                out += ["| " + link("DICTIONARY.md", t, term["label"]) + " | " +
+                        joinlinks("EVIDENCE.md", ids, obs, "id") + " | " +
+                        joinlinks("ATLAS.md", qids, questions, "name") + " |"]
+    out += ["", anchor("clinical"), "## All clinical observations", "",
+            "Each result appears once below under its main endpoint. The evidence ledger "
+            "provides the original comparator, denominator, study period and uncertainty.", ""]
+    endpoints = defaultdict(list)
+    for k, o in primary.items():
+        endpoints[o["context"]["endpoint"]].append(k)
+    for label in sorted(endpoints):
+        out += ["- " + link("", slug(label), label) + f" ({len(endpoints[label])})"]
+    for label, keys in sorted(endpoints.items()):
+        out += ["", anchor(slug(label)), "### " + label, "",
+                "| Observed event | Population | Ascertainment | Question |", "|---|---|---|---|"]
+        for k in sorted(keys, key=lambda key: primary[key]["outcome"].casefold()):
+            o = primary[k]
+            out += ["| " + link("EVIDENCE.md", k, o["outcome"]) + " | " + md(o["population"]) +
+                    " | " + md(o["context"]["ascertainment"]) + " | " +
+                    joinlinks("ATLAS.md", obs_entries[k], questions, "name") + " |"]
+    return out
+
+
+def slug(label):
+    return "category-" + re.sub("[^a-z0-9]+", "-", label.casefold()).strip("-")
+
+def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries):
+    out = start(data, "IKHIS · Coverage and open questions")
+    out += ["## Reading these counts", "",
+            "The denominator is this dated edition, a purposive selection of public human "
+            "studies. The number of eligible studies worldwide is unknown. Each family counts "
+            "its own distinct observations and reports. Shared records can appear in several "
+            "families. Counts of reports, registrations and study labels cannot measure the "
+            "number of independent populations.", "",
+            "| Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract only |",
+            "|---|---:|---:|---:|---:|---:|---:|---:|"]
+    for f in data["families"]:
+        qs = [q for q in questions.values() if q["family"] == f["id"]]
+        ids = {i for q in qs for i in q["observations"]}
+        srcs = {obs[i]["source"] for i in ids}
+        counts = Counter(obs[i]["arm"] for i in ids)
+        both = sum(q["link"] not in ("HOST only", "Clinical only") for q in qs)
+        out += ["| " + link("ATLAS.md", f["id"], f["name"]) + " | " +
+                " | ".join(map(str, (len(qs), both, *(counts[a] for a in ARMS), len(srcs),
+                                     sum(studies[s]["access"] == "Abstract" for s in srcs)))) + " |"]
+    out += ["", "## What connects the two arms", "",
+            "Each question has one main relationship. A question may also contain contextual "
+            "or contrasting reports with different participants. See [shared study labels]"
+            "(SOURCES.md#shared) and the measurement-specific records for details.", "",
+            "| Relationship | Questions | Scope |", "|---|---:|---|"]
+    kinds = Counter(q["link"] for q in questions.values())
+    for k, v in data["edition"]["links"].items():
+        out += [f"| {k} | {kinds[k]} | {md(v)} |"]
+    out += ["", "## Questions with one arm", "",
+            "No corresponding record in this edition means only that the comparison is missing "
+            "here. Some experiments address noninfectious responses. No complete literature "
+            "search or absence of clinical events is implied.", ""]
+    for k, q in questions.items():
+        if q["link"] in ("HOST only", "Clinical only"):
+            missing = q["clinical" if q["link"] == "HOST only" else "host"]
+            out += ["- " + link("ATLAS.md", k, q["name"]) + " — " + md(missing)]
+    out += ["", "## Observation context", "",
+            "These labels describe one main feature per observation. Counts within a field "
+            "sum to the number of applicable observations. The evidence text takes precedence "
+            "over the short labels.", ""]
+    for field, desc in {"setting": {"name": "Study population",
+                                   "meaning": "The main clinical or experimental setting."},
+                        **data["context_fields"]}.items():
+        rows = defaultdict(Counter)
+        for o in obs.values():
+            value = o["setting"] if field == "setting" else o["context"].get(field)
+            if value:
+                rows[value][o["arm"]] += 1
+        out += ["### " + desc["name"], "", desc["meaning"], "",
+                "| Category | HOST | PATHOGEN | Context |", "|---|---:|---:|---:|"]
+        for label, values in sorted(rows.items()):
+            out += ["| " + md(label) + " | " + " | ".join(str(values[a]) for a in ARMS) + " |"]
+        out += [""]
+    out += ["## Population coverage", "",
+            "Counts below refer to reports. A report can cover several groups. Neither a "
+            "PubMed age heading nor a trial’s eligibility limits supply observed subgroup data.", ""]
+    for field, label in [("population_groups", "Participant descriptions"), ("study_setting", "Study locations")]:
+        counts = Counter()
+        for s in studies.values():
+            groups = s[field] if isinstance(s[field], list) else [s[field]] if s[field] else []
+            counts.update(groups or ["Unspecified in this extraction"])
+        out += ["### " + label, "", "| Description | Reports |", "|---|---:|"]
+        for k, n in sorted(counts.items()):
+            out += [f"| {md(k)} | {n} |"]
+        out.append("")
+    out += ["## Reading depth", "",
+            "A report can contain results read at different levels. The observation record "
+            "specifies how each result was read. [Source notes](SOURCES.md) describe discrepancies "
+            "and [withheld reports](SOURCES.md#withheld) remain outside these totals.", "",
+            "| Material used | Source records | Observations |", "|---|---:|---:|"]
+    src = Counter(r["access"] for r in studies.values())
+    reads = Counter(r["access"] for r in obs.values())
+    for label in sorted(set(src) | set(reads)):
+        out += [f"| {md(label)} | {src[label]} | {reads[label]} |"]
+    out += ["", "## Dictionary coverage", "",
+            "A definition may serve as a reference without a corresponding record. Counts "
+            "of directly tagged terms exclude matches by alias, ancestry and historic inventory.", "",
+            "| Term type | All terms | On a question or observation |", "|---|---:|---:|"]
+    for kind in sorted({t["type"] for t in terms.values()}):
+        group = [k for k, t in terms.items() if t["type"] == kind]
+        used = sum(bool(term_obs[k] or term_entries[k]) for k in group)
+        out += [f"| {kind.capitalize()} | {len(group)} | {used} |"]
+    out += ["", "## What a missing value means", "",
+            "- An observed zero belongs to a defined denominator and observation period.",
+            "- A reporting threshold can hide a count. An unlisted event cannot be assigned zero.",
+            "- A missing sample leaves the assay result unknown. A negative result requires a test.",
+            "- An unreported interval cannot establish precision. A nonsignificant finding alone "
+            "cannot establish equivalence.",
+            "- A withheld report has a recorded reason. The collection has no universal screening "
+            "log for studies outside its scope.",
+            "- A question with observations from both arms may still lack a direct individual link. "
+            "Earlier assessments of causal claims retain their [original status](../research/pilot-v3/README.md)."]
+    return out
+
+
+def shared_labels(q, obs, studies):
+    """Show which study actually contributed to both sides of a question."""
+    direct = {arm: {obs[i]["study"] for i in q["observations"] if obs[i]["arm"] == arm}
+              for arm in ("HOST", "PATHOGEN")}
+    members = {study for i in q["observations"] if obs[i]["arm"] == "PATHOGEN"
+               for study in studies[obs[i]["source"]].get("includes", [])}
+    shared = direct["HOST"] & direct["PATHOGEN"]
+    return sorted(shared), sorted((members & direct["HOST"]) - shared)
+
+
 def markdown(data):
+    chapters = index(data["chapters"])
     questions, obs, studies, terms = (index(data[key]) for key in
                                      ("entries", "observations", "studies", "terms"))
     obs_entries, term_obs, term_entries, history = linked(data)
@@ -383,13 +664,23 @@ def markdown(data):
         "| Function | Questions |", "|---|---|"]
     for f in data["families"]:
         ids = [k for k, q in questions.items() if q["family"] == f["id"]]
-        atlas.append(f"| {f['id']} · {f['name']} | {joinlinks('', ids, questions, 'name')} |")
+        atlas.append("| " + link("", f["id"], f["id"] + " · " + f["name"]) + " | " +
+                     joinlinks("", ids, questions, "name") + " |")
     atlas += ["", "## How the observations connect", ""]
     for name, note in data["edition"]["links"].items():
         atlas.append(f"- **{name}** — {note}")
     for f in data["families"]:
         atlas += ["", anchor(f["id"]), f"## {f['id']} · {f['name']}", "",
                   f"**{f['capability']}**", "", f"Keep distinct — {f['distinction'].lower()}.", ""]
+        ch = chapters[f["id"]]
+        atlas += ["### " + md(ch["title"]), "", md(ch["lead"]), ""]
+        for section in ch["sections"]:
+            atlas += ["**" + md(section["heading"]) + "**", "", md(section["text"]), "",
+                      "Read the comparisons · " +
+                      joinlinks("EVIDENCE.md", section["observations"], obs, "outcome"), ""]
+        atlas += ["**Open question** — " + md(ch["open"]), "",
+                  "Start here · " + link("", ch["start"], questions[ch["start"]]["name"]) +
+                  " · Across families · " + link("", ch["across"], questions[ch["across"]]["name"]), ""]
         for k, q in questions.items():
             if q["family"] != f["id"]:
                 continue
@@ -401,9 +692,15 @@ def markdown(data):
                 if matches:
                     prefix = "Supporting context" if not field else "Evidence"
                     atlas += [prefix + " · " + joinlinks("EVIDENCE.md", matches, obs, "outcome"), ""]
+            common, reused = shared_labels(q, obs, studies)
+            if common:
+                atlas += ["Shared study labels · " + md(" · ".join(common)), ""]
+            if reused:
+                atlas += ["Study overlap · " + md(" · ".join(reused)), ""]
             atlas += [f"**{q['link']}** — {q['reading']}", "", f"**Limits** — {q['boundary']}", "",
                       "Dictionary · " + joinlinks("DICTIONARY.md", q["terms"], terms, "label"), "",
-                      "Related questions · " + joinlinks("", q["related"], questions, "name"), ""]
+                      "Related questions · " + joinlinks("", q["related"], questions, "name"), "",
+                      link("", f["id"], "Back to " + f["name"]) + " · [All questions](ATLAS.md)", ""]
     ledger = start(data, "IKHIS · Observation ledger")
     ledger += [" · ".join(f"{counts[a]} {a}" for a in ARMS), "",
                "The clinical context, event definition and denominator belong to the result. "
@@ -419,14 +716,14 @@ def markdown(data):
             src = studies[o["source"]]
             ledger += [anchor(k), f"### {k} · {md(o['outcome'])}", "",
                        f"**{md(o['estimate'])}** {md(o['uncertainty'])}", "",
-                       f"- {o['design']} · {md(o['population'])} · {md(o['compartment'])}",
+                       f"- {md(o['design'])} · {md(o['population'])} · {md(o['compartment'])}",
+                       "- Index · " + md(" · ".join([o["setting"], *o["context"].values()])),
                        f"- Comparison — {md(o['contrast'])}", f"- Denominator — {md(o['denominator'])}",
                        f"- Window — {md(o['window'])}", f"- Limits — {md(o['qualification'])}", "",
-                       f"{md(src['author'])} {src['year']} · *{md(src['title'])}* · {src['journal']}", "",
-                       f"{article_address(src)} · {o['access']} · {md(o['locator'])}", ""]
-            if src.get("notice"):
-                label = f"[Correction]({src['notice_url']})" if src.get("notice_url") else "Correction"
-                ledger += [f"> {label} · {src['notice']}", ""]
+                       link("SOURCES.md", src["id"], f"{src['author']} {src['year']}".strip()) +
+                       " · " + md(o["study"]) + " · " + article_address(src), "",
+                       f"{md(o['access'])} · {md(o['locator'])}", ""]
+            ledger += source_notice(src)
             ledger += ["Questions · " + joinlinks("ATLAS.md", obs_entries[k], questions, "name"), "",
                        "Terms · " + joinlinks("DICTIONARY.md", o["terms"], terms, "label"), ""]
     book = start(data, "IKHIS · Dictionary")
@@ -452,8 +749,13 @@ def markdown(data):
             book += ["Evidence · " + joinlinks("EVIDENCE.md", term_obs[k], obs, "id"), ""]
         if history[k]:
             book += ["Prior inventory · " + ", ".join(history[k]), ""]
-    return {filename: "\n".join(lines).rstrip() + "\n" for filename, lines in
-            (("ATLAS.md", atlas), ("EVIDENCE.md", ledger), ("DICTIONARY.md", book))}
+    ledgers = {
+        "ATLAS.md": atlas, "EVIDENCE.md": ledger, "DICTIONARY.md": book,
+        "SOURCES.md": sources_md(data, obs, studies),
+        "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
+        "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),
+    }
+    return {name: "\n".join(lines).rstrip() + "\n" for name, lines in ledgers.items()}
 
 
 def offline(data):
