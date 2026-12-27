@@ -124,6 +124,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Impact of zinc supplementation on intestinal permeability in Bangladeshi children with acute diarrhoea and persistent diarrhoea syndrome.",
+    "author": "Roy",
+    "year": "1992",
+    "journal": "J Pediatr Gastroenterol Nutr",
+    "doi": "10.1097/00005176-199210000-00010",
+    "pmc": "",
+    "id": "1432467",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1432467/",
+    "access": "Abstract",
+    "catalog_note": "The indexed abstract is truncated. Its persistent-diarrhea population may overlap with that in the later morbidity report. Do not count them as necessarily independent trials."
+  },
+  {
     "title": "The effect of HIV infection on paediatric bacterial meningitis in Blantyre, Malawi.",
     "author": "Molyneux",
     "year": "2003",
@@ -135,6 +147,29 @@
     "access": "Abstract",
     "notice": "The journal correction deletes the claim that the two groups had similar numbers of survivors. The comparison here keeps mortality and hearing among survivors separate.",
     "notice_url": "https://adc.bmj.com/content/89/4/395.3"
+  },
+  {
+    "title": "Ten year follow-up of healthy children who received one or two injections of varicella vaccine.",
+    "author": "Kuter",
+    "year": "2004",
+    "journal": "Pediatr Infect Dis J",
+    "doi": "10.1097/01.inf.0000109287.97518.67",
+    "pmc": "",
+    "id": "14872179",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14872179/",
+    "access": "Abstract",
+    "catalog_note": "This earlier randomized study used a different population from the European trial. The abstract describes enrollment approximately and omits the exact evaluable counts at each annual visit."
+  },
+  {
+    "title": "IL-2-induced CD4+ T-cell expansion in HIV-infected patients is associated with long-term decreases in T-cell proliferation.",
+    "author": "Sereti",
+    "year": "2004",
+    "journal": "Blood",
+    "doi": "10.1182/blood-2003-12-4355",
+    "pmc": "",
+    "id": "15090457",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15090457/",
+    "access": "Abstract"
   },
   {
     "title": "IgA deficiency: clinical correlates and responses to pneumococcal vaccine.",
@@ -236,6 +271,19 @@
     "id": "15934089",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15934089/",
     "access": "Abstract"
+  },
+  {
+    "title": "In vivo expansion of CD4CD45RO-CD25 T cells expressing foxP3 in IL-2-treated HIV-infected patients.",
+    "author": "Sereti",
+    "year": "2005",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci24307",
+    "pmc": "PMC1142113",
+    "id": "15937547",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15937547/",
+    "access": "Article result excerpt",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1142113/",
+    "catalog_note": "Figure 5 distinguishes a proliferation assay with nine donors from a suppression comparison with seven. The article focuses on a selected naive-like subset."
   },
   {
     "title": "Age-related thymic activity in adults following chemotherapy-induced lymphopenia.",
@@ -441,6 +489,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Impact of zinc supplementation on subsequent morbidity and growth in Bangladeshi children with persistent diarrhoea.",
+    "author": "Roy",
+    "year": "2007",
+    "journal": "J Health Popul Nutr",
+    "doi": "",
+    "pmc": "PMC3013265",
+    "id": "17615905",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17615905/",
+    "access": "Article and tables",
+    "catalog_note": "The Results text gives 78 and 76 children for follow-up. Table 3 labels the groups as 36 and 32 and uses inconsistent variability labels. Only the explicit participant counts in the text are used for diarrhea. The 190 originally enrolled children may overlap with the permeability series."
+  },
+  {
     "title": "Allergen skin tests and free IgE levels during reduction and cessation of omalizumab therapy.",
     "author": "Corren",
     "year": "2008",
@@ -517,6 +577,18 @@
     "id": "19302245",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19302245/",
     "access": "Abstract"
+  },
+  {
+    "title": "Granzyme B: Correlates with protection and enhanced CTL response to influenza vaccination in older adults.",
+    "author": "McElhaney",
+    "year": "2009",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2009.01.136",
+    "pmc": "PMC2800816",
+    "id": "19368783",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19368783/",
+    "access": "Article results and figures",
+    "catalog_note": "The 239 enrollments include 63 repeat participants. Five illnesses began before the four-week assessment and were excluded from the prospective comparison."
   },
   {
     "title": "Hepatitis B vaccination and risk of hepatitis B infection in HIV-infected individuals.",
@@ -661,6 +733,18 @@
     "id": "20471071",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20471071/",
     "access": "Abstract"
+  },
+  {
+    "title": "In vivo expansion of naive and activated CD4+CD25+FOXP3+ regulatory T cell populations in interleukin-2-treated HIV patients.",
+    "author": "Weiss",
+    "year": "2010",
+    "journal": "Proc Natl Acad Sci U S A",
+    "doi": "10.1073/pnas.1000027107",
+    "pmc": "PMC2890853",
+    "id": "20498045",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20498045/",
+    "access": "Article results and figures",
+    "catalog_note": "Thirty-one participants treated with interleukin-2 contributed to different analyses. The phenotyping and functional figures have separate sample sizes."
   },
   {
     "title": "Risk factors for severe infections in patients with rheumatoid arthritis treated with rituximab in the autoimmunity and rituximab registry.",
@@ -971,6 +1055,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Measles antibody: reevaluation of protective titers.",
+    "author": "Chen",
+    "year": "1990",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/162.5.1036",
+    "pmc": "",
+    "id": "2230231",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2230231/",
+    "access": "Abstract",
+    "catalog_note": "Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators."
+  },
+  {
     "title": "Quantitative assessment of sensing and sequestration of spherocytic erythrocytes by the human spleen.",
     "author": "Safeukui",
     "year": "2012",
@@ -979,6 +1075,28 @@
     "pmc": "PMC3398764",
     "id": "22510876",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22510876/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Mechanisms involved in the development and healing of diabetic foot ulceration.",
+    "author": "Dinh",
+    "year": "2012",
+    "journal": "Diabetes",
+    "doi": "10.2337/db12-0227",
+    "pmc": "PMC3478547",
+    "id": "22688339",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22688339/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Meditation or exercise for preventing acute respiratory infection: a randomized controlled trial.",
+    "author": "Barrett",
+    "year": "2012",
+    "journal": "Ann Fam Med",
+    "doi": "10.1370/afm.1376",
+    "pmc": "PMC3392293",
+    "id": "22778122",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22778122/",
     "access": "Abstract"
   },
   {
@@ -1147,6 +1265,30 @@
     "access": "Article and tables"
   },
   {
+    "title": "Cellular immune correlates of protection against symptomatic pandemic influenza.",
+    "author": "Sridhar",
+    "year": "2013",
+    "journal": "Nat Med",
+    "doi": "10.1038/nm.3350",
+    "pmc": "",
+    "id": "24056771",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24056771/",
+    "access": "Abstract",
+    "catalog_note": "The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions."
+  },
+  {
+    "title": "Age and psychological influences on immune responses to trivalent inactivated influenza vaccine in the meditation or exercise for preventing acute respiratory infection (MEPARI) trial.",
+    "author": "Hayney",
+    "year": "2014",
+    "journal": "Hum Vaccin Immunother",
+    "doi": "10.4161/hv.26661",
+    "pmc": "PMC4181033",
+    "id": "24096366",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24096366/",
+    "access": "Abstract",
+    "catalog_note": "The first MEPARI trial recruited 154 adults. This immune response report describes the same three group sizes as the 149 completers in the clinical report."
+  },
+  {
     "title": "Splenectomy and the risk of sepsis: a population-based cohort study.",
     "author": "Edgren",
     "year": "2014",
@@ -1255,6 +1397,18 @@
     "id": "25184864",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25184864/",
     "access": "Abstract"
+  },
+  {
+    "title": "One-unit versus two-unit cord-blood transplantation for hematologic cancers.",
+    "author": "Wagner",
+    "year": "2014",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1405584",
+    "pmc": "PMC4257059",
+    "id": "25354103",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25354103/",
+    "access": "Article and tables",
+    "catalog_note": "The randomized population numbered 224. The infection summary covers 220 transplant recipients. The article reports combined infection counts and describes the group comparison separately."
   },
   {
     "title": "Randomized, placebo-controlled trial of acetaminophen for the reduction of oxidative injury in severe sepsis: the Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis trial.",
@@ -1540,6 +1694,18 @@
     "access": "Abstract"
   },
   {
+    "title": "NETosis Delays Diabetic Wound Healing in Mice and Humans.",
+    "author": "Fadini",
+    "year": "2016",
+    "journal": "Diabetes",
+    "doi": "10.2337/db15-0863",
+    "pmc": "",
+    "id": "26740598",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26740598/",
+    "access": "Abstract",
+    "catalog_note": "Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts."
+  },
+  {
     "title": "Comparison of iron status 28 d after provision of antimalarial treatment with iron therapy compared with antimalarial treatment alone in Ugandan children with severe malaria.",
     "author": "Cusick",
     "year": "2016",
@@ -1561,6 +1727,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/26893500/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531223/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Maternal Immunization With an Investigational Trivalent Group B Streptococcal Vaccine: A Randomized Controlled Trial.",
+    "author": "Donders",
+    "year": "2016",
+    "journal": "Obstet Gynecol",
+    "doi": "10.1097/aog.0000000000001190",
+    "pmc": "",
+    "id": "26942345",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26942345/",
+    "access": "Abstract",
+    "catalog_note": "The trivalent trial also supplied samples for the later functional analysis by Fabbrini and colleagues. The enrollment total does not give the number of paired specimens."
   },
   {
     "title": "Effect of Avoidance on Peanut Allergy after Early Peanut Consumption.",
@@ -1711,6 +1889,19 @@
     "access": "Article and tables",
     "notice": "This study and the 105-person vaccination report share a city, season, age range and vaccine comparison. They are grouped for dependence. Exact participant overlap has not been verified.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/27473306/"
+  },
+  {
+    "title": "Measles Outbreak Among Previously Immunized Healthcare Workers, the Netherlands, 2014.",
+    "author": "Hahné",
+    "year": "2016",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/jiw480",
+    "pmc": "",
+    "id": "27923955",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27923955/",
+    "access": "Article result excerpt",
+    "reading": "https://academic.oup.com/jid/article/214/12/1980/2631197",
+    "catalog_note": "A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval."
   },
   {
     "title": "Effect of 2 Years of Treatment With Sublingual Grass Pollen Immunotherapy on Nasal Response to Allergen Challenge at 3 Years Among Patients With Moderate to Severe Seasonal Allergic Rhinitis: The GRASS Randomized Clinical Trial.",
@@ -1911,6 +2102,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Prognosis of the infected diabetic foot ulcer: a 12-month prospective observational study.",
+    "author": "Ndosi",
+    "year": "2018",
+    "journal": "Diabet Med",
+    "doi": "10.1111/dme.13537",
+    "pmc": "PMC5765512",
+    "id": "29083500",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29083500/",
+    "access": "Article and tables",
+    "catalog_note": "Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer."
+  },
+  {
     "title": "Allergen specificity of early peanut consumption and effect on development of allergic disease in the Learning Early About Peanut Allergy study cohort.",
     "author": "du Toit",
     "year": "2018",
@@ -1958,6 +2161,29 @@
     "id": "29241729",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29241729/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Testing Elevated Protease Activity: Prospective Analysis of 160 Wounds.",
+    "author": "Lockmann",
+    "year": "2018",
+    "journal": "Adv Skin Wound Care",
+    "doi": "10.1097/01.asw.0000527965.64870.03",
+    "pmc": "",
+    "id": "29346149",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29346149/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Functional activity of maternal and cord antibodies elicited by an investigational group B Streptococcus trivalent glycoconjugate vaccine in pregnant women.",
+    "author": "Fabbrini",
+    "year": "2018",
+    "journal": "J Infect",
+    "doi": "10.1016/j.jinf.2018.01.006",
+    "pmc": "",
+    "id": "29374589",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29374589/",
+    "access": "Abstract",
+    "catalog_note": "The human serum observations come from the trivalent trial. A separate animal experiment reported in the same article contributes no clinical evidence here."
   },
   {
     "title": "Tisagenlecleucel in Children and Young Adults with B-Cell Lymphoblastic Leukemia.",
@@ -2039,6 +2265,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Efficacy, immunogenicity, and safety evaluation of an MF59-adjuvanted quadrivalent influenza virus vaccine compared with non-adjuvanted influenza vaccine in children: a multicentre, randomised controlled, observer-blinded, phase 3 trial.",
+    "author": "Vesikari",
+    "year": "2018",
+    "journal": "Lancet Respir Med",
+    "doi": "10.1016/s2213-2600(18)30108-5",
+    "pmc": "",
+    "id": "29631857",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29631857/",
+    "access": "Abstract",
+    "catalog_note": "The registration supplies the event counts, and the publication supplies the subgroup estimate. Both concern NCT01964989."
+  },
+  {
     "title": "Canakinumab for the Treatment of Autoinflammatory Recurrent Fever Syndromes.",
     "author": "De Benedetti",
     "year": "2018",
@@ -2059,6 +2297,18 @@
     "id": "29911996",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29911996/",
     "access": "Abstract"
+  },
+  {
+    "title": "Meditation or exercise for preventing acute respiratory infection (MEPARI-2): A randomized controlled trial.",
+    "author": "Barrett",
+    "year": "2018",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0197778",
+    "pmc": "PMC6014660",
+    "id": "29933369",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29933369/",
+    "access": "Article and tables",
+    "catalog_note": "MEPARI-2 enrolled a separate cohort of 413 adults. The main analysis used a one-sided threshold of .025. The table of unadjusted outcomes and the prespecified regression analysis report different comparisons."
   },
   {
     "title": "Incidence and risk factors for sepsis after childhood splenectomy.",
@@ -2546,6 +2796,18 @@
     "access": "Abstract"
   },
   {
+    "title": "Frailty Is Associated With Increased Hemagglutination-Inhibition Titers in a 4-Year Randomized Trial Comparing Standard- and High-Dose Influenza Vaccination.",
+    "author": "Loeb",
+    "year": "2020",
+    "journal": "Open Forum Infect Dis",
+    "doi": "10.1093/ofid/ofaa148",
+    "pmc": "PMC7255647",
+    "id": "32500087",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32500087/",
+    "access": "Article and tables",
+    "catalog_note": "The cohort comprised 246 distinct older adults contributing 106, 175, 174 and 157 seasonal enrollments. Both 2021 analyses by Verschoor and colleagues use this same study."
+  },
+  {
     "title": "Measuring the cellular memory B cell response after vaccination in patients after allogeneic stem cell transplantation.",
     "author": "Winkler",
     "year": "2020",
@@ -2788,6 +3050,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Association of Group B Streptococcus (GBS) Serum Serotype-Specific Anticapsular Immunoglobulin G Concentration and Risk Reduction for Invasive GBS Disease in South African Infants: An Observational Birth-Cohort, Matched Case-Control Study.",
+    "author": "Madhi",
+    "year": "2021",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciaa1873",
+    "pmc": "",
+    "id": "33341870",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33341870/",
+    "access": "Article result excerpt",
+    "reading": "https://academic.oup.com/cid/article/73/5/e1170/6042341",
+    "catalog_note": "Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison."
+  },
+  {
     "title": "Clinical and Genetic Spectrum of a Large Cohort of Patients With Leukocyte Adhesion Deficiency Type 1 and 3: A Multicentric Study From India.",
     "author": "Kambli",
     "year": "2020",
@@ -2799,6 +3074,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Antibody and Cell-Mediated Immune Responses Are Correlates of Protection against Influenza Infection in Vaccinated Older Adults.",
+    "author": "Verschoor",
+    "year": "2021",
+    "journal": "Vaccines (Basel)",
+    "doi": "10.3390/vaccines9010025",
+    "pmc": "PMC7825602",
+    "id": "33430191",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33430191/",
+    "access": "Article results and figures",
+    "kind": "Secondary analysis",
+    "catalog_note": "Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations."
+  },
+  {
     "title": "Evolution of epitope-specific IgE and IgG<sub>4</sub> antibodies in children enrolled in the LEAP trial.",
     "author": "Suarez-Farinas",
     "year": "2021",
@@ -2808,6 +3096,19 @@
     "id": "33592205",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33592205/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Correlation of protection against varicella in a randomized Phase III varicella-containing vaccine efficacy trial in healthy infants.",
+    "author": "Habib",
+    "year": "2021",
+    "journal": "Vaccine",
+    "doi": "10.1016/j.vaccine.2021.02.074",
+    "pmc": "",
+    "id": "33736915",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33736915/",
+    "access": "Abstract",
+    "kind": "Secondary analysis",
+    "catalog_note": "The modeled relationships concern the same trial as the registry. The efficacy and immunogenicity cohorts differ. The models were fitted after the original trial analysis."
   },
   {
     "title": "Incidence and Risk of Infection Associated With Fingolimod in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis of 8,448 Patients From 12 Randomized Controlled Trials.",
@@ -2952,6 +3253,19 @@
     "id": "34362576",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34362576/",
     "access": "Article and tables"
+  },
+  {
+    "title": "A randomized trial assessing the efficacy, immunogenicity, and safety of vaccination with live attenuated varicella zoster virus-containing vaccines: ten-year follow-up in Russian children.",
+    "author": "Namazova-Baranova",
+    "year": "2022",
+    "journal": "Hum Vaccin Immunother",
+    "doi": "10.1080/21645515.2021.1959148",
+    "pmc": "PMC9067519",
+    "id": "34435933",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34435933/",
+    "access": "Article and tables",
+    "kind": "Country analysis",
+    "catalog_note": "This is a country subset of the European trial. The entire follow-up window differs from the Phase B result in the public registry. Cases and denominators must not be summed across reports."
   },
   {
     "title": "Infection hospitalisation in systemic lupus in Sweden.",
@@ -3138,6 +3452,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Antibody decay, T cell immunity and breakthrough infections following two SARS-CoV-2 vaccine doses in inflammatory bowel disease patients treated with infliximab and vedolizumab.",
+    "author": "Lin",
+    "year": "2022",
+    "journal": "Nat Commun",
+    "doi": "10.1038/s41467-022-28517-z",
+    "pmc": "PMC8927425",
+    "id": "35296643",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35296643/",
+    "access": "Article and tables",
+    "catalog_note": "The CLARITY IBD investigators analyzed the serum response, the paired cellular and serum response and clinical follow-up in different subsets. Treatment was not randomly assigned."
+  },
+  {
     "title": "Clinical, Functional, and Mental Health Outcomes in Kidney Transplant Recipients 3 Months After a Diagnosis of COVID-19.",
     "author": "Duivenvoorden",
     "year": "2022",
@@ -3171,6 +3497,19 @@
     "id": "35355994",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35355994/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Granzyme B: a double-edged sword in the response to influenza infection in vaccinated older adults.",
+    "author": "Verschoor",
+    "year": "2021",
+    "journal": "Front Aging",
+    "doi": "10.3389/fragi.2021.753767",
+    "pmc": "PMC9015675",
+    "id": "35441156",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35441156/",
+    "access": "Article results and figures",
+    "kind": "Secondary analysis",
+    "catalog_note": "The abstract gives 608 participants, the study design mentions 582, and 27 cases remain after excluding three of 30. The companion report documents repeat enrollment. The precise analysis denominator for each cellular comparison could not be reconciled. No incidence estimate is derived here."
   },
   {
     "title": "Clinical characteristics with inflammation profiling of long COVID and association with 1-year recovery following hospitalisation in the UK: a prospective observational study.",
@@ -3503,6 +3842,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/37362086/",
     "access": "Article and tables",
     "notice": "The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections."
+  },
+  {
+    "title": "Potential for Maternally Administered Vaccine for Infant Group B Streptococcus.",
+    "author": "Madhi",
+    "year": "2023",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2116045",
+    "pmc": "",
+    "id": "37467497",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37467497/",
+    "access": "Article result excerpt",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa2116045",
+    "catalog_note": "Only the six-valent vaccine component corresponds to NCT03765073. The same article reports separate surveillance in a related population. Its cases do not belong to the randomized groups."
   },
   {
     "title": "Temporal patterns of cytokine and injury biomarkers in hospitalized COVID-19 patients treated with methylprednisolone.",
@@ -4334,6 +4686,18 @@
     "access": "Abstract"
   },
   {
+    "id": "NCT00226499",
+    "title": "Long-term varicella antibody persistence and confirmed illness in European children",
+    "author": "GlaxoSmithKline",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "access": "Registry results",
+    "url": "https://clinicaltrials.gov/study/NCT00226499?tab=results",
+    "doi": "",
+    "pmc": "",
+    "catalog_note": "Phase B of the randomized trial covers years two through ten. The antibody analysis population changes by visit. Analyses of the full program and its national subsets can include the same children. The main global publication is held separately because of a correction."
+  },
+  {
     "id": "NCT00267046",
     "title": "Palifermin in multicycle sarcoma chemotherapy, participant-reported outcomes",
     "author": "MD Anderson",
@@ -4365,6 +4729,18 @@
     "url": "https://clinicaltrials.gov/study/NCT01912456?tab=results",
     "doi": "",
     "pmc": ""
+  },
+  {
+    "id": "NCT01964989",
+    "title": "Influenza vaccines in children, antibody responses and first confirmed influenza",
+    "author": "Seqirus",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "access": "Registry results",
+    "url": "https://clinicaltrials.gov/study/NCT01964989?tab=results",
+    "doi": "",
+    "pmc": "",
+    "catalog_note": "The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples."
   },
   {
     "id": "NCT02059291",

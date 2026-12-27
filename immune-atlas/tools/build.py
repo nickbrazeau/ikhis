@@ -428,7 +428,7 @@ def start(data, title):
     return [f"# {title}", "",
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
-            "[Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
+            "[Measurements](MEASURES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · "
             "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)", "",
             "Selected human studies. Independent clinical review is pending. "
             "This edition is for research and education.", ""]
@@ -609,6 +609,54 @@ def clinical_md(data, questions, obs, terms, obs_entries, term_obs):
 
 def slug(label):
     return "category-" + re.sub("[^a-z0-9]+", "-", label.casefold()).strip("-")
+
+def measurements_md(data, obs, studies, terms):
+    """Index each outcome once, including those used by several questions."""
+    out = start(data, "IKHIS · Measurements and clinical endpoints")
+    out += ["Choose a type of measurement or event. Each row links to the full comparison, "
+            "its population, timing, estimate and limitations. Study populations can recur "
+            "across rows. Similar labels do not establish comparable assays or case definitions.", "",
+            "The first column identifies the outcome and its source. The next columns describe "
+            "the design and compartment. Terms in the last column link to definitions.", ""]
+    blocks = []
+    for arm in ARMS:
+        key = "endpoint" if arm == "PATHOGEN" else "readout"
+        groups = defaultdict(list)
+        for oid, o in obs.items():
+            if o["arm"] == arm:
+                groups[o["context"][key]].append(oid)
+        out += [f"**{arm}** · " + md(data["context_fields"][key]["meaning"]), ""]
+        for label in sorted(groups):
+            ids = groups[label]
+            ref = slug(arm + "-" + label)
+            out += ["- " + link("", ref, f"{label} ({len(ids)})")]
+            blocks.append((ref, arm, label, ids))
+        out += [""]
+    out += [anchor("fields"), "## Context definitions", ""]
+    for field in data["context_fields"].values():
+        out += [f"- **{md(field['name'])}** — {md(field['meaning'])}"]
+    out += [""]
+    for ref, arm, label, ids in blocks:
+        out += [anchor(ref), f"## {arm} · {md(label)}", "",
+                "| Measurement and report | Design and setting | Site and observation | Dictionary |",
+                "|---|---|---|---|"]
+        for oid in sorted(ids, key=lambda i: (obs[i]["context"]["site"], obs[i]["outcome"].casefold(), i)):
+            o = obs[oid]
+            ctx, s = o["context"], studies[o["source"]]
+            if arm == "PATHOGEN":
+                design = [ctx["frame"], ctx["comparison"]]
+                detail = [ctx["ascertainment"], ctx["etiology"]]
+            else:
+                design = [ctx["experiment"]] if arm == "HOST" else []
+                detail = [o["role"]]
+            source = link("SOURCES.md", s["id"], f"{s['author']} {s['year']}".strip())
+            out += ["| " + anchor(oid) + link("EVIDENCE.md", oid, o["outcome"]) + " · " + source +
+                    " | " + md(" · ".join([o["setting"], *design])) +
+                    " | " + md(" · ".join([ctx["site"], *detail])) +
+                    " | " + joinlinks("DICTIONARY.md", o["terms"], terms, "label") + " |"]
+        out += ["", "[All measurements](MEASURES.md) · [Context definitions](#fields)", ""]
+    return out
+
 
 def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries):
     out = start(data, "IKHIS · Coverage and open questions")
@@ -795,7 +843,7 @@ def markdown(data):
                        f"{md(o['access'])} · {md(o['locator'])}", ""]
             ledger += source_notice(src)
             ledger += ["Questions · " + joinlinks("ATLAS.md", obs_entries[k], questions, "name"), "",
-                       "Terms · " + joinlinks("DICTIONARY.md", o["terms"], terms, "label"), ""]
+                       link("MEASURES.md", k, "Measurement index and dictionary terms"), ""]
     book = start(data, "IKHIS · Dictionary")
     book += ["An entry can have a definition before it has a study in this collection. "
              "Older record identifiers refer to the [prior inventory](../research/pilot-v2/results/inventory.csv). "
@@ -838,6 +886,7 @@ def markdown(data):
             book += ["Prior inventory · " + ", ".join(history[k]), ""]
     ledgers = {
         "ATLAS.md": atlas, "EVIDENCE.md": ledger, "DICTIONARY.md": book,
+        "MEASURES.md": measurements_md(data, obs, studies, terms),
         "SOURCES.md": sources_md(data, obs, studies),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),

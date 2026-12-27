@@ -207,5 +207,113 @@
       "sepsis-physical",
       "sepsis-exercise"
     ]
+  },
+  {
+    "id": "added-benefit",
+    "name": "Influenza after an active vaccine comparison",
+    "entry": "adjuvant-response",
+    "start": "The clinical trial compared two vaccinated groups. Both had just over 250 confirmed cases, despite a large difference in the antibody readout.",
+    "reading": "The clinical endpoint included all strains. The antibody result shown here concerns one vaccine antigen in fewer children. The youngest participants are part of the overall trial.",
+    "observations": [
+      "mf-cases",
+      "mf-young",
+      "mf-relative",
+      "mf-all",
+      "mf-first",
+      "mf-second"
+    ]
+  },
+  {
+    "id": "episode-counts",
+    "name": "Repeated respiratory illness in a training trial",
+    "entry": "short-redistribution",
+    "start": "Start with the 120 and 134 reported episodes. The trial counted both recurrent symptoms and the people who reported any illness.",
+    "reading": "A viral test was available for 91 and 118 episodes. The first training trial also measured vaccine responses. A separate single-session study measured rapid changes in cell counts. These time windows cannot be combined into a mechanism.",
+    "observations": [
+      "mepari2-events",
+      "mepari2-tested",
+      "mepari-vaccine",
+      "exercise-lymphocytes"
+    ]
+  },
+  {
+    "id": "paired",
+    "name": "A positive test following vaccination",
+    "entry": "peptide-readout",
+    "start": "CLARITY recorded 267 first positive tests. The hospitalization summary covered 253 of those people. The paired cellular and antibody comparison used another set of 123 participants.",
+    "reading": "The differing counts concern different outcomes. The clinical observation cannot by itself identify which people lacked both immune responses, or whether a failure of antigen processing preceded illness.",
+    "observations": [
+      "clarity-test",
+      "clarity-admissions",
+      "clarity-both",
+      "clarity-cell"
+    ]
+  },
+  {
+    "id": "parallel",
+    "name": "Invasive disease in early infancy",
+    "entry": "cord-function",
+    "start": "The report includes 28 cases under prospective surveillance and 90 cases recruited after diagnosis. It also describes a maternal vaccine trial.",
+    "reading": "The extra cases help compare antibody concentrations but have no corresponding population at risk in the prospective cohort. The vaccine trial measured antibody transfer. Its enrollment cannot be used to calculate the rate of invasive disease in the surveillance study.",
+    "observations": [
+      "gbs-surveillance",
+      "gbs-six",
+      "gbs-activity",
+      "gbs-transfer"
+    ]
+  },
+  {
+    "id": "repeat-trial",
+    "name": "Influenza across successive vaccination seasons",
+    "entry": "cellular-readouts",
+    "start": "Over four seasons, 246 people contributed 612 enrollments. Investigators recorded 30 influenza cases, then two analyses used 26 and 27 of them.",
+    "reading": "The antibody analysis excluded a case with missing laboratory data as well as three cases of a less frequent subtype. The cellular paper describes the three subtype exclusions. Counting the two reports as independent evidence would repeat observations.",
+    "observations": [
+      "four-season-illness",
+      "four-season-cases",
+      "four-season-granzyme",
+      "four-season-titer"
+    ]
+  },
+  {
+    "id": "long-followup",
+    "name": "Chickenpox during long-term follow-up",
+    "entry": "secretion-persistence",
+    "start": "A report of illness during years two to ten and a blood test at year ten describe different time periods. Each also covers a different number of children.",
+    "reading": "The antibody test can occur after the illness. The separate model started with earlier blood measurements. A country-specific analysis repeats part of the parent study.",
+    "observations": [
+      "varicella-phase-b",
+      "varicella-positive",
+      "varicella-gmc",
+      "varicella-marker",
+      "varicella-country"
+    ]
+  },
+  {
+    "id": "timing",
+    "name": "Measles despite earlier immunization",
+    "entry": "measles-paired",
+    "start": "Six of eight hospital cases had received two vaccinations. Only five cases contributed a convalescent comparison. The outbreak effectiveness estimate covered 106 potentially exposed staff.",
+    "reading": "Start with the people exposed before interpreting vaccination histories among cases. A strong response after illness answers a different question from a measurement obtained before exposure.",
+    "observations": [
+      "measles-workplace",
+      "measles-convalescent",
+      "measles-before",
+      "measles-donors"
+    ]
+  },
+  {
+    "id": "wound",
+    "name": "Healing and amputation in the same patient",
+    "entry": "infected-wound",
+    "start": "The study selected one ulcer per participant for follow-up. It also counted amputations of any part of the same foot. Twelve people experienced both healing and amputation.",
+    "reading": "The apparent contradiction disappears once the wound is identified. The recurrence denominator further narrows to the 136 people who healed. A separate study of blood neutrophils does not assign a mechanism to those outcomes.",
+    "observations": [
+      "ulcer-amputation",
+      "ulcer-healing",
+      "ulcer-competing",
+      "ulcer-recurrence",
+      "ulcer-neutrophils"
+    ]
   }
 ]

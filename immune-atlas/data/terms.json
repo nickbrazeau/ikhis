@@ -4092,5 +4092,290 @@
     "aliases": [
       "IFN-γ ELISpot"
     ]
+  },
+  {
+    "id": "pt.cord-graft",
+    "label": "Umbilical cord blood transplantation",
+    "definition": "A donor blood-forming cell transplant using cells collected from umbilical cord blood. A transplant may use one collected unit or more than one.",
+    "apart": "The number of units and total cell count describe the graft. Engraftment, recovery of lymphocyte function and illness describe different outcomes in the recipient.",
+    "type": "perturbation",
+    "aliases": [
+      "Cord blood transplant",
+      "UCBT"
+    ]
+  },
+  {
+    "id": "pt.zinc",
+    "label": "Zinc supplementation",
+    "definition": "Provision of additional zinc in a clinical or nutritional comparison.",
+    "apart": "A treatment assignment does not establish a deficiency at baseline. Uptake, tissue recovery and reported symptoms are separate outcomes.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "read.engraftment",
+    "label": "Neutrophil engraftment",
+    "definition": "Recovery of the circulating neutrophil count after transplantation according to the event definition and observation period of the study.",
+    "apart": "The incidence of recovery and time to recovery use different summaries. The count does not establish functional recovery of lymphocytes.",
+    "type": "host measurement",
+    "aliases": [
+      "Neutrophil recovery"
+    ]
+  },
+  {
+    "id": "read.lactulose",
+    "label": "Urinary lactulose recovery",
+    "definition": "The amount or proportion of the intestinal probe lactulose recovered in urine over a study interval.",
+    "apart": "An individual probe can change without a clear difference in a ratio that incorporates a second probe. Neither directly detects movement of bacteria across tissue.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "pt.mf59",
+    "label": "MF59-adjuvanted influenza vaccination",
+    "definition": "Immunization with an influenza vaccine containing an oil-in-water adjuvant intended to enhance the immune response.",
+    "apart": "Comparisons with another active vaccine estimate relative efficacy. They do not measure efficacy against no vaccination.",
+    "type": "perturbation",
+    "aliases": [
+      "MF59",
+      "Adjuvanted influenza vaccine"
+    ]
+  },
+  {
+    "id": "pt.exercise",
+    "label": "Exercise exposure",
+    "definition": "A defined period of physical activity or a training program observed in a human study.",
+    "apart": "A blood draw around a single exercise session, an assignment to a training program and habitual activity describe different exposures.",
+    "type": "perturbation",
+    "aliases": [
+      "Exercise training"
+    ]
+  },
+  {
+    "id": "design.gmt-ratio",
+    "label": "Geometric mean titer ratio",
+    "definition": "The quotient of two geometric mean titers for a specified assay and time. Adjusted estimates may account for baseline titers and other variables.",
+    "apart": "This comparison between groups differs from the fold increase within each person. It does not give a probability of illness.",
+    "type": "design or analysis term",
+    "aliases": [
+      "GMT ratio",
+      "GMR"
+    ]
+  },
+  {
+    "id": "design.relative-ve",
+    "label": "Relative vaccine efficacy",
+    "definition": "An estimate of the proportional reduction in the study endpoint for one vaccine relative to another. Studies can compare risks, rates or hazards.",
+    "apart": "The reference may already protect against illness. A result near zero says little about efficacy compared with no vaccine.",
+    "type": "design or analysis term",
+    "aliases": [
+      "rVE"
+    ]
+  },
+  {
+    "id": "drug.infliximab",
+    "label": "Infliximab",
+    "definition": "A monoclonal antibody against tumor necrosis factor used in the treatment of inflammatory disorders.",
+    "apart": "An observed comparison with another biologic can also reflect treatment history, co-therapy and indication.",
+    "type": "perturbation",
+    "aliases": [
+      "IFX"
+    ],
+    "parent": "pt.anti-tnf-therapy"
+  },
+  {
+    "id": "pt.covid-vaccine",
+    "label": "COVID-19 vaccination",
+    "definition": "Immunization against COVID-19. Some comparisons include more than one vaccine platform.",
+    "apart": "A vaccine response, the subsequent detection of SARS-CoV-2 and hospitalization for COVID-19 each require a different denominator.",
+    "type": "perturbation",
+    "aliases": [
+      "SARS-CoV-2 vaccination"
+    ]
+  },
+  {
+    "id": "event.covid-pcr",
+    "label": "Positive SARS-CoV-2 test after vaccination",
+    "definition": "Detection of SARS-CoV-2 nucleic acid after the study’s specified postvaccination interval.",
+    "apart": "Testing may be prompted by symptoms, exposure or routine surveillance. A positive test does not by itself establish severity.",
+    "type": "clinical event",
+    "aliases": [
+      "SARS-CoV-2 detection",
+      "Breakthrough SARS-CoV-2 infection"
+    ]
+  },
+  {
+    "id": "read.peptide-response",
+    "label": "T-cell response to supplied peptides",
+    "definition": "A cellular response measured when previously selected antigen fragments are supplied to a sample.",
+    "apart": "This readout can show recognition under the assay conditions. It cannot establish that an intact protein was acquired, processed and presented by the same cell in the body.",
+    "type": "host measurement",
+    "aliases": [
+      "Peptide response"
+    ]
+  },
+  {
+    "id": "og.gbs",
+    "label": "Group B streptococcus",
+    "definition": "Streptococcus agalactiae, a bacterial species described in studies of maternal carriage and invasive disease in infancy.",
+    "apart": "Maternal carriage, antibodies in cord blood and invasive disease in the newborn are three distinct observations.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "GBS",
+      "Streptococcus agalactiae"
+    ]
+  },
+  {
+    "id": "event.gbs",
+    "label": "Invasive group B streptococcal disease in infancy",
+    "definition": "Disease attributed to group B streptococcus at a normally sterile site in a young infant, within a specified follow-up interval.",
+    "apart": "Case-control studies can compare measurements at birth. Only a defined cohort under surveillance supplies the denominator for an incidence calculation.",
+    "type": "clinical event",
+    "aliases": [
+      "Invasive GBS disease"
+    ]
+  },
+  {
+    "id": "pt.maternal-gbs",
+    "label": "Maternal vaccination against group B streptococcus",
+    "definition": "An investigational immunization during pregnancy evaluated for maternal antibody responses and transfer to the infant.",
+    "apart": "Trials of different formulations and surveillance of naturally acquired antibodies use different populations and answer different questions.",
+    "type": "perturbation",
+    "aliases": [
+      "Maternal GBS vaccine",
+      "GBS6"
+    ]
+  },
+  {
+    "id": "design.matched",
+    "label": "Matched case-control comparison",
+    "definition": "Investigators choose controls to resemble cases on specified features. The resulting comparison depends on how both groups were selected.",
+    "apart": "The fraction of cases in the selected sample is not an estimate of the frequency of disease in the source population.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Matched case-control study"
+    ]
+  },
+  {
+    "id": "read.granzyme",
+    "label": "Granzyme B activity in a cell sample",
+    "definition": "An enzyme activity measurement in a defined cell sample. Basal activity, activity after a stimulus and the increment over baseline are different summaries.",
+    "apart": "A bulk activity measurement cannot assign the signal to one cell type or establish delivery of granules to a target and subsequent cell death.",
+    "type": "host measurement",
+    "aliases": [
+      "Granzyme B",
+      "GrB",
+      "GrzB"
+    ]
+  },
+  {
+    "id": "design.person-season",
+    "label": "Person-season",
+    "definition": "One person observed during one defined season. The same person can contribute observations in several years.",
+    "apart": "Seasonal enrollments are not a count of distinct participants. Repeated observations can share previous exposures and responses.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Participant-season",
+      "Seasonal enrollment"
+    ]
+  },
+  {
+    "id": "event.varicella",
+    "label": "Varicella",
+    "definition": "The primary clinical illness caused by varicella-zoster virus. Research reports often count a first confirmed case after a specified interval following vaccination.",
+    "apart": "Subsequent reactivation as shingles is a different clinical event. A compatible rash may be unconfirmed.",
+    "type": "clinical event",
+    "aliases": [
+      "Chickenpox",
+      "Chicken pox",
+      "Breakthrough varicella"
+    ]
+  },
+  {
+    "id": "design.surrogate",
+    "label": "Surrogate endpoint",
+    "definition": "A measurement used in place of the outcome of interest to estimate an intervention’s effect in a defined setting.",
+    "apart": "A person-level association with disease does not establish that the measure captures the treatment effect on disease. That requires separate evidence.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Surrogacy",
+      "Surrogate outcome"
+    ]
+  },
+  {
+    "id": "design.paired-sera",
+    "label": "Paired serum samples",
+    "definition": "Two serum measurements from the same person at defined times, such as before an exposure and during recovery.",
+    "apart": "A change is interpretable only among people with both samples. A single sample obtained during illness does not establish the earlier level.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Paired sera",
+      "Acute and convalescent samples"
+    ]
+  },
+  {
+    "id": "event.infected-ulcer",
+    "label": "Clinically infected diabetic foot ulcer",
+    "definition": "An ulcer of the foot in a person with diabetes that meets clinical criteria for infection in the study setting.",
+    "apart": "The initial diagnosis, the presence of an organism, later wound closure and recurrence of the ulcer are separate observations.",
+    "type": "clinical event",
+    "aliases": [
+      "Infected foot ulcer",
+      "Diabetic foot infection"
+    ]
+  },
+  {
+    "id": "event.ulcer-healing",
+    "label": "Healing of the index ulcer",
+    "definition": "A study-defined clinical endpoint of closure or healing of the particular wound selected for follow-up.",
+    "apart": "Healing the index wound can coexist with a different wound on the same foot. A later recurrence requires prior healing.",
+    "type": "clinical event",
+    "aliases": [
+      "Wound closure",
+      "Ulcer recurrence"
+    ]
+  },
+  {
+    "id": "state.diabetic-wound",
+    "label": "Diabetes with a foot ulcer",
+    "definition": "A clinical setting in which a wound in a person with diabetes can reflect vascular, sensory, mechanical, metabolic and inflammatory factors.",
+    "apart": "The presence of an ulcer alone does not establish infection or a primary defect in a particular immune cell.",
+    "type": "immune state",
+    "aliases": [
+      "Diabetic foot ulcer",
+      "DFU"
+    ]
+  },
+  {
+    "id": "read.protease",
+    "label": "Wound protease measurement",
+    "definition": "A determination of the amount or activity of protein-cleaving enzymes in material from a wound.",
+    "apart": "The concentration of one enzyme differs from the combined activity of several enzymes. A blood measurement and a wound measurement are not interchangeable.",
+    "type": "host measurement",
+    "aliases": [
+      "Wound elastase",
+      "Protease activity"
+    ]
+  },
+  {
+    "id": "read.trap",
+    "label": "Neutrophil extracellular trap readout",
+    "definition": "An observation related to release of chromatin and associated neutrophil proteins outside the cell.",
+    "apart": "Detection of a component in a wound does not establish how the material was released, whether it was removed or whether it delayed healing.",
+    "type": "host measurement",
+    "aliases": [
+      "NET formation",
+      "NETosis"
+    ]
+  },
+  {
+    "id": "design.index-wound",
+    "label": "Index wound",
+    "definition": "The particular lesion selected for follow-up when a participant may have more than one wound.",
+    "apart": "A procedure on the same limb may involve a separate lesion. A person, a wound and a limb are different counting units.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Index ulcer"
+    ]
   }
 ]

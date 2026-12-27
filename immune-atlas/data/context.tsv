@@ -131,12 +131,18 @@ child-all-infections	-	-	Clinical follow-up	Any infection	Trial adverse event	Br
 child-skin-infections	-	-	Skin	Any infection	Adjudicated outcome	Syndrome without specified cause	Therapy or care strategy	Randomized groups
 cilia-exacerbations	-	Symptoms or reactivity	Airway	-	-	-	-	-
 cilia-function	Physiology or tracer study	Organ function	Lung	-	-	-	-	-
+clarity-admissions	-	-	Clinical follow-up	Health care use	Defined study endpoint	Viral	Course in diagnosed cases	Descriptive follow-up
+clarity-both	Vaccine probe	Multiple readouts	Blood or serum	-	-	-	-	-
+clarity-cell	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+clarity-serology	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+clarity-test	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
 cmv-action	Functional test on a sample	Clinical decision or exposure	Blood or serum	-	-	-	-	-
 cmv-clearance-first	-	-	Blood or serum	Persistence or clearance	Laboratory detection	Viral	Course in diagnosed cases	Randomized groups
 cmv-component	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
 cmv-days	-	Clinical decision or exposure	Clinical follow-up	-	-	-	-	-
 cmv-disease	-	-	Clinical follow-up	Symptomatic illness	Clinical assessment	Viral	Earlier immune marker	Marker-defined groups
 cmv-kidney-monitor	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+cmv-kidney-replication	-	-	Blood or serum	Detection or carriage	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
 cmv-maintained	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Viral	Course in diagnosed cases	Randomized groups
 cmv-meaningful	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
 cmv-reactivity	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
@@ -154,6 +160,9 @@ complex-blood	Physiology or tracer study	Model or inferred quantity	Blood with p
 complex-liver	Physiology or tracer study	Movement or uptake	Liver	-	-	-	-	-
 complex-spleen	Physiology or tracer study	Movement or uptake	Spleen	-	-	-	-	-
 copd-exacerbation	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Disease cohort under follow-up	Observational groups
+cord-infection	-	-	Clinical follow-up	Any infection	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
+cord-lymphocytes	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+cord-neutrophils	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
 costop-inflammation	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 costop-malaria	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
 costop-primary	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
@@ -210,6 +219,17 @@ fmf-control	Assigned treatment or comparison	Multiple readouts	Whole person	-	-	
 fmf-extension	Treatment in clinical care	Multiple readouts	Whole person	-	-	-	-	-
 fmf-extension-infection	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
 fmf-infections	-	-	Clinical follow-up	Composite or mixed endpoints	Trial adverse event	Broad infection grouping	Therapy or care strategy	One series or uncontrolled exposure
+four-season-cases	-	-	Blood with paired assessment	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker-defined groups
+four-season-granzyme	-	-	Blood with paired assessment	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker-defined groups
+four-season-illness	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
+four-season-titer	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+gbs-activity	Functional test on a sample	Antibody activity	Maternal and infant blood	-	-	-	-	-
+gbs-matched-a	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Earlier immune marker	Selected cases
+gbs-matched-b	-	-	Maternal and infant blood	New event	Clinical and laboratory criteria	Bacterial	Earlier immune marker	Selected cases
+gbs-persistence	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+gbs-six	Vaccine probe	Antibody amount or binding	Maternal and infant blood	-	-	-	-	-
+gbs-surveillance	-	-	Clinical follow-up	New event	Surveillance	Bacterial	Community or other follow-up	Descriptive follow-up
+gbs-transfer	Vaccine probe	Antibody amount or binding	Maternal and infant blood	-	-	-	-	-
 gluten-il2	Noninfectious challenge	Soluble marker	Blood or serum	-	-	-	-	-
 gluten-tetramer	Noninfectious challenge	Cell abundance	Blood or serum	-	-	-	-	-
 gluten-villus	Noninfectious challenge	Tissue structure	Intestine	-	-	-	-	-
@@ -227,6 +247,8 @@ graft-late	Reconstitution or replacement	Model or inferred quantity	Blood or ser
 graft-mild	-	-	Blood or serum	Recovery or persistent effects	Laboratory detection	Viral	Course in diagnosed cases	Within-person change
 graft-node	Vaccine probe	Cell abundance	Lymph node	-	-	-	-	-
 graft-repertoire	Reconstitution or replacement	Clonal composition	Blood or serum	-	-	-	-	-
+granzyme-change	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+granzyme-later	-	-	Blood with paired assessment	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Selected cases
 grass-inhibition	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
 grass-nose	Noninfectious challenge	Symptoms or reactivity	Airway	-	-	-	-	-
 grass-other	Assigned treatment or comparison	Multiple readouts	Blood with paired assessment	-	-	-	-	-
@@ -263,6 +285,10 @@ hlh-timing	-	-	Clinical follow-up	Composite or mixed endpoints	Recorded clinical
 home-dialysis	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Established immune alteration	Descriptive follow-up
 icu-output	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 icu-secondary	-	-	Clinical follow-up	New event	Clinical assessment	Broad infection grouping	New event after illness	Descriptive follow-up
+il2-functional	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+il2-marker	Treatment in clinical care	Cell state or expression	Blood or serum	-	-	-	-	-
+il2-proliferation	Treatment in clinical care	Cellular activity	Blood or serum	-	-	-	-	-
+il2-selected	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 infant-thymus-admission	-	-	Clinical follow-up	Health care use	Clinical assessment	Broad infection grouping	Established immune alteration	Observational groups
 infant-thymus-antibody	Vaccine probe	Multiple readouts	Blood or serum	-	-	-	-	-
 infant-thymus-count	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
@@ -345,10 +371,15 @@ matisse-severe-90	-	-	Lung	Serious or severe illness	Adjudicated outcome	Viral	A
 matisse-transfer	Vaccine probe	Antibody activity	Maternal and infant blood	-	-	-	-	-
 measles-admission	-	-	Clinical follow-up	Health care use	Records, registry or codes	No organism assigned	New event after illness	Observational groups
 measles-bcells	-	Clonal composition	Blood or serum	-	-	-	-	-
+measles-before	Functional test on a sample	Antibody activity	Blood or serum	-	-	-	-	-
 measles-berlin	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	New event after illness	Observational groups
 measles-breadth	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
+measles-convalescent	-	Antibody activity	Blood or serum	-	-	-	-	-
+measles-donors	-	-	Blood with paired assessment	Symptomatic illness	Clinical assessment	Viral	Earlier immune marker	Marker-defined groups
 measles-later	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	New event after illness	Observational groups
+measles-pairs	-	Antibody activity	Blood or serum	-	-	-	-	-
 measles-total	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
+measles-workplace	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Viral	Community or other follow-up	Observational groups
 melanoma-infection	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 melanoma-pair	-	Cell state or expression	Multiple sites	-	-	-	-	-
 melanoma-recall	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
@@ -361,10 +392,21 @@ meningitis-fluid	Assigned treatment or comparison	Soluble marker	Cerebrospinal f
 meningitis-late	-	-	Clinical follow-up	Organ complication	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups
 meningitis-malawi	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Bacterial	Course in diagnosed cases	Randomized groups
 meningitis-survivors	-	-	Clinical follow-up	Composite or mixed endpoints	Clinical assessment	Bacterial	Course in diagnosed cases	Observational groups
+mepari-illness	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	Assigned prevention or vaccine	Randomized groups
+mepari-vaccine	Vaccine probe	Multiple readouts	Blood with paired assessment	-	-	-	-	-
+mepari2-burden	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	Assigned prevention or vaccine	Randomized groups
+mepari2-events	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	Assigned prevention or vaccine	Randomized groups
+mepari2-tested	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Assigned prevention or vaccine	Randomized groups
 metcovid-injury	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 metcovid-signals	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 metcovid-survival	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Viral	Course in diagnosed cases	Randomized groups
 metcovid-volume	-	-	Lung	Recovery or persistent effects	Clinical assessment	Viral	Course in diagnosed cases	Randomized groups
+mf-all	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+mf-cases	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
+mf-first	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+mf-relative	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
+mf-second	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+mf-young	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
 mhc-immunity	Reconstitution or replacement	Multiple readouts	Blood or serum	-	-	-	-	-
 mhc-initial	-	-	Lung	Clinical history	Records, registry or codes	Syndrome without specified cause	Clinical history or selected cases	Descriptive follow-up
 mhc-lineage	-	Cell state or expression	Blood with paired assessment	-	-	-	-	-
@@ -383,6 +425,7 @@ mmr-breadth	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 monocyte-return	Noninfectious challenge	Cell abundance	Blood or serum	-	-	-	-	-
 mrna-node	Vaccine probe	Cell abundance	Lymph node	-	-	-	-	-
 ms-ig	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
+ms-ig-classes	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Earlier immune marker	Marker-defined groups
 ms-polysaccharide	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 ms-serious	-	-	Clinical follow-up	Serious or severe illness	Pooled or reviewed reports	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
 ms-toxoid	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
@@ -426,6 +469,8 @@ pal-sarcoma	Assigned treatment or comparison	Symptoms or reactivity	Oral or sali
 pal-severe	Assigned treatment or comparison	Symptoms or reactivity	Oral or salivary	-	-	-	-	-
 palisade-challenge	Noninfectious challenge	Functional challenge outcome	Whole person	-	-	-	-	-
 palisade-events	Assigned treatment or comparison	Clinical course	Whole person	-	-	-	-	-
+pandemic-cells	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
+pandemic-illness	-	-	Clinical follow-up	Course after diagnosis	Defined study endpoint	Viral	Earlier immune marker	Marker-defined groups
 pcd-baseline	-	-	Airway	Composite or mixed endpoints	Clinical assessment	Syndrome without specified cause	Established immune alteration	Descriptive follow-up
 pcd-care	-	Symptoms or reactivity	Airway	-	-	-	-	-
 pcd-detections	-	-	Airway	Detection or carriage	Symptoms or diary	Bacterial	Established immune alteration	Observational groups
@@ -495,6 +540,7 @@ rsv-older-cases	-	-	Airway	Composite or mixed endpoints	Surveillance	Viral	Commu
 rsv-older-hospital	-	-	Clinical follow-up	Health care use	Clinical assessment	Viral	Community or other follow-up	Descriptive follow-up
 rsv-serum-decay	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
 rsv-surveillance	-	-	Clinical follow-up	Health care use	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Observational groups
+rsv-very-severe	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
 rtss-clinical	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
 rtss-severe	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
 rtss-tcells	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
@@ -610,12 +656,28 @@ uganda-illness	-	-	Clinical follow-up	Symptomatic illness	Clinical and laborator
 uganda-symptoms	Rehabilitation or supportive care	Symptoms or reactivity	Whole person	-	-	-	-	-
 uganda-temperature	-	-	Whole person	Course after diagnosis	Clinical assessment	Parasitic	Course in diagnosed cases	Observational groups
 uganda-walk	Rehabilitation or supportive care	Daily function or performance	Whole person	-	-	-	-	-
+ulcer-activity	-	Soluble marker	Skin	-	-	-	-	-
+ulcer-amputation	-	-	Skin	Organ complication	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
+ulcer-before	-	Soluble marker	Blood with paired assessment	-	-	-	-	-
+ulcer-competing	-	-	Skin	Recovery or persistent effects	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
+ulcer-death	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
+ulcer-elastase	-	-	Skin	Composite or mixed endpoints	Clinical assessment	Syndrome without specified cause	Disease cohort under follow-up	Observational groups
+ulcer-healing	-	-	Skin	Recovery or persistent effects	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
+ulcer-neutrophils	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+ulcer-recurrence	-	-	Skin	Recurrence or reinfection	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
 uptake-cells	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 uptake-serum	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 uptake-without-serum	Cell or tissue assay	Movement or uptake	Blood or serum	-	-	-	-	-
 urate-history	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 urate-monocytes	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 urate-protein	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
+varicella-clinical	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Randomized groups
+varicella-country	-	-	Clinical follow-up	New event	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+varicella-earlier	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+varicella-gmc	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+varicella-marker	-	-	Blood with paired assessment	New event	Adjudicated outcome	Viral	Earlier immune marker	Marker-defined groups
+varicella-phase-b	-	-	Clinical follow-up	New event	Adjudicated outcome	Viral	Assigned prevention or vaccine	Randomized groups
+varicella-positive	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 vitiligo-nose	-	-	Airway	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Pooled or mixed designs
 vitiligo-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
 vitiligo-target	Cell or tissue assay	Cellular activity	Skin	-	-	-	-	-
@@ -641,6 +703,6 @@ xla-followup	-	-	Clinical follow-up	Any infection	Clinical assessment	Broad infe
 xla-periods	-	-	Clinical follow-up	Clinical history	Clinical assessment	Broad infection grouping	Established immune alteration	Descriptive follow-up
 xla-pneumonia	-	-	Lung	Symptomatic illness	Clinical assessment	Syndrome without specified cause	Established immune alteration	Within-person change
 xla-response	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
-cmv-kidney-replication	-	-	Blood or serum	Detection or carriage	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
-rsv-very-severe	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
-ms-ig-classes	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Earlier immune marker	Marker-defined groups
+zinc-probes	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
+zinc-recurrence	-	-	Clinical follow-up	Recurrence or reinfection	Symptoms or diary	Syndrome without specified cause	New event after illness	Randomized groups
+zinc-respiratory	-	-	Clinical follow-up	Burden or frequency	Symptoms or diary	Syndrome without specified cause	New event after illness	Randomized groups

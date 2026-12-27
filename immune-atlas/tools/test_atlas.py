@@ -105,14 +105,38 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (131, 645, 390, 694))
+                         (139, 707, 421, 721))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 329, "PATHOGEN": 266, "CONTEXT": 50})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 180)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 254)
-        self.assertEqual(len(self.data["registrations"]), 97)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 114)
-        self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 13)
+                         {"HOST": 355, "PATHOGEN": 298, "CONTEXT": 54})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 193)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 273)
+        self.assertEqual(len(self.data["registrations"]), 106)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 130)
+        self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)
+
+    def test_measurements_cover_each_observation_once(self):
+        page = self.markdown["MEASURES.md"]
+        found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", page)
+        self.assertCountEqual(found, [k.lower() for k in self.obs])
+        rows = dict(re.findall(r'^\| <a id="([^"]+)"></a>(.*)$', page, re.M))
+        self.assertEqual(len(rows), len(self.obs))
+        for k, obs in self.obs.items():
+            line = rows[k.lower()]
+            self.assertIn(f"(SOURCES.md#{obs['source'].lower()})", line)
+            for t in obs["terms"]:
+                self.assertIn(f"(DICTIONARY.md#{t.lower()})", line)
+
+    def test_separate_reports_and_denominators(self):
+        self.assertEqual(self.obs["mf-first"]["study"], self.obs["mf-relative"]["study"])
+        self.assertNotEqual(self.obs["mf-first"]["denominator"], self.obs["mf-cases"]["denominator"])
+        self.assertEqual(self.obs["gbs-surveillance"]["source"], self.obs["gbs-six"]["source"])
+        self.assertNotEqual(self.obs["gbs-surveillance"]["study"], self.obs["gbs-six"]["study"])
+        self.assertIn("246", self.obs["four-season-illness"]["denominator"])
+        self.assertIn("four-season-cases", self.entries["cellular-readouts"]["observations"])
+        self.assertIn("136", self.obs["ulcer-recurrence"]["denominator"])
+        self.assertEqual(self.obs["measles-pairs"]["arm"], "CONTEXT")
+        self.assertIn("30765242", {r["source"] for r in self.data["review"]})
+        self.assertNotIn("30765242", self.sources)
 
     def test_population_and_outcome_reconciliation(self):
         for oid, field, text in [
@@ -180,7 +204,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 16)
+        self.assertEqual(len(self.data["clinical"]), 24)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

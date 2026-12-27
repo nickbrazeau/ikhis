@@ -9,5 +9,16 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/33460295/",
     "reason": "The journal reports errors in tables and an omitted author. The material available for this reading did not identify the corrected values. No result from this article contributes to the entry or totals.",
     "resolve": "Reconcile the corrected tables with the primary response and salivary measurements before adding a comparison."
+  },
+  {
+    "id": "varicella-global",
+    "source": "30765242",
+    "entry": "secretion-persistence",
+    "status": "Withheld",
+    "title": "Ten-year global efficacy report from the European varicella trial",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30765242/",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32006516/",
+    "reason": "The indexed 2020 correction could be identified but its scope was unresolved. This article contributed no numerical result. The registry, a country analysis and a separate analysis of the antibody association are identified individually.",
+    "resolve": "Compare the corrected full report and the indexed correction against the original analysis sets and event totals."
   }
 ]

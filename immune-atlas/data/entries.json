@@ -84,7 +84,8 @@
     "related": [
       "neutrophil-supply",
       "infant-reconstitution",
-      "influenza-hiv"
+      "influenza-hiv",
+      "expansion-regulation"
     ]
   },
   {
@@ -171,7 +172,8 @@
       "transplant-response",
       "thymic-selection",
       "post-transplant-recall",
-      "thymus-replacement"
+      "thymus-replacement",
+      "cord-blood"
     ]
   },
   {
@@ -239,6 +241,34 @@
       "tracking-clones",
       "cell-turnover",
       "post-transplant-recall"
+    ]
+  },
+  {
+    "id": "cord-blood",
+    "family": "F01",
+    "name": "Recovery after cord blood transplantation",
+    "question": "Does a larger graft translate into earlier immune recovery or fewer infections?",
+    "link": "Shared trial",
+    "observations": [
+      "cord-neutrophils",
+      "cord-lymphocytes",
+      "cord-infection"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "fn.maintain-neutrophil-supply",
+      "pt.cord-graft",
+      "read.engraftment",
+      "is.after-allogeneic-hsct"
+    ],
+    "host": "The two-unit group received more nucleated cells. Median time to neutrophil recovery differed by two days and the reported recovery of three lymphocyte populations was similar.",
+    "clinical": "Most recipients experienced an infection. The authors detected no clear difference between groups. The published totals describe the 220 recipients who received a transplant.",
+    "reading": "The number of cells entering a graft, the time to recover a blood count and the ability to control illness describe three different stages.",
+    "boundary": "The main outcome was survival. These secondary outcomes do not establish equivalence or identify which cells mattered for an individual infection.",
+    "related": [
+      "adult-renewal",
+      "infant-reconstitution",
+      "nk-recovery"
     ]
   },
   {
@@ -490,6 +520,34 @@
     ]
   },
   {
+    "id": "intestinal-probes",
+    "family": "F02",
+    "name": "Intestinal permeability and later symptoms",
+    "question": "If recovery of one intestinal probe changes, what can we conclude about the barrier and later illness?",
+    "link": "Related observations",
+    "observations": [
+      "zinc-probes",
+      "zinc-recurrence",
+      "zinc-respiratory"
+    ],
+    "terms": [
+      "fn.maintain-intestinal-barrier",
+      "pt.zinc",
+      "read.lactulose",
+      "read.lm",
+      "event.diarrhea"
+    ],
+    "host": "In children with diarrhea, the zinc comparison showed a difference in urinary lactulose recovery. The authors reported similar changes between groups in the ratio to mannitol.",
+    "clinical": "During follow-up after persistent diarrhea, 26 of 78 and 33 of 76 children had a further reported episode. The investigators did not find a clear difference in respiratory illness.",
+    "reading": "A single permeability measure does not establish that the barrier has recovered. A later symptom history adds a clinical outcome, with different opportunities for misclassification.",
+    "boundary": "Both reports describe 190 children with persistent diarrhea in Bangladesh. Overlap is possible. The reports do not link an individual change in permeability to that child’s later illness. Follow-up was incomplete.",
+    "related": [
+      "gut-injury",
+      "enteric-course",
+      "enteric-growth"
+    ]
+  },
+  {
     "id": "cold-sensing",
     "family": "F03",
     "name": "Sensing a change in temperature",
@@ -648,22 +706,31 @@
     "family": "F03",
     "name": "Early signals after vaccination",
     "question": "What does the response to a first immunization add to interpretation of a second?",
-    "link": "HOST only",
+    "link": "Shared trial",
     "observations": [
       "adjuvant-signal",
-      "adjuvant-repeat"
+      "adjuvant-repeat",
+      "mf-first",
+      "mf-second",
+      "mf-all",
+      "mf-cases",
+      "mf-young",
+      "mf-relative"
     ],
     "terms": [
       "fn.distinguish-repeated",
       "read.adjuvant",
       "pt.hepatitis-b-vaccine",
       "mol.tnf",
-      "mol.il6"
+      "mol.il6",
+      "pt.mf59",
+      "design.relative-ve",
+      "read.hai"
     ],
-    "host": "Transient inflammatory signals appeared after vaccination across formulations. A model of the second response changed when the first adaptive response was included.",
-    "clinical": "This comparison followed immune measurements. It did not establish a relation to incident hepatitis B.",
-    "reading": "A strong early signal and a strong final response in the same person may both reflect the response already established at the first visit.",
-    "boundary": "Serum sampling gives a systemic view. The trial cannot isolate one sensor, and changes in model associations do not identify a causal pathway.",
+    "host": "In the hepatitis B study, accounting for the first adaptive response changed the model of the second response. In children receiving influenza vaccine, antibody titers differed by formulation after each immunization.",
+    "clinical": "The pediatric influenza trial found 256 versus 252 cases in its overall efficacy population. The youngest subgroup had a more favorable estimate. The hepatitis B study did not follow clinical infection for this comparison.",
+    "reading": "A first response can shape what a later blood measurement means. Higher antibody titers against one antigen and a clear additional benefit against all circulating strains are separate claims.",
+    "boundary": "The shared clinical comparison belongs to the influenza trial. Its antibody and efficacy populations differ. Neither trial isolates a single sensor or proves that the measured responses mediated clinical outcomes.",
     "related": [
       "early-signals",
       "gut-vaccines",
@@ -892,23 +959,31 @@
   {
     "id": "short-redistribution",
     "family": "F04",
-    "name": "Rapid shifts in blood cells",
-    "question": "How quickly can an ordinary physiological change alter the cells found in blood?",
-    "link": "HOST only",
+    "name": "Exercise, blood cells and respiratory illness",
+    "question": "How do changes during one exercise session relate to the effects of a training program?",
+    "link": "Shared trial",
     "observations": [
       "exercise-lymphocytes",
-      "exercise-monocytes"
+      "exercise-monocytes",
+      "mepari-vaccine",
+      "mepari-illness",
+      "mepari2-events",
+      "mepari2-burden",
+      "mepari2-tested"
     ],
     "terms": [
       "fn.circulate",
       "site.blood",
       "cell.nk",
-      "cell.monocyte"
+      "cell.monocyte",
+      "pt.exercise",
+      "pt.influenza-vaccine",
+      "ev.symptom-diary-respiratory-episode"
     ],
-    "host": "Several lymphocyte counts rose over a single exercise visit. A monocyte subset then decreased during recovery. The time origins of these estimates differ.",
-    "clinical": "No clinical infection follow-up was reported for this comparison.",
-    "reading": "Recent activity can change the apparent composition of a blood sample on a much shorter timescale than replenishment studies usually address.",
-    "boundary": "Eight participants with spinal cord injury cannot define a universal time course. The destination and origin of the cells were not tracked.",
+    "host": "In eight people with spinal cord injury, circulating lymphocytes rose over one exercise visit. A monocyte subset fell during recovery. In a separate training trial, the investigators found no clear enhancement of measured vaccine responses.",
+    "clinical": "The first training trial recorded 26 versus 40 respiratory episodes in exercise and control participants. In the second trial, fewer total episodes in the exercise group coexisted with a slightly larger fraction of people reporting illness.",
+    "reading": "Short-term redistribution, the immune response to vaccination and the burden of respiratory symptoms have different time scales. The number of illnesses also depends on whether people experience repeated episodes.",
+    "boundary": "The first training trial contributed both vaccine and illness data. Neither training trial tested whether the rapid cell shifts observed in a separate population explained later illness. Respiratory symptoms did not require laboratory confirmation.",
     "related": [
       "circulating-lymphocytes",
       "cell-turnover"
@@ -970,7 +1045,8 @@
     "related": [
       "gut-vaccines",
       "antigen-display",
-      "gut-regulation"
+      "gut-regulation",
+      "peptide-readout"
     ]
   },
   {
@@ -1196,7 +1272,8 @@
     "boundary": "None of the patient observations alone identifies the route by which the antigen was acquired, the original presenting cell or the site of first activation.",
     "related": [
       "antigen-display",
-      "b-cell-selection"
+      "b-cell-selection",
+      "peptide-readout"
     ]
   },
   {
@@ -1327,6 +1404,39 @@
       "cmv-strategy",
       "node-immunization",
       "older-influenza"
+    ]
+  },
+  {
+    "id": "peptide-readout",
+    "family": "F05",
+    "name": "Recognition of supplied fragments",
+    "question": "When antibody and T-cell measurements disagree, which steps of antigen presentation have actually been tested?",
+    "link": "Shared cohort",
+    "observations": [
+      "langerhans-recall",
+      "clarity-serology",
+      "clarity-cell",
+      "clarity-both",
+      "clarity-test",
+      "clarity-admissions"
+    ],
+    "terms": [
+      "fn.process",
+      "fn.display",
+      "read.peptide-response",
+      "drug.infliximab",
+      "pt.vedolizumab",
+      "is.inflammatory-bowel-disease"
+    ],
+    "host": "A skin-cell experiment asked about a response to an intact protein. In a separate clinical cohort, the assay supplied fragments. The fraction without a detectable cellular response was similar across treatment groups, even though the antibody comparison differed.",
+    "clinical": "The cohort recorded a first positive test in 267 of 5,123 people. A smaller group of 253 contributed the hospitalization result. Neither denominator is the paired antibody and T-cell sample.",
+    "reading": "The peptide response shows that a sample can recognize supplied material. It leaves open how intact antigen was processed in the person. Simultaneous negative results were uncommon among people with paired tests.",
+    "boundary": "The biologic groups differed before vaccination. The paired tests used a small subset. Neither the clinical association nor the comparison of antibody levels identifies a defect in antigen processing.",
+    "related": [
+      "protein-processing",
+      "antigen-display",
+      "gut-trafficking",
+      "antibody-response"
     ]
   },
   {
@@ -1474,27 +1584,33 @@
     "id": "effector-memory",
     "family": "F06",
     "name": "From effector to memory state",
-    "question": "What fraction of a measured early response reappears later in blood?",
-    "link": "HOST only",
+    "question": "How do cells detected again after vaccination differ from a cell state associated with later symptoms?",
+    "link": "Individual follow-up",
     "observations": [
       "tcell-memory-share",
       "tcell-state",
-      "tcr-contraction"
+      "tcr-contraction",
+      "pandemic-cells",
+      "pandemic-illness"
     ],
     "terms": [
       "fn.differentiate",
       "pt.yellow-fever-vaccine",
       "cell.cd8",
       "mol.tcr",
-      "read.clonotype"
+      "read.clonotype",
+      "mol.ifng",
+      "mol.il2",
+      "event.influenza"
     ],
-    "host": "One study followed early responding CD8 clones to a memory sample. Another identified favored cell states within a clone. A third measured contraction using relative abundance.",
-    "clinical": "These studies followed circulating cell populations. Their clinical protection was not measured with an infection endpoint here.",
-    "reading": "A receptor can recur in a later sample while the cells expressing it have different phenotypes. The fraction of clones and the fraction of cells need different denominators.",
-    "boundary": "Selection for initial expansion favors well-sampled clones. Declining frequency in blood alone cannot distinguish cell loss from a shift to tissue or a change in other populations.",
+    "host": "Vaccine studies followed early responding CD8 clones into later blood samples, identified favored cell states within clones and measured contraction using relative abundance. A separate prospective study measured a pre-existing CD8 response before influenza illness.",
+    "clinical": "In the influenza study, the earlier response was associated with symptom scores among infected adults. The studies tracking clones after vaccination did not measure clinical protection for those clones.",
+    "reading": "Repeated detection of a receptor supports a lineage relationship. A phenotype describes a cell state at sampling. An association with symptoms is a third observation that requires follow-up of the same people.",
+    "boundary": "The cellular association applies to the influenza cohort. It cannot be transferred to the traced vaccine clones. Declining frequency in blood can reflect both cell movement and changes in other populations.",
     "related": [
       "tracking-clones",
-      "resident-cells"
+      "resident-cells",
+      "influenza-recall"
     ]
   },
   {
@@ -1561,7 +1677,8 @@
       "tracking-clones",
       "influenza-recall",
       "follicular-contact",
-      "transplant-costimulation"
+      "transplant-costimulation",
+      "cellular-readouts"
     ]
   },
   {
@@ -1796,7 +1913,8 @@
     "related": [
       "spleen-prevention",
       "antibody-response",
-      "infant-antibody"
+      "infant-antibody",
+      "cord-function"
     ]
   },
   {
@@ -1858,6 +1976,39 @@
     "related": [
       "coat-and-ingest",
       "neutrophil-supply"
+    ]
+  },
+  {
+    "id": "cord-function",
+    "family": "F07",
+    "name": "Antibody function at birth",
+    "question": "Does phagocyte activity measured with cord serum establish protection against invasive illness?",
+    "link": "Separate studies",
+    "observations": [
+      "gbs-transfer",
+      "gbs-persistence",
+      "gbs-activity",
+      "gbs-six",
+      "gbs-matched-a",
+      "gbs-matched-b",
+      "gbs-surveillance"
+    ],
+    "terms": [
+      "fn.coat",
+      "fn.transfer",
+      "pt.maternal-gbs",
+      "site.cord",
+      "read.opa",
+      "event.gbs"
+    ],
+    "host": "A trivalent maternal vaccine trial measured antibody transfer, decline in infant concentrations and function in a separate serum assay. A second trial studied a different vaccine.",
+    "clinical": "A matched study compared natural antibody concentrations in infants with and without invasive disease. One further report included both a vaccine trial and a parallel study that counted clinical cases.",
+    "reading": "Placental transfer puts antibody into the infant’s circulation. The functional test asks whether serum can support activity by phagocytes. The clinical comparison asks who developed disease under observation.",
+    "boundary": "The functional assay, the observational association and the clinical case totals cannot establish the efficacy of either vaccine. The matched controls were selected according to maternal carriage.",
+    "related": [
+      "opsonic-vaccine",
+      "placental-rsv",
+      "placental-influenza"
     ]
   },
   {
@@ -1949,7 +2100,8 @@
     "boundary": "Current genetic categories and historical family-based classification differ. The clinical reports do not associate an individual functional test with a subsequent event.",
     "related": [
       "nk-recovery",
-      "after-engulfment"
+      "after-engulfment",
+      "cellular-readouts"
     ]
   },
   {
@@ -2144,6 +2296,38 @@
     ]
   },
   {
+    "id": "cellular-readouts",
+    "family": "F08",
+    "name": "From enzyme activity to later illness",
+    "question": "Does an association with a cellular measurement also hold for the change after vaccination?",
+    "link": "Individual follow-up",
+    "observations": [
+      "granzyme-change",
+      "granzyme-later",
+      "four-season-titer",
+      "four-season-illness",
+      "four-season-cases",
+      "four-season-granzyme"
+    ],
+    "terms": [
+      "fn.release-granule",
+      "read.granzyme",
+      "pt.influenza-vaccine",
+      "design.person-season",
+      "read.hai",
+      "da.correlate-of-protection-analysis"
+    ],
+    "host": "In a two-season study of older adults, granzyme B activity rose after vaccination. This enzyme readout sums activity in a cell sample. A later trial also measured antibody titers.",
+    "clinical": "The first study reported lower four-week enzyme activity among 12 later cases. A separate four-season study found no clear relation between the change in enzyme activity and later illness. In that trial, antibody level and change also gave different estimates.",
+    "reading": "A person may begin with high activity and change little. Comparing postvaccination levels and comparing increments asks different questions. Neither directly measures how much target cell death occurred.",
+    "boundary": "The first study excluded early illness. The later papers share 246 people who contributed 612 seasonal enrollments. The analyses differ in laboratory exclusions, illness definitions and estimation.",
+    "related": [
+      "granule-release",
+      "older-influenza",
+      "influenza-recall"
+    ]
+  },
+  {
     "id": "replacement",
     "family": "F09",
     "name": "Replacement antibodies",
@@ -2297,7 +2481,8 @@
     "boundary": "The subgroup analyses do not establish an optimum time or a protective titer. Counts in the two reports and across the two windows overlap.",
     "related": [
       "infant-antibody",
-      "surface-antibodies"
+      "surface-antibodies",
+      "cord-function"
     ]
   },
   {
@@ -2373,29 +2558,40 @@
     "id": "secretion-persistence",
     "family": "F09",
     "name": "Sustaining antibody production",
-    "question": "Does an early increase in marrow plasma cells persist?",
-    "link": "HOST only",
+    "question": "What do persistent marrow cells and detectable antibody tell us about later illness?",
+    "link": "Shared trial",
     "observations": [
       "marrow-influenza",
       "marrow-clones",
-      "marrow-varicella"
+      "marrow-varicella",
+      "varicella-gmc",
+      "varicella-positive",
+      "varicella-phase-b",
+      "varicella-marker",
+      "varicella-country",
+      "varicella-earlier",
+      "varicella-clinical"
     ],
     "terms": [
       "fn.secrete",
       "site.marrow",
       "cell.plasma",
-      "read.clonotype"
+      "read.clonotype",
+      "pt.varicella",
+      "event.varicella",
+      "design.surrogate"
     ],
-    "host": "Influenza-specific cells rose in marrow, including relatives of the early circulating response. The group increase faded. A separate survey found specific plasma cells long after childhood varicella vaccination.",
-    "clinical": "Neither study linked each marrow sample to adjudicated subsequent illness.",
-    "reading": "A persistent population can coexist with short-lived additions. Following the same lineages helps distinguish a new contribution from the existing pool.",
-    "boundary": "Different antigens, histories and study designs preclude a ranking of vaccine durability. Detecting a lineage later does not measure the lifespan of an individual cell.",
+    "host": "Influenza-specific plasma cells increased in marrow, then the group increase faded. Other investigators detected varicella-specific cells years after vaccination. Randomized trials in children also measured serum antibody over time.",
+    "clinical": "The European study and an earlier trial recorded varicella despite long-term antibody detection in the groups. In the European study, early antibody levels were associated with later disease, but they did not satisfy all criteria for a surrogate endpoint.",
+    "reading": "The marrow samples identify antibody-secreting cells at one moment. Serum concentrations reflect production and loss over time. A clinical history can include events before a late blood draw.",
+    "boundary": "The trials link antibody measurements and illness within study populations. Neither marrow study linked each cell measurement to later clinical events. Persistent detection cannot establish the lifespan of an individual cell.",
     "related": [
       "tracking-clones",
       "b-cell-memory",
       "antibody-after-cart",
       "zoster-recall",
-      "respiratory-secretion"
+      "respiratory-secretion",
+      "zoster-age"
     ]
   },
   {
@@ -2832,7 +3028,8 @@
     "related": [
       "b-cell-memory",
       "hepb-decades",
-      "secretion-persistence"
+      "secretion-persistence",
+      "measles-paired"
     ]
   },
   {
@@ -2979,7 +3176,8 @@
       "influenza-hiv",
       "pertussis-recall",
       "antibody-response",
-      "respiratory-secretion"
+      "respiratory-secretion",
+      "effector-memory"
     ]
   },
   {
@@ -3145,6 +3343,36 @@
       "respiratory-secretion",
       "infant-antibody",
       "placental-rsv"
+    ]
+  },
+  {
+    "id": "measles-paired",
+    "family": "F10",
+    "name": "Antibody before and after illness",
+    "question": "What can a strong antibody response during recovery tell us about the level present before illness?",
+    "link": "Individual follow-up",
+    "observations": [
+      "measles-before",
+      "measles-donors",
+      "measles-pairs",
+      "measles-workplace",
+      "measles-convalescent"
+    ],
+    "terms": [
+      "fn.persist",
+      "fn.recall-b",
+      "event.measles",
+      "read.neutralization",
+      "design.paired-sera"
+    ],
+    "host": "Blood collected before a school outbreak allowed investigators to compare two assays in samples taken before illness. Antibody activity could be detectable by one test while binding antibody was undetectable by the other.",
+    "clinical": "Pre-outbreak results were associated with clinical cases among donors. In a separate hospital outbreak, all five cases with convalescent samples had large rises in neutralizing activity.",
+    "reading": "Blood obtained in advance can address the state before illness. A sample collected during recovery can already reflect recall. Even paired results depend on which people returned and how clinical cases were defined.",
+    "boundary": "The pre-illness study was small. Staff and donors differed in exposure and sampling. The data cannot define an individual threshold or identify the source of each antibody response.",
+    "related": [
+      "post-measles",
+      "influenza-recall",
+      "secretion-persistence"
     ]
   },
   {
@@ -3352,7 +3580,8 @@
     "related": [
       "thymic-selection",
       "gut-regulation",
-      "central-tolerance"
+      "central-tolerance",
+      "expansion-regulation"
     ]
   },
   {
@@ -3575,6 +3804,41 @@
     ]
   },
   {
+    "id": "expansion-regulation",
+    "family": "F11",
+    "name": "When a higher count includes regulatory cells",
+    "question": "Do expanded CD4 cells all have the same function?",
+    "link": "Shared trial",
+    "observations": [
+      "il2-proliferation",
+      "il2-marker",
+      "il2-selected",
+      "il2-functional",
+      "silcaat-cd4",
+      "silcaat-illness",
+      "esprit-cd4",
+      "esprit-illness"
+    ],
+    "terms": [
+      "fn.regulatory",
+      "drug.il2",
+      "state.hiv",
+      "cell.cd4",
+      "cell.treg",
+      "read.inhibit",
+      "mol.foxp3"
+    ],
+    "host": "Increased counts coexisted with lower measured proliferation. One experiment found limited suppression in a selected naive-like population. A broader CD25-positive fraction showed suppressive activity in another study.",
+    "clinical": "SILCAAT and ESPRIT both found higher counts with additional interleukin-2. The confidence intervals for the separate opportunistic illness outcomes both included no difference.",
+    "reading": "Studies that select different subsets can find different degrees of suppression even when the cells share a marker. The trial totals alone cannot identify which subpopulations expanded.",
+    "boundary": "Only the trial counts and illness outcomes share assignments. The smaller functional comparisons cannot establish why the randomized clinical results differed from expectations. Participant overlap between laboratory reports is unresolved.",
+    "related": [
+      "cd4-restoration",
+      "regulatory-function",
+      "thymic-selection"
+    ]
+  },
+  {
     "id": "wound-repair",
     "family": "F12",
     "name": "Wound repair",
@@ -3604,7 +3868,8 @@
       "skin-barrier",
       "clinical-recovery",
       "skin-resolution",
-      "oral-recovery"
+      "oral-recovery",
+      "infected-wound"
     ]
   },
   {
@@ -3666,13 +3931,14 @@
       "site.skin"
     ],
     "host": "Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.",
-    "clinical": "These experiments examined sterile inflammation. They provide no adjudicated infection or post-infection recovery endpoint.",
+    "clinical": "These sterile challenges did not follow infections. The related question on infected wounds gives a clinical comparison in a different population without a paired clearance assay.",
     "reading": "Fewer cells late in a response might reflect reduced recruitment or more rapid removal. Pairing counts with a functional assay helps distinguish possible explanations.",
     "boundary": "Several observations come from small volunteer samples, with different assay denominators. The age comparison was observational. Results do not establish how long a person will take to heal.",
     "related": [
       "wound-repair",
       "clearing-debris",
-      "cell-recruitment"
+      "cell-recruitment",
+      "infected-wound"
     ]
   },
   {
@@ -4020,7 +4286,8 @@
     "related": [
       "enteric-growth",
       "gut-injury",
-      "gut-regulation"
+      "gut-regulation",
+      "intestinal-probes"
     ]
   },
   {
@@ -4089,6 +4356,43 @@
       "malaria-memory-cohort",
       "kidney-injury",
       "food-tolerance"
+    ]
+  },
+  {
+    "id": "infected-wound",
+    "family": "F12",
+    "name": "A wound, a limb and a person",
+    "question": "How can an ulcer heal in someone who also has an amputation during follow-up?",
+    "link": "Related observations",
+    "observations": [
+      "ulcer-neutrophils",
+      "ulcer-elastase",
+      "ulcer-before",
+      "ulcer-activity",
+      "ulcer-healing",
+      "ulcer-competing",
+      "ulcer-recurrence",
+      "ulcer-amputation",
+      "ulcer-death"
+    ],
+    "terms": [
+      "fn.close",
+      "fn.resolve-inflammation",
+      "read.trap",
+      "read.protease",
+      "state.diabetic-wound",
+      "event.infected-ulcer",
+      "event.ulcer-healing",
+      "design.index-wound"
+    ],
+    "host": "Blood neutrophils from people with diabetic foot ulcers had different findings at rest and after stimulation. In other studies, a baseline serum marker and enzyme activity in a wound were measured on different timelines.",
+    "clinical": "Of 299 people followed with a clinically infected wound, 136 had documented healing and 52 had an amputation on the same foot. Twelve had both. The procedures concerned other ulcers on that foot.",
+    "reading": "A cell, a local measurement, a wound and the person carrying it are different units of observation. Death and amputation can prevent observation of healing, while recurrence requires earlier healing.",
+    "boundary": "The clinical cohort did not test the proposed neutrophil mechanism. Perfusion, other lesions, treatment and incomplete follow-up matter. Clinical infection at enrollment does not establish that infection caused every subsequent event.",
+    "related": [
+      "skin-resolution",
+      "wound-repair",
+      "clearing-debris"
     ]
   }
 ]

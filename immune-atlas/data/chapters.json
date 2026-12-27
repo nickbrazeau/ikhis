@@ -44,6 +44,15 @@
           "thymus-illness",
           "thymus-early-deaths"
         ]
+      },
+      {
+        "heading": "Counting a graft and counting its descendants",
+        "text": "In a randomized cord blood transplant trial, the two-unit grafts delivered more nucleated cells. Neutrophil recovery was estimated at 88% versus 89%. Subsequent lymphocyte counts also looked similar. Infections were common across the 220 recipients, but these group comparisons cannot explain which individual became ill.",
+        "observations": [
+          "cord-neutrophils",
+          "cord-lymphocytes",
+          "cord-infection"
+        ]
       }
     ]
   },
@@ -94,6 +103,14 @@
           "community-followup",
           "community-serum"
         ]
+      },
+      {
+        "heading": "A ratio can hide movement in one component",
+        "text": "In children with diarrhea, the zinc comparison differed for urinary recovery of lactulose, while the ratio to a second probe did not clearly differ. A follow-up report counted children with recurrent diarrhea. The reports leave open whether a child with a larger change in the probe also had fewer symptoms.",
+        "observations": [
+          "zinc-probes",
+          "zinc-recurrence"
+        ]
       }
     ]
   },
@@ -137,6 +154,16 @@
         "observations": [
           "icu-output",
           "icu-secondary"
+        ]
+      },
+      {
+        "heading": "What a larger antibody response leaves open",
+        "text": "In the pediatric influenza trial, the adjuvanted group had higher antibody titers after both the first and second immunizations. For confirmed influenza across the entire age range, the estimate of additional efficacy was close to zero. A narrower age group had a different estimate. The measurements, age groups and clinical outcomes each need their own denominators.",
+        "observations": [
+          "mf-first",
+          "mf-second",
+          "mf-cases",
+          "mf-relative"
         ]
       }
     ]
@@ -185,6 +212,15 @@
           "informs-all",
           "fingolimod-synthesis"
         ]
+      },
+      {
+        "heading": "Count people before counting recurrences",
+        "text": "In the second exercise trial, 84 of 137 exercise participants and 82 of 138 controls reported a respiratory illness. The total episode counts ran in the other direction, 120 versus 134. Fewer episodes can coexist with more people reporting one. Neither measure tells us where blood cells moved during exercise.",
+        "observations": [
+          "exercise-lymphocytes",
+          "mepari2-events",
+          "mepari2-tested"
+        ]
       }
     ]
   },
@@ -227,6 +263,16 @@
         "observations": [
           "celiac-register",
           "celiac-healing"
+        ]
+      },
+      {
+        "heading": "What supplying the fragment leaves untested",
+        "text": "After vaccination, the fractions without a detectable T-cell response to supplied fragments were close in two treatment groups. The antibody comparison differed. The assay can demonstrate recognition while leaving the processing of the intact protein untested. Clinical follow-up covered a substantially larger group than the paired blood tests.",
+        "observations": [
+          "clarity-cell",
+          "clarity-both",
+          "clarity-serology",
+          "clarity-test"
         ]
       }
     ]
@@ -275,6 +321,16 @@
           "nkr-breakthrough",
           "nkr-mortality"
         ]
+      },
+      {
+        "heading": "A cell state and a lineage answer different questions",
+        "text": "A receptor sequence can identify relatives of an early responding cell in a later sample. In the prospective influenza cohort, an earlier CD8 response was associated with less illness among infected adults. This second finding concerns a phenotype measured before illness. It does not identify the ancestry of the cells or explain which clones persisted.",
+        "observations": [
+          "tcell-memory-share",
+          "tcell-state",
+          "pandemic-cells",
+          "pandemic-illness"
+        ]
       }
     ]
   },
@@ -322,6 +378,17 @@
           "cgd-serious",
           "cgd-residual"
         ]
+      },
+      {
+        "heading": "Serum activity belongs to a particular comparison",
+        "text": "A maternal immunization study found higher antibody-supported phagocyte activity in cord serum. A separate study compared naturally acquired antibody in infants with invasive disease and matched controls. A third article combined a vaccine trial and parallel surveillance. Its surveillance cases cannot serve as outcomes of the vaccine trial.",
+        "observations": [
+          "gbs-activity",
+          "gbs-matched-a",
+          "gbs-matched-b",
+          "gbs-six",
+          "gbs-surveillance"
+        ]
       }
     ]
   },
@@ -366,6 +433,15 @@
           "capsil-cells",
           "capsil-marker",
           "capsil-disease"
+        ]
+      },
+      {
+        "heading": "The level and the change can disagree",
+        "text": "One older-adult study reported lower granzyme B activity at four weeks in people who later became ill. In a second trial, change from baseline showed no clear association with illness. A single level includes baseline differences. An assay of total enzyme activity also leaves open whether a cell delivered granules to a target.",
+        "observations": [
+          "granzyme-change",
+          "granzyme-later",
+          "four-season-granzyme"
         ]
       }
     ]
@@ -413,6 +489,16 @@
           "matisse-transfer",
           "matisse-primary-severe",
           "matisse-primary"
+        ]
+      },
+      {
+        "heading": "Detectable antibody is not a complete account of protection",
+        "text": "At ten years, most tested children in both varicella vaccine groups had antibody above the trial criterion. A larger follow-up set recorded clinical disease. An early antibody measure was associated with protection but failed a formal test for whether it fully captured the vaccine effect. The marrow study examined different people.",
+        "observations": [
+          "marrow-varicella",
+          "varicella-positive",
+          "varicella-phase-b",
+          "varicella-marker"
         ]
       }
     ]
@@ -470,6 +556,15 @@
           "bcg-responses",
           "bcg-respiratory"
         ]
+      },
+      {
+        "heading": "What time was the blood drawn?",
+        "text": "During a school outbreak, investigators already had serum from blood donors. Two antibody assays did not classify every donor in the same way. In a separate hospital outbreak, all five cases with convalescent specimens had a large antibody rise. A strong result during recovery cannot reconstruct the level present before illness.",
+        "observations": [
+          "measles-before",
+          "measles-donors",
+          "measles-convalescent"
+        ]
       }
     ]
   },
@@ -515,6 +610,16 @@
           "checkpoint-cdi",
           "checkpoint-overlap",
           "checkpoint-recurrence"
+        ]
+      },
+      {
+        "heading": "The cells included in the comparison matter",
+        "text": "After interleukin-2 treatment, a selected naive-like fraction showed limited suppressive function. A broader CD25-positive fraction suppressed proliferation in a separate report. Two large trials found higher CD4 counts without a clear difference in opportunistic illness. The experiments show how the expanded cells differed but cannot explain the trial outcomes by themselves.",
+        "observations": [
+          "il2-selected",
+          "il2-functional",
+          "silcaat-illness",
+          "esprit-illness"
         ]
       }
     ]
@@ -570,6 +675,16 @@
           "uganda-density",
           "uganda-temperature",
           "uganda-illness"
+        ]
+      },
+      {
+        "heading": "Which wound healed?",
+        "text": "Of 299 people with an infected diabetic foot ulcer, 136 had recorded healing and 52 had an amputation on the same foot. Twelve people belonged to both groups because the operation involved a different wound. The proportion with documented healing was 45.5%. Accounting for competing events gave a twelve-month estimate of 44.5%.",
+        "observations": [
+          "ulcer-healing",
+          "ulcer-amputation",
+          "ulcer-competing",
+          "ulcer-recurrence"
         ]
       }
     ]

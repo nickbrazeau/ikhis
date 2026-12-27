@@ -2,11 +2,11 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
+[Overview](README.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Clinical index](CLINICAL.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-329 HOST · 266 PATHOGEN · 50 CONTEXT
+355 HOST · 298 PATHOGEN · 54 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -32,7 +32,7 @@ Prior full-text extraction · Table 2, A and B, Methods
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
-Terms · [Severe chronic neutropenia](DICTIONARY.md#is.severe-chronic-neutropenia) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count) · [Between-arm difference (controlled)](DICTIONARY.md#da.between-arm-difference) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#p01-h2)
 
 <a id="p01-h6"></a>
 ### P01-H6 · Directed cell migration
@@ -52,7 +52,7 @@ Abstract · Abstract, migration comparison
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Severe congenital neutropenia](DICTIONARY.md#is.severe-congenital-neutropenia) · [Healthy, no known immune alteration](DICTIONARY.md#is.healthy) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Neutrophil function ex vivo](DICTIONARY.md#hm.neutrophil-function-ex-vivo) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+[Measurement index and dictionary terms](MEASURES.md#p01-h6)
 
 <a id="p02-h2"></a>
 ### P02-H2 · Week 52 histologic remission, Geboes score below 2
@@ -72,7 +72,7 @@ Prior indexed extraction · Statistical analysis, histologic remission and Figur
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
-Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Histologic remission](DICTIONARY.md#hm.histologic-remission) · [Exploratory end point](DICTIONARY.md#da.exploratory-endpoint) · [Active-comparator contrast](DICTIONARY.md#da.active-comparator-contrast) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+[Measurement index and dictionary terms](MEASURES.md#p02-h2)
 
 <a id="p03-h1"></a>
 ### P03-H1 · Lesional transepidermal water loss
@@ -92,7 +92,7 @@ Registry results · Secondary basal water loss, Day 42 Lesional, mixed model
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier)
 
-Terms · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Basal transepidermal water loss](DICTIONARY.md#hm.tewl-basal) · [Between-arm difference (controlled)](DICTIONARY.md#da.between-arm-difference) · [Lesional and non-lesional skin sites](DICTIONARY.md#da.lesional-and-non-lesional-skin) · [Skin](DICTIONARY.md#site.skin)
+[Measurement index and dictionary terms](MEASURES.md#p03-h1)
 
 <a id="p04-h1"></a>
 ### P04-H1 · Geometric mean anti-gE antibody concentration
@@ -112,7 +112,7 @@ Registry results · Secondary anti-gE concentrations, Month 2 class and denomina
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
-Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md#pt.recombinant-zoster-vaccine) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Geometric mean concentration (GMC)](DICTIONARY.md#da.geometric-mean-concentration) · [Per-protocol immunogenicity cohort](DICTIONARY.md#da.per-protocol-immunogenicity-cohort) · [Antibody](DICTIONARY.md#mol.antibody) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#p04-h1)
 
 <a id="p04-h6"></a>
 ### P04-H6 · Confirmed zoster by time-updated antibody titre
@@ -132,7 +132,7 @@ Prior full-text extraction · Statistical analyses and Table 5, auto-HSCT, notes
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
-Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Inactivated varicella-zoster virus vaccine](DICTIONARY.md#pt.inactivated-vzv-vaccine) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Correlate of protection analysis](DICTIONARY.md#da.correlate-of-protection-analysis) · [Exploratory end point](DICTIONARY.md#da.exploratory-endpoint) · [Per-protocol immunogenicity cohort](DICTIONARY.md#da.per-protocol-immunogenicity-cohort) · [Antibody](DICTIONARY.md#mol.antibody)
+[Measurement index and dictionary terms](MEASURES.md#p04-h6)
 
 <a id="p04-h7"></a>
 ### P04-H7 · Zoster by pre-event CD4 proliferation index
@@ -152,7 +152,7 @@ Prior indexed extraction · Statistical Analysis, p 27, proliferation and zoster
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
-Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Lymphoma](DICTIONARY.md#is.lymphoma) · [Inactivated varicella-zoster virus vaccine](DICTIONARY.md#pt.inactivated-vzv-vaccine) · [Lymphocyte proliferation stimulation index](DICTIONARY.md#hm.t-cell-proliferation-index) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+[Measurement index and dictionary terms](MEASURES.md#p04-h7)
 
 <a id="p05-h1"></a>
 ### P05-H1 · Mean trough IgG
@@ -172,7 +172,7 @@ Prior full-text extraction · Eijkhout Table 4, p 170, month 9, total IgG
 
 Questions · [Replacement antibodies](ATLAS.md#replacement)
 
-Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Trough IgG](DICTIONARY.md#hm.trough-igg) · [Dose comparison](DICTIONARY.md#da.dose-comparison) · [Within-person contrast](DICTIONARY.md#da.within-person-contrast) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#p05-h1)
 
 <a id="p06-h2"></a>
 ### P06-H2 · Pre-illness blood-cell IL-1β response by later symptom status
@@ -192,7 +192,7 @@ Prior full-text extraction · Results and Figure 6a–b
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
-Terms · [Coordinate an early inflammatory response](DICTIONARY.md#v2.early-response) · [Outcome following controlled exposure](DICTIONARY.md#v2.challenge-outcome) · [Stimulated blood-cell IL-1β response](DICTIONARY.md#v2.cell-response) · [Symptoms among infected participants](DICTIONARY.md#v2.symptom-subset) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Peripheral blood](DICTIONARY.md#site.blood) · [Influenza](DICTIONARY.md#event.influenza) · [Release mediators](DICTIONARY.md#fn.release-mediators)
+[Measurement index and dictionary terms](MEASURES.md#p06-h2)
 
 <a id="turnover-mean"></a>
 ### turnover-mean · Mean time in circulation
@@ -212,7 +212,7 @@ Abstract · Abstract, in vivo estimate
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
-Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
+[Measurement index and dictionary terms](MEASURES.md#turnover-mean)
 
 <a id="turnover-half"></a>
 ### turnover-half · Blood neutrophil half-life
@@ -232,7 +232,7 @@ Abstract · Abstract, glucose-labeling estimates
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
-Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
+[Measurement index and dictionary terms](MEASURES.md#turnover-half)
 
 <a id="monocyte-return"></a>
 ### monocyte-return · Order of monocyte return after a temporary fall
@@ -252,7 +252,7 @@ Article and tables · Figure 2B–D and human results on sequential repopulation
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
-Terms · [Monocyte](DICTIONARY.md#cell.monocyte) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover) · [Renew a circulating cell population](DICTIONARY.md#fn.renew-cells)
+[Measurement index and dictionary terms](MEASURES.md#monocyte-return)
 
 <a id="airway-transport"></a>
 ### airway-transport · One-hour mucus clearance
@@ -272,7 +272,7 @@ Article and tables · Results, Demographic characteristics, Table 1 and Figure 2
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIONARY.md#site.airway) · [Mucus clearance](DICTIONARY.md#read.mucus) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces)
+[Measurement index and dictionary terms](MEASURES.md#airway-transport)
 
 <a id="cold-symptoms"></a>
 ### cold-symptoms · Onset of symptoms after cold exposure
@@ -292,7 +292,7 @@ Abstract · Abstract, findings
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 
-Terms · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Skin](DICTIONARY.md#site.skin)
+[Measurement index and dictionary terms](MEASURES.md#cold-symptoms)
 
 <a id="cold-sites"></a>
 ### cold-sites · Interleukin-1 signal across compartments
@@ -312,7 +312,7 @@ Abstract · Abstract, findings on tissue and serum
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 
-Terms · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interleukin-1](DICTIONARY.md#mol.il1)
+[Measurement index and dictionary terms](MEASURES.md#cold-sites)
 
 <a id="cold-secretion"></a>
 ### cold-secretion · Early release of interleukin-1β
@@ -332,7 +332,7 @@ Abstract · Abstract, results
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 
-Terms · [Familial cold autoinflammatory syndrome](DICTIONARY.md#state.fcas) · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Interleukin-1β](DICTIONARY.md#mol.il1b)
+[Measurement index and dictionary terms](MEASURES.md#cold-secretion)
 
 <a id="caps-activity"></a>
 ### caps-activity · Recurrence of inflammatory disease activity
@@ -352,7 +352,7 @@ Abstract · Abstract, part 2 disease flares
 
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
-Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#da.randomized-withdrawal) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
+[Measurement index and dictionary terms](MEASURES.md#caps-activity)
 
 <a id="skin-neutrophils"></a>
 ### skin-neutrophils · Local neutrophil numbers over time
@@ -372,7 +372,7 @@ Article and tables · Results, resolution phase and figures 7–8. Earlier extra
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blister leukocyte number](DICTIONARY.md#hm.blister-leukocyte-number) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue)
+[Measurement index and dictionary terms](MEASURES.md#skin-neutrophils)
 
 <a id="skin-monocytes"></a>
 ### skin-monocytes · Local monocyte and macrophage numbers
@@ -392,7 +392,7 @@ Article and tables · Abstract, resolution phase and earlier H3-O2 extraction
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Blister leukocyte number](DICTIONARY.md#hm.blister-leukocyte-number) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Macrophage](DICTIONARY.md#cell.macrophage)
+[Measurement index and dictionary terms](MEASURES.md#skin-monocytes)
 
 <a id="gut-activation"></a>
 ### gut-activation · Activation of gluten-reactive T cells
@@ -414,7 +414,7 @@ Article and figures · Figure 6B and accompanying results, with cell composition
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Dendritic cell](DICTIONARY.md#cell.dc) · [T cell](DICTIONARY.md#cell.t) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Functional antigen presentation](DICTIONARY.md#read.presentation)
+[Measurement index and dictionary terms](MEASURES.md#gut-activation)
 
 <a id="node-tfh"></a>
 ### node-tfh · CD38 signal on germinal center follicular helper T cells
@@ -434,7 +434,7 @@ Article and tables · Figure 3A and Results, CD38 expression
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Germinal center](DICTIONARY.md#site.gc) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#node-tfh)
 
 <a id="node-binding"></a>
 ### node-binding · Detection of vaccine-binding germinal center B cells
@@ -456,7 +456,7 @@ Article and tables · Results, Figure 2 and extended data on aspirate quality
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Clonal overlap](DICTIONARY.md#read.clone)
+[Measurement index and dictionary terms](MEASURES.md#node-binding)
 
 <a id="node-overlap"></a>
 ### node-overlap · Shared clones between node B cells and early circulating plasmablasts
@@ -478,7 +478,7 @@ Article and tables · Figure 3B and Extended Data Figure 3D
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Clonal overlap](DICTIONARY.md#read.clone) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+[Measurement index and dictionary terms](MEASURES.md#node-overlap)
 
 <a id="node-persistence"></a>
 ### node-persistence · Persistence of antigen-specific germinal center B cells
@@ -498,7 +498,7 @@ Article and tables · Figures 1D–E and 2A–B, participant follow-up
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Clonal overlap](DICTIONARY.md#read.clone)
+[Measurement index and dictionary terms](MEASURES.md#node-persistence)
 
 <a id="node-affinity"></a>
 ### node-affinity · Antibody binding within a persisting clonal lineage
@@ -518,7 +518,7 @@ Article and tables · Figure 3A–C
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Clonal overlap](DICTIONARY.md#read.clone) · [Antibody](DICTIONARY.md#mol.antibody) · [Binding affinity](DICTIONARY.md#read.affinity)
+[Measurement index and dictionary terms](MEASURES.md#node-affinity)
 
 <a id="uptake-cells"></a>
 ### uptake-cells · Uptake of apoptotic cells by macrophage origin
@@ -538,7 +538,7 @@ Abstract · Abstract, results
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+[Measurement index and dictionary terms](MEASURES.md#uptake-cells)
 
 <a id="uptake-serum"></a>
 ### uptake-serum · Uptake of apoptotic cells by serum source
@@ -558,7 +558,7 @@ Abstract · Abstract, serum comparison
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Complement](DICTIONARY.md#mol.complement)
+[Measurement index and dictionary terms](MEASURES.md#uptake-serum)
 
 <a id="uptake-without-serum"></a>
 ### uptake-without-serum · Engulfment of apoptotic material in a serum-free assay
@@ -578,7 +578,7 @@ Abstract · Abstract, results
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+[Measurement index and dictionary terms](MEASURES.md#uptake-without-serum)
 
 <a id="complex-blood"></a>
 ### complex-blood · Initial half-time of circulating model immune complexes
@@ -598,7 +598,7 @@ Abstract · Abstract, results
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immune complex handling](DICTIONARY.md#read.complex) · [Complement](DICTIONARY.md#mol.complement) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
+[Measurement index and dictionary terms](MEASURES.md#complex-blood)
 
 <a id="complex-spleen"></a>
 ### complex-spleen · Splenic uptake and retention of model complexes
@@ -618,7 +618,7 @@ Abstract · Abstract, scintigraphy observations
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic filtration](ATLAS.md#splenic-filter)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immune complex handling](DICTIONARY.md#read.complex) · [Complement](DICTIONARY.md#mol.complement) · [Spleen](DICTIONARY.md#site.spleen) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
+[Measurement index and dictionary terms](MEASURES.md#complex-spleen)
 
 <a id="complex-liver"></a>
 ### complex-liver · Liver signal retained relative to the peak
@@ -638,7 +638,7 @@ Abstract · Abstract, results
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Liver](DICTIONARY.md#site.liver) · [Immune complex handling](DICTIONARY.md#read.complex) · [Transport and remove immune complexes](DICTIONARY.md#fn.complex-disposal)
+[Measurement index and dictionary terms](MEASURES.md#complex-liver)
 
 <a id="nk-lysis"></a>
 ### nk-lysis · Time course of natural killer cell activity
@@ -658,7 +658,7 @@ Abstract · Abstract, results
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
-Terms · [Natural killer cell](DICTIONARY.md#cell.nk) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Target cell lysis](DICTIONARY.md#read.lysis)
+[Measurement index and dictionary terms](MEASURES.md#nk-lysis)
 
 <a id="nk-release"></a>
 ### nk-release · Release of cytotoxic granules after transplantation
@@ -678,7 +678,7 @@ Abstract · Abstract, results
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
-Terms · [Natural killer cell](DICTIONARY.md#cell.nk) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Degranulation](DICTIONARY.md#read.degranulation) · [Interferon-γ](DICTIONARY.md#mol.ifng)
+[Measurement index and dictionary terms](MEASURES.md#nk-release)
 
 <a id="nk-cytokine"></a>
 ### nk-cytokine · Target-induced interferon-γ production
@@ -698,7 +698,7 @@ Abstract · Abstract, results
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
-Terms · [Natural killer cell](DICTIONARY.md#cell.nk) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Degranulation](DICTIONARY.md#read.degranulation) · [Interferon-γ](DICTIONARY.md#mol.ifng)
+[Measurement index and dictionary terms](MEASURES.md#nk-cytokine)
 
 <a id="cmv-reactivity"></a>
 ### cmv-reactivity · Positive CMV-specific blood assay over time
@@ -718,7 +718,7 @@ Prior full-text extraction · Abstract, serial QFT-CMV results
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [QuantiFERON-CMV](DICTIONARY.md#read.cmv-qft)
+[Measurement index and dictionary terms](MEASURES.md#cmv-reactivity)
 
 <a id="cvid-serology"></a>
 ### cvid-serology · Serum response to at least one influenza vaccine strain
@@ -738,7 +738,7 @@ Abstract · Abstract, results
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Antibody](DICTIONARY.md#mol.antibody) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+[Measurement index and dictionary terms](MEASURES.md#cvid-serology)
 
 <a id="cvid-tcells"></a>
 ### cvid-tcells · Frequency of vaccine-responsive T cells producing cytokines
@@ -758,7 +758,7 @@ Abstract · Abstract, results
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [T cell](DICTIONARY.md#cell.t) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Antigen-specific T-cell response ex vivo](DICTIONARY.md#hm.antigen-specific-t-cell-response)
+[Measurement index and dictionary terms](MEASURES.md#cvid-tcells)
 
 <a id="cvid-blasts"></a>
 ### cvid-blasts · Rise in circulating plasmablasts
@@ -778,7 +778,7 @@ Abstract · Abstract, results
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Circulating plasmablast frequency](DICTIONARY.md#hm.circulating-plasmablasts)
+[Measurement index and dictionary terms](MEASURES.md#cvid-blasts)
 
 <a id="cvid-memory"></a>
 ### cvid-memory · Influenza-specific IgG-secreting cells in a blood memory B-cell assay
@@ -798,7 +798,7 @@ Article and tables · Figure 4B, caption and accompanying results
 
 Questions · [Persistence in blood](ATLAS.md#b-cell-memory)
 
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Antibody-secreting cell ELISpot](DICTIONARY.md#read.elispot)
+[Measurement index and dictionary terms](MEASURES.md#cvid-memory)
 
 <a id="ms-toxoid"></a>
 ### ms-toxoid · Response to tetanus toxoid vaccination
@@ -818,7 +818,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Antibody](DICTIONARY.md#mol.antibody) · [B cell](DICTIONARY.md#cell.b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+[Measurement index and dictionary terms](MEASURES.md#ms-toxoid)
 
 <a id="ms-polysaccharide"></a>
 ### ms-polysaccharide · Response to at least five pneumococcal vaccine serotypes
@@ -838,7 +838,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Antibody](DICTIONARY.md#mol.antibody) · [B cell](DICTIONARY.md#cell.b) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#ms-polysaccharide)
 
 <a id="wound-program"></a>
 ### wound-program · Expression of wound-related genes across tissues
@@ -860,7 +860,7 @@ Article and tables · Figures 1–2 and human paired biopsy study design
 
 Questions · [Wound repair](ATLAS.md#wound-repair)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Wound repair](DICTIONARY.md#read.repair) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
+[Measurement index and dictionary terms](MEASURES.md#wound-program)
 
 <a id="wound-time"></a>
 ### wound-time · Time to the study-defined skin healing endpoint
@@ -880,7 +880,7 @@ Abstract · Abstract, results
 
 Questions · [Wound repair](ATLAS.md#wound-repair)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Wound repair](DICTIONARY.md#read.repair)
+[Measurement index and dictionary terms](MEASURES.md#wound-time)
 
 <a id="gut-oral"></a>
 ### gut-oral · More than fourfold increase in antibody to cholera toxin after oral vaccination
@@ -900,7 +900,7 @@ Abstract and prior registry extraction · Abstract, secondary outcome. Denominat
 
 Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
-Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Oral cholera vaccine](DICTIONARY.md#pt.oral-cholera-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+[Measurement index and dictionary terms](MEASURES.md#gut-oral)
 
 <a id="gut-injected"></a>
 ### gut-injected · Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination
@@ -920,7 +920,7 @@ Abstract and prior registry extraction · Abstract, primary outcome. Denominator
 
 Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 
-Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody at or above a set threshold](DICTIONARY.md#hm.antibody-threshold-attainment)
+[Measurement index and dictionary terms](MEASURES.md#gut-injected)
 
 <a id="costop-primary"></a>
 ### costop-primary · Plasma lipopolysaccharide at month 12
@@ -940,7 +940,7 @@ Prior full-text extraction · Table 2, primary outcome. Earlier extraction C2-O3
 
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
-Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Blood marker of microbial translocation](DICTIONARY.md#hm.microbial-translocation-marker) · [Blood marker of host response to lipopolysaccharide](DICTIONARY.md#hm.lps-host-response-marker)
+[Measurement index and dictionary terms](MEASURES.md#costop-primary)
 
 <a id="costop-inflammation"></a>
 ### costop-inflammation · Plasma interleukin-6 during follow-up
@@ -960,7 +960,7 @@ Prior full-text extraction · Table 3, model without time interaction. Earlier e
 
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
-Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Blood marker of microbial translocation](DICTIONARY.md#hm.microbial-translocation-marker) · [Interleukin-6](DICTIONARY.md#mol.il6)
+[Measurement index and dictionary terms](MEASURES.md#costop-inflammation)
 
 <a id="hiv-hai"></a>
 ### hiv-hai · Seroconversion by hemagglutination inhibition
@@ -980,7 +980,7 @@ Abstract · Abstract, results
 
 Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection)
+[Measurement index and dictionary terms](MEASURES.md#hiv-hai)
 
 <a id="rsv-neutralization"></a>
 ### rsv-neutralization · Serum RSV neutralizing antibody relative to baseline
@@ -1002,7 +1002,7 @@ Article and tables · Results, comparison of antibody profiles by RSV status, an
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
-Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Antibody](DICTIONARY.md#mol.antibody) · [Functional antibody activity](DICTIONARY.md#hm.functional-antibody-activity)
+[Measurement index and dictionary terms](MEASURES.md#rsv-neutralization)
 
 <a id="interferon-shared"></a>
 ### interferon-shared · Shared transcriptional response across cell types
@@ -1022,7 +1022,7 @@ Prior full-text extraction · Results, cell-type response analysis and figure 3b
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Ex vivo stimulation with interferon beta](DICTIONARY.md#pt.ex-vivo-interferon-beta) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression) · [Cell type-specific response in mixed culture](DICTIONARY.md#hm.cell-type-specific-response) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#interferon-shared)
 
 <a id="interferon-restricted"></a>
 ### interferon-restricted · Transcriptional response restricted to myeloid cells
@@ -1042,7 +1042,7 @@ Prior full-text extraction · Results, cell-type response analysis and figure 3b
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Ex vivo stimulation with interferon beta](DICTIONARY.md#pt.ex-vivo-interferon-beta) · [Single-cell RNA expression](DICTIONARY.md#hm.single-cell-rna-expression) · [Cell type-specific response in mixed culture](DICTIONARY.md#hm.cell-type-specific-response) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#interferon-restricted)
 
 <a id="silcaat-cd4"></a>
 ### silcaat-cd4 · Average CD4 count difference in SILCAAT
@@ -1060,9 +1060,9 @@ Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythema
 
 Article and tables · Results, CD4 cell count and Figure 1, SILCAAT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#silcaat-cd4)
 
 <a id="esprit-cd4"></a>
 ### esprit-cd4 · Average CD4 count difference in ESPRIT
@@ -1080,9 +1080,9 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 
 Article and tables · Results, CD4 cell count and Figure 1, ESPRIT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#esprit-cd4)
 
 <a id="whim-count"></a>
 ### whim-count · Daily time above the neutrophil threshold
@@ -1102,7 +1102,7 @@ Article and tables · Table 2, overall TATANC, and methods
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
-Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Time above a cell-count threshold](DICTIONARY.md#read.time-threshold) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
+[Measurement index and dictionary terms](MEASURES.md#whim-count)
 
 <a id="whim-lymph"></a>
 ### whim-lymph · Daily time above the lymphocyte threshold
@@ -1122,7 +1122,7 @@ Article and tables · Table 2, overall TATALC
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
-Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Time above a cell-count threshold](DICTIONARY.md#read.time-threshold)
+[Measurement index and dictionary terms](MEASURES.md#whim-lymph)
 
 <a id="tc-grade4"></a>
 ### tc-grade4 · At least one grade 4 neutropenia episode
@@ -1142,7 +1142,7 @@ Article and tables · Efficacy results immediately before Table 2 and Figure 2
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
-Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
+[Measurement index and dictionary terms](MEASURES.md#tc-grade4)
 
 <a id="scid-rebuild"></a>
 ### scid-rebuild · CD4 recovery following transplantation
@@ -1162,7 +1162,7 @@ Abstract · Abstract, results
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4)
+[Measurement index and dictionary terms](MEASURES.md#scid-rebuild)
 
 <a id="gut-citrulline"></a>
 ### gut-citrulline · Citrulline trajectory during intensive treatment
@@ -1182,7 +1182,7 @@ Abstract · Abstract, serial measurements
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
-Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte)
+[Measurement index and dictionary terms](MEASURES.md#gut-citrulline)
 
 <a id="cilia-function"></a>
 ### cilia-function · Pulmonary clearance findings during a diagnostic tracer test
@@ -1202,7 +1202,7 @@ Article and tables · Table 1, all age groups
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Terms · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Mucus clearance](DICTIONARY.md#read.mucus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd)
+[Measurement index and dictionary terms](MEASURES.md#cilia-function)
 
 <a id="dermatitis-burden"></a>
 ### dermatitis-burden · Surface Staphylococcus aureus abundance
@@ -1222,7 +1222,7 @@ Registry results · Primary outcome at day 28, ClinicalTrials.gov results and ea
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Staphylococcus aureus abundance on skin](DICTIONARY.md#hm.s-aureus-abundance) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus)
+[Measurement index and dictionary terms](MEASURES.md#dermatitis-burden)
 
 <a id="saliva-iga"></a>
 ### saliva-iga · Salivary IgA binding the whole spike protein
@@ -1242,7 +1242,7 @@ Article and tables · Figure 1A–C and accompanying text
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
-Terms · [Saliva](DICTIONARY.md#site.saliva) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#saliva-iga)
 
 <a id="community-iga"></a>
 ### community-iga · Mucosal antibody after vaccination
@@ -1262,7 +1262,7 @@ Article and tables · Figure 1B and text on baseline detection
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
-Terms · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#community-iga)
 
 <a id="sepsis-output"></a>
 ### sepsis-output · TNF-α released by blood cells following a microbial signal
@@ -1282,7 +1282,7 @@ Article and tables · Table 3, TNF-α, sample A
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-output)
 
 <a id="icu-output"></a>
 ### icu-output · Stimulated production of TNF-α, IL-1β and IL-6
@@ -1302,7 +1302,7 @@ Abstract · Abstract, cohort and response comparison
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Peripheral blood](DICTIONARY.md#site.blood) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Interleukin-6](DICTIONARY.md#mol.il6)
+[Measurement index and dictionary terms](MEASURES.md#icu-output)
 
 <a id="resection-tnf"></a>
 ### resection-tnf · Stimulated monocyte TNF release normalized to protein content
@@ -1322,7 +1322,7 @@ Article and tables · Table 2, TNF row and footnote
 
 Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
-Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Respond to a microbial signal](DICTIONARY.md#fn.sense-microbial) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output)
+[Measurement index and dictionary terms](MEASURES.md#resection-tnf)
 
 <a id="resection-uptake"></a>
 ### resection-uptake · Share of tested neutrophils ingesting at least two particles
@@ -1342,7 +1342,7 @@ Article and tables · Results, phagocytosis and pneumonia associations
 
 Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
-Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+[Measurement index and dictionary terms](MEASURES.md#resection-uptake)
 
 <a id="resection-il6"></a>
 ### resection-il6 · Stimulated monocyte IL-6 release normalized to protein by later pneumonia status
@@ -1362,7 +1362,7 @@ Article and tables · Table 4A, monocyte IL-6 at 24 hours
 
 Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
-Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#resection-il6)
 
 <a id="urate-protein"></a>
 ### urate-protein · Release of inflammatory proteins according to the physical state of urate
@@ -1382,7 +1382,7 @@ Article and tables · Figure 4A–E and accompanying results
 
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
-Terms · [Urate](DICTIONARY.md#mol.urate) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Peripheral blood](DICTIONARY.md#site.blood) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output)
+[Measurement index and dictionary terms](MEASURES.md#urate-protein)
 
 <a id="urate-history"></a>
 ### urate-history · Cytokine output on subsequent stimulation
@@ -1402,7 +1402,7 @@ Abstract · Abstract, ex vivo comparison
 
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
-Terms · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury) · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated)
+[Measurement index and dictionary terms](MEASURES.md#urate-history)
 
 <a id="urate-monocytes"></a>
 ### urate-monocytes · IL-1β release and inflammasome measurements
@@ -1422,7 +1422,7 @@ Abstract · Abstract, patient and experimental results
 
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
-Terms · [Urate](DICTIONARY.md#mol.urate) · [Gout](DICTIONARY.md#state.gout) · [Inflammasome](DICTIONARY.md#mol.inflammasome) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Respond to a sterile tissue signal](DICTIONARY.md#fn.sense-injury)
+[Measurement index and dictionary terms](MEASURES.md#urate-monocytes)
 
 <a id="gout-recurrence"></a>
 ### gout-recurrence · Participants reporting at least one new gout flare
@@ -1442,7 +1442,7 @@ Article and tables · Table 2 and Results, secondary clinical outcomes
 
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
-Terms · [Gout](DICTIONARY.md#state.gout) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b)
+[Measurement index and dictionary terms](MEASURES.md#gout-recurrence)
 
 <a id="fmf-control"></a>
 ### fmf-control · Resolution of the initial flare without a new flare during the randomized period
@@ -1462,7 +1462,7 @@ Registry results · Primary outcome, Epoch 2, FMF pair of groups
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Fever](DICTIONARY.md#ev.fever)
+[Measurement index and dictionary terms](MEASURES.md#fmf-control)
 
 <a id="mkd-control"></a>
 ### mkd-control · Resolution of the initial flare without a new flare during the randomized period
@@ -1482,7 +1482,7 @@ Registry results · Primary outcome, Epoch 2, MKD pair of groups
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Fever](DICTIONARY.md#ev.fever)
+[Measurement index and dictionary terms](MEASURES.md#mkd-control)
 
 <a id="traps-control"></a>
 ### traps-control · Resolution of the initial flare without a new flare during the randomized period
@@ -1502,7 +1502,7 @@ Registry results · Primary outcome, Epoch 2, TRAPS pair of groups
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Fever](DICTIONARY.md#ev.fever)
+[Measurement index and dictionary terms](MEASURES.md#traps-control)
 
 <a id="fmf-extension"></a>
 ### fmf-extension · Flare counts during longer observation
@@ -1522,7 +1522,7 @@ Article and tables · Results, efficacy in Epoch 4
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Fever](DICTIONARY.md#ev.fever)
+[Measurement index and dictionary terms](MEASURES.md#fmf-extension)
 
 <a id="adjuvant-signal"></a>
 ### adjuvant-signal · Serum IL-6 and TNF-α fold changes
@@ -1542,7 +1542,7 @@ Article and tables · Table 1, Figure 3 and cytokine response text citing Figure
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Early inflammatory signals](ATLAS.md#early-signals)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf)
+[Measurement index and dictionary terms](MEASURES.md#adjuvant-signal)
 
 <a id="adjuvant-repeat"></a>
 ### adjuvant-repeat · Association of early inflammatory measurements with later antigen-specific responses
@@ -1562,7 +1562,7 @@ Article and tables · Figure 4B and following paragraph on Table S2
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Adjust a response on repeated exposure](DICTIONARY.md#fn.distinguish-repeated) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Antibody](DICTIONARY.md#mol.antibody) · [C-reactive protein](DICTIONARY.md#mol.crp)
+[Measurement index and dictionary terms](MEASURES.md#adjuvant-repeat)
 
 <a id="lad2-skin"></a>
 ### lad2-skin · Neutrophil recruitment into a skin test site
@@ -1582,7 +1582,7 @@ Abstract · Abstract, skin measurements
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue)
+[Measurement index and dictionary terms](MEASURES.md#lad2-skin)
 
 <a id="lad2-kinetics"></a>
 ### lad2-kinetics · Disappearance and estimated replacement of circulating neutrophils
@@ -1602,7 +1602,7 @@ Abstract · Abstract, kinetic study
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cell turnover](DICTIONARY.md#read.turnover)
+[Measurement index and dictionary terms](MEASURES.md#lad2-kinetics)
 
 <a id="skin-eotaxin"></a>
 ### skin-eotaxin · Cells appearing in skin after local chemokine exposure
@@ -1622,7 +1622,7 @@ Abstract · Abstract, biopsies
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
-Terms · [Chemokine](DICTIONARY.md#mol.chemokine) · [Skin](DICTIONARY.md#site.skin) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+[Measurement index and dictionary terms](MEASURES.md#skin-eotaxin)
 
 <a id="skin-eotaxin-receptor"></a>
 ### skin-eotaxin-receptor · Neutrophil responsiveness in a separate cell test
@@ -1642,7 +1642,7 @@ Abstract · Abstract, functional comparison
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
-Terms · [Chemokine](DICTIONARY.md#mol.chemokine) · [Skin](DICTIONARY.md#site.skin) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#skin-eotaxin-receptor)
 
 <a id="skin-ccl5"></a>
 ### skin-ccl5 · Time course of eosinophil accumulation
@@ -1662,7 +1662,7 @@ Abstract · Abstract, timing and peak counts
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Chemokine](DICTIONARY.md#mol.chemokine) · [Eosinophil](DICTIONARY.md#cell.eosinophil) · [Recruit cells in response to a local signal](DICTIONARY.md#fn.respond-chemokine)
+[Measurement index and dictionary terms](MEASURES.md#skin-ccl5)
 
 <a id="informs-count"></a>
 ### informs-count · Absolute lymphocyte count
@@ -1684,7 +1684,7 @@ Article and tables · Figure 1A and accompanying text
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#informs-count)
 
 <a id="fingolimod-return"></a>
 ### fingolimod-return · Circulating lymphocyte recovery
@@ -1704,7 +1704,7 @@ Abstract · Abstract, group C and recovery
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#fingolimod-return)
 
 <a id="exercise-lymphocytes"></a>
 ### exercise-lymphocytes · Immediate changes in circulating cell counts
@@ -1722,9 +1722,9 @@ Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY
 
 Abstract · Abstract, crossover results
 
-Questions · [Rapid shifts in blood cells](ATLAS.md#short-redistribution)
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
-Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [T cell](DICTIONARY.md#cell.t) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Natural killer cell](DICTIONARY.md#cell.nk)
+[Measurement index and dictionary terms](MEASURES.md#exercise-lymphocytes)
 
 <a id="exercise-monocytes"></a>
 ### exercise-monocytes · Change in the CD16-positive CD14-dim monocyte subset during recovery
@@ -1742,9 +1742,9 @@ Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blo
 
 Abstract · Abstract, recovery period
 
-Questions · [Rapid shifts in blood cells](ATLAS.md#short-redistribution)
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
-Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Monocyte](DICTIONARY.md#cell.monocyte)
+[Measurement index and dictionary terms](MEASURES.md#exercise-monocytes)
 
 <a id="skin-remains"></a>
 ### skin-remains · Remaining skin lymphocytes when circulating T cells were undetectable
@@ -1764,7 +1764,7 @@ Article and figures · Figure 2A–C and results on remaining skin T cells
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
-Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site)
+[Measurement index and dictionary terms](MEASURES.md#skin-remains)
 
 <a id="skin-origin"></a>
 ### skin-origin · Persistence of T cells of recipient origin
@@ -1784,7 +1784,7 @@ Abstract · Abstract, chimerism and persistence
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Retain and organize cells at a site](DICTIONARY.md#fn.retain-and-organize-cells-at-a-site) · [Donor chimerism](DICTIONARY.md#read.chimerism)
+[Measurement index and dictionary terms](MEASURES.md#skin-origin)
 
 <a id="gut-integrin-t"></a>
 ### gut-integrin-t · Share of mucosal CD4 and CD8 T cells expressing α4β7
@@ -1804,7 +1804,7 @@ Article and tables · Figure 4A–B and preceding results
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
-Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Integrin](DICTIONARY.md#mol.integrin) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8)
+[Measurement index and dictionary terms](MEASURES.md#gut-integrin-t)
 
 <a id="gut-integrin-plasma"></a>
 ### gut-integrin-plasma · Share of mucosal plasma cells expressing α4β7
@@ -1824,7 +1824,7 @@ Article and tables · Figures 1 and 4 and accompanying results
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
-Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Integrin](DICTIONARY.md#mol.integrin) · [Plasma cell](DICTIONARY.md#cell.plasma)
+[Measurement index and dictionary terms](MEASURES.md#gut-integrin-plasma)
 
 <a id="gut-dendritic"></a>
 ### gut-dendritic · Frequency of CD1c-positive CD14-negative dendritic cells
@@ -1844,7 +1844,7 @@ Article and tables · Figure 3A and cohort 1 response definitions
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
-Terms · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Inflammatory bowel disease](DICTIONARY.md#is.inflammatory-bowel-disease) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Integrin](DICTIONARY.md#mol.integrin)
+[Measurement index and dictionary terms](MEASURES.md#gut-dendritic)
 
 <a id="gluten-il2"></a>
 ### gluten-il2 · Plasma IL-2 after dietary re-exposure
@@ -1864,7 +1864,7 @@ Article and tables · Figure 5 and Results, IL-2
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interleukin-2](DICTIONARY.md#mol.il2)
+[Measurement index and dictionary terms](MEASURES.md#gluten-il2)
 
 <a id="gluten-tetramer"></a>
 ### gluten-tetramer · Circulating CD4 T cells recognizing selected gluten–HLA complexes
@@ -1884,7 +1884,7 @@ Article and tables · Figure 3B and Table 1
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Peripheral blood](DICTIONARY.md#site.blood) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peptide–HLA multimer binding](DICTIONARY.md#read.tetramer)
+[Measurement index and dictionary terms](MEASURES.md#gluten-tetramer)
 
 <a id="gluten-villus"></a>
 ### gluten-villus · Villus height to crypt depth ratio
@@ -1904,7 +1904,7 @@ Article and tables · Results, histology, and Supplementary Table 4 as summarize
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Villus height to crypt depth ratio](DICTIONARY.md#read.villus)
+[Measurement index and dictionary terms](MEASURES.md#gluten-villus)
 
 <a id="langerhans-recall"></a>
 ### langerhans-recall · T-cell proliferation in response to tetanus toxoid presented by epidermal cells
@@ -1922,9 +1922,9 @@ Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [HLA-DQ](DICTIONARY.md#
 
 Abstract · Abstract, recall response comparison
 
-Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
+Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 
-Terms · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [Skin](DICTIONARY.md#site.skin) · [T cell](DICTIONARY.md#cell.t) · [Process captured material for presentation](DICTIONARY.md#fn.process)
+[Measurement index and dictionary terms](MEASURES.md#langerhans-recall)
 
 <a id="cross-skin"></a>
 ### cross-skin · Recognition of externally acquired protein by class I-restricted T cells
@@ -1944,7 +1944,7 @@ Article and tables · Figure 5A–C and accompanying results
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Dendritic cell](DICTIONARY.md#cell.dc) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Present external material through class I](DICTIONARY.md#fn.cross-present) · [Interferon gamma spots in a cellular assay](DICTIONARY.md#read.ifng-spot) · [Interferon-γ](DICTIONARY.md#mol.ifng)
+[Measurement index and dictionary terms](MEASURES.md#cross-skin)
 
 <a id="melanoma-recall"></a>
 ### melanoma-recall · Detectable tumor antigen-specific T-cell responses
@@ -1964,7 +1964,7 @@ Abstract · Abstract, human phase I/II results
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
-Terms · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Present external material through class I](DICTIONARY.md#fn.cross-present)
+[Measurement index and dictionary terms](MEASURES.md#melanoma-recall)
 
 <a id="mhc-recognition"></a>
 ### mhc-recognition · Response to dermal microvascular endothelial cells after stimulation
@@ -1984,7 +1984,7 @@ Abstract · Abstract, endothelial cell comparison
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Skin](DICTIONARY.md#site.skin) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
+[Measurement index and dictionary terms](MEASURES.md#mhc-recognition)
 
 <a id="mhc-transplant"></a>
 ### mhc-transplant · Reappearance of HLA-DR on leukocytes after transplantation
@@ -2004,7 +2004,7 @@ Article and tables · Results following Table 4, engraftment and HLA-DR
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#mhc-transplant)
 
 <a id="mhc-immunity"></a>
 ### mhc-immunity · CD4 recovery and vaccine responses in survivors
@@ -2024,7 +2024,7 @@ Abstract · Abstract, long-term immune outcomes
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response)
+[Measurement index and dictionary terms](MEASURES.md#mhc-immunity)
 
 <a id="gm-expression"></a>
 ### gm-expression · Participants with normalization of monocyte HLA-DR
@@ -2044,7 +2044,7 @@ Abstract · Abstract, primary outcome
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu)
+[Measurement index and dictionary terms](MEASURES.md#gm-expression)
 
 <a id="gm-ventilation"></a>
 ### gm-ventilation · Duration of mechanical ventilation
@@ -2064,7 +2064,7 @@ Abstract · Abstract, clinical outcomes
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu)
+[Measurement index and dictionary terms](MEASURES.md#gm-ventilation)
 
 <a id="abatacept-toxoid"></a>
 ### abatacept-toxoid · Geometric mean tetanus toxoid antibody concentration
@@ -2084,7 +2084,7 @@ Article and tables · Table 3, groups C, D and A
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+[Measurement index and dictionary terms](MEASURES.md#abatacept-toxoid)
 
 <a id="abatacept-threshold"></a>
 ### abatacept-threshold · Participants with at least a doubling of tetanus antibody
@@ -2104,7 +2104,7 @@ Article and tables · Figure 2 and preceding text
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [CD28](DICTIONARY.md#mol.cd28) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+[Measurement index and dictionary terms](MEASURES.md#abatacept-threshold)
 
 <a id="node-yield"></a>
 ### node-yield · Follicular helper cells recovered in needle biopsies
@@ -2124,7 +2124,7 @@ Article and tables · Figure 2A–B and results on helper cell counts
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+[Measurement index and dictionary terms](MEASURES.md#node-yield)
 
 <a id="node-b-yield"></a>
 ### node-b-yield · Germinal center B-cell yield in the two nodes
@@ -2144,7 +2144,7 @@ Article and tables · Figure 2F–G and accompanying text
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Expand a responding population](DICTIONARY.md#fn.expand) · [B cell](DICTIONARY.md#cell.b)
+[Measurement index and dictionary terms](MEASURES.md#node-b-yield)
 
 <a id="node-all-lineages"></a>
 ### node-all-lineages · Binding strength across lineages measured by half-maximal binding concentration
@@ -2164,7 +2164,7 @@ Article and tables · Results accompanying Figure S3E
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Clonal overlap](DICTIONARY.md#read.clone) · [Binding affinity](DICTIONARY.md#read.affinity) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+[Measurement index and dictionary terms](MEASURES.md#node-all-lineages)
 
 <a id="hiv-node-change"></a>
 ### hiv-node-change · Follicular helper T-cell numbers after vaccination
@@ -2184,7 +2184,7 @@ Abstract · Abstract, vaccination follow-up
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#hiv-node-change)
 
 <a id="tfr-igg"></a>
 ### tfr-igg · IgG secretion by B cells receiving helper T-cell support
@@ -2204,7 +2204,7 @@ Article and tables · Figure 2A–B
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b)
+[Measurement index and dictionary terms](MEASURES.md#tfr-igg)
 
 <a id="tcr-expansion"></a>
 ### tcr-expansion · Receptor sequences increasing in frequency after vaccination
@@ -2224,7 +2224,7 @@ Article and tables · Figure 1B and Results, expanded clonotypes
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Expand a responding population](DICTIONARY.md#fn.expand) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#tcr-expansion)
 
 <a id="tcr-specificity"></a>
 ### tcr-specificity · Expanded sequences also supported by a response assay
@@ -2244,7 +2244,7 @@ Article and tables · Results, comparison of expanded and validated clonotypes
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#tcr-specificity)
 
 <a id="tcr-contraction"></a>
 ### tcr-contraction · Overlap of the sets expanding and contracting
@@ -2264,7 +2264,7 @@ Article and tables · Results, contraction analysis referring to Figure S11
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [From effector to memory state](ATLAS.md#effector-memory)
 
-Terms · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#tcr-contraction)
 
 <a id="vz-diversity"></a>
 ### vz-diversity · Diversity of antigen-reactive receptor sequences
@@ -2284,7 +2284,7 @@ Article and tables · Figure 5 and discussion of repertoire diversity
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+[Measurement index and dictionary terms](MEASURES.md#vz-diversity)
 
 <a id="switch-test"></a>
 ### switch-test · Response to diagnostic immunization with a new antigen
@@ -2304,7 +2304,7 @@ Abstract · Abstract, immunized groups
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l)
+[Measurement index and dictionary terms](MEASURES.md#switch-test)
 
 <a id="infant-thymus-count"></a>
 ### infant-thymus-count · Changes in circulating T cells and B cells
@@ -2324,7 +2324,7 @@ Abstract · Abstract, cellular follow-up
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [B cell](DICTIONARY.md#cell.b) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+[Measurement index and dictionary terms](MEASURES.md#infant-thymus-count)
 
 <a id="infant-thymus-antibody"></a>
 ### infant-thymus-antibody · Vaccine antibody titers and broad T-cell proliferation
@@ -2344,7 +2344,7 @@ Abstract · Abstract, vaccine and cellular testing
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Humoral vaccine response (fold rise)](DICTIONARY.md#hm.humoral-vaccine-response) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+[Measurement index and dictionary terms](MEASURES.md#infant-thymus-antibody)
 
 <a id="neonate-thymus-count"></a>
 ### neonate-thymus-count · Median change in lymphocyte count
@@ -2364,7 +2364,7 @@ Abstract · Abstract, recovery at six months
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+[Measurement index and dictionary terms](MEASURES.md#neonate-thymus-count)
 
 <a id="thymus-late"></a>
 ### thymus-late · T-cell receptor excision circles in adults and children
@@ -2384,7 +2384,7 @@ Article and tables · Table 1 and Results on TREC concentrations
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Peripheral blood](DICTIONARY.md#site.blood) · [Naive T cell](DICTIONARY.md#cell.naive) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+[Measurement index and dictionary terms](MEASURES.md#thymus-late)
 
 <a id="graft-repertoire"></a>
 ### graft-repertoire · Early changes in T-cell receptor diversity
@@ -2404,7 +2404,7 @@ Abstract · Abstract, serial and clonal analyses
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+[Measurement index and dictionary terms](MEASURES.md#graft-repertoire)
 
 <a id="graft-late"></a>
 ### graft-late · Early thymic output in relation to long-term reconstitution
@@ -2424,7 +2424,7 @@ Abstract · Abstract, follow-up groups and TRECs
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Thymus](DICTIONARY.md#site.thymus) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+[Measurement index and dictionary terms](MEASURES.md#graft-late)
 
 <a id="node-evolution"></a>
 ### node-evolution · Lineages with measurable changes in antibody sequences over time
@@ -2444,7 +2444,7 @@ Article and tables · Figure 3A and Results, influenza reanalysis
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#node-evolution)
 
 <a id="tcell-memory-share"></a>
 ### tcell-memory-share · Early responding clones also found in the memory sample
@@ -2464,7 +2464,7 @@ Abstract · Abstract, repertoire results
 
 Questions · [From effector to memory state](ATLAS.md#effector-memory)
 
-Terms · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Peripheral blood](DICTIONARY.md#site.blood) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+[Measurement index and dictionary terms](MEASURES.md#tcell-memory-share)
 
 <a id="tcell-state"></a>
 ### tcell-state · Cell states within tracked T-cell clones
@@ -2484,7 +2484,7 @@ Abstract · Abstract, longitudinal and secondary responses
 
 Questions · [From effector to memory state](ATLAS.md#effector-memory)
 
-Terms · [CD8 T cell](DICTIONARY.md#cell.cd8) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Yellow fever vaccination](DICTIONARY.md#pt.yellow-fever-vaccine) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+[Measurement index and dictionary terms](MEASURES.md#tcell-state)
 
 <a id="mrna-node"></a>
 ### mrna-node · Spike-binding germinal center B cells
@@ -2504,7 +2504,7 @@ Article and tables · Results, draining lymph node responses and Figure 2
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+[Measurement index and dictionary terms](MEASURES.md#mrna-node)
 
 <a id="graft-node"></a>
 ### graft-node · Vaccine-specific germinal center B cells in node samples
@@ -2524,7 +2524,7 @@ Article and tables · Figure 4C–D and sample counts in its legend
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+[Measurement index and dictionary terms](MEASURES.md#graft-node)
 
 <a id="hiv-node-vaccines"></a>
 ### hiv-node-vaccines · Spike-specific germinal center B-cell and helper responses
@@ -2544,7 +2544,7 @@ Article and figures · Figures 1 and 4, paired blood and draining node results, 
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
-Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [B cell](DICTIONARY.md#cell.b) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Peripheral blood](DICTIONARY.md#site.blood) · [Antibody](DICTIONARY.md#mol.antibody)
+[Measurement index and dictionary terms](MEASURES.md#hiv-node-vaccines)
 
 <a id="nkr-antibody"></a>
 ### nkr-antibody · Vaccinated recipients meeting the study definition of response before breakthrough infection
@@ -2566,7 +2566,7 @@ Article and tables · Results, vaccination program and Figure 2
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#nkr-antibody)
 
 <a id="dying-coat"></a>
 ### dying-coat · Deposition of a complement fragment on dying neutrophils
@@ -2586,7 +2586,7 @@ Article and tables · Figure 3E and text on C3 fragment deposition
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
-Terms · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Complement](DICTIONARY.md#mol.complement) · [Mark material for uptake](DICTIONARY.md#fn.coat) · [Complement C3](DICTIONARY.md#mol.c3)
+[Measurement index and dictionary terms](MEASURES.md#dying-coat)
 
 <a id="dying-uptake"></a>
 ### dying-uptake · Macrophage uptake of dying human neutrophils or T cells
@@ -2606,7 +2606,7 @@ Article and tables · Figure 2 and paragraph describing neutrophils and T lympho
 
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
-Terms · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Complement](DICTIONARY.md#mol.complement) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Macrophage](DICTIONARY.md#cell.macrophage)
+[Measurement index and dictionary terms](MEASURES.md#dying-uptake)
 
 <a id="complement-uptake"></a>
 ### complement-uptake · Phagocytosis of apoptotic material and contribution of classical pathway proteins
@@ -2626,7 +2626,7 @@ Abstract · Abstract, phagocytosis comparisons
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
-Terms · [Complement](DICTIONARY.md#mol.complement) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Macrophage](DICTIONARY.md#cell.macrophage) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Complement C3](DICTIONARY.md#mol.c3) · [Ingest material into a cell](DICTIONARY.md#fn.engulf)
+[Measurement index and dictionary terms](MEASURES.md#complement-uptake)
 
 <a id="dialysis-complex"></a>
 ### dialysis-complex · Terminal complex in plasma
@@ -2646,7 +2646,7 @@ Article and tables · Figure 1A and results, complex formation
 
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Complement](DICTIONARY.md#mol.complement) · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Terminal complement complex](DICTIONARY.md#mol.terminal) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-complex)
 
 <a id="dialysis-capacity"></a>
 ### dialysis-capacity · Functional activity of three complement pathways
@@ -2666,7 +2666,7 @@ Article and tables · Figure 1B
 
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Complement](DICTIONARY.md#mol.complement) · [Activate complement in a fluid or on a surface](DICTIONARY.md#fn.activate-complement) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-capacity)
 
 <a id="spleen-filter"></a>
 ### spleen-filter · Splenic retention of red cells with altered deformability
@@ -2686,7 +2686,7 @@ Abstract · Abstract, splenic retention
 
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
-Terms · [Spleen](DICTIONARY.md#site.spleen) · [Red blood cell](DICTIONARY.md#cell.red) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter)
+[Measurement index and dictionary terms](MEASURES.md#spleen-filter)
 
 <a id="baby-change"></a>
 ### baby-change · Worsening of qualitative splenic tracer uptake
@@ -2706,7 +2706,7 @@ Article and tables · Table 2 and Results, primary endpoints
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen)
+[Measurement index and dictionary terms](MEASURES.md#baby-change)
 
 <a id="pneumo-binding"></a>
 ### pneumo-binding · Serum antibody rise to the tested pneumococcal types
@@ -2726,7 +2726,7 @@ Abstract · Abstract, antibody measurement
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
-Terms · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Antibody](DICTIONARY.md#mol.antibody)
+[Measurement index and dictionary terms](MEASURES.md#pneumo-binding)
 
 <a id="pneumo-functional"></a>
 ### pneumo-functional · Functional comparison using type 3
@@ -2746,7 +2746,7 @@ Abstract · Abstract, functional comparisons
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
-Terms · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Mark material for uptake](DICTIONARY.md#fn.coat)
+[Measurement index and dictionary terms](MEASURES.md#pneumo-functional)
 
 <a id="capita-opsonic"></a>
 ### capita-opsonic · Functional titers and binding IgG for vaccine serotypes
@@ -2766,7 +2766,7 @@ Abstract · Abstract, age groups and serotype-specific outcomes
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
-Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Opsonophagocytic activity](DICTIONARY.md#read.opa) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Mark material for uptake](DICTIONARY.md#fn.coat)
+[Measurement index and dictionary terms](MEASURES.md#capita-opsonic)
 
 <a id="pnh-activity"></a>
 ### pnh-activity · Functional hemolytic activity during treatment
@@ -2786,7 +2786,7 @@ Abstract · Abstract, serial functional results
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Total hemolytic complement activity](DICTIONARY.md#read.ch50) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh) · [Complete the terminal complement response](DICTIONARY.md#fn.terminal-complement)
+[Measurement index and dictionary terms](MEASURES.md#pnh-activity)
 
 <a id="pnh-stable"></a>
 ### pnh-stable · Hemoglobin stability without transfusion
@@ -2806,7 +2806,7 @@ Abstract · Abstract, primary outcomes
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Red blood cell](DICTIONARY.md#cell.red)
+[Measurement index and dictionary terms](MEASURES.md#pnh-stable)
 
 <a id="pnh-damage"></a>
 ### pnh-damage · Cumulative lactate dehydrogenase over follow-up
@@ -2826,7 +2826,7 @@ Abstract · Abstract, intravascular hemolysis
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Terms · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh) · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Complement C5](DICTIONARY.md#mol.c5) · [Red blood cell](DICTIONARY.md#cell.red) · [Lactate dehydrogenase](DICTIONARY.md#read.ldh)
+[Measurement index and dictionary terms](MEASURES.md#pnh-damage)
 
 <a id="cgd-function"></a>
 ### cgd-function · Phagocyte superoxide production during treatment
@@ -2846,7 +2846,7 @@ Abstract · Abstract, functional result
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
-Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng) · [Oxidative burst](DICTIONARY.md#read.burst) · [Phagocyte NADPH oxidase](DICTIONARY.md#mol.oxidase) · [Phagocyte](DICTIONARY.md#cell.phagocyte)
+[Measurement index and dictionary terms](MEASURES.md#cgd-function)
 
 <a id="cgd-residual"></a>
 ### cgd-residual · Residual oxidative activity and overall survival
@@ -2866,7 +2866,7 @@ Article and tables · Results, exploratory survival models and Figure 2A
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
-Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Oxidative burst](DICTIONARY.md#read.burst) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Phagocyte NADPH oxidase](DICTIONARY.md#mol.oxidase)
+[Measurement index and dictionary terms](MEASURES.md#cgd-residual)
 
 <a id="hlh-release"></a>
 ### hlh-release · Granule release in different familial forms
@@ -2886,7 +2886,7 @@ Abstract · Abstract, familial subgroups
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
-Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Natural killer cell](DICTIONARY.md#cell.nk) · [CD107a](DICTIONARY.md#mol.cd107) · [Degranulation](DICTIONARY.md#read.degranulation) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule)
+[Measurement index and dictionary terms](MEASURES.md#hlh-release)
 
 <a id="hlh-assays"></a>
 ### hlh-assays · Target-cell cytotoxicity, perforin abundance and CD107a response
@@ -2906,7 +2906,7 @@ Abstract · Abstract, receptor and function study results
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
-Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Perforin](DICTIONARY.md#mol.perforin) · [CD107a](DICTIONARY.md#mol.cd107) · [Release cytotoxic granules](DICTIONARY.md#fn.release-granule) · [Target cell lysis](DICTIONARY.md#read.lysis)
+[Measurement index and dictionary terms](MEASURES.md#hlh-assays)
 
 <a id="adcc-older"></a>
 ### adcc-older · Antibody-dependent effector readouts relative to hemagglutination inhibition
@@ -2926,7 +2926,7 @@ Abstract · Abstract, response groups
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Antibody Fc region](DICTIONARY.md#mol.fc)
+[Measurement index and dictionary terms](MEASURES.md#adcc-older)
 
 <a id="adcc-age"></a>
 ### adcc-age · Detectable antibody-dependent cellular activity by age
@@ -2946,7 +2946,7 @@ Abstract · Abstract, pre-pandemic groups
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Antibody Fc region](DICTIONARY.md#mol.fc)
+[Measurement index and dictionary terms](MEASURES.md#adcc-age)
 
 <a id="adcc-household-test"></a>
 ### adcc-household-test · Antibody-dependent natural killer cell response in baseline samples
@@ -2968,7 +2968,7 @@ Article and tables · Table 1 and Figure 2, baseline responses
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Recruit cells through bound antibody](DICTIONARY.md#fn.antibody-cell) · [Natural killer cell](DICTIONARY.md#cell.nk) · [Antibody Fc region](DICTIONARY.md#mol.fc)
+[Measurement index and dictionary terms](MEASURES.md#adcc-household-test)
 
 <a id="vitiligo-target"></a>
 ### vitiligo-target · Melanocyte loss and associated keratinocyte injury
@@ -2988,7 +2988,7 @@ Abstract · Abstract, autologous tissue results
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
-Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Melanocyte](DICTIONARY.md#cell.melanocyte) · [Skin](DICTIONARY.md#site.skin) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell)
+[Measurement index and dictionary terms](MEASURES.md#vitiligo-target)
 
 <a id="vitiligo-v1"></a>
 ### vitiligo-v1 · At least 75% improvement in the facial vitiligo score
@@ -3008,7 +3008,7 @@ Abstract · Abstract, V1 primary endpoint
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
-Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Skin](DICTIONARY.md#site.skin) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Wound repair](DICTIONARY.md#read.repair)
+[Measurement index and dictionary terms](MEASURES.md#vitiligo-v1)
 
 <a id="vitiligo-v2"></a>
 ### vitiligo-v2 · At least 75% improvement in the facial vitiligo score
@@ -3028,7 +3028,7 @@ Abstract · Abstract, V2 primary endpoint
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
-Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Skin](DICTIONARY.md#site.skin) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Wound repair](DICTIONARY.md#read.repair)
+[Measurement index and dictionary terms](MEASURES.md#vitiligo-v2)
 
 <a id="eliana-response"></a>
 ### eliana-response · Complete remission with or without full blood count recovery
@@ -3048,7 +3048,7 @@ Article and tables · Results, efficacy, updated analysis and Table S3 as summar
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [Measurable residual disease](DICTIONARY.md#read.mrd) · [Remove a cellular target](DICTIONARY.md#fn.kill-cell)
+[Measurement index and dictionary terms](MEASURES.md#eliana-response)
 
 <a id="eliana-aplasia"></a>
 ### eliana-aplasia · Estimated persistence of B-cell aplasia among responders
@@ -3068,7 +3068,7 @@ Article and tables · Results, B-cell recovery and Figure 2
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [B cell](DICTIONARY.md#cell.b)
+[Measurement index and dictionary terms](MEASURES.md#eliana-aplasia)
 
 <a id="eliana-relapse"></a>
 ### eliana-relapse · Leukemia relapse during longer follow-up
@@ -3088,7 +3088,7 @@ Article and tables · Results, patient disposition and efficacy
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [Measurable residual disease](DICTIONARY.md#read.mrd)
+[Measurement index and dictionary terms](MEASURES.md#eliana-relapse)
 
 <a id="transfer-frequency"></a>
 ### transfer-frequency · Circulating antigen-specific T cells following transfer
@@ -3108,7 +3108,7 @@ Abstract · Abstract, post-treatment cellular response
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
+[Measurement index and dictionary terms](MEASURES.md#transfer-frequency)
 
 <a id="matisse-transfer"></a>
 ### matisse-transfer · Ratio of newborn to maternal neutralizing titer for combined RSV subtypes
@@ -3128,7 +3128,7 @@ Article and tables · Figure 4 and Results, transfer ratios
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
-Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Placenta](DICTIONARY.md#site.placenta) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+[Measurement index and dictionary terms](MEASURES.md#matisse-transfer)
 
 <a id="matisse-maternal"></a>
 ### matisse-maternal · Maternal combined neutralizing titers relative to baseline
@@ -3148,7 +3148,7 @@ Article and tables · Figure 2 and subgroup results
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
-Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Placenta](DICTIONARY.md#site.placenta) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize)
+[Measurement index and dictionary terms](MEASURES.md#matisse-maternal)
 
 <a id="mali-titer"></a>
 ### mali-titer · Infant hemagglutination-inhibition antibody to the studied influenza A antigen
@@ -3168,7 +3168,7 @@ Article and tables · Figure 2 and accompanying results
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer)
+[Measurement index and dictionary terms](MEASURES.md#mali-titer)
 
 <a id="nepal-cord"></a>
 ### nepal-cord · Cord-to-maternal titer ratio by gestational timing group
@@ -3188,7 +3188,7 @@ Article and tables · Table 2 and timing analysis
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Umbilical cord blood](DICTIONARY.md#site.cord) · [Placenta](DICTIONARY.md#site.placenta) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+[Measurement index and dictionary terms](MEASURES.md#nepal-cord)
 
 <a id="sa-titers"></a>
 ### sa-titers · Maternal response and newborn antibody titer
@@ -3208,7 +3208,7 @@ Abstract · Abstract, immunogenicity results
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Seroconversion](DICTIONARY.md#read.seroconversion) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer)
+[Measurement index and dictionary terms](MEASURES.md#sa-titers)
 
 <a id="pooled-flu-pair"></a>
 ### pooled-flu-pair · Antibody levels in infants and efficiency of transfer
@@ -3228,7 +3228,7 @@ Article and tables · Results, immunogenicity and placental transfer, Figure 3
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Maternal–infant antibody transfer ratio](DICTIONARY.md#read.ratio)
+[Measurement index and dictionary terms](MEASURES.md#pooled-flu-pair)
 
 <a id="dhaka-milk"></a>
 ### dhaka-milk · Geometric mean influenza-specific milk IgA concentration
@@ -3248,7 +3248,7 @@ Article and tables · Table 2 and Figure 2
 
 Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Human milk](DICTIONARY.md#site.milk) · [Influenza](DICTIONARY.md#event.influenza) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
+[Measurement index and dictionary terms](MEASURES.md#dhaka-milk)
 
 <a id="dhaka-milk-activity"></a>
 ### dhaka-milk-activity · Milk neutralization geometric mean titer
@@ -3268,7 +3268,7 @@ Article and tables · Table 2, neutralization rows
 
 Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Human milk](DICTIONARY.md#site.milk) · [Influenza](DICTIONARY.md#event.influenza) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization)
+[Measurement index and dictionary terms](MEASURES.md#dhaka-milk-activity)
 
 <a id="sa-fc-activity"></a>
 ### sa-fc-activity · Antibody-dependent uptake and complement deposition at one month
@@ -3288,7 +3288,7 @@ Abstract · Abstract, functional measurements
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Antibody Fc region](DICTIONARY.md#mol.fc) · [Complement](DICTIONARY.md#mol.complement) · [Ingest material into a cell](DICTIONARY.md#fn.engulf) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+[Measurement index and dictionary terms](MEASURES.md#sa-fc-activity)
 
 <a id="marrow-influenza"></a>
 ### marrow-influenza · Influenza-specific fraction of marrow IgG-secreting plasma cells
@@ -3308,7 +3308,7 @@ Article and tables · Figures 1B, 2A and 3A–B
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting)
+[Measurement index and dictionary terms](MEASURES.md#marrow-influenza)
 
 <a id="marrow-clones"></a>
 ### marrow-clones · Fate of clonotypes expanded in the blood antibody-secreting population
@@ -3328,7 +3328,7 @@ Article and tables · Figure 4A and clonal results
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#marrow-clones)
 
 <a id="marrow-varicella"></a>
 ### marrow-varicella · Varicella-zoster-specific plasma cells in marrow
@@ -3348,7 +3348,7 @@ Abstract · Abstract and importance statement
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
-Terms · [Childhood varicella vaccination](DICTIONARY.md#pt.varicella) · [Bone marrow](DICTIONARY.md#site.marrow) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [CD4 T cell](DICTIONARY.md#cell.cd4)
+[Measurement index and dictionary terms](MEASURES.md#marrow-varicella)
 
 <a id="cart-b-loss"></a>
 ### cart-b-loss · Time to undetectable B cells
@@ -3370,7 +3370,7 @@ Article and tables · Table 1 and Figure 2a
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#cart-b-loss)
 
 <a id="cart-isotypes"></a>
 ### cart-isotypes · Loss of detectable IgM and IgA
@@ -3392,7 +3392,7 @@ Article and tables · Table 1, immunoglobulin rows and Figure 2
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete)
+[Measurement index and dictionary terms](MEASURES.md#cart-isotypes)
 
 <a id="cart-saliva"></a>
 ### cart-saliva · Detectable IgA in saliva
@@ -3414,7 +3414,7 @@ Article and tables · Table 1, salivary IgA
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Saliva](DICTIONARY.md#site.saliva) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
+[Measurement index and dictionary terms](MEASURES.md#cart-saliva)
 
 <a id="cart-residual"></a>
 ### cart-residual · Persistence of marrow plasma cells and pre-existing antibodies
@@ -3434,7 +3434,7 @@ Abstract · Abstract, serial serology and biopsy findings
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
-Terms · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [Plasma cell](DICTIONARY.md#cell.plasma) · [Bone marrow](DICTIONARY.md#site.marrow) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+[Measurement index and dictionary terms](MEASURES.md#cart-residual)
 
 <a id="myeloma-challenge"></a>
 ### myeloma-challenge · Pneumococcal antibody response and subsequent clinical subgroup
@@ -3454,7 +3454,7 @@ Abstract · Abstract, pretrial immunization results
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
-Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
+[Measurement index and dictionary terms](MEASURES.md#myeloma-challenge)
 
 <a id="ra-tetanus"></a>
 ### ra-tetanus · At least a fourfold rise in tetanus IgG
@@ -3474,7 +3474,7 @@ Abstract · Abstract, primary endpoint
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Recall a previously encountered antigen](DICTIONARY.md#fn.recall-antigen) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+[Measurement index and dictionary terms](MEASURES.md#ra-tetanus)
 
 <a id="ra-capsule"></a>
 ### ra-capsule · At least a twofold rise to one or more pneumococcal serotypes
@@ -3494,7 +3494,7 @@ Abstract · Abstract, pneumococcal results
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
 
-Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#ra-capsule)
 
 <a id="ra-new"></a>
 ### ra-new · Detectable antibody to an unfamiliar protein antigen
@@ -3514,7 +3514,7 @@ Abstract · Abstract, KLH response
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
 
-Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [B cell](DICTIONARY.md#cell.b) · [Vaccination with a new antigen](DICTIONARY.md#pt.new-antigen-vaccination)
+[Measurement index and dictionary terms](MEASURES.md#ra-new)
 
 <a id="rheum-challenge"></a>
 ### rheum-challenge · Post-vaccination response in the small tested subset
@@ -3534,7 +3534,7 @@ Abstract · Abstract, vaccination challenge
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses)
 
-Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Diagnostic vaccine challenge](DICTIONARY.md#pt.diagnostic-vaccine-challenge)
+[Measurement index and dictionary terms](MEASURES.md#rheum-challenge)
 
 <a id="siga-response"></a>
 ### siga-response · Proportion meeting the study definition of inadequate antibody response
@@ -3554,7 +3554,7 @@ Abstract · Abstract, results
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#siga-response)
 
 <a id="siga-igg2"></a>
 ### siga-igg2 · Antibody response across twelve pneumococcal serotypes
@@ -3574,7 +3574,7 @@ Abstract · Abstract, results
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#siga-igg2)
 
 <a id="xla-response"></a>
 ### xla-response · Influenza-responsive CD4 T cells after immunization
@@ -3594,7 +3594,7 @@ Article and tables · Figure 4b–c and accompanying text
 
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#xla-response)
 
 <a id="myeloma-cohort-response"></a>
 ### myeloma-cohort-response · Specific antibody response in the immunized subgroup
@@ -3614,7 +3614,7 @@ Abstract · Abstract, immunization substudy
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
-Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+[Measurement index and dictionary terms](MEASURES.md#myeloma-cohort-response)
 
 <a id="alaska-35"></a>
 ### alaska-35 · Surface antibody still at least 10 mIU/mL
@@ -3636,7 +3636,7 @@ Article and tables · Table 2, group 1
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+[Measurement index and dictionary terms](MEASURES.md#alaska-35)
 
 <a id="alaska-35-boost"></a>
 ### alaska-35-boost · Return to the surface antibody criterion following a booster
@@ -3658,7 +3658,7 @@ Article and tables · Table 3 and group 1 projection
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+[Measurement index and dictionary terms](MEASURES.md#alaska-35-boost)
 
 <a id="alaska-41"></a>
 ### alaska-41 · Proportion estimated to retain antibody, with a separate estimate incorporating recall
@@ -3678,7 +3678,7 @@ Article and tables · Figures 2–3 and Methods, analysis of immune memory
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Anamnestic response](DICTIONARY.md#read.boost)
+[Measurement index and dictionary terms](MEASURES.md#alaska-41)
 
 <a id="alaska-41-boost"></a>
 ### alaska-41-boost · Surface antibody at least 10 mIU/mL following boosting
@@ -3698,7 +3698,7 @@ Article and tables · Figure 3 and year 41 booster results
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+[Measurement index and dictionary terms](MEASURES.md#alaska-41-boost)
 
 <a id="menc-child"></a>
 ### menc-child · Antibody activity, avidity and recall at age four
@@ -3718,7 +3718,7 @@ Abstract · Abstract, childhood persistence and boosting
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
-Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Serum bactericidal activity](DICTIONARY.md#read.sba) · [Antibody avidity index](DICTIONARY.md#read.avidity) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+[Measurement index and dictionary terms](MEASURES.md#menc-child)
 
 <a id="menc-adolescent"></a>
 ### menc-adolescent · Serum bactericidal antibody before and after immunization
@@ -3738,7 +3738,7 @@ Abstract · Abstract, results
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
-Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Serum bactericidal activity](DICTIONARY.md#read.sba) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+[Measurement index and dictionary terms](MEASURES.md#menc-adolescent)
 
 <a id="bee-primary"></a>
 ### bee-primary · Proportion reaching the anti-HBs criterion at the primary visit
@@ -3758,7 +3758,7 @@ Article and figures · Figure 2A and primary efficacy analysis
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant)
+[Measurement index and dictionary terms](MEASURES.md#bee-primary)
 
 <a id="bee-late"></a>
 ### bee-late · Proportion meeting the serum antibody criterion at the end of the study
@@ -3780,7 +3780,7 @@ Article results and figure legend · End-of-study report, results and Figure B
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+[Measurement index and dictionary terms](MEASURES.md#bee-late)
 
 <a id="bee-registry"></a>
 ### bee-registry · Registry proportion with a seroprotection response in randomized group A
@@ -3800,7 +3800,7 @@ Registry results · Results, outcome 3, percentage with seroprotection response,
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+[Measurement index and dictionary terms](MEASURES.md#bee-registry)
 
 <a id="mil-hbv-response"></a>
 ### mil-hbv-response · Participants reaching the study response criterion
@@ -3820,7 +3820,7 @@ Article and tables · Methods, vaccine response and Table 1 panel C
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs)
+[Measurement index and dictionary terms](MEASURES.md#mil-hbv-response)
 
 <a id="mmr-breadth"></a>
 ### mmr-breadth · Overall diversity of recognized antibody targets
@@ -3840,7 +3840,7 @@ Article and tables · Figure 1 and section on the MMR vaccine cohort
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
-Terms · [Measles, mumps and rubella vaccination](DICTIONARY.md#pt.mmr) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth)
+[Measurement index and dictionary terms](MEASURES.md#mmr-breadth)
 
 <a id="rtss-tcells"></a>
 ### rtss-tcells · Antigen-responsive CD4 memory subsets
@@ -3860,7 +3860,7 @@ Article and tables · Study population and Figure 2A
 
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Central memory T cell](DICTIONARY.md#cell.tcm) · [Effector memory T cell](DICTIONARY.md#cell.tem) · [Peripheral blood](DICTIONARY.md#site.blood) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Interleukin-2](DICTIONARY.md#mol.il2) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf)
+[Measurement index and dictionary terms](MEASURES.md#rtss-tcells)
 
 <a id="junju-mbc"></a>
 ### junju-mbc · Breadth of the memory B-cell response in an ex vivo assay
@@ -3880,7 +3880,7 @@ Article and tables · Figure 3D and Results, proportions responding by breadth
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
-Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting)
+[Measurement index and dictionary terms](MEASURES.md#junju-mbc)
 
 <a id="sps-recall"></a>
 ### sps-recall · Cell-mediated immunity and antibody following immunization
@@ -3900,7 +3900,7 @@ Abstract · Abstract, immune substudy
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
-Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Cell-mediated vaccine response (fold rise)](DICTIONARY.md#hm.cell-mediated-vaccine-response) · [Antibody](DICTIONARY.md#mol.antibody)
+[Measurement index and dictionary terms](MEASURES.md#sps-recall)
 
 <a id="pertussis-tonsil"></a>
 ### pertussis-tonsil · Resident-phenotype CD4 responses to pertussis antigens
@@ -3920,7 +3920,7 @@ Article and tables · Figure 2A–B and tonsil results
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
-Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Maintain local memory](DICTIONARY.md#fn.tissue-memory) · [Tonsil](DICTIONARY.md#site.tonsil) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#pertussis-tonsil)
 
 <a id="pertussis-nasal"></a>
 ### pertussis-nasal · Nasal CD4 memory responses to pertussis antigens
@@ -3940,7 +3940,7 @@ Article and tables · Figure 2C–D and nasal tissue results
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
-Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Maintain local memory](DICTIONARY.md#fn.tissue-memory) · [Tonsil](DICTIONARY.md#site.tonsil) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#pertussis-nasal)
 
 <a id="flu-challenge-memory"></a>
 ### flu-challenge-memory · Influenza-responsive T cells in relation to symptoms after controlled exposure
@@ -3960,7 +3960,7 @@ Abstract · Abstract, controlled exposure findings
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood) · [Controlled human exposure study](DICTIONARY.md#da.human-exposure)
+[Measurement index and dictionary terms](MEASURES.md#flu-challenge-memory)
 
 <a id="flu-watch-t"></a>
 ### flu-watch-t · Preseason influenza nucleoprotein-specific T-cell response
@@ -3982,7 +3982,7 @@ Author manuscript · Manuscript, Results and Figure 1D
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot)
+[Measurement index and dictionary terms](MEASURES.md#flu-watch-t)
 
 <a id="activate-immune"></a>
 ### activate-immune · Change in cytokine production after unrelated stimulation
@@ -4002,7 +4002,7 @@ Article and tables · Figure 3A–E and cytokine analysis
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Interleukin-6](DICTIONARY.md#mol.il6)
+[Measurement index and dictionary terms](MEASURES.md#activate-immune)
 
 <a id="bcg-responses"></a>
 ### bcg-responses · IL-6 response of blood cells to influenza antigens
@@ -4022,7 +4022,7 @@ Article and tables · Figure 3A and results, cytokine responses at month 12
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Interleukin-6](DICTIONARY.md#mol.il6)
+[Measurement index and dictionary terms](MEASURES.md#bcg-responses)
 
 <a id="trialnet-existing"></a>
 ### trialnet-existing · Pre-existing antibody titers after B-cell treatment
@@ -4042,7 +4042,7 @@ Article and tables · Figure 1A–E and preceding results
 
 Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [B cell](DICTIONARY.md#cell.b) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+[Measurement index and dictionary terms](MEASURES.md#trialnet-existing)
 
 <a id="trialnet-recall"></a>
 ### trialnet-recall · Greater than twofold antibody rise after a booster during B-cell recovery
@@ -4062,7 +4062,7 @@ Article and tables · Figure 1D–E and results, recall response
 
 Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [B cell](DICTIONARY.md#cell.b) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Anamnestic response](DICTIONARY.md#read.boost)
+[Measurement index and dictionary terms](MEASURES.md#trialnet-recall)
 
 <a id="trialnet-b-count"></a>
 ### trialnet-b-count · Total B-cell abundance and the later toxoid response
@@ -4082,7 +4082,7 @@ Article and tables · Results on B-lymphocyte subpopulations at 12 months
 
 Questions · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [B cell](DICTIONARY.md#cell.b) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#trialnet-b-count)
 
 <a id="hct-recall-cells"></a>
 ### hct-recall-cells · Early increase in circulating tetanus-specific antibody-secreting cells
@@ -4102,7 +4102,7 @@ Article and tables · Figure 4C–D and preceding results
 
 Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting)
+[Measurement index and dictionary terms](MEASURES.md#hct-recall-cells)
 
 <a id="hct-recall-serum"></a>
 ### hct-recall-serum · Serum tetanus antibody response among evaluable transplant recipients
@@ -4122,7 +4122,7 @@ Article and tables · Table 2, tetanus responder row
 
 Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#hct-recall-serum)
 
 <a id="hct-pneumococcus"></a>
 ### hct-pneumococcus · Serotype 1 pneumococcal response versus an absolute titer criterion
@@ -4142,7 +4142,7 @@ Article and tables · Table 2, pneumococcus serotype 1 rows
 
 Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#hct-pneumococcus)
 
 <a id="leap-serum"></a>
 ### leap-serum · Peanut-specific IgG4 over time
@@ -4164,7 +4164,7 @@ Article and tables · Figure 3B and longitudinal immunoglobulin results. See the
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Immunoglobulin E](DICTIONARY.md#mol.ige)
+[Measurement index and dictionary terms](MEASURES.md#leap-serum)
 
 <a id="leap-negative"></a>
 ### leap-negative · Peanut allergy at age five, initially skin-test negative
@@ -4186,7 +4186,7 @@ Article and tables · Figure 2 and Results, negative stratum. Counts checked aga
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+[Measurement index and dictionary terms](MEASURES.md#leap-negative)
 
 <a id="leap-positive"></a>
 ### leap-positive · Peanut allergy at age five, initially skin-test positive within trial eligibility
@@ -4208,7 +4208,7 @@ Article and tables · Figure 2 and Results, positive stratum. Counts checked aga
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+[Measurement index and dictionary terms](MEASURES.md#leap-positive)
 
 <a id="leap-specificity"></a>
 ### leap-specificity · Change in IgG4 recognition of selected peanut epitopes
@@ -4228,7 +4228,7 @@ Article and tables · Figure 1, Figure E5 and accompanying analysis of selected 
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth)
+[Measurement index and dictionary terms](MEASURES.md#leap-specificity)
 
 <a id="leap-avoidance"></a>
 ### leap-avoidance · Peanut allergy after the avoidance year
@@ -4248,7 +4248,7 @@ Article and tables · Figure 1 and outcome ascertainment. Counts checked against
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen)
+[Measurement index and dictionary terms](MEASURES.md#leap-avoidance)
 
 <a id="leap-teen"></a>
 ### leap-teen · Peanut allergy at the adolescent assessment
@@ -4268,7 +4268,7 @@ Article and tables · Figure 1 and outcome ascertainment. Proportions checked ag
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen)
+[Measurement index and dictionary terms](MEASURES.md#leap-teen)
 
 <a id="leap-other"></a>
 ### leap-other · Asthma diagnosis and broader allergic disease burden
@@ -4288,7 +4288,7 @@ Article and tables · Figures 1 and 7 and Table E1
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
-Terms · [Early peanut exposure in a prevention trial](DICTIONARY.md#pt.peanut-early) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen)
+[Measurement index and dictionary terms](MEASURES.md#leap-other)
 
 <a id="palisade-challenge"></a>
 ### palisade-challenge · Participants tolerating the prespecified challenge threshold without dose-limiting symptoms
@@ -4308,7 +4308,7 @@ Abstract · Abstract, primary efficacy endpoint
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
-Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Desensitization](DICTIONARY.md#read.desens) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+[Measurement index and dictionary terms](MEASURES.md#palisade-challenge)
 
 <a id="palisade-events"></a>
 ### palisade-events · Participants whose maximum adverse event severity was severe during treatment
@@ -4328,7 +4328,7 @@ Abstract · Abstract, intervention-period adverse events
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
-Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Desensitization](DICTIONARY.md#read.desens) · [Oral food challenge outcome](DICTIONARY.md#read.ofc)
+[Measurement index and dictionary terms](MEASURES.md#palisade-events)
 
 <a id="poised-early"></a>
 ### poised-early · Success at the study challenge threshold on treatment and after withdrawal
@@ -4350,7 +4350,7 @@ Article and tables · Table 2, weeks 104 and 117. Week 117 counts checked agains
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
-Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Desensitization](DICTIONARY.md#read.desens)
+[Measurement index and dictionary terms](MEASURES.md#poised-early)
 
 <a id="poised-late"></a>
 ### poised-late · Success at study threshold a year after changing the maintenance plan
@@ -4372,7 +4372,7 @@ Article and tables · Figure 2 and Table 2, week 156
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
-Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Desensitization](DICTIONARY.md#read.desens)
+[Measurement index and dictionary terms](MEASURES.md#poised-late)
 
 <a id="poised-basophils"></a>
 ### poised-basophils · Baseline basophil activation and subsequent challenge response in the withdrawal group
@@ -4394,7 +4394,7 @@ Article and tables · Figure 4 and accompanying biomarker analysis
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
-Terms · [Peanut oral immunotherapy](DICTIONARY.md#pt.peanut-oit) · [Peanut allergy](DICTIONARY.md#state.food-allergy) · [Oral food challenge outcome](DICTIONARY.md#read.ofc) · [Desensitization](DICTIONARY.md#read.desens) · [Basophil](DICTIONARY.md#cell.basophil)
+[Measurement index and dictionary terms](MEASURES.md#poised-basophils)
 
 <a id="grass-nose"></a>
 ### grass-nose · Time-averaged nasal symptom score at year three
@@ -4414,7 +4414,7 @@ Article and tables · Table 2 and Figure 2
 
 Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
 
-Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Respiratory tract](DICTIONARY.md#site.airway) · [Nasal symptom score](DICTIONARY.md#read.nasal)
+[Measurement index and dictionary terms](MEASURES.md#grass-nose)
 
 <a id="grass-other"></a>
 ### grass-other · Allergen-specific IgG4 and allergen-induced skin reaction at year three
@@ -4434,7 +4434,7 @@ Article and tables · Figure 4 and supplementary Tables 4 and 5
 
 Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
 
-Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Skin test reactivity](DICTIONARY.md#read.allergy-test) · [Skin](DICTIONARY.md#site.skin)
+[Measurement index and dictionary terms](MEASURES.md#grass-other)
 
 <a id="grass-inhibition"></a>
 ### grass-inhibition · Inhibition of allergen–IgE binding after withdrawal
@@ -4454,7 +4454,7 @@ Abstract · Abstract, immunologic and seasonal outcomes
 
 Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen)
 
-Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Grass pollen immunotherapy](DICTIONARY.md#pt.grass) · [Limit reactions to a harmless exposure](DICTIONARY.md#fn.allergen) · [Immunoglobulin G4](DICTIONARY.md#mol.igg4) · [Immunoglobulin E](DICTIONARY.md#mol.ige)
+[Measurement index and dictionary terms](MEASURES.md#grass-inhibition)
 
 <a id="ipex-suppression"></a>
 ### ipex-suppression · Regulation of effector T-cell proliferation
@@ -4474,7 +4474,7 @@ Article results and figures · Results, suppression by freshly isolated cells an
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Suppressive function](DICTIONARY.md#read.inhibit) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory)
+[Measurement index and dictionary terms](MEASURES.md#ipex-suppression)
 
 <a id="ipex-treatment"></a>
 ### ipex-treatment · Change in suppressive function during therapy
@@ -4494,7 +4494,7 @@ Abstract · Abstract, clinical and histological associations
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Suppressive function](DICTIONARY.md#read.inhibit) · [Sirolimus](DICTIONARY.md#drug.sirolimus) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [FOXP3](DICTIONARY.md#mol.foxp3)
+[Measurement index and dictionary terms](MEASURES.md#ipex-treatment)
 
 <a id="apeced-activity"></a>
 ### apeced-activity · Serum with detectable IL-22 neutralizing activity
@@ -4514,7 +4514,7 @@ Article and tables · Figure 2F and serum autoantibody results
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
-Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Interleukin-22](DICTIONARY.md#mol.il22) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization)
+[Measurement index and dictionary terms](MEASURES.md#apeced-activity)
 
 <a id="psoriasis-skin"></a>
 ### psoriasis-skin · Movement of the lesion RNA profile toward nonlesional levels
@@ -4534,7 +4534,7 @@ Article and tables · Figure 5 and results on lesional expression
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
-Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Skin](DICTIONARY.md#site.skin) · [Restrain inflammatory damage](DICTIONARY.md#fn.limit-injury)
+[Measurement index and dictionary terms](MEASURES.md#psoriasis-skin)
 
 <a id="psoriasis-clear"></a>
 ### psoriasis-clear · Complete improvement in the psoriasis severity score
@@ -4554,7 +4554,7 @@ Abstract · Abstract, PASI 100 and registry NCT03536884 primary outcome
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
-Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Psoriasis Area and Severity Index](DICTIONARY.md#read.pasi) · [Skin](DICTIONARY.md#site.skin)
+[Measurement index and dictionary terms](MEASURES.md#psoriasis-clear)
 
 <a id="stage1-regulators"></a>
 ### stage1-regulators · Activated follicular helper, naive and regulatory CD4 T cells
@@ -4576,7 +4576,7 @@ Article and tables · Figure 3, immune analyses and limitations
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Naive T cell](DICTIONARY.md#cell.naive) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos)
+[Measurement index and dictionary terms](MEASURES.md#stage1-regulators)
 
 <a id="stage1-progression"></a>
 ### stage1-progression · Progression to abnormal glucose tolerance or a type 1 diabetes diagnosis
@@ -4598,7 +4598,7 @@ Article and tables · Figure 2A and primary endpoint results
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+[Measurement index and dictionary terms](MEASURES.md#stage1-progression)
 
 <a id="newdiabetes-cpeptide"></a>
 ### newdiabetes-cpeptide · Adjusted stimulated C-peptide over the two-hour test
@@ -4618,7 +4618,7 @@ Article and tables · Primary analysis at two years and abstract denominators
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Stimulated C-peptide](DICTIONARY.md#read.cpeptide)
+[Measurement index and dictionary terms](MEASURES.md#newdiabetes-cpeptide)
 
 <a id="newdiabetes-influenza"></a>
 ### newdiabetes-influenza · Antibody response to seasonal influenza immunization
@@ -4638,7 +4638,7 @@ Article and tables · Tables 2–3 and corresponding results
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+[Measurement index and dictionary terms](MEASURES.md#newdiabetes-influenza)
 
 <a id="newdiabetes-tetanus"></a>
 ### newdiabetes-tetanus · Tetanus antibody after a booster
@@ -4658,7 +4658,7 @@ Article and tables · Table 4 and tetanus results
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Toxoid immunization](DICTIONARY.md#pt.toxoid)
+[Measurement index and dictionary terms](MEASURES.md#newdiabetes-tetanus)
 
 <a id="ariaa-mri"></a>
 ### ariaa-mri · Improvement in MRI findings before clinical arthritis
@@ -4678,7 +4678,7 @@ Abstract · Abstract, six-month primary outcome
 
 Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+[Measurement index and dictionary terms](MEASURES.md#ariaa-mri)
 
 <a id="apippra-primary"></a>
 ### apippra-primary · Clinical synovitis in at least three joints or rheumatoid arthritis by study criteria
@@ -4698,7 +4698,7 @@ Article results and figures · Results, intention-to-treat analysis and Figure 2
 
 Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+[Measurement index and dictionary terms](MEASURES.md#apippra-primary)
 
 <a id="apippra-alto"></a>
 ### apippra-alto · Difference in restricted mean time free of the expanded arthritis endpoint at four years
@@ -4720,7 +4720,7 @@ Article results and figures · Results, Figure 1B, Figure 2A and four-year restr
 
 Questions · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance)
+[Measurement index and dictionary terms](MEASURES.md#apippra-alto)
 
 <a id="tb-controls"></a>
 ### tb-controls · Indeterminate interferon-gamma blood tests
@@ -4740,7 +4740,7 @@ Abstract · Abstract, control and indeterminate results
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
-Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#tb-controls)
 
 <a id="tb-screens"></a>
 ### tb-screens · Positive blood and skin tests in the screening population
@@ -4760,7 +4760,7 @@ Abstract · Abstract, test yields
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
-Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Skin](DICTIONARY.md#site.skin) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection)
+[Measurement index and dictionary terms](MEASURES.md#tb-screens)
 
 <a id="tb-pair"></a>
 ### tb-pair · Agreement of blood and skin screening tests
@@ -4780,7 +4780,7 @@ Abstract · Abstract, paired result
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
-Terms · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid)
+[Measurement index and dictionary terms](MEASURES.md#tb-pair)
 
 <a id="ipi-icos"></a>
 ### ipi-icos · CD4 cells with high ICOS expression
@@ -4800,7 +4800,7 @@ Article and tables · Figures 1–3, presurgical population
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [CTLA-4](DICTIONARY.md#mol.ctla4) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint)
+[Measurement index and dictionary terms](MEASURES.md#ipi-icos)
 
 <a id="wound-cover"></a>
 ### wound-cover · Histological coverage of the oral wound surface
@@ -4822,7 +4822,7 @@ Article and tables · Figure 1C–E, paired human histology
 
 Questions · [Wound repair](ATLAS.md#wound-repair)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Re-epithelialization](DICTIONARY.md#read.surface) · [Wound repair](DICTIONARY.md#read.repair)
+[Measurement index and dictionary terms](MEASURES.md#wound-cover)
 
 <a id="wound-age-mouth"></a>
 ### wound-age-mouth · Change in oral wound area by age and sex
@@ -4842,7 +4842,7 @@ Abstract · Abstract, results
 
 Questions · [Wound repair](ATLAS.md#wound-repair)
 
-Terms · [Oral mucosa](DICTIONARY.md#site.mouth) · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Wound repair](DICTIONARY.md#read.repair)
+[Measurement index and dictionary terms](MEASURES.md#wound-age-mouth)
 
 <a id="wound-age-skin"></a>
 ### wound-age-skin · Time to epithelialization and connective tissue markers
@@ -4862,7 +4862,7 @@ Abstract · Abstract, results
 
 Questions · [Wound repair](ATLAS.md#wound-repair)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Re-epithelialization](DICTIONARY.md#read.surface) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
+[Measurement index and dictionary terms](MEASURES.md#wound-age-skin)
 
 <a id="skin-time-course"></a>
 ### skin-time-course · Timing of inflammatory cell accumulation and mediator changes
@@ -4882,7 +4882,7 @@ Abstract · Abstract, volunteer response patterns
 
 Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-Terms · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Skin](DICTIONARY.md#site.skin) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Change in inflammatory cell burden](DICTIONARY.md#read.clearance-time) · [Blister leukocyte number](DICTIONARY.md#hm.blister-leukocyte-number)
+[Measurement index and dictionary terms](MEASURES.md#skin-time-course)
 
 <a id="skin-volume"></a>
 ### skin-volume · Local leukocyte accumulation and fluid volume
@@ -4902,7 +4902,7 @@ Abstract · Abstract, human skin observations
 
 Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-Terms · [Aspirin](DICTIONARY.md#pt.aspirin) · [Skin](DICTIONARY.md#site.skin) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Macrophage](DICTIONARY.md#cell.macrophage) · [Blister leukocyte number](DICTIONARY.md#hm.blister-leukocyte-number)
+[Measurement index and dictionary terms](MEASURES.md#skin-volume)
 
 <a id="skin-age-clearance"></a>
 ### skin-age-clearance · Association of phagocyte abundance with the subsequent fall in neutrophils
@@ -4924,7 +4924,7 @@ Article and tables · Figure 3A–B and reported correlations
 
 Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Change in inflammatory cell burden](DICTIONARY.md#read.clearance-time)
+[Measurement index and dictionary terms](MEASURES.md#skin-age-clearance)
 
 <a id="skin-age-uptake"></a>
 ### skin-age-uptake · Phagocytes associated with dying neutrophils and the fraction completing uptake
@@ -4946,7 +4946,7 @@ Article and tables · Figure 3C–G and accompanying results
 
 Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+[Measurement index and dictionary terms](MEASURES.md#skin-age-uptake)
 
 <a id="pal-severe"></a>
 ### pal-severe · WHO grade 3 or 4 oral mucositis
@@ -4968,7 +4968,7 @@ Article and tables · Results, Patients and Table 2, WHO grade 3 or 4
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Epithelial cell](DICTIONARY.md#cell.epithelium)
+[Measurement index and dictionary terms](MEASURES.md#pal-severe)
 
 <a id="pal-days"></a>
 ### pal-days · Days with severe mucositis across the treated population
@@ -4990,7 +4990,7 @@ Article and tables · Table 2, all patients and Statistical Analysis, missing as
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
+[Measurement index and dictionary terms](MEASURES.md#pal-days)
 
 <a id="pal-among"></a>
 ### pal-among · Days of severe illness among participants who developed severe mucositis
@@ -5012,7 +5012,7 @@ Article and tables · Table 2, patients with grade 3 or 4 mucositis and correspo
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
+[Measurement index and dictionary terms](MEASURES.md#pal-among)
 
 <a id="pal-myeloma"></a>
 ### pal-myeloma · Maximum mucositis severity and proportion with severe disease
@@ -5032,7 +5032,7 @@ Abstract · Abstract, results
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct)
+[Measurement index and dictionary terms](MEASURES.md#pal-myeloma)
 
 <a id="pal-sarcoma"></a>
 ### pal-sarcoma · Cumulative occurrence of moderate or worse oral mucositis
@@ -5052,7 +5052,7 @@ Abstract · Abstract, primary efficacy results and registry outcome 1
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Oral mucosa](DICTIONARY.md#site.mouth)
+[Measurement index and dictionary terms](MEASURES.md#pal-sarcoma)
 
 <a id="pal-pain"></a>
 ### pal-pain · Median maximum mouth pain score on a scale from 0 to 10, higher worse
@@ -5072,7 +5072,7 @@ Registry results · Results, outcome 2, mouth pain row
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Oral mucosa](DICTIONARY.md#site.mouth)
+[Measurement index and dictionary terms](MEASURES.md#pal-pain)
 
 <a id="uganda-walk"></a>
 ### uganda-walk · Change in incremental shuttle walk distance
@@ -5092,7 +5092,7 @@ Article and tables · Figure 2 and primary outcome table
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
-Terms · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Lung](DICTIONARY.md#site.lung) · [Walking performance](DICTIONARY.md#read.walk)
+[Measurement index and dictionary terms](MEASURES.md#uganda-walk)
 
 <a id="uganda-symptoms"></a>
 ### uganda-symptoms · Change in respiratory health score on the COPD Assessment Test
@@ -5112,7 +5112,7 @@ Article and tables · Secondary outcome table, CAT row
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
-Terms · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Lung](DICTIONARY.md#site.lung) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#uganda-symptoms)
 
 <a id="regain-three"></a>
 ### regain-three · PROMIS preference-based utility score, higher values indicating better health
@@ -5134,7 +5134,7 @@ Article and tables · Table 2, primary analysis at three months
 
 Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 
-Terms · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#regain-three)
 
 <a id="regain-later"></a>
 ### regain-later · PROMIS preference-based utility score at later visits
@@ -5156,7 +5156,7 @@ Article and tables · Table 2, six and twelve months
 
 Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 
-Terms · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#regain-later)
 
 <a id="metcovid-signals"></a>
 ### metcovid-signals · Between-group differences in circulating chemokines
@@ -5176,7 +5176,7 @@ Article and tables · Section 3.3, between-group chemokine comparisons
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Chemokine](DICTIONARY.md#mol.chemokine)
+[Measurement index and dictionary terms](MEASURES.md#metcovid-signals)
 
 <a id="metcovid-injury"></a>
 ### metcovid-injury · Circulating HMGB1
@@ -5196,7 +5196,7 @@ Article and tables · Table 4, HMGB1 on day 7
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [High mobility group box 1](DICTIONARY.md#mol.hmgb1)
+[Measurement index and dictionary terms](MEASURES.md#metcovid-injury)
 
 <a id="step-proteins"></a>
 ### step-proteins · C-reactive protein and procalcitonin during treatment
@@ -5216,7 +5216,7 @@ Article and tables · Table 2 and Figure 2A,D
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Procalcitonin](DICTIONARY.md#mol.pct)
+[Measurement index and dictionary terms](MEASURES.md#step-proteins)
 
 <a id="step-cells"></a>
 ### step-cells · Absolute circulating neutrophil count
@@ -5236,7 +5236,7 @@ Article and tables · Table 2 and Figure 2C
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
+[Measurement index and dictionary terms](MEASURES.md#step-cells)
 
 <a id="sepsis-exercise"></a>
 ### sepsis-exercise · Change in circulating IL-10
@@ -5256,7 +5256,7 @@ Abstract · Abstract, secondary measures and main results
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Interleukin-6](DICTIONARY.md#mol.il6)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-exercise)
 
 <a id="sepsis-physical"></a>
 ### sepsis-physical · Physical function assessed in acute care
@@ -5276,7 +5276,7 @@ Abstract · Abstract, results
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-physical)
 
 <a id="sepsis-reported"></a>
 ### sepsis-reported · SF-36 physical functioning score
@@ -5296,7 +5296,7 @@ Abstract · Abstract, results
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-reported)
 
 <a id="smooth-primary"></a>
 ### smooth-primary · Change in the SF-36 mental component score
@@ -5316,7 +5316,7 @@ Article and tables · Methods on primary outcome and results on paired scores
 
 Questions · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Structured post-discharge care](DICTIONARY.md#pt.case-management) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#smooth-primary)
 
 <a id="smooth-late"></a>
 ### smooth-late · Change in post-traumatic stress symptom score and mental health-related quality of life
@@ -5336,7 +5336,7 @@ Abstract · Abstract, results
 
 Questions · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Structured post-discharge care](DICTIONARY.md#pt.case-management) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#smooth-late)
 
 <a id="meningitis-fluid"></a>
 ### meningitis-fluid · Change in cerebrospinal fluid glucose
@@ -5356,7 +5356,7 @@ Abstract · Abstract, results
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Cerebrospinal fluid](DICTIONARY.md#site.csf) · [Cerebrospinal fluid glucose](DICTIONARY.md#read.csf)
+[Measurement index and dictionary terms](MEASURES.md#meningitis-fluid)
 
 <a id="iron-markers"></a>
 ### iron-markers · Ferritin and hepcidin in the randomized groups
@@ -5376,7 +5376,7 @@ Abstract · Abstract, results
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Terms · [Iron supplementation](DICTIONARY.md#pt.iron) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Peripheral blood](DICTIONARY.md#site.blood) · [Red blood cell](DICTIONARY.md#cell.red) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Hepcidin](DICTIONARY.md#mol.hepcidin) · [Ferritin](DICTIONARY.md#mol.ferritin)
+[Measurement index and dictionary terms](MEASURES.md#iron-markers)
 
 <a id="iron-hgb"></a>
 ### iron-hgb · Hemoglobin concentration
@@ -5396,7 +5396,7 @@ Abstract · Abstract, results
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Terms · [Iron supplementation](DICTIONARY.md#pt.iron) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Peripheral blood](DICTIONARY.md#site.blood) · [Red blood cell](DICTIONARY.md#cell.red) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Hemoglobin concentration](DICTIONARY.md#read.hgb)
+[Measurement index and dictionary terms](MEASURES.md#iron-hgb)
 
 <a id="pdmc-hgb"></a>
 ### pdmc-hgb · Mean hemoglobin concentration at follow-up
@@ -5416,7 +5416,7 @@ Article and tables · Results on nonsevere outcomes, citing Table S5
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Peripheral blood](DICTIONARY.md#site.blood) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Red blood cell](DICTIONARY.md#cell.red)
+[Measurement index and dictionary terms](MEASURES.md#pdmc-hgb)
 
 <a id="wash-early"></a>
 ### wash-early · Fecal neopterin concentration on a logarithmic scale
@@ -5436,7 +5436,7 @@ Abstract · Abstract, results
 
 Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
-Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Stool markers of mucosal inflammation](DICTIONARY.md#read.enteric)
+[Measurement index and dictionary terms](MEASURES.md#wash-early)
 
 <a id="wash-late"></a>
 ### wash-late · Fecal myeloperoxidase and urinary lactulose measurements
@@ -5456,7 +5456,7 @@ Abstract · Abstract, results
 
 Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth)
 
-Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Stool markers of mucosal inflammation](DICTIONARY.md#read.enteric)
+[Measurement index and dictionary terms](MEASURES.md#wash-late)
 
 <a id="wash-growth"></a>
 ### wash-growth · Average difference in length-for-age z score versus control
@@ -5476,7 +5476,7 @@ Article and tables · Figure 3 and results on length for age
 
 Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
-Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Length or height for age](DICTIONARY.md#read.length) · [Regain everyday function](DICTIONARY.md#fn.regain)
+[Measurement index and dictionary terms](MEASURES.md#wash-growth)
 
 <a id="thymus-new"></a>
 ### thymus-new · Naive T cells in peripheral blood
@@ -5496,7 +5496,7 @@ Article and tables · Figure 3E–F and results on T-cell development
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
-Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Naive T cell](DICTIONARY.md#cell.naive) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#thymus-new)
 
 <a id="thymus-europe-counts"></a>
 ### thymus-europe-counts · Naive CD4 cells in blood
@@ -5516,7 +5516,7 @@ Article and tables · Figures 2–3, results on immune development and abstract 
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
-Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Naive T cell](DICTIONARY.md#cell.naive) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#thymus-europe-counts)
 
 <a id="adult-rte"></a>
 ### adult-rte · Time for two T-cell phenotypes to return to baseline
@@ -5536,7 +5536,7 @@ Article and tables · Figures 1–2 and accompanying text on relative frequencie
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
-Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Peripheral blood](DICTIONARY.md#site.blood) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Recent thymic emigrant phenotype](DICTIONARY.md#read.rte)
+[Measurement index and dictionary terms](MEASURES.md#adult-rte)
 
 <a id="adult-thymus"></a>
 ### adult-thymus · Enlargement of previously involuted thymic tissue
@@ -5556,7 +5556,7 @@ Abstract · Abstract, results
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Malignancy](DICTIONARY.md#is.malignancy)
+[Measurement index and dictionary terms](MEASURES.md#adult-thymus)
 
 <a id="adult-thymus-markers"></a>
 ### adult-thymus-markers · Thymic enlargement and reconstitution of CD4 populations
@@ -5576,7 +5576,7 @@ Abstract · Abstract, results
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
-Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Thymus](DICTIONARY.md#site.thymus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Naive T cell](DICTIONARY.md#cell.naive) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+[Measurement index and dictionary terms](MEASURES.md#adult-thymus-markers)
 
 <a id="adult-overlap"></a>
 ### adult-overlap · Overlap of effector memory CD4 receptor repertoires with the earlier sample
@@ -5596,7 +5596,7 @@ Abstract · Abstract, results
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Effector memory T cell](DICTIONARY.md#cell.tem) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Maintain a diverse repertoire](DICTIONARY.md#fn.maintain-repertoire)
+[Measurement index and dictionary terms](MEASURES.md#adult-overlap)
 
 <a id="saliva-flow"></a>
 ### saliva-flow · Salivary flow and reported mouth dryness
@@ -5616,7 +5616,7 @@ Abstract · Abstract, results
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
-Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Pilocarpine](DICTIONARY.md#drug.pilocarpine) · [Saliva](DICTIONARY.md#site.saliva) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Salivary flow](DICTIONARY.md#read.saliva) · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface)
+[Measurement index and dictionary terms](MEASURES.md#saliva-flow)
 
 <a id="saliva-tears"></a>
 ### saliva-tears · Changes in flow of saliva and tears
@@ -5636,7 +5636,7 @@ Abstract · Abstract, results
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
-Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Pilocarpine](DICTIONARY.md#drug.pilocarpine) · [Saliva](DICTIONARY.md#site.saliva) · [Salivary flow](DICTIONARY.md#read.saliva) · [Maintain protective surface fluids](DICTIONARY.md#fn.secrete-surface)
+[Measurement index and dictionary terms](MEASURES.md#saliva-tears)
 
 <a id="cftr-sweat"></a>
 ### cftr-sweat · Mean difference in change in sweat chloride
@@ -5656,7 +5656,7 @@ Article and tables · Table 2 and Figure 2A
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Sweat chloride concentration](DICTIONARY.md#read.sweat)
+[Measurement index and dictionary terms](MEASURES.md#cftr-sweat)
 
 <a id="cftr-volume"></a>
 ### cftr-volume · Mean difference in change in percent predicted forced expiratory volume in one second
@@ -5676,7 +5676,7 @@ Article and tables · Table 2 and Figure 1A
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Spirometry](DICTIONARY.md#read.spirometry) · [Lung](DICTIONARY.md#site.lung)
+[Measurement index and dictionary terms](MEASURES.md#cftr-volume)
 
 <a id="cftr-transport"></a>
 ### cftr-transport · Mean whole-lung mucociliary clearance over one hour and proportion of sputum solids
@@ -5698,7 +5698,7 @@ Article and tables · Abstract, sections 3.1 and 3.3–3.4, Figure 1 and Table 3
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [CFTR](DICTIONARY.md#mol.cftr) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Respiratory tract](DICTIONARY.md#site.airway) · [Mucus clearance](DICTIONARY.md#read.mucus)
+[Measurement index and dictionary terms](MEASURES.md#cftr-transport)
 
 <a id="cftr-nasal"></a>
 ### cftr-nasal · Association with lung measurements, sweat chloride and respiratory quality of life
@@ -5718,7 +5718,7 @@ Abstract · Abstract, results
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Sweat chloride concentration](DICTIONARY.md#read.sweat) · [Spirometry](DICTIONARY.md#read.spirometry)
+[Measurement index and dictionary terms](MEASURES.md#cftr-nasal)
 
 <a id="mast-receptor"></a>
 ### mast-receptor · High-affinity IgE receptor staining, tryptase-positive cells and wheal response
@@ -5738,7 +5738,7 @@ Abstract · Abstract, results
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
-Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Skin](DICTIONARY.md#site.skin) · [Mast cell](DICTIONARY.md#cell.mast) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Tryptase](DICTIONARY.md#mol.tryptase) · [Skin test reactivity](DICTIONARY.md#read.allergy-test)
+[Measurement index and dictionary terms](MEASURES.md#mast-receptor)
 
 <a id="mast-return"></a>
 ### mast-return · Free IgE and immediate skin test reactivity
@@ -5758,7 +5758,7 @@ Abstract · Abstract, results
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
-Terms · [Allergic rhinitis](DICTIONARY.md#state.rhinitis) · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Skin](DICTIONARY.md#site.skin) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Skin test reactivity](DICTIONARY.md#read.allergy-test)
+[Measurement index and dictionary terms](MEASURES.md#mast-return)
 
 <a id="mast-dermatitis"></a>
 ### mast-dermatitis · Immediate skin response and clinical disease activity
@@ -5778,7 +5778,7 @@ Abstract · Abstract, results
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
-Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Skin](DICTIONARY.md#site.skin) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Detect an allergen at a tissue surface](DICTIONARY.md#fn.recognize-allergen) · [Skin test reactivity](DICTIONARY.md#read.allergy-test)
+[Measurement index and dictionary terms](MEASURES.md#mast-dermatitis)
 
 <a id="mast-inducible"></a>
 ### mast-inducible · Skin mast cells, circulating tryptase and loss of an inducible skin response
@@ -5798,7 +5798,7 @@ Abstract · Abstract, results
 
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
-Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Tryptase](DICTIONARY.md#mol.tryptase) · [Skin](DICTIONARY.md#site.skin) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation)
+[Measurement index and dictionary terms](MEASURES.md#mast-inducible)
 
 <a id="mast-spontaneous"></a>
 ### mast-spontaneous · Serum tryptase and weekly urticaria activity
@@ -5818,7 +5818,7 @@ Article and tables · Figures 1C–D and 2B
 
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
-Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Tryptase](DICTIONARY.md#mol.tryptase) · [Weekly urticaria activity score](DICTIONARY.md#read.uas)
+[Measurement index and dictionary terms](MEASURES.md#mast-spontaneous)
 
 <a id="mast-phase2"></a>
 ### mast-phase2 · Difference in mean change in weekly urticaria activity score
@@ -5838,7 +5838,7 @@ Abstract · Abstract, results
 
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
-Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Weekly urticaria activity score](DICTIONARY.md#read.uas)
+[Measurement index and dictionary terms](MEASURES.md#mast-phase2)
 
 <a id="prose-surface"></a>
 ### prose-surface · IgE receptor alpha chain at the cell surface and in RNA
@@ -5858,7 +5858,7 @@ Article and tables · Figure 2A and Table IV
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
-Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIONARY.md#state.asthma) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#prose-surface)
 
 <a id="lilac-skin"></a>
 ### lilac-skin · Receptor localization, blood response genes and tissue inflammation
@@ -5878,7 +5878,7 @@ Abstract · Abstract, results
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
-Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Skin](DICTIONARY.md#site.skin) · [Peripheral blood](DICTIONARY.md#site.blood) · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+[Measurement index and dictionary terms](MEASURES.md#lilac-skin)
 
 <a id="lilac-rna"></a>
 ### lilac-rna · Whole blood interferon gene score and circulating interferon alpha
@@ -5898,7 +5898,7 @@ Article and tables · Table 1, part A, week 24
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
-Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+[Measurement index and dictionary terms](MEASURES.md#lilac-rna)
 
 <a id="lilac-joints"></a>
 ### lilac-joints · Change in active joint count
@@ -5918,7 +5918,7 @@ Abstract · Abstract, results
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
-Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [BDCA2](DICTIONARY.md#mol.bdca2)
+[Measurement index and dictionary terms](MEASURES.md#lilac-joints)
 
 <a id="cmv-action"></a>
 ### cmv-action · Positive cellular response as the recorded reason for stopping prophylaxis
@@ -5938,7 +5938,7 @@ Article and tables · Results preceding Figure 4 and assay results by serostatus
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interferon gamma spots in a cellular assay](DICTIONARY.md#read.ifng-spot) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
+[Measurement index and dictionary terms](MEASURES.md#cmv-action)
 
 <a id="capsil-cells"></a>
 ### capsil-cells · Numbers of multifunctional CMV-responsive CD4 and CD8 cells
@@ -5958,7 +5958,7 @@ Article and tables · Figure 2 and results on polyfunctional T cells
 
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
-Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Polyfunctional cellular response](DICTIONARY.md#read.polyfunction) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Peripheral blood](DICTIONARY.md#site.blood) · [CD8 T cell](DICTIONARY.md#cell.cd8)
+[Measurement index and dictionary terms](MEASURES.md#capsil-cells)
 
 <a id="capsil-marker"></a>
 ### capsil-marker · Association of the day 100 CD4 response with later CMV disease
@@ -5978,7 +5978,7 @@ Article and tables · Table 2, multivariable analysis of late disease
 
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
-Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Polyfunctional cellular response](DICTIONARY.md#read.polyfunction) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+[Measurement index and dictionary terms](MEASURES.md#capsil-marker)
 
 <a id="subclass-late"></a>
 ### subclass-late · Children meeting age-specific definitions at two time points
@@ -5998,7 +5998,7 @@ Abstract · Abstract, results
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
-Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+[Measurement index and dictionary terms](MEASURES.md#subclass-late)
 
 <a id="subclass-early"></a>
 ### subclass-early · Serologic response in children classified as clinically improved
@@ -6018,7 +6018,7 @@ Abstract · Abstract, results
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
-Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+[Measurement index and dictionary terms](MEASURES.md#subclass-early)
 
 <a id="subclass-igg"></a>
 ### subclass-igg · Mean trough IgG while receiving replacement
@@ -6040,7 +6040,7 @@ Article and tables · Results, baseline characteristics and serum immunoglobulin
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
-Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Serum immunoglobulin concentration](DICTIONARY.md#hm.serum-immunoglobulin-concentration) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#subclass-igg)
 
 <a id="dialysis-passive"></a>
 ### dialysis-passive · Measured antibody positivity versus inferred vaccine response
@@ -6060,7 +6060,7 @@ Abstract · Abstract, immunogenicity results
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-passive)
 
 <a id="dialysis-as04"></a>
 ### dialysis-as04 · Proportion above the study seroprotection threshold
@@ -6080,7 +6080,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-as04)
 
 <a id="dialysis-as02"></a>
 ### dialysis-as02 · Proportions above two anti-HBs cutoffs in the long-term analysis
@@ -6100,7 +6100,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Per-protocol immunogenicity cohort](DICTIONARY.md#da.per-protocol-immunogenicity-cohort)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-as02)
 
 <a id="dialysis-attrition"></a>
 ### dialysis-attrition · Anti-HBs at least 10 mIU/mL
@@ -6120,7 +6120,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-attrition)
 
 <a id="bela-donor"></a>
 ### bela-donor · Plasmablast formation in response to donor antigen
@@ -6140,7 +6140,7 @@ Article and tables · Figure 4B, donor response by assigned regimen
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [CTLA-4](DICTIONARY.md#mol.ctla4) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#bela-donor)
 
 <a id="bela-blasts"></a>
 ### bela-blasts · Frequency of total circulating plasmablasts
@@ -6162,7 +6162,7 @@ Article and tables · Figure 3A and results on total plasmablasts
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmablast](DICTIONARY.md#cell.plasmablast)
+[Measurement index and dictionary terms](MEASURES.md#bela-blasts)
 
 <a id="bela-memory"></a>
 ### bela-memory · Influenza hemagglutinin-binding memory B cells as a share of CD19-positive cells
@@ -6184,7 +6184,7 @@ Article and tables · Figure 3B and results on antigen-specific memory cells
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Peripheral blood](DICTIONARY.md#site.blood) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Select responding clones](DICTIONARY.md#fn.select-clones)
+[Measurement index and dictionary terms](MEASURES.md#bela-memory)
 
 <a id="bela-serum"></a>
 ### bela-serum · Seroconversion to the H1N1 component
@@ -6206,7 +6206,7 @@ Article and tables · Figure 4A–C and text identifying the group order
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Peripheral blood](DICTIONARY.md#site.blood) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Seroconversion](DICTIONARY.md#read.seroconversion)
+[Measurement index and dictionary terms](MEASURES.md#bela-serum)
 
 <a id="flu-age-activated"></a>
 ### flu-age-activated · Change in frequency of circulating helper-like cells expressing ICOS
@@ -6228,7 +6228,7 @@ Article and tables · Figure 2A and results on ICOS expression
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate)
+[Measurement index and dictionary terms](MEASURES.md#flu-age-activated)
 
 <a id="flu-age-plasma"></a>
 ### flu-age-plasma · Plasmablast rise and subsequent memory B-cell responses
@@ -6248,7 +6248,7 @@ Article and tables · Table 1, Figure 2A and results on memory cells
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#flu-age-plasma)
 
 <a id="flu-age-persist"></a>
 ### flu-age-persist · Serum antibody responses at four weeks and one year
@@ -6268,7 +6268,7 @@ Article and tables · Figure 1B and results on serum titers
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Peripheral blood](DICTIONARY.md#site.blood) · [Acquire a specialized cell state](DICTIONARY.md#fn.differentiate) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+[Measurement index and dictionary terms](MEASURES.md#flu-age-persist)
 
 <a id="flu-age-clones"></a>
 ### flu-age-clones · Shared hemagglutinin-specific T-cell receptor sequences
@@ -6288,7 +6288,7 @@ Article and tables · Figure 3E–G and results on repertoire overlap
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
-Terms · [Peripheral blood](DICTIONARY.md#site.blood) · [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [Peptide–HLA multimer binding](DICTIONARY.md#read.tetramer) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#flu-age-clones)
 
 <a id="flu-age-serum"></a>
 ### flu-age-serum · Hemagglutination inhibition and proportion reaching the prespecified titer
@@ -6308,7 +6308,7 @@ Abstract · Abstract, results
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+[Measurement index and dictionary terms](MEASURES.md#flu-age-serum)
 
 <a id="hae-protein"></a>
 ### hae-protein · Functional C1 inhibitor, C4 and swelling scores
@@ -6328,7 +6328,7 @@ Abstract · Abstract, results
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
-Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor](DICTIONARY.md#mol.c1inh) · [Complement C4](DICTIONARY.md#mol.c4) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control)
+[Measurement index and dictionary terms](MEASURES.md#hae-protein)
 
 <a id="hae-attacks"></a>
 ### hae-attacks · Change in attack frequency relative to placebo periods
@@ -6348,7 +6348,7 @@ Abstract · Abstract, results
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
-Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [C1 inhibitor](DICTIONARY.md#mol.c1inh) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control)
+[Measurement index and dictionary terms](MEASURES.md#hae-attacks)
 
 <a id="hae-recombinant"></a>
 ### hae-recombinant · Mean attack count over four weeks
@@ -6368,7 +6368,7 @@ Abstract · Abstract, results
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
-Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [C1 inhibitor](DICTIONARY.md#mol.c1inh) · [Limit activation of circulating protease systems](DICTIONARY.md#fn.protease-control)
+[Measurement index and dictionary terms](MEASURES.md#hae-recombinant)
 
 <a id="falciparum-creatinine"></a>
 ### falciparum-creatinine · Median proportional reduction in serum creatinine
@@ -6388,7 +6388,7 @@ Article and tables · Results, Outcomes, initial paragraph and statistical analy
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
-Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine)
+[Measurement index and dictionary terms](MEASURES.md#falciparum-creatinine)
 
 <a id="knowlesi-creatinine"></a>
 ### knowlesi-creatinine · Mean reduction in creatinine from baseline
@@ -6408,7 +6408,7 @@ Article and tables · Figure 1, Results, primary outcome and Table 3, entire coh
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
-Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine)
+[Measurement index and dictionary terms](MEASURES.md#knowlesi-creatinine)
 
 <a id="sepsis-oxidation"></a>
 ### sepsis-oxidation · Plasma F2-isoprostanes at the primary time point
@@ -6428,7 +6428,7 @@ Article and tables · Results, Efficacy of Acetaminophen on Oxidative Injury and
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Cell-free hemoglobin](DICTIONARY.md#read.free-hgb) · [F2-isoprostanes](DICTIONARY.md#read.f2isop)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-oxidation)
 
 <a id="sepsis-creatinine"></a>
 ### sepsis-creatinine · Serum creatinine as a secondary outcome
@@ -6448,7 +6448,7 @@ Article and tables · Results, serum creatinine paragraph and Figure 3
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Cell-free hemoglobin](DICTIONARY.md#read.free-hgb) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [Kidney](DICTIONARY.md#site.kidney)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-creatinine)
 
 <a id="renal-recall"></a>
 ### renal-recall · Blood T-cell response in convalescence on a defined antigen panel
@@ -6468,7 +6468,7 @@ Article and tables · Results, T-cell responses and Figure 2
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [T cell](DICTIONARY.md#cell.t) · [Interferon gamma ELISPOT count](DICTIONARY.md#hm.ifn-gamma-elispot) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interferon-γ](DICTIONARY.md#mol.ifng) · [Interferon gamma spots in a cellular assay](DICTIONARY.md#read.ifng-spot)
+[Measurement index and dictionary terms](MEASURES.md#renal-recall)
 
 <a id="neutrophil-acute-turnover"></a>
 ### neutrophil-acute-turnover · Tracer-based estimate of turnover during illness
@@ -6488,7 +6488,7 @@ Abstract · Abstract, acute phase and convalescence
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
-Terms · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Cell turnover](DICTIONARY.md#read.turnover) · [Peripheral blood](DICTIONARY.md#site.blood) · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+[Measurement index and dictionary terms](MEASURES.md#neutrophil-acute-turnover)
 
 <a id="bronchial-epi"></a>
 ### bronchial-epi · Median neutrophil count in the bronchial epithelium
@@ -6508,7 +6508,7 @@ Article and tables · Table II, epithelial neutrophils and Figure 3A
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Epithelial cell](DICTIONARY.md#cell.epithelium)
+[Measurement index and dictionary terms](MEASURES.md#bronchial-epi)
 
 <a id="bronchial-sub"></a>
 ### bronchial-sub · Median eosinophil count beneath the bronchial epithelium
@@ -6528,7 +6528,7 @@ Article and tables · Table II, subepithelial EG2 positive cells and Figure 2A
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Eosinophil](DICTIONARY.md#cell.eosinophil)
+[Measurement index and dictionary terms](MEASURES.md#bronchial-sub)
 
 <a id="bronchial-symptoms"></a>
 ### bronchial-symptoms · Association of subepithelial eosinophil counts with peak breathlessness
@@ -6548,7 +6548,7 @@ Article and tables · Figure 5B and corresponding paragraph
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Eosinophil](DICTIONARY.md#cell.eosinophil)
+[Measurement index and dictionary terms](MEASURES.md#bronchial-symptoms)
 
 <a id="influenza-secretion"></a>
 ### influenza-secretion · Appearance of antibody-secreting cells and serum activity
@@ -6568,7 +6568,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
-Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Peripheral blood](DICTIONARY.md#site.blood) · [B cell](DICTIONARY.md#cell.b) · [Antibody-secreting cell measurement](DICTIONARY.md#read.secreting) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Influenza](DICTIONARY.md#event.influenza) · [Produce and sustain antibody secretion](DICTIONARY.md#fn.secrete)
+[Measurement index and dictionary terms](MEASURES.md#influenza-secretion)
 
 <a id="rsv-challenge-illness"></a>
 ### rsv-challenge-illness · Laboratory detection and symptoms under assigned exposure
@@ -6588,7 +6588,7 @@ Abstract · Abstract, main results
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#rsv-challenge-illness)
 
 <a id="rsv-challenge-b"></a>
 ### rsv-challenge-b · Circulating antibody-secreting cells and class-specific memory
@@ -6608,7 +6608,7 @@ Abstract · Abstract, main results
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Controlled human exposure study](DICTIONARY.md#da.human-exposure) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmablast](DICTIONARY.md#cell.plasmablast) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+[Measurement index and dictionary terms](MEASURES.md#rsv-challenge-b)
 
 <a id="kilifi-activity"></a>
 ### kilifi-activity · Mean serum neutralizing activity on a log10 titer scale
@@ -6628,7 +6628,7 @@ Article and tables · Study population, Results and Figure 1
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Functional antibody activity](DICTIONARY.md#hm.functional-antibody-activity) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
+[Measurement index and dictionary terms](MEASURES.md#kilifi-activity)
 
 <a id="kilifi-recall"></a>
 ### kilifi-recall · Neutralizing activity early in first and second infections
@@ -6648,7 +6648,7 @@ Article and tables · Results and Figure 2
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Functional antibody activity](DICTIONARY.md#hm.functional-antibody-activity) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv)
+[Measurement index and dictionary terms](MEASURES.md#kilifi-recall)
 
 <a id="cftr-correlation"></a>
 ### cftr-correlation · Correlation of the change in lung clearance with changes in airflow and sweat chloride
@@ -6670,7 +6670,577 @@ Article and tables · Section 3.3, change in whole-lung clearance
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [CFTR](DICTIONARY.md#mol.cftr) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Respiratory tract](DICTIONARY.md#site.airway) · [Mucus clearance](DICTIONARY.md#read.mucus) · [Spirometry](DICTIONARY.md#read.spirometry) · [Sweat chloride concentration](DICTIONARY.md#read.sweat)
+[Measurement index and dictionary terms](MEASURES.md#cftr-correlation)
+
+<a id="cord-neutrophils"></a>
+### cord-neutrophils · Cumulative incidence and time to neutrophil recovery
+
+**Recovery was estimated at 88% versus 89%. Median time to recovery was 23 versus 21 days.** Group 95% CIs 82–94% and 83–95%. The reported comparison gave P = .29.
+
+- Multicenter open-label randomized trial of cord blood transplantation · Children and young adults with hematologic cancers, ages 1.1–21.4 at transplantation · Circulating neutrophils
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Two cord blood units versus one
+- Denominator — 111 versus 113 randomized. Of 224 assigned, 220 received a transplant.
+- Window — After transplantation, with median follow-up of 26.9 months among survivors
+- Limits — Recovery was a secondary outcome with competing events. Similar percentages do not establish equivalence. Platelet recovery showed a different pattern.
+
+[Wagner 2014](SOURCES.md#25354103) · NCT00412360 · [PMID 25354103](https://pubmed.ncbi.nlm.nih.gov/25354103/)
+
+Article and tables · Results, Hematopoietic recovery and Statistical analysis
+
+> Catalog note · The randomized population numbered 224. The infection summary covers 220 transplant recipients. The article reports combined infection counts and describes the group comparison separately.
+
+Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-neutrophils)
+
+<a id="cord-lymphocytes"></a>
+### cord-lymphocytes · Return of T, B and natural killer cells
+
+**The investigators reported similar recovery of the three cell populations in the two groups.** Descriptive result. No interval was extracted.
+
+- Multicenter open-label randomized trial of cord blood transplantation · Children and young adults with hematologic cancers, ages 1.1–21.4 at transplantation · Blood lymphocyte subsets
+- Index · Acquired dysfunction · Reconstitution or replacement · Cell abundance · Blood or serum
+- Comparison — Two cord blood units versus one
+- Denominator — 111 versus 113 randomized. Of 224 assigned, 220 received a transplant.
+- Window — Days 100, 180 and 365 after transplantation
+- Limits — The report describes serial absolute counts. It does not establish that each population regained its former repertoire or function. Visit-specific sample sizes were not extracted.
+
+[Wagner 2014](SOURCES.md#25354103) · NCT00412360 · [PMID 25354103](https://pubmed.ncbi.nlm.nih.gov/25354103/)
+
+Article and tables · Results, Infections and immunologic recovery, summary referring to Table S2 and Figure S1
+
+> Catalog note · The randomized population numbered 224. The infection summary covers 220 transplant recipients. The article reports combined infection counts and describes the group comparison separately.
+
+Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-lymphocytes)
+
+<a id="zinc-probes"></a>
+### zinc-probes · Changes in urinary lactulose, mannitol and the paired ratio
+
+**The authors found a greater decline in lactulose excretion with zinc in both illness groups. They reported similar changes in mannitol and in the lactulose-to-mannitol ratio.** No interval for this comparison in the abstract.
+
+- Blinded randomized comparison during diarrheal illness · Children aged 3–24 months in Bangladesh with acute or persistent diarrhea · Urinary recovery of intestinal probes
+- Index · Disease cohort · Assigned treatment or comparison · Organ function · Intestine
+- Comparison — Zinc supplementation versus placebo
+- Denominator — 111 children with acute diarrhea and 190 with persistent diarrhea. Arm-specific sample sizes are unavailable in the indexed abstract.
+- Window — Two-week comparison
+- Limits — The numerator and denominator reflect different aspects of intestinal handling. The abstract gives no direct measure of tissue closure or passage of organisms.
+
+[Roy 1992](SOURCES.md#1432467) · DHAKA-PERMEABILITY · [PMID 1432467](https://pubmed.ncbi.nlm.nih.gov/1432467/)
+
+Abstract · Truncated abstract, two-week results
+
+> Catalog note · The indexed abstract is truncated. Its persistent-diarrhea population may overlap with that in the later morbidity report. Do not count them as necessarily independent trials.
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#zinc-probes)
+
+<a id="mf-first"></a>
+### mf-first · A/H1N1 hemagglutination inhibition after the first immunization
+
+**Geometric mean titers were 483.55 versus 172.92.** Group 95% CIs 395.0–591.9 and 141.2–211.8.
+
+- Randomized observer-blinded active-comparator trial · Children aged 6 months to under 6 years in a two-season trial in nine countries · Serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — MF59-adjuvanted quadrivalent versus nonadjuvanted seasonal influenza vaccine
+- Denominator — 922 versus 866 previously unvaccinated children with evaluable antibody results
+- Window — Day 29, after the first immunization
+- Limits — This comparison uses one vaccine antigen and a subgroup with no previous vaccination. The groups include children who may have encountered influenza naturally.
+
+[Seqirus](SOURCES.md#nct01964989) · NCT01964989 · [NCT01964989](https://clinicaltrials.gov/study/NCT01964989?tab=results)
+
+Registry results · Results, outcome 9, vaccine-naive children, A/H1N1 day 29
+
+> Catalog note · The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples.
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
+
+[Measurement index and dictionary terms](MEASURES.md#mf-first)
+
+<a id="mf-second"></a>
+### mf-second · A/H1N1 hemagglutination inhibition after the second immunization
+
+**Geometric mean titers were 1,065.19 versus 553.57.** Group 95% CIs 916.0–1,238.7 and 475.5–644.4.
+
+- Randomized observer-blinded active-comparator trial · Children aged 6 months to under 6 years in a two-season trial in nine countries · Serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — MF59-adjuvanted quadrivalent versus nonadjuvanted seasonal influenza vaccine
+- Denominator — 922 versus 866 previously unvaccinated children with evaluable antibody results
+- Window — Day 50, after the second immunization
+- Limits — The same subgroup also contributes to the first measurement. These are group summaries. The change in each child and its correlation with clinical events cannot be recovered from them.
+
+[Seqirus](SOURCES.md#nct01964989) · NCT01964989 · [NCT01964989](https://clinicaltrials.gov/study/NCT01964989?tab=results)
+
+Registry results · Results, outcome 9, vaccine-naive children, A/H1N1 day 50
+
+> Catalog note · The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples.
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
+
+[Measurement index and dictionary terms](MEASURES.md#mf-second)
+
+<a id="mf-all"></a>
+### mf-all · A/H1N1 antibody titers at the final postvaccination assessment
+
+**Geometric mean titers were 996.40 versus 522.50. Adjusted ratio 1.91.** 95% CI for the ratio 1.8–2.0.
+
+- Randomized observer-blinded active-comparator trial · Children aged 6 months to under 6 years in a two-season trial in nine countries · Serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — MF59-adjuvanted quadrivalent versus nonadjuvanted seasonal influenza vaccine
+- Denominator — 1,481 versus 1,405 children in the immunogenicity analysis
+- Window — Day 22 or 50 according to vaccination history
+- Limits — The combined estimate includes previously vaccinated children. It cannot be compared with the vaccine-naive estimate as if the samples were independent.
+
+[Seqirus](SOURCES.md#nct01964989) · NCT01964989 · [NCT01964989](https://clinicaltrials.gov/study/NCT01964989?tab=results)
+
+Registry results · Results, outcome 8, A/H1N1 day 22 or 50 and first adjusted analysis
+
+> Catalog note · The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples.
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
+
+[Measurement index and dictionary terms](MEASURES.md#mf-all)
+
+<a id="mepari-vaccine"></a>
+### mepari-vaccine · Serum influenza antibodies, nasal IgA and blood-cell cytokine responses
+
+**The investigators found no clear differences in the measured vaccine responses across training groups.** No interval for this comparison in the abstract.
+
+- Influenza vaccine probe in a randomized exercise and meditation trial · Community volunteers aged 50 or older in the first MEPARI trial · Blood and nasal samples
+- Index · Community cohort · Vaccine probe · Multiple readouts · Blood with paired assessment
+- Comparison — Exercise or mindfulness training compared with waitlist control
+- Denominator — 47 in exercise, 51 in meditation and 51 controls. The abstract does not give each assay denominator.
+- Window — Vaccination after six weeks, with samples before vaccination and 3 and 12 weeks later
+- Limits — The trial assessed a response to a planned vaccine. The range of response differences compatible with the data is unclear. The measurements do not cover every cause of respiratory symptoms.
+
+[Hayney 2014](SOURCES.md#24096366) · NCT01057771 · [PMID 24096366](https://pubmed.ncbi.nlm.nih.gov/24096366/)
+
+Abstract · Abstract, Methods and Results
+
+> Catalog note · The first MEPARI trial recruited 154 adults. This immune response report describes the same three group sizes as the 149 completers in the clinical report.
+
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+[Measurement index and dictionary terms](MEASURES.md#mepari-vaccine)
+
+<a id="clarity-serology"></a>
+### clarity-serology · Participants not meeting the antibody response criterion
+
+**5.9% versus 1.3% did not seroconvert after two vaccinations.** P &lt; .0001. No interval for the difference was extracted.
+
+- Prospective observational cohort with vaccination as a planned probe · People with inflammatory bowel disease receiving ongoing biologic therapy at 92 UK hospitals · Peripheral blood
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Infliximab versus vedolizumab
+- Denominator — 2,279 versus 1,031 previously uninfected participants with postvaccination antibody tests
+- Window — Two to ten weeks after the second COVID-19 vaccination
+- Limits — The study used a binding antibody criterion. Treatment choice and use of other immunomodulators differed between the two groups.
+
+[Lin 2022](SOURCES.md#35296643) · CLARITY-IBD · [PMID 35296643](https://pubmed.ncbi.nlm.nih.gov/35296643/)
+
+Article and tables · Results, Patient characteristics, Table 1 and seroconversion after the second dose
+
+> Catalog note · The CLARITY IBD investigators analyzed the serum response, the paired cellular and serum response and clinical follow-up in different subsets. Treatment was not randomly assigned.
+
+Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
+
+[Measurement index and dictionary terms](MEASURES.md#clarity-serology)
+
+<a id="clarity-cell"></a>
+### clarity-cell · Participants without a detectable peptide-specific T-cell response
+
+**The investigators reported undetectable cellular responses in 19.6% versus 19.2%.** The comparison of response magnitudes did not show a clear group difference. No interval was extracted for the percentages.
+
+- Prospective observational cohort with vaccination as a planned probe · People with inflammatory bowel disease receiving ongoing biologic therapy at 92 UK hospitals · Peripheral blood
+- Index · Immunomodulatory therapy · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Infliximab versus vedolizumab
+- Denominator — Cellular testing subset. The article gives panel-specific denominators in Figure 3A. These percentages cannot use the larger antibody cohort.
+- Window — Response after the two-dose vaccination series
+- Limits — The assay supplied peptide fragments. It cannot show that a tissue cell processed an intact protein or identify a defect in that process. A negative blood result does not rule out responses elsewhere.
+
+[Lin 2022](SOURCES.md#35296643) · CLARITY-IBD · [PMID 35296643](https://pubmed.ncbi.nlm.nih.gov/35296643/)
+
+Article and tables · Results, T-cell responses and Figure 3A
+
+> Catalog note · The CLARITY IBD investigators analyzed the serum response, the paired cellular and serum response and clinical follow-up in different subsets. Treatment was not randomly assigned.
+
+Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
+
+[Measurement index and dictionary terms](MEASURES.md#clarity-cell)
+
+<a id="clarity-both"></a>
+### clarity-both · Participants with neither detectable antibody nor detectable cellular response
+
+**3 of 67 (4.5%) after BNT162b2 and 1 of 56 (1.8%) after ChAdOx1 had neither response.** Descriptive result. No interval was extracted.
+
+- Prospective observational cohort with vaccination as a planned probe · People with inflammatory bowel disease receiving ongoing biologic therapy at 92 UK hospitals · Peripheral blood
+- Index · Immunomodulatory therapy · Vaccine probe · Multiple readouts · Blood or serum
+- Comparison — BNT162b2 versus ChAdOx1 vaccination, across the two therapies
+- Denominator — 67 versus 56 participants tested for both responses
+- Window — Two to ten weeks after the second COVID-19 vaccination
+- Limits — The grouping here is by vaccine platform. The study grouped the other comparisons by treatment. These small counts do not establish a difference between platforms or quantify later illness in these four people.
+
+[Lin 2022](SOURCES.md#35296643) · CLARITY-IBD · [PMID 35296643](https://pubmed.ncbi.nlm.nih.gov/35296643/)
+
+Article and tables · Results, Figures 3B and 4, paired responses after dose two
+
+> Catalog note · The CLARITY IBD investigators analyzed the serum response, the paired cellular and serum response and clinical follow-up in different subsets. Treatment was not randomly assigned.
+
+Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
+
+[Measurement index and dictionary terms](MEASURES.md#clarity-both)
+
+<a id="pandemic-cells"></a>
+### pandemic-cells · Phenotype of responding CD8 T cells in the pre-illness sample
+
+**Investigators distinguished a population of CD8 T cells producing interferon gamma without detectable interleukin-2. They described an effector phenotype within this responding population.** No interval for this comparison in the abstract.
+
+- Prospective cohort with pre-illness cellular assays · Healthy adult volunteers followed through the UK influenza pandemic waves · Peripheral blood
+- Index · Community cohort · Cell or tissue assay · Cell state or expression · Blood or serum
+- Comparison — Pre-existing cellular response in relation to symptoms during subsequent infection
+- Denominator — 342 adults followed. The infected subset for this analysis is smaller and its size is not given in the abstract.
+- Window — Baseline cellular testing before subsequent illness
+- Limits — This is a phenotype within the responding sample. It does not trace the same clones through a previous vaccination or establish the distribution of the cells across tissues.
+
+[Sridhar 2013](SOURCES.md#24056771) · UK-PANDEMIC-T-CELLS · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/)
+
+Abstract · Abstract, cellular response and phenotype
+
+> Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#pandemic-cells)
+
+<a id="gbs-transfer"></a>
+### gbs-transfer · Transfer of group B streptococcal antibodies at birth
+
+**Reported transfer ratios ranged from 66% to 79% across the three serotypes.** No interval for this comparison in the abstract.
+
+- Randomized trial of an investigational trivalent vaccine with infant follow-up · Pregnant trial participants and their infants · Maternal and cord blood
+- Index · Vaccinated cohort · Vaccine probe · Antibody amount or binding · Maternal and infant blood
+- Comparison — Trivalent maternal vaccine versus placebo
+- Denominator — 86 pregnant participants, 51 versus 35. Paired specimen totals are not given in the abstract.
+- Window — At delivery
+- Limits — These are ratios of infant or cord to maternal concentrations. They do not describe the proportion of infants protected against illness.
+
+[Donders 2016](SOURCES.md#26942345) · NCT01446289 · [PMID 26942345](https://pubmed.ncbi.nlm.nih.gov/26942345/)
+
+Abstract · Abstract, primary outcome and transfer ratios
+
+> Catalog note · The trivalent trial also supplied samples for the later functional analysis by Fabbrini and colleagues. The enrollment total does not give the number of paired specimens.
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-transfer)
+
+<a id="gbs-persistence"></a>
+### gbs-persistence · Infant antibody concentrations relative to birth
+
+**At three months, infant antibody concentrations were 22–25% of their levels at birth.** No interval for this comparison in the abstract.
+
+- Randomized trial of an investigational trivalent vaccine with infant follow-up · Pregnant trial participants and their infants · Infant serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Concentration at three months relative to that at birth
+- Denominator — 86 pregnant participants, 51 versus 35. Paired specimen totals are not given in the abstract.
+- Window — Birth to three months
+- Limits — These percentages compare two infant visits. They cannot be directly subtracted from maternal-to-infant transfer ratios.
+
+[Donders 2016](SOURCES.md#26942345) · NCT01446289 · [PMID 26942345](https://pubmed.ncbi.nlm.nih.gov/26942345/)
+
+Abstract · Abstract, results at three months
+
+> Catalog note · The trivalent trial also supplied samples for the later functional analysis by Fabbrini and colleagues. The enrollment total does not give the number of paired specimens.
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-persistence)
+
+<a id="gbs-activity"></a>
+### gbs-activity · Antibody-supported phagocyte activity in maternal and cord serum
+
+**Functional activity was higher in both maternal and cord samples from the vaccine group. Antibody concentration and functional titer were correlated.** No interval for this comparison in the abstract.
+
+- Exploratory functional analysis of human samples from a placebo-controlled study · Pregnant participants and newborns in the trivalent maternal vaccine trial · Maternal and cord serum
+- Index · Vaccinated cohort · Functional test on a sample · Antibody activity · Maternal and infant blood
+- Comparison — Trivalent maternal vaccine versus placebo
+- Denominator — Parent trial of 86 pregnant participants. The functional assay sample size is absent from the abstract.
+- Window — At delivery
+- Limits — The assay includes a contribution from other components of the test. It cannot establish how many infant infections the vaccine prevented.
+
+[Fabbrini 2018](SOURCES.md#29374589) · NCT01446289 · [PMID 29374589](https://pubmed.ncbi.nlm.nih.gov/29374589/)
+
+Abstract · Abstract, functional results in human sera
+
+> Catalog note · The human serum observations come from the trivalent trial. A separate animal experiment reported in the same article contributes no clinical evidence here.
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-activity)
+
+<a id="gbs-six"></a>
+### gbs-six · Maternal response and transfer after a six-valent vaccine
+
+**The trial found maternal responses to all six serotypes and transfer of antibody to infants. Reported transfer ratios spanned approximately 0.4–1.3.** Descriptive result. No interval was extracted.
+
+- Phase 2 placebo-controlled maternal immunization trial · Pregnant participants in the second stage of a six-valent vaccine trial and their infants · Maternal and infant serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody amount or binding · Maternal and infant blood
+- Comparison — Maternal vaccination versus placebo
+- Denominator — 360 randomized, 40 per active formulation across six groups and 120 to placebo
+- Window — At delivery and birth
+- Limits — The range combines several formulations and targets. It cannot be interpreted as the efficacy of the trial vaccine against invasive disease.
+
+[Madhi 2023](SOURCES.md#37467497) · NCT03765073 · [PMID 37467497](https://pubmed.ncbi.nlm.nih.gov/37467497/)
+
+Article result excerpt · Figure 1, trial enrollment, and abstract, antibody transfer
+
+> Catalog note · Only the six-valent vaccine component corresponds to NCT03765073. The same article reports separate surveillance in a related population. Its cases do not belong to the randomized groups.
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-six)
+
+<a id="granzyme-change"></a>
+### granzyme-change · Granzyme B activity after seasonal vaccination
+
+**Activity rose from the prevaccination visit to four weeks after vaccination.** Paired comparison P &lt; .0001. No interval was extracted.
+
+- Prospective two-season vaccination cohort · Community adults aged 60–95 years in Connecticut · Peripheral blood cells
+- Index · Vaccinated cohort · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Four-week assessment versus the prevaccination visit
+- Denominator — 239 seasonal enrollments. The text does not give the exact number of evaluable pairs for this test.
+- Window — Four weeks after vaccination, before subsequent illness in the 2003–04 or 2004–05 season
+- Limits — The readout summarizes enzyme activity in a mixture of cells. It does not count cells killing a target or measure a clinical effect.
+
+[McElhaney 2009](SOURCES.md#19368783) · HARTFORD-FLU-2003 · [PMID 19368783](https://pubmed.ncbi.nlm.nih.gov/19368783/)
+
+Article results and figures · Results, section 3.3 and Figure 1A
+
+> Catalog note · The 239 enrollments include 63 repeat participants. Five illnesses began before the four-week assessment and were excluded from the prospective comparison.
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#granzyme-change)
+
+<a id="four-season-titer"></a>
+### four-season-titer · Four-week A/H3N2 hemagglutination inhibition titers
+
+**Geometric means were 202 versus 123.** Group 95% CIs 177–232 and 108–139. P &lt; .001.
+
+- Randomized vaccine trial permitting repeat enrollment and new assignment each season · Community-dwelling adults aged 65–97 years in the United States and Canada · Serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Higher-dose versus standard-dose influenza vaccine
+- Denominator — 246 people contributed 612 seasonal enrollments. The titer analysis excluded participants developing influenza in the relevant season.
+- Window — Four weeks after vaccination across the 2014–15 through 2017–18 seasons
+- Limits — The titer analysis excluded those who subsequently developed influenza. It cannot estimate how well this measurement distinguished people who later became ill.
+
+[Loeb 2020](SOURCES.md#32500087) · NCT02297542 · [PMID 32500087](https://pubmed.ncbi.nlm.nih.gov/32500087/)
+
+Article and tables · Table 2, week four, A/H3N2 row and footnote a
+
+> Catalog note · The cohort comprised 246 distinct older adults contributing 106, 175, 174 and 157 seasonal enrollments. Both 2021 analyses by Verschoor and colleagues use this same study.
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#four-season-titer)
+
+<a id="varicella-gmc"></a>
+### varicella-gmc · Geometric mean varicella antibody concentration at two follow-up visits
+
+**At year four, concentrations were 501.3 versus 272.7 mIU/mL. At year ten they were 471.3 versus 404.6 mIU/mL.** Group 95% CIs were 467.8–537.1 and 246.2–302.1 at year four, then 443.2–501.2 and 373.0–438.8 at year ten.
+
+- Follow-up of a randomized study with separate persistence and illness populations · Children vaccinated at 12–22 months in a multicountry randomized trial · Serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Two varicella-containing doses versus one in the active groups
+- Denominator — 1,342 versus 1,142 at year four, 1,169 versus 831 at year ten
+- Window — Years four and ten after primary immunization
+- Limits — Visit-specific criteria and available samples changed. The difference between two group means across visits need not equal the change within any child.
+
+[GlaxoSmithKline](SOURCES.md#nct00226499) · NCT00226499 · [NCT00226499](https://clinicaltrials.gov/study/NCT00226499?tab=results)
+
+Registry results · Registry results, Phase B, outcome 27, year four and ten rows
+
+> Catalog note · Phase B of the randomized trial covers years two through ten. The antibody analysis population changes by visit. Analyses of the full program and its national subsets can include the same children. The main global publication is held separately because of a correction.
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-gmc)
+
+<a id="varicella-positive"></a>
+### varicella-positive · Measurable antibody above the trial criterion at ten years
+
+**1,164 of 1,169 versus 818 of 831 tested children met the antibody criterion.** Descriptive result. No interval was extracted.
+
+- Follow-up of a randomized study with separate persistence and illness populations · Children vaccinated at 12–22 months in a multicountry randomized trial · Serum
+- Index · Vaccinated cohort · Vaccine probe · Response classification · Blood or serum
+- Comparison — Two varicella-containing doses versus one in the active groups
+- Denominator — 1,169 versus 831 children in the year-ten analysis
+- Window — Year ten
+- Limits — Only children contributing to the year-ten persistence analysis are counted. A positive result at year ten cannot identify the cells that maintained it or the child’s antibody level at an earlier exposure.
+
+[GlaxoSmithKline](SOURCES.md#nct00226499) · NCT00226499 · [NCT00226499](https://clinicaltrials.gov/study/NCT00226499?tab=results)
+
+Registry results · Registry results, Phase B, outcome 28, year ten
+
+> Catalog note · Phase B of the randomized trial covers years two through ten. The antibody analysis population changes by visit. Analyses of the full program and its national subsets can include the same children. The main global publication is held separately because of a correction.
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-positive)
+
+<a id="varicella-earlier"></a>
+### varicella-earlier · Detectable serum antibody on long-term follow-up
+
+**The authors reported measurable antibody through nine years in all participants they assessed.** No interval for this comparison in the abstract.
+
+- Randomized vaccine study with annual clinical surveillance · Children aged 12 months to 12 years without a history of chickenpox at enrollment · Serum
+- Index · Vaccinated cohort · Vaccine probe · Response classification · Blood or serum
+- Comparison — Two varicella vaccine doses versus one
+- Denominator — Approximately 2,000 randomized children. Exact counts at each annual visit are not in the abstract.
+- Window — Annual antibody sampling over nine years
+- Limits — The report does not show that every randomized child contributed a serum sample at every visit. Detectability gives no information about the source or rate of antibody production.
+
+[Kuter 2004](SOURCES.md#14872179) · VARICELLA-1991 · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/)
+
+Abstract · Abstract, persistence finding
+
+> Catalog note · This earlier randomized study used a different population from the European trial. The abstract describes enrollment approximately and omits the exact evaluable counts at each annual visit.
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-earlier)
+
+<a id="measles-before"></a>
+### measles-before · Pre-illness neutralization and binding antibody detection
+
+**All nine donors in the lower neutralization group had detectable activity by that test. Binding antibody was undetectable by the separate enzyme immunoassay in every clinical case.** Descriptive result. No interval was extracted.
+
+- Functional testing of stored serum linked to outbreak follow-up · School blood donors whose samples predated a measles outbreak · Serum
+- Index · Community cohort · Functional test on a sample · Antibody activity · Blood or serum
+- Comparison — Neutralization compared with binding antibody detection in stored samples
+- Denominator — 80 donors in the reported comparison, nine in the lower and 71 in the higher group
+- Window — Before the school outbreak
+- Limits — The methods use different detection criteria. A result below one assay’s limit cannot be treated as proof that no antibody activity was present.
+
+[Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
+
+Abstract · Abstract, pre-exposure results by assay
+
+> Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+
+Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+[Measurement index and dictionary terms](MEASURES.md#measles-before)
+
+<a id="il2-proliferation"></a>
+### il2-proliferation · Proliferation of CD4 cells during an increase in circulating counts
+
+**People receiving additional interleukin-2 showed lower measured CD4 proliferation. Counts rose for naive and recall memory phenotypes, with no corresponding increase reported for the effector memory phenotype.** No interval for this comparison in the abstract.
+
+- Human treatment comparison with proliferation and phenotype measurements · People with HIV receiving antiretroviral therapy · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cellular activity · Blood or serum
+- Comparison — Additional interleukin-2 versus antiretrovirals alone
+- Denominator — Group sizes are unavailable in the abstract
+- Window — During treatment, with paired observations also reported
+- Limits — A count reflects the combined effects of cell division, survival and movement. A lower proliferation measurement cannot determine how much each process contributed.
+
+[Sereti 2004](SOURCES.md#15090457) · IL2-EXPANSION · [PMID 15090457](https://pubmed.ncbi.nlm.nih.gov/15090457/)
+
+Abstract · Abstract, proliferation and population results
+
+Questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+
+[Measurement index and dictionary terms](MEASURES.md#il2-proliferation)
+
+<a id="il2-selected"></a>
+### il2-selected · Suppressive activity of an expanded naive-like population
+
+**The study described approximately 25–50% suppression of the measured proliferative response despite prominent FOXP3 expression.** The percentages describe reported assay findings, not a confidence interval.
+
+- Human sample analysis following treatment · People treated with interleukin-2 for HIV infection · Blood CD4 subsets
+- Index · Immunomodulatory therapy · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Responder proliferation in the presence versus absence of the selected expanded subset
+- Denominator — Seven donors in the Figure 5B suppression analysis
+- Window — During the post-treatment cellular assessment
+- Limits — The experiment focused on a subset. The authors reported weaker suppression than in the regulatory comparator. Marker expression does not specify the behavior of the entire expanded population.
+
+[Sereti 2005](SOURCES.md#15937547) · IL2-PHENOTYPE · [PMID 15937547](https://pubmed.ncbi.nlm.nih.gov/15937547/)
+
+Article result excerpt · Results, Figure 5B and abstract, functional interpretation
+
+> Catalog note · Figure 5 distinguishes a proliferation assay with nine donors from a suppression comparison with seven. The article focuses on a selected naive-like subset.
+
+Questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+
+[Measurement index and dictionary terms](MEASURES.md#il2-selected)
+
+<a id="il2-marker"></a>
+### il2-marker · Circulating CD4 cells expressing CD25
+
+**Median proportions were 29.5% versus 16.6%. Corresponding counts were 167 versus 94 cells/µL.** P = .002 for proportions and .012 for counts. Proportion ranges 12.2–69.0% and 9.0–34.0%.
+
+- Human treatment cohort with cellular comparisons · People with HIV receiving antiretroviral therapy with or without additional interleukin-2 · Circulating CD4 cells
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell state or expression · Blood or serum
+- Comparison — Additional interleukin-2 versus antiretrovirals alone
+- Denominator — 15 treated participants versus 20 controls in this phenotype comparison
+- Window — Long-term treatment assessment
+- Limits — The authors found distinct populations within the CD25-positive group. The marker alone cannot specify the function of each population or the cause of a change in the total count.
+
+[Weiss 2010](SOURCES.md#20498045) · IL2-REGULATION · [PMID 20498045](https://pubmed.ncbi.nlm.nih.gov/20498045/)
+
+Article results and figures · Results, Table 1 and initial phenotype comparison
+
+> Catalog note · Thirty-one participants treated with interleukin-2 contributed to different analyses. The phenotyping and functional figures have separate sample sizes.
+
+Questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+
+[Measurement index and dictionary terms](MEASURES.md#il2-marker)
+
+<a id="il2-functional"></a>
+### il2-functional · Effect of the expanded CD25-positive compartment on responder proliferation
+
+**The broader cell fraction suppressed proliferation in the reported functional comparisons. Removing this fraction increased the measured response.** Descriptive result. No interval was extracted.
+
+- Human treatment cohort with cellular comparisons · People with HIV receiving antiretroviral therapy with or without additional interleukin-2 · Circulating CD4 cells
+- Index · Immunomodulatory therapy · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Responses measured with and without the broader CD25-positive fraction
+- Denominator — The functional analysis involved samples from 13 treated participants. The individual panels used subsets.
+- Window — Long-term treatment assessment
+- Limits — The experiment assessed a mixture of phenotypes. It cannot attribute all suppression to the narrower naive-like population examined in another report.
+
+[Weiss 2010](SOURCES.md#20498045) · IL2-REGULATION · [PMID 20498045](https://pubmed.ncbi.nlm.nih.gov/20498045/)
+
+Article results and figures · Results, Figure 3C–D and functional comparison
+
+> Catalog note · Thirty-one participants treated with interleukin-2 contributed to different analyses. The phenotyping and functional figures have separate sample sizes.
+
+Questions · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+
+[Measurement index and dictionary terms](MEASURES.md#il2-functional)
+
+<a id="ulcer-neutrophils"></a>
+### ulcer-neutrophils · Extracellular trap readout in blood neutrophils
+
+**The study reported a higher spontaneous readout but a lower inducible response in the ulcer group.** No interval for this comparison in the abstract.
+
+- Clinical wound measurements and separate tests of circulating neutrophils · People with diabetic foot ulcers in the human component of the study · Blood neutrophils
+- Index · Disease cohort · Cell or tissue assay · Cellular activity · Blood or serum
+- Comparison — Spontaneous and induced cellular responses in the study comparison
+- Denominator — Human sample sizes are absent from the abstract
+- Window — At cellular assessment during active ulceration
+- Limits — A high resting measurement need not imply a larger response to a stimulus. The human comparison does not establish that modifying this process promotes healing.
+
+[Fadini 2016](SOURCES.md#26740598) · DFU-HUMAN · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
+
+Abstract · Abstract, isolated human cells
+
+> Catalog note · Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts.
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-neutrophils)
 
 ## PATHOGEN
 
@@ -6692,7 +7262,7 @@ Prior full-text extraction · Clinical measurements and Table 4, A and B
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
-Terms · [Severe chronic neutropenia](DICTIONARY.md#is.severe-chronic-neutropenia) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Infection-related event](DICTIONARY.md#ev.infection-related-event) · [Incidence (new cases over a period)](DICTIONARY.md#da.incidence) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+[Measurement index and dictionary terms](MEASURES.md#p01-p1)
 
 <a id="p01-p6"></a>
 ### P01-P6 · Sepsis death by response subgroup
@@ -6712,7 +7282,7 @@ Prior full-text extraction · Statistical methods, Results and Figure 2
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
-Terms · [Severe congenital neutropenia](DICTIONARY.md#is.severe-congenital-neutropenia) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count) · [Death from sepsis](DICTIONARY.md#ev.sepsis-death) · [Competing-risks analysis](DICTIONARY.md#da.competing-risks-analysis) · [Incidence proportion](DICTIONARY.md#da.incidence-proportion) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+[Measurement index and dictionary terms](MEASURES.md#p01-p6)
 
 <a id="p02-p1"></a>
 ### P02-P1 · Incident clinical C. difficile infection
@@ -6732,7 +7302,7 @@ Prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 and Fig 3A
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
-Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Clostridioides difficile infection](DICTIONARY.md#ev.c-difficile-infection) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [People with an event per person-time](DICTIONARY.md#da.incidence-rate-people) · [Active-comparator contrast](DICTIONARY.md#da.active-comparator-contrast) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+[Measurement index and dictionary terms](MEASURES.md#p02-p1)
 
 <a id="p02-p3"></a>
 ### P02-P3 · Serious event coded C. difficile infection
@@ -6752,7 +7322,7 @@ Registry results · Serious events, infection term, EG001 then EG000
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
-Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [C. difficile adverse-event or diagnosis code](DICTIONARY.md#ev.c-difficile-coded-term) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold) · [Active-comparator contrast](DICTIONARY.md#da.active-comparator-contrast) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+[Measurement index and dictionary terms](MEASURES.md#p02-p3)
 
 <a id="p02-p12"></a>
 ### P02-P12 · Serious infection of any type
@@ -6772,7 +7342,7 @@ Prior full-text extraction · Statistical analysis, Tables 1 and 6, ulcerative c
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
-Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Mayo score of ulcerative colitis activity](DICTIONARY.md#hm.mayo-score) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+[Measurement index and dictionary terms](MEASURES.md#p02-p12)
 
 <a id="p03-p3"></a>
 ### P03-P3 · At least one adjudicated non-herpetic skin infection
@@ -6792,7 +7362,7 @@ Prior full-text extraction · Table 1, adjudicated row, note d
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Terms · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated) · [People with an event per person-time](DICTIONARY.md#da.incidence-rate-people) · [Exposure-adjusted risk ratio](DICTIONARY.md#da.exposure-adjusted-risk-ratio) · [Skin](DICTIONARY.md#site.skin)
+[Measurement index and dictionary terms](MEASURES.md#p03-p3)
 
 <a id="p03-p8"></a>
 ### P03-P8 · Participants with a furuncle
@@ -6812,7 +7382,7 @@ Registry results · Other adverse events, furuncle, EG000 then EG001
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Terms · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Skin infection](DICTIONARY.md#ev.skin-infection) · [Furuncle](DICTIONARY.md#og.furuncle) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold) · [Open-label extension](DICTIONARY.md#da.open-label-extension) · [Skin](DICTIONARY.md#site.skin)
+[Measurement index and dictionary terms](MEASURES.md#p03-p8)
 
 <a id="p04-p1"></a>
 ### P04-P1 · First confirmed zoster
@@ -6834,7 +7404,7 @@ Prior full-text extraction · Primary endpoint and Table 2, modified vaccinated 
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
-Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Recombinant zoster vaccine (adjuvanted gE subunit)](DICTIONARY.md#pt.recombinant-zoster-vaccine) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Modified total vaccinated cohort](DICTIONARY.md#da.modified-total-vaccinated-cohort) · [Vaccine efficacy](DICTIONARY.md#da.vaccine-efficacy) · [People with an event per person-time](DICTIONARY.md#da.incidence-rate-people)
+[Measurement index and dictionary terms](MEASURES.md#p04-p1)
 
 <a id="p04-p10"></a>
 ### P04-P10 · Zoster by assignment in Hata trial
@@ -6854,7 +7424,7 @@ Prior indexed extraction · Results, clinical zoster and exclusions
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall)
 
-Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Lymphoma](DICTIONARY.md#is.lymphoma) · [Inactivated varicella-zoster virus vaccine](DICTIONARY.md#pt.inactivated-vzv-vaccine) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Incidence proportion](DICTIONARY.md#da.incidence-proportion)
+[Measurement index and dictionary terms](MEASURES.md#p04-p10)
 
 <a id="p05-p9"></a>
 ### P05-P9 · Mean immunodeficiency-related infections per patient
@@ -6874,7 +7444,7 @@ Prior full-text extraction · Eijkhout Table 1 including paired footnote, p 169
 
 Questions · [Replacement antibodies](ATLAS.md#replacement)
 
-Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Any infection](DICTIONARY.md#ev.infection-any) · [Dose comparison](DICTIONARY.md#da.dose-comparison) · [Within-person contrast](DICTIONARY.md#da.within-person-contrast) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#p05-p9)
 
 <a id="p05-p7"></a>
 ### P05-P7 · Bacterial infection episodes in chronic lymphocytic leukemia
@@ -6894,7 +7464,7 @@ Abstract · Abstract, full study period
 
 Questions · [Replacement antibodies](ATLAS.md#replacement)
 
-Terms · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#p05-p7)
 
 <a id="p05-p6"></a>
 ### P05-P6 · First pretreatment blood culture
@@ -6916,7 +7486,7 @@ Prior full-text extraction · Methods, Tables 1 and 2A
 
 Questions · [Replacement antibodies](ATLAS.md#replacement)
 
-Terms · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-leukaemia) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serum immunoglobulin concentration](DICTIONARY.md#hm.serum-immunoglobulin-concentration) · [Blood culture drawn (proxy for infection)](DICTIONARY.md#ev.blood-culture-drawn) · [Competing-risks analysis](DICTIONARY.md#da.competing-risks-analysis) · [Person with at least one event](DICTIONARY.md#da.person-with-event) · [Incidence proportion](DICTIONARY.md#da.incidence-proportion) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+[Measurement index and dictionary terms](MEASURES.md#p05-p6)
 
 <a id="p06-p1"></a>
 ### P06-P1 · Laboratory-confirmed influenza in Finnish surveillance
@@ -6936,7 +7506,7 @@ Prior full-text extraction · Results, Table 2 and Figure 2
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
-Terms · [Registry-recorded influenza episode](DICTIONARY.md#v2.detection) · [Transplant recipient in clinical follow-up](DICTIONARY.md#v2.recipient) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Influenza](DICTIONARY.md#event.influenza)
+[Measurement index and dictionary terms](MEASURES.md#p06-p1)
 
 <a id="p06-p3"></a>
 ### P06-P3 · Outcomes after hospital admission with influenza
@@ -6956,7 +7526,7 @@ Abstract · Abstract, Methods and Results
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
-Terms · [Inpatient outcome](DICTIONARY.md#v2.inpatient) · [Transplant recipient in clinical follow-up](DICTIONARY.md#v2.recipient) · [Influenza](DICTIONARY.md#event.influenza)
+[Measurement index and dictionary terms](MEASURES.md#p06-p3)
 
 <a id="airway-swabs"></a>
 ### airway-swabs · Respiratory viral detection on routine sampling
@@ -6976,7 +7546,7 @@ Abstract · Abstract, results
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+[Measurement index and dictionary terms](MEASURES.md#airway-swabs)
 
 <a id="caps-followup"></a>
 ### caps-followup · Infection adverse events
@@ -6996,7 +7566,7 @@ Abstract · Abstract, results
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
 
-Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#caps-followup)
 
 <a id="caps-suspected"></a>
 ### caps-suspected · Suspected infection during the randomized period
@@ -7016,7 +7586,7 @@ Abstract · Abstract, part 2 safety findings
 
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
-Terms · [Cryopyrin-associated periodic syndromes](DICTIONARY.md#state.caps) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Randomized withdrawal](DICTIONARY.md#da.randomized-withdrawal) · [Suspected infection](DICTIONARY.md#ev.suspected-infection)
+[Measurement index and dictionary terms](MEASURES.md#caps-suspected)
 
 <a id="lad-skin"></a>
 ### lad-skin · Reported skin infections within a broader category of skin and soft tissue disease
@@ -7036,7 +7606,7 @@ Article and tables · Results preceding Table 1 and its clinical categories
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair)
 
-Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Skin](DICTIONARY.md#site.skin) · [Skin infection](DICTIONARY.md#ev.skin-infection)
+[Measurement index and dictionary terms](MEASURES.md#lad-skin)
 
 <a id="mhc-pneumonia"></a>
 ### mhc-pneumonia · History of pneumonia
@@ -7056,7 +7626,7 @@ Abstract · Abstract, results
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#mhc-pneumonia)
 
 <a id="lupus-admission"></a>
 ### lupus-admission · Hospitalization for infection during follow-up
@@ -7076,7 +7646,7 @@ Article and tables · Table 2, overall serious infection and rate difference
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#lupus-admission)
 
 <a id="lupus-recurrence"></a>
 ### lupus-recurrence · Recurrent serious infection
@@ -7096,7 +7666,7 @@ Article and tables · Methods, outcomes, and Results, recurrent infections
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#lupus-recurrence)
 
 <a id="graft-infection"></a>
 ### graft-infection · At least one infection recorded after transplantation
@@ -7116,7 +7686,7 @@ Article and tables · Results, enrollment, Table 1 note a and infection incidenc
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#graft-infection)
 
 <a id="cmv-disease"></a>
 ### cmv-disease · Investigator-reported CMV disease after the week 28 assay
@@ -7136,7 +7706,7 @@ Prior full-text extraction · Table 2A, pooled arms. Calculation and exclusions 
 
 Questions · [Cell response and later disease](ATLAS.md#transplant-response) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [QuantiFERON-CMV](DICTIONARY.md#read.cmv-qft)
+[Measurement index and dictionary terms](MEASURES.md#cmv-disease)
 
 <a id="pad-swabs"></a>
 ### pad-swabs · Viral detection on scheduled nasal sampling
@@ -7156,7 +7726,7 @@ Article and tables · Table III, viral detection
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
-Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#pad-swabs)
 
 <a id="ms-serious"></a>
 ### ms-serious · Participants and episodes of serious infection excluding COVID-19
@@ -7176,7 +7746,7 @@ Article and tables · Results on serious infections, Figures 2 and 3
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#ms-serious)
 
 <a id="ms-ig"></a>
 ### ms-ig · Serious infection requiring emergency care or admission
@@ -7198,7 +7768,7 @@ Article and tables · Results, Serious infections and Tables 1 and 3
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+[Measurement index and dictionary terms](MEASURES.md#ms-ig)
 
 <a id="recovery-survival"></a>
 ### recovery-survival · Survival three months after COVID-19
@@ -7218,7 +7788,7 @@ Abstract · Abstract, results
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19](DICTIONARY.md#event.covid) · [Functional recovery](DICTIONARY.md#read.recovery)
+[Measurement index and dictionary terms](MEASURES.md#recovery-survival)
 
 <a id="recovery-function"></a>
 ### recovery-function · Return to previous functional status as assessed by physicians
@@ -7238,7 +7808,7 @@ Abstract · Abstract, results
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19](DICTIONARY.md#event.covid) · [Functional recovery](DICTIONARY.md#read.recovery)
+[Measurement index and dictionary terms](MEASURES.md#recovery-function)
 
 <a id="recovery-symptoms"></a>
 ### recovery-symptoms · Ongoing respiratory symptoms
@@ -7258,7 +7828,7 @@ Article and tables · Figure 1, results and Table 2, ongoing respiratory symptom
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19](DICTIONARY.md#event.covid) · [Functional recovery](DICTIONARY.md#read.recovery) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#recovery-symptoms)
 
 <a id="costop-malaria"></a>
 ### costop-malaria · Clinical malaria episodes with fever and microscopy evidence
@@ -7278,7 +7848,7 @@ Prior full-text extraction · Methods, clinical malaria and recurrent events, an
 
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
-Terms · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium)
+[Measurement index and dictionary terms](MEASURES.md#costop-malaria)
 
 <a id="hiv-flu"></a>
 ### hiv-flu · Laboratory-confirmed influenza illness
@@ -7298,7 +7868,7 @@ Abstract · Abstract, results
 
 Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Influenza](DICTIONARY.md#event.influenza) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#hiv-flu)
 
 <a id="rsv-admissions"></a>
 ### rsv-admissions · Hospital admission for RSV-associated lower respiratory tract infection
@@ -7320,7 +7890,7 @@ Article and tables · Efficacy, primary endpoint and Figure 2, all randomized in
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
-Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#rsv-admissions)
 
 <a id="rsv-surveillance"></a>
 ### rsv-surveillance · RSV-associated hospital admission in surveillance data
@@ -7342,7 +7912,7 @@ Abstract · Abstract, age-specific nirsevimab comparison. Prior review F01b.
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
-Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#rsv-surveillance)
 
 <a id="uc-detection"></a>
 ### uc-detection · Positive C. difficile nucleic acid test regardless of symptoms
@@ -7362,7 +7932,7 @@ Abstract · Abstract, results for nucleic acid positivity, secondary endpoint
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
-Terms · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Vedolizumab (anti-α4β7 integrin)](DICTIONARY.md#pt.vedolizumab) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [C. difficile test positivity](DICTIONARY.md#ev.c-difficile-test-positivity) · [Laboratory detection](DICTIONARY.md#read.detection) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+[Measurement index and dictionary terms](MEASURES.md#uc-detection)
 
 <a id="silcaat-events"></a>
 ### silcaat-events · Opportunistic disease or death in SILCAAT
@@ -7382,7 +7952,7 @@ Article and tables · Table 2, primary endpoint, SILCAAT
 
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#silcaat-events)
 
 <a id="silcaat-illness"></a>
 ### silcaat-illness · Opportunistic disease alone in SILCAAT
@@ -7400,9 +7970,9 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 
 Article and tables · Table 2 and results for opportunistic disease, SILCAAT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi)
+[Measurement index and dictionary terms](MEASURES.md#silcaat-illness)
 
 <a id="esprit-events"></a>
 ### esprit-events · Opportunistic disease or death in ESPRIT
@@ -7422,7 +7992,7 @@ Article and tables · Table 2, primary endpoint, ESPRIT
 
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#esprit-events)
 
 <a id="esprit-illness"></a>
 ### esprit-illness · Opportunistic disease alone in ESPRIT
@@ -7440,9 +8010,9 @@ Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 
 
 Article and tables · Table 2 and results for opportunistic disease, ESPRIT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Opportunistic disease](DICTIONARY.md#event.oi)
+[Measurement index and dictionary terms](MEASURES.md#esprit-illness)
 
 <a id="whim-episodes"></a>
 ### whim-episodes · Annualized infection rate
@@ -7462,7 +8032,7 @@ Article and tables · Table 2, annualized infection rate and notes
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
-Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#whim-episodes)
 
 <a id="whim-score"></a>
 ### whim-score · Total infection score
@@ -7482,7 +8052,7 @@ Article and tables · Table 2, total infection score
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
-Terms · [WHIM syndrome](DICTIONARY.md#is.whim-syndrome) · [Mavorixafor (CXCR4 antagonist)](DICTIONARY.md#pt.mavorixafor) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#whim-score)
 
 <a id="tc-febrile"></a>
 ### tc-febrile · At least one episode of fever with neutropenia
@@ -7502,7 +8072,7 @@ Article and tables · Methods, case definition, and Table 2, full analysis set
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
-Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Fever](DICTIONARY.md#ev.fever)
+[Measurement index and dictionary terms](MEASURES.md#tc-febrile)
 
 <a id="tc-admit"></a>
 ### tc-admit · Admission associated with febrile neutropenia
@@ -7522,7 +8092,7 @@ Article and tables · Table 2, hospitalizations
 
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
-Terms · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Febrile neutropenia](DICTIONARY.md#event.fn)
+[Measurement index and dictionary terms](MEASURES.md#tc-admit)
 
 <a id="scid-survival"></a>
 ### scid-survival · Survival according to infection status at transplantation
@@ -7542,7 +8112,7 @@ Abstract · Abstract, survival comparison
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#scid-survival)
 
 <a id="gut-bloodstream"></a>
 ### gut-bloodstream · Bacteremia during fever after conditioning
@@ -7562,7 +8132,7 @@ Abstract · Abstract, fever and bacteremia comparison
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
-Terms · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Fever](DICTIONARY.md#ev.fever)
+[Measurement index and dictionary terms](MEASURES.md#gut-bloodstream)
 
 <a id="bsi-class"></a>
 ### bsi-class · Laboratory-confirmed bloodstream infection by episode
@@ -7582,7 +8152,7 @@ Abstract · Abstract, results
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy)
+[Measurement index and dictionary terms](MEASURES.md#bsi-class)
 
 <a id="child-all-infections"></a>
 ### child-all-infections · Children with treatment-emergent infections of any type
@@ -7602,7 +8172,7 @@ Article and tables · Table 1, total infections, treatment order reversed for co
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Terms · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Topical corticosteroid](DICTIONARY.md#pt.topical-corticosteroid) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#child-all-infections)
 
 <a id="child-skin-infections"></a>
 ### child-skin-infections · Children with a non-herpetic skin infection
@@ -7622,7 +8192,7 @@ Article and tables · Table 1, adjudicated skin infections excluding herpes infe
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Terms · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Topical corticosteroid](DICTIONARY.md#pt.topical-corticosteroid) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Adjudicated skin infection](DICTIONARY.md#ev.skin-infection-adjudicated) · [Skin](DICTIONARY.md#site.skin)
+[Measurement index and dictionary terms](MEASURES.md#child-skin-infections)
 
 <a id="community-followup"></a>
 ### community-followup · Subsequent PCR detection by baseline mucosal IgA
@@ -7642,7 +8212,7 @@ Article and tables · Figure 1C and accompanying text
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
-Terms · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#community-followup)
 
 <a id="community-serum"></a>
 ### community-serum · PCR detection by baseline serum IgG
@@ -7662,7 +8232,7 @@ Article and tables · Figure 1, flow of participants and Figure 3D, serum IgG co
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
-Terms · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#community-serum)
 
 <a id="sepsis-secondary"></a>
 ### sepsis-secondary · Physician-diagnosed infection requiring a new antibiotic course lasting at least five days
@@ -7682,7 +8252,7 @@ Article and tables · Methods, secondary outcome, and Results before Table 3
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-secondary)
 
 <a id="icu-secondary"></a>
 ### icu-secondary · Acquisition of an infection during intensive care
@@ -7702,7 +8272,7 @@ Abstract · Abstract, acquisition during intensive care
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Peripheral blood](DICTIONARY.md#site.blood) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+[Measurement index and dictionary terms](MEASURES.md#icu-secondary)
 
 <a id="resection-pneumonia"></a>
 ### resection-pneumonia · New radiographic infiltrates together with at least two ancillary clinical, laboratory or culture findings
@@ -7722,7 +8292,7 @@ Article and tables · Methods, definition of postoperative pneumonia, and Result
 
 Questions · [Responses after tissue injury](ATLAS.md#surgery-response)
 
-Terms · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#resection-pneumonia)
 
 <a id="gout-infection"></a>
 ### gout-infection · Participants with at least one infectious adverse event
@@ -7742,7 +8312,7 @@ Article and tables · Safety results and Table 3
 
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
-Terms · [Gout](DICTIONARY.md#state.gout) · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+[Measurement index and dictionary terms](MEASURES.md#gout-infection)
 
 <a id="fmf-infections"></a>
 ### fmf-infections · Infections and serious infections during active treatment
@@ -7762,7 +8332,7 @@ Abstract · Abstract, adverse events by diagnosis
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#fmf-infections)
 
 <a id="mkd-infections"></a>
 ### mkd-infections · Infections and serious infections during active treatment
@@ -7782,7 +8352,7 @@ Abstract · Abstract, adverse events by diagnosis
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Mevalonate kinase deficiency](DICTIONARY.md#state.mkd) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#mkd-infections)
 
 <a id="traps-infections"></a>
 ### traps-infections · Infections and serious infections during active treatment
@@ -7802,7 +8372,7 @@ Abstract · Abstract, adverse events by diagnosis
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [TNF receptor-associated periodic syndrome](DICTIONARY.md#state.traps) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#traps-infections)
 
 <a id="fmf-extension-infection"></a>
 ### fmf-extension-infection · Investigator-reported serious infection events
@@ -7822,7 +8392,7 @@ Article and tables · Table 2 and safety narrative
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
-Terms · [Canakinumab](DICTIONARY.md#drug.canakinumab) · [Familial Mediterranean fever](DICTIONARY.md#state.fmf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Opportunistic disease](DICTIONARY.md#event.oi)
+[Measurement index and dictionary terms](MEASURES.md#fmf-extension-infection)
 
 <a id="lad-pneumonia"></a>
 ### lad-pneumonia · Recurrent or unresolved pneumonia
@@ -7842,7 +8412,7 @@ Article and tables · Clinical findings preceding Table 1
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#lad-pneumonia)
 
 <a id="lad-india-skin"></a>
 ### lad-india-skin · Patients recorded with skin infections
@@ -7862,7 +8432,7 @@ Article and tables · Methods, classification, and Table 1, skin infections
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin](DICTIONARY.md#mol.integrin) · [Skin](DICTIONARY.md#site.skin) · [Skin infection](DICTIONARY.md#ev.skin-infection)
+[Measurement index and dictionary terms](MEASURES.md#lad-india-skin)
 
 <a id="lad-india-chest"></a>
 ### lad-india-chest · Lower respiratory tract infection
@@ -7882,7 +8452,7 @@ Article and tables · Table 1, LRTI
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin](DICTIONARY.md#mol.integrin) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+[Measurement index and dictionary terms](MEASURES.md#lad-india-chest)
 
 <a id="lupus-adjustment"></a>
 ### lupus-adjustment · First admission for serious infection
@@ -7902,7 +8472,7 @@ Article and tables · Table 2, crude and models 2 and 3
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
-Terms · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#lupus-adjustment)
 
 <a id="informs-all"></a>
 ### informs-all · All reported infection events
@@ -7924,7 +8494,7 @@ Article and tables · Figure 3 and accompanying results
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#informs-all)
 
 <a id="informs-respiratory"></a>
 ### informs-respiratory · Respiratory infections during follow-up
@@ -7946,7 +8516,7 @@ Article and tables · Figure 3 and accompanying results
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+[Measurement index and dictionary terms](MEASURES.md#informs-respiratory)
 
 <a id="informs-steroids"></a>
 ### informs-steroids · Odds of reported infection by systemic corticosteroid use
@@ -7968,7 +8538,7 @@ Article and tables · Results, logistic regression after Figure 3
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Move cells between blood and tissues](DICTIONARY.md#fn.circulate) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#informs-steroids)
 
 <a id="fingolimod-synthesis"></a>
 ### fingolimod-synthesis · Relative risk of infection across randomized trials
@@ -7990,7 +8560,7 @@ Article and tables · Table 1 and Figure 2, overall and serious infections
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
-Terms · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Fingolimod](DICTIONARY.md#drug.fingolimod) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#fingolimod-synthesis)
 
 <a id="skin-series-infection"></a>
 ### skin-series-infection · Serious infectious complications during observation
@@ -8010,7 +8580,7 @@ Article and figures · Clinical response and infections surrounding Table I
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
-Terms · [Cutaneous T-cell lymphoma](DICTIONARY.md#state.ctcl) · [Alemtuzumab](DICTIONARY.md#drug.alemtuzumab) · [Skin](DICTIONARY.md#site.skin) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
+[Measurement index and dictionary terms](MEASURES.md#skin-series-infection)
 
 <a id="celiac-register"></a>
 ### celiac-register · Infection coded during hospital-based care
@@ -8030,7 +8600,7 @@ Abstract · Abstract, methods and results
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
+[Measurement index and dictionary terms](MEASURES.md#celiac-register)
 
 <a id="celiac-healing"></a>
 ### celiac-healing · Recorded infection after the follow-up biopsy
@@ -8050,7 +8620,7 @@ Abstract · Abstract, repeat-biopsy analysis
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Villus height to crypt depth ratio](DICTIONARY.md#read.villus) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Recorded infection diagnosis](DICTIONARY.md#ev.infection-code)
+[Measurement index and dictionary terms](MEASURES.md#celiac-healing)
 
 <a id="mhc-initial"></a>
 ### mhc-initial · Pneumonia as an initial manifestation
@@ -8070,7 +8640,7 @@ Article and tables · Table 1 and paragraph on initial manifestations
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#mhc-initial)
 
 <a id="mhc-post-cmv"></a>
 ### mhc-post-cmv · CMV in blood after transplantation, by prior infection history
@@ -8090,7 +8660,7 @@ Article and tables · Table 4 and postoperative infection narrative
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
+[Measurement index and dictionary terms](MEASURES.md#mhc-post-cmv)
 
 <a id="mhc-survivors"></a>
 ### mhc-survivors · Significant infections at survivor follow-up
@@ -8110,7 +8680,7 @@ Abstract · Abstract, survivor follow-up
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Infection history](DICTIONARY.md#ev.reported-history)
+[Measurement index and dictionary terms](MEASURES.md#mhc-survivors)
 
 <a id="grid-acquisition"></a>
 ### grid-acquisition · People with at least one ICU-acquired infection
@@ -8130,7 +8700,7 @@ Abstract · Abstract, primary outcome and stopping reason
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Critical illness](DICTIONARY.md#state.icu) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+[Measurement index and dictionary terms](MEASURES.md#grid-acquisition)
 
 <a id="abatacept-admissions"></a>
 ### abatacept-admissions · First infection-related hospitalization during treatment
@@ -8150,7 +8720,7 @@ Article and tables · Table 3, primary as-treated analysis
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#abatacept-admissions)
 
 <a id="abatacept-comparators"></a>
 ### abatacept-comparators · Hospitalized infection by individual comparison drug
@@ -8170,7 +8740,7 @@ Article and tables · Table 4, matched sensitivity comparisons
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
-Terms · [Abatacept](DICTIONARY.md#drug.abatacept) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#abatacept-comparators)
 
 <a id="cd40-history"></a>
 ### cd40-history · Presenting respiratory infection and severe infection history
@@ -8190,7 +8760,7 @@ Abstract · Abstract, clinical features
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Infection history](DICTIONARY.md#ev.reported-history)
+[Measurement index and dictionary terms](MEASURES.md#cd40-history)
 
 <a id="xhigm-pneumocystis"></a>
 ### xhigm-pneumocystis · Pneumocystis as a presenting feature
@@ -8212,7 +8782,7 @@ Article and tables · Results, organ involvement at diagnosis
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Pneumocystis pneumonia](DICTIONARY.md#event.pjp)
+[Measurement index and dictionary terms](MEASURES.md#xhigm-pneumocystis)
 
 <a id="xhigm-parasite"></a>
 ### xhigm-parasite · Recorded identification of Cryptosporidium
@@ -8234,7 +8804,7 @@ Article and tables · Results, associated liver disease
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Cryptosporidium infection](DICTIONARY.md#event.crypto-gut) · [Liver](DICTIONARY.md#site.liver)
+[Measurement index and dictionary terms](MEASURES.md#xhigm-parasite)
 
 <a id="infant-thymus-admission"></a>
 ### infant-thymus-admission · Admissions associated with infectious diseases
@@ -8254,7 +8824,7 @@ Abstract · Abstract, hospitalization comparison
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Thymectomy](DICTIONARY.md#pt.thymectomy)
+[Measurement index and dictionary terms](MEASURES.md#infant-thymus-admission)
 
 <a id="neonate-thymus-illness"></a>
 ### neonate-thymus-illness · Patients with multiple recorded infections
@@ -8274,7 +8844,7 @@ Abstract · Abstract, adjusted infection analysis
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
-Terms · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus) · [Thymectomy](DICTIONARY.md#pt.thymectomy) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#neonate-thymus-illness)
 
 <a id="nkr-breakthrough"></a>
 ### nkr-breakthrough · Documented SARS-CoV-2 infection after at least two vaccine doses
@@ -8296,7 +8866,7 @@ Article and tables · Results, infections, and Figure 2B
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [COVID-19](DICTIONARY.md#event.covid) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#nkr-breakthrough)
 
 <a id="nkr-mortality"></a>
 ### nkr-mortality · COVID-19-related mortality after documented infection by antibody response criterion
@@ -8318,7 +8888,7 @@ Article and tables · Figure 3, accompanying Results and interval in the abstrac
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg)
+[Measurement index and dictionary terms](MEASURES.md#nkr-mortality)
 
 <a id="c1q-history"></a>
 ### c1q-history · Infection histories with or without lupus
@@ -8338,7 +8908,7 @@ Abstract · Abstract, case categories
 
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
-Terms · [Inherited C1q deficiency](DICTIONARY.md#state.c1q) · [Complement C1q](DICTIONARY.md#mol.c1q) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection history](DICTIONARY.md#ev.reported-history)
+[Measurement index and dictionary terms](MEASURES.md#c1q-history)
 
 <a id="home-dialysis"></a>
 ### home-dialysis · Admissions attributable to infection
@@ -8358,7 +8928,7 @@ Abstract · Abstract, hospitalizations and access-related infections
 
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#home-dialysis)
 
 <a id="asplenia-sepsis"></a>
 ### asplenia-sepsis · Standardized incidence of hospitalization for sepsis
@@ -8378,7 +8948,7 @@ Abstract · Abstract, indication-specific estimates
 
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
-Terms · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Spleen](DICTIONARY.md#site.spleen) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy)
+[Measurement index and dictionary terms](MEASURES.md#asplenia-sepsis)
 
 <a id="asplenia-children"></a>
 ### asplenia-children · Hospital admission with sepsis after childhood splenectomy
@@ -8398,7 +8968,7 @@ Abstract · Abstract, sepsis events and timing
 
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
-Terms · [Asplenia and splenic dysfunction](DICTIONARY.md#state.asplenia) · [Spleen](DICTIONARY.md#site.spleen) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#asplenia-children)
 
 <a id="baby-sepsis"></a>
 ### baby-sepsis · Episodes of sepsis or bacteremia
@@ -8418,7 +8988,7 @@ Article and tables · Results, adverse events and Table 4
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
 
-Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Hydroxyurea](DICTIONARY.md#drug.hydroxyurea) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Bloodstream infection](DICTIONARY.md#event.bsi)
+[Measurement index and dictionary terms](MEASURES.md#baby-sepsis)
 
 <a id="props-early"></a>
 ### props-early · Children with documented pneumococcal septicemia
@@ -8438,7 +9008,7 @@ Abstract · Abstract, documented septicemia and early stopping
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Bloodstream infection](DICTIONARY.md#event.bsi)
+[Measurement index and dictionary terms](MEASURES.md#props-early)
 
 <a id="props-later"></a>
 ### props-later · Children with systemic pneumococcal infection
@@ -8458,7 +9028,7 @@ Abstract · Abstract, study eligibility and systemic infections
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Penicillin prophylaxis](DICTIONARY.md#drug.penicillin) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#props-later)
 
 <a id="capita-pneumonia"></a>
 ### capita-pneumonia · First episode of community-acquired pneumonia due to a vaccine serotype
@@ -8478,7 +9048,7 @@ Abstract · Abstract, per-protocol results
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
-Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#capita-pneumonia)
 
 <a id="capita-invasive"></a>
 ### capita-invasive · First vaccine-type invasive pneumococcal disease
@@ -8498,7 +9068,7 @@ Abstract · Abstract, invasive disease
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
-Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus)
+[Measurement index and dictionary terms](MEASURES.md#capita-invasive)
 
 <a id="capita-all"></a>
 ### capita-all · Community-acquired pneumonia from any cause
@@ -8518,7 +9088,7 @@ Abstract · Abstract, modified intention-to-treat results
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
-Terms · [Pneumococcal conjugate vaccine](DICTIONARY.md#pt.pneumococcal-conjugate-vaccine) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#capita-all)
 
 <a id="c5-us-history"></a>
 ### c5-us-history · Documented meningococcal disease during treatment
@@ -8538,7 +9108,7 @@ Article and tables · Case investigation results, first table and vaccination hi
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Terms · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Meningococcal disease](DICTIONARY.md#event.meningococcal) · [Paroxysmal nocturnal hemoglobinuria](DICTIONARY.md#state.pnh)
+[Measurement index and dictionary terms](MEASURES.md#c5-us-history)
 
 <a id="c5-global"></a>
 ### c5-global · Reports of meningococcal infection during cumulative exposure
@@ -8558,7 +9128,7 @@ Article and tables · Results, eculizumab exposure and cumulative rates before T
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
-Terms · [Eculizumab](DICTIONARY.md#drug.eculizumab) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
+[Measurement index and dictionary terms](MEASURES.md#c5-global)
 
 <a id="cgd-serious"></a>
 ### cgd-serious · People with infection requiring hospitalization and parenteral antibiotics
@@ -8578,7 +9148,7 @@ Abstract · Abstract, primary endpoint and participant counts
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
-Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#cgd-serious)
 
 <a id="cgd-repeats"></a>
 ### cgd-repeats · Total serious infections including repeat episodes
@@ -8598,7 +9168,7 @@ Abstract · Abstract, total episodes
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
-Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Interferon gamma therapy](DICTIONARY.md#drug.ifng) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+[Measurement index and dictionary terms](MEASURES.md#cgd-repeats)
 
 <a id="cgd-sites"></a>
 ### cgd-sites · Reported clinical sites of infection
@@ -8618,7 +9188,7 @@ Abstract · Abstract, clinical sites
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
-Terms · [Chronic granulomatous disease](DICTIONARY.md#state.cgd) · [Liver](DICTIONARY.md#site.liver) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Infection history](DICTIONARY.md#ev.reported-history) · [Lung](DICTIONARY.md#site.lung)
+[Measurement index and dictionary terms](MEASURES.md#cgd-sites)
 
 <a id="hlh-concurrent"></a>
 ### hlh-concurrent · Clinical or laboratory signs of infection at presentation
@@ -8638,7 +9208,7 @@ Abstract · Abstract, family history and concurrent infections
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
-Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+[Measurement index and dictionary terms](MEASURES.md#hlh-concurrent)
 
 <a id="hlh-timing"></a>
 ### hlh-timing · Identified infection at onset and significant illness during therapy
@@ -8658,7 +9228,7 @@ Abstract · Abstract, timing of infection
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
-Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#hlh-timing)
 
 <a id="hlh-fatal"></a>
 ### hlh-fatal · Fatal invasive infection among deaths
@@ -8678,7 +9248,7 @@ Abstract · Abstract, cause of death
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
-Terms · [Familial hemophagocytic lymphohistiocytosis](DICTIONARY.md#state.hlh) · [Haemophagocytic lymphohistiocytosis](DICTIONARY.md#is.haemophagocytic-lymphohistiocytosis) · [Invasive fungal disease](DICTIONARY.md#ev.invasive-fungal-disease)
+[Measurement index and dictionary terms](MEASURES.md#hlh-fatal)
 
 <a id="adcc-household-symptoms"></a>
 ### adcc-household-symptoms · Peak symptom severity among contacts with confirmed influenza
@@ -8700,7 +9270,7 @@ Article and tables · Figure 4A–D and accompanying text
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#adcc-household-symptoms)
 
 <a id="adcc-children"></a>
 ### adcc-children · Pre-existing antibody-dependent cellular activity in relation to clinical illness
@@ -8720,7 +9290,7 @@ Article results and abstract · Results, surveillance groups and serum selection
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [Antibody-dependent cellular cytotoxicity readout](DICTIONARY.md#read.adcc) · [Hemagglutination inhibition](DICTIONARY.md#read.hai)
+[Measurement index and dictionary terms](MEASURES.md#adcc-children)
 
 <a id="vitiligo-nose"></a>
 ### vitiligo-nose · Nasopharyngitis reported during treatment
@@ -8740,7 +9310,7 @@ Article and tables · Table 1, nasopharyngitis
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
-Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+[Measurement index and dictionary terms](MEASURES.md#vitiligo-nose)
 
 <a id="vitiligo-serious"></a>
 ### vitiligo-serious · Serious infections during treatment
@@ -8760,7 +9330,7 @@ Article and tables · Table 3, serious infection
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
-Terms · [Vitiligo](DICTIONARY.md#state.vitiligo) · [Topical ruxolitinib](DICTIONARY.md#drug.rux-cream) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#vitiligo-serious)
 
 <a id="eliana-early"></a>
 ### eliana-early · Participants with a reported infection in each interval
@@ -8780,7 +9350,7 @@ Article and tables · Table 3 and Results on infections
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#eliana-early)
 
 <a id="eliana-late"></a>
 ### eliana-late · Grade 3 or 4 infections at least a year after infusion without leukemia relapse
@@ -8800,7 +9370,7 @@ Article and tables · Results, infections after one year
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [Tisagenlecleucel](DICTIONARY.md#drug.tisa) · [CAR T cell](DICTIONARY.md#cell.cart) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+[Measurement index and dictionary terms](MEASURES.md#eliana-late)
 
 <a id="transfer-response"></a>
 ### transfer-response · Cumulative complete or partial clinical study response
@@ -8820,7 +9390,7 @@ Abstract · Abstract, six-week response estimate
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Epstein–Barr virus infection](DICTIONARY.md#event.ebv) · [Adenovirus infection](DICTIONARY.md#event.adeno) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+[Measurement index and dictionary terms](MEASURES.md#transfer-response)
 
 <a id="cmv-treatment-use"></a>
 ### cmv-treatment-use · Need for CMV-directed medication
@@ -8840,7 +9410,7 @@ Abstract · Abstract, comparison with contemporaneous controls
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+[Measurement index and dictionary terms](MEASURES.md#cmv-treatment-use)
 
 <a id="cmv-transfer-timing"></a>
 ### cmv-transfer-timing · Timing of CMV reactivation in the cellular treatment group
@@ -8860,7 +9430,7 @@ Abstract · Abstract, phase II cohort
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
+[Measurement index and dictionary terms](MEASURES.md#cmv-transfer-timing)
 
 <a id="cmv-clearance-first"></a>
 ### cmv-clearance-first · Confirmed clearance of CMV from blood
@@ -8882,7 +9452,7 @@ Article and tables · Figure 3 and primary efficacy analysis
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#cmv-clearance-first)
 
 <a id="cmv-maintained"></a>
 ### cmv-maintained · Confirmed clearance maintained through follow-up without tissue-invasive disease
@@ -8904,7 +9474,7 @@ Article and tables · Figure 4 and key secondary endpoint
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
-Terms · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Peripheral blood](DICTIONARY.md#site.blood) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+[Measurement index and dictionary terms](MEASURES.md#cmv-maintained)
 
 <a id="matisse-severe-90"></a>
 ### matisse-severe-90 · Adjudicated severe medically attended RSV lower respiratory tract illness
@@ -8924,7 +9494,7 @@ Article and tables · Figure 1A, final analysis and legend
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#matisse-severe-90)
 
 <a id="matisse-severe-180"></a>
 ### matisse-severe-180 · Adjudicated severe medically attended RSV lower respiratory tract illness
@@ -8944,7 +9514,7 @@ Article and tables · Figure 1A, final analysis and legend
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#matisse-severe-180)
 
 <a id="matisse-primary"></a>
 ### matisse-primary · Medically attended RSV lower respiratory illness of any severity
@@ -8966,7 +9536,7 @@ Article and tables · Interim analysis, Figure 2B, 90-day row and Statistical An
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
-Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#matisse-primary)
 
 <a id="matisse-primary-severe"></a>
 ### matisse-primary-severe · Severe medically attended RSV lower respiratory tract illness
@@ -8988,7 +9558,7 @@ Article and tables · Interim analysis, Figure 2A, 90-day row and Statistical An
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
-Terms · [Maternal RSV vaccination](DICTIONARY.md#pt.maternal-rsv) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#matisse-primary-severe)
 
 <a id="mali-flu"></a>
 ### mali-flu · First laboratory-confirmed influenza illness in the infant
@@ -9008,7 +9578,7 @@ Article and tables · Table 2 and preceding results
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#mali-flu)
 
 <a id="mali-syndrome"></a>
 ### mali-syndrome · Influenza-like illness irrespective of laboratory confirmation
@@ -9028,7 +9598,7 @@ Article and tables · Results following Table 2
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#mali-syndrome)
 
 <a id="nepal-flu"></a>
 ### nepal-flu · Laboratory-confirmed infant influenza in each timing stratum
@@ -9048,7 +9618,7 @@ Article and tables · Table 1 and Results, combined cohorts
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#nepal-flu)
 
 <a id="sa-infant"></a>
 ### sa-infant · Laboratory-confirmed influenza in infants of mothers without HIV
@@ -9068,7 +9638,7 @@ Abstract · Abstract, infant attack rates
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#sa-infant)
 
 <a id="sa-mothers-hiv"></a>
 ### sa-mothers-hiv · Laboratory-confirmed influenza during maternal follow-up
@@ -9088,7 +9658,7 @@ Abstract · Abstract, maternal attack rates in the second trial
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#sa-mothers-hiv)
 
 <a id="cvid-viral"></a>
 ### cvid-viral · Respiratory viral detection during illness
@@ -9108,7 +9678,7 @@ Article and tables · Figure 5 and virology results
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory virus detection during symptoms](DICTIONARY.md#ev.respiratory-virus-detection)
+[Measurement index and dictionary terms](MEASURES.md#cvid-viral)
 
 <a id="cvid-bacteria"></a>
 ### cvid-bacteria · Bacterial growth classified as pathogenic in expectorated sputum
@@ -9128,7 +9698,7 @@ Article and tables · Figure 5 and bacteriology results
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#cvid-bacteria)
 
 <a id="pad-bacteria"></a>
 ### pad-bacteria · Scheduled samples positive for bacteria
@@ -9148,7 +9718,7 @@ Article and tables · Table III, bacterial and dual detection
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
-Terms · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+[Measurement index and dictionary terms](MEASURES.md#pad-bacteria)
 
 <a id="dhaka-infant"></a>
 ### dhaka-infant · Laboratory-confirmed influenza in infants
@@ -9170,7 +9740,7 @@ Abstract · Abstract, laboratory-confirmed illness
 
 Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#dhaka-infant)
 
 <a id="dhaka-feeding"></a>
 ### dhaka-feeding · Respiratory illness with fever
@@ -9190,7 +9760,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
-Terms · [Human milk](DICTIONARY.md#site.milk) · [Respiratory tract](DICTIONARY.md#site.airway) · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Transfer antibodies between parent and infant](DICTIONARY.md#fn.transfer) · [Fever](DICTIONARY.md#ev.fever)
+[Measurement index and dictionary terms](MEASURES.md#dhaka-feeding)
 
 <a id="sa-fc-disease"></a>
 ### sa-fc-disease · Influenza in relation to post-vaccination complement deposition
@@ -9210,7 +9780,7 @@ Abstract · Abstract, confirmed cases and subtype analysis
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
-Terms · [Maternal influenza vaccination](DICTIONARY.md#pt.maternal-flu) · [Influenza](DICTIONARY.md#event.influenza) · [Antibody Fc region](DICTIONARY.md#mol.fc) · [Complement](DICTIONARY.md#mol.complement) · [Ingest material into a cell](DICTIONARY.md#fn.engulf)
+[Measurement index and dictionary terms](MEASURES.md#sa-fc-disease)
 
 <a id="cart-infections-early"></a>
 ### cart-infections-early · Participants with an infection early after treatment
@@ -9232,7 +9802,7 @@ Article and tables · Table 1 note f and infection results
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#cart-infections-early)
 
 <a id="cart-infections-late"></a>
 ### cart-infections-late · Participants with subsequent infection during ongoing response
@@ -9254,7 +9824,7 @@ Article and tables · Table 1 note g and infection results
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
-Terms · [B-cell acute lymphoblastic leukemia](DICTIONARY.md#state.ball) · [CD19-directed cellular therapy](DICTIONARY.md#pt.cd19-care) · [CAR T cell](DICTIONARY.md#cell.cart) · [B cell](DICTIONARY.md#cell.b) · [B-cell aplasia](DICTIONARY.md#read.aplasia) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Meningitis or encephalitis](DICTIONARY.md#og.meningitis-or-encephalitis)
+[Measurement index and dictionary terms](MEASURES.md#cart-infections-late)
 
 <a id="myeloma-serious"></a>
 ### myeloma-serious · Serious infection episodes
@@ -9274,7 +9844,7 @@ Abstract · Abstract, serious infection results
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
-Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#myeloma-serious)
 
 <a id="myeloma-invasive"></a>
 ### myeloma-invasive · Episodes of septicemia or pneumonia
@@ -9294,7 +9864,7 @@ Abstract · Abstract, septicemia and pneumonia results
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
-Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+[Measurement index and dictionary terms](MEASURES.md#myeloma-invasive)
 
 <a id="ra-air"></a>
 ### ra-air · Severe infections and their relation to pretreatment IgG
@@ -9314,7 +9884,7 @@ Abstract · Abstract, results
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#ra-air)
 
 <a id="rheum-igg"></a>
 ### rheum-igg · Serious infection events per 100 person-years
@@ -9334,7 +9904,7 @@ Abstract · Abstract, serious infection rates
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
-Terms · [Rituximab](DICTIONARY.md#drug.rituximab) · [Rheumatoid arthritis](DICTIONARY.md#state.ra) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#rheum-igg)
 
 <a id="siga-history"></a>
 ### siga-history · Recurrent infection and pneumonia in the selective IgA deficiency group
@@ -9354,7 +9924,7 @@ Abstract · Abstract, clinical histories
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#siga-history)
 
 <a id="siga-history-other"></a>
 ### siga-history-other · Recurrent infection history and vaccine response
@@ -9374,7 +9944,7 @@ Abstract · Abstract, clinical correlates
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+[Measurement index and dictionary terms](MEASURES.md#siga-history-other)
 
 <a id="siga-nasal-history"></a>
 ### siga-nasal-history · Upper respiratory infection history by tissue pattern
@@ -9394,7 +9964,7 @@ Abstract · Abstract, clinical examination
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+[Measurement index and dictionary terms](MEASURES.md#siga-nasal-history)
 
 <a id="siga-registry"></a>
 ### siga-registry · At least one coded infection in hospital care
@@ -9414,7 +9984,7 @@ Abstract · Abstract, unadjusted proportions
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Any infection](DICTIONARY.md#ev.infection-any) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#siga-registry)
 
 <a id="xla-followup"></a>
 ### xla-followup · Participants with no reported infection during the study
@@ -9434,7 +10004,7 @@ Abstract · Abstract, overall infection burden
 
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Any infection](DICTIONARY.md#ev.infection-any) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement)
+[Measurement index and dictionary terms](MEASURES.md#xla-followup)
 
 <a id="xla-pneumonia"></a>
 ### xla-pneumonia · Pneumonia during replacement follow-up
@@ -9454,7 +10024,7 @@ Abstract · Abstract, pneumonia incidence
 
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Pneumonia](DICTIONARY.md#og.pneumonia)
+[Measurement index and dictionary terms](MEASURES.md#xla-pneumonia)
 
 <a id="xla-periods"></a>
 ### xla-periods · Trough IgG observed during periods without breakthrough bacterial infections
@@ -9474,7 +10044,7 @@ Abstract · Abstract, follow-up results
 
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-Terms · [X-linked agammaglobulinaemia](DICTIONARY.md#is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+[Measurement index and dictionary terms](MEASURES.md#xla-periods)
 
 <a id="myeloma-cohort-stage"></a>
 ### myeloma-cohort-stage · Serious infection rates across periods of disease activity
@@ -9494,7 +10064,7 @@ Abstract · Abstract, disease-stage analysis
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
-Terms · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#myeloma-cohort-stage)
 
 <a id="alaska-core"></a>
 ### alaska-core · At least one new positive core antibody result in the vaccinated cohort
@@ -9514,7 +10084,7 @@ Article and tables · Table 3 and accompanying clinical review
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Antibody to hepatitis B core antigen](DICTIONARY.md#read.hbc)
+[Measurement index and dictionary terms](MEASURES.md#alaska-core)
 
 <a id="alaska-disease"></a>
 ### alaska-disease · Acute symptomatic or chronic hepatitis among core antibody converters
@@ -9534,7 +10104,7 @@ Article and tables · Table 3, clinical review and abstract results
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
-Terms · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Antibody to hepatitis B core antigen](DICTIONARY.md#read.hbc)
+[Measurement index and dictionary terms](MEASURES.md#alaska-disease)
 
 <a id="menc-breakthrough"></a>
 ### menc-breakthrough · Cases meeting the study definition of vaccine failure
@@ -9554,7 +10124,7 @@ Abstract · Abstract, case definition and count
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
-Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Meningococcal disease](DICTIONARY.md#event.meningococcal)
+[Measurement index and dictionary terms](MEASURES.md#menc-breakthrough)
 
 <a id="mil-hbv-events"></a>
 ### mil-hbv-events · New hepatitis B infection by paired or repeated serologic evidence
@@ -9574,7 +10144,7 @@ Article and tables · Table 3 panel C and Figure 2
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Antibody to hepatitis B core antigen](DICTIONARY.md#read.hbc)
+[Measurement index and dictionary terms](MEASURES.md#mil-hbv-events)
 
 <a id="mil-hbv-chronic"></a>
 ### mil-hbv-chronic · Persistent surface antigen on two occasions at least six months apart
@@ -9594,7 +10164,7 @@ Article and tables · Results, chronic HBV infection
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+[Measurement index and dictionary terms](MEASURES.md#mil-hbv-chronic)
 
 <a id="mil-hbv-overall"></a>
 ### mil-hbv-overall · Hepatitis B incidence by recorded vaccination status in the wider cohort
@@ -9614,7 +10184,7 @@ Article and tables · Table 2 panel A, stratified estimate
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+[Measurement index and dictionary terms](MEASURES.md#mil-hbv-overall)
 
 <a id="measles-later"></a>
 ### measles-later · Rate of recorded non-measles infections
@@ -9634,7 +10204,7 @@ Article and tables · Table 3, primary analysis for days 32–365
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
-Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#measles-later)
 
 <a id="measles-admission"></a>
 ### measles-admission · Rate of hospitalization for any cause over the same period
@@ -9654,7 +10224,7 @@ Article and tables · Table 3, primary analysis for days 32–365
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
-Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+[Measurement index and dictionary terms](MEASURES.md#measles-admission)
 
 <a id="measles-berlin"></a>
 ### measles-berlin · Probability of an infectious diagnosis at a repeat emergency visit
@@ -9676,7 +10246,7 @@ Article and tables · Tables 1–3 and comparison of diagnoses on repeat visits
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
-Terms · [Measles](DICTIONARY.md#event.measles) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#measles-berlin)
 
 <a id="rtss-clinical"></a>
 ### rtss-clinical · Recurrent clinical malaria meeting the primary fever and parasitemia definition or severe disease criteria
@@ -9698,7 +10268,7 @@ Article and tables · Table 1 and Methods, primary case definition
 
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+[Measurement index and dictionary terms](MEASURES.md#rtss-clinical)
 
 <a id="rtss-severe"></a>
 ### rtss-severe · Children with at least one episode meeting the primary severe malaria definition
@@ -9720,7 +10290,7 @@ Article and tables · Table 2, children aged 5–17 months
 
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
 
-Terms · [RTS,S malaria vaccination](DICTIONARY.md#pt.rtss) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Severe malaria](DICTIONARY.md#ev.severe-malaria)
+[Measurement index and dictionary terms](MEASURES.md#rtss-severe)
 
 <a id="junju-mbc-event"></a>
 ### junju-mbc-event · First subsequent clinical malaria episode by baseline memory B-cell breadth
@@ -9740,7 +10310,7 @@ Article and tables · Table 3, memory B-cell breadth and Figure 5
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
-Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+[Measurement index and dictionary terms](MEASURES.md#junju-mbc-event)
 
 <a id="junju-ab-event"></a>
 ### junju-ab-event · First subsequent clinical malaria episode by baseline circulating antibody breadth
@@ -9760,7 +10330,7 @@ Article and tables · Table 3, antibody breadth and Figure 5
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
-Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Antibody](DICTIONARY.md#mol.antibody)
+[Measurement index and dictionary terms](MEASURES.md#junju-ab-event)
 
 <a id="sps-zoster"></a>
 ### sps-zoster · Confirmed herpes zoster in the efficacy analysis
@@ -9780,7 +10350,7 @@ Abstract · Abstract, efficacy outcomes
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
-Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
+[Measurement index and dictionary terms](MEASURES.md#sps-zoster)
 
 <a id="sps-neuralgia"></a>
 ### sps-neuralgia · Postherpetic neuralgia in the trial efficacy analysis
@@ -9800,7 +10370,7 @@ Abstract · Abstract, efficacy outcomes
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
-Terms · [Live attenuated zoster vaccine](DICTIONARY.md#pt.live-zoster-vaccine) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Postherpetic neuralgia](DICTIONARY.md#ev.postherpetic-neuralgia)
+[Measurement index and dictionary terms](MEASURES.md#sps-neuralgia)
 
 <a id="pertussis-clinical"></a>
 ### pertussis-clinical · Odds of PCR-confirmed pertussis according to childhood vaccine history
@@ -9820,7 +10390,7 @@ Abstract · Abstract, results
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
-Terms · [Childhood pertussis vaccination](DICTIONARY.md#pt.pertussis) · [Pertussis](DICTIONARY.md#event.pertussis) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#pertussis-clinical)
 
 <a id="flu-watch-serology"></a>
 ### flu-watch-serology · Fourfold or greater increase in influenza antibody titer across a season
@@ -9842,7 +10412,7 @@ Author manuscript · Manuscript, Results, observation sets and Table 1
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Seroconversion](DICTIONARY.md#read.seroconversion)
+[Measurement index and dictionary terms](MEASURES.md#flu-watch-serology)
 
 <a id="flu-watch-illness"></a>
 ### flu-watch-illness · Symptomatic PCR-positive influenza A among those with evidence of infection
@@ -9864,7 +10434,7 @@ Author manuscript · Manuscript, Results and Table 1, symptomatic nasal detectio
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [T cell](DICTIONARY.md#cell.t) · [Recall a T-cell response](DICTIONARY.md#fn.recall-t) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#flu-watch-illness)
 
 <a id="activate-first"></a>
 ### activate-first · At least one new infection after discharge
@@ -9884,7 +10454,7 @@ Article and tables · Table 2, first row and Figure 2
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#activate-first)
 
 <a id="activate-return"></a>
 ### activate-return · Second infection during follow-up
@@ -9904,7 +10474,7 @@ Article and tables · Table 2, second infection
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#activate-return)
 
 <a id="bcg-respiratory"></a>
 ### bcg-respiratory · Cumulative incidence of a respiratory infection requiring medical intervention
@@ -9924,7 +10494,7 @@ Article and tables · Figure 2A and results, clinically relevant respiratory tra
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+[Measurement index and dictionary terms](MEASURES.md#bcg-respiratory)
 
 <a id="prime-covid"></a>
 ### prime-covid · COVID-19 events
@@ -9944,7 +10514,7 @@ Article and tables · Table 2, COVID-19 row
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#prime-covid)
 
 <a id="prime-admit"></a>
 ### prime-admit · COVID-19-related admissions
@@ -9964,7 +10534,7 @@ Article and tables · Table 2, admission row
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [COVID-19](DICTIONARY.md#event.covid) · [Respiratory tract](DICTIONARY.md#site.airway) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#prime-admit)
 
 <a id="hct-ipd"></a>
 ### hct-ipd · Patients with invasive pneumococcal disease
@@ -9984,7 +10554,7 @@ Abstract · Abstract, results
 
 Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Pneumococcal vaccine](DICTIONARY.md#pt.pneumococcal-vaccine)
+[Measurement index and dictionary terms](MEASURES.md#hct-ipd)
 
 <a id="sickle-ipd"></a>
 ### sickle-ipd · Invasive pneumococcal disease after transplant
@@ -10004,7 +10574,7 @@ Abstract · Abstract, first-year events
 
 Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Meningitis or encephalitis](DICTIONARY.md#og.meningitis-or-encephalitis) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+[Measurement index and dictionary terms](MEASURES.md#sickle-ipd)
 
 <a id="ipex-infections"></a>
 ### ipex-infections · Recorded infection frequency during immunosuppression
@@ -10024,7 +10594,7 @@ Article and tables · Figure 3C and results among nontransplanted patients
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#ipex-infections)
 
 <a id="ipex-transplant"></a>
 ### ipex-transplant · Clinical course following transplantation
@@ -10044,7 +10614,7 @@ Article and tables · Figure 4 and survival analysis
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#ipex-transplant)
 
 <a id="apeced-exceptions"></a>
 ### apeced-exceptions · Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison
@@ -10064,7 +10634,7 @@ Article and tables · Figure 3A and text on exceptions to the association
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
-Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoantibody](DICTIONARY.md#mol.autoantibody) · [Interleukin-22](DICTIONARY.md#mol.il22) · [Limit responses against self](DICTIONARY.md#fn.self-tolerance) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc) · [Candida](DICTIONARY.md#og.candida)
+[Measurement index and dictionary terms](MEASURES.md#apeced-exceptions)
 
 <a id="apeced-cmc"></a>
 ### apeced-cmc · History of chronic mucocutaneous candidiasis
@@ -10084,7 +10654,7 @@ Article and tables · Figure 1, Table 1 and nonendocrine manifestations
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
-Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoimmune regulator](DICTIONARY.md#mol.aire) · [Chronic mucocutaneous candidiasis](DICTIONARY.md#event.cmc) · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Oral mucosa](DICTIONARY.md#site.mouth)
+[Measurement index and dictionary terms](MEASURES.md#apeced-cmc)
 
 <a id="psoriasis-oral"></a>
 ### psoriasis-oral · People reported to have oral candidiasis
@@ -10104,7 +10674,7 @@ Abstract · Abstract, oral candidiasis safety comparison
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
-Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Secukinumab](DICTIONARY.md#drug.secukinumab) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Candida](DICTIONARY.md#og.candida) · [Oral mucosa](DICTIONARY.md#site.mouth)
+[Measurement index and dictionary terms](MEASURES.md#psoriasis-oral)
 
 <a id="psoriasis-long"></a>
 ### psoriasis-long · Exposure-adjusted oral candidiasis reports
@@ -10124,7 +10694,7 @@ Abstract · Abstract, pooled safety outcomes
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
-Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Candida](DICTIONARY.md#og.candida) · [Oral mucosa](DICTIONARY.md#site.mouth)
+[Measurement index and dictionary terms](MEASURES.md#psoriasis-long)
 
 <a id="psoriasis-serious"></a>
 ### psoriasis-serious · Reported exposure-adjusted serious infection incidence across sites
@@ -10144,7 +10714,7 @@ Abstract · Abstract, events of special interest
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
-Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Bimekizumab](DICTIONARY.md#drug.bimekizumab) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#psoriasis-serious)
 
 <a id="psoriasis-cohort"></a>
 ### psoriasis-cohort · Oropharyngeal candidiasis by treatment episode
@@ -10164,7 +10734,7 @@ Article and tables · Table 4, oropharyngeal candidiasis
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
-Terms · [Plaque psoriasis](DICTIONARY.md#state.psoriasis) · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Interleukin-17A](DICTIONARY.md#mol.il17) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy)
+[Measurement index and dictionary terms](MEASURES.md#psoriasis-cohort)
 
 <a id="newdiabetes-infection"></a>
 ### newdiabetes-infection · Participants with an infection during the trial
@@ -10184,7 +10754,7 @@ Article and tables · Abstract, safety outcomes and article safety discussion
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
-Terms · [Type 1 diabetes](DICTIONARY.md#state.t1d) · [Abatacept](DICTIONARY.md#drug.abatacept) · [Provide a second signal to a T cell](DICTIONARY.md#fn.costimulate) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#newdiabetes-infection)
 
 <a id="tb-incident"></a>
 ### tb-incident · Tuberculosis diagnosed during rheumatology follow-up
@@ -10204,7 +10774,7 @@ Abstract · Abstract, incident tuberculosis and time-to-event comparison
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
-Terms · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst) · [Tuberculosis infection without disease](DICTIONARY.md#ev.tb-infection) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+[Measurement index and dictionary terms](MEASURES.md#tb-incident)
 
 <a id="tb-era"></a>
 ### tb-era · Active tuberculosis rate across prevention eras
@@ -10224,7 +10794,7 @@ Abstract · Abstract, results
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
-Terms · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+[Measurement index and dictionary terms](MEASURES.md#tb-era)
 
 <a id="checkpoint-cdi"></a>
 ### checkpoint-cdi · Positive C. difficile nucleic acid test at presentation with diarrhea
@@ -10244,7 +10814,7 @@ Article and tables · Figure 1 and Table 1
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-cdi)
 
 <a id="checkpoint-overlap"></a>
 ### checkpoint-overlap · Clinical management for suspected or confirmed concurrent immune enterocolitis among those testing positive
@@ -10264,7 +10834,7 @@ Article and tables · Table 3 and concurrent enterocolitis analysis
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis)
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-overlap)
 
 <a id="checkpoint-recurrence"></a>
 ### checkpoint-recurrence · Reported recurrent C. difficile infection
@@ -10284,7 +10854,7 @@ Article and tables · Results, recurrence analysis
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Clostridioides difficile](DICTIONARY.md#og.clostridioides-difficile)
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-recurrence)
 
 <a id="melanoma-infection"></a>
 ### melanoma-infection · People with serious infections during checkpoint therapy
@@ -10304,7 +10874,7 @@ Abstract · Abstract, serious infection results
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Anti-TNF therapy](DICTIONARY.md#pt.anti-tnf-therapy) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#melanoma-infection)
 
 <a id="checkpoint-admissions"></a>
 ### checkpoint-admissions · Hospitalizations for infection
@@ -10324,7 +10894,7 @@ Article and tables · Table 2 and associated results
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [PD-1](DICTIONARY.md#mol.pd1) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-admissions)
 
 <a id="pal-fever"></a>
 ### pal-fever · Infections and fever during neutropenia
@@ -10344,7 +10914,7 @@ Abstract · Abstract, safety findings
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#pal-fever)
 
 <a id="blantyre-symptoms"></a>
 ### blantyre-symptoms · Participants reporting one or more respiratory symptoms
@@ -10364,7 +10934,7 @@ Article and tables · Table 2 and follow-up results
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
-Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Functional recovery](DICTIONARY.md#read.recovery) · [Regain everyday function](DICTIONARY.md#fn.regain)
+[Measurement index and dictionary terms](MEASURES.md#blantyre-symptoms)
 
 <a id="blantyre-imaging"></a>
 ### blantyre-imaging · Bronchiectasis in at least one lobe at treatment completion
@@ -10384,7 +10954,7 @@ Article and tables · Chest imaging results
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
-Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+[Measurement index and dictionary terms](MEASURES.md#blantyre-imaging)
 
 <a id="blantyre-average"></a>
 ### blantyre-average · Mean forced vital capacity z score
@@ -10404,7 +10974,7 @@ Article and tables · Table 3 and spirometry results
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
-Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Spirometry](DICTIONARY.md#read.spirometry)
+[Measurement index and dictionary terms](MEASURES.md#blantyre-average)
 
 <a id="blantyre-individual"></a>
 ### blantyre-individual · Paired decline in expiratory volume or vital capacity of more than 100 mL
@@ -10424,7 +10994,7 @@ Article and tables · Table 4 and preceding paired analysis
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
-Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Spirometry](DICTIONARY.md#read.spirometry)
+[Measurement index and dictionary terms](MEASURES.md#blantyre-individual)
 
 <a id="graft-mild"></a>
 ### graft-mild · Median creatinine before and after infection
@@ -10444,7 +11014,7 @@ Article and tables · Figure 1 and Table 2, convalescent group
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+[Measurement index and dictionary terms](MEASURES.md#graft-mild)
 
 <a id="graft-acute"></a>
 ### graft-acute · Acute kidney injury among hospitalized survivors
@@ -10466,7 +11036,7 @@ Article and tables · Inpatient results preceding Table 4
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Acute kidney injury](DICTIONARY.md#event.aki)
+[Measurement index and dictionary terms](MEASURES.md#graft-acute)
 
 <a id="graft-course"></a>
 ### graft-course · Serum creatinine over the hospital and follow-up period
@@ -10488,7 +11058,7 @@ Article and tables · Table 4, serum creatinine row
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+[Measurement index and dictionary terms](MEASURES.md#graft-course)
 
 <a id="phosp-recovery"></a>
 ### phosp-recovery · Participants reporting that they felt fully recovered
@@ -10510,7 +11080,7 @@ Article and tables · Figure 2A and results on patient-perceived recovery
 
 Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 
-Terms · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Functional recovery](DICTIONARY.md#read.recovery) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#phosp-recovery)
 
 <a id="recovery-mortality"></a>
 ### recovery-mortality · All-cause mortality
@@ -10530,7 +11100,7 @@ Article and tables · Figure 2A and primary outcome
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Terms · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [COVID-19](DICTIONARY.md#event.covid) · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Lung](DICTIONARY.md#site.lung)
+[Measurement index and dictionary terms](MEASURES.md#recovery-mortality)
 
 <a id="recovery-support"></a>
 ### recovery-support · All-cause mortality by initial level of respiratory support
@@ -10550,7 +11120,7 @@ Article and tables · Figures 2B–D and 3
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Terms · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [COVID-19](DICTIONARY.md#event.covid) · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Lung](DICTIONARY.md#site.lung)
+[Measurement index and dictionary terms](MEASURES.md#recovery-support)
 
 <a id="phosp-steroids"></a>
 ### phosp-steroids · EQ-5D-5L utility index, higher values indicating better health
@@ -10570,7 +11140,7 @@ Article and tables · Table 2 and results on health-related quality of life
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [COVID-19](DICTIONARY.md#event.covid) · [Health-related quality of life](DICTIONARY.md#read.health)
+[Measurement index and dictionary terms](MEASURES.md#phosp-steroids)
 
 <a id="metcovid-survival"></a>
 ### metcovid-survival · All-cause mortality
@@ -10590,7 +11160,7 @@ Abstract · Abstract, results
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#metcovid-survival)
 
 <a id="metcovid-volume"></a>
 ### metcovid-volume · Forced vital capacity in liters and as a percentage of predicted volume
@@ -10610,7 +11180,7 @@ Article and tables · Figure 1 and Table 2, FVC rows
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Terms · [COVID-19](DICTIONARY.md#event.covid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Lung](DICTIONARY.md#site.lung) · [Spirometry](DICTIONARY.md#read.spirometry) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+[Measurement index and dictionary terms](MEASURES.md#metcovid-volume)
 
 <a id="step-stable"></a>
 ### step-stable · Time until vital signs were stable for at least 24 hours
@@ -10632,7 +11202,7 @@ Abstract · Abstract, results
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Time to clinical stability](DICTIONARY.md#read.stability)
+[Measurement index and dictionary terms](MEASURES.md#step-stable)
 
 <a id="step-relapse"></a>
 ### step-relapse · Recurrent pneumonia
@@ -10652,7 +11222,7 @@ Article and tables · Table 2, recurrent pneumonia across the follow-up populati
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Recurrence after treatment](DICTIONARY.md#ev.recurrence)
+[Measurement index and dictionary terms](MEASURES.md#step-relapse)
 
 <a id="step-later"></a>
 ### step-later · Secondary infections across sites
@@ -10672,7 +11242,7 @@ Article and tables · Table 2, secondary infections
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#step-later)
 
 <a id="step-mortality"></a>
 ### step-mortality · Time to death from any cause
@@ -10692,7 +11262,7 @@ Article and tables · Table 2, primary endpoint
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
-Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#step-mortality)
 
 <a id="sepsis-cognitive"></a>
 ### sepsis-cognitive · Prevalence of moderate or severe cognitive impairment among survivors
@@ -10712,7 +11282,7 @@ Article and tables · Figure 2 and results on cognition
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Cognitive function assessment](DICTIONARY.md#read.cognition)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-cognitive)
 
 <a id="sepsis-adl"></a>
 ### sepsis-adl · Estimated new limitations in daily activities beyond the earlier trajectory
@@ -10732,7 +11302,7 @@ Article and tables · Table 3 and results on functional limitations
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Activities of daily living](DICTIONARY.md#read.adl)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-adl)
 
 <a id="sepsis-states"></a>
 ### sepsis-states · Estimated probabilities of dependence, independence or death
@@ -10752,7 +11322,7 @@ Article and tables · Figure 2 and multistate analysis, set 1
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Activities of daily living](DICTIONARY.md#read.adl) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-states)
 
 <a id="sepsis-symptoms"></a>
 ### sepsis-symptoms · New physical, cognitive and psychological impairments reported after sepsis
@@ -10772,7 +11342,7 @@ Article and tables · Table 2 and results on prevalent and new symptoms
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
-Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Activities of daily living](DICTIONARY.md#read.adl)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-symptoms)
 
 <a id="meningitis-late"></a>
 ### meningitis-late · At least one neurological or hearing consequence
@@ -10792,7 +11362,7 @@ Abstract · Abstract, results
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Auditory function assessment](DICTIONARY.md#read.hearing)
+[Measurement index and dictionary terms](MEASURES.md#meningitis-late)
 
 <a id="meningitis-audio"></a>
 ### meningitis-audio · Bilateral hearing impairment and persistence at follow-up
@@ -10812,7 +11382,7 @@ Abstract · Abstract, results
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+[Measurement index and dictionary terms](MEASURES.md#meningitis-audio)
 
 <a id="meningitis-malawi"></a>
 ### meningitis-malawi · Overall mortality and neurologic or other sequelae at final assessment
@@ -10834,7 +11404,7 @@ Abstract · Abstract, results
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#meningitis-malawi)
 
 <a id="meningitis-survivors"></a>
 ### meningitis-survivors · Mortality in tested groups and hearing loss among survivors
@@ -10856,7 +11426,7 @@ Abstract · Abstract, results
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#meningitis-survivors)
 
 <a id="pdmc-status"></a>
 ### pdmc-status · Malaria infection at the final visit
@@ -10876,7 +11446,7 @@ Article and tables · Results on nonsevere outcomes, citing Table S5
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#pdmc-status)
 
 <a id="pdmc-events"></a>
 ### pdmc-events · Readmission for any reason or death
@@ -10896,7 +11466,7 @@ Article and tables · Results on the primary outcome and Figure 2
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Hospital readmission](DICTIONARY.md#read.admission) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#pdmc-events)
 
 <a id="pdmc-periods"></a>
 ### pdmc-periods · Readmission or death in two successive periods
@@ -10916,7 +11486,7 @@ Article and tables · Figure 2 and results by period
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Hospital readmission](DICTIONARY.md#read.admission) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#pdmc-periods)
 
 <a id="pdmc-malawi"></a>
 ### pdmc-malawi · Death from any cause or readmission for severe malaria or severe anemia
@@ -10936,7 +11506,7 @@ Abstract · Abstract, results
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
-Terms · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Hospital readmission](DICTIONARY.md#read.admission) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#pdmc-malawi)
 
 <a id="wash-symptoms"></a>
 ### wash-symptoms · Seven-day diarrhea prevalence in children
@@ -10956,7 +11526,7 @@ Article and tables · Table 4, control versus intervention
 
 Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth)
 
-Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Diarrheal illness](DICTIONARY.md#event.diarrhea)
+[Measurement index and dictionary terms](MEASURES.md#wash-symptoms)
 
 <a id="maled-length"></a>
 ### maled-length · Difference in length-for-age z score at two years
@@ -10976,7 +11546,7 @@ Article and tables · Figure 3, height attainment analysis for subclinical infec
 
 Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
-Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Laboratory detection](DICTIONARY.md#read.detection) · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Length or height for age](DICTIONARY.md#read.length) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
+[Measurement index and dictionary terms](MEASURES.md#maled-length)
 
 <a id="thymus-illness"></a>
 ### thymus-illness · Infections in successive follow-up periods
@@ -10996,7 +11566,7 @@ Article and tables · Table III and results on infection over time
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
-Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#thymus-illness)
 
 <a id="thymus-survival"></a>
 ### thymus-survival · Estimated survival after implantation
@@ -11016,7 +11586,7 @@ Article and tables · Figure 2 and abstract for intervals
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
-Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#thymus-survival)
 
 <a id="thymus-early-deaths"></a>
 ### thymus-early-deaths · Deaths attributed to infection
@@ -11036,7 +11606,7 @@ Article and tables · Table IV and results on deaths
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
-Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Thymus](DICTIONARY.md#site.thymus) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+[Measurement index and dictionary terms](MEASURES.md#thymus-early-deaths)
 
 <a id="thymus-europe-deaths"></a>
 ### thymus-europe-deaths · Deaths and infections already present at implantation
@@ -11056,7 +11626,7 @@ Article and tables · Clinical outcomes and Table II
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
-Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+[Measurement index and dictionary terms](MEASURES.md#thymus-europe-deaths)
 
 <a id="adult-fever"></a>
 ### adult-fever · Febrile neutropenia requiring antibiotics and recorded viral events
@@ -11076,7 +11646,7 @@ Article and tables · Results on transplantation complications
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
-Terms · [Autologous hematopoietic cell transplantation](DICTIONARY.md#pt.autograft) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
+[Measurement index and dictionary terms](MEASURES.md#adult-fever)
 
 <a id="saliva-carriage"></a>
 ### saliva-carriage · Oral Candida detection and its association with salivary flow
@@ -11096,7 +11666,7 @@ Abstract · Abstract, results
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
-Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Saliva](DICTIONARY.md#site.saliva) · [Salivary flow](DICTIONARY.md#read.saliva) · [Candida](DICTIONARY.md#og.candida) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage)
+[Measurement index and dictionary terms](MEASURES.md#saliva-carriage)
 
 <a id="saliva-disease"></a>
 ### saliva-disease · Oral candidiasis on examination
@@ -11116,7 +11686,7 @@ Article and tables · Table 3 and results on individual oral lesions
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
-Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush)
+[Measurement index and dictionary terms](MEASURES.md#saliva-disease)
 
 <a id="mast-events"></a>
 ### mast-events · Participants with events coded under infections and infestations
@@ -11136,7 +11706,7 @@ Article and tables · Table 2, system organ class
 
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
-Terms · [Barzolvolimab](DICTIONARY.md#drug.barzolvolimab) · [Chronic urticaria](DICTIONARY.md#state.urticaria) · [Mast cell](DICTIONARY.md#cell.mast) · [Initiate an inflammatory response](DICTIONARY.md#fn.trigger-inflammation) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#mast-events)
 
 <a id="prose-illness"></a>
 ### prose-illness · Rhinovirus-associated illnesses in respiratory surveillance
@@ -11156,7 +11726,7 @@ Abstract · Abstract, results
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
-Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#prose-illness)
 
 <a id="lilac-infections"></a>
 ### lilac-infections · Selected herpes-related adverse events
@@ -11176,7 +11746,7 @@ Abstract · Abstract, selected adverse events
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
-Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#lilac-infections)
 
 <a id="lilac-registry"></a>
 ### lilac-registry · Two separately coded respiratory event terms
@@ -11196,7 +11766,7 @@ Registry results · ClinicalTrials.gov results, Other adverse events, groups EG0
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
-Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Respiratory tract](DICTIONARY.md#site.airway) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold)
+[Measurement index and dictionary terms](MEASURES.md#lilac-registry)
 
 <a id="cmv-meaningful"></a>
 ### cmv-meaningful · At least one episode of CMV disease or treated asymptomatic infection
@@ -11216,7 +11786,7 @@ Article and tables · Table 2 and Figure 2A
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
+[Measurement index and dictionary terms](MEASURES.md#cmv-meaningful)
 
 <a id="cmv-component"></a>
 ### cmv-component · First events classified as treated asymptomatic replication, viral syndrome or tissue-invasive disease
@@ -11236,7 +11806,7 @@ Article and tables · Table 2, patients with an event, above the incidence-rate 
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
+[Measurement index and dictionary terms](MEASURES.md#cmv-component)
 
 <a id="cmv-kidney-monitor"></a>
 ### cmv-kidney-monitor · CMV disease in kidney transplant recipients
@@ -11258,7 +11828,7 @@ Author manuscript · Accepted manuscript, Figure 1, primary outcome and Table 3
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
+[Measurement index and dictionary terms](MEASURES.md#cmv-kidney-monitor)
 
 <a id="capsil-disease"></a>
 ### capsil-disease · CMV disease within one year
@@ -11278,7 +11848,7 @@ Article result excerpt · Results, primary outcome and trial abstract
 
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
-Terms · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Preemptive antiviral strategy](DICTIONARY.md#pt.preemptive) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis)
+[Measurement index and dictionary terms](MEASURES.md#capsil-disease)
 
 <a id="subclass-clinical"></a>
 ### subclass-clinical · Improvement in a group with recurrent respiratory illness
@@ -11298,7 +11868,7 @@ Abstract · Abstract, results
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
-Terms · [Pneumococcal polysaccharide vaccine](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Pneumococcal disease](DICTIONARY.md#event.pneumococcus) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
+[Measurement index and dictionary terms](MEASURES.md#subclass-clinical)
 
 <a id="subclass-crossover"></a>
 ### subclass-crossover · Infections per participant-year
@@ -11320,7 +11890,7 @@ Article and tables · Table 2, infections per patient per year
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
-Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Any infection](DICTIONARY.md#ev.infection-any)
+[Measurement index and dictionary terms](MEASURES.md#subclass-crossover)
 
 <a id="subclass-severe"></a>
 ### subclass-severe · Severe infections per participant-year
@@ -11342,7 +11912,7 @@ Article and tables · Table 2, severe infections per patient per year
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
-Terms · [IgG subclass deficiency](DICTIONARY.md#is.igg-subclass-deficiency) · [Specific antibody deficiency](DICTIONARY.md#state.sad) · [Immunoglobulin (IgG) replacement](DICTIONARY.md#pt.immunoglobulin-replacement) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
+[Measurement index and dictionary terms](MEASURES.md#subclass-severe)
 
 <a id="dialysis-hbv"></a>
 ### dialysis-hbv · Hepatitis B infection during follow-up
@@ -11362,7 +11932,7 @@ Abstract · Abstract, infection follow-up
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-hbv)
 
 <a id="dialysis-incident"></a>
 ### dialysis-incident · Reported new hepatitis B infections
@@ -11382,7 +11952,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
-Terms · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
+[Measurement index and dictionary terms](MEASURES.md#dialysis-incident)
 
 <a id="bela-surveillance"></a>
 ### bela-surveillance · CMV in blood during follow-up
@@ -11402,7 +11972,7 @@ Abstract · Abstract, results
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
-Terms · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+[Measurement index and dictionary terms](MEASURES.md#bela-surveillance)
 
 <a id="bela-pooled"></a>
 ### bela-pooled · Reported CMV infection across trial definitions
@@ -11422,7 +11992,7 @@ Article and tables · Figure 2, analyses A1.1.1 and A1.1.2
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
-Terms · [Belatacept](DICTIONARY.md#drug.belatacept) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+[Measurement index and dictionary terms](MEASURES.md#bela-pooled)
 
 <a id="flu-age-illness"></a>
 ### flu-age-illness · Protocol-defined influenza-like illness with laboratory-confirmed influenza
@@ -11442,7 +12012,7 @@ Abstract · Abstract, results
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Organism-confirmed infection](DICTIONARY.md#ev.organism-confirmed-infection)
+[Measurement index and dictionary terms](MEASURES.md#flu-age-illness)
 
 <a id="flu-age-pneumonia"></a>
 ### flu-age-pneumonia · Serious pneumonia classified during review of adverse events
@@ -11462,7 +12032,7 @@ Abstract · Abstract, results
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
-Terms · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
+[Measurement index and dictionary terms](MEASURES.md#flu-age-pneumonia)
 
 <a id="hae-respiratory"></a>
 ### hae-respiratory · Participants with reported upper respiratory tract infection and nasopharyngitis
@@ -11482,7 +12052,7 @@ Registry results · Other adverse events, EG000 versus EG003 and EG001 versus EG
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
-Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold) · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis)
+[Measurement index and dictionary terms](MEASURES.md#hae-respiratory)
 
 <a id="hae-rhinitis"></a>
 ### hae-rhinitis · Participants with nasopharyngitis
@@ -11502,7 +12072,7 @@ Registry results · Other adverse events, nasopharyngitis, EG000–EG002
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
-Terms · [Hereditary angioedema with C1 inhibitor deficiency](DICTIONARY.md#state.hae) · [C1 inhibitor replacement](DICTIONARY.md#pt.c1inh) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event) · [Nasopharyngitis](DICTIONARY.md#event.nasopharyngitis) · [Adverse-event listing threshold](DICTIONARY.md#da.adverse-event-listing-threshold)
+[Measurement index and dictionary terms](MEASURES.md#hae-rhinitis)
 
 <a id="falciparum-aki"></a>
 ### falciparum-aki · Progression to kidney injury defined by a further rise in creatinine during admission
@@ -11522,7 +12092,7 @@ Article and tables · Results, Outcomes, paragraph before Figure 3 and Figure 3 
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
-Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [Acute kidney injury](DICTIONARY.md#event.aki)
+[Measurement index and dictionary terms](MEASURES.md#falciparum-aki)
 
 <a id="knowlesi-aki"></a>
 ### knowlesi-aki · Acute kidney injury developing after enrollment
@@ -11542,7 +12112,7 @@ Article and tables · Results, paragraph reporting acute kidney injury after enr
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
-Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [Acute kidney injury](DICTIONARY.md#event.aki)
+[Measurement index and dictionary terms](MEASURES.md#knowlesi-aki)
 
 <a id="aster-support"></a>
 ### aster-support · Days alive without mechanical ventilation, vasopressors or kidney replacement
@@ -11562,7 +12132,7 @@ Abstract · Abstract, primary outcome and results
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
-Terms · [Acetaminophen](DICTIONARY.md#drug.acetaminophen) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Days alive without organ support](DICTIONARY.md#event.free-support)
+[Measurement index and dictionary terms](MEASURES.md#aster-support)
 
 <a id="uganda-density"></a>
 ### uganda-density · Relative blood parasite density at positive visits
@@ -11582,7 +12152,7 @@ Article and tables · Table 2, all data, parasite density and Statistical analys
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Blood parasite density](DICTIONARY.md#read.parasite-density)
+[Measurement index and dictionary terms](MEASURES.md#uganda-density)
 
 <a id="uganda-temperature"></a>
 ### uganda-temperature · Measured temperature conditional on concurrent parasite density
@@ -11602,7 +12172,7 @@ Article and tables · Table 2, all data, objective temperature and footnote
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Blood parasite density](DICTIONARY.md#read.parasite-density) · [Measured body temperature](DICTIONARY.md#read.temperature) · [Fever](DICTIONARY.md#ev.fever) · [Preserve health at a given burden of infection](DICTIONARY.md#fn.disease-tolerance)
+[Measurement index and dictionary terms](MEASURES.md#uganda-temperature)
 
 <a id="uganda-illness"></a>
 ### uganda-illness · Fever given detected infection
@@ -11622,7 +12192,7 @@ Article and tables · Table 2, all data, symptomatic disease and Statistical ana
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Terms · [Malaria](DICTIONARY.md#ev.malaria) · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Blood parasite density](DICTIONARY.md#read.parasite-density) · [Fever](DICTIONARY.md#ev.fever) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria)
+[Measurement index and dictionary terms](MEASURES.md#uganda-illness)
 
 <a id="mali-detection"></a>
 ### mali-detection · Time to detected blood-stage falciparum infection
@@ -11642,7 +12212,7 @@ Abstract · Abstract, Methods and Results
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#mali-detection)
 
 <a id="mali-illness"></a>
 ### mali-illness · Time to clinical malaria under active follow-up and self-referral
@@ -11662,7 +12232,7 @@ Abstract · Abstract, Methods and Results
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
-Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Malaria](DICTIONARY.md#ev.malaria)
+[Measurement index and dictionary terms](MEASURES.md#mali-illness)
 
 <a id="renal-survivors"></a>
 ### renal-survivors · Deaths among diagnosed patients before post-illness testing
@@ -11682,7 +12252,7 @@ Article and tables · Results, first paragraph
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+[Measurement index and dictionary terms](MEASURES.md#renal-survivors)
 
 <a id="graft-cmv-events"></a>
 ### graft-cmv-events · CMV reactivation defining groups in a repertoire analysis
@@ -11702,7 +12272,7 @@ Article and tables · Results, group definitions preceding Figure 2
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Reactivation of a latent infection](DICTIONARY.md#ev.reactivation)
+[Measurement index and dictionary terms](MEASURES.md#graft-cmv-events)
 
 <a id="copd-exacerbation"></a>
 ### copd-exacerbation · Respiratory samples with rhinovirus detection
@@ -11722,7 +12292,7 @@ Abstract · Abstract, visit comparison
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#copd-exacerbation)
 
 <a id="asthma-households"></a>
 ### asthma-households · Detection across nasal samples and adjusted infection odds
@@ -11742,7 +12312,7 @@ Abstract · Abstract, Findings
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#asthma-households)
 
 <a id="asthma-lower"></a>
 ### asthma-lower · Lower respiratory involvement at the first detected rhinovirus infection
@@ -11762,7 +12332,7 @@ Abstract · Abstract, Findings
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Allergic asthma](DICTIONARY.md#state.asthma) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+[Measurement index and dictionary terms](MEASURES.md#asthma-lower)
 
 <a id="rhino-duration"></a>
 ### rhino-duration · Duration of laboratory detection during a naturally acquired episode
@@ -11782,7 +12352,7 @@ Abstract · Abstract, episode follow-up
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory tract](DICTIONARY.md#site.airway) · [Duration of respiratory detection](DICTIONARY.md#event.repeat-detection) · [Inborn antibody deficiency](DICTIONARY.md#is.inborn-antibody-deficiency)
+[Measurement index and dictionary terms](MEASURES.md#rhino-duration)
 
 <a id="influenza-illness-time"></a>
 ### influenza-illness-time · Duration of influenza-like illness among confirmed infections
@@ -11802,7 +12372,7 @@ Article and tables · Table 1 totals, Results on symptom duration and Figure 5D
 
 Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+[Measurement index and dictionary terms](MEASURES.md#influenza-illness-time)
 
 <a id="kilifi-repeat"></a>
 ### kilifi-repeat · Adjusted incidence of a second RSV infection in the first six months after a first
@@ -11822,7 +12392,7 @@ Article and tables · Table 3, first six months after primary infection
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv)
+[Measurement index and dictionary terms](MEASURES.md#kilifi-repeat)
 
 <a id="kilifi-severe"></a>
 ### kilifi-severe · Severe lower respiratory illness among identified infections
@@ -11842,7 +12412,7 @@ Article and tables · Table 5, severe lower respiratory illness
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+[Measurement index and dictionary terms](MEASURES.md#kilifi-severe)
 
 <a id="rsv-older-cases"></a>
 ### rsv-older-cases · Seasonal RSV illness by symptomatic PCR testing or seroconversion
@@ -11862,7 +12432,7 @@ Author manuscript · Manuscript, Tables 2 and 4 and Results, lines 160–166 and
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
+[Measurement index and dictionary terms](MEASURES.md#rsv-older-cases)
 
 <a id="rsv-older-hospital"></a>
 ### rsv-older-hospital · Admissions or deaths attributed to RSV in the observed seasons
@@ -11882,7 +12452,7 @@ Author manuscript · Manuscript, Results, lines 178–187 and Table 4
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
+[Measurement index and dictionary terms](MEASURES.md#rsv-older-hospital)
 
 <a id="pcd-baseline"></a>
 ### pcd-baseline · Initial categories based on respiratory microbiology and illness
@@ -11902,7 +12472,7 @@ Abstract · Abstract, results
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#pcd-baseline)
 
 <a id="pcd-state"></a>
 ### pcd-state · Persistence or change of category
@@ -11922,7 +12492,7 @@ Abstract · Abstract, results
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#pcd-state)
 
 <a id="pcd-ever"></a>
 ### pcd-ever · Pseudomonas aeruginosa detection and chronic infection during follow-up
@@ -11942,7 +12512,7 @@ Abstract · Abstract, results
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Terms · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Spirometry](DICTIONARY.md#read.spirometry) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+[Measurement index and dictionary terms](MEASURES.md#pcd-ever)
 
 <a id="pcd-detections"></a>
 ### pcd-detections · Samples reported positive for Pseudomonas aeruginosa
@@ -11962,7 +12532,7 @@ Article and tables · Table 5, samples by age group and exacerbation status
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#pcd-detections)
 
 <a id="promise-persistence"></a>
 ### promise-persistence · Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline
@@ -11982,7 +12552,7 @@ Article and tables · Figure 3A–C and results, repeated negative cultures
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+[Measurement index and dictionary terms](MEASURES.md#promise-persistence)
 
 <a id="iowa-detection"></a>
 ### iowa-detection · Respiratory cultures positive for two bacterial species
@@ -12002,7 +12572,7 @@ Abstract · Abstract, results
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+[Measurement index and dictionary terms](MEASURES.md#iowa-detection)
 
 <a id="cmv-kidney-replication"></a>
 ### cmv-kidney-replication · Documented CMV replication
@@ -12024,7 +12594,7 @@ Author manuscript · Accepted manuscript, secondary outcomes, Table 3 and Figure
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Noninferiority comparison](DICTIONARY.md#design.noninferiority) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+[Measurement index and dictionary terms](MEASURES.md#cmv-kidney-replication)
 
 <a id="rsv-very-severe"></a>
 ### rsv-very-severe · Very severe RSV-associated lower respiratory tract infection
@@ -12046,7 +12616,7 @@ Article and tables · Efficacy, first secondary endpoint and Figure 3, outcome d
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
-Terms · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+[Measurement index and dictionary terms](MEASURES.md#rsv-very-severe)
 
 <a id="ms-ig-classes"></a>
 ### ms-ig-classes · Rates of serious infection by immunoglobulin class
@@ -12068,7 +12638,709 @@ Article and tables · Results, Serious infections and Table 3, immunoglobulin su
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
-Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+[Measurement index and dictionary terms](MEASURES.md#ms-ig-classes)
+
+<a id="cord-infection"></a>
+### cord-infection · Recipients with at least one infectious episode after cord blood transplantation
+
+**201 of 220 (91%) had at least one infection, 120 (55%) had a severe infection and 32 (15%) had a life-threatening or fatal infection.** The authors reported no statistically significant group difference. No arm-specific interval was extracted.
+
+- Multicenter open-label randomized trial of cord blood transplantation · Children and young adults with hematologic cancers, ages 1.1–21.4 at transplantation · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Comparison — Both groups combined for counts, with a separate comparison by randomized assignment
+- Denominator — 220 transplant recipients across both groups
+- Window — After transplantation, with median follow-up of 26.9 months among survivors
+- Limits — The severity counts refer to the same recipient population and cannot be summed as distinct people. The report does not pair each clinical episode with a preceding lymphocyte count.
+
+[Wagner 2014](SOURCES.md#25354103) · NCT00412360 · [PMID 25354103](https://pubmed.ncbi.nlm.nih.gov/25354103/)
+
+Article and tables · Results, Infections and immunologic recovery, first paragraph
+
+> Catalog note · The randomized population numbered 224. The infection summary covers 220 transplant recipients. The article reports combined infection counts and describes the group comparison separately.
+
+Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood)
+
+[Measurement index and dictionary terms](MEASURES.md#cord-infection)
+
+<a id="zinc-recurrence"></a>
+### zinc-recurrence · At least one subsequent episode of diarrhea
+
+**26 of 78 children (33%) versus 33 of 76 (43%) had at least one reported episode.** Descriptive result. No interval was extracted.
+
+- Prospective home follow-up of a randomized placebo-controlled trial · Children aged 3–24 months in and around Dhaka following hospital care for persistent diarrhea · Caregiver history at home visits
+- Index · Disease cohort · Clinical follow-up · Recurrence or reinfection · Symptoms or diary · Syndrome without specified cause · New event after illness · Randomized groups
+- Comparison — Prior zinc versus placebo assignment
+- Denominator — 154 of 190 children in the clinical study, 78 versus 76. Follow-up excluded 17 versus 19.
+- Window — Twelve weeks of follow-up after treatment
+- Limits — The investigators also analyzed numbers and duration of episodes. Tests of those outcomes do not test the fraction of children with any episode. The group sizes printed in Table 3 differ from these explicit counts.
+
+[Roy 2007](SOURCES.md#17615905) · DHAKA-MORBIDITY · [PMID 17615905](https://pubmed.ncbi.nlm.nih.gov/17615905/)
+
+Article and tables · Results, paragraph immediately preceding Table 3 and participant flow
+
+> Catalog note · The Results text gives 78 and 76 children for follow-up. Table 3 labels the groups as 36 and 32 and uses inconsistent variability labels. Only the explicit participant counts in the text are used for diarrhea. The 190 originally enrolled children may overlap with the permeability series.
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#zinc-recurrence)
+
+<a id="zinc-respiratory"></a>
+### zinc-respiratory · Frequency and duration of reported respiratory tract infection
+
+**The investigators found no clear difference in either the number of reported respiratory illnesses or their duration.** The table lists P = .55 and .92, respectively. The group headings conflict with the Results text.
+
+- Prospective home follow-up of a randomized placebo-controlled trial · Children aged 3–24 months in and around Dhaka following hospital care for persistent diarrhea · Caregiver history at home visits
+- Index · Disease cohort · Clinical follow-up · Burden or frequency · Symptoms or diary · Syndrome without specified cause · New event after illness · Randomized groups
+- Comparison — Prior zinc versus placebo assignment
+- Denominator — 154 followed overall. The exact respiratory analysis population is uncertain because Table 3 labels groups of 36 and 32.
+- Window — Twelve weeks of follow-up after treatment
+- Limits — The analysis used caregiver reports. The table and text disagree about the analysis population, so exact group rates are withheld. A null comparison could reflect imprecision.
+
+[Roy 2007](SOURCES.md#17615905) · DHAKA-MORBIDITY · [PMID 17615905](https://pubmed.ncbi.nlm.nih.gov/17615905/)
+
+Article and tables · Results, final sentence before Table 3, and respiratory rows of Table 3
+
+> Catalog note · The Results text gives 78 and 76 children for follow-up. Table 3 labels the groups as 36 and 32 and uses inconsistent variability labels. Only the explicit participant counts in the text are used for diarrhea. The 190 originally enrolled children may overlap with the permeability series.
+
+Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
+
+[Measurement index and dictionary terms](MEASURES.md#zinc-respiratory)
+
+<a id="mf-cases"></a>
+### mf-cases · First episode of PCR-confirmed influenza from any strain
+
+**256 of 5,278 versus 252 of 5,193 children. Relative efficacy based on the hazard ratio was −0.67%.** 95% CI −19.81% to 15.41%.
+
+- Randomized observer-blinded active-comparator trial · Children aged 6 months to under 6 years in a two-season trial in nine countries · Clinical surveillance and diagnostic testing
+- Index · Vaccinated cohort · Clinical follow-up · New event · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — MF59-adjuvanted quadrivalent versus nonadjuvanted seasonal influenza vaccine
+- Denominator — 5,278 versus 5,193 children in the efficacy set. Of 10,644 enrolled, 10,612 were vaccinated.
+- Window — Starting 21 days after the last vaccination and extending to 180 days or season end, whichever was later
+- Limits — Both groups received influenza vaccines. A higher titer against one antigen can coexist with an overall illness contrast close to zero. The interval includes material differences in either direction.
+
+[Seqirus](SOURCES.md#nct01964989) · NCT01964989 · [NCT01964989](https://clinicaltrials.gov/study/NCT01964989?tab=results)
+
+Registry results · Results, primary outcome 1, any strain, and Cox analysis
+
+> Catalog note · The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples.
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
+
+[Measurement index and dictionary terms](MEASURES.md#mf-cases)
+
+<a id="mf-young"></a>
+### mf-young · First confirmed influenza among the youngest participants
+
+**55 of 1,299 versus 79 of 1,339 children had a confirmed episode.** Descriptive result. No interval was extracted.
+
+- Randomized observer-blinded active-comparator trial · Children aged 6 months to under 6 years in a two-season trial in nine countries · Clinical surveillance and diagnostic testing
+- Index · Vaccinated cohort · Clinical follow-up · New event · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — MF59-adjuvanted quadrivalent versus nonadjuvanted seasonal influenza vaccine
+- Denominator — 1,299 versus 1,339 children aged 6–23 months within the efficacy population
+- Window — Starting 21 days after the last vaccination and extending to 180 days or season end, whichever was later
+- Limits — This age group contributes to the overall clinical result. The count contrast is descriptive. An age-specific result alone does not establish a difference in efficacy between age groups.
+
+[Seqirus](SOURCES.md#nct01964989) · NCT01964989 · [NCT01964989](https://clinicaltrials.gov/study/NCT01964989?tab=results)
+
+Registry results · Results, outcome 2, ages 6 to under 24 months, any strain
+
+> Catalog note · The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples.
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
+
+[Measurement index and dictionary terms](MEASURES.md#mf-young)
+
+<a id="mf-relative"></a>
+### mf-relative · Relative efficacy against confirmed influenza in the youngest subgroup
+
+**The study estimated relative vaccine efficacy of 31.37% among children aged 6–23 months.** 95% CI 3.14–51.38%.
+
+- Randomized observer-blinded active-comparator trial · Children aged 6–23 months in a prespecified age subgroup · Clinical surveillance and diagnostic testing
+- Index · Vaccinated cohort · Clinical follow-up · New event · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — MF59-adjuvanted quadrivalent versus nonadjuvanted seasonal influenza vaccine
+- Denominator — 1,299 versus 1,339 children in the registry efficacy subgroup
+- Window — Starting 21 days after the last vaccination and extending to 180 days or season end, whichever was later
+- Limits — This estimate describes the same cases as the trial registration. The broader age group had a different result. The separate intervals do not test age interaction.
+
+[Vesikari 2018](SOURCES.md#29631857) · NCT01964989 · [PMID 29631857](https://pubmed.ncbi.nlm.nih.gov/29631857/)
+
+Abstract · Abstract, Findings, prespecified age subgroup and registry outcome 2 for denominators
+
+> Catalog note · The registration supplies the event counts, and the publication supplies the subgroup estimate. Both concern NCT01964989.
+
+Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
+
+[Measurement index and dictionary terms](MEASURES.md#mf-relative)
+
+<a id="mepari-illness"></a>
+### mepari-illness · Episodes, days and global severity of acute respiratory illness
+
+**Participants reported 26 versus 40 episodes over 241 versus 453 illness days. Mean global severity was 248 versus 358.** P = .16 for the primary severity comparison. The time totals have no interval in the abstract.
+
+- Randomized three-group trial with daily symptom recording during illness · Adults aged 50 or older in the first MEPARI trial · Community follow-up
+- Index · Community cohort · Clinical follow-up · Burden or frequency · Symptoms or diary · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
+- Comparison — Exercise training versus observational control
+- Denominator — 154 randomized and 149 completed. The comparison shown uses 47 exercise and 51 control participants. Another 51 completed the meditation group.
+- Window — One cold and influenza season
+- Limits — Episodes and days are group totals among completers. The primary measure integrates symptoms over time. A respiratory episode did not require a positive influenza test.
+
+[Barrett 2012](SOURCES.md#22778122) · NCT01057771 · [PMID 22778122](https://pubmed.ncbi.nlm.nih.gov/22778122/)
+
+Abstract · Abstract, results
+
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+[Measurement index and dictionary terms](MEASURES.md#mepari-illness)
+
+<a id="mepari2-events"></a>
+### mepari2-events · Number of people affected and number of respiratory episodes
+
+**84 of 137 versus 82 of 138 participants reported at least one illness. They reported a total of 120 versus 134 episodes.** Mean episodes per person 0.88 versus 0.97. The reported control-minus-exercise difference was 0.10, 95% CI −0.14 to 0.33.
+
+- Second MEPARI randomized trial, weekly reports and illness diaries · Adults aged 30–69 years with a history of colds in Madison, Wisconsin · Community follow-up
+- Index · Community cohort · Clinical follow-up · Burden or frequency · Symptoms or diary · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
+- Comparison — Exercise training versus observation
+- Denominator — 413 randomized, 390 completed. The exercise group included 137 and the control group 138. A further 138 were assigned to meditation.
+- Window — Training in the fall, then follow-up through May
+- Limits — A participant may report more than one episode. The direction of the total episode comparison need not match the direction of the fraction affected.
+
+[Barrett 2018](SOURCES.md#29933369) · NCT01654289 · [PMID 29933369](https://pubmed.ncbi.nlm.nih.gov/29933369/)
+
+Article and tables · Table 2, total illnesses, episodes per participant and people with at least one illness
+
+> Catalog note · MEPARI-2 enrolled a separate cohort of 413 adults. The main analysis used a one-sided threshold of .025. The table of unadjusted outcomes and the prespecified regression analysis report different comparisons.
+
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+[Measurement index and dictionary terms](MEASURES.md#mepari2-events)
+
+<a id="mepari2-burden"></a>
+### mepari2-burden · Mean area under the symptom and daily impact score
+
+**Mean global severity was 224 versus 326. The reported control-minus-exercise difference was 102 points.** Unadjusted 95% CI −4 to 208. The prespecified adjusted analysis gave P = .042, above its one-sided threshold of .025.
+
+- Second MEPARI randomized trial, weekly reports and illness diaries · Adults aged 30–69 years with a history of colds in Madison, Wisconsin · Community follow-up
+- Index · Community cohort · Clinical follow-up · Burden or frequency · Symptoms or diary · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
+- Comparison — Exercise training versus observation
+- Denominator — 413 randomized, 390 completed. The exercise group included 137 and the control group 138. A further 138 were assigned to meditation.
+- Window — Training in the fall, then follow-up through May
+- Limits — The interval and P value come from different analyses. This score combines severity and duration across the follow-up period.
+
+[Barrett 2018](SOURCES.md#29933369) · NCT01654289 · [PMID 29933369](https://pubmed.ncbi.nlm.nih.gov/29933369/)
+
+Article and tables · Statistical methods, Table 2 and Results, prespecified regression analysis
+
+> Catalog note · MEPARI-2 enrolled a separate cohort of 413 adults. The main analysis used a one-sided threshold of .025. The table of unadjusted outcomes and the prespecified regression analysis report different comparisons.
+
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+[Measurement index and dictionary terms](MEASURES.md#mepari2-burden)
+
+<a id="mepari2-tested"></a>
+### mepari2-tested · Viral detection in sampled respiratory episodes
+
+**64 of 91 (70%) versus 72 of 118 (61%) tested episodes had at least one virus detected.** Control minus exercise −9 percentage points, 95% CI −21 to 4.
+
+- Second MEPARI randomized trial, weekly reports and illness diaries · Adults aged 30–69 years with a history of colds in Madison, Wisconsin · Upper airway samples
+- Index · Community cohort · Airway · Detection or carriage · Laboratory detection · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Exercise training versus observation
+- Denominator — Testing covered 91 of 120 exercise episodes and 118 of 134 control episodes.
+- Window — During illness, with laboratory visits within the first 72 hours
+- Limits — Illness visits were missed for reasons that included timing and access. The proportion positive in those tested is conditional on illness and an available specimen. It cannot measure the incidence of infection in all randomized adults.
+
+[Barrett 2018](SOURCES.md#29933369) · NCT01654289 · [PMID 29933369](https://pubmed.ncbi.nlm.nih.gov/29933369/)
+
+Article and tables · Table 2, virus identification rows and footnotes 2 and 4
+
+> Catalog note · MEPARI-2 enrolled a separate cohort of 413 adults. The main analysis used a one-sided threshold of .025. The table of unadjusted outcomes and the prespecified regression analysis report different comparisons.
+
+Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
+
+[Measurement index and dictionary terms](MEASURES.md#mepari2-tested)
+
+<a id="clarity-test"></a>
+### clarity-test · First positive SARS-CoV-2 PCR test after vaccination
+
+**201 of 3,441 (5.8%) versus 66 of 1,682 (3.9%) had a positive test. The hazard ratio in a model including biologic and vaccine type was 1.52.** 95% CI 1.15–2.01. P = .003 for the time-to-event model.
+
+- Prospective observational cohort with vaccination as a planned probe · People with inflammatory bowel disease receiving ongoing biologic therapy at 92 UK hospitals · Linked clinical and testing records
+- Index · Immunomodulatory therapy · Clinical follow-up · Detection or carriage · Laboratory detection · Viral · Established immune alteration · Observational groups
+- Comparison — Infliximab versus vedolizumab
+- Denominator — 5,123 participants without molecular or serologic evidence of prior infection. The smaller paired immune subset is not the denominator.
+- Window — Starting two weeks after the second vaccination
+- Limits — Test frequency, co-therapy and other differences may contribute. The study did not establish that a measured change in T-cell recognition explained this association.
+
+[Lin 2022](SOURCES.md#35296643) · CLARITY-IBD · [PMID 35296643](https://pubmed.ncbi.nlm.nih.gov/35296643/)
+
+Article and tables · Results, Breakthrough infections and Figure 6B
+
+> Catalog note · The CLARITY IBD investigators analyzed the serum response, the paired cellular and serum response and clinical follow-up in different subsets. Treatment was not randomly assigned.
+
+Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
+
+[Measurement index and dictionary terms](MEASURES.md#clarity-test)
+
+<a id="clarity-admissions"></a>
+### clarity-admissions · Hospitalization for COVID-19 after a documented positive test
+
+**3 of 253 (1.2%) were hospitalized for COVID-19.** Descriptive result. No interval was extracted.
+
+- Prospective observational cohort with vaccination as a planned probe · People with inflammatory bowel disease receiving ongoing biologic therapy at 92 UK hospitals · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Health care use · Defined study endpoint · Viral · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Descriptive outcome in the clinical subset, across biologic treatments
+- Denominator — 253 participants in the hospitalization summary among 267 with a positive test
+- Window — During identified infections from two weeks after the second vaccination
+- Limits — The clinical denominator is smaller than the 267 participants with a first positive test. The report does not establish hospitalization status for the other 14 in this result.
+
+[Lin 2022](SOURCES.md#35296643) · CLARITY-IBD · [PMID 35296643](https://pubmed.ncbi.nlm.nih.gov/35296643/)
+
+Article and tables · Results, Breakthrough infections, first paragraph
+
+> Catalog note · The CLARITY IBD investigators analyzed the serum response, the paired cellular and serum response and clinical follow-up in different subsets. Treatment was not randomly assigned.
+
+Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
+
+[Measurement index and dictionary terms](MEASURES.md#clarity-admissions)
+
+<a id="pandemic-illness"></a>
+### pandemic-illness · Association of an earlier CD8 response with symptoms during subsequent influenza
+
+**Among infected participants, a higher baseline frequency of the specified response was associated with a lower total symptom score. Reported correlation −0.60.** P = .004. No correlation interval in the abstract.
+
+- Prospective cohort with pre-illness cellular assays · Healthy adult volunteers followed through the UK influenza pandemic waves · Follow-up of incident influenza
+- Index · Community cohort · Clinical follow-up · Course after diagnosis · Defined study endpoint · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Pre-existing cellular response in relation to symptoms during subsequent infection
+- Denominator — 342 adults followed. The infected subset for this analysis is smaller and its size is not given in the abstract.
+- Window — During incident illness in the UK pandemic waves
+- Limits — The analysis concerns severity among those subsequently infected. It does not establish that these people were less likely to acquire influenza or that this response caused milder symptoms.
+
+[Sridhar 2013](SOURCES.md#24056771) · UK-PANDEMIC-T-CELLS · [PMID 24056771](https://pubmed.ncbi.nlm.nih.gov/24056771/)
+
+Abstract · Abstract, symptom score correlation
+
+> Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
+
+Questions · [From effector to memory state](ATLAS.md#effector-memory)
+
+[Measurement index and dictionary terms](MEASURES.md#pandemic-illness)
+
+<a id="gbs-matched-a"></a>
+### gbs-matched-a · Antibody at birth in infants with or without subsequent serotype Ia disease
+
+**Cord blood geometric mean IgG concentrations were 0.05 versus 0.50 µg/mL.** Group 95% CIs 0.02–0.20 and 0.23–1.10 µg/mL. P = .004.
+
+- Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Earlier immune marker · Selected cases
+- Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
+- Denominator — 12 cases and 46 matched controls
+- Window — Measurement at birth and disease through 90 days of age
+- Limits — This is a comparison of naturally acquired antibody among selected cases and controls. It does not measure the effect of vaccinating a pregnant participant.
+
+[Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
+
+Article result excerpt · Table 2, serotype Ia, composite of early and late onset, gestational age ≥34 weeks
+
+> Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-matched-a)
+
+<a id="gbs-matched-b"></a>
+### gbs-matched-b · Antibody at birth in infants with or without subsequent serotype III disease
+
+**Cord blood geometric mean IgG concentrations were 0.20 versus 0.38 µg/mL.** Group 95% CIs 0.11–0.38 and 0.27–0.53 µg/mL. P = .078.
+
+- Matched case-control study nested in a birth cohort · Infants born at or after 34 weeks of gestation in a South African birth cohort · Cord blood linked to infant follow-up
+- Index · Community cohort · Maternal and infant blood · New event · Clinical and laboratory criteria · Bacterial · Earlier immune marker · Selected cases
+- Comparison — Infants with invasive disease versus healthy controls born to mothers with matching carriage
+- Denominator — 20 cases and 76 matched controls
+- Window — Measurement at birth and disease through 90 days of age
+- Limits — The interval for each group leaves considerable uncertainty. Comparing the two P values does not test a difference between serotypes.
+
+[Madhi 2021](SOURCES.md#33341870) · NCT02215226 · [PMID 33341870](https://pubmed.ncbi.nlm.nih.gov/33341870/)
+
+Article result excerpt · Table 2, serotype III, composite of early and late onset, gestational age ≥34 weeks
+
+> Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-matched-b)
+
+<a id="gbs-surveillance"></a>
+### gbs-surveillance · Prospectively observed and retrospectively recruited invasive disease
+
+**Investigators recorded 28 cases during prospective follow-up and enrolled 90 additional infant cases retrospectively.** Descriptive result. No interval was extracted.
+
+- Prospective cohort with additional retrospectively identified cases · Infants in a parallel South African surveillance study · Clinical follow-up
+- Index · Community cohort · Clinical follow-up · New event · Surveillance · Bacterial · Community or other follow-up · Descriptive follow-up
+- Comparison — Cases ascertained prospectively versus additional cases collected after diagnosis
+- Denominator — 17,752 pregnant participants entered the prospective cohort. A second series contributed additional infant cases.
+- Window — Infancy through day 89
+- Limits — Only the prospectively observed cases belong to the original cohort denominator. Neither series is an efficacy comparison between maternal vaccine and placebo.
+
+[Madhi 2023](SOURCES.md#37467497) · GBS-SURVEILLANCE-SA · [PMID 37467497](https://pubmed.ncbi.nlm.nih.gov/37467497/)
+
+Article result excerpt · Results, seroepidemiologic study enrollment and Figure 1
+
+> Catalog note · Only the six-valent vaccine component corresponds to NCT03765073. The same article reports separate surveillance in a related population. Its cases do not belong to the randomized groups.
+
+Questions · [Antibody function at birth](ATLAS.md#cord-function)
+
+[Measurement index and dictionary terms](MEASURES.md#gbs-surveillance)
+
+<a id="granzyme-later"></a>
+### granzyme-later · Earlier granzyme B activity in participants with and without subsequent influenza
+
+**At four weeks, geometric mean activity was 143 versus 212 units per mg protein in participants with versus without later illness.** P = .02 in the reported model.
+
+- Prospective two-season vaccination cohort · Community adults aged 60–95 years in Connecticut · Blood linked to clinical follow-up
+- Index · Vaccinated cohort · Blood with paired assessment · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Selected cases
+- Comparison — Postvaccination assessment in people with versus without later laboratory-diagnosed influenza
+- Denominator — 239 seasonal enrollments across 90 and 149 observations, including 63 people who returned for the second season. Twelve later cases entered the comparison.
+- Window — Four weeks after vaccination, before subsequent illness in the 2003–04 or 2004–05 season
+- Limits — Five illnesses occurring before the four-week assessment were excluded. The exposure comparison was observational. The twelve later cases provide little information about the distribution of individual responses.
+
+[McElhaney 2009](SOURCES.md#19368783) · HARTFORD-FLU-2003 · [PMID 19368783](https://pubmed.ncbi.nlm.nih.gov/19368783/)
+
+Article results and figures · Results, sections 3.1 and 3.3, and Figure 1A
+
+> Catalog note · The 239 enrollments include 63 repeat participants. Five illnesses began before the four-week assessment and were excluded from the prospective comparison.
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#granzyme-later)
+
+<a id="four-season-illness"></a>
+### four-season-illness · Laboratory-confirmed influenza during four seasons
+
+**30 infections were recorded across the four seasons, 10 in higher-dose and 20 in standard-dose seasons.** P = .13 for the vaccine group comparison.
+
+- Randomized vaccine trial permitting repeat enrollment and new assignment each season · Community-dwelling adults aged 65–97 years in the United States and Canada · Clinical and laboratory follow-up
+- Index · Vaccinated cohort · Clinical follow-up · New event · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Higher-dose versus standard-dose influenza vaccine
+- Denominator — 612 seasonal enrollments from 246 people. Higher-dose vaccination accounted for 296 of the enrollments.
+- Window — Four influenza seasons, 2014–15 to 2017–18
+- Limits — The study re-randomized returning participants. Counting 612 different people would overstate the number of independent participants. Subsequent reports select different sets of these cases.
+
+[Loeb 2020](SOURCES.md#32500087) · NCT02297542 · [PMID 32500087](https://pubmed.ncbi.nlm.nih.gov/32500087/)
+
+Article and tables · Study design, Figure 1 and first Results paragraph
+
+> Catalog note · The cohort comprised 246 distinct older adults contributing 106, 175, 174 and 157 seasonal enrollments. Both 2021 analyses by Verschoor and colleagues use this same study.
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#four-season-illness)
+
+<a id="four-season-cases"></a>
+### four-season-cases · Odds of subsequent A/H3N2 illness in relation to the four-week titer
+
+**Odds ratio 0.47 per standard deviation higher four-week titer. The estimate for the change in titer from baseline was 0.61.** 95% CIs 0.24–0.87 for the level and 0.25–1.27 for the change.
+
+- Secondary analysis of antibody readouts and subsequent illness within a randomized trial · Older adults returning across four influenza seasons · Serum linked to clinical surveillance
+- Index · Vaccinated cohort · Blood with paired assessment · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — One standard deviation higher A/H3N2 antibody titer in the study model
+- Denominator — 608 seasonal observations retained. The 26 cases included 17 A/H3N2 and nine influenza B illnesses.
+- Window — Four-week titers in relation to illness 10–20 weeks after vaccination
+- Limits — The level can reflect earlier immunity as well as recent vaccination. The smaller PCR-confirmed subset had eight A/H3N2 cases and a wider interval. This association is not the randomized treatment effect.
+
+[Verschoor 2021](SOURCES.md#33430191) · NCT02297542 · [PMID 33430191](https://pubmed.ncbi.nlm.nih.gov/33430191/)
+
+Article results and figures · Results, case definition and Figure 3A
+
+> Catalog note · Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations.
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#four-season-cases)
+
+<a id="four-season-granzyme"></a>
+### four-season-granzyme · Change in granzyme B activity in relation to later influenza
+
+**The investigators found no clear association between the vaccination-related change in enzyme activity and later A/H3N2 or influenza B illness. A separate analysis of basal activity gave an odds ratio of 1.46 per standard deviation.** 95% CI 0.94–2.34 for basal activity. No interval for the change was extracted.
+
+- Secondary cellular analysis within the same randomized influenza trial · Older adults followed across four seasonal vaccinations · Blood cells linked to clinical surveillance
+- Index · Vaccinated cohort · Blood with paired assessment · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Baseline activity, postvaccination activity and their change in relation to later illness
+- Denominator — 18 A/H3N2 and nine influenza B cases included after three exclusions. The exact comparison denominator is unclear.
+- Window — Before vaccination and four weeks later, with follow-up for influenza in the same season
+- Limits — Baseline, absolute activity at four weeks and change after vaccination are distinct measures. Follow-up and laboratory exclusions differ across the companion reports. The data cannot support a universal protective cutoff.
+
+[Verschoor 2021](SOURCES.md#35441156) · NCT02297542 · [PMID 35441156](https://pubmed.ncbi.nlm.nih.gov/35441156/)
+
+Article results and figures · Results, surveillance and Figure 3A–B
+
+> Catalog note · The abstract gives 608 participants, the study design mentions 582, and 27 cases remain after excluding three of 30. The companion report documents repeat enrollment. The precise analysis denominator for each cellular comparison could not be reconciled. No incidence estimate is derived here.
+
+Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
+
+[Measurement index and dictionary terms](MEASURES.md#four-season-granzyme)
+
+<a id="varicella-phase-b"></a>
+### varicella-phase-b · Participants with confirmed varicella in the second follow-up phase
+
+**38 of 1,800 versus 225 of 1,591 had a confirmed case. The control group recorded 149 of 396.** Descriptive result. No interval was extracted.
+
+- Follow-up of a randomized study with separate persistence and illness populations · Children vaccinated at 12–22 months in a multicountry randomized trial · Clinical follow-up
+- Index · Vaccinated cohort · Clinical follow-up · New event · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Two doses versus one, with a third group receiving no study varicella vaccine
+- Denominator — 1,800 versus 1,591 in the two active groups and 396 controls with Phase B efficacy follow-up
+- Window — Phase B, years two through ten
+- Limits — The registry uses an evaluable Phase B cohort. These cases exclude earlier follow-up. Crude proportions have no adjustment for time under observation.
+
+[GlaxoSmithKline](SOURCES.md#nct00226499) · NCT00226499 · [NCT00226499](https://clinicaltrials.gov/study/NCT00226499?tab=results)
+
+Registry results · Registry results, Phase B, outcome 23, confirmed cases
+
+> Catalog note · Phase B of the randomized trial covers years two through ten. The antibody analysis population changes by visit. Analyses of the full program and its national subsets can include the same children. The main global publication is held separately because of a correction.
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-phase-b)
+
+<a id="varicella-marker"></a>
+### varicella-marker · Whether antibody concentration captured the clinical vaccine effect
+
+**Higher antibody concentrations were associated with greater estimated protection. The model still estimated some vaccine efficacy in children without detectable antibody.** No interval for this comparison in the abstract.
+
+- Post hoc correlate analysis in a randomized vaccine trial · Children enrolled at 12–22 months in ten European countries · Antibody measurements linked to clinical follow-up
+- Index · Vaccinated cohort · Blood with paired assessment · New event · Adjudicated outcome · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Protection in relation to measured antibody concentration after vaccination
+- Denominator — 5,803 enrolled. The full efficacy analysis used 5,289 and immunogenicity used 5,235.
+- Window — Serum at six weeks and median follow-up of 9.8 years
+- Limits — The analysis did not meet all of its surrogate criteria. A predicted effect in a seronegative group is a model result. It does not prove which other immune processes were responsible.
+
+[Habib 2021](SOURCES.md#33736915) · NCT00226499 · [PMID 33736915](https://pubmed.ncbi.nlm.nih.gov/33736915/)
+
+Abstract · Abstract, Results, Prentice criteria and correlate model
+
+> Catalog note · The modeled relationships concern the same trial as the registry. The efficacy and immunogenicity cohorts differ. The models were fitted after the original trial analysis.
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-marker)
+
+<a id="varicella-country"></a>
+### varicella-country · Confirmed varicella in the trial’s Russian subgroup
+
+**7 of 378, 24 of 392 and 25 of 130 children had a confirmed case. Estimated efficacy versus the control group was 92.4% and 74.7%.** 95% CIs 82.3–96.7% and 55.5–85.6%.
+
+- Country-specific follow-up within a randomized vaccine trial · Children in the Russian subgroup of the larger European study · Clinical surveillance
+- Index · Vaccinated cohort · Clinical follow-up · New event · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Two or one varicella-containing immunizations, each compared with the trial control group
+- Denominator — 1,000 vaccinated children in Russia, 900 in the efficacy analysis. The groups included 378, 392 and 130 children.
+- Window — Entire ten-year follow-up in this country subset
+- Limits — Each estimate uses the same 130 controls. Follow-up time differed across groups. This geographic subgroup cannot provide independent confirmation of the parent trial.
+
+[Namazova-Baranova 2022](SOURCES.md#34435933) · NCT00226499 · [PMID 34435933](https://pubmed.ncbi.nlm.nih.gov/34435933/)
+
+Article and tables · Results, study population and Table 2, cases and efficacy
+
+> Catalog note · This is a country subset of the European trial. The entire follow-up window differs from the Phase B result in the public registry. Cases and denominators must not be summed across reports.
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-country)
+
+<a id="varicella-clinical"></a>
+### varicella-clinical · Varicella more than 42 days after vaccination
+
+**The reported ten-year proportions were 2.2% versus 7.3%.** P &lt; .001. No contrast interval in the abstract.
+
+- Randomized vaccine study with annual clinical surveillance · Children aged 12 months to 12 years without a history of chickenpox at enrollment · Annual clinical follow-up
+- Index · Vaccinated cohort · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Two varicella vaccine doses versus one
+- Denominator — Approximately 2,000 randomized children. Exact counts at each annual visit are not in the abstract.
+- Window — From more than 42 days after vaccination through ten years
+- Limits — The illness and antibody summaries use different follow-up windows. A case could precede a later positive antibody test. These groups cannot be combined with those of the European trial.
+
+[Kuter 2004](SOURCES.md#14872179) · VARICELLA-1991 · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/)
+
+Abstract · Abstract, ten-year results
+
+> Catalog note · This earlier randomized study used a different population from the European trial. The abstract describes enrollment approximately and omits the exact evaluable counts at each annual visit.
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-clinical)
+
+<a id="measles-donors"></a>
+### measles-donors · Donors meeting the clinical case definition during follow-up
+
+**Eight of nine versus none of 71 met the clinical definition. Seven of the eight clinical cases were confirmed serologically.** P &lt; .0001 in the original comparison.
+
+- Functional testing of stored serum linked to outbreak follow-up · School blood donors whose samples predated a measles outbreak · Archived serum linked to clinical assessment
+- Index · Community cohort · Blood with paired assessment · Symptomatic illness · Clinical assessment · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Lower versus higher of the study-defined baseline neutralization groups
+- Denominator — 80 donors in the reported comparison, nine in the lower and 71 in the higher group
+- Window — Subsequent school outbreak
+- Limits — This is a small, selected group of donors with a particular pre-illness test. The comparison does not give a transferable individual cutoff. A noncase could still report symptoms.
+
+[Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
+
+Abstract · Abstract, clinical outcomes following pre-exposure testing
+
+> Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+
+Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+[Measurement index and dictionary terms](MEASURES.md#measles-donors)
+
+<a id="measles-workplace"></a>
+### measles-workplace · Laboratory-confirmed measles in a workplace
+
+**Of eight cases, six had been vaccinated twice, one once and one was unvaccinated. The estimated effectiveness of two doses was 52%.** 95% CI −207% to 93%.
+
+- Outbreak investigation with stored and convalescent samples · Healthcare workers at a Dutch hospital during a measles outbreak · Clinical and laboratory follow-up
+- Index · Community cohort · Clinical follow-up · New event · Clinical and laboratory criteria · Viral · Community or other follow-up · Observational groups
+- Comparison — Two prior vaccine doses compared with no vaccination in the outbreak study
+- Denominator — 106 potentially exposed staff in the effectiveness analysis. Eight laboratory-confirmed cases in the investigation.
+- Window — Weeks 12–20 of 2014
+- Limits — The wide interval permits markedly different effects. Vaccination history among cases is not the fraction affected among vaccinated staff. This estimate should not be generalized to other populations.
+
+[Hahné 2016](SOURCES.md#27923955) · NL-MEASLES-2014 · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/)
+
+Article result excerpt · Results, case descriptions, Table 1 and abstract, vaccine effectiveness
+
+> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval.
+
+Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+[Measurement index and dictionary terms](MEASURES.md#measles-workplace)
+
+<a id="ulcer-elastase"></a>
+### ulcer-elastase · Local neutrophil elastase, infection and subsequent wound course
+
+**Higher elastase concentration in the wound was associated with infection and subsequent worsening of the ulcer.** No interval for this comparison in the abstract.
+
+- Observational human wound validation cohort · People with diabetic foot ulcers in the human component of the study · Foot ulcer and clinical follow-up
+- Index · Disease cohort · Skin · Composite or mixed endpoints · Clinical assessment · Syndrome without specified cause · Disease cohort under follow-up · Observational groups
+- Comparison — Clinical findings in relation to the local enzyme measurement
+- Denominator — Human sample sizes are absent from the abstract
+- Window — During wound assessment and subsequent follow-up, interval unavailable in the abstract
+- Limits — Infection itself may increase local inflammation. The abstract does not establish the temporal order of infection and the measurement, or attribute later worsening to one cell product.
+
+[Fadini 2016](SOURCES.md#26740598) · DFU-HUMAN · [PMID 26740598](https://pubmed.ncbi.nlm.nih.gov/26740598/)
+
+Abstract · Abstract, separate human validation cohort
+
+> Catalog note · Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts.
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-elastase)
+
+<a id="ulcer-healing"></a>
+### ulcer-healing · Index ulcer recorded as healed
+
+**136 of 299 (45.5%) had recorded healing. Among those with a date, median time to healing was 4.5 months.** Range 0.5–12.9 months. Twelve of the 136 healing dates were missing.
+
+- Prospective multicenter cohort with clinical record review · Adults with diabetes and a foot ulcer judged clinically infected at enrollment · Index foot ulcer and clinical follow-up
+- Index · Disease cohort · Skin · Recovery or persistent effects · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Descriptive clinical follow-up of the index ulcer
+- Denominator — 299 of 400 original participants contributed 12-month outcomes
+- Window — Twelve months after initial wound assessment
+- Limits — This is a count of people with recorded healing. Restricting a time summary to people who healed and had a date selects a subgroup.
+
+[Ndosi 2018](SOURCES.md#29083500) · CODIFI-FOLLOW-UP · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/)
+
+Article and tables · Results, event times, Table 3 and missing-data paragraph
+
+> Catalog note · Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer.
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-healing)
+
+<a id="ulcer-competing"></a>
+### ulcer-competing · Cumulative incidence of healing with competing events
+
+**Estimated healing incidence was 27.5% at six months and 44.5% at twelve months.** 95% CIs 22.4–32.5% and 38.9–50.1%.
+
+- Prospective multicenter cohort with clinical record review · Adults with diabetes and a foot ulcer judged clinically infected at enrollment · Index foot ulcer and clinical follow-up
+- Index · Disease cohort · Skin · Recovery or persistent effects · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Descriptive clinical follow-up of the index ulcer
+- Denominator — 299 of 400 original participants contributed 12-month outcomes
+- Window — Six and twelve months after initial assessment
+- Limits — The investigators accounted for death and amputation that precluded observing healing of an unhealed ulcer. The twelve-month estimate and the observed fraction answer related but different questions.
+
+[Ndosi 2018](SOURCES.md#29083500) · CODIFI-FOLLOW-UP · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/)
+
+Article and tables · Statistical analysis and Figure 2, cumulative incidence
+
+> Catalog note · Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer.
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-competing)
+
+<a id="ulcer-recurrence"></a>
+### ulcer-recurrence · Reappearance of the index ulcer after healing
+
+**13 of 136 (9.6%) had a reported recurrence within follow-up. The median interval after healing was 1.7 months.** Reported interval range 0.3–10.7 months.
+
+- Prospective multicenter cohort with clinical record review · Adults with diabetes and a foot ulcer judged clinically infected at enrollment · Index foot ulcer and clinical follow-up
+- Index · Disease cohort · Skin · Recurrence or reinfection · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Descriptive clinical follow-up of the index ulcer
+- Denominator — 136 participants with documented healing
+- Window — After healing, during the remainder of the original twelve-month follow-up
+- Limits — People who healed later had less time for recurrence to be observed. Reappearance of the ulcer does not by itself establish a new infection.
+
+[Ndosi 2018](SOURCES.md#29083500) · CODIFI-FOLLOW-UP · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/)
+
+Article and tables · Table 3 and Results, event times
+
+> Catalog note · Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer.
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-recurrence)
+
+<a id="ulcer-amputation"></a>
+### ulcer-amputation · Amputation on the index foot
+
+**52 of 299 (17.4%) had an amputation. Twelve of those 52 also had documented healing of the index ulcer.** Descriptive result. No interval was extracted.
+
+- Prospective multicenter cohort with clinical record review · Adults with diabetes and a foot ulcer judged clinically infected at enrollment · Index foot ulcer and clinical follow-up
+- Index · Disease cohort · Skin · Organ complication · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Descriptive clinical follow-up of the index ulcer
+- Denominator — 299 of 400 original participants contributed 12-month outcomes
+- Window — Twelve months after initial wound assessment
+- Limits — The twelve overlapping records concerned amputations for other ulcers on that foot. Ten procedures preceded healing of the index wound and two followed it. Healing and amputation cannot be counted as mutually exclusive person-level outcomes.
+
+[Ndosi 2018](SOURCES.md#29083500) · CODIFI-FOLLOW-UP · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/)
+
+Article and tables · Table 3, amputation row and footnote a
+
+> Catalog note · Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer.
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-amputation)
+
+<a id="ulcer-death"></a>
+### ulcer-death · Death from any cause after enrollment
+
+**45 of 299 (15.1%) died during follow-up. Eight of these 45 also had documented healing of the index ulcer.** Descriptive result. No interval was extracted.
+
+- Prospective multicenter cohort with clinical record review · Adults with diabetes and a foot ulcer judged clinically infected at enrollment · Clinical record follow-up
+- Index · Disease cohort · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Descriptive clinical follow-up of the index ulcer
+- Denominator — 299 of 400 original participants contributed 12-month outcomes
+- Window — Twelve months after initial wound assessment
+- Limits — Death from any cause in this cohort cannot be assigned to infection. A death after healing does not prevent the earlier healing event.
+
+[Ndosi 2018](SOURCES.md#29083500) · CODIFI-FOLLOW-UP · [PMID 29083500](https://pubmed.ncbi.nlm.nih.gov/29083500/)
+
+Article and tables · Table 3, mortality row
+
+> Catalog note · Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer.
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-death)
 
 ## CONTEXT
 
@@ -12090,7 +13362,7 @@ Prior full-text extraction · Results, Figure 1A–C
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals)
 
-Terms · [Severity score at presentation](DICTIONARY.md#v2.presentation) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#p06-c2)
 
 <a id="airway-flare"></a>
 ### airway-flare · Proportion free of pulmonary exacerbation
@@ -12110,7 +13382,7 @@ Abstract · Abstract, results
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation)
+[Measurement index and dictionary terms](MEASURES.md#airway-flare)
 
 <a id="lad-count"></a>
 ### lad-count · Persistent neutrophilia
@@ -12130,7 +13402,7 @@ Article and tables · Methods, patients, and Results, blood counts
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
-Terms · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#lad-count)
 
 <a id="gut-display"></a>
 ### gut-display · Detection of a specific gluten peptide–HLA complex
@@ -12150,7 +13422,7 @@ Article and tables · Figure 4B–D, CD19-positive, CD45-positive and CD45-negat
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Plasma cell](DICTIONARY.md#cell.plasma) · [B cell](DICTIONARY.md#cell.b) · [Functional antigen presentation](DICTIONARY.md#read.presentation) · [HLA-DQ](DICTIONARY.md#mol.hladq) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
+[Measurement index and dictionary terms](MEASURES.md#gut-display)
 
 <a id="gut-machinery"></a>
 ### gut-machinery · MHC class II expression on intestinal plasma cells
@@ -12170,7 +13442,7 @@ Article and tables · Figure 6A–D and results on class II expression
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
-Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Plasma cell](DICTIONARY.md#cell.plasma) · [B cell](DICTIONARY.md#cell.b) · [Functional antigen presentation](DICTIONARY.md#read.presentation)
+[Measurement index and dictionary terms](MEASURES.md#gut-machinery)
 
 <a id="cvid-diary"></a>
 ### cvid-diary · Respiratory exacerbations recorded in diaries
@@ -12190,7 +13462,7 @@ Article and tables · Figure 1 and Results, symptomatic and treated exacerbation
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#cvid-diary)
 
 <a id="trec-screen"></a>
 ### trec-screen · Identification of severe combined immunodeficiency at birth
@@ -12210,7 +13482,7 @@ Article results · Results, California screening from August 2010 through March 
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [T-cell receptor excision circles](DICTIONARY.md#read.trec) · [T cell](DICTIONARY.md#cell.t) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output)
+[Measurement index and dictionary terms](MEASURES.md#trec-screen)
 
 <a id="scid-diversity"></a>
 ### scid-diversity · Receptor repertoire breadth and survival without repeat transplant
@@ -12230,7 +13502,7 @@ Abstract · Abstract, day 100 landmark analysis
 
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
-Terms · [Severe combined immunodeficiency](DICTIONARY.md#state.scid) · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire)
+[Measurement index and dictionary terms](MEASURES.md#scid-diversity)
 
 <a id="bsi-duration"></a>
 ### bsi-duration · Regimen-level correlation with bloodstream infection
@@ -12250,7 +13522,7 @@ Abstract · Abstract, comparison across regimens
 
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
-Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+[Measurement index and dictionary terms](MEASURES.md#bsi-duration)
 
 <a id="cilia-exacerbations"></a>
 ### cilia-exacerbations · Respiratory exacerbations in confirmed ciliary disease
@@ -12270,7 +13542,7 @@ Abstract · Abstract, findings
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Terms · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Respiratory tract](DICTIONARY.md#site.airway)
+[Measurement index and dictionary terms](MEASURES.md#cilia-exacerbations)
 
 <a id="dermatitis-carriage"></a>
 ### dermatitis-carriage · Presence of S. aureus on skin at enrollment
@@ -12290,7 +13562,7 @@ Article and tables · Results, study population and Table 1, with baseline colon
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus)
+[Measurement index and dictionary terms](MEASURES.md#dermatitis-carriage)
 
 <a id="sepsis-dr"></a>
 ### sepsis-dr · Monocyte HLA-DR abundance at the first sample
@@ -12310,7 +13582,7 @@ Article and tables · Table 3, HLA-DR, sample A
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-dr)
 
 <a id="sepsis-dr-change"></a>
 ### sepsis-dr-change · Change in monocyte HLA-DR from the first to the second visit
@@ -12330,7 +13602,7 @@ Article and tables · Table 3, HLA-DR change A to B
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
-Terms · [Critical illness](DICTIONARY.md#state.icu) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Peripheral blood](DICTIONARY.md#site.blood) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
+[Measurement index and dictionary terms](MEASURES.md#sepsis-dr-change)
 
 <a id="melanoma-pair"></a>
 ### melanoma-pair · T cells recognizing tumor-related antigen in two sites
@@ -12350,7 +13622,7 @@ Abstract · Abstract, paired lesion and node
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [T cell](DICTIONARY.md#cell.t) · [Class I histocompatibility molecule](DICTIONARY.md#mol.mhci) · [Clonal overlap](DICTIONARY.md#read.clone) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact)
+[Measurement index and dictionary terms](MEASURES.md#melanoma-pair)
 
 <a id="mhc-lineage"></a>
 ### mhc-lineage · Residual HLA-DR by cell lineage
@@ -12370,7 +13642,7 @@ Abstract · Abstract, lineage comparison
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
-Terms · [MHC class II deficiency](DICTIONARY.md#state.mhc-def) · [HLA-DR](DICTIONARY.md#mol.hladr) · [Skin](DICTIONARY.md#site.skin) · [Dendritic cell](DICTIONARY.md#cell.dc) · [Langerhans cell](DICTIONARY.md#cell.langerhans) · [B cell](DICTIONARY.md#cell.b)
+[Measurement index and dictionary terms](MEASURES.md#mhc-lineage)
 
 <a id="hiv-follicle"></a>
 ### hiv-follicle · Relationship between the follicular stromal network and helper T cells
@@ -12390,7 +13662,7 @@ Abstract · Abstract, baseline imaging
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Follicular dendritic cell](DICTIONARY.md#cell.fdc) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact)
+[Measurement index and dictionary terms](MEASURES.md#hiv-follicle)
 
 <a id="tfr-location"></a>
 ### tfr-location · Regulatory cells within and outside germinal centers
@@ -12410,7 +13682,7 @@ Article and tables · Figure 1G–H
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
-Terms · [Draining lymph node](DICTIONARY.md#site.node) · [Germinal center](DICTIONARY.md#site.gc) · [Follicular regulatory T cell](DICTIONARY.md#cell.tfr) · [Follicular helper T cell](DICTIONARY.md#cell.tfh) · [Bring potential partners together in tissue](DICTIONARY.md#fn.organize-contact)
+[Measurement index and dictionary terms](MEASURES.md#tfr-location)
 
 <a id="switch-phenotype"></a>
 ### switch-phenotype · Memory phenotype in activation-induced deaminase deficiency
@@ -12430,7 +13702,7 @@ Abstract · Abstract, AID group
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Immunoglobulin M](DICTIONARY.md#mol.igm)
+[Measurement index and dictionary terms](MEASURES.md#switch-phenotype)
 
 <a id="switch-transcripts"></a>
 ### switch-transcripts · Class-switched antibody sequences and selection for binding
@@ -12450,7 +13722,7 @@ Abstract · Abstract, sequencing and cell phenotypes
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [CD19 deficiency](DICTIONARY.md#state.cd19) · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [Somatic hypermutation](DICTIONARY.md#read.somatic) · [Select responding clones](DICTIONARY.md#fn.select-clones) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Peripheral blood](DICTIONARY.md#site.blood) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class)
+[Measurement index and dictionary terms](MEASURES.md#switch-transcripts)
 
 <a id="cd40-memory"></a>
 ### cd40-memory · Memory B-cell distribution
@@ -12470,7 +13742,7 @@ Abstract · Abstract, immunophenotyping
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
-Terms · [CD40 ligand deficiency](DICTIONARY.md#state.cd40l) · [CD40 ligand](DICTIONARY.md#mol.cd40l) · [Change the antibody class made by a B cell](DICTIONARY.md#fn.switch-class) · [Memory B cell](DICTIONARY.md#cell.memory-b)
+[Measurement index and dictionary terms](MEASURES.md#cd40-memory)
 
 <a id="baby-imaging"></a>
 ### baby-imaging · Spleen size and classification of tracer uptake
@@ -12490,7 +13762,7 @@ Article and tables · Results, splenic sonography and Figure 3
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
 
-Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen)
+[Measurement index and dictionary terms](MEASURES.md#baby-imaging)
 
 <a id="baby-filtration"></a>
 ### baby-filtration · Association of red cell inclusions with splenic uptake
@@ -12510,7 +13782,7 @@ Article and tables · Table 1, scan categories and blood biomarkers
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
-Terms · [Sickle cell anemia](DICTIONARY.md#state.sca) · [Spleen](DICTIONARY.md#site.spleen) · [Splenic tracer uptake](DICTIONARY.md#read.spleen) · [Red cell inclusions and pits](DICTIONARY.md#read.inclusions) · [Filter circulating cells and particles](DICTIONARY.md#fn.filter)
+[Measurement index and dictionary terms](MEASURES.md#baby-filtration)
 
 <a id="siga-nasal"></a>
 ### siga-nasal · Local immunoglobulin-producing cell patterns
@@ -12530,7 +13802,7 @@ Abstract · Abstract, results
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
-Terms · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
+[Measurement index and dictionary terms](MEASURES.md#siga-nasal)
 
 <a id="menc-recall"></a>
 ### menc-recall · Avidity in acute samples and bactericidal activity during convalescence
@@ -12550,7 +13822,7 @@ Abstract · Abstract, immune comparisons
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
-Terms · [Meningococcal serogroup C immunization](DICTIONARY.md#pt.menc) · [Meningococcal disease](DICTIONARY.md#event.meningococcal) · [Antibody avidity index](DICTIONARY.md#read.avidity) · [Serum bactericidal activity](DICTIONARY.md#read.sba)
+[Measurement index and dictionary terms](MEASURES.md#menc-recall)
 
 <a id="measles-breadth"></a>
 ### measles-breadth · Previously recognized targets no longer detected after recovery
@@ -12570,7 +13842,7 @@ Article and tables · Figure 2A and Figure S3
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
-Terms · [Measles](DICTIONARY.md#event.measles) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth)
+[Measurement index and dictionary terms](MEASURES.md#measles-breadth)
 
 <a id="measles-total"></a>
 ### measles-total · Total immunoglobulin concentrations across the same interval
@@ -12590,7 +13862,7 @@ Article and tables · Results accompanying Figure 1
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
-Terms · [Measles](DICTIONARY.md#event.measles) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Immunoglobulin A](DICTIONARY.md#mol.iga)
+[Measurement index and dictionary terms](MEASURES.md#measles-total)
 
 <a id="measles-bcells"></a>
 ### measles-bcells · Naive and previously expanded memory B-cell populations
@@ -12610,7 +13882,7 @@ Abstract · Abstract, human longitudinal findings
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
-Terms · [Measles](DICTIONARY.md#event.measles) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Naive T cell](DICTIONARY.md#cell.naive) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Clonotype frequency](DICTIONARY.md#read.clonotype)
+[Measurement index and dictionary terms](MEASURES.md#measles-bcells)
 
 <a id="junju-serum"></a>
 ### junju-serum · Breadth of circulating antibody by age
@@ -12630,7 +13902,7 @@ Article and tables · Figure 3D and Table 2
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
 
-Terms · [Plasmodium (malaria parasites)](DICTIONARY.md#og.plasmodium) · [Memory B cell](DICTIONARY.md#cell.memory-b) · [Breadth of antibody recognition](DICTIONARY.md#read.breadth) · [Preserve the breadth of prior recognition](DICTIONARY.md#fn.memory-breadth) · [Antibody](DICTIONARY.md#mol.antibody)
+[Measurement index and dictionary terms](MEASURES.md#junju-serum)
 
 <a id="sps-course"></a>
 ### sps-course · Cellular responses and antibody in relation to zoster morbidity
@@ -12650,7 +13922,7 @@ Abstract · Abstract, illness severity comparison
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
-Terms · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Herpes zoster](DICTIONARY.md#ev.herpes-zoster) · [T cell](DICTIONARY.md#cell.t) · [Antibody](DICTIONARY.md#mol.antibody) · [Zoster-associated pain](DICTIONARY.md#ev.zoster-associated-pain)
+[Measurement index and dictionary terms](MEASURES.md#sps-course)
 
 <a id="ipex-like-marker"></a>
 ### ipex-like-marker · Estimate of the regulatory cell compartment
@@ -12670,7 +13942,7 @@ Article and tables · Figures 1–2 and Table 2
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-Terms · [Regulatory T cell](DICTIONARY.md#cell.treg) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#ipex-like-marker)
 
 <a id="ipex-enteropathy"></a>
 ### ipex-enteropathy · Persistence of severe diarrhea and control of autoimmunity
@@ -12690,7 +13962,7 @@ Article and tables · Figure 3C and results among nontransplanted patients
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
-Terms · [IPEX syndrome](DICTIONARY.md#state.ipex) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+[Measurement index and dictionary terms](MEASURES.md#ipex-enteropathy)
 
 <a id="aire-regulators"></a>
 ### aire-regulators · Recent thymic emigrants and activated regulatory cells
@@ -12710,7 +13982,7 @@ Abstract · Abstract, regulatory cell subsets
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
-Terms · [APECED](DICTIONARY.md#state.apeced) · [Autoimmune regulator](DICTIONARY.md#mol.aire) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [FOXP3](DICTIONARY.md#mol.foxp3) · [Thymus](DICTIONARY.md#site.thymus) · [Select developing T cells](DICTIONARY.md#fn.select-thymus)
+[Measurement index and dictionary terms](MEASURES.md#aire-regulators)
 
 <a id="checkpoint-sites"></a>
 ### checkpoint-sites · T-cell accumulation across paired colonic regions
@@ -12730,7 +14002,7 @@ Article and tables · Figures 4–5 and Methods, paired mucosal biopsies
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [T cell](DICTIONARY.md#cell.t) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm) · [CD8 T cell](DICTIONARY.md#cell.cd8)
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-sites)
 
 <a id="checkpoint-cd8"></a>
 ### checkpoint-cd8 · Median activated fraction within the CD8 and CD103 double-positive population
@@ -12750,7 +14022,7 @@ Article and tables · Figure 2A, panel vi
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Ulcerative colitis](DICTIONARY.md#is.ulcerative-colitis) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [Tissue-resident memory T cell](DICTIONARY.md#cell.trm)
+[Measurement index and dictionary terms](MEASURES.md#checkpoint-cd8)
 
 <a id="colitis-care"></a>
 ### colitis-care · Colitis requiring systemic steroid therapy
@@ -12770,7 +14042,7 @@ Article results and abstract · Results, incidence in the screened cohort, and a
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
-Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [PD-1](DICTIONARY.md#mol.pd1) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+[Measurement index and dictionary terms](MEASURES.md#colitis-care)
 
 <a id="phosp-proteins"></a>
 ### phosp-proteins · Circulating proteins associated with recovery profiles
@@ -12792,7 +14064,7 @@ Article and tables · Figure 3 and results on plasma proteomics
 
 Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 
-Terms · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Functional recovery](DICTIONARY.md#read.recovery) · [Health-related quality of life](DICTIONARY.md#read.health) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#phosp-proteins)
 
 <a id="maled-height"></a>
 ### maled-height · Adjusted difference in height-for-age z score
@@ -12812,7 +14084,7 @@ Article and tables · Table 3, lactulose to mannitol z score, and abstract inter
 
 Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
-Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Lactulose to mannitol ratio](DICTIONARY.md#read.lm) · [Length or height for age](DICTIONARY.md#read.length) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
+[Measurement index and dictionary terms](MEASURES.md#maled-height)
 
 <a id="thymus-age"></a>
 ### thymus-age · Odds of more than 100 naive CD4 cells per cubic millimeter
@@ -12834,7 +14106,7 @@ Article and tables · Table 3 and results defining naive CD4 reconstitution
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
-Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#thymus-age)
 
 <a id="cftr-flares"></a>
 ### cftr-flares · Annualized pulmonary exacerbation rate
@@ -12854,7 +14126,7 @@ Article and tables · Table 2, pulmonary exacerbations
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Lung](DICTIONARY.md#site.lung)
+[Measurement index and dictionary terms](MEASURES.md#cftr-flares)
 
 <a id="prose-flares"></a>
 ### prose-flares · Odds of an asthma exacerbation by change in surface receptor abundance
@@ -12874,7 +14146,7 @@ Article and tables · Figure 2C, results on surface expression and statistical m
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
-Terms · [Omalizumab](DICTIONARY.md#drug.omalizumab) · [Allergic asthma](DICTIONARY.md#state.asthma) · [High-affinity IgE receptor](DICTIONARY.md#mol.fcer1) · [Immunoglobulin E](DICTIONARY.md#mol.ige) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#prose-flares)
 
 <a id="lilac-correlation"></a>
 ### lilac-correlation · Correlation of serum interferon alpha change with changes in active joint count and skin activity score
@@ -12894,7 +14166,7 @@ Article and tables · Table 2, part A, final column
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
-Terms · [Litifilimab](DICTIONARY.md#drug.litifilimab) · [BDCA2](DICTIONARY.md#mol.bdca2) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Peripheral blood](DICTIONARY.md#site.blood) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Release mediators](DICTIONARY.md#fn.release-mediators) · [Interferon alpha](DICTIONARY.md#mol.ifna) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+[Measurement index and dictionary terms](MEASURES.md#lilac-correlation)
 
 <a id="lupus-sources"></a>
 ### lupus-sources · Cellular distribution of interferon kappa RNA in skin
@@ -12914,7 +14186,7 @@ Article and tables · Figure 7F–H and results on RNA localization
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus) · [Type I interferon gene expression score](DICTIONARY.md#read.ifngs)
+[Measurement index and dictionary terms](MEASURES.md#lupus-sources)
 
 <a id="cmv-days"></a>
 ### cmv-days · Duration of antiviral prophylaxis
@@ -12934,7 +14206,7 @@ Article and tables · Table 2, days of prophylaxis
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
-Terms · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Immune monitoring strategy](DICTIONARY.md#pt.monitoring) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [CMV-specific interferon ELISpot](DICTIONARY.md#read.cmv-spot)
+[Measurement index and dictionary terms](MEASURES.md#cmv-days)
 
 <a id="renal-binding"></a>
 ### renal-binding · Serum reactivity in the same convalescent sample
@@ -12954,7 +14226,7 @@ Article and tables · Results, humoral response and Figure 1
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19](DICTIONARY.md#event.covid) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration)
+[Measurement index and dictionary terms](MEASURES.md#renal-binding)
 
 <a id="graft-cmv-overlap"></a>
 ### graft-cmv-overlap · Similarity of circulating T-cell receptor repertoires across two visits
@@ -12974,7 +14246,7 @@ Article and tables · Figures 1A and 2C and accompanying results
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [Clonotype frequency](DICTIONARY.md#read.clonotype) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Peripheral blood](DICTIONARY.md#site.blood)
+[Measurement index and dictionary terms](MEASURES.md#graft-cmv-overlap)
 
 <a id="graft-cmv-diversity"></a>
 ### graft-cmv-diversity · Association of clinical history with receptor diversity
@@ -12994,7 +14266,7 @@ Abstract · Abstract, results
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
-Terms · [State after allogeneic stem cell transplantation](DICTIONARY.md#is.after-allogeneic-hsct) · [Receptor repertoire breadth](DICTIONARY.md#read.repertoire) · [T-cell receptor](DICTIONARY.md#mol.tcr) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
+[Measurement index and dictionary terms](MEASURES.md#graft-cmv-diversity)
 
 <a id="influenza-surface"></a>
 ### influenza-surface · Nasal secretory IgA and circulating IgG trajectories
@@ -13014,7 +14286,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
-Terms · [Influenza](DICTIONARY.md#event.influenza) · [Respiratory tract](DICTIONARY.md#site.airway) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody)
+[Measurement index and dictionary terms](MEASURES.md#influenza-surface)
 
 <a id="rsv-serum-decay"></a>
 ### rsv-serum-decay · Serum antibody change after illness
@@ -13034,7 +14306,7 @@ Abstract · Abstract, results
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
-Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+[Measurement index and dictionary terms](MEASURES.md#rsv-serum-decay)
 
 <a id="pcd-care"></a>
 ### pcd-care · Exacerbation episodes, weeks with symptoms and contact with a clinician
@@ -13054,7 +14326,7 @@ Article and tables · Results, incidence and Table 4
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation)
+[Measurement index and dictionary terms](MEASURES.md#pcd-care)
 
 <a id="promise-samples"></a>
 ### promise-samples · Proportion providing sputum
@@ -13074,4 +14346,88 @@ Article and tables · Results, sputum collection and reference to Supplemental T
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection)
+[Measurement index and dictionary terms](MEASURES.md#promise-samples)
+
+<a id="measles-pairs"></a>
+### measles-pairs · Fourfold antibody rise in donors with repeat measurements
+
+**Seven of 11 versus none of seven showed a fourfold or greater rise in neutralizing activity.** P &lt; .02.
+
+- Functional testing of stored serum linked to outbreak follow-up · School blood donors whose samples predated a measles outbreak · Serum
+- Index · Community cohort · Antibody activity · Blood or serum
+- Comparison — Two baseline neutralization bands used for paired testing
+- Denominator — 18 donors in the two reported baseline bands for the paired analysis
+- Window — Samples before and after the outbreak
+- Limits — The two baseline bands for this paired comparison differ from the bands used for the clinical case analysis. A rise in activity alone does not establish clinical disease.
+
+[Chen 1990](SOURCES.md#2230231) · MEASLES-DONORS · [PMID 2230231](https://pubmed.ncbi.nlm.nih.gov/2230231/)
+
+Abstract · Abstract, paired neutralization results
+
+> Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
+
+Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+[Measurement index and dictionary terms](MEASURES.md#measles-pairs)
+
+<a id="measles-convalescent"></a>
+### measles-convalescent · Neutralizing activity during convalescence
+
+**All five cases with available convalescent serum showed at least a fourfold rise in neutralizing activity.** Descriptive result. No interval was extracted.
+
+- Outbreak investigation with stored and convalescent samples · Healthcare workers at a Dutch hospital during a measles outbreak · Serum
+- Index · Community cohort · Antibody activity · Blood or serum
+- Comparison — Change in neutralizing activity among cases with paired testing
+- Denominator — Five of eight cases with a convalescent sample
+- Window — During illness and convalescence
+- Limits — The rise followed the onset of illness. A large convalescent response cannot recover the antibody level immediately before exposure. Only five of the eight cases supplied this comparison.
+
+[Hahné 2016](SOURCES.md#27923955) · NL-MEASLES-2014 · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/)
+
+Article result excerpt · Results, Table 1, convalescent specimens
+
+> Catalog note · A workplace outbreak with small numbers of clinical cases and limited pre-illness specimens. The estimate of vaccine effectiveness has a very broad interval.
+
+Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
+
+[Measurement index and dictionary terms](MEASURES.md#measles-convalescent)
+
+<a id="ulcer-before"></a>
+### ulcer-before · Baseline serum markers in people subsequently experiencing delayed healing
+
+**Among participants who later developed ulcers, those with persistent wounds had higher baseline levels of several markers, including matrix metalloproteinase 9.** Descriptive result. No interval was extracted.
+
+- Prospective cohort with blood measurements before ulcer development · People with diabetes followed from before foot ulceration · Serum linked to wound follow-up
+- Index · Disease cohort · Soluble marker · Blood with paired assessment
+- Comparison — Subsequent healing versus persistent ulceration
+- Denominator — 104 followed. Of 30 who developed an ulcer, 16 healed in twelve weeks and 14 did not.
+- Window — Mean follow-up 18.4 months. Healing assessed within twelve weeks after ulcer development.
+- Limits — The comparison conditions on developing an ulcer. Baseline serum measurements cannot be treated as local wound measurements. Enrollment did not require an infected wound.
+
+[Dinh 2012](SOURCES.md#22688339) · ULCER-PROSPECTIVE · [PMID 22688339](https://pubmed.ncbi.nlm.nih.gov/22688339/)
+
+Article and tables · Results, development and healing of foot ulcers, Table 4 and Figure 2
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-before)
+
+<a id="ulcer-activity"></a>
+### ulcer-activity · Elevated combined protease activity
+
+**29 of 153 valid wound measurements (19%) had elevated activity.** Descriptive result. No interval was extracted.
+
+- Single-center prospective study of a wound activity assay · Patients with a range of acute and chronic wounds · Wound material
+- Index · Mixed populations · Soluble marker · Skin
+- Comparison — Distribution across wounds with an interpretable assay
+- Denominator — 160 wounds in 143 people. The test yielded a valid result in 153 wounds.
+- Window — At wound assessment
+- Limits — Several wounds could come from one patient. The readout combines enzymes, and the series included different kinds of wounds. Elevated activity was also observed in wounds showing signs of healing.
+
+[Lockmann 2018](SOURCES.md#29346149) · PROTEASE-SERIES · [PMID 29346149](https://pubmed.ncbi.nlm.nih.gov/29346149/)
+
+Abstract · Abstract, Results, assay validity and wound subgroups
+
+Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
+
+[Measurement index and dictionary terms](MEASURES.md#ulcer-activity)

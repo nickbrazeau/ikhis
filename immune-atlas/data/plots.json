@@ -460,5 +460,27 @@
       "20.2",
       "19.6"
     ]
+  },
+  "mf-first": {
+    "label": "A/H1N1 titer after first immunization",
+    "groups": [
+      "Adjuvanted",
+      "Comparator"
+    ],
+    "values": [
+      "483.55",
+      "172.92"
+    ]
+  },
+  "mf-second": {
+    "label": "A/H1N1 titer after second immunization",
+    "groups": [
+      "Adjuvanted",
+      "Comparator"
+    ],
+    "values": [
+      "1,065.19",
+      "553.57"
+    ]
   }
 }
