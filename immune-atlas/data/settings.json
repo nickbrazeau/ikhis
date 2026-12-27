@@ -773,13 +773,21 @@
       "bela-surveillance",
       "bela-pooled",
       "nkr-breakthrough",
-      "nkr-mortality"
+      "nkr-mortality",
+      "tac-courses",
+      "tac-cmv",
+      "tac-composite",
+      "tac-use",
+      "tac-mortality",
+      "tac-infection-deaths"
     ],
     "terms": [
       "state.kidney",
       "drug.belatacept",
       "drug.tacrolimus",
-      "pt.sars-cov-2-mrna-vaccine"
+      "pt.sars-cov-2-mrna-vaccine",
+      "drug.mmf",
+      "read.paired-vaccines"
     ],
     "who": "Kidney recipients had ongoing immunosuppression. The reports include assigned or observed maintenance regimens and registry follow-up during vaccination.",
     "comparison": "Distinguish maintenance treatment comparisons from models using an antibody result obtained before infection. Follow-up after a diagnosis instead addresses progression.",

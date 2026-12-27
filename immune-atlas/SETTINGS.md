@@ -778,14 +778,20 @@ Kidney recipients had ongoing immunosuppression. The reports include assigned or
 
 **Limits** — Antibody sampling, time from transplantation, calendar period and co-therapy differ. A peripheral antibody measurement cannot establish the activity of a lymph node.
 
-Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine)
+Dictionary · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Belatacept](DICTIONARY.md#drug.belatacept) · [Tacrolimus](DICTIONARY.md#drug.tacrolimus) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Mycophenolate mofetil](DICTIONARY.md#drug.mmf) · [Response to either of two vaccines](DICTIONARY.md#read.paired-vaccines)
 
-Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Vaccination in different immune states](ATLAS.md#node-immunization)
+Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
 
 - PMID-32519434 · [CMV in blood during follow-up](EVIDENCE.md#bela-surveillance)
 - BELATACEPT-REVIEW · [Reported CMV infection across trial definitions](EVIDENCE.md#bela-pooled)
 - NORWAY-KTR-COVID · [Documented SARS-CoV-2 infection after at least two vaccine doses](EVIDENCE.md#nkr-breakthrough)
 - NORWAY-KTR-COVID · [COVID-19-related mortality after documented infection by antibody response criterion](EVIDENCE.md#nkr-mortality)
+- ERASMUS-TAC · [Antibiotic recipients and treatment courses](EVIDENCE.md#tac-courses)
+- ERASMUS-TAC · [CMV detection and clinical disease at the one-year assessment](EVIDENCE.md#tac-cmv)
+- ERASMUS-TAC · [Reported combination of antibiotic use and CMV replication](EVIDENCE.md#tac-composite)
+- ERASMUS-TAC · [Antibiotic use across vaccine response groups](EVIDENCE.md#tac-use)
+- ERASMUS-TAC · [Deaths among vaccine response groups](EVIDENCE.md#tac-mortality)
+- ERASMUS-TAC · [Fraction of deaths attributed to infection by vaccine response](EVIDENCE.md#tac-infection-deaths)
 
 <a id="conditioning"></a>
 ### Mucosal injury during intensive treatment

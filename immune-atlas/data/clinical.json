@@ -849,5 +849,18 @@
       "reach3-any",
       "reach3-lee"
     ]
+  },
+  {
+    "id": "tac-mortality",
+    "name": "Infection as a recorded cause of death",
+    "entry": "graft-response-outcomes",
+    "start": "Of those who died, how many deaths were attributed to infection?",
+    "reading": "Go from the 20 deaths back to the 71 tested recipients. The all-cause proportions are similar despite different cause fractions. Antibiotic records cover a longer window that includes time before vaccination.",
+    "observations": [
+      "tac-infection-deaths",
+      "tac-mortality",
+      "tac-two",
+      "tac-use"
+    ]
   }
 ]

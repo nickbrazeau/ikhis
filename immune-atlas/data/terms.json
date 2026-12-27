@@ -6644,5 +6644,37 @@
       "Mycophenolate sodium",
       "MPA"
     ]
+  },
+  {
+    "id": "drug.mmf",
+    "label": "Mycophenolate mofetil",
+    "definition": "A prodrug of mycophenolic acid used in regimens to prevent graft rejection.",
+    "apart": "Stopping one drug after transplantation changes the combination. A short interruption near vaccination tests a different question from sustained withdrawal.",
+    "type": "perturbation",
+    "aliases": [
+      "MMF"
+    ]
+  },
+  {
+    "id": "pt.tetanus",
+    "label": "Tetanus toxoid vaccination",
+    "definition": "A vaccine probe used to measure antibody or cellular responses to tetanus toxoid.",
+    "apart": "A post-vaccine level partly reflects previous immunity. A rise in antibody and a cellular recall response need different measurements.",
+    "type": "perturbation",
+    "aliases": [
+      "Tetanus vaccination",
+      "Tetanus booster"
+    ]
+  },
+  {
+    "id": "read.paired-vaccines",
+    "label": "Response to either of two vaccines",
+    "definition": "A person-level classification for recipients who meet the response criterion for one or both of two vaccine probes.",
+    "apart": "The two vaccine criteria can differ. Failing both criteria is distinct from failing to respond to every antigen within a vaccine.",
+    "type": "host measurement",
+    "aliases": [
+      "Combined vaccine response",
+      "Response to at least one vaccine"
+    ]
   }
 ]

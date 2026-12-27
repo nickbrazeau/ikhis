@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-564 HOST · 508 PATHOGEN · 111 CONTEXT
+570 HOST · 514 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11880,6 +11880,136 @@ Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenanc
 
 [Measurement index and dictionary terms](MEASURES.md#srl-pneumo)
 
+<a id="tac-pneumo"></a>
+### tac-pneumo · Response to pneumococcal polysaccharide vaccine on maintenance therapy
+
+**74% versus 43% met both the concentration and fold-rise criteria across at least 70% of the 16 serotypes examined.** P = 0.016. Figure 3 gives no interval for the percentage difference.
+
+- Prespecified vaccine substudy of a randomized maintenance trial. Seven recipients left the protocol and one sample was lost. · Adult kidney transplant recipients at low immunologic risk still on protocol one year after transplantation · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Tacrolimus alone versus tacrolimus plus mycophenolate mofetil (MMF)
+- Denominator — 71 of 79 randomized recipients, 34 receiving tacrolimus alone and 37 receiving both drugs
+- Window — Before and 21 days after vaccination at about one year after transplantation
+- Limits — The responder rule required a doubling and a concentration of at least 1.3 µg/mL. This is a subset selected after randomization.
+
+[Fatly 2024](SOURCES.md#38432583) · ERASMUS-TAC · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/)
+
+Article and tables · Methods, assays and outcomes. Figures 1 and 3A
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-pneumo)
+
+<a id="tac-tetanus"></a>
+### tac-tetanus · Tetanus antibody response on maintenance therapy
+
+**82% versus 35% met the response definition. Before vaccination, 89% of the substudy already exceeded the lower antibody level treated as protective.** P &lt; 0.0001 for the response comparison. The figure gives no interval for the difference.
+
+- Prespecified vaccine substudy of a randomized maintenance trial. Seven recipients left the protocol and one sample was lost. · Adult kidney transplant recipients at low immunologic risk still on protocol one year after transplantation · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Tacrolimus alone versus tacrolimus plus mycophenolate mofetil (MMF)
+- Denominator — 71 of 79 randomized recipients, 34 receiving tacrolimus alone and 37 receiving both drugs
+- Window — Before and 21 days after vaccination at about one year after transplantation
+- Limits — The required rise depended on the starting concentration. A person could have a high starting titer without meeting the rise criterion.
+
+[Fatly 2024](SOURCES.md#38432583) · ERASMUS-TAC · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/)
+
+Article and tables · Tetanus response results and Figure 3B
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-tetanus)
+
+<a id="tac-influenza"></a>
+### tac-influenza · Influenza antibody response across three strains
+
+**71% versus 20% met the study’s antibody criterion for all three strains.** P = 0.0092. This is the smaller seasonal subset.
+
+- Prespecified vaccine substudy of a randomized maintenance trial. Seven recipients left the protocol and one sample was lost. · Adult kidney transplant recipients at low immunologic risk still on protocol one year after transplantation · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Tacrolimus alone versus tacrolimus plus mycophenolate mofetil (MMF)
+- Denominator — 29 of the 71 recipients, 14 on tacrolimus alone and 15 on dual therapy
+- Window — Before and 21 days after seasonal vaccination 10 to 15 months after transplantation
+- Limits — A person needed a qualifying final level or fold rise for each strain. The denominator excludes people whose study visit was out of season.
+
+[Fatly 2024](SOURCES.md#38432583) · ERASMUS-TAC · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/)
+
+Article and tables · Methods, influenza response and Figure 3C
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-influenza)
+
+<a id="tac-two"></a>
+### tac-two · Responses to either of two vaccine probes
+
+**53/71 met at least one criterion and 18/71 met neither.** Descriptive partition of the 71 individuals. The report does not give an interval.
+
+- Prespecified vaccine substudy of a randomized maintenance trial. Seven recipients left the protocol and one sample was lost. · Adult kidney transplant recipients at low immunologic risk still on protocol one year after transplantation · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Response to at least one of pneumococcal polysaccharide and tetanus vaccines versus neither
+- Denominator — 71 of 79 randomized recipients, 34 receiving tacrolimus alone and 37 receiving both drugs
+- Window — Before and 21 days after vaccination at about one year after transplantation
+- Limits — The outcome comparison uses these two response groups. One later sentence incorrectly labels 53 as nonresponders. This classification cuts across treatment groups.
+
+[Fatly 2024](SOURCES.md#38432583) · ERASMUS-TAC · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/)
+
+Article and tables · Clinical differences by response status, opening paragraph and antibiotic analysis
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+Follow-up · [Antibiotics may precede the vaccine result](FOLLOWUP.md#tac-use-window) · [Mortality among recipients tested with two vaccines](FOLLOWUP.md#tac-later) · [Infection among causes of death](FOLLOWUP.md#tac-fatal)
+
+Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-two)
+
+<a id="recovac-positive"></a>
+### recovac-positive · Spike antibody above the trial threshold after repeat vaccination
+
+**37/46 (80%) versus 31/46 (67%) reached the binding antibody threshold. The difference was 13 percentage points.** 95% CI −5 to 31 percentage points. P = 0.15.
+
+- Open-label randomized trial, temporary interruption comparison separate from the vaccine formulation comparison · Adult kidney recipients with a poor antibody response to earlier COVID-19 vaccination in the Netherlands · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Temporary interruption of mycophenolate versus continuation during repeat vaccination
+- Denominator — 103 randomized in this comparison, 92 with evaluable antibody results and no intervening infection, 46 per group
+- Window — Day 28 after repeat vaccination
+- Limits — Despite earlier poor response, 14 people in each group already met the threshold on the day of vaccination. This uncertainty interval allows both a decrease and a substantial increase.
+
+[Kho 2023](SOURCES.md#36354032) · RECOVAC-BOOSTER · [PMID 36354032](https://pubmed.ncbi.nlm.nih.gov/36354032/)
+
+Article and tables · Figure 1, Figure 2A right and comparison of mycophenolate groups
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#recovac-positive)
+
+<a id="recovac-new"></a>
+### recovac-new · New antibody responses among recipients below threshold at baseline
+
+**23/32 (72%) versus 17/32 (53%) crossed the threshold.** Group 95% intervals 53% to 86% and 35% to 71%. P = 0.12.
+
+- Open-label randomized trial, temporary interruption comparison separate from the vaccine formulation comparison · Adult kidney recipients with a poor antibody response to earlier COVID-19 vaccination in the Netherlands · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Temporary interruption of mycophenolate versus continuation during repeat vaccination
+- Denominator — 64 of the 92 evaluable recipients, 32 in each group below the binding antibody threshold on vaccination day
+- Window — Day 28 after repeat vaccination
+- Limits — Restricting to people below threshold changes the denominator. These are overlapping analyses of the same study.
+
+[Kho 2023](SOURCES.md#36354032) · RECOVAC-BOOSTER · [PMID 36354032](https://pubmed.ncbi.nlm.nih.gov/36354032/)
+
+Article and tables · Results after Figure 2, exclusion of baseline-positive recipients
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#recovac-new)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -23679,6 +23809,156 @@ Clinical setting · [Maintenance therapy and CMV after kidney transplantation](S
 Questions · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
 
 [Measurement index and dictionary terms](MEASURES.md#srl-recurrence)
+
+<a id="tac-composite"></a>
+### tac-composite · Reported combination of antibiotic use and CMV replication
+
+**The authors report 11/38 (29%) versus 22/41 (54%) recipients meeting their combined measure.** Table 4 gives P = 0.03. In the second arm the table lists only 14 antibiotic recipients and 4 with CMV viremia at month 12.
+
+- Single-center open-label pilot randomizing MMF withdrawal or continued dual therapy · Kidney transplant recipients at low immunologic risk eligible for treatment assignment six months after transplantation · Clinical and laboratory records
+- Index · Immunomodulatory therapy · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Assignment to taper and stop MMF versus continuation, both with tacrolimus
+- Denominator — 79 of 121 enrolled recipients randomized at six months, 38 assigned to withdrawal and 41 to continued therapy
+- Window — Antibiotic use during months 6 to 15 and CMV assessment at one year or as indicated
+- Limits — Even with no overlap those two components identify at most 18 people. Other test dates may matter. The report does not reconcile the count of 22, so the total cannot be reconstructed here.
+
+[de Weerd 2022](SOURCES.md#36353052) · ERASMUS-TAC · [PMID 36353052](https://pubmed.ncbi.nlm.nih.gov/36353052/)
+
+Article and tables · Methods, definition of infectious burden. Table 4 and adjacent text
+
+> Catalog note · The pilot study’s composite in Table 4 cannot be reconstructed from its displayed component counts. The later prespecified vaccine study reports the same trial identifier and the selection of 71 participants.
+
+Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-composite)
+
+<a id="tac-courses"></a>
+### tac-courses · Antibiotic recipients and treatment courses
+
+**9/38 versus 14/41 recipients received antibiotics for at least three consecutive days. They accounted for 12 versus 24 treatment courses.** Table 4 gives no interval for this component.
+
+- Single-center open-label pilot randomizing MMF withdrawal or continued dual therapy · Kidney transplant recipients at low immunologic risk eligible for treatment assignment six months after transplantation · Clinical records
+- Index · Immunomodulatory therapy · Clinical follow-up · Indirect indicator · Records, registry or codes · No organism assigned · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Assignment to taper and stop MMF versus continuation, both with tacrolimus
+- Denominator — 79 of 121 enrolled recipients randomized at six months, 38 assigned to withdrawal and 41 to continued therapy
+- Window — Months 6 through 15 after transplantation
+- Limits — Several courses may involve one person. The observation window starts before completion of MMF withdrawal and before the later vaccine assessment.
+
+[de Weerd 2022](SOURCES.md#36353052) · ERASMUS-TAC · [PMID 36353052](https://pubmed.ncbi.nlm.nih.gov/36353052/)
+
+Article and tables · Methods, recording of antibiotic use. Table 4, treated recipients and courses
+
+> Catalog note · The pilot study’s composite in Table 4 cannot be reconstructed from its displayed component counts. The later prespecified vaccine study reports the same trial identifier and the selection of 71 participants.
+
+Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-courses)
+
+<a id="tac-cmv"></a>
+### tac-cmv · CMV detection and clinical disease at the one-year assessment
+
+**2/38 versus 4/41 had detectable CMV in blood. The two detections in the first group were asymptomatic. Four in the second group were symptomatic and two developed CMV disease.** Six detections in total. Table 4 gives no interval for this component.
+
+- Single-center open-label pilot randomizing MMF withdrawal or continued dual therapy · Kidney transplant recipients at low immunologic risk eligible for treatment assignment six months after transplantation · Serum and clinical assessment
+- Index · Immunomodulatory therapy · Blood or serum · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Assignment to taper and stop MMF versus continuation, both with tacrolimus
+- Denominator — 79 of 121 enrolled recipients randomized at six months, 38 assigned to withdrawal and 41 to continued therapy
+- Window — One year after transplantation
+- Limits — The disease cases are a subset of detections. Indication-based testing was also possible. These cases cannot be assigned to vaccine responder groups from these counts.
+
+[de Weerd 2022](SOURCES.md#36353052) · ERASMUS-TAC · [PMID 36353052](https://pubmed.ncbi.nlm.nih.gov/36353052/)
+
+Article and tables · Table 4, CMV viremia at month 12 and accompanying text
+
+> Catalog note · The pilot study’s composite in Table 4 cannot be reconstructed from its displayed component counts. The later prespecified vaccine study reports the same trial identifier and the selection of 71 participants.
+
+Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-cmv)
+
+<a id="tac-use"></a>
+### tac-use · Antibiotic use across vaccine response groups
+
+**13/18 versus 20/53 had received antibiotics for at least three consecutive days.** P = 0.015 for the comparison of groups. An interval is not shown.
+
+- Prespecified vaccine substudy of a randomized maintenance trial. Seven recipients left the protocol and one sample was lost. · Adult kidney transplant recipients at low immunologic risk still on protocol one year after transplantation · Electronic health records
+- Index · Immunomodulatory therapy · Clinical follow-up · Indirect indicator · Records, registry or codes · No organism assigned · Therapy or care strategy · Marker-defined groups
+- Comparison — Neither vaccine criterion met versus a response to at least one
+- Denominator — 71 vaccine recipients, 18 meeting neither response criterion and 53 meeting at least one
+- Window — From treatment randomization at six months after transplant to a median follow-up of 6.2 years
+- Limits — Antibiotic use could precede vaccination. Therapy and vaccine response were associated, and prescribing depends on care. This comparison cannot establish an individual forecast of infection.
+
+[Fatly 2024](SOURCES.md#38432583) · ERASMUS-TAC · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/)
+
+Article and tables · Methods, measurements and results on clinical differences by response status
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+Follow-up · [Antibiotics may precede the vaccine result](FOLLOWUP.md#tac-use-window)
+
+Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-use)
+
+<a id="tac-mortality"></a>
+### tac-mortality · Deaths among vaccine response groups
+
+**5/18 and 15/53 died during follow-up, both approximately 28%.** Reported survival comparison P = 0.69. The sample is small.
+
+- Prespecified vaccine substudy of a randomized maintenance trial. Seven recipients left the protocol and one sample was lost. · Adult kidney transplant recipients at low immunologic risk still on protocol one year after transplantation · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Death or survival · Records, registry or codes · No organism assigned · Earlier immune marker · Marker-defined groups
+- Comparison — Neither vaccine criterion met versus a response to at least one
+- Denominator — 71 vaccine recipients, 18 meeting neither response criterion and 53 meeting at least one
+- Window — Median follow-up 6.2 years in the on-protocol vaccine cohort
+- Limits — Groups were formed after randomization by observed response. The report describes survival among people remaining for vaccination.
+
+[Fatly 2024](SOURCES.md#38432583) · ERASMUS-TAC · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/)
+
+Article and tables · Clinical differences by response status, overall survival
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+Follow-up · [Mortality among recipients tested with two vaccines](FOLLOWUP.md#tac-later)
+
+Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-mortality)
+
+<a id="tac-infection-deaths"></a>
+### tac-infection-deaths · Fraction of deaths attributed to infection by vaccine response
+
+**3/5 versus 2/15 deaths were attributed to infection.** P = 0.073. Only five infection-related deaths occurred.
+
+- Prespecified vaccine substudy of a randomized maintenance trial. Seven recipients left the protocol and one sample was lost. · Adult kidney transplant recipients at low immunologic risk still on protocol one year after transplantation · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Death or survival · Records, registry or codes · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — Neither vaccine criterion met versus a response to at least one
+- Denominator — 20 deaths among 71 recipients with both vaccine tests. Five deaths occurred in the group meeting neither criterion and 15 among other recipients.
+- Window — Median follow-up 6.2 years in the on-protocol vaccine cohort
+- Limits — These fractions condition on having died. Read them beside the mortality figures for all vaccinees in each group. They cannot estimate the incidence of infection.
+
+[Fatly 2024](SOURCES.md#38432583) · ERASMUS-TAC · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/)
+
+Article and tables · Clinical differences by response status, causes of death
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+Follow-up · [Infection among causes of death](FOLLOWUP.md#tac-fatal)
+
+Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+[Measurement index and dictionary terms](MEASURES.md#tac-infection-deaths)
 
 ## CONTEXT
 

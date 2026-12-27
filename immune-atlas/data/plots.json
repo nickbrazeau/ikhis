@@ -834,5 +834,38 @@
       "70",
       "57"
     ]
+  },
+  "tac-pneumo": {
+    "label": "Met vaccine response criterion (%)",
+    "groups": [
+      "Tacrolimus",
+      "Plus MMF"
+    ],
+    "values": [
+      "74",
+      "43"
+    ]
+  },
+  "tac-tetanus": {
+    "label": "Met vaccine response criterion (%)",
+    "groups": [
+      "Tacrolimus",
+      "Plus MMF"
+    ],
+    "values": [
+      "82",
+      "35"
+    ]
+  },
+  "tac-influenza": {
+    "label": "Met vaccine response criterion (%)",
+    "groups": [
+      "Tacrolimus",
+      "Plus MMF"
+    ],
+    "values": [
+      "71",
+      "20"
+    ]
   }
 }

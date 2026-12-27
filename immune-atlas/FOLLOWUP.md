@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 48 comparisons trace who was measured and who contributed an event. In 33, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 51 comparisons trace who was measured and who contributed an event. In 35, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 26
+## Earlier measurement · 27
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later)
 
 ## Updated measurement · 3
 
@@ -22,17 +22,17 @@ The analysis changes a person’s measurement or response status as new results 
 
 [Vaccination and infection in kidney recipients](#norway) · [Cellular response measured over time](#hata) · [Updated binding results and zoster](#v212)
 
-## Among later cases · 4
+## Among later cases · 5
 
-The initial measurement preceded the illness assessment. The association concerns people or seasons meeting a later infection criterion. It does not describe acquisition in everyone enrolled.
+The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.
 
-[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch)
+[Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal)
 
-## Uncertain order · 6
+## Uncertain order · 7
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window)
 
 ## Group results only · 9
 
@@ -807,3 +807,51 @@ Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course
 - PATHOGEN · [Reported influenza in the following season](EVIDENCE.md#srl-flu-season)
 
 Questions · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine)
+
+<a id="tac-use-window"></a>
+### Antibiotics may precede the vaccine result
+
+**Uncertain order** · ERASMUS-TAC
+
+**Who and when** — Recipients were assigned therapy at six months. Antibiotic records start then. The vaccine assessment came around one year after transplant.
+
+**Finding** — 13 of 18 nonresponders used antibiotics, compared with 20 of 53 responders.
+
+**Limits** — This comparison can include treatment before either probe. Antibiotic histories do not identify a microbiologically confirmed event.
+
+- HOST · [Responses to either of two vaccine probes](EVIDENCE.md#tac-two)
+- PATHOGEN · [Antibiotic use across vaccine response groups](EVIDENCE.md#tac-use) · Association reported here
+
+Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+<a id="tac-later"></a>
+### Mortality among recipients tested with two vaccines
+
+**Earlier measurement** · ERASMUS-TAC
+
+**Who and when** — Only people who survived and were tested at about a year could enter the response groups. Subsequent deaths were counted by response status.
+
+**Finding** — Five of 18 nonresponders and 15 of 53 responders died. The groups had similar crude proportions.
+
+**Limits** — This is all-cause mortality among those tested. The maintenance assignment was randomized, but vaccine response was not.
+
+- HOST · [Responses to either of two vaccine probes](EVIDENCE.md#tac-two)
+- PATHOGEN · [Deaths among vaccine response groups](EVIDENCE.md#tac-mortality) · Association reported here
+
+Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
+
+<a id="tac-fatal"></a>
+### Infection among causes of death
+
+**Among later cases** · ERASMUS-TAC
+
+**Who and when** — The study classified 71 tested recipients, then compared recorded causes among the 20 who died.
+
+**Finding** — Five deaths were attributed to infection, three of five deaths among nonresponders and two of fifteen among responders.
+
+**Limits** — A cause fraction restricted to deaths cannot estimate the risk of infection or death among all vaccinees.
+
+- HOST · [Responses to either of two vaccine probes](EVIDENCE.md#tac-two)
+- PATHOGEN · [Fraction of deaths attributed to infection by vaccine response](EVIDENCE.md#tac-infection-deaths) · Association reported here
+
+Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)

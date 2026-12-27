@@ -55,7 +55,7 @@
   "timing": {
     "Earlier measurement": "People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.",
     "Updated measurement": "The analysis changes a person’s measurement or response status as new results arrive. Only earlier results contribute to the comparison at an event.",
-    "Among later cases": "The initial measurement preceded the illness assessment. The association concerns people or seasons meeting a later infection criterion. It does not describe acquisition in everyone enrolled.",
+    "Among later cases": "The measurement preceded the event. The analysis concerns a subset such as people later infected or people who died. It cannot supply the event rate among everyone enrolled.",
     "Uncertain order": "The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.",
     "Group results only": "The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event."
   },

@@ -673,5 +673,47 @@
     "sequence": "Investigators assessed titers four weeks after vaccination and described the following influenza season.",
     "finding": "Nine and five recipients in the two groups reached all three thresholds. No influenza illness was reported in the cohort.",
     "limit": "The reporting method, number under complete surveillance and any link between infection and an individual result are unspecified."
+  },
+  {
+    "id": "tac-use-window",
+    "name": "Antibiotics may precede the vaccine result",
+    "questions": [
+      "graft-response-outcomes"
+    ],
+    "measurement": "tac-two",
+    "clinical": "tac-use",
+    "association": "tac-use",
+    "timing": "Uncertain order",
+    "sequence": "Recipients were assigned therapy at six months. Antibiotic records start then. The vaccine assessment came around one year after transplant.",
+    "finding": "13 of 18 nonresponders used antibiotics, compared with 20 of 53 responders.",
+    "limit": "This comparison can include treatment before either probe. Antibiotic histories do not identify a microbiologically confirmed event."
+  },
+  {
+    "id": "tac-later",
+    "name": "Mortality among recipients tested with two vaccines",
+    "questions": [
+      "graft-response-outcomes"
+    ],
+    "measurement": "tac-two",
+    "clinical": "tac-mortality",
+    "association": "tac-mortality",
+    "timing": "Earlier measurement",
+    "sequence": "Only people who survived and were tested at about a year could enter the response groups. Subsequent deaths were counted by response status.",
+    "finding": "Five of 18 nonresponders and 15 of 53 responders died. The groups had similar crude proportions.",
+    "limit": "This is all-cause mortality among those tested. The maintenance assignment was randomized, but vaccine response was not."
+  },
+  {
+    "id": "tac-fatal",
+    "name": "Infection among causes of death",
+    "questions": [
+      "graft-response-outcomes"
+    ],
+    "measurement": "tac-two",
+    "clinical": "tac-infection-deaths",
+    "association": "tac-infection-deaths",
+    "timing": "Among later cases",
+    "sequence": "The study classified 71 tested recipients, then compared recorded causes among the 20 who died.",
+    "finding": "Five deaths were attributed to infection, three of five deaths among nonresponders and two of fifteen among responders.",
+    "limit": "A cause fraction restricted to deaths cannot estimate the risk of infection or death among all vaccinees."
   }
 ]

@@ -28,6 +28,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
+| ERASMUS-TAC | [38432583](#38432583) · [36353052](#36353052) |
 | FR-SNDS-RSV-2023 | [39998305](#39998305) · [42573985](#42573985) |
 | FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) · [31992846](#31992846) |
 | ISRCTN10980107 | [35472304](#35472304) · [39351379](#39351379) |
@@ -1680,6 +1681,21 @@ Bone Marrow Transplant · [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/356611
 
 - Study · DE-MOOIJ-2022 · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class) · [Regimen-level correlation with bloodstream infection](EVIDENCE.md#bsi-duration)
 
+<a id="36353052"></a>
+### de Weerd 2022 · 36353052
+
+**Tacrolimus Monotherapy is Safe in Immunologically Low-Risk Kidney Transplant Recipients: A Randomized-Controlled Pilot Study.**
+
+Transpl Int · [PMID 36353052](https://pubmed.ncbi.nlm.nih.gov/36353052/) · [DOI](https://doi.org/10.3389/ti.2022.10839) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9637544/) · Article and tables
+
+> Catalog note · The pilot study’s composite in Table 4 cannot be reconstructed from its displayed component counts. The later prespecified vaccine study reports the same trial identifier and the selection of 71 participants.
+
+- Study · ERASMUS-TAC · [Reported combination of antibiotic use and CMV replication](EVIDENCE.md#tac-composite) · [Antibiotic recipients and treatment courses](EVIDENCE.md#tac-courses) · [CMV detection and clinical disease at the one-year assessment](EVIDENCE.md#tac-cmv)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Middle Aged
+- Registered studies · [EUDRACT-2014-001372-66](#reg-eudract-2014-001372-66)
+
 <a id="36523681"></a>
 ### Defelice 2022 · 36523681
 
@@ -2222,6 +2238,21 @@ Pediatr Allergy Immunol · [PMID 39927887](https://pubmed.ncbi.nlm.nih.gov/39927
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Switzerland
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
+<a id="38432583"></a>
+### Fatly 2024 · 38432583
+
+**Mycophenolate mofetil hampers antibody responses to a broad range of vaccinations in kidney transplant recipients: Results from a randomized controlled study.**
+
+J Infect · [PMID 38432583](https://pubmed.ncbi.nlm.nih.gov/38432583/) · [DOI](https://doi.org/10.1016/j.jinf.2024.106133) · [Reviewed copy](https://www.journalofinfection.com/article/S0163-4453%2824%2900067-7/pdf) · Article and tables
+
+> Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
+
+- Study · ERASMUS-TAC · [Response to pneumococcal polysaccharide vaccine on maintenance therapy](EVIDENCE.md#tac-pneumo) · [Tetanus antibody response on maintenance therapy](EVIDENCE.md#tac-tetanus) · [Influenza antibody response across three strains](EVIDENCE.md#tac-influenza) · [Responses to either of two vaccine probes](EVIDENCE.md#tac-two) · [Antibiotic use across vaccine response groups](EVIDENCE.md#tac-use) · [Deaths among vaccine response groups](EVIDENCE.md#tac-mortality) · [Fraction of deaths attributed to infection by vaccine response](EVIDENCE.md#tac-infection-deaths)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Netherlands
+- PubMed age headings · Aged · Middle Aged
+- Registered studies · [EUDRACT-2014-001372-66](#reg-eudract-2014-001372-66)
 
 <a id="42910897"></a>
 ### Ferraro 2026 · 42910897
@@ -3515,6 +3546,18 @@ Intensive Care Med · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 Endocr Metab Immune Disord Drug Targets · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837) · Abstract
 
 - Study · PMID-35135457 · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history)
+
+<a id="36354032"></a>
+### Kho 2023 · 36354032
+
+**Alternative strategies to increase the immunogenicity of COVID-19 vaccines in kidney transplant recipients not responding to two or three doses of an mRNA vaccine (RECOVAC): a randomised clinical trial.**
+
+Lancet Infect Dis · [PMID 36354032](https://pubmed.ncbi.nlm.nih.gov/36354032/) · [DOI](https://doi.org/10.1016/s1473-3099%2822%2900650-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9760034/) · Article and tables
+
+- Study · RECOVAC-BOOSTER · [Spike antibody above the trial threshold after repeat vaccination](EVIDENCE.md#recovac-positive) · [New antibody responses among recipients below threshold at baseline](EVIDENCE.md#recovac-new)
+- Participant groups · Adults (study description)
+- Reported setting · Netherlands
+- Registered studies · [NCT05030974](#reg-nct05030974) · [EUDRACT-2021-004558-44](#reg-eudract-2021-004558-44)
 
 <a id="33538775"></a>
 ### Kibler 2021 · 33538775
@@ -7882,6 +7925,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [38364841](#38364841)
 
+<a id="reg-eudract-2014-001372-66"></a>
+### [EUDRACT-2014-001372-66](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2014-001372-66) · Tacrolimus monotherapy in kidney transplant recipients at low immunologic risk
+
+- Register · EU Clinical Trials Register
+- Age eligibility · Adults
+- Registry location summary · Netherlands
+- Linked reports · [36353052](#36353052) · [38432583](#38432583)
+
 <a id="reg-eudract-2015-000939-33"></a>
 ### [EUDRACT-2015-000939-33](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2015-000939-33) · VARSITY · Vedolizumab and adalimumab for ulcerative colitis
 
@@ -7921,6 +7972,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 6 Years – 11 Years
 - Registry location summary · Multi-country
 - Linked reports · [41611123](#41611123) · [NCT04718870](#nct04718870)
+
+<a id="reg-eudract-2021-004558-44"></a>
+### [EUDRACT-2021-004558-44](https://www.clinicaltrialsregister.eu/ctr-search/search?query=2021-004558-44) · RECOVAC · Repeat vaccination in kidney transplant recipients
+
+- Register · EU Clinical Trials Register
+- Age eligibility · From 18 Years
+- Registry location summary · Netherlands
+- Linked reports · [36354032](#36354032)
 
 <a id="reg-isrctn10980107"></a>
 ### [ISRCTN10980107](https://www.isrctn.com/ISRCTN10980107) · PHOSP-COVID · Outcomes after hospital admission for COVID-19
@@ -9192,6 +9251,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Brazil
 - Linked reports · [35193873](#35193873)
+
+<a id="reg-nct05030974"></a>
+### [NCT05030974](https://clinicaltrials.gov/study/NCT05030974) · RECOVAC Repeated Vaccination Study
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Netherlands
+- Linked reports · [36354032](#36354032)
 
 <a id="reg-nct05368285"></a>
 ### [NCT05368285](https://clinicaltrials.gov/study/NCT05368285) · A Phase 2 Study of CDX-0159 in Patients With Chronic Spontaneous Urticaria

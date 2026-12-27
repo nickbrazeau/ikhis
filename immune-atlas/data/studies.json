@@ -5443,6 +5443,31 @@
     "notice": "CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial."
   },
   {
+    "title": "Tacrolimus Monotherapy is Safe in Immunologically Low-Risk Kidney Transplant Recipients: A Randomized-Controlled Pilot Study.",
+    "author": "de Weerd",
+    "year": "2022",
+    "journal": "Transpl Int",
+    "doi": "10.3389/ti.2022.10839",
+    "pmc": "PMC9637544",
+    "id": "36353052",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36353052/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9637544/",
+    "catalog_note": "The pilot study’s composite in Table 4 cannot be reconstructed from its displayed component counts. The later prespecified vaccine study reports the same trial identifier and the selection of 71 participants."
+  },
+  {
+    "title": "Alternative strategies to increase the immunogenicity of COVID-19 vaccines in kidney transplant recipients not responding to two or three doses of an mRNA vaccine (RECOVAC): a randomised clinical trial.",
+    "author": "Kho",
+    "year": "2023",
+    "journal": "Lancet Infect Dis",
+    "doi": "10.1016/s1473-3099(22)00650-8",
+    "pmc": "PMC9760034",
+    "id": "36354032",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36354032/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9760034/"
+  },
+  {
     "title": "Anti-KIT antibody, barzolvolimab, reduces skin mast cells and disease activity in chronic inducible urticaria.",
     "author": "Terhorst-Molawi",
     "year": "2023",
@@ -5999,6 +6024,19 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11117018/",
     "notice": "The age summary follows Table 1. The text describes 39 children as under two years, but the table defines that group as under 12 and gives a range through age ten. The study also reports two definitions for ferritin normalization."
+  },
+  {
+    "title": "Mycophenolate mofetil hampers antibody responses to a broad range of vaccinations in kidney transplant recipients: Results from a randomized controlled study.",
+    "author": "Fatly",
+    "year": "2024",
+    "journal": "J Infect",
+    "doi": "10.1016/j.jinf.2024.106133",
+    "pmc": "",
+    "id": "38432583",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38432583/",
+    "access": "Article and tables",
+    "reading": "https://www.journalofinfection.com/article/S0163-4453%2824%2900067-7/pdf",
+    "catalog_note": "Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph."
   },
   {
     "title": "Blockade of interleukin-13 signalling improves skin barrier function and biology in patients with moderate-to-severe atopic dermatitis.",

@@ -470,6 +470,8 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 36322332	Adults|Older adults	Study description	Multi-country	-	NCT01165177 NCT01165229 NCT01610414 EUDRACT-2012-000138-20 EUDRACT-2008-000367-42 EUDRACT-2009-015791-94
 36322629	Adults	Study description	-	-	-
 36343846	Adults	Study description	United States	Adult	-
+36353052	Adults|Older adults	Study description	Netherlands	Middle Aged	EUDRACT-2014-001372-66
+36354032	Adults	Study description	Netherlands	-	NCT05030974 EUDRACT-2021-004558-44
 36385701	Adults|Older adults	Study description	Germany	-	NCT04548869
 36399695	Children and adolescents|Adults	Study description	Multi-country	Child|Young Adult	NCT02435849
 36462570	Adults|Older adults	Study description	United States	Adult	-
@@ -517,6 +519,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 38364839	Adults	Study description	United Kingdom and the Netherlands	Adolescent|Adult	ISRCTN46017566 EUDRACT-2013-003413-18
 38364841	Adults	Study description	Czechia, Germany and Spain	Adolescent|Adult	EUDRACT-2014-000555-93
 38429096	Infants and toddlers|Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Child|Child, Preschool|Infant|Young Adult	-
+38432583	Adults|Older adults	Study description	Netherlands	Aged|Middle Aged	EUDRACT-2014-001372-66
 38531691	-	-	-	Adult|Middle Aged|Young Adult	-
 38563683	-	-	-	Adult|Middle Aged	NCT03131648 NCT03587805
 38578558	Children and adolescents	Study description	Egypt	Child	-

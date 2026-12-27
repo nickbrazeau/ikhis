@@ -3942,6 +3942,79 @@
     ]
   },
   {
+    "id": "graft-antibodies",
+    "family": "F09",
+    "name": "Vaccine responses after kidney transplantation",
+    "question": "How does the timing of maintenance treatment affect what a vaccine comparison can tell us?",
+    "link": "Shared trial",
+    "observations": [
+      "tac-pneumo",
+      "tac-tetanus",
+      "tac-influenza",
+      "tac-composite",
+      "tac-courses",
+      "tac-cmv",
+      "recovac-positive",
+      "recovac-new"
+    ],
+    "terms": [
+      "fn.bind",
+      "drug.mmf",
+      "drug.tacrolimus",
+      "state.kidney",
+      "state.sot",
+      "drug.mpa",
+      "pt.tetanus",
+      "read.vaccine-antibody",
+      "ev.antibiotic-use",
+      "ev.cmv-blood"
+    ],
+    "host": "In a maintenance study, recipients remaining on tacrolimus alone more often met antibody criteria after pneumococcal, tetanus and influenza vaccination. A different trial of brief interruption around a repeat COVID-19 dose had an uncertain result.",
+    "clinical": "The maintenance trial describes fewer antibiotic recipients and fewer CMV detections under the withdrawal strategy. The component counts do not fully explain the published combined figure.",
+    "reading": "A sustained change in maintenance treatment and a short interruption answer different questions. The trials differ in entry criteria, antigen and prior response.",
+    "boundary": "Vaccination results come from selected subsets. The clinical comparison begins months before vaccination, and the events do not identify an effect of antibodies on infection.",
+    "related": [
+      "graft-response-outcomes",
+      "maintenance-vaccine",
+      "methotrexate-response",
+      "transplant-costimulation"
+    ]
+  },
+  {
+    "id": "graft-response-outcomes",
+    "family": "F09",
+    "name": "Who responded, who was treated and who died?",
+    "question": "Among kidney recipients with paired vaccine results, how does the denominator change the interpretation of infection-related outcomes?",
+    "link": "Individual follow-up",
+    "observations": [
+      "tac-pneumo",
+      "tac-tetanus",
+      "tac-two",
+      "tac-use",
+      "tac-mortality",
+      "tac-infection-deaths"
+    ],
+    "terms": [
+      "fn.bind",
+      "drug.mmf",
+      "drug.tacrolimus",
+      "state.kidney",
+      "state.sot",
+      "read.paired-vaccines",
+      "ev.antibiotic-use",
+      "ev.death-from-infection"
+    ],
+    "host": "Of 71 recipients tested with two vaccines, 18 met neither study criterion. The others met at least one.",
+    "clinical": "Antibiotic use was more frequent among nonresponders. Similar proportions died in each group, but infection accounted for three of five deaths among nonresponders and two of fifteen among responders.",
+    "reading": "The antibiotic window overlaps the period before testing. Survival after testing and the cause assigned to a death use successively narrower denominators.",
+    "boundary": "Vaccine response was measured after assignment. Conditioning on continued participation, therapy, illness and survival can affect the comparison. Five infection-attributed deaths cannot establish a reliable discriminator.",
+    "related": [
+      "graft-antibodies",
+      "dialysis-followup",
+      "transplant-response"
+    ]
+  },
+  {
     "id": "dialysis-followup",
     "family": "F09",
     "name": "Antibody results before a diagnosis",
@@ -4800,7 +4873,8 @@
     "related": [
       "organ-booster",
       "organ-flu",
-      "graft-regimen"
+      "graft-regimen",
+      "graft-antibodies"
     ]
   },
   {

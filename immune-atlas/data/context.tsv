@@ -1182,3 +1182,15 @@ srl-pneumo	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 srl-flu-season	-	-	Clinical follow-up	Any infection	Recorded clinical history	Viral	Therapy or care strategy	Descriptive follow-up
 srl-antigen	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Randomized regimens or strategies
 srl-recurrence	-	-	Clinical follow-up	Recurrence or reinfection	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+tac-pneumo	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tac-tetanus	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tac-influenza	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tac-two	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tac-composite	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
+tac-courses	-	-	Clinical follow-up	Indirect indicator	Records, registry or codes	No organism assigned	Therapy or care strategy	Randomized regimens or strategies
+tac-cmv	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Randomized regimens or strategies
+tac-use	-	-	Clinical follow-up	Indirect indicator	Records, registry or codes	No organism assigned	Therapy or care strategy	Marker-defined groups
+tac-mortality	-	-	Clinical follow-up	Death or survival	Records, registry or codes	No organism assigned	Earlier immune marker	Marker-defined groups
+tac-infection-deaths	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Broad infection grouping	Earlier immune marker	Marker-defined groups
+recovac-positive	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+recovac-new	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
