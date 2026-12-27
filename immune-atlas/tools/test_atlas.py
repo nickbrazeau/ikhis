@@ -42,7 +42,8 @@ class AtlasTests(unittest.TestCase):
         self.assertNotIn("</script><script>alert", page)
 
     def test_all_markdown_references_resolve(self):
-        anchors = {}
+        anchors = {"README.md": set(re.findall(
+            r'<a id="([^"]+)"></a>', build.read(build.ROOT / "README.md")))}
         for name, content in self.markdown.items():
             matches = re.findall(r'<a id="([^"]+)"></a>', content)
             self.assertEqual(len(set(matches)), len(matches))
@@ -81,6 +82,26 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(self.markdown["EVIDENCE.md"].count('<a id="lad-skin">'), 1)
         self.assertIn("Shingles", self.terms["ev.herpes-zoster"]["aliases"])
         self.assertIn("CVID", self.terms["is.common-variable-immunodeficiency"]["aliases"])
+
+    def test_external_concepts_are_qualified(self):
+        mapped = [t for t in self.terms.values() if t["mappings"]]
+        self.assertEqual(len(mapped), 135)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 162)
+        for term in self.terms.values():
+            if term["type"] in ("cell or cell state", "tissue or compartment"):
+                self.assertTrue(term["mappings"])
+        self.assertEqual({m["identifier"] for m in self.terms["mol.il6"]["mappings"]},
+                         {"HGNC:6018", "UniProtKB:P05231"})
+        self.assertEqual(self.terms["site.node"]["mappings"][0]["relation"], "Broader category")
+        self.assertEqual(self.terms["fn.clear-surfaces"]["mappings"][0]["identifier"], "GO:0120197")
+        self.assertFalse(self.terms["fn.disease-tolerance"]["mappings"])
+        for k, field, val, message in [("site.node", "note", "", "missing mapping qualification"),
+                                       ("mol.il6", "relation", "Concept", "invalid mapping relation"),
+                                       ("site.node", "url", "https://example.com/", "identifier URL")]:
+            t = copy.deepcopy(self.terms[k])
+            t["mappings"][0][field] = val
+            with self.assertRaisesRegex(ValueError, message):
+                build.validate_mappings(t)
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),

@@ -57,6 +57,71 @@ def families():
     return result
 
 
+# External labels are cross-references. They never change the local definition.
+ONTOLOGIES = {
+    "CL": ("Cell Ontology", "https://obofoundry.org/ontology/cl.html"),
+    "UBERON": ("Uberon", "https://obofoundry.org/ontology/uberon.html"),
+    "GO": ("Gene Ontology Consortium", "https://geneontology.org/docs/go-citation-policy/"),
+    "UniProtKB": ("UniProt Consortium", "https://www.uniprot.org/help/license"),
+    "HGNC": ("HGNC", "https://www.genenames.org/"),
+}
+
+
+def external_id(identifier):
+    db, _, key = identifier.partition(":")
+    require(db in ONTOLOGIES, f"Unknown identifier system {db}")
+    if db == "HGNC":
+        require(re.fullmatch("[1-9][0-9]*", key), f"Invalid HGNC identifier {identifier}")
+        return "https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/" + identifier
+    if db == "UniProtKB":
+        require(re.fullmatch("[A-Z0-9]{6}([A-Z0-9]{4})?", key), f"Invalid accession {identifier}")
+        return f"https://www.uniprot.org/uniprotkb/{key}/entry"
+    require(re.fullmatch("[0-9]{7}", key), f"Invalid ontology identifier {identifier}")
+    if db == "GO":
+        return "https://www.ebi.ac.uk/QuickGO/term/" + identifier
+    return f"https://purl.obolibrary.org/obo/{db}_{key}"
+
+
+def add_mappings(terms):
+    vocab = index(terms)
+    for t in terms:
+        t["mappings"] = []
+    for item in table(str(ROOT / "data/mappings.tsv")):
+        key = item.pop("term")
+        require(key in vocab, f"Unmatched term {key}")
+        item["url"] = external_id(item["identifier"])
+        if item["note"] == "-":
+            item["note"] = ""
+        vocab[key]["mappings"].append(item)
+
+
+def validate_mappings(t):
+    ids = set()
+    for r in t["mappings"]:
+        code = r["identifier"]
+        db = code.split(":")[0]
+        require(code not in ids, f"{t['id']} repeats mapping {code}")
+        ids.add(code)
+        require(external_id(code) == r["url"], f"{t['id']} mismatched identifier URL")
+        start = {"cell or cell state": {"CL"}, "tissue or compartment": {"UBERON", "GO"},
+                 "molecule or complex": {"GO", "HGNC", "UniProtKB"}, "function": {"GO"}}
+        require(db in start.get(t["type"], set()), f"{t['id']} invalid identifier type")
+        relations = {"UniProtKB": {"Human protein"}, "HGNC": {"Encoding gene"}}
+        allowed = relations.get(db, {"Concept", "Example", "Related process", "Related structure",
+                                     "Broader category"})
+        require(r["relation"] in allowed, f"{t['id']} invalid mapping relation")
+        nonempty(dict(r, id=t["id"]), ("label", "basis", "checked"))
+        require(re.fullmatch(r"20\d\d-\d\d-\d\d", r["checked"]), f"{code} missing retrieval date")
+        if r["relation"] in ("Example", "Broader category", "Related structure"):
+            require(bool(r["note"]), f"{t['id']} missing mapping qualification")
+    require(any(k.startswith("HGNC:") for k in ids) == any(k.startswith("UniProtKB:") for k in ids),
+            f"{t['id']} gene and protein references must be paired")
+
+
+def vocabulary_credit():
+    return [{"id": key, "name": title, "url": url} for key, (title, url) in ONTOLOGIES.items()]
+
+
 def dictionary():
     wording = defaultdict(list)
     for row in table("pilot/data/term_sources.csv"):
@@ -80,6 +145,7 @@ def dictionary():
         require(key in by_key, f"Unknown search term {key}")
         t = by_key[key]
         t["aliases"] = list(dict.fromkeys(t["aliases"] + words))
+    add_mappings(terms)
     return sorted(terms, key=lambda row: (row["label"].casefold(), row["id"]))
 
 
@@ -198,7 +264,8 @@ def collection():
         o.setdefault("access", sources[o["source"]]["access"])
     fields = curated("context_fields")
     regs = enrich(observations, studies, fields)
-    return dict(chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
+    return dict(vocabularies=vocabulary_credit(),
+                chapters=curated("chapters"), clinical=curated("clinical"), context_fields=fields,
                 registrations=regs, review=curated("review"),
                 edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
@@ -234,6 +301,7 @@ def validate(data):
         safe_url(guide["url"])
     for t in terms.values():
         nonempty(t, ("label", "type", "definition"))
+        validate_mappings(t)
         if t.get("parent"):
             require(t["parent"] in terms or t["parent"] in fam, f"{t['id']} unknown parent")
         seen = set()
@@ -730,6 +798,17 @@ def markdown(data):
     book += ["An entry can have a definition before it has a study in this collection. "
              "Older record identifiers refer to the [prior inventory](../research/pilot-v2/results/inventory.csv). "
              "Use the offline edition to search the source wording and inspect those records.", ""]
+    book += ["## How to read the external references", "",
+             "A concept link identifies the intended biological concept. A broader category "
+             "includes other meanings. An example is one part of a wider term. Related processes "
+             "and structures provide context. Protein records and the genes that encode them "
+             "are indexed separately. None of these links asserts that a study measured the "
+             "whole concept or establishes a clinical effect.", "",
+             "Identifier and label credits · " + " · ".join(
+                 f"[{r['name']}]({r['url']})" for r in data["vocabularies"]), "",
+             "Release or record basis is shown with each link. Gene symbols and identifiers "
+             "follow the human UniProtKB cross-references. The scope labels and comments are "
+             "IKHIS interpretations. [Attribution and scope](README.md#reference-vocabularies).", ""]
     for k, t in terms.items():
         book += [anchor(k), f"### {md(t['label'])}", "",
                  f"*{t['type'].capitalize()} · {t['origin']}* · `{k}`", "", md(t["definition"]), ""]
@@ -743,6 +822,12 @@ def markdown(data):
             parent = t["parent"]
             target = link("", parent, terms[parent]["label"]) if parent in terms else link("ATLAS.md", parent, parent)
             book += ["Broader concept · " + target, ""]
+        if t["mappings"]:
+            for r in t["mappings"]:
+                text = (f"- {r['relation']} · [{r['identifier']}]({r['url']}) · {md(r['label'])} "
+                        f"({md(r['basis'])}, checked {r['checked']})")
+                book += [text + (" · " + md(r["note"]) if r["note"] else "")]
+            book.append("")
         if term_entries[k]:
             book += ["Questions · " + joinlinks("ATLAS.md", term_entries[k], questions, "name"), ""]
         if term_obs[k]:

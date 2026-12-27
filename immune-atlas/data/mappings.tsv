@@ -1,0 +1,163 @@
+term	relation	identifier	label	basis	checked	note
+cell.b	Concept	CL:0000236	B cell	2026-12-22	2026-12-27	-
+cell.basophil	Concept	CL:0000767	basophil	2026-12-22	2026-12-27	-
+cell.cart	Broader category	CL:0000084	T cell	2026-12-22	2026-12-27	The ontology class includes T cells without an engineered receptor.
+cell.cd4	Example	CL:0000624	CD4-positive, alpha-beta T cell	2026-12-22	2026-12-27	The ontology term specifies an alpha-beta T-cell receptor. The atlas label alone does not require receptor typing.
+cell.cd8	Example	CL:0000625	CD8-positive, alpha-beta T cell	2026-12-22	2026-12-27	The ontology term specifies an alpha-beta T-cell receptor. The atlas label alone does not require receptor typing.
+cell.ctfh	Broader category	CL:0000624	CD4-positive, alpha-beta T cell	2026-12-22	2026-12-27	The blood phenotype varies by study. A circulating helper-like population cannot be identified solely by a lymph node definition.
+cell.ctl	Concept	CL:0000910	cytotoxic T cell	2026-12-22	2026-12-27	-
+cell.dc	Concept	CL:0000451	dendritic cell	2026-12-22	2026-12-27	-
+cell.eosinophil	Concept	CL:0000771	eosinophil	2026-12-22	2026-12-27	-
+cell.epithelium	Concept	CL:0000066	epithelial cell	2026-12-22	2026-12-27	-
+cell.fdc	Concept	CL:0000442	follicular dendritic cell	2026-12-22	2026-12-27	-
+cell.keratinocyte	Concept	CL:0000312	keratinocyte	2026-12-22	2026-12-27	-
+cell.langerhans	Concept	CL:0000453	Langerhans cell	2026-12-22	2026-12-27	-
+cell.macrophage	Concept	CL:0000235	macrophage	2026-12-22	2026-12-27	-
+cell.mast	Concept	CL:0000097	mast cell	2026-12-22	2026-12-27	-
+cell.melanocyte	Concept	CL:0000148	melanocyte	2026-12-22	2026-12-27	-
+cell.memory-b	Concept	CL:0000787	memory B cell	2026-12-22	2026-12-27	-
+cell.monocyte	Concept	CL:0000576	monocyte	2026-12-22	2026-12-27	-
+cell.naive	Concept	CL:0000898	naive T cell	2026-12-22	2026-12-27	-
+cell.neutrophil	Concept	CL:0000775	neutrophil	2026-12-22	2026-12-27	-
+cell.nk	Concept	CL:0000623	natural killer cell	2026-12-22	2026-12-27	-
+cell.pdc	Concept	CL:0000784	plasmacytoid dendritic cell	2026-12-22	2026-12-27	-
+cell.phagocyte	Concept	CL:0000234	phagocyte	2026-12-22	2026-12-27	-
+cell.plasma	Concept	CL:0000786	plasma cell	2026-12-22	2026-12-27	-
+cell.plasmablast	Concept	CL:0000980	plasmablast	2026-12-22	2026-12-27	-
+cell.red	Concept	CL:0000232	erythrocyte	2026-12-22	2026-12-27	-
+cell.t	Concept	CL:0000084	T cell	2026-12-22	2026-12-27	-
+cell.tcm	Example	CL:0000904	central memory CD4-positive, alpha-beta T cell	2026-12-22	2026-12-27	These lineage-specific examples distinguish CD4 and CD8 cells.
+cell.tcm	Example	CL:0000907	central memory CD8-positive, alpha-beta T cell	2026-12-22	2026-12-27	These lineage-specific examples distinguish CD4 and CD8 cells.
+cell.tem	Example	CL:0000905	effector memory CD4-positive, alpha-beta T cell	2026-12-22	2026-12-27	These lineage-specific examples distinguish CD4 and CD8 cells.
+cell.tem	Example	CL:0000913	effector memory CD8-positive, alpha-beta T cell	2026-12-22	2026-12-27	These lineage-specific examples distinguish CD4 and CD8 cells.
+cell.tfh	Concept	CL:0002038	T follicular helper cell	2026-12-22	2026-12-27	-
+cell.tfr	Concept	CL:0009113	T follicular regulatory cell	2026-12-22	2026-12-27	-
+cell.treg	Concept	CL:0000815	regulatory T cell	2026-12-22	2026-12-27	-
+cell.trm	Broader category	CL:0000813	memory T cell	2026-12-22	2026-12-27	The reference class includes memory T cells outside tissue-resident populations.
+fn.activate-complement	Concept	GO:0006956	complement activation	2026-07-26	2026-12-27	-
+fn.antibody-cell	Example	GO:0001788	antibody-dependent cellular cytotoxicity	2026-07-26	2026-12-27	Cytotoxicity is one possible result of effector recruitment.
+fn.bind	Broader category	GO:0003823	antigen binding	2026-07-26	2026-12-27	This molecular function can be carried by molecules other than antibodies.
+fn.circulate	Related process	GO:0050900	leukocyte migration	2026-07-26	2026-12-27	-
+fn.clear-surfaces	Concept	GO:0120197	mucociliary clearance	2026-07-26	2026-12-27	-
+fn.close	Broader category	GO:0042060	wound healing	2026-07-26	2026-12-27	Restoring a continuous epithelium is one part of wound healing.
+fn.coat	Concept	GO:0008228	opsonization	2026-07-26	2026-12-27	-
+fn.complex-disposal	Concept	GO:0002434	immune complex clearance	2026-07-26	2026-12-27	-
+fn.costimulate	Concept	GO:0031295	T cell costimulation	2026-07-26	2026-12-27	-
+fn.cross-present	Concept	GO:0042590	antigen processing and presentation of exogenous peptide antigen via MHC class I	2026-07-26	2026-12-27	-
+fn.differentiate	Broader category	GO:0030154	cell differentiation	2026-07-26	2026-12-27	The family describes differentiation of immune cells.
+fn.display	Broader category	GO:0019882	antigen processing and presentation	2026-07-26	2026-12-27	The atlas separates antigen processing from display. The reference process encompasses both.
+fn.efferocytosis	Concept	GO:0043277	apoptotic cell clearance	2026-07-26	2026-12-27	-
+fn.engulf	Concept	GO:0006909	phagocytosis	2026-07-26	2026-12-27	-
+fn.expand	Example	GO:0046651	lymphocyte proliferation	2026-07-26	2026-12-27	A larger sampled population can also reflect immigration or reduced loss.
+fn.kill-cell	Related process	GO:0001909	leukocyte mediated cytotoxicity	2026-07-26	2026-12-27	-
+fn.limit-activation	Related process	GO:0050728	negative regulation of inflammatory response	2026-07-26	2026-12-27	-
+fn.local-antibody	Related process	GO:0002414	immunoglobulin transcytosis in epithelial cells	2026-07-26	2026-12-27	-
+fn.maintain-neutrophil-supply	Related process	GO:0001780	neutrophil homeostasis	2026-07-26	2026-12-27	-
+fn.neutralize	Concept	GO:0097282	immunoglobulin-mediated neutralization	2026-07-26	2026-12-27	-
+fn.prime	Related process	GO:0042110	T cell activation	2026-07-26	2026-12-27	-
+fn.process	Broader category	GO:0019882	antigen processing and presentation	2026-07-26	2026-12-27	The atlas separates antigen processing from display. The reference process encompasses both.
+fn.produce-and-deploy-antibodies	Related process	GO:0002377	immunoglobulin production	2026-07-26	2026-12-27	-
+fn.rebuild-lymphocytes	Related process	GO:0002260	lymphocyte homeostasis	2026-07-26	2026-12-27	-
+fn.recall-antigen	Concept	GO:0090716	adaptive immune memory response	2026-07-26	2026-12-27	-
+fn.recall-b	Broader category	GO:0090716	adaptive immune memory response	2026-07-26	2026-12-27	The atlas distinguishes recall in different lymphocyte populations.
+fn.recall-t	Broader category	GO:0090716	adaptive immune memory response	2026-07-26	2026-12-27	The atlas distinguishes recall in different lymphocyte populations.
+fn.recruit-cells-into-tissue	Broader category	GO:0050900	leukocyte migration	2026-07-26	2026-12-27	The direction and destination of movement matter in the atlas.
+fn.regulatory	Related process	GO:0002698	negative regulation of immune effector process	2026-07-26	2026-12-27	-
+fn.replace-loss	Related process	GO:0042060	wound healing	2026-07-26	2026-12-27	-
+fn.respond-chemokine	Example	GO:0030595	leukocyte chemotaxis	2026-07-26	2026-12-27	Directed movement is one component of local recruitment.
+fn.respond-to-type-i-interferon	Broader category	GO:0034340	response to type I interferon	2026-07-26	2026-12-27	The atlas describes changes in recipient cells.
+fn.secrete	Related process	GO:0002377	immunoglobulin production	2026-07-26	2026-12-27	-
+fn.select-thymus	Concept	GO:0045061	thymic T cell selection	2026-07-26	2026-12-27	-
+fn.self-tolerance	Related process	GO:0002513	tolerance induction to self antigen	2026-07-26	2026-12-27	-
+fn.switch-class	Concept	GO:0045190	isotype switching	2026-07-26	2026-12-27	-
+fn.terminal-complement	Related structure	GO:0005579	membrane attack complex	2026-07-26	2026-12-27	The structure is the product of a process. Soluble terminal complex assays have a different interpretation.
+fn.thymic-output	Related process	GO:0033077	T cell differentiation in thymus	2026-07-26	2026-12-27	-
+fn.transfer	Example	GO:0002416	IgG immunoglobulin transcytosis in epithelial cells mediated by FcRn immunoglobulin receptor	2026-07-26	2026-12-27	This process concerns IgG transport. Transfer in milk also includes other molecules.
+fn.trigger-inflammation	Related process	GO:0006954	inflammatory response	2026-07-26	2026-12-27	-
+mol.aire	Encoding gene	HGNC:360	AIRE	UniProtKB cross-reference	2026-12-27	-
+mol.aire	Human protein	UniProtKB:O43918	Autoimmune regulator	Reviewed human record	2026-12-27	-
+mol.antibody	Concept	GO:0019814	immunoglobulin complex	2026-07-26	2026-12-27	-
+mol.bdca2	Encoding gene	HGNC:13258	CLEC4C	UniProtKB cross-reference	2026-12-27	-
+mol.bdca2	Human protein	UniProtKB:Q8WTT0	C-type lectin domain family 4 member C	Reviewed human record	2026-12-27	-
+mol.c1inh	Encoding gene	HGNC:1228	SERPING1	UniProtKB cross-reference	2026-12-27	-
+mol.c1inh	Human protein	UniProtKB:P05155	Plasma protease C1 inhibitor	Reviewed human record	2026-12-27	-
+mol.c1q	Concept	GO:0062167	complement component C1q complex	2026-07-26	2026-12-27	-
+mol.c3	Encoding gene	HGNC:1318	C3	UniProtKB cross-reference	2026-12-27	-
+mol.c3	Human protein	UniProtKB:P01024	Complement C3	Reviewed human record	2026-12-27	-
+mol.c5	Encoding gene	HGNC:1331	C5	UniProtKB cross-reference	2026-12-27	-
+mol.c5	Human protein	UniProtKB:P01031	Complement C5	Reviewed human record	2026-12-27	-
+mol.cd107	Encoding gene	HGNC:6499	LAMP1	UniProtKB cross-reference	2026-12-27	-
+mol.cd107	Human protein	UniProtKB:P11279	Lysosome-associated membrane glycoprotein 1	Reviewed human record	2026-12-27	-
+mol.cd28	Encoding gene	HGNC:1653	CD28	UniProtKB cross-reference	2026-12-27	-
+mol.cd28	Human protein	UniProtKB:P10747	T-cell-specific surface glycoprotein CD28	Reviewed human record	2026-12-27	-
+mol.cd40l	Encoding gene	HGNC:11935	CD40LG	UniProtKB cross-reference	2026-12-27	-
+mol.cd40l	Human protein	UniProtKB:P29965	CD40 ligand	Reviewed human record	2026-12-27	-
+mol.cftr	Encoding gene	HGNC:1884	CFTR	UniProtKB cross-reference	2026-12-27	-
+mol.cftr	Human protein	UniProtKB:P13569	Cystic fibrosis transmembrane conductance regulator	Reviewed human record	2026-12-27	-
+mol.crp	Encoding gene	HGNC:2367	CRP	UniProtKB cross-reference	2026-12-27	-
+mol.crp	Human protein	UniProtKB:P02741	C-reactive protein	Reviewed human record	2026-12-27	-
+mol.ctla4	Encoding gene	HGNC:2505	CTLA4	UniProtKB cross-reference	2026-12-27	-
+mol.ctla4	Human protein	UniProtKB:P16410	Cytotoxic T-lymphocyte protein 4	Reviewed human record	2026-12-27	-
+mol.fcer1	Concept	GO:0032998	Fc-epsilon receptor I complex	2026-07-26	2026-12-27	-
+mol.foxp3	Encoding gene	HGNC:6106	FOXP3	UniProtKB cross-reference	2026-12-27	-
+mol.foxp3	Human protein	UniProtKB:Q9BZS1	Forkhead box protein P3	Reviewed human record	2026-12-27	-
+mol.hepcidin	Encoding gene	HGNC:15598	HAMP	UniProtKB cross-reference	2026-12-27	-
+mol.hepcidin	Human protein	UniProtKB:P81172	Hepcidin	Reviewed human record	2026-12-27	-
+mol.hladq	Broader category	GO:0042613	MHC class II protein complex	2026-07-26	2026-12-27	The reference covers class II complexes beyond the indicated HLA type.
+mol.hladr	Broader category	GO:0042613	MHC class II protein complex	2026-07-26	2026-12-27	The reference covers class II complexes beyond the indicated HLA type.
+mol.hmgb1	Encoding gene	HGNC:4983	HMGB1	UniProtKB cross-reference	2026-12-27	-
+mol.hmgb1	Human protein	UniProtKB:P09429	High mobility group protein B1	Reviewed human record	2026-12-27	-
+mol.icos	Encoding gene	HGNC:5351	ICOS	UniProtKB cross-reference	2026-12-27	-
+mol.icos	Human protein	UniProtKB:Q9Y6W8	Inducible T-cell costimulator	Reviewed human record	2026-12-27	-
+mol.ifng	Encoding gene	HGNC:5438	IFNG	UniProtKB cross-reference	2026-12-27	-
+mol.ifng	Human protein	UniProtKB:P01579	Interferon gamma	Reviewed human record	2026-12-27	-
+mol.iga	Concept	GO:0071745	IgA immunoglobulin complex	2026-07-26	2026-12-27	-
+mol.ige	Concept	GO:0071742	IgE immunoglobulin complex	2026-07-26	2026-12-27	-
+mol.igg	Concept	GO:0071735	IgG immunoglobulin complex	2026-07-26	2026-12-27	-
+mol.igg4	Broader category	GO:0071735	IgG immunoglobulin complex	2026-07-26	2026-12-27	The reference covers all IgG subclasses.
+mol.igm	Concept	GO:0071753	IgM immunoglobulin complex	2026-07-26	2026-12-27	-
+mol.il10	Encoding gene	HGNC:5962	IL10	UniProtKB cross-reference	2026-12-27	-
+mol.il10	Human protein	UniProtKB:P22301	Interleukin-10	Reviewed human record	2026-12-27	-
+mol.il17	Encoding gene	HGNC:5981	IL17A	UniProtKB cross-reference	2026-12-27	-
+mol.il17	Human protein	UniProtKB:Q16552	Interleukin-17A	Reviewed human record	2026-12-27	-
+mol.il1b	Encoding gene	HGNC:5992	IL1B	UniProtKB cross-reference	2026-12-27	-
+mol.il1b	Human protein	UniProtKB:P01584	Interleukin-1 beta	Reviewed human record	2026-12-27	-
+mol.il2	Encoding gene	HGNC:6001	IL2	UniProtKB cross-reference	2026-12-27	-
+mol.il2	Human protein	UniProtKB:P60568	Interleukin-2	Reviewed human record	2026-12-27	-
+mol.il22	Encoding gene	HGNC:14900	IL22	UniProtKB cross-reference	2026-12-27	-
+mol.il22	Human protein	UniProtKB:Q9GZX6	Interleukin-22	Reviewed human record	2026-12-27	-
+mol.il6	Encoding gene	HGNC:6018	IL6	UniProtKB cross-reference	2026-12-27	-
+mol.il6	Human protein	UniProtKB:P05231	Interleukin-6	Reviewed human record	2026-12-27	-
+mol.integrin	Concept	GO:0008305	integrin complex	2026-07-26	2026-12-27	-
+mol.mhci	Concept	GO:0042612	MHC class I protein complex	2026-07-26	2026-12-27	-
+mol.mhcii	Concept	GO:0042613	MHC class II protein complex	2026-07-26	2026-12-27	-
+mol.oxidase	Broader category	GO:0043020	NADPH oxidase complex	2026-07-26	2026-12-27	The atlas entry specifies a phagocyte complex.
+mol.pd1	Encoding gene	HGNC:8760	PDCD1	UniProtKB cross-reference	2026-12-27	-
+mol.pd1	Human protein	UniProtKB:Q15116	Programmed cell death protein 1	Reviewed human record	2026-12-27	-
+mol.perforin	Encoding gene	HGNC:9360	PRF1	UniProtKB cross-reference	2026-12-27	-
+mol.perforin	Human protein	UniProtKB:P14222	Perforin-1	Reviewed human record	2026-12-27	-
+mol.tcr	Concept	GO:0042101	T cell receptor complex	2026-07-26	2026-12-27	-
+mol.terminal	Example	GO:0005579	membrane attack complex	2026-07-26	2026-12-27	The membrane complex is one form. The atlas also distinguishes soluble measurements.
+mol.tnf	Encoding gene	HGNC:11892	TNF	UniProtKB cross-reference	2026-12-27	-
+mol.tnf	Human protein	UniProtKB:P01375	Tumor necrosis factor	Reviewed human record	2026-12-27	-
+site.airway	Concept	UBERON:0000065	respiratory tract	2026-11-05	2026-12-27	-
+site.blood	Broader category	UBERON:0000178	blood	2026-11-05	2026-12-27	The reference includes blood sampled outside the peripheral circulation.
+site.cilia	Broader category	GO:0031514	motile cilium	2026-07-26	2026-12-27	The atlas entry concerns motile cilia in the airway.
+site.cord	Concept	UBERON:0012168	umbilical cord blood	2026-11-05	2026-12-27	-
+site.csf	Concept	UBERON:0001359	cerebrospinal fluid	2026-11-05	2026-12-27	-
+site.enterocyte	Broader category	UBERON:0001902	epithelium of small intestine	2026-11-05	2026-12-27	The atlas focuses on the absorptive component of the epithelium.
+site.gc	Concept	UBERON:0010754	germinal center	2026-11-05	2026-12-27	-
+site.intestine	Concept	UBERON:0001242	intestinal mucosa	2026-11-05	2026-12-27	-
+site.kidney	Concept	UBERON:0002113	kidney	2026-11-05	2026-12-27	-
+site.liver	Concept	UBERON:0002107	liver	2026-11-05	2026-12-27	-
+site.lung	Concept	UBERON:0002048	lung	2026-11-05	2026-12-27	-
+site.marrow	Concept	UBERON:0002371	bone marrow	2026-11-05	2026-12-27	-
+site.milk	Broader category	UBERON:0001913	milk	2026-11-05	2026-12-27	The atlas is restricted to human milk.
+site.mouth	Concept	UBERON:0003729	mouth mucosa	2026-11-05	2026-12-27	-
+site.node	Broader category	UBERON:0000029	lymph node	2026-11-05	2026-12-27	The reference does not specify the tissue drained by this node.
+site.placenta	Concept	UBERON:0001987	placenta	2026-11-05	2026-12-27	-
+site.saliva	Concept	UBERON:0001836	saliva	2026-11-05	2026-12-27	-
+site.skin	Concept	UBERON:0002097	skin of body	2026-11-05	2026-12-27	-
+site.spleen	Concept	UBERON:0002106	spleen	2026-11-05	2026-12-27	-
+site.thymus	Concept	UBERON:0002370	thymus	2026-11-05	2026-12-27	-
+site.tonsil	Concept	UBERON:0002372	tonsil	2026-11-05	2026-12-27	-

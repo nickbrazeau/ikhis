@@ -72,3 +72,10 @@ python3 -I immune-atlas/tools/test_atlas.py
 ```
 
 The default build checks for stale files without changing them. To write the same joined data as the HTML catalog, use `python3 -I immune-atlas/tools/build.py --export /tmp/ikhis-catalog.json` with a new destination. The [builder](tools/build.py) checks identifiers, nonempty fields, source links, group values, arm availability, shared study identifiers and cross-references. These checks establish internal consistency. Scientific interpretation still requires review.
+
+<a id="reference-vocabularies"></a>
+## Reference vocabularies
+
+The [terminology links](data/mappings.tsv) contain source identifiers and labels with IKHIS scope notes. **Concept** means that the external record names the intended biological concept. **Broader category** leaves out at least one distinction. **Example** names a more specific case. **Related process** and **Related structure** point to a useful part of the biology. A gene identifier names the encoding gene, while a protein accession identifies a reviewed human protein record. Neither determines the assay result. Relationships reflect this edition’s interpretation.
+
+Labels and identifiers are credited to the [Cell Ontology](https://obofoundry.org/ontology/cl.html) (22 December 2026), [Uberon](https://obofoundry.org/ontology/uberon.html) (5 November 2026), [Gene Ontology Consortium](https://geneontology.org/docs/go-citation-policy/) (26 July 2026, checked in [QuickGO](https://www.ebi.ac.uk/QuickGO/)), [UniProt Consortium](https://www.uniprot.org/help/license) and [HGNC](https://www.genenames.org/) via UniProtKB cross-references. The mapping table records the source release or basis and the date checked. See each source for terms of reuse, including [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) where applicable. Local definitions and qualifications are separate from external labels.

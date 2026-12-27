@@ -8,6 +8,14 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 An entry can have a definition before it has a study in this collection. Older record identifiers refer to the [prior inventory](../research/pilot-v2/results/inventory.csv). Use the offline edition to search the source wording and inspect those records.
 
+## How to read the external references
+
+A concept link identifies the intended biological concept. A broader category includes other meanings. An example is one part of a wider term. Related processes and structures provide context. Protein records and the genes that encode them are indexed separately. None of these links asserts that a study measured the whole concept or establishes a clinical effect.
+
+Identifier and label credits · [Cell Ontology](https://obofoundry.org/ontology/cl.html) · [Uberon](https://obofoundry.org/ontology/uberon.html) · [Gene Ontology Consortium](https://geneontology.org/docs/go-citation-policy/) · [UniProt Consortium](https://www.uniprot.org/help/license) · [HGNC](https://www.genenames.org/)
+
+Release or record basis is shown with each link. Gene symbols and identifiers follow the human UniProtKB cross-references. The scope labels and comments are IKHIS interpretations. [Attribution and scope](README.md#reference-vocabularies).
+
 <a id="drug.abatacept"></a>
 ### Abatacept
 
@@ -64,6 +72,8 @@ Undergo changes that support a function such as antibody secretion or providing 
 
 Broader concept · [F06](ATLAS.md#f06)
 
+- Broader category · [GO:0030154](https://www.ebi.ac.uk/QuickGO/term/GO:0030154) · cell differentiation (2026-07-26, checked 2026-12-27) · The family describes differentiation of immune cells.
+
 Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 Evidence · [tcell-memory-share](EVIDENCE.md#tcell-memory-share) · [tcell-state](EVIDENCE.md#tcell-state) · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [flu-age-persist](EVIDENCE.md#flu-age-persist)
@@ -78,6 +88,8 @@ Generate active fragments and complexes through interacting plasma protein pathw
 **Distinguish** — Circulating activation products, capacity remaining in serum and actual removal of material are distinct measurements.
 
 Broader concept · [F07](ATLAS.md#f07)
+
+- Concept · [GO:0006956](https://www.ebi.ac.uk/QuickGO/term/GO:0006956) · complement activation (2026-07-26, checked 2026-12-27)
 
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
@@ -353,6 +365,8 @@ An immunoglobulin that recognizes an antigen. Antibody in a person may originate
 **Distinguish** — Amount, binding specificity and functional activity answer different questions.
 
 Also indexed under · Immunoglobulin · Antibodies
+
+- Concept · [GO:0019814](https://www.ebi.ac.uk/QuickGO/term/GO:0019814) · immunoglobulin complex (2026-07-26, checked 2026-12-27)
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
@@ -738,6 +752,9 @@ AIRE helps thymic epithelial cells express proteins usually associated with othe
 
 Also indexed under · AIRE
 
+- Encoding gene · [HGNC:360](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:360) · AIRE (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:O43918](https://www.uniprot.org/uniprotkb/O43918/entry) · Autoimmune regulator (Reviewed human record, checked 2026-12-27)
+
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
 Evidence · [aire-regulators](EVIDENCE.md#aire-regulators) · [apeced-cmc](EVIDENCE.md#apeced-cmc)
@@ -767,6 +784,8 @@ A lymphocyte bearing a receptor for antigen. Responding B cells can enter severa
 **Distinguish** — Total B-cell count, antigen binding and antibody secretion require different readouts.
 
 Also indexed under · B lymphocyte
+
+- Concept · [CL:0000236](https://purl.obolibrary.org/obo/CL_0000236) · B cell (2026-12-22, checked 2026-12-27)
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
@@ -871,6 +890,8 @@ A circulating granulocyte that can respond to allergen-bound IgE and release inf
 
 **Distinguish** — Basophil activation in blood and clinical reactivity at an exposed surface may differ.
 
+- Concept · [CL:0000767](https://purl.obolibrary.org/obo/CL_0000767) · basophil (2026-12-22, checked 2026-12-27)
+
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 Evidence · [poised-basophils](EVIDENCE.md#poised-basophils)
@@ -900,6 +921,9 @@ A cell-surface lectin expressed by plasmacytoid dendritic cells and studied as a
 **Distinguish** — Receptor abundance, cell number, cytokine production and activity in recipient cells require separate measurements.
 
 Also indexed under · CD303 · CLEC4C
+
+- Encoding gene · [HGNC:13258](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13258) · CLEC4C (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:Q8WTT0](https://www.uniprot.org/uniprotkb/Q8WTT0/entry) · C-type lectin domain family 4 member C (Reviewed human record, checked 2026-12-27)
 
 Evidence · [lilac-skin](EVIDENCE.md#lilac-skin) · [lilac-rna](EVIDENCE.md#lilac-rna) · [lilac-correlation](EVIDENCE.md#lilac-correlation) · [lilac-joints](EVIDENCE.md#lilac-joints) · [lilac-infections](EVIDENCE.md#lilac-infections)
 
@@ -1234,6 +1258,8 @@ A tissue supporting blood cell development and persistence of some antibody-secr
 
 **Distinguish** — An aspirate samples a small part of the marrow and can include circulating blood.
 
+- Concept · [UBERON:0002371](https://purl.obolibrary.org/obo/UBERON_0002371) · bone marrow (2026-11-05, checked 2026-12-27)
+
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 Evidence · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [cart-residual](EVIDENCE.md#cart-residual)
@@ -1290,6 +1316,9 @@ A circulating acute-phase protein that can rise in response to injury as well as
 
 Also indexed under · CRP
 
+- Encoding gene · [HGNC:2367](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2367) · CRP (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P02741](https://www.uniprot.org/uniprotkb/P02741/entry) · C-reactive protein (Reviewed human record, checked 2026-12-27)
+
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
 Evidence · [fmf-control](EVIDENCE.md#fmf-control) · [mkd-control](EVIDENCE.md#mkd-control) · [traps-control](EVIDENCE.md#traps-control) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [step-proteins](EVIDENCE.md#step-proteins)
@@ -1340,6 +1369,9 @@ A circulating regulator of proteases in both complement and contact activation s
 **Distinguish** — It differs from C1q, a recognition molecule of the classical complement pathway. Protein concentration and functional activity can diverge.
 
 Also indexed under · C1 esterase inhibitor · C1-INH · SERPING1
+
+- Encoding gene · [HGNC:1228](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1228) · SERPING1 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P05155](https://www.uniprot.org/uniprotkb/P05155/entry) · Plasma protease C1 inhibitor (Reviewed human record, checked 2026-12-27)
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -1399,6 +1431,8 @@ A T cell used in a clinical therapy in which recognition is directed to a select
 
 Also indexed under · chimeric antigen receptor T cell · CAR-T
 
+- Broader category · [CL:0000084](https://purl.obolibrary.org/obo/CL_0000084) · T cell (2026-12-22, checked 2026-12-27) · The ontology class includes T cells without an engineered receptor.
+
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
 Evidence · [eliana-response](EVIDENCE.md#eliana-response) · [eliana-aplasia](EVIDENCE.md#eliana-aplasia) · [eliana-early](EVIDENCE.md#eliana-early) · [eliana-late](EVIDENCE.md#eliana-late) · [cart-b-loss](EVIDENCE.md#cart-b-loss) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [cart-infections-late](EVIDENCE.md#cart-infections-late)
@@ -1428,6 +1462,9 @@ A protein of intracellular compartments whose appearance at the surface is used 
 **Distinguish** — An increase after stimulation does not confirm the fate of the target.
 
 Also indexed under · LAMP1 · CD107
+
+- Encoding gene · [HGNC:6499](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6499) · LAMP1 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P11279](https://www.uniprot.org/uniprotkb/P11279/entry) · Lysosome-associated membrane glycoprotein 1 (Reviewed human record, checked 2026-12-27)
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
@@ -1472,6 +1509,9 @@ A receptor on T cells that can receive costimulatory signals through CD80 and CD
 
 Also indexed under · CD28 costimulation
 
+- Encoding gene · [HGNC:1653](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1653) · CD28 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P10747](https://www.uniprot.org/uniprotkb/P10747/entry) · T-cell-specific surface glycoprotein CD28 (Reviewed human record, checked 2026-12-27)
+
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation)
 
 Evidence · [abatacept-toxoid](EVIDENCE.md#abatacept-toxoid) · [abatacept-threshold](EVIDENCE.md#abatacept-threshold)
@@ -1487,6 +1527,8 @@ A T cell expressing CD4. This population includes cells with helper and regulato
 
 Also indexed under · CD4+ T lymphocyte
 
+- Example · [CL:0000624](https://purl.obolibrary.org/obo/CL_0000624) · CD4-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · The ontology term specifies an alpha-beta T-cell receptor. The atlas label alone does not require receptor typing.
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Thymic output after early surgery](ATLAS.md#thymic-selection) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
 Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [silcaat-cd4](EVIDENCE.md#silcaat-cd4) · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-cd4](EVIDENCE.md#esprit-cd4) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness) · [scid-rebuild](EVIDENCE.md#scid-rebuild) · [adjuvant-repeat](EVIDENCE.md#adjuvant-repeat) · [skin-remains](EVIDENCE.md#skin-remains) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [mhc-immunity](EVIDENCE.md#mhc-immunity) · [node-yield](EVIDENCE.md#node-yield) · [vz-diversity](EVIDENCE.md#vz-diversity) · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [xla-response](EVIDENCE.md#xla-response) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [ipi-icos](EVIDENCE.md#ipi-icos) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus](EVIDENCE.md#adult-thymus) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [flu-age-clones](EVIDENCE.md#flu-age-clones)
@@ -1501,6 +1543,9 @@ A protein expressed by activated T cells that interacts with CD40 on B cells and
 **Distinguish** — Its functions extend beyond antibody class switching. A serum immunoglobulin pattern does not identify the underlying defect.
 
 Also indexed under · CD40L · CD154 · CD40LG
+
+- Encoding gene · [HGNC:11935](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11935) · CD40LG (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P29965](https://www.uniprot.org/uniprotkb/P29965/entry) · CD40 ligand (Reviewed human record, checked 2026-12-27)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -1531,6 +1576,8 @@ A T cell expressing the CD8 co-receptor. Many recognize peptides displayed by cl
 **Distinguish** — Expression of CD8 is distinct from antigen specificity and the performance of a cytotoxic function.
 
 Also indexed under · CD8+ T lymphocyte
+
+- Example · [CL:0000625](https://purl.obolibrary.org/obo/CL_0000625) · CD8-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · The ontology term specifies an alpha-beta T-cell receptor. The atlas label alone does not require receptor typing.
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) · [From effector to memory state](ATLAS.md#effector-memory) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
@@ -1652,6 +1699,9 @@ A previously activated T cell with a memory phenotype and features consistent wi
 
 Also indexed under · TCM · central memory
 
+- Example · [CL:0000904](https://purl.obolibrary.org/obo/CL_0000904) · central memory CD4-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · These lineage-specific examples distinguish CD4 and CD8 cells.
+- Example · [CL:0000907](https://purl.obolibrary.org/obo/CL_0000907) · central memory CD8-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · These lineage-specific examples distinguish CD4 and CD8 cells.
+
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
 
 Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells)
@@ -1666,6 +1716,8 @@ Fluid surrounding the brain and spinal cord and filling the ventricular system.
 **Distinguish** — Fluid measurements sample a particular compartment. They do not directly measure neuronal or cochlear function.
 
 Also indexed under · CSF
+
+- Concept · [UBERON:0001359](https://purl.obolibrary.org/obo/UBERON_0001359) · cerebrospinal fluid (2026-11-05, checked 2026-12-27)
 
 Evidence · [meningitis-fluid](EVIDENCE.md#meningitis-fluid)
 
@@ -1694,6 +1746,9 @@ An epithelial chloride and bicarbonate channel that contributes to fluid movemen
 **Distinguish** — Channel function depends on the tissue, genotype and treatment. Sweat duct measurements and airway clearance are related but distinct.
 
 Also indexed under · cystic fibrosis transmembrane conductance regulator
+
+- Encoding gene · [HGNC:1884](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1884) · CFTR (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P13569](https://www.uniprot.org/uniprotkb/P13569/entry) · Cystic fibrosis transmembrane conductance regulator (Reviewed human record, checked 2026-12-27)
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
@@ -1754,6 +1809,8 @@ Change the antibody constant region while retaining the rearranged antigen-bindi
 Also indexed under · class switching · isotype switching
 
 Broader concept · [F06](ATLAS.md#f06)
+
+- Concept · [GO:0045190](https://www.ebi.ac.uk/QuickGO/term/GO:0045190) · isotype switching (2026-07-26, checked 2026-12-27)
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -1905,6 +1962,8 @@ Also indexed under · cTfh · pTfh · peripheral T follicular helper cell
 
 Broader concept · [CD4 T cell](#cell.cd4)
 
+- Broader category · [CL:0000624](https://purl.obolibrary.org/obo/CL_0000624) · CD4-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · The blood phenotype varies by study. A circulating helper-like population cannot be identified solely by a lymph node definition.
+
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 Evidence · [flu-age-activated](EVIDENCE.md#flu-age-activated) · [flu-age-clones](EVIDENCE.md#flu-age-clones)
@@ -1934,6 +1993,8 @@ A molecule that displays peptide fragments on many human cell types for recognit
 **Distinguish** — A particular peptide on one HLA form cannot stand in for antigen presentation in general.
 
 Also indexed under · MHC I · HLA class I · HLA-A
+
+- Concept · [GO:0042612](https://www.ebi.ac.uk/QuickGO/term/GO:0042612) · MHC class I protein complex (2026-07-26, checked 2026-12-27)
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
@@ -2227,6 +2288,8 @@ A recognition component of the classical complement pathway. Human studies also 
 
 Also indexed under · C1q
 
+- Concept · [GO:0062167](https://www.ebi.ac.uk/QuickGO/term/GO:0062167) · complement component C1q complex (2026-07-26, checked 2026-12-27)
+
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
 Evidence · [complement-uptake](EVIDENCE.md#complement-uptake) · [c1q-history](EVIDENCE.md#c1q-history)
@@ -2241,6 +2304,9 @@ A circulating protein from which several fragments are generated during compleme
 **Distinguish** — Protein concentration, production of fragments and coating of a surface cannot be inferred from one another.
 
 Also indexed under · C3 · complement component 3
+
+- Encoding gene · [HGNC:1318](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1318) · C3 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P01024](https://www.uniprot.org/uniprotkb/P01024/entry) · Complement C3 (Reviewed human record, checked 2026-12-27)
 
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
@@ -2270,6 +2336,9 @@ A protein whose cleavage generates products involved in signaling and assembly o
 
 Also indexed under · C5 · complement component 5
 
+- Encoding gene · [HGNC:1331](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:1331) · C5 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P01031](https://www.uniprot.org/uniprotkb/P01031/entry) · Complement C5 (Reviewed human record, checked 2026-12-27)
+
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
 Evidence · [pnh-activity](EVIDENCE.md#pnh-activity) · [pnh-stable](EVIDENCE.md#pnh-stable) · [pnh-damage](EVIDENCE.md#pnh-damage)
@@ -2284,6 +2353,8 @@ Assemble a membrane-associated complex after upstream complement activation.
 **Distinguish** — A change in red cell breakdown and an infection event reflect different biological consequences of this system.
 
 Broader concept · [F07](ATLAS.md#f07)
+
+- Related structure · [GO:0005579](https://www.ebi.ac.uk/QuickGO/term/GO:0005579) · membrane attack complex (2026-07-26, checked 2026-12-27) · The structure is the product of a process. Soluble terminal complex assays have a different interpretation.
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
@@ -2476,6 +2547,9 @@ An inhibitory receptor expressed by activated T cells and regulatory T cells tha
 
 Also indexed under · CD152 · CTLA4
 
+- Encoding gene · [HGNC:2505](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:2505) · CTLA4 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P16410](https://www.uniprot.org/uniprotkb/P16410/entry) · Cytotoxic T-lymphocyte protein 4 (Reviewed human record, checked 2026-12-27)
+
 Evidence · [ipi-icos](EVIDENCE.md#ipi-icos) · [bela-donor](EVIDENCE.md#bela-donor)
 
 <a id="state.ctcl"></a>
@@ -2607,6 +2681,8 @@ A T cell capable of damaging a target cell after recognition. Clinical studies a
 
 Also indexed under · CTL
 
+- Concept · [CL:0000910](https://purl.obolibrary.org/obo/CL_0000910) · cytotoxic T cell (2026-12-22, checked 2026-12-27)
+
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 Evidence · [vitiligo-target](EVIDENCE.md#vitiligo-target) · [transfer-frequency](EVIDENCE.md#transfer-frequency) · [transfer-response](EVIDENCE.md#transfer-response)
@@ -2696,6 +2772,8 @@ An immune cell that can take up antigen and display it for recognition by T cell
 **Distinguish** — A single marker cannot establish which cell activated a T cell.
 
 Also indexed under · DC · CD11c-positive dendritic cell
+
+- Concept · [CL:0000451](https://purl.obolibrary.org/obo/CL_0000451) · dendritic cell (2026-12-22, checked 2026-12-27)
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Antigen display and recognition](ATLAS.md#antigen-display) · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
@@ -2798,6 +2876,8 @@ Present a peptide bound to a particular HLA molecule at the surface of a cell.
 
 Broader concept · [F05](ATLAS.md#f05)
 
+- Broader category · [GO:0019882](https://www.ebi.ac.uk/QuickGO/term/GO:0019882) · antigen processing and presentation (2026-07-26, checked 2026-12-27) · The atlas separates antigen processing from display. The reference process encompasses both.
+
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 Evidence · [gut-display](EVIDENCE.md#gut-display) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [mhc-recognition](EVIDENCE.md#mhc-recognition)
@@ -2836,6 +2916,8 @@ A lymph node receiving lymph from the region under study. A response can differ 
 **Distinguish** — Blood measurements cannot determine all events in one node.
 
 Also indexed under · Lymph node · Draining node · LN
+
+- Broader category · [UBERON:0000029](https://purl.obolibrary.org/obo/UBERON_0000029) · lymph node (2026-11-05, checked 2026-12-27) · The reference does not specify the tissue drained by this node.
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
@@ -2934,6 +3016,9 @@ A memory T-cell phenotype commonly distinguished from central memory by differen
 
 Also indexed under · TEM · effector memory
 
+- Example · [CL:0000905](https://purl.obolibrary.org/obo/CL_0000905) · effector memory CD4-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · These lineage-specific examples distinguish CD4 and CD8 cells.
+- Example · [CL:0000913](https://purl.obolibrary.org/obo/CL_0000913) · effector memory CD8-positive, alpha-beta T cell (2026-12-22, checked 2026-12-27) · These lineage-specific examples distinguish CD4 and CD8 cells.
+
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
 
 Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [adult-overlap](EVIDENCE.md#adult-overlap)
@@ -3020,6 +3105,8 @@ A granule-containing leukocyte found in the circulation and tissues that can acc
 
 **Distinguish** — A high tissue count does not identify the signal that recruited the cells.
 
+- Concept · [CL:0000771](https://purl.obolibrary.org/obo/CL_0000771) · eosinophil (2026-12-22, checked 2026-12-27)
+
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
 Evidence · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [skin-ccl5](EVIDENCE.md#skin-ccl5) · [bronchial-sub](EVIDENCE.md#bronchial-sub) · [bronchial-symptoms](EVIDENCE.md#bronchial-symptoms)
@@ -3049,6 +3136,8 @@ A cell forming a lining or surface. Epithelial cells provide a physical boundary
 **Distinguish** — The cell composition and architecture of different surfaces can change the interpretation of a bulk tissue measurement.
 
 Also indexed under · epithelium
+
+- Concept · [CL:0000066](https://purl.obolibrary.org/obo/CL_0000066) · epithelial cell (2026-12-22, checked 2026-12-27)
 
 Evidence · [wound-program](EVIDENCE.md#wound-program) · [wound-cover](EVIDENCE.md#wound-cover) · [pal-severe](EVIDENCE.md#pal-severe) · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [bronchial-epi](EVIDENCE.md#bronchial-epi)
 
@@ -3161,6 +3250,8 @@ Increase the number of cells in a defined population over time.
 **Distinguish** — A higher share of sampled cells could result from contraction of other populations, local recruitment or variable sample yield.
 
 Broader concept · [F06](ATLAS.md#f06)
+
+- Example · [GO:0046651](https://www.ebi.ac.uk/QuickGO/term/GO:0046651) · lymphocyte proliferation (2026-07-26, checked 2026-12-27) · A larger sampled population can also reflect immigration or reduced loss.
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
@@ -3349,6 +3440,8 @@ A stromal cell that forms part of the follicular network and can retain antigen 
 
 Also indexed under · FDC
 
+- Concept · [CL:0000442](https://purl.obolibrary.org/obo/CL_0000442) · follicular dendritic cell (2026-12-22, checked 2026-12-27)
+
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 Evidence · [hiv-follicle](EVIDENCE.md#hiv-follicle)
@@ -3364,6 +3457,8 @@ A specialized helper T cell that interacts with B cells during antibody response
 
 Also indexed under · Tfh · T follicular helper
 
+- Concept · [CL:0002038](https://purl.obolibrary.org/obo/CL_0002038) · T follicular helper cell (2026-12-22, checked 2026-12-27)
+
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
 Evidence · [node-tfh](EVIDENCE.md#node-tfh) · [node-yield](EVIDENCE.md#node-yield) · [hiv-follicle](EVIDENCE.md#hiv-follicle) · [hiv-node-change](EVIDENCE.md#hiv-node-change) · [tfr-location](EVIDENCE.md#tfr-location) · [tfr-igg](EVIDENCE.md#tfr-igg) · [hiv-node-vaccines](EVIDENCE.md#hiv-node-vaccines) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [bela-donor](EVIDENCE.md#bela-donor)
@@ -3378,6 +3473,8 @@ A regulatory T-cell population associated with control of follicular B-cell resp
 **Distinguish** — A name or surface phenotype cannot establish position in a tissue section or suppressive activity.
 
 Also indexed under · Tfr
+
+- Concept · [CL:0009113](https://purl.obolibrary.org/obo/CL_0009113) · T follicular regulatory cell (2026-12-22, checked 2026-12-27)
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
@@ -3404,6 +3501,9 @@ A transcription factor important for the development and function of regulatory 
 **Distinguish** — Genetic diagnosis, detectable protein and the ability of a cell population to suppress a response are separate observations.
 
 Also indexed under · forkhead box P3
+
+- Encoding gene · [HGNC:6106](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6106) · FOXP3 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:Q9BZS1](https://www.uniprot.org/uniprotkb/Q9BZS1/entry) · Forkhead box protein P3 (Reviewed human record, checked 2026-12-27)
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
@@ -3513,6 +3613,8 @@ An organized area of lymphoid tissue where activated B cells proliferate and und
 **Distinguish** — A germinal center response is distinct from a transient blood plasmablast peak.
 
 Also indexed under · Germinal centre · GC
+
+- Concept · [UBERON:0010754](https://purl.obolibrary.org/obo/UBERON_0010754) · germinal center (2026-11-05, checked 2026-12-27)
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Vaccination in different immune states](ATLAS.md#node-immunization)
 
@@ -3718,6 +3820,9 @@ A peptide hormone that regulates how much iron enters the circulation from intes
 
 **Distinguish** — Iron status, erythropoietic demand and inflammation can all affect the measurement.
 
+- Encoding gene · [HGNC:15598](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:15598) · HAMP (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P81172](https://www.uniprot.org/uniprotkb/P81172/entry) · Hepcidin (Reviewed human record, checked 2026-12-27)
+
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
 Evidence · [iron-markers](EVIDENCE.md#iron-markers)
@@ -3798,6 +3903,9 @@ A nuclear protein that can appear outside cells during stress, injury or activat
 
 Also indexed under · HMGB1
 
+- Encoding gene · [HGNC:4983](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:4983) · HMGB1 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P09429](https://www.uniprot.org/uniprotkb/P09429/entry) · High mobility group protein B1 (Reviewed human record, checked 2026-12-27)
+
 Evidence · [metcovid-injury](EVIDENCE.md#metcovid-injury)
 
 <a id="mol.fcer1"></a>
@@ -3810,6 +3918,8 @@ A receptor complex that binds IgE. Studies assess its abundance on individual ce
 **Distinguish** — Surface receptor abundance, transcript abundance and the amount of free IgE are separate measurements.
 
 Also indexed under · FcεRI · Fc epsilon RI · FceRI
+
+- Concept · [GO:0032998](https://www.ebi.ac.uk/QuickGO/term/GO:0032998) · Fc-epsilon receptor I complex (2026-07-26, checked 2026-12-27)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
@@ -3856,6 +3966,8 @@ A class II molecule assembled from an alpha and a beta chain. Specific forms can
 
 Also indexed under · HLA-DQ2.5 · HLA-DQ8
 
+- Broader category · [GO:0042613](https://www.ebi.ac.uk/QuickGO/term/GO:0042613) · MHC class II protein complex (2026-07-26, checked 2026-12-27) · The reference covers class II complexes beyond the indicated HLA type.
+
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
 Evidence · [gut-display](EVIDENCE.md#gut-display) · [gluten-il2](EVIDENCE.md#gluten-il2) · [gluten-tetramer](EVIDENCE.md#gluten-tetramer) · [gluten-villus](EVIDENCE.md#gluten-villus)
@@ -3870,6 +3982,8 @@ A member of the human class II antigen-presenting molecules. Expression on monoc
 **Distinguish** — Counting HLA-DR molecules does not identify the bound peptides or establish a response by T cells.
 
 Also indexed under · mHLA-DR · HLA DR
+
+- Broader category · [GO:0042613](https://www.ebi.ac.uk/QuickGO/term/GO:0042613) · MHC class II protein complex (2026-07-26, checked 2026-12-27) · The reference covers class II complexes beyond the indicated HLA type.
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Class II function after transplantation](ATLAS.md#class-ii-recovery) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
@@ -3913,6 +4027,8 @@ Prior inventory · C1-O3, C1-O4
 A secretion that can supply antibodies and other immune factors to the infant’s gastrointestinal tract.
 
 **Distinguish** — A milk measurement alone does not establish an infant serum response or protection at another site.
+
+- Broader category · [UBERON:0001913](https://purl.obolibrary.org/obo/UBERON_0001913) · milk (2026-11-05, checked 2026-12-27) · The atlas is restricted to human milk.
 
 Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
@@ -4107,6 +4223,8 @@ An antibody class found in blood and at mucosal surfaces.
 
 Also indexed under · IgA
 
+- Concept · [GO:0071745](https://www.ebi.ac.uk/QuickGO/term/GO:0071745) · IgA immunoglobulin complex (2026-07-26, checked 2026-12-27)
+
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Antibody in human milk](ATLAS.md#milk-antibodies) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
 Evidence · [P05-P6](EVIDENCE.md#p05-p6) · [saliva-iga](EVIDENCE.md#saliva-iga) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [switch-transcripts](EVIDENCE.md#switch-transcripts) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [cart-isotypes](EVIDENCE.md#cart-isotypes) · [cart-saliva](EVIDENCE.md#cart-saliva) · [cart-residual](EVIDENCE.md#cart-residual) · [measles-total](EVIDENCE.md#measles-total) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b)
@@ -4121,6 +4239,8 @@ An antibody class involved in recognition of allergens and in signaling through 
 **Distinguish** — Detectable allergen-specific IgE establishes sensitization under the test definition. Clinical allergy requires additional evidence.
 
 Also indexed under · IgE
+
+- Concept · [GO:0071742](https://www.ebi.ac.uk/QuickGO/term/GO:0071742) · IgE immunoglobulin complex (2026-07-26, checked 2026-12-27)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -4137,6 +4257,8 @@ An antibody class commonly measured in serum and supplied by many replacement pr
 
 Also indexed under · IgG
 
+- Concept · [GO:0071735](https://www.ebi.ac.uk/QuickGO/term/GO:0071735) · IgG immunoglobulin complex (2026-07-26, checked 2026-12-27)
+
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Vaccination in different immune states](ATLAS.md#node-immunization) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Replacement antibodies](ATLAS.md#replacement) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [T cells and supplied antibodies](ATLAS.md#xla-followup) · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
 Evidence · [P05-H1](EVIDENCE.md#p05-h1) · [P05-P9](EVIDENCE.md#p05-p9) · [P05-P7](EVIDENCE.md#p05-p7) · [gut-oral](EVIDENCE.md#gut-oral) · [community-serum](EVIDENCE.md#community-serum) · [tfr-igg](EVIDENCE.md#tfr-igg) · [infant-thymus-antibody](EVIDENCE.md#infant-thymus-antibody) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [marrow-influenza](EVIDENCE.md#marrow-influenza) · [marrow-clones](EVIDENCE.md#marrow-clones) · [cart-residual](EVIDENCE.md#cart-residual) · [myeloma-challenge](EVIDENCE.md#myeloma-challenge) · [myeloma-serious](EVIDENCE.md#myeloma-serious) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [ra-tetanus](EVIDENCE.md#ra-tetanus) · [ra-capsule](EVIDENCE.md#ra-capsule) · [ra-new](EVIDENCE.md#ra-new) · [ra-air](EVIDENCE.md#ra-air) · [rheum-igg](EVIDENCE.md#rheum-igg) · [rheum-challenge](EVIDENCE.md#rheum-challenge) · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [xla-followup](EVIDENCE.md#xla-followup) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-periods](EVIDENCE.md#xla-periods) · [myeloma-cohort-response](EVIDENCE.md#myeloma-cohort-response) · [myeloma-cohort-stage](EVIDENCE.md#myeloma-cohort-stage) · [measles-total](EVIDENCE.md#measles-total) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [subclass-late](EVIDENCE.md#subclass-late) · [subclass-igg](EVIDENCE.md#subclass-igg) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [renal-binding](EVIDENCE.md#renal-binding) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b)
@@ -4152,6 +4274,8 @@ A subclass of IgG measured during repeated antigen exposure and allergen immunot
 
 Also indexed under · IgG4
 
+- Broader category · [GO:0071735](https://www.ebi.ac.uk/QuickGO/term/GO:0071735) · IgG immunoglobulin complex (2026-07-26, checked 2026-12-27) · The reference covers all IgG subclasses.
+
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance) · [Allergic responses across tissues](ATLAS.md#grass-pollen)
 
 Evidence · [leap-serum](EVIDENCE.md#leap-serum) · [leap-specificity](EVIDENCE.md#leap-specificity) · [grass-other](EVIDENCE.md#grass-other) · [grass-inhibition](EVIDENCE.md#grass-inhibition)
@@ -4166,6 +4290,8 @@ An antibody class expressed as a receptor by many B cells and secreted into body
 **Distinguish** — Its concentration does not establish whether a cell population can switch to another antibody class.
 
 Also indexed under · IgM
+
+- Concept · [GO:0071753](https://www.ebi.ac.uk/QuickGO/term/GO:0071753) · IgM immunoglobulin complex (2026-07-26, checked 2026-12-27)
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -4254,6 +4380,9 @@ A receptor on T cells that participates in costimulation, including during inter
 **Distinguish** — Increased expression can accompany activation in several T-cell populations and does not identify a unique lineage.
 
 Also indexed under · ICOS · CD278
+
+- Encoding gene · [HGNC:5351](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5351) · ICOS (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:Q9Y6W8](https://www.uniprot.org/uniprotkb/Q9Y6W8/entry) · Inducible T-cell costimulator (Reviewed human record, checked 2026-12-27)
 
 Evidence · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [ipi-icos](EVIDENCE.md#ipi-icos) · [flu-age-activated](EVIDENCE.md#flu-age-activated)
 
@@ -4440,6 +4569,8 @@ Also indexed under · phagocytosis
 
 Broader concept · [F07](ATLAS.md#f07)
 
+- Concept · [GO:0006909](https://www.ebi.ac.uk/QuickGO/term/GO:0006909) · phagocytosis (2026-07-26, checked 2026-12-27)
+
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest)
 
 Evidence · [dying-uptake](EVIDENCE.md#dying-uptake) · [complement-uptake](EVIDENCE.md#complement-uptake) · [sa-fc-activity](EVIDENCE.md#sa-fc-activity) · [sa-fc-disease](EVIDENCE.md#sa-fc-disease)
@@ -4468,6 +4599,8 @@ Reduce a specified biological activity of the target in a functional test.
 
 Broader concept · [F09](ATLAS.md#f09)
 
+- Concept · [GO:0097282](https://www.ebi.ac.uk/QuickGO/term/GO:0097282) · immunoglobulin-mediated neutralization (2026-07-26, checked 2026-12-27)
+
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
 Evidence · [matisse-maternal](EVIDENCE.md#matisse-maternal) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity)
@@ -4483,6 +4616,8 @@ Make sampled antigen available to lymphocytes in a setting that supports recogni
 
 Broader concept · [F05](ATLAS.md#f05)
 
+- Related process · [GO:0042110](https://www.ebi.ac.uk/QuickGO/term/GO:0042110) · T cell activation (2026-07-26, checked 2026-12-27)
+
 Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
 <a id="fn.trigger-inflammation"></a>
@@ -4495,6 +4630,8 @@ Translate a change in the tissue environment into recruitment, mediator release 
 **Distinguish** — Detecting a downstream cytokine or controlling symptoms need not identify the initiating sensor.
 
 Broader concept · [F03](ATLAS.md#f03)
+
+- Related process · [GO:0006954](https://www.ebi.ac.uk/QuickGO/term/GO:0006954) · inflammatory response (2026-07-26, checked 2026-12-27)
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
@@ -4523,6 +4660,8 @@ A cell-surface receptor assembled from two subunits that can participate in adhe
 **Distinguish** — Subunit expression, occupation by a drug and migration through a blood vessel require different measurements.
 
 Also indexed under · α4β7 · CD18 · ITGB2
+
+- Concept · [GO:0008305](https://www.ebi.ac.uk/QuickGO/term/GO:0008305) · integrin complex (2026-07-26, checked 2026-12-27)
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
@@ -4640,6 +4779,9 @@ A cytokine produced by several lymphocyte populations. Release after stimulation
 
 Also indexed under · IFN-γ · IFNG · Interferon gamma
 
+- Encoding gene · [HGNC:5438](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5438) · IFNG (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P01579](https://www.uniprot.org/uniprotkb/P01579/entry) · Interferon gamma (Reviewed human record, checked 2026-12-27)
+
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 Evidence · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [cross-skin](EVIDENCE.md#cross-skin) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [tb-controls](EVIDENCE.md#tb-controls) · [tb-screens](EVIDENCE.md#tb-screens) · [cmv-action](EVIDENCE.md#cmv-action) · [renal-recall](EVIDENCE.md#renal-recall)
@@ -4670,6 +4812,9 @@ A cytokine involved in limiting inflammatory responses and regulating cellular a
 
 Also indexed under · IL-10 · IL10
 
+- Encoding gene · [HGNC:5962](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5962) · IL10 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P22301](https://www.uniprot.org/uniprotkb/P22301/entry) · Interleukin-10 (Reviewed human record, checked 2026-12-27)
+
 Evidence · [activate-immune](EVIDENCE.md#activate-immune) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise)
 
 <a id="mol.il17"></a>
@@ -4682,6 +4827,9 @@ A cytokine produced by several lymphocyte populations and involved in communicat
 **Distinguish** — A count of responding cells, a concentration of secreted protein and the effect of receptor signaling describe different levels.
 
 Also indexed under · IL-17A · IL17A · IL-17
+
+- Encoding gene · [HGNC:5981](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5981) · IL17A (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:Q16552](https://www.uniprot.org/uniprotkb/Q16552/entry) · Interleukin-17A (Reviewed human record, checked 2026-12-27)
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
@@ -4698,6 +4846,9 @@ A particular interleukin-1 family cytokine. It can be measured as secreted prote
 
 Also indexed under · IL-1β · IL-1 beta · IL1B · Interleukin-1 beta
 
+- Encoding gene · [HGNC:5992](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:5992) · IL1B (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P01584](https://www.uniprot.org/uniprotkb/P01584/entry) · Interleukin-1 beta (Reviewed human record, checked 2026-12-27)
+
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Urate and sterile inflammation](ATLAS.md#urate-form) · [Inherited inflammatory flares](ATLAS.md#periodic-fevers) · [Early inflammatory signals](ATLAS.md#early-signals) · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
 Evidence · [P06-H2](EVIDENCE.md#p06-h2) · [cold-secretion](EVIDENCE.md#cold-secretion) · [icu-output](EVIDENCE.md#icu-output) · [urate-protein](EVIDENCE.md#urate-protein) · [urate-history](EVIDENCE.md#urate-history) · [urate-monocytes](EVIDENCE.md#urate-monocytes) · [gout-recurrence](EVIDENCE.md#gout-recurrence) · [gout-infection](EVIDENCE.md#gout-infection) · [fmf-control](EVIDENCE.md#fmf-control) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-control](EVIDENCE.md#mkd-control) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-control](EVIDENCE.md#traps-control) · [traps-infections](EVIDENCE.md#traps-infections) · [fmf-extension](EVIDENCE.md#fmf-extension) · [fmf-extension-infection](EVIDENCE.md#fmf-extension-infection) · [activate-immune](EVIDENCE.md#activate-immune)
@@ -4712,6 +4863,9 @@ A cytokine involved in lymphocyte proliferation and regulation. It can be measur
 **Distinguish** — A blood concentration need not reflect the amount available at the site of cell contact.
 
 Also indexed under · IL-2 · IL2
+
+- Encoding gene · [HGNC:6001](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6001) · IL2 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P60568](https://www.uniprot.org/uniprotkb/P60568/entry) · Interleukin-2 (Reviewed human record, checked 2026-12-27)
 
 Evidence · [gluten-il2](EVIDENCE.md#gluten-il2) · [rtss-tcells](EVIDENCE.md#rtss-tcells)
 
@@ -4741,6 +4895,9 @@ A cytokine produced by several lymphocyte populations that can act on epithelial
 
 Also indexed under · IL-22 · IL22
 
+- Encoding gene · [HGNC:14900](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:14900) · IL22 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:Q9GZX6](https://www.uniprot.org/uniprotkb/Q9GZX6/entry) · Interleukin-22 (Reviewed human record, checked 2026-12-27)
+
 Evidence · [apeced-activity](EVIDENCE.md#apeced-activity) · [apeced-exceptions](EVIDENCE.md#apeced-exceptions)
 
 <a id="mol.il6"></a>
@@ -4753,6 +4910,9 @@ A cytokine measured in blood or tissue during a range of inflammatory responses.
 **Distinguish** — A systemic concentration does not identify the stimulus or the tissue of origin.
 
 Also indexed under · IL-6 · IL6
+
+- Encoding gene · [HGNC:6018](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6018) · IL6 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P05231](https://www.uniprot.org/uniprotkb/P05231/entry) · Interleukin-6 (Reviewed human record, checked 2026-12-27)
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
@@ -4768,6 +4928,8 @@ The lining of the intestine together with its local cellular environment, sample
 **Distinguish** — Duodenum, colon, luminal contents and circulating markers have distinct meanings.
 
 Also indexed under · Gut mucosa · Bowel · Intestinal biopsy
+
+- Concept · [UBERON:0001242](https://purl.obolibrary.org/obo/UBERON_0001242) · intestinal mucosa (2026-11-05, checked 2026-12-27)
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Antigen display and recognition](ATLAS.md#antigen-display) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
@@ -4864,6 +5026,8 @@ An epithelial cell of stratified surfaces such as the skin and oral mucosa. Kera
 
 **Distinguish** — A bulk skin RNA measurement includes other cells and need not reflect a change in a keratinocyte alone.
 
+- Concept · [CL:0000312](https://purl.obolibrary.org/obo/CL_0000312) · keratinocyte (2026-12-22, checked 2026-12-27)
+
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
 Evidence · [wound-program](EVIDENCE.md#wound-program) · [lupus-sources](EVIDENCE.md#lupus-sources)
@@ -4876,6 +5040,8 @@ Evidence · [wound-program](EVIDENCE.md#wound-program) · [lupus-sources](EVIDEN
 An organ that filters blood and regulates fluid and solute balance. A transplanted kidney may be followed with blood and urine measurements.
 
 **Distinguish** — Creatinine and estimated filtration reflect function. They do not identify a specific histologic cause of injury.
+
+- Concept · [UBERON:0002113](https://purl.obolibrary.org/obo/UBERON_0002113) · kidney (2026-11-05, checked 2026-12-27)
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
@@ -4964,6 +5130,8 @@ Evidence · [maled-height](EVIDENCE.md#maled-height)
 An antigen-presenting cell found in the epidermis.
 
 **Distinguish** — The ability to stimulate recall in an assay does not tell how frequently the cell does so in intact skin.
+
+- Concept · [CL:0000453](https://purl.obolibrary.org/obo/CL_0000453) · Langerhans cell (2026-12-22, checked 2026-12-27)
 
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
@@ -5070,6 +5238,8 @@ Constrain activation against the body’s own tissues through selection, suppres
 
 Broader concept · [F11](ATLAS.md#f11)
 
+- Related process · [GO:0002513](https://www.ebi.ac.uk/QuickGO/term/GO:0002513) · tolerance induction to self antigen (2026-07-26, checked 2026-12-27)
+
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance) · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
 Evidence · [apeced-activity](EVIDENCE.md#apeced-activity) · [apeced-exceptions](EVIDENCE.md#apeced-exceptions) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [stage1-progression](EVIDENCE.md#stage1-progression) · [ariaa-mri](EVIDENCE.md#ariaa-mri) · [apippra-primary](EVIDENCE.md#apippra-primary) · [apippra-alto](EVIDENCE.md#apippra-alto)
@@ -5130,6 +5300,8 @@ An organ that receives and processes circulating material, including some immune
 
 Also indexed under · Hepatic
 
+- Concept · [UBERON:0002107](https://purl.obolibrary.org/obo/UBERON_0002107) · liver (2026-11-05, checked 2026-12-27)
+
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
 Evidence · [complex-liver](EVIDENCE.md#complex-liver) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cgd-sites](EVIDENCE.md#cgd-sites)
@@ -5142,6 +5314,8 @@ Evidence · [complex-liver](EVIDENCE.md#complex-liver) · [xhigm-parasite](EVIDE
 An organ supporting gas exchange. Airway caliber, lung tissue, circulation and respiratory muscle function all influence clinical tests.
 
 **Distinguish** — A nasal or blood response cannot be used as a direct measurement of lung tissue or exercise tolerance.
+
+- Concept · [UBERON:0002048](https://purl.obolibrary.org/obo/UBERON_0002048) · lung (2026-11-05, checked 2026-12-27)
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb) · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
@@ -5189,6 +5363,8 @@ A cell that takes up material and responds to its local environment. Some studie
 **Distinguish** — A cultured monocyte-derived macrophage may behave differently from a resident tissue cell.
 
 Also indexed under · Monocyte-derived macrophage · MDM
+
+- Concept · [CL:0000235](https://purl.obolibrary.org/obo/CL_0000235) · macrophage (2026-12-22, checked 2026-12-27)
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
@@ -5293,6 +5469,8 @@ Produce neutrophils in the bone marrow and release them to blood so that their n
 
 Broader concept · [F01](ATLAS.md#f01)
 
+- Related process · [GO:0001780](https://www.ebi.ac.uk/QuickGO/term/GO:0001780) · neutrophil homeostasis (2026-07-26, checked 2026-12-27)
+
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
 <a id="ev.malaria"></a>
@@ -5362,6 +5540,8 @@ Also indexed under · opsonization · opsonisation
 
 Broader concept · [F07](ATLAS.md#f07)
 
+- Concept · [GO:0008228](https://www.ebi.ac.uk/QuickGO/term/GO:0008228) · opsonization (2026-07-26, checked 2026-12-27)
+
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
 Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic)
@@ -5374,6 +5554,8 @@ Evidence · [dying-coat](EVIDENCE.md#dying-coat) · [pneumo-functional](EVIDENCE
 A tissue-resident immune cell containing granules that can release mediators during allergic reactions and other tissue responses.
 
 **Distinguish** — An immediate skin reaction also depends on vascular and local tissue properties. It is not a direct cell count.
+
+- Concept · [CL:0000097](https://purl.obolibrary.org/obo/CL_0000097) · mast cell (2026-12-22, checked 2026-12-27)
 
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response) · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
@@ -5521,6 +5703,8 @@ A pigment-producing cell in skin and other tissues. It can be lost during vitili
 
 **Distinguish** — Visible return of pigment can involve survival, movement and function of cells.
 
+- Concept · [CL:0000148](https://purl.obolibrary.org/obo/CL_0000148) · melanocyte (2026-12-22, checked 2026-12-27)
+
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
 Evidence · [vitiligo-target](EVIDENCE.md#vitiligo-target)
@@ -5535,6 +5719,8 @@ A B cell that persists after an earlier response and can respond again. Studies 
 **Distinguish** — A memory cell measurement differs from the antibody already circulating in serum.
 
 Also indexed under · Memory B lymphocyte
+
+- Concept · [CL:0000787](https://purl.obolibrary.org/obo/CL_0000787) · memory B cell (2026-12-22, checked 2026-12-27)
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Class switching and selection](ATLAS.md#switch-selection) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [Persistence in blood](ATLAS.md#b-cell-memory) · [Breadth of memory after measles](ATLAS.md#post-measles) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort) · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
@@ -5617,6 +5803,8 @@ Cell-surface molecules that can display peptides for recognition by CD4 T cells.
 **Distinguish** — Surface expression, display of a particular peptide and successful T-cell activation require separate evidence.
 
 Also indexed under · MHC-II · MHCII · HLA class II · Major histocompatibility complex class II · HLA-DQ
+
+- Concept · [GO:0042613](https://www.ebi.ac.uk/QuickGO/term/GO:0042613) · MHC class II protein complex (2026-07-26, checked 2026-12-27)
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display)
 
@@ -5704,6 +5892,8 @@ A circulating myeloid cell. Blood subsets can differ in how long they circulate 
 
 Also indexed under · Classical monocyte · Nonclassical monocyte
 
+- Concept · [CL:0000576](https://purl.obolibrary.org/obo/CL_0000576) · monocyte (2026-12-22, checked 2026-12-27)
+
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Rapid shifts in blood cells](ATLAS.md#short-redistribution) · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 Evidence · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-secretion](EVIDENCE.md#cold-secretion) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [resection-tnf](EVIDENCE.md#resection-tnf) · [resection-il6](EVIDENCE.md#resection-il6) · [urate-monocytes](EVIDENCE.md#urate-monocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation)
@@ -5716,6 +5906,8 @@ Evidence · [monocyte-return](EVIDENCE.md#monocyte-return) · [cold-secretion](E
 Structures on the surface of airway cells that move in a coordinated way to transport mucus.
 
 **Distinguish** — Transport also depends on the properties of airway secretions and cough.
+
+- Broader category · [GO:0031514](https://www.ebi.ac.uk/QuickGO/term/GO:0031514) · motile cilium (2026-07-26, checked 2026-12-27) · The atlas entry concerns motile cilia in the airway.
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
@@ -5732,6 +5924,8 @@ Change the distribution of immune cells among blood, lymphoid organs and other s
 
 Broader concept · [F04](ATLAS.md#f04)
 
+- Related process · [GO:0050900](https://www.ebi.ac.uk/QuickGO/term/GO:0050900) · leukocyte migration (2026-07-26, checked 2026-12-27)
+
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Rapid shifts in blood cells](ATLAS.md#short-redistribution) · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
 Evidence · [informs-count](EVIDENCE.md#informs-count) · [informs-all](EVIDENCE.md#informs-all) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [informs-steroids](EVIDENCE.md#informs-steroids) · [fingolimod-return](EVIDENCE.md#fingolimod-return) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [exercise-monocytes](EVIDENCE.md#exercise-monocytes)
@@ -5746,6 +5940,8 @@ Use coordinated transport of mucus to move trapped material along an epithelial 
 **Distinguish** — Transport, airflow and the frequency of symptomatic exacerbations measure different properties.
 
 Broader concept · [F02](ATLAS.md#f02)
+
+- Concept · [GO:0120197](https://www.ebi.ac.uk/QuickGO/term/GO:0120197) · mucociliary clearance (2026-07-26, checked 2026-12-27)
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport](ATLAS.md#ciliary-transport) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
@@ -5848,6 +6044,8 @@ A mature T cell without prior activation by its cognate antigen. Studies often i
 
 **Distinguish** — A naive phenotype by itself does not date exit from the thymus or prove the absence of previous cell division.
 
+- Concept · [CL:0000898](https://purl.obolibrary.org/obo/CL_0000898) · naive T cell (2026-12-22, checked 2026-12-27)
+
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement) · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
 Evidence · [thymus-late](EVIDENCE.md#thymus-late) · [measles-bcells](EVIDENCE.md#measles-bcells) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-thymus](EVIDENCE.md#adult-thymus) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers) · [adult-overlap](EVIDENCE.md#adult-overlap)
@@ -5902,6 +6100,8 @@ A lymphocyte whose activities include killing altered cells and producing cytoki
 
 Also indexed under · NK · NK cell
 
+- Concept · [CL:0000623](https://purl.obolibrary.org/obo/CL_0000623) · natural killer cell (2026-12-22, checked 2026-12-27)
+
 Questions · [Rapid shifts in blood cells](ATLAS.md#short-redistribution) · [Natural killer cell recovery](ATLAS.md#nk-recovery) · [Delivery and target loss](ATLAS.md#granule-release) · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
 Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-release) · [nk-cytokine](EVIDENCE.md#nk-cytokine) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [hlh-release](EVIDENCE.md#hlh-release) · [hlh-assays](EVIDENCE.md#hlh-assays) · [adcc-older](EVIDENCE.md#adcc-older) · [adcc-household-test](EVIDENCE.md#adcc-household-test)
@@ -5916,6 +6116,8 @@ A granulocyte found in blood and at sites of inflammation. Its abundance, moveme
 **Distinguish** — A circulating count cannot determine tissue recruitment or performance per cell.
 
 Also indexed under · Polymorphonuclear neutrophil · PMN
+
+- Concept · [CL:0000775](https://purl.obolibrary.org/obo/CL_0000775) · neutrophil (2026-12-22, checked 2026-12-27)
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Local signals and cell arrival](ATLAS.md#local-signals) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
@@ -6269,6 +6471,8 @@ The tissue lining the mouth. It provides a site for studying barrier function an
 
 Also indexed under · Buccal mucosa
 
+- Concept · [UBERON:0003729](https://purl.obolibrary.org/obo/UBERON_0003729) · mouth mucosa (2026-11-05, checked 2026-12-27)
+
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Wound repair](ATLAS.md#wound-repair) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Evidence · [wound-program](EVIDENCE.md#wound-program) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease)
@@ -6431,6 +6635,9 @@ A receptor whose interaction with ligands including PD-L1 can restrain immune ce
 
 Also indexed under · PDCD1 · CD279
 
+- Encoding gene · [HGNC:8760](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:8760) · PDCD1 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:Q15116](https://www.uniprot.org/uniprotkb/Q15116/entry) · Programmed cell death protein 1 (Reviewed human record, checked 2026-12-27)
+
 Evidence · [colitis-care](EVIDENCE.md#colitis-care) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions)
 
 <a id="state.food-allergy"></a>
@@ -6553,6 +6760,9 @@ A protein within cytotoxic granules that participates in delivery of an effector
 
 Also indexed under · PRF1
 
+- Encoding gene · [HGNC:9360](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:9360) · PRF1 (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P14222](https://www.uniprot.org/uniprotkb/P14222/entry) · Perforin-1 (Reviewed human record, checked 2026-12-27)
+
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 Evidence · [hlh-assays](EVIDENCE.md#hlh-assays)
@@ -6595,6 +6805,8 @@ A circulating compartment sampled for cells, soluble molecules or both. The mate
 **Distinguish** — Serum, plasma, whole blood and isolated blood cells have different contents.
 
 Also indexed under · Circulation
+
+- Broader category · [UBERON:0000178](https://purl.obolibrary.org/obo/UBERON_0000178) · blood (2026-11-05, checked 2026-12-27) · The reference includes blood sampled outside the peripheral circulation.
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes) · [Rapid shifts in blood cells](ATLAS.md#short-redistribution) · [Persistence in skin](ATLAS.md#resident-cells) · [Immune complex handling](ATLAS.md#complex-clearance)
 
@@ -6656,6 +6868,8 @@ A cell capable of engulfing material, including neutrophils and macrophages.
 
 **Distinguish** — Different phagocytes can recognize different material and need not behave alike in blood and tissue.
 
+- Concept · [CL:0000234](https://purl.obolibrary.org/obo/CL_0000234) · phagocyte (2026-12-22, checked 2026-12-27)
+
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 Evidence · [cgd-function](EVIDENCE.md#cgd-function) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake)
@@ -6670,6 +6884,8 @@ A protein complex involved in generating reactive oxygen products in phagocytes.
 **Distinguish** — Amount of a protein subunit, overall activity and clinical course are distinct observations.
 
 Also indexed under · NOX2
+
+- Broader category · [GO:0043020](https://www.ebi.ac.uk/QuickGO/term/GO:0043020) · NADPH oxidase complex (2026-07-26, checked 2026-12-27) · The atlas entry specifies a phagocyte complex.
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
@@ -6694,6 +6910,8 @@ Evidence · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md
 An organ at the maternal–fetal interface through which IgG can pass to the fetal circulation.
 
 **Distinguish** — Maternal serum, cord blood, infant blood and breast milk require distinct sampling labels.
+
+- Concept · [UBERON:0001987](https://purl.obolibrary.org/obo/UBERON_0001987) · placenta (2026-11-05, checked 2026-12-27)
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
@@ -6724,6 +6942,8 @@ A differentiated B-lineage cell specialized for antibody secretion. Tissue studi
 **Distinguish** — Antibody secretion does not establish presentation of a particular peptide to a T cell.
 
 Also indexed under · Antibody-secreting plasma cell
+
+- Concept · [CL:0000786](https://purl.obolibrary.org/obo/CL_0000786) · plasma cell (2026-12-22, checked 2026-12-27)
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Sustaining antibody production](ATLAS.md#secretion-persistence) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
@@ -6768,6 +6988,8 @@ An activated antibody-secreting B-lineage cell that can appear transiently in bl
 
 Also indexed under · Circulating plasmablast
 
+- Concept · [CL:0000980](https://purl.obolibrary.org/obo/CL_0000980) · plasmablast (2026-12-22, checked 2026-12-27)
+
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation) · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Persistence in blood](ATLAS.md#b-cell-memory) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall) · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
 Evidence · [node-overlap](EVIDENCE.md#node-overlap) · [cvid-blasts](EVIDENCE.md#cvid-blasts) · [marrow-clones](EVIDENCE.md#marrow-clones) · [hct-recall-cells](EVIDENCE.md#hct-recall-cells) · [hct-recall-serum](EVIDENCE.md#hct-recall-serum) · [hct-pneumococcus](EVIDENCE.md#hct-pneumococcus) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [flu-age-plasma](EVIDENCE.md#flu-age-plasma) · [rsv-challenge-b](EVIDENCE.md#rsv-challenge-b)
@@ -6782,6 +7004,8 @@ A dendritic cell population studied for soluble signaling and antigen presentati
 **Distinguish** — The name describes appearance. This cell is distinct from an antibody-secreting plasma cell.
 
 Also indexed under · pDC
+
+- Concept · [CL:0000784](https://purl.obolibrary.org/obo/CL_0000784) · plasmacytoid dendritic cell (2026-12-22, checked 2026-12-27)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing) · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
@@ -7013,6 +7237,8 @@ Display peptides derived from material acquired outside the presenting cell to C
 
 Broader concept · [F05](ATLAS.md#f05)
 
+- Concept · [GO:0042590](https://www.ebi.ac.uk/QuickGO/term/GO:0042590) · antigen processing and presentation of exogenous peptide antigen via MHC class I (2026-07-26, checked 2026-12-27)
+
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
 Evidence · [cross-skin](EVIDENCE.md#cross-skin) · [melanoma-recall](EVIDENCE.md#melanoma-recall)
@@ -7146,6 +7372,8 @@ Generate fragments of a protein that can be displayed by an antigen-presenting m
 
 Broader concept · [F05](ATLAS.md#f05)
 
+- Broader category · [GO:0019882](https://www.ebi.ac.uk/QuickGO/term/GO:0019882) · antigen processing and presentation (2026-07-26, checked 2026-12-27) · The atlas separates antigen processing from display. The reference process encompasses both.
+
 Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing)
 
 Evidence · [langerhans-recall](EVIDENCE.md#langerhans-recall)
@@ -7174,6 +7402,8 @@ Generate antibodies, sustain their secretion, and have them bind, neutralize or 
 
 Broader concept · [F09](ATLAS.md#f09)
 
+- Related process · [GO:0002377](https://www.ebi.ac.uk/QuickGO/term/GO:0002377) · immunoglobulin production (2026-07-26, checked 2026-12-27)
+
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies) · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 <a id="fn.secrete"></a>
@@ -7186,6 +7416,8 @@ Maintain a supply of antibody through secretion by differentiated cells.
 **Distinguish** — A measured serum concentration also depends on distribution, clearance and antibody supplied from outside the body.
 
 Broader concept · [F09](ATLAS.md#f09)
+
+- Related process · [GO:0002377](https://www.ebi.ac.uk/QuickGO/term/GO:0002377) · immunoglobulin production (2026-07-26, checked 2026-12-27)
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence) · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
@@ -7232,6 +7464,8 @@ Provide signals in addition to antigen recognition that can influence T-cell act
 
 Broader concept · [F05](ATLAS.md#f05)
 
+- Concept · [GO:0031295](https://www.ebi.ac.uk/QuickGO/term/GO:0031295) · T cell costimulation (2026-07-26, checked 2026-12-27)
+
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
 Evidence · [abatacept-toxoid](EVIDENCE.md#abatacept-toxoid) · [abatacept-threshold](EVIDENCE.md#abatacept-threshold) · [stage1-regulators](EVIDENCE.md#stage1-regulators) · [stage1-progression](EVIDENCE.md#stage1-progression) · [newdiabetes-cpeptide](EVIDENCE.md#newdiabetes-cpeptide) · [newdiabetes-infection](EVIDENCE.md#newdiabetes-infection) · [bela-donor](EVIDENCE.md#bela-donor) · [bela-blasts](EVIDENCE.md#bela-blasts) · [bela-memory](EVIDENCE.md#bela-memory) · [bela-serum](EVIDENCE.md#bela-serum)
@@ -7246,6 +7480,8 @@ Maintain antibodies at the interface between the external environment and epithe
 **Distinguish** — A concentration measured in secretions cannot by itself specify the source or functional activity of those antibodies.
 
 Broader concept · [F02](ATLAS.md#f02)
+
+- Related process · [GO:0002414](https://www.ebi.ac.uk/QuickGO/term/GO:0002414) · immunoglobulin transcytosis in epithelial cells (2026-07-26, checked 2026-12-27)
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Antibody in human milk](ATLAS.md#milk-antibodies) · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -7365,6 +7601,8 @@ Recover circulating lymphocytes after loss or treatment. New production, expansi
 
 Broader concept · [F01](ATLAS.md#f01)
 
+- Related process · [GO:0002260](https://www.ebi.ac.uk/QuickGO/term/GO:0002260) · lymphocyte homeostasis (2026-07-26, checked 2026-12-27)
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
 <a id="fn.recall-antigen"></a>
@@ -7377,6 +7615,8 @@ Mount an antigen-specific response, through memory lymphocytes, when an antigen 
 **Distinguish** — Produce and deploy antibodies; a first response to a new antigen; a response measured at one visit; persistence of a response; clinical protection
 
 Broader concept · [F10](ATLAS.md#f10)
+
+- Concept · [GO:0090716](https://www.ebi.ac.uk/QuickGO/term/GO:0090716) · adaptive immune memory response (2026-07-26, checked 2026-12-27)
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall after transplantation](ATLAS.md#zoster-recall)
 
@@ -7393,6 +7633,8 @@ Mobilize previously primed T cells on encountering a familiar antigen again.
 
 Broader concept · [F10](ATLAS.md#f10)
 
+- Broader category · [GO:0090716](https://www.ebi.ac.uk/QuickGO/term/GO:0090716) · adaptive immune memory response (2026-07-26, checked 2026-12-27) · The atlas distinguishes recall in different lymphocyte populations.
+
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Recall in older adults](ATLAS.md#zoster-age) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
 Evidence · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [sps-recall](EVIDENCE.md#sps-recall) · [flu-challenge-memory](EVIDENCE.md#flu-challenge-memory) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness)
@@ -7407,6 +7649,8 @@ Generate a subsequent antibody response after prior priming, often measured afte
 **Distinguish** — Recall takes time. Pre-existing activity at the moment of exposure is a separate property.
 
 Broader concept · [F10](ATLAS.md#f10)
+
+- Broader category · [GO:0090716](https://www.ebi.ac.uk/QuickGO/term/GO:0090716) · adaptive immune memory response (2026-07-26, checked 2026-12-27) · The atlas distinguishes recall in different lymphocyte populations.
 
 Questions · [Persistence in blood](ATLAS.md#b-cell-memory) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall) · [Recall during B-cell recovery](ATLAS.md#recovered-recall) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall) · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
@@ -7468,6 +7712,8 @@ Bind a target through the variable region of an antibody.
 
 Broader concept · [F09](ATLAS.md#f09)
 
+- Broader category · [GO:0003823](https://www.ebi.ac.uk/QuickGO/term/GO:0003823) · antigen binding (2026-07-26, checked 2026-12-27) · This molecular function can be carried by molecules other than antibodies.
+
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Antibody responses during therapy](ATLAS.md#treatment-antibodies) · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
 Evidence · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [subclass-late](EVIDENCE.md#subclass-late) · [subclass-early](EVIDENCE.md#subclass-early) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [dialysis-passive](EVIDENCE.md#dialysis-passive)
@@ -7524,6 +7770,8 @@ Alter the number or position of nearby cells following release of a signaling mo
 
 Broader concept · [F04](ATLAS.md#f04)
 
+- Example · [GO:0030595](https://www.ebi.ac.uk/QuickGO/term/GO:0030595) · leukocyte chemotaxis (2026-07-26, checked 2026-12-27) · Directed movement is one component of local recruitment.
+
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
 Evidence · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [skin-ccl5](EVIDENCE.md#skin-ccl5)
@@ -7538,6 +7786,8 @@ Bring leukocytes from blood into a tissue site in response to local signals.
 **Distinguish** — Resolve inflammation; Retain and organize cells at a site; Maintain the supply of circulating neutrophils
 
 Broader concept · [F04](ATLAS.md#f04)
+
+- Broader category · [GO:0050900](https://www.ebi.ac.uk/QuickGO/term/GO:0050900) · leukocyte migration (2026-07-26, checked 2026-12-27) · The direction and destination of movement matter in the atlas.
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
@@ -7555,6 +7805,8 @@ Engage an effector cell through antibodies already bound to a target.
 Also indexed under · antibody-dependent cellular cytotoxicity · ADCC
 
 Broader concept · [F08](ATLAS.md#f08)
+
+- Example · [GO:0001788](https://www.ebi.ac.uk/QuickGO/term/GO:0001788) · antibody-dependent cellular cytotoxicity (2026-07-26, checked 2026-12-27) · Cytotoxicity is one possible result of effector recruitment.
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
@@ -7587,6 +7839,8 @@ A circulating cell that transports oxygen and is subject to turnover and filtrat
 **Distinguish** — A count is affected by production, destruction, redistribution and transfusion.
 
 Also indexed under · erythrocyte · RBC
+
+- Concept · [CL:0000232](https://purl.obolibrary.org/obo/CL_0000232) · erythrocyte (2026-12-22, checked 2026-12-27)
 
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
@@ -7689,6 +7943,8 @@ A T-cell population that can restrain immune responses and help maintain self-to
 
 Also indexed under · Treg · regulatory T lymphocyte
 
+- Concept · [CL:0000815](https://purl.obolibrary.org/obo/CL_0000815) · regulatory T cell (2026-12-22, checked 2026-12-27)
+
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function) · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
 Evidence · [ipex-suppression](EVIDENCE.md#ipex-suppression) · [ipex-like-marker](EVIDENCE.md#ipex-like-marker) · [ipex-treatment](EVIDENCE.md#ipex-treatment) · [ipex-enteropathy](EVIDENCE.md#ipex-enteropathy) · [ipex-infections](EVIDENCE.md#ipex-infections) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [aire-regulators](EVIDENCE.md#aire-regulators) · [stage1-regulators](EVIDENCE.md#stage1-regulators)
@@ -7781,6 +8037,8 @@ Also indexed under · cellular cytotoxicity
 
 Broader concept · [F08](ATLAS.md#f08)
 
+- Related process · [GO:0001909](https://www.ebi.ac.uk/QuickGO/term/GO:0001909) · leukocyte mediated cytotoxicity (2026-07-26, checked 2026-12-27)
+
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets) · [Early remission and later follow-up](ATLAS.md#target-remission)
 
 Evidence · [vitiligo-target](EVIDENCE.md#vitiligo-target) · [eliana-response](EVIDENCE.md#eliana-response)
@@ -7797,6 +8055,8 @@ Recognize and take up cells undergoing programmed death and dispose of their con
 Also indexed under · efferocytosis
 
 Broader concept · [F07](ATLAS.md#f07)
+
+- Concept · [GO:0043277](https://www.ebi.ac.uk/QuickGO/term/GO:0043277) · apoptotic cell clearance (2026-07-26, checked 2026-12-27)
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris) · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
@@ -7842,6 +8102,8 @@ Restore cell mass and physiological reserves after injury, bleeding or destructi
 **Distinguish** — A higher concentration can reflect redistribution, transfusion or fluid changes as well as new cell formation.
 
 Broader concept · [F12](ATLAS.md#f12)
+
+- Related process · [GO:0042060](https://www.ebi.ac.uk/QuickGO/term/GO:0042060) · wound healing (2026-07-26, checked 2026-12-27)
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
@@ -7931,6 +8193,8 @@ Air passages in which secretions, transport, local testing and respiratory sympt
 
 Also indexed under · Airways · Nasal · Respiratory secretions
 
+- Concept · [UBERON:0000065](https://purl.obolibrary.org/obo/UBERON_0000065) · respiratory tract (2026-11-05, checked 2026-12-27)
+
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cvid-diary](EVIDENCE.md#cvid-diary) · [pad-swabs](EVIDENCE.md#pad-swabs) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [cd40-history](EVIDENCE.md#cd40-history) · [cgd-sites](EVIDENCE.md#cgd-sites) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [siga-registry](EVIDENCE.md#siga-registry) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [grass-nose](EVIDENCE.md#grass-nose) · [grass-other](EVIDENCE.md#grass-other) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [prose-illness](EVIDENCE.md#prose-illness) · [lilac-registry](EVIDENCE.md#lilac-registry) · [bronchial-epi](EVIDENCE.md#bronchial-epi) · [bronchial-sub](EVIDENCE.md#bronchial-sub) · [bronchial-symptoms](EVIDENCE.md#bronchial-symptoms) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [asthma-households](EVIDENCE.md#asthma-households) · [asthma-lower](EVIDENCE.md#asthma-lower) · [rhino-duration](EVIDENCE.md#rhino-duration) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness) · [cftr-correlation](EVIDENCE.md#cftr-correlation) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-care](EVIDENCE.md#pcd-care) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-samples](EVIDENCE.md#promise-samples) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
@@ -7995,6 +8259,8 @@ Change gene expression and cell state in cells that receive a type I interferon 
 
 Broader concept · [F04](ATLAS.md#f04)
 
+- Broader category · [GO:0034340](https://www.ebi.ac.uk/QuickGO/term/GO:0034340) · response to type I interferon (2026-07-26, checked 2026-12-27) · The atlas describes changes in recipient cells.
+
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
 <a id="fn.monitor-cellular"></a>
@@ -8023,6 +8289,8 @@ Re-establish a continuous surface after injury through coordinated changes in ce
 
 Broader concept · [F12](ATLAS.md#f12)
 
+- Broader category · [GO:0042060](https://www.ebi.ac.uk/QuickGO/term/GO:0042060) · wound healing (2026-07-26, checked 2026-12-27) · Restoring a continuous epithelium is one part of wound healing.
+
 Questions · [Wound repair](ATLAS.md#wound-repair) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Evidence · [wound-program](EVIDENCE.md#wound-program) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [wound-age-skin](EVIDENCE.md#wound-age-skin) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among)
@@ -8037,6 +8305,8 @@ Control the duration or intensity of immune activation during a continuing stimu
 **Distinguish** — Falling blood markers can accompany direct drug effects, changes in cell populations or recovery. They do not by themselves demonstrate tissue protection.
 
 Broader concept · [F11](ATLAS.md#f11)
+
+- Related process · [GO:0050728](https://www.ebi.ac.uk/QuickGO/term/GO:0050728) · negative regulation of inflammatory response (2026-07-26, checked 2026-12-27)
 
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control) · [Inflammation during preventive care](ATLAS.md#inflammation-followup) · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
@@ -8067,6 +8337,8 @@ Limit the activity of responding immune cells through regulatory populations and
 **Distinguish** — Cell frequency or expression of a regulatory marker alone cannot demonstrate suppressive function.
 
 Broader concept · [F11](ATLAS.md#f11)
+
+- Related process · [GO:0002698](https://www.ebi.ac.uk/QuickGO/term/GO:0002698) · negative regulation of immune effector process (2026-07-26, checked 2026-12-27)
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
@@ -8246,6 +8518,8 @@ A mixture of glandular secretions and other material in the mouth. It can contai
 
 **Distinguish** — Salivary measurements cannot be substituted for measurements from the nose or lower airway.
 
+- Concept · [UBERON:0001836](https://purl.obolibrary.org/obo/UBERON_0001836) · saliva (2026-11-05, checked 2026-12-27)
+
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Saliva and oral health](ATLAS.md#salivary-flow)
 
 Evidence · [saliva-iga](EVIDENCE.md#saliva-iga) · [cart-saliva](EVIDENCE.md#cart-saliva) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-tears](EVIDENCE.md#saliva-tears) · [saliva-carriage](EVIDENCE.md#saliva-carriage)
@@ -8359,6 +8633,8 @@ Retain developing T cells with appropriate recognition properties during maturat
 **Distinguish** — An estimate of thymic output or a total blood count cannot identify which specific cells passed selection.
 
 Broader concept · [F06](ATLAS.md#f06)
+
+- Concept · [GO:0045061](https://www.ebi.ac.uk/QuickGO/term/GO:0045061) · thymic T cell selection (2026-07-26, checked 2026-12-27)
 
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
@@ -8709,6 +8985,8 @@ A layered surface tissue. Water loss, blister fluid, biopsy findings and lesion 
 
 Also indexed under · Cutaneous · Epidermis
 
+- Concept · [UBERON:0002097](https://purl.obolibrary.org/obo/UBERON_0002097) · skin of body (2026-11-05, checked 2026-12-27)
+
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Local signals and cell arrival](ATLAS.md#local-signals) · [Persistence in skin](ATLAS.md#resident-cells) · [Wound repair](ATLAS.md#wound-repair) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 Evidence · [P03-H1](EVIDENCE.md#p03-h1) · [P03-P3](EVIDENCE.md#p03-p3) · [P03-P8](EVIDENCE.md#p03-p8) · [cold-symptoms](EVIDENCE.md#cold-symptoms) · [cold-sites](EVIDENCE.md#cold-sites) · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [lad-skin](EVIDENCE.md#lad-skin) · [wound-program](EVIDENCE.md#wound-program) · [wound-time](EVIDENCE.md#wound-time) · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [child-skin-infections](EVIDENCE.md#child-skin-infections) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad2-skin](EVIDENCE.md#lad2-skin) · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [skin-ccl5](EVIDENCE.md#skin-ccl5) · [skin-remains](EVIDENCE.md#skin-remains) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [skin-origin](EVIDENCE.md#skin-origin) · [langerhans-recall](EVIDENCE.md#langerhans-recall) · [cross-skin](EVIDENCE.md#cross-skin) · [mhc-lineage](EVIDENCE.md#mhc-lineage) · [mhc-recognition](EVIDENCE.md#mhc-recognition) · [vitiligo-target](EVIDENCE.md#vitiligo-target) · [vitiligo-v1](EVIDENCE.md#vitiligo-v1) · [vitiligo-v2](EVIDENCE.md#vitiligo-v2) · [grass-other](EVIDENCE.md#grass-other) · [psoriasis-skin](EVIDENCE.md#psoriasis-skin) · [psoriasis-clear](EVIDENCE.md#psoriasis-clear) · [tb-screens](EVIDENCE.md#tb-screens) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-skin](EVIDENCE.md#wound-age-skin) · [skin-time-course](EVIDENCE.md#skin-time-course) · [skin-volume](EVIDENCE.md#skin-volume) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake) · [mast-receptor](EVIDENCE.md#mast-receptor) · [mast-return](EVIDENCE.md#mast-return) · [mast-dermatitis](EVIDENCE.md#mast-dermatitis) · [mast-inducible](EVIDENCE.md#mast-inducible) · [lilac-skin](EVIDENCE.md#lilac-skin) · [lupus-sources](EVIDENCE.md#lupus-sources)
@@ -8789,6 +9067,8 @@ The lining of the small bowel includes absorptive cells called enterocytes. Inju
 
 Also indexed under · Enterocyte
 
+- Broader category · [UBERON:0001902](https://purl.obolibrary.org/obo/UBERON_0001902) · epithelium of small intestine (2026-11-05, checked 2026-12-27) · The atlas focuses on the absorptive component of the epithelium.
+
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
 Evidence · [gut-citrulline](EVIDENCE.md#gut-citrulline) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream)
@@ -8865,6 +9145,8 @@ A lymphoid organ that samples circulating material. Tracer imaging can follow up
 **Distinguish** — A fall in the blood signal does not specify the organ receiving the material.
 
 Also indexed under · Splenic
+
+- Concept · [UBERON:0002106](https://purl.obolibrary.org/obo/UBERON_0002106) · spleen (2026-11-05, checked 2026-12-27)
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance) · [Splenic filtration](ATLAS.md#splenic-filter) · [Size and function of the spleen](ATLAS.md#infant-spleen) · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
@@ -9082,6 +9364,8 @@ Support development and release of new T cells from the thymus into the peripher
 
 Broader concept · [F01](ATLAS.md#f01)
 
+- Related process · [GO:0033077](https://www.ebi.ac.uk/QuickGO/term/GO:0033077) · T cell differentiation in thymus (2026-07-26, checked 2026-12-27)
+
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution) · [New T cells and survival](ATLAS.md#thymus-replacement) · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal) · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
 Evidence · [trec-screen](EVIDENCE.md#trec-screen) · [thymus-new](EVIDENCE.md#thymus-new) · [thymus-illness](EVIDENCE.md#thymus-illness) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-age](EVIDENCE.md#thymus-age) · [thymus-europe-counts](EVIDENCE.md#thymus-europe-counts) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [adult-rte](EVIDENCE.md#adult-rte) · [adult-fever](EVIDENCE.md#adult-fever) · [adult-thymus](EVIDENCE.md#adult-thymus) · [adult-thymus-markers](EVIDENCE.md#adult-thymus-markers)
@@ -9207,6 +9491,8 @@ A lymphocyte whose receptor recognizes a particular molecular signal. T-cell sub
 
 Also indexed under · T lymphocyte
 
+- Concept · [CL:0000084](https://purl.obolibrary.org/obo/CL_0000084) · T cell (2026-12-22, checked 2026-12-27)
+
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
 Evidence · [gut-activation](EVIDENCE.md#gut-activation) · [cvid-tcells](EVIDENCE.md#cvid-tcells) · [trec-screen](EVIDENCE.md#trec-screen) · [exercise-lymphocytes](EVIDENCE.md#exercise-lymphocytes) · [langerhans-recall](EVIDENCE.md#langerhans-recall) · [melanoma-pair](EVIDENCE.md#melanoma-pair) · [sps-course](EVIDENCE.md#sps-course) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [flu-watch-serology](EVIDENCE.md#flu-watch-serology) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [checkpoint-sites](EVIDENCE.md#checkpoint-sites) · [renal-recall](EVIDENCE.md#renal-recall)
@@ -9236,6 +9522,8 @@ A receptor on T cells involved in discriminating antigen. Sequence data can help
 **Distinguish** — An individual receptor chain only partly specifies antigen recognition. A sequence count and a cell count may differ.
 
 Also indexed under · TCR
+
+- Concept · [GO:0042101](https://www.ebi.ac.uk/QuickGO/term/GO:0042101) · T cell receptor complex (2026-07-26, checked 2026-12-27)
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones) · [From effector to memory state](ATLAS.md#effector-memory)
 
@@ -9306,6 +9594,8 @@ An assembly of C5b through C9. It can occur in soluble form or in association wi
 
 Also indexed under · C5b-9 · membrane attack complex
 
+- Example · [GO:0005579](https://www.ebi.ac.uk/QuickGO/term/GO:0005579) · membrane attack complex (2026-07-26, checked 2026-12-27) · The membrane complex is one form. The atlas also distinguishes soluble measurements.
+
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
 Evidence · [dialysis-complex](EVIDENCE.md#dialysis-complex)
@@ -9344,6 +9634,8 @@ Evidence · [infant-thymus-count](EVIDENCE.md#infant-thymus-count) · [infant-th
 A lymphoid organ in which T-cell precursors develop and undergo selection.
 
 **Distinguish** — The size or presence of the organ alone cannot specify the output of new cells or the range of receptors.
+
+- Concept · [UBERON:0002370](https://purl.obolibrary.org/obo/UBERON_0002370) · thymus (2026-11-05, checked 2026-12-27)
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement) · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
@@ -9427,6 +9719,8 @@ A memory T cell maintained at a tissue site with limited recirculation. Persiste
 
 Also indexed under · TRM · resident memory
 
+- Broader category · [CL:0000813](https://purl.obolibrary.org/obo/CL_0000813) · memory T cell (2026-12-22, checked 2026-12-27) · The reference class includes memory T cells outside tissue-resident populations.
+
 Questions · [Persistence in skin](ATLAS.md#resident-cells) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
 Evidence · [skin-remains](EVIDENCE.md#skin-remains) · [skin-origin](EVIDENCE.md#skin-origin) · [pertussis-tonsil](EVIDENCE.md#pertussis-tonsil) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [checkpoint-sites](EVIDENCE.md#checkpoint-sites) · [checkpoint-cd8](EVIDENCE.md#checkpoint-cd8)
@@ -9456,6 +9750,8 @@ Organized lymphoid tissue at the entrance to the upper aerodigestive tract. Remo
 **Distinguish** — The reason for surgery can influence the composition of the tissue. A tonsil is distinct from the nearby nasal surface.
 
 Also indexed under · tonsillar tissue
+
+- Concept · [UBERON:0002372](https://purl.obolibrary.org/obo/UBERON_0002372) · tonsil (2026-11-05, checked 2026-12-27)
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
@@ -9571,6 +9867,8 @@ Provide an infant with antibodies made by the parent. Placental transfer of IgG 
 
 Broader concept · [F09](ATLAS.md#f09)
 
+- Example · [GO:0002416](https://www.ebi.ac.uk/QuickGO/term/GO:0002416) · IgG immunoglobulin transcytosis in epithelial cells mediated by FcRn immunoglobulin receptor (2026-07-26, checked 2026-12-27) · This process concerns IgG transport. Transfer in milk also includes other molecules.
+
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
 Evidence · [matisse-transfer](EVIDENCE.md#matisse-transfer) · [mali-titer](EVIDENCE.md#mali-titer) · [nepal-cord](EVIDENCE.md#nepal-cord) · [sa-titers](EVIDENCE.md#sa-titers) · [pooled-flu-pair](EVIDENCE.md#pooled-flu-pair) · [dhaka-milk](EVIDENCE.md#dhaka-milk) · [dhaka-milk-activity](EVIDENCE.md#dhaka-milk-activity) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding)
@@ -9613,6 +9911,8 @@ Handle aggregates of bound antigen and antibody across blood, liver, spleen and 
 **Distinguish** — Disappearance from plasma can reflect redistribution and need not represent destruction.
 
 Broader concept · [F07](ATLAS.md#f07)
+
+- Concept · [GO:0002434](https://www.ebi.ac.uk/QuickGO/term/GO:0002434) · immune complex clearance (2026-07-26, checked 2026-12-27)
 
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
@@ -9776,6 +10076,9 @@ A cytokine made by several cell types during inflammation. A blood concentration
 
 Also indexed under · TNF · TNF-α · TNF-alpha
 
+- Encoding gene · [HGNC:11892](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11892) · TNF (UniProtKB cross-reference, checked 2026-12-27)
+- Human protein · [UniProtKB:P01375](https://www.uniprot.org/uniprotkb/P01375/entry) · Tumor necrosis factor (Reviewed human record, checked 2026-12-27)
+
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
 Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [icu-output](EVIDENCE.md#icu-output) · [resection-tnf](EVIDENCE.md#resection-tnf) · [urate-protein](EVIDENCE.md#urate-protein) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [rtss-tcells](EVIDENCE.md#rtss-tcells) · [activate-immune](EVIDENCE.md#activate-immune)
@@ -9835,6 +10138,8 @@ Prior inventory · P02-H1, P02-H2, P02-H3, P02-H6, P02-H7, P02-P1, P02-P2, P02-P
 Blood obtained from the fetal circulation at delivery. Studies compare it with maternal serum or later infant samples.
 
 **Distinguish** — A concentration at birth cannot establish how long a response persists.
+
+- Concept · [UBERON:0012168](https://purl.obolibrary.org/obo/UBERON_0012168) · umbilical cord blood (2026-11-05, checked 2026-12-27)
 
 Evidence · [nepal-cord](EVIDENCE.md#nepal-cord)
 
