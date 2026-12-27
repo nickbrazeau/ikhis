@@ -750,6 +750,8 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation) · [A
 - IMPERIAL-HD-2021 · [PCR detection by antibody category after vaccination](EVIDENCE.md#imperial-levels)
 - PMID-6235453 · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv)
 - PMID-32144074 · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
+- DIALYSIS-DESMYTER · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter)
+- DIALYSIS-DESMYTER · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis)
 
 <a id="myeloma"></a>
 ### Myeloma and broader blood cancer studies
@@ -833,6 +835,8 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · 
 - US-NHS-HBV · [New hepatitis B infection by paired or repeated serologic evidence](EVIDENCE.md#mil-hbv-events)
 - US-NHS-HBV · [Persistent surface antigen on two occasions at least six months apart](EVIDENCE.md#mil-hbv-chronic)
 - US-NHS-HBV · [Hepatitis B incidence by recorded vaccination status in the wider cohort](EVIDENCE.md#mil-hbv-overall)
+- NCT00757900 · [Influenza-like illness](EVIDENCE.md#hiv-ili)
+- NCT00757900 · [Acute respiratory illness](EVIDENCE.md#hiv-ari)
 
 ## Transplantation and cell therapy · Study populations
 
@@ -961,6 +965,7 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 - LIVER-CMV-POLY · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event)
 - LIVER-TETRAMER · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
 - NCT01552369 · [Adjudicated CMV disease after day 100](EVIDENCE.md#capsil-late)
+- ESSEN-LIVER-CMV · [First detection of CMV DNA in blood](EVIDENCE.md#essen-dna)
 
 <a id="cgd-recovery"></a>
 ### Cell therapy for chronic granulomatous disease

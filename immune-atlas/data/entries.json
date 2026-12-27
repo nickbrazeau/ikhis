@@ -4910,6 +4910,8 @@
     "observations": [
       "liver-poly",
       "liver-poly-event",
+      "essen-order",
+      "essen-dna",
       "liver-tetramer",
       "liver-tetramer-course"
     ],
@@ -4922,10 +4924,10 @@
       "state.liver-graft",
       "og.cytomegalovirus"
     ],
-    "host": "One study assessed several functions in CD4 cells before transplant. Another counted CD8 cells by binding to a specified probe, restricting the population it could describe.",
-    "clinical": "A pretransplant test was associated with later events. In two other recipients, a detectable CD8 response appeared during recovery on treatment.",
-    "reading": "A test before transplantation and a response during clinical recovery occupy different positions in the course of illness. Prior infection history changes the meaning of a negative result.",
-    "boundary": "The reports do not give a direct comparison of the assays. A temporal coincidence in two patients cannot establish how much clearance depended on treatment or on cellular recovery.",
+    "host": "A pretransplant study separated a broad CD4 response from a smaller polyfunctional subset. A second study repeated cellular tests after prophylaxis. A third counted CD8 cells that bound a specific probe.",
+    "clinical": "After prophylaxis, 4 of 8 recipients who later had CMV DNA in blood had a detectable cellular response first. In a separate pair of patients the CD8 signal appeared during recovery on treatment.",
+    "reading": "An earlier response can coexist with later detection. A response seen during recovery answers a different question. Donor and recipient antibody status also affect how to interpret the timeline.",
+    "boundary": "The four of eight result starts from people with later DNA detection. It gives no prospective rate among everyone with an early response. The studies used different assays and events.",
     "related": [
       "liver-cmv",
       "nk-cmv-order",
@@ -6598,7 +6600,11 @@
     "link": "Shared trial",
     "observations": [
       "hiv-hai",
-      "hiv-flu"
+      "hiv-flu",
+      "hiv-ili",
+      "hiv-ari",
+      "clinic-influenza",
+      "clinic-symptoms"
     ],
     "terms": [
       "state.hiv",
@@ -6607,10 +6613,10 @@
       "read.hai",
       "fn.recall-b"
     ],
-    "host": "In a Johannesburg trial, roughly half to three fifths of vaccine recipients in an immune substudy met the seroconversion criterion, depending on the vaccine component.",
-    "clinical": "The parent trial measured confirmed influenza at illness visits. Estimated efficacy was 75.5%, with a wide 95% confidence interval from 9.2% to 95.6%.",
-    "reading": "One assignment gives group-level evidence on a serum response and on illness. The laboratory endpoint does not separate a first response from recall of prior exposure.",
-    "boundary": "The trial included people with different treatment histories. The available summary does not link each participant’s serum response to a later event. This study alone cannot resolve the broader question of effectiveness across settings.",
+    "host": "In Johannesburg, 188 of 506 participants contributed to the antibody analysis. Depending on the component, 53% to 61% of vaccine recipients and 2% to 4% of controls met the seroconversion criterion.",
+    "clinical": "Confirmed influenza occurred less often after vaccination in two trials. In Johannesburg the interval for efficacy was wide even for the confirmed outcome. Both broader illness intervals included zero. A smaller military clinic trial found fewer self-reported respiratory symptoms.",
+    "reading": "The strength of the comparison depends on what counted as illness. Symptoms can reflect several causes. The antibody result in one subgroup does not distinguish recall from a first response.",
+    "boundary": "The clinic used interviews and the Johannesburg trial counted illness visits. The tables do not connect individual responses to later cases. Different HIV treatment histories also limit comparisons.",
     "related": [
       "early-signals",
       "antibody-response",
@@ -7459,7 +7465,12 @@
     "observations": [
       "dialysis-passive",
       "dialysis-hbv",
+      "dialysis-antibody",
+      "dialysis-desmyter",
+      "dialysis-hepatitis",
       "dialysis-as04",
+      "dialysis-as04-atp",
+      "dialysis-as04-high",
       "dialysis-as02",
       "dialysis-attrition",
       "dialysis-incident"
@@ -7473,9 +7484,9 @@
       "event.hbv"
     ],
     "host": "Accounting for passive antibody changed the estimated response in a historical trial. Later comparisons show how the choice of cutoff and analysis population changes the proportion still classified as responding.",
-    "clinical": "The historical trial found fewer infections than expected in both groups. No new events were reported in a later cohort, although only nine people provided the final antibody assessment.",
-    "reading": "An assay result has three distinct uncertainties here. Where did the antibody come from, what cutoff was applied, and who was still measured?",
-    "boundary": "The randomized clinical endpoint used a different vaccine in another era. Comparing later serum response percentages with those historical infection rates would conflate formulation, clinical care and exposure.",
+    "clinical": "One randomized trial reported 78% efficacy against recorded infections, with an 18% control attack rate. Another saw 6.4% vs 5.4% incidence. A much later cohort reported no new cases and had only nine people at the final antibody assessment.",
+    "reading": "First ask where the antibody came from. Then compare two cutoffs on the same samples and a single cutoff in two analysis sets. At month 36 one vaccine group changes from 72.9% to 80.4% when eligibility narrows.",
+    "boundary": "The trials differ in background incidence, vaccine, follow-up and case definition. One also used a later start for hepatitis than for any infection. Their endpoint estimates cannot validate a cutoff from a different study.",
     "related": [
       "adjuvant-response",
       "hepb-decades",
@@ -7663,6 +7674,8 @@
     "link": "Shared trial",
     "observations": [
       "stardust-response",
+      "stardust-observed",
+      "stardust-carried",
       "stardust-ulcers",
       "varsity-both",
       "stardust-respiratory"
@@ -7675,8 +7688,8 @@
       "read.crohn-ulcers",
       "hm.mucosal-healing-composite"
     ],
-    "host": "In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement.",
-    "clinical": "Investigators recorded nasopharyngitis in 29 people in each STARDUST strategy group. The totals do not say who also met the endoscopic criteria.",
+    "host": "In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement. STARDUST response proportions also changed with the handling of missing visits.",
+    "clinical": "Investigators recorded nasopharyngitis in 29 people in each STARDUST group, with 48 vs 39 events. Reporting began before strategy assignment. There is no breakdown by endoscopic outcome.",
     "reading": "A fall of half in a score can leave visible lesions. A visually healed segment can still lack the tissue evidence required by another definition. Check the disease, site and scoring rule.",
     "boundary": "Only early clinical responders entered the strategy comparison. Follow-up differed by design and both groups received the same drug. The trial cannot isolate an infection effect of that drug.",
     "related": [

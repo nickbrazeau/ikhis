@@ -719,7 +719,9 @@
       "imperial-illness",
       "imperial-levels",
       "dialysis-hbv",
-      "dialysis-incident"
+      "dialysis-incident",
+      "dialysis-desmyter",
+      "dialysis-hepatitis"
     ],
     "terms": [
       "state.dialysis",
@@ -807,7 +809,9 @@
       "clinic-influenza",
       "mil-hbv-events",
       "mil-hbv-chronic",
-      "mil-hbv-overall"
+      "mil-hbv-overall",
+      "hiv-ili",
+      "hiv-ari"
     ],
     "terms": [
       "state.hiv",
@@ -945,7 +949,8 @@
       "kidney-episode",
       "liver-poly-event",
       "liver-tetramer-course",
-      "capsil-late"
+      "capsil-late",
+      "essen-dna"
     ],
     "terms": [
       "state.kidney",

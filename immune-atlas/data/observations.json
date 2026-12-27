@@ -1543,12 +1543,12 @@
     "role": "Antibody response",
     "outcome": "Seroconversion by hemagglutination inhibition",
     "contrast": "Inactivated influenza vaccine vs saline",
-    "denominator": "506 randomized, 349 on stable antiretroviral therapy. Substudy size absent from abstract.",
-    "window": "Post-vaccination visit. Exact day absent from abstract.",
-    "estimate": "For the three vaccine components, response proportions were 52.6%, 60.8% and 53.6% vs 2.2%, 2.2% and 4.4%, respectively.",
-    "uncertainty": "P < .0001 as reported. No contrast intervals in abstract.",
-    "qualification": "The proportions are strain-specific, ordered H1N1, H3N2 and influenza B. Participants can contribute to multiple results.",
-    "locator": "Abstract, results"
+    "denominator": "97 vaccine and 91 placebo recipients in the serology comparison. Of these, 48 and 47 were on stable treatment, respectively. The parent trial randomized 506.",
+    "window": "After vaccination. The reproduced table does not specify the day.",
+    "estimate": "H1N1 seroconversion was 51/97 (52.6%) vs 2/91 (2.2%), H3N2 59/97 (60.8%) vs 2/91 (2.2%) and influenza B 52/97 (53.6%) vs 4/91 (4.4%).",
+    "uncertainty": "P < .0001 for each comparison. No contrast intervals in the displayed table.",
+    "qualification": "The same participant can contribute to all three comparisons. The table does not link individual titers to clinical follow-up.",
+    "locator": "Table 4, Overall, reproduced by Nunes on p. 13. Abstract, Results."
   },
   {
     "source": "21148531",
@@ -1567,12 +1567,12 @@
     "role": "Symptomatic infection",
     "outcome": "Laboratory-confirmed influenza illness",
     "contrast": "Inactivated influenza vaccine vs saline",
-    "denominator": "506 randomized. Efficacy population counts absent from abstract.",
+    "denominator": "255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.",
     "window": "Illness visits during the influenza season",
-    "estimate": "Reported efficacy against confirmed illness was 75.5%.",
-    "uncertainty": "95% CI 9.2%–95.6%.",
-    "qualification": "Surveillance depended on illness visits. The study mixed people with and without prior treatment. The wide interval and eligibility criteria limit generalization.",
-    "locator": "Abstract, results"
+    "estimate": "3 vs 12 confirmed illnesses, or 0.06 vs 0.24 per 100 person-weeks. Estimated efficacy was 75.5%.",
+    "uncertainty": "95% CI 9.2% to 95.6%, P = .019.",
+    "qualification": "These are events during symptomatic surveillance. The denominator for antibody testing was smaller. The wide interval reflects limited information from 15 events.",
+    "locator": "Table 2, Overall, reproduced by Épaulard on p. 11. Rate units from the published abstract."
   },
   {
     "source": "37095249",
@@ -14618,9 +14618,9 @@
     "population": "Participants older than 15 with advanced kidney disease before or during hemodialysis, without prior hepatitis B immunization or infection by study criteria",
     "design": "Randomized open-label vaccine comparison",
     "compartment": "Serum",
-    "denominator": "Group sizes not given in the abstract",
+    "denominator": "82 vs 83 in the initial cohort. The table gives 77 vs 77 at month 7 and 59 vs 50 at month 36. Month 3 visit totals unclear.",
     "contrast": "AS04-adjuvanted hepatitis B vaccine versus a standard recombinant comparator",
-    "window": "Month 3, series completion and month 36",
+    "window": "Months 3, 7 and 36",
     "terms": [
       "state.dialysis",
       "pt.hepatitis-b-vaccine",
@@ -14631,11 +14631,11 @@
     "id": "dialysis-as04",
     "arm": "HOST",
     "role": "Antibody persistence",
-    "outcome": "Proportion above the study seroprotection threshold",
-    "estimate": "74% versus 52% at month three, 91% versus 84% after the series, and 73% versus 52% at month 36.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The formulations and antigen amounts differed. This is a serum criterion. Incident disease was not the endpoint reported here.",
-    "locator": "Abstract, results"
+    "outcome": "Anti-HBs of at least 10 mIU/mL in the total-cohort analysis",
+    "estimate": "74.4% vs 52.4% at month 3, 90.9% vs 84.4% at month 7 and 72.9% vs 52.0% at month 36.",
+    "uncertainty": "P = .0053, .164 and .0293, respectively. Month 36 arm-specific 95% CIs 59.7% to 83.6% vs 37.4% to 66.3%.",
+    "qualification": "The formulations and antigen amounts differed. Visit-specific proportions cannot give the proportion of initial responders who retained antibody throughout.",
+    "locator": "Tong, Tables 2–3, total cohort, anti-HBs ≥10 mIU/mL. Month 7 P value in EMA review p. 14."
   },
   {
     "source": "21892006",
@@ -14660,9 +14660,9 @@
     "role": "Threshold sensitivity",
     "outcome": "Proportions above two anti-HBs cutoffs in the long-term analysis",
     "estimate": "89.5% versus 72.6% were at or above 10 mIU/mL. At or above 100 mIU/mL the corresponding values were 82.9% versus 35.5%.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "uncertainty": "Arm-specific 95% CIs at 10 mIU/mL were 80.3% to 95.3% vs 59.8% to 83.1%. At 100 mIU/mL they were 72.5% to 90.6% vs 23.7% to 48.7%.",
     "qualification": "The choice of cutoff alters the separation between groups. Less than half of the original participants contributed to the specified analysis.",
-    "locator": "Abstract, results"
+    "locator": "Results, participant flow and antibody persistence, Figures 1 and 2A–B."
   },
   {
     "source": "32144074",
@@ -14688,8 +14688,8 @@
     "outcome": "Anti-HBs at least 10 mIU/mL",
     "estimate": "202/248 met the criterion after the series and 7/9 at month 72.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The final observation describes nine people. It cannot estimate six-year persistence in everyone who originally responded.",
-    "locator": "Abstract, results"
+    "qualification": "Before completion, 16 died, four withdrew, two transferred and two had transplants. This accounts for the first 24 losses. The reduction from 248 to nine at month 72 remains unexplained in the excerpt.",
+    "locator": "Article, Patient characteristics, and abstract, Results."
   },
   {
     "source": "32144074",
@@ -14698,7 +14698,7 @@
     "population": "People on long-term dialysis enrolled in a prospective vaccine study",
     "design": "Open nonrandomized follow-up across two schedules",
     "compartment": "Clinical follow-up",
-    "denominator": "272 enrolled, 248 completed the schedule and nine contributed at month 72",
+    "denominator": "272 enrolled. The report gives 248 vaccine completers and nine final serum results. The denominator observed for infection is unclear.",
     "contrast": "Events observed in a vaccinated cohort with no control group",
     "window": "Up to 72 months",
     "terms": [
@@ -14717,7 +14717,8 @@
     "estimate": "No new episodes were reported.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "Observation times differed, person-time was not given in the abstract and few reached the final visit. A zero event report cannot establish complete protection.",
-    "locator": "Abstract, results"
+    "locator": "Abstract, results",
+    "access": "Abstract"
   },
   {
     "source": "28620390",
@@ -29813,10 +29814,10 @@
     "arm": "HOST",
     "role": "Endoscopic response",
     "outcome": "At least 50% improvement in SES-CD from baseline",
-    "estimate": "83/219 (38%) versus 66/221 (30%) had an endoscopic response.",
-    "uncertainty": "P = 0.087 for the primary comparison.",
+    "estimate": "83/219 (37.9%) vs 66/221 (29.9%) had an endoscopic response.",
+    "uncertainty": "Arm-specific 95% CIs 31.4% to 44.7% vs 23.9% to 36.4%. Registry comparison P = .0871.",
     "qualification": "Both groups received ustekinumab. Randomization concerns the maintenance strategy among people who already improved by a clinical score.",
-    "locator": "Abstract, Methods and Findings, primary endpoint. Definition in the registered primary outcome.",
+    "locator": "Abstract, Findings and registry primary outcome 1, week 48.",
     "access": "Abstract and registry results"
   },
   {
@@ -29854,7 +29855,7 @@
     "compartment": "Clinical follow-up",
     "denominator": "219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated",
     "contrast": "A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care",
-    "window": "Maintenance analysis reported at week 48",
+    "window": "Baseline through week 48, including the first 16 weeks before randomization",
     "terms": [
       "is.crohns-disease",
       "pt.ustekinumab",
@@ -29865,10 +29866,10 @@
     "arm": "PATHOGEN",
     "role": "Adverse events",
     "outcome": "Participants with treatment-emergent nasopharyngitis",
-    "estimate": "29/219 versus 29/221 had nasopharyngitis.",
-    "uncertainty": "13% in each group after rounding. No confidence interval for the contrast in the abstract.",
-    "qualification": "The frequency of this adverse event does not identify its cause or the number of repeat episodes. Monitoring and reporting could differ between the open-label strategies.",
-    "locator": "Abstract, Findings, treatment-emergent adverse events"
+    "estimate": "29/219 vs 29/221 people (13% in both groups after rounding) had 48 vs 39 events.",
+    "uncertainty": "No interval for this comparison. The registry describes nonsystematic collection.",
+    "qualification": "Both columns include time before strategy assignment. The event totals do not identify how many people had repeats. Do not sum overlapping induction, maintenance and extension periods.",
+    "locator": "Abstract, Findings and registry, Other adverse events, Nasopharyngitis, maintenance columns EG001 and EG002."
   },
   {
     "source": "36343846",
@@ -36869,8 +36870,8 @@
     "population": "Adult liver transplant recipients followed for CMV",
     "design": "Prospective measurement of multiple T-cell functions before transplantation and clinical follow-up",
     "compartment": "Blood T cells",
-    "denominator": "49 liver recipients, 79.6% initially seropositive",
-    "contrast": "Detectable versus undetectable polyfunctional response",
+    "denominator": "49 adult recipients, 79.6% seropositive. The earlier abstract reports 43 samples before transplant and 527 samples across visits.",
+    "contrast": "One or more cytokines vs the polyfunctional response definition",
     "window": "Before transplantation",
     "terms": [
       "og.cytomegalovirus",
@@ -36884,10 +36885,10 @@
     "arm": "HOST",
     "role": "Pretransplant response",
     "outcome": "Detection of CMV-specific CD4 cells with multiple functions",
-    "estimate": "The study related pre-existing CD4 responses to subsequent reactivation. The assay included a marker of granule release.",
-    "uncertainty": "No marker-group sizes or numerical model coefficients in the abstract.",
-    "qualification": "This measurement reflects a combination of functions. A precursor frequency or count of all CD4 cells would measure something different.",
-    "locator": "Article title and abstract, cellular monitoring and pretransplant analysis"
+    "estimate": "In the earlier report 62.8% had a CD4 response by the single-or-more cytokine criterion and 20.9% had a polyfunctional CD4 response.",
+    "uncertainty": "No paired contrast interval. The final model denominator is unclear.",
+    "qualification": "The distinction is between a broader and a narrower response definition. Repeated samples do not increase the number of independent recipients.",
+    "locator": "Journal abstract and conference abstract OP176, Results, pretransplant samples."
   },
   {
     "source": "34864514",
@@ -36913,7 +36914,7 @@
     "outcome": "CMV infection and relation to the pretransplant test",
     "estimate": "24 of 49 had CMV infection. The study reports infection only among those lacking a detectable polyfunctional CD4 response.",
     "uncertainty": "The 24 included 18 initially seropositive and 6 seronegative recipients. The abstract does not report a complete two-by-two table.",
-    "qualification": "Primary infection and reactivation differ. The pretransplant model addressed reactivation and cannot simply be extended to every infection or organ disease.",
+    "qualification": "The earlier report lists 43 pretransplant samples. Do not assign all 49 to test groups. The journal distinguishes infection from a model of reactivation. Previously seronegative people can have primary infection.",
     "locator": "Abstract, donor and recipient serology groups and prediction analysis"
   },
   {
@@ -44890,5 +44891,285 @@
     "uncertainty": "95% CI 1.02–1.47 for the hazard ratio and 5.29–5.71 per 100 person-years for the overall rate.",
     "qualification": "The endpoint required admission, intravenous antibiotics or death. This is a broader and more serious endpoint than a sinusitis report. Treatment choice can reflect illness severity.",
     "locator": "Abstract, Methods and Results"
+  },
+  {
+    "source": "21148531",
+    "study": "NCT00757900",
+    "setting": "Acquired dysfunction",
+    "population": "Adults living with HIV in the Johannesburg vaccine trial",
+    "design": "Randomized vaccine follow-up",
+    "compartment": "Illness visits",
+    "denominator": "255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.",
+    "contrast": "Inactivated influenza vaccine vs saline",
+    "window": "Illness visits during the influenza season",
+    "terms": [
+      "state.hiv",
+      "event.respiratory-symptoms",
+      "pt.influenza-vaccine"
+    ],
+    "id": "hiv-ili",
+    "arm": "PATHOGEN",
+    "role": "Symptomatic illness",
+    "outcome": "Influenza-like illness",
+    "estimate": "11 vs 10 illnesses, with estimated efficacy of −7.3%.",
+    "uncertainty": "95% CI −140.5% to 64.7%, P = .867.",
+    "qualification": "This syndromic endpoint can include causes other than influenza. The categories may overlap. Do not add them to the confirmed cases.",
+    "locator": "Table 2, Overall, reproduced by Épaulard on p. 11."
+  },
+  {
+    "source": "21148531",
+    "study": "NCT00757900",
+    "setting": "Acquired dysfunction",
+    "population": "Adults living with HIV in the Johannesburg vaccine trial",
+    "design": "Randomized vaccine follow-up",
+    "compartment": "Illness visits",
+    "denominator": "255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.",
+    "contrast": "Inactivated influenza vaccine vs saline",
+    "window": "Illness visits during the influenza season",
+    "terms": [
+      "state.hiv",
+      "event.respiratory-symptoms",
+      "pt.influenza-vaccine"
+    ],
+    "id": "hiv-ari",
+    "arm": "PATHOGEN",
+    "role": "Symptomatic illness",
+    "outcome": "Acute respiratory illness",
+    "estimate": "40 vs 47 illnesses, with estimated efficacy of 16.6%.",
+    "uncertainty": "95% CI −30.0% to 46.7%, P = .402.",
+    "qualification": "This syndromic endpoint can include causes other than influenza. The categories may overlap. Do not add them to the confirmed cases.",
+    "locator": "Table 2, Overall, reproduced by Épaulard on p. 11."
+  },
+  {
+    "source": "NCT03107793",
+    "study": "NCT03107793",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy.",
+    "design": "Open-label randomized comparison of maintenance strategies",
+    "compartment": "Ileum and colon",
+    "denominator": "193 vs 198 after premature withdrawals were excluded",
+    "contrast": "A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care",
+    "window": "Week 48, after randomization at week 16",
+    "terms": [
+      "is.crohns-disease",
+      "pt.ustekinumab",
+      "read.ses-cd",
+      "read.cdai",
+      "site.intestine"
+    ],
+    "id": "stardust-observed",
+    "arm": "HOST",
+    "role": "Sensitivity analysis",
+    "outcome": "Excluding early withdrawals for endoscopic response",
+    "estimate": "43.0% vs 32.3% had at least a 50% improvement in SES-CD.",
+    "uncertainty": "Arm-specific 95% CIs 35.9% to 50.3% vs 25.9% to 39.3%.",
+    "qualification": "The retained participants may differ between strategies. Same participants as the main analysis, with different handling of missing data.",
+    "locator": "Registered results, outcome 2, week 48."
+  },
+  {
+    "source": "NCT03107793",
+    "study": "NCT03107793",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy.",
+    "design": "Open-label randomized comparison of maintenance strategies",
+    "compartment": "Ileum and colon",
+    "denominator": "219 vs 221 randomized responders",
+    "contrast": "A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care",
+    "window": "Week 48, after randomization at week 16",
+    "terms": [
+      "is.crohns-disease",
+      "pt.ustekinumab",
+      "read.ses-cd",
+      "read.cdai",
+      "site.intestine"
+    ],
+    "id": "stardust-carried",
+    "arm": "HOST",
+    "role": "Sensitivity analysis",
+    "outcome": "Last observation carried forward for endoscopic response",
+    "estimate": "40.2% vs 30.8% had at least a 50% improvement in SES-CD.",
+    "uncertainty": "Arm-specific 95% CIs 33.6% to 47.0% vs 24.8% to 37.3%.",
+    "qualification": "An earlier assessment carried forward can miss later improvement or worsening. Same participants as the main analysis, with different handling of missing data.",
+    "locator": "Registered results, outcome 3, week 48."
+  },
+  {
+    "source": "16221232",
+    "study": "PMID-16221232",
+    "setting": "Acquired dysfunction",
+    "population": "Participants older than 15 with advanced kidney disease before or during hemodialysis, without prior hepatitis B immunization or infection by study criteria",
+    "design": "Randomized open-label vaccine comparison",
+    "compartment": "Serum",
+    "denominator": "46 vs 39 in the per-protocol immunogenicity cohort",
+    "contrast": "AS04-adjuvanted hepatitis B vaccine versus a standard recombinant comparator",
+    "window": "Month 36",
+    "terms": [
+      "state.dialysis",
+      "pt.hepatitis-b-vaccine",
+      "read.hbs",
+      "read.adjuvant",
+      "fn.persist",
+      "da.per-protocol-immunogenicity-cohort"
+    ],
+    "id": "dialysis-as04-atp",
+    "arm": "HOST",
+    "role": "Restricted analysis",
+    "outcome": "Anti-HBs of at least 10 mIU/mL in the per-protocol extension",
+    "estimate": "80.4% vs 51.3% met the study threshold.",
+    "uncertainty": "Group 95% CIs 66.1% to 90.6% vs 34.8% to 67.6%. Fisher test P = .0057.",
+    "qualification": "The publication includes 59 vs 50 in its total-cohort analysis at the same time. These analyses overlap. A higher percentage in a restricted group need not reflect more durable antibody in the original population.",
+    "locator": "EMA scientific discussion, p. 15, HBV-MPL-047, Table 1 and accompanying text.",
+    "access": "Regulatory review"
+  },
+  {
+    "source": "16221232",
+    "study": "PMID-16221232",
+    "setting": "Acquired dysfunction",
+    "population": "Participants older than 15 with advanced kidney disease before or during hemodialysis, without prior hepatitis B immunization or infection by study criteria",
+    "design": "Randomized open-label vaccine comparison",
+    "compartment": "Serum",
+    "denominator": "77 vs 77 at month 7 and 59 vs 50 at month 36",
+    "contrast": "AS04-adjuvanted hepatitis B vaccine versus a standard recombinant comparator",
+    "window": "Months 7 and 36",
+    "terms": [
+      "state.dialysis",
+      "pt.hepatitis-b-vaccine",
+      "read.hbs",
+      "read.adjuvant",
+      "fn.persist"
+    ],
+    "id": "dialysis-as04-high",
+    "arm": "HOST",
+    "role": "Threshold comparison",
+    "outcome": "Anti-HBs of at least 100 mIU/mL in the total-cohort analysis",
+    "estimate": "83.1% vs 67.5% at month 7 and 54.2% vs 36.0% at month 36.",
+    "uncertainty": "Month 7 P = .0389. Month 36 arm-specific 95% CIs 40.8% to 67.3% vs 22.9% to 50.8%. The authors marked the later comparison nonsignificant.",
+    "qualification": "The more restrictive cutoff changes the classification of the same samples. The table does not compare clinical protection at these two cutoffs.",
+    "locator": "Tong, Table 3, total cohort, anti-HBs ≥100 mIU/mL."
+  },
+  {
+    "source": "6139668",
+    "study": "DIALYSIS-DESMYTER",
+    "setting": "Acquired dysfunction",
+    "population": "Patients receiving hemodialysis at 18 centers",
+    "design": "Randomized double-blind vaccine trial",
+    "compartment": "Serum",
+    "denominator": "401 patients randomized. The number sampled in the vaccine arm is unclear.",
+    "contrast": "Response among vaccinated patients",
+    "window": "After vaccination",
+    "terms": [
+      "state.dialysis",
+      "pt.hepatitis-b-vaccine",
+      "read.hbs"
+    ],
+    "id": "dialysis-antibody",
+    "arm": "HOST",
+    "role": "Serological response",
+    "outcome": "Patients developing hepatitis B surface antibody",
+    "estimate": "88% of patients given the vaccine developed antibody.",
+    "uncertainty": "No interval in the abstract.",
+    "qualification": "The abstract distinguishes participants from staff. It does not provide the denominators needed to compare later cases in responders and nonresponders.",
+    "locator": "Abstract, patient antibody responses."
+  },
+  {
+    "source": "6139668",
+    "study": "DIALYSIS-DESMYTER",
+    "setting": "Acquired dysfunction",
+    "population": "Patients receiving hemodialysis at 18 centers",
+    "design": "Randomized double-blind vaccine trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "401 patients randomized. Separate group sizes unavailable in the abstract.",
+    "contrast": "Historical hepatitis B vaccine vs placebo",
+    "window": "435 days",
+    "terms": [
+      "state.dialysis",
+      "pt.hepatitis-b-vaccine",
+      "event.hbv",
+      "event.hbv-new"
+    ],
+    "id": "dialysis-desmyter",
+    "arm": "PATHOGEN",
+    "role": "Clinical endpoint",
+    "outcome": "All recorded hepatitis B infections",
+    "estimate": "Control attack rate 18%. Estimated efficacy 78%.",
+    "uncertainty": "P = .00016. Confidence interval unavailable in the abstract.",
+    "qualification": "The broader endpoint covers a longer time window. The two results cannot be used as estimates of prevention of progression among infected patients.",
+    "locator": "Abstract, patient trial. Staff excluded."
+  },
+  {
+    "source": "6139668",
+    "study": "DIALYSIS-DESMYTER",
+    "setting": "Acquired dysfunction",
+    "population": "Patients receiving hemodialysis at 18 centers",
+    "design": "Randomized double-blind vaccine trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "401 patients randomized. Separate group sizes unavailable in the abstract.",
+    "contrast": "Historical hepatitis B vaccine vs placebo",
+    "window": "More than three months after entry",
+    "terms": [
+      "state.dialysis",
+      "pt.hepatitis-b-vaccine",
+      "event.hbv",
+      "event.hbv-new"
+    ],
+    "id": "dialysis-hepatitis",
+    "arm": "PATHOGEN",
+    "role": "Clinical endpoint",
+    "outcome": "Hepatitis with detectable hepatitis B surface antigen",
+    "estimate": "Estimated efficacy 94% for this narrower endpoint.",
+    "uncertainty": "No interval or group-specific event counts in the abstract.",
+    "qualification": "The broader endpoint covers a longer time window. The two results cannot be used as estimates of prevention of progression among infected patients.",
+    "locator": "Abstract, patient trial. Staff excluded."
+  },
+  {
+    "source": "33504093",
+    "study": "ESSEN-LIVER-CMV",
+    "setting": "Acquired dysfunction",
+    "population": "Liver recipients initially negative for CMV antibodies whose donors had antibodies",
+    "design": "Serial testing after transplant and antiviral prophylaxis",
+    "compartment": "Peripheral blood",
+    "denominator": "8 with later DNA detection among 14 in the subgroup, from 56 recipients",
+    "contrast": "First positive cellular test in relation to the first positive blood DNA test",
+    "window": "End of prophylaxis through the next six months",
+    "terms": [
+      "state.liver-graft",
+      "og.cytomegalovirus",
+      "read.cmv-spot",
+      "read.cmv-qft",
+      "mol.ifng",
+      "fn.monitor-cellular"
+    ],
+    "id": "essen-order",
+    "arm": "HOST",
+    "role": "Within-person timing",
+    "outcome": "CMV-specific interferon response before detection of blood CMV DNA",
+    "estimate": "In 4/8 at least one cellular response preceded the first detection of DNA. In 3/8 all three tests were positive beforehand.",
+    "uncertainty": "Descriptive sequences among eight recipients.",
+    "qualification": "Selection on later positivity prevents estimating the probability of a later event among all people with cellular responses. Detection time depends on sampling.",
+    "locator": "Results, section 3.2 and Table 3, donor-positive, recipient-negative subgroup."
+  },
+  {
+    "source": "33504093",
+    "study": "ESSEN-LIVER-CMV",
+    "setting": "Acquired dysfunction",
+    "population": "Liver recipients initially negative for CMV antibodies whose donors had antibodies",
+    "design": "Serial testing after transplant and antiviral prophylaxis",
+    "compartment": "Peripheral blood",
+    "denominator": "14 recipients with discordant donor and recipient serostatus from the 56 studied",
+    "contrast": "From transplant through prophylaxis vs subsequent follow-up",
+    "window": "Up to six months after prophylaxis ended",
+    "terms": [
+      "state.liver-graft",
+      "og.cytomegalovirus",
+      "ev.cmv-blood",
+      "fn.monitor-cellular"
+    ],
+    "id": "essen-dna",
+    "arm": "PATHOGEN",
+    "role": "Serial detection",
+    "outcome": "First detection of CMV DNA in blood",
+    "estimate": "None had detectable blood DNA through prophylaxis. Later, 8/14 had a positive test, first detected in months 1, 2 and 3 in three, three and two recipients respectively.",
+    "uncertainty": "Small series. The printed percentage in Table 1 disagrees with the count in the text and Table 3.",
+    "qualification": "The first detectable blood signal can occur after infection has begun. A positive blood test does not establish organ disease.",
+    "locator": "Results, section 3.2 and Table 3, donor-positive, recipient-negative subgroup."
   }
 ]

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-798 HOST · 776 PATHOGEN · 114 CONTEXT
+804 HOST · 781 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1013,18 +1013,22 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 <a id="hiv-hai"></a>
 ### hiv-hai · Seroconversion by hemagglutination inhibition
 
-**For the three vaccine components, response proportions were 52.6%, 60.8% and 53.6% vs 2.2%, 2.2% and 4.4%, respectively.** P &lt; .0001 as reported. No contrast intervals in abstract.
+**H1N1 seroconversion was 51/97 (52.6%) vs 2/91 (2.2%), H3N2 59/97 (60.8%) vs 2/91 (2.2%) and influenza B 52/97 (53.6%) vs 4/91 (4.4%).** P &lt; .0001 for each comparison. No contrast intervals in the displayed table.
 
 - Randomized vaccine substudy · Adults living with HIV in Johannesburg, with and without stable antiretroviral treatment · Serum
 - Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — Inactivated influenza vaccine vs saline
-- Denominator — 506 randomized, 349 on stable antiretroviral therapy. Substudy size absent from abstract.
-- Window — Post-vaccination visit. Exact day absent from abstract.
-- Limits — The proportions are strain-specific, ordered H1N1, H3N2 and influenza B. Participants can contribute to multiple results.
+- Denominator — 97 vaccine and 91 placebo recipients in the serology comparison. Of these, 48 and 47 were on stable treatment, respectively. The parent trial randomized 506.
+- Window — After vaccination. The reproduced table does not specify the day.
+- Limits — The same participant can contribute to all three comparisons. The table does not link individual titers to clinical follow-up.
 
 [Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
-Abstract · Abstract, results
+Article and table excerpts · Table 4, Overall, reproduced by Nunes on p. 13. Abstract, Results.
+
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
 
 Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
 
@@ -6187,20 +6191,24 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 [Measurement index and dictionary terms](MEASURES.md#dialysis-passive)
 
 <a id="dialysis-as04"></a>
-### dialysis-as04 · Proportion above the study seroprotection threshold
+### dialysis-as04 · Anti-HBs of at least 10 mIU/mL in the total-cohort analysis
 
-**74% versus 52% at month three, 91% versus 84% after the series, and 73% versus 52% at month 36.** No contrast interval reported in the abstract.
+**74.4% vs 52.4% at month 3, 90.9% vs 84.4% at month 7 and 72.9% vs 52.0% at month 36.** P = .0053, .164 and .0293, respectively. Month 36 arm-specific 95% CIs 59.7% to 83.6% vs 37.4% to 66.3%.
 
 - Randomized open-label vaccine comparison · Participants older than 15 with advanced kidney disease before or during hemodialysis, without prior hepatitis B immunization or infection by study criteria · Serum
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
 - Comparison — AS04-adjuvanted hepatitis B vaccine versus a standard recombinant comparator
-- Denominator — Group sizes not given in the abstract
-- Window — Month 3, series completion and month 36
-- Limits — The formulations and antigen amounts differed. This is a serum criterion. Incident disease was not the endpoint reported here.
+- Denominator — 82 vs 83 in the initial cohort. The table gives 77 vs 77 at month 7 and 59 vs 50 at month 36. Month 3 visit totals unclear.
+- Window — Months 3, 7 and 36
+- Limits — The formulations and antigen amounts differed. Visit-specific proportions cannot give the proportion of initial responders who retained antibody throughout.
 
 [Tong 2005](SOURCES.md#16221232) · PMID-16221232 · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/)
 
-Abstract · Abstract, results
+Article and table excerpts · Tong, Tables 2–3, total cohort, anti-HBs ≥10 mIU/mL. Month 7 P value in EMA review p. 14.
+
+> Catalog note · The regulatory review of HBV-MPL-032 and extension HBV-MPL-047 reports a smaller month-36 immunogenicity population than the article’s total-cohort table. Both pertain to the same comparison.
+
+> Checked against · [Publication Tables 2 and 3](https://www.academia.edu/15503601/Immunogenicity_and_safety_of_an_adjuvanted_hepatitis_B_vaccine_in_pre_hemodialysis_and_hemodialysis_patients) · [Regulatory review, pp. 14–15](https://www.ema.europa.eu/en/documents/scientific-discussion/fendrix-epar-scientific-discussion_en.pdf#page=14)
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -6209,7 +6217,7 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 <a id="dialysis-as02"></a>
 ### dialysis-as02 · Proportions above two anti-HBs cutoffs in the long-term analysis
 
-**89.5% versus 72.6% were at or above 10 mIU/mL. At or above 100 mIU/mL the corresponding values were 82.9% versus 35.5%.** No contrast interval reported in the abstract.
+**89.5% versus 72.6% were at or above 10 mIU/mL. At or above 100 mIU/mL the corresponding values were 82.9% versus 35.5%.** Arm-specific 95% CIs at 10 mIU/mL were 80.3% to 95.3% vs 59.8% to 83.1%. At 100 mIU/mL they were 72.5% to 90.6% vs 23.7% to 48.7%.
 
 - Open international follow-up of a vaccine comparison · People at least 15 years old with advanced kidney disease before or during dialysis, mean age 65.6 years in the analysis cohort · Serum
 - Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
@@ -6220,7 +6228,9 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 
 [Surquin 2011](SOURCES.md#21892006) · PMID-21892006 · [PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/)
 
-Abstract · Abstract, results
+Article and table excerpts · Results, participant flow and antibody persistence, Figures 1 and 2A–B.
+
+> Checked against · [Results and Figures 1–2](https://www.researchgate.net/publication/51618392_Anti-HBs_antibody_persistence_following_primary_vaccination_with_an_investigational_AS02v-adjuvanted_hepatitis_B_vaccine_in_patients_with_renal_insufficiency)
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -6236,11 +6246,13 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 - Comparison — Response after the primary series and at the final observed visit
 - Denominator — 272 enrolled, 248 completed the schedule and nine contributed at month 72
 - Window — Up to 72 months
-- Limits — The final observation describes nine people. It cannot estimate six-year persistence in everyone who originally responded.
+- Limits — Before completion, 16 died, four withdrew, two transferred and two had transplants. This accounts for the first 24 losses. The reduction from 248 to nine at month 72 remains unexplained in the excerpt.
 
 [Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/)
 
-Abstract · Abstract, results
+Article result excerpt · Article, Patient characteristics, and abstract, Results.
+
+> Checked against · [Patient characteristics](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -11345,7 +11357,7 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 <a id="stardust-response"></a>
 ### stardust-response · At least 50% improvement in SES-CD from baseline
 
-**83/219 (38%) versus 66/221 (30%) had an endoscopic response.** P = 0.087 for the primary comparison.
+**83/219 (37.9%) vs 66/221 (29.9%) had an endoscopic response.** Arm-specific 95% CIs 31.4% to 44.7% vs 23.9% to 36.4%. Registry comparison P = .0871.
 
 - Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
@@ -11356,11 +11368,13 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 
 [Danese 2022](SOURCES.md#35120656) · NCT03107793 · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/)
 
-Abstract and registry results · Abstract, Methods and Findings, primary endpoint. Definition in the registered primary outcome.
+Abstract and registry results · Abstract, Findings and registry primary outcome 1, week 48.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
 
 > Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+
+> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results)
 
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -14473,18 +14487,22 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 <a id="liver-poly"></a>
 ### liver-poly · Detection of CMV-specific CD4 cells with multiple functions
 
-**The study related pre-existing CD4 responses to subsequent reactivation. The assay included a marker of granule release.** No marker-group sizes or numerical model coefficients in the abstract.
+**In the earlier report 62.8% had a CD4 response by the single-or-more cytokine criterion and 20.9% had a polyfunctional CD4 response.** No paired contrast interval. The final model denominator is unclear.
 
 - Prospective measurement of multiple T-cell functions before transplantation and clinical follow-up · Adult liver transplant recipients followed for CMV · Blood T cells
 - Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
-- Comparison — Detectable versus undetectable polyfunctional response
-- Denominator — 49 liver recipients, 79.6% initially seropositive
+- Comparison — One or more cytokines vs the polyfunctional response definition
+- Denominator — 49 adult recipients, 79.6% seropositive. The earlier abstract reports 43 samples before transplant and 527 samples across visits.
 - Window — Before transplantation
-- Limits — This measurement reflects a combination of functions. A precursor frequency or count of all CD4 cells would measure something different.
+- Limits — The distinction is between a broader and a narrower response definition. Repeated samples do not increase the number of independent recipients.
 
 [Carvalho-Gomes 2022](SOURCES.md#34864514) · LIVER-CMV-POLY · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/)
 
-Abstract · Article title and abstract, cellular monitoring and pretransplant analysis
+Abstract · Journal abstract and conference abstract OP176, Results, pretransplant samples.
+
+> Catalog note · The conference abstract and journal report share investigators, cohort size, serostatus distribution and case counts. Treated as the same series. The earlier abstract supplies a pretransplant sample denominator. Its model need not match the final analysis.
+
+> Checked against · [Earlier conference abstract OP176](https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944)
 
 Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly)
 
@@ -16898,6 +16916,148 @@ Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows
 
 [Measurement index and dictionary terms](MEASURES.md#pmcc-panel)
 
+<a id="stardust-observed"></a>
+### stardust-observed · Excluding early withdrawals for endoscopic response
+
+**43.0% vs 32.3% had at least a 50% improvement in SES-CD.** Arm-specific 95% CIs 35.9% to 50.3% vs 25.9% to 39.3%.
+
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
+- Denominator — 193 vs 198 after premature withdrawals were excluded
+- Window — Week 48, after randomization at week 16
+- Limits — The retained participants may differ between strategies. Same participants as the main analysis, with different handling of missing data.
+
+[STARDUST](SOURCES.md#nct03107793) · NCT03107793 · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results)
+
+Registry results · Registered results, outcome 2, week 48.
+
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+
+Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
+
+[Measurement index and dictionary terms](MEASURES.md#stardust-observed)
+
+<a id="stardust-carried"></a>
+### stardust-carried · Last observation carried forward for endoscopic response
+
+**40.2% vs 30.8% had at least a 50% improvement in SES-CD.** Arm-specific 95% CIs 33.6% to 47.0% vs 24.8% to 37.3%.
+
+- Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Ileum and colon
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
+- Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
+- Denominator — 219 vs 221 randomized responders
+- Window — Week 48, after randomization at week 16
+- Limits — An earlier assessment carried forward can miss later improvement or worsening. Same participants as the main analysis, with different handling of missing data.
+
+[STARDUST](SOURCES.md#nct03107793) · NCT03107793 · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793?tab=results)
+
+Registry results · Registered results, outcome 3, week 48.
+
+> Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
+
+Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
+
+[Measurement index and dictionary terms](MEASURES.md#stardust-carried)
+
+<a id="dialysis-as04-atp"></a>
+### dialysis-as04-atp · Anti-HBs of at least 10 mIU/mL in the per-protocol extension
+
+**80.4% vs 51.3% met the study threshold.** Group 95% CIs 66.1% to 90.6% vs 34.8% to 67.6%. Fisher test P = .0057.
+
+- Randomized open-label vaccine comparison · Participants older than 15 with advanced kidney disease before or during hemodialysis, without prior hepatitis B immunization or infection by study criteria · Serum
+- Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
+- Comparison — AS04-adjuvanted hepatitis B vaccine versus a standard recombinant comparator
+- Denominator — 46 vs 39 in the per-protocol immunogenicity cohort
+- Window — Month 36
+- Limits — The publication includes 59 vs 50 in its total-cohort analysis at the same time. These analyses overlap. A higher percentage in a restricted group need not reflect more durable antibody in the original population.
+
+[Tong 2005](SOURCES.md#16221232) · PMID-16221232 · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/)
+
+Regulatory review · EMA scientific discussion, p. 15, HBV-MPL-047, Table 1 and accompanying text.
+
+> Catalog note · The regulatory review of HBV-MPL-032 and extension HBV-MPL-047 reports a smaller month-36 immunogenicity population than the article’s total-cohort table. Both pertain to the same comparison.
+
+> Checked against · [Publication Tables 2 and 3](https://www.academia.edu/15503601/Immunogenicity_and_safety_of_an_adjuvanted_hepatitis_B_vaccine_in_pre_hemodialysis_and_hemodialysis_patients) · [Regulatory review, pp. 14–15](https://www.ema.europa.eu/en/documents/scientific-discussion/fendrix-epar-scientific-discussion_en.pdf#page=14)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#dialysis-as04-atp)
+
+<a id="dialysis-as04-high"></a>
+### dialysis-as04-high · Anti-HBs of at least 100 mIU/mL in the total-cohort analysis
+
+**83.1% vs 67.5% at month 7 and 54.2% vs 36.0% at month 36.** Month 7 P = .0389. Month 36 arm-specific 95% CIs 40.8% to 67.3% vs 22.9% to 50.8%. The authors marked the later comparison nonsignificant.
+
+- Randomized open-label vaccine comparison · Participants older than 15 with advanced kidney disease before or during hemodialysis, without prior hepatitis B immunization or infection by study criteria · Serum
+- Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
+- Comparison — AS04-adjuvanted hepatitis B vaccine versus a standard recombinant comparator
+- Denominator — 77 vs 77 at month 7 and 59 vs 50 at month 36
+- Window — Months 7 and 36
+- Limits — The more restrictive cutoff changes the classification of the same samples. The table does not compare clinical protection at these two cutoffs.
+
+[Tong 2005](SOURCES.md#16221232) · PMID-16221232 · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/)
+
+Article and table excerpts · Tong, Table 3, total cohort, anti-HBs ≥100 mIU/mL.
+
+> Catalog note · The regulatory review of HBV-MPL-032 and extension HBV-MPL-047 reports a smaller month-36 immunogenicity population than the article’s total-cohort table. Both pertain to the same comparison.
+
+> Checked against · [Publication Tables 2 and 3](https://www.academia.edu/15503601/Immunogenicity_and_safety_of_an_adjuvanted_hepatitis_B_vaccine_in_pre_hemodialysis_and_hemodialysis_patients) · [Regulatory review, pp. 14–15](https://www.ema.europa.eu/en/documents/scientific-discussion/fendrix-epar-scientific-discussion_en.pdf#page=14)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#dialysis-as04-high)
+
+<a id="dialysis-antibody"></a>
+### dialysis-antibody · Patients developing hepatitis B surface antibody
+
+**88% of patients given the vaccine developed antibody.** No interval in the abstract.
+
+- Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Serum
+- Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
+- Comparison — Response among vaccinated patients
+- Denominator — 401 patients randomized. The number sampled in the vaccine arm is unclear.
+- Window — After vaccination
+- Limits — The abstract distinguishes participants from staff. It does not provide the denominators needed to compare later cases in responders and nonresponders.
+
+[Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
+
+Abstract · Abstract, patient antibody responses.
+
+> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members.
+
+Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#dialysis-antibody)
+
+<a id="essen-order"></a>
+### essen-order · CMV-specific interferon response before detection of blood CMV DNA
+
+**In 4/8 at least one cellular response preceded the first detection of DNA. In 3/8 all three tests were positive beforehand.** Descriptive sequences among eight recipients.
+
+- Serial testing after transplant and antiviral prophylaxis · Liver recipients initially negative for CMV antibodies whose donors had antibodies · Peripheral blood
+- Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
+- Comparison — First positive cellular test in relation to the first positive blood DNA test
+- Denominator — 8 with later DNA detection among 14 in the subgroup, from 56 recipients
+- Window — End of prophylaxis through the next six months
+- Limits — Selection on later positivity prevents estimating the probability of a later event among all people with cellular responses. Detection time depends on sampling.
+
+[Gliga 2021](SOURCES.md#33504093) · ESSEN-LIVER-CMV · [PMID 33504093](https://pubmed.ncbi.nlm.nih.gov/33504093/)
+
+Article and tables · Results, section 3.2 and Table 3, donor-positive, recipient-negative subgroup.
+
+> Catalog note · Table 1 prints a percentage inconsistent with the fraction 8/14. Use the count confirmed by Results section 3.2 and Table 3. The 14 are a subgroup of the 56 recipients.
+
+> Checked against · [Results and serial measurements](https://www.mdpi.com/2076-393X/9/2/88)
+
+Follow-up · [When a cellular signal precedes blood DNA](FOLLOWUP.md#essen-detection)
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+[Measurement index and dictionary terms](MEASURES.md#essen-order)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -17687,18 +17847,22 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 <a id="hiv-flu"></a>
 ### hiv-flu · Laboratory-confirmed influenza illness
 
-**Reported efficacy against confirmed illness was 75.5%.** 95% CI 9.2%–95.6%.
+**3 vs 12 confirmed illnesses, or 0.06 vs 0.24 per 100 person-weeks. Estimated efficacy was 75.5%.** 95% CI 9.2% to 95.6%, P = .019.
 
 - Randomized vaccine follow-up · Adults living with HIV in the Johannesburg vaccine trial · Symptom visits and respiratory samples
 - Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Inactivated influenza vaccine vs saline
-- Denominator — 506 randomized. Efficacy population counts absent from abstract.
+- Denominator — 255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.
 - Window — Illness visits during the influenza season
-- Limits — Surveillance depended on illness visits. The study mixed people with and without prior treatment. The wide interval and eligibility criteria limit generalization.
+- Limits — These are events during symptomatic surveillance. The denominator for antibody testing was smaller. The wide interval reflects limited information from 15 events.
 
 [Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
 
-Abstract · Abstract, results
+Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11. Rate units from the published abstract.
+
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
@@ -22940,13 +23104,15 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 - Open nonrandomized follow-up across two schedules · People on long-term dialysis enrolled in a prospective vaccine study · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Clinical assessment · Viral · Community or other follow-up · One series or uncontrolled exposure
 - Comparison — Events observed in a vaccinated cohort with no control group
-- Denominator — 272 enrolled, 248 completed the schedule and nine contributed at month 72
+- Denominator — 272 enrolled. The report gives 248 vaccine completers and nine final serum results. The denominator observed for infection is unclear.
 - Window — Up to 72 months
 - Limits — Observation times differed, person-time was not given in the abstract and few reached the final visit. A zero event report cannot establish complete protection.
 
 [Fabrizi 2020](SOURCES.md#32144074) · PMID-32144074 · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/)
 
 Abstract · Abstract, results
+
+> Checked against · [Patient characteristics](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -28926,7 +29092,7 @@ Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vacc
 
 [Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
-Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#clinic-symptoms)
 
@@ -28952,7 +29118,7 @@ Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vacc
 
 [Triangulation pilot · F05c](PILOT.md#f05c)
 
-Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#clinic-influenza)
 
@@ -29851,22 +30017,24 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 <a id="stardust-respiratory"></a>
 ### stardust-respiratory · Participants with treatment-emergent nasopharyngitis
 
-**29/219 versus 29/221 had nasopharyngitis.** 13% in each group after rounding. No confidence interval for the contrast in the abstract.
+**29/219 vs 29/221 people (13% in both groups after rounding) had 48 vs 39 events.** No interval for this comparison. The registry describes nonsystematic collection.
 
 - Open-label randomized comparison of maintenance strategies · Adults with active Crohn’s disease who improved by at least 70 CDAI points after initial ustekinumab therapy. · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized regimens or strategies
 - Comparison — A strategy incorporating endoscopy, biomarkers and symptoms versus routine symptom-driven care
 - Denominator — 219 assigned to targeted follow-up and 221 to routine care, from 498 initially treated
-- Window — Maintenance analysis reported at week 48
-- Limits — The frequency of this adverse event does not identify its cause or the number of repeat episodes. Monitoring and reporting could differ between the open-label strategies.
+- Window — Baseline through week 48, including the first 16 weeks before randomization
+- Limits — Both columns include time before strategy assignment. The event totals do not identify how many people had repeats. Do not sum overlapping induction, maintenance and extension periods.
 
 [Danese 2022](SOURCES.md#35120656) · NCT03107793 · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/)
 
-Abstract · Abstract, Findings, treatment-emergent adverse events
+Abstract and registry results · Abstract, Findings and registry, Other adverse events, Nasopharyngitis, maintenance columns EG001 and EG002.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
 
 > Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+
+> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results)
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -32666,11 +32834,15 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 - Comparison — Clinical outcomes by earlier response status
 - Denominator — 49 recipients, including people without prior CMV antibody
 - Window — Through one year after transplantation
-- Limits — Primary infection and reactivation differ. The pretransplant model addressed reactivation and cannot simply be extended to every infection or organ disease.
+- Limits — The earlier report lists 43 pretransplant samples. Do not assign all 49 to test groups. The journal distinguishes infection from a model of reactivation. Previously seronegative people can have primary infection.
 
 [Carvalho-Gomes 2022](SOURCES.md#34864514) · LIVER-CMV-POLY · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/)
 
 Abstract · Abstract, donor and recipient serology groups and prediction analysis
+
+> Catalog note · The conference abstract and journal report share investigators, cohort size, serostatus distribution and case counts. Treated as the same series. The earlier abstract supplies a pretransplant sample denominator. Its model need not match the final analysis.
+
+> Checked against · [Earlier conference abstract OP176](https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944)
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -37527,6 +37699,146 @@ Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SE
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
 
 [Measurement index and dictionary terms](MEASURES.md#bsrbr-serious)
+
+<a id="hiv-ili"></a>
+### hiv-ili · Influenza-like illness
+
+**11 vs 10 illnesses, with estimated efficacy of −7.3%.** 95% CI −140.5% to 64.7%, P = .867.
+
+- Randomized vaccine follow-up · Adults living with HIV in the Johannesburg vaccine trial · Illness visits
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
+- Comparison — Inactivated influenza vaccine vs saline
+- Denominator — 255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.
+- Window — Illness visits during the influenza season
+- Limits — This syndromic endpoint can include causes other than influenza. The categories may overlap. Do not add them to the confirmed cases.
+
+[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
+
+Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11.
+
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+
+Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#hiv-ili)
+
+<a id="hiv-ari"></a>
+### hiv-ari · Acute respiratory illness
+
+**40 vs 47 illnesses, with estimated efficacy of 16.6%.** 95% CI −30.0% to 46.7%, P = .402.
+
+- Randomized vaccine follow-up · Adults living with HIV in the Johannesburg vaccine trial · Illness visits
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
+- Comparison — Inactivated influenza vaccine vs saline
+- Denominator — 255 allocated to vaccine and 251 to placebo. Of the 506, 349 were on stable antiretroviral treatment.
+- Window — Illness visits during the influenza season
+- Limits — This syndromic endpoint can include causes other than influenza. The categories may overlap. Do not add them to the confirmed cases.
+
+[Madhi 2011](SOURCES.md#21148531) · NCT00757900 · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/)
+
+Article and table excerpts · Table 2, Overall, reproduced by Épaulard on p. 11.
+
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+
+Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+
+[Measurement index and dictionary terms](MEASURES.md#hiv-ari)
+
+<a id="dialysis-desmyter"></a>
+### dialysis-desmyter · All recorded hepatitis B infections
+
+**Control attack rate 18%. Estimated efficacy 78%.** P = .00016. Confidence interval unavailable in the abstract.
+
+- Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Historical hepatitis B vaccine vs placebo
+- Denominator — 401 patients randomized. Separate group sizes unavailable in the abstract.
+- Window — 435 days
+- Limits — The broader endpoint covers a longer time window. The two results cannot be used as estimates of prevention of progression among infected patients.
+
+[Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
+
+Abstract · Abstract, patient trial. Staff excluded.
+
+> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members.
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
+
+Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter)
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#dialysis-desmyter)
+
+<a id="dialysis-hepatitis"></a>
+### dialysis-hepatitis · Hepatitis with detectable hepatitis B surface antigen
+
+**Estimated efficacy 94% for this narrower endpoint.** No interval or group-specific event counts in the abstract.
+
+- Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Historical hepatitis B vaccine vs placebo
+- Denominator — 401 patients randomized. Separate group sizes unavailable in the abstract.
+- Window — More than three months after entry
+- Limits — The broader endpoint covers a longer time window. The two results cannot be used as estimates of prevention of progression among infected patients.
+
+[Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
+
+Abstract · Abstract, patient trial. Staff excluded.
+
+> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members.
+
+Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
+
+Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#dialysis-hepatitis)
+
+<a id="essen-dna"></a>
+### essen-dna · First detection of CMV DNA in blood
+
+**None had detectable blood DNA through prophylaxis. Later, 8/14 had a positive test, first detected in months 1, 2 and 3 in three, three and two recipients respectively.** Small series. The printed percentage in Table 1 disagrees with the count in the text and Table 3.
+
+- Serial testing after transplant and antiviral prophylaxis · Liver recipients initially negative for CMV antibodies whose donors had antibodies · Peripheral blood
+- Index · Acquired dysfunction · Blood or serum · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Descriptive follow-up
+- Comparison — From transplant through prophylaxis vs subsequent follow-up
+- Denominator — 14 recipients with discordant donor and recipient serostatus from the 56 studied
+- Window — Up to six months after prophylaxis ended
+- Limits — The first detectable blood signal can occur after infection has begun. A positive blood test does not establish organ disease.
+
+[Gliga 2021](SOURCES.md#33504093) · ESSEN-LIVER-CMV · [PMID 33504093](https://pubmed.ncbi.nlm.nih.gov/33504093/)
+
+Article and tables · Results, section 3.2 and Table 3, donor-positive, recipient-negative subgroup.
+
+> Catalog note · Table 1 prints a percentage inconsistent with the fraction 8/14. Use the count confirmed by Results section 3.2 and Table 3. The 14 are a subgroup of the 56 recipients.
+
+> Checked against · [Results and serial measurements](https://www.mdpi.com/2076-393X/9/2/88)
+
+Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+Follow-up · [When a cellular signal precedes blood DNA](FOLLOWUP.md#essen-detection)
+
+Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
+
+[Measurement index and dictionary terms](MEASURES.md#essen-dna)
 
 ## CONTEXT
 

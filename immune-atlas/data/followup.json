@@ -602,7 +602,7 @@
     "clinical": "hiv-flu",
     "association": "",
     "timing": "Group results only",
-    "sequence": "The trial included 506 people living with HIV. A subset had antibody responses assessed and the investigators monitored illness in the trial. The abstract gives no substudy count.",
+    "sequence": "Serology covered 97 vaccine recipients and 91 controls. The clinical comparison covered 255 and 251. The larger trial counts provide no separate outcome tally for the serology subset.",
     "finding": "The vaccine and control group comparisons address both seroconversion and laboratory-confirmed illness.",
     "limit": "The group results do not supply the subsequent number of cases among responders and nonresponders. An individual association cannot be recovered from the two summaries."
   },
@@ -842,7 +842,7 @@
     "timing": "Earlier measurement",
     "sequence": "Investigators related the pretransplant cellular response to subsequent reactivation and recorded infections through one year in 49 recipients.",
     "finding": "All reported infections occurred in recipients without a detectable polyfunctional CD4 response in this study.",
-    "limit": "The abstract does not supply denominators for both test-defined groups. The infection count includes patients who were seronegative before transplantation."
+    "limit": "An earlier conference abstract gives 43 pretransplant samples. The final report’s abstract does not cross-tabulate all 49 by the earlier test and later outcome. Six cases were in previously seronegative recipients."
   },
   {
     "id": "cmv-central",
@@ -1252,5 +1252,33 @@
     "sequence": "The same cohort had a protein panel at entry and during therapy, with infection ascertained in the three months after a sample.",
     "finding": "The between-group difference was reported at month three. A month-six difference within one group did not establish separation between groups.",
     "limit": "These are overlapping participants and several analyses in one small study. The visit counts differ by figure."
+  },
+  {
+    "id": "dialysis-desmyter",
+    "name": "Serological response and clinical outcomes in dialysis",
+    "questions": [
+      "dialysis-persistence"
+    ],
+    "measurement": "dialysis-antibody",
+    "clinical": "dialysis-desmyter",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "One historical trial described antibody in a vaccine arm and infection surveillance of randomized patients over 435 days.",
+    "finding": "The authors reported 88% serological response and 78% efficacy against all recorded infections.",
+    "limit": "The abstract says patients with events lacked evidence of vaccine-induced antibody. It gives no dated, complete breakdown by response status. Staff were studied separately."
+  },
+  {
+    "id": "essen-detection",
+    "name": "When a cellular signal precedes blood DNA",
+    "questions": [
+      "liver-polyfunction"
+    ],
+    "measurement": "essen-order",
+    "clinical": "essen-dna",
+    "association": "essen-order",
+    "timing": "Earlier measurement",
+    "sequence": "Follow-up started at the end of prophylaxis in 14 liver recipients without earlier blood DNA detection in the specified serostatus subgroup.",
+    "finding": "Eight had detectable DNA during follow-up. At least one cellular response came first in four of the eight.",
+    "limit": "This describes timing within the later positive group. It does not give the chance of detection conditional on a prior cellular response or the time infection began."
   }
 ]

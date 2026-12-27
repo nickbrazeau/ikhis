@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1688 observations · 829 source records · 1118 terms
+285 questions across 12 families · 1699 observations · 831 source records · 1118 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 829 source records, 239 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 831 source records, 235 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -4438,23 +4438,21 @@ Related questions · [A cellular test in a clinical decision](#cmv-strategy) · 
 
 **Which cellular measurement came before the CMV episode and which emerged during recovery?**
 
-**HOST** — One study assessed several functions in CD4 cells before transplant. Another counted CD8 cells by binding to a specified probe, restricting the population it could describe.
+**HOST** — A pretransplant study separated a broad CD4 response from a smaller polyfunctional subset. A second study repeated cellular tests after prophylaxis. A third counted CD8 cells that bound a specific probe.
 
-Evidence · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer)
+Evidence · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CMV-specific interferon response before detection of blood CMV DNA](EVIDENCE.md#essen-order) · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer)
 
-**PATHOGEN** — A pretransplant test was associated with later events. In two other recipients, a detectable CD8 response appeared during recovery on treatment.
+**PATHOGEN** — After prophylaxis, 4 of 8 recipients who later had CMV DNA in blood had a detectable cellular response first. In a separate pair of patients the CD8 signal appeared during recovery on treatment.
 
-Evidence · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
+Evidence · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [First detection of CMV DNA in blood](EVIDENCE.md#essen-dna) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
 
-> Both arms rely on abstracts alone for this question.
+Shared study labels · ESSEN-LIVER-CMV · LIVER-CMV-POLY · LIVER-TETRAMER
 
-Shared study labels · LIVER-CMV-POLY · LIVER-TETRAMER
+Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly) · [When a cellular signal precedes blood DNA](FOLLOWUP.md#essen-detection)
 
-Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly)
+**Individual follow-up** — An earlier response can coexist with later detection. A response seen during recovery answers a different question. Donor and recipient antibody status also affect how to interpret the timeline.
 
-**Individual follow-up** — A test before transplantation and a response during clinical recovery occupy different positions in the course of illness. Prior infection history changes the meaning of a negative result.
-
-**Limits** — The reports do not give a direct comparison of the assays. A temporal coincidence in two patients cannot establish how much clearance depended on treatment or on cellular recovery.
+**Limits** — The four of eight result starts from people with later DNA detection. It gives no prospective rate among everyone with an early response. The studies used different assays and events.
 
 Dictionary · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular) · [Polyfunctional cellular response](DICTIONARY.md#read.polyfunction) · [Antigen-binding T cells by multimer staining](DICTIONARY.md#read.multimer) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [CD8 T cell](DICTIONARY.md#cell.cd8) · [After liver transplantation](DICTIONARY.md#state.liver-graft) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
 
@@ -5864,23 +5862,21 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Response
 
 **How do vaccine responses and confirmed influenza illness compare in one trial?**
 
-**HOST** — In a Johannesburg trial, roughly half to three fifths of vaccine recipients in an immune substudy met the seroconversion criterion, depending on the vaccine component.
+**HOST** — In Johannesburg, 188 of 506 participants contributed to the antibody analysis. Depending on the component, 53% to 61% of vaccine recipients and 2% to 4% of controls met the seroconversion criterion.
 
 Evidence · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai)
 
-**PATHOGEN** — The parent trial measured confirmed influenza at illness visits. Estimated efficacy was 75.5%, with a wide 95% confidence interval from 9.2% to 95.6%.
+**PATHOGEN** — Confirmed influenza occurred less often after vaccination in two trials. In Johannesburg the interval for efficacy was wide even for the confirmed outcome. Both broader illness intervals included zero. A smaller military clinic trial found fewer self-reported respiratory symptoms.
 
-Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
-
-> Both arms rely on abstracts alone for this question.
+Evidence · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · [Influenza-like illness](EVIDENCE.md#hiv-ili) · [Acute respiratory illness](EVIDENCE.md#hiv-ari) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms)
 
 Shared study labels · NCT00757900
 
 Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
 
-**Shared trial** — One assignment gives group-level evidence on a serum response and on illness. The laboratory endpoint does not separate a first response from recall of prior exposure.
+**Shared trial** — The strength of the comparison depends on what counted as illness. Symptoms can reflect several causes. The antibody result in one subgroup does not distinguish recall from a first response.
 
-**Limits** — The trial included people with different treatment histories. The available summary does not link each participant’s serum response to a later event. This study alone cannot resolve the broader question of effectiveness across settings.
+**Limits** — The clinic used interviews and the Johannesburg trial counted illness visits. The tables do not connect individual responses to later cases. Different HIV treatment histories also limit comparisons.
 
 Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Seasonal influenza vaccine](DICTIONARY.md#pt.influenza-vaccine) · [Influenza](DICTIONARY.md#event.influenza) · [Hemagglutination inhibition](DICTIONARY.md#read.hai) · [Recall an antibody response](DICTIONARY.md#fn.recall-b)
 
@@ -6546,19 +6542,21 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Recall
 
 **HOST** — Accounting for passive antibody changed the estimated response in a historical trial. Later comparisons show how the choice of cutoff and analysis population changes the proportion still classified as responding.
 
-Evidence · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Proportion above the study seroprotection threshold](EVIDENCE.md#dialysis-as04) · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02) · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition)
+Evidence · [Measured antibody positivity versus inferred vaccine response](EVIDENCE.md#dialysis-passive) · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [Anti-HBs of at least 10 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04) · [Anti-HBs of at least 10 mIU/mL in the per-protocol extension](EVIDENCE.md#dialysis-as04-atp) · [Anti-HBs of at least 100 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04-high) · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02) · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition)
 
-**PATHOGEN** — The historical trial found fewer infections than expected in both groups. No new events were reported in a later cohort, although only nine people provided the final antibody assessment.
+**PATHOGEN** — One randomized trial reported 78% efficacy against recorded infections, with an 18% control attack rate. Another saw 6.4% vs 5.4% incidence. A much later cohort reported no new cases and had only nine people at the final antibody assessment.
 
-Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
+Evidence · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
 
-> Both arms rely on abstracts alone for this question.
+> PATHOGEN relies on abstracts alone for this question.
 
-Shared study labels · PMID-32144074 · PMID-6235453
+Shared study labels · DIALYSIS-DESMYTER · PMID-32144074 · PMID-6235453
 
-**Shared trial** — An assay result has three distinct uncertainties here. Where did the antibody come from, what cutoff was applied, and who was still measured?
+Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter)
 
-**Limits** — The randomized clinical endpoint used a different vaccine in another era. Comparing later serum response percentages with those historical infection rates would conflate formulation, clinical care and exposure.
+**Shared trial** — First ask where the antibody came from. Then compare two cutoffs on the same samples and a single cutoff in two analysis sets. At month 36 one vaccine group changes from 72.9% to 80.4% when eligibility narrows.
+
+**Limits** — The trials differ in background incidence, vaccine, follow-up and case definition. One also used a later start for hepatitis than for any infection. Their endpoint estimates cannot validate a cutoff from a different study.
 
 Dictionary · [Maintain immunity between exposures](DICTIONARY.md#fn.persist) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [Hepatitis B vaccine](DICTIONARY.md#pt.hepatitis-b-vaccine) · [Antibody to hepatitis B surface antigen](DICTIONARY.md#read.hbs) · [Adjuvant response](DICTIONARY.md#read.adjuvant) · [Hepatitis B virus infection](DICTIONARY.md#event.hbv)
 
@@ -6790,15 +6788,13 @@ Related questions · [Definitions of remission](#bowel-remission) · [What count
 
 **Does a large improvement in an endoscopic score mean all ulcers have disappeared?**
 
-**HOST** — In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement.
+**HOST** — In STARDUST, more people met the definition of endoscopic response than had no visible ulcers. In a separate trial in ulcerative colitis, the phrase mucosal healing required both microscopic and endoscopic improvement. STARDUST response proportions also changed with the handling of missing visits.
 
-Evidence · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both)
+Evidence · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [Excluding early withdrawals for endoscopic response](EVIDENCE.md#stardust-observed) · [Last observation carried forward for endoscopic response](EVIDENCE.md#stardust-carried) · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both)
 
-**PATHOGEN** — Investigators recorded nasopharyngitis in 29 people in each STARDUST strategy group. The totals do not say who also met the endoscopic criteria.
+**PATHOGEN** — Investigators recorded nasopharyngitis in 29 people in each STARDUST group, with 48 vs 39 events. Reporting began before strategy assignment. There is no breakdown by endoscopic outcome.
 
 Evidence · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
-
-> PATHOGEN relies on abstracts alone for this question.
 
 Shared study labels · NCT03107793
 

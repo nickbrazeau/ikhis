@@ -568,7 +568,18 @@
     "pmc": "",
     "id": "16221232",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16221232/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Publication Tables 2 and 3",
+        "url": "https://www.academia.edu/15503601/Immunogenicity_and_safety_of_an_adjuvanted_hepatitis_B_vaccine_in_pre_hemodialysis_and_hemodialysis_patients"
+      },
+      {
+        "label": "Regulatory review, pp. 14–15",
+        "url": "https://www.ema.europa.eu/en/documents/scientific-discussion/fendrix-epar-scientific-discussion_en.pdf#page=14"
+      }
+    ],
+    "catalog_note": "The regulatory review of HBV-MPL-032 and extension HBV-MPL-047 reports a smaller month-36 immunogenicity population than the article’s total-cohort table. Both pertain to the same comparison."
   },
   {
     "title": "Effect of HIV-1 infection on antimalarial treatment outcomes in Uganda: a population-based study.",
@@ -1493,7 +1504,18 @@
     "pmc": "",
     "id": "21148531",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21148531/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Table 4 in Nunes, p. 13",
+        "url": "https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13"
+      },
+      {
+        "label": "Table 2 in Épaulard, p. 11",
+        "url": "https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11"
+      }
+    ],
+    "catalog_note": "Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator."
   },
   {
     "title": "Residual NADPH oxidase and survival in chronic granulomatous disease.",
@@ -1754,7 +1776,13 @@
     "pmc": "",
     "id": "21892006",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21892006/",
-    "access": "Abstract"
+    "access": "Article and table excerpts",
+    "checks": [
+      {
+        "label": "Results and Figures 1–2",
+        "url": "https://www.researchgate.net/publication/51618392_Anti-HBs_antibody_persistence_following_primary_vaccination_with_an_investigational_AS02v-adjuvanted_hepatitis_B_vaccine_in_patients_with_renal_insufficiency"
+      }
+    ]
   },
   {
     "title": "Effect of rituximab on human in vivo antibody immune responses.",
@@ -5155,7 +5183,13 @@
     "pmc": "",
     "id": "32144074",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32144074/",
-    "access": "Abstract"
+    "access": "Article result excerpt",
+    "checks": [
+      {
+        "label": "Patient characteristics",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334"
+      }
+    ]
   },
   {
     "title": "Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.",
@@ -5719,6 +5753,25 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7820769/"
   },
   {
+    "title": "Comparison of Three Cellular Assays to Predict the Course of CMV Infection in Liver Transplant Recipients.",
+    "author": "Gliga",
+    "year": "2021",
+    "journal": "Vaccines (Basel)",
+    "doi": "10.3390/vaccines9020088",
+    "pmc": "PMC7911226",
+    "id": "33504093",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33504093/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7911226/",
+    "catalog_note": "Table 1 prints a percentage inconsistent with the fraction 8/14. Use the count confirmed by Results section 3.2 and Table 3. The 14 are a subgroup of the 56 recipients.",
+    "checks": [
+      {
+        "label": "Results and serial measurements",
+        "url": "https://www.mdpi.com/2076-393X/9/2/88"
+      }
+    ]
+  },
+  {
     "title": "Systematic memory B cell archiving and random display shape the human splenic marginal zone throughout life.",
     "author": "Kibler",
     "year": "2021",
@@ -6222,7 +6275,14 @@
     "pmc": "",
     "id": "34864514",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34864514/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "checks": [
+      {
+        "label": "Earlier conference abstract OP176",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944"
+      }
+    ],
+    "catalog_note": "The conference abstract and journal report share investigators, cohort size, serostatus distribution and case counts. Treated as the same series. The earlier abstract supplies a pretransplant sample denominator. Its model need not match the final analysis."
   },
   {
     "title": "SARS-CoV-2 Vaccine Antibody Response and Breakthrough Infection in Patients Receiving Dialysis.",
@@ -6370,10 +6430,16 @@
     "pmc": "",
     "id": "35120656",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35120656/",
-    "access": "Abstract",
+    "access": "Abstract and registry results",
     "notice": "The correction adds the STARDUST study group to the byline. It does not revise outcome counts.",
     "catalog_note": "The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.",
-    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/35278403/"
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/35278403/",
+    "checks": [
+      {
+        "label": "Endoscopy and adverse events",
+        "url": "https://clinicaltrials.gov/study/NCT03107793?tab=results"
+      }
+    ]
   },
   {
     "title": "Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.",
@@ -9018,6 +9084,18 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/43175153/",
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13859876/"
+  },
+  {
+    "title": "Efficacy of heat-inactivated hepatitis B vaccine in haemodialysis patients and staff. Double-blind placebo-controlled trial.",
+    "author": "Desmyter",
+    "year": "1983",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(83)91089-9",
+    "pmc": "",
+    "id": "6139668",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6139668/",
+    "access": "Abstract",
+    "catalog_note": "The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members."
   },
   {
     "title": "Hepatitis B vaccine in patients receiving hemodialysis. Immunogenicity and efficacy.",

@@ -193,7 +193,7 @@ In adults living with HIV, does inactivated seasonal influenza vaccination versu
 
 **Current reading** · The paper reports zero confirmed cases in the vaccine arm. The atlas preserves the published efficacy interval. The pilot calculated a separate corrected estimate.
 
-[clinic-influenza](EVIDENCE.md#clinic-influenza) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+[clinic-influenza](EVIDENCE.md#clinic-influenza) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 ## Pilot F06 · Cellular response after transplantation
 

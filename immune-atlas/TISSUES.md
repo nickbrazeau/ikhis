@@ -283,7 +283,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Germinal center](DICTIONARY.md#site.gc) | 17 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
 | [Intestinal crypt](DICTIONARY.md#site.crypt) | 0 | 0 | 1 |
-| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 14 | 18 | 12 |
+| [Intestinal mucosa](DICTIONARY.md#site.intestine) | 16 | 18 | 12 |
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 6 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 2 | 2 | 4 |

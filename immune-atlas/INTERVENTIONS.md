@@ -314,7 +314,7 @@ This active comparison in Crohn’s disease recorded few serious infections. Rem
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 - IDSA · Supplementary Table 2, row 37 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#pt.ustekinumab) · 5 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.ustekinumab) · 7 HOST · 5 PATHOGEN · 0 context
 
 
 ## Cell activation, numbers and movement
@@ -1518,7 +1518,7 @@ The trial in adults with HIV distinguished responses to individual vaccine compo
   - Adults living with HIV in the Johannesburg vaccine trial · Inactivated influenza vaccine vs saline
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 55 HOST · 23 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.influenza-vaccine) · 55 HOST · 25 PATHOGEN · 1 context
 
 
 ## Vaccines against bacterial disease
@@ -1698,7 +1698,7 @@ The HIV cohort followed vaccine responders and nonresponders for new infection. 
   - US military HIV cohort participants without evidence of hepatitis B at initial assessment · Initial anti-HBs at or above 10 IU/L versus below that criterion
 - Population · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
-[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 16 HOST · 7 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.hepatitis-b-vaccine) · 19 HOST · 9 PATHOGEN · 0 context
 
 <a id="tx-pt.hpv-vaccine"></a>
 ### Human papillomavirus vaccination

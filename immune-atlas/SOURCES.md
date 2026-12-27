@@ -1333,8 +1333,13 @@ Clin Cancer Res · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) ·
 
 Cell Immunol · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/) · [DOI](https://doi.org/10.1016/j.cellimm.2021.104455) · Abstract
 
+> Catalog note · The conference abstract and journal report share investigators, cohort size, serostatus distribution and case counts. Treated as the same series. The earlier abstract supplies a pretransplant sample denominator. Its model need not match the final analysis.
+
+> Checked against · [Earlier conference abstract OP176](https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944)
+
 - Study · LIVER-CMV-POLY · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event)
 - Participant groups · Adults (study description)
+- Reported setting · Spain
 - PubMed age headings · Middle Aged
 
 <a id="nct03688074"></a>
@@ -2092,11 +2097,13 @@ J Clin Invest · [PMID 956397](https://pubmed.ncbi.nlm.nih.gov/956397/) · [DOI]
 
 **Treat to target versus standard of care for patients with Crohn's disease treated with ustekinumab (STARDUST): an open-label, multicentre, randomised phase 3b trial.**
 
-Lancet Gastroenterol Hepatol · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/) · [DOI](https://doi.org/10.1016/s2468-1253%2821%2900474-x) · Abstract
+Lancet Gastroenterol Hepatol · [PMID 35120656](https://pubmed.ncbi.nlm.nih.gov/35120656/) · [DOI](https://doi.org/10.1016/s2468-1253%2821%2900474-x) · Abstract and registry results
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/35278403/) · The correction adds the STARDUST study group to the byline. It does not revise outcome counts.
 
 > Catalog note · The STARDUST randomization compared two monitoring and care strategies after initial response. Both groups received ustekinumab. See the registered results for the endoscopic definitions.
+
+> Checked against · [Endoscopy and adverse events](https://clinicaltrials.gov/study/NCT03107793?tab=results)
 
 - Study · NCT03107793 · [At least 50% improvement in SES-CD from baseline](EVIDENCE.md#stardust-response) · [Participants with treatment-emergent nasopharyngitis](EVIDENCE.md#stardust-respiratory)
 - Participant groups · Adults (study description)
@@ -2298,6 +2305,17 @@ Ther Adv Neurol Disord · [PMID 39399100](https://pubmed.ncbi.nlm.nih.gov/393991
 - Study · PMID-39399100 · [Participants and episodes of serious infection excluding COVID-19](EVIDENCE.md#ms-serious)
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
+
+<a id="6139668"></a>
+### Desmyter 1983 · 6139668
+
+**Efficacy of heat-inactivated hepatitis B vaccine in haemodialysis patients and staff. Double-blind placebo-controlled trial.**
+
+Lancet · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/) · [DOI](https://doi.org/10.1016/s0140-6736%2883%2991089-9) · Abstract
+
+> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members.
+
+- Study · DIALYSIS-DESMYTER · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody) · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis)
 
 <a id="25653453"></a>
 ### DeWitt 2015 · 25653453
@@ -2854,7 +2872,9 @@ J Infect · [PMID 29374589](https://pubmed.ncbi.nlm.nih.gov/29374589/) · [DOI](
 
 **Adjuvanted recombinant HBV vaccine (HBV-AS04) is effective over extended follow-up in dialysis population. An open-label non randomized trial.**
 
-Clin Res Hepatol Gastroenterol · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/) · [DOI](https://doi.org/10.1016/j.clinre.2020.01.010) · Abstract
+Clin Res Hepatol Gastroenterol · [PMID 32144074](https://pubmed.ncbi.nlm.nih.gov/32144074/) · [DOI](https://doi.org/10.1016/j.clinre.2020.01.010) · Article result excerpt
+
+> Checked against · [Patient characteristics](https://www.sciencedirect.com/science/article/abs/pii/S2210740120300334)
 
 - Study · PMID-32144074 · [Anti-HBs at least 10 mIU/mL](EVIDENCE.md#dialysis-attrition) · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident)
 - PubMed age headings · Aged
@@ -3417,6 +3437,21 @@ ClinicalTrials.gov · [NCT00226499](https://clinicaltrials.gov/study/NCT00226499
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Ten European countries
 - Registered studies · [NCT00226499](#reg-nct00226499)
+
+<a id="33504093"></a>
+### Gliga 2021 · 33504093
+
+**Comparison of Three Cellular Assays to Predict the Course of CMV Infection in Liver Transplant Recipients.**
+
+Vaccines (Basel) · [PMID 33504093](https://pubmed.ncbi.nlm.nih.gov/33504093/) · [DOI](https://doi.org/10.3390/vaccines9020088) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7911226/) · Article and tables
+
+> Catalog note · Table 1 prints a percentage inconsistent with the fraction 8/14. Use the count confirmed by Results section 3.2 and Table 3. The 14 are a subgroup of the 56 recipients.
+
+> Checked against · [Results and serial measurements](https://www.mdpi.com/2076-393X/9/2/88)
+
+- Study · ESSEN-LIVER-CMV · [CMV-specific interferon response before detection of blood CMV DNA](EVIDENCE.md#essen-order) · [First detection of CMV DNA in blood](EVIDENCE.md#essen-dna)
+- Participant groups · Adults (study description)
+- Reported setting · Germany
 
 <a id="37950894"></a>
 ### Gordon 2024 · 37950894
@@ -5560,9 +5595,13 @@ J Pediatr Surg · [PMID 30029846](https://pubmed.ncbi.nlm.nih.gov/30029846/) · 
 
 **Trivalent inactivated influenza vaccine in African adults infected with human immunodeficient virus: double blind, randomized clinical trial of efficacy, immunogenicity, and safety.**
 
-Clin Infect Dis · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/) · [DOI](https://doi.org/10.1093/cid/ciq004) · Abstract
+Clin Infect Dis · [PMID 21148531](https://pubmed.ncbi.nlm.nih.gov/21148531/) · [DOI](https://doi.org/10.1093/cid/ciq004) · Article and table excerpts
 
-- Study · NCT00757900 · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai) · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu)
+> Catalog note · Checked the publication abstract and images of the two original tables reproduced in separate teaching materials. These are two views of one study. The paper supplies the randomized denominator.
+
+> Checked against · [Table 4 in Nunes, p. 13](https://sahivsoc.org/Files/19_Marta-Nunes_PhD-HIV_FLU_Nunes_27Oct2018.pdf#page=13) · [Table 2 in Épaulard, p. 11](https://www.infectiologie.com/UserFiles/File/formation/2017/cours-automne-2017-epaulard-vaccination-pvvih.pdf#page=11)
+
+- Study · NCT00757900 · [Seroconversion by hemagglutination inhibition](EVIDENCE.md#hiv-hai) · [Laboratory-confirmed influenza illness](EVIDENCE.md#hiv-flu) · [Influenza-like illness](EVIDENCE.md#hiv-ili) · [Acute respiratory illness](EVIDENCE.md#hiv-ari)
 - Participant groups · Adults (study description)
 - Reported setting · South Africa
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
@@ -8733,7 +8772,7 @@ ClinicalTrials.gov · [NCT03107793](https://clinicaltrials.gov/study/NCT03107793
 
 > Catalog note · The article under PMID 35120656 reports these same groups. Week 48 observations and the analysis carrying forward earlier results are distinct.
 
-- Study · NCT03107793 · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers)
+- Study · NCT03107793 · [No visible ulcer in any assessed ileal or colonic segment](EVIDENCE.md#stardust-ulcers) · [Excluding early withdrawals for endoscopic response](EVIDENCE.md#stardust-observed) · [Last observation carried forward for endoscopic response](EVIDENCE.md#stardust-carried)
 - Participant groups · Adults (registry baseline)
 - Registered studies · [NCT03107793](#reg-nct03107793)
 
@@ -8894,9 +8933,12 @@ Science · [PMID 35549310](https://pubmed.ncbi.nlm.nih.gov/35549310/) · [DOI](h
 
 **Anti-HBs antibody persistence following primary vaccination with an investigational AS02(v)-adjuvanted hepatitis B vaccine in patients with renal insufficiency.**
 
-Hum Vaccin · [PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/) · [DOI](https://doi.org/10.4161/hv.7.9.16225) · Abstract
+Hum Vaccin · [PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/) · [DOI](https://doi.org/10.4161/hv.7.9.16225) · Article and table excerpts
+
+> Checked against · [Results and Figures 1–2](https://www.researchgate.net/publication/51618392_Anti-HBs_antibody_persistence_following_primary_vaccination_with_an_investigational_AS02v-adjuvanted_hepatitis_B_vaccine_in_patients_with_renal_insufficiency)
 
 - Study · PMID-21892006 · [Proportions above two anti-HBs cutoffs in the long-term analysis](EVIDENCE.md#dialysis-as02)
+- Reported setting · Multi-country
 - PubMed age headings · Aged · Aged, 80 and over · Middle Aged
 
 <a id="34105315"></a>
@@ -9053,9 +9095,13 @@ Nat Med · [PMID 26657141](https://pubmed.ncbi.nlm.nih.gov/26657141/) · [DOI](h
 
 **Immunogenicity and safety of an adjuvanted hepatitis B vaccine in pre-hemodialysis and hemodialysis patients.**
 
-Kidney Int · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/) · [DOI](https://doi.org/10.1111/j.1523-1755.2005.00689.x) · Abstract
+Kidney Int · [PMID 16221232](https://pubmed.ncbi.nlm.nih.gov/16221232/) · [DOI](https://doi.org/10.1111/j.1523-1755.2005.00689.x) · Article and table excerpts
 
-- Study · PMID-16221232 · [Proportion above the study seroprotection threshold](EVIDENCE.md#dialysis-as04)
+> Catalog note · The regulatory review of HBV-MPL-032 and extension HBV-MPL-047 reports a smaller month-36 immunogenicity population than the article’s total-cohort table. Both pertain to the same comparison.
+
+> Checked against · [Publication Tables 2 and 3](https://www.academia.edu/15503601/Immunogenicity_and_safety_of_an_adjuvanted_hepatitis_B_vaccine_in_pre_hemodialysis_and_hemodialysis_patients) · [Regulatory review, pp. 14–15](https://www.ema.europa.eu/en/documents/scientific-discussion/fendrix-epar-scientific-discussion_en.pdf#page=14)
+
+- Study · PMID-16221232 · [Anti-HBs of at least 10 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04) · [Anti-HBs of at least 10 mIU/mL in the per-protocol extension](EVIDENCE.md#dialysis-as04-atp) · [Anti-HBs of at least 100 mIU/mL in the total-cohort analysis](EVIDENCE.md#dialysis-as04-high)
 - PubMed age headings · Aged · Middle Aged
 
 <a id="23487390"></a>

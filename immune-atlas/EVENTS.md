@@ -103,7 +103,7 @@ Definitions · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detec
 
 Related · [Reactivation and subclinical events](#reactivation) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 46
+### Reported finding · 47
 
 - **NCT02156479** · [Patients with CMV disease rather than reactivation alone](EVIDENCE.md#allo-disease) · Clinical and laboratory criteria
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv)
@@ -165,6 +165,9 @@ Related · [Reactivation and subclinical events](#reactivation) · [Repeat clini
 - **BLYTH-CMV** · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · Clinical assessment
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
   - Both arms · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+- **ESSEN-LIVER-CMV** · [First detection of CMV DNA in blood](EVIDENCE.md#essen-dna) · Laboratory detection
+  - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood)
+  - Both arms · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
 - **GVHD-MULTICENTER-2015** · [Reported CMV reactivation during treatment of acute disease](EVIDENCE.md#gvhd-acute) · Records, registry or codes
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
   - Both arms · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
@@ -355,7 +358,7 @@ Definitions · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New ev
 
 Related · [Testing, identification and carriage](#testing) · [Illness after vaccination](#vaccine)
 
-### Reported finding · 7
+### Reported finding · 9
 
 - **ALASKA-HEPB** · [At least one new positive core antibody result in the vaccinated cohort](EVIDENCE.md#alaska-core) · Laboratory detection
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
@@ -363,7 +366,13 @@ Related · [Testing, identification and carriage](#testing) · [Illness after va
 - **ALASKA-HEPB** · [Acute symptomatic or chronic hepatitis among core antibody converters](EVIDENCE.md#alaska-disease) · Clinical assessment
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [Clinical hepatitis B or chronic infection](DICTIONARY.md#event.hbv-illness)
   - Both arms · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
+- **DIALYSIS-DESMYTER** · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter) · Defined study endpoint
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 - **PMID-6235453** · [Hepatitis B infection during follow-up](EVIDENCE.md#dialysis-hbv) · Surveillance
+  - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
+  - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
+- **DIALYSIS-DESMYTER** · [Hepatitis with detectable hepatitis B surface antigen](EVIDENCE.md#dialysis-hepatitis) · Defined study endpoint
   - Matched · [Hepatitis B virus infection](DICTIONARY.md#event.hbv) · [New evidence of hepatitis B infection](DICTIONARY.md#event.hbv-new)
   - Both arms · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 - **PMID-32144074** · [Reported new hepatitis B infections](EVIDENCE.md#dialysis-incident) · Clinical assessment
@@ -452,7 +461,7 @@ Related · [Influenza-like illness](#flu-like) · [Respiratory detection and dur
   - Both arms · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 - **Tasker military clinic influenza trial** · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
-  - Both arms · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 - **NCT00142389** · [Laboratory-confirmed influenza in infants](EVIDENCE.md#dhaka-infant) · Clinical and laboratory criteria
   - Matched · [Influenza](DICTIONARY.md#event.influenza)
   - Both arms · [Antibody in human milk](ATLAS.md#milk-antibodies)
@@ -1990,7 +1999,7 @@ Definitions · [Respiratory infection reported in clinical follow-up](DICTIONARY
 
 Related · [Respiratory detection and duration](#respiratory-detection) · [Lower respiratory illness in adults and infants](#lower-airway) · [Upper respiratory, ear and sinus illness](#ear-nose-throat)
 
-### Reported finding · 35
+### Reported finding · 37
 
 - **PMID-11897281** · [Lower respiratory involvement at the first detected rhinovirus infection](EVIDENCE.md#asthma-lower) · Symptoms or diary
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
@@ -2018,10 +2027,16 @@ Related · [Respiratory detection and duration](#respiratory-detection) · [Lowe
   - Both arms · [Class switching and selection](ATLAS.md#switch-selection)
 - **Tasker military clinic influenza trial** · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms) · Symptoms or diary
   - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
-  - Both arms · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 - **HIGM4-SERIES** · [Recurrent upper and lower respiratory infections](EVIDENCE.md#higm4-history) · Recorded clinical history
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+- **NCT00757900** · [Acute respiratory illness](EVIDENCE.md#hiv-ari) · Defined study endpoint
+  - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
+- **NCT00757900** · [Influenza-like illness](EVIDENCE.md#hiv-ili) · Defined study endpoint
+  - Matched · [Reported respiratory symptoms](DICTIONARY.md#event.respiratory-symptoms)
+  - Both arms · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 - **ICOS-15** · [Recurrent and respiratory infections](EVIDENCE.md#icos-infections) · Recorded clinical history
   - Matched · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness)
   - Both arms · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
