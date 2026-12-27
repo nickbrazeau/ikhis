@@ -1501,18 +1501,18 @@ iron-visits	-	-	Clinical follow-up	Health care use	Clinical assessment	No organi
 iron-fever	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
 iron-severity	-	-	Clinical follow-up	Serious or severe illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
 kilifi-early	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
-kilifi-early-clinical	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-early-all	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-early-link	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Marker association
+kilifi-early-clinical	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-early-all	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-early-link	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Marker association
 kilifi-four-bind	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
-kilifi-four-link	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Marker association
-kilifi-four-first	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-four-repeat	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-four-screen	-	-	Clinical follow-up	Detection or carriage	Surveillance	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-seven-first	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-seven-all	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-years	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
-kilifi-fifth	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Therapy or care strategy	Randomized groups
+kilifi-four-link	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Marker association
+kilifi-four-first	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-four-repeat	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-four-screen	-	-	Clinical follow-up	Detection or carriage	Surveillance	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-seven-first	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-seven-all	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-years	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
+kilifi-fifth	-	-	Clinical follow-up	Burden or frequency	Clinical and laboratory criteria	Parasitic	Assigned prevention or vaccine	Randomized groups
 kilifi-igg	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 kilifi-igm	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 kilifi-subclass	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
@@ -1545,12 +1545,12 @@ bcg-first-response	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
 bcg-first-convert	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 bcg-first-sustained	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 bcg-first-reverse	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
-bcg-first-disease	-	-	Clinical follow-up	New event	Surveillance	Mycobacterial	Therapy or care strategy	Descriptive follow-up
+bcg-first-disease	-	-	Clinical follow-up	New event	Surveillance	Mycobacterial	Assigned prevention or vaccine	Descriptive follow-up
 bcg-confirm-cells	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
 bcg-confirm-initial	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 bcg-confirm-repeat	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 bcg-confirm-reverse	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
-bcg-confirm-disease	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Randomized groups
+bcg-confirm-disease	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Assigned prevention or vaccine	Randomized groups
 athens-positive	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
 athens-reverse	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
 athens-disease	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	Descriptive follow-up

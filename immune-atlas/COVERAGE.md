@@ -305,7 +305,7 @@ How the immune state, intervention or preceding illness relates to clinical obse
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Assigned prevention or vaccine | 0 | 75 | 0 |
+| Assigned prevention or vaccine | 0 | 88 | 0 |
 | Care after immune reconstitution | 0 | 45 | 0 |
 | Clinical history or selected cases | 0 | 45 | 0 |
 | Community or other follow-up | 0 | 33 | 0 |
@@ -314,7 +314,7 @@ How the immune state, intervention or preceding illness relates to clinical obse
 | Earlier immune marker | 0 | 50 | 0 |
 | Established immune alteration | 0 | 42 | 0 |
 | New event after illness | 0 | 15 | 0 |
-| Therapy or care strategy | 0 | 275 | 0 |
+| Therapy or care strategy | 0 | 262 | 0 |
 
 ### Clinical comparison
 

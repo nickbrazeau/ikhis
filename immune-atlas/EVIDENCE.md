@@ -31096,7 +31096,7 @@ Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 **Adjusted efficacy against a first or only qualifying episode was 53%.** 95% CI 28–69%, P &lt; .001.
 
 - Randomized masked vaccine comparison at two sites · Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · Active and passive clinical follow-up
-- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 32/402 vs 66/407 participants in the protocol analysis
 - Window — Mean eight months beginning two weeks after final vaccination
@@ -31120,7 +31120,7 @@ Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-t
 **42/447 (9%) vs 78/447 (17%) had a first qualifying episode. Unadjusted efficacy was 49%.** 95% CI 26–65%, P &lt; .001.
 
 - Randomized masked vaccine comparison at two sites · Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · Clinical follow-up at both sites
-- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 447 assigned per group
 - Window — Mean 10.5 months from the first vaccination
@@ -31144,7 +31144,7 @@ Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-t
 **The authors estimated a 9% increase in efficacy per tenfold higher titer.** 95% CI −25% to 34%, P = .58.
 
 - Randomized masked vaccine comparison at two sites · Children enrolled at 5–17 months in Kilifi, Kenya and Korogwe, Tanzania · Blood paired to clinical surveillance
-- Index · Childhood immunization · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Marker association
+- Index · Childhood immunization · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Marker association
 - Comparison — Tenfold higher measured antibody titer among recipients
 - Denominator — 402 RTS,S recipients in the protocol cohort. Exact number with usable paired data not specified in this result.
 - Window — Titer one month after third vaccination, during the initial clinical follow-up
@@ -31170,7 +31170,7 @@ Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-t
 **The authors described a nonlinear association between the estimated antibody level and protection from clinical malaria.** The figure presents a fitted relationship. No single constant contrast is given in the text.
 
 - Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Periodic blood draws with clinical follow-up
-- Index · Childhood immunization · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Marker association
+- Index · Childhood immunization · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Marker association
 - Comparison — Clinical malaria over differing modeled antibody levels
 - Denominator — 447 randomized in Kenya. No separate sample count for the fitted relationship in the results paragraph.
 - Window — Weekly estimates interpolated from intermittent specimens over four years
@@ -31196,7 +31196,7 @@ Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-t
 **118 vs 138 children had a first or only qualifying episode over 501.9 vs 404.9 person-years at risk. Estimated efficacy was 29.9%.** 95% CI 10.3–45.3%, P = .005.
 
 - Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
-- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 223 vs 224 assigned in Kilifi, 320 completed four years
 - Window — Four years of follow-up
@@ -31220,7 +31220,7 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 **551 vs 618 episodes. Estimated efficacy was 16.8% by the Andersen–Gill model and 18.6% by negative binomial regression.** 95% CIs −8.6 to 36.3% and −7.2 to 38.3%, respectively.
 
 - Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
-- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 223 vs 224 assigned in Kilifi, 320 completed four years
 - Window — Four years including repeat events
@@ -31244,7 +31244,7 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 **Prevalence was 9% vs 24% at 12 months, 4% vs 7% at 25 months, 9% vs 20% at 38 months and 7% vs 5% at 49 months.** Reported P values .005, .21, .008 and .47. Several visits were compared.
 
 - Four-year extension of the Kenyan site of a randomized vaccination trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Blood during scheduled surveys
-- Index · Childhood immunization · Clinical follow-up · Detection or carriage · Surveillance · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · Detection or carriage · Surveillance · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 223 vs 224 assigned in Kilifi, 320 completed four years. Survey-specific denominators absent from the main paragraph.
 - Window — Surveys at 12, 25, 38 and 49 months
@@ -31268,7 +31268,7 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 **150 vs 157 children had a first qualifying episode over 668.0 vs 501.6 person-years at risk. Estimated efficacy was 27.0%.** 95% CI 8.5–41.8%, P = .006.
 
 - Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
-- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · New event · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 223 vs 224 assigned in Kenya. Of 447, 312 completed all extensions.
 - Window — Up to seven years
@@ -31292,7 +31292,7 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 **1,002 vs 992 episodes over 1,372.8 vs 1,282.5 person-years. Estimated efficacy was 4.4%.** 95% CI −17.0 to 21.9%, P = .66.
 
 - Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
-- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 223 vs 224 assigned in Kenya. Of 447, 312 completed all extensions.
 - Window — Up to seven years
@@ -31318,7 +31318,7 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 **Estimated efficacy against episodes was 35.9% in year 1 and 3.6% in year 7.** 95% CIs 8.1 to 55.3% and −29.5 to 28.2%, respectively. Interaction between assignment and time, P = .006 in the adjusted negative binomial model.
 
 - Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance
-- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control
 - Denominator — 223 vs 224 assigned in Kenya. Of 447, 312 completed all extensions.
 - Window — Year 1 and year 7, analyzed separately
@@ -31342,7 +31342,7 @@ Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 **Estimated efficacy was −43.5% in this subgroup, meaning a higher modeled rate in the vaccinated group that year.** 95% CI −100.3 to −2.8%, nominal P = .03. The corresponding estimate across all children that year was −27.6%, 95% CI −74.8 to 6.8%.
 
 - Seven-year extension of a Kenyan vaccine trial · Children enrolled in Kilifi, Kenya at 5–17 months and followed beyond the initial trial · Clinical surveillance and an estimated neighborhood exposure index
-- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Therapy or care strategy · Randomized groups
+- Index · Childhood immunization · Clinical follow-up · Burden or frequency · Clinical and laboratory criteria · Parasitic · Assigned prevention or vaccine · Randomized groups
 - Comparison — RTS,S vs rabies vaccine control within a subgroup defined by above-average estimated exposure
 - Denominator — 447 originally randomized in Kenya. The estimate concerns only the higher exposure subgroup contributing in year five.
 - Window — Fifth year after the original series
@@ -31818,7 +31818,7 @@ Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 **The investigators identified no cases of tuberculosis disease.** No clinical efficacy contrast can be estimated from zero events in all groups.
 
 - Partially masked randomized trial with three groups · Adolescents in South Africa vaccinated with BCG in infancy and negative on baseline blood screening · Clinical assessments
-- Index · Adolescent vaccination · Clinical follow-up · New event · Surveillance · Mycobacterial · Therapy or care strategy · Descriptive follow-up
+- Index · Adolescent vaccination · Clinical follow-up · New event · Surveillance · Mycobacterial · Assigned prevention or vaccine · Descriptive follow-up
 - Comparison — All arms combined
 - Denominator — 990 enrolled, 989 in safety follow-up and 930 in the efficacy analysis. The paper states the disease finding for the trial overall.
 - Window — Up to two years of scheduled efficacy surveillance with safety follow-up
@@ -31842,7 +31842,7 @@ Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-co
 **Three participants in each group developed laboratory-confirmed tuberculosis.** Six cases overall. No clinical efficacy interval given.
 
 - Observer-blinded randomized trial of BCG revaccination · South African adolescents aged 10–18 years at five sites · Clinical safety follow-up
-- Index · Adolescent vaccination · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Randomized groups
+- Index · Adolescent vaccination · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Assigned prevention or vaccine · Randomized groups
 - Comparison — BCG revaccination vs placebo
 - Denominator — 918 vs 917 received study injections
 - Window — Through the primary analysis cutoff in June 2023

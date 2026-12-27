@@ -54,6 +54,19 @@ class AtlasTests(unittest.TestCase):
             for path in re.findall(r"\]\((?!https?:|#)([^#)]+)(?:#[^)]*)?\)", content):
                 self.assertTrue((build.ROOT / path).is_file(), path)
 
+    def test_prevention_and_method_of_comparison_are_distinct(self):
+        # A trial can report a pooled count or a marker association even when
+        # vaccination was assigned. Separate the setting from the analysis.
+        trials = {"NCT02075203", "NCT04152161", "NCT00380393", "NCT00872963"}
+        rows = {k: r["context"] for k, r in self.obs.items()
+                if r["arm"] == "PATHOGEN" and r["study"] in trials}
+        self.assertEqual({c["frame"] for c in rows.values()}, {"Assigned prevention or vaccine"})
+        self.assertEqual(rows["bcg-first-disease"]["comparison"], "Descriptive follow-up")
+        self.assertEqual(rows["bcg-confirm-disease"]["comparison"], "Randomized groups")
+        for key in ("kilifi-early-link", "kilifi-four-link"):
+            self.assertEqual(rows[key]["comparison"], "Marker association")
+        self.assertEqual(self.obs["kilifi-severe"]["context"]["frame"], "Course in diagnosed cases")
+
     def test_prior_extractions_preserved(self):
         old = build.table("pilot-v2/results/evidence.csv")
         self.assertEqual(len(old), 24)
