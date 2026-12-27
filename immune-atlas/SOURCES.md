@@ -74,6 +74,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
 | TRAUMA-UTRECHT | [23603769](#23603769) · [28665985](#28665985) |
+| US-RENAL-CARE | [34904856](#34904856) · [35973733](#35973733) |
 | V212-001 | [32665955](#32665955) · [29856344](#29856344) |
 | V212-011 | [32665955](#32665955) · [NCT01254630](#nct01254630) |
 | VARSITY | [34144047](#34144047) · [NCT02497469](#nct02497469) · [31553834](#31553834) |
@@ -185,6 +186,19 @@ Vaccine · [PMID 32868130](https://pubmed.ncbi.nlm.nih.gov/32868130/) · [DOI](h
 - Reported setting · South Africa and Mali
 - PubMed age headings · Infant · Pregnancy
 - Registered studies · [NCT01306669](#reg-nct01306669) · [NCT01430689](#reg-nct01430689)
+
+<a id="34904856"></a>
+### Anand 2022 · 34904856
+
+**SARS-CoV-2 Vaccine Antibody Response and Breakthrough Infection in Patients Receiving Dialysis.**
+
+Ann Intern Med · [PMID 34904856](https://pubmed.ncbi.nlm.nih.gov/34904856/) · [DOI](https://doi.org/10.7326/m21-4176) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8722718/) · Article results
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34671782/) · Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.
+
+- Study · US-RENAL-CARE · [Binding antibody index after vaccination](EVIDENCE.md#renal-care-binding) · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched)
+- Participant groups · Adults (study description)
+- Reported setting · United States
 
 <a id="23075175"></a>
 ### Anasetti 2012 · 23075175
@@ -3856,6 +3870,20 @@ Transplant Proc · [PMID 35501173](https://pubmed.ncbi.nlm.nih.gov/35501173/) ·
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="36462570"></a>
+### Manley 2023 · 36462570
+
+**SARS-CoV-2 Vaccine Effectiveness and Breakthrough Infections Among Patients Receiving Maintenance Dialysis.**
+
+Am J Kidney Dis · [PMID 36462570](https://pubmed.ncbi.nlm.nih.gov/36462570/) · [DOI](https://doi.org/10.1053/j.ajkd.2022.10.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9711902/) · Article and tables
+
+> Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
+
+- Study · DIALYSIS-CLINIC-INC · [Proximity of the binding antibody test to diagnosis](EVIDENCE.md#dci-binding) · [COVID-19 diagnoses by prior antibody category](EVIDENCE.md#dci-diagnoses) · [Hospitalization or death following a diagnosis](EVIDENCE.md#dci-severe)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult
+
 <a id="37738676"></a>
 ### Manuel 2024 · 37738676
 
@@ -3937,6 +3965,19 @@ JAMA · [PMID 40601334](https://pubmed.ncbi.nlm.nih.gov/40601334/) · [DOI](http
 - Participant groups · Adults (study description)
 - Reported setting · Multi-country
 - Registered studies · [NCT04193189](#reg-nct04193189)
+
+<a id="36105885"></a>
+### Martin 2022 · 36105885
+
+**Comparison of immunogenicity and clinical effectiveness between BNT162b2 and ChAdOx1 SARS-CoV-2 vaccines in people with end-stage kidney disease receiving haemodialysis: A prospective, observational cohort study.**
+
+Lancet Reg Health Eur · [PMID 36105885](https://pubmed.ncbi.nlm.nih.gov/36105885/) · [DOI](https://doi.org/10.1016/j.lanepe.2022.100478) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9463038/) · Article and tables
+
+> Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
+
+- Study · IMPERIAL-HD-2021 · [Antibody detection and amount among people without evidence of earlier infection](EVIDENCE.md#imperial-response) · [Concentration at two visits among people without interval infection](EVIDENCE.md#imperial-repeats) · [First positive PCR test under weekly screening](EVIDENCE.md#imperial-illness) · [PCR detection by antibody category after vaccination](EVIDENCE.md#imperial-levels)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
 
 <a id="38301653"></a>
 ### Massoni-Badosa 2024 · 38301653
@@ -4275,6 +4316,19 @@ J Clin Med · [PMID 35743415](https://pubmed.ncbi.nlm.nih.gov/35743415/) · [DOI
 - Study · GRANADA-AD · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada)
 - Participant groups · Adults (study description)
 - Reported setting · Spain
+
+<a id="35973733"></a>
+### Montez-Rath 2022 · 35973733
+
+**SARS-CoV-2 Infection during the Omicron Surge among Patients Receiving Dialysis: The Role of Circulating Receptor-Binding Domain Antibodies and Vaccine Doses.**
+
+J Am Soc Nephrol · [PMID 35973733](https://pubmed.ncbi.nlm.nih.gov/35973733/) · [DOI](https://doi.org/10.1681/asn.2022040504) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9528334/) · Article and tables
+
+> Source note · Later observation period in the US Renal Care sampling program. The text reports 340 cases and 7%, which does not match the 3,576-person analysis denominator. The count and model contrasts are retained separately.
+
+- Study · US-RENAL-CARE · [Binding index after a third vaccination](EVIDENCE.md#renal-care-later) · [Recorded infection after the December observation window](EVIDENCE.md#renal-care-december)
+- Participant groups · Adults (study description)
+- Reported setting · United States
 
 <a id="19668084"></a>
 ### Moore 2009 · 19668084

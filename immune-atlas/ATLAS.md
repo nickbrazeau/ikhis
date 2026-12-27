@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-182 questions across 12 families · 1008 observations · 567 source records · 891 terms
+184 questions across 12 families · 1019 observations · 571 source records · 894 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 567 source records, 183 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 571 source records, 183 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -22,7 +22,7 @@ Of the 567 source records, 183 rely on abstracts alone. Shared study populations
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
@@ -3067,6 +3067,12 @@ Among people starting replacement, recorded infections were less frequent after 
 
 Read the comparisons · [Measured IgG around treatment initiation](EVIDENCE.md#cll-serum) · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods)
 
+**Read the dates before the antibody level**
+
+One dialysis study selected samples before diagnosis. Another started surveillance before the typical blood draw. In the latter, a binary antibody result and concentration categories gave different contrasts. A study of decline required two samples and no interval infection, which removes the very events of interest from that analysis.
+
+Read the comparisons · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched) · [Antibody detection and amount among people without evidence of earlier infection](EVIDENCE.md#imperial-response) · [First positive PCR test under weekly screening](EVIDENCE.md#imperial-illness) · [PCR detection by antibody category after vaccination](EVIDENCE.md#imperial-levels) · [Concentration at two visits among people without interval infection](EVIDENCE.md#imperial-repeats)
+
 **Open question** — When binding and activity change together, which measurement adds information about illness beyond prior exposure and the source of antibody?
 
 Start here · [Replacement antibodies](#replacement) · Across families · [Selection in a lymph node](#b-cell-selection)
@@ -3240,7 +3246,57 @@ Evidence · [Serious infection requiring emergency care or admission](EVIDENCE.m
 
 Dictionary · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [B cell](DICTIONARY.md#cell.b) · [Antibody](DICTIONARY.md#mol.antibody) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
 
-Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [New and familiar antigens during B-cell therapy](#rituximab-responses)
+Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Antibody results before a diagnosis](#dialysis-followup)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="dialysis-followup"></a>
+### Antibody results before a diagnosis
+
+**What does an antibody result measured before a recorded infection tell us in dialysis care?**
+
+**HOST** — In one US program the estimated median binding index fell over several months. In a later period, the median peak after a third dose reached the upper reporting limit.
+
+Evidence · [Binding antibody index after vaccination](EVIDENCE.md#renal-care-binding) · [Binding index after a third vaccination](EVIDENCE.md#renal-care-later) · [Proximity of the binding antibody test to diagnosis](EVIDENCE.md#dci-binding)
+
+**PATHOGEN** — In the original study 56 cases had an earlier sample, a median of 21 days before diagnosis. Lower index values were associated with more recorded infections. Another dialysis provider reported a less precise association with hospitalization or death.
+
+Evidence · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched) · [Recorded infection after the December observation window](EVIDENCE.md#renal-care-december) · [COVID-19 diagnoses by prior antibody category](EVIDENCE.md#dci-diagnoses) · [Hospitalization or death following a diagnosis](EVIDENCE.md#dci-severe)
+
+Shared study labels · DIALYSIS-CLINIC-INC · US-RENAL-CARE
+
+**Individual follow-up** — Sampling before the diagnosis establishes the order of recorded events. The results do not define a single antibody target for an individual.
+
+**Limits** — Two reports reuse the same US program. In the other provider’s analysis, the number of distinct tested people cannot be reconciled with the table. Testing opportunity, calendar time and prior infection matter.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19 vaccination](DICTIONARY.md#pt.covid-vaccine) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Antibody binding index](DICTIONARY.md#read.binding-index) · [Documented COVID-19 in clinical records](DICTIONARY.md#event.documented-covid) · [Risk set at the time of an event](DICTIONARY.md#design.risk-set)
+
+Related questions · [Weekly screening in dialysis](#dialysis-surveillance) · [Antibody responses during therapy](#treatment-antibodies) · [Vaccination in different immune states](#node-immunization)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="dialysis-surveillance"></a>
+### Weekly screening in dialysis
+
+**Does a positive antibody test tell the same story as the amount detected?**
+
+**HOST** — In London the two vaccine groups differed more clearly in antibody concentration than in the percentage with detectable responses. Concentrations declined in people who stayed infection-free and returned for testing.
+
+Evidence · [Antibody detection and amount among people without evidence of earlier infection](EVIDENCE.md#imperial-response) · [Concentration at two visits among people without interval infection](EVIDENCE.md#imperial-repeats) · [Binding antibody index after vaccination](EVIDENCE.md#renal-care-binding)
+
+**PATHOGEN** — Weekly screening captured PCR detections. The binary antibody comparison was inconclusive. Associations differed across concentration categories.
+
+Evidence · [First positive PCR test under weekly screening](EVIDENCE.md#imperial-illness) · [PCR detection by antibody category after vaccination](EVIDENCE.md#imperial-levels) · [Recorded COVID-19 in relation to the last antibody result before diagnosis](EVIDENCE.md#renal-care-matched)
+
+Shared study labels · IMPERIAL-HD-2021 · US-RENAL-CARE
+
+**Shared cohort** — The order of measurements is crucial. Weekly screening could identify infection from day 14, before the typical blood draw. In the US matched analysis the comparison used a prediagnosis sample.
+
+**Limits** — The vaccine comparison, repeated blood measurements and follow-up by antibody category have different denominators. The London results do not establish that the blood test preceded every infection.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Kidney failure treated by dialysis](DICTIONARY.md#state.dialysis) · [COVID-19 vaccination](DICTIONARY.md#pt.covid-vaccine) · [Binding antibody concentration](DICTIONARY.md#hm.binding-antibody-concentration) · [Antibody at or above a set threshold](DICTIONARY.md#hm.antibody-threshold-attainment) · [Positive SARS-CoV-2 test after vaccination](DICTIONARY.md#event.covid-pcr)
+
+Related questions · [Antibody results before a diagnosis](#dialysis-followup) · [Sustaining antibody production](#secretion-persistence) · [Antibody concentration and function](#antibody-function)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 

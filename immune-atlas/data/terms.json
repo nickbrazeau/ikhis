@@ -6019,5 +6019,39 @@
     "aliases": [
       "Biopsy-defined exposure period"
     ]
+  },
+  {
+    "id": "design.risk-set",
+    "label": "Risk set at the time of an event",
+    "definition": "The people still being observed who could have experienced the event at that time. A nested case–control study can choose comparison participants from this group.",
+    "apart": "The number of control selections need not count unique people. Under incidence density sampling the matched contrast can estimate a rate ratio.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Incidence density sampling",
+      "Risk set sampling"
+    ]
+  },
+  {
+    "id": "read.binding-index",
+    "label": "Antibody binding index",
+    "definition": "A number on a laboratory assay scale that describes antibody binding relative to a reference. Some tests stop reporting exact values above a limit.",
+    "apart": "A binding index differs from a concentration, a neutralization result or a guaranteed level of clinical protection. Indices from different assays need not be comparable.",
+    "type": "host measurement",
+    "aliases": [
+      "Anti-spike IgG index",
+      "RBD antibody index",
+      "Semiquantitative antibody index"
+    ]
+  },
+  {
+    "id": "event.documented-covid",
+    "label": "Documented COVID-19 in clinical records",
+    "definition": "A COVID-19 diagnosis recorded in a clinical data system during a specified period. The study defines which tests and reports qualify.",
+    "apart": "A clinical record can miss unrecognized infection and encounters outside the system. Scheduled screening covers a different set of people and events.",
+    "type": "clinical event",
+    "aliases": [
+      "Recorded SARS-CoV-2 infection",
+      "Documented breakthrough COVID-19"
+    ]
   }
 ]

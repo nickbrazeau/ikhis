@@ -3440,7 +3440,74 @@
     "related": [
       "replacement",
       "antibody-response",
-      "rituximab-responses"
+      "rituximab-responses",
+      "dialysis-followup"
+    ]
+  },
+  {
+    "id": "dialysis-followup",
+    "family": "F09",
+    "name": "Antibody results before a diagnosis",
+    "question": "What does an antibody result measured before a recorded infection tell us in dialysis care?",
+    "link": "Individual follow-up",
+    "observations": [
+      "renal-care-binding",
+      "renal-care-matched",
+      "renal-care-later",
+      "renal-care-december",
+      "dci-binding",
+      "dci-diagnoses",
+      "dci-severe"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.dialysis",
+      "pt.covid-vaccine",
+      "mol.igg",
+      "read.binding-index",
+      "event.documented-covid",
+      "design.risk-set"
+    ],
+    "host": "In one US program the estimated median binding index fell over several months. In a later period, the median peak after a third dose reached the upper reporting limit.",
+    "clinical": "In the original study 56 cases had an earlier sample, a median of 21 days before diagnosis. Lower index values were associated with more recorded infections. Another dialysis provider reported a less precise association with hospitalization or death.",
+    "reading": "Sampling before the diagnosis establishes the order of recorded events. The results do not define a single antibody target for an individual.",
+    "boundary": "Two reports reuse the same US program. In the other provider’s analysis, the number of distinct tested people cannot be reconciled with the table. Testing opportunity, calendar time and prior infection matter.",
+    "related": [
+      "dialysis-surveillance",
+      "treatment-antibodies",
+      "node-immunization"
+    ]
+  },
+  {
+    "id": "dialysis-surveillance",
+    "family": "F09",
+    "name": "Weekly screening in dialysis",
+    "question": "Does a positive antibody test tell the same story as the amount detected?",
+    "link": "Shared cohort",
+    "observations": [
+      "imperial-response",
+      "imperial-repeats",
+      "imperial-illness",
+      "imperial-levels",
+      "renal-care-binding",
+      "renal-care-matched"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.dialysis",
+      "pt.covid-vaccine",
+      "hm.binding-antibody-concentration",
+      "hm.antibody-threshold-attainment",
+      "event.covid-pcr"
+    ],
+    "host": "In London the two vaccine groups differed more clearly in antibody concentration than in the percentage with detectable responses. Concentrations declined in people who stayed infection-free and returned for testing.",
+    "clinical": "Weekly screening captured PCR detections. The binary antibody comparison was inconclusive. Associations differed across concentration categories.",
+    "reading": "The order of measurements is crucial. Weekly screening could identify infection from day 14, before the typical blood draw. In the US matched analysis the comparison used a prediagnosis sample.",
+    "boundary": "The vaccine comparison, repeated blood measurements and follow-up by antibody category have different denominators. The London results do not establish that the blood test preceded every infection.",
+    "related": [
+      "dialysis-followup",
+      "secretion-persistence",
+      "antibody-function"
     ]
   },
   {

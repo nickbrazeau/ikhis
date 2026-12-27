@@ -596,25 +596,60 @@ class Book:
         p.at(WIDTH - width(jump, BOLD, 8.3), p.h, jump, BOLD, 8.3, GREEN, "summary." + k)
         p.gap(20.4)
         qs = self.family_questions[k]
-        half = (len(qs) + 1) // 2
-        tracks = []
-        for group in (qs[:half], qs[half:]):
-            col = Panel((WIDTH - 18) / 2)
-            for q in group:
-                col.at(0, col.h + .5, self.question_codes[q], BOLD, 7.7, GREEN, "q." + q)
-                col.ref(col.span, col.h + .5, "q." + q)
-                col.para(self.Q[q]["name"], SANS, 8.8, x=30, span=col.span - 53,
-                         link="q." + q, after=5)
-            tracks.append(col)
-        for x, col in zip((0, tracks[0].span + 18), tracks):
-            p.put(col, x, advance=False)
-        p.gap(max(t.h for t in tracks))
+        # The question names can wrap. Split on the rendered heights, then
+        # fit the inter-row gaps to the space left above the chapter footer.
+        rows = []
+        for q in qs:
+            row = Panel((WIDTH - 18) / 2)
+            row.at(0, .5, self.question_codes[q], BOLD, 7.7, GREEN, "q." + q)
+            row.ref(row.span, .5, "q." + q)
+            row.para(self.Q[q]["name"], SANS, 8.8, x=30, span=row.span - 53,
+                     link="q." + q, after=0)
+            rows.append(row)
         b = Panel()
         b.rule(pad=9)
         b.tag("Open question", ORANGE)
         b.para(ch["open"], SERIF, 12.5, after=11)
         b.line("q." + ch["across"], "Across families   /   " + self.Q[ch["across"]]["name"],
                BOLD, 9.1, GREEN)
+        space = BODY - p.h - b.h - 4
+        while rows:
+            # Keep reading order by filling down, then across.
+            # Prefer normal spacing and a balanced pair when all rows fit.
+            def height(group, gap):
+                return sum(row.h for row in group) + max(0, len(group) - 1) * gap
+
+            def best_split(group, gap):
+                def score(n):
+                    left, right = height(group[:n], gap), height(group[n:], gap)
+                    return max(left, right), abs(left - right), -n
+                split = min(range(1, len(group) + 1), key=score)
+                return score(split)[0], split
+
+            take = len(rows)
+            for gap in (5, 4, 3, 2):
+                tallest, split = best_split(rows, gap)
+                if tallest <= space:
+                    break
+            while tallest > space and take > 1:
+                take -= 1
+                tallest, split = best_split(rows[:take], gap)
+            if tallest > space:
+                raise ValueError(f"{k} question reference does not fit above the footer")
+            for x, group in ((0, rows[:split]), (rows[0].span + 18, rows[split:take])):
+                col = Panel(rows[0].span)
+                for index, row in enumerate(group):
+                    if index:
+                        col.gap(gap)
+                    col.put(row)
+                p.put(col, x, advance=False)
+            p.gap(tallest)
+            rows = rows[take:]
+            if rows:
+                self.store(p)
+                p = Page(p.section, label + "   /   Questions continued")
+                p.heading(label, "Questions continued")
+                space = BODY - p.h - b.h - 4
         p.gap(max(4, BODY - p.h - b.h))
         p.put(b)
         self.store(p)

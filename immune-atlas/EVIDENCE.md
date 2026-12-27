@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-472 HOST · 430 PATHOGEN · 106 CONTEXT
+477 HOST · 436 PATHOGEN · 106 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -9806,6 +9806,116 @@ Questions · [When the observation period begins](ATLAS.md#inflammation-interval
 
 [Measurement index and dictionary terms](MEASURES.md#swibreg-crp)
 
+<a id="renal-care-binding"></a>
+### renal-care-binding · Binding antibody index after vaccination
+
+**The estimated median IgG index declined from 91.9 to 8.4 among those with a binding response. The estimated proportion without detectable response increased from 6.6% to 20.2%.** 95% CIs 78.6–105.2 and 7.6–9.3 for the medians, 5.5–7.8% and 17.0–23.3% for undetectable response.
+
+- Longitudinal cohort with a nested case–control analysis · US Renal Care patients with monthly blood measurements before and after vaccination · Plasma
+- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Early and later measurements after vaccination
+- Denominator — 4,791 participants followed with monthly assays. Of these, 2,563 were vaccinated by September 14, 2021.
+- Window — Days 14–30 versus months 5–6 after full vaccination
+- Limits — These are study estimates across visits. The concentration among responders and the fraction with no detectable response have different denominators.
+
+[Anand 2022](SOURCES.md#34904856) · US-RENAL-CARE · [PMID 34904856](https://pubmed.ncbi.nlm.nih.gov/34904856/)
+
+Article results · Journal report, longitudinal analysis methods and abstract results
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34671782/) · Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
+
+[Measurement index and dictionary terms](MEASURES.md#renal-care-binding)
+
+<a id="renal-care-later"></a>
+### renal-care-later · Binding index after a third vaccination
+
+**The median peak binding index after a third dose reached the assay limit of 150 for both vaccines.** The median was at the reporting limit. Values above that limit cannot be distinguished here.
+
+- Analysis using a fixed December measurement window before outcome surveillance · Later follow-up of a nationwide US Renal Care cohort during the winter of 2021–2022 · Blood
+- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Response over time in recipients of two mRNA vaccines without documented prior infection
+- Denominator — 3,576 people in the study, including 901 who had at least three doses by December 24. Numbers contributing to the response curves vary by time window.
+- Window — Monthly assessments through December 24, 2021
+- Limits — These curves describe participants with samples at specific times. An identical reported peak need not mean identical responses.
+
+[Montez-Rath 2022](SOURCES.md#35973733) · US-RENAL-CARE · [PMID 35973733](https://pubmed.ncbi.nlm.nih.gov/35973733/)
+
+Article and tables · Table 1 and Figure 2, results on peak response after a third dose
+
+> Source note · Later observation period in the US Renal Care sampling program. The text reports 340 cases and 7%, which does not match the 3,576-person analysis denominator. The count and model contrasts are retained separately.
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#renal-care-later)
+
+<a id="dci-binding"></a>
+### dci-binding · Proximity of the binding antibody test to diagnosis
+
+**The nearest antibody test preceded diagnosis by a median of 25 days. The results text describes undetectable antibody in 67 of 137 cases.** Interquartile range 12–55 days. Table 4 lists 55 diagnoses in its lowest group, which differs from the text.
+
+- Retrospective clinical cohort with antibody data in a subset · Adult maintenance dialysis patients at Dialysis Clinic Inc in the United States · Serum
+- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Most recent eligible result before a recorded diagnosis
+- Denominator — The article body describes 3,152 people with tests among 15,942 participants. The abstract gives 3,202 among 16,213. The binding analysis includes 137 recorded cases.
+- Window — Tests 7–45 days before a diagnosis or the last undetectable postvaccination result under the authors’ exception
+- Limits — This describes tested cases, not the proportion infected among everyone with undetectable antibody. Reporting differences prevent reconstructing the full set of people from these counts.
+
+[Manley 2023](SOURCES.md#36462570) · DIALYSIS-CLINIC-INC · [PMID 36462570](https://pubmed.ncbi.nlm.nih.gov/36462570/)
+
+Article and tables · Abstract, statistical methods, Table 4 and the Figure 1 results paragraph
+
+> Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#dci-binding)
+
+<a id="imperial-response"></a>
+### imperial-response · Antibody detection and amount among people without evidence of earlier infection
+
+**250 of 283 (88.3%) versus 226 of 271 (83.4%) had detectable responses. Median binding concentrations were 462 versus 78 BAU/mL.** P = 0.09 for proportions. Interquartile ranges 152–1,171 and 20–213 BAU/mL, P &lt; 0.0001 for concentrations.
+
+- Observational comparison of vaccination, antibody measurements and weekly surveillance · People receiving hemodialysis at nine units in northwest London · Serum
+- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — BNT162b2 versus ChAdOx1 after the second dose
+- Denominator — 1,021 patients with two doses. Of the 554 without evidence of prior infection, 283 received BNT162b2 and 271 ChAdOx1.
+- Window — Median 41 days after dose two across the vaccinated cohort
+- Limits — A yes-or-no result loses information on the amount detected. Assignment of vaccine was observational.
+
+[Martin 2022](SOURCES.md#36105885) · IMPERIAL-HD-2021 · [PMID 36105885](https://pubmed.ncbi.nlm.nih.gov/36105885/)
+
+Article and tables · Table 1 and Figure 2A, infection-naive subgroup
+
+> Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
+
+Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
+
+[Measurement index and dictionary terms](MEASURES.md#imperial-response)
+
+<a id="imperial-repeats"></a>
+### imperial-repeats · Concentration at two visits among people without interval infection
+
+**The median fell from 735 to 210 BAU/mL.** Interquartile ranges 143–3,068 and 35–1,110 BAU/mL. P &lt; 0.0001.
+
+- Observational comparison of vaccination, antibody measurements and weekly surveillance · People receiving hemodialysis at nine units in northwest London · Serum
+- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — First versus second sample
+- Denominator — 783 patients who had paired tests and no new infection after the second dose
+- Window — Median sample days 41 and 158 after the second dose among those with pairs
+- Limits — This comparison selected people still free of infection. It cannot be used to estimate the course in someone who became infected during the interval.
+
+[Martin 2022](SOURCES.md#36105885) · IMPERIAL-HD-2021 · [PMID 36105885](https://pubmed.ncbi.nlm.nih.gov/36105885/)
+
+Article and tables · Figure 5A and results on paired measurements
+
+> Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
+
+Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
+
+[Measurement index and dictionary terms](MEASURES.md#imperial-repeats)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -18779,6 +18889,138 @@ Article and tables · Outcome definition, statistical analysis, Table 2 overall 
 Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
 [Measurement index and dictionary terms](MEASURES.md#espresso-codes)
+
+<a id="renal-care-matched"></a>
+### renal-care-matched · Recorded COVID-19 in relation to the last antibody result before diagnosis
+
+**The journal report gives rate ratios of 11.6 and 6.0 for the two lower categories. Of 56 cases, 25 had a hospitalization with COVID-19 in the admission or discharge diagnoses.** 95% CIs 3.4–39.5 and 1.5–23.6. Matching included age, sex and vaccination month, with adjustment for diabetes and region.
+
+- Longitudinal cohort with a nested case–control analysis · US Renal Care patients with monthly blood measurements before and after vaccination · Dialysis records linked to blood samples
+- Index · Acquired dysfunction · Clinical follow-up · New event · Records, registry or codes · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Index below 10 and 10 to below 23, each compared with at least 23 on the study assay
+- Denominator — 56 cases among 2,563 vaccinated participants. Each case had five control selections from people alive, on dialysis and free of a recorded infection at that time.
+- Window — Through September 14, 2021. The pre-event sample preceded diagnosis by a median of 21 days.
+- Limits — Five controls per event does not imply 280 unique controls. Diagnoses can be missed and an index category cannot determine an individual outcome.
+
+[Anand 2022](SOURCES.md#34904856) · US-RENAL-CARE · [PMID 34904856](https://pubmed.ncbi.nlm.nih.gov/34904856/)
+
+Article results · Statistical analysis on incidence density sampling, results on 56 cases and abstract estimates for Table 3
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/34671782/) · Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup) · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
+
+[Measurement index and dictionary terms](MEASURES.md#renal-care-matched)
+
+<a id="renal-care-december"></a>
+### renal-care-december · Recorded infection after the December observation window
+
+**The adjusted relative risk for the lower index group was 2.3.** 95% CI 1.9–2.9. The model accounted for age, sex, region and documented prior infection.
+
+- Analysis using a fixed December measurement window before outcome surveillance · Later follow-up of a nationwide US Renal Care cohort during the winter of 2021–2022 · Electronic health record
+- Index · Acquired dysfunction · Clinical follow-up · New event · Records, registry or codes · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — December binding index below 23 versus at least 23 across vaccination groups
+- Denominator — 3,576 people in the overall analysis with 340 recorded infections. The antibody analysis required a December sample, with 1,773 below the study division.
+- Window — Blood collected December 1–24, 2021. Diagnoses from December 25, 2021 to January 31, 2022.
+- Limits — The December sample subgroup differs from the full cohort. This analysis includes unvaccinated people and uses a new calendar period in the same sampling program.
+
+[Montez-Rath 2022](SOURCES.md#35973733) · US-RENAL-CARE · [PMID 35973733](https://pubmed.ncbi.nlm.nih.gov/35973733/)
+
+Article and tables · Study population, Figure 1, results on December sampling and Table 2, RBD IgG index row
+
+> Source note · Later observation period in the US Renal Care sampling program. The text reports 340 cases and 7%, which does not match the 3,576-person analysis denominator. The count and model contrasts are retained separately.
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#renal-care-december)
+
+<a id="dci-diagnoses"></a>
+### dci-diagnoses · COVID-19 diagnoses by prior antibody category
+
+**Rates were 3.34 and 1.33 per 10,000 person-days. The adjusted odds ratio was 2.41.** 95% CI 1.46–3.98 for the odds ratio.
+
+- Retrospective clinical cohort with antibody data in a subset · Adult maintenance dialysis patients at Dialysis Clinic Inc in the United States · Dialysis health records
+- Index · Acquired dysfunction · Clinical follow-up · New event · Records, registry or codes · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — IgG index under 1 versus at least 10 on the local assay
+- Denominator — Table 4 lists 55 diagnoses over 164,908 person-days and 39 over 293,817 in the two groups. The full table has 137 cases.
+- Window — February 1 through December 18, 2021
+- Limits — The table lists N = 12,783, which exceeds the number tested. Assignment of time to categories for people without an event is unclear. The main text includes different case counts.
+
+[Manley 2023](SOURCES.md#36462570) · DIALYSIS-CLINIC-INC · [PMID 36462570](https://pubmed.ncbi.nlm.nih.gov/36462570/)
+
+Article and tables · Table 4, diagnoses, first and reference rows
+
+> Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#dci-diagnoses)
+
+<a id="dci-severe"></a>
+### dci-severe · Hospitalization or death following a diagnosis
+
+**The adjusted odds ratio was 1.43 for the combined endpoint.** 95% CI 0.67–3.05.
+
+- Retrospective clinical cohort with antibody data in a subset · Adult maintenance dialysis patients at Dialysis Clinic Inc in the United States · Dialysis health records
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Records, registry or codes · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — IgG index under 1 versus at least 10 on the local assay
+- Denominator — Table 4 lists 21 events over 165,750 person-days and 19 over 293,652 in the two categories, among 52 total events.
+- Window — Events within 30 days of diagnosis, with follow-up through January 17, 2022
+- Limits — The interval allows differences in either direction. Text counts of hospitalizations alone cannot replace the combined endpoint in Table 4. The table total is not a verified count of distinct tested patients.
+
+[Manley 2023](SOURCES.md#36462570) · DIALYSIS-CLINIC-INC · [PMID 36462570](https://pubmed.ncbi.nlm.nih.gov/36462570/)
+
+Article and tables · Table 4, events within 30 days, first and reference rows
+
+> Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
+
+Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#dci-severe)
+
+<a id="imperial-illness"></a>
+### imperial-illness · First positive PCR test under weekly screening
+
+**The adjusted hazard ratio for infection was 0.47. The study separately recorded 18 and 6 hospitalizations.** 95% CI 0.25–0.94 for infection.
+
+- Observational comparison of vaccination, antibody measurements and weekly surveillance · People receiving hemodialysis at nine units in northwest London · Clinical surveillance
+- Index · Acquired dysfunction · Clinical follow-up · Detection or carriage · Surveillance · Viral · Community or other follow-up · Observational groups
+- Comparison — Vaccinated versus unvaccinated participants
+- Denominator — 49 events over 208,046 patient-days in 1,021 vaccinated people and 12 over 18,396 in 84 unvaccinated people
+- Window — First PCR positivity after day 14 following dose two in vaccinees, with censoring at dose three
+- Limits — Surveillance can identify people without symptoms. The comparison is by vaccination history, not by antibody concentration, and the groups were not randomized.
+
+[Martin 2022](SOURCES.md#36105885) · IMPERIAL-HD-2021 · [PMID 36105885](https://pubmed.ncbi.nlm.nih.gov/36105885/)
+
+Article and tables · Outcome definitions and Table 2, first two outcomes
+
+> Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
+
+Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
+
+[Measurement index and dictionary terms](MEASURES.md#imperial-illness)
+
+<a id="imperial-levels"></a>
+### imperial-levels · PCR detection by antibody category after vaccination
+
+**The adjusted hazard ratios were 0.79, 0.30 and 0.08 for successively higher groups. The binary comparison gave a hazard ratio of 0.70.** 95% CIs 0.41–1.50, 0.12–0.69 and 0.013–0.28. For the binary comparison, 0.31–2.03.
+
+- Observational comparison of vaccination, antibody measurements and weekly surveillance · People receiving hemodialysis at nine units in northwest London · Weekly clinical surveillance linked to serum tests
+- Index · Acquired dysfunction · Clinical follow-up · Detection or carriage · Surveillance · Viral · Community or other follow-up · Marker-defined groups
+- Comparison — Higher concentration groups in ascending order versus the lowest defined group. Detectable versus undetectable in a separate analysis.
+- Denominator — 1,021 people tested after two doses. Numbers with events in each antibody category were not verified.
+- Window — Follow-up could begin after day 14. Antibody testing was at a median of day 41.
+- Limits — The first category contrast is inconclusive. The methods do not establish that every event followed its blood draw or that the binary and categorical estimates used the same adjustment.
+
+[Martin 2022](SOURCES.md#36105885) · IMPERIAL-HD-2021 · [PMID 36105885](https://pubmed.ncbi.nlm.nih.gov/36105885/)
+
+Article and tables · Methods on first PCR positivity, binary comparison and Figure 5B
+
+> Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
+
+Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
+
+[Measurement index and dictionary terms](MEASURES.md#imperial-levels)
 
 ## CONTEXT
 

@@ -646,5 +646,19 @@
       "swibreg-late",
       "swibreg-crp"
     ]
+  },
+  {
+    "id": "dialysis-record",
+    "name": "A breakthrough diagnosis during dialysis",
+    "entry": "dialysis-followup",
+    "start": "Did the blood sample precede diagnosis, and who could have served as a control?",
+    "reading": "For each case in the matched analysis, controls were still receiving dialysis and free of recorded infection at that time. A later study in the same program used a fixed December sampling window. A separate provider counted diagnoses and more severe events, with different uncertainty.",
+    "observations": [
+      "renal-care-matched",
+      "renal-care-binding",
+      "renal-care-december",
+      "dci-diagnoses",
+      "dci-severe"
+    ]
   }
 ]

@@ -385,6 +385,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 34726156	Adults|Older adults	Study description	United Kingdom	-	-
 34787567	Adults	Study description	-	-	-
 34805494	Adults	Study description	France	-	-
+34904856	Adults	Study description	United States	-	-
 34917633	Adults	Study description	Brazil	-	NCT04343729
 34937802	Adults	Study description	Malawi	Adult	-
 34950923	-	-	Netherlands (outpatient cohort)	-	-
@@ -416,8 +417,10 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 35813375	Children and adolescents	Study description	Germany	-	-
 35967428	Adults	Study description	France and Spain	-	-
 35973180	-	-	Sweden	-	-
+35973733	Adults	Study description	United States	-	-
 36069871	Adults	Study description	Multi-country	Adult	NCT02847598
 36103621	Adults	Study description	Sweden	-	-
+36105885	Adults|Older adults	Study description	United Kingdom	-	-
 36156528	Adults	Study description	United States	Adult	-
 36158229	Adults	Study description	-	-	-
 36173679	Adults|Older adults	Study description	Australia	-	-
@@ -426,6 +429,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 36322629	Adults	Study description	-	-	-
 36385701	Adults|Older adults	Study description	Germany	-	NCT04548869
 36399695	Children and adolescents|Adults	Study description	Multi-country	Child|Young Adult	NCT02435849
+36462570	Adults|Older adults	Study description	United States	Adult	-
 36523681	Adults	Study description	United States	-	-
 36696043	-	-	-	-	-
 36736662	Older adults	Study description	Netherlands	Aged	NCT04537663

@@ -4422,6 +4422,20 @@
     "access": "Article and tables"
   },
   {
+    "title": "SARS-CoV-2 Vaccine Antibody Response and Breakthrough Infection in Patients Receiving Dialysis.",
+    "author": "Anand",
+    "year": "2022",
+    "journal": "Ann Intern Med",
+    "doi": "10.7326/m21-4176",
+    "pmc": "PMC8722718",
+    "id": "34904856",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34904856/",
+    "access": "Article results",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8722718/",
+    "notice": "Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/34671782/"
+  },
+  {
     "title": "Short-Course of Methylprednisolone Improves Respiratory Functional Parameters After 120 Days in Hospitalized COVID-19 Patients (Metcovid Trial): A Randomized Clinical Trial.",
     "author": "Barros",
     "year": "2021",
@@ -4784,6 +4798,19 @@
     "access": "Abstract"
   },
   {
+    "title": "SARS-CoV-2 Infection during the Omicron Surge among Patients Receiving Dialysis: The Role of Circulating Receptor-Binding Domain Antibodies and Vaccine Doses.",
+    "author": "Montez-Rath",
+    "year": "2022",
+    "journal": "J Am Soc Nephrol",
+    "doi": "10.1681/asn.2022040504",
+    "pmc": "PMC9528334",
+    "id": "35973733",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35973733/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9528334/",
+    "notice": "Later observation period in the US Renal Care sampling program. The text reports 340 cases and 7%, which does not match the 3,576-person analysis denominator. The count and model contrasts are retained separately."
+  },
+  {
     "title": "Trial of Anti-BDCA2 Antibody Litifilimab for Systemic Lupus Erythematosus.",
     "author": "Furie",
     "year": "2022",
@@ -4804,6 +4831,19 @@
     "id": "36103621",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36103621/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Comparison of immunogenicity and clinical effectiveness between BNT162b2 and ChAdOx1 SARS-CoV-2 vaccines in people with end-stage kidney disease receiving haemodialysis: A prospective, observational cohort study.",
+    "author": "Martin",
+    "year": "2022",
+    "journal": "Lancet Reg Health Eur",
+    "doi": "10.1016/j.lanepe.2022.100478",
+    "pmc": "PMC9463038",
+    "id": "36105885",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36105885/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9463038/",
+    "notice": "The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone."
   },
   {
     "title": "Risk of Gastrointestinal Infections After Initiating Vedolizumab and Anti-TNFα Agents for Ulcerative Colitis.",
@@ -4893,6 +4933,19 @@
     "id": "36399695",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36399695/",
     "access": "Article and tables"
+  },
+  {
+    "title": "SARS-CoV-2 Vaccine Effectiveness and Breakthrough Infections Among Patients Receiving Maintenance Dialysis.",
+    "author": "Manley",
+    "year": "2023",
+    "journal": "Am J Kidney Dis",
+    "doi": "10.1053/j.ajkd.2022.10.010",
+    "pmc": "PMC9711902",
+    "id": "36462570",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36462570/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9711902/",
+    "notice": "The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants."
   },
   {
     "title": "Short and Long-Term Outcomes of Kidney Transplant Recipients Diagnosed With COVID-19 Infection: A Single-Center Observational Study.",

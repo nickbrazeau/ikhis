@@ -1007,3 +1007,14 @@ swibreg-first	-	-	Clinical follow-up	Health care use	Clinical assessment	Broad i
 swibreg-late	-	-	Clinical follow-up	Health care use	Clinical assessment	Broad infection grouping	Therapy or care strategy	Observational groups
 espresso-periods	-	Tissue structure	Intestine	-	-	-	-	-
 espresso-codes	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Earlier immune marker	Marker-defined groups
+renal-care-binding	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+renal-care-matched	-	-	Clinical follow-up	New event	Records, registry or codes	Viral	Earlier immune marker	Marker-defined groups
+renal-care-later	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+renal-care-december	-	-	Clinical follow-up	New event	Records, registry or codes	Viral	Earlier immune marker	Marker-defined groups
+dci-binding	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+dci-diagnoses	-	-	Clinical follow-up	New event	Records, registry or codes	Viral	Earlier immune marker	Marker-defined groups
+dci-severe	-	-	Clinical follow-up	Composite or mixed endpoints	Records, registry or codes	Viral	Earlier immune marker	Marker-defined groups
+imperial-response	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+imperial-repeats	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+imperial-illness	-	-	Clinical follow-up	Detection or carriage	Surveillance	Viral	Community or other follow-up	Observational groups
+imperial-levels	-	-	Clinical follow-up	Detection or carriage	Surveillance	Viral	Community or other follow-up	Marker-defined groups

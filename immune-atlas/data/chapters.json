@@ -834,6 +834,17 @@
           "cll-before-after",
           "cll-periods"
         ]
+      },
+      {
+        "heading": "Read the dates before the antibody level",
+        "text": "One dialysis study selected samples before diagnosis. Another started surveillance before the typical blood draw. In the latter, a binary antibody result and concentration categories gave different contrasts. A study of decline required two samples and no interval infection, which removes the very events of interest from that analysis.",
+        "observations": [
+          "renal-care-matched",
+          "imperial-response",
+          "imperial-illness",
+          "imperial-levels",
+          "imperial-repeats"
+        ]
       }
     ]
   },
