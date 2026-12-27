@@ -441,6 +441,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 - DANISH-CLL-REGISTRY · [First pretreatment blood culture](EVIDENCE.md#p05-p6)
 - MGB-RPDR-CLL-NHL · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after)
 - VICTORIA-CLL-IGRT · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods)
+- CLL-IVIG-1988 · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial)
 
 <a id="post-measles"></a>
 ### Clinical history after measles

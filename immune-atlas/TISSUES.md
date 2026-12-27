@@ -296,7 +296,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 47 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
-| [Skin](DICTIONARY.md#site.skin) | 67 | 24 | 10 |
+| [Skin](DICTIONARY.md#site.skin) | 68 | 24 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
 | [Spleen](DICTIONARY.md#site.spleen) | 9 | 3 | 7 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |
@@ -352,7 +352,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Myeloid-derived suppressor cells](DICTIONARY.md#cell.mdsc) | 1 | 1 | 1 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 11 | 0 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 41 | 11 | 5 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 42 | 11 | 5 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 4 |

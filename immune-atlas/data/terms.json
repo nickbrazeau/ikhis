@@ -6799,5 +6799,30 @@
       "Pain visual analogue scale",
       "Pain VAS"
     ]
+  },
+  {
+    "id": "mol.ifnb",
+    "label": "Interferon beta",
+    "definition": "A type I interferon encoded by IFNB1. The atlas distinguishes a study supplying this protein from a study measuring a response in a recipient cell.",
+    "apart": "An expression response can involve many cell types. It does not identify the amount or source of interferon produced within a person.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IFN-β",
+      "IFN beta",
+      "IFNβ",
+      "IFNB1"
+    ]
+  },
+  {
+    "id": "mol.fabp2",
+    "label": "Intestinal fatty acid-binding protein",
+    "definition": "A protein in intestinal epithelial cells, also called I-FABP. Some studies measure its concentration in blood as an indicator of cell damage.",
+    "apart": "A blood concentration is distinct from direct measurement of movement through the intestinal lining or detection of microbial material in blood.",
+    "type": "molecule or complex",
+    "aliases": [
+      "IFABP",
+      "I-FABP",
+      "FABP2"
+    ]
   }
 ]

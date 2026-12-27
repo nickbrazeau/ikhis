@@ -1319,7 +1319,7 @@ Clin Infect Dis · [PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/) ·
 
 N Engl J Med · [PMID 2901668](https://pubmed.ncbi.nlm.nih.gov/2901668/) · [DOI](https://doi.org/10.1056/nejm198810063191403) · Abstract
 
-- Study · CLL-IVIG-1988 · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7)
+- Study · CLL-IVIG-1988 · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial)
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="38364839"></a>
@@ -3420,7 +3420,7 @@ J Infect Dis · [PMID 23812238](https://pubmed.ncbi.nlm.nih.gov/23812238/) · [D
 
 PLoS One · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/) · [DOI](https://doi.org/10.1371/journal.pone.0089375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3945731/) · Article and tables
 
-- Study · JENNER2014-UCL-CANTHARIDIN-BLISTER · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Local monocyte and macrophage numbers](EVIDENCE.md#skin-monocytes)
+- Study · JENNER2014-UCL-CANTHARIDIN-BLISTER · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Local monocyte and macrophage numbers](EVIDENCE.md#skin-monocytes) · [Initial neutrophil count and the subsequent difference between skin lesions](EVIDENCE.md#skin-difference)
 - Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
@@ -3540,7 +3540,7 @@ N Engl J Med · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [D
 
 **Multiplexed droplet single-cell RNA-sequencing using natural genetic variation.**
 
-Nat Biotechnol · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/) · Prior full-text extraction
+Nat Biotechnol · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/) · [DOI](https://doi.org/10.1038/nbt.4042) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5784859/) · Article results and figures
 
 - Study · KANG2018-SLE-PBMC-IFNB · [Shared transcriptional response across cell types](EVIDENCE.md#interferon-shared) · [Transcriptional response restricted to myeloid cells](EVIDENCE.md#interferon-restricted) · [People contributing to each side of a paired expression study](EVIDENCE.md#ifnb-donors) · [Droplets classified as containing cells from one donor](EVIDENCE.md#ifnb-cells) · [Number of genes with detectable differences across donors within cell types](EVIDENCE.md#ifnb-variation)
 
@@ -3931,9 +3931,9 @@ N Engl J Med · [PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [D
 
 **Effect of Stopping Cotrimoxazole Preventive Therapy on Microbial Translocation and Inflammatory Markers Among Human Immunodeficiency Virus-Infected Ugandan Adults on Antiretroviral Therapy: The COSTOP Trial Immunology Substudy.**
 
-J Infect Dis · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/) · [DOI](https://doi.org/10.1093/infdis/jiz494) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336573/) · Prior full-text extraction
+J Infect Dis · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/) · [DOI](https://doi.org/10.1093/infdis/jiz494) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336573/) · Article and tables
 
-- Study · COSTOP · [Plasma lipopolysaccharide at month 12](EVIDENCE.md#costop-primary) · [Plasma interleukin-6 during follow-up](EVIDENCE.md#costop-inflammation) · [Malaria cases during the immunology substudy](EVIDENCE.md#costop-small)
+- Study · COSTOP · [Plasma lipopolysaccharide at month 12](EVIDENCE.md#costop-primary) · [Plasma interleukin-6 during follow-up](EVIDENCE.md#costop-inflammation) · [Malaria cases during the immunology substudy](EVIDENCE.md#costop-small) · [Circulating intestinal fatty acid-binding protein](EVIDENCE.md#costop-fabp)
 - Participant groups · Adults (study description)
 - Reported setting · Uganda
 - PubMed age headings · Adult · Middle Aged

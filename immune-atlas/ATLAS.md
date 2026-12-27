@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-222 questions across 12 families · 1239 observations · 659 source records · 964 terms
+222 questions across 12 families · 1242 observations · 659 source records · 966 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
@@ -3406,7 +3406,7 @@ Evidence · [Mean trough IgG](EVIDENCE.md#p05-h1)
 
 **PATHOGEN** — The trial reported 1.1 fewer infections per patient in the higher period. A separate leukemia trial counted bacterial episodes. A registry used the first blood culture order, even when no organism grew.
 
-Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6)
+Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6) · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial)
 
 Shared study labels · DUTCH-IVIG-DOSE
 
@@ -3431,7 +3431,7 @@ Evidence · [Measured IgG around treatment initiation](EVIDENCE.md#cll-serum)
 
 **PATHOGEN** — The US study recorded fewer infections after therapy began. An Australian cohort counted more multi-day infection admissions during treatment than during breaks. The randomized trial had a different comparator again.
 
-Evidence · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6)
+Evidence · [Odds of a coded infection and of severe infection](EVIDENCE.md#cll-before-after) · [Infection-related hospital stays over multiple days](EVIDENCE.md#cll-periods) · [Bacterial infection episodes in chronic lymphocytic leukemia](EVIDENCE.md#p05-p7) · [First pretreatment blood culture](EVIDENCE.md#p05-p6) · [Nonbacterial infections during immunoglobulin replacement](EVIDENCE.md#cll-nonbacterial)
 
 Shared study labels · MGB-RPDR-CLL-NHL
 
@@ -5455,9 +5455,9 @@ Related questions · [Sensing a change in temperature](#cold-sensing) · [Early 
 
 **Do circulating inflammatory markers explain a difference in malaria episodes?**
 
-**HOST** — In a substudy of adults with HIV in Uganda, the primary plasma marker did not clearly differ between groups at one year. A separate longitudinal model suggested a difference in IL-6.
+**HOST** — In Ugandan adults treated for HIV, the study found no clear difference at one year in either circulating lipopolysaccharide or a marker of intestinal epithelial injury. A separate longitudinal model suggested a difference in IL-6.
 
-Evidence · [Plasma lipopolysaccharide at month 12](EVIDENCE.md#costop-primary) · [Plasma interleukin-6 during follow-up](EVIDENCE.md#costop-inflammation)
+Evidence · [Plasma lipopolysaccharide at month 12](EVIDENCE.md#costop-primary) · [Circulating intestinal fatty acid-binding protein](EVIDENCE.md#costop-fabp) · [Plasma interleukin-6 during follow-up](EVIDENCE.md#costop-inflammation)
 
 **PATHOGEN** — The substudy recorded two cases in each group. Across the parent trial, 362 participants experienced 453 episodes. One paper compared time to the first episode. Another counted repeated episodes.
 
@@ -5469,7 +5469,7 @@ Shared study labels · COSTOP
 
 **Limits** — The prevention strategy can affect clinical events independently of the biomarkers. No analysis here tests whether the marker in a given person preceded or mediated a later event.
 
-Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation)
+Dictionary · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [Co-trimoxazole prophylaxis](DICTIONARY.md#pt.cotrimoxazole-prophylaxis) · [Clinical malaria (fever plus parasitaemia)](DICTIONARY.md#ev.clinical-malaria) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Restrain an ongoing inflammatory response](DICTIONARY.md#fn.limit-activation) · [Blood marker of intestinal barrier damage](DICTIONARY.md#hm.intestinal-barrier-damage-marker) · [Intestinal fatty acid-binding protein](DICTIONARY.md#mol.fabp2)
 
 Related questions · [Intestinal inflammation](#gut-regulation) · [Vaccination in adults living with HIV](#influenza-hiv)
 
@@ -6139,7 +6139,7 @@ Related questions · [Two sources of blood-forming cells](#graft-source) · [Who
 
 **HOST** — Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.
 
-Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course) · [Total local leukocytes and fractions by cell type](EVIDENCE.md#skin-composition) · [Cells expressing CD14 and CD163 together in the skin infiltrate](EVIDENCE.md#skin-phenotype) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake) · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier)
+Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Initial neutrophil count and the subsequent difference between skin lesions](EVIDENCE.md#skin-difference) · [Timing of inflammatory cell accumulation](EVIDENCE.md#skin-time-course) · [Total local leukocytes and fractions by cell type](EVIDENCE.md#skin-composition) · [Cells expressing CD14 and CD163 together in the skin infiltrate](EVIDENCE.md#skin-phenotype) · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake) · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier)
 
 **PATHOGEN** — A study in severe sepsis measured recovery of the skin barrier and recorded the hospital course. It did not test clearance of dying cells as a mediator. In the volunteer studies the inflammatory response was sterile.
 

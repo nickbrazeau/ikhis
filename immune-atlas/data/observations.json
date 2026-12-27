@@ -1459,12 +1459,12 @@
     "role": "Circulating marker",
     "outcome": "Plasma lipopolysaccharide at month 12",
     "contrast": "Continued cotrimoxazole vs placebo",
-    "denominator": "172 randomized in the substudy. 162 attended month 12, with marker-specific availability.",
+    "denominator": "86 per arm at enrollment. At month 12, 80 and 82 returned. Sample availability varied by marker.",
     "window": "12 months",
     "estimate": "1.17 vs 1.21 EU/mL for the primary marker.",
     "uncertainty": "P = .261. No contrast interval extracted.",
     "qualification": "A circulating marker is an indirect measure of intestinal passage. The result does not establish equivalence or measure malaria-specific immunity.",
-    "locator": "Table 2, primary outcome. Earlier extraction C2-O3.",
+    "locator": "Table 2, LPS at month 12",
     "prior": "C2-O3"
   },
   {
@@ -1490,7 +1490,7 @@
     "estimate": "The model estimated 0.70 pg/mL higher IL-6 after discontinuation.",
     "uncertainty": "P = .006 in that model. No confidence interval extracted.",
     "qualification": "The model with a time interaction gives a different interpretation. The text and table disagree on visit-specific P values. This secondary result needs review.",
-    "locator": "Table 3, model without time interaction. Earlier extraction C2-O3.",
+    "locator": "Table 3, model without time interaction. Compare Table 2 and the results text.",
     "prior": "C2-O3"
   },
   {
@@ -1655,7 +1655,10 @@
       "pt.ex-vivo-interferon-beta",
       "hm.single-cell-rna-expression",
       "hm.cell-type-specific-response",
-      "site.blood"
+      "site.blood",
+      "mol.ifnb",
+      "da.biological-replicate",
+      "fn.respond-to-type-i-interferon"
     ],
     "study": "KANG2018-SLE-PBMC-IFNB",
     "id": "interferon-shared",
@@ -1667,7 +1670,7 @@
     "estimate": "The investigators reported a cluster of 401 genes with increased expression across the leukocyte groups.",
     "uncertainty": "Thresholded gene counts. No per-gene intervals transcribed.",
     "qualification": "A cell contributes a measurement nested in its donor. Pooling was linked to condition. A shared RNA response cannot establish secretion of a protein.",
-    "locator": "Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.",
+    "locator": "Results, cell-type response analysis and figure 3b",
     "prior": "H1-O3"
   },
   {
@@ -1682,7 +1685,10 @@
       "pt.ex-vivo-interferon-beta",
       "hm.single-cell-rna-expression",
       "hm.cell-type-specific-response",
-      "site.blood"
+      "site.blood",
+      "mol.ifnb",
+      "da.biological-replicate",
+      "fn.respond-to-type-i-interferon"
     ],
     "study": "KANG2018-SLE-PBMC-IFNB",
     "id": "interferon-restricted",
@@ -1694,7 +1700,7 @@
     "estimate": "A different cluster of 767 genes increased only in the assigned myeloid cell groups.",
     "uncertainty": "Thresholded counts depend on the expression and significance criteria.",
     "qualification": "The clusters come from one set of donors. Computational cell labels and unequal detection across cell types affect the apparent restriction.",
-    "locator": "Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.",
+    "locator": "Results, cell-type response analysis and figure 3b",
     "prior": "H1-O3"
   },
   {
@@ -11321,7 +11327,8 @@
       "site.skin",
       "pt.cantharidin-blister-challenge",
       "read.clearance-time",
-      "hm.blister-leukocyte-number"
+      "hm.blister-leukocyte-number",
+      "hm.resolver-type"
     ],
     "id": "skin-time-course",
     "arm": "HOST",
@@ -23419,7 +23426,9 @@
       "da.unstimulated-control-culture",
       "da.within-person-contrast",
       "site.blood",
-      "hm.cell-type-specific-response"
+      "hm.cell-type-specific-response",
+      "mol.ifnb",
+      "da.biological-replicate"
     ],
     "id": "ifnb-donors",
     "arm": "HOST",
@@ -23450,7 +23459,8 @@
       "da.singlet",
       "da.unstimulated-control-culture",
       "site.blood",
-      "design.analysis-set"
+      "design.analysis-set",
+      "mol.ifnb"
     ],
     "id": "ifnb-cells",
     "arm": "HOST",
@@ -23482,7 +23492,9 @@
       "da.assigned-cell-type",
       "site.blood",
       "cell.monocyte",
-      "hm.cell-type-specific-response"
+      "hm.cell-type-specific-response",
+      "mol.ifnb",
+      "da.biological-replicate"
     ],
     "id": "ifnb-variation",
     "arm": "HOST",
@@ -32479,5 +32491,83 @@
     "uncertainty": "Six people in total. The table does not give a comparative interval.",
     "qualification": "Initial assignment differed through week 8. The later window is shared treatment. Sinusitis is a clinical term here, with no organism assigned. The report does not link it to either vaccination response.",
     "locator": "Posted other adverse events, sinusitis row and treatment period descriptions"
+  },
+  {
+    "source": "31714954",
+    "study": "COSTOP",
+    "setting": "Acquired dysfunction",
+    "population": "Ugandan adults with HIV on stable antiretroviral therapy in the COSTOP substudy",
+    "design": "Randomized trial substudy",
+    "compartment": "Plasma",
+    "denominator": "172 randomized in Masaka, Uganda. At month 12, 80 of 86 continuing and 82 of 86 stopping attended. The number with an assay result can differ.",
+    "contrast": "Continuing cotrimoxazole versus stopping with placebo",
+    "window": "Month 12",
+    "terms": [
+      "is.treated-hiv-infection",
+      "pt.cotrimoxazole-prophylaxis",
+      "hm.intestinal-barrier-damage-marker",
+      "mol.fabp2"
+    ],
+    "id": "costop-fabp",
+    "arm": "HOST",
+    "role": "Epithelial damage marker",
+    "outcome": "Circulating intestinal fatty acid-binding protein",
+    "estimate": "Mean plasma I-FABP was 1,118.79 versus 1,176.15 pg/mL. In the repeated-measures model, the coefficient for stopping was 42.67 pg/mL.",
+    "uncertainty": "P = 0.567 at month 12 and P = 0.629 for the coefficient without a time interaction. No equivalence test is reported.",
+    "qualification": "The blood marker addresses epithelial injury indirectly. Neither the visit result nor the model measures permeability directly. Several markers were assessed.",
+    "locator": "Table 2, IFABP row at month 12, and Table 3, model without time interaction"
+  },
+  {
+    "source": "24603711",
+    "study": "JENNER2014-UCL-CANTHARIDIN-BLISTER",
+    "setting": "Healthy volunteers",
+    "population": "Healthy male volunteers with paired skin samples",
+    "design": "Sterile skin challenge",
+    "compartment": "Skin blister fluid",
+    "denominator": "20 volunteers, 17 with paired collections. The figure gives no separate analysis size.",
+    "contrast": "Initial neutrophil count compared with the later count minus the initial count in the same person",
+    "window": "24 and 72 hours",
+    "terms": [
+      "fn.resolve-inflammation",
+      "site.skin",
+      "cell.neutrophil",
+      "pt.cantharidin-blister-challenge",
+      "hm.blister-leukocyte-number",
+      "hm.pmn-clearance-difference"
+    ],
+    "id": "skin-difference",
+    "arm": "HOST",
+    "role": "Net change",
+    "outcome": "Initial neutrophil count and the subsequent difference between skin lesions",
+    "estimate": "Volunteers with higher early counts tended to show larger declines. The authors examined both total numbers and cell proportions.",
+    "uncertainty": "Figure 11 shows the association. The analysis does not estimate a rate of removal of individually tracked cells.",
+    "qualification": "The first count enters both axes with opposite signs. This arithmetic can produce an inverse association even with unrelated counts. The two samples also came from different lesions.",
+    "locator": "Results on the initial response and resolution, Figure 11iii–iv"
+  },
+  {
+    "source": "2901668",
+    "study": "CLL-IVIG-1988",
+    "setting": "Acquired dysfunction",
+    "population": "People with chronic lymphocytic leukemia and hypogammaglobulinemia, an infection history or both",
+    "design": "Double-blind randomized prophylaxis trial",
+    "compartment": "Clinical follow-up",
+    "denominator": "84 randomized participants. The abstract gives neither arm sizes nor event counts for this category.",
+    "contrast": "Intravenous immunoglobulin versus placebo",
+    "window": "One year",
+    "terms": [
+      "is.chronic-lymphocytic-leukaemia",
+      "is.hypogammaglobulinaemia",
+      "pt.immunoglobulin-replacement",
+      "mol.igg",
+      "ev.non-bacterial-infection"
+    ],
+    "id": "cll-nonbacterial",
+    "arm": "PATHOGEN",
+    "role": "Other infections",
+    "outcome": "Nonbacterial infections during immunoglobulin replacement",
+    "estimate": "The report describes no statistically significant difference in nonbacterial infections.",
+    "uncertainty": "No magnitude, interval or exact P value is available for this comparison in the abstract.",
+    "qualification": "The study reports the bacterial outcome separately. A result without numbers here cannot establish equivalent rates or distinguish specific causes.",
+    "locator": "Abstract, results after time to first serious bacterial infection"
   }
 ]

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-587 HOST · 540 PATHOGEN · 112 CONTEXT
+589 HOST · 541 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -968,13 +968,13 @@ Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 - Randomized trial substudy · Ugandan adults with HIV on stable antiretroviral therapy in the COSTOP substudy · Plasma
 - Index · Acquired dysfunction · Assigned treatment or comparison · Soluble marker · Blood or serum
 - Comparison — Continued cotrimoxazole vs placebo
-- Denominator — 172 randomized in the substudy. 162 attended month 12, with marker-specific availability.
+- Denominator — 86 per arm at enrollment. At month 12, 80 and 82 returned. Sample availability varied by marker.
 - Window — 12 months
 - Limits — A circulating marker is an indirect measure of intestinal passage. The result does not establish equivalence or measure malaria-specific immunity.
 
 [Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
 
-Prior full-text extraction · Table 2, primary outcome. Earlier extraction C2-O3.
+Article and tables · Table 2, LPS at month 12
 
 [Earlier record · C2-O3](INVENTORY.md#c2-o3)
 
@@ -996,7 +996,7 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 
 [Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
 
-Prior full-text extraction · Table 3, model without time interaction. Earlier extraction C2-O3.
+Article and tables · Table 3, model without time interaction. Compare Table 2 and the results text.
 
 [Earlier record · C2-O3](INVENTORY.md#c2-o3)
 
@@ -1062,7 +1062,7 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy
 
 [Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
-Prior full-text extraction · Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.
+Article results and figures · Results, cell-type response analysis and figure 3b
 
 [Earlier record · H1-O3](INVENTORY.md#h1-o3)
 
@@ -1084,7 +1084,7 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 [Kang 2018](SOURCES.md#29227470) · KANG2018-SLE-PBMC-IFNB · [PMID 29227470](https://pubmed.ncbi.nlm.nih.gov/29227470/)
 
-Prior full-text extraction · Results, cell-type response analysis and figure 3b. Earlier extraction H1-O3.
+Article results and figures · Results, cell-type response analysis and figure 3b
 
 [Earlier record · H1-O3](INVENTORY.md#h1-o3)
 
@@ -12361,6 +12361,46 @@ Article and tables · Table 1, tetanus response and corresponding text
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
 
 [Measurement index and dictionary terms](MEASURES.md#visara-tt)
+
+<a id="costop-fabp"></a>
+### costop-fabp · Circulating intestinal fatty acid-binding protein
+
+**Mean plasma I-FABP was 1,118.79 versus 1,176.15 pg/mL. In the repeated-measures model, the coefficient for stopping was 42.67 pg/mL.** P = 0.567 at month 12 and P = 0.629 for the coefficient without a time interaction. No equivalence test is reported.
+
+- Randomized trial substudy · Ugandan adults with HIV on stable antiretroviral therapy in the COSTOP substudy · Plasma
+- Index · Acquired dysfunction · Assigned treatment or comparison · Soluble marker · Blood or serum
+- Comparison — Continuing cotrimoxazole versus stopping with placebo
+- Denominator — 172 randomized in Masaka, Uganda. At month 12, 80 of 86 continuing and 82 of 86 stopping attended. The number with an assay result can differ.
+- Window — Month 12
+- Limits — The blood marker addresses epithelial injury indirectly. Neither the visit result nor the model measures permeability directly. Several markers were assessed.
+
+[Kyosiimire-Lugemwa 2020](SOURCES.md#31714954) · COSTOP · [PMID 31714954](https://pubmed.ncbi.nlm.nih.gov/31714954/)
+
+Article and tables · Table 2, IFABP row at month 12, and Table 3, model without time interaction
+
+Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#costop-fabp)
+
+<a id="skin-difference"></a>
+### skin-difference · Initial neutrophil count and the subsequent difference between skin lesions
+
+**Volunteers with higher early counts tended to show larger declines. The authors examined both total numbers and cell proportions.** Figure 11 shows the association. The analysis does not estimate a rate of removal of individually tracked cells.
+
+- Sterile skin challenge · Healthy male volunteers with paired skin samples · Skin blister fluid
+- Index · Healthy volunteers · Noninfectious challenge · Cell abundance · Skin
+- Comparison — Initial neutrophil count compared with the later count minus the initial count in the same person
+- Denominator — 20 volunteers, 17 with paired collections. The figure gives no separate analysis size.
+- Window — 24 and 72 hours
+- Limits — The first count enters both axes with opposite signs. This arithmetic can produce an inverse association even with unrelated counts. The two samples also came from different lesions.
+
+[Jenner 2014](SOURCES.md#24603711) · JENNER2014-UCL-CANTHARIDIN-BLISTER · [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/)
+
+Article and tables · Results on the initial response and resolution, Figure 11iii–iv
+
+Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+[Measurement index and dictionary terms](MEASURES.md#skin-difference)
 
 ## PATHOGEN
 
@@ -24923,6 +24963,28 @@ Follow-up · [Vaccination and a longer safety window in arthritis](FOLLOWUP.md#v
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
 
 [Measurement index and dictionary terms](MEASURES.md#visara-sinus)
+
+<a id="cll-nonbacterial"></a>
+### cll-nonbacterial · Nonbacterial infections during immunoglobulin replacement
+
+**The report describes no statistically significant difference in nonbacterial infections.** No magnitude, interval or exact P value is available for this comparison in the abstract.
+
+- Double-blind randomized prophylaxis trial · People with chronic lymphocytic leukemia and hypogammaglobulinemia, an infection history or both · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Assigned prevention or vaccine · Randomized groups
+- Comparison — Intravenous immunoglobulin versus placebo
+- Denominator — 84 randomized participants. The abstract gives neither arm sizes nor event counts for this category.
+- Window — One year
+- Limits — The study reports the bacterial outcome separately. A result without numbers here cannot establish equivalent rates or distinguish specific causes.
+
+[Cooperative 1988](SOURCES.md#2901668) · CLL-IVIG-1988 · [PMID 2901668](https://pubmed.ncbi.nlm.nih.gov/2901668/)
+
+Abstract · Abstract, results after time to first serious bacterial infection
+
+Clinical setting · [Chronic lymphocytic leukemia](SETTINGS.md#cll)
+
+Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
+
+[Measurement index and dictionary terms](MEASURES.md#cll-nonbacterial)
 
 ## CONTEXT
 

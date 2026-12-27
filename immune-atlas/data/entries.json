@@ -3563,7 +3563,8 @@
       "P05-H1",
       "P05-P9",
       "P05-P7",
-      "P05-P6"
+      "P05-P6",
+      "cll-nonbacterial"
     ],
     "terms": [
       "fn.produce-and-deploy-antibodies",
@@ -3595,7 +3596,8 @@
       "cll-before-after",
       "cll-periods",
       "P05-P7",
-      "P05-P6"
+      "P05-P6",
+      "cll-nonbacterial"
     ],
     "terms": [
       "fn.supplement",
@@ -6036,6 +6038,7 @@
     "link": "Shared trial",
     "observations": [
       "costop-primary",
+      "costop-fabp",
       "costop-inflammation",
       "costop-small",
       "costop-first",
@@ -6047,9 +6050,11 @@
       "pt.cotrimoxazole-prophylaxis",
       "ev.clinical-malaria",
       "mol.il6",
-      "fn.limit-activation"
+      "fn.limit-activation",
+      "hm.intestinal-barrier-damage-marker",
+      "mol.fabp2"
     ],
-    "host": "In a substudy of adults with HIV in Uganda, the primary plasma marker did not clearly differ between groups at one year. A separate longitudinal model suggested a difference in IL-6.",
+    "host": "In Ugandan adults treated for HIV, the study found no clear difference at one year in either circulating lipopolysaccharide or a marker of intestinal epithelial injury. A separate longitudinal model suggested a difference in IL-6.",
     "clinical": "The substudy recorded two cases in each group. Across the parent trial, 362 participants experienced 453 episodes. One paper compared time to the first episode. Another counted repeated episodes.",
     "reading": "The main report gives group percentages of 25.3% and 7.9% with any episode. The malaria report gives 24% and 9%. Both describe the same trial. The hazard ratio for a first event and the rate ratio for all events answer different questions.",
     "boundary": "The prevention strategy can affect clinical events independently of the biomarkers. No analysis here tests whether the marker in a given person preceded or mediated a later event.",
@@ -6860,6 +6865,7 @@
     "link": "Shared cohort",
     "observations": [
       "skin-neutrophils",
+      "skin-difference",
       "skin-time-course",
       "skin-composition",
       "skin-phenotype",
