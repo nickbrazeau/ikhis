@@ -576,8 +576,8 @@ class AtlasTests(unittest.TestCase):
                          (285, 1770, 850, 1134))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 828, "PATHOGEN": 827, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 220)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 327)
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 203)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 303)
         self.assertEqual(len(self.data["registrations"]), 254)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 324)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
@@ -847,6 +847,38 @@ class AtlasTests(unittest.TestCase):
         for bad in ("ISRCTN123", "DRKS00010050/abc", "NCT0001234", "EUDRACT-2011"):
             with self.assertRaisesRegex(ValueError, "Invalid trial identifier"):
                 build.trial_register(bad)
+
+    def test_distinguish_people_events_and_repeat_measurements(self):
+        safety = self.obs["varsity-adverse"]
+        self.assertIn("103/383 vs 124/386", safety["estimate"])
+        self.assertIn("people with an event", safety["qualification"])
+        self.assertIn("126 days", safety["window"])
+        seavue = self.obs["seavue-serious"]
+        self.assertIn("4/191 vs 5/195", seavue["estimate"])
+        self.assertIn("four vs six events", seavue["estimate"])
+        self.assertIn("week 52 visit", seavue["window"])
+        self.assertIn("95 on ustekinumab and 58 on placebo", self.obs["uniti-biopsy"]["denominator"])
+        self.assertIn("−2.4 vs −1.0", self.obs["uniti-biopsy"]["estimate"])
+        self.assertIn("nine positive and 34 negative", self.obs["liver-poly-event"]["denominator"])
+        self.assertIn("24 of 49", self.obs["liver-poly-event"]["estimate"])
+        self.assertIn("22/22, 20/21 and 18/19", self.obs["bliss-earlier"]["estimate"])
+        self.assertIn("430–1,600 vs 320–873", self.obs["critical-monocytes"]["uncertainty"])
+
+    def test_follow_up_samples_can_be_smaller_than_enrollment(self):
+        graft = self.obs["bmt0201-graft"]
+        self.assertIn("143 evaluable recipients", graft["denominator"])
+        self.assertIn("129 for naive T cells", graft["denominator"])
+        early = self.obs["transplant-early"]
+        self.assertIn("121 randomized", early["denominator"])
+        self.assertIn("25, 24, 22 and 22 for CD4", early["denominator"])
+        self.assertIn("17.78–58.71", early["uncertainty"])
+        self.assertIn("preemptive treatment or disease", self.obs["liver-poly-event"]["qualification"])
+
+    def test_full_text_error_labels_follow_figures(self):
+        self.assertIn("SD", self.sources["41611123"]["catalog_note"])
+        for key in ("peli-basal", "peli-structure"):
+            self.assertIn("Standard errors", self.obs[key]["uncertainty"])
+            self.assertIn("Figure", self.obs[key]["locator"])
 
     def test_invalid_records_fail_closed(self):
         for name, field, value, reason in [

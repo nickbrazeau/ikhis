@@ -1001,11 +1001,11 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 
 **Earlier measurement** · LIVER-CMV-POLY
 
-**Who and when** — Investigators related the pretransplant cellular response to subsequent reactivation and recorded infections through one year in 49 recipients.
+**Who and when** — The cohort included 49 liver recipients. The curves for the first year after transplant start with 43 who had earlier blood tests, nine with the three-function CD4 response and 34 without.
 
-**Finding** — All reported infections occurred in recipients without a detectable polyfunctional CD4 response in this study.
+**Finding** — None of the nine with the earlier response had recorded CMV DNA in blood during follow-up. The study reported 24 infections, 15 clinically relevant, among all 49 recipients.
 
-**Limits** — An earlier conference abstract gives 43 pretransplant samples. The final report’s abstract does not cross-tabulate all 49 by the earlier test and later outcome. Six cases were in previously seronegative recipients.
+**Limits** — Clinical relevance meant preemptive treatment or disease. Six infections occurred in initially seronegative recipients. The full cohort count of 24 cannot be partitioned by the earlier response of the 43 tested.
 
 - HOST · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly)
 - PATHOGEN · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · Association reported here

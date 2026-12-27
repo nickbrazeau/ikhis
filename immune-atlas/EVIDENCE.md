@@ -757,18 +757,20 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Ce
 <a id="cvid-serology"></a>
 ### cvid-serology · Serum response to at least one influenza vaccine strain
 
-**1/8, 4/8 and 9/9 respectively met the antibody response criterion.** Descriptive finding. The abstract gives no interval.
+**1/8, 4/8 and 9/9, respectively, met the antibody response criterion. The author reports 12.5%, 50% and 100%.** Descriptive result. No comparative interval in the two summaries.
 
 - Seasonal vaccine probe · Common variable immunodeficiency (CVID), unclassified antibody deficiency and healthy controls · Serum
 - Index · Inborn disorder · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — CVID vs unclassified antibody deficiency vs healthy controls
-- Denominator — 8, 8 and 9 people respectively
+- Denominator — Eight with CVID, eight with unclassified antibody deficiency and nine controls
 - Window — Before vaccination and three weeks later, 2013–14 season
 - Limits — This is a multi-antigen laboratory criterion in small groups. It does not count clinical influenza.
 
 [Hanitsch 2016](SOURCES.md#27055021) · PMID-27055021 · [PMID 27055021](https://pubmed.ncbi.nlm.nih.gov/27055021/)
 
-Abstract · Abstract, results
+Abstract and author synthesis · Article abstract and Hanitsch thesis, section 2.1 on influenza vaccination, page 17
+
+> Catalog note · Hanitsch’s later academic thesis, section 2.1, identifies the 2016 article and reports the group percentages. It supplies a cross-check from the same investigators, without new participants or a complete individual response table.
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
@@ -777,7 +779,7 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 <a id="cvid-tcells"></a>
 ### cvid-tcells · Frequency of vaccine-responsive T cells producing cytokines
 
-**7/8 with CVID and 6/8 with unclassified deficiency had responding cell frequencies described as similar to controls.** Descriptive finding. The abstract gives no interval.
+**7/8 with CVID and 6/8 with unclassified deficiency had responding cell frequencies described as similar to controls.** The author’s summary rounds the proportions to 88% and 75%. Neither summary gives a comparative interval.
 
 - Vaccine probe and cell assay · Same CVID and unclassified antibody deficiency groups with healthy controls · Blood T cells
 - Index · Inborn disorder · Vaccine probe · Cellular activity · Blood or serum
@@ -788,7 +790,9 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
 [Hanitsch 2016](SOURCES.md#27055021) · PMID-27055021 · [PMID 27055021](https://pubmed.ncbi.nlm.nih.gov/27055021/)
 
-Abstract · Abstract, results
+Abstract and author synthesis · Article abstract and Hanitsch thesis, section 2.1 on influenza vaccination, page 17
+
+> Catalog note · Hanitsch’s later academic thesis, section 2.1, identifies the 2016 article and reports the group percentages. It supplies a cross-check from the same investigators, without new participants or a complete individual response table.
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
@@ -2402,6 +2406,10 @@ Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
 Abstract · Abstract, immunized groups
 
+> Catalog note · A coauthor’s thesis summarizes these results on pages 17 and 19. It describes some later antibody levels in the normal range despite reduced class switching. The thesis omits the paper’s tables, so this remains an abstract-level reading.
+
+> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf)
+
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#switch-test)
@@ -2943,18 +2951,20 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 <a id="cgd-function"></a>
 ### cgd-function · Phagocyte superoxide production during treatment
 
-**The trial detected no significant change in the measured superoxide production.** No contrast interval reported in the abstract.
+**The trial found no clear difference in superoxide production between assigned groups at any reported visit or in pooled center results.** No numerical interval for the between-group difference in the functional results paragraph.
 
 - Randomized double-blind trial · People with chronic granulomatous disease, median age 15 years · Phagocytes
 - Index · Inborn disorder · Assigned treatment or comparison · Cellular activity · Blood or serum
 - Comparison — Interferon gamma versus placebo
-- Denominator — 128 randomized, 63 and 65 per group. Functional analysis size unspecified in abstract.
+- Denominator — 128 randomized, 63 versus 65. The report describes neutrophil results for all participants and monocyte testing in fewer than one quarter.
 - Window — Up to one year
-- Limits — The trial did not establish equivalence. A particular laboratory readout may miss other treatment effects.
+- Limits — The report does not give an analyzable sample size at each visit. Failure to detect a difference on this readout does not establish equivalent cell function.
 
 [International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/)
 
-Abstract · Abstract, functional result
+Article and tables · Results, phagocyte assays following Table 4. Eligibility and exposure in the final analysis
+
+> Catalog note · The abstract assigns P = .002 to the counts of people affected and P = .0006 to time until first serious infection. The Results paragraph prints .0006 beside both. The log-rank and recurrent-event models are distinct.
 
 Follow-up · [Laboratory activity and clinical benefit](FOLLOWUP.md#cgd-groups)
 
@@ -7537,18 +7547,18 @@ Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation) · [Cou
 <a id="epidermal-trial"></a>
 ### epidermal-trial · Langerhans cells and inflammatory cells during assigned treatment
 
-**Langerhans cell numbers were preserved with pimecrolimus and fell with the corticosteroid. Inflammatory dendritic cells and T cells declined with both active treatments.** No contrast interval reported in the abstract.
+**Langerhans cell counts were preserved with pimecrolimus and declined with the corticosteroid. Inflammatory dendritic cell counts fell by 45% and 90%, respectively. T-cell counts fell earlier with the corticosteroid.** Descriptive changes from the results text. No interval for the difference between active groups was extracted.
 
 - Randomized, masked parallel-group biopsy study · Participants with atopic dermatitis assigned topical pimecrolimus, a corticosteroid or vehicle · Skin biopsies
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Skin
 - Comparison — Pimecrolimus, topical betamethasone valerate and vehicle
-- Denominator — 22 participants in the clinical comparison. Healthy skin experiments were separate.
+- Denominator — 22 adults aged 18–60 years. Eight were assigned pimecrolimus, eight betamethasone valerate and six vehicle. Healthy skin experiments used separate volunteers.
 - Window — Baseline and samples during three weeks of treatment
 - Limits — Counting retained cells does not establish preservation of their function. The small biopsy study is separate from the long-term infection trial.
 
 [Hoetzenecker 2005](SOURCES.md#15940147) · PMID-15940147 · [PMID 15940147](https://pubmed.ncbi.nlm.nih.gov/15940147/)
 
-Abstract · Abstract, randomized comparison and biopsy results
+Article results and figures · Trial population and results for atopic skin, Figures 3B, 3C and 5A
 
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
@@ -8091,18 +8101,20 @@ Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 <a id="peli-basal"></a>
 ### peli-basal · Mean basal water loss, affected and unaffected sites
 
-**Means were 55.1 and 28.0 at baseline, 30.3 and 22.0 at week 16 and 29.7 and 18.3 g/m²/h at week 28. The healthy reference was 14.0.** Week 28 SD 4.3 and 2.1, respectively, as labeled in the abstract.
+**Mean water loss in lesional vs nonlesional skin was 55.1 vs 28.0 at baseline, 30.3 vs 22.0 at week 16 and 29.7 vs 18.3 g/m²/h at week 28. Healthy skin averaged 14.0 at baseline and 15.0 at week 28.** Standard errors were 5.5 and 3.1 at baseline, 3.1 and 2.6 at week 16 and 4.3 and 2.1 at week 28. Week 28 P vs baseline was .0017 and .0013 respectively. The abstract labels these errors SD.
 
 - Open-label study with a healthy reference group · Children aged 6–11 with atopic dermatitis and matched healthy volunteers · Epidermis
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Organ function · Skin
 - Comparison — Lesional and nonlesional skin during and after treatment
-- Denominator — 23 patients and 18 healthy volunteers enrolled. Numbers measured at each visit are absent from the abstract.
+- Denominator — 23 children with atopic dermatitis and 18 healthy volunteers enrolled. Figures give group means without counts at each visit.
 - Window — Baseline, week 16 and week 28
-- Limits — A comparison with healthy volunteers cannot separate drug effects from spontaneous change. A nonsignificant comparison with healthy skin does not establish normalization.
+- Limits — Comparisons with healthy skin used adjusted means. Healthy volunteers cannot separate drug effects from spontaneous change. A nonsignificant difference does not establish normalization.
 
 [Cork 2026](SOURCES.md#41611123) · NCT04718870 · [PMID 41611123](https://pubmed.ncbi.nlm.nih.gov/41611123/)
 
-Abstract · Abstract, basal water loss at three visits
+Article and tables · Results on water loss, Figure 1a and eTable 1, basal TEWL
+
+> Catalog note · The abstract labels the dispersion as SD. The article results, Figure 1, Figure 2 and eTable 1 identify standard errors (SE). The two readings follow the article body.
 
 [Earlier record · P03-H7](INVENTORY.md#p03-h7)
 
@@ -8113,18 +8125,20 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 <a id="peli-structure"></a>
 ### peli-structure · Thickness measured by optical coherence tomography
 
-**Mean thickness was 251.1 and 166.1 µm at baseline, 196.8 and 141.9 µm at week 16 and 160.4 and 142.7 µm at week 28. Healthy reference 118.2 µm.** Reported SD at week 28 was 12.9 and 15.6 µm.
+**Mean thickness in lesional vs nonlesional skin was 251.1 vs 166.1 µm at baseline, 196.8 vs 141.9 µm at week 16 and 160.4 vs 142.7 µm at week 28. Healthy skin averaged 118.2 µm at baseline and 102.5 µm at week 28.** Standard errors were 25.8 and 15.2 µm at baseline, 18.4 and 11.9 at week 16 and 12.9 and 15.6 at week 28. Week 28 P vs baseline was .0008 and .0096 respectively. The abstract labels these errors SD.
 
 - Open-label study with a healthy reference group · Children aged 6–11 with atopic dermatitis and matched healthy volunteers · Epidermis
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Skin
 - Comparison — Lesional and nonlesional skin during and after treatment
-- Denominator — 23 patients and 18 healthy volunteers enrolled. Numbers measured at each visit are absent from the abstract.
+- Denominator — 23 children with atopic dermatitis and 18 healthy volunteers enrolled. Figures give group means without counts at each visit.
 - Window — Baseline, week 16 and week 28
 - Limits — These are the same children as in the water-loss analysis. The different trajectories of thickness and water loss were not compared in a mediation analysis.
 
 [Cork 2026](SOURCES.md#41611123) · NCT04718870 · [PMID 41611123](https://pubmed.ncbi.nlm.nih.gov/41611123/)
 
-Abstract · Abstract, epidermal thickness at three visits
+Article and tables · Results on epidermal thickness and erythema, Figure 2b
+
+> Catalog note · The abstract labels the dispersion as SD. The article results, Figure 1, Figure 2 and eTable 1 identify standard errors (SE). The two readings follow the article body.
 
 Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
@@ -8263,18 +8277,20 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 <a id="explore-rna"></a>
 ### explore-rna · Average improvement on a composite lesional gene expression scale
 
-**The average change toward a nonlesional pattern was 68.8% vs −10.5% at week 4 and 110.8% vs 55.0% at week 16. Expression of FLG and other epidermal genes increased.** P &lt; .001 as reported for the expression result. No gene-specific interval in the abstract.
+**Mean improvement toward the nonlesional expression profile was 68.8% versus −10.5% at week 4 and 110.8% versus 55.0% at week 16. Filaggrin staining was stronger and more continuous in treated lesions at week 16.** P &lt; .001 versus placebo for the reported transcriptome comparison. The staining result is qualitative.
 
 - Randomized double-blind placebo-controlled trial · Adults with moderate to severe atopic dermatitis in EXPLORE · Skin biopsies
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Gene expression · Skin
 - Comparison — Dupilumab vs placebo
-- Denominator — 54 randomized participants. The abstract gives no visit-specific biopsy counts.
+- Denominator — 54 randomized adults. Visit-specific numbers contributing to this expression summary were not verified.
 - Window — Weeks 4 and 16
 - Limits — This scale summarizes a pattern of transcripts. A value above 100% can occur and does not describe the fraction of participants with healed skin.
 
 [Guttman-Yassky 2019](SOURCES.md#30194992) · NCT01979016 · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/30194992/)
 
-Abstract · Abstract, lesional transcriptome and epidermal markers
+Article results and figures · Results, Figures 1D–E for the transcriptome and 5C for filaggrin staining
+
+> Catalog note · The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators.
 
 [Earlier record · P03-H5](INVENTORY.md#p03-h5)
 
@@ -8483,18 +8499,18 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 <a id="transplant-early"></a>
 ### transplant-early · Antibody concentrations and activated CD4 cells
 
-**The article reports higher antibody concentrations and frequencies of responding CD4 cells in all three active groups at the early visit. Both responses persisted to one year.** No numerical interval in the abstract.
+**At month 4, adjusted antibody concentrations were 74.41, 52.11 and 42.20 times those with saline. Corresponding ratios for responding CD4 cell frequency were 32.31, 16.49 and 9.51. Both responses persisted at month 15.** Month 4 antibody ratios had 95% CIs of 25.74–215.09, 17.36–156.41 and 16.07–110.82. CD4 ratios had 95% CIs of 17.78–58.71, 8.87–30.68 and 5.23–17.32.
 
 - Early four-arm randomized immunogenicity trial · Adults after an autologous transplant for a hematologic malignancy · Blood
 - Index · Vaccination · Vaccine probe · Multiple readouts · Blood or serum
-- Comparison — Each active group vs saline
-- Denominator — 121 randomized across three active regimens and saline
-- Window — One month after the last dose and follow-up through one year
-- Limits — The short trial measured immunogenicity. It cannot determine how often clinical disease would occur within each response group.
+- Comparison — Recombinant vaccine groups in the order of Tables 4–5 (three doses with AS01B, three with AS01E, two with AS01B), each compared with saline
+- Denominator — 121 randomized, 120 received study product, 110 completed month 4 and 98 completed month 15. Month 4 adjusted analyses used 29, 26, 26 and 26 for antibody and 25, 24, 22 and 22 for CD4 responses.
+- Window — Month 4, one month after the last dose, and month 15, one year after the last dose
+- Limits — The adjusted analyses used fewer participants than the trial enrolled. The clinical comparison in this question comes from a different trial. These immune responses do not estimate illness within response groups.
 
 [Stadtmauer 2014](SOURCES.md#25237196) · NCT00920218 · [PMID 25237196](https://pubmed.ncbi.nlm.nih.gov/25237196/)
 
-Abstract · Abstract, antibody and cellular results
+Article and tables · Demographics, Tables 4 and 5, adjusted comparisons at month 4 and follow-up at month 15
 
 [Earlier record · P04-H10](INVENTORY.md#p04-h10)
 
@@ -11335,18 +11351,18 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [What count
 <a id="uniti-biopsy"></a>
 ### uniti-biopsy · Microscopic activity during induction treatment
 
-**Mean Global Histology Activity Score fell from 10.4 to 7.1 in the active group and from 9.2 to 7.8 with placebo.** The authors give P &lt; 0.001 for change during active treatment. The abstract gives no interval comparing the two changes.
+**Mean Global Histology Activity Score fell from 10.4 to 7.1 with ustekinumab and 9.2 to 7.8 with placebo. In people scored twice, mean changes were −2.4 vs −1.0 points.** SD of change was 5.6 in each group. The between-group comparison of changes was not statistically significant. Paired tests within each group gave P &lt; .001 and P = .193.
 
 - Biopsy substudy of randomized trials · People with Crohn’s disease who contributed tissue to the UNITI program. · Ileum and colon biopsies
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Tissue structure · Intestine
 - Comparison — Baseline to week 8 in ustekinumab and placebo groups
-- Denominator — 251 participants in the histology analysis. Exact induction counts by group are absent from the abstract.
+- Denominator — 251 in the histology substudy. Baseline and week 8 counts were 123 and 106 on ustekinumab and 73 and 68 on placebo. Both scores were available for 95 on ustekinumab and 58 on placebo.
 - Window — Induction through week 8
-- Limits — Testing change in each group separately cannot establish the size or precision of a between-group difference. Later maintenance cohorts have different selection criteria.
+- Limits — Subtracting the two visit means does not reproduce the paired changes. The visits and the paired analysis use different sets of observations. Later maintenance groups have different selection criteria.
 
 [Li 2019](SOURCES.md#31279870) · UNITI-HISTOLOGY · [PMID 31279870](https://pubmed.ncbi.nlm.nih.gov/31279870/)
 
-Abstract · Abstract, Methods and Results, induction analysis
+Article results and figures · Results on histologic improvement during induction, Figure 2A and the paired analysis immediately after it
 
 > Source note · The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants.
 
@@ -11357,18 +11373,18 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 <a id="seavue-remission"></a>
 ### seavue-remission · Remission by Crohn’s Disease Activity Index below 150
 
-**124/191 (65%) versus 119/195 (61%) reached clinical remission. Difference 4 percentage points.** 95% CI −6 to 14 percentage points, P = 0.42.
+**124/191 (65%) vs 119/195 (61%) reached remission. The adjusted difference was 4 percentage points.** 95% CI −6 to 14 percentage points, P = .42. The comparison adjusts for randomization strata.
 
 - Double-blind active-comparator trial · Adults with active Crohn’s disease, an endoscopically documented ulcer and no previous biologic therapy, recruited at 121 sites in 18 countries. · Clinical assessment
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Response classification · Whole person
 - Comparison — Ustekinumab versus adalimumab
-- Denominator — 191 versus 195 randomly assigned participants
+- Denominator — 191 assigned ustekinumab and 195 assigned adalimumab, analyzed by randomized group
 - Window — Week 52
 - Limits — The primary test found no clear difference. The interval still allows differences in either direction. Clinical remission does not establish microscopic recovery.
 
 [Sands 2022](SOURCES.md#35691323) · NCT03464136 · [PMID 35691323](https://pubmed.ncbi.nlm.nih.gov/35691323/)
 
-Abstract · Abstract, Methods and Findings, primary outcome
+Article and tables · Results, primary endpoint at week 52 and Figure 2A
 
 > Source note · The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population.
 
@@ -14531,22 +14547,22 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 <a id="liver-poly"></a>
 ### liver-poly · Detection of CMV-specific CD4 cells with multiple functions
 
-**In the earlier report 62.8% had a CD4 response by the single-or-more cytokine criterion and 20.9% had a polyfunctional CD4 response.** No paired contrast interval. The final model denominator is unclear.
+**The earlier report described a CD4 response by at least one cytokine in 62.8%. In the final article, 18 of 43 had a detectable interferon gamma response and 9 of 43 (20.9%) met the three-function definition.** No paired contrast interval was reported for these classifications.
 
 - Prospective measurement of multiple T-cell functions before transplantation and clinical follow-up · Adult liver transplant recipients followed for CMV · Blood T cells
 - Index · Acquired dysfunction · Functional test on a sample · Cellular activity · Blood or serum
-- Comparison — One or more cytokines vs the polyfunctional response definition
-- Denominator — 49 adult recipients, 79.6% seropositive. The earlier abstract reports 43 samples before transplant and 527 samples across visits.
+- Comparison — Three definitions of a detectable pretransplant CD4 response
+- Denominator — 43 with pretransplant blood available among 49 adult liver recipients. Thirty-five of the 43 had prior CMV antibody. The 527 samples include repeat visits.
 - Window — Before transplantation
-- Limits — The distinction is between a broader and a narrower response definition. Repeated samples do not increase the number of independent recipients.
+- Limits — A specific cytokine, any cytokine and simultaneous functions define different responses. Counts for the three-function test are available directly in the final paper.
 
 [Carvalho-Gomes 2022](SOURCES.md#34864514) · LIVER-CMV-POLY · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/)
 
-Abstract · Journal abstract and conference abstract OP176, Results, pretransplant samples.
+Article and tables · Sections 3.2–3.3 and Figure 2. The broader response percentage comes from the earlier conference report OP176.
 
-> Catalog note · The conference abstract and journal report share investigators, cohort size, serostatus distribution and case counts. Treated as the same series. The earlier abstract supplies a pretransplant sample denominator. Its model need not match the final analysis.
+> Catalog note · The journal article confirms 43 pretransplant specimens in 49 recipients, with 527 specimens across visits. Table 1 describes the cohort. Figures 6 and 7 use only the 43 people with baseline tests. The earlier conference report is part of this series.
 
-> Checked against · [Earlier conference abstract OP176](https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944)
+> Checked against · [Earlier conference abstract OP176](https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944) · [University repository](https://hdl.handle.net/10550/95592)
 
 Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly)
 
@@ -14861,18 +14877,18 @@ Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccin
 <a id="bliss-earlier"></a>
 ### bliss-earlier · Retention of earlier vaccine antibody responses
 
-**The report found no reduction in the share retaining responses to the three vaccine antigen groups with belimumab. Responses to influenza vaccination during follow-up were often lower in a small separate subset.** Qualitative summary. The two groups of observations differ in timing and size.
+**At week 52, 22/22, 20/21 and 18/19 retained the serotype 14 threshold. For 12F the counts were 4/9, 16/16 and 4/7. Tetanus counts were 22/26, 24/25 and 11/14. For the 2006–07 Wisconsin influenza antigen they were 16/16, 22/22 and 12/12.** The lower-dose comparison with placebo for 12F had nominal P &lt; .05 among many antigen comparisons. Small groups limit precision.
 
 - Double-blind randomized trial with standard therapy in all groups · Adults with active, autoantibody-positive lupus in BLISS-76 · Serum
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
-- Comparison — Belimumab or placebo added to standard therapy
-- Denominator — Previously immunized BLISS-76 subset. The abstract omits antigen-specific denominators.
+- Comparison — Placebo, lower-dose belimumab and higher-dose belimumab in that order, each with standard therapy
+- Denominator — Previously immunized participants with data numbered 26, 27 and 22 for pneumococcus, 33, 32 and 23 for tetanus and 16, 23 and 12 for 2006–07 influenza. Retention requires meeting the antigen threshold at baseline.
 - Window — Week 52 after baseline, with pneumococcal or tetanus vaccination in the previous five years or influenza vaccination within one year
-- Limits — This report revisits the BLISS-76 substudy. The pneumococcal results overlap with the table in the biomarker paper.
+- Limits — Selected antigens illustrate the changing denominators. Retention alone establishes neither equivalence nor response to a new vaccination. This substudy overlaps the BLISS-76 biomarker report.
 
 [Chatham 2012](SOURCES.md#22707609) · BLISS-76 · [PMID 22707609](https://pubmed.ncbi.nlm.nih.gov/22707609/)
 
-Abstract · Abstract, vaccine histories, maintenance and vaccinations during treatment
+Article and tables · Table 2, week 52 antibody retention without repeat vaccination, selected rows and threshold footnotes
 
 Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine)
 
@@ -15435,18 +15451,18 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 <a id="marrow-emergence"></a>
 ### marrow-emergence · First circulating labeled cells during G-CSF
 
-**Labeled cells appeared within one day, compared with the usual four to five days cited in the report. The authors found no significant change in blood neutrophil half-life.** The abstract gives no interval or separate estimates for each patient.
+**Labeled neutrophils appeared in blood by 24 hours in each patient. The authors cite four to five days as the usual delay and report no significant change in blood neutrophil half-life.** The authors describe the two trajectories individually. They did not perform a group test of the timing difference.
 
 - Tracer study during G-CSF exposure · Two people with metastatic breast cancer · Marrow and blood
 - Index · Cancer and growth factor support · Physiology or tracer study · Movement or uptake · Blood with paired assessment
 - Comparison — During G-CSF versus the normal interval cited by the authors
-- Denominator — 2 patients
+- Denominator — Two patients with metastatic breast cancer, aged 34 and 41
 - Window — First appearance after labeling
 - Limits — The timing of the first labeled cells differs from the mean transit of a whole population. This was a two-person study without an assigned control group.
 
 [Lord 1989](SOURCES.md#2480603) · LORD1989-MARROW · [PMID 2480603](https://pubmed.ncbi.nlm.nih.gov/2480603/)
 
-Abstract · Abstract, appearance in circulation and blood half-life
+Article results and figure legend · Patients and Therapy, blood findings for patients 1 and 2 and Figure 2B and 2D. The summary also describes blood half-life.
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -15555,18 +15571,18 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 <a id="whim-brief"></a>
 ### whim-brief · Blood cell populations during initial exposure
 
-**All three participants reached normal counts of neutrophils, monocytes and lymphocytes. Responses peaked within 3–12 hours and waned by 24 hours.** Descriptive series. No confidence interval in the abstract.
+**All three reached normal circulating counts of neutrophils, monocytes and lymphocytes. Monocytes peaked at 3–6 hours and neutrophils at 9–12 hours. Mean CD4 counts were 313/µL off therapy and 2,025/µL at peak.** The off-therapy and peak CD4 means had standard errors of 104 and 101/µL. They summarize repeated values in three people.
 
 - Open-label phase 1 trial with a later six-month report · Three adults with WHIM syndrome · Peripheral blood
 - Index · Inborn disorder · Physiology or tracer study · Blood count or hemoglobin index · Blood or serum
 - Comparison — Blood counts before and after plerixafor
-- Denominator — 3 unrelated adults, all with the same reported CXCR4 variant
+- Denominator — Three unrelated adults with the same reported CXCR4 variant, each contributing repeated counts.
 - Window — Within the first day of observation after exposure
-- Limits — This brief count response does not establish where each cell came from. The same participants appear in the six-month report.
+- Limits — The counts waned by 24 hours. The measurements cannot establish where each cell came from. The same people appear in the six-month report.
 
 [McDermott 2011](SOURCES.md#21890643) · NCT00967785 · [PMID 21890643](https://pubmed.ncbi.nlm.nih.gov/21890643/)
 
-Abstract · Abstract, enrollment and time course
+Article and table excerpts · Results on blood leukocyte counts, Figures 3–4 and Table 1, CD4 row
 
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
@@ -16399,6 +16415,10 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 [Kim 2020](SOURCES.md#31919575) · KIM2020-RESCREEN · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/)
 
 Abstract · Abstract, conversion and age comparisons
+
+> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here.
+
+> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2)
 
 Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order)
 
@@ -20157,18 +20177,20 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 <a id="cgd-serious"></a>
 ### cgd-serious · People with infection requiring hospitalization and parenteral antibiotics
 
-**14/63 versus 30/65 had a serious infection.** P = 0.002 for people affected and P = 0.0006 for the primary time-to-first-event comparison.
+**14/63 versus 30/65 people had a serious infection. The Cox estimate for the first event was approximately 0.33.** 95% CI 0.17–0.64 for the relative hazard. Log-rank P = .0006. The abstract gives P = .002 for the count comparison. The main text also prints .0006 next to the counts.
 
 - Randomized double-blind trial · People with chronic granulomatous disease, median age 15 years · Clinical follow-up
 - Index · Inborn disorder · Clinical follow-up · Serious or severe illness · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized groups
 - Comparison — Interferon gamma versus placebo
-- Denominator — 63 versus 65 randomized
+- Denominator — 63 versus 65 randomized. Average time on treatment was 8.9 months.
 - Window — Up to one year
-- Limits — Hospital care and use of antibiotics contributed to the definition. The trial did not link individual assay changes to this benefit.
+- Limits — The definition required hospital care and parenteral antibiotics. The time-to-event estimate accounts for timing. The trial did not link each person’s assay change to clinical benefit.
 
 [International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/)
 
-Abstract · Abstract, primary endpoint and participant counts
+Article and tables · Table 1, Results under Serious Infections, Figure 1 and abstract
+
+> Catalog note · The abstract assigns P = .002 to the counts of people affected and P = .0006 to time until first serious infection. The Results paragraph prints .0006 beside both. The log-rank and recurrent-event models are distinct.
 
 Clinical setting · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
@@ -20183,18 +20205,20 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 <a id="cgd-repeats"></a>
 ### cgd-repeats · Total serious infections including repeat episodes
 
-**20 versus 56 serious infections** P &lt; 0.0001.
+**20 versus 56 serious infections. The recurrent-event model gave a relative rate of 0.33.** 95% CI 0.20–0.56, P &lt; .0001 in the Andersen–Gill analysis.
 
 - Randomized double-blind trial · People with chronic granulomatous disease, median age 15 years · Clinical follow-up
 - Index · Inborn disorder · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Therapy or care strategy · Randomized groups
 - Comparison — Interferon gamma versus placebo
 - Denominator — 63 versus 65 randomized, counting all episodes
 - Window — Up to one year
-- Limits — Episodes within one person can be correlated. These are the same trial groups as the first-event analysis.
+- Limits — Repeat episodes came from the same participants followed for the first serious infection. Similar point estimates in the two models do not provide independent confirmation.
 
 [International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · CGD-IFNG · [PMID 1846940](https://pubmed.ncbi.nlm.nih.gov/1846940/)
 
-Abstract · Abstract, total episodes
+Article and tables · Results, Recurrent Serious Infections, pages 511–512
+
+> Catalog note · The abstract assigns P = .002 to the counts of people affected and P = .0006 to time until first serious infection. The Results paragraph prints .0006 beside both. The log-rank and recurrent-event models are distinct.
 
 Clinical setting · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
@@ -24177,18 +24201,18 @@ Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 <a id="copd-exacerbation"></a>
 ### copd-exacerbation · Respiratory samples with rhinovirus detection
 
-**53.3% at exacerbation presentation versus 17.2% in the stable state.** P &lt; 0.001. Per-visit denominators are absent from the abstract.
+**57/107 (53.3%) at exacerbation presentation versus 10/58 (17.2%) in the stable state.** P &lt; .001. No interval for the difference extracted.
 
 - Longitudinal cohort with symptom diaries and respiratory testing · People living with COPD observed at routine and illness visits · Sputum and diary follow-up
 - Index · Disease cohort · Airway · Detection or carriage · Laboratory detection · Viral · Disease cohort under follow-up · Observational groups
 - Comparison — Clinical exacerbation versus stable visits
-- Denominator — 77 people, 388 sputum samples tested for rhinovirus
+- Denominator — 77 people provided 388 tested samples across visits. There were 107 exacerbation samples and 58 stable samples in the presentation comparison.
 - Window — During follow-up including recovery from exacerbations
-- Limits — Participants could contribute several specimens. Testing during an episode does not identify the cause of each exacerbation.
+- Limits — The prevalence comparison counts samples. People could contribute more than one episode. The comparison cannot attribute each exacerbation to the detection.
 
 [George 2014](SOURCES.md#24627537) · PMID-24627537 · [PMID 24627537](https://pubmed.ncbi.nlm.nih.gov/24627537/)
 
-Abstract · Abstract, visit comparison
+Article results and figures · Results, patient characteristics and rhinovirus prevalence, Figures 1 and 2a
 
 Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
 
@@ -25901,20 +25925,20 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 [Measurement index and dictionary terms](MEASURES.md#scn-dental)
 
 <a id="varsity-adverse"></a>
-### varsity-adverse · Infections and serious infections per unit of exposure
+### varsity-adverse · People with infections or infestations per unit of exposure
 
-**23.4 vs 34.6 infection events per 100 patient-years. Serious infections accounted for 1.6 vs 2.2 events per 100 patient-years.** No interval or test for the rates in the abstract.
+**103/383 vs 124/386 participants had infections or infestations, giving 23.4 vs 34.6 affected people per 100 patient-years. Serious infections or infestations affected 7/383 vs 8/386, or 1.6 vs 2.2 per 100 patient-years.** Table 2 gives no interval for the difference between rates.
 
 - Randomized double-blind active comparator trial · Adults with moderate to severe ulcerative colitis · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
 - Comparison — Vedolizumab vs adalimumab
-- Denominator — 383 assigned vedolizumab vs 386 adalimumab, all treated. Person-time not given in the abstract.
-- Window — Trial exposure period
-- Limits — Repeat episodes contribute. These are broad safety categories. The single coded serious event in the registry is a narrower outcome.
+- Denominator — 383 treated with vedolizumab and 386 with adalimumab. Each rate uses total exposure in that group.
+- Window — From first dose through up to 126 days after the last dose, including the final week 68 safety follow-up
+- Limits — The numerator counts people with an event. A repeat episode in the same category does not add a person. The single coded serious event in the registry covers a narrower outcome.
 
 [Sands 2019](SOURCES.md#31553834) · VARSITY · [PMID 31553834](https://pubmed.ncbi.nlm.nih.gov/31553834/)
 
-Abstract · Abstract, exposure-adjusted incidence
+Article and tables · Table 2, infections and infestations and serious infections and infestations, footnote ¶
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -26929,7 +26953,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 <a id="v212-zoster"></a>
 ### v212-zoster · First confirmed zoster in the main efficacy comparison
 
-**42 vs 113 confirmed cases, 32.9 vs 91.9 per 1,000 person-years. Estimated efficacy 63.8%.** 95% CI 48.4–74.6%. The model accounted for age and planned prophylaxis.
+**42 vs 113 confirmed cases, 32.9 vs 91.9 per 1,000 person-years. Estimated efficacy 63.8%.** Efficacy 95% CI 48.4–74.6%. Rates per 1,000 person-years had 95% intervals of 23.7–44.5 and 75.7–110.5. The efficacy model accounted for age and planned prophylaxis.
 
 - Randomized vaccine trial with per-protocol immune assessments · Adults receiving autologous transplantation in the inactivated vaccine trial · Clinical follow-up
 - Index · Vaccination · Clinical follow-up · Reactivation · Adjudicated outcome · Viral · Assigned prevention or vaccine · Randomized groups
@@ -26940,7 +26964,11 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Winston 2018](SOURCES.md#29856344) · V212-001 · [PMID 29856344](https://pubmed.ncbi.nlm.nih.gov/29856344/)
 
-Abstract · Abstract, efficacy population and confirmed cases
+Abstract and registry results · Article abstract, ClinicalTrials.gov outcome 1 including the Cox analysis and EU results for confirmed zoster
+
+> Catalog note · The two registers and article concern one trial. The article supplies raw case counts. The first posted outcome confirms denominators, rates and adjusted efficacy.
+
+> Checked against · [EU posted results](https://www.clinicaltrialsregister.eu/ctr-search/trial/2010-020150-34/results)
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -28449,20 +28477,20 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after in
 [Measurement index and dictionary terms](MEASURES.md#injury-late)
 
 <a id="critical-sepsis"></a>
-### critical-sepsis · Secondary sepsis or septic shock during intensive care
+### critical-sepsis · Secondary sepsis or septic shock after admission
 
-**19 of 99 developed secondary sepsis or septic shock (19.2%).** No event interval in the abstract.
+**19/99 developed sepsis or septic shock (19.2%) a median of 5 days after admission.** Time to onset among cases had an IQR of 3–7 days. No confidence interval accompanies the proportion.
 
-- Prospective clinical cohort with serial blood measurements · Patients needing organ support after cardiac surgery, trauma, prolonged ventilation or stroke · Clinical follow-up
+- Prospective clinical cohort with serial blood measurements · Adults requiring organ support in three intensive care units in Liège after cardiac surgery, acute brain injury, trauma or prolonged ventilation · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Clinical assessment · Broad infection grouping · New event after illness · Descriptive follow-up
 - Comparison — Clinical surveillance after admission for organ support
-- Denominator — 99 patients in the analysis
-- Window — During intensive care. Exact observation time absent from the abstract.
-- Limits — This endpoint combines sepsis with shock in a mixed population. The separate trauma series counted shock alone. Patients could differ in time observed and severity of illness.
+- Denominator — 99 adults in the final analysis
+- Window — After intensive care admission. Median ICU stay was 15 days among cases and 3 days in the other group.
+- Limits — This Sepsis-3 outcome combines sepsis with shock. The separate trauma series counted shock alone. Overall follow-up to one year or death does not imply equal time in intensive care.
 
 [Layios 2023](SOURCES.md#36696043) · PMID-36696043 · [PMID 36696043](https://pubmed.ncbi.nlm.nih.gov/36696043/)
 
-Abstract · Abstract, Results on secondary sepsis
+Article and tables · Methods, definitions and follow-up, Results on sepsis onset and Table 1
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
 
@@ -30651,18 +30679,18 @@ Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 <a id="seavue-serious"></a>
 ### seavue-serious · Participants with serious infections during trial treatment
 
-**4/191 versus 5/195 had serious infections.** Nine affected participants in total. The abstract gives no interval for the between-group difference.
+**Serious infections affected 4/191 vs 5/195 participants. Those nine people had four vs six events. Infections of any severity affected 65/191 vs 79/195.** No interval for the difference in serious infections was reported with these counts.
 
 - Double-blind active-comparator trial · Adults with active Crohn’s disease, an endoscopically documented ulcer and no previous biologic therapy, recruited at 121 sites in 18 countries. · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
 - Comparison — Ustekinumab versus adalimumab
-- Denominator — 191 versus 195 allocated to treatment
-- Window — Trial safety reporting alongside the 52-week analysis. The abstract does not give the exact cutoff for infections.
+- Denominator — 191 treated with ustekinumab and 195 treated with adalimumab, analyzed by treatment received
+- Window — Safety reports through and including the week 52 visit for participants who received study treatment
 - Limits — The primary outcome was clinical remission. These counts give little precision for a safety comparison, and treatment discontinuation differed between groups.
 
 [Sands 2022](SOURCES.md#35691323) · NCT03464136 · [PMID 35691323](https://pubmed.ncbi.nlm.nih.gov/35691323/)
 
-Abstract · Abstract, Findings, serious infections
+Article and tables · Methods, safety analyses and Results, infections and serious infections
 
 > Source note · The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population.
 
@@ -33487,22 +33515,22 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 <a id="liver-poly-event"></a>
 ### liver-poly-event · CMV infection and relation to the pretransplant test
 
-**24 of 49 had CMV infection. The study reports infection only among those lacking a detectable polyfunctional CD4 response.** The 24 included 18 initially seropositive and 6 seronegative recipients. The abstract does not report a complete two-by-two table.
+**24 of 49 had CMV infection, 15 meeting criteria for clinical relevance. Six of 10 initially seronegative and 18 of 39 seropositive recipients had infection. Among the 43 tested, no blood DNA detection was recorded in the nine with a three-function CD4 response.** Log-rank P = .0032 for any detection (Figure 6) and .019 for clinically relevant infection (Figure 7). The small positive group and multiple cellular comparisons limit precision.
 
 - Prospective measurement of multiple T-cell functions before transplantation and clinical follow-up · Adult liver transplant recipients followed for CMV · Post-transplant monitoring
 - Index · Acquired dysfunction · Clinical follow-up · Any infection · Defined study endpoint · Viral · Earlier immune marker · Marker-defined groups
 - Comparison — Clinical outcomes by earlier response status
-- Denominator — 49 recipients, including people without prior CMV antibody
+- Denominator — 49 recipients followed. The two clinical curves begin with 43 recipients classified by CD4 response, nine positive and 34 negative.
 - Window — Through one year after transplantation
-- Limits — The earlier report lists 43 pretransplant samples. Do not assign all 49 to test groups. The journal distinguishes infection from a model of reactivation. Previously seronegative people can have primary infection.
+- Limits — Clinical relevance included preemptive treatment or disease. The 24 infections belong to all 49 recipients. Assigning all 24 to the 34 test-negative people would mix denominators. Later risk sets do not give subgroup case counts.
 
 [Carvalho-Gomes 2022](SOURCES.md#34864514) · LIVER-CMV-POLY · [PMID 34864514](https://pubmed.ncbi.nlm.nih.gov/34864514/)
 
-Abstract · Abstract, donor and recipient serology groups and prediction analysis
+Article and tables · Methods, Table 1, sections 3.1 and 3.5, Figures 6–7 and baseline numbers at risk
 
-> Catalog note · The conference abstract and journal report share investigators, cohort size, serostatus distribution and case counts. Treated as the same series. The earlier abstract supplies a pretransplant sample denominator. Its model need not match the final analysis.
+> Catalog note · The journal article confirms 43 pretransplant specimens in 49 recipients, with 527 specimens across visits. Table 1 describes the cohort. Figures 6 and 7 use only the 43 people with baseline tests. The earlier conference report is part of this series.
 
-> Checked against · [Earlier conference abstract OP176](https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944)
+> Checked against · [Earlier conference abstract OP176](https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944) · [University repository](https://hdl.handle.net/10550/95592)
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -35733,6 +35761,10 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 [Kim 2020](SOURCES.md#31919575) · KIM2020-RESCREEN · [PMID 31919575](https://pubmed.ncbi.nlm.nih.gov/31919575/)
 
 Abstract · Abstract, comparisons by conversion status
+
+> Catalog note · The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here.
+
+> Checked against · [Earlier abstract FRI0717](https://ard.bmj.com/content/76/Suppl_2/762.2)
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
@@ -40144,6 +40176,10 @@ Questions · [Organization of a follicle](ATLAS.md#follicular-contact)
 
 Abstract · Abstract, AID group
 
+> Catalog note · A coauthor’s thesis summarizes these results on pages 17 and 19. It describes some later antibody levels in the normal range despite reduced class switching. The thesis omits the paper’s tables, so this remains an abstract-level reading.
+
+> Checked against · [Krätz thesis, summaries on pages 17 and 19](https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf)
+
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#switch-phenotype)
@@ -41587,18 +41623,18 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after in
 <a id="critical-monocytes"></a>
 ### critical-monocytes · Monocyte number at presentation by later illness
 
-**The abstract reports monocyte counts of 1,030 vs 550 per µL at admission.** P = .013. No difference interval in the abstract.
+**Median admission monocyte counts were 1,030 vs 550 per µL.** IQR 430–1,600 vs 320–873 per µL. Kruskal–Wallis P = .013.
 
-- Prospective clinical cohort with serial blood measurements · Patients needing organ support after cardiac surgery, trauma, prolonged ventilation or stroke · Blood
+- Prospective clinical cohort with serial blood measurements · Adults requiring organ support in three intensive care units in Liège after cardiac surgery, acute brain injury, trauma or prolonged ventilation · Blood
 - Index · Acquired dysfunction · Cell abundance · Blood or serum
 - Comparison — Secondary sepsis or shock vs neither reported outcome
-- Denominator — 99 patients in the final analysis, 19 with later illness
-- Window — Admission blood count, clinical follow-up in intensive care
-- Limits — The cohort combined several reasons for admission. A count and a cellular activation assay are distinct measurements. A difference between outcome groups does not validate a prediction rule.
+- Denominator — 99 adults, 19 with later sepsis or septic shock and 80 without
+- Window — Blood collected within 24 hours of admission, grouped by subsequent illness
+- Limits — The groups differed in reason for admission and severity of organ failure. A count and a cellular activation assay measure different things. An unadjusted comparison does not validate individual prediction.
 
 [Layios 2023](SOURCES.md#36696043) · PMID-36696043 · [PMID 36696043](https://pubmed.ncbi.nlm.nih.gov/36696043/)
 
-Abstract · Abstract, admission monocyte measurements
+Article and tables · Tables 1 and 2, reason for admission and admission monocyte counts by subsequent sepsis status
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
@@ -41835,18 +41871,18 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Rec
 <a id="bmt0201-graft"></a>
 ### bmt0201-graft · Cell subsets in donated grafts and later overall survival
 
-**Survival in the marrow group was 56% versus 35% across plasmacytoid dendritic cell strata and 55% versus 37% across naive CD4 strata. The study did not find a similar clear association for peripheral blood graft subsets.** P = 0.025 and P = 0.009 for the two marrow comparisons, respectively. Multiple subsets were assessed.
+**Estimated three-year survival was 56% vs 35% across marrow plasmacytoid dendritic cell strata and 55% vs 37% across naive CD4 strata. The blood graft analyses did not show a comparable survival association.** Unadjusted survival comparisons gave P = .025 and .009, respectively. The multivariable analysis for naive CD4 cells reported a mortality hazard ratio of 0.48 (P = .007). Multiple subsets were assessed.
 
 - Correlations between cell counts in donated grafts and later outcomes within each study group · People receiving a transplant for a hematologic malignancy in the United States or Canada · Donor marrow and blood grafts
 - Index · Immune reconstitution · Clinical association · Multiple sites
 - Comparison — Higher versus lower cell numbers split at the study median within marrow grafts
-- Denominator — 161 marrow grafts and 147 blood grafts from North American donors. Specific subgroup sizes are absent from the abstract.
+- Denominator — 161 marrow grafts and 147 blood grafts from North American donors. The marrow survival analysis had 143 evaluable recipients for plasmacytoid dendritic cells and 129 for naive T cells.
 - Window — Donor graft at transplantation and three-year survival
 - Limits — Donors were not assigned to deliver specific cell counts. Associations with all-cause survival cannot isolate an effect of a particular cell type on infection.
 
 [Waller 2014](SOURCES.md#24982459) · BMT-CTN-0201 · [PMID 24982459](https://pubmed.ncbi.nlm.nih.gov/24982459/)
 
-Abstract · Abstract, graft sample counts and three-year survival comparisons
+Article results and figure legend · Table 1, Results and Figures 2–3, marrow survival strata. The abstract reports the exact CD4 survival percentages.
 
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 

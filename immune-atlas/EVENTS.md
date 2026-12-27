@@ -3063,7 +3063,7 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **PMID-24374533** · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis) · Records, registry or codes
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
-- **PMID-36696043** · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis) · Clinical assessment
+- **PMID-36696043** · [Secondary sepsis or septic shock after admission](EVIDENCE.md#critical-sepsis) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Septic shock during clinical follow-up](DICTIONARY.md#event.shock)
   - Both arms · [Cell responses after injury](ATLAS.md#trauma-response)
 - **FREIBURG-ASPLENIA** · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health) · Adjudicated outcome
@@ -4044,7 +4044,7 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **NCT02059291** · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · Trial adverse event
   - Matched · [Infectious event in safety reporting](DICTIONARY.md#event.safety-record)
   - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
-- **VARSITY** · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse) · Trial adverse event
+- **VARSITY** · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · Trial adverse event
   - Matched · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
   - Both arms · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 - **UK-VEXAS-6-CENTERS** · [Recorded infection during anakinra treatment](EVIDENCE.md#vexas-anakinra) · Records, registry or codes
@@ -4470,7 +4470,7 @@ Related · [Severity scales and lower-grade events](#clinical-score) · [Infecti
 - **NCT02059291** · [Infections and serious infections during active treatment](EVIDENCE.md#traps-infections) · Trial adverse event
   - Matched · [Serious, severe or major infection](DICTIONARY.md#ev.serious-or-severe-infection)
   - Both arms · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
-- **VARSITY** · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse) · Trial adverse event
+- **VARSITY** · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · Trial adverse event
   - Matched · [Serious or severe infection adverse event](DICTIONARY.md#ev.serious-infection-adverse-event)
   - Both arms · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
 

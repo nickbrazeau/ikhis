@@ -4966,7 +4966,7 @@
       "og.cytomegalovirus"
     ],
     "host": "A pretransplant study separated a broad CD4 response from a smaller polyfunctional subset. A second study repeated cellular tests after prophylaxis. A third counted CD8 cells that bound a specific probe.",
-    "clinical": "After prophylaxis, 4 of 8 recipients who later had CMV DNA in blood had a detectable cellular response first. In a separate pair of patients the CD8 signal appeared during recovery on treatment.",
+    "clinical": "In the first study, follow-up by baseline test covered 43 of 49 recipients. In a second series, 4 of 8 with later CMV DNA detection had a cellular response first. In a separate pair of patients the CD8 signal appeared during recovery on treatment.",
     "reading": "An earlier response can coexist with later detection. A response seen during recovery answers a different question. Donor and recipient antibody status also affect how to interpret the timeline.",
     "boundary": "The four of eight result starts from people with later DNA detection. It gives no prospective rate among everyone with an early response. The studies used different assays and events.",
     "related": [
@@ -7673,7 +7673,7 @@
       "site.colon"
     ],
     "host": "The same trial measured microscopic inflammation, endoscopic appearance and a clinical score. The group difference in clinical remission favored vedolizumab. In baseline steroid users the estimate for remission off steroids went the other way.",
-    "clinical": "The two groups also contributed infection events per patient-year. The registry lists people with specific serious adverse events, including a single coded event in one group.",
+    "clinical": "The trial reports how many people had an infection or infestation per 100 patient-years of exposure. The registry lists people with specific serious adverse events, including a single coded event in one group.",
     "reading": "Choosing a stricter response can change both who qualifies and who enters the denominator. The steroid-free comparison was imprecise and its interval includes no difference.",
     "boundary": "Group totals for remission and infection cannot tell us which individuals had both outcomes. Histologic and endoscopic remission use different criteria.",
     "related": [

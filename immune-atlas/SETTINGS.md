@@ -1351,7 +1351,7 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 - CLARITY-IBD · [First positive SARS-CoV-2 PCR test after vaccination](EVIDENCE.md#clarity-test)
 - CLARITY-IBD · [Hospitalization for COVID-19 after a documented positive test](EVIDENCE.md#clarity-admissions)
 - VARSITY · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
-- VARSITY · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse)
+- VARSITY · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse)
 - GEMINI programme · [Serious infection of any type](EVIDENCE.md#p02-p12)
 - GEMINI programme · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial)
 - LI-FOUR-HOSPITALS · [Positive C. difficile tests split by symptoms](EVIDENCE.md#bowel-silent)
@@ -2031,7 +2031,7 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after in
 - TRAUMA-UTRECHT · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing)
 - TRAUMA-UTRECHT · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a)
 - TRAUMA-CAPE · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b)
-- PMID-36696043 · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis)
+- PMID-36696043 · [Secondary sepsis or septic shock after admission](EVIDENCE.md#critical-sepsis)
 
 ## Prevention and community follow-up · Study populations
 

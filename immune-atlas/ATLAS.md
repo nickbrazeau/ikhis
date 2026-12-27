@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 850 source records, 220 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 850 source records, 203 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -1344,7 +1344,7 @@ Evidence · [Selected reported infections by adverse-event term](EVIDENCE.md#exp
 
 **Two results in detail** · Same study
 
-- **HOST** · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [Guttman-Yassky 2019](SOURCES.md#30194992) · Abstract
+- **HOST** · [Average improvement on a composite lesional gene expression scale](EVIDENCE.md#explore-rna) · [Guttman-Yassky 2019](SOURCES.md#30194992) · Article results and figures
 - **PATHOGEN** · [Selected reported infections by adverse-event term](EVIDENCE.md#explore-terms) · [EXPLORE](SOURCES.md#nct01979016) · Registry results
 
 A biopsy can show a general shift in inflammation while individual infection categories move in opposite directions. The safety table has only 27 people per group.
@@ -1890,7 +1890,7 @@ Evidence · [Neutrophil receptor response at presentation and subsequent clinica
 
 **PATHOGEN** — Shock was recorded in 10 of 36 Dutch and 11 of 73 South African participants. In a separate Chinese study, 115 of 917 early survivors later met criteria for sepsis. Deaths in the first seven days were excluded there.
 
-Evidence · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing) · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a) · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b) · [Sepsis after surviving the early period of severe trauma](EVIDENCE.md#injury-late) · [Secondary sepsis or septic shock during intensive care](EVIDENCE.md#critical-sepsis)
+Evidence · [Septic shock during intensive care after major injury](EVIDENCE.md#injury-timing) · [Septic shock after injury in Utrecht](EVIDENCE.md#trauma-shock-a) · [Septic shock after injury in Cape Town](EVIDENCE.md#trauma-shock-b) · [Sepsis after surviving the early period of severe trauma](EVIDENCE.md#injury-late) · [Secondary sepsis or septic shock after admission](EVIDENCE.md#critical-sepsis)
 
 Supporting context · [Circulating leukocyte counts after injury](EVIDENCE.md#injury-counts) · [Monocyte number at presentation by later illness](EVIDENCE.md#critical-monocytes)
 
@@ -2925,9 +2925,9 @@ Evidence · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exa
 **Two results in detail** · Different study labels
 
 - **HOST** · [Median eosinophil count beneath the bronchial epithelium](EVIDENCE.md#bronchial-sub) · [Zhu 2020](SOURCES.md#32283204) · Article and tables
-- **PATHOGEN** · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation) · [George 2014](SOURCES.md#24627537) · Abstract
+- **PATHOGEN** · [Respiratory samples with rhinovirus detection](EVIDENCE.md#copd-exacerbation) · [George 2014](SOURCES.md#24627537) · Article results and figures
 
-The biopsy comparison measures a change beneath the airway lining at a specified visit. Clinical samples collected during flares may represent several stages of illness.
+The biopsy comparison concerns change beneath the airway lining at a specified visit. The separate COPD comparison counts samples from 107 exacerbations and 58 stable visits among 77 people. Some contributed repeatedly.
 
 **What would change this reading?** Similar cell changes in paired stable and symptomatic visits aligned by time since onset would reduce the influence of sampling stage.
 
@@ -3482,10 +3482,10 @@ Supporting context · [Class II and CD86 expression by Langerhans cells](EVIDENC
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Langerhans cells and inflammatory cells during assigned treatment](EVIDENCE.md#epidermal-trial) · [Hoetzenecker 2005](SOURCES.md#15940147) · Abstract
+- **HOST** · [Langerhans cells and inflammatory cells during assigned treatment](EVIDENCE.md#epidermal-trial) · [Hoetzenecker 2005](SOURCES.md#15940147) · Article results and figures
 - **PATHOGEN** · [Impetigo during five years](EVIDENCE.md#petite-impetigo) · [MEDA Pharma GmbH &amp; Co. KG](SOURCES.md#nct00120523) · Registry results
 
-The trial measuring epidermal cells compared local treatments. The pediatric safety study followed different children and counted those affected by impetigo. Retaining a cell does not establish its activity.
+The trial measuring epidermal cells compared local treatments in 22 adults. The safety study followed children and counted those affected by impetigo. Retaining a cell does not establish its activity.
 
 **What would change this reading?** Recovery of a functional response alongside the cell count, with separately documented subsequent episodes, would strengthen the proposed link.
 
@@ -4912,8 +4912,8 @@ Evidence · [People with infection requiring hospitalization and parenteral anti
 
 **Two results in detail** · [Group results only](FOLLOWUP.md#cgd-groups)
 
-- **HOST** · [Phagocyte superoxide production during treatment](EVIDENCE.md#cgd-function) · [International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · Abstract
-- **PATHOGEN** · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious) · [International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · Abstract
+- **HOST** · [Phagocyte superoxide production during treatment](EVIDENCE.md#cgd-function) · [International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · Article and tables
+- **PATHOGEN** · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious) · [International Chronic Granulomatous Disease Cooperative Study Group 1991](SOURCES.md#1846940) · Article and tables
 
 Fewer treated participants had a serious infection without a clear increase in the measured oxidative response. Another treatment effect or a small undetected change could account for this pattern.
 
@@ -5804,18 +5804,18 @@ Related questions · [A cellular test in a clinical decision](#cmv-strategy) · 
 
 Evidence · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [CMV-specific interferon response before detection of blood CMV DNA](EVIDENCE.md#essen-order) · [CD8 T cells binding the selected CMV probe](EVIDENCE.md#liver-tetramer)
 
-**PATHOGEN** — After prophylaxis, 4 of 8 recipients who later had CMV DNA in blood had a detectable cellular response first. In a separate pair of patients the CD8 signal appeared during recovery on treatment.
+**PATHOGEN** — In the first study, follow-up by baseline test covered 43 of 49 recipients. In a second series, 4 of 8 with later CMV DNA detection had a cellular response first. In a separate pair of patients the CD8 signal appeared during recovery on treatment.
 
 Evidence · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [First detection of CMV DNA in blood](EVIDENCE.md#essen-dna) · [Order of symptoms, treatment, test conversion and CD8 detection](EVIDENCE.md#liver-tetramer-course)
 
 **Two results in detail** · [Earlier measurement](FOLLOWUP.md#liver-poly)
 
-- **HOST** · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [Carvalho-Gomes 2022](SOURCES.md#34864514) · Abstract
-- **PATHOGEN** · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [Carvalho-Gomes 2022](SOURCES.md#34864514) · Abstract
+- **HOST** · [Detection of CMV-specific CD4 cells with multiple functions](EVIDENCE.md#liver-poly) · [Carvalho-Gomes 2022](SOURCES.md#34864514) · Article and tables
+- **PATHOGEN** · [CMV infection and relation to the pretransplant test](EVIDENCE.md#liver-poly-event) · [Carvalho-Gomes 2022](SOURCES.md#34864514) · Article and tables
 
-An earlier abstract reports 43 pretransplant specimens. That count cannot supply the missing denominator for the final subgroup model or assign all 49 recipients to test groups.
+The article confirms 43 baseline tests. Nine people met the three-function CD4 criterion and none had later CMV DNA detected. The 24 infections in all 49 recipients cannot be assigned to the other 34 tested people.
 
-**What would change this reading?** Outcome counts restricted to those tested before transplantation and separated by prior antibody status would make the reported sequence easier to interpret.
+**What would change this reading?** An independent comparison by prior antibody status with complete baseline testing and clinical follow-up would show how much the small group and missing samples matter.
 
 Shared study labels · ESSEN-LIVER-CMV · LIVER-CMV-POLY · LIVER-TETRAMER
 
@@ -6098,7 +6098,7 @@ Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.m
 
 **Two results in detail** · Different study labels
 
-- **HOST** · [Frequency of vaccine-responsive T cells producing cytokines](EVIDENCE.md#cvid-tcells) · [Hanitsch 2016](SOURCES.md#27055021) · Abstract
+- **HOST** · [Frequency of vaccine-responsive T cells producing cytokines](EVIDENCE.md#cvid-tcells) · [Hanitsch 2016](SOURCES.md#27055021) · Abstract and author synthesis
 - **PATHOGEN** · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Sperlich 2018](SOURCES.md#28734862) · Article and tables
 
 Seven of eight with CVID had cellular responses described as similar to controls. The separate clinical series counts positive swabs during illness. Repeated swabs can come from the same person.
@@ -7513,7 +7513,7 @@ Evidence · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md
 **Two results in detail** · [Updated measurement](FOLLOWUP.md#v212)
 
 - **HOST** · [Confirmed zoster by time-updated antibody titre](EVIDENCE.md#p04-h6) · [Boeckh 2020](SOURCES.md#32665955) · Article and tables
-- **PATHOGEN** · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md#v212-zoster) · [Winston 2018](SOURCES.md#29856344) · Abstract
+- **PATHOGEN** · [First confirmed zoster in the main efficacy comparison](EVIDENCE.md#v212-zoster) · [Winston 2018](SOURCES.md#29856344) · Abstract and registry results
 
 Fewer cases after vaccination coexist with an inconclusive pooled association for updated antibody. The pooled estimate can conceal different patterns by assignment, and the model uses a selected subset.
 
@@ -8830,9 +8830,9 @@ Related questions · [Antigen display and recognition](#antigen-display) · [Res
 
 Evidence · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early) · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both) · [Clinical remission by the complete Mayo score](EVIDENCE.md#varsity-remission) · [Clinical remission after discontinuing oral corticosteroids](EVIDENCE.md#varsity-withdrawal)
 
-**PATHOGEN** — The two groups also contributed infection events per patient-year. The registry lists people with specific serious adverse events, including a single coded event in one group.
+**PATHOGEN** — The trial reports how many people had an infection or infestation per 100 patient-years of exposure. The registry lists people with specific serious adverse events, including a single coded event in one group.
 
-Evidence · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse) · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
+Evidence · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · [Serious event coded C. difficile infection](EVIDENCE.md#p02-p3)
 
 **Two results in detail** · Same study
 
@@ -8970,7 +8970,7 @@ Evidence · [Mayo endoscopic subscore 0 or 1](EVIDENCE.md#varsity-scope)
 
 **PATHOGEN** — In one US cohort, the adjusted hazard ratio was 0.54 for all serious infections and 1.20 for gastrointestinal infections. The latter interval extended from 0.57 to 2.53. Swedish follow-up separated earlier and later admissions.
 
-Evidence · [Infections and serious infections per unit of exposure](EVIDENCE.md#varsity-adverse) · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial) · [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting) · [Serious infections overall and by site](EVIDENCE.md#bowel-coded) · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational) · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden)
+Evidence · [People with infections or infestations per unit of exposure](EVIDENCE.md#varsity-adverse) · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial) · [First C. difficile episode with a positive test and linked prescription](EVIDENCE.md#bowel-weighting) · [Serious infections overall and by site](EVIDENCE.md#bowel-coded) · [First serious infection by underlying bowel disease](EVIDENCE.md#bowel-multinational) · [Hospital infection diagnoses during matched treatment episodes](EVIDENCE.md#bowel-sweden)
 
 **Two results in detail** · Different study labels
 

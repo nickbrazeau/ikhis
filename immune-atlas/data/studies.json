@@ -555,7 +555,8 @@
     "pmc": "",
     "id": "15940147",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15940147/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.jacionline.org/article/S0091674905003659/pdf"
   },
   {
     "title": "Age-related thymic activity in adults following chemotherapy-induced lymphopenia.",
@@ -950,7 +951,9 @@
     "pmc": "",
     "id": "1846940",
     "url": "https://pubmed.ncbi.nlm.nih.gov/1846940/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.nejm.org/doi/full/10.1056/NEJM199102213240801",
+    "catalog_note": "The abstract assigns P = .002 to the counts of people affected and P = .0006 to time until first serious infection. The Results paragraph prints .0006 beside both. The log-rank and recurrent-event models are distinct."
   },
   {
     "title": "Bacteraemia coincides with low citrulline concentrations after high-dose melphalan in autologous HSCT recipients.",
@@ -1830,7 +1833,7 @@
     "pmc": "PMC3208300",
     "id": "21890643",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21890643/",
-    "access": "Abstract",
+    "access": "Article and table excerpts",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3208300/"
   },
   {
@@ -2095,7 +2098,8 @@
     "pmc": "",
     "id": "22707609",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22707609/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://www.jrheum.org/content/jrheum/39/8/1632.full.pdf"
   },
   {
     "title": "A prospective analysis of lymphocyte phenotype and function over the course of acute sepsis.",
@@ -2658,7 +2662,8 @@
     "pmc": "",
     "id": "24627537",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24627537/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://publications.ersnet.org/content/erj/44/1/87"
   },
   {
     "title": "Feasibility of parental collected nasal swabs for virus detection in young children with cystic fibrosis.",
@@ -2724,7 +2729,8 @@
     "pmc": "PMC298524",
     "id": "2480603",
     "url": "https://pubmed.ncbi.nlm.nih.gov/2480603/",
-    "access": "Abstract"
+    "access": "Article results and figure legend",
+    "reading": "https://www.researchgate.net/publication/20674741_The_kinetics_of_human_granulopoiesis_following_treatment_with_granulocyte_colony-stimulating_factor_in_vivo"
   },
   {
     "title": "Effects of an anti-TSLP antibody on allergen-induced asthmatic responses.",
@@ -2747,7 +2753,8 @@
     "pmc": "PMC4180368",
     "id": "24982459",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24982459/",
-    "access": "Abstract"
+    "access": "Article results and figure legend",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4180368/"
   },
   {
     "title": "COPD exacerbation severity and frequency is associated with impaired macrophage efferocytosis of eosinophils.",
@@ -2829,7 +2836,8 @@
     "pmc": "PMC4327150",
     "id": "25237196",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25237196/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://ashpublications.org/blood/article-pdf/124/19/2921/1381313/2921.pdf"
   },
   {
     "title": "Activated lymphocyte recruitment into the tumor microenvironment following preoperative sipuleucel-T for localized prostate cancer.",
@@ -3514,7 +3522,9 @@
     "pmc": "",
     "id": "27055021",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27055021/",
-    "access": "Abstract"
+    "access": "Abstract and author synthesis",
+    "reading": "https://refubium.fu-berlin.de/bitstream/handle/fub188/50898/Habilitationsschrift%20finale%20Version_HANITSCH.pdf?isAllowed=y&sequence=1",
+    "catalog_note": "Hanitsch’s later academic thesis, section 2.1, identifies the 2016 article and reports the group percentages. It supplies a cross-check from the same investigators, without new participants or a complete individual response table."
   },
   {
     "title": "Real-world comparative risks of herpes virus infections in tofacitinib and biologic-treated patients with rheumatoid arthritis.",
@@ -4541,7 +4551,15 @@
     "pmc": "",
     "id": "29856344",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29856344/",
-    "access": "Abstract"
+    "access": "Abstract and registry results",
+    "reading": "https://clinicaltrials.gov/study/NCT01229267?tab=results",
+    "checks": [
+      {
+        "label": "EU posted results",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2010-020150-34/results"
+      }
+    ],
+    "catalog_note": "The two registers and article concern one trial. The article supplies raw case counts. The first posted outcome confirms denominators, rates and adjusted efficacy."
   },
   {
     "title": "Altered immune cell follicular dynamics in HIV infection following influenza vaccination.",
@@ -4661,7 +4679,9 @@
     "pmc": "",
     "id": "30194992",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30194992/",
-    "access": "Abstract"
+    "access": "Article results and figures",
+    "reading": "https://www.sciencedirect.com/science/article/pii/S0091674918312661",
+    "catalog_note": "The group comparison uses a reference expression pattern. Epidermal thickness and protein staining have separate analyses and denominators."
   },
   {
     "title": "Clinical and laboratory features of seventy-eight UK patients with Good's syndrome (thymoma and hypogammaglobulinaemia).",
@@ -5030,8 +5050,9 @@
     "pmc": "",
     "id": "31279870",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31279870/",
-    "access": "Abstract",
-    "notice": "The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants."
+    "access": "Article results and figures",
+    "notice": "The histology report combines samples from phase 3 studies and distinguishes randomized from pooled maintenance analyses. These stages share participants.",
+    "reading": "https://lirias.kuleuven.be/retrieve/c34110d0-3d68-427a-a44a-076472988831"
   },
   {
     "title": "Effect of Recombinant Zoster Vaccine on Incidence of Herpes Zoster After Autologous Stem Cell Transplantation: A Randomized Clinical Trial.",
@@ -5139,7 +5160,8 @@
     "pmc": "",
     "id": "31553834",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31553834/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://publicatio.bibl.u-szeged.hu/19396/1/30999815_Sandsetal.VedolizumabvsadalimumabformoderatetosevereUC.pdf"
   },
   {
     "title": "Effect of daratumumab on normal plasma cells, polyclonal immunoglobulin levels, and vaccination responses in extensively pre-treated multiple myeloma patients.",
@@ -5315,7 +5337,14 @@
     "pmc": "",
     "id": "31919575",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31919575/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "checks": [
+      {
+        "label": "Earlier abstract FRI0717",
+        "url": "https://ard.bmj.com/content/76/Suppl_2/762.2"
+      }
+    ],
+    "catalog_note": "The journal lists a related conference abstract with 95 participants, 13 conversions and three diagnoses among converters. Its figures differ from this article. Participant overlap and reasons for the change remain uncertain. Only the journal series contributes here."
   },
   {
     "title": "Improved transplant survival and long-term disease outcome in children with MHC class II deficiency.",
@@ -5981,7 +6010,14 @@
     "pmc": "",
     "id": "33276124",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33276124/",
-    "access": "Abstract"
+    "access": "Abstract",
+    "checks": [
+      {
+        "label": "Krätz thesis, summaries on pages 17 and 19",
+        "url": "https://edoc.ub.uni-muenchen.de/29653/1/Kraetz_Carolin.pdf"
+      }
+    ],
+    "catalog_note": "A coauthor’s thesis summarizes these results on pages 17 and 19. It describes some later antibody levels in the normal range despite reduced class switching. The thesis omits the paper’s tables, so this remains an abstract-level reading."
   },
   {
     "title": "Association of Group B Streptococcus (GBS) Serum Serotype-Specific Anticapsular Immunoglobulin G Concentration and Risk Reduction for Invasive GBS Disease in South African Infants: An Observational Birth-Cohort, Matched Case-Control Study.",
@@ -6590,14 +6626,19 @@
     "pmc": "",
     "id": "34864514",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34864514/",
-    "access": "Abstract",
+    "access": "Article and tables",
     "checks": [
       {
         "label": "Earlier conference abstract OP176",
         "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/tri.13944"
+      },
+      {
+        "label": "University repository",
+        "url": "https://hdl.handle.net/10550/95592"
       }
     ],
-    "catalog_note": "The conference abstract and journal report share investigators, cohort size, serostatus distribution and case counts. Treated as the same series. The earlier abstract supplies a pretransplant sample denominator. Its model need not match the final analysis."
+    "catalog_note": "The journal article confirms 43 pretransplant specimens in 49 recipients, with 527 specimens across visits. Table 1 describes the cohort. Figures 6 and 7 use only the 43 people with baseline tests. The earlier conference report is part of this series.",
+    "reading": "https://zenodo.org/records/24835092"
   },
   {
     "title": "SARS-CoV-2 Vaccine Antibody Response and Breakthrough Infection in Patients Receiving Dialysis.",
@@ -7108,8 +7149,9 @@
     "pmc": "",
     "id": "35691323",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35691323/",
-    "access": "Abstract",
-    "notice": "The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population."
+    "access": "Article and tables",
+    "notice": "The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population.",
+    "reading": "https://pure.amsterdamumc.nl/ws/files/197606893/Ustekinumab-versus-adalimumab-for-induction-and-maintenance-therapy-in-biologic-naive-patients-with-moderately-to-severe.pdf"
   },
   {
     "title": "Immunohistochemical study of nasal mucosa in patients with selective IgA deficiency.",
@@ -7501,7 +7543,8 @@
     "pmc": "",
     "id": "36696043",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36696043/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://orbi.uliege.be/bitstream/2268/300380/1/Infection_2023_pdf.pdf"
   },
   {
     "title": "Cytomegalovirus and Epstein-Barr virus infection during daratumumab treatment in patients with multiple myeloma.",
@@ -9154,7 +9197,9 @@
     "pmc": "",
     "id": "41611123",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41611123/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "reading": "https://eprints.whiterose.ac.uk/id/eprint/237357/7/1-s2.0-S1081120626000281-main.pdf",
+    "catalog_note": "The abstract labels the dispersion as SD. The article results, Figure 1, Figure 2 and eTable 1 identify standard errors (SE). The two readings follow the article body."
   },
   {
     "title": "Comparative risk of Clostridioides difficile infection in patients with Crohn's disease receiving ustekinumab versus anti-TNF therapy: a retrospective cohort study.",

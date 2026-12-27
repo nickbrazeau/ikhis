@@ -514,7 +514,7 @@
     "id": "airway-inflammation",
     "host": "bronchial-sub",
     "clinical": "copd-exacerbation",
-    "reading": "The biopsy comparison measures a change beneath the airway lining at a specified visit. Clinical samples collected during flares may represent several stages of illness.",
+    "reading": "The biopsy comparison concerns change beneath the airway lining at a specified visit. The separate COPD comparison counts samples from 107 exacerbations and 58 stable visits among 77 people. Some contributed repeatedly.",
     "change": "Similar cell changes in paired stable and symptomatic visits aligned by time since onset would reduce the influence of sampling stage."
   },
   {
@@ -612,7 +612,7 @@
     "id": "skin-presentation",
     "host": "epidermal-trial",
     "clinical": "petite-impetigo",
-    "reading": "The trial measuring epidermal cells compared local treatments. The pediatric safety study followed different children and counted those affected by impetigo. Retaining a cell does not establish its activity.",
+    "reading": "The trial measuring epidermal cells compared local treatments in 22 adults. The safety study followed children and counted those affected by impetigo. Retaining a cell does not establish its activity.",
     "change": "Recovery of a functional response alongside the cell count, with separately documented subsequent episodes, would strengthen the proposed link."
   },
   {
@@ -1025,8 +1025,8 @@
     "id": "liver-polyfunction",
     "host": "liver-poly",
     "clinical": "liver-poly-event",
-    "reading": "An earlier abstract reports 43 pretransplant specimens. That count cannot supply the missing denominator for the final subgroup model or assign all 49 recipients to test groups.",
-    "change": "Outcome counts restricted to those tested before transplantation and separated by prior antibody status would make the reported sequence easier to interpret."
+    "reading": "The article confirms 43 baseline tests. Nine people met the three-function CD4 criterion and none had later CMV DNA detected. The 24 infections in all 49 recipients cannot be assigned to the other 34 tested people.",
+    "change": "An independent comparison by prior antibody status with complete baseline testing and clinical follow-up would show how much the small group and missing samples matter."
   },
   {
     "id": "cellular-readouts",
