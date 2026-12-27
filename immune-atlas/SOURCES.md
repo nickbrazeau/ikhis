@@ -937,6 +937,19 @@ Clin Cancer Res · [PMID 20460488](https://pubmed.ncbi.nlm.nih.gov/20460488/) ·
 - Participant groups · Adults (study description)
 - PubMed age headings · Aged · Middle Aged
 
+<a id="37705978"></a>
+### Cernera 2023 · 37705978
+
+**Immunocytometric analysis of patients with thymic epithelial tumors revealed that COVID-19 vaccine booster strongly enhanced the immune response.**
+
+Front Immunol · [PMID 37705978](https://pubmed.ncbi.nlm.nih.gov/37705978/) · [DOI](https://doi.org/10.3389/fimmu.2023.1233056) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10495582/) · Article and tables
+
+> Source note · The Naples reports include different numbers of participants and share a center. Some people may appear in multiple publications. The clinical follow-up includes episodes before and after the booster.
+
+- Study · NAPLES-TET-44 · [Detectable antibody after a booster](EVIDENCE.md#thymic-humoral) · [Induced interferon gamma after a booster](EVIDENCE.md#thymic-cellular) · [COVID-19 during vaccination follow-up](EVIDENCE.md#thymic-cases) · [Hospitalization or oxygen support among participants with COVID-19](EVIDENCE.md#thymic-support)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Italy
+
 <a id="43152433"></a>
 ### Chai 2026 · 43152433
 
@@ -3076,6 +3089,20 @@ Clin Infect Dis · [PMID 32785710](https://pubmed.ncbi.nlm.nih.gov/32785710/) ·
 - PubMed age headings · Adolescent · Adult · Middle Aged
 - Registered studies · [NCT04343729](#reg-nct04343729)
 
+<a id="42292484"></a>
+### Jia 2026 · 42292484
+
+**Good's syndrome and infections in a large retrospective cohort of thymoma.**
+
+Front Immunol · [PMID 42292484](https://pubmed.ncbi.nlm.nih.gov/42292484/) · [DOI](https://doi.org/10.3389/fimmu.2026.1733466) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13253672/) · Article and tables
+
+> Source note · Table 1 prints 29 infections among 86 participants without Good syndrome alongside 32.72%. The two numbers imply different proportions. Retain the printed counts and do not combine this result with other estimates.
+
+- Study · HUASHAN-THYMOMA · [Recorded infections in the subgroup with immune testing](EVIDENCE.md#good-selection)
+- Participant groups · Adults (study description)
+- Reported setting · China
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="7180463"></a>
 ### Johansen 1982 · 7180463
 
@@ -5073,6 +5100,33 @@ Lancet Respir Med · [PMID 35472304](https://pubmed.ncbi.nlm.nih.gov/35472304/) 
 - PubMed age headings · Adolescent · Adult · Middle Aged
 - Registered studies · [ISRCTN10980107](#reg-isrctn10980107)
 
+<a id="37390981"></a>
+### Pietroluongo 2023 · 37390981
+
+**Impaired Seroconversion After Severe Acute Respiratory Syndrome Coronavirus 2 mRNA Vaccine in Patients With Thymic Epithelial Tumors.**
+
+J Thorac Oncol · [PMID 37390981](https://pubmed.ncbi.nlm.nih.gov/37390981/) · [DOI](https://doi.org/10.1016/j.jtho.2023.06.015) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10303630/) · Article and tables
+
+> Source note · The unadjusted P value and confidence limits differ slightly between Table 4 and the prose. This entry uses the adjusted estimate, which agrees in both. The Naples vaccine reports share a center and enrollment window. Participant overlap is unresolved.
+
+- Study · NAPLES-TET-39 · [Seroconversion by associated immune disorder](EVIDENCE.md#good-response) · [Seroconversion by tumor status](EVIDENCE.md#thymic-response)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Italy
+
+<a id="38898390"></a>
+### Pietroluongo 2024 · 38898390
+
+**COVID-19 in patients with thymic epithelial tumors with or without Good's syndrome: a single-center retrospective study.**
+
+BMC Cancer · [PMID 38898390](https://pubmed.ncbi.nlm.nih.gov/38898390/) · [DOI](https://doi.org/10.1186/s12885-024-12405-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11188232/) · Article and tables
+
+> Source note · The retrospective Naples series includes infections before vaccination. Its severity distribution in Figure 1 gives ten of 18 at score 2 in the Good syndrome group, inconsistent with the stated median of 3. This entry uses the category counts.
+
+- Study · NAPLES-TET-47 · [Moderate or greater clinical severity among documented cases](EVIDENCE.md#good-clinical)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Italy
+- PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
 <a id="27919633"></a>
 ### Pilkinton 2017 · 27919633
 
@@ -6997,6 +7051,20 @@ N Engl J Med · [PMID 18799552](https://pubmed.ncbi.nlm.nih.gov/18799552/) · [D
 - Reported setting · Bangladesh
 - PubMed age headings · Adolescent · Adult · Infant · Infant, Newborn · Pregnancy
 - Registered studies · [NCT00142389](#reg-nct00142389)
+
+<a id="30216434"></a>
+### Zaman 2019 · 30216434
+
+**Clinical and laboratory features of seventy-eight UK patients with Good's syndrome (thymoma and hypogammaglobulinaemia).**
+
+Clin Exp Immunol · [PMID 30216434](https://pubmed.ncbi.nlm.nih.gov/30216434/) · [DOI](https://doi.org/10.1111/cei.13216) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6300645/) · Article and tables
+
+> Source note · The laboratory Results prose describes a B-cell count below zero. Table 3 instead reports a median of zero. The serum IgG observation uses the table and its explicit sampling note.
+
+- Study · UKPID-GOOD · [IgG concentration before replacement](EVIDENCE.md#good-igg) · [Recurrent sinus or lung infection at presentation](EVIDENCE.md#good-history)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Aged · Middle Aged
 
 <a id="39099206"></a>
 ### Zamora 2024 · 39099206

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-496 HOST · 459 PATHOGEN · 107 CONTEXT
+500 HOST · 464 PATHOGEN · 108 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -10415,6 +10415,96 @@ Article and tables · Table 7, vaccinated HPV16 and §3.4, sampling interval
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#fa-oral-titer)
+
+<a id="good-response"></a>
+### good-response · Seroconversion by associated immune disorder
+
+**29.4% vs 63.1% had detectable spike-binding IgG. The adjusted odds ratio for seroconversion was 0.585.** 95% CI 0.063–5.374. P = 0.625 after adjustment.
+
+- Prospective serology cohort · Adults with thymoma or thymic carcinoma without prior diagnosed SARS-CoV-2 infection · Serum
+- Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
+- Comparison — With vs without Good syndrome among people with thymic epithelial tumors
+- Denominator — 39 enrolled, 36 with a result including 17 with Good syndrome. All were negative at baseline.
+- Window — One month after the second vaccination
+- Limits — The model included disease status, histology and autoimmunity. An imprecise adjusted estimate leaves a considerable range of differences possible.
+
+[Pietroluongo 2023](SOURCES.md#37390981) · NAPLES-TET-39 · [PMID 37390981](https://pubmed.ncbi.nlm.nih.gov/37390981/)
+
+Article and tables · Results, Seroconversion at T2, Figure 2B and Table 4, GS row
+
+> Source note · The unadjusted P value and confidence limits differ slightly between Table 4 and the prose. This entry uses the adjusted estimate, which agrees in both. The Naples vaccine reports share a center and enrollment window. Participant overlap is unresolved.
+
+Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
+
+[Measurement index and dictionary terms](MEASURES.md#good-response)
+
+<a id="thymic-response"></a>
+### thymic-response · Seroconversion by tumor status
+
+**11.8% vs 78.9% seroconverted. Adjusted odds ratio 0.039.** 95% CI 0.004–0.224 after adjustment for Good syndrome, histology and autoimmunity.
+
+- Prospective serology cohort · Adults with thymoma or thymic carcinoma without prior diagnosed SARS-CoV-2 infection · Serum
+- Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
+- Comparison — Evidence of disease with treatment vs no residual tumor on follow-up
+- Denominator — 36 participants with results. At enrollment 20 had residual disease and 19 had no evidence of disease. Three titers were unavailable at this visit.
+- Window — One month after the second vaccination
+- Limits — All with evidence of disease received systemic treatment. This model cannot separate active disease from treatment.
+
+[Pietroluongo 2023](SOURCES.md#37390981) · NAPLES-TET-39 · [PMID 37390981](https://pubmed.ncbi.nlm.nih.gov/37390981/)
+
+Article and tables · Results, study groups and Seroconversion at T2, Figure 2A and Table 4, ED row
+
+> Source note · The unadjusted P value and confidence limits differ slightly between Table 4 and the prose. This entry uses the adjusted estimate, which agrees in both. The Naples vaccine reports share a center and enrollment window. Participant overlap is unresolved.
+
+Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
+
+[Measurement index and dictionary terms](MEASURES.md#thymic-response)
+
+<a id="thymic-humoral"></a>
+### thymic-humoral · Detectable antibody after a booster
+
+**27 of 44 developed detectable IgG after the second dose. The same 17 without antibody then also lacked a response after the booster.** The Results give counts without a confidence interval.
+
+- Prospective vaccination cohort with clinical follow-up · 44 adults with thymic epithelial tumors, including 21 with Good syndrome · Serum
+- Index · Acquired dysfunction · Vaccine probe · Response classification · Blood or serum
+- Comparison — Response classification after the initial vaccinations and after the booster
+- Denominator — 44 participants. The results pool people with and without Good syndrome.
+- Window — Following the second dose and at the post-booster assessment
+- Limits — The pooled count cannot establish the frequency for Good syndrome alone. A threshold and a rise among people with detectable antibody are different outcomes.
+
+[Cernera 2023](SOURCES.md#37705978) · NAPLES-TET-44 · [PMID 37705978](https://pubmed.ncbi.nlm.nih.gov/37705978/)
+
+Article and tables · Evaluation of humoral response, Figure 1 and the post-booster nonresponder analysis
+
+> Source note · The Naples reports include different numbers of participants and share a center. Some people may appear in multiple publications. The clinical follow-up includes episodes before and after the booster.
+
+Follow-up · [When illness precedes the booster](FOLLOWUP.md#naples-booster)
+
+Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#thymic-humoral)
+
+<a id="thymic-cellular"></a>
+### thymic-cellular · Induced interferon gamma after a booster
+
+**37 of 44 (84.1%) met the response criterion.** No interval reported for the proportion.
+
+- Prospective vaccination cohort with clinical follow-up · 44 adults with thymic epithelial tumors, including 21 with Good syndrome · Peripheral blood cells
+- Index · Acquired dysfunction · Vaccine probe · Cellular activity · Blood or serum
+- Comparison — Responders vs nonresponders by the study cellular criterion
+- Denominator — 44 participants with thymic epithelial tumors
+- Window — Post-booster assessment
+- Limits — The totals for antibody and cellular response alone cannot show the number responding to both. A cellular response does not identify protection in the individual.
+
+[Cernera 2023](SOURCES.md#37705978) · NAPLES-TET-44 · [PMID 37705978](https://pubmed.ncbi.nlm.nih.gov/37705978/)
+
+Article and tables · Evaluation of cellular response, Figure 2A
+
+> Source note · The Naples reports include different numbers of participants and share a center. Some people may appear in multiple publications. The clinical follow-up includes episodes before and after the booster.
+
+Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#thymic-cellular)
 
 ## PATHOGEN
 
@@ -21046,6 +21136,128 @@ Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#fa-oral-new)
 
+<a id="thymic-cases"></a>
+### thymic-cases · COVID-19 during vaccination follow-up
+
+**19 of 44 had COVID-19. Three developed it before the booster and 16 after. Five of the 19 lacked an antibody response.** The study reported no significant association between response classification and illness. No effect interval was given.
+
+- Prospective vaccination cohort with clinical follow-up · 44 adults with thymic epithelial tumors, including 21 with Good syndrome · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Clinical assessment · Viral · Established immune alteration · Marker-defined groups
+- Comparison — Occurrence in the cohort and measured response among cases
+- Denominator — 44 enrolled. Response status among cases refers to the 19 affected people.
+- Window — From enrollment through six months after the booster
+- Limits — At least three illnesses preceded the booster. One person had two episodes. Counting affected people once does not establish a sequence between the response test and first illness.
+
+[Cernera 2023](SOURCES.md#37705978) · NAPLES-TET-44 · [PMID 37705978](https://pubmed.ncbi.nlm.nih.gov/37705978/)
+
+Article and tables · Safety and clinical outcomes, last two paragraphs
+
+> Source note · The Naples reports include different numbers of participants and share a center. Some people may appear in multiple publications. The clinical follow-up includes episodes before and after the booster.
+
+Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+Follow-up · [When illness precedes the booster](FOLLOWUP.md#naples-booster)
+
+Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#thymic-cases)
+
+<a id="thymic-support"></a>
+### thymic-support · Hospitalization or oxygen support among participants with COVID-19
+
+**None of the 19 needed hospitalization or oxygen support.** A small series with no such events leaves substantial uncertainty.
+
+- Prospective vaccination cohort with clinical follow-up · 44 adults with thymic epithelial tumors, including 21 with Good syndrome · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Health care use · Clinical assessment · Viral · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Clinical course in affected participants
+- Denominator — 19 participants who developed illness during follow-up
+- Window — Episodes observed from enrollment through six months after the booster
+- Limits — This series has no concurrent unvaccinated group. The authors describe antiviral care. The absence of events cannot identify vaccine effectiveness.
+
+[Cernera 2023](SOURCES.md#37705978) · NAPLES-TET-44 · [PMID 37705978](https://pubmed.ncbi.nlm.nih.gov/37705978/)
+
+Article and tables · Safety and clinical outcomes, paragraph on 19 cases
+
+> Source note · The Naples reports include different numbers of participants and share a center. Some people may appear in multiple publications. The clinical follow-up includes episodes before and after the booster.
+
+Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#thymic-support)
+
+<a id="good-clinical"></a>
+### good-clinical · Moderate or greater clinical severity among documented cases
+
+**Eight of 18 vs one of 13 reached severity grade 3 or higher.** Fisher exact P = 0.0448. Adjusted odds ratio 12.51, 95% CI 1.12–139.66.
+
+- Retrospective clinical cohort · Adults attending a thymic tumor referral center. Of 47 with known immune history, 31 had a positive SARS-CoV-2 test. · Clinical course
+- Index · Acquired dysfunction · Clinical follow-up · Course after diagnosis · Clinical and laboratory criteria · Viral · Course in diagnosed cases · Observational groups
+- Comparison — Good syndrome vs other patients with thymic epithelial tumors
+- Denominator — 18 with Good syndrome and 13 without it among 31 with a positive result
+- Window — March 2020 to April 2023, including first infections before and after vaccination
+- Limits — Only nine events reached the threshold. Twelve of the first infections preceded vaccination. This is severity among cases and cannot estimate acquisition or the effect of an earlier test.
+
+[Pietroluongo 2024](SOURCES.md#38898390) · NAPLES-TET-47 · [PMID 38898390](https://pubmed.ncbi.nlm.nih.gov/38898390/)
+
+Article and tables · Results, occurrence and severity of COVID-19, Figure 1A–B and adjacent adjusted analysis
+
+> Source note · The retrospective Naples series includes infections before vaccination. Its severity distribution in Figure 1 gives ten of 18 at score 2 in the Good syndrome group, inconsistent with the stated median of 3. This entry uses the category counts.
+
+Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody) · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+
+[Measurement index and dictionary terms](MEASURES.md#good-clinical)
+
+<a id="good-history"></a>
+### good-history · Recurrent sinus or lung infection at presentation
+
+**74 of 78 presented with recurrent sinopulmonary infections.** No interval for this count.
+
+- Multicenter registry analysis · 78 adults with thymoma and hypogammaglobulinemia from 14 UK immunology centers · Recorded clinical history
+- Index · Acquired antibody deficiency · Clinical follow-up · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Selected cases
+- Comparison — Presenting symptoms among those diagnosed
+- Denominator — 78 registry patients
+- Window — History leading to presentation
+- Limits — Entry depended on clinical recognition and referral. This symptom history cannot supply the rate during subsequent replacement therapy.
+
+[Zaman 2019](SOURCES.md#30216434) · UKPID-GOOD · [PMID 30216434](https://pubmed.ncbi.nlm.nih.gov/30216434/)
+
+Article and tables · Clinical features, opening paragraph and Table 1 for cohort characteristics
+
+> Source note · The laboratory Results prose describes a B-cell count below zero. Table 3 instead reports a median of zero. The serum IgG observation uses the table and its explicit sampling note.
+
+Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
+
+[Measurement index and dictionary terms](MEASURES.md#good-history)
+
+<a id="good-selection"></a>
+### good-selection · Recorded infections in the subgroup with immune testing
+
+**Table 1 lists 36 of 72 vs 29 of 86.** The printed second percentage and counts disagree. The between-group estimate remains unresolved.
+
+- Retrospective hospital cohort · People with pathologically confirmed thymoma and available immunoglobulin and lymphocyte measurements at Huashan Hospital · Clinical records
+- Index · Acquired dysfunction · Clinical follow-up · Any infection · Records, registry or codes · Broad infection grouping · Disease cohort under follow-up · Observational groups
+- Comparison — With vs without Good syndrome in the tested group
+- Denominator — 158 of 1,001 people entered the immune analysis. There were 72 with and 86 without Good syndrome.
+- Window — Records from May 2010 to November 2024. Mean follow-up about 62 months.
+- Limits — Only a minority had the required measurements. Testing, treatment and prior immunoglobulin use can affect classification. The study does not establish a common baseline before infection.
+
+[Jia 2026](SOURCES.md#42292484) · HUASHAN-THYMOMA · [PMID 42292484](https://pubmed.ncbi.nlm.nih.gov/42292484/)
+
+Article and tables · Methods, diagnostic definitions, Results opening paragraph and Table 1, Infection row
+
+> Source note · Table 1 prints 29 infections among 86 participants without Good syndrome alongside 32.72%. The two numbers imply different proportions. Retain the printed counts and do not combine this result with other estimates.
+
+Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
+
+[Measurement index and dictionary terms](MEASURES.md#good-selection)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -23241,3 +23453,25 @@ Article and tables · Table 2, CD19 total B cells and §3.3
 Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation)
 
 [Measurement index and dictionary terms](MEASURES.md#fa-bcell)
+
+<a id="good-igg"></a>
+### good-igg · IgG concentration before replacement
+
+**Median IgG was 2.92 g/L.** IQR 1.85–4.10 g/L.
+
+- Multicenter registry analysis · 78 adults with thymoma and hypogammaglobulinemia from 14 UK immunology centers · Serum
+- Index · Acquired antibody deficiency · Antibody amount or binding · Blood or serum
+- Comparison — Registry distribution vs the stated reference range of 6.0–16.0 g/L
+- Denominator — 78 registry participants. No separate IgG row count is given.
+- Window — Before immunoglobulin replacement
+- Limits — A low value was part of the clinical definition. This distribution is conditional on entry into an immunodeficiency registry.
+
+[Zaman 2019](SOURCES.md#30216434) · UKPID-GOOD · [PMID 30216434](https://pubmed.ncbi.nlm.nih.gov/30216434/)
+
+Article and tables · Table 3, IgG row and sampling note
+
+> Source note · The laboratory Results prose describes a B-cell count below zero. Table 3 instead reports a median of zero. The serum IgG observation uses the table and its explicit sampling note.
+
+Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
+
+[Measurement index and dictionary terms](MEASURES.md#good-igg)

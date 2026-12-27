@@ -6199,5 +6199,50 @@
     "aliases": [
       "Lower reference limit"
     ]
+  },
+  {
+    "id": "state.good",
+    "label": "Good syndrome",
+    "definition": "An acquired immune disorder associated with a thymic tumor, usually a thymoma, and low circulating immunoglobulins. Studies differ in the additional immune and clinical findings used for inclusion.",
+    "apart": "A thymic tumor by itself does not establish the syndrome. Replacement immunoglobulin can obscure the original serum concentration.",
+    "type": "immune state",
+    "aliases": [
+      "Good’s syndrome",
+      "Good's syndrome",
+      "Thymoma with hypogammaglobulinemia"
+    ]
+  },
+  {
+    "id": "state.thymic-tumor",
+    "label": "Thymic epithelial tumor",
+    "definition": "A tumor arising from thymic epithelium. Cohorts can include people with thymoma or thymic carcinoma, with or without measurable residual disease.",
+    "apart": "An associated immune disorder, current tumor status and treatment received are three distinct characteristics.",
+    "type": "immune state",
+    "aliases": [
+      "Thymoma",
+      "Thymic carcinoma",
+      "Thymic epithelial neoplasm"
+    ]
+  },
+  {
+    "id": "read.ifng-response",
+    "label": "Induced interferon gamma response",
+    "definition": "The amount of interferon gamma released by stimulated cells, or the response relative to a control as classified by the study.",
+    "apart": "This describes a response in the sampled cells. The classification need not agree with antibody detection or with the number of cells secreting the cytokine.",
+    "type": "host measurement",
+    "aliases": [
+      "IFN-γ response",
+      "IFN gamma stimulation index"
+    ]
+  },
+  {
+    "id": "event.covid-grade",
+    "label": "COVID-19 clinical severity category",
+    "definition": "An ordered description of illness among people with documented infection. In the Naples clinical series, category three or higher begins with moderate disease.",
+    "apart": "This is a comparison among diagnosed cases. It does not describe the probability of becoming infected.",
+    "type": "clinical event",
+    "aliases": [
+      "COVID-19 severity score"
+    ]
   }
 ]

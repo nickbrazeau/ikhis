@@ -726,5 +726,17 @@
       "fa-oral-new",
       "fa-oral-titer"
     ]
+  },
+  {
+    "id": "thymoma-follow",
+    "name": "Illness before and after vaccination",
+    "entry": "thymic-booster",
+    "start": "Was each participant still free of illness when the antibody response was measured?",
+    "reading": "Compare the full illness window with the later response assessment. The count of people needing hospital care has a smaller denominator.",
+    "observations": [
+      "thymic-cases",
+      "thymic-support",
+      "thymic-humoral"
+    ]
   }
 ]

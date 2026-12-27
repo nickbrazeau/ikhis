@@ -283,6 +283,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 30044224	Infants and toddlers|Children and adolescents	Study description	Uganda	Child, Preschool	-
 30045979	Adults	Study description	-	-	NCT01078467
 30194992	Adults	Registry baseline	Multi-country	Adult|Middle Aged	NCT01979016
+30216434	Adults|Older adults	Study description	United Kingdom	Aged|Middle Aged	-
 30247316	-	-	Australia	Aged|Middle Aged	-
 30287125	Infants and toddlers|Children and adolescents	Study description	Multi-country	Child, Preschool|Infant|Infant, Newborn	-
 30413497	Infants and toddlers|Children and adolescents	Study description	United Kingdom	Adolescent|Child|Child, Preschool|Infant	-
@@ -459,10 +460,12 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 37313314	Adults	Study description	Australia	-	-
 37315812	Adults	Registry baseline	United States	-	NCT03389893
 37362086	Adults	Study description	Norway	-	-
+37390981	Adults|Older adults	Study description	Italy	-	-
 37421943	Infants and toddlers|Children and adolescents	Study description	-	Child|Child, Preschool|Infant|Infant, Newborn	-
 37467497	Pregnancy or postpartum|Infants and toddlers	Study description	South Africa	Infant|Infant, Newborn|Pregnancy	NCT03765073
 37468586	Adults|Older adults	Study description	-	-	-
 37662953	Adults	Study description	Brazil	-	NCT04343729
+37705978	Adults|Older adults	Study description	Italy	-	-
 37738676	Adults	Study description	Switzerland	-	NCT02538172
 37788096	Adults|Older adults	Study description	-	Aged	-
 37837270	-	-	-	-	-
@@ -491,6 +494,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 38762798	Adults	Study description	United States	Aged|Middle Aged	NCT04291508
 38804779	Children and adolescents	Study description	United Kingdom	Adolescent|Child|Child, Preschool|Infant	NCT03546413
 38848342	Infants and toddlers|Children and adolescents|Adults|Older adults	Study description	United States	Adolescent|Adult|Aged|Middle Aged|Child|Child, Preschool|Infant|Infant, Newborn|Young Adult	-
+38898390	Adults|Older adults	Study description	Italy	Adult|Aged|Aged, 80 and over|Middle Aged	-
 38904477	Adults	Study description	United States	Adult|Aged|Aged, 80 and over|Middle Aged	-
 38935072	Adults	Study description	-	Adult|Middle Aged	-
 38994835	Adults	Study description	Sweden	Adult|Middle Aged	-
@@ -536,6 +540,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 41969661	-	-	China	Adult|Middle Aged	-
 42099591	Infants and toddlers|Children and adolescents	Study description	Türkiye	Child, Preschool|Infant	-
 42205539	Children and adolescents	Study description	United States	-	-
+42292484	Adults	Study description	China	Adult|Aged|Middle Aged	-
 42319091	Infants and toddlers|Children and adolescents|Adults	Study description	United States	Adolescent|Adult|Child|Child, Preschool|Infant|Middle Aged|Young Adult	-
 42387215	Adults	Study description	-	Adult|Young Adult	NCT02755948 NCT04204993
 42411720	Children and adolescents|Adults	Study description	-	Adolescent|Adult|Child|Child, Preschool|Young Adult	-

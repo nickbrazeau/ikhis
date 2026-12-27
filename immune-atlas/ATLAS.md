@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-191 questions across 12 families · 1062 observations · 591 source records · 908 terms
+193 questions across 12 families · 1072 observations · 596 source records · 912 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 591 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 596 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -22,7 +22,7 @@ Of the 591 source records, 192 rely on abstracts alone. Shared study populations
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Blood testing after lung transplantation](#lung-cmv) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [A blood response and an oral test](#fanconi-antibodies) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody measurements in Good syndrome](#thymic-antibody) · [The order of vaccination, testing and illness](#thymic-booster) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Influenza schedules and illness](#influenza-comparators) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
@@ -3404,7 +3404,59 @@ Evidence · [Serious infection requiring emergency care or admission](EVIDENCE.m
 
 Dictionary · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](DICTIONARY.md#state.ms) · [B cell](DICTIONARY.md#cell.b) · [Antibody](DICTIONARY.md#mol.antibody) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind)
 
-Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Antibody results before a diagnosis](#dialysis-followup) · [Antibody response and inflammatory disease](#methotrexate-response)
+Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Antibody results before a diagnosis](#dialysis-followup) · [Antibody response and inflammatory disease](#methotrexate-response) · [Antibody measurements in Good syndrome](#thymic-antibody)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="thymic-antibody"></a>
+### Antibody measurements in Good syndrome
+
+**What can a serum measurement tell us when an immune diagnosis, an active tumor and its treatment overlap?**
+
+**HOST** — The UK registry describes low total IgG before replacement. In the Italian vaccine study, the comparison of seroconversion by immune diagnosis was imprecise after adjustment. Residual tumor and systemic therapy occurred together.
+
+Evidence · [Seroconversion by associated immune disorder](EVIDENCE.md#good-response) · [Seroconversion by tumor status](EVIDENCE.md#thymic-response)
+
+**PATHOGEN** — Most people in the UK registry presented with recurrent illness. A hospital cohort included only a selected subset with immune testing. A separate clinical analysis in Italy concerned severity among people already diagnosed with infection.
+
+Evidence · [Recurrent sinus or lung infection at presentation](EVIDENCE.md#good-history) · [Recorded infections in the subgroup with immune testing](EVIDENCE.md#good-selection) · [Moderate or greater clinical severity among documented cases](EVIDENCE.md#good-clinical)
+
+Supporting context · [IgG concentration before replacement](EVIDENCE.md#good-igg)
+
+**Related observations** — The three clinical denominators differ. The UK series starts with a syndrome, the hospital study with patients tested and the severity analysis with documented cases.
+
+**Limits** — Seroconversion and total IgG ask different questions. The Naples reports can share participants. No individual antibody result here explains the clinical group difference.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Good syndrome](DICTIONARY.md#state.good) · [Thymic epithelial tumor](DICTIONARY.md#state.thymic-tumor) · [Serum immunoglobulin concentration](DICTIONARY.md#hm.serum-immunoglobulin-concentration) · [Seroconversion](DICTIONARY.md#read.seroconversion)
+
+Related questions · [The order of vaccination, testing and illness](#thymic-booster) · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="thymic-booster"></a>
+### The order of vaccination, testing and illness
+
+**Can a post-booster result explain every illness counted from enrollment?**
+
+**HOST** — In the prospective series of 44 people, a larger fraction met the cellular response criterion than the antibody criterion. The antibody response classification remained unchanged after boosting.
+
+Evidence · [Detectable antibody after a booster](EVIDENCE.md#thymic-humoral) · [Induced interferon gamma after a booster](EVIDENCE.md#thymic-cellular)
+
+**PATHOGEN** — Of 19 participants with COVID-19, three became ill before the booster. None needed hospital care or oxygen. A different analysis extending back to 2020 included more severe illness.
+
+Evidence · [COVID-19 during vaccination follow-up](EVIDENCE.md#thymic-cases) · [Hospitalization or oxygen support among participants with COVID-19](EVIDENCE.md#thymic-support) · [Moderate or greater clinical severity among documented cases](EVIDENCE.md#good-clinical)
+
+Shared study labels · NAPLES-TET-44
+
+Follow-up · [When illness precedes the booster](FOLLOWUP.md#naples-booster)
+
+**Shared cohort** — The follow-up window starts before some of the measurements. A comparison by post-booster response cannot describe prospective protection for everyone enrolled.
+
+**Limits** — The two clinical reports use different entry rules and calendar windows at one center. The 44-person study pools participants with and without Good syndrome.
+
+Dictionary · [Recognize antigen by antibody binding](DICTIONARY.md#fn.bind) · [Thymic epithelial tumor](DICTIONARY.md#state.thymic-tumor) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine) · [Induced interferon gamma response](DICTIONARY.md#read.ifng-response) · [Antibody at or above a set threshold](DICTIONARY.md#hm.antibody-threshold-attainment) · [COVID-19](DICTIONARY.md#event.covid)
+
+Related questions · [Antibody measurements in Good syndrome](#thymic-antibody) · [Antibody response and inflammatory disease](#methotrexate-response)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 80 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 81 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -16,7 +16,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Acquired immune changes
 
-[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [Vaccination in people living with HIV](#hiv-vaccine)
+[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [Vaccination in people living with HIV](#hiv-vaccine)
 
 ## Transplantation and cell therapy
 
@@ -390,6 +390,25 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 - COSTOP · [First episode of confirmed clinical malaria in the parent report](EVIDENCE.md#costop-first)
 - COSTOP · [Rate of clinical malaria including repeat episodes](EVIDENCE.md#costop-episodes)
 - COSTOP · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria)
+
+<a id="thymic-tumors"></a>
+### Good syndrome and thymic epithelial tumors
+
+A UK registry enrolled people with an immune disorder. A hospital series required laboratory results. The Naples vaccine cohorts included people with and without the syndrome.
+
+**Comparison** — Check whether a report starts with referral, eligibility for testing, vaccination or documented illness. Within the Naples series, active disease and systemic treatment can coincide.
+
+**Limits** — The definition of the syndrome varies. Symptoms can trigger testing, and some clinical events preceded vaccination. The Naples reports have overlapping recruitment windows.
+
+Dictionary · [Good syndrome](DICTIONARY.md#state.good) · [Thymic epithelial tumor](DICTIONARY.md#state.thymic-tumor) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [SARS-CoV-2 mRNA vaccine](DICTIONARY.md#pt.sars-cov-2-mrna-vaccine)
+
+Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody) · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
+
+- UKPID-GOOD · [Recurrent sinus or lung infection at presentation](EVIDENCE.md#good-history)
+- HUASHAN-THYMOMA · [Recorded infections in the subgroup with immune testing](EVIDENCE.md#good-selection)
+- NAPLES-TET-44 · [COVID-19 during vaccination follow-up](EVIDENCE.md#thymic-cases)
+- NAPLES-TET-44 · [Hospitalization or oxygen support among participants with COVID-19](EVIDENCE.md#thymic-support)
+- NAPLES-TET-47 · [Moderate or greater clinical severity among documented cases](EVIDENCE.md#good-clinical)
 
 <a id="hiv-count"></a>
 ### HIV treatment and cell recovery

@@ -356,6 +356,27 @@
     "limit": "The clinical comparison estimates the consequence of a prevention strategy in this setting. A change in a subset’s blood measurements does not explain the assignment effect by itself."
   },
   {
+    "id": "thymic-tumors",
+    "name": "Good syndrome and thymic epithelial tumors",
+    "group": "Acquired immune changes",
+    "observations": [
+      "good-history",
+      "good-selection",
+      "thymic-cases",
+      "thymic-support",
+      "good-clinical"
+    ],
+    "terms": [
+      "state.good",
+      "state.thymic-tumor",
+      "is.hypogammaglobulinaemia",
+      "pt.sars-cov-2-mrna-vaccine"
+    ],
+    "who": "A UK registry enrolled people with an immune disorder. A hospital series required laboratory results. The Naples vaccine cohorts included people with and without the syndrome.",
+    "comparison": "Check whether a report starts with referral, eligibility for testing, vaccination or documented illness. Within the Naples series, active disease and systemic treatment can coincide.",
+    "limit": "The definition of the syndrome varies. Symptoms can trigger testing, and some clinical events preceded vaccination. The Naples reports have overlapping recruitment windows."
+  },
+  {
     "id": "hiv-count",
     "name": "HIV treatment and cell recovery",
     "group": "Acquired immune changes",

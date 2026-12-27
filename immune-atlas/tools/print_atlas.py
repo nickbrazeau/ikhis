@@ -166,11 +166,15 @@ class Panel:
         self.gap(padding)
 
     def distribute(self, parts, stop=BODY, minimum=0, maximum=50, *, edge=False):
-        slots = len(parts) + 1 if edge else max(1, len(parts) - 1)
-        space = (stop - self.h - sum(part.h for part in parts)) / slots
-        distance = max(minimum, min(space, maximum))
+        available = stop - self.h - sum(part.h for part in parts)
+        gaps = max(0, len(parts) - 1)
+        distance = max(minimum, min(available / max(1, gaps + 2 * edge), maximum))
+        # Pagination reserves separation between entries. Only spare space
+        # may be used for the optional margins above and below a group.
+        if edge:
+            self.gap(max(0, min(distance, (available - gaps * distance) / 2)))
         for pos, part in enumerate(parts):
-            if pos or edge:
+            if pos:
                 self.gap(distance)
             self.put(part)
 

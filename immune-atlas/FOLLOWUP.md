@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 45 comparisons trace who was measured and who contributed an event. In 33, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 46 comparisons trace who was measured and who contributed an event. In 33, an earlier measurement is related to a later outcome in the same people. Others show where the order or linkage is unresolved. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
@@ -28,11 +28,11 @@ The initial measurement preceded the illness assessment. The association concern
 
 [Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness among exposed household contacts](#household) · [Illness in seasons with evidence of infection](#flu-watch)
 
-## Uncertain order · 5
+## Uncertain order · 6
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history)
+[Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster)
 
 ## Group results only · 7
 
@@ -759,3 +759,19 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 - PATHOGEN · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
 
 Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
+
+<a id="naples-booster"></a>
+### When illness precedes the booster
+
+**Uncertain order** · NAPLES-TET-44
+
+**Who and when** — Investigators followed 44 adults from enrollment through six months after boosting. Three of 19 affected people developed illness before the booster. Sixteen became ill afterward.
+
+**Finding** — Five affected people lacked an antibody response. The same 17 participants lacked a response after the initial vaccinations and after boosting.
+
+**Limits** — The report does not place the first illness of every participant after a specific response test. Combining all episodes cannot establish prediction by the final measurement.
+
+- HOST · [Detectable antibody after a booster](EVIDENCE.md#thymic-humoral)
+- PATHOGEN · [COVID-19 during vaccination follow-up](EVIDENCE.md#thymic-cases) · Association reported here
+
+Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)

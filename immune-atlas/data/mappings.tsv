@@ -323,6 +323,7 @@ state.fanconi	Concept	MONDO:0019391	Fanconi anemia	2026-12-01	2026-12-27	Include
 state.fcas	Concept	MONDO:0018768	familial cold autoinflammatory syndrome	2026-12-01	2026-12-27	-	-
 state.fmf	Concept	MONDO:0018088	familial Mediterranean fever	2026-12-01	2026-12-27	-	-
 state.food-allergy	Broader category	MONDO:0700226	food allergy	2026-12-01	2026-12-27	The atlas term specifies clinical reactivity to peanut.	-
+state.good	Concept	MONDO:0015696	Good syndrome	2026-12-01	2026-12-27	The clinical series used overlapping but distinct diagnostic criteria.	-
 state.gout	Concept	MONDO:0005393	gout	2026-12-01	2026-12-27	-	-
 state.gvhd	Concept	MONDO:0013730	graft versus host disease	2026-12-01	2026-12-27	-	-
 state.hae	Concept	MONDO:0033946	hereditary angioedema with C1Inh deficiency	2026-12-01	2026-12-27	-	-
@@ -345,6 +346,7 @@ state.scid	Concept	MONDO:0015974	severe combined immunodeficiency	2026-12-01	202
 state.siga	Concept	MONDO:0001341	selective IgA deficiency disease	2026-12-01	2026-12-27	-	-
 state.sjogren	Concept	MONDO:0010030	Sjogren syndrome	2026-12-01	2026-12-27	-	-
 state.t1d	Concept	MONDO:0005147	type 1 diabetes mellitus	2026-12-01	2026-12-27	-	-
+state.thymic-tumor	Concept	MONDO:0018079	thymic epithelial neoplasm	2026-12-01	2026-12-27	The vaccination reports combined several histologic types. The hospital cohort was restricted to thymoma.	-
 state.traps	Concept	MONDO:0007727	TNF receptor 1-associated periodic fever syndrome	2026-12-01	2026-12-27	-	-
 state.urticaria	Concept	MONDO:0850230	chronic urticaria	2026-12-01	2026-12-27	-	-
 state.vitiligo	Concept	MONDO:0008661	vitiligo	2026-12-01	2026-12-27	-	-

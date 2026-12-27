@@ -1061,3 +1061,13 @@ fa-titer-prior	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 fa-oral-titer	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 fa-oral-test	-	-	Oral or salivary	Detection or carriage	Laboratory detection	Viral	Established immune alteration	Observational groups
 fa-oral-new	-	-	Oral or salivary	New event	Laboratory detection	Viral	Established immune alteration	Observational groups
+good-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+thymic-response	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+thymic-humoral	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+thymic-cellular	Vaccine probe	Cellular activity	Blood or serum	-	-	-	-	-
+thymic-cases	-	-	Clinical follow-up	Any infection	Clinical assessment	Viral	Established immune alteration	Marker-defined groups
+thymic-support	-	-	Clinical follow-up	Health care use	Clinical assessment	Viral	Course in diagnosed cases	Descriptive follow-up
+good-clinical	-	-	Clinical follow-up	Course after diagnosis	Clinical and laboratory criteria	Viral	Course in diagnosed cases	Observational groups
+good-igg	-	Antibody amount or binding	Blood or serum	-	-	-	-	-
+good-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Selected cases
+good-selection	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Observational groups

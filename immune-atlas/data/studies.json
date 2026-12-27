@@ -3243,6 +3243,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Clinical and laboratory features of seventy-eight UK patients with Good's syndrome (thymoma and hypogammaglobulinaemia).",
+    "author": "Zaman",
+    "year": "2019",
+    "journal": "Clin Exp Immunol",
+    "doi": "10.1111/cei.13216",
+    "pmc": "PMC6300645",
+    "id": "30216434",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30216434/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6300645/",
+    "notice": "The laboratory Results prose describes a B-cell count below zero. Table 3 instead reports a median of zero. The serum IgG observation uses the table and its explicit sampling note."
+  },
+  {
     "title": "A Randomized Study of Quantiferon CMV-directed Versus Fixed-duration Valganciclovir Prophylaxis to Reduce Late CMV After Lung Transplantation.",
     "author": "Westall",
     "year": "2019",
@@ -5296,6 +5309,19 @@
     "notice": "The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections."
   },
   {
+    "title": "Impaired Seroconversion After Severe Acute Respiratory Syndrome Coronavirus 2 mRNA Vaccine in Patients With Thymic Epithelial Tumors.",
+    "author": "Pietroluongo",
+    "year": "2023",
+    "journal": "J Thorac Oncol",
+    "doi": "10.1016/j.jtho.2023.06.015",
+    "pmc": "PMC10303630",
+    "id": "37390981",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37390981/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10303630/",
+    "notice": "The unadjusted P value and confidence limits differ slightly between Table 4 and the prose. This entry uses the adjusted estimate, which agrees in both. The Naples vaccine reports share a center and enrollment window. Participant overlap is unresolved."
+  },
+  {
     "title": "Site-specific development and progressive maturation of human tissue-resident memory T cells over infancy and childhood.",
     "author": "Connors",
     "year": "2023",
@@ -5341,6 +5367,19 @@
     "id": "37662953",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37662953/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Immunocytometric analysis of patients with thymic epithelial tumors revealed that COVID-19 vaccine booster strongly enhanced the immune response.",
+    "author": "Cernera",
+    "year": "2023",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2023.1233056",
+    "pmc": "PMC10495582",
+    "id": "37705978",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37705978/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495582/",
+    "notice": "The Naples reports include different numbers of participants and share a center. Some people may appear in multiple publications. The clinical follow-up includes episodes before and after the booster."
   },
   {
     "title": "Immune Monitoring-Guided Versus Fixed Duration of Antiviral Prophylaxis Against Cytomegalovirus in Solid-Organ Transplant Recipients: A Multicenter, Randomized Clinical Trial.",
@@ -5676,6 +5715,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/38848342/",
     "access": "Article results and figures",
     "catalog_note": "The pediatric tissue studies by Thome, Connors and Gray use related organ donation programs. Donor overlap has not been resolved. Preserve the denominators for each analysis."
+  },
+  {
+    "title": "COVID-19 in patients with thymic epithelial tumors with or without Good's syndrome: a single-center retrospective study.",
+    "author": "Pietroluongo",
+    "year": "2024",
+    "journal": "BMC Cancer",
+    "doi": "10.1186/s12885-024-12405-4",
+    "pmc": "PMC11188232",
+    "id": "38898390",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38898390/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11188232/",
+    "notice": "The retrospective Naples series includes infections before vaccination. Its severity distribution in Figure 1 gives ten of 18 at score 2 in the Good syndrome group, inconsistent with the stated median of 3. This entry uses the category counts."
   },
   {
     "title": "IgG testing, immunoglobulin replacement therapy, and infection outcomes in patients with CLL or NHL: real-world evidence.",
@@ -6202,6 +6254,19 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42205539/",
     "access": "Article and tables",
     "notice": "The later study uses one-year survivors and a smaller model subset. Its source program overlaps the earlier US report. The article describes 97 in its efficacy outcome cohort, whereas the earlier paper reports an efficacy set of 95."
+  },
+  {
+    "title": "Good's syndrome and infections in a large retrospective cohort of thymoma.",
+    "author": "Jia",
+    "year": "2026",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2026.1733466",
+    "pmc": "PMC13253672",
+    "id": "42292484",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42292484/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13253672/",
+    "notice": "Table 1 prints 29 infections among 86 participants without Good syndrome alongside 32.72%. The two numbers imply different proportions. Retain the printed counts and do not combine this result with other estimates."
   },
   {
     "title": "Long-term protection following a primary series of hepatitis B vaccine in Alaska Native children and adults.",

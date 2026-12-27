@@ -3575,6 +3575,68 @@
       "antibody-response",
       "rituximab-responses",
       "dialysis-followup",
+      "methotrexate-response",
+      "thymic-antibody"
+    ]
+  },
+  {
+    "id": "thymic-antibody",
+    "family": "F09",
+    "name": "Antibody measurements in Good syndrome",
+    "question": "What can a serum measurement tell us when an immune diagnosis, an active tumor and its treatment overlap?",
+    "link": "Related observations",
+    "observations": [
+      "good-response",
+      "thymic-response",
+      "good-igg",
+      "good-history",
+      "good-selection",
+      "good-clinical"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.good",
+      "state.thymic-tumor",
+      "hm.serum-immunoglobulin-concentration",
+      "read.seroconversion"
+    ],
+    "host": "The UK registry describes low total IgG before replacement. In the Italian vaccine study, the comparison of seroconversion by immune diagnosis was imprecise after adjustment. Residual tumor and systemic therapy occurred together.",
+    "clinical": "Most people in the UK registry presented with recurrent illness. A hospital cohort included only a selected subset with immune testing. A separate clinical analysis in Italy concerned severity among people already diagnosed with infection.",
+    "reading": "The three clinical denominators differ. The UK series starts with a syndrome, the hospital study with patients tested and the severity analysis with documented cases.",
+    "boundary": "Seroconversion and total IgG ask different questions. The Naples reports can share participants. No individual antibody result here explains the clinical group difference.",
+    "related": [
+      "thymic-booster",
+      "antibody-response",
+      "replacement"
+    ]
+  },
+  {
+    "id": "thymic-booster",
+    "family": "F09",
+    "name": "The order of vaccination, testing and illness",
+    "question": "Can a post-booster result explain every illness counted from enrollment?",
+    "link": "Shared cohort",
+    "observations": [
+      "thymic-humoral",
+      "thymic-cellular",
+      "thymic-cases",
+      "thymic-support",
+      "good-clinical"
+    ],
+    "terms": [
+      "fn.bind",
+      "state.thymic-tumor",
+      "pt.sars-cov-2-mrna-vaccine",
+      "read.ifng-response",
+      "hm.antibody-threshold-attainment",
+      "event.covid"
+    ],
+    "host": "In the prospective series of 44 people, a larger fraction met the cellular response criterion than the antibody criterion. The antibody response classification remained unchanged after boosting.",
+    "clinical": "Of 19 participants with COVID-19, three became ill before the booster. None needed hospital care or oxygen. A different analysis extending back to 2020 included more severe illness.",
+    "reading": "The follow-up window starts before some of the measurements. A comparison by post-booster response cannot describe prospective protection for everyone enrolled.",
+    "boundary": "The two clinical reports use different entry rules and calendar windows at one center. The 44-person study pools participants with and without Good syndrome.",
+    "related": [
+      "thymic-antibody",
       "methotrexate-response"
     ]
   },

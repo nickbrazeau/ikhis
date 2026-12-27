@@ -631,5 +631,19 @@
     "sequence": "Of 44 people with consent, 35 entered the study. Only 27 were alive and hospitalized for the later assessment. A separate group of 15 healthy controls contributed to the physiology comparison.",
     "finding": "The investigators reported slower recovery of the barrier during sepsis and described mortality in the clinical cohort.",
     "limit": "Survival was not compared by earlier barrier recovery. Discharge and death can both prevent later measurement. Mortality at successive times counts some of the same people."
+  },
+  {
+    "id": "naples-booster",
+    "name": "When illness precedes the booster",
+    "questions": [
+      "thymic-booster"
+    ],
+    "measurement": "thymic-humoral",
+    "clinical": "thymic-cases",
+    "association": "thymic-cases",
+    "timing": "Uncertain order",
+    "sequence": "Investigators followed 44 adults from enrollment through six months after boosting. Three of 19 affected people developed illness before the booster. Sixteen became ill afterward.",
+    "finding": "Five affected people lacked an antibody response. The same 17 participants lacked a response after the initial vaccinations and after boosting.",
+    "limit": "The report does not place the first illness of every participant after a specific response test. Combining all episodes cannot establish prediction by the final measurement."
   }
 ]
