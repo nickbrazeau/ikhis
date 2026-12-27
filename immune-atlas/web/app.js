@@ -5,17 +5,33 @@ const {edition, families, entries, terms, observations, studies, history: invent
 const byId = rows => new Map(rows.map(row => [row.id, row]));
 const F = byId(families), Q = byId(entries), T = byId(terms), O = byId(observations);
 const S = byId(studies), H = byId(inventory);
+const {chapters,clinical,registrations}=data;
+const C=byId(chapters), Cases=byId(clinical), R=byId(registrations);
+function grouped(list, keys) {
+  const out=new Map();
+  for (const item of list) {
+    for (const key of keys(item)) {
+      if (!out.has(key)) out.set(key,[]);
+      out.get(key).push(item);
+    }
+  }
+  return out;
+}
+const entriesByObs = grouped(entries,q=>q.observations);
+const observationsBySource = grouped(observations,o=>[o.source]);
+const sourcesByReg = grouped(studies,s=>s.registrations);
+const caseByQuestion = grouped(clinical,c=>[c.entry]);
 const main = document.querySelector("main");
 const lookup = document.querySelector("#lookup");
 const unique = a => [...new Set(a)];
 const setFor = (rows, field) => unique(rows.map(r => r[field])).sort();
-const relatedTo = o => entries.filter(q => q.observations.includes(o.id));
+const relatedTo = o => entriesByObs.get(o.id);
 const members = q => q.observations.map(id => O.get(id));
 const total = (n, name) => `${n} ${name}${n === 1 ? "" : "s"}`;
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
   ({"&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"})[c]);
 const join = (rows, fn) => rows.map(fn).join("");
-const routes = [["functions","Functions"],["host","HOST experiments"],["pathogen","PATHOGEN events"],
+const routes = [["functions","Atlas"],["host","HOST experiments"],["pathogen","PATHOGEN events"],
   ["dictionary","Dictionary"],["sources","Sources"],["coverage","Coverage"]];
 const armName = {HOST:"HOST", PATHOGEN:"PATHOGEN", CONTEXT:"Context"};
 const paths = {
@@ -52,17 +68,18 @@ function plot(o) {
     ${join(p.groups, (g,i) => `<div class="bar">
       <span>${esc(g)}</span><i aria-hidden="true"><i style="width:${100*vals[i]/max}%"></i></i><b>${esc(p.values[i])}</b>
     </div>`)}
+    <small>${esc(o.uncertainty)}</small>
     <a href="#o/${o.id}" aria-label="See source for ${esc(p.label)}">${esc(sourceLabel(S.get(o.source)))} ${icon("right")}</a></figure>`;
 }
 
 function side(q, arm) {
   const host = arm === "HOST";
   const rows = members(q).filter(o => o.arm === arm);
-  const first = rows[0];
+  const first = rows[0], chart = rows.find(o=>plots[o.id]);
   return `<section class="arm ${arm}${!first ? " absent" : ""}">
     <div class="between">${role(arm)}<span class="fine">${host ? "Experimental" : "Clinical"}</span></div>
     <p>${esc(host ? q.host : q.clinical)}</p>
-    ${first && plots[first.id] ? plot(first) : ""}
+    ${chart ? plot(chart) : ""}
     ${first ? `<button class="anchor" data-jump="ev-${first.id}">${total(rows.length,"observation")} ${icon("down")}</button>`
               : '<span class="fine">Open question in this edition</span>'}
   </section>`;
@@ -73,21 +90,15 @@ function reader(q) {
   const within = entries.filter(r => r.family === q.family);
   const pos = entries.indexOf(q);
   const prev = entries.at(pos-1), next = entries[(pos+1)%entries.length];
-  const counts = f => entries.filter(r => r.family === f.id);
-  const tabs = `<div class="family-nav"><h2 class="eyebrow">Function families</h2>
-    ${join(families, f => `<a href="#q/${counts(f)[0].id}" ${f===family?'aria-current="true"':""}>
-      <small>${f.id.slice(1)}</small><span>${esc(f.name)}</span><b>${counts(f).length}</b></a>
-      ${f===family && within.length>1 ? `<div class="siblings">${join(within, r=>
-        `<a href="#q/${r.id}" ${r===q?'aria-current="page"':""}>${esc(r.name)}</a>`)}</div>`:""}`)}
-    <a class="all-q" href="#questions">All ${entries.length} questions ${icon("arrow")}</a></div>`;
+  const counts = chapterRows;
   return `<div class="reader">
-    <aside class="side-nav">${tabs}</aside>
+    ${familyNavigation(family,q)}
     <article>
       <select aria-label="Choose question" class="mobile-families" data-switch>
         ${join(families, f => `<optgroup label="${f.id} · ${esc(f.name)}">${join(counts(f), r =>
           choice(r.id, f.id.slice(1)+" · "+r.name, q.id))}</optgroup>`)}
       </select>
-      <div class="between lead"><div class="eyebrow">${family.id} &nbsp; / &nbsp; ${esc(family.name)}</div>
+      <div class="between lead"><a class="eyebrow" href="#family/${family.id}">${family.id} &nbsp; / &nbsp; ${esc(family.name)} ${icon("right")}</a>
         <div class="stepper">
           <a aria-label="Previous question" title="${esc(prev.name)}" href="#q/${prev.id}">${icon("left")}</a>
           <span>${pos+1} / ${entries.length}</span>
@@ -99,9 +110,11 @@ function reader(q) {
       <section class="reading">
         <div class="read-head">${icon("join")}<h2>Reading the two arms</h2><span class="tag">${esc(q.link)}</span></div>
         <p>${esc(q.reading)}</p><p class="limit"><b>Limits</b> ${esc(q.boundary)}</p>
+        ${linkage(q)}
       </section>
       <div class="section-bar"><h2>Evidence</h2><button data-expand>Expand all</button></div>
       ${evidence(members(q))}
+      ${join(data.review.filter(r=>r.entry===q.id),withheld)}
       <section class="after"><h2>Dictionary</h2>${chips(q.terms)}</section>
       <div class="pair after others">
         <section><h2>${esc(family.name)}</h2><p>${esc(family.capability)}.</p>
@@ -124,23 +137,25 @@ function sourceNote(s, access=s.access) {
   return `<div class="reference"><span class="fine">${esc(s.journal)} · ${esc(access)}</span>
     <h3><a href="#source/${s.id}">${esc(s.title)}</a></h3>
     <div class="refs">${links.join("")}</div>
-    ${s.notice ? `<p class="notice">${s.notice_url ? ext(s.notice_url,"Correction") : "Correction"} · ${esc(s.notice)}</p>`:""}</div>`;
+    ${s.notice ? `<p class="notice">${s.notice_url ? ext(s.notice_url,"Source notice") : "Source note"} · ${esc(s.notice)}</p>`:""}
+    ${s.catalog_note ? `<p class="notice">${esc(s.catalog_note)}</p>`:""}</div>`;
 }
 
 function observation(o, standalone=false) {
   const src = S.get(o.source);
   const fields = [
-    ["Population",o.population],["Design",o.design],["Compartment",o.compartment],
+    ["Population",o.population],["Setting",o.setting],["Design",o.design],["Compartment",o.compartment],
     ["Comparison",o.contrast],["Denominator",o.denominator],["Time window",o.window],
     ["Uncertainty",o.uncertainty],["Limits",o.qualification],["Location",o.locator]
   ];
   return `<div class="observation ${o.arm}">
     <div class="finding"><b>${esc(o.estimate)}</b>${standalone ? plot(o) : ""}</div>
     <dl>${join(fields, ([label,value])=>`<dt>${label}</dt><dd>${esc(value)}</dd>`)}</dl>
+    ${studyInfo(o)}
     ${sourceNote(src,o.access)}
     <div class="identifiers"><a href="#o/${o.id}">Record · ${o.id}</a>
     ${o.prior ? `<a href="#archive/${o.prior}">Prior record · ${o.prior}</a>` : ""}
-    <span>Study · ${esc(o.study)}</span></div>
+    <span>Study · ${esc(o.study)}</span>${pick(o)}</div>
     ${chips(o.terms)}
     <div class="backlinks"><span>Read in</span> ${join(relatedTo(o), q =>
       `<a href="#q/${q.id}">${esc(q.name)} ${icon("arrow")}</a>`)}</div>
@@ -160,7 +175,7 @@ function evidence(rows) {
 
 function studyRow(s) {
   return `<a class="study-row" href="#source/${s.id}"><span>${esc(sourceLabel(s))}<small>${esc(s.journal)}</small></span>
-    <strong>${esc(s.title)}<small>${esc(s.access)} · ${s.id}${s.notice ? " · Correction indexed" : ""}</small></strong>${icon("arrow")}</a>`;
+    <strong>${esc(s.title)}<small>${esc(s.access)} · ${s.id}${hasNotice(s) ? " · Source note" : ""}</small></strong>${icon("arrow")}</a>`;
 }
 
 function termPage(t) {
@@ -176,10 +191,11 @@ function termPage(t) {
     <dl class="term-info">
       ${t.aliases.length?`<dt>Also indexed as</dt><dd>${esc(t.aliases.join(" · "))}</dd>`:""}
       ${t.wording?`<dt>Source wording</dt><dd>${esc(t.wording)}</dd>`:""}
-      ${t.parent?`<dt>Broader concept</dt><dd>${family ? `<a href="#q/${entries.find(q=>q.family===family.id).id}">${esc(family.name)}</a>`:termChip(t.parent)}</dd>`:""}
+      ${t.parent?`<dt>Broader concept</dt><dd>${family ? `<a href="#family/${family.id}">${esc(family.name)}</a>`:termChip(t.parent)}</dd>`:""}
       ${children.length?`<dt>Narrower terms</dt><dd>${chips(children.map(c=>c.id))}</dd>`:""}
       <dt>Record</dt><dd>${t.id} · ${esc(t.origin)}</dd>
     </dl>
+    ${mappingList(t)}
     ${qs.length ? `<h2>Questions</h2>${join(qs,questionLink)}`:""}
     ${obs.length ? `<h2>${total(obs.length,"observation")}</h2>${evidence(obs)}` :
       "<p>This definition has no directly indexed observation in this edition.</p>"}
@@ -217,7 +233,7 @@ function coverage() {
   const linked = new Set(observations.flatMap(o=>o.terms));
   return `<div class="page narrow">
     ${sectionHead("Edition "+edition.version+" · "+edition.date,"Coverage and limits",
-      "This first collection samples all 12 function families. It is a research draft with selected studies and open questions. Independent clinical review is pending.")}
+      "This edition covers 12 function families through selected human studies. The number of eligible studies in the wider literature is unknown. Independent clinical review is pending.")}
     <div class="metrics">${join([[entries,"Questions"],[observations,"Observations"],[studies,"Sources"],[terms,"Terms"]],
       ([v,label])=>`<div><b>${v.length}</b>${label}</div>`)}</div>
     <h2>Where each arm contributes</h2>
@@ -228,7 +244,7 @@ function coverage() {
         const q = f ? qs(f) : entries;
         const rows = unique(q.flatMap(members));
         const a = ["HOST","PATHOGEN","CONTEXT"].map(key=>count(rows,key));
-        return `<tr><th scope="row">${f?`<a href="#q/${q[0].id}">${esc(f.name)}</a>`:"All unique"}</th>
+        return `<tr><th scope="row">${f?`<a href="#family/${f.id}">${esc(f.name)}</a>`:"All unique"}</th>
           <td>${q.length}</td>${join(a,n=>`<td>${n}</td>`)}
           <td><div class="mix" aria-hidden="true">${join(a,n=>`<i style="flex:${n}"></i>`)}</div></td></tr>`;
       })}</tbody></table></div>
@@ -240,232 +256,24 @@ function coverage() {
     <h2>Source access</h2>
     <p>Each source is a publication or a registry record. One trial can have several sources. Abstract-only readings may omit denominators, case definitions and timing.</p>
     ${join(counts,([a,n])=>rowLink("sources?access="+encodeURIComponent(a),a+" · "+n))}
+    <h2>Study populations and registrations</h2>
+    <p>${studies.filter(s=>s.population_groups.length).length} reports have participant groups recorded from study descriptions or registry baselines.
+      ${studies.filter(s=>s.study_setting).length} have a recorded study location. Age indexing and eligibility are separate from these counts.</p>
+    ${rowLink("registries",total(registrations.length,"trial registration"),"Linked to "+total(studies.filter(s=>s.registrations.length).length,"report"))}
+    ${rowLink("sources?notice=yes","Reports with source notes")}
+    ${rowLink("vocabulary","Dictionary credits and external identifiers")}
     <h2>What is missing?</h2>
     <p>These examples are not a systematic sample of human immunity. Blood and selected clinical settings are prominent. Direct tissue measurements, childhood and later life, geography, exposure opportunity and individual follow-up remain uneven.</p>
     <p>${linked.size} of ${terms.length} terms have a direct observation in this edition. Older records include definition exercises, source corrections and measurements outside these questions. Their presence does not add clinical evidence.</p>
     ${rowLink("inventory?mapped=no","Earlier records without a direct crosswalk · "+(inventory.length-mapped.size))}
     ${rowLink("inventory","All earlier inventory records · "+inventory.length)}
     ${rowLink("context","Supporting context · "+count(observations,"CONTEXT"))}
-    ${guidance()}
+    ${rowLink("questions?link=HOST+only","Questions without clinical follow-up here")}
+    <h2>Withheld reports</h2>
+    ${join(data.review,withheld)}
+    ${guidance()}${referenceGuide()}
     <h2>Take the data with you</h2>
-    <p>Download the full catalog with identifiers, terms, prior links, source locations and interpretations. The CSV contains one row per observation.</p>
+    <p>Download the full catalog with identifiers, terms, prior links, source locations and interpretations. The CSV contains one row per observation. You can also export a filtered list from either arm.</p>
     <div class="downloads"><button data-download="json">${icon("download")} Catalog JSON</button><button data-download="csv">${icon("download")} Observations CSV</button></div>
   </div>`;
 }
-
-// Search labels and aliases as words, including common Greek-letter spellings.
-const fold = value => String(value).normalize("NFKD").toLowerCase()
-  .replace(/\p{M}/gu,"").replace(/β/g," beta ").replace(/α/g," alpha ").replace(/γ/g," gamma ")
-  .replace(/[^\p{Letter}\p{Number}]+/gu," ").trim();
-const address = r => [r.url,r.id,r.author,r.journal,r.year,r.doi,r.pmc,r.title].join(" ");
-const termIndex = keys => keys.flatMap(k=>[T.get(k).label,...T.get(k).aliases]).join(" ");
-const includesWord = (text, word) => word.length<4 && /^[a-z]+$/.test(word)
-  ? (" "+text+" ").includes(" "+word+" ") : text.includes(word);
-const searchText = new Map();
-for (const o of observations) {
-  searchText.set(o,fold([o.id,o.study,o.setting,o.design,o.role,o.outcome,o.population,
-    o.compartment,o.contrast,o.estimate,o.window,termIndex(o.terms),
-    address(S.get(o.source)),...relatedTo(o).map(q=>q.name)].join(" ")));
-}
-for (const q of entries) searchText.set(q,fold([q.name,q.question,q.id,q.family,
-  F.get(q.family).name,termIndex(q.terms),q.host,q.clinical,q.reading,q.boundary].join(" ")));
-for (const t of terms) searchText.set(t,fold([t.label,t.id,t.type,t.definition,t.wording||"",...t.aliases].join(" ")));
-for (const s of studies) searchText.set(s,fold(address(s)));
-for (const h of inventory) searchText.set(h,fold([h.id,h.measure,h.scope,h.study,termIndex(h.terms)].join(" ")));
-const hasPrior = new Set(observations.map(o=>o.prior).filter(Boolean));
-const hasEvidence = new Set(observations.flatMap(o=>o.terms));
-const familyOptions = families.map(f=>[f.id,f.name]);
-const options = items => items.map(s=>[s,s]);
-
-function browse(path) {
-  const arm = path.toUpperCase();
-  const shared = {
-    questions: ["Function index","All questions","Choose a question by family or by the connection between the two arms.",
-      entries,[["family","All families",familyOptions],["link","All relationships",options(Object.keys(edition.links))]]],
-    dictionary: ["Definitions and distinctions","Dictionary","Find a term, its source wording and the observations that use it. Some definitions come from earlier work and have no current observation.",
-      terms,[["type","All term types",options(setFor(terms,"type"))],
-        ["current","All definitions",[["yes","With an observation"],["no","Without a direct observation"]]]]],
-    sources: ["Publications and registries","Sources","Read a primary source or follow its observations back into the atlas. One study may have several reports.",
-      [...studies].sort((a,b)=>sourceLabel(a).localeCompare(sourceLabel(b),"en")),
-      [["access","All access levels",options(setFor(studies,"access"))],
-       ["notice","All sources",[["yes","Correction indexed"]]]]],
-    inventory: ["Earlier work","Prior inventory","Look up the earlier measurement labels, source locations and definition exercises. These links are excluded from the observation count.",
-      inventory,[["use","All prior uses",options(setFor(inventory,"use"))],
-        ["mapped","All records",[["yes","With a direct crosswalk"],["no","Without a direct crosswalk"]]]]],
-    search: ["Whole atlas","Search","Search questions, observations, dictionary terms and sources. All processing stays in this file.",
-      [...entries,...observations,...terms,...studies],[]]
-  };
-  if (shared[path]) return shared[path];
-  const rows = observations.filter(o=>o.arm===arm);
-  const text = {
-    HOST:["Arm 01 · HOST","Human experiments","Look up an intervention, challenge, cell type or readout. Each record identifies what changed, where it was measured and when."],
-    PATHOGEN:["Arm 02 · PATHOGEN","Clinical observations","Start with an infection, symptom, immune disorder or treatment. Distinguish detection from illness, complications and recovery."],
-    CONTEXT:["Supporting evidence","Context","These records provide tissue, illness or design context outside the two primary comparisons."]
-  };
-  const topicOptions = types => terms.filter(t=>types.includes(t.type) &&
-      rows.some(o=>o.terms.includes(t.id))).map(t=>[t.id,t.label]);
-  const topic = arm==="PATHOGEN"
-      ? ["event","Events and organisms",topicOptions(["clinical event","organism or syndrome"])]
-      : ["site","Cells and tissues",topicOptions(["cell or cell state","tissue or compartment"])];
-  return [...text[arm],rows,[["setting","All populations",options(setFor(rows,"setting"))],
-    ["state","Conditions and interventions",topicOptions(["immune state","perturbation"])],
-    topic,["role","All outcomes",options(setFor(rows,"role"))],["family","All families",familyOptions]]];
-}
-
-function renderListing(path,params) {
-  const [kicker,title,description,rows,filters] = browse(path);
-  const text = params.get("q") || "";
-  const label = path==="search" ? "Search all records" : "Filter this list";
-  const toolbar = `<div class="tools">
-    <input id="filter" type="search" name="q" autocomplete="off" maxlength="150" value="${esc(text)}" aria-label="${label}" placeholder="${label}…">
-    ${join(filters, ([field,caption,items])=>`<select name="${field}" aria-label="${caption}">
-      ${choice("",caption,"")}${join(items,([key,value])=>choice(key,value,params.get(field)))}</select>`)}
-    <button class="clear" data-reset>Clear</button></div>`;
-  const navigation = path==="questions" ? '<a class="return" href="#functions">← Read by family</a>' : "";
-  main.innerHTML = `<div class="page">
-    ${navigation}${sectionHead(kicker,title,description)}${toolbar}
-    ${path==="pathogen"?guidance():""}
-    <div id="result-list"></div></div>`;
-  const tools = main.querySelector(".tools");
-  const results = main.querySelector("#result-list");
-  const controls = [...tools.querySelectorAll("input,select")];
-  function matches(row,field,val) {
-    if (["site","event","state"].includes(field)) return row.terms.includes(val);
-    if (field==="family" && row.arm) return relatedTo(row).some(q=>q.family===val);
-    if (field==="mapped") return hasPrior.has(row.id)===(val==="yes");
-    if (field==="current") return hasEvidence.has(row.id)===(val==="yes");
-    if (field==="notice") return Boolean(row.notice);
-    return row[field]===val;
-  }
-  function paint(update=true) {
-    const settings = new URLSearchParams(controls.filter(c=>c.value).map(c=>[c.name,c.value]));
-    const query = fold(settings.get("q") || "").split(" ").filter(Boolean);
-    const found = rows.filter(row => query.every(word=>includesWord(searchText.get(row),word)) &&
-      filters.every(([field])=>!settings.get(field)||matches(row,field,settings.get(field))));
-    if (update) {
-      if (path==="search") lookup.elements.q.value=controls[0].value;
-      const url = "#"+path+(settings.size ? "?"+settings : "");
-      try {window.history.replaceState(null,"",url);} catch { /* Isolated file viewers can restrict history. */ }
-    }
-    const drawn = {
-      dictionary: items=>join(items,termRow), questions: items=>join(items,questionLink),
-      sources: items=>join(items,studyRow), inventory: items=>join(items,historyRow)
-    };
-    let body = "";
-    if (path==="search" && !query.length) {
-      body = `<h2>Try a search</h2><div class="tokens">${join(["CVID","shingles","neutrophil","kidney transplant","plasmablast","IL-1β","malaria"],name=>
-        `<a class="chip" href="#search?q=${encodeURIComponent(name)}">${esc(name)}</a>`)}</div>`;
-    } else if (!found.length) {
-      body = empty("No matches in this collection.","#"+path);
-    } else if (path==="search") {
-      const groups = [["Questions",Q,drawn.questions],["Observations",O,evidence],["Terms",T,drawn.dictionary],["Sources",S,drawn.sources]];
-      body = join(groups,([name,idx,fn])=>{
-        const matches = found.filter(o=>idx.get(o.id)===o);
-        return matches.length ? `<h2>${name} · ${matches.length}</h2>${fn(matches)}`:"";
-      });
-    } else {
-      body = (drawn[path]||evidence)(found);
-    }
-    const resultLabel = path==="search" && !query.length ? "Enter a term to search" : found.length+" of "+rows.length+" records";
-    results.innerHTML = `<div class="section-bar"><span role="status" class="fine">${resultLabel}</span>
-      ${found.length && !drawn[path] && path!=="search" ? '<button data-expand>Expand all</button>' : ""}</div>${body}`;
-  }
-  tools.addEventListener("input",()=>paint());
-  tools.querySelector("[data-reset]").onclick=()=>{controls.forEach(c=>{c.value="";});paint();controls[0].focus();};
-  paint(false);
-}
-
-function route(fragment=location.hash) {
-  const [address,query] = fragment.slice(1).split("?");
-  const [path="functions",key] = (address||"functions").split("/");
-  const params = new URLSearchParams(query);
-  const q = path==="functions" ? entries[0] : path==="q" && Q.get(key);
-  const obs = path==="o" && O.get(key);
-  const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
-    ({term:"dictionary",source:"sources",questions:"functions",archive:"coverage",inventory:"coverage",context:"coverage"})[path]||path;
-  document.querySelector("#nav").innerHTML = join(routes,([id,name])=>
-    `<a href="#${id}" ${active===id?'aria-current="page"':""}>${esc(name)}</a>`);
-  lookup.elements.q.value = path==="search"?params.get("q")||"":"";
-  if (q) main.innerHTML = reader(q);
-  else if (path==="coverage") main.innerHTML = coverage();
-  else if (path==="term" && T.has(key)) main.innerHTML = termPage(T.get(key));
-  else if (path==="archive" && H.has(key)) main.innerHTML = archivePage(H.get(key));
-  else if (obs) {
-    main.innerHTML = `<div class="page narrow">
-      <a class="return" href="#${obs.arm.toLowerCase()}">${icon("left")} ${armName[obs.arm]} index</a>
-      ${sectionHead(obs.role+" · "+obs.id,obs.outcome)}${observation(obs,true)}</div>`;
-  } else if (path==="source" && S.has(key)) {
-    const s = S.get(key);
-    const rows = observations.filter(o=>o.source===s.id);
-    main.innerHTML = `<div class="page narrow">
-      <a class="return" href="#sources">${icon("left")} Sources</a>
-      ${sectionHead("Source record · "+s.id,sourceLabel(s))}${sourceNote(s)}
-      <h2>${total(rows.length,"observation")}</h2>${evidence(rows)}
-      <h2>Questions</h2>${join(unique(rows.flatMap(relatedTo)),questionLink)}</div>`;
-  } else if (["questions","host","pathogen","dictionary","sources","context","inventory","search"].includes(path)) {
-    renderListing(path,params);
-  } else {
-    main.innerHTML = '<div class="page"><h1>Record unavailable</h1><a href="#functions">Return to the atlas</a></div>';
-  }
-  document.title = (main.querySelector("h1")?.textContent || edition.title)+" · IKHIS";
-  main.focus({preventScroll:true});
-  window.scrollTo(0,0);
-}
-
-function download(format) {
-  let body = JSON.stringify(data,null,2);
-  if (format==="csv") {
-    const fields = ["id","arm","study","source","design","role","setting","population","compartment",
-      "contrast","outcome","denominator","window","estimate","uncertainty","qualification","locator",
-      "terms","questions","access","url","prior"];
-    const csv = value => '"'+String(value??"").replaceAll('"','""')+'"';
-    const rows = observations.map(o=>{
-      const s = S.get(o.source);
-      const r = {...o, terms:o.terms.join(" "), questions:relatedTo(o).map(q=>q.id).join(" "), url:s.url};
-      return fields.map(k=>csv(r[k])).join(",");
-    });
-    body = "\uFEFF"+[fields.join(","),...rows].join("\r\n");
-  }
-  const link = document.createElement("a");
-  link.href=URL.createObjectURL(new Blob([body],{type:format==="csv"?"text/csv;charset=utf-8":"application/json"}));
-  link.download="ikhis-"+edition.version+"."+format;
-  link.click();
-  setTimeout(()=>URL.revokeObjectURL(link.href),1000);
-}
-
-document.addEventListener("click",event=>{
-  const button = event.target.closest("button");
-  if (!button) return;
-  if (button.dataset.jump) {
-    const panel = document.getElementById(button.dataset.jump);
-    panel.open = true;
-    panel.querySelector("summary").focus({preventScroll:true});
-    panel.scrollIntoView({block:"start"});
-  } else if (button.hasAttribute("data-expand")) {
-    const targets = [...main.querySelectorAll(".evidence details")];
-    const open = targets.some(d=>!d.open);
-    targets.forEach(d=>{d.open=open;});
-    button.textContent = open?"Collapse all":"Expand all";
-  } else if (button.dataset.download) download(button.dataset.download);
-});
-document.addEventListener("change",e=>{
-  if (e.target.matches("[data-switch]")) location.hash="q/"+e.target.value;
-});
-lookup.onsubmit = ev=>{
-  ev.preventDefault();
-  const target = "#search?q="+encodeURIComponent(lookup.elements.q.value.trim());
-  if (location.hash===target) route(); else location.hash=target;
-};
-document.querySelector(".skip").onclick = e=>{e.preventDefault();main.focus();};
-document.querySelector("#foot").innerHTML = `<b>IKHIS &nbsp; · &nbsp; v${esc(edition.version)}</b>
-  <span>Selected human evidence. Independent clinical review pending.</span>
-  <a href="#coverage">Sources, limits &amp; downloads ${icon("arrow")}</a>`;
-document.addEventListener("keydown",e=>{
-  if (e.key==="/" && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches("input,textarea,select")) {
-    e.preventDefault();
-    lookup.elements.q.focus();
-    lookup.elements.q.select();
-  }
-});
-window.addEventListener("hashchange",()=>route());
-route();

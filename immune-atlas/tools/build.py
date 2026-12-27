@@ -846,8 +846,10 @@ def markdown(data):
 def offline(data):
     html = read(ROOT / "web/index.html")
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    scripts = ("app.js", "guides.js", "references.js", "explore.js", "navigation.js")
+    javascript = "\n".join(read(ROOT / "web" / name) for name in scripts)
     for marker, body in (("STYLE", read(ROOT / "web/style.css")),
-                         ("SCRIPT", read(ROOT / "web/app.js")), ("CATALOG", encoded)):
+                         ("SCRIPT", javascript), ("CATALOG", encoded)):
         token = f"/*{marker}*/"
         require(html.count(token) == 1, f"Missing or duplicate {token}")
         html = html.replace(token, body)
