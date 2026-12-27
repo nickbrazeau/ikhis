@@ -813,6 +813,8 @@
     "observations": [
       "explore-rna",
       "P03-H1",
+      "flg-cohesion",
+      "flg-return",
       "ad-flg-history",
       "ad-flg-recurrence"
     ],
@@ -822,9 +824,9 @@
       "is.filaggrin-null-variant-carriage",
       "site.epidermis"
     ],
-    "host": "In a randomized trial, expression of FLG increased in skin biopsies during treatment. A different trial measured the movement of water through the epidermis.",
+    "host": "Treatment changed FLG expression in biopsies. A separate skin challenge compared carriers and noncarriers of filaggrin variants. Investigators distinguished initial integrity by genotype but detected no difference in the rate of recovery.",
     "clinical": "One genetic study compared people with eczema who differed in their history of eczema herpeticum. Another counted repeated skin infections that led to antibiotic treatment.",
-    "reading": "Genotype is stable. Gene expression and water loss can vary as the lesion changes. None of these measures alone captures all three observations.",
+    "reading": "Inherited variation, expression during a flare, initial disruption and subsequent recovery are distinct measurements. A genotype can be associated with one of these while a difference in another remains unresolved.",
     "boundary": "Clinical histories were assessed retrospectively and eczema severity differed. The reported odds ratios describe different outcomes. They cannot be combined into a single probability.",
     "related": [
       "skin-transcripts",
@@ -859,7 +861,39 @@
     "related": [
       "skin-inheritance",
       "skin-outcomes",
-      "skin-barrier"
+      "skin-barrier",
+      "skin-il13"
+    ]
+  },
+  {
+    "id": "skin-il13",
+    "family": "F02",
+    "name": "Water loss, skin RNA and treated infections",
+    "question": "Do measures of the skin barrier and clinical events describe the same treatment response?",
+    "link": "Overlapping trials",
+    "observations": [
+      "tralo-tewl",
+      "tralo-transcript",
+      "tralo-skin",
+      "tralo-eczema",
+      "ad-bioday"
+    ],
+    "terms": [
+      "fn.maintain-skin-barrier",
+      "pt.tralokinumab",
+      "site.skin",
+      "hm.tewl-basal",
+      "hm.skin-biopsy-gene-expression"
+    ],
+    "host": "Water loss fell from baseline in a small study of lesions. A randomized substudy found a shift in gene expression relative to placebo. These measurements address physical permeability and tissue activity separately.",
+    "clinical": "A trial pool recorded fewer skin infections requiring systemic therapy with tralokinumab than with placebo. A registry found a higher unadjusted hazard of skin infection with tralokinumab than with dupilumab.",
+    "reading": "The comparators differ. A placebo comparison can favor treatment while an active comparison favors another drug. The registry also uses a different definition and time scale.",
+    "boundary": "The trial pool includes the biopsy trial and does not link a person’s water loss to later infection. Treatment selection, initial severity and how clinicians record events could explain some of the registry difference.",
+    "related": [
+      "skin-comparators",
+      "skin-inheritance",
+      "skin-transcripts",
+      "tralo-vaccines"
     ]
   },
   {
@@ -3772,7 +3806,37 @@
       "rituximab-responses",
       "dialysis-followup",
       "methotrexate-response",
-      "thymic-antibody"
+      "thymic-antibody",
+      "tralo-vaccines"
+    ]
+  },
+  {
+    "id": "tralo-vaccines",
+    "family": "F09",
+    "name": "Two vaccine probes during treatment",
+    "question": "What does it mean for two antibody responses to meet a noninferiority margin?",
+    "link": "Shared trial",
+    "observations": [
+      "tralo-tetanus",
+      "tralo-mening",
+      "tralo-trial-summary",
+      "tralo-urti"
+    ],
+    "terms": [
+      "fn.produce-and-deploy-antibodies",
+      "pt.tralokinumab",
+      "pt.toxoid",
+      "pt.meningococcal",
+      "da.non-inferiority-comparison"
+    ],
+    "host": "The trial met its margin for both antigens. The tetanus rule depended on baseline antibody, while the meningococcal rule specified a fold change. Each analysis omitted some randomized participants.",
+    "clinical": "The same trial listed upper respiratory illness among nonserious adverse events. Five placebo recipients accounted for seven reports. The safety denominator differs from both vaccine analyses.",
+    "reading": "A margin of 25 percentage points permits appreciable differences. The observed intervals narrow that range but still allow lower response rates. The registry and paper describe the same trial.",
+    "boundary": "The respiratory events were collected nonsystematically. They do not measure clinical protection against either vaccine target. No registered comparison here links an individual antibody result to a later event.",
+    "related": [
+      "treatment-antibodies",
+      "skin-il13",
+      "methotrexate-response"
     ]
   },
   {

@@ -735,5 +735,16 @@
       "62.2",
       "49.1"
     ]
+  },
+  "tralo-skin": {
+    "label": "Participants with a skin infection requiring systemic treatment (%)",
+    "groups": [
+      "Tralokinumab",
+      "Placebo"
+    ],
+    "values": [
+      "2.6",
+      "5.5"
+    ]
   }
 }

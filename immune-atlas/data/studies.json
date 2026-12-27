@@ -1215,6 +1215,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Distinct barrier integrity phenotypes in filaggrin-related atopic eczema following sequential tape stripping and lipid profiling.",
+    "author": "Angelova-Fischer",
+    "year": "2011",
+    "journal": "Exp Dermatol",
+    "doi": "10.1111/j.1600-0625.2011.01259.x",
+    "pmc": "",
+    "id": "21410766",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21410766/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immunogenicity is not improved by increased antigen dose or booster dosing of seasonal influenza vaccine in a randomized trial of HIV infected adults.",
     "author": "Cooper",
     "year": "2011",
@@ -4391,6 +4402,19 @@
     "reading": "https://epublications.vu.lt/object/elaba%3A124929197/124929197.pdf"
   },
   {
+    "title": "Tralokinumab does not impact vaccine-induced immune responses: Results from a 30-week, randomized, placebo-controlled trial in adults with moderate-to-severe atopic dermatitis.",
+    "author": "Merola",
+    "year": "2021",
+    "journal": "J Am Acad Dermatol",
+    "doi": "10.1016/j.jaad.2021.03.032",
+    "pmc": "",
+    "id": "33744356",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33744356/",
+    "access": "Abstract",
+    "notice": "The abstract gives a simplified responder definition. The posted ECZTRA 5 results specify a baseline-dependent rule for tetanus and separate analysis sets for the two vaccine responses and for adverse events.",
+    "notice_url": "https://clinicaltrials.gov/study/NCT03562377?tab=results"
+  },
+  {
     "title": "Incidence and Risk of Infection Associated With Fingolimod in Patients With Multiple Sclerosis: A Systematic Review and Meta-Analysis of 8,448 Patients From 12 Randomized Controlled Trials.",
     "author": "Zhao",
     "year": "2021",
@@ -5127,6 +5151,23 @@
     "access": "Abstract"
   },
   {
+    "title": "Safety of tralokinumab in adult patients with moderate-to-severe atopic dermatitis: pooled analysis of five randomized, double-blind, placebo-controlled phase II and phase III trials.",
+    "author": "Simpson",
+    "year": "2022",
+    "journal": "Br J Dermatol",
+    "doi": "10.1111/bjd.21867",
+    "pmc": "PMC10091996",
+    "id": "36082590",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36082590/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10091996/",
+    "includes": [
+      "NCT03131648",
+      "NCT03562377"
+    ],
+    "notice": "Five trials contribute to the initial treatment pool. ECZTRA 1 and 5 also have separate records for tissue and vaccine responses. These are overlapping populations."
+  },
+  {
     "title": "Anti-Spike Mucosal IgA Protection against SARS-CoV-2 Omicron Infection.",
     "author": "Havervall",
     "year": "2022",
@@ -5747,6 +5788,29 @@
     "id": "38364841",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38364841/",
     "access": "Abstract"
+  },
+  {
+    "title": "Blockade of interleukin-13 signalling improves skin barrier function and biology in patients with moderate-to-severe atopic dermatitis.",
+    "author": "Sander",
+    "year": "2024",
+    "journal": "Br J Dermatol",
+    "doi": "10.1093/bjd/ljae138",
+    "pmc": "",
+    "id": "38531691",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38531691/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Targeting IL-13 with tralokinumab normalizes type 2 inflammation in atopic dermatitis both early and at 2 years.",
+    "author": "Guttman-Yassky",
+    "year": "2024",
+    "journal": "Allergy",
+    "doi": "10.1111/all.16108",
+    "pmc": "",
+    "id": "38563683",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38563683/",
+    "access": "Abstract",
+    "notice": "The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison."
   },
   {
     "title": "Analysis of Clinical, Immunological and Molecular Features of Leukocyte Adhesion Deficiency Type I in Egyptian Children.",
@@ -7074,6 +7138,18 @@
     "access": "Registry results",
     "doi": "",
     "pmc": ""
+  },
+  {
+    "id": "NCT03562377",
+    "title": "Antibody responses and adverse events in adults with atopic dermatitis",
+    "author": "ECZTRA 5",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT03562377?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table."
   },
   {
     "id": "NCT04193189",

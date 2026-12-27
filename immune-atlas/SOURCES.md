@@ -65,6 +65,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT02635776 | [30449234](#30449234) · [NCT02635776](#nct02635776) |
 | NCT02730299 | [NCT02730299](#nct02730299) · [34157093](#34157093) |
 | NCT02847598-A | [40488251](#40488251) · [36069871](#36069871) · [NCT02847598](#nct02847598) |
+| NCT03562377 | [NCT03562377](#nct03562377) · [33744356](#33744356) |
 | NCT04038047 | [37845149](#37845149) · [36976651](#36976651) |
 | NCT04193189 | [39616603](#39616603) · [40601334](#40601334) · [NCT04193189](#nct04193189) |
 | NCT04343729 | [37662953](#37662953) · [32785710](#32785710) · [34917633](#34917633) |
@@ -326,6 +327,16 @@ J Infect Dis · [PMID 3900232](https://pubmed.ncbi.nlm.nih.gov/3900232/) · [DOI
 
 - Study · PMID-3900232 · [Directed movement of granulocytes](EVIDENCE.md#adhesion-directed)
 - PubMed age headings · Adolescent · Adult · Child · Infant
+
+<a id="21410766"></a>
+### Angelova-Fischer 2011 · 21410766
+
+**Distinct barrier integrity phenotypes in filaggrin-related atopic eczema following sequential tape stripping and lipid profiling.**
+
+Exp Dermatol · [PMID 21410766](https://pubmed.ncbi.nlm.nih.gov/21410766/) · [DOI](https://doi.org/10.1111/j.1600-0625.2011.01259.x) · Abstract
+
+- Study · PMID-21410766 · [Integrity of the outer epidermal layer after mechanical disturbance](EVIDENCE.md#flg-cohesion) · [Rate of barrier recovery after disturbance](EVIDENCE.md#flg-return)
+- PubMed age headings · Adult
 
 <a id="30596666"></a>
 ### Anywaine 2018 · 30596666
@@ -1923,6 +1934,19 @@ J Virol · [PMID 32321817](https://pubmed.ncbi.nlm.nih.gov/32321817/) · [DOI](h
 - Reported setting · United States
 - PubMed age headings · Young Adult
 
+<a id="nct03562377"></a>
+### ECZTRA 5 · NCT03562377
+
+**Antibody responses and adverse events in adults with atopic dermatitis**
+
+ClinicalTrials.gov · [NCT03562377](https://clinicaltrials.gov/study/NCT03562377?tab=results) · Registry results
+
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+
+- Study · NCT03562377 · [Participants meeting the tetanus antibody criterion](EVIDENCE.md#tralo-tetanus) · [Participants with a meningococcal IgG response](EVIDENCE.md#tralo-mening) · [Upper respiratory tract infection in the nonserious adverse-event table](EVIDENCE.md#tralo-urti)
+- Participant groups · Adults (registry baseline)
+- Registered studies · [NCT03562377](#reg-nct03562377)
+
 <a id="24374533"></a>
 ### Edgren 2014 · 24374533
 
@@ -2550,6 +2574,19 @@ J Allergy Clin Immunol · [PMID 30194992](https://pubmed.ncbi.nlm.nih.gov/301949
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01979016](#reg-nct01979016)
+
+<a id="38563683"></a>
+### Guttman-Yassky 2024 · 38563683
+
+**Targeting IL-13 with tralokinumab normalizes type 2 inflammation in atopic dermatitis both early and at 2 years.**
+
+Allergy · [PMID 38563683](https://pubmed.ncbi.nlm.nih.gov/38563683/) · [DOI](https://doi.org/10.1111/all.16108) · Abstract
+
+> Source note · The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison.
+
+- Study · NCT03131648 · [Change in the skin gene expression profile](EVIDENCE.md#tralo-transcript)
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT03131648](#reg-nct03131648) · [NCT03587805](#reg-nct03587805)
 
 <a id="20484539"></a>
 ### Gäddnäs 2010 · 20484539
@@ -4569,6 +4606,20 @@ J Immunol · [PMID 12193745](https://pubmed.ncbi.nlm.nih.gov/12193745/) · [DOI]
 - Study · PMID-12193745 · [Cells appearing in skin after local chemokine exposure](EVIDENCE.md#skin-eotaxin) · [Neutrophil responsiveness in a separate cell test](EVIDENCE.md#skin-eotaxin-receptor)
 - PubMed age headings · Adolescent · Adult · Middle Aged
 
+<a id="33744356"></a>
+### Merola 2021 · 33744356
+
+**Tralokinumab does not impact vaccine-induced immune responses: Results from a 30-week, randomized, placebo-controlled trial in adults with moderate-to-severe atopic dermatitis.**
+
+J Am Acad Dermatol · [PMID 33744356](https://pubmed.ncbi.nlm.nih.gov/33744356/) · [DOI](https://doi.org/10.1016/j.jaad.2021.03.032) · Abstract
+
+> [Source notice](https://clinicaltrials.gov/study/NCT03562377?tab=results) · The abstract gives a simplified responder definition. The posted ECZTRA 5 results specify a baseline-dependent rule for tetanus and separate analysis sets for the two vaccine responses and for adverse events.
+
+- Study · NCT03562377 · [Trial finding for two prespecified noninferiority comparisons](EVIDENCE.md#tralo-trial-summary)
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT03562377](#reg-nct03562377)
+
 <a id="41747871"></a>
 ### Metz 2026 · 41747871
 
@@ -5915,6 +5966,16 @@ J Med Virol · [PMID 23983183](https://pubmed.ncbi.nlm.nih.gov/23983183/) · [DO
 - Reported setting · Kenya
 - PubMed age headings · Infant · Infant, Newborn
 
+<a id="38531691"></a>
+### Sander 2024 · 38531691
+
+**Blockade of interleukin-13 signalling improves skin barrier function and biology in patients with moderate-to-severe atopic dermatitis.**
+
+Br J Dermatol · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/) · [DOI](https://doi.org/10.1093/bjd/ljae138) · Abstract
+
+- Study · PMID-38531691 · [Water loss across target lesions during treatment](EVIDENCE.md#tralo-tewl)
+- PubMed age headings · Adult · Middle Aged · Young Adult
+
 <a id="31553834"></a>
 ### Sands 2019 · 31553834
 
@@ -6199,6 +6260,21 @@ JAMA Dermatol · [PMID 31693077](https://pubmed.ncbi.nlm.nih.gov/31693077/) · [
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent
 - Registered studies · [NCT03054428](#reg-nct03054428) · [EUDRACT-2015-004458-16](#reg-eudract-2015-004458-16)
+
+<a id="36082590"></a>
+### Simpson 2022 · 36082590
+
+**Safety of tralokinumab in adult patients with moderate-to-severe atopic dermatitis: pooled analysis of five randomized, double-blind, placebo-controlled phase II and phase III trials.**
+
+Br J Dermatol · [PMID 36082590](https://pubmed.ncbi.nlm.nih.gov/36082590/) · [DOI](https://doi.org/10.1111/bjd.21867) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10091996/) · Article and tables
+
+> Source note · Five trials contribute to the initial treatment pool. ECZTRA 1 and 5 also have separate records for tissue and vaccine responses. These are overlapping populations.
+
+- Study · ECZTRA-POOL · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin) · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema)
+- Overlap identified with · NCT03131648 · NCT03562377
+- Participant groups · Adults (study description)
+- PubMed age headings · Adult
+- Registered studies · [NCT02347176](#reg-nct02347176) · [NCT03562377](#reg-nct03562377) · [NCT03131648](#reg-nct03131648) · [NCT03160885](#reg-nct03160885) · [NCT03363854](#reg-nct03363854)
 
 <a id="37315812"></a>
 ### Simpson 2023 · 37315812
@@ -8218,6 +8294,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [32500087](#32500087) · [33430191](#33430191) · [35441156](#35441156)
 
+<a id="reg-nct02347176"></a>
+### [NCT02347176](https://clinicaltrials.gov/study/NCT02347176) · Phase 2 Study to Evaluate the Efficacy and Safety of Tralokinumab in Adults With Atopic Dermatitis
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 75 Years
+- Registry location summary · Multi-country
+- Linked reports · [36082590](#36082590)
+
 <a id="reg-nct02361528"></a>
 ### [NCT02361528](https://clinicaltrials.gov/study/NCT02361528) · GM-CSF to Decrease ICU Acquired Infections
 
@@ -8362,6 +8446,22 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Spain
 - Linked reports · [34228099](#34228099)
 
+<a id="reg-nct03131648"></a>
+### [NCT03131648](https://clinicaltrials.gov/study/NCT03131648) · Tralokinumab Monotherapy for Moderate to Severe Atopic Dermatitis - ECZTRA 1 (ECZema TRAlokinumab Trial no. 1)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [36082590](#36082590) · [38563683](#38563683)
+
+<a id="reg-nct03160885"></a>
+### [NCT03160885](https://clinicaltrials.gov/study/NCT03160885) · Tralokinumab Monotherapy for Moderate to Severe Atopic Dermatitis - ECZTRA 2 (ECZema TRAlokinumab Trial no. 2)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [36082590](#36082590)
+
 <a id="reg-nct03246230"></a>
 ### [NCT03246230](https://clinicaltrials.gov/study/NCT03246230) · Systems Biology to Identify Biomarkers of Neonatal Vaccine Immunogenicity
 
@@ -8393,6 +8493,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 6 Months – 5 Years
 - Registry location summary · Multi-country
 - Linked reports · [38267692](#38267692)
+
+<a id="reg-nct03363854"></a>
+### [NCT03363854](https://clinicaltrials.gov/study/NCT03363854) · Tralokinumab in Combination With Topical Corticosteroids for Moderate to Severe Atopic Dermatitis - ECZTRA 3
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [36082590](#36082590)
 
 <a id="reg-nct03389893"></a>
 ### [NCT03389893](https://clinicaltrials.gov/study/NCT03389893) · Effect of Dupilumab (Anti-IL4Rα) on the Host-Microbe Interface in Atopic Dermatitis
@@ -8441,6 +8549,22 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 0 Months
 - Registry location summary · United Kingdom
 - Linked reports · [38804779](#38804779)
+
+<a id="reg-nct03562377"></a>
+### [NCT03562377](https://clinicaltrials.gov/study/NCT03562377) · Vaccine Responses in Tralokinumab-Treated Atopic Dermatitis - ECZTRA 5 (ECZema TRAlokinumab Trial No. 5)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 54 Years
+- Registry location summary · Multi-country
+- Linked reports · [33744356](#33744356) · [36082590](#36082590) · [NCT03562377](#nct03562377)
+
+<a id="reg-nct03587805"></a>
+### [NCT03587805](https://clinicaltrials.gov/study/NCT03587805) · Long-term Extension Trial in Subjects With Atopic Dermatitis Who Participated in Previous Tralokinumab Trials - ECZTEND
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 12 Years
+- Registry location summary · Multi-country
+- Linked reports · [38563683](#38563683)
 
 <a id="reg-nct03621930"></a>
 ### [NCT03621930](https://clinicaltrials.gov/study/NCT03621930) · RESCEU Study, Defining the Burden of Disease of RSV in Older Adults

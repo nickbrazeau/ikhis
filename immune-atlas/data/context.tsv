@@ -1116,3 +1116,13 @@ adhesion-directed	Functional test on a sample	Movement or uptake	Human cells or 
 lad-cd18	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
 lad-cd11a	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
 lad-admissions	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Care after immune reconstitution	One series or uncontrolled exposure
+flg-cohesion	Noninfectious challenge	Organ function	Skin	-	-	-	-	-
+flg-return	Noninfectious challenge	Organ function	Skin	-	-	-	-	-
+tralo-tewl	Treatment in clinical care	Organ function	Skin	-	-	-	-	-
+tralo-transcript	Assigned treatment or comparison	Gene expression	Skin	-	-	-	-	-
+tralo-skin	-	-	Clinical follow-up	Any infection	Trial adverse event	Broad infection grouping	Therapy or care strategy	Pooled or mixed designs
+tralo-eczema	-	-	Clinical follow-up	Symptomatic illness	Trial adverse event	Viral	Therapy or care strategy	Pooled or mixed designs
+tralo-tetanus	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tralo-mening	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tralo-trial-summary	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+tralo-urti	-	-	Clinical follow-up	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized groups

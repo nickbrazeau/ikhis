@@ -106,6 +106,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 21281875	-	-	-	Adult	-
 21319275	-	-	-	Adolescent|Adult|Aged|Middle Aged|Young Adult	-
 21365217	-	-	-	Adolescent|Adult|Aged|Child|Child, Preschool|Infant|Middle Aged	-
+21410766	-	-	-	Adult	-
 21512577	Adults	Study description	Canada	Adolescent|Adult|Middle Aged|Young Adult	NCT00764998
 21540198	Adults	Study description	Multi-country	Adult|Aged|Aged, 80 and over|Middle Aged|Young Adult	NCT00819585
 21571150	Infants and toddlers	Study description	United States	Infant	NCT00006400
@@ -382,6 +383,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 33640480	-	-	United States	Adult|Middle Aged	-
 33671952	Adults|Older adults	Study description	Germany	-	NCT02156479
 33736915	Infants and toddlers|Children and adolescents	Study description	Ten European countries	Child|Infant	NCT00226499
+33744356	Adults	Study description	-	Adult|Middle Aged|Young Adult	NCT03562377
 33763062	Children and adolescents|Adults	Study description	-	-	-
 33803570	Children and adolescents|Adults	Study description	Multi-country	-	-
 33846960	-	-	Japan	Adult|Middle Aged|Young Adult	-
@@ -444,6 +446,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 35973180	-	-	Sweden	-	-
 35973733	Adults	Study description	United States	-	-
 36069871	Adults	Study description	Multi-country	Adult	NCT02847598
+36082590	Adults	Study description	-	Adult	NCT02347176 NCT03562377 NCT03131648 NCT03160885 NCT03363854
 36103621	Adults	Study description	Sweden	-	-
 36105885	Adults|Older adults	Study description	United Kingdom	-	-
 36156528	Adults	Study description	United States	Adult	-
@@ -497,6 +500,8 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 38343112	Adults|Older adults	Study description	Canada	-	-
 38364839	Adults	Study description	United Kingdom and the Netherlands	Adolescent|Adult	ISRCTN46017566 EUDRACT-2013-003413-18
 38364841	Adults	Study description	Czechia, Germany and Spain	Adolescent|Adult	EUDRACT-2014-000555-93
+38531691	-	-	-	Adult|Middle Aged|Young Adult	-
+38563683	-	-	-	Adult|Middle Aged	NCT03131648 NCT03587805
 38578558	Children and adolescents	Study description	Egypt	Child	-
 38640252	-	-	Multi-country	-	-
 38643510	Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Child|Middle Aged|Young Adult	NCT03995108
@@ -611,6 +616,7 @@ NCT02730299	Children and adolescents|Adults	Registry baseline	Multi-country	-	NC
 NCT02847598	Adults	Registry baseline	Multi-country	-	NCT02847598
 NCT03345914	Children and adolescents	Registry baseline	Multi-country	-	NCT03345914 EUDRACT-2016-004997-16
 NCT03389893	Adults	Registry baseline	-	-	NCT03389893
+NCT03562377	Adults	Registry baseline	-	-	NCT03562377
 NCT04193189	Adults	Registry baseline	Multi-country	-	NCT04193189
 NCT04447417	-	-	Multi-country	-	NCT04447417 EUDRACT-2020-000314-15
 NCT04718870	Children and adolescents	Registry baseline	Multi-country	-	NCT04718870 EUDRACT-2020-001518-40

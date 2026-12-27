@@ -277,7 +277,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Decidua](DICTIONARY.md#site.decidua) | 1 | 0 | 3 |
 | [Dermis](DICTIONARY.md#site.dermis) | 1 | 0 | 1 |
 | [Draining lymph node](DICTIONARY.md#site.node) | 16 | 0 | 4 |
-| [Epidermis](DICTIONARY.md#site.epidermis) | 12 | 0 | 1 |
+| [Epidermis](DICTIONARY.md#site.epidermis) | 14 | 0 | 1 |
 | [Femoral head marrow](DICTIONARY.md#site.femur) | 0 | 0 | 1 |
 | [Germinal center](DICTIONARY.md#site.gc) | 14 | 1 | 11 |
 | [Human milk](DICTIONARY.md#site.milk) | 2 | 1 | 0 |
@@ -296,7 +296,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 47 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
-| [Skin](DICTIONARY.md#site.skin) | 63 | 22 | 10 |
+| [Skin](DICTIONARY.md#site.skin) | 67 | 24 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
 | [Spleen](DICTIONARY.md#site.spleen) | 9 | 3 | 7 |
 | [Splenic marginal zone](DICTIONARY.md#site.splenic-marginal) | 1 | 0 | 1 |

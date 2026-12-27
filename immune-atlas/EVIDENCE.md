@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-526 HOST · 480 PATHOGEN · 111 CONTEXT
+533 HOST · 483 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -11064,6 +11064,154 @@ Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#lad-cd11a)
 
+<a id="flg-cohesion"></a>
+### flg-cohesion · Integrity of the outer epidermal layer after mechanical disturbance
+
+**Investigators reported differences in outer layer integrity and cohesion by genotype.** No separate effect sizes for water loss and protein removal in the abstract.
+
+- Human skin challenge with genotype-defined groups · People with atopic dermatitis grouped by filaggrin variant status and healthy controls. · Stratum corneum
+- Index · Atopic dermatitis · Noninfectious challenge · Organ function · Skin
+- Comparison — Water loss and protein removal in groups defined by genotype and disease
+- Denominator — 37 people with dermatitis, 14 carriers and 23 noncarriers, plus 20 healthy controls
+- Window — During sequential skin sampling
+- Limits — Genotype was observed. The response to a defined disturbance does not measure the frequency of later skin infection.
+
+[Angelova-Fischer 2011](SOURCES.md#21410766) · PMID-21410766 · [PMID 21410766](https://pubmed.ncbi.nlm.nih.gov/21410766/)
+
+Abstract · Abstract, Methods and Results, integrity and cohesion
+
+Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+[Measurement index and dictionary terms](MEASURES.md#flg-cohesion)
+
+<a id="flg-return"></a>
+### flg-return · Rate of barrier recovery after disturbance
+
+**The investigators detected no difference in the rate of barrier recovery between groups.** No interval for the difference in recovery rates in the abstract.
+
+- Human skin challenge with genotype-defined groups · People with atopic dermatitis grouped by filaggrin variant status and healthy controls. · Skin
+- Index · Atopic dermatitis · Noninfectious challenge · Organ function · Skin
+- Comparison — Serial measures of water loss and redness across the same study groups
+- Denominator — 37 participants with dermatitis and 20 controls. Visit-specific denominators unavailable.
+- Window — Up to 96 hours after the disturbance
+- Limits — Similar recovery rates remain compatible with different degrees of disruption at the start. The study did not establish equivalence.
+
+[Angelova-Fischer 2011](SOURCES.md#21410766) · PMID-21410766 · [PMID 21410766](https://pubmed.ncbi.nlm.nih.gov/21410766/)
+
+Abstract · Abstract, Methods and Results, recovery rate
+
+Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
+
+[Measurement index and dictionary terms](MEASURES.md#flg-return)
+
+<a id="tralo-tewl"></a>
+### tralo-tewl · Water loss across target lesions during treatment
+
+**Mean transepidermal water loss in target lesions declined by 33%.** P = 0.01. Absolute flux and an interval for change are absent from the abstract.
+
+- Repeated measurements in a treatment series · People with moderate-to-severe atopic dermatitis receiving tralokinumab. · Lesional skin
+- Index · Immunomodulatory therapy · Treatment in clinical care · Organ function · Skin
+- Comparison — Target lesions at follow-up versus their own baseline
+- Denominator — 16 patients in the study. The abstract gives no paired sample count for this measure.
+- Window — 16 weeks
+- Limits — The study also sampled clinically unaffected and irritated skin. A within-lesion comparison cannot separate treatment from improvement over time or other care.
+
+[Sander 2024](SOURCES.md#38531691) · PMID-38531691 · [PMID 38531691](https://pubmed.ncbi.nlm.nih.gov/38531691/)
+
+Abstract · Abstract, Results, target lesion water loss
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-tewl)
+
+<a id="tralo-transcript"></a>
+### tralo-transcript · Change in the skin gene expression profile
+
+**The authors report mean improvement in the expression profile of 39% with tralokinumab and worsening of 15% with placebo.** No interval for this contrast in the abstract.
+
+- Randomized trial substudy with a separate extension · A biopsy subset from adults with atopic dermatitis in ECZTRA 1. Some analyses also used a long-term extension. · Lesion biopsy
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Gene expression · Skin
+- Comparison — Tralokinumab versus placebo, changes in the profile of genes that differed in dermatitis
+- Denominator — Biopsy subset. The abstract does not give counts by treatment.
+- Window — Week 16 of ECZTRA 1
+- Limits — The percentages refer to an expression summary. They are neither responder fractions nor a measure of water loss. The two-year extension does not preserve the same control group.
+
+[Guttman-Yassky 2024](SOURCES.md#38563683) · NCT03131648 · [PMID 38563683](https://pubmed.ncbi.nlm.nih.gov/38563683/)
+
+Abstract · Abstract, Methods and Results, week 16 gene expression
+
+> Source note · The ECZTRA 1 population also contributed to a pooled safety analysis under PMID 36082590. The extension does not retain the original randomized comparison.
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-transcript)
+
+<a id="tralo-tetanus"></a>
+### tralo-tetanus · Participants meeting the tetanus antibody criterion
+
+**80/87 versus 73/76 responded. The adjusted difference was −4.1 percentage points.** 95% CI −11.3 to 3.1 points. The lower bound exceeded the prespecified −25 point margin.
+
+- Double-blind randomized treatment trial with vaccine probes · Adults with moderate-to-severe atopic dermatitis in ECZTRA 5. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Assigned tralokinumab versus placebo. A threefold rise for baseline IgG at or below 1.0 IU/mL, or a final level of at least 2.5 IU/mL for higher baseline values.
+- Denominator — 87 tralokinumab and 76 placebo recipients in the per-protocol analysis
+- Window — Weeks 12 to 16
+- Limits — The analysis stratified by baseline severity. The register specifies a baseline-dependent criterion that the publication abstract abbreviates. The per-protocol set omits some randomized participants.
+
+[ECZTRA 5](SOURCES.md#nct03562377) · NCT03562377 · [NCT03562377](https://clinicaltrials.gov/study/NCT03562377?tab=results)
+
+Registry results · Posted results, primary outcome 1 and its statistical analysis
+
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+
+Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-tetanus)
+
+<a id="tralo-mening"></a>
+### tralo-mening · Participants with a meningococcal IgG response
+
+**74/86 versus 64/76 responded. Adjusted difference 1.8 percentage points.** 95% CI −9.2 to 12.8 points. The lower bound exceeded the −25 point margin.
+
+- Double-blind randomized treatment trial with vaccine probes · Adults with moderate-to-severe atopic dermatitis in ECZTRA 5. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Tralokinumab versus placebo. Response required at least a threefold rise in binding IgG.
+- Denominator — 86 tralokinumab and 76 placebo recipients in the per-protocol analysis
+- Window — Weeks 12 to 16
+- Limits — The assay measures binding. It does not test bacterial clearance. The population differs by one person from the tetanus analysis.
+
+[ECZTRA 5](SOURCES.md#nct03562377) · NCT03562377 · [NCT03562377](https://clinicaltrials.gov/study/NCT03562377?tab=results)
+
+Registry results · Posted results, primary outcome 2 and its statistical analysis
+
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+
+Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-mening)
+
+<a id="tralo-trial-summary"></a>
+### tralo-trial-summary · Trial finding for two prespecified noninferiority comparisons
+
+**Both comparisons met the study margin. Reported response rates were 91.9% versus 96.1% for tetanus and 86.0% versus 84.2% for meningococcal antibody.** See the posted primary outcomes for confidence intervals and assay-specific denominators.
+
+- Double-blind randomized treatment trial with vaccine probes · Adults with moderate-to-severe atopic dermatitis in ECZTRA 5. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Response rates compared against a margin of 25 percentage points
+- Denominator — 215 randomized, 107 to tralokinumab and 108 to placebo. Per-protocol sets were smaller.
+- Window — Four weeks after vaccination
+- Limits — This summarizes the same two endpoints as the registered results. Meeting a margin this wide does not establish identical responses or clinical protection.
+
+[Merola 2021](SOURCES.md#33744356) · NCT03562377 · [PMID 33744356](https://pubmed.ncbi.nlm.nih.gov/33744356/)
+
+Abstract · Abstract, Methods and Results, primary endpoints
+
+> [Source notice](https://clinicaltrials.gov/study/NCT03562377?tab=results) · The abstract gives a simplified responder definition. The posted ECZTRA 5 results specify a baseline-dependent rule for tetanus and separate analysis sets for the two vaccine responses and for adverse events.
+
+Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-trial-summary)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -18806,7 +18954,7 @@ Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczem
 
 [Earlier record · P03-P11](INVENTORY.md#p03-p11)
 
-Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators) · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
 [Measurement index and dictionary terms](MEASURES.md#ad-bioday)
 
@@ -22193,6 +22341,78 @@ Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#lad-admissions)
+
+<a id="tralo-skin"></a>
+### tralo-skin · Skin infections requiring systemic treatment
+
+**2.6% versus 5.5% of participants. Event rates were 9.7 versus 22.8 per 100 patient-years of exposure.** Rate ratio 0.4, 95% CI 0.3 to 0.7.
+
+- Pooled safety analysis of five randomized trials · Adults with moderate-to-severe atopic dermatitis in four ECZTRA trials and one earlier trial. · Skin
+- Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Trial adverse event · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Tralokinumab versus placebo, classified by treatment received
+- Denominator — 1605 receiving tralokinumab and 680 receiving placebo in the pooled safety population
+- Window — Initial 12 or 16 weeks depending on the trial
+- Limits — Treatment is part of the event definition. The earlier trial used retrospective coding. Concomitant topical therapy differed across studies and the safety set reflects actual exposure.
+
+[Simpson 2022](SOURCES.md#36082590) · ECZTRA-POOL · [PMID 36082590](https://pubmed.ncbi.nlm.nih.gov/36082590/)
+
+Article and tables · Methods, safety assessments and Table 1. Results, Figure 2 and accompanying paragraph
+
+> Source note · Five trials contribute to the initial treatment pool. ECZTRA 1 and 5 also have separate records for tissue and vaccine responses. These are overlapping populations.
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-skin)
+
+<a id="tralo-eczema"></a>
+### tralo-eczema · Reports of eczema herpeticum
+
+**0.3% versus 1.5% of participants. Event rates were 1.2 versus 5.2 per 100 patient-years of exposure.** Rate ratio 0.2, 95% CI 0.1 to 0.7.
+
+- Pooled safety analysis of five randomized trials · Adults with moderate-to-severe atopic dermatitis in four ECZTRA trials and one earlier trial. · Skin
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Viral · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Tralokinumab versus placebo, classified by treatment received
+- Denominator — 1605 receiving tralokinumab and 680 receiving placebo in the pooled safety population
+- Window — Initial 12 or 16 weeks depending on the trial
+- Limits — This is a rare reported diagnosis. The same safety population contributed to broader skin infection summaries. The categories should not be added together.
+
+[Simpson 2022](SOURCES.md#36082590) · ECZTRA-POOL · [PMID 36082590](https://pubmed.ncbi.nlm.nih.gov/36082590/)
+
+Article and tables · Table 1 and Results, Figure 2, eczema herpeticum
+
+> Source note · Five trials contribute to the initial treatment pool. ECZTRA 1 and 5 also have separate records for tissue and vaccine responses. These are overlapping populations.
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-eczema)
+
+<a id="tralo-urti"></a>
+### tralo-urti · Upper respiratory tract infection in the nonserious adverse-event table
+
+**Two treated participants had two reports. Five placebo recipients had seven reports.** Sparse events. No confidence interval for the difference in the table.
+
+- Double-blind randomized treatment trial with vaccine probes · Adults with moderate-to-severe atopic dermatitis in ECZTRA 5. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized groups
+- Comparison — Participants affected and event counts, tralokinumab versus placebo
+- Denominator — 107 tralokinumab and 107 placebo recipients in the safety table, compared with 107 and 108 assigned
+- Window — Safety collection through week 30
+- Limits — Events were collected nonsystematically. This broader syndrome has no organism assignment and is not a test of clinical efficacy for either vaccine.
+
+[ECZTRA 5](SOURCES.md#nct03562377) · NCT03562377 · [NCT03562377](https://clinicaltrials.gov/study/NCT03562377?tab=results)
+
+Registry results · Posted results, participant flow and other adverse events, Upper respiratory tract infection
+
+> Catalog note · The trial article is PMID 33744356. Use the individual registered outcomes for exact responder definitions. The placebo group has 108 assigned and 107 in the adverse-event table.
+
+Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#tralo-urti)
 
 ## CONTEXT
 

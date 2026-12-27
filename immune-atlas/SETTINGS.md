@@ -992,7 +992,7 @@ Children, adolescents and adults entered treatment trials, extensions and clinic
 
 Dictionary · [Atopic dermatitis](DICTIONARY.md#is.atopic-dermatitis) · [Dupilumab (anti-IL-4 receptor α)](DICTIONARY.md#pt.dupilumab) · [Tralokinumab (anti-IL-13)](DICTIONARY.md#pt.tralokinumab) · [Janus kinase inhibitor](DICTIONARY.md#pt.jak-inhibitor)
 
-Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events in eczema](ATLAS.md#skin-viral) · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Comparing eczema treatments](ATLAS.md#skin-comparators)
+Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events in eczema](ATLAS.md#skin-viral) · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Thickness and permeability](ATLAS.md#child-skin-structure) · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcripts) · [Comparing eczema treatments](ATLAS.md#skin-comparators) · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13) · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
 - ADRN-09 · [Participants with a furuncle](EVIDENCE.md#p03-p8)
 - Adult seven-trial pool · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3)
@@ -1014,6 +1014,9 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 - TRINETX-DUPILUMAB · [Nonherpetic skin and herpesvirus infection diagnoses](EVIDENCE.md#ad-records)
 - FLEMING-META-2018 · [All infections, skin infections and selected viral outcomes](EVIDENCE.md#ad-meta-eight)
 - MARKO-META-2024 · [Skin infection, with separate analysis of nonherpetic events](EVIDENCE.md#ad-meta-mono)
+- ECZTRA-POOL · [Skin infections requiring systemic treatment](EVIDENCE.md#tralo-skin)
+- ECZTRA-POOL · [Reports of eczema herpeticum](EVIDENCE.md#tralo-eczema)
+- NCT03562377 · [Upper respiratory tract infection in the nonserious adverse-event table](EVIDENCE.md#tralo-urti)
 
 <a id="inflammatory-trials"></a>
 ### Targeted treatment in distinct inflammatory conditions

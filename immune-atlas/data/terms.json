@@ -6421,5 +6421,25 @@
       "Kresladi",
       "RP-L201"
     ]
+  },
+  {
+    "id": "read.barrier-return",
+    "label": "Recovery of epidermal barrier function",
+    "definition": "Change in water loss or related skin measures during recovery from a defined barrier disturbance.",
+    "apart": "The early loss of integrity and the rate of recovery are separate readouts. The result depends on which reference value was used.",
+    "type": "host measurement",
+    "aliases": [
+      "Epidermal barrier recovery"
+    ]
+  },
+  {
+    "id": "pt.meningococcal",
+    "label": "Meningococcal vaccination",
+    "definition": "An immune probe using meningococcal antigens. The study defines which antibody response to measure.",
+    "apart": "A binding antibody response to vaccination and a clinical diagnosis concern distinct outcomes. Vaccine formulations can differ.",
+    "type": "perturbation",
+    "aliases": [
+      "Meningococcal vaccine"
+    ]
   }
 ]

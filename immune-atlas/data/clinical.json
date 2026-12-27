@@ -774,5 +774,17 @@
       "lad-cd18",
       "lad-cd11a"
     ]
+  },
+  {
+    "id": "tralo-dermatitis",
+    "name": "Skin infections during IL-13 treatment",
+    "entry": "skin-il13",
+    "start": "Why do the trial and registry comparisons point in different directions?",
+    "reading": "Check placebo versus an active alternative, systemic treatment as a criterion and the use of an unadjusted hazard. Trace the separate water-loss measurement.",
+    "observations": [
+      "tralo-skin",
+      "ad-bioday",
+      "tralo-tewl"
+    ]
   }
 ]
