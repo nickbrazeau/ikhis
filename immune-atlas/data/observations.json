@@ -1326,7 +1326,7 @@
     "terms": [
       "state.kidney",
       "event.covid",
-      "read.recovery"
+      "ev.death-any-cause"
     ],
     "study": "PMID-35320154",
     "id": "recovery-survival",
@@ -1374,8 +1374,8 @@
     "terms": [
       "state.kidney",
       "event.covid",
-      "read.recovery",
-      "site.airway"
+      "site.airway",
+      "event.persistent-symptoms"
     ],
     "study": "PMID-35498893",
     "id": "recovery-symptoms",
@@ -2502,7 +2502,7 @@
     "window": "Four weeks after the enrollment sample",
     "terms": [
       "mol.iga",
-      "event.covid",
+      "event.covid-pcr",
       "site.airway",
       "ev.organism-detection",
       "read.detection"
@@ -2527,7 +2527,7 @@
     "contrast": "Upper quarter of baseline serum IgG vs lower levels",
     "window": "Four weeks of screening, early 2022",
     "terms": [
-      "event.covid",
+      "event.covid-pcr",
       "mol.igg",
       "ev.organism-detection",
       "site.blood"
@@ -5363,7 +5363,8 @@
       "pt.sars-cov-2-mrna-vaccine",
       "event.covid",
       "mol.igg",
-      "design.hazard-ratio"
+      "design.hazard-ratio",
+      "ev.death-from-infection"
     ],
     "id": "nkr-mortality",
     "arm": "PATHOGEN",
@@ -6033,7 +6034,9 @@
       "drug.eculizumab",
       "event.meningococcal",
       "state.pnh",
-      "ev.bacterial-infection"
+      "ev.bacterial-infection",
+      "event.meningitis",
+      "event.bsi"
     ],
     "access": "Article and tables",
     "id": "c5-us-history",
@@ -6268,15 +6271,16 @@
       "is.haemophagocytic-lymphohistiocytosis",
       "event.ebv",
       "og.cytomegalovirus",
-      "event.concurrent"
+      "event.concurrent",
+      "og.parvovirus"
     ],
     "id": "hlh-concurrent",
     "arm": "PATHOGEN",
     "role": "Concurrent infection",
     "outcome": "Clinical or laboratory signs of infection at presentation",
-    "estimate": "22/32 had infection evidence, including 13 considered familial cases.",
+    "estimate": "22/32 had evidence of infection, including 13 considered familial cases. Laboratory findings included Epstein–Barr virus in five children, cytomegalovirus in three and human parvovirus in two.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Family history was central to classification in this older series. Infection at presentation cannot distinguish inherited from acquired disease.",
+    "qualification": "The 22 include all clinical or laboratory signs of infection. The viral counts do not partition this total. Family history informed classification, and concurrent infection alone could not distinguish familial from other cases.",
     "locator": "Abstract, family history and concurrent infections"
   },
   {
@@ -6316,7 +6320,8 @@
     "terms": [
       "state.hlh",
       "is.haemophagocytic-lymphohistiocytosis",
-      "ev.invasive-fungal-disease"
+      "ev.invasive-fungal-disease",
+      "ev.death-from-infection"
     ],
     "id": "hlh-fatal",
     "arm": "PATHOGEN",
@@ -6676,7 +6681,8 @@
       "drug.tisa",
       "cell.cart",
       "ev.infection-any",
-      "mol.cd19"
+      "mol.cd19",
+      "event.grade-infection"
     ],
     "id": "eliana-early",
     "arm": "PATHOGEN",
@@ -7683,15 +7689,17 @@
       "cell.b",
       "read.aplasia",
       "ev.infection-any",
-      "mol.cd19"
+      "mol.cd19",
+      "og.meningitis-or-encephalitis",
+      "ev.access-infection"
     ],
     "id": "cart-infections-early",
     "arm": "PATHOGEN",
     "role": "Infection during care",
     "outcome": "Participants with an infection early after treatment",
-    "estimate": "6 of 31 had infections. Four were related to a catheter and two were viral.",
+    "estimate": "6 of 31 had infections. Four were catheter related. The two viral illnesses involved the lung in one person and encephalitis in another.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Table 1 and the text disagree about the respiratory virus. The early period also includes intensive medical care and other treatment effects.",
+    "qualification": "Table 1 names adenovirus for the lung illness. The text names rhinovirus. This record leaves the respiratory virus unresolved. Other treatments and catheter use complicate the early comparison.",
     "locator": "Table 1 note f and infection results"
   },
   {
@@ -7713,13 +7721,14 @@
       "ev.infection-requiring-hospitalization",
       "og.pneumonia",
       "og.meningitis-or-encephalitis",
-      "mol.cd19"
+      "mol.cd19",
+      "event.meningitis"
     ],
     "id": "cart-infections-late",
     "arm": "PATHOGEN",
     "role": "Infection during care",
     "outcome": "Participants with subsequent infection during ongoing response",
-    "estimate": "7 of 31 had a later infection. Two required admission.",
+    "estimate": "7 of 31 had a later infection. Two required admission, one for Haemophilus influenzae meningitis and one for pneumonia.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "Risk time differs across patients. The later interval only includes time with functional treatment and no relapse. The same person could contribute to both intervals.",
     "locator": "Table 1 note g and infection results"
@@ -8898,8 +8907,8 @@
     "window": "Days 32–365 after the index date",
     "terms": [
       "event.measles",
-      "event.secondary",
-      "ev.infection-any"
+      "ev.infection-any",
+      "event.later-infection"
     ],
     "id": "measles-later",
     "arm": "PATHOGEN",
@@ -8945,8 +8954,8 @@
     "window": "Three years after the first visit",
     "terms": [
       "event.measles",
-      "event.secondary",
-      "ev.infection-any"
+      "ev.infection-any",
+      "event.later-infection"
     ],
     "id": "measles-berlin",
     "arm": "PATHOGEN",
@@ -9841,7 +9850,8 @@
       "event.bsi",
       "og.meningitis-or-encephalitis",
       "og.sepsis",
-      "event.invasive-disease"
+      "event.invasive-disease",
+      "event.meningitis"
     ],
     "id": "sickle-ipd",
     "arm": "PATHOGEN",
@@ -11603,9 +11613,6 @@
     "window": "Peritransplant follow-up with mucositis grading",
     "terms": [
       "drug.palifermin",
-      "event.mucositis",
-      "site.mouth",
-      "read.mucositis",
       "is.multiple-myeloma",
       "is.after-autologous-hsct",
       "event.fn",
@@ -11688,8 +11695,8 @@
       "event.post-tb",
       "site.lung",
       "fn.restore-organ",
-      "read.recovery",
-      "fn.regain"
+      "fn.regain",
+      "event.persistent-symptoms"
     ],
     "id": "blantyre-symptoms",
     "arm": "PATHOGEN",
@@ -11979,8 +11986,8 @@
       "event.covid",
       "event.long-covid",
       "fn.regain",
-      "read.recovery",
-      "read.health"
+      "read.health",
+      "event.self-recovery"
     ],
     "id": "phosp-recovery",
     "arm": "PATHOGEN",
@@ -12339,7 +12346,8 @@
       "pt.systemic-steroid",
       "fn.regain",
       "ev.infection-any",
-      "design.odds"
+      "design.odds",
+      "event.secondary"
     ],
     "id": "step-later",
     "arm": "PATHOGEN",
@@ -12864,7 +12872,6 @@
       "state.anemia",
       "fn.replace-loss",
       "pt.antimicrobial-chemoprophylaxis",
-      "ev.malaria",
       "read.admission",
       "ev.death-any-cause",
       "design.hazard-ratio"
@@ -12892,7 +12899,6 @@
       "state.anemia",
       "fn.replace-loss",
       "pt.antimicrobial-chemoprophylaxis",
-      "ev.malaria",
       "read.admission",
       "ev.death-any-cause",
       "design.hazard-ratio"
@@ -16449,7 +16455,6 @@
       "pt.monitoring",
       "pt.antiviral-prophylaxis",
       "design.noninferiority",
-      "event.cmv",
       "ev.cmv-blood",
       "design.odds"
     ],
@@ -18037,7 +18042,7 @@
       "state.diabetic-wound",
       "event.infected-ulcer",
       "design.index-wound",
-      "event.ulcer-healing"
+      "event.ulcer-recurrence"
     ],
     "id": "ulcer-recurrence",
     "arm": "PATHOGEN",
@@ -18062,7 +18067,7 @@
       "state.diabetic-wound",
       "event.infected-ulcer",
       "design.index-wound",
-      "event.ulcer-healing"
+      "event.amputation"
     ],
     "id": "ulcer-amputation",
     "arm": "PATHOGEN",
@@ -19635,7 +19640,6 @@
       "pt.g-csf",
       "ev.infection-requiring-hospitalization",
       "ev.death-from-infection",
-      "og.sepsis",
       "da.episode",
       "cell.neutrophil"
     ],
@@ -21024,7 +21028,8 @@
       "ev.herpes-zoster-investigator-reported",
       "da.incidence-rate-people",
       "da.exposure-adjusted-risk-ratio",
-      "site.skin"
+      "site.skin",
+      "og.varicella-zoster-virus"
     ],
     "id": "ad-pool-composite",
     "arm": "PATHOGEN",
@@ -22162,7 +22167,9 @@
       "is.x-linked-agammaglobulinaemia",
       "ev.registry-reported-infection-history",
       "ev.syndrome-defined-infection",
-      "og.pneumonia"
+      "og.pneumonia",
+      "og.otitis-media",
+      "og.sinusitis"
     ],
     "id": "xla-earlier",
     "arm": "PATHOGEN",
@@ -23302,7 +23309,8 @@
       "pt.cord-graft",
       "pt.expanded-cord",
       "event.bacterial-fungal",
-      "design.first-event"
+      "design.first-event",
+      "event.grade-infection"
     ],
     "id": "cord-expanded-events",
     "arm": "PATHOGEN",
@@ -23328,7 +23336,8 @@
       "pt.expanded-cord",
       "event.bacterial-fungal",
       "design.first-event",
-      "design.cumulative-risk"
+      "design.cumulative-risk",
+      "event.grade-infection"
     ],
     "id": "cord-expanded-risk",
     "arm": "PATHOGEN",
@@ -25387,7 +25396,9 @@
       "design.landmark",
       "event.aids-condition",
       "design.hazard-ratio",
-      "pt.art"
+      "pt.art",
+      "ev.tb-disease",
+      "og.mycobacterium-tuberculosis"
     ],
     "id": "themba-condition",
     "arm": "PATHOGEN",
@@ -25395,7 +25406,7 @@
     "outcome": "New AIDS-defining condition after initial viral suppression",
     "estimate": "The adjusted hazard ratio for a new condition was 1.61. Among the 212 new diagnoses, 106 were pulmonary and 38 were extrapulmonary tuberculosis. The outcome also included cancers.",
     "uncertainty": "95% CI 1.21–2.15. Median follow-up 23 months, interquartile range 21.5–23.5.",
-    "qualification": "The analysis omits early losses and people without viral suppression. Preventive treatment uptake was unavailable. The case mix limits comparison with other cohorts.",
+    "qualification": "The hazard ratio applies to all new conditions together, including cancers. The analysis omits early losses and people without viral suppression. Preventive treatment uptake was unavailable. The case mix limits comparison with other cohorts.",
     "locator": "Methods on time zero, event breakdown and Table 2, first CD4 contrast"
   },
   {
@@ -28147,7 +28158,8 @@
       "state.good",
       "state.thymic-tumor",
       "event.covid",
-      "event.covid-grade"
+      "event.covid-grade",
+      "event.grade-infection"
     ],
     "id": "good-clinical",
     "arm": "PATHOGEN",
@@ -30016,7 +30028,8 @@
       "og.urinary-tract-infection",
       "ev.infection-adverse-event",
       "da.adverse-event-listing-threshold",
-      "state.melanoma"
+      "state.melanoma",
+      "event.grade-infection"
     ],
     "id": "ipi-urinary",
     "arm": "PATHOGEN",
@@ -30898,7 +30911,8 @@
       "state.hct",
       "state.gvhd",
       "ev.infection-adverse-event",
-      "ev.serious-or-severe-infection"
+      "ev.serious-or-severe-infection",
+      "event.grade-infection"
     ],
     "id": "reach3-unspecified",
     "arm": "PATHOGEN",
@@ -30925,7 +30939,8 @@
       "state.hct",
       "state.gvhd",
       "ev.infection-adverse-event",
-      "ev.serious-or-severe-infection"
+      "ev.serious-or-severe-infection",
+      "event.grade-infection"
     ],
     "id": "reach3-viral",
     "arm": "PATHOGEN",
@@ -33950,7 +33965,8 @@
       "pt.dc-immunotherapy",
       "state.melanoma",
       "ev.access-infection",
-      "ev.infection-adverse-event"
+      "ev.infection-adverse-event",
+      "event.grade-infection"
     ],
     "id": "mind-safety",
     "arm": "PATHOGEN",
@@ -35668,7 +35684,8 @@
       "cell.nk",
       "hm.blood-leukocyte-subset-counts",
       "ev.infection-adverse-event",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-infection-adverse-event",
+      "event.grade-infection"
     ],
     "id": "dara-infections",
     "arm": "PATHOGEN",
@@ -35750,7 +35767,8 @@
       "event.ebv",
       "ev.infection-any",
       "cell.nk",
-      "cell.cd8"
+      "cell.cd8",
+      "og.cytomegalovirus"
     ],
     "id": "dara-virus",
     "arm": "PATHOGEN",
@@ -36112,7 +36130,8 @@
       "drug.dexamethasone",
       "drug.methylprednisolone",
       "mol.cd38",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-infection-adverse-event",
+      "event.grade-infection"
     ],
     "id": "isa-infection",
     "arm": "PATHOGEN",
@@ -36201,7 +36220,8 @@
       "ev.infection-adverse-event",
       "ev.serious-infection-adverse-event",
       "og.upper-respiratory-tract-infection",
-      "da.adverse-event-listing-threshold"
+      "da.adverse-event-listing-threshold",
+      "event.grade-infection"
     ],
     "id": "elo-upper",
     "arm": "PATHOGEN",
@@ -36430,7 +36450,8 @@
       "fn.recognize-cell",
       "ev.infection-adverse-event",
       "ev.serious-infection-adverse-event",
-      "design.repeat-report"
+      "design.repeat-report",
+      "event.grade-infection"
     ],
     "id": "carnk-early",
     "arm": "PATHOGEN",
@@ -36602,7 +36623,8 @@
       "mol.cd19",
       "fn.recognize-cell",
       "is.lymphoma",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-infection-adverse-event",
+      "event.grade-infection"
     ],
     "id": "ft-events",
     "arm": "PATHOGEN",
@@ -38424,7 +38446,8 @@
       "pt.recombinant-zoster-vaccine",
       "event.suspected-zoster",
       "og.varicella-zoster-virus",
-      "design.reverse-time"
+      "design.reverse-time",
+      "event.grade-infection"
     ],
     "id": "rzv-cll-history",
     "arm": "PATHOGEN",
@@ -43114,7 +43137,7 @@
     "window": "Four weeks of screening, January–February 2022",
     "terms": [
       "mol.igg",
-      "event.covid",
+      "event.covid-pcr",
       "site.blood",
       "ev.organism-detection"
     ],
@@ -43163,7 +43186,7 @@
     "window": "Four weeks of screening, January–February 2022",
     "terms": [
       "mol.iga",
-      "event.covid",
+      "event.covid-pcr",
       "site.airway",
       "ev.organism-detection",
       "read.detection",
@@ -43191,7 +43214,7 @@
     "window": "Four weeks of screening, January–February 2022",
     "terms": [
       "mol.iga",
-      "event.covid",
+      "event.covid-pcr",
       "site.airway",
       "ev.organism-detection",
       "read.detection",
@@ -43200,7 +43223,7 @@
     "id": "community-variant",
     "arm": "PATHOGEN",
     "role": "Marker–event association",
-    "outcome": "Detection by binding to the BA.1 antigen",
+    "outcome": "Subsequent PCR detection by baseline BA.1-specific mucosal IgA",
     "estimate": "Relative risk of subsequent detection 0.63. An upper-quarter association was also not established for mucosal IgG against the original antigen.",
     "uncertainty": "97.5% CI 0.22–1.49 for BA.1 IgA.",
     "qualification": "This interval permits both a lower and a higher risk. The antigen comparison uses the same cohort and does not directly test a difference between the two IgA estimates.",
@@ -43464,7 +43487,7 @@
     "arm": "PATHOGEN",
     "role": "First and subsequent episodes",
     "outcome": "First reactivation and later course in the same CMV cohort",
-    "estimate": "79/107 had a first reactivation. Among 39 with refractory illness and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.",
+    "estimate": "79/107 had a first reactivation. Among 39 with refractory reactivation and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.",
     "uncertainty": "First reactivation at median day 33 (range 9–76). Recurrence at median day 86 (range 66–187).",
     "qualification": "Reactivation, persistence, recurrence and clinical disease may refer to the same recipients. First events did not all occur after the day-30 measurement.",
     "locator": "Methods on survival, Tables 1–2 and Results on initial and recurrent episodes"

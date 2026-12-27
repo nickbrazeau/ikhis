@@ -26,6 +26,7 @@ for (const t of terms) addSearch(t,[...termWords(t),t.id,t.type,t.definition,t.w
 for (const s of studies) addSearch(s,[address(s),s.notice,s.catalog_note,...(s.checks||[]).map(c=>c.label),...observationsBySource.get(s.id).map(o=>o.study)]);
 for (const h of inventory) addSearch(h,[h.id,h.measure,h.scope,h.study,h.reference?.reason,h.reference?.role,h.identifiers.join(" "),...h.current,termIndex(h.terms)]);
 for (const r of registrations) addSearch(r,[r.id,r.name,r.register,r.sites,r.eligibility]);
+for (const t of eventTopics) addSearch(t,[t.id,t.name,t.group,t.reading,termIndex(t.terms),...Object.keys(t.uses)]);
 for (const p of profiles) addSearch(p,[p.name,p.group,p.who,p.comparison,p.limit,termIndex(p.terms)]);
 for (const g of disorders) addSearch(g,[g.id,"IUIS 2026 IEI inborn errors phenocopies",g.table,g.name,g.reading,
   termIndex(g.topics.map(t=>t.term)),...g.topics.flatMap(t=>[t.relation,t.note])]);
@@ -56,7 +57,7 @@ const reportFamilies = new Map(studies.map(s=>[s.id,new Set(
 const areaFilter = ["location","Reported study location",[...options(setFor(studies,"study_setting").filter(Boolean)),missing]];
 const sourceFilters = [groupFilter,areaFilter,
   ["registered","Registration link",[["yes","With a trial link"],["no","Without a trial link"]]]];
-const allRecords = [...families,...entries,...clinical,...profiles,...disorders,...observations,...terms,...studies,...registrations];
+const allRecords = [...families,...entries,...clinical,...eventTopics,...profiles,...disorders,...observations,...terms,...studies,...registrations];
 
 function browse(path) {
   const arm = path.toUpperCase();
@@ -71,6 +72,10 @@ function browse(path) {
     disorders:["IUIS · 2026","Immune disorders",
       "Start with a diagnosis. These "+disorderByTerm.size+" topics span 11 tables, including acquired phenocopies. Each topic links to one host measurement and one clinical observation. The studies cover selected conditions and cannot establish a diagnosis.",
       disorders,[]],
+    events: ["Arm 02 · PATHOGEN","Infections and outcomes",
+      "Choose a clinical topic to see its role in each study. Open an observation for its denominator, source and links to the human experiments.",
+      eventTopics,[["group","All clinical topics",options(unique(eventTopics.map(t=>t.group)))],
+        ["family","All families",familyOptions]]],
     settings: ["Arm 02 · PATHOGEN","Clinical settings",
       "Start with a condition, treatment or stage of illness. Check who entered the studies and which comparisons the participants support. Each clinical observation appears once here. People and study populations can overlap.",
       profiles,[["group","All clinical groups",options(unique(profiles.map(p=>p.group)))],
@@ -94,7 +99,7 @@ function browse(path) {
     inventory: ["Earlier work","Prior inventory","Follow earlier records to current observations or see why a definition, guideline or product label remains a reference. These records do not add to evidence totals.",
       inventory,[["use","All prior uses",options(setFor(inventory,"use"))],
         ["mapped","All records",[["yes","Linked to current observations"],["no","Reference material only"]]]]],
-    search: ["Whole atlas","Search","Search chapters, questions, disorders, clinical settings and examples, observations, terms, sources and trial registrations.",
+    search: ["Whole atlas","Search","Search chapters, questions, clinical topics, disorders, clinical settings and examples, observations, terms, sources and trial registrations.",
       allRecords,[]]
   };
   if (shared[path]) return shared[path];
@@ -114,12 +119,15 @@ function browse(path) {
   const context = axes.map(k=>[k+"Filter",data.context_fields[k].name,options(unique(rows.map(o=>o.context[k])).sort())]);
   return [...titles[arm],rows,[["family","All families",familyOptions],topic,
     ["state","Conditions and interventions",topicOptions(["immune state","perturbation"])],
-    ...(arm==="PATHOGEN"?[["profile","Clinical settings",[...profiles].sort((a,b)=>a.name.localeCompare(b.name,"en")).map(p=>[p.id,p.name])]]:[]),
+    ...(arm==="PATHOGEN"?[
+      ["topic","Infections and outcomes",[...eventTopics].sort((a,b)=>a.name.localeCompare(b.name,"en")).map(t=>[t.id,t.name])],
+      ["topicRole","Role of the topic",options(unique(eventTopics.flatMap(t=>Object.keys(t.uses))))],
+      ["profile","Clinical settings",[...profiles].sort((a,b)=>a.name.localeCompare(b.name,"en")).map(p=>[p.id,p.name])]]:[]),
     ["setting","All populations",options(setFor(rows,"setting"))],...context,...sourceFilters,
     ["role","All outcomes",options(setFor(rows,"role"))],["access","Reading level",options(setFor(rows,"access"))]]];
 }
 
-function matches(row,field,val) {
+function matches(row,field,val,params) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
   if (field==="support") return val==="any"?row.abstract_arms.length>0:
@@ -127,6 +135,10 @@ function matches(row,field,val) {
   if (field==="scope") return ({both:!!(row.host && row.clinical),host:!row.clinical,clinical:!row.host,idsa:!!row.reference_row})[val];
   if (field==="clinicalRole") return (row.clinical_role || "none")===val;
   if (field==="hostRole") return (row.host_role || "none")===val;
+  if (field==="topic") return topicReasons.get(row.id).some(r=>r.t.id===val);
+  if (field==="topicRole") return topicReasons.get(row.id).some(r=>r.use===val &&
+    (!params.has("topic") || r.t.id===params.get("topic")));
+  if (field==="family" && Topics.get(row.id)===row) return topicRows(row).some(k=>relatedTo(O.get(k)).some(q=>q.family===val));
   if (field==="profile") return profileByObs.get(row.id)?.id===val;
   if (field==="family" && Profiles.get(row.id)===row) return row.observations.some(k=>relatedTo(O.get(k)).some(q=>q.family===val));
   if (field==="family" && row.arm) return relatedTo(row).some(q=>q.family===val);
@@ -146,7 +158,7 @@ function matches(row,field,val) {
 function listingLinks(path) {
   const links = {
     questions:["functions","Browse by family"],pathogen:["settings","Browse clinical settings"],
-    interventions:["dictionary","All dictionary terms"],settings:["clinical","Clinical examples"],disorders:["settings","Clinical settings"],
+    events:["pathogen","All clinical observations"],interventions:["dictionary","All dictionary terms"],settings:["clinical","Clinical examples"],disorders:["settings","Clinical settings"],
     host:["questions","Read the questions"],dictionary:["vocabulary","About terminology links"],
     sources:["registries","Trial registrations"],registries:["sources","All cited reports"],
     context:["coverage","Coverage and limits"],inventory:["coverage","Coverage and limits"]
@@ -177,6 +189,7 @@ function renderListing(path,params) {
     </div>`;
   main.innerHTML = `<div class="page listing">
     ${listingLinks(path)}${sectionHead(kicker,title,description)}${toolbar}
+    ${["pathogen","settings"].includes(path)?topicOverview():""}
     ${path==="pathogen"?guidance():""}
     ${path==="interventions"?interventionScope():""}
     ${["pathogen","host","settings","dictionary"].includes(path)?rowLink("interventions","Treatments and probes","Compare interventions, background exposures and vaccine tests."):""}
@@ -188,7 +201,7 @@ function renderListing(path,params) {
   const controls = [...tools.querySelectorAll("input,select")];
   const drawn = {
     interventions: items=>join(items,interventionLink),
-    settings: items=>join(items,profileLink),disorders: items=>join(items,disorderLink),
+    events: items=>join(items,topicLink),settings: items=>join(items,profileLink),disorders: items=>join(items,disorderLink),
     dictionary: items=>join(items,termRow), questions: items=>join(items,questionLink),
     sources: items=>join(items,studyRow), inventory: items=>join(items,historyRow), registries:items=>join(items,regRow)
   };
@@ -203,7 +216,7 @@ function renderListing(path,params) {
     const settings = new URLSearchParams(controls.filter(c=>c.value).map(c=>[c.name,c.value]));
     const query = fold(settings.get("q") || "").split(" ").filter(Boolean);
     const found = rows.filter(row => query.every(word=>includesWord(searchText.get(row),word)) &&
-      filters.every(([field])=>!settings.get(field)||matches(row,field,settings.get(field))));
+      filters.every(([field])=>!settings.get(field)||matches(row,field,settings.get(field),settings)));
     activeRows=found;
     const nExtra=extra.filter(([k])=>settings.has(k)).length;
     const counter=tools.querySelector("[data-active]");
@@ -223,14 +236,16 @@ function renderListing(path,params) {
       body = empty("No matches in this collection.","#"+path);
     } else if (path==="search") {
       const groups = [["Chapters",F,items=>join(items,familyLink)],["Questions",Q,drawn.questions],
-        ["Clinical examples",Cases,items=>join(items,caseLink)],["Clinical settings",Profiles,drawn.settings],["Immune disorders",Disorders,drawn.disorders],["Terms",T,drawn.dictionary],
+        ["Clinical examples",Cases,items=>join(items,caseLink)],["Clinical topics",Topics,drawn.events],["Clinical settings",Profiles,drawn.settings],["Immune disorders",Disorders,drawn.disorders],["Terms",T,drawn.dictionary],
         ["Observations",O,evidence],["Sources",S,drawn.sources],["Registrations",R,drawn.registries]];
       body = join(groups,([name,idx,fn])=>{
         const matched = found.filter(o=>idx.get(o.id)===o);
         return matched.length ? `<section data-group="${name}"><h2>${name} · ${matched.length}</h2>${showGroup(matched,fn,limits.get(name)||6,name)}</section>`:"";
       });
     } else {
-      body = showGroup(found,drawn[path]||evidence,limits.get(path)||40,path);
+      const t=Topics.get(settings.get("topic"));
+      if (t) body=topicLink(t);
+      body += showGroup(found,drawn[path]||(items=>evidence(items,t)),limits.get(path)||40,path);
     }
     const resultLabel = idle ? "Enter a term to search" : found.length+" of "+rows.length+" records";
     const actions=found.length && forArm(path)?`<div class="result-actions">

@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -293,7 +293,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
-| [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
+| [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 13 | 0 |
 | [Peripheral blood](DICTIONARY.md#site.blood) | 250 | 22 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |

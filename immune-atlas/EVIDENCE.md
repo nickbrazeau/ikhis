@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -16772,6 +16772,8 @@ Article and tables · Clinical measurements and Table 4, A and B
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Follow-up · [Count and infection-related illness](FOLLOWUP.md#scn-groups)
 
 [Earlier record · P01-P1](INVENTORY.md#p01-p1)
@@ -16797,6 +16799,8 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 Article results and figures · Statistical methods, Results and Figure 2
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 [Earlier record · P01-P6](INVENTORY.md#p01-p6)
 
@@ -16824,6 +16828,8 @@ Abstract and prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 a
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
 [Earlier record · P02-P1](INVENTORY.md#p02-p1)
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines) · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
@@ -16847,6 +16853,12 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 Registry results · Serious events, infection term, EG001 then EG000
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 [Earlier record · P02-P3](INVENTORY.md#p02-p3)
 
@@ -16872,6 +16884,8 @@ Article and tables · Statistical analysis, Tables 1 and 6, ulcerative colitis
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 [Earlier record · P02-P12](INVENTORY.md#p02-p12)
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
@@ -16896,6 +16910,8 @@ Article and tables · Table 1, adjudicated row, note d
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
 [Earlier record · P03-P3](INVENTORY.md#p03-p3)
 
 Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes)
@@ -16919,6 +16935,10 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 Registry results · Other adverse events, furuncle, EG000 then EG001
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 [Earlier record · P03-P8](INVENTORY.md#p03-p8)
 
@@ -16946,6 +16966,8 @@ Article and tables · Primary endpoint and Table 2, modified vaccinated cohort
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 [Earlier record · P04-P1](INVENTORY.md#p04-p1)
 
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who counts as a case?](ATLAS.md#zoster-populations)
@@ -16969,6 +16991,8 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who coun
 Article and tables · Results, clinical zoster and exclusions
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata)
 
@@ -16996,6 +17020,8 @@ Article and tables · Eijkhout Table 1 including paired footnote, p 169
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 [Earlier record · P05-P9](INVENTORY.md#p05-p9)
 
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
@@ -17019,6 +17045,8 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people
 Abstract · Abstract, full study period
 
 Clinical setting · [Chronic lymphocytic leukemia](SETTINGS.md#cll)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 [Earlier record · P05-P7](INVENTORY.md#p05-p7)
 
@@ -17046,6 +17074,8 @@ Article and tables · Methods, Tables 1 and 2A
 
 Clinical setting · [Chronic lymphocytic leukemia](SETTINGS.md#cll)
 
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Case or testing criterion
+
 [Earlier record · P05-P6](INVENTORY.md#p05-p6)
 
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
@@ -17069,6 +17099,8 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 Article and tables · Results, Table 2 and Figure 2
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 [Earlier record · P06-P1](INVENTORY.md#p06-p1)
 
@@ -17094,6 +17126,8 @@ Abstract · Abstract, Methods and Results
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
+[Influenza](EVENTS.md#influenza) · Course during or after illness
+
 [Earlier record · P06-P3](INVENTORY.md#p06-p3)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
@@ -17118,6 +17152,8 @@ Abstract · Abstract, results
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Airway clearance](ATLAS.md#airway-clearance)
 
 [Measurement index and dictionary terms](MEASURES.md#airway-swabs)
@@ -17139,6 +17175,8 @@ Questions · [Airway clearance](ATLAS.md#airway-clearance)
 Abstract · Abstract, results
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
 
@@ -17164,6 +17202,8 @@ Article and table excerpts · Safety results and Table 3, part 2 and footnotes
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Reported finding
+
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
 [Measurement index and dictionary terms](MEASURES.md#caps-suspected)
@@ -17185,6 +17225,8 @@ Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 Article and tables · Results preceding Table 1 and its clinical categories
 
 Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair)
 
@@ -17208,6 +17250,12 @@ Abstract · Abstract, results
 
 Clinical setting · [Deficient expression of MHC class II](SETTINGS.md#presentation)
 
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#mhc-pneumonia)
@@ -17229,6 +17277,8 @@ Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Cla
 Article and tables · Table 2, overall serious infection and rate difference
 
 Clinical setting · [Clinical follow-up after a lupus diagnosis](SETTINGS.md#lupus-register)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response) · [Removal of dying cells](ATLAS.md#clearing-debris) · [Immune complex handling](ATLAS.md#complex-clearance)
 
@@ -17252,6 +17302,8 @@ Article and tables · Methods, outcomes, and Results, recurrent infections
 
 Clinical setting · [Clinical follow-up after a lupus diagnosis](SETTINGS.md#lupus-register)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Immune complex handling](ATLAS.md#complex-clearance)
 
 [Measurement index and dictionary terms](MEASURES.md#lupus-recurrence)
@@ -17274,6 +17326,8 @@ Article and tables · Results, enrollment, Table 1 note a and infection incidenc
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#graft-infection)
@@ -17295,6 +17349,8 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 Article and tables · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Follow-up · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv)
 
@@ -17322,6 +17378,8 @@ Article and tables · Table III, viral detection
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
 [Measurement index and dictionary terms](MEASURES.md#pad-swabs)
@@ -17343,6 +17401,8 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 Article and tables · Results on serious infections, Figures 2 and 3
 
 Clinical setting · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
@@ -17368,6 +17428,8 @@ Article and tables · Results, Serious infections and Tables 1 and 3
 
 Clinical setting · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#ms-ig)
@@ -17389,6 +17451,10 @@ Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 Article and tables · Results, three-month survival and Figure 3 participant flow
 
 Clinical setting · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
@@ -17412,6 +17478,10 @@ Article and tables · Results, functional and mental health status at three mont
 
 Clinical setting · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#recovery-function)
@@ -17434,6 +17504,10 @@ Article and tables · Figure 1, results and Table 2, ongoing respiratory symptom
 
 Clinical setting · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#recovery-symptoms)
@@ -17455,6 +17529,8 @@ Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 Article and tables · Abstract, rate ratio and interval. Article, case definition and Table 2.
 
 Clinical setting · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 [Earlier record · C2-O1](INVENTORY.md#c2-o1)
 
@@ -17479,6 +17555,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 Abstract · Abstract, results
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Follow-up · [An antibody substudy and its parent trial](FOLLOWUP.md#hiv-groups)
 
@@ -17506,6 +17584,10 @@ Article and tables · Efficacy, primary endpoint and Figure 2, all randomized in
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 [Triangulation pilot · F01a](PILOT.md#f01a)
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
@@ -17531,6 +17613,10 @@ Article and tables · Results, same-season nirsevimab effectiveness, Table 2 and
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/41770556/) · A correction addresses shading and an axis label in figure 2B. The estimate here comes from the abstract.
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 [Triangulation pilot · F01b](PILOT.md#f01b)
 
@@ -17558,6 +17644,10 @@ Abstract · Abstract, results for nucleic acid positivity, secondary endpoint
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 [Earlier record · P02-P2](INVENTORY.md#p02-p2)
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
@@ -17584,6 +17674,10 @@ Article and tables · Table 2, primary endpoint, SILCAAT. Definition in NCT00013
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Opportunistic illness and related composites](EVENTS.md#opportunistic) · Part of a broader result
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark)
 
 [Measurement index and dictionary terms](MEASURES.md#silcaat-events)
@@ -17607,6 +17701,8 @@ Article and tables · Table 2 and results for opportunistic disease, SILCAAT. De
 > Catalog note · For the diagnoses counted within opportunistic disease, see the registered outcome definitions for SILCAAT (NCT00013611, outcomes 1 and 3) and ESPRIT (NCT00004978, outcome 1). The trial publication supplies the separate illness analyses.
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
+
+[Opportunistic illness and related composites](EVENTS.md#opportunistic) · Reported finding
 
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
@@ -17632,6 +17728,10 @@ Article and tables · Table 2, primary endpoint, ESPRIT. Definition in NCT000049
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Opportunistic illness and related composites](EVENTS.md#opportunistic) · Part of a broader result
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark)
 
 [Measurement index and dictionary terms](MEASURES.md#esprit-events)
@@ -17656,6 +17756,8 @@ Article and tables · Table 2 and results for opportunistic disease, ESPRIT. Def
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
+[Opportunistic illness and related composites](EVENTS.md#opportunistic) · Reported finding
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#esprit-illness)
@@ -17677,6 +17779,8 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [W
 Article and tables · Table 2, annualized infection rate and notes
 
 Clinical setting · [WHIM syndrome](SETTINGS.md#whim)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 [Earlier record · P01-C3](INVENTORY.md#p01-c3)
 
@@ -17702,6 +17806,8 @@ Article and tables · Table 2, total infection score
 
 Clinical setting · [WHIM syndrome](SETTINGS.md#whim)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 [Earlier record · P01-C3](INVENTORY.md#p01-c3)
 
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
@@ -17725,6 +17831,8 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 Article and tables · Methods, case definition, and Table 2, full analysis set
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
 
 [Triangulation pilot · F02a](PILOT.md#f02a)
 
@@ -17750,6 +17858,8 @@ Article and tables · Table 2, hospitalizations
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
+[Fever and febrile neutropenia](EVENTS.md#fever) · Course during or after illness
+
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#tc-admit)
@@ -17772,6 +17882,8 @@ Article and tables · Results, Table 2 with exclusion footnote and Figure 2A
 
 Clinical setting · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 
 [Measurement index and dictionary terms](MEASURES.md#scid-survival)
@@ -17793,6 +17905,10 @@ Questions · [New T cells in infancy](ATLAS.md#infant-reconstitution)
 Article and tables · Methods and statistical analysis of fever, Results and Table 1
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Starting clinical context
 
 Follow-up · [Citrulline around the onset of fever](FOLLOWUP.md#gut-fever)
 
@@ -17818,6 +17934,8 @@ Abstract · Abstract, results
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#bsi-class)
@@ -17839,6 +17957,8 @@ Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limit
 Article and tables · Table 1, total infections, treatment order reversed for consistency
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
@@ -17862,6 +17982,8 @@ Article and tables · Table 1, adjudicated skin infections excluding herpes infe
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 [Measurement index and dictionary terms](MEASURES.md#child-skin-infections)
@@ -17883,6 +18005,10 @@ Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 Article and tables · Figure 1C and accompanying text
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway)
 
@@ -17908,6 +18034,10 @@ Article and tables · Figure 1, flow of participants and Figure 3D, serum IgG co
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#community-serum)
@@ -17929,6 +18059,12 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 Article and tables · Methods, secondary outcome, and Results before Table 3
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
 
 Follow-up · [Early blood response and secondary infection](FOLLOWUP.md#sepsis-early)
 
@@ -17954,6 +18090,10 @@ Article and tables · Author thesis, chapter 4, Patients and ICU-acquired infect
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
 
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
 Follow-up · [First morning in intensive care](FOLLOWUP.md#admission-blood)
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Variation across people](ATLAS.md#response-spread)
@@ -17977,6 +18117,10 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 Article and tables · Methods, definition of postoperative pneumonia, and Results preceding Table 4
 
 Clinical setting · [Cardiac, lung and other surgery](SETTINGS.md#operation)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
 
 Follow-up · [One day after lung surgery](FOLLOWUP.md#resection)
 
@@ -18002,6 +18146,10 @@ Article and tables · Safety results and Table 3
 
 Clinical setting · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 
 [Measurement index and dictionary terms](MEASURES.md#gout-infection)
@@ -18023,6 +18171,12 @@ Questions · [Urate and sterile inflammation](ATLAS.md#urate-form)
 Article and tables · Table 2, cumulative canakinumab columns, infection rows
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
@@ -18046,6 +18200,12 @@ Article and tables · Table 2, cumulative canakinumab columns, infection rows
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 [Measurement index and dictionary terms](MEASURES.md#mkd-infections)
@@ -18067,6 +18227,12 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 Article and tables · Table 2, cumulative canakinumab columns, infection rows
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
 
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
@@ -18090,6 +18256,10 @@ Article and tables · Table 2 and safety narrative
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
+[Opportunistic illness and related composites](EVENTS.md#opportunistic) · Part of a broader result
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 
 [Measurement index and dictionary terms](MEASURES.md#fmf-extension-infection)
@@ -18111,6 +18281,12 @@ Questions · [Inherited inflammatory flares](ATLAS.md#periodic-fevers)
 Article and tables · Clinical findings preceding Table 1
 
 Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
 
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
@@ -18134,6 +18310,8 @@ Article and tables · Methods, classification, and Table 1, skin infections
 
 Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
 [Measurement index and dictionary terms](MEASURES.md#lad-india-skin)
@@ -18156,6 +18334,8 @@ Article and tables · Table 1, LRTI
 
 Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 
 [Measurement index and dictionary terms](MEASURES.md#lad-india-chest)
@@ -18177,6 +18357,8 @@ Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
 Article and tables · Table 2, crude and models 2 and 3
 
 Clinical setting · [Clinical follow-up after a lupus diagnosis](SETTINGS.md#lupus-register)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
@@ -18202,6 +18384,8 @@ Article and tables · Figure 3 and accompanying results
 
 Clinical setting · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
 [Measurement index and dictionary terms](MEASURES.md#informs-all)
@@ -18225,6 +18409,8 @@ Article and tables · Figure 3 and accompanying results
 > Catalog note · The registry title describes an extension. This report identifies the same registration for INFORMS and provides the randomized core comparison. Keep its core and extension results separate.
 
 Clinical setting · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
@@ -18250,6 +18436,8 @@ Article and tables · Results, logistic regression after Figure 3
 
 Clinical setting · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
 [Measurement index and dictionary terms](MEASURES.md#informs-steroids)
@@ -18274,6 +18462,10 @@ Article and tables · Table 1 and Figure 2, overall and serious infections
 
 Clinical setting · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
 Questions · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
 
 [Measurement index and dictionary terms](MEASURES.md#fingolimod-synthesis)
@@ -18296,6 +18488,12 @@ Article and figures · Clinical response and infections surrounding Table I
 
 Clinical setting · [Immune intervention during cancer care](SETTINGS.md#malignancy)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Part of a broader result
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Part of a broader result
+
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
 [Measurement index and dictionary terms](MEASURES.md#skin-series-infection)
@@ -18317,6 +18515,8 @@ Questions · [Persistence in skin](ATLAS.md#resident-cells)
 Abstract · Abstract, methods and results
 
 Clinical setting · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
 
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
@@ -18342,6 +18542,8 @@ Article and tables · Results, patient characteristics and risk by follow-up bio
 
 Clinical setting · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
 
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
 Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 
 [Measurement index and dictionary terms](MEASURES.md#celiac-healing)
@@ -18363,6 +18565,12 @@ Questions · [Recognizing a dietary antigen](ATLAS.md#gluten-recognition)
 Article and tables · Table 1 and paragraph on initial manifestations
 
 Clinical setting · [Deficient expression of MHC class II](SETTINGS.md#presentation)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
 
 Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
@@ -18386,6 +18594,10 @@ Article and tables · Table 4 and postoperative infection narrative
 
 Clinical setting · [Deficient expression of MHC class II](SETTINGS.md#presentation)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#mhc-post-cmv)
@@ -18407,6 +18619,8 @@ Questions · [Class II function after transplantation](ATLAS.md#class-ii-recover
 Abstract · Abstract, survivor follow-up
 
 Clinical setting · [Deficient expression of MHC class II](SETTINGS.md#presentation)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Class II function after transplantation](ATLAS.md#class-ii-recovery)
 
@@ -18430,6 +18644,10 @@ Article results and abstract · Results excerpt, Patients included, and Discussi
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
 
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
 [Measurement index and dictionary terms](MEASURES.md#grid-acquisition)
@@ -18451,6 +18669,8 @@ Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 Article and tables · Table 3, primary as-treated analysis
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
@@ -18474,6 +18694,8 @@ Article and tables · Table 4, matched sensitivity comparisons
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · [Which definition makes someone a responder?](ATLAS.md#jak-responses) · [Inflammation before clinical arthritis](ATLAS.md#synovial-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#abatacept-comparators)
@@ -18495,6 +18717,10 @@ Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · 
 Article and tables · Tables 1–2 and Figure 2, presentation and later episodes
 
 Clinical setting · [CD40 ligand deficiency and clinical histories](SETTINGS.md#cd40)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -18520,6 +18746,10 @@ Article and tables · Results, organ involvement at diagnosis
 
 Clinical setting · [CD40 ligand deficiency and clinical histories](SETTINGS.md#cd40)
 
+[Pneumocystis pneumonia](EVENTS.md#pneumocystis) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#xhigm-pneumocystis)
@@ -18543,6 +18773,10 @@ Article and tables · Results, associated liver disease
 > Source note · The published count of 61 in 176 and adjacent percentage of 43% use inconsistent denominators. The entry preserves the count and explains the ambiguity.
 
 Clinical setting · [CD40 ligand deficiency and clinical histories](SETTINGS.md#cd40)
+
+[Cryptosporidiosis](EVENTS.md#cryptosporidium) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Class switching and selection](ATLAS.md#switch-selection)
 
@@ -18568,6 +18802,8 @@ Article results and figures · Tables 1–2 and Figure 3A–B, including the def
 
 Clinical setting · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#infant-thymus-admission)
@@ -18591,6 +18827,8 @@ Article and table excerpts · Table 2, multiple infections. Infection outcomes a
 > Catalog note · Tables 2 and 3, Figures 1 and 5 and the description of eligibility and outcome assessment were checked in indexed extracts from the journal. Subtotal procedures were grouped with total removal. The separate exploratory biomarker cohorts do not supply these clinical counts.
 
 Clinical setting · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Follow-up · [A six-month count inside the illness window](FOLLOWUP.md#postsurgical-thymus)
 
@@ -18618,6 +18856,10 @@ Article and tables · Results, infections, and Figure 2B
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Follow-up · [Vaccination and infection in kidney recipients](FOLLOWUP.md#norway)
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
@@ -18644,6 +18886,10 @@ Article and tables · Figure 3, accompanying Results and interval in the abstrac
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Follow-up · [Antibody response and the course after diagnosis](FOLLOWUP.md#norway-course)
 
 Questions · [Vaccination in different immune states](ATLAS.md#node-immunization)
@@ -18668,6 +18914,8 @@ Abstract · Abstract, case categories
 
 Clinical setting · [Inherited C1q deficiency](SETTINGS.md#c1q)
 
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
 [Measurement index and dictionary terms](MEASURES.md#c1q-history)
@@ -18689,6 +18937,8 @@ Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement r
 Abstract · Abstract, hospitalizations and access-related infections
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 
@@ -18712,6 +18962,10 @@ Abstract · Abstract, indication-specific estimates
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
 [Measurement index and dictionary terms](MEASURES.md#asplenia-sepsis)
@@ -18734,6 +18988,10 @@ Abstract · Abstract, sepsis events and timing
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 
 [Measurement index and dictionary terms](MEASURES.md#asplenia-children)
@@ -18755,6 +19013,10 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter)
 Article and tables · Results, adverse events and Table 4
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Part of a broader result
+
+[Sepsis and shock](EVENTS.md#sepsis) · Part of a broader result
 
 Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
 
@@ -18782,6 +19044,10 @@ Abstract · Abstract, documented septicemia and early stopping
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 [Measurement index and dictionary terms](MEASURES.md#props-early)
@@ -18808,6 +19074,10 @@ Abstract · Abstract, study eligibility and systemic infections
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
 [Measurement index and dictionary terms](MEASURES.md#props-later)
@@ -18829,6 +19099,14 @@ Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
@@ -18852,6 +19130,10 @@ Article and table excerpts · Figure 1, Statistical Analysis and efficacy result
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
 [Measurement index and dictionary terms](MEASURES.md#capita-invasive)
@@ -18873,6 +19155,10 @@ Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 Article and table excerpts · Figure 1, Statistical Analysis and efficacy results by endpoint
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
@@ -18896,6 +19182,14 @@ Article and tables · Case investigation results, first table and vaccination hi
 
 Clinical setting · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 
+[Meningococcal disease](EVENTS.md#meningococcus) · Reported finding
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
 [Measurement index and dictionary terms](MEASURES.md#c5-us-history)
@@ -18918,6 +19212,12 @@ Article and tables · Results, eculizumab exposure and cumulative rates before T
 
 Clinical setting · [Terminal complement inhibition in clinical care](SETTINGS.md#complement-treatment)
 
+[Meningococcal disease](EVENTS.md#meningococcus) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement)
 
 [Measurement index and dictionary terms](MEASURES.md#c5-global)
@@ -18939,6 +19239,8 @@ Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complem
 Abstract · Abstract, primary endpoint and participant counts
 
 Clinical setting · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Case or testing criterion
 
 Follow-up · [Laboratory activity and clinical benefit](FOLLOWUP.md#cgd-groups)
 
@@ -18964,6 +19266,8 @@ Abstract · Abstract, total episodes
 
 Clinical setting · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
 [Measurement index and dictionary terms](MEASURES.md#cgd-repeats)
@@ -18986,6 +19290,10 @@ Article results · Results, cohort characteristics and sites of infection
 
 Clinical setting · [Chronic granulomatous disease](SETTINGS.md#phagocytes)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 
 [Measurement index and dictionary terms](MEASURES.md#cgd-sites)
@@ -18993,20 +19301,28 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 <a id="hlh-concurrent"></a>
 ### hlh-concurrent · Clinical or laboratory signs of infection at presentation
 
-**22/32 had infection evidence, including 13 considered familial cases.** No contrast interval reported in the abstract.
+**22/32 had evidence of infection, including 13 considered familial cases. Laboratory findings included Epstein–Barr virus in five children, cytomegalovirus in three and human parvovirus in two.** No contrast interval reported in the abstract.
 
 - Retrospective pediatric clinical study · Children with HLH including 16 with affected siblings · Presentation and laboratory evidence
 - Index · Mixed populations · Clinical follow-up · Clinical history · Clinical assessment · Broad infection grouping · Clinical history or selected cases · Descriptive follow-up
 - Comparison — Recorded infection evidence including familial cases
 - Denominator — 32 children
 - Window — At clinical presentation
-- Limits — Family history was central to classification in this older series. Infection at presentation cannot distinguish inherited from acquired disease.
+- Limits — The 22 include all clinical or laboratory signs of infection. The viral counts do not partition this total. Family history informed classification, and concurrent infection alone could not distinguish familial from other cases.
 
 [Henter 1993](SOURCES.md#8391350) · PMID-8391350 · [PMID 8391350](https://pubmed.ncbi.nlm.nih.gov/8391350/)
 
 Abstract · Abstract, family history and concurrent infections
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+[Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses) · Part of a broader result
+
+[Cytomegalovirus](EVENTS.md#cmv) · Part of a broader result
+
+[Epstein–Barr virus](EVENTS.md#ebv) · Part of a broader result
+
+[Infection accompanying another illness](EVENTS.md#concurrent) · Reported finding
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
@@ -19030,6 +19346,8 @@ Abstract · Abstract, timing of infection
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
 [Measurement index and dictionary terms](MEASURES.md#hlh-timing)
@@ -19051,6 +19369,10 @@ Questions · [Delivery and target loss](ATLAS.md#granule-release)
 Abstract · Abstract, cause of death
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+[Invasive fungal disease](EVENTS.md#invasive-fungi) · Part of a broader result
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Questions · [Delivery and target loss](ATLAS.md#granule-release)
 
@@ -19076,6 +19398,8 @@ Article and tables · Figure 4A–D and accompanying text
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
+[Influenza](EVENTS.md#influenza) · Course during or after illness
+
 Follow-up · [Illness among exposed household contacts](FOLLOWUP.md#household)
 
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
@@ -19100,6 +19424,8 @@ Article results and abstract · Results, surveillance groups and serum selection
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 
 [Measurement index and dictionary terms](MEASURES.md#adcc-children)
@@ -19121,6 +19447,12 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 Article and tables · Table 1, nasopharyngitis
 
 Clinical setting · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
@@ -19144,6 +19476,8 @@ Article and tables · Table 3, serious infection
 
 Clinical setting · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
 [Measurement index and dictionary terms](MEASURES.md#vitiligo-serious)
@@ -19165,6 +19499,10 @@ Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 Article and tables · Table 3 and Results on infections
 
 Clinical setting · [CD19-directed cellular therapy](SETTINGS.md#cart)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
 
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
@@ -19188,6 +19526,8 @@ Article and tables · Results, infections after one year
 
 Clinical setting · [CD19-directed cellular therapy](SETTINGS.md#cart)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 
 [Measurement index and dictionary terms](MEASURES.md#eliana-late)
@@ -19209,6 +19549,14 @@ Questions · [Early remission and later follow-up](ATLAS.md#target-remission)
 Article and tables · Results, response by group, Figure 1 and Table 2
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+[Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses) · Part of a broader result
+
+[Cytomegalovirus](EVENTS.md#cmv) · Part of a broader result
+
+[Epstein–Barr virus](EVENTS.md#ebv) · Part of a broader result
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
@@ -19232,6 +19580,10 @@ Abstract · Abstract, comparison with contemporaneous controls
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
+
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-treatment-use)
@@ -19253,6 +19605,10 @@ Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 Abstract · Abstract, phase II cohort
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
@@ -19278,6 +19634,8 @@ Article and tables · Figure 3 and primary efficacy analysis
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-clearance-first)
@@ -19302,6 +19660,8 @@ Article and tables · Figure 4 and key secondary endpoint
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-maintained)
@@ -19324,6 +19684,10 @@ Article and tables · Figure 1A, final analysis and legend
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
 [Measurement index and dictionary terms](MEASURES.md#matisse-severe-90)
@@ -19345,6 +19709,10 @@ Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 Article and tables · Figure 1A, final analysis and legend
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
 
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
@@ -19370,6 +19738,10 @@ Article and tables · Interim analysis, Figure 2B, 90-day row and Statistical An
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
 [Measurement index and dictionary terms](MEASURES.md#matisse-primary)
@@ -19394,6 +19766,10 @@ Article and tables · Interim analysis, Figure 2A, 90-day row and Statistical An
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
 Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 
 [Measurement index and dictionary terms](MEASURES.md#matisse-primary-severe)
@@ -19415,6 +19791,8 @@ Questions · [Antibody transfer before birth](ATLAS.md#placental-rsv)
 Article and tables · Table 2 and preceding results
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
@@ -19438,6 +19816,8 @@ Article and tables · Results following Table 2
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
+[Influenza-like illness](EVENTS.md#flu-like) · Reported finding
+
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
 [Measurement index and dictionary terms](MEASURES.md#mali-syndrome)
@@ -19459,6 +19839,8 @@ Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 Article and tables · Table 1 and Results, combined cohorts
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
@@ -19482,6 +19864,8 @@ Abstract · Abstract, infant attack rates
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
 [Measurement index and dictionary terms](MEASURES.md#sa-infant)
@@ -19503,6 +19887,8 @@ Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 Abstract · Abstract, maternal attack rates in the second trial
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
@@ -19526,6 +19912,12 @@ Article and tables · Figure 5 and virology results
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Rhinovirus](EVENTS.md#rhinovirus) · Part of a broader result
+
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Structure and output in antibody deficiency](ATLAS.md#node-output) · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-viral)
@@ -19548,6 +19940,8 @@ Article and tables · Figure 5 and bacteriology results
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cvid-bacteria)
@@ -19569,6 +19963,8 @@ Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [
 Article and tables · Table III, bacterial and dual detection
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
 
@@ -19594,6 +19990,8 @@ Article and tables · Study flow, Table 2 and Figure 2
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#dhaka-infant)
@@ -19615,6 +20013,8 @@ Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 Abstract · Abstract, results
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Part of a broader result
 
 Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 
@@ -19638,6 +20038,8 @@ Article and tables · Results, group 1 illness analysis and Figure 2, cut-point 
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 
 [Measurement index and dictionary terms](MEASURES.md#sa-fc-disease)
@@ -19645,14 +20047,14 @@ Questions · [Influenza antibody in early life](ATLAS.md#placental-influenza)
 <a id="cart-infections-early"></a>
 ### cart-infections-early · Participants with an infection early after treatment
 
-**6 of 31 had infections. Four were related to a catheter and two were viral.** Descriptive result. No interval was extracted.
+**6 of 31 had infections. Four were catheter related. The two viral illnesses involved the lung in one person and encephalitis in another.** Descriptive result. No interval was extracted.
 
 - Prospective clinical cohort with immune follow-up · Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Clinical assessment · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Observed events without an untreated comparison
 - Denominator — 31 evaluable participants from 34 treated. Three early deaths precluded follow-up.
 - Window — First 28 days after infusion
-- Limits — Table 1 and the text disagree about the respiratory virus. The early period also includes intensive medical care and other treatment effects.
+- Limits — Table 1 names adenovirus for the lung illness. The text names rhinovirus. This record leaves the respiratory virus unresolved. Other treatments and catheter use complicate the early comparison.
 
 [Deyà-Martínez 2021](SOURCES.md#32801317) · BARCELONA-CART19 · [PMID 32801317](https://pubmed.ncbi.nlm.nih.gov/32801317/)
 
@@ -19662,6 +20064,12 @@ Article and tables · Table 1 note f and infection results
 
 Clinical setting · [CD19-directed cellular therapy](SETTINGS.md#cart)
 
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Part of a broader result
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 [Measurement index and dictionary terms](MEASURES.md#cart-infections-early)
@@ -19669,7 +20077,7 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 <a id="cart-infections-late"></a>
 ### cart-infections-late · Participants with subsequent infection during ongoing response
 
-**7 of 31 had a later infection. Two required admission.** Descriptive result. No interval was extracted.
+**7 of 31 had a later infection. Two required admission, one for Haemophilus influenzae meningitis and one for pneumonia.** Descriptive result. No interval was extracted.
 
 - Prospective clinical cohort with immune follow-up · Children and young adults with acute lymphoblastic leukemia receiving CD19-directed cellular therapy · Clinical follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Any infection · Clinical assessment · Broad infection grouping · Therapy or care strategy · One series or uncontrolled exposure
@@ -19685,6 +20093,12 @@ Article and tables · Table 1 note g and infection results
 > Source note · The abstract describes no severe infections. Table 1 note g describes two later infections as severe and the results describe two admissions. The table and narrative also disagree about one early respiratory virus. Only the common clinical categories are used here.
 
 Clinical setting · [CD19-directed cellular therapy](SETTINGS.md#cart)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Part of a broader result
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
 
 Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
@@ -19707,6 +20121,8 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 Abstract · Abstract, serious infection results
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 [Earlier record · P05-P13](INVENTORY.md#p05-p13)
 
@@ -19732,6 +20148,12 @@ Abstract · Abstract, septicemia and pneumonia results
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Sepsis and shock](EVENTS.md#sepsis) · Part of a broader result
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
 [Earlier record · P05-P13](INVENTORY.md#p05-p13)
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
@@ -19755,6 +20177,8 @@ Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 Abstract · Abstract, results
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
@@ -19780,6 +20204,8 @@ Article and tables · Results and Table 4, IgG rows
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituximab-responses) · [Recall during B-cell recovery](ATLAS.md#recovered-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#rheum-igg)
@@ -19801,6 +20227,10 @@ Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituxima
 Abstract · Abstract, clinical histories
 
 Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -19824,6 +20254,10 @@ Abstract · Abstract, clinical correlates
 
 Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 [Measurement index and dictionary terms](MEASURES.md#siga-history-other)
@@ -19845,6 +20279,10 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 Abstract · Abstract, clinical examination
 
 Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -19868,6 +20306,8 @@ Abstract · Abstract, unadjusted proportions
 
 Clinical setting · [Selective IgA deficiency](SETTINGS.md#iga)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 [Measurement index and dictionary terms](MEASURES.md#siga-registry)
@@ -19889,6 +20329,8 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 Abstract · Abstract, overall infection burden
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 [Earlier record · P05-P2](INVENTORY.md#p05-p2)
 
@@ -19913,6 +20355,10 @@ Questions · [Antibody concentration and function](ATLAS.md#antibody-function) �
 Abstract · Abstract, pneumonia incidence
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
 
 [Earlier record · P05-P2](INVENTORY.md#p05-p2)
 
@@ -19942,6 +20388,8 @@ Article and table excerpts · Methods on scoring, Table I and supplementary Tabl
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Defines comparison groups
+
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#xla-periods)
@@ -19963,6 +20411,8 @@ Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 Article and tables · Results, infection incidence and rates by disease phase, Tables 1–2
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
@@ -19986,6 +20436,8 @@ Article and tables · Table 3 and accompanying clinical review
 
 Clinical setting · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
+
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
 [Measurement index and dictionary terms](MEASURES.md#alaska-core)
@@ -20007,6 +20459,8 @@ Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 Article and tables · Table 3, clinical review and abstract results
 
 Clinical setting · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
 
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 
@@ -20032,6 +20486,10 @@ Article and tables · Results on vaccine history and Table 1, England and Wales
 
 Clinical setting · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
 
+[Meningococcal disease](EVENTS.md#meningococcus) · Reported finding
+
+[Illness after vaccination](EVENTS.md#vaccine) · Reported finding
+
 Follow-up · [Antibody measurement after meningococcal disease](FOLLOWUP.md#menc-after)
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
@@ -20055,6 +20513,8 @@ Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 Article and tables · Table 3 panel C and Figure 2
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
 
 Follow-up · [Response after hepatitis B vaccination](FOLLOWUP.md#hepb-response)
 
@@ -20080,6 +20540,8 @@ Article and tables · Results, chronic HBV infection
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
+
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
 [Measurement index and dictionary terms](MEASURES.md#mil-hbv-chronic)
@@ -20101,6 +20563,8 @@ Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 Article and tables · Table 2 panel A, stratified estimate
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
 
 Questions · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv)
 
@@ -20124,6 +20588,12 @@ Article and tables · Table 3, primary analysis for days 32–365
 
 Clinical setting · [Clinical history after measles](SETTINGS.md#post-measles)
 
+[Measles](EVENTS.md#measles) · Defines comparison groups
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
 [Measurement index and dictionary terms](MEASURES.md#measles-later)
@@ -20145,6 +20615,10 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 Article and tables · Table 3, primary analysis for days 32–365
 
 Clinical setting · [Clinical history after measles](SETTINGS.md#post-measles)
+
+[Measles](EVENTS.md#measles) · Defines comparison groups
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
@@ -20170,6 +20644,12 @@ Article and tables · Tables 1–3 and comparison of diagnoses on repeat visits
 
 Clinical setting · [Clinical history after measles](SETTINGS.md#post-measles)
 
+[Measles](EVENTS.md#measles) · Defines comparison groups
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 
 [Measurement index and dictionary terms](MEASURES.md#measles-berlin)
@@ -20193,6 +20673,8 @@ Article and tables · Table 1 and Methods, primary case definition
 > **Correction scope unresolved** · [Source notice](https://pubmed.ncbi.nlm.nih.gov/26169866/) · The Lancet links a Department of Error item in volume 386, page 30. The scope could not be established from the indexed notice. Values here follow the posted article, Tables 1 and 2.
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
@@ -20218,6 +20700,8 @@ Article and tables · Table 2, children aged 5–17 months
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
 
 [Measurement index and dictionary terms](MEASURES.md#rtss-severe)
@@ -20239,6 +20723,8 @@ Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial)
 Article and tables · Table 3, memory B-cell breadth and Figure 5
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Follow-up · [Breadth of memory B-cell recognition](FOLLOWUP.md#junju-cells)
 
@@ -20264,6 +20750,8 @@ Article and tables · Table 3, antibody breadth and Figure 5
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Follow-up · [Circulating antibody in the same children](FOLLOWUP.md#junju-serum)
 
 Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort)
@@ -20288,6 +20776,8 @@ Article and tables · Results, incidence of herpes zoster, and Figure 1
 
 Clinical setting · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 [Measurement index and dictionary terms](MEASURES.md#sps-zoster)
@@ -20310,6 +20800,8 @@ Article and tables · Table 3, all participants, prespecified pain endpoint
 
 Clinical setting · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
 [Measurement index and dictionary terms](MEASURES.md#sps-neuralgia)
@@ -20331,6 +20823,12 @@ Questions · [Recall in older adults](ATLAS.md#zoster-age)
 Abstract · Abstract, results
 
 Clinical setting · [Longer observation after vaccination](SETTINGS.md#vaccine-time)
+
+[Pertussis](EVENTS.md#pertussis) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
@@ -20356,6 +20854,8 @@ Author manuscript · Manuscript, Results, observation sets and Table 1
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#flu-watch-serology)
@@ -20379,6 +20879,8 @@ Author manuscript · Manuscript, Results and Table 1, symptomatic nasal detectio
 > Catalog note · The repository manuscript gives the numbers of people, observations across seasons, paired sera and illness reports separately. A person may contribute to more than one season.
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Follow-up · [Illness in seasons with evidence of infection](FOLLOWUP.md#flu-watch)
 
@@ -20404,6 +20906,8 @@ Article and tables · Table 2, first row and Figure 2
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
 [Measurement index and dictionary terms](MEASURES.md#activate-first)
@@ -20425,6 +20929,8 @@ Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 Article and tables · Table 2, second infection
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
@@ -20448,6 +20954,8 @@ Article and tables · Figure 2A and results, clinically relevant respiratory tra
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
 [Measurement index and dictionary terms](MEASURES.md#bcg-respiratory)
@@ -20469,6 +20977,8 @@ Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 Article and tables · Table 2, COVID-19 row
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
@@ -20492,6 +21002,10 @@ Article and tables · Table 2, admission row
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
 [Measurement index and dictionary terms](MEASURES.md#prime-admit)
@@ -20513,6 +21027,10 @@ Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 Abstract · Abstract, results
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
@@ -20536,6 +21054,14 @@ Abstract · Abstract, first-year events
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Part of a broader result
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Part of a broader result
+
+[Sepsis and shock](EVENTS.md#sepsis) · Part of a broader result
+
 Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#sickle-ipd)
@@ -20557,6 +21083,8 @@ Questions · [Revaccination after transplantation](ATLAS.md#post-transplant-reca
 Article and tables · Figure 3C and results among nontransplanted patients
 
 Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
@@ -20580,6 +21108,8 @@ Article and tables · Figure 4 and survival analysis
 
 Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function)
 
 [Measurement index and dictionary terms](MEASURES.md#ipex-transplant)
@@ -20601,6 +21131,10 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 Article and tables · Figure 3A and text on exceptions to the association
 
 Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
+
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
@@ -20624,6 +21158,10 @@ Article and tables · Figure 1, Table 1 and nonendocrine manifestations
 
 Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#apeced-cmc)
@@ -20645,6 +21183,10 @@ Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 Abstract · Abstract, oral candidiasis safety comparison
 
 Clinical setting · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
+
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
@@ -20668,6 +21210,10 @@ Abstract · Abstract, pooled safety outcomes
 
 Clinical setting · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
 
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
 [Measurement index and dictionary terms](MEASURES.md#psoriasis-long)
@@ -20689,6 +21235,8 @@ Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 Abstract · Abstract, events of special interest
 
 Clinical setting · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
@@ -20712,6 +21260,8 @@ Article and tables · Table 4, oropharyngeal candidiasis
 
 Clinical setting · [Systemic therapy for psoriasis](SETTINGS.md#psoriasis)
 
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
 Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
 [Measurement index and dictionary terms](MEASURES.md#psoriasis-cohort)
@@ -20733,6 +21283,8 @@ Questions · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 Article and tables · Abstract, safety outcomes and article safety discussion
 
 Clinical setting · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Self-tolerance and residual insulin production](ATLAS.md#islet-regulation)
 
@@ -20758,6 +21310,8 @@ Article and tables · Tables 1–2, crude proportions and duration of follow-up.
 
 Clinical setting · [Testing before immunomodulatory therapy](SETTINGS.md#screening)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
 [Measurement index and dictionary terms](MEASURES.md#tb-incident)
@@ -20779,6 +21333,8 @@ Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-conte
 Article and tables · Results and Table 2, all cases in the registry
 
 Clinical setting · [Testing before immunomodulatory therapy](SETTINGS.md#screening)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
@@ -20802,6 +21358,10 @@ Article and tables · Figure 1 and Table 1
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
 [Measurement index and dictionary terms](MEASURES.md#checkpoint-cdi)
@@ -20824,6 +21384,12 @@ Article and tables · Table 3 and concurrent enterocolitis analysis
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Course during or after illness
+
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
+
+[Infection accompanying another illness](EVENTS.md#concurrent) · Reported finding
+
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
 [Measurement index and dictionary terms](MEASURES.md#checkpoint-overlap)
@@ -20845,6 +21411,10 @@ Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint
 Article and tables · Results, recurrence analysis
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Repeat clinical episodes](EVENTS.md#repeat) · Reported finding
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
@@ -20870,6 +21440,8 @@ Article and tables · Methods, definition of serious infection, Results and Tabl
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis) · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
 
 [Measurement index and dictionary terms](MEASURES.md#melanoma-infection)
@@ -20891,6 +21463,8 @@ Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint
 Article and tables · Table 2 and associated results
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
@@ -20914,6 +21488,10 @@ Abstract · Abstract, safety findings
 
 Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)
 
+[Fever and febrile neutropenia](EVENTS.md#fever) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Part of a broader result
+
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#pal-fever)
@@ -20935,6 +21513,10 @@ Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 Article and tables · Table 2 and follow-up results
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[Tuberculosis](EVENTS.md#tb) · Course during or after illness
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
@@ -20958,6 +21540,8 @@ Article and tables · Chest imaging results
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
+[Tuberculosis](EVENTS.md#tb) · Course during or after illness
+
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
 [Measurement index and dictionary terms](MEASURES.md#blantyre-imaging)
@@ -20979,6 +21563,10 @@ Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 Article and tables · Table 3 and spirometry results
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[Tuberculosis](EVENTS.md#tb) · Course during or after illness
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
@@ -21002,6 +21590,10 @@ Article and tables · Table 4 and preceding paired analysis
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
+[Tuberculosis](EVENTS.md#tb) · Course during or after illness
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 
 [Measurement index and dictionary terms](MEASURES.md#blantyre-individual)
@@ -21023,6 +21615,8 @@ Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
 Article and tables · Figure 1 and Table 2, convalescent group
 
 Clinical setting · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
@@ -21048,6 +21642,10 @@ Article and tables · Inpatient results preceding Table 4
 
 Clinical setting · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[Acute kidney injury](EVENTS.md#kidney) · Reported finding
+
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#graft-acute)
@@ -21071,6 +21669,8 @@ Article and tables · Table 4, serum creatinine row
 > Source note · The final creatinine mean differs by 0.01 mg/dL between the results text and Table 4. The table value and its accompanying standard deviation are used.
 
 Clinical setting · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
@@ -21096,6 +21696,10 @@ Article and tables · Figure 2A and results on patient-perceived recovery
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
 Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 
 [Measurement index and dictionary terms](MEASURES.md#phosp-recovery)
@@ -21117,6 +21721,10 @@ Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 Article and tables · Figure 2A and primary outcome
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
@@ -21140,6 +21748,10 @@ Article and tables · Figures 2B–D and 3
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
 [Measurement index and dictionary terms](MEASURES.md#recovery-support)
@@ -21161,6 +21773,8 @@ Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 Article and tables · Table 2 and results on health-related quality of life
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
@@ -21184,6 +21798,10 @@ Article and tables · Results, 28-day mortality, primary outcome table and survi
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
 [Measurement index and dictionary terms](MEASURES.md#metcovid-survival)
@@ -21205,6 +21823,8 @@ Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 Article and tables · Figure 1 and Table 2, FVC rows
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
 
 Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
@@ -21230,6 +21850,10 @@ Article and tables · Figure 1 and Table 2, primary time-to-event analysis
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
+[Pneumonia](EVENTS.md#pneumonia) · Course during or after illness
+
+[Organ support, discharge and clinical stability](EVENTS.md#support) · Reported finding
+
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#step-stable)
@@ -21251,6 +21875,10 @@ Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 Article and tables · Table 2, recurrent pneumonia across the follow-up population
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Repeat clinical episodes](EVENTS.md#repeat) · Reported finding
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
@@ -21274,6 +21902,12 @@ Article and tables · Table 2, secondary infections
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
+[Pneumonia](EVENTS.md#pneumonia) · Course during or after illness
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#step-later)
@@ -21295,6 +21929,10 @@ Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 Article and tables · Table 2, primary endpoint
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[Pneumonia](EVENTS.md#pneumonia) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
 
@@ -21318,6 +21956,10 @@ Article and tables · Figure 2 and results on cognition
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-cognitive)
@@ -21339,6 +21981,10 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 Article and tables · Table 3 and results on functional limitations
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
 
@@ -21362,6 +22008,10 @@ Article and tables · Figure 2 and multistate analysis, set 1
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
 [Measurement index and dictionary terms](MEASURES.md#sepsis-states)
@@ -21383,6 +22033,10 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific 
 Article and tables · Table 2 and results on prevalent and new symptoms
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
 
 Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
@@ -21406,6 +22060,8 @@ Abstract · Abstract, results
 
 Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
+
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 [Measurement index and dictionary terms](MEASURES.md#meningitis-late)
@@ -21427,6 +22083,8 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 Abstract · Abstract, results
 
 Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
@@ -21452,6 +22110,10 @@ Abstract · Abstract, results
 
 Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 [Measurement index and dictionary terms](MEASURES.md#meningitis-malawi)
@@ -21476,6 +22138,10 @@ Article and tables · Results, outcome and hearing paragraphs preceding Table 4,
 
 Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 [Measurement index and dictionary terms](MEASURES.md#meningitis-survivors)
@@ -21497,6 +22163,10 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 Article and tables · Results on nonsevere outcomes, citing Table S5
 
 Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
@@ -21520,6 +22190,10 @@ Article and tables · Results on the primary outcome and Figure 2
 
 Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
+
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#pdmc-events)
@@ -21541,6 +22215,10 @@ Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 Article and tables · Figure 2 and results by period
 
 Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
@@ -21564,6 +22242,12 @@ Abstract · Abstract, results
 
 Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Part of a broader result
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
+
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#pdmc-malawi)
@@ -21585,6 +22269,8 @@ Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 Article and tables · Table 4, control versus intervention
 
 Clinical setting · [Enteric illness and growth in early life](SETTINGS.md#growth)
+
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
 
 Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth)
 
@@ -21608,6 +22294,10 @@ Article and tables · Figure 3, height attainment analysis for subclinical infec
 
 Clinical setting · [Enteric illness and growth in early life](SETTINGS.md#growth)
 
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Case or testing criterion
+
+[Testing, identification and carriage](EVENTS.md#testing) · Defines comparison groups
+
 Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
 [Measurement index and dictionary terms](MEASURES.md#maled-length)
@@ -21629,6 +22319,8 @@ Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 Article and tables · Table III and results on infection over time
 
 Clinical setting · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
@@ -21652,6 +22344,8 @@ Article and tables · Figure 2 and abstract for intervals
 
 Clinical setting · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
 [Measurement index and dictionary terms](MEASURES.md#thymus-survival)
@@ -21673,6 +22367,8 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 Article and tables · Table IV and results on deaths
 
 Clinical setting · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
@@ -21696,6 +22392,8 @@ Article and tables · Clinical outcomes and Table II
 
 Clinical setting · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
 [Measurement index and dictionary terms](MEASURES.md#thymus-europe-deaths)
@@ -21717,6 +22415,12 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 Article and tables · Results on transplantation complications
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Part of a broader result
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Part of a broader result
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Part of a broader result
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
@@ -21740,6 +22444,10 @@ Abstract · Abstract, results
 
 Clinical setting · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
 
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
 [Measurement index and dictionary terms](MEASURES.md#saliva-carriage)
@@ -21761,6 +22469,10 @@ Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 Article and tables · Table 3 and results on individual oral lesions
 
 Clinical setting · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
+
+[Candida and mucocutaneous candidiasis](EVENTS.md#candida) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
@@ -21784,6 +22496,8 @@ Article and tables · Table 2, system organ class
 
 Clinical setting · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 
 [Measurement index and dictionary terms](MEASURES.md#mast-events)
@@ -21805,6 +22519,12 @@ Questions · [Mast cells in chronic urticaria](ATLAS.md#mast-cell-response)
 Article results and figures · Results, respiratory illness and Figure 4A–B
 
 Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
+
+[Rhinovirus](EVENTS.md#rhinovirus) · Reported finding
+
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Case or testing criterion
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
@@ -21828,6 +22548,10 @@ Abstract · Abstract, selected adverse events
 
 Clinical setting · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
 [Measurement index and dictionary terms](MEASURES.md#lilac-infections)
@@ -21849,6 +22573,10 @@ Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-sourc
 Registry results · ClinicalTrials.gov results, Other adverse events, groups EG003 and EG000
 
 Clinical setting · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-source)
 
@@ -21872,6 +22600,8 @@ Article and tables · Table 2 and Figure 2A
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-meaningful)
@@ -21893,6 +22623,8 @@ Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 Article and tables · Table 2, patients with an event, above the incidence-rate rows
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
@@ -21918,6 +22650,8 @@ Author manuscript · Accepted manuscript, Figure 1, primary outcome and Table 3
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-kidney-monitor)
@@ -21940,6 +22674,8 @@ Article result excerpt · Results, primary outcome and trial abstract
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#capsil-disease)
@@ -21961,6 +22697,10 @@ Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver
 Abstract · Abstract, results
 
 Clinical setting · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Course during or after illness
+
+[Recovery and persistent effects](EVENTS.md#recovery) · Reported finding
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -21986,6 +22726,8 @@ Article and tables · Table 2, infections per patient per year
 
 Clinical setting · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
 [Measurement index and dictionary terms](MEASURES.md#subclass-crossover)
@@ -22010,6 +22752,8 @@ Article and tables · Table 2, severe infections per patient per year
 
 Clinical setting · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
 [Measurement index and dictionary terms](MEASURES.md#subclass-severe)
@@ -22031,6 +22775,8 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 Abstract · Abstract, infection follow-up
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
 
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
@@ -22054,6 +22800,8 @@ Abstract · Abstract, results
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
+[Hepatitis B](EVENTS.md#hepatitis-b) · Reported finding
+
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
 [Measurement index and dictionary terms](MEASURES.md#dialysis-incident)
@@ -22076,6 +22824,8 @@ Article and tables · Table 2 and Figure 7, cumulative incidence within the dono
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
 [Measurement index and dictionary terms](MEASURES.md#bela-surveillance)
@@ -22097,6 +22847,8 @@ Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimu
 Article and tables · Figure 2, analyses A1.1.1 and A1.1.2
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Questions · [Costimulation after kidney transplant](ATLAS.md#transplant-costimulation)
 
@@ -22122,6 +22874,12 @@ Article and table excerpts · Participant disposition, Figure 1 and Table 2, pro
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Influenza-like illness](EVENTS.md#flu-like) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
+
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 [Measurement index and dictionary terms](MEASURES.md#flu-age-illness)
@@ -22143,6 +22901,10 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 Abstract · Abstract, results
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
@@ -22166,6 +22928,10 @@ Registry results · Other adverse events, EG000 versus EG003 and EG001 versus EG
 
 Clinical setting · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#hae-respiratory)
@@ -22187,6 +22953,10 @@ Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 Registry results · Other adverse events, nasopharyngitis, EG000–EG002
 
 Clinical setting · [Hereditary angioedema with C1 inhibitor deficiency](SETTINGS.md#angioedema)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Plasma regulation and tissue swelling](ATLAS.md#plasma-regulation)
 
@@ -22210,6 +22980,10 @@ Article and tables · Results, Outcomes, paragraph before Figure 3 and Figure 3 
 
 Clinical setting · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Course during or after illness
+
+[Acute kidney injury](EVENTS.md#kidney) · Reported finding
+
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
 [Measurement index and dictionary terms](MEASURES.md#falciparum-aki)
@@ -22231,6 +23005,10 @@ Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 Article and tables · Results, paragraph reporting acute kidney injury after enrollment
 
 Clinical setting · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Course during or after illness
+
+[Acute kidney injury](EVENTS.md#kidney) · Reported finding
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
@@ -22254,6 +23032,10 @@ Article and tables · Results, primary outcome and Table 2. Compare the complete
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
+[Organ support, discharge and clinical stability](EVENTS.md#support) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
 [Measurement index and dictionary terms](MEASURES.md#aster-support)
@@ -22275,6 +23057,8 @@ Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 Article and tables · Table 2, all data, parasite density and Statistical analyses
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
@@ -22298,6 +23082,10 @@ Article and tables · Table 2, all data, objective temperature and footnote
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
+
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#uganda-temperature)
@@ -22319,6 +23107,10 @@ Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 Article and tables · Table 2, all data, symptomatic disease and Statistical analyses
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
@@ -22342,6 +23134,10 @@ Article and tables · Tables 1–2 and Figure 1B–C
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#mali-detection)
@@ -22363,6 +23159,8 @@ Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 Article and tables · Tables 1–2 and Figure 1A
 
 Clinical setting · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [Illness at a given infection burden](ATLAS.md#disease-tolerance)
 
@@ -22386,6 +23184,10 @@ Article and tables · Results, first paragraph
 
 Clinical setting · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#renal-survivors)
@@ -22407,6 +23209,10 @@ Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Who return
 Article and tables · Results, group definitions preceding Figure 2
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Defines comparison groups
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Defines comparison groups
 
 Questions · [Tracking T-cell clones](ATLAS.md#tracking-clones)
 
@@ -22430,6 +23236,12 @@ Abstract · Abstract, visit comparison
 
 Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
 
+[Rhinovirus](EVENTS.md#rhinovirus) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Defines comparison groups
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
 [Measurement index and dictionary terms](MEASURES.md#copd-exacerbation)
@@ -22451,6 +23263,10 @@ Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 Abstract · Abstract, Findings
 
 Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
+
+[Rhinovirus](EVENTS.md#rhinovirus) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
@@ -22474,6 +23290,10 @@ Abstract · Abstract, Findings
 
 Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
 
+[Rhinovirus](EVENTS.md#rhinovirus) · Course during or after illness
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
 [Measurement index and dictionary terms](MEASURES.md#asthma-lower)
@@ -22495,6 +23315,10 @@ Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 Article and tables · Table 1 and Figure 1. Results, separate and combined follow-up series
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Rhinovirus](EVENTS.md#rhinovirus) · Course during or after illness
+
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Reported finding
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
@@ -22518,6 +23342,12 @@ Article and tables · Table 1 totals, Results on symptom duration and Figure 5D
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
+[Influenza](EVENTS.md#influenza) · Course during or after illness
+
+[Influenza-like illness](EVENTS.md#flu-like) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
 [Measurement index and dictionary terms](MEASURES.md#influenza-illness-time)
@@ -22539,6 +23369,8 @@ Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 Article and tables · Table 3, first six months after primary infection
 
 Clinical setting · [Respiratory surveillance at different ages](SETTINGS.md#rsv-course)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
@@ -22562,6 +23394,10 @@ Article and tables · Table 5, severe lower respiratory illness
 
 Clinical setting · [Respiratory surveillance at different ages](SETTINGS.md#rsv-course)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-severe)
@@ -22583,6 +23419,10 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 Author manuscript · Manuscript, Tables 2 and 4 and Results, lines 160–166 and 181–184
 
 Clinical setting · [Respiratory surveillance at different ages](SETTINGS.md#rsv-course)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
@@ -22606,6 +23446,14 @@ Author manuscript · Manuscript, Results, lines 178–187 and Table 4
 
 Clinical setting · [Respiratory surveillance at different ages](SETTINGS.md#rsv-course)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
+
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#rsv-older-hospital)
@@ -22627,6 +23475,10 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 Abstract · Abstract, results
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
@@ -22650,6 +23502,10 @@ Abstract · Abstract, results
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 [Measurement index and dictionary terms](MEASURES.md#pcd-state)
@@ -22671,6 +23527,10 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 Abstract · Abstract, results
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Staphylococcus aureus and Pseudomonas aeruginosa](EVENTS.md#other-bacteria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
@@ -22694,6 +23554,12 @@ Article and tables · Table 5, samples by age group and exacerbation status
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
+[Staphylococcus aureus and Pseudomonas aeruginosa](EVENTS.md#other-bacteria) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Defines comparison groups
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 [Measurement index and dictionary terms](MEASURES.md#pcd-detections)
@@ -22716,6 +23582,10 @@ Article and tables · Figure 3A–C and results, repeated negative cultures
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
+[Staphylococcus aureus and Pseudomonas aeruginosa](EVENTS.md#other-bacteria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
 [Measurement index and dictionary terms](MEASURES.md#promise-persistence)
@@ -22737,6 +23607,10 @@ Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 Abstract · Abstract, results
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
+
+[Staphylococcus aureus and Pseudomonas aeruginosa](EVENTS.md#other-bacteria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
@@ -22762,6 +23636,8 @@ Author manuscript · Accepted manuscript, secondary outcomes, Table 3 and Figure
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-kidney-replication)
@@ -22785,6 +23661,10 @@ Article and tables · Efficacy, first secondary endpoint and Figure 3, outcome d
 > Catalog note · The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication.
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Case or testing criterion
 
 Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
 
@@ -22810,6 +23690,8 @@ Article and tables · Results, Serious infections and Table 3, immunoglobulin su
 
 Clinical setting · [Maintenance treatment for multiple sclerosis](SETTINGS.md#ms-treatment)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Antibody responses during therapy](ATLAS.md#treatment-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#ms-ig-classes)
@@ -22833,6 +23715,10 @@ Article and tables · Results, Infections and immunologic recovery, first paragr
 > Catalog note · The randomized population numbered 224. The infection summary covers 220 transplant recipients. The article reports combined infection counts and describes the group comparison separately.
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
 
 Questions · [Recovery after cord blood transplantation](ATLAS.md#cord-blood)
 
@@ -22858,6 +23744,10 @@ Article and tables · Results, paragraph immediately preceding Table 3 and parti
 
 Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
+
+[Repeat clinical episodes](EVENTS.md#repeat) · Reported finding
+
 Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
 
 [Measurement index and dictionary terms](MEASURES.md#zinc-recurrence)
@@ -22881,6 +23771,8 @@ Article and tables · Results, final sentence before Table 3, and respiratory ro
 > Catalog note · The Results text gives 78 and 76 children for follow-up. Table 3 labels the groups as 36 and 32 and uses inconsistent variability labels. Only the explicit participant counts in the text are used for diarrhea. The 190 originally enrolled children may overlap with the permeability series.
 
 Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes)
 
@@ -22906,6 +23798,8 @@ Registry results · Results, primary outcome 1, any strain, and Cox analysis
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
 [Measurement index and dictionary terms](MEASURES.md#mf-cases)
@@ -22929,6 +23823,8 @@ Registry results · Results, outcome 2, ages 6 to under 24 months, any strain
 > Catalog note · The registration and the report by Vesikari and colleagues (2018) describe the same trial. The efficacy set required follow-up after the final vaccination. The smaller antibody set required paired evaluable serum samples.
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
@@ -22954,6 +23850,8 @@ Abstract · Abstract, Findings, prespecified age subgroup and registry outcome 2
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 
 [Measurement index and dictionary terms](MEASURES.md#mf-relative)
@@ -22975,6 +23873,8 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 Article and tables · Statistical analysis, Table 2 and notes, exercise and control groups
 
 Clinical setting · [Exercise and reported respiratory illness](SETTINGS.md#physical-activity)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
@@ -23000,6 +23900,8 @@ Article and tables · Table 2, total illnesses, episodes per participant and peo
 
 Clinical setting · [Exercise and reported respiratory illness](SETTINGS.md#physical-activity)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
 [Measurement index and dictionary terms](MEASURES.md#mepari2-events)
@@ -23023,6 +23925,8 @@ Article and tables · Statistical methods, Table 2 and Results, prespecified reg
 > Catalog note · MEPARI-2 enrolled a separate cohort of 413 adults. The main analysis used a one-sided threshold of .025. The table of unadjusted outcomes and the prespecified regression analysis report different comparisons.
 
 Clinical setting · [Exercise and reported respiratory illness](SETTINGS.md#physical-activity)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
@@ -23048,6 +23952,8 @@ Article and tables · Table 2, virus identification rows and footnotes 2 and 4
 
 Clinical setting · [Exercise and reported respiratory illness](SETTINGS.md#physical-activity)
 
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Reported finding
+
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
 [Measurement index and dictionary terms](MEASURES.md#mepari2-tested)
@@ -23071,6 +23977,8 @@ Article and tables · Results, Breakthrough infections and Figure 6B
 > Catalog note · The CLARITY IBD investigators analyzed the serum response, the paired cellular and serum response and clinical follow-up in different subsets. Treatment was not randomly assigned.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
 
 Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 
@@ -23096,6 +24004,10 @@ Article and tables · Results, Breakthrough infections, first paragraph
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Recognition of supplied fragments](ATLAS.md#peptide-readout)
 
 [Measurement index and dictionary terms](MEASURES.md#clarity-admissions)
@@ -23119,6 +24031,8 @@ Abstract · Abstract, symptom score correlation
 > Catalog note · The enrollment total is not the denominator for the correlation among infected participants. This prospective study and the Flu Watch study have distinct published enrollment descriptions.
 
 Clinical setting · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
+
+[Influenza](EVENTS.md#influenza) · Course during or after illness
 
 Follow-up · [Pre-existing cellular response and symptom burden](FOLLOWUP.md#pandemic)
 
@@ -23146,6 +24060,8 @@ Article result excerpt · Table 2, serotype Ia, composite of early and late onse
 
 Clinical setting · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
 
+[Group B streptococcal disease](EVENTS.md#group-b) · Defines comparison groups
+
 Questions · [Antibody function at birth](ATLAS.md#cord-function)
 
 [Measurement index and dictionary terms](MEASURES.md#gbs-matched-a)
@@ -23169,6 +24085,8 @@ Article result excerpt · Table 2, serotype III, composite of early and late ons
 > Catalog note · Table 2 supplies the matched subset sizes in infants born at 34 weeks or later. The report describes 38,233 mother–newborn pairs. The linked registration lists an enrollment of 35,274. Neither figure supplies the denominator of the matched comparison.
 
 Clinical setting · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
+
+[Group B streptococcal disease](EVENTS.md#group-b) · Defines comparison groups
 
 Questions · [Antibody function at birth](ATLAS.md#cord-function)
 
@@ -23194,6 +24112,8 @@ Article result excerpt · Results, seroepidemiologic study enrollment and Figure
 
 Clinical setting · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
 
+[Group B streptococcal disease](EVENTS.md#group-b) · Reported finding
+
 Questions · [Antibody function at birth](ATLAS.md#cord-function)
 
 [Measurement index and dictionary terms](MEASURES.md#gbs-surveillance)
@@ -23217,6 +24137,8 @@ Article results and figures · Results, sections 3.1 and 3.3, and Figure 1A
 > Catalog note · The 239 enrollments include 63 repeat participants. Five illnesses began before the four-week assessment and were excluded from the prospective comparison.
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Follow-up · [Enzyme activity before the influenza season ended](FOLLOWUP.md#hartford)
 
@@ -23244,6 +24166,8 @@ Article and tables · Study design, Figure 1 and first Results paragraph
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
 [Measurement index and dictionary terms](MEASURES.md#four-season-illness)
@@ -23267,6 +24191,8 @@ Article results and figures · Results, case definition and Figure 3A
 > Catalog note · Of the 30 cases in four seasons, this article excluded three A/H1N1 cases and one A/H3N2 case with incomplete laboratory data. Its 26 cases and the granzyme article’s 27 cases come from overlapping observations.
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
@@ -23292,6 +24218,8 @@ Article results and figures · Results, surveillance and Figure 3A–B
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
 Questions · [From enzyme activity to later illness](ATLAS.md#cellular-readouts)
 
 [Measurement index and dictionary terms](MEASURES.md#four-season-granzyme)
@@ -23315,6 +24243,8 @@ Registry results · Registry results, Phase B, outcome 23, confirmed cases
 > Catalog note · Phase B of the randomized trial covers years two through ten. The antibody analysis population changes by visit. Analyses of the full program and its national subsets can include the same children. The main global publication is held separately because of a correction.
 
 Clinical setting · [Childhood vaccination against varicella](SETTINGS.md#varicella)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
@@ -23340,6 +24270,8 @@ Article and tables · Sections 3.1 and 3.4, Table 2 and Figures 2–5
 
 Clinical setting · [Childhood vaccination against varicella](SETTINGS.md#varicella)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 [Measurement index and dictionary terms](MEASURES.md#varicella-marker)
@@ -23363,6 +24295,8 @@ Article and tables · Results, study population and Table 2, cases and efficacy
 > Catalog note · This is a country subset of the European trial. The entire follow-up window differs from the Phase B result in the public registry. Cases and denominators must not be summed across reports.
 
 Clinical setting · [Childhood vaccination against varicella](SETTINGS.md#varicella)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
@@ -23388,6 +24322,8 @@ Abstract · Abstract, ten-year results
 
 Clinical setting · [Childhood vaccination against varicella](SETTINGS.md#varicella)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
 [Measurement index and dictionary terms](MEASURES.md#varicella-clinical)
@@ -23411,6 +24347,8 @@ Abstract · Abstract, clinical outcomes following pre-exposure testing
 > Catalog note · Donors supplied blood before the outbreak. The neutralization comparison, immune changes in paired samples and symptom history among noncases have different denominators.
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+[Measles](EVENTS.md#measles) · Reported finding
 
 Follow-up · [Archived samples before a measles outbreak](FOLLOWUP.md#donors)
 
@@ -23438,6 +24376,12 @@ Article result excerpt · Results, case descriptions, Table 1 and abstract, vacc
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
+[Measles](EVENTS.md#measles) · Reported finding
+
+[Illness after vaccination](EVENTS.md#vaccine) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
+
 Questions · [Antibody before and after illness](ATLAS.md#measles-paired)
 
 [Measurement index and dictionary terms](MEASURES.md#measles-workplace)
@@ -23461,6 +24405,8 @@ Abstract · Abstract, separate human validation cohort
 > Catalog note · Only the human components of this mixed-species study are included. The clinical association, tissue measurements and cellular testing have different denominators. The abstract does not give their participant counts.
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
+
+[Infected ulcers, healing and recurrence](EVENTS.md#wounds) · Reported finding
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -23486,6 +24432,8 @@ Article and tables · Results, event times, Table 3 and missing-data paragraph
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
+[Infected ulcers, healing and recurrence](EVENTS.md#wounds) · Reported finding
+
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 [Measurement index and dictionary terms](MEASURES.md#ulcer-healing)
@@ -23509,6 +24457,8 @@ Article and tables · Statistical analysis and Figure 2, cumulative incidence
 > Catalog note · Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer.
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
+
+[Infected ulcers, healing and recurrence](EVENTS.md#wounds) · Reported finding
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -23534,6 +24484,8 @@ Article and tables · Table 3 and Results, event times
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
+[Infected ulcers, healing and recurrence](EVENTS.md#wounds) · Reported finding
+
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 [Measurement index and dictionary terms](MEASURES.md#ulcer-recurrence)
@@ -23557,6 +24509,8 @@ Article and tables · Table 3, amputation row and footnote a
 > Catalog note · Of 400 original CODIFI participants, 299 contributed follow-up. Table 3 cross-tabulates healing and other events. A person could have an amputation for a different wound on the same foot and still heal the index ulcer.
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
+
+[Infected ulcers, healing and recurrence](EVENTS.md#wounds) · Reported finding
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
@@ -23582,6 +24536,10 @@ Article and tables · Table 3, mortality row
 
 Clinical setting · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
+[Infected ulcers, healing and recurrence](EVENTS.md#wounds) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
 [Measurement index and dictionary terms](MEASURES.md#ulcer-death)
@@ -23603,6 +24561,10 @@ Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 Article results and figures · Figure 1A–B and results on illness during year one
 
 Clinical setting · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
 
 Follow-up · [Cord blood and the first year of life](FOLLOWUP.md#ureca)
 
@@ -23628,6 +24590,10 @@ Article results and figures · Results, respiratory samples and reference to Tab
 
 Clinical setting · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
 
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
 [Measurement index and dictionary terms](MEASURES.md#ureca-visits)
@@ -23649,6 +24615,10 @@ Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 Abstract · Abstract, Methods and Results
 
 Clinical setting · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
 
 Follow-up · [Blood at one month and later respiratory illness](FOLLOWUP.md#first-month)
 
@@ -23676,6 +24646,10 @@ Registry results · Other adverse events, Eczema infected and Participant Flow
 
 Clinical setting · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
 [Measurement index and dictionary terms](MEASURES.md#petite-eczema)
@@ -23699,6 +24673,10 @@ Registry results · Other adverse events, Impetigo and Participant Flow
 > Catalog note · The registry lists children affected by each event. A separate appraisal (PMID 28868633) discusses event comparisons in this same trial. A child may contribute more than one event. The immunology subset is smaller than the safety population.
 
 Clinical setting · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
@@ -23724,6 +24702,10 @@ Registry results · Other adverse events, Nasopharyngitis and Participant Flow
 
 Clinical setting · [Topical care in eczema and vitiligo](SETTINGS.md#topical)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
 [Measurement index and dictionary terms](MEASURES.md#petite-nose)
@@ -23748,6 +24730,8 @@ Article and tables · Table 4, Infections and infestations in both sections
 
 Clinical setting · [Sjögren disease and oral findings](SETTINGS.md#dry-mouth)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 
 [Measurement index and dictionary terms](MEASURES.md#tractiss-events)
@@ -23769,6 +24753,8 @@ Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 Article and tables · Fever, infections, and inflammation. Tables 1 and 6
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 [Earlier record · P01-P7](INVENTORY.md#p01-p7)
 
@@ -23794,6 +24780,10 @@ Article results and figures · Figure 1A and accompanying text, prospective regi
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Case or testing criterion
+
 [Earlier record · P01-P5](INVENTORY.md#p01-p5)
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
@@ -23817,6 +24807,16 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 Abstract · Abstract, natural history period
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
+[Oral disease and mucosal injury](EVENTS.md#mouth) · Reported finding
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
 
 [Earlier record · P01-P4](INVENTORY.md#p01-p4)
 
@@ -23842,6 +24842,10 @@ Abstract · Abstract, results on septic deaths
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
 [Earlier record · P01-P8](INVENTORY.md#p01-p8)
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
@@ -23865,6 +24869,12 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 Abstract · Abstract, infection and mortality outcomes
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 [Earlier record · P01-P10](INVENTORY.md#p01-p10)
 
@@ -23890,6 +24900,8 @@ Article and tables · Results, periodontal assessment and Tables I–III
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
+[Oral disease and mucosal injury](EVENTS.md#mouth) · Reported finding
+
 [Earlier record · P01-P9](INVENTORY.md#p01-p9)
 
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
@@ -23913,6 +24925,8 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 Abstract · Abstract, methods and periodontal outcomes
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
+
+[Oral disease and mucosal injury](EVENTS.md#mouth) · Reported finding
 
 [Earlier record · P01-P11](INVENTORY.md#p01-p11)
 
@@ -23938,6 +24952,10 @@ Abstract · Abstract, exposure-adjusted incidence
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
 [Earlier record · P02-P4](INVENTORY.md#p02-p4)
 
 Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital records and infection](ATLAS.md#bowel-hospital)
@@ -23961,6 +24979,10 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital r
 Abstract · Abstract, outpatient comparison and follow-up
 
 Clinical setting · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
+
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 [Earlier record · P02-C1](INVENTORY.md#p02-c1)
 
@@ -23986,6 +25008,10 @@ Article and tables · Results, opening paragraph and Table 2
 
 Clinical setting · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 [Earlier record · P02-C3](INVENTORY.md#p02-c3)
 
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
@@ -24009,6 +25035,10 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 Article and tables · Table 1 and Results, incidence and classification of positive tests
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 [Earlier record · P02-P10](INVENTORY.md#p02-p10)
 
@@ -24034,6 +25064,10 @@ Article and tables · Diagnostic criteria and Results, Tables 2 and 3
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 [Earlier record · P02-P8](INVENTORY.md#p02-p8)
 
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
@@ -24057,6 +25091,8 @@ Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 Article and tables · Outcome definitions and Results, incidence densities for both endpoints
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
 
 [Earlier record · P02-C2](INVENTORY.md#p02-c2)
 
@@ -24082,6 +25118,8 @@ Article and tables · Outcomes and Results, first infection. Tables 1 and 2.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Reported finding
+
 [Earlier record · P02-P5](INVENTORY.md#p02-p5)
 
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
@@ -24105,6 +25143,12 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 Article and tables · Tables 2, 4 and 5, ulcerative colitis columns and clostridial rows
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
 
 [Earlier record · P02-P7](INVENTORY.md#p02-p7)
 
@@ -24130,6 +25174,8 @@ Article and tables · Tables 2 and 3, ulcerative colitis stratum
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 [Earlier record · P02-P6](INVENTORY.md#p02-p6)
 
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
@@ -24153,6 +25199,8 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 Abstract · Abstract, matched cohort and subgroup analysis
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 [Earlier record · P02-P11](INVENTORY.md#p02-p11)
 
@@ -24178,6 +25226,10 @@ Article results and figures · Ulcerative colitis results, Figure 1b and explora
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Clostridioides difficile](EVENTS.md#c-difficile) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 [Earlier record · P02-P9](INVENTORY.md#p02-p9)
 
 Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
@@ -24202,6 +25254,8 @@ Article and tables · Table 3, adjudicated infections excluding herpes
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
 Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 
 [Measurement index and dictionary terms](MEASURES.md#adol-infections)
@@ -24223,6 +25277,8 @@ Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
 Article and tables · Table 2, adjudicated nonherpetic skin infections and footnotes
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
 
 [Earlier record · P03-P7](INVENTORY.md#p03-p7)
 
@@ -24248,6 +25304,12 @@ Article and tables · Table 3, preferred terms by treatment
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses) · Part of a broader result
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 [Earlier record · P03-P17](INVENTORY.md#p03-p17)
 
 Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema)
@@ -24272,6 +25334,12 @@ Registry results · Registry, other adverse events by term and time frame
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 
 [Measurement index and dictionary terms](MEASURES.md#peli-events)
@@ -24293,6 +25361,10 @@ Questions · [Thickness and permeability](ATLAS.md#child-skin-structure)
 Registry results · Registry adverse events, time frame, threshold and three nonserious terms
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 [Earlier record · P03-P18](INVENTORY.md#p03-p18)
 
@@ -24318,6 +25390,8 @@ Article and tables · Table 1, overall infections
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 [Earlier record · P03-P1](INVENTORY.md#p03-p1)
 
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
@@ -24341,6 +25415,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 Article and tables · Table 1, skin structures and soft tissue infections and footnote c
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
 
 [Earlier record · P03-P2](INVENTORY.md#p03-p2)
 
@@ -24366,6 +25442,8 @@ Article and tables · Table 1, serious or severe infections
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 [Earlier record · P03-P4](INVENTORY.md#p03-p4)
 
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
@@ -24389,6 +25467,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 Article and tables · Table 1, herpesviral total, and supplementary Table E3, events
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Grouped herpesvirus reports](EVENTS.md#herpes-group) · Reported finding
 
 [Earlier record · P03-P5](INVENTORY.md#p03-p5)
 
@@ -24414,6 +25494,12 @@ Article and tables · Table 1, clinically important herpesviral infections and t
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Grouped herpesvirus reports](EVENTS.md#herpes-group) · Reported finding
+
+[Herpes simplex and eczema herpeticum](EVENTS.md#simplex) · Part of a broader result
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Part of a broader result
+
 [Earlier record · P03-P6](INVENTORY.md#p03-p6)
 
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
@@ -24437,6 +25523,8 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 Article and tables · Table 1, non-skin infections and footnote e
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 [Earlier record · P03-P15](INVENTORY.md#p03-p15)
 
@@ -24462,6 +25550,14 @@ Article and tables · Table 2, preferred terms for oral herpes, molluscum contag
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses) · Part of a broader result
+
+[Herpes simplex and eczema herpeticum](EVENTS.md#simplex) · Part of a broader result
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 [Earlier record · P03-P16](INVENTORY.md#p03-p16)
 
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
@@ -24485,6 +25581,8 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 Article and tables · Table II, European American eczema groups and combined genotype contrast
 
 Clinical setting · [Atopic dermatitis and inherited barrier variation](SETTINGS.md#eczema-history)
+
+[Herpes simplex and eczema herpeticum](EVENTS.md#simplex) · Reported finding
 
 [Earlier record · P03-P9](INVENTORY.md#p03-p9)
 
@@ -24510,6 +25608,10 @@ Abstract · Abstract, recurrent skin infection requiring antibiotics
 
 Clinical setting · [Atopic dermatitis and inherited barrier variation](SETTINGS.md#eczema-history)
 
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Case or testing criterion
+
 [Earlier record · P03-P10](INVENTORY.md#p03-p10)
 
 Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
@@ -24533,6 +25635,10 @@ Questions · [Filaggrin and the skin barrier](ATLAS.md#skin-inheritance)
 Article results and figures · Results, univariable skin infection models and text accompanying Figure 3
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 [Earlier record · P03-P11](INVENTORY.md#p03-p11)
 
@@ -24558,6 +25664,12 @@ Abstract · Abstract, matched cohorts and year one analysis
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Grouped herpesvirus reports](EVENTS.md#herpes-group) · Part of a broader result
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Part of a broader result
+
 [Earlier record · P03-P12](INVENTORY.md#p03-p12)
 
 Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
@@ -24581,6 +25693,10 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 Abstract · Abstract, pooled and phase-specific results
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Grouped herpesvirus reports](EVENTS.md#herpes-group) · Part of a broader result
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
 
 [Earlier record · P03-P13](INVENTORY.md#p03-p13)
 
@@ -24606,6 +25722,14 @@ Abstract · Abstract, trial selection and pooled comparisons
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Grouped herpesvirus reports](EVENTS.md#herpes-group) · Part of a broader result
+
+[Herpes simplex and eczema herpeticum](EVENTS.md#simplex) · Part of a broader result
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 [Earlier record · P03-P14](INVENTORY.md#p03-p14)
 
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events in eczema](ATLAS.md#skin-viral)
@@ -24629,6 +25753,8 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes) · [Viral events 
 Article and tables · Table 2, myeloma and non-Hodgkin B-cell lymphoma rows
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 [Earlier record · P04-P7](INVENTORY.md#p04-p7)
 
@@ -24656,6 +25782,8 @@ Article and tables · Figure 1, participant flow. Table 2, total vaccinated coho
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 [Earlier record · P04-P3](INVENTORY.md#p04-p3)
 
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
@@ -24681,6 +25809,8 @@ Article and tables · Results, secondary clinical outcomes following the primary
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 [Earlier record · P04-P4](INVENTORY.md#p04-p4)
 
@@ -24708,6 +25838,10 @@ Article and tables · Results, hospitalization rate and hazard ratio
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 [Earlier record · P04-P4](INVENTORY.md#p04-p4)
 
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
@@ -24733,6 +25867,8 @@ Article and tables · Table 1, antiviral duration. Results, participant characte
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 [Earlier record · P04-P6](INVENTORY.md#p04-p6)
 
@@ -24760,6 +25896,10 @@ Registry results · Registry, serious adverse events, four terms beginning with 
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 [Earlier record · P04-P8](INVENTORY.md#p04-p8)
 
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
@@ -24783,6 +25923,10 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 Article and tables · Results following Table 3, and Table 6, duration of pain
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Course during or after illness
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
 
 [Earlier record · P04-P5](INVENTORY.md#p04-p5)
 
@@ -24808,6 +25952,8 @@ Abstract · Abstract, cohort, follow-up and vaccination analysis
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 [Earlier record · P04-P11](INVENTORY.md#p04-p11)
 
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
@@ -24831,6 +25977,8 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 Abstract · Abstract, efficacy population and confirmed cases
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 Follow-up · [Updated binding results and zoster](FOLLOWUP.md#v212)
 
@@ -24858,6 +26006,8 @@ Registry results · Registry, primary outcome, solid tumor groups and efficacy a
 
 Clinical setting · [Immune intervention during cancer care](SETTINGS.md#malignancy)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Measurement index and dictionary terms](MEASURES.md#v212-cancer-illness)
@@ -24879,6 +26029,12 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 Abstract · Abstract, reactivation among people assessed after day 100
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Follow-up · [Cellular proliferation and earlier reactivation](FOLLOWUP.md#zoster-history)
 
@@ -24906,6 +26062,8 @@ Abstract and registry results · Abstract, results. NCT01165177, first outcome, 
 
 Clinical setting · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 [Earlier record · P04-C1](INVENTORY.md#p04-c1)
 
 Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
@@ -24930,6 +26088,8 @@ Abstract and registry results · Abstract, ZOE-70 results. NCT01165229, first ou
 
 Clinical setting · [Zoster prevention in later adulthood](SETTINGS.md#zoster-age)
 
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
 Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 [Measurement index and dictionary terms](MEASURES.md#zoe-seventy)
@@ -24951,6 +26111,12 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 Article and tables · Results, infections and Figure 1. Supplementary Table 2 is cited for the total.
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
 
 [Earlier record · P05-P1](INVENTORY.md#p05-p1)
 
@@ -24976,6 +26142,14 @@ Abstract · Abstract, registry description and infection history
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
 [Earlier record · P05-P16](INVENTORY.md#p05-p16)
 
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
@@ -24999,6 +26173,12 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 Article and tables · Table I and Results, respiratory episodes and comparison with spouses
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Part of a broader result
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 [Earlier record · P05-P4](INVENTORY.md#p05-p4)
 
@@ -25024,6 +26204,10 @@ Article and tables · Table 1, group sizes and pneumonia row
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
 [Earlier record · P05-P5](INVENTORY.md#p05-p5)
 
 Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
@@ -25047,6 +26231,10 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 Article and tables · Table 5 and Results, chronic lymphocytic leukemia at three months
 
 Clinical setting · [Chronic lymphocytic leukemia](SETTINGS.md#cll)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 [Earlier record · P05-P11](INVENTORY.md#p05-p11)
 
@@ -25072,6 +26260,8 @@ Article and tables · Figure 5 and Results, regular recipients and adjusted recu
 
 Clinical setting · [Chronic lymphocytic leukemia](SETTINGS.md#cll)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 [Earlier record · P05-P8](INVENTORY.md#p05-p8)
 
 Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
@@ -25095,6 +26285,8 @@ Questions · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 Abstract · Abstract, three crossover periods and morbidity scores
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 [Earlier record · P05-P12](INVENTORY.md#p05-p12)
 
@@ -25120,6 +26312,10 @@ Abstract · Abstract, pooled incidence model
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
 [Earlier record · P05-P10](INVENTORY.md#p05-p10)
 
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
@@ -25143,6 +26339,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 Abstract · Abstract, meta-analysis of nine trials
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Reported finding
 
 [Earlier record · P05-P15](INVENTORY.md#p05-p15)
 
@@ -25168,6 +26366,8 @@ Abstract · Abstract, meta-analysis of nine trials
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 [Earlier record · P05-P15](INVENTORY.md#p05-p15)
 
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
@@ -25191,6 +26391,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 Abstract · Abstract, meta-analysis of nine trials
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 [Earlier record · P05-P15](INVENTORY.md#p05-p15)
 
@@ -25216,6 +26418,8 @@ Abstract · Abstract, synthesis for participants without allogeneic transplantat
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Reported finding
+
 [Earlier record · P05-P14](INVENTORY.md#p05-p14)
 
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
@@ -25239,6 +26443,8 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 Abstract · Abstract, synthesis for participants without allogeneic transplantation
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 [Earlier record · P05-P14](INVENTORY.md#p05-p14)
 
@@ -25264,6 +26470,8 @@ Abstract · Abstract, synthesis for participants without allogeneic transplantat
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 [Earlier record · P05-P14](INVENTORY.md#p05-p14)
 
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
@@ -25288,6 +26496,8 @@ Abstract · Abstract, synthesis following allogeneic transplantation
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Reported finding
+
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#ig-meta-transplant)
@@ -25310,6 +26520,8 @@ Abstract · Abstract, synthesis following allogeneic transplantation
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 
 [Measurement index and dictionary terms](MEASURES.md#ig-meta-transplant-mortality)
@@ -25331,6 +26543,10 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 Article and tables · Results on hospitalization, Table 4 and Figure 4
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 [Earlier record · P06-P2](INVENTORY.md#p06-p2)
 
@@ -25356,6 +26572,10 @@ Article and tables · Results, mortality after hospitalization beside Table 4
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
+[Influenza](EVENTS.md#influenza) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#fi-kt-mortality)
@@ -25377,6 +26597,8 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 Abstract · Abstract, Results on hospital admissions
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 [Earlier record · P06-P4](INVENTORY.md#p06-p4)
 
@@ -25402,6 +26624,8 @@ Abstract · Abstract, Results on episodes and recipients
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
+
 Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#ch-sot-people)
@@ -25423,6 +26647,10 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 Abstract · Abstract, Results on intensive care
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Course during or after illness
 
 Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
@@ -25446,6 +26674,10 @@ Abstract · Abstract, Results on case fatality
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Course during or after illness
+
 Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#ch-sot-deaths)
@@ -25467,6 +26699,8 @@ Questions · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 Article and tables · Results, follow-up and clinical malaria, Table 2 and footnote a, and abstract
 
 Clinical setting · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 [Earlier record · C2-O2](INVENTORY.md#c2-o2)
 
@@ -25492,6 +26726,8 @@ Article and tables · Results, follow-up, Secondary Outcomes and Table 3, confir
 
 Clinical setting · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 [Earlier record · C2-O5](INVENTORY.md#c2-o5)
 
 Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
@@ -25515,6 +26751,8 @@ Questions · [Inflammation during preventive care](ATLAS.md#inflammation-followu
 Article and tables · Results, opening paragraph and Supplementary Figure 1 as described in text
 
 Clinical setting · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 [Earlier record · C2-O4](INVENTORY.md#c2-o4)
 
@@ -25540,6 +26778,10 @@ Registry results · Posted results, outcome 2, intention-to-treat population
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 [Measurement index and dictionary terms](MEASURES.md#cord-expanded-events)
@@ -25561,6 +26803,10 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infe
 Article result excerpt · Results on infections and Figure 7A as described in text, abstract for P value
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time) · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
@@ -25584,6 +26830,8 @@ Registry results · Posted results, outcome 3, and comparison with published hos
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Organ support, discharge and clinical stability](EVENTS.md#support) · Reported finding
+
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 [Measurement index and dictionary terms](MEASURES.md#cord-expanded-days)
@@ -25605,6 +26853,8 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 Abstract · Abstract, Methods and Results, primary endpoint
 
 Clinical setting · [Early preventive care after transplantation](SETTINGS.md#hct-prevent)
+
+[Invasive fungal disease](EVENTS.md#invasive-fungi) · Reported finding
 
 [Earlier record · C1-O1](INVENTORY.md#c1-o1)
 
@@ -25630,6 +26880,8 @@ Abstract · Abstract, Results on change of antifungal agent
 
 Clinical setting · [Early preventive care after transplantation](SETTINGS.md#hct-prevent)
 
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
+
 [Earlier record · C1-O2](INVENTORY.md#c1-o2)
 
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
@@ -25653,6 +26905,8 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 Abstract · Abstract, Results on mortality
 
 Clinical setting · [Early preventive care after transplantation](SETTINGS.md#hct-prevent)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 [Earlier record · C1-O2](INVENTORY.md#c1-o2)
 
@@ -25678,6 +26932,8 @@ Article and tables · Efficacy endpoints and Table 2, days with neutropenic feve
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
+
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 [Measurement index and dictionary terms](MEASURES.md#marrow-fever)
@@ -25699,6 +26955,8 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 Article and tables · Efficacy endpoints and Table 2, days on antibiotics
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
 
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
@@ -25728,6 +26986,10 @@ Abstract and regulatory review · Haute Autorité de Santé CT-2805, section 3.1
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Suspected and clinically defined episodes](EVENTS.md#case-definitions) · Case or testing criterion
+
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 [Measurement index and dictionary terms](MEASURES.md#lenograstim-illness)
@@ -25749,6 +27011,8 @@ Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 Abstract · Abstract, primary outcomes and Results
 
 Clinical setting · [Early preventive care after transplantation](SETTINGS.md#hct-prevent)
+
+[Invasive fungal disease](EVENTS.md#invasive-fungi) · Reported finding
 
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
@@ -25772,6 +27036,10 @@ Abstract · Abstract, later cause-specific mortality
 
 Clinical setting · [Early preventive care after transplantation](SETTINGS.md#hct-prevent)
 
+[Invasive fungal disease](EVENTS.md#invasive-fungi) · Reported finding
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 [Measurement index and dictionary terms](MEASURES.md#wan-mortality)
@@ -25793,6 +27061,10 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 Registry results · Posted results, other adverse events, Infections and infestations, Upper respiratory tract infection (MedDRA 11.1)
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -25816,6 +27088,10 @@ Registry results · Posted results, other adverse events, Infections and infesta
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
+[Lower respiratory illness in adults and infants](EVENTS.md#lower-airway) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#leap-lri)
@@ -25837,6 +27113,10 @@ Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 Registry results · Posted results, other adverse events, Infections and infestations, Gastroenteritis (MedDRA 11.1)
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Specificity of oral tolerance](ATLAS.md#food-tolerance)
 
@@ -25860,6 +27140,10 @@ Registry results · Posted results, other adverse events, Infections and infesta
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
 [Measurement index and dictionary terms](MEASURES.md#palisade-uri)
@@ -25881,6 +27165,10 @@ Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 Registry results · Posted results, other adverse events, Infections and infestations, Gastroenteritis (MedDRA 18.1)
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Diarrhea and gastroenteritis](EVENTS.md#gut) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Desensitization after treatment](ATLAS.md#allergy-withdrawal)
 
@@ -25906,6 +27194,10 @@ Registry results · EU results v2, nonserious adverse events, Infections and inf
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#gap-nose)
@@ -25930,6 +27222,10 @@ Registry results · EU results v2, nonserious adverse events, Infections and inf
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
 [Measurement index and dictionary terms](MEASURES.md#gap-uri)
@@ -25951,6 +27247,8 @@ Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Alle
 Abstract · Abstract, Methods and Results
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
@@ -25975,6 +27273,10 @@ Article and tables · Results, study participants and Table 2
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Koskela’s 2016 doctoral thesis, Table 4, identifies this as study I. The wound analysis included 35 of 44 patients in the Oulu cohort. Studies II and IV sampled overlapping groups.
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
 
 Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
 
@@ -26002,6 +27304,10 @@ Abstract · Abstract, opening of Results
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#oulu-biopsy-followup)
@@ -26026,6 +27332,10 @@ Abstract · Abstract, comparison by survival
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Defines comparison groups
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#oulu-local-course)
@@ -26047,6 +27357,10 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrie
 Article and tables · Results, baseline characteristics, Table 1 and Figure 4
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
 
 Follow-up · [Regional blood flow during septic shock](FOLLOWUP.md#perfusion)
 
@@ -26071,6 +27385,8 @@ Questions · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 Abstract · Abstract, Results on onset of shock
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
 
 Follow-up · [Presentation after injury](FOLLOWUP.md#injury-early)
 
@@ -26098,6 +27414,8 @@ Article results and figures · Results, cohort description for Utrecht and Metho
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
 
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
 Follow-up · [Trauma care in Utrecht](FOLLOWUP.md#utrecht)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
@@ -26124,6 +27442,8 @@ Article results and figures · Results, cohort description for Cape Town and Met
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
 
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
 Follow-up · [Trauma care in Cape Town](FOLLOWUP.md#cape-town)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
@@ -26148,6 +27468,12 @@ Article and tables · Study Cohort, Table 1 and Results on sepsis and mortality
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after injury](ATLAS.md#trauma-response)
 
 [Measurement index and dictionary terms](MEASURES.md#injury-late)
@@ -26169,6 +27495,8 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after in
 Abstract · Abstract, Results on secondary sepsis
 
 Clinical setting · [Trauma and the early critical care course](SETTINGS.md#trauma)
+
+[Sepsis and shock](EVENTS.md#sepsis) · Reported finding
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response)
 
@@ -26193,6 +27521,8 @@ Article and tables · Table 1 and Methods, definition of treatment-requiring rea
 > Source note · Assay comparison within AlloProtectCMV. Sixteen participants contributed specimens, and 15 remained after excluding incomplete comparisons. This is a subset of the multicenter study.
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Follow-up · [Paired assays in transplant recipients](FOLLOWUP.md#antigen-pairs)
 
@@ -26220,6 +27550,8 @@ Article and tables · Results on patient characteristics, Table 1, supplemental 
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
 [Measurement index and dictionary terms](MEASURES.md#allo-first)
@@ -26243,6 +27575,8 @@ Article and tables · Results describing Table 2, supplemental Figure S3
 > [Source notice](https://pmc-oa-opendata.s3.amazonaws.com/PMC7849569.1/2019-229252-WAGNER-DROUET_SUPPL.pdf) · Table 1 reports eight people with CMV disease and 4.6% in a table for 154 patients. The percentage fits 175 enrolled. Supplemental Table 2 confirms the count. The denominator used for this percentage remains unclear.
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Follow-up · [Response after a first treated episode](FOLLOWUP.md#allo-recurrence)
 
@@ -26270,6 +27604,8 @@ Article and tables · Table 1 and supplemental Table 2, including footnotes
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
 [Measurement index and dictionary terms](MEASURES.md#allo-disease)
@@ -26291,6 +27627,10 @@ Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 Abstract · Abstract, viral findings in the examined nodes
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
+
+[Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses) · Reported finding
+
+[Epstein–Barr virus](EVENTS.md#ebv) · Part of a broader result
 
 Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection) · [Structure and output in antibody deficiency](ATLAS.md#node-output)
 
@@ -26314,6 +27654,8 @@ Article and tables · Table 1, Figure 1A and methods on surgical eligibility
 
 Clinical setting · [Recurrent tonsillitis and surgical referral](SETTINGS.md#tonsil-history)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 
 [Measurement index and dictionary terms](MEASURES.md#tonsil-episodes)
@@ -26336,6 +27678,8 @@ Article and tables · Table 2, cohort 2 recruitment and Figure 2C
 
 Clinical setting · [Recurrent tonsillitis and surgical referral](SETTINGS.md#tonsil-history)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
 Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 
 [Measurement index and dictionary terms](MEASURES.md#tonsil-history-two)
@@ -26350,7 +27694,7 @@ Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 - Comparison — CD4 count below 200 at six months versus 200 or above, using the article’s categories
 - Denominator — 4,129 participants with two counts and viral suppression. There were 212 new conditions, 154 deaths and 555 people lost to follow-up.
 - Window — From the six-month visit for up to 24 further months
-- Limits — The analysis omits early losses and people without viral suppression. Preventive treatment uptake was unavailable. The case mix limits comparison with other cohorts.
+- Limits — The hazard ratio applies to all new conditions together, including cancers. The analysis omits early losses and people without viral suppression. Preventive treatment uptake was unavailable. The case mix limits comparison with other cohorts.
 
 [Takuva 2014](SOURCES.md#24594114) · THEMBA-LETHU-2004 · [PMID 24594114](https://pubmed.ncbi.nlm.nih.gov/24594114/)
 
@@ -26359,6 +27703,10 @@ Article and tables · Methods on time zero, event breakdown and Table 2, first C
 > Source note · The paper prints its CD4 unit as cells/ml. The categories and counts below follow the paper without converting units. Table 2 identifies the reference group for the split at 200.
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
+
+[HIV suppression and AIDS-defining conditions](EVENTS.md#hiv) · Reported finding
+
+[Tuberculosis](EVENTS.md#tb) · Part of a broader result
 
 Follow-up · [CD4 count at viral suppression](FOLLOWUP.md#themba)
 
@@ -26386,6 +27734,8 @@ Article and tables · Table 2, AIDS rows 0–50 and over 100, with baseline stra
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
+[HIV suppression and AIDS-defining conditions](EVENTS.md#hiv) · Reported finding
+
 Follow-up · [CD4 gains and starting counts](FOLLOWUP.md#artcc)
 
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
@@ -26412,6 +27762,8 @@ Article and tables · Table 4, final row, with baseline categories from Methods
 
 Clinical setting · [HIV treatment and cell recovery](SETTINGS.md#hiv-count)
 
+[HIV suppression and AIDS-defining conditions](EVENTS.md#hiv) · Reported finding
+
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 
 [Measurement index and dictionary terms](MEASURES.md#artcc-current)
@@ -26435,6 +27787,8 @@ Article and tables · Table 1, Figure 1A–B and opening results
 > Source note · This infection audit reports 526 transplant recipients. The later immune recovery paper refers to 529. Each analysis has its own smaller denominator. Use the specific report for its population.
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
@@ -26460,6 +27814,8 @@ Article and tables · Statistical analysis and Figure 2, all audited recipients
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
 [Measurement index and dictionary terms](MEASURES.md#bmt0201-first)
@@ -26484,6 +27840,8 @@ Article and tables · Figure 4A–B and multivariable results for Table 4
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
 [Measurement index and dictionary terms](MEASURES.md#bmt0201-density)
@@ -26505,6 +27863,10 @@ Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 Abstract · Abstract, rates after engraftment
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
 
 Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
 
@@ -26532,6 +27894,8 @@ Article and table excerpts · Methods on new infections, section 3.3, Tables 2 a
 
 Clinical setting · [Acute deterioration of cirrhosis](SETTINGS.md#cirrhosis)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Follow-up · [A donor-cell assay and the plasma contributor](FOLLOWUP.md#plasma) · [Uptake and subsequent infection in a plasma donor](FOLLOWUP.md#plasma-uptake)
 
 Questions · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake)
@@ -26557,6 +27921,8 @@ Article and tables · Methods on clinical data collection, Table 1 and infection
 > Source note · In the day-one classification paragraph, the report says 69 assays but lists 12 children with infection and 54 without. Those groups total 66. No missing outcomes were assigned and test characteristics were not recalculated.
 
 Clinical setting · [Cardiac, lung and other surgery](SETTINGS.md#operation)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
 
 Follow-up · [Blood sampled before bypass](FOLLOWUP.md#bypass)
 
@@ -26584,6 +27950,8 @@ Article and tables · Results paragraph following Figure 2, day-one classificati
 
 Clinical setting · [Cardiac, lung and other surgery](SETTINGS.md#operation)
 
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Defines comparison groups
+
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 [Measurement index and dictionary terms](MEASURES.md#mott-day)
@@ -26605,6 +27973,8 @@ Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 Abstract · Abstract, postoperative infection results
 
 Clinical setting · [Cardiac, lung and other surgery](SETTINGS.md#operation)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
 
 Follow-up · [Signals measured after surgery](FOLLOWUP.md#paired-pool)
 
@@ -26632,6 +28002,12 @@ Article and tables · Methods on clinical follow-up, Table 1 and Figure 7A–B w
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Part of a broader result
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Follow-up · [Entry measurements and a combined outcome](FOLLOWUP.md#critical-course)
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
@@ -26655,6 +28031,10 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 Article and tables · Table 1B and results on hospital course
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
 
 Follow-up · [A changing cell population during admission](FOLLOWUP.md#myeloid-timing)
 
@@ -26680,6 +28060,8 @@ Abstract · Abstract, infection count and time-adjusted model
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
 
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 [Measurement index and dictionary terms](MEASURES.md#icu-regulatory-first-cases)
@@ -26701,6 +28083,8 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 Article and tables · Table 1 and results on recruitment and infection ascertainment
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
@@ -26724,6 +28108,8 @@ Article and tables · Definition of sample selection and cutoffs, Table 2, regul
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
 
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Defines comparison groups
+
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 [Measurement index and dictionary terms](MEASURES.md#infect-treg)
@@ -26745,6 +28131,8 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 Article and tables · Table 4, day 0, and results on the enrollment sample
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
 
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
@@ -26768,6 +28156,8 @@ Article and tables · Table 4, study days 2–4 and 6–8
 
 Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
 
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
 Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 [Measurement index and dictionary terms](MEASURES.md#infect-later)
@@ -26790,6 +28180,8 @@ Article and tables · Methods on case definition and Table 2, first two total ro
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
 [Measurement index and dictionary terms](MEASURES.md#swibreg-first)
@@ -26811,6 +28203,8 @@ Questions · [When the observation period begins](ATLAS.md#inflammation-interval
 Article and tables · Statistical methods and Table 2, last total row with pretreatment reference
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
@@ -26836,6 +28230,8 @@ Article and tables · Outcome definition, statistical analysis, Table 2 overall 
 
 Clinical setting · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
 
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
 Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
 [Measurement index and dictionary terms](MEASURES.md#espresso-codes)
@@ -26859,6 +28255,8 @@ Article results · Statistical analysis on incidence density sampling, results o
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/34671782/) · Publication of the cohort previously reported in preprint PMID 34671782. The journal analysis splits the lower antibody group in two and adjusts for region as well as diabetes. The 56 cases are the same case series.
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
 
 Follow-up · [Blood samples before a recorded infection during dialysis care](FOLLOWUP.md#renal-care)
 
@@ -26888,6 +28286,8 @@ Article and tables · Results on December sampling, text before Table 2, Table 2
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
 Follow-up · [A fixed December sampling window](FOLLOWUP.md#december)
 
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
@@ -26913,6 +28313,8 @@ Article and tables · Table 4, diagnoses, first and reference rows
 > Source note · The abstract, main results and Table 4 give different denominators. The table labels the adjusted estimates as odds ratios despite the abstract’s wording. The table totals cannot be treated as unique participants.
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
 
 Follow-up · [Tests in dialysis care and documented illness](FOLLOWUP.md#dci)
 
@@ -26942,6 +28344,10 @@ Article and tables · Table 4, events within 30 days, first and reference rows
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#dci-severe)
@@ -26966,6 +28372,8 @@ Article and tables · Outcome definitions and Table 2, first two outcomes
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
 Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 [Measurement index and dictionary terms](MEASURES.md#imperial-illness)
@@ -26989,6 +28397,8 @@ Article and tables · Methods on first PCR positivity, binary comparison and Fig
 > Source note · The risk window for infection opened after day 14 following dose two. The median time to the antibody measurement was 41 days. The order of sample and event cannot be verified for everyone.
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
 
 Follow-up · [Calendar of dialysis screening](FOLLOWUP.md#imperial)
 
@@ -27016,6 +28426,10 @@ Abstract · Abstract, matched study methods and hospitalization results
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 [Triangulation pilot · F01c](PILOT.md#f01c)
 
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
@@ -27039,6 +28453,10 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 Abstract · Abstract, secondary admission outcomes
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
@@ -27064,6 +28482,10 @@ Abstract · Abstract, first-year comparison in the 2023 cohort
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Measurement index and dictionary terms](MEASURES.md#snds-one-year)
@@ -27087,6 +28509,10 @@ Abstract · Abstract, second-year RSV hospitalization analysis
 > Source note · The abstract and publisher summary give 74,672 infants and 37,366 matched pairs in the 2023 cohort. Twice the stated pair count is 74,732. The discrepancy is retained without assigning a corrected denominator.
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
+
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
@@ -27112,6 +28538,10 @@ Abstract · Abstract, first-year results for the 2024 cohort
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
+[Respiratory syncytial virus](EVENTS.md#rsv) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Measurement index and dictionary terms](MEASURES.md#snds-next-birth)
@@ -27136,6 +28566,8 @@ Abstract · Abstract, first-year bacterial ear, nose and throat comparison in 20
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Measurement index and dictionary terms](MEASURES.md#snds-other)
@@ -27157,6 +28589,8 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 Abstract · Abstract, methods and docetaxel with cyclophosphamide results
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
 
 [Triangulation pilot · F02b](PILOT.md#f02b)
 
@@ -27182,6 +28616,8 @@ Abstract · Abstract, hospitalization results
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
+[Fever and febrile neutropenia](EVENTS.md#fever) · Course during or after illness
+
 Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#tc-hk-admit)
@@ -27203,6 +28639,8 @@ Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 Abstract · Abstract, chart review population and three prophylaxis groups
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
 
 [Triangulation pilot · F02c](PILOT.md#f02c)
 
@@ -27230,6 +28668,8 @@ Article result excerpt · NIHR results, infections in weeks 13–26, referring t
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
 Follow-up · [Serology at two different visits](FOLLOWUP.md#mtx-groups)
 
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
@@ -27256,6 +28696,8 @@ Article and tables · Discussion, comparison of infections, hospitalization, dea
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
 
 [Measurement index and dictionary terms](MEASURES.md#vroom-hospital)
@@ -27280,6 +28722,10 @@ Article and tables · Methods, Flu-like Illness and secondary outcomes. Results,
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Part of a broader result
+
+[Influenza-like illness](EVENTS.md#flu-like) · Reported finding
+
 Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#canada-influenza)
@@ -27301,6 +28747,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 Abstract · Abstract, vaccination dates, influenza illness and relative risk.
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 [Triangulation pilot · F05b](PILOT.md#f05b)
 
@@ -27326,6 +28774,8 @@ Abstract · Abstract, Measurements and respiratory symptoms in Results.
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#clinic-symptoms)
@@ -27347,6 +28797,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 Abstract · Abstract, Intervention, viral cultures in Measurements and confirmed illness in Results.
 
 Clinical setting · [Vaccination in people living with HIV](SETTINGS.md#hiv-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 [Triangulation pilot · F05c](PILOT.md#f05c)
 
@@ -27371,6 +28823,8 @@ Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
 Abstract · Abstract, disease definition and Results, day-90 analysis.
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Follow-up · [A post-transplant test and a mixed endpoint](FOLLOWUP.md#lung-visit)
 
@@ -27400,6 +28854,8 @@ Abstract · Abstract, Methods and Results, primary endpoint.
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 [Triangulation pilot · F06c](PILOT.md#f06c)
 
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
@@ -27426,6 +28882,8 @@ Abstract · Abstract, Results, 80 recipients stopping at five months.
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#lung-five-month)
@@ -27450,6 +28908,8 @@ Article and tables · Methods, CMV testing schedule. Table 1, infection outcomes
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 [Measurement index and dictionary terms](MEASURES.md#lung-paired-sites)
@@ -27473,6 +28933,8 @@ Article and tables · Results, combining tests and Figure 4B. Discussion, effect
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/30247316/) · Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Follow-up · [Two assays on different dates](FOLLOWUP.md#lung-both)
 
@@ -27500,6 +28962,8 @@ Article and tables · §3.5, Infections, oral testing paragraph
 
 Clinical setting · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
 
+[Papillomavirus](EVENTS.md#hpv) · Reported finding
+
 Questions · [Lymphocyte responses in Fanconi anemia](ATLAS.md#marrow-proliferation)
 
 [Measurement index and dictionary terms](MEASURES.md#fa-oral-baseline)
@@ -27523,6 +28987,8 @@ Article and tables · §§2.1 and 2.5, Table 2, Any Oral HPV Positive
 > Source note · The recruitment sites overlap with earlier Cincinnati reports. For consecutive results Table 2 implies 129 affected participants but recruitment text describes 128 with repeated samples. Keep the published event counts separate from the clearly specified 114 initially negative participants in the incidence analysis.
 
 Clinical setting · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
+
+[Papillomavirus](EVENTS.md#hpv) · Reported finding
 
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
@@ -27548,6 +29014,8 @@ Article and tables · §§2.5 and 3.2, Table 2, incidence row and footnote f
 
 Clinical setting · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
 
+[Papillomavirus](EVENTS.md#hpv) · Reported finding
+
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#fa-oral-new)
@@ -27571,6 +29039,8 @@ Article and tables · Safety and clinical outcomes, last two paragraphs
 > Source note · The Naples reports include different numbers of participants and share a center. Some people may appear in multiple publications. The clinical follow-up includes episodes before and after the booster.
 
 Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
 
 Follow-up · [When illness precedes the booster](FOLLOWUP.md#naples-booster)
 
@@ -27598,6 +29068,10 @@ Article and tables · Safety and clinical outcomes, paragraph on 19 cases
 
 Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
+
 Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#thymic-support)
@@ -27621,6 +29095,10 @@ Article and tables · Results, occurrence and severity of COVID-19, Figure 1A–
 > Source note · The retrospective Naples series includes infections before vaccination. Its severity distribution in Figure 1 gives ten of 18 at score 2 in the Good syndrome group, inconsistent with the stated median of 3. This entry uses the category counts.
 
 Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Course during or after illness
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody) · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster)
 
@@ -27646,6 +29124,8 @@ Article and tables · Clinical features, opening paragraph and Table 1 for cohor
 
 Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
 
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
 
 [Measurement index and dictionary terms](MEASURES.md#good-history)
@@ -27669,6 +29149,8 @@ Article and tables · Methods, diagnostic definitions, Results opening paragraph
 > Source note · Table 1 prints 29 infections among 86 participants without Good syndrome alongside 32.72%. The two numbers imply different proportions. Retain the printed counts and do not combine this result with other estimates.
 
 Clinical setting · [Good syndrome and thymic epithelial tumors](SETTINGS.md#thymic-tumors)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody)
 
@@ -27694,6 +29176,8 @@ Article and tables · Table 2, Overall column, Infection row and notes
 
 Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Follow-up · [Treatment courses and patients](FOLLOWUP.md#vexas-uk)
 
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
@@ -27717,6 +29201,8 @@ Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course
 Abstract · Abstract, Results, six-month safety report
 
 Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
@@ -27742,6 +29228,8 @@ Article and tables · Methods, Patients, clinical histories before Table 1
 
 Clinical setting · [CD19 deficiency in two families](SETTINGS.md#cd19)
 
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Memory B cells and antibody maturation](ATLAS.md#cd19-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#cd19-history)
@@ -27764,6 +29252,10 @@ Article results and figures · Abstract and Results adjacent to Figure 6, Discus
 
 Clinical setting · [Type II leukocyte adhesion deficiency](SETTINGS.md#adhesion-type-ii)
 
+[Fever and febrile neutropenia](EVENTS.md#fever) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
 
 [Measurement index and dictionary terms](MEASURES.md#lad2-course)
@@ -27785,6 +29277,10 @@ Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-h
 Abstract · Abstract, Case report
 
 Clinical setting · [Type II leukocyte adhesion deficiency](SETTINGS.md#adhesion-type-ii)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
 
@@ -27810,6 +29306,10 @@ Article and tables · Table 1 and Results, clinical manifestations before transp
 
 Clinical setting · [Inherited C1q deficiency](SETTINGS.md#c1q)
 
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
 [Measurement index and dictionary terms](MEASURES.md#c1q-prehistory)
@@ -27833,6 +29333,10 @@ Article and tables · Methods, referrals and first two Results paragraphs
 > Source note · The main Results give the specific antibody denominator as 20 aged at least four among 27 tested. One of the 11 with an impaired response was asymptomatic. The history subset of 26 is a separate count.
 
 Clinical setting · [22q11.2 deletion and earlier illness](SETTINGS.md#deletion-22q)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
 
@@ -27858,6 +29362,8 @@ Article and tables · Table 1, Repeated infection in childhood and Results, stud
 
 Clinical setting · [22q11.2 deletion and earlier illness](SETTINGS.md#deletion-22q)
 
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Recall in 22q11.2 deletion syndrome](ATLAS.md#deletion-recall)
 
 [Measurement index and dictionary terms](MEASURES.md#deletion-repeated)
@@ -27881,6 +29387,10 @@ Article and tables · Methods, Baseline patient characteristics and Table 1, inf
 > Source note · The 308-person analysis includes 129 previously reported recipients. The survival model excludes matched related grafts. Laboratory measurements use different available-case groups by time and lineage.
 
 Clinical setting · [Wiskott–Aldrich syndrome before and after transplant](SETTINGS.md#wiskott)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
@@ -27906,6 +29416,10 @@ Article and tables · Results, survival and Table 3, Severe infection and footno
 
 Clinical setting · [Wiskott–Aldrich syndrome before and after transplant](SETTINGS.md#wiskott)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Defines comparison groups
+
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
 [Measurement index and dictionary terms](MEASURES.md#was-mortality)
@@ -27929,6 +29443,10 @@ Article and tables · Table 1, Otitis row and footnote c, Results, clinical feat
 > Source note · The infection rows of Table 1 refer to percentages from birth to diagnosis. The table uses different units for other variables. The separate untreated subgroup counts differ between the Results and the Figure 1 caption and are not used here.
 
 Clinical setting · [Wiskott–Aldrich syndrome before and after transplant](SETTINGS.md#wiskott)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
@@ -27954,6 +29472,10 @@ Article and tables · Results, paragraph accompanying Figure 1c
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Part of a broader result
+
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 [Measurement index and dictionary terms](MEASURES.md#elane-graft-course)
@@ -27977,6 +29499,10 @@ Article and tables · Table 1 and Results, serious infections paragraph followin
 > Source note · The registry includes people previously exposed to treatment in trials. Counts from these reports may overlap.
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Control of inflammatory flares](ATLAS.md#fever-control)
 
@@ -28002,6 +29528,10 @@ Article and tables · Table 1, FCAS column and Results, serious infections parag
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 
 [Measurement index and dictionary terms](MEASURES.md#fcas-registry-serious)
@@ -28023,6 +29553,8 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing)
 Abstract · Abstract, Study design and Results, ascertainment and episodes
 
 Clinical setting · [Congenital absence of the spleen](SETTINGS.md#congenital-asplenia)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
 
@@ -28048,6 +29580,8 @@ Abstract and regulatory review · Publication abstract, Results, annualized admi
 
 Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#lad-admissions)
@@ -28071,6 +29605,10 @@ Article and tables · Methods, safety assessments and Table 1. Results, Figure 2
 > Source note · Five trials contribute to the initial treatment pool. ECZTRA 1 and 5 also have separate records for tissue and vaccine responses. These are overlapping populations.
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
@@ -28096,6 +29634,10 @@ Article and tables · Table 1 and Results, Figure 2, eczema herpeticum
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Herpes simplex and eczema herpeticum](EVENTS.md#simplex) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Water loss, skin RNA and treated infections](ATLAS.md#skin-il13)
 
 [Measurement index and dictionary terms](MEASURES.md#tralo-eczema)
@@ -28120,6 +29662,12 @@ Registry results · Posted results, participant flow and other adverse events, U
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#tralo-urti)
@@ -28143,6 +29691,8 @@ Abstract · Abstract, Findings, serious infections
 > Source note · The SEAVUE register and publication concern the same trial. The secondary endoscopic outcome uses a restricted baseline score population.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
 
@@ -28170,6 +29720,10 @@ Abstract · Abstract, Findings, treatment-emergent adverse events
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
 [Measurement index and dictionary terms](MEASURES.md#stardust-respiratory)
@@ -28193,6 +29747,8 @@ Article and tables · Methods, safety outcome. Table 1 and Results accompanying 
 > Source note · CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
 
@@ -28218,6 +29774,8 @@ Article and tables · Methods, safety outcome. Table 2 and Results accompanying 
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
 
 [Measurement index and dictionary terms](MEASURES.md#cal-ust-vedo)
@@ -28241,6 +29799,8 @@ Article and tables · Methods, safety outcome. Table 3 and Results accompanying 
 > Source note · CA-IBD used three separate matches within one health record cohort. The treatment groups from different matches cannot serve as independent arms or be used to reconstruct one three-arm trial.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#crohn-therapy)
 
@@ -28266,6 +29826,12 @@ Article and tables · Results, toxicity and Table 3, urinary tract infection and
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
+[Urinary tract infection](EVENTS.md#urinary) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
 Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
 
 [Measurement index and dictionary terms](MEASURES.md#ipi-urinary)
@@ -28289,6 +29855,8 @@ Article and tables · Table 1, treatment block, Ipilimumab alone. See source not
 > Source note · Table 1 contains a patient block and a treatment-course block. The second block repeats the heading “Yes” over the 844 column. The table and prose also differ on the number exposed to infliximab. Use the stated unit and retain the reported odds ratio without reconstructing the exposure table.
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
 
@@ -28314,6 +29882,8 @@ Article and tables · Table 1, treatment block, Ipilimumab plus nivolumab. See s
 
 Clinical setting · [Cancer therapy and treatment of inflammatory complications](SETTINGS.md#checkpoint)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Cell changes and cancer treatment courses](ATLAS.md#checkpoint-courses)
 
 [Measurement index and dictionary terms](MEASURES.md#ipi-combo-records)
@@ -28337,6 +29907,8 @@ Article and tables · Table 2, Infection row, Tocilizumab column and footnotes
 > Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
 
 Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
@@ -28362,6 +29934,8 @@ Article and tables · Table 2, Infection row, Anakinra column and footnotes
 
 Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
 [Measurement index and dictionary terms](MEASURES.md#vexas-anakinra)
@@ -28385,6 +29959,8 @@ Article and tables · Table 2, Infection row, Azacitidine column and footnotes
 > Source note · One person could receive several therapies. Table 2 reports safety by treatment course. The named columns cover 66 of the 71 courses. The full group also contains less frequently used agents.
 
 Clinical setting · [VEXAS and concurrent marrow disease](SETTINGS.md#vexas)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
@@ -28410,6 +29986,8 @@ Abstract · Abstract, Methods and Results, safety paragraph
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
 [Measurement index and dictionary terms](MEASURES.md#ema-safety)
@@ -28433,6 +30011,8 @@ Article and tables · Table 1, Patients with infection at diagnosis and correspo
 > Source note · The age summary follows Table 1. The text describes 39 children as under two years, but the table defines that group as under 12 and gives a range through age ten. The study also reports two definitions for ferritin normalization.
 
 Clinical setting · [Familial and primary hemophagocytic syndromes](SETTINGS.md#cytotoxic-disorders)
+
+[Infection accompanying another illness](EVENTS.md#concurrent) · Reported finding
 
 Questions · [Measures of response in primary HLH](ATLAS.md#hlh-activation)
 
@@ -28458,6 +30038,10 @@ Article and tables · Outcomes and Table 4, Patients with influenza
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
 
 [Measurement index and dictionary terms](MEASURES.md#sot-flu-any)
@@ -28481,6 +30065,10 @@ Article and tables · Table 4, Symptomatic influenza
 > Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
 
 Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
 
@@ -28506,6 +30094,10 @@ Article and tables · Results, microbiologically confirmed influenza paragraph a
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
 
 [Measurement index and dictionary terms](MEASURES.md#sot-flu-screen)
@@ -28529,6 +30121,12 @@ Article and tables · Table 4, clinical outcomes and accompanying Results paragr
 > Source note · Use Table 4 to distinguish diagnoses by scheduled testing, symptoms and admissions. Three people were identified by both surveillance and usual care. The text referring to nine routine cases does not give a clean total for both routes together.
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Influenza](EVENTS.md#influenza) · Course during or after illness
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu)
 
@@ -28554,6 +30152,14 @@ Article result excerpt · Results, clinical outcomes paragraph on the 64 partici
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
+[Influenza](EVENTS.md#influenza) · Part of a broader result
+
+[Influenza-like illness](EVENTS.md#flu-like) · Reported finding
+
+[Respiratory detection and duration](EVENTS.md#respiratory-detection) · Part of a broader result
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [When does the booster comparison start?](ATLAS.md#organ-booster)
 
 [Measurement index and dictionary terms](MEASURES.md#sot-boost-illness)
@@ -28578,6 +30184,10 @@ Article and table excerpts · Table 2 and footnotes, day 28 safety population
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach2-cmv)
@@ -28600,6 +30210,12 @@ Article and tables · Table 4, infections with pathogen unspecified
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach3-unspecified)
@@ -28621,6 +30237,12 @@ Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 Article and tables · Table 4, viral infections
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
 
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
@@ -28646,6 +30268,12 @@ Registry results · Posted adverse events, other events, cytomegalovirus infecti
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach3-reactivation)
@@ -28669,6 +30297,8 @@ Article and tables · Results, seasonal illness statement after influenza titers
 > Catalog note · The influenza results give fewer controls with a qualifying titer to any antigen than with one to H3N2 alone. The discordant totals and the all-three comparison are kept separate.
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
 
 Follow-up · [Influenza after the Cambridge vaccine assessment](FOLLOWUP.md#srl-window)
 
@@ -28696,6 +30326,8 @@ Article and tables · Methods, clinical outcomes and CMV surveillance. Results, 
 
 Clinical setting · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
 
 [Measurement index and dictionary terms](MEASURES.md#srl-antigen)
@@ -28719,6 +30351,10 @@ Abstract · Abstract, eligibility and recurrence results
 > Catalog note · The register links to this paper. The planned enrollment of 250 in the unupdated registry record differs from the 72 people randomized in the report.
 
 Clinical setting · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Repeat clinical episodes](EVENTS.md#repeat) · Reported finding
 
 Questions · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
 
@@ -28744,6 +30380,12 @@ Article and tables · Methods, definition of infectious burden. Table 4 and adja
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Part of a broader result
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Part of a broader result
+
 Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#tac-composite)
@@ -28767,6 +30409,8 @@ Article and tables · Methods, recording of antibiotic use. Table 4, treated rec
 > Catalog note · The pilot study’s composite in Table 4 cannot be reconstructed from its displayed component counts. The later prespecified vaccine study reports the same trial identifier and the selection of 71 participants.
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
 
 Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
 
@@ -28792,6 +30436,8 @@ Article and tables · Table 4, CMV viremia at month 12 and accompanying text
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#tac-cmv)
@@ -28815,6 +30461,8 @@ Article and tables · Methods, measurements and results on clinical differences 
 > Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+[Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
 
 Follow-up · [Antibiotics may precede the vaccine result](FOLLOWUP.md#tac-use-window)
 
@@ -28842,6 +30490,8 @@ Article and tables · Clinical differences by response status, overall survival
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Follow-up · [Mortality among recipients tested with two vaccines](FOLLOWUP.md#tac-later)
 
 Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
@@ -28867,6 +30517,8 @@ Article and tables · Clinical differences by response status, causes of death
 > Catalog note · Vaccine substudy of the same 79 randomized recipients as the clinical pilot. The methods and clinical comparison consistently give 18 nonresponders and 53 responders, despite a conflicting denominator in the sensitivity-analysis paragraph.
 
 Clinical setting · [Maintenance treatment after kidney transplantation](SETTINGS.md#kidney-care)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Follow-up · [Infection among causes of death](FOLLOWUP.md#tac-fatal)
 
@@ -28894,6 +30546,10 @@ Article and tables · Table 3, any infection in adverse event reporting
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-all)
@@ -28917,6 +30573,10 @@ Article and tables · Table 3, bacterial infection in adverse event reporting
 > Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa)
 
@@ -28942,6 +30602,8 @@ Article and tables · Table 3, any fungal infection in adverse event reporting
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-fungal)
@@ -28965,6 +30627,8 @@ Article and tables · Table 3, viral infection in adverse event reporting
 > Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
@@ -28990,6 +30654,10 @@ Article and tables · Table 3, first CMV row with footnote a
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-cmv-ae)
@@ -29013,6 +30681,8 @@ Article and tables · Table 3, any CMV infection with footnote b
 > Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
@@ -29038,6 +30708,8 @@ Article and tables · Table 3, CMV syndrome with footnote c
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-syndrome)
@@ -29061,6 +30733,8 @@ Article and tables · Table 3, CMV disease and footnote d
 > Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
@@ -29086,6 +30760,8 @@ Article and tables · Table 3, BK viruria or viremia, all testing
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[BK polyomavirus](EVENTS.md#bk-virus) · Reported finding
+
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-bk-urine)
@@ -29109,6 +30785,8 @@ Article and tables · Table 3, BK viremia, all testing
 > Catalog note · The investigator’s adverse event table and the virus-specific forms cover the same safety population. The syndrome and biopsy rows use smaller denominators.
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+[BK polyomavirus](EVENTS.md#bk-virus) · Reported finding
 
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
 
@@ -29134,6 +30812,8 @@ Article and tables · Table 3, biopsy-confirmed BK nephropathy
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[BK polyomavirus](EVENTS.md#bk-virus) · Reported finding
+
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-bk-organ)
@@ -29157,6 +30837,10 @@ Article and tables · Table 6, CMV preferred term. Compare the text before Table
 > Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
@@ -29182,6 +30866,8 @@ Registry results · Posted outcome 12, clinical signs of CMV infection, safety s
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-cmv-signs)
@@ -29205,6 +30891,8 @@ Article and tables · Table 7, CMV syndrome
 > Catalog note · Table 5 distinguishes evaluable and on-treatment recipients. Tables 6 and 7 use different definitions for viral events. The narrative also gives a third set of viral percentages that the article does not fully reconcile.
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
@@ -29230,6 +30918,8 @@ Registry results · Posted outcome 12, any BKV infection, safety set
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[BK polyomavirus](EVENTS.md#bk-virus) · Reported finding
+
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-bk-any)
@@ -29254,6 +30944,8 @@ Article and tables · Table 7, histological evidence of organ involvement
 
 Clinical setting · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
+[BK polyomavirus](EVENTS.md#bk-virus) · Reported finding
+
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
 
 [Measurement index and dictionary terms](MEASURES.md#transform-bk-signs)
@@ -29275,6 +30967,8 @@ Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
 Article and tables · Safety results after Table 4, infectious events
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
 
@@ -29298,6 +30992,8 @@ Article and tables · Safety results after Table 4, serious infections
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
 
 [Measurement index and dictionary terms](MEASURES.md#ana-severe)
@@ -29319,6 +31015,8 @@ Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-art
 Abstract · Abstract, treated safety population and serious infectious episodes
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
 
@@ -29344,6 +31042,8 @@ Article result excerpt · Abstract, cumulative serious infections, and safety ta
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
 
 [Measurement index and dictionary terms](MEASURES.md#ana-rate)
@@ -29368,6 +31068,8 @@ Article result excerpt · Results accompanying Table 5, serious infections by ba
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis)
 
 [Measurement index and dictionary terms](MEASURES.md#ana-background)
@@ -29389,6 +31091,8 @@ Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-art
 Article and tables · Table 4, infections, total
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
@@ -29412,6 +31116,8 @@ Article and tables · Table 4 and infection safety text
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
 [Measurement index and dictionary terms](MEASURES.md#ambition-serious)
@@ -29434,6 +31140,8 @@ Abstract · Abstract, pooled primary comparison
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
 [Measurement index and dictionary terms](MEASURES.md#pawar-serious)
@@ -29455,6 +31163,10 @@ Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-ar
 Abstract · Abstract, serious bacterial component
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Case or testing criterion
 
 Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
@@ -29480,6 +31192,10 @@ Registry results · Posted other adverse events, sinusitis row and treatment per
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Follow-up · [Vaccination and a longer safety window in arthritis](FOLLOWUP.md#visara-start)
 
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
@@ -29503,6 +31219,8 @@ Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara
 Abstract · Abstract, results after time to first serious bacterial infection
 
 Clinical setting · [Chronic lymphocytic leukemia](SETTINGS.md#cll)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and continuing replacement](ATLAS.md#cll-cycles)
 
@@ -29528,6 +31246,8 @@ Article and tables · ORAL Surveillance, Methods, Table 2 and Figure 2B, overall
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing) · [Which definition makes someone a responder?](ATLAS.md#jak-responses)
 
 [Measurement index and dictionary terms](MEASURES.md#oral-surveillance-serious)
@@ -29551,6 +31271,8 @@ Article and tables · ORAL Surveillance, Table 2, HZ preferred term and all HZ, 
 > [Source notice](https://pmc.ncbi.nlm.nih.gov/articles/PMC10511951/) · A correction changed the upper confidence limit in a separate model of prior extra-articular disease in Table 3. The treatment contrasts and adverse-event counts used here come from Figure 2 and Table 2.
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
 
 Questions · [Starting treatment and interrupting treatment](ATLAS.md#jak-timing)
 
@@ -29578,6 +31300,10 @@ Registry results · Other adverse events, infections and infestations, nasophary
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-cells)
 
 [Measurement index and dictionary terms](MEASURES.md#cascade-nose)
@@ -29601,6 +31327,12 @@ Registry results · Other adverse events, infections and infestations, three res
 > Catalog note · The primary clinical analysis included 1,059 treated patients. Observed sample sizes for week 52 measurements vary. The adverse-event window extends beyond the efficacy period.
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
@@ -29626,6 +31358,8 @@ Article results and figures · Methods, overlap definition and denominator. Tabl
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
 [Measurement index and dictionary terms](MEASURES.md#tez-overlap)
@@ -29647,6 +31381,10 @@ Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#a
 Registry results · Other adverse events, infections and infestations, nasopharyngitis.
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Airflow early and late in an allergic response](ATLAS.md#allergen-time)
 
@@ -29672,6 +31410,12 @@ Registry results · Other adverse events, nasopharyngitis and upper respiratory 
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Peak symptoms and the full response](ATLAS.md#nasal-time)
 
 [Measurement index and dictionary terms](MEASURES.md#cat-respiratory)
@@ -29693,6 +31437,12 @@ Questions · [Peak symptoms and the full response](ATLAS.md#nasal-time)
 Registry results · Other adverse events, nasopharyngitis and upper respiratory tract infection, randomized groups.
 
 Clinical setting · [Asthma, rhinitis and nasal polyps during TSLP treatment](SETTINGS.md#airway-tslp)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Regaining the sense of smell](ATLAS.md#nasal-course)
 
@@ -29716,6 +31466,12 @@ Article and tables · Table 2, apheresis-related events and timing footnote.
 
 Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
 
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
 Questions · [First response or recall?](ATLAS.md#new-antigen) · [Who had a measurable T-cell response?](ATLAS.md#melanoma-testing)
 
 [Measurement index and dictionary terms](MEASURES.md#mind-safety)
@@ -29737,6 +31493,8 @@ Questions · [First response or recall?](ATLAS.md#new-antigen) · [Who had a mea
 Abstract · Abstract, methods and catheter-associated event comparison.
 
 Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
 
 Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
 
@@ -29762,6 +31520,10 @@ Registry results · Other adverse events, urinary tract infection, active column
 
 Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
 
+[Urinary tract infection](EVENTS.md#urinary) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
 
 [Measurement index and dictionary terms](MEASURES.md#sip-infections)
@@ -29785,6 +31547,10 @@ Registry results · Serious adverse events, infections and infestations, three c
 > Catalog note · The event table starts from 506 people. The primary enrollment figure is 512. The separate venous access analysis uses a different comparison.
 
 Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [From a cell product to a response in blood](ATLAS.md#cellular-product)
 
@@ -29810,6 +31576,10 @@ Registry results · Other adverse events, upper respiratory tract infection and 
 
 Clinical setting · [Cellular immunotherapy for melanoma and prostate cancer](SETTINGS.md#cell-product)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clones)
 
 [Measurement index and dictionary terms](MEASURES.md#neo-respiratory)
@@ -29831,6 +31601,10 @@ Questions · [A changing repertoire in blood and tissue](ATLAS.md#prostate-clone
 Registry results · Registry adverse events, Other, upper respiratory tract infection, RCP columns
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Red cell survival beyond a serum marker](ATLAS.md#red-survival)
 
@@ -29854,6 +31628,10 @@ Registry results · Registry adverse events, Other, urinary tract infection, TP1
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
+[Urinary tract infection](EVENTS.md#urinary) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
 [Measurement index and dictionary terms](MEASURES.md#alpha-uti)
@@ -29875,6 +31653,10 @@ Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-c
 Article and tables · Safety results and Table 3, all participants on danicopan
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+[Urinary tract infection](EVENTS.md#urinary) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Complement on red cells during add-on treatment](ATLAS.md#add-on-complement)
 
@@ -29898,6 +31680,10 @@ Registry results · Registry adverse events, Other, upper respiratory tract infe
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
 [Measurement index and dictionary terms](MEASURES.md#apply-airway)
@@ -29919,6 +31705,10 @@ Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 Registry results · Registry adverse events, Other, upper respiratory tract infection
 
 Clinical setting · [Persistent anemia during treatment for PNH](SETTINGS.md#pnh-anemia)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Observed and estimated responses in PNH](ATLAS.md#pnh-response)
 
@@ -29942,6 +31732,10 @@ Article and tables · Safety, Table 2 and infection paragraph
 
 Clinical setting · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
 Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
 [Measurement index and dictionary terms](MEASURES.md#cadenza-events)
@@ -29963,6 +31757,8 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 Article and tables · Table 2, all patients, treatment-emergent serious infection row
 
 Clinical setting · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
@@ -29986,6 +31782,10 @@ Abstract · Abstract, final safety results
 
 Clinical setting · [Cold agglutinin disease during therapy](SETTINGS.md#cold-agglutinin)
 
+[Meningococcal disease](EVENTS.md#meningococcus) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 
 [Measurement index and dictionary terms](MEASURES.md#cardinal-events)
@@ -30007,6 +31807,8 @@ Questions · [Complement consumption and recovery](ATLAS.md#cad-pathway)
 Abstract · Abstract, clinical categories and distribution by history
 
 Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Follow-up · [Oxidative activity and earlier illness in carriers](FOLLOWUP.md#carrier-history)
 
@@ -30032,6 +31834,8 @@ Abstract · Abstract, survey methods and clinical results
 
 Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
 
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
 
 [Measurement index and dictionary terms](MEASURES.md#carrier-survey)
@@ -30053,6 +31857,12 @@ Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrie
 Article and tables · Table 2, outcomes and discussion of mortality
 
 Clinical setting · [X-linked CGD carrier status and clinical history](SETTINGS.md#cgd-carrier)
+
+[Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses) · Part of a broader result
+
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Mixed neutrophil populations and clinical history](ATLAS.md#carrier-function)
 
@@ -30076,6 +31886,10 @@ Article and tables · Clinical outcomes, paragraph reporting patient-days, and d
 
 Clinical setting · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Part of a broader result
+
 Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#xcgd-course)
@@ -30098,6 +31912,8 @@ Article result excerpt · Abstract and article results for disease burden, Figur
 
 Clinical setting · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#pidtc-cgd)
@@ -30119,6 +31935,8 @@ Questions · [Functional recovery after cell therapy](ATLAS.md#oxidative-recover
 Author manuscript · Methods, disease burden, and Figure 1A, pretransplant and two-year comparison
 
 Clinical setting · [Cell therapy for chronic granulomatous disease](SETTINGS.md#cgd-recovery)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Follow-up · [Myeloid chimerism and infection density in CGD](FOLLOWUP.md#p47-burden)
 
@@ -30144,6 +31962,10 @@ Article results and figures · Figure 1H and cut point in Figure 1G legend
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
 Follow-up · [Alveolar uptake and survival during sepsis](FOLLOWUP.md#am-ards)
 
 Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
@@ -30167,6 +31989,10 @@ Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
 Article results and figures · Figure 1G and cut point in Figure 1G legend
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[Organ support, discharge and clinical stability](EVENTS.md#support) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
 
 Questions · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
 
@@ -30192,6 +32018,8 @@ Article and tables · Table 1, bacterial colonisation row, group definitions, an
 
 Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
 
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#copd-sputum)
@@ -30213,6 +32041,8 @@ Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptak
 Article and tables · Results, lower airway bacterial colonisation, Figure 3C–D
 
 Clinical setting · [Chronic airway disease and respiratory episodes](SETTINGS.md#airway-history)
+
+[Testing, identification and carriage](EVENTS.md#testing) · Defines comparison groups
 
 Questions · [Macrophage measurements across compartments](ATLAS.md#airway-uptake)
 
@@ -30236,6 +32066,12 @@ Article results and figures · Safety results and Figure 7
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
 Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk) · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 
 [Measurement index and dictionary terms](MEASURES.md#dara-infections)
@@ -30258,6 +32094,8 @@ Article and tables · Infections and Figures 1–2
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 
 [Measurement index and dictionary terms](MEASURES.md#dara-access)
@@ -30279,6 +32117,12 @@ Questions · [Cell numbers and antibody-dependent killing](ATLAS.md#myeloma-nk)
 Abstract · Abstract, comparison, combined event and timing
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Part of a broader result
+
+[Epstein–Barr virus](EVENTS.md#ebv) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Follow-up · [Blood cells at one month during myeloma treatment](FOLLOWUP.md#dara-virus)
 
@@ -30304,6 +32148,10 @@ Registry results · Registry adverse events, Other, upper respiratory tract infe
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 
 [Measurement index and dictionary terms](MEASURES.md#gen501-airway)
@@ -30325,6 +32173,10 @@ Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 Registry results · Registry adverse events, Other, upper respiratory tract infection, second reporting group
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Reconstructing a pooled myeloma analysis](ATLAS.md#myeloma-pool)
 
@@ -30350,6 +32202,10 @@ Article results and figures · Final clinical follow-up paragraph following Figu
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
 
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#myeloma-vaccines)
 
 [Measurement index and dictionary terms](MEASURES.md#dara-vax-course)
@@ -30371,6 +32227,10 @@ Questions · [Normal plasma cells and vaccination during treatment](ATLAS.md#mye
 Article results and figures · Treatment exposure and safety results, paragraph on grade 3 or higher infection
 
 Clinical setting · [Myeloma during CD38-directed therapy](SETTINGS.md#cd38)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Response to regimens sharing a therapeutic antibody](ATLAS.md#myeloma-isatuximab)
 
@@ -30394,6 +32254,14 @@ Article and tables · Table 2, upper respiratory infection row
 
 Clinical setting · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
 
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Part of a broader result
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
 Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
 
 [Measurement index and dictionary terms](MEASURES.md#elo-upper)
@@ -30415,6 +32283,8 @@ Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.
 Article and tables · Patient disposition and Table 2, any grade and events per 100 patient-years, including footnotes
 
 Clinical setting · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
 
@@ -30438,6 +32308,10 @@ Article and tables · Patient disposition and Table 2, any grade and events per 
 
 Clinical setting · [Elotuzumab combinations in myeloma](SETTINGS.md#myeloma-elotuzumab)
 
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.md#myeloma-slamf7)
 
 [Measurement index and dictionary terms](MEASURES.md#elo-pneumonia)
@@ -30459,6 +32333,12 @@ Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.
 Article and tables · Table 2, infection rows, grade columns and table footnote
 
 Clinical setting · [CD19-directed natural killer cell therapy](SETTINGS.md#car-nk)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Follow-up · [B-cell counts and early reports in a cellular therapy trial](FOLLOWUP.md#carnk-cells)
 
@@ -30484,6 +32364,8 @@ Registry results · Registry adverse events, Other, infections and infestations 
 
 Clinical setting · [CD19-directed natural killer cell therapy](SETTINGS.md#car-nk)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#carnk-registered-events)
@@ -30505,6 +32387,10 @@ Questions · [One cell therapy trial, three reports](ATLAS.md#carnk-followup)
 Author manuscript · Safety results, paragraph citing Table S2 and discussion of cycle 2
 
 Clinical setting · [CD19-directed natural killer cell therapy](SETTINGS.md#car-nk)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Tracking treatment and patient response](ATLAS.md#carnk-denominators)
 
@@ -30530,6 +32416,12 @@ Article and tables · Table 1 and paragraph on viral reactivation timing
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Part of a broader result
+
+[Epstein–Barr virus](EVENTS.md#ebv) · Part of a broader result
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 
 [Measurement index and dictionary terms](MEASURES.md#utrecht-event)
@@ -30553,6 +32445,8 @@ Article and tables · Statistical analysis, Cox models, Table 2 and accompanying
 > Source note · The study describes six months of follow-up and weekly surveillance through four months. The timing ranges in the results extend beyond six months. Reported counts and the median time are retained without reconstructing a six-month rate.
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Follow-up · [Updated cell counts during CMV surveillance](FOLLOWUP.md#utrecht-nk)
 
@@ -30578,6 +32472,10 @@ Article and tables · Table 2 and Figure 1 definition of resolution
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
 Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order)
 
 [Measurement index and dictionary terms](MEASURES.md#hanno-event)
@@ -30599,6 +32497,8 @@ Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-ord
 Abstract · Abstract, maximum activity and reference group
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Course during or after illness
 
 Follow-up · [Lysis before and during CMV in kidney recipients](FOLLOWUP.md#kidney-peaks)
 
@@ -30624,6 +32524,8 @@ Abstract · Abstract, donor and recipient serology groups and prediction analysi
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Follow-up · [Several CD4 functions before liver transplantation](FOLLOWUP.md#liver-poly)
 
 Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
@@ -30647,6 +32549,8 @@ Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-p
 Abstract · Abstract, two symptomatic recipients
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Course during or after illness
 
 Questions · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction)
 
@@ -30672,6 +32576,12 @@ Article and table excerpts · Figures 3–4 and associated Results, Table 2 for 
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Part of a broader result
+
+[Repeat clinical episodes](EVENTS.md#repeat) · Part of a broader result
+
 Follow-up · [Day 30 central memory phenotype and repeated events](FOLLOWUP.md#cmv-central)
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
@@ -30696,6 +32606,8 @@ Abstract · Abstract, one-year cumulative incidence by pretransplant status
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
 
 [Measurement index and dictionary terms](MEASURES.md#cmv-recovery-event)
@@ -30717,6 +32629,10 @@ Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-cen
 Article and tables · Clinical phenotype, infections and Figure 1. See also patients and methods
 
 Clinical setting · [ICOS deficiency](SETTINGS.md#icos)
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
 
@@ -30740,6 +32656,12 @@ Article and tables · Table 1 and clinical descriptions of kindred C, P4 and P5
 
 Clinical setting · [Inherited CD4 deficiency](SETTINGS.md#cd4-inherited)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Part of a broader result
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Counting helper cells and testing their function](ATLAS.md#follicle-help)
 
 [Measurement index and dictionary terms](MEASURES.md#cd4-histories)
@@ -30761,6 +32683,10 @@ Questions · [Counting helper cells and testing their function](ATLAS.md#follicl
 Article results and figures · Results, clinical histories before Figure 1 and text introducing Table 1
 
 Clinical setting · [AID deficiency](SETTINGS.md#aid)
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
 
 Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 
@@ -30784,6 +32710,12 @@ Article and tables · Table 1 and first results paragraph, history before replac
 
 Clinical setting · [Class-switch defect reported as HIGM4](SETTINGS.md#higm4)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 
 [Measurement index and dictionary terms](MEASURES.md#higm4-history)
@@ -30805,6 +32737,8 @@ Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 Article and tables · Table 3, serious infection row and safety results
 
 Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets)
 
@@ -30828,6 +32762,8 @@ Article and tables · Table 3, at least one serious infection adverse event
 
 Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 [Measurement index and dictionary terms](MEASURES.md#bliss-serious)
@@ -30849,6 +32785,8 @@ Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subset
 Article and tables · Table 3, severe infection row and grade footnote
 
 Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
@@ -30872,6 +32810,8 @@ Abstract · Abstract, treated groups and serious infections
 
 Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 [Measurement index and dictionary terms](MEASURES.md#bliss52-infection)
@@ -30893,6 +32833,8 @@ Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccin
 Abstract · Abstract, methods and findings for BASE
 
 Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
@@ -30916,6 +32858,8 @@ Abstract · Abstract, registry definition and event counts
 
 Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 [Measurement index and dictionary terms](MEASURES.md#bilag-infection)
@@ -30937,6 +32881,8 @@ Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baf
 Abstract · Abstract, adjusted multiple-failure analysis
 
 Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
+
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
 
 Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
@@ -30962,6 +32908,10 @@ Article result excerpt · Infection results and supplementary Figure 4A as descr
 
 Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
 Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
 
 [Measurement index and dictionary terms](MEASURES.md#ibr-rate)
@@ -30985,6 +32935,8 @@ Article result excerpt · Figure 4B and text comparing fold-change groups
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31265506/) · The correction replaces an erroneous trial number with NCT01500733. The corrected identifier is used here.
 
 Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Follow-up · [IgA after a year on ibrutinib](FOLLOWUP.md#ibr-time)
 
@@ -31010,6 +32962,10 @@ Article and tables · Infection risk results, first paragraph
 
 Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
+
 Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
 
 [Measurement index and dictionary terms](MEASURES.md#acal-rate)
@@ -31031,6 +32987,8 @@ Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) �
 Article and tables · Methods on recurrent events and results on infection risk, Figure 4
 
 Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
 
@@ -31054,6 +33012,8 @@ Article results and figures · Figure 1 footnote, safety analysis set and infect
 
 Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
 
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
 Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#elevate-high)
@@ -31075,6 +33035,10 @@ Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
 Article and tables · Statistical methods and Table 2, infections row
 
 Clinical setting · [BTK inhibitor treatment in leukemia](SETTINGS.md#btki)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery)
 
@@ -31098,6 +33062,8 @@ Article results and figures · Safety results before randomization and Figure 1
 
 Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
 
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
 Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
 
 [Measurement index and dictionary terms](MEASURES.md#cap-before)
@@ -31120,6 +33086,8 @@ Article and tables · Supplementary Table S7, infections and infestations, month
 
 Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
 
 [Measurement index and dictionary terms](MEASURES.md#cap-prev)
@@ -31141,6 +33109,8 @@ Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
 Article and tables · Supplementary Table S8, infections and infestations, months 13–24 and incidence footnote
 
 Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Follow-up · [Cell counts after the leukemia response assessment](FOLLOWUP.md#cap-assignment)
 
@@ -31166,6 +33136,12 @@ Article and tables · Supplementary Table S9, upper respiratory tract infections
 
 Clinical setting · [Residual disease and continued treatment](SETTINGS.md#cap-leukemia)
 
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
 
 [Measurement index and dictionary terms](MEASURES.md#cap-resolve)
@@ -31187,6 +33163,10 @@ Questions · [Recovery after a second treatment assignment](ATLAS.md#cll-strata)
 Article and tables · Safety results after Table 5, suspected reactivation
 
 Clinical setting · [Shingles vaccination in leukemia](SETTINGS.md#cll-zoster)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Part of a broader result
 
 Follow-up · [Immune tests after suspected shingles](FOLLOWUP.md#rzv-cll-time)
 
@@ -31218,6 +33198,10 @@ Article and tables · Results on serious adverse events. The NIHR report identif
 
 Clinical setting · [Booster vaccination during leukemia treatment](SETTINGS.md#improve)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Follow-up · [Booster responses in established therapy](FOLLOWUP.md#improve)
 
 Questions · [A randomized comparison among treated patients](ATLAS.md#improve-booster)
@@ -31242,6 +33226,8 @@ Abstract · Abstract, analysis sets and infections
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
 
 [Measurement index and dictionary terms](MEASURES.md#care1-events)
@@ -31263,6 +33249,8 @@ Questions · [Populations that return at different times](ATLAS.md#care-recovery
 Abstract · Abstract, primary analysis population and adverse-event paragraph
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Populations that return at different times](ATLAS.md#care-recovery) · [Who contributes to late follow-up?](ATLAS.md#care-late) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
 
@@ -31286,6 +33274,8 @@ Article and tables · TOPAZ Table 2 and footnote a, first treatment group
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
 
 [Measurement index and dictionary terms](MEASURES.md#care2-extension)
@@ -31307,6 +33297,8 @@ Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
 Article and tables · Figure 1 and Table 2, any infection by year
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Follow-up · [Infection within the lymphocyte sampling window](FOLLOWUP.md#care-count)
 
@@ -31332,6 +33324,8 @@ Article and tables · Methods on seriousness and Table 2, serious infections
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
 
+[Serious and severe infection](EVENTS.md#severe) · Reported finding
+
 Questions · [Who contributes to late follow-up?](ATLAS.md#care-late) · [Antibody response after changes in cell populations](ATLAS.md#care-vaccine)
 
 [Measurement index and dictionary terms](MEASURES.md#care-serious)
@@ -31353,6 +33347,8 @@ Questions · [Who contributes to late follow-up?](ATLAS.md#care-late) · [Antibo
 Article and tables · Figure 1, patient disposition and Table 1 annual denominators
 
 Clinical setting · [Lymphocyte depletion and follow-up in multiple sclerosis](SETTINGS.md#ms-courses)
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
 
 Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
 
@@ -31376,6 +33372,8 @@ Abstract · Abstract, infection history and skin exudate cellularity
 
 Clinical setting · [Felty syndrome and prior illness](SETTINGS.md#felty)
 
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
 [Measurement index and dictionary terms](MEASURES.md#felty-history)
@@ -31397,6 +33395,8 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 Article result excerpt · Results, infection rate in six-month intervals, and Methods, medical record review
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
@@ -31422,6 +33422,8 @@ Article result excerpt · Figure 5A–B and text on infection rate by time on tr
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-open-events)
@@ -31443,6 +33445,10 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 Article and tables · Figure 4A, Table 6, Methods on the rank test and missing data
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 
@@ -31466,6 +33472,8 @@ Article and tables · Figure 4B and Results, analysis of infection incidence
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-cross-episodes)
@@ -31487,6 +33495,12 @@ Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 Article and tables · Figure 4C and Results, infection sites and microbiological diagnoses
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
+
+[Skin and soft tissue infection](EVENTS.md#skin) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Broad groupings of infections](EVENTS.md#mixed) · Part of a broader result
 
 Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 
@@ -31510,6 +33524,8 @@ Article and tables · Results, hospitalizations and emergency visits immediately
 
 Clinical setting · [WHIM syndrome and active treatment periods](SETTINGS.md#whim-treatment)
 
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-cross-admissions)
@@ -31532,6 +33548,12 @@ Article and tables · Table 1, Figure 2A and C, text on initial manifestations a
 
 Clinical setting · [WHIM syndrome over time](SETTINGS.md#whim-course)
 
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
 [Measurement index and dictionary terms](MEASURES.md#whim-course)
@@ -31553,6 +33575,12 @@ Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 Article and tables · Results, WHIM Clinical Manifestations Are Diverse, Figure 2C
 
 Clinical setting · [WHIM syndrome over time](SETTINGS.md#whim-course)
+
+[Pneumonia](EVENTS.md#pneumonia) · Course during or after illness
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Course during or after illness
+
+[Reported infection histories](EVENTS.md#history) · Course during or after illness
 
 Questions · [Blood and marrow in WHIM syndrome](ATLAS.md#whim-mobilization)
 
@@ -31578,6 +33606,10 @@ Article result excerpt · Results on participant flow and Figure 1
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Course during or after illness
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-early-loss)
@@ -31601,6 +33633,8 @@ Article result excerpt · Table 5, Cerebral malaria, all visits and footnote 1
 > Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
@@ -31626,6 +33660,8 @@ Article result excerpt · Table 5, Severe malarial anemia, all visits and footno
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-malaria-sma)
@@ -31649,6 +33685,8 @@ Article result excerpt · Table 5, Community children, all visits and footnote 1
 > Catalog note · The year-long comparison in Tables 1 and 5 starts with 191 randomized children. The earlier day 28 report gives 175 in its descriptive comparison. Nine children with cerebral malaria died before study treatment. Neither report is an independent replication of the other.
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
@@ -31674,6 +33712,10 @@ Article result excerpt · Table 5, Severe malarial anemia, inpatient and outpati
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Iron status and malaria during recovery](ATLAS.md#iron-long)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-malaria-stay)
@@ -31697,6 +33739,8 @@ Article and tables · Table 2, all-cause illness visit, and associated Results
 > Catalog note · The secondary report links its enrollment and assignments to reference 8, the 100-child iron incorporation trial. It counts visits and children separately. The larger cerebral malaria and severe anemia trial is a different registration.
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
 
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
@@ -31722,6 +33766,10 @@ Article and tables · Methods, diagnosis criteria, and Table 2, malaria visit
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
 [Measurement index and dictionary terms](MEASURES.md#iron-fever)
@@ -31745,6 +33793,10 @@ Article and tables · Methods, diagnostic criteria, Table 3 and preceding text o
 > Catalog note · The secondary report links its enrollment and assignments to reference 8, the 100-child iron incorporation trial. It counts visits and children separately. The larger cerebral malaria and severe anemia trial is a different registration.
 
 Clinical setting · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Case or testing criterion
 
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
@@ -31770,6 +33822,8 @@ Article and tables · Figure 2A, Results on first or only episodes, and Table 2
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-early-clinical)
@@ -31794,6 +33848,8 @@ Article and tables · Results, intention-to-treat comparison and Figure 2B
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-early-all)
@@ -31817,6 +33873,8 @@ Article and tables · Methods, adjusted titer analysis, and Results after Figure
 > Catalog note · This two-site comparison includes Kenya and Tanzania. Kilifi, Kenya contributed the 447 children in the later extension reports. The trial at issue here preceded the larger phase 3 study.
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Follow-up · [Early antibody level in a two-site trial](FOLLOWUP.md#kilifi-early)
 
@@ -31844,6 +33902,8 @@ Article and tables · Methods on weekly imputation and Results, Figure 3B
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Follow-up · [Intermittent blood samples in the Kenyan extension](FOLLOWUP.md#kilifi-model)
 
 Questions · [A vaccine comparison and an antibody comparison](ATLAS.md#kilifi-titer)
@@ -31870,6 +33930,8 @@ Article and tables · Table 2, first or only episode in the intention-to-treat c
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-four-first)
@@ -31893,6 +33955,8 @@ Article and tables · Table 2 and Results, all episodes in the intention-to-trea
 > Catalog note · This extension follows the Kenyan arm of the original two-site trial. The trial identifier changed for extended follow-up. The seven-year report reuses these children.
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
@@ -31918,6 +33982,10 @@ Article and tables · Results, Cross-Sectional Survey Analysis, text citing Supp
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-four-screen)
@@ -31942,6 +34010,8 @@ Article and tables · Table 1, intention-to-treat, first episode by Cox regressi
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-seven-first)
@@ -31965,6 +34035,8 @@ Article and tables · Table 1, intention-to-treat, multiple episodes by negative
 > Catalog note · Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory.
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Follow-up · [Antibody series and cumulative malaria in Kenya](FOLLOWUP.md#kilifi-selection)
 
@@ -31992,6 +34064,8 @@ Article and tables · Results, Waning in Vaccine Efficacy, and Figure 2, intenti
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
 [Measurement index and dictionary terms](MEASURES.md#kilifi-years)
@@ -32015,6 +34089,8 @@ Article and tables · Abstract, exposure index in Methods, Table 2 and discussio
 > Catalog note · Use Table 1 and the narrative for cumulative event counts. The archived Table 2 has inconsistent participant and event headings and a different total. The year-five subgroup estimate also appears in the abstract. Its exposure definition was exploratory.
 
 Clinical setting · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
@@ -32040,6 +34116,8 @@ Article and tables · Results on week 48 virologic suppression and statistical a
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
+[HIV suppression and AIDS-defining conditions](EVENTS.md#hiv) · Reported finding
+
 Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#promote-rna)
@@ -32063,6 +34141,8 @@ Article and tables · Table 2, all episodes, and Methods on time at risk
 > Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
 
@@ -32088,6 +34168,8 @@ Article and tables · Table 2 with footnote on first events, Figure 2A
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#promote-first-malaria)
@@ -32112,6 +34194,10 @@ Article and tables · Table 2, cumulative risk and recurrence footnote, and stat
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#promote-parasites)
@@ -32135,6 +34221,10 @@ Article and tables · Table 2, cumulative risk and recurrence footnote, and stat
 > Catalog note · In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2.
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Repeat clinical episodes](EVENTS.md#repeat) · Reported finding
 
 Follow-up · [Immune recovery and recurrent malaria during pediatric HIV care](FOLLOWUP.md#promote-groups)
 
@@ -32162,6 +34252,8 @@ Article and tables · Results following Table 2, recurrent malaria among childre
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 
 [Measurement index and dictionary terms](MEASURES.md#promote-class)
@@ -32183,6 +34275,8 @@ Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promo
 Abstract · Publisher abstract, Methods and Results by age and cause of failure
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Course during or after illness
 
 Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 
@@ -32206,6 +34300,8 @@ Abstract · Publisher abstract, Methods and Results by age and cause of failure
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Course during or after illness
+
 Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 
 [Measurement index and dictionary terms](MEASURES.md#kamya-cause)
@@ -32227,6 +34323,8 @@ Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 Article result excerpt · Abstract and Discussion, historical cohort and age differences
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Course during or after illness
 
 Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 
@@ -32252,6 +34350,10 @@ Article and tables · Table 1, infection at blood draw, footnote a, and Methods 
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#prism-positive)
@@ -32275,6 +34377,10 @@ Article and tables · Figure 5A and Supplementary Table 3, multivariable log fre
 > Catalog note · Individual associations use the published supplement, Table 1.DOCX, tables 3 and 4. The log scale applies to frequency among CD4 cells. Percentages within responding cells are a separate analysis. Nagongera households can recur across area reports.
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Follow-up · [A blood response before routine infection surveillance](FOLLOWUP.md#prism-detect)
 
@@ -32302,6 +34408,8 @@ Article and tables · Table 1 footnote c and Methods for timing, Figure 5B and S
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
 Follow-up · [Clinical malaria around a later positive smear](FOLLOWUP.md#prism-condition)
 
 Questions · [Cellular responses and symptoms at positive visits](ATLAS.md#prism-response) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
@@ -32328,6 +34436,10 @@ Article and tables · Table 1, parasite prevalence by microscopy and by microsco
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#surveys-children)
@@ -32351,6 +34463,10 @@ Article and tables · Table 1, parasite prevalence by microscopy and by microsco
 > Catalog note · The three-site cohort includes Nagongera. Some of its routine visits can overlap the longer report from that site and the three-site modeling paper. Do not count reports as independent cohorts.
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
@@ -32376,6 +34492,10 @@ Article and tables · Results, Figure 1 and classification in Methods
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#surveys-tororo)
@@ -32399,6 +34519,10 @@ Article and tables · Table 1, fever by parasite category and age, including foo
 > Catalog note · The adult submicroscopic fever comparison in Table 1 prints a point estimate outside the stated confidence interval. The adult record gives observed counts only. The longer Nagongera follow-up may include visits from the earlier three-site series.
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Defines comparison groups
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
 
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
@@ -32424,6 +34548,10 @@ Article and tables · Table 1, adults at least 18 years old, first set of compar
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Defines comparison groups
+
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
+
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#surveys-adult-fever)
@@ -32446,6 +34574,10 @@ Abstract · Abstract, study population and prevalence
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
 [Measurement index and dictionary terms](MEASURES.md#kampala-quiet)
@@ -32467,6 +34599,8 @@ Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 Abstract · Abstract, subsequent symptomatic malaria and persistence
 
 Clinical setting · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
+
+[Malaria and parasite detection](EVENTS.md#malaria) · Reported finding
 
 Questions · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
 
@@ -32492,6 +34626,8 @@ Article and tables · Results, efficacy population and case count after Figure 2
 
 Clinical setting · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Revaccination and persistent blood-test responses](ATLAS.md#bcg-conversion)
 
 [Measurement index and dictionary terms](MEASURES.md#bcg-first-disease)
@@ -32515,6 +34651,8 @@ Article and tables · Results, laboratory-confirmed cases following Figure 2 and
 > Catalog note · The later trial specifically tested sustained conversion as its primary endpoint. The modified analysis required an interpretable negative post-randomization test. Clinical TB cases were reported for a separate safety population.
 
 Clinical setting · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Follow-up · [Vaccine response and six confirmed cases](FOLLOWUP.md#bcg-testing)
 
@@ -32542,6 +34680,8 @@ Article and tables · Results on conversions, immediately before comparison with
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
 [Measurement index and dictionary terms](MEASURES.md#athens-disease)
@@ -32563,6 +34703,8 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 Abstract · Abstract, final sentence of Results
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
@@ -32586,6 +34728,8 @@ Abstract · Abstract, final clinical finding among blood-test converters
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting)
 
 [Measurement index and dictionary terms](MEASURES.md#lee-course)
@@ -32607,6 +34751,8 @@ Questions · [Conversion and reversion during biologic therapy](ATLAS.md#tb-rete
 Abstract · Abstract, comparisons by conversion status
 
 Clinical setting · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Follow-up · [Conversion during biologic treatment and active disease](FOLLOWUP.md#kim-order)
 
@@ -32634,6 +34780,10 @@ Article and tables · Methods, index date and outcome definition. Table 2, NTM r
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Measurement index and dictionary terms](MEASURES.md#nhis-index-ntm)
@@ -32657,6 +34807,10 @@ Article and tables · Methods, mycobacterial infection codes. Table 2, MTB row w
 > Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ.
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
 
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
@@ -32682,6 +34836,10 @@ Article result excerpt · Methods, index date and outcome. Matched cohort result
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Measurement index and dictionary terms](MEASURES.md#nhis-same-date)
@@ -32705,6 +34863,10 @@ Article and tables · Methods, definition of NTM-PD. Tables 1 and 2, entire RA c
 > Catalog note · These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ. Tables 1 and 2 give 60,315 patients with rheumatoid arthritis, consistent with the sum of both serological subgroups. The Results prose instead gives 60,375. Use the tables for denominators and rates.
 
 Clinical setting · [Rheumatoid arthritis and pulmonary diagnoses](SETTINGS.md#arthritis-background)
+
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
 
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
@@ -32730,6 +34892,10 @@ Article and tables · Table 2, model 2 by serological status
 
 Clinical setting · [Rheumatoid arthritis and pulmonary diagnoses](SETTINGS.md#arthritis-background)
 
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Case or testing criterion
+
 Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Measurement index and dictionary terms](MEASURES.md#nhis-serology)
@@ -32753,6 +34919,10 @@ Article results and figures · Methods on validation and Results for KPNC, parag
 > Catalog note · The Northern California validation cohort covers the same health system and years as PMID 22523429. Their definitions and inclusion rules matter more than the similar case counts. No independent replication is assumed.
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Case or testing criterion
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Reported finding
 
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
@@ -32778,6 +34948,10 @@ Article results and figures · Results for KPNC, paragraph referring to Table 1a
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
+[Tuberculosis](EVENTS.md#tb) · Case or testing criterion
+
+[Coded encounters and hospital records](EVENTS.md#coding) · Reported finding
+
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 [Measurement index and dictionary terms](MEASURES.md#kp-tb-validation)
@@ -32801,6 +34975,10 @@ Article results and figures · Results for KPNC, NTM paragraph referring to Tabl
 > Catalog note · The Northern California validation cohort covers the same health system and years as PMID 22523429. Their definitions and inclusion rules matter more than the similar case counts. No independent replication is assumed.
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
@@ -32826,6 +35004,8 @@ Abstract · Abstract, exposed and background incidence rates for nontuberculous 
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 [Measurement index and dictionary terms](MEASURES.md#kp-rate-ntm)
@@ -32850,6 +35030,8 @@ Abstract · Abstract, exposed and background incidence rates for tuberculosis
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 [Measurement index and dictionary terms](MEASURES.md#kp-rate-tb)
@@ -32860,7 +35042,7 @@ Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacter
 **3 cases at screening and 6 during treatment. The reported incidence rate during treatment was 238.2 per 100,000 person-years.** No separate person-time total or rate interval verified in the extracted text.
 
 - Clinical series separating baseline screening from diagnoses during treatment · People screened before TNF inhibitor treatment for inflammatory disease · Clinical records
-- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Disease present at screening vs disease developing during treatment
 - Denominator — 1,165 treated participants, including 422 with inflammatory bowel disease, 320 with rheumatoid arthritis, 389 with ankylosing spondylitis and 34 with other indications.
 - Window — Series from July 2004 to July 2013
@@ -32872,6 +35054,8 @@ Article result excerpt · Methods on study population, case definitions and inci
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
 Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 [Measurement index and dictionary terms](MEASURES.md#yoo-ntm)
@@ -32882,7 +35066,7 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [
 **4 cases at screening and 19 during treatment. The reported incidence rate during treatment was 747.7 per 100,000 person-years.** No separate person-time total or rate interval verified in the extracted text.
 
 - Clinical series separating baseline screening from diagnoses during treatment · People screened before TNF inhibitor treatment for inflammatory disease · Clinical records
-- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical assessment · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · One series or uncontrolled exposure
 - Comparison — Disease present at screening vs disease developing during treatment
 - Denominator — 1,165 treated participants, including 422 with inflammatory bowel disease, 320 with rheumatoid arthritis, 389 with ankylosing spondylitis and 34 with other indications.
 - Window — Series from July 2004 to July 2013
@@ -32893,6 +35077,8 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [
 Article result excerpt · Methods on study population, case definitions and incidence, Results on diagnoses
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
@@ -32915,6 +35101,12 @@ Questions · [Fewer cells in a joint lining](ATLAS.md#synovial-cellularity) · [
 Abstract · Abstract, patients, specimens and repeat detections
 
 Clinical setting · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
+
+[Nontuberculous mycobacteria](EVENTS.md#ntm) · Reported finding
+
+[Tuberculosis](EVENTS.md#tb) · Starting clinical context
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
@@ -32940,6 +35132,8 @@ Article and table excerpts · Eligibility and outcomes, Figure 1 and Table 2, an
 
 Clinical setting · [Thymus removal during cardiac surgery](SETTINGS.md#thymus-surgery)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
 Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#neonate-thymus-any)
@@ -32963,6 +35157,10 @@ Article and table excerpts · Table 2, protocol-defined illness, A/H1N1 row
 > Catalog note · Enrollment, yearly assignment and Tables 2 and 4 were checked against indexed journal text and table extracts. Across two seasons 7,645 participants returned and were assigned again. The paper reports 31,989 enrollments, 31,983 vaccinated participant-seasons in the full analysis and 31,803 in the per-protocol analysis.
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
+
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
 
 Follow-up · [A precise serum difference and few subtype cases](FOLLOWUP.md#older-h1)
 
@@ -32990,6 +35188,10 @@ Article and table excerpts · Table 2, protocol-defined illness, A/H3N2 row
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
+
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 [Measurement index and dictionary terms](MEASURES.md#flu-age-h3)
@@ -33014,6 +35216,10 @@ Registry results · Results, outcome 1, per-protocol population and year-specifi
 
 Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influenza-vaccine)
 
+[Influenza](EVENTS.md#influenza) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Case or testing criterion
+
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 [Measurement index and dictionary terms](MEASURES.md#flu-age-protocol)
@@ -33035,6 +35241,8 @@ Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 Article and tables · Methods on incident disease. Results, TB incidence and Table 1.
 
 Clinical setting · [HIV status in a household contact study](SETTINGS.md#matlosana)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
 
@@ -33060,6 +35268,8 @@ Article and tables · Methods on the endpoint, cohort description and Table 1, I
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
 [Measurement index and dictionary terms](MEASURES.md#cortis-prevalent)
@@ -33083,6 +35293,8 @@ Article and tables · Cohort description and Table 2, IGRA status in 808 without
 > Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Follow-up · [Disease present at testing and later diagnoses](FOLLOWUP.md#cortis-episodes)
 
@@ -33110,6 +35322,8 @@ Article and tables · Results, enrollment and follow-up description before Table
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
 
 [Measurement index and dictionary terms](MEASURES.md#cortis-symptoms)
@@ -33134,6 +35348,8 @@ Article and tables · Methods and Results before Table 2
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#predict-full)
@@ -33157,6 +35373,8 @@ Article and tables · Table 3, QuantiFERON-TB Gold In-Tube
 > Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Follow-up · [Blood response and disease after screening](FOLLOWUP.md#predict-blood)
 
@@ -33184,6 +35402,8 @@ Article and tables · Table 3, T-SPOT.TB
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#predict-spot)
@@ -33207,6 +35427,8 @@ Article and tables · Table 3, First fixed skin threshold (TST-5)
 > Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Follow-up · [Skin classification and later tuberculosis](FOLLOWUP.md#predict-skin)
 
@@ -33234,6 +35456,8 @@ Article and tables · Table 3, Second fixed skin threshold (TST-10)
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#predict-ten)
@@ -33257,6 +35481,8 @@ Article and tables · Table 3, Skin threshold by BCG history (TST-15)
 > Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
 
@@ -33282,6 +35508,8 @@ Article results and figures · Results on enrollment and microbiological classif
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
 
 [Measurement index and dictionary terms](MEASURES.md#household-prevalent)
@@ -33305,6 +35533,8 @@ Article results and figures · Results, symptom prevalence among microbiological
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/41616801/) · The published correction updates the third recruitment site to Klerksdorp, North West Province. The site correction does not change the reported aggregate counts.
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
 
@@ -33330,6 +35560,8 @@ Article results and figures · Results on chest radiography in symptomatic and a
 
 Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
 
+[Tuberculosis](EVENTS.md#tb) · Case or testing criterion
+
 Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
 
 [Measurement index and dictionary terms](MEASURES.md#household-radiograph)
@@ -33352,6 +35584,8 @@ Article and tables · Case definitions, study flow and Table 2, tuberculosis row
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
 [Measurement index and dictionary terms](MEASURES.md#xphactor-symptoms)
@@ -33373,6 +35607,12 @@ Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertai
 Article and tables · Results on final diagnoses and Table 2
 
 Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
+
+[Tuberculosis](EVENTS.md#tb) · Starting clinical context
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Part of a broader result
+
+[Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
 
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
@@ -33398,6 +35638,8 @@ Article results and figures · Methods, definitions of outcomes. Table 1, clinic
 
 Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
 [Measurement index and dictionary terms](MEASURES.md#stamp-suspected)
@@ -33421,6 +35663,8 @@ Article results and figures · Results on diagnoses during admission and Figure 
 > Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
 
 Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
+
+[Tuberculosis](EVENTS.md#tb) · Reported finding
 
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
@@ -33446,6 +35690,8 @@ Article results and figures · Results on diagnoses during admission and Figure 
 
 Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
 [Measurement index and dictionary terms](MEASURES.md#stamp-confirmed)
@@ -33470,6 +35716,8 @@ Article results and figures · Results on diagnoses during admission and Figure 
 
 Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
 
+[Tuberculosis](EVENTS.md#tb) · Reported finding
+
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
 [Measurement index and dictionary terms](MEASURES.md#stamp-clinical)
@@ -33493,6 +35741,8 @@ Article results and figures · Primary mortality analysis at 56 days and Figure 
 > Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
 
 Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
@@ -33522,6 +35772,8 @@ Abstract and regulatory review · Haute Autorité de Santé CT-2805, section 3.1
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 [Measurement index and dictionary terms](MEASURES.md#lenograstim-documented)
@@ -33550,6 +35802,8 @@ Abstract and regulatory review · Haute Autorité de Santé CT-2805, section 3.1
 
 Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoietic)
 
+[Fever and febrile neutropenia](EVENTS.md#fever) · Reported finding
+
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 [Measurement index and dictionary terms](MEASURES.md#lenograstim-febrile)
@@ -33572,6 +35826,10 @@ Article and tables · Serum antibody results and Figure 3D
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 [Measurement index and dictionary terms](MEASURES.md#community-continuous)
@@ -33593,6 +35851,8 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 Article and tables · Results on symptoms, Figure 2 and text accompanying Figure 3D
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
 
 Follow-up · [Serum binding and later symptoms](FOLLOWUP.md#serum-screen)
 
@@ -33618,6 +35878,10 @@ Article and tables · Results on the role of mucosal antibodies, nested models f
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
+
 Follow-up · [Mucosal IgA alongside serum IgG](FOLLOWUP.md#joint-screen)
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
@@ -33625,7 +35889,7 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 [Measurement index and dictionary terms](MEASURES.md#community-joint)
 
 <a id="community-variant"></a>
-### community-variant · Detection by binding to the BA.1 antigen
+### community-variant · Subsequent PCR detection by baseline BA.1-specific mucosal IgA
 
 **Relative risk of subsequent detection 0.63. An upper-quarter association was also not established for mucosal IgG against the original antigen.** 97.5% CI 0.22–1.49 for BA.1 IgA.
 
@@ -33641,6 +35905,10 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 Article and tables · Results following Figure 1C, additional mucosal antibody comparisons
 
 Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+[SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2) · Reported finding
+
+[Testing, identification and carriage](EVENTS.md#testing) · Reported finding
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
@@ -33663,6 +35931,8 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 Article and tables · Results, first paragraph on the immune substudy population and adjudicated cases
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 Follow-up · [Day 100 after liver transplantation](FOLLOWUP.md#liver-day100)
 
@@ -33690,6 +35960,8 @@ Article and table excerpts · Table 3, any infectious adverse event and definiti
 
 Clinical setting · [Inherited autoinflammatory syndromes](SETTINGS.md#periodic-fever)
 
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
 Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 
 [Measurement index and dictionary terms](MEASURES.md#caps-infection-code)
@@ -33715,6 +35987,12 @@ Abstract · Abstract, deaths by random assignment
 > Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Bloodstream infection and vascular access](EVENTS.md#bloodstream) · Reported finding
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
 
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention)
 
@@ -33742,6 +36020,8 @@ Article and table excerpts · Table E2 and its threshold definitions, p. 11
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
+[Broad groupings of infections](EVENTS.md#mixed) · Defines comparison groups
+
 Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#xla-thresholds)
@@ -33763,6 +36043,14 @@ Questions · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 Article and table excerpts · Secondary efficacy results, confirmed nonbacteremic and noninvasive community-acquired pneumonia
 
 Clinical setting · [Clinical endpoints in prevention trials among older adults](SETTINGS.md#prevention-older)
+
+[Pneumococcal disease](EVENTS.md#pneumococcus) · Reported finding
+
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Respiratory illness and exacerbations](EVENTS.md#airway) · Reported finding
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
 
 Questions · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine)
 
@@ -33788,6 +36076,12 @@ Article and table excerpts · Table 2 and footnotes, day 28 safety population
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach2-cmv-grade)
@@ -33811,6 +36105,12 @@ Article and table excerpts · Table 2 and footnotes, day 28 safety population
 > Checked against · [Safety population and definitions](https://www.nejm.org/doi/pdf/10.1056/NEJMoa1917635#page=9)
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
+
+[Epstein–Barr virus](EVENTS.md#ebv) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
@@ -33836,6 +36136,12 @@ Article and table excerpts · Table 2 and footnotes, day 28 safety population
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
+[Pneumonia](EVENTS.md#pneumonia) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach2-pneumonia)
@@ -33860,6 +36166,12 @@ Article and table excerpts · Table 2 and footnotes, day 28 safety population
 
 Clinical setting · [Treatment of graft-versus-host disease](SETTINGS.md#gvhd)
 
+[Urinary tract infection](EVENTS.md#urinary) · Reported finding
+
+[Infections in safety reports](EVENTS.md#safety) · Reported finding
+
+[Severity scales and lower-grade events](EVENTS.md#clinical-score) · Reported finding
+
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
 [Measurement index and dictionary terms](MEASURES.md#reach2-urinary)
@@ -33867,7 +36179,7 @@ Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 <a id="cmv-central-first"></a>
 ### cmv-central-first · First reactivation and later course in the same CMV cohort
 
-**79/107 had a first reactivation. Among 39 with refractory illness and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.** First reactivation at median day 33 (range 9–76). Recurrence at median day 86 (range 66–187).
+**79/107 had a first reactivation. Among 39 with refractory reactivation and 28 with recurrence, 23 met both criteria. The union counted 44 people. Six developed CMV disease.** First reactivation at median day 33 (range 9–76). Recurrence at median day 86 (range 66–187).
 
 - Assessment of a phenotype within CMV-binding CD8 cells · Recipients of allogeneic blood-forming cell grafts followed prospectively · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · Reactivation · Defined study endpoint · Viral · Care after immune reconstitution · Descriptive follow-up
@@ -33883,6 +36195,12 @@ Article and table excerpts · Methods on survival, Tables 1–2 and Results on i
 > Checked against · [Cohort and episodes, Tables 1–2](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=3) · [Day-30 comparison](https://www.journalofinfection.com/article/S0163445316301190/pdf#page=5)
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
+
+[Cytomegalovirus](EVENTS.md#cmv) · Reported finding
+
+[Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+[Repeat clinical episodes](EVENTS.md#repeat) · Part of a broader result
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory)
 

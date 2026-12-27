@@ -7,7 +7,7 @@ function route(fragment=location.hash) {
   const active = q ? "functions" : obs ? obs.arm.toLowerCase() :
     ({family:"functions",synthesis:"functions",tissues:"functions",term:"dictionary",interventions:"dictionary",vocabulary:"dictionary",source:"sources",registry:"sources",
       registries:"sources",questions:"functions",archive:"coverage",followup:"coverage",pilot:"coverage",inventory:"coverage",context:"coverage",
-      case:"pathogen",clinical:"pathogen",settings:"pathogen",disorders:"pathogen"})[path]||path;
+      case:"pathogen",clinical:"pathogen",events:"pathogen",settings:"pathogen",disorders:"pathogen"})[path]||path;
   document.querySelector("#nav").innerHTML = join(routes,([id,name])=>
     `<a href="#${id}" ${active===id?'aria-current="page"':""}>${esc(name)}</a>`);
   lookup.elements.q.value = path==="search"?params.get("q")||"":"";
@@ -17,6 +17,7 @@ function route(fragment=location.hash) {
   else if (path==="synthesis" && (!key || Synthesis.has(key))) main.innerHTML=synthesisPage(Synthesis.get(key));
   else if (path==="tissues" && (!key || F.has(key))) main.innerHTML=tissuePage(key);
   else if (path==="disorders" && Disorders.has(key)) main.innerHTML=disorderPage(Disorders.get(key));
+  else if (path==="events" && Topics.has(key)) main.innerHTML=eventPage(Topics.get(key));
   else if (path==="settings" && Profiles.has(key)) main.innerHTML=settingPage(Profiles.get(key));
   else if (path==="clinical") main.innerHTML=clinicalPage();
   else if (path==="case" && Cases.has(key)) main.innerHTML=casePage(Cases.get(key));
@@ -35,7 +36,7 @@ function route(fragment=location.hash) {
       ${sectionHead(obs.role+" · "+obs.id,obs.outcome)}${observation(obs,true)}</div>`;
   } else if (path==="source" && S.has(key)) main.innerHTML=sourcePage(S.get(key));
   else if (path==="registry" && R.has(key)) main.innerHTML=regPage(R.get(key));
-  else if (["interventions","disorders","settings","questions","host","pathogen","dictionary","sources","registries","context","inventory","search"].includes(path)) {
+  else if (["interventions","disorders","events","settings","questions","host","pathogen","dictionary","sources","registries","context","inventory","search"].includes(path)) {
     renderListing(path,params);
   } else {
     main.innerHTML = '<div class="page"><h1>Record unavailable</h1><a href="#functions">Return to the atlas</a></div>';
@@ -58,12 +59,14 @@ function csvRows(rows) {
     ...Object.keys(data.context_fields),"contrast","outcome","denominator","window","estimate","uncertainty",
     "qualification","locator","terms","questions","families","access","url","prior","title","author","year",
     "journal","doi","pmc","reading","notice","notice_url","pending_correction","checks","catalog_note","population_groups","population_basis",
-    "study_setting","age_headings","registrations","includes","profile","profile_name","profile_group","edition","date"];
+    "study_setting","age_headings","registrations","includes","profile","profile_name","profile_group","clinical_topics","topic_roles","edition","date"];
   const body = rows.map(o=>{
     const s = S.get(o.source);
     const qs = relatedTo(o);
     const p = profileByObs.get(o.id);
     const row = {...s,...o,...o.context,profile:p?.id,profile_name:p?.name,profile_group:p?.group,
+      clinical_topics:(topicReasons.get(o.id)||[]).map(r=>r.t.id).join(" "),
+      topic_roles:(topicReasons.get(o.id)||[]).map(r=>r.t.id+"="+r.use).join("|"),
       terms:o.terms.join(" "),questions:qs.map(q=>q.id).join(" "),
       families:unique(qs.map(q=>q.family)).join(" "),population_groups:s.population_groups.join("|"),
       age_headings:s.age_headings.join("|"),registrations:s.registrations.join(" "),

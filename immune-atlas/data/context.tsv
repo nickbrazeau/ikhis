@@ -1586,8 +1586,8 @@ kp-tb-validation	-	-	Clinical follow-up	Detection or carriage	Clinical and labor
 kp-ntm-culture	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Selected cases
 kp-rate-ntm	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
 kp-rate-tb	-	-	Clinical follow-up	New event	Records, registry or codes	Mycobacterial	Therapy or care strategy	Observational groups
-yoo-ntm	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
-yoo-tb	-	-	Clinical follow-up	New event	Clinical assessment	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
+yoo-ntm	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
+yoo-tb	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	One series or uncontrolled exposure
 jun-ntm	-	-	Airway	Detection or carriage	Laboratory detection	Mycobacterial	Course in diagnosed cases	Descriptive follow-up
 neonate-thymus-any	-	-	Clinical follow-up	Any infection	Clinical and laboratory criteria	Several specified classes	Established immune alteration	Observational groups
 flu-age-h1	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies

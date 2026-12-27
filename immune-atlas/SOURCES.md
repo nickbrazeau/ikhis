@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -3702,7 +3702,7 @@ J Immunol Methods · [PMID 31958451](https://pubmed.ncbi.nlm.nih.gov/31958451/) 
 
 N Engl J Med · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [DOI](https://doi.org/10.1056/nejmc2209651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9511632/) · Article and tables
 
-- Study · COMMUNITY-2022 · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga) · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant)
+- Study · COMMUNITY-2022 · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga) · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [Subsequent PCR detection by baseline BA.1-specific mucosal IgA](EVIDENCE.md#community-variant)
 - Participant groups · Adults (study description)
 - Reported setting · Sweden
 

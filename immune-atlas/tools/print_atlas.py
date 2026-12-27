@@ -304,6 +304,8 @@ class Book:
                                          "terms", "chapters", "registrations")]
         self.oq, self.to, self.tq, _ = build.linked(data)
         self.profiles = idx(data["settings"])
+        self.topics = idx(data["topics"])
+        self.topic_obs, self.topic_terms = build.topic_index(data)
         self.disorders = idx(data["disorders"])
         self.interventions = idx(data["interventions"])
         self.disorder_terms = build.disorder_terms(data)
@@ -343,7 +345,7 @@ class Book:
             ("q.", self.Q), ("o.", self.O), ("t.", self.T),
             ("s.", self.S), ("r.", self.R), ("f.", self.F), ("case.", idx(self.data["clinical"])),
             ("seq.", self.followups), ("setting.", self.profiles), ("dx.", self.disorders),
-            ("tx.", self.interventions)) for k in rows}
+            ("tx.", self.interventions), ("event.", self.topics)) for k in rows}
         if expected - self.pointers.keys():
             raise ValueError(f"Missing destinations {expected - self.pointers.keys()}")
 
@@ -446,12 +448,13 @@ class Book:
         page.heading("Reader’s guide", "Contents",
                      "Start with a function, an illness or a laboratory measurement. Follow the page "
                      "numbers in print, or select a linked title in the PDF.")
-        page.gap(11)
+        page.gap(4)
         sections = (
             ("use", "How to read the atlas", "A worked example with linked measurements"),
             ("linkage", "What connects two studies?", "Participants, comparison groups and follow-up"),
             ("families", "The twelve families", "Anatomy, physiology and a worked comparison in each chapter"),
             ("clinical", "Clinical readings", f"{len(self.data['clinical'])} ways to start from an event and work back to an experiment"),
+            ("events", "Infections and outcomes", f"{len(self.topics)} clinical topics and their roles in the studies"),
             ("settings", "Clinical settings", f"{len(self.profiles)} profiles of study populations and their comparators"),
             ("disorders", "Immune disorders", f"{len(self.disorder_terms)} selected conditions across 11 IUIS tables"),
             ("interventions", "Treatments and probes", f"{len(self.interventions)} interventions and the comparisons they support"),
@@ -464,10 +467,10 @@ class Book:
             ("notes", "Scope and credits", "Withheld reports, review status, terminology and how to cite this edition"),
         )
         for key, title, detail in sections:
-            page.line(key, title, SERIF, 13.6, after=1.15)
+            page.line(key, title, SERIF, 13.15, after=0.6)
             page.para(detail, SANS, 9.5, SUB)
-            page.rule(pad=1.85)
-        page.gap(12)
+            page.rule(pad=1.35)
+        page.gap(7)
         page.para("This is a research draft for education and review. It summarizes selected public "
                   "human studies. Clinical and methods review remain pending. It offers no treatment "
                   "recommendations or individual risk estimates.", SERIF, 11, SUB)
@@ -798,6 +801,67 @@ class Book:
                     break
             p.distribute(rows, minimum=8, maximum=67, edge=True)
             self.store(p)
+
+    def event_guide(self):
+        section = "Part II   /   Infections and outcomes"
+        p = Page(section, "Index of outcomes")
+        p.mark("events", "Infections and outcomes", 1)
+        p.heading("Part II   /   Start with a clinical outcome", "Infections and outcomes",
+                  "Choose a topic to see its role in each report. A diagnosis can define the study "
+                  "population, contribute to a combined measure or be an outcome in its own right. "
+                  "The same clinical observation may appear under several topics.")
+        p.gap(4)
+        groups = defaultdict(list)
+        for t in self.topics.values():
+            groups[t["group"]].append(t)
+        lines = []
+        for group, topics in groups.items():
+            for j, t in enumerate(topics):
+                row = Panel()
+                if j == 0:
+                    row.gap(10)
+                    row.tag(group)
+                n = sum(map(len, t["uses"].values()))
+                row.line("event." + t["id"], t["name"] + "   ·   " + str(n), SANS, 10)
+                lines.append(row)
+        for lo, hi in self.divide([b.h for b in lines], BODY-p.h, BODY, 0):
+            page = p if not lo else Page(section, "Index of outcomes   /   continued")
+            page.distribute(lines[lo:hi], maximum=9)
+            self.store(page)
+        for j, (k, t) in enumerate(self.topics.items(), 1):
+            rows = [(role, i) for role, ids in t["uses"].items() for i in ids]
+            label = f"Topic {j:02}   /   {len(rows)} " + ("observations" if len(rows) != 1 else "observation")
+            first = Page(section, label)
+            first.mark("event." + k, t["name"], 2)
+            first.heading(t["group"], t["name"], t["reading"], size=21)
+            first.gap(5)
+            first.tokens(((self.T[x]["label"], "t." + x, GREEN) for x in t["terms"]), 8.5)
+            first.pair("Related", "Follow a title for a different definition or perspective.", color=SUB)
+            first.tokens(((self.topics[x]["name"], "event." + x, SLATE) for x in t["related"]), 8)
+            first.gap(7)
+            def continued():
+                page = Page(section, label)
+                page.line("event." + k, t["name"] + "   /   continued", SERIF, 15, GREEN, after=12)
+                return page
+            panels = []
+            for role, oid in rows:
+                o = self.O[oid]
+                row = Panel()
+                row.rule(pad=3)
+                row.para(role + "   ·   " + o["study"], BOLD, 8.3, GREEN, after=2)
+                self.observation_line(row, oid, 9.7)
+                matched = "   ·   ".join(self.T[x]["label"] for x in t["terms"] if x in o["terms"])
+                row.para(matched + "   /   " + o["context"]["ascertainment"], SANS, 8.35, SUB, after=2)
+                if len(rows) <= 3:
+                    row.para(o["denominator"], SANS, 9.3, after=3)
+                    row.para(o["qualification"], SANS, 9.3, SUB, after=3)
+                row.tokens(((self.question_codes[q] + "   " + self.Q[q]["name"], "q." + q, GREEN)
+                            for q in self.oq[oid]), 7.9, after=0)
+                panels.append(row)
+            for lo, hi in self.divide([b.h for b in panels], BODY - first.h, BODY - continued().h, 2):
+                page = first if not lo else continued()
+                page.distribute(panels[lo:hi], minimum=2, maximum=19)
+                self.store(page)
 
     def settings(self):
         section = "Part II   /   Clinical settings"
@@ -1272,6 +1336,9 @@ class Book:
             if len(obs) > 8 or len(qs) > 4:
                 tokens.append((f"Selection from {len(qs)} questions and {len(obs)} records", None, SUB))
             p.tokens(tokens, 7.9, after=0)
+        if k in self.topic_terms:
+            dest = self.topic_terms[k]
+            p.line("event." + dest, "Clinical topic   /   " + self.topics[dest]["name"], SANS, 8.5, GREEN, after=2)
         if k in self.interventions:
             p.line("tx." + k, "Comparison   /   " + self.interventions[k]["group"], SANS, 8.5, GREEN, after=2)
         if k in self.disorder_terms:
@@ -1552,6 +1619,7 @@ class Book:
             self.chapter(k)
             self.worked_comparison(k)
         self.clinical()
+        self.event_guide()
         self.settings()
         self.conditions()
         self.treatment_guide()

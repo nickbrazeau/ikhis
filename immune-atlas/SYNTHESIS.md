@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -85,7 +85,7 @@ One joint analysis directly tested this in the Swedish screening data. Including
 | PATHOGEN | [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) | COMMUNITY-2022 | [36103621](SOURCES.md#36103621) · Article and tables |
 | PATHOGEN | [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum) | COMMUNITY-2022 | [36949041](SOURCES.md#36949041) · Article and tables |
 | HOST | [Serum IgG at entry after three vaccine doses](EVIDENCE.md#community-igg) | COMMUNITY-2022 | [36949041](SOURCES.md#36949041) · Article and tables |
-| PATHOGEN | [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant) | COMMUNITY-2022 | [36103621](SOURCES.md#36103621) · Article and tables |
+| PATHOGEN | [Subsequent PCR detection by baseline BA.1-specific mucosal IgA](EVIDENCE.md#community-variant) | COMMUNITY-2022 | [36103621](SOURCES.md#36103621) · Article and tables |
 | PATHOGEN | [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous) | COMMUNITY-2022 | [36949041](SOURCES.md#36949041) · Article and tables |
 | PATHOGEN | [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms) | COMMUNITY-2022 | [36949041](SOURCES.md#36949041) · Article and tables |
 | PATHOGEN | [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint) | COMMUNITY-2022 | [36949041](SOURCES.md#36949041) · Article and tables |

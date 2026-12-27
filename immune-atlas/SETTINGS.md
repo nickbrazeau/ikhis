@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -2062,7 +2062,7 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [
 - COMMUNITY-2022 · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum)
 - MEASLES-DONORS · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors)
 - NL-MEASLES-2014 · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace)
-- COMMUNITY-2022 · [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant)
+- COMMUNITY-2022 · [Subsequent PCR detection by baseline BA.1-specific mucosal IgA](EVIDENCE.md#community-variant)
 - COMMUNITY-2022 · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous)
 - COMMUNITY-2022 · [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms)
 - COMMUNITY-2022 · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint)

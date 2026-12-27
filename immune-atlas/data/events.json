@@ -1,0 +1,2547 @@
+[
+  {
+    "id": "other-viruses",
+    "name": "Adenovirus, molluscum, parvovirus and tissue findings",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.adeno",
+      "og.molluscum-contagiosum",
+      "event.node-virus",
+      "og.parvovirus"
+    ],
+    "reading": "These are separate diagnoses or findings from distinct reports. A signal in a tissue sample is local evidence. Its clinical significance depends on the population and diagnostic criteria.",
+    "related": [
+      "skin",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "node-cvid-detection"
+      ],
+      "Part of a broader result": [
+        "ad-pool-terms",
+        "carrier-hct",
+        "hlh-concurrent",
+        "peds-terms",
+        "transfer-response"
+      ]
+    }
+  },
+  {
+    "id": "bk-virus",
+    "name": "BK polyomavirus",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "og.bk",
+      "event.bk",
+      "event.bk-kidney"
+    ],
+    "reading": "Detection in blood and disease affecting a kidney graft have different ascertainment rules. Graft injury can have other causes, and biopsy populations are selected.",
+    "related": [
+      "kidney",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "transform-bk-any",
+        "transform-bk-blood",
+        "transform-bk-organ",
+        "transform-bk-signs",
+        "transform-bk-urine"
+      ]
+    }
+  },
+  {
+    "id": "cmv",
+    "name": "Cytomegalovirus",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "og.cytomegalovirus",
+      "ev.cmv-blood",
+      "event.cmv-reported",
+      "event.cmv-treated",
+      "event.cmv-syndrome",
+      "event.cmv-lavage",
+      "event.cmv",
+      "event.cmv-mixed"
+    ],
+    "reading": "A blood result, a lung sample, a treatment decision and adjudicated organ disease answer different questions. A trial can include events before immune testing. Look for surveillance schedules and prior episodes.",
+    "related": [
+      "reactivation",
+      "repeat"
+    ],
+    "uses": {
+      "Reported finding": [
+        "allo-disease",
+        "allo-first",
+        "allo-repeat",
+        "bela-pooled",
+        "bela-surveillance",
+        "capsil-disease",
+        "capsil-late",
+        "cmv-central-event",
+        "cmv-central-first",
+        "cmv-clearance-first",
+        "cmv-component",
+        "cmv-disease",
+        "cmv-format-course",
+        "cmv-kidney-monitor",
+        "cmv-kidney-replication",
+        "cmv-maintained",
+        "cmv-meaningful",
+        "cmv-recovery-event",
+        "cmv-transfer-timing",
+        "cmv-treatment-use",
+        "hanno-event",
+        "liver-poly-event",
+        "lung-dual-test",
+        "lung-five-month",
+        "lung-mixed-cmv",
+        "lung-paired-sites",
+        "lung-strategy",
+        "mhc-post-cmv",
+        "reach2-cmv",
+        "reach2-cmv-grade",
+        "reach3-reactivation",
+        "srl-antigen",
+        "srl-recurrence",
+        "tac-cmv",
+        "transform-biopsy",
+        "transform-cmv-ae",
+        "transform-cmv-form",
+        "transform-cmv-signs",
+        "transform-cmv-syndrome",
+        "transform-cmv-term",
+        "transform-syndrome",
+        "utrecht-updated"
+      ],
+      "Part of a broader result": [
+        "adult-fever",
+        "dara-virus",
+        "hlh-concurrent",
+        "skin-series-infection",
+        "tac-composite",
+        "transfer-response",
+        "utrecht-event"
+      ],
+      "Course during or after illness": [
+        "kidney-episode",
+        "liver-tetramer-course"
+      ],
+      "Defines comparison groups": [
+        "graft-cmv-events"
+      ]
+    }
+  },
+  {
+    "id": "ebv",
+    "name": "Epstein–Barr virus",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.ebv"
+    ],
+    "reading": "An event listed during follow-up may be a laboratory finding or a clinical syndrome. The clinical history and safety table specify which interpretation the report supports.",
+    "related": [
+      "herpes-group",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "reach2-ebv"
+      ],
+      "Part of a broader result": [
+        "dara-virus",
+        "hlh-concurrent",
+        "node-cvid-detection",
+        "transfer-response",
+        "utrecht-event"
+      ]
+    }
+  },
+  {
+    "id": "herpes-group",
+    "name": "Grouped herpesvirus reports",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "ev.herpesviral-infection-total",
+      "ev.clinically-important-herpesviral-infection"
+    ],
+    "reading": "The same participant may contribute to a grouped result and to a named diagnosis. Check which components were included before comparing totals.",
+    "related": [
+      "simplex",
+      "vzv",
+      "cmv",
+      "ebv"
+    ],
+    "uses": {
+      "Reported finding": [
+        "ad-pool-composite",
+        "ad-pool-herpes"
+      ],
+      "Part of a broader result": [
+        "ad-meta-eight",
+        "ad-meta-mono",
+        "ad-records"
+      ]
+    }
+  },
+  {
+    "id": "hepatitis-b",
+    "name": "Hepatitis B",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.hbv",
+      "event.hbv-new",
+      "event.hbv-illness",
+      "event.hbv-persistence"
+    ],
+    "reading": "New serologic evidence, clinical hepatitis and persistent infection can occur at different times. Check baseline status and how the study handled repeat testing.",
+    "related": [
+      "testing",
+      "vaccine"
+    ],
+    "uses": {
+      "Reported finding": [
+        "alaska-core",
+        "alaska-disease",
+        "dialysis-hbv",
+        "dialysis-incident",
+        "mil-hbv-chronic",
+        "mil-hbv-events",
+        "mil-hbv-overall"
+      ]
+    }
+  },
+  {
+    "id": "simplex",
+    "name": "Herpes simplex and eczema herpeticum",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "og.herpes-simplex-virus",
+      "ev.eczema-herpeticum"
+    ],
+    "reading": "Skin involvement and infection at other sites can have different definitions. A named diagnosis in a study table does not ensure that the authors used virologic confirmation.",
+    "related": [
+      "herpes-group",
+      "skin"
+    ],
+    "uses": {
+      "Reported finding": [
+        "ad-flg-history",
+        "tralo-eczema"
+      ],
+      "Part of a broader result": [
+        "ad-meta-eight",
+        "ad-pool-composite",
+        "ad-pool-terms"
+      ]
+    }
+  },
+  {
+    "id": "hiv",
+    "name": "HIV suppression and AIDS-defining conditions",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.hiv-suppression",
+      "event.aids-condition"
+    ],
+    "reading": "Suppression is a virologic endpoint. A later AIDS-defining condition can include an infection or a malignancy. Check whether study entry required suppression.",
+    "related": [
+      "opportunistic",
+      "mortality"
+    ],
+    "uses": {
+      "Reported finding": [
+        "artcc-aids",
+        "artcc-current",
+        "promote-rna",
+        "themba-condition"
+      ]
+    }
+  },
+  {
+    "id": "influenza",
+    "name": "Influenza",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.influenza"
+    ],
+    "reading": "Some studies use a laboratory result with a specified symptom pattern. Others use active screening, an admission code or a report of influenza. Look for the separate syndromic result when the cause was unconfirmed.",
+    "related": [
+      "flu-like",
+      "respiratory-detection"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P06-P1",
+        "adcc-children",
+        "clinic-influenza",
+        "dhaka-infant",
+        "fi-kt-admission",
+        "flu-age-h1",
+        "flu-age-h3",
+        "flu-age-illness",
+        "flu-age-protocol",
+        "flu-watch-illness",
+        "flu-watch-serology",
+        "four-season-cases",
+        "four-season-granzyme",
+        "four-season-illness",
+        "granzyme-later",
+        "hiv-flu",
+        "mali-flu",
+        "mf-cases",
+        "mf-relative",
+        "mf-young",
+        "nepal-flu",
+        "sa-fc-disease",
+        "sa-infant",
+        "sa-mothers-hiv",
+        "sot-flu-any",
+        "sot-flu-screen",
+        "sot-flu-symptoms",
+        "srl-flu-season",
+        "uptake-illness"
+      ],
+      "Part of a broader result": [
+        "canada-influenza",
+        "sot-boost-illness"
+      ],
+      "Course during or after illness": [
+        "P06-P3",
+        "adcc-household-symptoms",
+        "fi-kt-mortality",
+        "influenza-illness-time",
+        "pandemic-illness",
+        "sot-flu-admit"
+      ]
+    }
+  },
+  {
+    "id": "measles",
+    "name": "Measles",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.measles",
+      "event.measles-syndrome"
+    ],
+    "reading": "Some studies follow other diagnoses after measles. Others count measles itself. A later emergency visit is distinct from an infection acquired during hospital care.",
+    "related": [
+      "vaccine",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "measles-donors",
+        "measles-workplace"
+      ],
+      "Defines comparison groups": [
+        "measles-admission",
+        "measles-berlin",
+        "measles-later"
+      ]
+    }
+  },
+  {
+    "id": "hpv",
+    "name": "Papillomavirus",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "og.hpv",
+      "event.hpv-oral"
+    ],
+    "reading": "Identify the anatomical site and method of detection. A positive oral specimen does not by itself establish a lesion or persistent disease.",
+    "related": [
+      "mouth",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "fa-oral-baseline",
+        "fa-oral-new",
+        "fa-oral-test"
+      ]
+    }
+  },
+  {
+    "id": "rsv",
+    "name": "Respiratory syncytial virus",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.rsv",
+      "event.repeat-rsv"
+    ],
+    "reading": "Routine testing may count asymptomatic detection. An infant illness requiring medical attention, a hospital admission and a second detection each require a separate denominator.",
+    "related": [
+      "lower-airway",
+      "respiratory-detection"
+    ],
+    "uses": {
+      "Reported finding": [
+        "kilifi-repeat",
+        "kilifi-severe",
+        "matisse-primary",
+        "matisse-primary-severe",
+        "matisse-severe-180",
+        "matisse-severe-90",
+        "neonatal-rsv",
+        "rsv-admissions",
+        "rsv-older-cases",
+        "rsv-older-hospital",
+        "rsv-surveillance",
+        "rsv-very-severe",
+        "snds-care",
+        "snds-next-birth",
+        "snds-one-year",
+        "snds-rsv",
+        "snds-second"
+      ]
+    }
+  },
+  {
+    "id": "rhinovirus",
+    "name": "Rhinovirus",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "og.rhinovirus"
+    ],
+    "reading": "Check whether the study followed a first illness, duration of a positive test or close contacts. Further positive tests during the same episode need not represent new infections.",
+    "related": [
+      "respiratory-detection",
+      "airway"
+    ],
+    "uses": {
+      "Reported finding": [
+        "asthma-households",
+        "copd-exacerbation",
+        "prose-illness"
+      ],
+      "Part of a broader result": [
+        "cvid-viral"
+      ],
+      "Course during or after illness": [
+        "asthma-lower",
+        "rhino-duration"
+      ]
+    }
+  },
+  {
+    "id": "sars-cov-2",
+    "name": "SARS-CoV-2 and COVID-19",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "event.covid",
+      "event.covid-grade",
+      "event.covid-pcr",
+      "event.documented-covid",
+      "event.n-serology",
+      "event.long-covid"
+    ],
+    "reading": "A screening test, serologic evidence, a diagnosis in a record and a persistent symptom belong to different parts of the course. Check who was actually tested and whether symptoms were required.",
+    "related": [
+      "respiratory-detection",
+      "recovery"
+    ],
+    "uses": {
+      "Reported finding": [
+        "clarity-admissions",
+        "clarity-test",
+        "community-continuous",
+        "community-followup",
+        "community-joint",
+        "community-serum",
+        "community-symptoms",
+        "community-variant",
+        "dci-diagnoses",
+        "imperial-illness",
+        "imperial-levels",
+        "improve-clinical",
+        "nkr-breakthrough",
+        "prime-admit",
+        "prime-covid",
+        "renal-care-december",
+        "renal-care-matched",
+        "thymic-cases",
+        "vroom-hospital",
+        "vroom-infections"
+      ],
+      "Course during or after illness": [
+        "dci-severe",
+        "good-clinical",
+        "graft-acute",
+        "graft-course",
+        "graft-mild",
+        "metcovid-survival",
+        "metcovid-volume",
+        "nkr-mortality",
+        "phosp-recovery",
+        "phosp-steroids",
+        "recovery-function",
+        "recovery-mortality",
+        "recovery-support",
+        "recovery-survival",
+        "recovery-symptoms",
+        "renal-survivors",
+        "thymic-support"
+      ]
+    }
+  },
+  {
+    "id": "vzv",
+    "name": "Varicella and herpes zoster",
+    "group": "Viral infections and follow-up",
+    "terms": [
+      "og.varicella-zoster-virus",
+      "event.varicella",
+      "event.suspected-zoster",
+      "ev.herpes-zoster",
+      "ev.herpes-zoster-confirmed",
+      "ev.herpes-zoster-investigator-reported",
+      "ev.herpes-zoster-complications",
+      "ev.postherpetic-neuralgia",
+      "ev.zoster-associated-pain"
+    ],
+    "reading": "Separate primary illness, reactivation and pain after zoster. Pain can be counted among all trial participants or among those who developed zoster. Some reports rely on a clinician’s assessment.",
+    "related": [
+      "herpes-group",
+      "reactivation"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P04-P1",
+        "P04-P10",
+        "bmt-reactivation",
+        "oral-surveillance-zoster",
+        "rzv-cll-history",
+        "sps-neuralgia",
+        "sps-zoster",
+        "v212-cancer-illness",
+        "v212-zoster",
+        "varicella-clinical",
+        "varicella-country",
+        "varicella-marker",
+        "varicella-phase-b",
+        "zoe-admissions",
+        "zoe-all",
+        "zoe-background",
+        "zoe-diagnosis",
+        "zoe-donor",
+        "zoe-fifty",
+        "zoe-neuralgia",
+        "zoe-serious",
+        "zoe-seventy"
+      ],
+      "Part of a broader result": [
+        "ad-pool-composite",
+        "lilac-infections"
+      ],
+      "Course during or after illness": [
+        "zoe-course"
+      ]
+    }
+  },
+  {
+    "id": "c-difficile",
+    "name": "Clostridioides difficile",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "og.clostridioides-difficile",
+      "ev.c-difficile-coded-term",
+      "ev.c-difficile-test-positivity",
+      "ev.c-difficile-infection"
+    ],
+    "reading": "Check the symptoms required for inclusion, the test and any clinical review. A positive molecular test can occur without disease. A wider clostridial coding category is listed separately.",
+    "related": [
+      "gut",
+      "testing",
+      "mixed"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P02-P1",
+        "P02-P3",
+        "bowel-colonoscopy",
+        "bowel-crohn",
+        "bowel-quiescent",
+        "bowel-silent",
+        "bowel-tested",
+        "bowel-weighting",
+        "checkpoint-cdi",
+        "checkpoint-recurrence",
+        "uc-detection"
+      ],
+      "Part of a broader result": [
+        "bowel-sweden"
+      ],
+      "Course during or after illness": [
+        "checkpoint-overlap"
+      ]
+    }
+  },
+  {
+    "id": "group-b",
+    "name": "Group B streptococcal disease",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "og.gbs",
+      "event.gbs"
+    ],
+    "reading": "Maternal or newborn measurements and invasive disease in infants may come from a matched sample. Identify the person who supplied the specimen and the infant age window.",
+    "related": [
+      "bloodstream",
+      "meningitis"
+    ],
+    "uses": {
+      "Reported finding": [
+        "gbs-surveillance"
+      ],
+      "Defines comparison groups": [
+        "gbs-matched-a",
+        "gbs-matched-b"
+      ]
+    }
+  },
+  {
+    "id": "meningococcus",
+    "name": "Meningococcal disease",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "event.meningococcal"
+    ],
+    "reading": "Start with the population under observation. Vaccination history among confirmed cases and frequency of disease among vaccinated people reverse the denominator. A convalescent sample follows the illness.",
+    "related": [
+      "meningitis",
+      "vaccine"
+    ],
+    "uses": {
+      "Reported finding": [
+        "c5-global",
+        "c5-us-history",
+        "cardinal-events",
+        "menc-breakthrough"
+      ]
+    }
+  },
+  {
+    "id": "ntm",
+    "name": "Nontuberculous mycobacteria",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "og.non-tuberculous-mycobacteria",
+      "ev.ntm-infection-or-disease"
+    ],
+    "reading": "Laboratory isolation, coded encounters and disease under clinical criteria are distinct. A series may separate screening from follow-up on therapy.",
+    "related": [
+      "tb",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "jun-ntm",
+        "kp-ntm-culture",
+        "kp-rate-ntm",
+        "nhis-arthritis",
+        "nhis-index-ntm",
+        "nhis-same-date",
+        "nhis-serology",
+        "yoo-ntm"
+      ],
+      "Case or testing criterion": [
+        "kp-ntm-validation"
+      ]
+    }
+  },
+  {
+    "id": "pertussis",
+    "name": "Pertussis",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "event.pertussis"
+    ],
+    "reading": "Recognition after a vaccine probe and the duration of clinical follow-up in an outbreak answer different questions. Check how time since vaccination entered the comparison.",
+    "related": [
+      "vaccine",
+      "airway"
+    ],
+    "uses": {
+      "Reported finding": [
+        "pertussis-clinical"
+      ]
+    }
+  },
+  {
+    "id": "pneumococcus",
+    "name": "Pneumococcal disease",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "event.pneumococcus",
+      "event.invasive-disease"
+    ],
+    "reading": "Vaccine-type pneumonia includes episodes without invasive disease. The trials also count definite invasive episodes and may report all-cause pneumonia separately. A response to vaccination alone does not establish the cause of a prior illness.",
+    "related": [
+      "pneumonia",
+      "bloodstream",
+      "meningitis"
+    ],
+    "uses": {
+      "Reported finding": [
+        "capita-invasive",
+        "capita-noninvasive",
+        "capita-pneumonia",
+        "hct-ipd",
+        "props-deaths",
+        "props-early",
+        "props-later",
+        "sickle-ipd"
+      ]
+    }
+  },
+  {
+    "id": "other-bacteria",
+    "name": "Staphylococcus aureus and Pseudomonas aeruginosa",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "og.staphylococcus-aureus",
+      "og.pseudomonas-aeruginosa"
+    ],
+    "reading": "Read each organism separately. An airway culture can reflect persistent detection. A history of illness and a cross-sectional culture use different time frames.",
+    "related": [
+      "airway",
+      "skin",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "iowa-detection",
+        "pcd-detections",
+        "pcd-ever",
+        "promise-persistence"
+      ]
+    }
+  },
+  {
+    "id": "tb",
+    "name": "Tuberculosis",
+    "group": "Bacterial infections and follow-up",
+    "terms": [
+      "og.mycobacterium-tuberculosis",
+      "ev.tb-infection",
+      "ev.presumptive-tb",
+      "event.tb-differential",
+      "ev.tb-disease",
+      "ev.tb-disease-confirmed",
+      "ev.tb-disease-clinically-diagnosed",
+      "ev.asymptomatic-tb-disease",
+      "event.post-tb"
+    ],
+    "reading": "Separate infection testing, suspicion on arrival, disease already present at enrollment, later disease and recovery. A study may count both clinically diagnosed and bacteriologically confirmed disease.",
+    "related": [
+      "ntm",
+      "testing",
+      "recovery"
+    ],
+    "uses": {
+      "Reported finding": [
+        "athens-disease",
+        "bcg-confirm-disease",
+        "bcg-first-disease",
+        "cortis-incident",
+        "cortis-prevalent",
+        "cortis-symptoms",
+        "household-asymptomatic",
+        "household-prevalent",
+        "ibd-tb",
+        "kim-disease",
+        "kp-rate-tb",
+        "lee-course",
+        "matlosana-tb",
+        "nhis-index-tb",
+        "predict-bcg",
+        "predict-five",
+        "predict-full",
+        "predict-qft",
+        "predict-spot",
+        "predict-ten",
+        "stamp-clinical",
+        "stamp-confirmed",
+        "stamp-diagnosis",
+        "stamp-suspected",
+        "tb-era",
+        "tb-incident",
+        "xphactor-symptoms",
+        "yoo-tb"
+      ],
+      "Part of a broader result": [
+        "themba-condition"
+      ],
+      "Course during or after illness": [
+        "blantyre-average",
+        "blantyre-imaging",
+        "blantyre-individual",
+        "blantyre-symptoms"
+      ],
+      "Case or testing criterion": [
+        "household-radiograph",
+        "kp-tb-validation"
+      ],
+      "Starting clinical context": [
+        "jun-ntm",
+        "xphactor-other"
+      ]
+    }
+  },
+  {
+    "id": "candida",
+    "name": "Candida and mucocutaneous candidiasis",
+    "group": "Fungal and parasitic disease",
+    "terms": [
+      "og.candida",
+      "event.thrush",
+      "event.mucosal-candida",
+      "event.cmc"
+    ],
+    "reading": "A single oral episode, recurrent mucosal disease and a chronic mucocutaneous syndrome differ in duration and extent. Keep the site visible when comparing reports.",
+    "related": [
+      "mouth",
+      "skin",
+      "invasive-fungi"
+    ],
+    "uses": {
+      "Reported finding": [
+        "apeced-cmc",
+        "apeced-exceptions",
+        "psoriasis-cohort",
+        "psoriasis-long",
+        "psoriasis-oral",
+        "saliva-carriage",
+        "saliva-disease"
+      ]
+    }
+  },
+  {
+    "id": "cryptosporidium",
+    "name": "Cryptosporidiosis",
+    "group": "Fungal and parasitic disease",
+    "terms": [
+      "event.crypto-gut"
+    ],
+    "reading": "A report of a named intestinal infection is more specific than a symptom history. Check who underwent testing and whether the study enrolled cases or followed a cohort.",
+    "related": [
+      "gut",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "xhigm-parasite"
+      ]
+    }
+  },
+  {
+    "id": "invasive-fungi",
+    "name": "Invasive fungal disease",
+    "group": "Fungal and parasitic disease",
+    "terms": [
+      "ev.invasive-fungal-disease",
+      "ev.ifd-possible",
+      "ev.ifd-probable",
+      "ev.ifd-proven"
+    ],
+    "reading": "A total can combine several levels of diagnostic certainty. Check for repeated classifications of one episode and which categories qualified for the study endpoint.",
+    "related": [
+      "candida",
+      "mixed",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "park-ifd",
+        "wan-fungal",
+        "wan-mortality"
+      ],
+      "Part of a broader result": [
+        "hlh-fatal"
+      ]
+    }
+  },
+  {
+    "id": "malaria",
+    "name": "Malaria and parasite detection",
+    "group": "Fungal and parasitic disease",
+    "terms": [
+      "og.plasmodium",
+      "ev.malaria",
+      "ev.clinical-malaria",
+      "ev.uncomplicated-malaria",
+      "ev.severe-malaria",
+      "ev.malaria-rebound",
+      "ev.asymptomatic-parasitaemia",
+      "ev.submicroscopic-malaria-infection",
+      "ev.recrudescence",
+      "ev.reinfection"
+    ],
+    "reading": "A scheduled positive test, fever in a defined window, severe disease, recurrence and a later change in incidence are distinct. Check whether the denominator is children, visits, illness episodes or time under observation.",
+    "related": [
+      "repeat",
+      "fever",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "costop-episodes",
+        "costop-first",
+        "costop-malaria",
+        "costop-small",
+        "iron-fever",
+        "iron-malaria-cc",
+        "iron-malaria-cm",
+        "iron-malaria-sma",
+        "iron-malaria-stay",
+        "iron-severity",
+        "junju-ab-event",
+        "junju-mbc-event",
+        "kampala-illness",
+        "kampala-quiet",
+        "kilifi-early-all",
+        "kilifi-early-clinical",
+        "kilifi-early-link",
+        "kilifi-fifth",
+        "kilifi-four-first",
+        "kilifi-four-link",
+        "kilifi-four-repeat",
+        "kilifi-four-screen",
+        "kilifi-seven-all",
+        "kilifi-seven-first",
+        "kilifi-years",
+        "mali-detection",
+        "mali-illness",
+        "pdmc-status",
+        "prism-any",
+        "prism-positive",
+        "prism-symptoms",
+        "promote-class",
+        "promote-first-malaria",
+        "promote-malaria",
+        "promote-parasites",
+        "promote-recurrence",
+        "rtss-clinical",
+        "rtss-severe",
+        "surveys-adults",
+        "surveys-children",
+        "surveys-tororo",
+        "uganda-density",
+        "uganda-illness",
+        "uganda-temperature"
+      ],
+      "Part of a broader result": [
+        "pdmc-malawi"
+      ],
+      "Course during or after illness": [
+        "falciparum-aki",
+        "historical-malaria",
+        "iron-early-loss",
+        "kamya-cause",
+        "kamya-total",
+        "knowlesi-aki"
+      ],
+      "Defines comparison groups": [
+        "surveys-adult-fever",
+        "surveys-fever"
+      ]
+    }
+  },
+  {
+    "id": "pneumocystis",
+    "name": "Pneumocystis pneumonia",
+    "group": "Fungal and parasitic disease",
+    "terms": [
+      "event.pjp"
+    ],
+    "reading": "Read the case definition and population together. A report assembled from people already diagnosed cannot estimate incidence in everyone with the underlying condition.",
+    "related": [
+      "pneumonia",
+      "opportunistic"
+    ],
+    "uses": {
+      "Reported finding": [
+        "xhigm-pneumocystis"
+      ]
+    }
+  },
+  {
+    "id": "bloodstream",
+    "name": "Bloodstream infection and vascular access",
+    "group": "Presentations by site",
+    "terms": [
+      "event.bsi",
+      "ev.blood-culture-drawn",
+      "ev.access-infection"
+    ],
+    "reading": "Ordering a blood culture, detecting an organism, diagnosing an episode and attributing it to vascular access are separate decisions. People, catheter episodes and days with a device can all be denominators.",
+    "related": [
+      "sepsis",
+      "fever",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "bsi-class",
+        "c5-us-history",
+        "gut-bloodstream",
+        "mind-safety",
+        "props-deaths",
+        "props-early",
+        "sip-access",
+        "sip-line"
+      ],
+      "Part of a broader result": [
+        "baby-sepsis",
+        "cart-infections-early",
+        "sickle-ipd"
+      ],
+      "Case or testing criterion": [
+        "P05-P6"
+      ]
+    }
+  },
+  {
+    "id": "gut",
+    "name": "Diarrhea and gastroenteritis",
+    "group": "Presentations by site",
+    "terms": [
+      "event.diarrhea",
+      "event.diarrhea-report",
+      "event.ge-reported",
+      "event.overlap-care"
+    ],
+    "reading": "Symptom reports do not identify a cause. In people with concurrent intestinal inflammation, an additional treatment decision may reflect persistent inflammation, ongoing infection or both.",
+    "related": [
+      "c-difficile",
+      "cryptosporidium",
+      "concurrent"
+    ],
+    "uses": {
+      "Reported finding": [
+        "checkpoint-overlap",
+        "leap-ge",
+        "palisade-ge",
+        "wash-symptoms",
+        "zinc-recurrence"
+      ],
+      "Case or testing criterion": [
+        "maled-length"
+      ]
+    }
+  },
+  {
+    "id": "wounds",
+    "name": "Infected ulcers, healing and recurrence",
+    "group": "Presentations by site",
+    "terms": [
+      "event.infected-ulcer",
+      "event.ulcer-healing",
+      "event.amputation",
+      "event.ulcer-recurrence"
+    ],
+    "reading": "An ulcer can heal, recur or lead to an amputation. Death can prevent observation of any of these outcomes. Check whether follow-up concerns a person, an original lesion or a healed site.",
+    "related": [
+      "skin",
+      "repeat",
+      "recovery"
+    ],
+    "uses": {
+      "Reported finding": [
+        "ulcer-amputation",
+        "ulcer-competing",
+        "ulcer-elastase",
+        "ulcer-healing",
+        "ulcer-recurrence"
+      ],
+      "Course during or after illness": [
+        "ulcer-death"
+      ]
+    }
+  },
+  {
+    "id": "flu-like",
+    "name": "Influenza-like illness",
+    "group": "Presentations by site",
+    "terms": [
+      "event.ili"
+    ],
+    "reading": "This symptom definition can include illnesses with several causes. In some studies the same record also reports the smaller group with laboratory confirmation. A test requirement changes the outcome.",
+    "related": [
+      "influenza",
+      "respiratory-detection"
+    ],
+    "uses": {
+      "Reported finding": [
+        "canada-influenza",
+        "flu-age-illness",
+        "influenza-illness-time",
+        "mali-syndrome",
+        "sot-boost-illness"
+      ]
+    }
+  },
+  {
+    "id": "lower-airway",
+    "name": "Lower respiratory illness in adults and infants",
+    "group": "Presentations by site",
+    "terms": [
+      "event.lrt-reported",
+      "event.infant-lri"
+    ],
+    "reading": "The population may be an infant cohort under surveillance or a group reporting symptoms during treatment. Some infant endpoints require a medical visit or evidence of severity.",
+    "related": [
+      "pneumonia",
+      "rsv",
+      "airway"
+    ],
+    "uses": {
+      "Reported finding": [
+        "leap-lri",
+        "matisse-primary",
+        "matisse-primary-severe",
+        "matisse-severe-180",
+        "matisse-severe-90",
+        "neonatal-rsv"
+      ]
+    }
+  },
+  {
+    "id": "meningitis",
+    "name": "Meningitis and encephalitis",
+    "group": "Presentations by site",
+    "terms": [
+      "event.meningitis",
+      "og.meningitis-or-encephalitis",
+      "event.neurologic-sequelae"
+    ],
+    "reading": "Acute illness and hearing or neurologic outcomes after it involve different groups. Outcomes assessed only in surviving participants can miss part of the original cohort.",
+    "related": [
+      "meningococcus",
+      "pneumococcus",
+      "recovery"
+    ],
+    "uses": {
+      "Reported finding": [
+        "meningitis-audio",
+        "meningitis-late"
+      ],
+      "Part of a broader result": [
+        "c5-us-history",
+        "cart-infections-early",
+        "cart-infections-late",
+        "sickle-ipd"
+      ],
+      "Course during or after illness": [
+        "meningitis-malawi",
+        "meningitis-survivors"
+      ]
+    }
+  },
+  {
+    "id": "mouth",
+    "name": "Oral disease and mucosal injury",
+    "group": "Presentations by site",
+    "terms": [
+      "ev.oral-infection",
+      "ev.periodontal-disease",
+      "ev.periodontitis"
+    ],
+    "reading": "Periodontal findings and oral mucosal injury can accompany a broader illness. Inspect the examination criteria. Mucositis by itself does not establish an infectious cause.",
+    "related": [
+      "candida",
+      "hpv",
+      "ear-nose-throat"
+    ],
+    "uses": {
+      "Reported finding": [
+        "french-episodes",
+        "scn-dental",
+        "scn-exam"
+      ]
+    }
+  },
+  {
+    "id": "pneumonia",
+    "name": "Pneumonia",
+    "group": "Presentations by site",
+    "terms": [
+      "og.pneumonia"
+    ],
+    "reading": "Clinical, radiographic and microbiological criteria select different cases. Check whether an episode required admission and whether the investigator specified an organism.",
+    "related": [
+      "lower-airway",
+      "pneumococcus",
+      "pneumocystis"
+    ],
+    "uses": {
+      "Reported finding": [
+        "capita-all",
+        "capita-noninvasive",
+        "capita-pneumonia",
+        "cvid-trough",
+        "elo-pneumonia",
+        "flu-age-pneumonia",
+        "lad-pneumonia",
+        "mhc-initial",
+        "mhc-pneumonia",
+        "nz-pneumonia",
+        "reach2-pneumonia",
+        "resection-pneumonia",
+        "step-relapse",
+        "xla-pneumonia"
+      ],
+      "Part of a broader result": [
+        "cart-infections-late",
+        "dara-vax-course",
+        "french-episodes",
+        "myeloma-invasive",
+        "siga-history",
+        "skin-series-infection",
+        "sot-flu-admit",
+        "whim-course",
+        "xla-earlier",
+        "xla-usid"
+      ],
+      "Course during or after illness": [
+        "step-later",
+        "step-mortality",
+        "step-stable",
+        "whim-organ"
+      ]
+    }
+  },
+  {
+    "id": "respiratory-detection",
+    "name": "Respiratory detection and duration",
+    "group": "Presentations by site",
+    "terms": [
+      "ev.respiratory-virus-detection",
+      "event.repeat-detection"
+    ],
+    "reading": "Testing at scheduled visits and testing in response to symptoms sample different populations. Duration between positive tests and duration of symptoms use different clocks.",
+    "related": [
+      "airway",
+      "rhinovirus",
+      "influenza",
+      "rsv",
+      "sars-cov-2"
+    ],
+    "uses": {
+      "Reported finding": [
+        "cvid-viral",
+        "mepari2-tested",
+        "rhino-duration",
+        "ureca-visits"
+      ],
+      "Part of a broader result": [
+        "sot-boost-illness",
+        "turku-respiratory"
+      ],
+      "Case or testing criterion": [
+        "prose-illness"
+      ]
+    }
+  },
+  {
+    "id": "airway",
+    "name": "Respiratory illness and exacerbations",
+    "group": "Presentations by site",
+    "terms": [
+      "ev.respiratory-illness",
+      "event.respiratory-symptoms",
+      "ev.symptom-diary-respiratory-episode",
+      "event.exacerbation",
+      "event.illness-overlap"
+    ],
+    "reading": "A diary can capture illness that never reaches a clinic. Some episodes coincide with asthma or chronic lung disease exacerbations. Check the required symptom-free interval between episodes.",
+    "related": [
+      "respiratory-detection",
+      "lower-airway",
+      "ear-nose-throat"
+    ],
+    "uses": {
+      "Reported finding": [
+        "asthma-lower",
+        "bcg-respiratory",
+        "cap-resolve",
+        "capita-all",
+        "capita-noninvasive",
+        "capita-pneumonia",
+        "cd40-history",
+        "clinic-symptoms",
+        "higm4-history",
+        "icos-infections",
+        "influenza-illness-time",
+        "informs-respiratory",
+        "kilifi-severe",
+        "lad-india-chest",
+        "mepari-illness",
+        "mepari2-burden",
+        "mepari2-events",
+        "mite-illness",
+        "pcd-baseline",
+        "pcd-state",
+        "pertussis-clinical",
+        "prose-illness",
+        "rsv-older-cases",
+        "rsv-older-hospital",
+        "sot-boost-illness",
+        "sot-flu-symptoms",
+        "tez-overlap",
+        "tralo-urti",
+        "turku-respiratory",
+        "ureca-colds",
+        "vitiligo-nose",
+        "zinc-respiratory"
+      ],
+      "Part of a broader result": [
+        "cat-respiratory",
+        "cd4-histories",
+        "cgd-sites",
+        "nav-illness",
+        "waypoint-respiratory",
+        "xphactor-other"
+      ],
+      "Defines comparison groups": [
+        "copd-exacerbation",
+        "pcd-detections"
+      ]
+    }
+  },
+  {
+    "id": "skin",
+    "name": "Skin and soft tissue infection",
+    "group": "Presentations by site",
+    "terms": [
+      "og.cellulitis",
+      "og.folliculitis",
+      "og.furuncle",
+      "og.impetigo",
+      "og.infected-dermatitis",
+      "ev.skin-infection-adjudicated",
+      "ev.skin-infection-coded-hlt",
+      "ev.skin-infection",
+      "event.eczema-infected"
+    ],
+    "reading": "An investigator’s event term, a coding group and an adjudicated diagnosis may classify the same episode differently. Infection of existing dermatitis can be difficult to separate from a flare.",
+    "related": [
+      "simplex",
+      "wounds",
+      "safety"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P03-P3",
+        "P03-P8",
+        "ad-bioday",
+        "ad-flg-recurrence",
+        "ad-meta-mono",
+        "ad-pool-coded",
+        "adol-infections",
+        "child-skin-infections",
+        "lad-india-skin",
+        "lad-skin",
+        "peds-pooled",
+        "petite-eczema",
+        "petite-impetigo",
+        "tralo-skin"
+      ],
+      "Part of a broader result": [
+        "ad-meta-eight",
+        "ad-pool-terms",
+        "ad-records",
+        "explore-terms",
+        "french-episodes",
+        "peds-terms",
+        "peli-events",
+        "whim-cross-sites"
+      ]
+    }
+  },
+  {
+    "id": "ear-nose-throat",
+    "name": "Upper respiratory, ear and sinus illness",
+    "group": "Presentations by site",
+    "terms": [
+      "og.upper-respiratory-tract-infection",
+      "event.ent-admission",
+      "event.nasopharyngitis",
+      "og.otitis-media",
+      "og.sinusitis",
+      "event.tonsillitis-history"
+    ],
+    "reading": "A history of recurrent illness, a symptom report in a trial and a hospital admission represent different levels of observation. Look for a named organism before attributing a cause.",
+    "related": [
+      "airway",
+      "mouth",
+      "history"
+    ],
+    "uses": {
+      "Reported finding": [
+        "aid-otitis",
+        "amg-illness",
+        "apply-airway",
+        "appoint-airway",
+        "cap-resolve",
+        "cascade-nose",
+        "elo-upper",
+        "gap-nose",
+        "gap-uri",
+        "gen501-airway",
+        "hae-respiratory",
+        "hae-rhinitis",
+        "leap-uri",
+        "neo-respiratory",
+        "palisade-uri",
+        "pegasus-airway",
+        "petite-nose",
+        "siga-nasal-history",
+        "sirius-airway",
+        "snds-other",
+        "tonsil-episodes",
+        "tonsil-history-two",
+        "tralo-urti",
+        "ureca-colds",
+        "visara-sinus",
+        "vitiligo-nose",
+        "was-italy"
+      ],
+      "Part of a broader result": [
+        "cat-respiratory",
+        "gout-infection",
+        "higm4-history",
+        "lilac-registry",
+        "nav-illness",
+        "peli-events",
+        "siga-history-other",
+        "stardust-respiratory",
+        "waypoint-respiratory",
+        "whim-course",
+        "whim-cross-sites",
+        "xla-earlier",
+        "xphactor-other"
+      ],
+      "Course during or after illness": [
+        "subclass-clinical",
+        "whim-organ"
+      ]
+    }
+  },
+  {
+    "id": "urinary",
+    "name": "Urinary tract infection",
+    "group": "Presentations by site",
+    "terms": [
+      "og.urinary-tract-infection"
+    ],
+    "reading": "Check whether a study used a symptom history, culture results, codes or safety reports. A repeat consultation need not represent another episode.",
+    "related": [
+      "kidney",
+      "repeat"
+    ],
+    "uses": {
+      "Reported finding": [
+        "alpha-extension",
+        "alpha-uti",
+        "ipi-urinary",
+        "reach2-urinary",
+        "sip-infections"
+      ]
+    }
+  },
+  {
+    "id": "kidney",
+    "name": "Acute kidney injury",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "event.aki"
+    ],
+    "reading": "These observations begin with a defined illness or transplantation. Acute kidney injury is an organ outcome and may have several causes in the same patient.",
+    "related": [
+      "bk-virus",
+      "support"
+    ],
+    "uses": {
+      "Reported finding": [
+        "falciparum-aki",
+        "graft-acute",
+        "knowlesi-aki"
+      ]
+    }
+  },
+  {
+    "id": "mortality",
+    "name": "All-cause and attributed death",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "ev.death-any-cause",
+      "ev.death-from-infection",
+      "ev.sepsis-death"
+    ],
+    "reading": "Deaths after diagnosis, deaths attributed to infection and all deaths in a trial are different endpoints. Check where follow-up began and whether the denominator includes everyone enrolled or only cases.",
+    "related": [
+      "support",
+      "sepsis",
+      "severe"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P01-P6",
+        "am-survival",
+        "ch-sot-deaths",
+        "elane-graft-course",
+        "fi-kt-mortality",
+        "french-sepsis",
+        "hlh-fatal",
+        "ig-meta-current-mortality",
+        "ig-meta-earlier-mortality",
+        "ig-meta-transplant-mortality",
+        "improve-clinical",
+        "ipex-transplant",
+        "iron-early-loss",
+        "meningitis-malawi",
+        "meningitis-survivors",
+        "metcovid-survival",
+        "nkr-mortality",
+        "oulu-biopsy-followup",
+        "oulu-course",
+        "park-survival",
+        "perfused-course",
+        "props-deaths",
+        "recovery-mortality",
+        "recovery-support",
+        "recovery-survival",
+        "renal-survivors",
+        "scid-survival",
+        "scnir-deaths",
+        "stamp-survival",
+        "step-mortality",
+        "tac-infection-deaths",
+        "tac-mortality",
+        "thymus-early-deaths",
+        "thymus-europe-deaths",
+        "thymus-survival",
+        "ulcer-death",
+        "wan-mortality",
+        "was-mortality"
+      ],
+      "Part of a broader result": [
+        "carrier-hct",
+        "dci-severe",
+        "esprit-events",
+        "french-adults",
+        "icu-combined-course",
+        "injury-late",
+        "pdmc-events",
+        "pdmc-malawi",
+        "pdmc-periods",
+        "rsv-older-hospital",
+        "scnir-cyclic",
+        "sepsis-states",
+        "silcaat-events",
+        "xcgd-course"
+      ],
+      "Defines comparison groups": [
+        "oulu-local-course"
+      ]
+    }
+  },
+  {
+    "id": "fever",
+    "name": "Fever and febrile neutropenia",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "ev.fever",
+      "event.fn"
+    ],
+    "reading": "Fever may trigger testing, define an episode or accompany inflammation of uncertain cause. A neutrophil criterion and a positive microbiology result select narrower groups.",
+    "related": [
+      "bloodstream",
+      "concurrent",
+      "testing"
+    ],
+    "uses": {
+      "Reported finding": [
+        "lenograstim-febrile",
+        "marrow-fever",
+        "surveys-adult-fever",
+        "surveys-fever",
+        "tc-charts",
+        "tc-febrile",
+        "tc-hk-fever",
+        "uganda-illness",
+        "uganda-temperature"
+      ],
+      "Part of a broader result": [
+        "adult-fever",
+        "dhaka-feeding",
+        "lad2-course",
+        "pal-fever"
+      ],
+      "Course during or after illness": [
+        "tc-admit",
+        "tc-hk-admit"
+      ],
+      "Starting clinical context": [
+        "gut-bloodstream"
+      ]
+    }
+  },
+  {
+    "id": "concurrent",
+    "name": "Infection accompanying another illness",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "event.concurrent"
+    ],
+    "reading": "A coincident infection may be recognized during the same evaluation as the inflammatory syndrome. Without onset dates, the two observations alone cannot establish which came first.",
+    "related": [
+      "gut",
+      "fever",
+      "opportunistic"
+    ],
+    "uses": {
+      "Reported finding": [
+        "checkpoint-overlap",
+        "hlh-concurrent",
+        "real-hlh-initial"
+      ]
+    }
+  },
+  {
+    "id": "secondary",
+    "name": "Infection during or after an earlier illness or operation",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "event.secondary",
+      "event.postoperative",
+      "event.later-infection"
+    ],
+    "reading": "Check whether the report counts events during acute care or later diagnoses in the community. A new event requires a time origin and a rule for excluding prior illness. Long admissions can give more time to detect infection.",
+    "related": [
+      "sepsis",
+      "repeat",
+      "admissions"
+    ],
+    "uses": {
+      "Reported finding": [
+        "grid-acquisition",
+        "icu-myeloid-illness",
+        "icu-regulatory-first-cases",
+        "icu-secondary",
+        "infect-early",
+        "infect-later",
+        "infect-outcomes",
+        "measles-berlin",
+        "measles-later",
+        "mott-illness",
+        "periop-illness",
+        "sepsis-secondary",
+        "step-later"
+      ],
+      "Part of a broader result": [
+        "icu-combined-course"
+      ],
+      "Defines comparison groups": [
+        "infect-treg",
+        "mott-day"
+      ]
+    }
+  },
+  {
+    "id": "support",
+    "name": "Organ support, discharge and clinical stability",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "event.free-support",
+      "event.ventilation-free",
+      "event.alive-out",
+      "event.clinical-stability"
+    ],
+    "reading": "A count of days alive without support can combine time to recovery with survival. Check how the study handled death before interpreting a short duration of support.",
+    "related": [
+      "sepsis",
+      "mortality",
+      "recovery"
+    ],
+    "uses": {
+      "Reported finding": [
+        "am-ventilation",
+        "aster-support",
+        "cord-expanded-days",
+        "step-stable"
+      ]
+    }
+  },
+  {
+    "id": "reactivation",
+    "name": "Reactivation and subclinical events",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "ev.reactivation",
+      "ev.subclinical-reactivation"
+    ],
+    "reading": "Earlier infection and monitoring frequency matter. Look for the baseline evidence, the threshold for calling an event and any separate requirement for symptoms.",
+    "related": [
+      "cmv",
+      "vzv",
+      "hepatitis-b"
+    ],
+    "uses": {
+      "Reported finding": [
+        "bmt-reactivation",
+        "cmv-central-first",
+        "cmv-transfer-timing",
+        "hanno-event",
+        "mhc-post-cmv",
+        "reach3-reactivation"
+      ],
+      "Part of a broader result": [
+        "adult-fever",
+        "cmv-central-event",
+        "skin-series-infection"
+      ],
+      "Defines comparison groups": [
+        "graft-cmv-events"
+      ]
+    }
+  },
+  {
+    "id": "recovery",
+    "name": "Recovery and persistent effects",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "read.recovery",
+      "event.lasting-impairment",
+      "event.symptom-improvement",
+      "event.lung-function",
+      "event.persistent-symptoms",
+      "event.self-recovery"
+    ],
+    "reading": "A change from an individual baseline, a symptom at follow-up and a test of organ function describe different aspects of recovery. Compare the number eligible with the number assessed.",
+    "related": [
+      "mortality",
+      "tb",
+      "sars-cov-2",
+      "meningitis"
+    ],
+    "uses": {
+      "Reported finding": [
+        "blantyre-average",
+        "blantyre-individual",
+        "blantyre-symptoms",
+        "phosp-recovery",
+        "recovery-function",
+        "recovery-symptoms",
+        "sepsis-adl",
+        "sepsis-cognitive",
+        "sepsis-symptoms",
+        "subclass-clinical"
+      ]
+    }
+  },
+  {
+    "id": "repeat",
+    "name": "Repeat clinical episodes",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "ev.recurrence"
+    ],
+    "reading": "A repeat episode can require a symptom-free interval, renewed detection or treatment. A participant with multiple events counts once in the proportion with at least one event.",
+    "related": [
+      "reactivation",
+      "malaria",
+      "wounds"
+    ],
+    "uses": {
+      "Reported finding": [
+        "checkpoint-recurrence",
+        "promote-recurrence",
+        "srl-recurrence",
+        "step-relapse",
+        "zinc-recurrence"
+      ],
+      "Part of a broader result": [
+        "cmv-central-event",
+        "cmv-central-first"
+      ]
+    }
+  },
+  {
+    "id": "sepsis",
+    "name": "Sepsis and shock",
+    "group": "Course of illness and recovery",
+    "terms": [
+      "og.sepsis",
+      "event.shock"
+    ],
+    "reading": "Check how the study defined the starting illness. Comparisons among people with established sepsis or shock concern its course. Discharge and death affect who remains at risk of later infection.",
+    "related": [
+      "bloodstream",
+      "secondary",
+      "support",
+      "mortality"
+    ],
+    "uses": {
+      "Reported finding": [
+        "asplenia-children",
+        "asplenia-sepsis",
+        "critical-sepsis",
+        "french-sepsis",
+        "injury-late",
+        "injury-timing",
+        "trauma-shock-a",
+        "trauma-shock-b"
+      ],
+      "Part of a broader result": [
+        "baby-sepsis",
+        "elane-graft-course",
+        "myeloma-invasive",
+        "sickle-ipd"
+      ],
+      "Course during or after illness": [
+        "am-survival",
+        "am-ventilation",
+        "aster-support",
+        "grid-acquisition",
+        "icu-combined-course",
+        "icu-myeloid-illness",
+        "oulu-biopsy-followup",
+        "oulu-course",
+        "oulu-local-course",
+        "perfused-course",
+        "sepsis-adl",
+        "sepsis-cognitive",
+        "sepsis-secondary",
+        "sepsis-states",
+        "sepsis-symptoms"
+      ]
+    }
+  },
+  {
+    "id": "mixed",
+    "name": "Broad groupings of infections",
+    "group": "What the study counted",
+    "terms": [
+      "ev.infection-any",
+      "ev.infection-related-event",
+      "ev.bacterial-infection",
+      "ev.non-bacterial-infection",
+      "event.bacterial-fungal",
+      "ev.non-skin-infections-by-exclusion",
+      "ev.clostridial-infections-hlt"
+    ],
+    "reading": "Broad groupings vary by included illnesses. A group defined by exclusion may contain unrelated diagnoses. A composite result alone supplies no estimate for a component that was never reported separately.",
+    "related": [
+      "case-definitions",
+      "clinical-score",
+      "coding"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P01-P1",
+        "P05-P7",
+        "P05-P9",
+        "acal-rate",
+        "activate-first",
+        "activate-return",
+        "ad-pool-other",
+        "bmt0201-density",
+        "bmt0201-episodes",
+        "bmt0201-first",
+        "btk-association",
+        "c5-global",
+        "c5-us-history",
+        "capita-invasive",
+        "capita-noninvasive",
+        "capita-pneumonia",
+        "cardinal-events",
+        "cart-infections-early",
+        "child-all-infections",
+        "cll-before-after",
+        "cll-nonbacterial",
+        "cord-expanded-events",
+        "cord-expanded-risk",
+        "cord-infection",
+        "cvid-per-infusion",
+        "dara-access",
+        "dara-vax-course",
+        "dara-virus",
+        "eliana-early",
+        "fingolimod-synthesis",
+        "fmf-infections",
+        "french-adults",
+        "gemini-clostridial",
+        "good-selection",
+        "graft-early-illness",
+        "graft-infection",
+        "hct-ipd",
+        "hlh-timing",
+        "ibr-iga-events",
+        "ibr-rate",
+        "informs-all",
+        "informs-steroids",
+        "injury-late",
+        "ipex-infections",
+        "lenograstim-illness",
+        "liver-plasma-followup",
+        "measles-berlin",
+        "measles-later",
+        "mkd-infections",
+        "neonate-thymus-any",
+        "neonate-thymus-illness",
+        "p47-infections",
+        "pawar-bacterial",
+        "pidtc-cgd",
+        "props-later",
+        "siga-registry",
+        "spleen-ica-history",
+        "step-later",
+        "subclass-crossover",
+        "thymus-illness",
+        "transform-all",
+        "transform-bacterial",
+        "traps-infections",
+        "whim-cross-episodes",
+        "whim-cross-score",
+        "whim-episodes",
+        "whim-open-events",
+        "whim-score",
+        "whim-six-clinical",
+        "xla-followup"
+      ],
+      "Part of a broader result": [
+        "ad-records",
+        "pal-fever",
+        "tac-composite",
+        "whim-cross-sites",
+        "xcgd-course"
+      ],
+      "Defines comparison groups": [
+        "xla-periods",
+        "xla-thresholds"
+      ]
+    }
+  },
+  {
+    "id": "coding",
+    "name": "Coded encounters and hospital records",
+    "group": "What the study counted",
+    "terms": [
+      "ev.infection-code",
+      "event.inpatient-code"
+    ],
+    "reading": "A code can identify a reason for admission or a diagnosis recorded during a stay. Check validation, repeat encounters and whether the record distinguishes suspected from confirmed illness.",
+    "related": [
+      "admissions",
+      "case-definitions"
+    ],
+    "uses": {
+      "Reported finding": [
+        "kp-ntm-validation",
+        "kp-tb-validation"
+      ],
+      "Case or testing criterion": [
+        "celiac-healing",
+        "celiac-register",
+        "espresso-codes",
+        "nhis-arthritis",
+        "nhis-index-ntm",
+        "nhis-index-tb",
+        "nhis-same-date",
+        "nhis-serology"
+      ]
+    }
+  },
+  {
+    "id": "admissions",
+    "name": "Hospital and intensive care use",
+    "group": "What the study counted",
+    "terms": [
+      "ev.infection-requiring-hospitalization",
+      "event.icu-use",
+      "event.admission-any",
+      "event.sick-visit",
+      "read.admission"
+    ],
+    "reading": "Admission for infection, any admission and a clinic visit use different outcome rules. Bed access and clinical thresholds can influence comparisons across settings.",
+    "related": [
+      "severe",
+      "coding",
+      "support"
+    ],
+    "uses": {
+      "Reported finding": [
+        "abatacept-admissions",
+        "abatacept-comparators",
+        "asplenia-children",
+        "asplenia-sepsis",
+        "bowel-coded",
+        "bowel-sweden",
+        "cal-ust-tnf",
+        "cal-ust-vedo",
+        "cal-vedo-tnf",
+        "ch-sot-burden",
+        "ch-sot-icu",
+        "checkpoint-admissions",
+        "clarity-admissions",
+        "cll-periods",
+        "fi-kt-admission",
+        "home-dialysis",
+        "infant-thymus-admission",
+        "iron-fever",
+        "iron-malaria-stay",
+        "iron-visits",
+        "lad-admissions",
+        "lupus-adjustment",
+        "lupus-admission",
+        "lupus-recurrence",
+        "measles-admission",
+        "pawar-serious",
+        "prime-admit",
+        "rsv-admissions",
+        "rsv-surveillance",
+        "snds-care",
+        "snds-next-birth",
+        "snds-one-year",
+        "snds-rsv",
+        "snds-second",
+        "sot-flu-admit",
+        "swibreg-first",
+        "swibreg-late",
+        "whim-cross-admissions",
+        "zoe-admissions"
+      ],
+      "Part of a broader result": [
+        "cart-infections-late",
+        "cd4-histories",
+        "graft-early-illness",
+        "pdmc-events",
+        "pdmc-malawi",
+        "pdmc-periods",
+        "rsv-older-hospital",
+        "thymic-support",
+        "zoe-course"
+      ],
+      "Case or testing criterion": [
+        "cgd-serious",
+        "iron-severity",
+        "pawar-bacterial",
+        "rsv-very-severe",
+        "scnir-cyclic"
+      ]
+    }
+  },
+  {
+    "id": "vaccine",
+    "name": "Illness after vaccination",
+    "group": "What the study counted",
+    "terms": [
+      "event.vaccine-failure"
+    ],
+    "reading": "Confirm the schedule and time allowed between vaccination and illness. A series of cases describes their histories. Estimating protection also requires denominators for those exposed and unexposed to vaccination.",
+    "related": [
+      "measles",
+      "meningococcus"
+    ],
+    "uses": {
+      "Reported finding": [
+        "measles-workplace",
+        "menc-breakthrough"
+      ]
+    }
+  },
+  {
+    "id": "safety",
+    "name": "Infections in safety reports",
+    "group": "What the study counted",
+    "terms": [
+      "ev.infection-adverse-event",
+      "event.safety-record"
+    ],
+    "reading": "Treatment groups may be defined by assignment or by actual exposure. A table limited to common reports can omit infrequent events. An omitted category supplies no observed count.",
+    "related": [
+      "severe",
+      "coding",
+      "clinical-score"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P02-P3",
+        "P03-P8",
+        "ad-bioday",
+        "ad-meta-eight",
+        "ad-pool-overall",
+        "ad-pool-terms",
+        "alpha-extension",
+        "alpha-uti",
+        "ambition-infection",
+        "amg-illness",
+        "ana-infections",
+        "apply-airway",
+        "appoint-airway",
+        "c5-global",
+        "cadenza-events",
+        "camms-late",
+        "cap-inc",
+        "cap-prev",
+        "cap-resolve",
+        "caps-followup",
+        "caps-infection-code",
+        "caps-registry-serious",
+        "care-years",
+        "care1-events",
+        "care2-events",
+        "care2-extension",
+        "carnk-early",
+        "carnk-registered-events",
+        "cascade-nose",
+        "cat-respiratory",
+        "dara-infections",
+        "elevate-density",
+        "elo-infection",
+        "elo-pneumonia",
+        "elo-upper",
+        "explore-terms",
+        "fcas-registry-serious",
+        "fmf-infections",
+        "gap-nose",
+        "gap-uri",
+        "gemini-clostridial",
+        "gen501-airway",
+        "gout-infection",
+        "hae-respiratory",
+        "hae-rhinitis",
+        "ipi-urinary",
+        "leap-ge",
+        "leap-lri",
+        "leap-uri",
+        "lilac-infections",
+        "lilac-registry",
+        "mast-events",
+        "mind-safety",
+        "mkd-infections",
+        "nav-illness",
+        "neo-respiratory",
+        "newdiabetes-infection",
+        "palisade-ge",
+        "palisade-uri",
+        "peds-terms",
+        "pegasus-airway",
+        "peli-events",
+        "petite-eczema",
+        "petite-impetigo",
+        "petite-nose",
+        "psoriasis-long",
+        "psoriasis-oral",
+        "reach2-cmv",
+        "reach2-cmv-grade",
+        "reach2-ebv",
+        "reach2-pneumonia",
+        "reach2-urinary",
+        "reach3-reactivation",
+        "reach3-unspecified",
+        "reach3-viral",
+        "sip-infections",
+        "sirius-airway",
+        "stardust-respiratory",
+        "tralo-eczema",
+        "tralo-skin",
+        "tralo-urti",
+        "transform-all",
+        "transform-bacterial",
+        "transform-cmv-ae",
+        "transform-cmv-term",
+        "transform-fungal",
+        "transform-viral",
+        "traps-infections",
+        "varsity-adverse",
+        "vexas-anakinra",
+        "vexas-azacitidine",
+        "vexas-japan-events",
+        "vexas-tocilizumab",
+        "vexas-uk-safety",
+        "visara-sinus",
+        "vitiligo-nose",
+        "waypoint-respiratory"
+      ]
+    }
+  },
+  {
+    "id": "opportunistic",
+    "name": "Opportunistic illness and related composites",
+    "group": "What the study counted",
+    "terms": [
+      "event.oi",
+      "event.opportunistic-infection"
+    ],
+    "reading": "Definitions may include specific infections, illnesses affecting certain organs or malignant conditions. Review the components and check whether all-cause death was counted with illness.",
+    "related": [
+      "hiv",
+      "pneumocystis",
+      "mortality"
+    ],
+    "uses": {
+      "Reported finding": [
+        "esprit-illness",
+        "silcaat-illness"
+      ],
+      "Part of a broader result": [
+        "esprit-events",
+        "fmf-extension-infection",
+        "silcaat-events"
+      ]
+    }
+  },
+  {
+    "id": "history",
+    "name": "Reported infection histories",
+    "group": "What the study counted",
+    "terms": [
+      "ev.reported-history",
+      "ev.registry-reported-infection-history"
+    ],
+    "reading": "Enrollment may require earlier illness. Referral patterns, recall and the amount of time covered by a history all influence these counts.",
+    "related": [
+      "case-definitions",
+      "repeat"
+    ],
+    "uses": {
+      "Reported finding": [
+        "aid-otitis",
+        "apeced-cmc",
+        "apeced-exceptions",
+        "c1q-history",
+        "c1q-prehistory",
+        "carrier-hct",
+        "carrier-history",
+        "carrier-survey",
+        "cd19-history",
+        "cd4-histories",
+        "cd40-history",
+        "cgd-sites",
+        "deletion-history",
+        "deletion-repeated",
+        "felty-history",
+        "good-history",
+        "higm4-history",
+        "icos-infections",
+        "lad-pneumonia",
+        "lad2-course",
+        "lad2-lifetime",
+        "mhc-initial",
+        "mhc-pneumonia",
+        "mhc-survivors",
+        "siga-history",
+        "siga-history-other",
+        "siga-nasal-history",
+        "was-infections",
+        "was-italy",
+        "whim-course",
+        "xhigm-pneumocystis",
+        "xla-earlier",
+        "xla-usid"
+      ],
+      "Course during or after illness": [
+        "whim-organ"
+      ]
+    }
+  },
+  {
+    "id": "severe",
+    "name": "Serious and severe infection",
+    "group": "What the study counted",
+    "terms": [
+      "ev.serious-or-severe-infection",
+      "ev.serious-infection-adverse-event",
+      "event.serious-report"
+    ],
+    "reading": "Safety reporting can define seriousness by hospitalization or consequences. Clinical severity can instead be a graded assessment. Look for the study’s specific definition and follow-up time.",
+    "related": [
+      "clinical-score",
+      "safety",
+      "admissions"
+    ],
+    "uses": {
+      "Reported finding": [
+        "P02-P12",
+        "P02-P3",
+        "ad-pool-severe",
+        "ambition-serious",
+        "ana-background",
+        "ana-rate",
+        "ana-safety",
+        "ana-severe",
+        "baff-phase2-events",
+        "base-infections",
+        "bilag-adjusted",
+        "bilag-infection",
+        "bliss-serious",
+        "bliss52-infection",
+        "bowel-multinational",
+        "c1q-prehistory",
+        "cadenza-later",
+        "caps-registry-serious",
+        "care-serious",
+        "carnk-early",
+        "cgd-repeats",
+        "cll-before-after",
+        "deletion-history",
+        "eliana-late",
+        "ema-safety",
+        "fcas-registry-serious",
+        "flu-age-pneumonia",
+        "fmf-extension-infection",
+        "french-adults",
+        "ft-events",
+        "ig-meta-current-serious",
+        "ig-meta-earlier-serious",
+        "ipi-alone-records",
+        "ipi-combo-records",
+        "isa-infection",
+        "lad2-lifetime",
+        "melanoma-infection",
+        "ms-ig",
+        "ms-ig-classes",
+        "ms-serious",
+        "myeloma-cohort-stage",
+        "myeloma-serious",
+        "oral-surveillance-serious",
+        "psoriasis-serious",
+        "ra-air",
+        "rheum-igg",
+        "seavue-serious",
+        "sip-line",
+        "subclass-severe",
+        "tractiss-events",
+        "vitiligo-serious",
+        "was-infections",
+        "zoe-serious"
+      ],
+      "Part of a broader result": [
+        "cadenza-events",
+        "cord-infection",
+        "dara-infections",
+        "elo-upper",
+        "fingolimod-synthesis",
+        "fmf-infections",
+        "french-episodes",
+        "gemini-clostridial",
+        "mkd-infections",
+        "reach3-unspecified",
+        "reach3-viral",
+        "traps-infections",
+        "varsity-adverse"
+      ],
+      "Defines comparison groups": [
+        "was-mortality"
+      ]
+    }
+  },
+  {
+    "id": "clinical-score",
+    "name": "Severity scales and lower-grade events",
+    "group": "What the study counted",
+    "terms": [
+      "event.tiss",
+      "event.grade-infection",
+      "ev.mild-infection"
+    ],
+    "reading": "A numerical grade describes severity under one scale. A total score can combine frequency and severity. Check whether a table counts episodes or participants reaching a grade.",
+    "related": [
+      "severe",
+      "safety"
+    ],
+    "uses": {
+      "Reported finding": [
+        "bliss-severe",
+        "cap-before",
+        "carnk-early",
+        "cord-expanded-events",
+        "cord-expanded-risk",
+        "elevate-density",
+        "elevate-high",
+        "ft-events",
+        "good-clinical",
+        "isa-infection",
+        "mind-safety",
+        "reach2-cmv-grade",
+        "reach2-ebv",
+        "reach2-pneumonia",
+        "reach2-urinary",
+        "whim-cross-score"
+      ],
+      "Part of a broader result": [
+        "acal-rate",
+        "dara-infections",
+        "eliana-early",
+        "elo-upper",
+        "french-episodes",
+        "ibr-rate",
+        "ipi-urinary",
+        "reach3-unspecified",
+        "reach3-viral",
+        "rzv-cll-history"
+      ]
+    }
+  },
+  {
+    "id": "case-definitions",
+    "name": "Suspected and clinically defined episodes",
+    "group": "What the study counted",
+    "terms": [
+      "ev.suspected-infection",
+      "ev.clinically-documented-infection",
+      "ev.syndrome-defined-infection"
+    ],
+    "reading": "A suspected infection, treatment initiated on clinical grounds and a predefined syndrome differ in certainty. A treating clinician’s assessment can also enter the study definition.",
+    "related": [
+      "testing",
+      "treatment",
+      "coding"
+    ],
+    "uses": {
+      "Reported finding": [
+        "caps-suspected",
+        "ig-meta-current",
+        "ig-meta-earlier",
+        "ig-meta-transplant"
+      ],
+      "Case or testing criterion": [
+        "cvid-trough",
+        "icu-secondary",
+        "lad-pneumonia",
+        "lenograstim-illness",
+        "mhc-initial",
+        "mhc-pneumonia",
+        "myeloma-invasive",
+        "nz-pneumonia",
+        "resection-pneumonia",
+        "saliva-disease",
+        "sepsis-secondary",
+        "xla-earlier",
+        "xla-pneumonia",
+        "xla-usid"
+      ]
+    }
+  },
+  {
+    "id": "testing",
+    "name": "Testing, identification and carriage",
+    "group": "What the study counted",
+    "terms": [
+      "read.detection",
+      "ev.organism-detection",
+      "ev.organism-confirmed-infection",
+      "ev.colonization-or-carriage"
+    ],
+    "reading": "A detected organism may represent carriage. Some clinical definitions require both symptoms and laboratory evidence. Use the study’s case definition before interpreting a test as an illness.",
+    "related": [
+      "respiratory-detection",
+      "case-definitions"
+    ],
+    "uses": {
+      "Reported finding": [
+        "airway-swabs",
+        "asthma-households",
+        "bmt-reactivation",
+        "bowel-colonoscopy",
+        "bowel-quiescent",
+        "bowel-silent",
+        "bowel-tested",
+        "checkpoint-cdi",
+        "community-continuous",
+        "community-followup",
+        "community-joint",
+        "community-serum",
+        "community-variant",
+        "copd-exacerbation",
+        "copd-sputum",
+        "cvid-bacteria",
+        "cvid-viral",
+        "iowa-detection",
+        "jun-ntm",
+        "kampala-quiet",
+        "kilifi-four-screen",
+        "kp-ntm-culture",
+        "lenograstim-documented",
+        "mali-detection",
+        "nkr-breakthrough",
+        "pad-bacteria",
+        "pad-swabs",
+        "pcd-baseline",
+        "pcd-detections",
+        "pcd-ever",
+        "pcd-state",
+        "pdmc-status",
+        "prism-any",
+        "prism-positive",
+        "promise-persistence",
+        "promote-parasites",
+        "saliva-carriage",
+        "sot-flu-any",
+        "sot-flu-screen",
+        "surveys-adults",
+        "surveys-children",
+        "surveys-tororo",
+        "turku-respiratory",
+        "uc-detection",
+        "ureca-visits",
+        "utrecht-event",
+        "xhigm-parasite"
+      ],
+      "Course during or after illness": [
+        "ch-sot-deaths",
+        "ch-sot-icu"
+      ],
+      "Defines comparison groups": [
+        "copd-uptake-detection",
+        "maled-length"
+      ],
+      "Case or testing criterion": [
+        "ch-sot-people",
+        "flu-age-h1",
+        "flu-age-h3",
+        "flu-age-illness",
+        "flu-age-protocol",
+        "measles-workplace",
+        "pertussis-clinical"
+      ]
+    }
+  },
+  {
+    "id": "treatment",
+    "name": "Treatment use, changes and response",
+    "group": "What the study counted",
+    "terms": [
+      "ev.antibiotic-use",
+      "event.drug-change",
+      "event.antiviral-use",
+      "event.infection-response"
+    ],
+    "reading": "A prescription can reflect prevention or treatment. A change in therapy can be triggered by surveillance alone. Clinical response after diagnosis concerns people already being treated.",
+    "related": [
+      "case-definitions",
+      "cmv"
+    ],
+    "uses": {
+      "Reported finding": [
+        "cmv-treatment-use",
+        "marrow-antibiotics",
+        "park-switch",
+        "tac-courses",
+        "tac-use",
+        "transfer-response"
+      ],
+      "Part of a broader result": [
+        "tac-composite"
+      ],
+      "Case or testing criterion": [
+        "ad-flg-recurrence"
+      ]
+    }
+  }
+]

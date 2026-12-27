@@ -212,6 +212,43 @@ class AtlasTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "11 IUIS"):
             build.validate_disorders(changed, self.obs, self.terms)
 
+    def test_clinical_topics_distinguish_the_role_of_each_finding(self):
+        by_record, by_term = build.topic_index(self.data)
+        self.assertEqual(set(by_record), {k for k, r in self.obs.items() if r["arm"] == "PATHOGEN"})
+        self.assertEqual(len(self.data["topics"]), 63)
+        self.assertEqual(by_term["event.ulcer-recurrence"], "wounds")
+        self.assertEqual(by_record["themba-condition"]["tb"], "Part of a broader result")
+        self.assertEqual(by_record["jun-ntm"]["tb"], "Starting clinical context")
+        self.assertEqual(by_record["jun-ntm"]["ntm"], "Reported finding")
+        self.assertEqual(by_record["recovery-survival"]["sars-cov-2"], "Course during or after illness")
+        self.assertNotIn("event.cmv", self.obs["cmv-kidney-replication"]["terms"])
+        self.assertNotIn("og.sepsis", self.obs["scnir-cyclic"]["terms"])
+        self.assertNotIn("read.recovery", self.obs["recovery-survival"]["terms"])
+        self.assertIn("event.grade-infection", self.obs["isa-infection"]["terms"])
+        self.assertIn("event.covid-pcr", self.obs["community-variant"]["terms"])
+        for t in self.data["topics"]:
+            dest = "(EVENTS.md#" + t["id"] + ")"
+            self.assertIn(build.anchor(t["id"]), self.markdown["EVENTS.md"])
+            self.assertEqual(self.markdown["DICTIONARY.md"].count(dest), len(t["terms"]))
+            self.assertEqual(self.markdown["EVIDENCE.md"].count(dest), sum(map(len, t["uses"].values())))
+
+    def test_clinical_topics_reject_conflicting_or_missing_uses(self):
+        for mode, error in (("missing", "missing clinical roles"), ("duplicate", "multiple roles"),
+                            ("unrelated", "unknown rows"), ("self", "related to itself")):
+            data = dict(self.data, topics=copy.deepcopy(self.data["topics"]))
+            topic = build.index(data["topics"])["tb"]
+            ids = topic["uses"]["Reported finding"]
+            if mode == "missing":
+                ids.remove("yoo-tb")
+            elif mode == "duplicate":
+                ids.append("themba-condition")
+            elif mode == "unrelated":
+                ids.append("cart-infections-late")
+            else:
+                topic["related"].append("tb")
+            with self.assertRaisesRegex(ValueError, error):
+                build.validate_topics(data, self.obs, self.terms)
+
     def test_settings_place_every_clinical_record_once(self):
         by_record, by_term = build.setting_index(self.data)
         self.assertEqual(len(build.setting_groups(self.data)), 7)
@@ -461,7 +498,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (283, 1639, 814, 1100))
+                         (283, 1639, 814, 1106))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 792, "PATHOGEN": 733, "CONTEXT": 114})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 236)

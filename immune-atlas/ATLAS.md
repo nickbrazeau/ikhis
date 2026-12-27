@@ -2,11 +2,11 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-283 questions across 12 families · 1639 observations · 814 source records · 1100 terms
+283 questions across 12 families · 1639 observations · 814 source records · 1106 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
@@ -1151,7 +1151,7 @@ Evidence · [Salivary IgA binding the whole spike protein](EVIDENCE.md#saliva-ig
 
 **PATHOGEN** — The two Swedish reports found fewer positive tests in the upper quarter of mucosal IgA against the original antigen or serum IgG. Uncertainty was greater for mucosal IgA against BA.1. Higher serum IgG also preceded fewer symptomatic infections.
 
-Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum) · [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant) · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous) · [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms) · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint)
+Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum) · [Subsequent PCR detection by baseline BA.1-specific mucosal IgA](EVIDENCE.md#community-variant) · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous) · [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms) · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint)
 
 Worked comparison · [What the mucosal sample adds](SYNTHESIS.md#f02)
 

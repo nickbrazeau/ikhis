@@ -17,7 +17,7 @@ function checkPages() {
     pages++;
   }
   { // record
-    for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["pilot",pilot],["settings",profiles],["disorders",disorders],["followup",followup],["registry",registrations]]) {
+    for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["pilot",pilot],["events",eventTopics],["settings",profiles],["disorders",disorders],["followup",followup],["registry",registrations]]) {
       for(const item of list){
         jump(prefix+"/"+item.id);
         const chart=prefix==="o" && plots[item.id];
@@ -129,6 +129,22 @@ function checkPages() {
     check($("a[href='#disorders/iuis-10']"),"chromosomal disorders reference");
     jump("search?q=VEXAS");
     check($("a[href='#disorders/iuis-11']"),"search includes phenocopies");
+    jump("events");
+    check($("#result-list [role=status]").innerText.startsWith(eventTopics.length+" "),"clinical topic count");
+    jump("events?family=F08&q=CMV");
+    check($("a[href='#events/cmv']"),"topic filter");
+    jump("events/sars-cov-2");
+    const covid=Topics.get("sars-cov-2");
+    check(all(".evidence details").length===topicRows(covid).length,"topic detail");
+    check($("#ev-community-variant summary").innerText.includes(T.get("event.covid-pcr").label),"endpoint match");
+    jump("pathogen?topic=sars-cov-2");
+    check(["clarity-test","vroom-infections","renal-care-december","community-symptoms","phosp-recovery"].every(k=>$("#ev-"+k)),"topic filter");
+    jump("pathogen?topic=tb&topicRole=Part+of+a+broader+result");
+    check($("#ev-themba-condition") && !$("#ev-yoo-tb"),"same-topic role");
+    jump("term/event.ulcer-recurrence");
+    check($("a[href='#events/wounds']"),"dictionary to outcome");
+    jump("o/cart-infections-late");
+    check($("a[href='#events/meningitis']"),"event from observation");
     jump("settings");
     check($("#result-list [role=status]").innerText.startsWith(profiles.length+" "),"profile count");
     const profile=Profiles.get("tonsil-history");
@@ -189,14 +205,15 @@ function checkPages() {
     const extract=csvRows(observations);
     check(extract.split("\r\n").length===observations.length+1 && !extract.includes("[object Object]"),"CSV");
     check(extract.includes("NCT04038047") && extract.includes("CVID") && extract.includes("study_setting"),"CSV incomplete");
+    check(extract.includes("topic_roles") && extract.includes("tb=Part of a broader result"),"topic CSV");
     check(csvValue("=A1").charCodeAt(1)===39, "formula escaping");
     jump("family/F12");
   }
   for(const hash of links){
     const [prefix,key] = hash.slice(1).split("?")[0].split("/");
     if(key&&prefix==="compare")check(key.split(",").every(k=>O.has(k)),"bad pair "+hash);
-    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,settings:Profiles,disorders:Disorders,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R,synthesis:Synthesis})[prefix]?.has(key),"bad target "+hash);
-    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","settings","disorders","interventions","followup","synthesis"].includes(prefix),"unknown index "+hash);
+    else if(key)check(({q:Q,o:O,term:T,archive:H,pilot:Pilot,events:Topics,settings:Profiles,disorders:Disorders,followup:Followup,source:S,family:F,tissues:F,case:Cases,registry:R,synthesis:Synthesis})[prefix]?.has(key),"bad target "+hash);
+    else check(["functions","host","context","pathogen","dictionary","clinical","registries","inventory","questions","coverage","sources","search","vocabulary","tissues","pilot","events","settings","disorders","interventions","followup","synthesis"].includes(prefix),"unknown index "+hash);
   }
   jump("functions");
   check(errors.length===0,errors.slice(0,9).join(", "));
@@ -225,6 +242,8 @@ async function checkExports() {
  expect(lines.length===records.observations.length,"row count");
  const fromLine=line=>Object.fromEntries([...line.matchAll(/"((?:""|[^"])*)"(?:,|$)/g)].map((m,i)=>[headers[i],m[1].replaceAll('""','"')]));
  const rows=lines.map(fromLine);
+ const roles=grouped(records.topics.flatMap(t=>Object.entries(t.uses).flatMap(
+   ([role,ids])=>ids.map(id=>({id,topic:t.id,role})))),r=>[r.id]);
  for(let i=0;i<lines.length;i++){
     const row=rows[i], o=observations[i];
     expect(Object.keys(row).length===headers.length,'column length '+i);
@@ -232,6 +251,9 @@ async function checkExports() {
     expect(row.source===o.source && row.id===o.id && row.title===S.get(o.source).title,"source "+row.id);
     const profile=profileByObs.get(o.id);
     expect(row.profile===(profile?.id||"") && row.profile_name===(profile?.name||"") && row.profile_group===(profile?.group||""),"profile "+i);
+    const outcomes=roles.get(o.id)||[];
+    expect(row.clinical_topics===outcomes.map(r=>r.topic).join(" ") &&
+      row.topic_roles===outcomes.map(r=>r.topic+"="+r.role).join("|"),"topic and role "+i);
     expect(row.questions===relatedTo(o).map(q=>q.id).join(" "),'question '+i);
     expect(row.locator===o.locator && row.access===o.access,"access "+i);
     expect(row.terms===o.terms.join(" "),"terms "+i);
@@ -245,7 +267,7 @@ async function checkExports() {
  const subset=filtered.trim().split(/\r?\n/).slice(1).map(fromLine);
  const target=rows.filter(o=>o.arm==='PATHOGEN' && o.frame==="Course in diagnosed cases");
  expect(JSON.stringify(subset)===JSON.stringify(target) && subset.length>40, "incomplete filtered export");
- expect(headers.length===54,"export fields");
+ expect(headers.length===56,"export fields");
  route("#functions");
  return rows.length+" observations, "+headers.length+" fields, "+subset.length+" filtered rows";
 }

@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -310,11 +310,13 @@ Acute illness involving inflammation of the membranes around the brain and spina
 
 Also indexed under · pyogenic meningitis
 
+Clinical outcomes · [Meningitis and encephalitis](EVENTS.md#meningitis)
+
 Clinical settings · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
-Evidence · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors)
+Evidence · [c5-us-history](EVIDENCE.md#c5-us-history) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [meningitis-fluid](EVIDENCE.md#meningitis-fluid) · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors)
 
 <a id="event.aki"></a>
 ### Acute kidney injury
@@ -326,6 +328,8 @@ A rapid deterioration in kidney function recognized using changes in filtration 
 **Distinguish** — An admission creatinine value, an acute change from baseline and permanent graft loss are different outcomes.
 
 Also indexed under · AKI
+
+Clinical outcomes · [Acute kidney injury](EVENTS.md#kidney)
 
 Clinical settings · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal)
 
@@ -380,6 +384,8 @@ A decision to treat suspected or confirmed immune-mediated inflammation during a
 
 **Distinguish** — Severity and prior treatment can influence this decision. It cannot establish what caused the initial illness.
 
+Clinical outcomes · [Diarrhea and gastroenteritis](EVENTS.md#gut)
+
 Evidence · [checkpoint-overlap](EVIDENCE.md#checkpoint-overlap)
 
 <a id="pt.booster"></a>
@@ -412,6 +418,8 @@ A clinical diagnosis or a detected adenovirus, depending on the study definition
 
 Also indexed under · adenovirus
 
+Clinical outcomes · [Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses)
+
 Evidence · [transfer-response](EVIDENCE.md#transfer-response) · [carrier-hct](EVIDENCE.md#carrier-hct)
 
 <a id="ev.skin-infection-adjudicated"></a>
@@ -426,6 +434,8 @@ A skin infection outcome built from the skin-related adverse-event terms that me
 Source wording · Adult seven-trial pool: skin-related preferred terms selected before unblinding by medically qualified personnel, herpesviral terms excluded (ESM Table E2) \[P03-P3\]
 
 Broader concept · [Skin infection](#ev.skin-infection)
+
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
 
 Questions · [Eczema in children and adolescents](ATLAS.md#child-eczema) · [Carriage and clinical disease](ATLAS.md#skin-carriage) · [Counting skin infection](ATLAS.md#skin-outcomes)
 
@@ -472,6 +482,8 @@ A hospitalization classified as involving an ear, nose or throat infection of ba
 
 Also indexed under · ENT infection admission
 
+Clinical outcomes · [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat)
+
 Evidence · [snds-other](EVIDENCE.md#snds-other)
 
 <a id="event.admission-any"></a>
@@ -485,6 +497,8 @@ Hospital admission regardless of the recorded diagnosis or underlying cause.
 
 Also indexed under · All-cause hospitalization
 
+Clinical outcomes · [Hospital and intensive care use](EVENTS.md#admissions)
+
 Evidence · [measles-admission](EVIDENCE.md#measles-admission)
 
 <a id="event.icu-use"></a>
@@ -497,6 +511,8 @@ Transfer or admission to an intensive care unit during a defined episode of illn
 **Distinguish** — Access, hospital policy and triage influence admission. Read the denominator to see whether it counts patients, episodes or admissions.
 
 Also indexed under · ICU admission
+
+Clinical outcomes · [Hospital and intensive care use](EVENTS.md#admissions)
 
 Evidence · [ch-sot-icu](EVIDENCE.md#ch-sot-icu)
 
@@ -726,6 +742,21 @@ Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-art
 
 Evidence · [ana-response](EVIDENCE.md#ana-response) · [ambition-response](EVIDENCE.md#ambition-response)
 
+<a id="event.amputation"></a>
+### Amputation during foot ulcer follow-up
+
+*Clinical event · Atlas draft* · `event.amputation`
+
+Removal of part or all of the affected foot or limb, recorded during clinical follow-up of a foot ulcer. The level and counting rule depend on the study.
+
+**Distinguish** — A person can have a recorded amputation and subsequent healing. These outcomes need not be mutually exclusive.
+
+Also indexed under · Limb amputation
+
+Clinical outcomes · [Infected ulcers, healing and recurrence](EVENTS.md#wounds)
+
+Evidence · [ulcer-amputation](EVIDENCE.md#ulcer-amputation)
+
 <a id="drug.anakinra"></a>
 ### Anakinra
 
@@ -819,6 +850,8 @@ Prior inventory · [C3-O4](INVENTORY.md#c3-o4), [P02-H1](INVENTORY.md#p02-h1), [
 Days or courses of antibiotic treatment, counted as an indirect measure of infection.
 
 **Distinguish** — Any infection; Organism-confirmed infection
+
+Clinical outcomes · [Treatment use, changes and response](EVENTS.md#treatment)
 
 Questions · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
 
@@ -1226,6 +1259,8 @@ Any clinical infection counted by a study without restriction as to site, organi
 
 **Distinguish** — Serious, severe or major infection; Organism detection without clinical criteria
 
+Clinical outcomes · [Broad groupings of infections](EVENTS.md#mixed)
+
 Evidence · [P05-P9](EVIDENCE.md#p05-p9) · [graft-infection](EVIDENCE.md#graft-infection) · [whim-episodes](EVIDENCE.md#whim-episodes) · [whim-score](EVIDENCE.md#whim-score) · [child-all-infections](EVIDENCE.md#child-all-infections) · [fmf-infections](EVIDENCE.md#fmf-infections) · [mkd-infections](EVIDENCE.md#mkd-infections) · [traps-infections](EVIDENCE.md#traps-infections) · [informs-all](EVIDENCE.md#informs-all) · [informs-steroids](EVIDENCE.md#informs-steroids) · [fingolimod-synthesis](EVIDENCE.md#fingolimod-synthesis) · [neonate-thymus-illness](EVIDENCE.md#neonate-thymus-illness) · [hlh-timing](EVIDENCE.md#hlh-timing) · [eliana-early](EVIDENCE.md#eliana-early) · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [siga-registry](EVIDENCE.md#siga-registry) · [xla-followup](EVIDENCE.md#xla-followup) · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin) · [activate-first](EVIDENCE.md#activate-first) · [activate-return](EVIDENCE.md#activate-return) · [ipex-infections](EVIDENCE.md#ipex-infections) · [pal-fever](EVIDENCE.md#pal-fever) · [step-later](EVIDENCE.md#step-later) · [thymus-illness](EVIDENCE.md#thymus-illness) · [subclass-crossover](EVIDENCE.md#subclass-crossover) · [cord-infection](EVIDENCE.md#cord-infection) · [ad-records](EVIDENCE.md#ad-records) · [cll-before-after](EVIDENCE.md#cll-before-after) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness) · [injury-late](EVIDENCE.md#injury-late) · [bmt0201-episodes](EVIDENCE.md#bmt0201-episodes) · [bmt0201-first](EVIDENCE.md#bmt0201-first) · [bmt0201-density](EVIDENCE.md#bmt0201-density) · [graft-early-illness](EVIDENCE.md#graft-early-illness) · [liver-plasma-followup](EVIDENCE.md#liver-plasma-followup) · [good-selection](EVIDENCE.md#good-selection) · [transform-all](EVIDENCE.md#transform-all) · [xcgd-course](EVIDENCE.md#xcgd-course) · [pidtc-cgd](EVIDENCE.md#pidtc-cgd) · [p47-infections](EVIDENCE.md#p47-infections) · [dara-access](EVIDENCE.md#dara-access) · [dara-virus](EVIDENCE.md#dara-virus) · [dara-vax-course](EVIDENCE.md#dara-vax-course) · [ibr-rate](EVIDENCE.md#ibr-rate) · [ibr-iga-events](EVIDENCE.md#ibr-iga-events) · [acal-rate](EVIDENCE.md#acal-rate) · [btk-association](EVIDENCE.md#btk-association) · [whim-six-clinical](EVIDENCE.md#whim-six-clinical) · [whim-open-events](EVIDENCE.md#whim-open-events) · [whim-cross-score](EVIDENCE.md#whim-cross-score) · [whim-cross-episodes](EVIDENCE.md#whim-cross-episodes) · [whim-cross-sites](EVIDENCE.md#whim-cross-sites) · [neonate-thymus-any](EVIDENCE.md#neonate-thymus-any)
 
 Prior inventory · [P01-P2](INVENTORY.md#p01-p2), [P01-C3](INVENTORY.md#p01-c3), [P03-P12](INVENTORY.md#p03-p12), [P05-P2](INVENTORY.md#p05-p2), [P05-P9](INVENTORY.md#p05-p9), [P05-P11](INVENTORY.md#p05-p11), [P05-P12](INVENTORY.md#p05-p12)
@@ -1341,6 +1376,8 @@ A respiratory illness report attributed to infection and an asthma exacerbation 
 
 Also indexed under · Concurrent respiratory illness
 
+Clinical outcomes · [Respiratory illness and exacerbations](EVENTS.md#airway)
+
 Questions · [Airway signals, asthma attacks and respiratory illness](ATLAS.md#airway-attacks)
 
 Evidence · [tez-overlap](EVIDENCE.md#tez-overlap)
@@ -1362,6 +1399,8 @@ Source wording · WHO malaria terminology: "The presence of asexual parasites in
 
 Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
 
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
+
 Clinical settings · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
@@ -1382,6 +1421,8 @@ Earlier review headings · Asymptomatic (two senses)
 Source wording · WHO web page on asymptomatic TB (Global tuberculosis report 2024): "asymptomatic TB": TB disease in a person who did not report symptoms during screening \[C3-O2, limits\] \| IDSA-2026-IMMUNOMODULATORS: uses "asymptomatic" in another sense, for infection without disease \[mycobacterial manuscript, page 9; C3-O1\]
 
 Broader concept · [Tuberculosis disease](#ev.tb-disease)
+
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
 
 Clinical settings · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
@@ -1622,6 +1663,8 @@ Earlier review headings · Bacterial and non-bacterial infection (CLL trial)
 Source wording · CLL-IVIG-1988: "bacterial infections", not defined in the abstract \[P05-P7\]
 
 Broader concept · [Any infection](#ev.infection-any)
+
+Clinical outcomes · [Broad groupings of infections](EVENTS.md#mixed)
 
 Evidence · [P05-P7](EVIDENCE.md#p05-p7) · [props-later](EVIDENCE.md#props-later) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [c5-us-history](EVIDENCE.md#c5-us-history) · [c5-global](EVIDENCE.md#c5-global) · [xla-periods](EVIDENCE.md#xla-periods) · [hct-ipd](EVIDENCE.md#hct-ipd) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [french-adults](EVIDENCE.md#french-adults) · [spleen-ica-history](EVIDENCE.md#spleen-ica-history) · [transform-bacterial](EVIDENCE.md#transform-bacterial) · [pawar-bacterial](EVIDENCE.md#pawar-bacterial) · [cardinal-events](EVIDENCE.md#cardinal-events) · [xla-thresholds](EVIDENCE.md#xla-thresholds) · [capita-noninvasive](EVIDENCE.md#capita-noninvasive)
 
@@ -1925,6 +1968,8 @@ A human polyomavirus identified in kidney transplant studies through urine, bloo
 
 Also indexed under · BK virus · BKV · BKPyV
 
+Clinical outcomes · [BK polyomavirus](EVENTS.md#bk-virus)
+
 Clinical settings · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform)
 
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ)
@@ -1942,6 +1987,8 @@ A record of BK polyomavirus infection under a study’s reporting rules. Tests c
 
 Also indexed under · BK virus infection
 
+Clinical outcomes · [BK polyomavirus](EVENTS.md#bk-virus)
+
 Evidence · [transform-bk-urine](EVIDENCE.md#transform-bk-urine) · [transform-bk-blood](EVIDENCE.md#transform-bk-blood) · [transform-bk-any](EVIDENCE.md#transform-bk-any)
 
 <a id="event.bk-kidney"></a>
@@ -1954,6 +2001,8 @@ Injury involving a kidney attributed to BK polyomavirus. These trials used biops
 **Distinguish** — A positive urine or blood test alone cannot establish the tissue diagnosis. Biopsy decisions select who can meet this definition.
 
 Also indexed under · BK polyomavirus nephropathy
+
+Clinical outcomes · [BK polyomavirus](EVENTS.md#bk-virus)
 
 Questions · [Detection and injury in the graft](ATLAS.md#bk-organ) · [A cell count, a first response and recall](ATLAS.md#transplant-probes)
 
@@ -2113,6 +2162,8 @@ Earlier review headings · Infection (Danish cohort)
 
 Source wording · DANISH-CLL-REGISTRY: first blood culture drawn before CLL therapy, "regardless of whether an infectious agent was identified" \[P05-P6\]
 
+Clinical outcomes · [Bloodstream infection and vascular access](EVENTS.md#bloodstream)
+
 Evidence · [P05-P6](EVIDENCE.md#p05-p6)
 
 Prior inventory · [P05-P6](INVENTORY.md#p05-p6)
@@ -2254,9 +2305,11 @@ An episode meeting the study rules for microbiological and clinical evidence of 
 
 Also indexed under · Bacteremia · Bacteraemia · BSI
 
+Clinical outcomes · [Bloodstream infection and vascular access](EVENTS.md#bloodstream)
+
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
-Evidence · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [props-deaths](EVIDENCE.md#props-deaths)
+Evidence · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [bsi-class](EVIDENCE.md#bsi-class) · [bsi-duration](EVIDENCE.md#bsi-duration) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [props-early](EVIDENCE.md#props-early) · [c5-us-history](EVIDENCE.md#c5-us-history) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [props-deaths](EVIDENCE.md#props-deaths)
 
 <a id="site.marrow"></a>
 ### Bone marrow
@@ -2417,6 +2470,8 @@ Earlier review headings · "Clostridium difficile colitis", "Clostridium diffici
 
 Source wording · VARSITY: MedDRA 21.0 preferred terms "Clostridium difficile colitis" and "Clostridium difficile infection" reported by investigators, no microbiological definition \[P02-P3\] \| Karlqvist 2024 Swedish registers: "Infection with C. difficile": a count among discharge diagnoses of serious infection, with no test-based definition \[P02-P9\]
 
+Clinical outcomes · [Clostridioides difficile](EVENTS.md#c-difficile)
+
 Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [bowel-sweden](EVIDENCE.md#bowel-sweden)
 
 Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P02-P6](INVENTORY.md#p02-p6), [P02-P9](INVENTORY.md#p02-p9)
@@ -2437,6 +2492,8 @@ Earlier review headings · Colonization, carriage
 Source wording · Huang J 2026 cohort: a positive test after a negative baseline test; companion paper: positive nucleic acid test for toxigenic C. difficile regardless of symptoms \[P02-P2, P02-C2\] \| Xu and Xie 2026 Shengjing cohort: nucleic acid amplification test and toxin B gene both positive \[P02-P8\] \| Li 2025 four-hospital vedolizumab cohort: any positive test after starting treatment, CDI included; the paper calls this colonization \[P02-P10\]
 
 Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+Clinical outcomes · [Clostridioides difficile](EVENTS.md#c-difficile)
 
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
@@ -2508,6 +2565,8 @@ Evidence · [caps-followup](EVIDENCE.md#caps-followup) · [caps-activity](EVIDEN
 A genus of yeasts that live on mucosal surfaces and can cause mucosal or invasive disease.
 
 **Distinguish** — Aspergillus
+
+Clinical outcomes · [Candida and mucocutaneous candidiasis](EVENTS.md#candida)
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
@@ -3104,6 +3163,8 @@ Evidence · [macrophage-sites](EVIDENCE.md#macrophage-sites) · [decidua-pairs](
 
 Spreading bacterial infection of the skin and the tissue beneath it, counted as a clinical syndrome.
 
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
+
 Evidence · [french-episodes](EVIDENCE.md#french-episodes) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms)
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4), [P03-P16](INVENTORY.md#p03-p16), [P05-P16](INVENTORY.md#p05-p16)
@@ -3233,6 +3294,8 @@ A change in the agent used to prevent or treat infection during a defined interv
 **Distinguish** — Toxicity, interactions and clinical concern can change treatment without a confirmed infection.
 
 Also indexed under · Switch of antifungal agent
+
+Clinical outcomes · [Treatment use, changes and response](EVENTS.md#treatment)
 
 Evidence · [park-switch](EVIDENCE.md#park-switch)
 
@@ -3381,6 +3444,8 @@ Recurrent or persistent Candida disease of mucosal surfaces, skin or nails.
 Also indexed under · CMC
 
 Broader concept · [Candida](#og.candida)
+
+Clinical outcomes · [Candida and mucocutaneous candidiasis](EVENTS.md#candida)
 
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
@@ -3565,6 +3630,8 @@ An illness meeting the clinical case definition in the report.
 
 **Distinguish** — Case ascertainment from symptoms during an outbreak can differ from laboratory confirmation.
 
+Clinical outcomes · [Measles](EVENTS.md#measles)
+
 Evidence · [measles-donors](EVIDENCE.md#measles-donors)
 
 <a id="event.hbv-illness"></a>
@@ -3575,6 +3642,8 @@ Evidence · [measles-donors](EVIDENCE.md#measles-donors)
 Follow-up for symptomatic hepatitis or persistent infection in people with an earlier serologic finding.
 
 **Distinguish** — First detection of a core antibody is a different endpoint.
+
+Clinical outcomes · [Hepatitis B](EVENTS.md#hepatitis-b)
 
 Evidence · [alaska-disease](EVIDENCE.md#alaska-disease)
 
@@ -3592,6 +3661,8 @@ Earlier review headings · Clinical malaria (trial)
 Source wording · COSTOP: fever, present or reported for the previous 2 weeks, plus parasites on microscopy; no density threshold \[C2-O1\]
 
 Broader concept · [Malaria](#ev.malaria)
+
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
 
 Clinical settings · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi) · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
@@ -3644,6 +3715,8 @@ Source wording · COCHRANE-2026-HAEM-IG: counted as participants with at least o
 
 Broader concept · [Any infection](#ev.infection-any)
 
+Clinical outcomes · [Suspected and clinically defined episodes](EVENTS.md#case-definitions)
+
 Evidence · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-secondary](EVIDENCE.md#icu-secondary) · [saliva-disease](EVIDENCE.md#saliva-disease) · [ig-meta-earlier](EVIDENCE.md#ig-meta-earlier) · [ig-meta-current](EVIDENCE.md#ig-meta-current) · [ig-meta-transplant](EVIDENCE.md#ig-meta-transplant) · [lenograstim-illness](EVIDENCE.md#lenograstim-illness)
 
 Prior inventory · [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15)
@@ -3660,6 +3733,8 @@ A combined adverse-event outcome that counts eczema herpeticum and herpes zoster
 Source wording · Adult seven-trial pool: combined preferred terms for eczema herpeticum or herpes zoster (ESM Table E2) \[P03-P6\]
 
 Broader concept · [Herpesviral infection, any](#ev.herpesviral-infection-total)
+
+Clinical outcomes · [Grouped herpesvirus reports](EVENTS.md#herpes-group)
 
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
@@ -3678,6 +3753,8 @@ An ulcer of the foot in a person with diabetes that meets clinical criteria for 
 
 Also indexed under · Infected foot ulcer · Diabetic foot infection
 
+Clinical outcomes · [Infected ulcers, healing and recurrence](EVENTS.md#wounds)
+
 Clinical settings · [An established foot ulcer in diabetes](SETTINGS.md#diabetic-ulcer)
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
@@ -3694,6 +3771,8 @@ An episode considered compatible with shingles during clinical assessment withou
 **Distinguish** — Keep this separate from episodes confirmed by a laboratory test or adjudicated by a trial review committee.
 
 Also indexed under · Suspected shingles
+
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
 
 Evidence · [rzv-cll-history](EVIDENCE.md#rzv-cll-history)
 
@@ -3740,6 +3819,8 @@ Earlier review headings · "Clostridial infections"
 
 Source wording · GEMINI programme: MedDRA high-level term grouping several adverse-event terms (Colombel 2017) \[P02-P7\]
 
+Clinical outcomes · [Broad groupings of infections](EVENTS.md#mixed)
+
 Evidence · [gemini-clostridial](EVIDENCE.md#gemini-clostridial)
 
 Prior inventory · [P02-P7](INVENTORY.md#p02-p7)
@@ -3754,6 +3835,8 @@ A spore-forming, toxin-producing bacterium of the gut that causes diarrhoea and 
 **Distinguish** — Clostridioides difficile infection; C. difficile test positivity
 
 Also indexed under · C. difficile · C diff · Clostridium difficile
+
+Clinical outcomes · [Clostridioides difficile](EVENTS.md#c-difficile)
 
 Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and symptomatic illness](ATLAS.md#bowel-detection) · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
@@ -3774,6 +3857,8 @@ Also indexed under · CDI
 
 Source wording · Xu and Xie 2026 Shengjing cohort: positive test plus diarrhoea 3 or more times a day \[P02-P8\] \| Dalal 2023 Boston cohort: positive toxin or toxigenic PCR plus a treatment prescription \[P02-P5\] \| Li 2025 four-hospital vedolizumab cohort: symptoms plus a positive toxin test, toxigenic organism or pseudomembranous colitis \[P02-P10\]
 
+Clinical outcomes · [Clostridioides difficile](EVENTS.md#c-difficile)
+
 Questions · [Carriage and symptomatic illness](ATLAS.md#bowel-detection)
 
 Evidence · [P02-P1](EVIDENCE.md#p02-p1) · [bowel-quiescent](EVIDENCE.md#bowel-quiescent) · [bowel-silent](EVIDENCE.md#bowel-silent) · [bowel-tested](EVIDENCE.md#bowel-tested) · [bowel-crohn](EVIDENCE.md#bowel-crohn) · [bowel-weighting](EVIDENCE.md#bowel-weighting)
@@ -3793,6 +3878,8 @@ Also indexed under · CMV DNAemia · CMV viremia
 
 Broader concept · [Cytomegalovirus](#og.cytomegalovirus)
 
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
+
 Questions · [Counting cells before and after a CMV episode](ATLAS.md#nk-cmv-order) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy) · [Blood testing after lung transplantation](ATLAS.md#lung-cmv) · [Vaccine responses after kidney transplantation](ATLAS.md#graft-antibodies) · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
 
 Evidence · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv) · [lung-five-month](EVIDENCE.md#lung-five-month) · [lung-paired-sites](EVIDENCE.md#lung-paired-sites) · [lung-dual-test](EVIDENCE.md#lung-dual-test) · [srl-antigen](EVIDENCE.md#srl-antigen) · [tac-composite](EVIDENCE.md#tac-composite) · [tac-cmv](EVIDENCE.md#tac-cmv) · [utrecht-event](EVIDENCE.md#utrecht-event) · [utrecht-updated](EVIDENCE.md#utrecht-updated) · [hanno-event](EVIDENCE.md#hanno-event)
@@ -3805,6 +3892,8 @@ Evidence · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-clearance-first](EV
 An episode identified as cytomegalovirus infection using the reporting study’s own criteria.
 
 **Distinguish** — A pooled report can combine several definitions. Read detection, a treatment decision and organ disease separately when possible.
+
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
 
 Questions · [Control of acute graft-versus-host disease](ATLAS.md#acute-gvhd)
 
@@ -3821,6 +3910,8 @@ An episode of cytomegalovirus reactivation for which the care team started antiv
 
 Also indexed under · Treated CMV reactivation
 
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
+
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs)
 
 Evidence · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat)
@@ -3835,6 +3926,8 @@ A study-defined illness combining evidence of cytomegalovirus infection with a s
 **Distinguish** — Check whether the denominator includes all recipients or only people with clinical signs. Organ involvement may be assessed separately.
 
 Also indexed under · Cytomegalovirus syndrome
+
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
 
 Questions · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
@@ -3971,6 +4064,8 @@ Earlier review headings · Colonization, carriage · NTM infection; NTM disease;
 Source wording · Xu and Xie 2026 Shengjing cohort: positive C. difficile test with diarrhoea fewer than 3 times a day \[P02-P8\] \| Clayton 2009 and Allegretti 2026 studies: toxigenic C. difficile in stool of people in remission (Clayton); detected in people without symptoms prompting a test (Allegretti) \[P02-C1, P02-C3\] \| IDSA-2026-IMMUNOMODULATORS: reports may not separate active NTM disease from colonization \[introduction manuscript, page 4\]
 
 Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+Clinical outcomes · [Testing, identification and carriage](EVENTS.md#testing)
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
@@ -4227,6 +4322,8 @@ Source wording · ZOE-HSCT: a suspected case confirmed either by PCR or by the H
 
 Broader concept · [Herpes zoster](#ev.herpes-zoster)
 
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
+
 Questions · [Who counts as a case?](ATLAS.md#zoster-populations) · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 Evidence · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [sps-zoster](EVIDENCE.md#sps-zoster) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-course](EVIDENCE.md#zoe-course) · [zoe-donor](EVIDENCE.md#zoe-donor) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy)
@@ -4365,11 +4462,13 @@ The clinical condition attributed to SARS-CoV-2. The recovery records start afte
 
 Also indexed under · COVID · Coronavirus disease 2019 · SARS-CoV-2
 
+Clinical outcomes · [SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2)
+
 Clinical settings · [Kidney recipients after COVID-19 diagnosis](SETTINGS.md#kidney-course) · [Health care work and community screening](SETTINGS.md#work-outbreak) · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
 Questions · [The order of vaccination, testing and illness](ATLAS.md#thymic-booster) · [Changing innate responsiveness](ATLAS.md#trained-responses) · [Recovery after illness](ATLAS.md#clinical-recovery) · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [graft-mild](EVIDENCE.md#graft-mild) · [graft-acute](EVIDENCE.md#graft-acute) · [graft-course](EVIDENCE.md#graft-course) · [regain-three](EVIDENCE.md#regain-three) · [regain-later](EVIDENCE.md#regain-later) · [phosp-recovery](EVIDENCE.md#phosp-recovery) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [phosp-steroids](EVIDENCE.md#phosp-steroids) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [metcovid-volume](EVIDENCE.md#metcovid-volume) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [vroom-hospital](EVIDENCE.md#vroom-hospital) · [thymic-cases](EVIDENCE.md#thymic-cases) · [thymic-support](EVIDENCE.md#thymic-support) · [good-clinical](EVIDENCE.md#good-clinical) · [improve-clinical](EVIDENCE.md#improve-clinical) · [community-igg](EVIDENCE.md#community-igg) · [community-continuous](EVIDENCE.md#community-continuous) · [community-symptoms](EVIDENCE.md#community-symptoms) · [community-joint](EVIDENCE.md#community-joint) · [community-variant](EVIDENCE.md#community-variant)
+Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [community-iga](EVIDENCE.md#community-iga) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [graft-mild](EVIDENCE.md#graft-mild) · [graft-acute](EVIDENCE.md#graft-acute) · [graft-course](EVIDENCE.md#graft-course) · [regain-three](EVIDENCE.md#regain-three) · [regain-later](EVIDENCE.md#regain-later) · [phosp-recovery](EVIDENCE.md#phosp-recovery) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [phosp-steroids](EVIDENCE.md#phosp-steroids) · [metcovid-signals](EVIDENCE.md#metcovid-signals) · [metcovid-injury](EVIDENCE.md#metcovid-injury) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [metcovid-volume](EVIDENCE.md#metcovid-volume) · [renal-survivors](EVIDENCE.md#renal-survivors) · [renal-recall](EVIDENCE.md#renal-recall) · [renal-binding](EVIDENCE.md#renal-binding) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [vroom-hospital](EVIDENCE.md#vroom-hospital) · [thymic-cases](EVIDENCE.md#thymic-cases) · [thymic-support](EVIDENCE.md#thymic-support) · [good-clinical](EVIDENCE.md#good-clinical) · [improve-clinical](EVIDENCE.md#improve-clinical) · [community-igg](EVIDENCE.md#community-igg) · [community-symptoms](EVIDENCE.md#community-symptoms)
 
 <a id="event.covid-grade"></a>
 ### COVID-19 clinical severity category
@@ -4381,6 +4480,8 @@ An ordered description of illness among people with documented infection. In the
 **Distinguish** — This is a comparison among diagnosed cases. It does not describe the probability of becoming infected.
 
 Also indexed under · COVID-19 severity score
+
+Clinical outcomes · [SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2)
 
 Evidence · [good-clinical](EVIDENCE.md#good-clinical)
 
@@ -4487,6 +4588,8 @@ An infection with a protozoan parasite. Clinical studies can report gastrointest
 **Distinguish** — Keep detection, attributable organ disease and chronic injury separate.
 
 Also indexed under · cryptosporidiosis
+
+Clinical outcomes · [Cryptosporidiosis](EVENTS.md#cryptosporidium)
 
 Evidence · [xhigm-parasite](EVIDENCE.md#xhigm-parasite)
 
@@ -4701,11 +4804,13 @@ A herpesvirus that stays latent after first infection and can reactivate and cau
 
 Also indexed under · CMV
 
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
+
 Clinical settings · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv) · [Kidney graft regimens and the definition of infection](SETTINGS.md#transform) · [Maintenance therapy and CMV after kidney transplantation](SETTINGS.md#organ-regimen)
 
 Questions · [First detection, persistence and immune recovery](ATLAS.md#cmv-central-memory) · [Cell response and later disease](ATLAS.md#transplant-response) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv) · [Pretransplant function and later antigen binding](ATLAS.md#liver-polyfunction) · [One trial, several CMV definitions](ATLAS.md#transplant-reporting)
 
-Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [adult-fever](EVIDENCE.md#adult-fever) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat) · [allo-disease](EVIDENCE.md#allo-disease) · [allo-later-cells](EVIDENCE.md#allo-later-cells) · [lung-assay-visits](EVIDENCE.md#lung-assay-visits) · [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv) · [lung-strategy](EVIDENCE.md#lung-strategy) · [lung-five-month](EVIDENCE.md#lung-five-month) · [lung-assay-agreement](EVIDENCE.md#lung-assay-agreement) · [lung-paired-sites](EVIDENCE.md#lung-paired-sites) · [lung-dual-test](EVIDENCE.md#lung-dual-test) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation) · [srl-antigen](EVIDENCE.md#srl-antigen) · [srl-recurrence](EVIDENCE.md#srl-recurrence) · [tac-cmv](EVIDENCE.md#tac-cmv) · [transform-cmv-ae](EVIDENCE.md#transform-cmv-ae) · [transform-cmv-form](EVIDENCE.md#transform-cmv-form) · [transform-syndrome](EVIDENCE.md#transform-syndrome) · [transform-biopsy](EVIDENCE.md#transform-biopsy) · [transform-cmv-term](EVIDENCE.md#transform-cmv-term) · [transform-cmv-signs](EVIDENCE.md#transform-cmv-signs) · [transform-cmv-syndrome](EVIDENCE.md#transform-cmv-syndrome) · [utrecht-cells](EVIDENCE.md#utrecht-cells) · [utrecht-event](EVIDENCE.md#utrecht-event) · [utrecht-updated](EVIDENCE.md#utrecht-updated) · [utrecht-cd8](EVIDENCE.md#utrecht-cd8) · [hanno-count](EVIDENCE.md#hanno-count) · [hanno-event](EVIDENCE.md#hanno-event) · [kidney-lysis](EVIDENCE.md#kidney-lysis) · [kidney-episode](EVIDENCE.md#kidney-episode) · [liver-poly](EVIDENCE.md#liver-poly) · [liver-poly-event](EVIDENCE.md#liver-poly-event) · [liver-tetramer](EVIDENCE.md#liver-tetramer) · [liver-tetramer-course](EVIDENCE.md#liver-tetramer-course) · [cmv-central](EVIDENCE.md#cmv-central) · [cmv-central-event](EVIDENCE.md#cmv-central-event) · [cmv-recovery](EVIDENCE.md#cmv-recovery) · [cmv-recovery-event](EVIDENCE.md#cmv-recovery-event) · [capsil-late](EVIDENCE.md#capsil-late) · [reach2-cmv-grade](EVIDENCE.md#reach2-cmv-grade) · [cmv-central-first](EVIDENCE.md#cmv-central-first)
+Evidence · [cmv-reactivity](EVIDENCE.md#cmv-reactivity) · [cmv-disease](EVIDENCE.md#cmv-disease) · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [cmv-clearance-first](EVIDENCE.md#cmv-clearance-first) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [adult-fever](EVIDENCE.md#adult-fever) · [cmv-action](EVIDENCE.md#cmv-action) · [cmv-days](EVIDENCE.md#cmv-days) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-cells](EVIDENCE.md#capsil-cells) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [bela-surveillance](EVIDENCE.md#bela-surveillance) · [bela-pooled](EVIDENCE.md#bela-pooled) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [graft-cmv-overlap](EVIDENCE.md#graft-cmv-overlap) · [graft-cmv-diversity](EVIDENCE.md#graft-cmv-diversity) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-first](EVIDENCE.md#allo-first) · [allo-repeat](EVIDENCE.md#allo-repeat) · [allo-disease](EVIDENCE.md#allo-disease) · [allo-later-cells](EVIDENCE.md#allo-later-cells) · [lung-assay-visits](EVIDENCE.md#lung-assay-visits) · [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv) · [lung-strategy](EVIDENCE.md#lung-strategy) · [lung-five-month](EVIDENCE.md#lung-five-month) · [lung-assay-agreement](EVIDENCE.md#lung-assay-agreement) · [lung-paired-sites](EVIDENCE.md#lung-paired-sites) · [lung-dual-test](EVIDENCE.md#lung-dual-test) · [reach2-cmv](EVIDENCE.md#reach2-cmv) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation) · [srl-antigen](EVIDENCE.md#srl-antigen) · [srl-recurrence](EVIDENCE.md#srl-recurrence) · [tac-cmv](EVIDENCE.md#tac-cmv) · [transform-cmv-ae](EVIDENCE.md#transform-cmv-ae) · [transform-cmv-form](EVIDENCE.md#transform-cmv-form) · [transform-syndrome](EVIDENCE.md#transform-syndrome) · [transform-biopsy](EVIDENCE.md#transform-biopsy) · [transform-cmv-term](EVIDENCE.md#transform-cmv-term) · [transform-cmv-signs](EVIDENCE.md#transform-cmv-signs) · [transform-cmv-syndrome](EVIDENCE.md#transform-cmv-syndrome) · [dara-virus](EVIDENCE.md#dara-virus) · [utrecht-cells](EVIDENCE.md#utrecht-cells) · [utrecht-event](EVIDENCE.md#utrecht-event) · [utrecht-updated](EVIDENCE.md#utrecht-updated) · [utrecht-cd8](EVIDENCE.md#utrecht-cd8) · [hanno-count](EVIDENCE.md#hanno-count) · [hanno-event](EVIDENCE.md#hanno-event) · [kidney-lysis](EVIDENCE.md#kidney-lysis) · [kidney-episode](EVIDENCE.md#kidney-episode) · [liver-poly](EVIDENCE.md#liver-poly) · [liver-poly-event](EVIDENCE.md#liver-poly-event) · [liver-tetramer](EVIDENCE.md#liver-tetramer) · [liver-tetramer-course](EVIDENCE.md#liver-tetramer-course) · [cmv-central](EVIDENCE.md#cmv-central) · [cmv-central-event](EVIDENCE.md#cmv-central-event) · [cmv-recovery](EVIDENCE.md#cmv-recovery) · [cmv-recovery-event](EVIDENCE.md#cmv-recovery-event) · [capsil-late](EVIDENCE.md#capsil-late) · [reach2-cmv-grade](EVIDENCE.md#reach2-cmv-grade) · [cmv-central-first](EVIDENCE.md#cmv-central-first)
 
 Prior inventory · [P02-P3](INVENTORY.md#p02-p3), [P04-P8](INVENTORY.md#p04-p8)
 
@@ -4719,6 +4824,8 @@ A lower respiratory sample contains a laboratory signal for cytomegalovirus unde
 **Distinguish** — Detection in a lavage sample does not establish invasive pneumonia. Blood testing measures another compartment and can follow a different schedule.
 
 Also indexed under · CMV in bronchoalveolar lavage · BAL CMV
+
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
 
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
@@ -4737,9 +4844,11 @@ Also indexed under · CMV disease
 
 Broader concept · [Cytomegalovirus](#og.cytomegalovirus)
 
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
+
 Questions · [Test agreement and later illness](ATLAS.md#cmv-assay-pairs) · [Cell response and later disease](ATLAS.md#transplant-response) · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery) · [A cellular test in a clinical decision](ATLAS.md#cmv-strategy) · [Timing of cellular recovery after liver transplant](ATLAS.md#liver-cmv)
 
-Evidence · [cmv-disease](EVIDENCE.md#cmv-disease) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [cmv-kidney-replication](EVIDENCE.md#cmv-kidney-replication) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-disease](EVIDENCE.md#allo-disease) · [tac-cmv](EVIDENCE.md#tac-cmv) · [transform-biopsy](EVIDENCE.md#transform-biopsy) · [capsil-late](EVIDENCE.md#capsil-late) · [cmv-central-first](EVIDENCE.md#cmv-central-first)
+Evidence · [cmv-disease](EVIDENCE.md#cmv-disease) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-maintained](EVIDENCE.md#cmv-maintained) · [cmv-meaningful](EVIDENCE.md#cmv-meaningful) · [cmv-component](EVIDENCE.md#cmv-component) · [cmv-kidney-monitor](EVIDENCE.md#cmv-kidney-monitor) · [capsil-marker](EVIDENCE.md#capsil-marker) · [capsil-disease](EVIDENCE.md#capsil-disease) · [cmv-format-course](EVIDENCE.md#cmv-format-course) · [allo-disease](EVIDENCE.md#allo-disease) · [tac-cmv](EVIDENCE.md#tac-cmv) · [transform-biopsy](EVIDENCE.md#transform-biopsy) · [capsil-late](EVIDENCE.md#capsil-late) · [cmv-central-first](EVIDENCE.md#cmv-central-first)
 
 <a id="cell.ctl"></a>
 ### Cytotoxic T lymphocyte
@@ -4805,6 +4914,8 @@ Days a participant spends alive outside an inpatient setting over a specified pe
 
 Also indexed under · Hospital-free days alive
 
+Clinical outcomes · [Organ support, discharge and clinical stability](EVENTS.md#support)
+
 Evidence · [cord-expanded-days](EVIDENCE.md#cord-expanded-days)
 
 <a id="event.free-support"></a>
@@ -4817,6 +4928,8 @@ Days during a defined period that a participant both survives and meets the stud
 **Distinguish** — Survival and duration of support both contribute. Check the scoring of deaths and the types of support included.
 
 Also indexed under · Organ support–free days
+
+Clinical outcomes · [Organ support, discharge and clinical stability](EVENTS.md#support)
 
 Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
@@ -4831,11 +4944,13 @@ Death during follow-up, whatever the cause.
 
 **Distinguish** — Death from infection
 
+Clinical outcomes · [All-cause and attributed death](EVENTS.md#mortality)
+
 Clinical settings · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
 
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
-Evidence · [silcaat-events](EVIDENCE.md#silcaat-events) · [esprit-events](EVIDENCE.md#esprit-events) · [scid-survival](EVIDENCE.md#scid-survival) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-mortality](EVIDENCE.md#step-mortality) · [sepsis-states](EVIDENCE.md#sepsis-states) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [renal-survivors](EVIDENCE.md#renal-survivors) · [ulcer-death](EVIDENCE.md#ulcer-death) · [french-adults](EVIDENCE.md#french-adults) · [ig-meta-earlier-mortality](EVIDENCE.md#ig-meta-earlier-mortality) · [ig-meta-current-mortality](EVIDENCE.md#ig-meta-current-mortality) · [ig-meta-transplant-mortality](EVIDENCE.md#ig-meta-transplant-mortality) · [fi-kt-mortality](EVIDENCE.md#fi-kt-mortality) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [park-survival](EVIDENCE.md#park-survival) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-late](EVIDENCE.md#injury-late) · [bmt0201-overall](EVIDENCE.md#bmt0201-overall) · [bmt0201-graft](EVIDENCE.md#bmt0201-graft) · [liver-uptake-course](EVIDENCE.md#liver-uptake-course) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [dci-severe](EVIDENCE.md#dci-severe) · [was-mortality](EVIDENCE.md#was-mortality) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [tac-mortality](EVIDENCE.md#tac-mortality) · [carrier-hct](EVIDENCE.md#carrier-hct) · [xcgd-course](EVIDENCE.md#xcgd-course) · [am-survival](EVIDENCE.md#am-survival) · [iron-early-loss](EVIDENCE.md#iron-early-loss) · [stamp-survival](EVIDENCE.md#stamp-survival)
+Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [silcaat-events](EVIDENCE.md#silcaat-events) · [esprit-events](EVIDENCE.md#esprit-events) · [scid-survival](EVIDENCE.md#scid-survival) · [ipex-transplant](EVIDENCE.md#ipex-transplant) · [recovery-mortality](EVIDENCE.md#recovery-mortality) · [recovery-support](EVIDENCE.md#recovery-support) · [metcovid-survival](EVIDENCE.md#metcovid-survival) · [step-mortality](EVIDENCE.md#step-mortality) · [sepsis-states](EVIDENCE.md#sepsis-states) · [meningitis-malawi](EVIDENCE.md#meningitis-malawi) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [thymus-survival](EVIDENCE.md#thymus-survival) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [renal-survivors](EVIDENCE.md#renal-survivors) · [ulcer-death](EVIDENCE.md#ulcer-death) · [french-adults](EVIDENCE.md#french-adults) · [ig-meta-earlier-mortality](EVIDENCE.md#ig-meta-earlier-mortality) · [ig-meta-current-mortality](EVIDENCE.md#ig-meta-current-mortality) · [ig-meta-transplant-mortality](EVIDENCE.md#ig-meta-transplant-mortality) · [fi-kt-mortality](EVIDENCE.md#fi-kt-mortality) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [park-survival](EVIDENCE.md#park-survival) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-late](EVIDENCE.md#injury-late) · [bmt0201-overall](EVIDENCE.md#bmt0201-overall) · [bmt0201-graft](EVIDENCE.md#bmt0201-graft) · [liver-uptake-course](EVIDENCE.md#liver-uptake-course) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [dci-severe](EVIDENCE.md#dci-severe) · [was-mortality](EVIDENCE.md#was-mortality) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [tac-mortality](EVIDENCE.md#tac-mortality) · [carrier-hct](EVIDENCE.md#carrier-hct) · [xcgd-course](EVIDENCE.md#xcgd-course) · [am-survival](EVIDENCE.md#am-survival) · [iron-early-loss](EVIDENCE.md#iron-early-loss) · [stamp-survival](EVIDENCE.md#stamp-survival)
 
 Prior inventory · [C1-O2](INVENTORY.md#c1-o2), [P01-P10](INVENTORY.md#p01-p10), [P05-P6](INVENTORY.md#p05-p6), [P05-P14](INVENTORY.md#p05-p14), [P05-P15](INVENTORY.md#p05-p15), [P05-P16](INVENTORY.md#p05-p16)
 
@@ -4848,9 +4963,11 @@ A death that the source attributes to an infection.
 
 **Distinguish** — Death from any cause; death during treatment from another cause
 
+Clinical outcomes · [All-cause and attributed death](EVENTS.md#mortality)
+
 Questions · [Who responded, who was treated and who died?](ATLAS.md#graft-response-outcomes)
 
-Evidence · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [wan-mortality](EVIDENCE.md#wan-mortality) · [tac-infection-deaths](EVIDENCE.md#tac-infection-deaths) · [improve-clinical](EVIDENCE.md#improve-clinical) · [props-deaths](EVIDENCE.md#props-deaths)
+Evidence · [nkr-mortality](EVIDENCE.md#nkr-mortality) · [hlh-fatal](EVIDENCE.md#hlh-fatal) · [thymus-early-deaths](EVIDENCE.md#thymus-early-deaths) · [thymus-europe-deaths](EVIDENCE.md#thymus-europe-deaths) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [wan-mortality](EVIDENCE.md#wan-mortality) · [tac-infection-deaths](EVIDENCE.md#tac-infection-deaths) · [improve-clinical](EVIDENCE.md#improve-clinical) · [props-deaths](EVIDENCE.md#props-deaths)
 
 Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P01-P7](INVENTORY.md#p01-p7)
 
@@ -4870,6 +4987,8 @@ Earlier review headings · Sepsis death, septic death
 Source wording · SCNIR: "sepsis death": registry outcome, not defined in the passages read \[P01-P6\] \| FRENCH-SCN-REGISTRY: "septic deaths": death related to sepsis; no case definition is given \[P01-P8\]
 
 Broader concept · [Death from infection](#ev.death-from-infection)
+
+Clinical outcomes · [All-cause and attributed death](EVENTS.md#mortality)
 
 Evidence · [P01-P6](EVIDENCE.md#p01-p6) · [french-sepsis](EVIDENCE.md#french-sepsis) · [elane-graft-course](EVIDENCE.md#elane-graft-course)
 
@@ -5059,6 +5178,8 @@ Loose stools meeting the study’s definition over a recall period or during rep
 
 **Distinguish** — The proportion reporting diarrhea during the last week differs from the number of subsequent episodes. Symptoms can have multiple causes.
 
+Clinical outcomes · [Diarrhea and gastroenteritis](EVENTS.md#gut)
+
 Evidence · [wash-symptoms](EVIDENCE.md#wash-symptoms) · [zinc-recurrence](EVIDENCE.md#zinc-recurrence)
 
 <a id="event.diarrhea"></a>
@@ -5071,6 +5192,8 @@ An episode of increased loose stools or another prespecified clinical definition
 **Distinguish** — A recent symptom history, an organism in stool and sustained mucosal dysfunction identify different phenomena.
 
 Also indexed under · diarrhoea · diarrhea
+
+Clinical outcomes · [Diarrhea and gastroenteritis](EVENTS.md#gut)
 
 Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-probes) · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
 
@@ -5088,6 +5211,8 @@ An episode of new respiratory symptoms that is defined from a symptom diary kept
 Earlier review headings · Symptomatic exacerbation
 
 Source wording · ROYAL-FREE-CVID: symptomatic exacerbation: "2 or more new symptoms lasting for 2 or more consecutive days" in a patient diary \[P05-P3\] \| TURKU-HYPOGAMMA: episode of acute respiratory tract infection from symptom diaries \[P05-P4\]
+
+Clinical outcomes · [Respiratory illness and exacerbations](EVENTS.md#airway)
 
 Questions · [Exercise, blood cells and respiratory illness](ATLAS.md#short-redistribution)
 
@@ -5133,6 +5258,8 @@ A case meeting a study definition of illness after recorded vaccination and any 
 **Distinguish** — A series selected for illness cannot provide the probability of illness among everyone vaccinated.
 
 Also indexed under · Breakthrough disease
+
+Clinical outcomes · [Illness after vaccination](EVENTS.md#vaccine)
 
 Evidence · [menc-breakthrough](EVIDENCE.md#menc-breakthrough) · [measles-workplace](EVIDENCE.md#measles-workplace)
 
@@ -5191,6 +5318,8 @@ A COVID-19 diagnosis recorded in a clinical data system during a specified perio
 **Distinguish** — A clinical record can miss unrecognized infection and encounters outside the system. Scheduled screening covers a different set of people and events.
 
 Also indexed under · Recorded SARS-CoV-2 infection · Documented breakthrough COVID-19
+
+Clinical outcomes · [SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2)
 
 Questions · [Antibody results before a diagnosis](ATLAS.md#dialysis-followup)
 
@@ -5327,6 +5456,8 @@ Time from the start of an episode to the end of detection under a specified samp
 
 Also indexed under · Persistent detection
 
+Clinical outcomes · [Respiratory detection and duration](EVENTS.md#respiratory-detection)
+
 Evidence · [rhino-duration](EVIDENCE.md#rhino-duration)
 
 <a id="hm.resolver-type"></a>
@@ -5410,6 +5541,8 @@ Widespread infection of eczematous skin with herpes simplex virus.
 
 **Distinguish** — oral herpes; Herpes zoster
 
+Clinical outcomes · [Herpes simplex and eczema herpeticum](EVENTS.md#simplex)
+
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [ad-flg-history](EVIDENCE.md#ad-flg-history) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight) · [tralo-eczema](EVIDENCE.md#tralo-eczema)
@@ -5426,6 +5559,8 @@ An adverse event recorded with this term in the clinical registry. It denotes ec
 **Distinguish** — Keep this particular registry term separate from impetigo, all skin infections and a count of recurrent episodes.
 
 Also indexed under · Infected eczema
+
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
 
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
@@ -5700,6 +5835,8 @@ Clinical or laboratory evidence involving Epstein–Barr virus, reported in seve
 
 Also indexed under · EBV · Epstein-Barr virus
 
+Clinical outcomes · [Epstein–Barr virus](EVENTS.md#ebv)
+
 Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [transfer-response](EVIDENCE.md#transfer-response) · [node-cvid-detection](EVIDENCE.md#node-cvid-detection) · [dara-virus](EVIDENCE.md#dara-virus) · [utrecht-event](EVIDENCE.md#utrecht-event) · [reach2-ebv](EVIDENCE.md#reach2-ebv)
 
 <a id="read.esr"></a>
@@ -5833,6 +5970,8 @@ Evidence · [amc-b](EVIDENCE.md#amc-b) · [amc-primary](EVIDENCE.md#amc-primary)
 Clinical or laboratory evidence of infection around the time another condition is evaluated.
 
 **Distinguish** — Timing alone cannot identify which condition came first. A positive test can have several interpretations.
+
+Clinical outcomes · [Infection accompanying another illness](EVENTS.md#concurrent)
 
 Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent) · [checkpoint-overlap](EVIDENCE.md#checkpoint-overlap) · [real-hlh-initial](EVIDENCE.md#real-hlh-initial)
 
@@ -6109,6 +6248,8 @@ Fever accompanied by a low neutrophil count under a specified timing and thresho
 
 Also indexed under · FN
 
+Clinical outcomes · [Fever and febrile neutropenia](EVENTS.md#fever)
+
 Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators) · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 Evidence · [tc-febrile](EVIDENCE.md#tc-febrile) · [tc-admit](EVIDENCE.md#tc-admit) · [pal-fever](EVIDENCE.md#pal-fever) · [adult-fever](EVIDENCE.md#adult-fever) · [marrow-fever](EVIDENCE.md#marrow-fever) · [tc-hk-fever](EVIDENCE.md#tc-hk-fever) · [tc-hk-admit](EVIDENCE.md#tc-hk-admit) · [tc-charts](EVIDENCE.md#tc-charts) · [lenograstim-febrile](EVIDENCE.md#lenograstim-febrile)
@@ -6169,6 +6310,8 @@ Evidence · [iron-markers](EVIDENCE.md#iron-markers) · [real-hlh-ferritin](EVID
 A raised body temperature counted as a clinical outcome in its own right, without a stated cause.
 
 **Distinguish** — Any infection
+
+Clinical outcomes · [Fever and febrile neutropenia](EVENTS.md#fever)
 
 Evidence · [tc-febrile](EVIDENCE.md#tc-febrile) · [gut-bloodstream](EVIDENCE.md#gut-bloodstream) · [fmf-control](EVIDENCE.md#fmf-control) · [mkd-control](EVIDENCE.md#mkd-control) · [traps-control](EVIDENCE.md#traps-control) · [fmf-extension](EVIDENCE.md#fmf-extension) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [uganda-temperature](EVIDENCE.md#uganda-temperature) · [uganda-illness](EVIDENCE.md#uganda-illness) · [marrow-fever](EVIDENCE.md#marrow-fever) · [lad2-course](EVIDENCE.md#lad2-course) · [surveys-fever](EVIDENCE.md#surveys-fever) · [surveys-adult-fever](EVIDENCE.md#surveys-adult-fever)
 
@@ -6271,6 +6414,8 @@ A combined endpoint that counts the first bacterial infection meeting the trial�
 
 Also indexed under · Combined bacterial and fungal endpoint
 
+Clinical outcomes · [Broad groupings of infections](EVENTS.md#mixed)
+
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 Evidence · [cord-expanded-events](EVIDENCE.md#cord-expanded-events) · [cord-expanded-risk](EVIDENCE.md#cord-expanded-risk)
@@ -6334,6 +6479,8 @@ Evidence · [tfr-location](EVIDENCE.md#tfr-location) · [tfr-igg](EVIDENCE.md#tf
 Superficial inflammation or infection of hair follicles, reported in trials as a coded adverse-event term.
 
 **Distinguish** — Furuncle
+
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
 
 Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms)
 
@@ -6456,6 +6603,8 @@ A clinical outcome based on coming off mechanical breathing support during follo
 
 Also indexed under · ventilator liberation
 
+Clinical outcomes · [Organ support, discharge and clinical stability](EVENTS.md#support)
+
 Evidence · [am-ventilation](EVIDENCE.md#am-ventilation)
 
 <a id="pt.fucose"></a>
@@ -6546,9 +6695,11 @@ Regaining the ability to perform prior activities, assessed relative to a specif
 
 Also indexed under · Return to baseline · Functional status
 
+Clinical outcomes · [Recovery and persistent effects](EVENTS.md#recovery)
+
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery) · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 
-Evidence · [recovery-survival](EVIDENCE.md#recovery-survival) · [recovery-function](EVIDENCE.md#recovery-function) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [phosp-recovery](EVIDENCE.md#phosp-recovery) · [phosp-proteins](EVIDENCE.md#phosp-proteins)
+Evidence · [recovery-function](EVIDENCE.md#recovery-function) · [phosp-proteins](EVIDENCE.md#phosp-proteins)
 
 <a id="og.furuncle"></a>
 ### Furuncle
@@ -6560,6 +6711,8 @@ A boil: a deep bacterial infection of a hair follicle, reported in trials as a c
 **Distinguish** — Folliculitis
 
 Also indexed under · Boil
+
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
 
 Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [peds-terms](EVIDENCE.md#peds-terms)
 
@@ -6590,6 +6743,8 @@ A clinical episode recorded as gastroenteritis in a study or safety assessment.
 **Distinguish** — This label alone does not confirm an infectious cause. Specific viral codes, diarrhea reports and confirmed enteric syndromes can have different definitions.
 
 Also indexed under · Gastroenteritis
+
+Clinical outcomes · [Diarrhea and gastroenteritis](EVENTS.md#gut)
 
 Evidence · [leap-ge](EVIDENCE.md#leap-ge) · [palisade-ge](EVIDENCE.md#palisade-ge)
 
@@ -6840,6 +6995,8 @@ Streptococcus agalactiae, a bacterial species described in studies of maternal c
 
 Also indexed under · GBS · Streptococcus agalactiae
 
+Clinical outcomes · [Group B streptococcal disease](EVENTS.md#group-b)
+
 Clinical settings · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
 
 Evidence · [gbs-matched-a](EVIDENCE.md#gbs-matched-a) · [gbs-matched-b](EVIDENCE.md#gbs-matched-b) · [gbs-surveillance](EVIDENCE.md#gbs-surveillance)
@@ -6953,11 +7110,13 @@ A study-defined clinical endpoint of closure or healing of the particular wound 
 
 **Distinguish** — Healing the index wound can coexist with a different wound on the same foot. A later recurrence requires prior healing.
 
-Also indexed under · Wound closure · Ulcer recurrence
+Also indexed under · Wound closure
+
+Clinical outcomes · [Infected ulcers, healing and recurrence](EVENTS.md#wounds)
 
 Questions · [A wound, a limb and a person](ATLAS.md#infected-wound)
 
-Evidence · [ulcer-healing](EVIDENCE.md#ulcer-healing) · [ulcer-competing](EVIDENCE.md#ulcer-competing) · [ulcer-recurrence](EVIDENCE.md#ulcer-recurrence) · [ulcer-amputation](EVIDENCE.md#ulcer-amputation)
+Evidence · [ulcer-healing](EVIDENCE.md#ulcer-healing) · [ulcer-competing](EVIDENCE.md#ulcer-competing)
 
 <a id="read.health"></a>
 ### Health-related quality of life
@@ -7067,6 +7226,8 @@ Infection with hepatitis B virus, ascertained here by each study’s serologic o
 
 Also indexed under · HBV · hepatitis B
 
+Clinical outcomes · [Hepatitis B](EVENTS.md#hepatitis-b)
+
 Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades) · [Revaccination and clinical follow-up in HIV](ATLAS.md#hepb-hiv) · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
 Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [alaska-disease](EVIDENCE.md#alaska-disease) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-passive](EVIDENCE.md#dialysis-passive) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-attrition](EVIDENCE.md#dialysis-attrition) · [dialysis-incident](EVIDENCE.md#dialysis-incident)
@@ -7119,6 +7280,8 @@ A herpesvirus that causes oral and genital lesions, stays latent in nerve gangli
 
 Also indexed under · HSV
 
+Clinical outcomes · [Herpes simplex and eczema herpeticum](EVENTS.md#simplex)
+
 Evidence · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-history](EVIDENCE.md#ad-flg-history)
 
 Prior inventory · [P03-P9](INVENTORY.md#p03-p9), [P03-P16](INVENTORY.md#p03-p16), [P04-P8](INVENTORY.md#p04-p8)
@@ -7134,6 +7297,8 @@ Disease caused by reactivation of latent varicella-zoster virus, typically a pai
 
 Also indexed under · Shingles
 
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
+
 Evidence · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [oral-surveillance-zoster](EVIDENCE.md#oral-surveillance-zoster)
 
 Prior inventory · [P04-P10](INVENTORY.md#p04-p10), [P04-H7](INVENTORY.md#p04-h7), [P04-H8](INVENTORY.md#p04-h8), [P04-H11](INVENTORY.md#p04-h11)
@@ -7146,6 +7311,8 @@ Prior inventory · [P04-P10](INVENTORY.md#p04-p10), [P04-H7](INVENTORY.md#p04-h7
 A composite of complications of a herpes zoster episode, as prespecified by a trial. The components differ by trial and may or may not include postherpetic neuralgia.
 
 **Distinguish** — Postherpetic neuralgia; Confirmed herpes zoster
+
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
 
 Evidence · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia)
 
@@ -7161,6 +7328,8 @@ Any infection attributed to a herpesvirus, counted from coded adverse-event term
 **Distinguish** — Clinically important herpesviral infection
 
 Source wording · Adult seven-trial pool: any preferred term under the MedDRA high-level term "Herpesviral Infections" (ESM Table E2) \[P03-P5\]
+
+Clinical outcomes · [Grouped herpesvirus reports](EVENTS.md#herpes-group)
 
 Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
@@ -7306,13 +7475,15 @@ Evidence · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md
 <a id="read.admission"></a>
 ### Hospital readmission
 
-*Host measurement · Atlas draft* · `read.admission`
+*Clinical event · Atlas draft* · `read.admission`
 
 A return to inpatient care after discharge. Studies may count people with a return or count each admission over follow-up.
 
 **Distinguish** — Death can prevent subsequent observation. A composite of death or readmission differs from a count of infections.
 
 Also indexed under · rehospitalization · readmittance
+
+Clinical outcomes · [Hospital and intensive care use](EVENTS.md#admissions)
 
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
@@ -7376,6 +7547,8 @@ A group of viruses distinguished by type. These studies measured viral DNA at a 
 
 Also indexed under · HPV · Human papillomaviruses
 
+Clinical outcomes · [Papillomavirus](EVENTS.md#hpv)
+
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
 Evidence · [fa-oral-baseline](EVIDENCE.md#fa-oral-baseline) · [fa-vaccine-follow](EVIDENCE.md#fa-vaccine-follow) · [fa-titer-prior](EVIDENCE.md#fa-titer-prior) · [fa-oral-titer](EVIDENCE.md#fa-oral-titer) · [fa-oral-test](EVIDENCE.md#fa-oral-test) · [fa-oral-new](EVIDENCE.md#fa-oral-new)
@@ -7396,6 +7569,21 @@ Study comparisons · [Other vaccines](INTERVENTIONS.md#tx-pt.hpv-vaccine)
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
 
 Evidence · [fa-vaccine-follow](EVIDENCE.md#fa-vaccine-follow) · [fa-titer-prior](EVIDENCE.md#fa-titer-prior) · [fa-oral-titer](EVIDENCE.md#fa-oral-titer)
+
+<a id="og.parvovirus"></a>
+### Human parvovirus in clinical reports
+
+*Organism or syndrome · Atlas draft* · `og.parvovirus`
+
+A viral finding identified as a human parvovirus in a clinical report, at the level of identification available in that report.
+
+**Distinguish** — A laboratory finding around the onset of illness does not establish attribution of the syndrome.
+
+Also indexed under · Human parvovirus
+
+Clinical outcomes · [Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses)
+
+Evidence · [hlh-concurrent](EVIDENCE.md#hlh-concurrent)
 
 <a id="hm.humoral-vaccine-response"></a>
 ### Humoral vaccine response (fold rise)
@@ -7770,6 +7958,8 @@ A limitation in cognition, physical ability or daily activities documented durin
 
 **Distinguish** — Distinguish new limitations from earlier impairment. The population available for follow-up depends on survival.
 
+Clinical outcomes · [Recovery and persistent effects](EVENTS.md#recovery)
+
 Evidence · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVIDENCE.md#sepsis-adl) · [sepsis-symptoms](EVIDENCE.md#sepsis-symptoms)
 
 <a id="og.impetigo"></a>
@@ -7778,6 +7968,8 @@ Evidence · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVI
 *Organism or syndrome · First dictionary* · `og.impetigo`
 
 A superficial bacterial infection of the skin with crusting, reported in trials as a coded adverse-event term.
+
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
 
 Evidence · [petite-impetigo](EVIDENCE.md#petite-impetigo) · [peds-terms](EVIDENCE.md#peds-terms)
 
@@ -7791,6 +7983,8 @@ Prior inventory · [P03-P17](INVENTORY.md#p03-p17)
 A decrease in the frequency or burden of illness as assessed by the study.
 
 **Distinguish** — Improvement during follow-up can accompany aging, co-treatment or changes in surveillance.
+
+Clinical outcomes · [Recovery and persistent effects](EVENTS.md#recovery)
 
 Evidence · [subclass-clinical](EVIDENCE.md#subclass-clinical)
 
@@ -7951,6 +8145,8 @@ Eczematous skin judged to be secondarily infected, reported in trials as the cod
 
 **Distinguish** — Eczema herpeticum
 
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
+
 Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [peli-events](EVIDENCE.md#peli-events) · [explore-terms](EVIDENCE.md#explore-terms)
 
 Prior inventory · [P03-P17](INVENTORY.md#p03-p17), [P03-P18](INVENTORY.md#p03-p18)
@@ -7966,6 +8162,8 @@ An infection counted between a surgical procedure and the end of a defined obser
 
 Also indexed under · Postoperative infection
 
+Clinical outcomes · [Infection during or after an earlier illness or operation](EVENTS.md#secondary)
+
 Questions · [Blood signals around surgery](ATLAS.md#signals-surgery)
 
 Evidence · [mott-illness](EVIDENCE.md#mott-illness) · [mott-day](EVIDENCE.md#mott-day) · [periop-illness](EVIDENCE.md#periop-illness)
@@ -7980,6 +8178,8 @@ An infection outcome defined by the clinical syndrome or site, such as pneumonia
 **Distinguish** — Organism-confirmed infection; Infection reported as an adverse event
 
 Broader concept · [Any infection](#ev.infection-any)
+
+Clinical outcomes · [Suspected and clinically defined episodes](EVENTS.md#case-definitions)
 
 Evidence · [mhc-pneumonia](EVIDENCE.md#mhc-pneumonia) · [resection-pneumonia](EVIDENCE.md#resection-pneumonia) · [lad-pneumonia](EVIDENCE.md#lad-pneumonia) · [mhc-initial](EVIDENCE.md#mhc-initial) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [xla-pneumonia](EVIDENCE.md#xla-pneumonia) · [xla-usid](EVIDENCE.md#xla-usid) · [xla-earlier](EVIDENCE.md#xla-earlier) · [nz-pneumonia](EVIDENCE.md#nz-pneumonia) · [cvid-trough](EVIDENCE.md#cvid-trough)
 
@@ -8013,6 +8213,8 @@ Earlier review headings · Reported infection (registry)
 
 Source wording · USIDNET-XLA: an infection type entered in the registry at any time \[P05-P1\]
 
+Clinical outcomes · [Reported infection histories](EVENTS.md#history)
+
 Evidence · [xla-usid](EVIDENCE.md#xla-usid) · [xla-earlier](EVIDENCE.md#xla-earlier)
 
 Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
@@ -8028,9 +8230,11 @@ An infection classified by a specified severity scale. The grades counted belong
 
 Also indexed under · Severe infection grade · High-grade infection
 
+Clinical outcomes · [Severity scales and lower-grade events](EVENTS.md#clinical-score)
+
 Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
-Evidence · [bliss-severe](EVIDENCE.md#bliss-severe) · [ibr-rate](EVIDENCE.md#ibr-rate) · [acal-rate](EVIDENCE.md#acal-rate) · [elevate-high](EVIDENCE.md#elevate-high) · [elevate-density](EVIDENCE.md#elevate-density) · [cap-before](EVIDENCE.md#cap-before) · [reach2-cmv-grade](EVIDENCE.md#reach2-cmv-grade) · [reach2-ebv](EVIDENCE.md#reach2-ebv) · [reach2-pneumonia](EVIDENCE.md#reach2-pneumonia) · [reach2-urinary](EVIDENCE.md#reach2-urinary)
+Evidence · [eliana-early](EVIDENCE.md#eliana-early) · [cord-expanded-events](EVIDENCE.md#cord-expanded-events) · [cord-expanded-risk](EVIDENCE.md#cord-expanded-risk) · [good-clinical](EVIDENCE.md#good-clinical) · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [reach3-unspecified](EVIDENCE.md#reach3-unspecified) · [reach3-viral](EVIDENCE.md#reach3-viral) · [mind-safety](EVIDENCE.md#mind-safety) · [dara-infections](EVIDENCE.md#dara-infections) · [isa-infection](EVIDENCE.md#isa-infection) · [elo-upper](EVIDENCE.md#elo-upper) · [carnk-early](EVIDENCE.md#carnk-early) · [ft-events](EVIDENCE.md#ft-events) · [bliss-severe](EVIDENCE.md#bliss-severe) · [ibr-rate](EVIDENCE.md#ibr-rate) · [acal-rate](EVIDENCE.md#acal-rate) · [elevate-high](EVIDENCE.md#elevate-high) · [elevate-density](EVIDENCE.md#elevate-density) · [cap-before](EVIDENCE.md#cap-before) · [rzv-cll-history](EVIDENCE.md#rzv-cll-history) · [reach2-cmv-grade](EVIDENCE.md#reach2-cmv-grade) · [reach2-ebv](EVIDENCE.md#reach2-ebv) · [reach2-pneumonia](EVIDENCE.md#reach2-pneumonia) · [reach2-urinary](EVIDENCE.md#reach2-urinary)
 
 <a id="ev.reported-history"></a>
 ### Infection history
@@ -8040,6 +8244,8 @@ Evidence · [bliss-severe](EVIDENCE.md#bliss-severe) · [ibr-rate](EVIDENCE.md#i
 A clinical history of earlier infections reported or recorded in a cohort. The stated study defines the observation period.
 
 **Distinguish** — Ascertainment can be retrospective and incomplete. The number with a history cannot give an incidence rate.
+
+Clinical outcomes · [Reported infection histories](EVENTS.md#history)
 
 Clinical settings · [22q11.2 deletion and earlier illness](SETTINGS.md#deletion-22q) · [WHIM syndrome over time](SETTINGS.md#whim-course) · [Felty syndrome and prior illness](SETTINGS.md#felty)
 
@@ -8056,6 +8262,8 @@ An infection that meets a study’s criteria for a serious adverse event, for ex
 
 Also indexed under · Serious infection adverse event
 
+Clinical outcomes · [Serious and severe infection](EVENTS.md#severe)
+
 Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
 
 Evidence · [baff-phase2-events](EVIDENCE.md#baff-phase2-events) · [bliss-serious](EVIDENCE.md#bliss-serious) · [bliss52-infection](EVIDENCE.md#bliss52-infection) · [base-infections](EVIDENCE.md#base-infections) · [care-serious](EVIDENCE.md#care-serious)
@@ -8071,7 +8279,24 @@ An infection attributed to a procedure or catheter by a study definition or a cl
 
 Also indexed under · Catheter infection · Apheresis-related infection
 
-Evidence · [mind-safety](EVIDENCE.md#mind-safety) · [sip-access](EVIDENCE.md#sip-access) · [sip-line](EVIDENCE.md#sip-line)
+Clinical outcomes · [Bloodstream infection and vascular access](EVENTS.md#bloodstream)
+
+Evidence · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [mind-safety](EVIDENCE.md#mind-safety) · [sip-access](EVIDENCE.md#sip-access) · [sip-line](EVIDENCE.md#sip-line)
+
+<a id="event.later-infection"></a>
+### Infection recorded after an earlier illness
+
+*Clinical event · Atlas draft* · `event.later-infection`
+
+A later infection diagnosis or consultation during follow-up after an index illness. The study specifies the starting time, excluded diagnoses and observation period.
+
+**Distinguish** — A later record need not reflect acquisition during a hospital stay. A follow-up visit can document illness that began earlier.
+
+Also indexed under · Subsequent infection after illness
+
+Clinical outcomes · [Infection during or after an earlier illness or operation](EVENTS.md#secondary)
+
+Evidence · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin)
 
 <a id="event.inpatient-code"></a>
 ### Infection recorded during a hospital admission
@@ -8083,6 +8308,8 @@ An infectious disease diagnosis listed in an inpatient record, either as the mai
 **Distinguish** — An infection recorded in hospital need not have prompted the admission. Neither the place nor time of acquisition follows from the code alone.
 
 Also indexed under · Inpatient infectious disease diagnosis · Inpatient infection code
+
+Clinical outcomes · [Coded encounters and hospital records](EVENTS.md#coding)
 
 Questions · [When the observation period begins](ATLAS.md#inflammation-intervals)
 
@@ -8098,6 +8325,8 @@ An infection recorded through the adverse-event reporting of a trial and coded w
 **Distinguish** — Organism-confirmed infection; an infection endpoint with a case definition
 
 Broader concept · [Any infection](#ev.infection-any)
+
+Clinical outcomes · [Infections in safety reports](EVENTS.md#safety)
 
 Questions · [Antibodies against the graft](ATLAS.md#transplant-dsa) · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd)
 
@@ -8119,6 +8348,8 @@ Earlier review headings · Serious infection · Serious infection (Victorian coh
 Source wording · SCNIR: "hospitalization for infection requiring antibiotics (e.g., febrile neutropenia, pneumonia, bacteremia, and peritonitis)" \[P01-P5\] \| Singh S 2022 OptumLabs cohort: infection requiring hospitalization, by principal discharge diagnosis code \[P02-P6\] \| VICTORIA-CLL-IGRT: "multi-day infection-related hospitalizations" with an infection code \[P05-P8\]
 
 Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
+
+Clinical outcomes · [Hospital and intensive care use](EVENTS.md#admissions)
 
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons) · [Hospital records and infection](ATLAS.md#bowel-hospital) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
@@ -8149,6 +8380,8 @@ A composite clinical outcome that groups events attributed to infection under on
 **Distinguish** — Organism-confirmed infection; Person with at least one event; clinical parameters that a drug label lists separately
 
 Source wording · DALE1993-SCN-RCT: trial abstract term for the clinical outcome; components not defined at abstract level \[P01-P1\]
+
+Clinical outcomes · [Broad groupings of infections](EVENTS.md#mixed)
 
 Evidence · [P01-P1](EVIDENCE.md#p01-p1) · [tac-composite](EVIDENCE.md#tac-composite)
 
@@ -8183,6 +8416,8 @@ A report in a trial, registry or surveillance system that collects suspected adv
 **Distinguish** — Some systems collect selected serious events. A report cannot by itself establish causation or supply an exposed denominator.
 
 Also indexed under · Infectious adverse event
+
+Clinical outcomes · [Infections in safety reports](EVENTS.md#safety)
 
 Questions · [Inflammation and treatment changes in VEXAS](ATLAS.md#vexas-course)
 
@@ -8275,6 +8510,8 @@ Influenza can be a specified stimulus, laboratory detection or an illness meetin
 
 Also indexed under · Flu · Influenza illness
 
+Clinical outcomes · [Influenza](EVENTS.md#influenza)
+
 Clinical settings · [Household and community influenza surveillance](SETTINGS.md#influenza-exposure)
 
 Questions · [Early inflammatory signals](ATLAS.md#early-signals) · [From effector to memory state](ATLAS.md#effector-memory) · [Expansion and activation in later life](ATLAS.md#older-influenza) · [Antibodies and effector cells](ATLAS.md#antibody-effector) · [Influenza antibody in early life](ATLAS.md#placental-influenza) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv) · [Influenza schedules and illness](ATLAS.md#influenza-comparators) · [Vaccine responses after an organ transplant](ATLAS.md#organ-flu) · [Antibody breadth during maintenance treatment](ATLAS.md#maintenance-vaccine) · [Cellular memory and symptoms](ATLAS.md#influenza-recall) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
@@ -8291,6 +8528,8 @@ A symptom-defined episode that meets an influenza-like illness definition. Studi
 **Distinguish** — A syndromic episode can have several causes. Influenza confirmed by testing in someone who also meets the symptom definition is a narrower outcome.
 
 Also indexed under · ILI · Influenza-like syndrome
+
+Clinical outcomes · [Influenza-like illness](EVENTS.md#flu-like)
 
 Evidence · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [canada-influenza](EVIDENCE.md#canada-influenza) · [sot-boost-illness](EVIDENCE.md#sot-boost-illness)
 
@@ -8908,6 +9147,8 @@ Earlier review headings · IFI; IFD
 
 Source wording · PARK2016: "IFIs" in the trial abstract \[C1-O1\] \| EORTC-MSG-CONSENSUS: "invasive fungal disease" in the 2008 and 2020 papers; "IFIs" in the 2002 paper \[C1-O1, C1-O3, C1-O4\]
 
+Clinical outcomes · [Invasive fungal disease](EVENTS.md#invasive-fungi)
+
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 Evidence · [hlh-fatal](EVIDENCE.md#hlh-fatal) · [park-ifd](EVIDENCE.md#park-ifd) · [wan-fungal](EVIDENCE.md#wan-fungal) · [wan-mortality](EVIDENCE.md#wan-mortality)
@@ -8924,6 +9165,8 @@ Disease attributed to group B streptococcus at a normally sterile site in a youn
 **Distinguish** — Case-control studies can compare measurements at birth. Only a defined cohort under surveillance supplies the denominator for an incidence calculation.
 
 Also indexed under · Invasive GBS disease
+
+Clinical outcomes · [Group B streptococcal disease](EVENTS.md#group-b)
 
 Clinical settings · [Early invasive disease and maternal antibody](SETTINGS.md#newborn-illness)
 
@@ -8942,6 +9185,8 @@ An episode in which the study documents pneumococcal involvement of a normally s
 
 Also indexed under · IPD
 
+Clinical outcomes · [Pneumococcal disease](EVENTS.md#pneumococcus)
+
 Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [capita-invasive](EVIDENCE.md#capita-invasive) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [props-deaths](EVIDENCE.md#props-deaths)
 
 <a id="ev.herpes-zoster-investigator-reported"></a>
@@ -8956,6 +9201,8 @@ Herpes zoster recorded by an investigator as an adverse event, without the confi
 Source wording · ZOE-HSCT: serious adverse events by preferred term as reported by investigators; no case definition, confirmation rule or adjudication \[P04-P8\]
 
 Broader concept · [Herpes zoster](#ev.herpes-zoster)
+
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
 
 Evidence · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [zoe-serious](EVIDENCE.md#zoe-serious) · [oral-surveillance-zoster](EVIDENCE.md#oral-surveillance-zoster)
 
@@ -9202,7 +9449,9 @@ A positive result for an organism or its material in a defined specimen, with or
 
 **Distinguish** — Repeated positive samples may come from the same episode. A positive specimen does not establish causation.
 
-Also indexed under · PCR positivity · Positive swab
+Also indexed under · Positive specimen test
+
+Clinical outcomes · [Testing, identification and carriage](EVENTS.md#testing)
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
@@ -9573,6 +9822,8 @@ A study record of an illness assigned to the lower respiratory tract. The event 
 
 Also indexed under · Lower respiratory tract infection · LRTI
 
+Clinical outcomes · [Lower respiratory illness in adults and infants](EVENTS.md#lower-airway)
+
 Evidence · [leap-lri](EVIDENCE.md#leap-lri)
 
 <a id="site.lung"></a>
@@ -9598,6 +9849,8 @@ Evidence · [cgd-sites](EVIDENCE.md#cgd-sites) · [blantyre-symptoms](EVIDENCE.m
 Respiratory performance at follow-up, reported as a group level or as change within a person.
 
 **Distinguish** — A stable group mean can coexist with loss of function in some participants. Only repeat measurements reveal those trajectories.
+
+Clinical outcomes · [Recovery and persistent effects](EVENTS.md#recovery)
 
 Evidence · [blantyre-average](EVIDENCE.md#blantyre-average) · [blantyre-individual](EVIDENCE.md#blantyre-individual)
 
@@ -9859,7 +10112,9 @@ Illness or infection caused by Plasmodium parasites. Used where the source gives
 
 **Distinguish** — Clinical malaria (fever plus parasitaemia)
 
-Evidence · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pdmc-status](EVIDENCE.md#pdmc-status) · [pdmc-events](EVIDENCE.md#pdmc-events) · [pdmc-periods](EVIDENCE.md#pdmc-periods) · [falciparum-creatinine](EVIDENCE.md#falciparum-creatinine) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [knowlesi-creatinine](EVIDENCE.md#knowlesi-creatinine) · [knowlesi-aki](EVIDENCE.md#knowlesi-aki) · [uganda-density](EVIDENCE.md#uganda-density) · [uganda-temperature](EVIDENCE.md#uganda-temperature) · [uganda-illness](EVIDENCE.md#uganda-illness) · [mali-illness](EVIDENCE.md#mali-illness) · [costop-small](EVIDENCE.md#costop-small) · [kampala-illness](EVIDENCE.md#kampala-illness)
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
+
+Evidence · [pdmc-hgb](EVIDENCE.md#pdmc-hgb) · [pdmc-status](EVIDENCE.md#pdmc-status) · [falciparum-creatinine](EVIDENCE.md#falciparum-creatinine) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [knowlesi-creatinine](EVIDENCE.md#knowlesi-creatinine) · [knowlesi-aki](EVIDENCE.md#knowlesi-aki) · [uganda-density](EVIDENCE.md#uganda-density) · [uganda-temperature](EVIDENCE.md#uganda-temperature) · [uganda-illness](EVIDENCE.md#uganda-illness) · [mali-illness](EVIDENCE.md#mali-illness) · [costop-small](EVIDENCE.md#costop-small) · [kampala-illness](EVIDENCE.md#kampala-illness)
 
 Prior inventory · [C2-O4](INVENTORY.md#c2-o4)
 
@@ -9890,6 +10145,8 @@ A period of malaria risk above that of comparable people who never had the inter
 Earlier review headings · Malaria rebound (WHO)
 
 Source wording · WHO malaria terminology: infection "during a period of increased malaria risk after time-limited protection from malaria", relative to untreated people of the same age and population \[page 16\]
+
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
 
 Questions · [First episodes and cumulative burden](ATLAS.md#kilifi-years)
 
@@ -10166,6 +10423,8 @@ A viral illness studied here in relation to prior immune memory and subsequent h
 
 Also indexed under · rubeola
 
+Clinical outcomes · [Measles](EVENTS.md#measles)
+
 Clinical settings · [Clinical history after measles](SETTINGS.md#post-measles) · [Health care work and community screening](SETTINGS.md#work-outbreak)
 
 Questions · [Breadth of memory after measles](ATLAS.md#post-measles) · [Antibody before and after illness](ATLAS.md#measles-paired)
@@ -10314,7 +10573,9 @@ Evidence · [infant-memory-sites](EVIDENCE.md#infant-memory-sites) · [childhood
 
 Infection of the membranes around the brain or of the brain itself, counted as a clinical syndrome.
 
-Evidence · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
+Clinical outcomes · [Meningitis and encephalitis](EVENTS.md#meningitis)
+
+Evidence · [cart-infections-early](EVIDENCE.md#cart-infections-early) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [sickle-ipd](EVIDENCE.md#sickle-ipd)
 
 Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
 
@@ -10328,6 +10589,8 @@ Illness due to Neisseria meningitidis. Surveillance can include bloodstream dise
 **Distinguish** — A case series lacks the denominator of all people followed or exposed.
 
 Also indexed under · Neisseria meningitidis · meningococcemia
+
+Clinical outcomes · [Meningococcal disease](EVENTS.md#meningococcus)
 
 Questions · [Terminal complement and red cell injury](ATLAS.md#terminal-complement) · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
@@ -10517,6 +10780,8 @@ Source wording · FRENCH-SCN-REGISTRY: class used by the registry; definition no
 
 Broader concept · [Any infection](#ev.infection-any)
 
+Clinical outcomes · [Severity scales and lower-grade events](EVENTS.md#clinical-score)
+
 Evidence · [french-episodes](EVIDENCE.md#french-episodes)
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4)
@@ -10561,6 +10826,8 @@ Evidence · [ipi-icos](EVIDENCE.md#ipi-icos) · [checkpoint-sites](EVIDENCE.md#c
 *Organism or syndrome · First dictionary* · `og.molluscum-contagiosum`
 
 A skin infection with a poxvirus that gives small raised lesions, reported in trials as a coded adverse-event term.
+
+Clinical outcomes · [Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses)
 
 Evidence · [peds-terms](EVIDENCE.md#peds-terms) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms)
 
@@ -10642,6 +10909,8 @@ Candida disease affecting a mucosal surface such as the mouth or throat. The rec
 **Distinguish** — Clinical examination, coding and history capture different events. An oral diagnosis does not establish systemic disease.
 
 Also indexed under · Oropharyngeal candidiasis
+
+Clinical outcomes · [Candida and mucocutaneous candidiasis](EVENTS.md#candida)
 
 Evidence · [apeced-exceptions](EVIDENCE.md#apeced-exceptions) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [saliva-disease](EVIDENCE.md#saliva-disease)
 
@@ -10743,9 +11012,11 @@ The bacterium that causes tuberculosis. It can persist in the body for years wit
 
 Also indexed under · M. tuberculosis · Mtb
 
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
+
 Clinical settings · [Household contact and community screening](SETTINGS.md#tb-contact) · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
 
-Evidence · [tb-incident](EVIDENCE.md#tb-incident) · [tb-era](EVIDENCE.md#tb-era) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [blantyre-imaging](EVIDENCE.md#blantyre-imaging) · [blantyre-average](EVIDENCE.md#blantyre-average) · [blantyre-individual](EVIDENCE.md#blantyre-individual) · [uganda-walk](EVIDENCE.md#uganda-walk) · [uganda-symptoms](EVIDENCE.md#uganda-symptoms) · [bcg-first-convert](EVIDENCE.md#bcg-first-convert) · [bcg-first-sustained](EVIDENCE.md#bcg-first-sustained) · [bcg-first-reverse](EVIDENCE.md#bcg-first-reverse) · [bcg-first-disease](EVIDENCE.md#bcg-first-disease) · [bcg-confirm-initial](EVIDENCE.md#bcg-confirm-initial) · [bcg-confirm-repeat](EVIDENCE.md#bcg-confirm-repeat) · [bcg-confirm-reverse](EVIDENCE.md#bcg-confirm-reverse) · [bcg-confirm-disease](EVIDENCE.md#bcg-confirm-disease) · [athens-disease](EVIDENCE.md#athens-disease) · [ibd-tb](EVIDENCE.md#ibd-tb) · [lee-course](EVIDENCE.md#lee-course) · [kim-change](EVIDENCE.md#kim-change) · [kim-disease](EVIDENCE.md#kim-disease) · [nhis-index-tb](EVIDENCE.md#nhis-index-tb) · [kp-tb-validation](EVIDENCE.md#kp-tb-validation) · [kp-rate-tb](EVIDENCE.md#kp-rate-tb) · [yoo-tb](EVIDENCE.md#yoo-tb) · [jun-ntm](EVIDENCE.md#jun-ntm) · [matlosana-tb](EVIDENCE.md#matlosana-tb) · [cortis-prevalent](EVIDENCE.md#cortis-prevalent) · [cortis-incident](EVIDENCE.md#cortis-incident) · [cortis-symptoms](EVIDENCE.md#cortis-symptoms) · [predict-full](EVIDENCE.md#predict-full) · [predict-qft](EVIDENCE.md#predict-qft) · [predict-spot](EVIDENCE.md#predict-spot) · [predict-five](EVIDENCE.md#predict-five) · [predict-ten](EVIDENCE.md#predict-ten) · [predict-bcg](EVIDENCE.md#predict-bcg) · [household-prevalent](EVIDENCE.md#household-prevalent) · [household-asymptomatic](EVIDENCE.md#household-asymptomatic) · [household-radiograph](EVIDENCE.md#household-radiograph) · [xphactor-symptoms](EVIDENCE.md#xphactor-symptoms) · [stamp-diagnosis](EVIDENCE.md#stamp-diagnosis) · [stamp-confirmed](EVIDENCE.md#stamp-confirmed) · [stamp-clinical](EVIDENCE.md#stamp-clinical)
+Evidence · [tb-incident](EVIDENCE.md#tb-incident) · [tb-era](EVIDENCE.md#tb-era) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [blantyre-imaging](EVIDENCE.md#blantyre-imaging) · [blantyre-average](EVIDENCE.md#blantyre-average) · [blantyre-individual](EVIDENCE.md#blantyre-individual) · [uganda-walk](EVIDENCE.md#uganda-walk) · [uganda-symptoms](EVIDENCE.md#uganda-symptoms) · [themba-condition](EVIDENCE.md#themba-condition) · [bcg-first-convert](EVIDENCE.md#bcg-first-convert) · [bcg-first-sustained](EVIDENCE.md#bcg-first-sustained) · [bcg-first-reverse](EVIDENCE.md#bcg-first-reverse) · [bcg-first-disease](EVIDENCE.md#bcg-first-disease) · [bcg-confirm-initial](EVIDENCE.md#bcg-confirm-initial) · [bcg-confirm-repeat](EVIDENCE.md#bcg-confirm-repeat) · [bcg-confirm-reverse](EVIDENCE.md#bcg-confirm-reverse) · [bcg-confirm-disease](EVIDENCE.md#bcg-confirm-disease) · [athens-disease](EVIDENCE.md#athens-disease) · [ibd-tb](EVIDENCE.md#ibd-tb) · [lee-course](EVIDENCE.md#lee-course) · [kim-change](EVIDENCE.md#kim-change) · [kim-disease](EVIDENCE.md#kim-disease) · [nhis-index-tb](EVIDENCE.md#nhis-index-tb) · [kp-tb-validation](EVIDENCE.md#kp-tb-validation) · [kp-rate-tb](EVIDENCE.md#kp-rate-tb) · [yoo-tb](EVIDENCE.md#yoo-tb) · [jun-ntm](EVIDENCE.md#jun-ntm) · [matlosana-tb](EVIDENCE.md#matlosana-tb) · [cortis-prevalent](EVIDENCE.md#cortis-prevalent) · [cortis-incident](EVIDENCE.md#cortis-incident) · [cortis-symptoms](EVIDENCE.md#cortis-symptoms) · [predict-full](EVIDENCE.md#predict-full) · [predict-qft](EVIDENCE.md#predict-qft) · [predict-spot](EVIDENCE.md#predict-spot) · [predict-five](EVIDENCE.md#predict-five) · [predict-ten](EVIDENCE.md#predict-ten) · [predict-bcg](EVIDENCE.md#predict-bcg) · [household-prevalent](EVIDENCE.md#household-prevalent) · [household-asymptomatic](EVIDENCE.md#household-asymptomatic) · [household-radiograph](EVIDENCE.md#household-radiograph) · [xphactor-symptoms](EVIDENCE.md#xphactor-symptoms) · [stamp-diagnosis](EVIDENCE.md#stamp-diagnosis) · [stamp-confirmed](EVIDENCE.md#stamp-confirmed) · [stamp-clinical](EVIDENCE.md#stamp-clinical)
 
 Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O2](INVENTORY.md#c3-o2), [C3-O4](INVENTORY.md#c3-o4), [H2-O1](INVENTORY.md#h2-o1)
 
@@ -10909,6 +11180,8 @@ A syndrome of upper airway inflammation often recorded as an adverse event in tr
 
 **Distinguish** — The name alone neither assigns an organism nor confirms a new infection.
 
+Clinical outcomes · [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat)
+
 Questions · [Allergy, airflow and recorded illness](ATLAS.md#rhinitis-outcomes)
 
 Evidence · [vitiligo-nose](EVIDENCE.md#vitiligo-nose) · [lilac-registry](EVIDENCE.md#lilac-registry) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [hae-rhinitis](EVIDENCE.md#hae-rhinitis) · [petite-nose](EVIDENCE.md#petite-nose) · [gap-nose](EVIDENCE.md#gap-nose) · [stardust-respiratory](EVIDENCE.md#stardust-respiratory) · [cascade-nose](EVIDENCE.md#cascade-nose) · [nav-illness](EVIDENCE.md#nav-illness) · [amg-illness](EVIDENCE.md#amg-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory)
@@ -10953,6 +11226,8 @@ Evidence · [nk-lysis](EVIDENCE.md#nk-lysis) · [nk-release](EVIDENCE.md#nk-rele
 A neurological or auditory deficit assessed after acute illness by examination, testing or clinical review.
 
 **Distinguish** — Hearing is one component of a broader outcome. Severity, timing and the fraction tested can change the reported frequency.
+
+Clinical outcomes · [Meningitis and encephalitis](EVENTS.md#meningitis)
 
 Evidence · [meningitis-late](EVIDENCE.md#meningitis-late) · [meningitis-audio](EVIDENCE.md#meningitis-audio) · [meningitis-survivors](EVIDENCE.md#meningitis-survivors)
 
@@ -11078,7 +11353,9 @@ A clinical condition that meets the study’s AIDS definition during follow-up. 
 
 **Distinguish** — A new condition can occur in someone with an earlier AIDS diagnosis. Count all-cause deaths separately unless specified.
 
-Also indexed under · AIDS event · New AIDS diagnosis
+Also indexed under · AIDS event · New AIDS-defining condition
+
+Clinical outcomes · [HIV suppression and AIDS-defining conditions](EVENTS.md#hiv)
 
 Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
 
@@ -11105,6 +11382,8 @@ Evidence · [was-post-autoimmune](EVIDENCE.md#was-post-autoimmune)
 An interval change in hepatitis B markers that the study counts as evidence of infection.
 
 **Distinguish** — The definition can require repeat testing. An isolated antibody result and acute hepatitis have different meanings.
+
+Clinical outcomes · [Hepatitis B](EVENTS.md#hepatitis-b)
 
 Evidence · [alaska-core](EVIDENCE.md#alaska-core) · [mil-hbv-events](EVIDENCE.md#mil-hbv-events) · [mil-hbv-overall](EVIDENCE.md#mil-hbv-overall) · [dialysis-hbv](EVIDENCE.md#dialysis-hbv) · [dialysis-incident](EVIDENCE.md#dialysis-incident)
 
@@ -11198,6 +11477,8 @@ Source wording · CLL-IVIG-1988: "nonbacterial infection", not defined in the ab
 
 Broader concept · [Any infection](#ev.infection-any)
 
+Clinical outcomes · [Broad groupings of infections](EVENTS.md#mixed)
+
 Evidence · [cll-nonbacterial](EVIDENCE.md#cll-nonbacterial)
 
 Prior inventory · [P05-P7](INVENTORY.md#p05-p7)
@@ -11249,6 +11530,8 @@ Earlier review headings · "Non-skin infections"
 
 Source wording · Adult seven-trial pool: all infections other than those under the high-level term skin structures and soft tissue infections (Table 1 footnote e) \[P03-P15\]
 
+Clinical outcomes · [Broad groupings of infections](EVENTS.md#mixed)
+
 Evidence · [ad-pool-other](EVIDENCE.md#ad-pool-other)
 
 Prior inventory · [P03-P15](INVENTORY.md#p03-p15)
@@ -11263,6 +11546,8 @@ Mycobacteria other than the Mycobacterium tuberculosis complex and Mycobacterium
 **Distinguish** — Mycobacterium tuberculosis
 
 Also indexed under · NTM · nontuberculous mycobacteria
+
+Clinical outcomes · [Nontuberculous mycobacteria](EVENTS.md#ntm)
 
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
@@ -11284,6 +11569,8 @@ Also indexed under · NTM infection · NTM disease
 Earlier review headings · NTM infection; NTM disease; colonization
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: "NTM infection" and "NTM disease" used without a stated distinction (pages 24 and 40) \[C3-O1\]
+
+Clinical outcomes · [Nontuberculous mycobacteria](EVENTS.md#ntm)
 
 Clinical settings · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment) · [Rheumatoid arthritis and pulmonary diagnoses](SETTINGS.md#arthritis-background)
 
@@ -11498,6 +11785,8 @@ A condition on a study’s list of opportunistic diseases. Depending on the prot
 
 Also indexed under · Opportunistic illness
 
+Clinical outcomes · [Opportunistic illness and related composites](EVENTS.md#opportunistic)
+
 Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
 
 Evidence · [silcaat-events](EVIDENCE.md#silcaat-events) · [silcaat-illness](EVIDENCE.md#silcaat-illness) · [esprit-events](EVIDENCE.md#esprit-events) · [esprit-illness](EVIDENCE.md#esprit-illness)
@@ -11512,6 +11801,8 @@ An infection the study specifically classifies as opportunistic. Reporting and l
 **Distinguish** — Some studies group malignancies and infections together as opportunistic disease.
 
 Also indexed under · Opportunistic infection report
+
+Clinical outcomes · [Opportunistic illness and related composites](EVENTS.md#opportunistic)
 
 Evidence · [fmf-extension-infection](EVIDENCE.md#fmf-extension-infection)
 
@@ -11542,6 +11833,8 @@ Clinically recognized Candida disease of the mouth, with case definitions rangin
 Also indexed under · oropharyngeal candidiasis · oral thrush
 
 Broader concept · [Candida](#og.candida)
+
+Clinical outcomes · [Candida and mucocutaneous candidiasis](EVENTS.md#candida)
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow) · [Skin improvement and mucosal outcomes](ATLAS.md#psoriasis-balance)
 
@@ -11590,6 +11883,8 @@ A laboratory result indicating at least one tested papillomavirus type in an ora
 
 Also indexed under · Oral HPV positivity
 
+Clinical outcomes · [Papillomavirus](EVENTS.md#hpv)
+
 Clinical settings · [Fanconi anemia and marrow failure](SETTINGS.md#fanconi)
 
 Questions · [A blood response and an oral test](ATLAS.md#fanconi-antibodies)
@@ -11611,6 +11906,8 @@ Source wording · FRENCH-SCN-REGISTRY: class used by the registry; definition no
 
 Broader concept · [Any infection](#ev.infection-any)
 
+Clinical outcomes · [Oral disease and mucosal injury](EVENTS.md#mouth)
+
 Evidence · [french-episodes](EVIDENCE.md#french-episodes)
 
 Prior inventory · [P01-P4](INVENTORY.md#p01-p4)
@@ -11630,7 +11927,7 @@ Also indexed under · Buccal mucosa
 
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral) · [Saliva and oral health](ATLAS.md#salivary-flow) · [Wound repair](ATLAS.md#wound-repair) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Evidence · [wound-program](EVIDENCE.md#wound-program) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness) · [french-episodes](EVIDENCE.md#french-episodes) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [fa-oral-baseline](EVIDENCE.md#fa-oral-baseline) · [fa-oral-test](EVIDENCE.md#fa-oral-test) · [fa-oral-new](EVIDENCE.md#fa-oral-new)
+Evidence · [wound-program](EVIDENCE.md#wound-program) · [apeced-cmc](EVIDENCE.md#apeced-cmc) · [psoriasis-oral](EVIDENCE.md#psoriasis-oral) · [psoriasis-long](EVIDENCE.md#psoriasis-long) · [psoriasis-cohort](EVIDENCE.md#psoriasis-cohort) · [wound-cover](EVIDENCE.md#wound-cover) · [wound-age-mouth](EVIDENCE.md#wound-age-mouth) · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain) · [saliva-flow](EVIDENCE.md#saliva-flow) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [saliva-disease](EVIDENCE.md#saliva-disease) · [tractiss-dryness](EVIDENCE.md#tractiss-dryness) · [french-episodes](EVIDENCE.md#french-episodes) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [fa-oral-baseline](EVIDENCE.md#fa-oral-baseline) · [fa-oral-test](EVIDENCE.md#fa-oral-test) · [fa-oral-new](EVIDENCE.md#fa-oral-new)
 
 <a id="event.mucositis"></a>
 ### Oral mucositis
@@ -11645,7 +11942,7 @@ Also indexed under · Oral mucosal injury
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Evidence · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain)
+Evidence · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain)
 
 <a id="read.mucositis"></a>
 ### Oral mucositis grade
@@ -11658,7 +11955,7 @@ A clinical grade summarizing mucosal injury and symptoms such as difficulty eati
 
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
-Evidence · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-fever](EVIDENCE.md#pal-fever) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain)
+Evidence · [pal-severe](EVIDENCE.md#pal-severe) · [pal-days](EVIDENCE.md#pal-days) · [pal-among](EVIDENCE.md#pal-among) · [pal-myeloma](EVIDENCE.md#pal-myeloma) · [pal-sarcoma](EVIDENCE.md#pal-sarcoma) · [pal-pain](EVIDENCE.md#pal-pain)
 
 <a id="drug.ruxolitinib"></a>
 ### Oral ruxolitinib
@@ -11690,6 +11987,8 @@ A sample from a person that tests positive for an organism, counted without any 
 
 **Distinguish** — Organism-confirmed infection; Any infection
 
+Clinical outcomes · [Testing, identification and carriage](EVENTS.md#testing)
+
 Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
 Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [xhigm-parasite](EVIDENCE.md#xhigm-parasite) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [mali-detection](EVIDENCE.md#mali-detection) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection) · [ureca-visits](EVIDENCE.md#ureca-visits) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [sot-flu-any](EVIDENCE.md#sot-flu-any) · [sot-flu-screen](EVIDENCE.md#sot-flu-screen) · [copd-sputum](EVIDENCE.md#copd-sputum) · [copd-uptake-detection](EVIDENCE.md#copd-uptake-detection) · [utrecht-event](EVIDENCE.md#utrecht-event) · [kilifi-four-screen](EVIDENCE.md#kilifi-four-screen) · [promote-parasites](EVIDENCE.md#promote-parasites) · [prism-positive](EVIDENCE.md#prism-positive) · [prism-any](EVIDENCE.md#prism-any) · [surveys-children](EVIDENCE.md#surveys-children) · [surveys-adults](EVIDENCE.md#surveys-adults) · [surveys-tororo](EVIDENCE.md#surveys-tororo) · [kampala-quiet](EVIDENCE.md#kampala-quiet) · [kp-ntm-culture](EVIDENCE.md#kp-ntm-culture) · [jun-ntm](EVIDENCE.md#jun-ntm) · [community-continuous](EVIDENCE.md#community-continuous) · [community-joint](EVIDENCE.md#community-joint) · [community-variant](EVIDENCE.md#community-variant)
@@ -11706,6 +12005,8 @@ A clinical infection in which the causal organism was identified by a laboratory
 **Distinguish** — Organism detection without clinical criteria; Clinically documented infection
 
 Broader concept · [Any infection](#ev.infection-any)
+
+Clinical outcomes · [Testing, identification and carriage](EVENTS.md#testing)
 
 Evidence · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-age-illness](EVIDENCE.md#flu-age-illness) · [measles-workplace](EVIDENCE.md#measles-workplace) · [ch-sot-people](EVIDENCE.md#ch-sot-people) · [ch-sot-icu](EVIDENCE.md#ch-sot-icu) · [ch-sot-deaths](EVIDENCE.md#ch-sot-deaths) · [flu-age-h1](EVIDENCE.md#flu-age-h1) · [flu-age-h3](EVIDENCE.md#flu-age-h3) · [flu-age-protocol](EVIDENCE.md#flu-age-protocol) · [lenograstim-documented](EVIDENCE.md#lenograstim-documented)
 
@@ -11729,9 +12030,11 @@ Prior inventory · [P01-P2](INVENTORY.md#p01-p2)
 
 Infection of the middle ear, counted as a clinical syndrome.
 
+Clinical outcomes · [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat)
+
 Clinical settings · [AID deficiency](SETTINGS.md#aid)
 
-Evidence · [was-italy](EVIDENCE.md#was-italy) · [aid-otitis](EVIDENCE.md#aid-otitis) · [whim-course](EVIDENCE.md#whim-course) · [whim-organ](EVIDENCE.md#whim-organ)
+Evidence · [xla-earlier](EVIDENCE.md#xla-earlier) · [was-italy](EVIDENCE.md#was-italy) · [aid-otitis](EVIDENCE.md#aid-otitis) · [whim-course](EVIDENCE.md#whim-course) · [whim-organ](EVIDENCE.md#whim-organ)
 
 Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
 
@@ -12108,6 +12411,8 @@ Disease of the gums and of the tissues that support the teeth. Used where a sour
 
 **Distinguish** — Oral infectious event
 
+Clinical outcomes · [Oral disease and mucosal injury](EVENTS.md#mouth)
+
 Evidence · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental)
 
 Prior inventory · [P01-P11](INVENTORY.md#p01-p11)
@@ -12126,6 +12431,8 @@ Earlier review headings · Periodontitis (Ye 2011)
 Source wording · SWEDEN-SCN: alveolar bone loss at more than three teeth with pockets over 4 mm at the same teeth (Ye 2011) \[P01-P9\]
 
 Broader concept · [Periodontal disease](#ev.periodontal-disease)
+
+Clinical outcomes · [Oral disease and mucosal injury](EVENTS.md#mouth)
 
 Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 
@@ -12171,6 +12478,8 @@ Detection of surface antigen on successive visits separated here by at least six
 **Distinguish** — This marker differs from antibody to the surface antigen after immunization.
 
 Also indexed under · Persistent HBsAg
+
+Clinical outcomes · [Hepatitis B](EVENTS.md#hepatitis-b)
 
 Evidence · [mil-hbv-chronic](EVIDENCE.md#mil-hbv-chronic)
 
@@ -12237,6 +12546,8 @@ Respiratory disease associated with Bordetella pertussis. Clinical reports here 
 **Distinguish** — A response to a vaccine component is a laboratory measurement. Test-negative controls and community controls may have different care-seeking patterns.
 
 Also indexed under · whooping cough · Bordetella pertussis
+
+Clinical outcomes · [Pertussis](EVENTS.md#pertussis)
 
 Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
@@ -12454,6 +12765,8 @@ A genus of protozoan parasites, carried by mosquitoes, that infect human red blo
 
 **Distinguish** — Clinical malaria (fever plus parasitaemia); Malaria
 
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
+
 Clinical settings · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria) · [Malaria follow-up in community studies](SETTINGS.md#seasonal-malaria) · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys) · [Two vaccine sites and one continuing cohort](SETTINGS.md#kilifi) · [Kidney outcomes during malaria illness](SETTINGS.md#malaria-renal) · [Recovery, iron status and later illness in Kampala](SETTINGS.md#iron-kampala)
 
 Questions · [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-cohort) · [Illness at a given infection burden](ATLAS.md#disease-tolerance) · [Parasite detection and symptoms](ATLAS.md#malaria-detection)
@@ -12530,6 +12843,8 @@ Disease attributed to Streptococcus pneumoniae. Studies can define endpoints by 
 
 Also indexed under · pneumococcus · Streptococcus pneumoniae
 
+Clinical outcomes · [Pneumococcal disease](EVENTS.md#pneumococcus)
+
 Questions · [Prevention at different ages](ATLAS.md#spleen-prevention) · [Antibody-assisted clearance](ATLAS.md#opsonic-vaccine) · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
 Evidence · [props-early](EVIDENCE.md#props-early) · [props-later](EVIDENCE.md#props-later) · [pneumo-binding](EVIDENCE.md#pneumo-binding) · [pneumo-functional](EVIDENCE.md#pneumo-functional) · [capita-opsonic](EVIDENCE.md#capita-opsonic) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-invasive](EVIDENCE.md#capita-invasive) · [hct-ipd](EVIDENCE.md#hct-ipd) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [subclass-early](EVIDENCE.md#subclass-early) · [props-deaths](EVIDENCE.md#props-deaths) · [capita-noninvasive](EVIDENCE.md#capita-noninvasive)
@@ -12579,6 +12894,8 @@ A pulmonary syndrome attributed to Pneumocystis jirovecii, a fungus. Studies var
 
 Also indexed under · PJP · PCP · Pneumocystis jirovecii pneumonia
 
+Clinical outcomes · [Pneumocystis pneumonia](EVENTS.md#pneumocystis)
+
 Evidence · [xhigm-pneumocystis](EVIDENCE.md#xhigm-pneumocystis)
 
 <a id="og.pneumonia"></a>
@@ -12589,6 +12906,8 @@ Evidence · [xhigm-pneumocystis](EVIDENCE.md#xhigm-pneumocystis)
 Infection of the lung tissue, counted as a clinical syndrome whatever the organism.
 
 **Distinguish** — Upper respiratory tract infection
+
+Clinical outcomes · [Pneumonia](EVENTS.md#pneumonia)
 
 Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
@@ -12650,9 +12969,11 @@ Detection of SARS-CoV-2 nucleic acid after the study’s specified postvaccinati
 
 Also indexed under · SARS-CoV-2 detection · Breakthrough SARS-CoV-2 infection
 
+Clinical outcomes · [SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2)
+
 Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
-Evidence · [clarity-test](EVIDENCE.md#clarity-test) · [imperial-illness](EVIDENCE.md#imperial-illness) · [imperial-levels](EVIDENCE.md#imperial-levels)
+Evidence · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [clarity-test](EVIDENCE.md#clarity-test) · [imperial-illness](EVIDENCE.md#imperial-illness) · [imperial-levels](EVIDENCE.md#imperial-levels) · [community-continuous](EVIDENCE.md#community-continuous) · [community-joint](EVIDENCE.md#community-joint) · [community-variant](EVIDENCE.md#community-variant)
 
 <a id="ev.ifd-possible"></a>
 ### Possible invasive fungal disease
@@ -12668,6 +12989,8 @@ Also indexed under · possible IFD
 Source wording · EORTC-MSG-CONSENSUS: a host factor and a clinical feature, with mycologic evidence not found \[C1-O3\] \| PARK2016: counted in a secondary endpoint only \[C1-O1\]
 
 Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
+
+Clinical outcomes · [Invasive fungal disease](EVENTS.md#invasive-fungi)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd)
 
@@ -12710,6 +13033,8 @@ Persistent or new symptoms after acute COVID-19. Entry criteria, hospital histor
 
 Also indexed under · long COVID · PASC
 
+Clinical outcomes · [SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2)
+
 Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
 
 Evidence · [regain-three](EVIDENCE.md#regain-three) · [regain-later](EVIDENCE.md#regain-later) · [phosp-recovery](EVIDENCE.md#phosp-recovery) · [phosp-proteins](EVIDENCE.md#phosp-proteins)
@@ -12727,6 +13052,8 @@ Also indexed under · PTLD · post-TB lung disease
 
 Broader concept · [Mycobacterium tuberculosis](#og.mycobacterium-tuberculosis)
 
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
+
 Clinical settings · [Acute respiratory illness and later function](SETTINGS.md#pulmonary-course)
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
@@ -12743,6 +13070,8 @@ Pain that persists or appears in the area of a herpes zoster rash long after the
 **Distinguish** — Zoster-associated pain; Confirmed herpes zoster
 
 Source wording · ZOE-HSCT: registry: a count of participants, with no criterion given there \[P04-P4\] \| ZOE-HSCT: Curran 2022: clinically significant pain persisting beyond 3 months, a Kaplan-Meier estimate \[P04-P5\] \| V212-001: pain score 3 or greater persisting or appearing 90 days or more after rash onset \[P04-P9\]
+
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
@@ -12861,6 +13190,8 @@ Earlier review headings · TB case; person with presumptive TB (WHO)
 
 Source wording · WHO-TB-SURVEILLANCE-2024: "A person with symptoms or signs suggestive of TB disease." (Table 3.2, page 13) \[C3-O2\]
 
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
+
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
 
 Evidence · [xphactor-symptoms](EVIDENCE.md#xphactor-symptoms) · [xphactor-other](EVIDENCE.md#xphactor-other)
@@ -12897,6 +13228,8 @@ Episodes recorded before evaluation of the tonsils. The history can contribute t
 
 Also indexed under · Recurrent tonsillitis · Recurrent throat infection
 
+Clinical outcomes · [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat)
+
 Clinical settings · [Recurrent tonsillitis and surgical referral](SETTINGS.md#tonsil-history)
 
 Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
@@ -12932,6 +13265,8 @@ Also indexed under · probable IFD
 Source wording · EORTC-MSG-CONSENSUS: at least 1 host factor, a clinical feature and mycologic evidence; for immunocompromised patients only, except endemic mycoses \[C1-O3\]
 
 Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
+
+Clinical outcomes · [Invasive fungal disease](EVENTS.md#invasive-fungi)
 
 Evidence · [park-ifd](EVIDENCE.md#park-ifd) · [wan-fungal](EVIDENCE.md#wan-fungal)
 
@@ -13150,6 +13485,8 @@ Source wording · EORTC-MSG-CONSENSUS: fungus shown by microscopy or culture fro
 
 Broader concept · [Invasive fungal disease](#ev.invasive-fungal-disease)
 
+Clinical outcomes · [Invasive fungal disease](EVENTS.md#invasive-fungi)
+
 Evidence · [park-ifd](EVIDENCE.md#park-ifd) · [wan-fungal](EVIDENCE.md#wan-fungal)
 
 Prior inventory · [C1-O1](INVENTORY.md#c1-o1), [C1-O2](INVENTORY.md#c1-o2), [C1-O3](INVENTORY.md#c1-o3), [C1-O4](INVENTORY.md#c1-o4)
@@ -13211,6 +13548,8 @@ Evidence · [xla-followup](EVIDENCE.md#xla-followup) · [subclass-igg](EVIDENCE.
 A Gram-negative environmental bacterium that causes infections mainly in people with lowered defences.
 
 Also indexed under · P. aeruginosa
+
+Clinical outcomes · [Staphylococcus aureus and Pseudomonas aeruginosa](EVENTS.md#other-bacteria)
 
 Evidence · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
@@ -13343,6 +13682,8 @@ Also indexed under · reactivation
 Earlier review headings · Reactivation (IDSA)
 
 Source wording · ZOE-HSCT: zoster as disease from latent VZV \[trial reports\] \| Wilson 1992: reactivation defined as herpes zoster and/or subclinical viraemia \[P04-H11\] \| IDSA-2026-IMMUNOMODULATORS: TB disease on therapy "due to reactivation of prior M.tb infection", as opposed to new infection; no criterion stated \[mycobacterial manuscript, page 19; C3-O1\]
+
+Clinical outcomes · [Reactivation and subclinical events](EVENTS.md#reactivation)
 
 Evidence · [skin-series-infection](EVIDENCE.md#skin-series-infection) · [mhc-post-cmv](EVIDENCE.md#mhc-post-cmv) · [cmv-transfer-timing](EVIDENCE.md#cmv-transfer-timing) · [adult-fever](EVIDENCE.md#adult-fever) · [graft-cmv-events](EVIDENCE.md#graft-cmv-events) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [reach3-reactivation](EVIDENCE.md#reach3-reactivation) · [hanno-event](EVIDENCE.md#hanno-event) · [cmv-central-event](EVIDENCE.md#cmv-central-event) · [cmv-central-first](EVIDENCE.md#cmv-central-first)
 
@@ -13523,6 +13864,8 @@ An event found through diagnosis codes in clinical records. Ascertainment depend
 
 Also indexed under · coded infection · hospital infection diagnosis
 
+Clinical outcomes · [Coded encounters and hospital records](EVENTS.md#coding)
+
 Clinical settings · [Rheumatoid arthritis and pulmonary diagnoses](SETTINGS.md#arthritis-background)
 
 Evidence · [celiac-register](EVIDENCE.md#celiac-register) · [celiac-healing](EVIDENCE.md#celiac-healing) · [nhis-index-ntm](EVIDENCE.md#nhis-index-ntm) · [nhis-index-tb](EVIDENCE.md#nhis-index-tb) · [nhis-same-date](EVIDENCE.md#nhis-same-date) · [nhis-arthritis](EVIDENCE.md#nhis-arthritis) · [nhis-serology](EVIDENCE.md#nhis-serology) · [kp-ntm-validation](EVIDENCE.md#kp-ntm-validation) · [kp-tb-validation](EVIDENCE.md#kp-tb-validation)
@@ -13554,6 +13897,8 @@ Earlier review headings · Recurrence; recrudescence; reinfection (WHO)
 Source wording · WHO malaria terminology: requires the same genotype as the original infection \[page 20\]
 
 Broader concept · [Recurrence after treatment](#ev.recurrence)
+
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
 
 Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 
@@ -13625,11 +13970,28 @@ Earlier review headings · Recurrence; recrudescence; reinfection (WHO) · Recur
 
 Source wording · WHO malaria terminology: "Reappearance of asexual parasitaemia after treatment due to recrudescence, relapse (in P. vivax and P. ovale infections only) or a new infection" \[page 20\] \| WHO-TB-SURVEILLANCE-2024: recurrent case: previously treated, declared cured or treatment completed, and now diagnosed with a new episode (Table 3.6, page 14) \[C3-O2\]
 
+Clinical outcomes · [Repeat clinical episodes](EVENTS.md#repeat)
+
 Questions · [A treatment name across three transplant studies](ATLAS.md#graft-regimen)
 
 Evidence · [checkpoint-recurrence](EVIDENCE.md#checkpoint-recurrence) · [step-relapse](EVIDENCE.md#step-relapse) · [zinc-recurrence](EVIDENCE.md#zinc-recurrence) · [srl-recurrence](EVIDENCE.md#srl-recurrence) · [cmv-central-event](EVIDENCE.md#cmv-central-event) · [promote-recurrence](EVIDENCE.md#promote-recurrence) · [cmv-central-first](EVIDENCE.md#cmv-central-first)
 
 Prior inventory · [C3-O2](INVENTORY.md#c3-o2), [P02-P5](INVENTORY.md#p02-p5), [P02-P8](INVENTORY.md#p02-p8)
+
+<a id="event.ulcer-recurrence"></a>
+### Recurrence of an index ulcer
+
+*Clinical event · Atlas draft* · `event.ulcer-recurrence`
+
+The study records a return of ulceration at the site of the original wound after it was classified as healed.
+
+**Distinguish** — Only those who first heal can contribute to this recurrence comparison. A new lesion at another site may have a separate definition.
+
+Also indexed under · Ulcer recurrence
+
+Clinical outcomes · [Infected ulcers, healing and recurrence](EVENTS.md#wounds)
+
+Evidence · [ulcer-recurrence](EVIDENCE.md#ulcer-recurrence)
 
 <a id="read.recurrence-free"></a>
 ### Recurrence-free survival in cancer follow-up
@@ -13845,6 +14207,8 @@ Source wording · WHO malaria terminology: told from recrudescence by genotype \
 
 Broader concept · [Recurrence after treatment](#ev.recurrence)
 
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
+
 Clinical settings · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
 Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promote-recovery) · [Interpreting a return of malaria](ATLAS.md#malaria-return)
@@ -13998,6 +14362,8 @@ A subsequent episode classified as a separate infection under a cohort’s testi
 
 Also indexed under · RSV reinfection
 
+Clinical outcomes · [Respiratory syncytial virus](EVENTS.md#rsv)
+
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
 Evidence · [kilifi-recall](EVIDENCE.md#kilifi-recall) · [kilifi-repeat](EVIDENCE.md#kilifi-repeat) · [kilifi-severe](EVIDENCE.md#kilifi-severe)
@@ -14044,6 +14410,8 @@ A person reports respiratory symptoms during an interview or monitoring period. 
 **Distinguish** — A symptom report does not identify the cause. Only a subset of people may present for a clinical test.
 
 Also indexed under · Respiratory complaints
+
+Clinical outcomes · [Respiratory illness and exacerbations](EVENTS.md#airway)
 
 Evidence · [clinic-symptoms](EVIDENCE.md#clinic-symptoms) · [sot-boost-illness](EVIDENCE.md#sot-boost-illness)
 
@@ -14092,6 +14460,8 @@ A worsening of respiratory symptoms meeting a particular study definition. Some 
 
 Also indexed under · Pulmonary exacerbation · Respiratory flare · Airway exacerbation · Acute respiratory exacerbation
 
+Clinical outcomes · [Respiratory illness and exacerbations](EVENTS.md#airway)
+
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport](ATLAS.md#ciliary-transport)
 
 Evidence · [airway-flare](EVIDENCE.md#airway-flare) · [cvid-diary](EVIDENCE.md#cvid-diary) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [cftr-flares](EVIDENCE.md#cftr-flares) · [prose-flares](EVIDENCE.md#prose-flares) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [pcd-care](EVIDENCE.md#pcd-care) · [pcd-detections](EVIDENCE.md#pcd-detections)
@@ -14107,6 +14477,8 @@ An illness attributed to infection of the respiratory tract. The case definition
 
 Also indexed under · respiratory tract infection · sinopulmonary infection
 
+Clinical outcomes · [Respiratory illness and exacerbations](EVENTS.md#airway)
+
 Evidence · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [cd40-history](EVIDENCE.md#cd40-history) · [capita-pneumonia](EVIDENCE.md#capita-pneumonia) · [capita-all](EVIDENCE.md#capita-all) · [cgd-sites](EVIDENCE.md#cgd-sites) · [vitiligo-nose](EVIDENCE.md#vitiligo-nose) · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prose-illness](EVIDENCE.md#prose-illness) · [asthma-lower](EVIDENCE.md#asthma-lower) · [influenza-illness-time](EVIDENCE.md#influenza-illness-time) · [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness) · [kilifi-severe](EVIDENCE.md#kilifi-severe) · [rsv-older-cases](EVIDENCE.md#rsv-older-cases) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [zinc-respiratory](EVIDENCE.md#zinc-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [mite-illness](EVIDENCE.md#mite-illness) · [tralo-urti](EVIDENCE.md#tralo-urti) · [sot-flu-symptoms](EVIDENCE.md#sot-flu-symptoms) · [nav-illness](EVIDENCE.md#nav-illness) · [tez-overlap](EVIDENCE.md#tez-overlap) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [icos-infections](EVIDENCE.md#icos-infections) · [cd4-histories](EVIDENCE.md#cd4-histories) · [higm4-history](EVIDENCE.md#higm4-history) · [cap-resolve](EVIDENCE.md#cap-resolve) · [xphactor-other](EVIDENCE.md#xphactor-other) · [capita-noninvasive](EVIDENCE.md#capita-noninvasive)
 
 <a id="event.rsv"></a>
@@ -14118,7 +14490,9 @@ A respiratory virus studied through antibody measurements, laboratory-confirmed 
 
 **Distinguish** — An antibody result, a positive respiratory sample and admission for RSV-associated illness are distinct.
 
-Also indexed under · RSV · RSV-associated admission
+Also indexed under · RSV
+
+Clinical outcomes · [Respiratory syncytial virus](EVENTS.md#rsv)
 
 Clinical settings · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response) · [Infant passive immunization](SETTINGS.md#infant-passive) · [Respiratory surveillance at different ages](SETTINGS.md#rsv-course)
 
@@ -14157,6 +14531,8 @@ Earlier review headings · Detection of a virus
 Source wording · ROYAL-FREE-CVID and TURKU-HYPOGAMMA: PCR-positive swab or sputum taken during symptoms \[P05-P3, P05-P4\]
 
 Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+Clinical outcomes · [Respiratory detection and duration](EVENTS.md#respiratory-detection)
 
 Evidence · [cvid-viral](EVIDENCE.md#cvid-viral) · [prose-illness](EVIDENCE.md#prose-illness) · [mepari2-tested](EVIDENCE.md#mepari2-tested) · [ureca-visits](EVIDENCE.md#ureca-visits) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [sot-boost-illness](EVIDENCE.md#sot-boost-illness)
 
@@ -14249,6 +14625,8 @@ Evidence · [vexas-continuing](EVIDENCE.md#vexas-continuing)
 Clinical or laboratory improvement according to a study rule, which may include partial and complete responses.
 
 **Distinguish** — The denominator can include everyone treated or only those assessed. A response in one group cannot isolate a treatment effect.
+
+Clinical outcomes · [Treatment use, changes and response](EVENTS.md#treatment)
 
 Evidence · [transfer-response](EVIDENCE.md#transfer-response)
 
@@ -14407,6 +14785,8 @@ Evidence · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatace
 *Organism or syndrome · First dictionary* · `og.rhinovirus`
 
 A respiratory virus that is the commonest cause of the common cold.
+
+Clinical outcomes · [Rhinovirus](EVENTS.md#rhinovirus)
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
@@ -14615,6 +14995,8 @@ A study classifies an interval infection from antibody testing against the nucle
 
 Also indexed under · N-serology · Anti-nucleocapsid surveillance
 
+Clinical outcomes · [SARS-CoV-2 and COVID-19](EVENTS.md#sars-cov-2)
+
 Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
 
 Evidence · [vroom-infections](EVIDENCE.md#vroom-infections)
@@ -14679,17 +15061,19 @@ Prior inventory · [P05-H3](INVENTORY.md#p05-h3)
 
 *Clinical event · Atlas draft* · `event.secondary`
 
-An infection recorded after an initial illness or admission according to the study’s timing and diagnostic criteria.
+An infection recorded after an initial illness or admission during acute care. Each study specifies its own timing and diagnostic criteria.
 
-**Distinguish** — A treatment-based definition also reflects clinical practice. Survival and time at risk can differ.
+**Distinguish** — A later diagnosis in the community and an illness present on admission differ from a new infection documented in acute care.
 
-Also indexed under · nosocomial infection · hospital-acquired infection
+Also indexed under · Secondary infection
+
+Clinical outcomes · [Infection during or after an earlier illness or operation](EVENTS.md#secondary)
 
 Clinical settings · [New infections during intensive care](SETTINGS.md#secondary)
 
 Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness) · [Monocyte class II expression](ATLAS.md#monocyte-expression) · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
-Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [measles-later](EVIDENCE.md#measles-later) · [measles-berlin](EVIDENCE.md#measles-berlin) · [mott-illness](EVIDENCE.md#mott-illness) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [icu-myeloid-illness](EVIDENCE.md#icu-myeloid-illness) · [icu-regulatory-first-cases](EVIDENCE.md#icu-regulatory-first-cases) · [infect-outcomes](EVIDENCE.md#infect-outcomes) · [infect-treg](EVIDENCE.md#infect-treg) · [infect-early](EVIDENCE.md#infect-early) · [infect-later](EVIDENCE.md#infect-later)
+Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [icu-output](EVIDENCE.md#icu-output) · [icu-secondary](EVIDENCE.md#icu-secondary) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [step-later](EVIDENCE.md#step-later) · [mott-illness](EVIDENCE.md#mott-illness) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [icu-myeloid-illness](EVIDENCE.md#icu-myeloid-illness) · [icu-regulatory-first-cases](EVIDENCE.md#icu-regulatory-first-cases) · [infect-outcomes](EVIDENCE.md#infect-outcomes) · [infect-treg](EVIDENCE.md#infect-treg) · [infect-early](EVIDENCE.md#infect-early) · [infect-later](EVIDENCE.md#infect-later)
 
 <a id="drug.secukinumab"></a>
 ### Secukinumab
@@ -14763,6 +15147,21 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
 Evidence · [siga-response](EVIDENCE.md#siga-response) · [siga-history](EVIDENCE.md#siga-history) · [siga-igg2](EVIDENCE.md#siga-igg2) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [siga-registry](EVIDENCE.md#siga-registry)
 
+<a id="event.self-recovery"></a>
+### Self-assessed recovery from illness
+
+*Clinical event · Atlas draft* · `event.self-recovery`
+
+A participant’s global judgment of whether recovery from an illness is complete at the time of an assessment.
+
+**Distinguish** — A person can report recovery despite a residual symptom or a test abnormality. A functional score and a self-rating answer different questions.
+
+Also indexed under · Patient-reported recovery
+
+Clinical outcomes · [Recovery and persistent effects](EVENTS.md#recovery)
+
+Evidence · [phosp-recovery](EVIDENCE.md#phosp-recovery)
+
 <a id="og.sepsis"></a>
 ### Sepsis or septicaemia
 
@@ -14772,11 +15171,13 @@ A severe systemic illness caused by infection, or organisms in the blood with il
 
 **Distinguish** — Death from sepsis; Blood culture drawn (proxy for infection)
 
+Clinical outcomes · [Sepsis and shock](EVENTS.md#sepsis)
+
 Clinical settings · [New infections during intensive care](SETTINGS.md#secondary) · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response) · [Splenic filtration](ATLAS.md#splenic-filter) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
-Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [sepsis-physical](EVIDENCE.md#sepsis-physical) · [sepsis-reported](EVIDENCE.md#sepsis-reported) · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVIDENCE.md#sepsis-adl) · [sepsis-states](EVIDENCE.md#sepsis-states) · [sepsis-symptoms](EVIDENCE.md#sepsis-symptoms) · [smooth-primary](EVIDENCE.md#smooth-primary) · [smooth-late](EVIDENCE.md#smooth-late) · [sepsis-oxidation](EVIDENCE.md#sepsis-oxidation) · [sepsis-creatinine](EVIDENCE.md#sepsis-creatinine) · [aster-support](EVIDENCE.md#aster-support) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-sepsis](EVIDENCE.md#french-sepsis) · [oulu-barrier](EVIDENCE.md#oulu-barrier) · [oulu-intact](EVIDENCE.md#oulu-intact) · [oulu-flow](EVIDENCE.md#oulu-flow) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-stain](EVIDENCE.md#oulu-stain) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-signals](EVIDENCE.md#oulu-signals) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [oulu-collagen](EVIDENCE.md#oulu-collagen) · [perfused-knee](EVIDENCE.md#perfused-knee) · [perfused-arm](EVIDENCE.md#perfused-arm) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-timing](EVIDENCE.md#injury-timing) · [trauma-shock-a](EVIDENCE.md#trauma-shock-a) · [trauma-shock-b](EVIDENCE.md#trauma-shock-b) · [injury-late](EVIDENCE.md#injury-late) · [critical-sepsis](EVIDENCE.md#critical-sepsis) · [icu-secretion-division](EVIDENCE.md#icu-secretion-division) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [icu-myeloid-time](EVIDENCE.md#icu-myeloid-time) · [icu-myeloid-assay](EVIDENCE.md#icu-myeloid-assay) · [icu-myeloid-illness](EVIDENCE.md#icu-myeloid-illness) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [am-uptake](EVIDENCE.md#am-uptake) · [am-apoptosis](EVIDENCE.md#am-apoptosis) · [am-survival](EVIDENCE.md#am-survival) · [am-ventilation](EVIDENCE.md#am-ventilation) · [am-local](EVIDENCE.md#am-local)
+Evidence · [sepsis-output](EVIDENCE.md#sepsis-output) · [sepsis-dr](EVIDENCE.md#sepsis-dr) · [sepsis-dr-change](EVIDENCE.md#sepsis-dr-change) · [sepsis-secondary](EVIDENCE.md#sepsis-secondary) · [gm-expression](EVIDENCE.md#gm-expression) · [gm-ventilation](EVIDENCE.md#gm-ventilation) · [grid-acquisition](EVIDENCE.md#grid-acquisition) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [baby-sepsis](EVIDENCE.md#baby-sepsis) · [myeloma-invasive](EVIDENCE.md#myeloma-invasive) · [sickle-ipd](EVIDENCE.md#sickle-ipd) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise) · [sepsis-physical](EVIDENCE.md#sepsis-physical) · [sepsis-reported](EVIDENCE.md#sepsis-reported) · [sepsis-cognitive](EVIDENCE.md#sepsis-cognitive) · [sepsis-adl](EVIDENCE.md#sepsis-adl) · [sepsis-states](EVIDENCE.md#sepsis-states) · [sepsis-symptoms](EVIDENCE.md#sepsis-symptoms) · [smooth-primary](EVIDENCE.md#smooth-primary) · [smooth-late](EVIDENCE.md#smooth-late) · [sepsis-oxidation](EVIDENCE.md#sepsis-oxidation) · [sepsis-creatinine](EVIDENCE.md#sepsis-creatinine) · [aster-support](EVIDENCE.md#aster-support) · [french-sepsis](EVIDENCE.md#french-sepsis) · [oulu-barrier](EVIDENCE.md#oulu-barrier) · [oulu-intact](EVIDENCE.md#oulu-intact) · [oulu-flow](EVIDENCE.md#oulu-flow) · [oulu-course](EVIDENCE.md#oulu-course) · [oulu-stain](EVIDENCE.md#oulu-stain) · [oulu-biopsy-followup](EVIDENCE.md#oulu-biopsy-followup) · [oulu-signals](EVIDENCE.md#oulu-signals) · [oulu-local-course](EVIDENCE.md#oulu-local-course) · [oulu-collagen](EVIDENCE.md#oulu-collagen) · [perfused-knee](EVIDENCE.md#perfused-knee) · [perfused-arm](EVIDENCE.md#perfused-arm) · [perfused-course](EVIDENCE.md#perfused-course) · [injury-timing](EVIDENCE.md#injury-timing) · [trauma-shock-a](EVIDENCE.md#trauma-shock-a) · [trauma-shock-b](EVIDENCE.md#trauma-shock-b) · [injury-late](EVIDENCE.md#injury-late) · [critical-sepsis](EVIDENCE.md#critical-sepsis) · [icu-secretion-division](EVIDENCE.md#icu-secretion-division) · [icu-combined-course](EVIDENCE.md#icu-combined-course) · [icu-myeloid-time](EVIDENCE.md#icu-myeloid-time) · [icu-myeloid-assay](EVIDENCE.md#icu-myeloid-assay) · [icu-myeloid-illness](EVIDENCE.md#icu-myeloid-illness) · [elane-graft-course](EVIDENCE.md#elane-graft-course) · [am-uptake](EVIDENCE.md#am-uptake) · [am-apoptosis](EVIDENCE.md#am-apoptosis) · [am-survival](EVIDENCE.md#am-survival) · [am-ventilation](EVIDENCE.md#am-ventilation) · [am-local](EVIDENCE.md#am-local)
 
 Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P04-P8](INVENTORY.md#p04-p8), [P05-P1](INVENTORY.md#p05-p1), [P05-P13](INVENTORY.md#p05-p13), [P05-P16](INVENTORY.md#p05-p16)
 
@@ -14790,6 +15191,8 @@ A severe clinical syndrome attributed to infection with circulatory dysfunction,
 **Distinguish** — Case definitions have changed over time. Separate shock present at enrollment from shock developing later and from subsequent mortality.
 
 Also indexed under · Septic shock
+
+Clinical outcomes · [Sepsis and shock](EVENTS.md#sepsis)
 
 Questions · [Cell responses after injury](ATLAS.md#trauma-response) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
 
@@ -14812,6 +15215,8 @@ Source wording · Adult seven-trial pool: regulatory seriousness, or investigato
 
 Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-infection)
 
+Clinical outcomes · [Serious and severe infection](EVENTS.md#severe)
+
 Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-arthritis) · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 
 Evidence · [P02-P3](EVIDENCE.md#p02-p3) · [P02-P12](EVIDENCE.md#p02-p12) · [ms-serious](EVIDENCE.md#ms-serious) · [vitiligo-serious](EVIDENCE.md#vitiligo-serious) · [psoriasis-serious](EVIDENCE.md#psoriasis-serious) · [flu-age-pneumonia](EVIDENCE.md#flu-age-pneumonia) · [tractiss-events](EVIDENCE.md#tractiss-events) · [varsity-adverse](EVIDENCE.md#varsity-adverse) · [gemini-clostridial](EVIDENCE.md#gemini-clostridial) · [ad-pool-severe](EVIDENCE.md#ad-pool-severe) · [zoe-serious](EVIDENCE.md#zoe-serious) · [seavue-serious](EVIDENCE.md#seavue-serious) · [ana-severe](EVIDENCE.md#ana-severe) · [ana-safety](EVIDENCE.md#ana-safety) · [ana-rate](EVIDENCE.md#ana-rate) · [ana-background](EVIDENCE.md#ana-background) · [ambition-serious](EVIDENCE.md#ambition-serious) · [oral-surveillance-serious](EVIDENCE.md#oral-surveillance-serious) · [sip-line](EVIDENCE.md#sip-line) · [cadenza-events](EVIDENCE.md#cadenza-events) · [cadenza-later](EVIDENCE.md#cadenza-later) · [dara-infections](EVIDENCE.md#dara-infections) · [isa-infection](EVIDENCE.md#isa-infection) · [elo-upper](EVIDENCE.md#elo-upper) · [carnk-early](EVIDENCE.md#carnk-early) · [ft-events](EVIDENCE.md#ft-events)
@@ -14832,6 +15237,8 @@ Earlier review headings · Serious infection · Serious infection (myeloma trial
 Source wording · FRENCH-SCN-REGISTRY: "severe bacterial or fungal infections (septicemia, cellulitis, pneumonia, osteitis, and liver abscess)"; the two tagged registry abstracts give no definition \[quote: 2005 registry report, Design and Methods, held in the septic-death record P01-P8, which is not tagged here; abstracts: P01-P4, P01-P10\] \| MYELOMA-IVIG-1994 and RAANANI-2009-META: "serious infections" and "major infections", not defined in the abstracts \[P05-P13, P05-P15\] \| Kirchgesner 2022 claims cohorts: "serious infections", undefined in the abstract \[P02-P11\]
 
 Broader concept · [Any infection](#ev.infection-any)
+
+Clinical outcomes · [Serious and severe infection](EVENTS.md#severe)
 
 Questions · [Cell origin and recovery in Wiskott–Aldrich syndrome](ATLAS.md#was-donor)
 
@@ -15052,6 +15459,8 @@ Source wording · COSTOP: P. falciparum parasitaemia, no other obvious cause, an
 
 Broader concept · [Malaria](#ev.malaria)
 
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
+
 Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 
 Evidence · [rtss-severe](EVIDENCE.md#rtss-severe) · [iron-markers](EVIDENCE.md#iron-markers) · [iron-hgb](EVIDENCE.md#iron-hgb) · [pdmc-malawi](EVIDENCE.md#pdmc-malawi) · [iron-year-status](EVIDENCE.md#iron-year-status) · [iron-year-receptor](EVIDENCE.md#iron-year-receptor) · [iron-early-loss](EVIDENCE.md#iron-early-loss) · [iron-cognition-cm](EVIDENCE.md#iron-cognition-cm) · [iron-cognition-sma](EVIDENCE.md#iron-cognition-sma) · [iron-severity](EVIDENCE.md#iron-severity)
@@ -15146,9 +15555,11 @@ Infection or inflammation of the sinuses around the nose, counted as a clinical 
 
 **Distinguish** — Upper respiratory tract infection
 
+Clinical outcomes · [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat)
+
 Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara)
 
-Evidence · [visara-sinus](EVIDENCE.md#visara-sinus)
+Evidence · [xla-earlier](EVIDENCE.md#xla-earlier) · [visara-sinus](EVIDENCE.md#visara-sinus)
 
 Prior inventory · [P05-P1](INVENTORY.md#p05-p1), [P05-P16](INVENTORY.md#p05-p16)
 
@@ -15245,6 +15656,8 @@ Source wording · Adult seven-trial pool: any preferred term under that MedDRA h
 
 Broader concept · [Skin infection](#ev.skin-infection)
 
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
+
 Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 Evidence · [ad-pool-coded](EVIDENCE.md#ad-pool-coded)
@@ -15287,6 +15700,8 @@ Prior inventory · [P03-H9](INVENTORY.md#p03-h9)
 A clinical infection of the skin or soft tissue, however the source identifies it.
 
 **Distinguish** — Staphylococcus aureus abundance on skin; Non-skin infections (by exclusion)
+
+Clinical outcomes · [Skin and soft tissue infection](EVENTS.md#skin)
 
 Evidence · [P03-P8](EVIDENCE.md#p03-p8) · [lad-skin](EVIDENCE.md#lad-skin) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [peds-terms](EVIDENCE.md#peds-terms) · [explore-terms](EVIDENCE.md#explore-terms) · [ad-pool-terms](EVIDENCE.md#ad-pool-terms) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [ad-bioday](EVIDENCE.md#ad-bioday) · [ad-records](EVIDENCE.md#ad-records) · [ad-meta-mono](EVIDENCE.md#ad-meta-mono) · [ad-meta-eight](EVIDENCE.md#ad-meta-eight) · [tralo-skin](EVIDENCE.md#tralo-skin) · [whim-cross-sites](EVIDENCE.md#whim-cross-sites)
 
@@ -15558,6 +15973,8 @@ A Gram-positive bacterium that colonizes the skin and nose and causes skin, soft
 
 Also indexed under · S. aureus
 
+Clinical outcomes · [Staphylococcus aureus and Pseudomonas aeruginosa](EVENTS.md#other-bacteria)
+
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [iowa-detection](EVIDENCE.md#iowa-detection) · [explore-surface](EVIDENCE.md#explore-surface)
@@ -15754,6 +16171,8 @@ An endpoint that permits either a biopsy finding or a blood antigen criterion to
 
 Also indexed under · CMV disease including laboratory events
 
+Clinical outcomes · [Cytomegalovirus](EVENTS.md#cmv)
+
 Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 Evidence · [lung-mixed-cmv](EVIDENCE.md#lung-mixed-cmv)
@@ -15772,6 +16191,8 @@ Earlier review headings · Reactivation
 Source wording · Wilson 1992: subclinical VZV viraemia by polymerase chain reaction on blood mononuclear cells \[P04-H11\]
 
 Broader concept · [Reactivation of a latent infection](#ev.reactivation)
+
+Clinical outcomes · [Reactivation and subclinical events](EVENTS.md#reactivation)
 
 Questions · [Timing of reactivation](ATLAS.md#zoster-order)
 
@@ -15795,6 +16216,8 @@ Earlier review headings · Asymptomatic parasitaemia; submicroscopic infection (
 Source wording · WHO malaria terminology: "Low-density blood-stage malaria infections that are not detected by conventional microscopy" \[page 14\]
 
 Broader concept · [Organism detection without clinical criteria](#ev.organism-detection)
+
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
 
 Clinical settings · [Scheduled surveys and clinical illness in Uganda](SETTINGS.md#uganda-surveys)
 
@@ -15873,6 +16296,8 @@ An event considered possibly infectious under a study’s reporting criteria, wi
 
 **Distinguish** — Fever, use of medication or a decision to test may have other causes.
 
+Clinical outcomes · [Suspected and clinically defined episodes](EVENTS.md#case-definitions)
+
 Evidence · [caps-suspected](EVIDENCE.md#caps-suspected)
 
 <a id="event.clinical-stability"></a>
@@ -15883,6 +16308,8 @@ Evidence · [caps-suspected](EVIDENCE.md#caps-suspected)
 The first period during which a patient meets the study’s clinical criteria continuously for the required interval.
 
 **Distinguish** — A trial can measure time to this event. Stable vital signs and recovery of daily activities can occur at different times.
+
+Clinical outcomes · [Organ support, discharge and clinical stability](EVENTS.md#support)
 
 Evidence · [step-stable](EVIDENCE.md#step-stable)
 
@@ -15963,6 +16390,8 @@ An infant illness classified using symptoms and laboratory evidence of respirato
 
 Also indexed under · Infant RSV LRTI
 
+Clinical outcomes · [Lower respiratory illness in adults and infants](EVENTS.md#lower-airway)
+
 Questions · [Signals in early infancy](ATLAS.md#neonatal-response)
 
 Evidence · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [neonatal-rsv](EVIDENCE.md#neonatal-rsv)
@@ -16005,6 +16434,21 @@ Also indexed under · Lee chronic GVHD symptom scale · Chronic GVHD symptom bur
 Questions · [Whose assessment, and which visit?](ATLAS.md#chronic-gvhd) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
 
 Evidence · [bmt0201-symptoms](EVIDENCE.md#bmt0201-symptoms) · [reach3-lee](EVIDENCE.md#reach3-lee) · [reach3-lee-any](EVIDENCE.md#reach3-lee-any)
+
+<a id="event.persistent-symptoms"></a>
+### Symptoms reported at follow-up
+
+*Clinical event · Atlas draft* · `event.persistent-symptoms`
+
+Symptoms that are still present, or reported again, at a later assessment after an illness. The onset and definition vary by study.
+
+**Distinguish** — Recording a symptom at two visits does not establish continuous symptoms between them or impaired daily functioning.
+
+Also indexed under · Ongoing symptoms · Persistent symptoms
+
+Clinical outcomes · [Recovery and persistent effects](EVENTS.md#recovery)
+
+Evidence · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms)
 
 <a id="site.synovium"></a>
 ### Synovial membrane of a joint
@@ -16853,6 +17297,8 @@ A patient-level sum of weighted illness episodes over an observation period. In 
 
 Also indexed under · TISS in the WHIM crossover trial
 
+Clinical outcomes · [Severity scales and lower-grade events](EVENTS.md#clinical-score)
+
 Questions · [Two active treatments for WHIM syndrome](ATLAS.md#whim-crossover)
 
 Evidence · [whim-cross-score](EVIDENCE.md#whim-cross-score)
@@ -17156,6 +17602,8 @@ In the STAMP study the admitting clinician listed tuberculosis among possible ex
 
 Also indexed under · Clinically suspected tuberculosis at admission · Admission differential diagnosis
 
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
+
 Clinical settings · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
 
 Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
@@ -17177,11 +17625,13 @@ Earlier review headings · TB case; person with presumptive TB (WHO)
 
 Source wording · WHO-TB-SURVEILLANCE-2024: TB case: "The occurrence of TB disease in a person." (Table 3.3, page 14) \[C3-O2\]
 
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
+
 Clinical settings · [HIV status in a household contact study](SETTINGS.md#matlosana) · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment) · [Repeated tuberculosis screening during biologic therapy](SETTINGS.md#biologic-retest) · [Household contact and community screening](SETTINGS.md#tb-contact) · [Tuberculosis disease in adolescent vaccine trials](SETTINGS.md#bcg-revaccination)
 
 Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup) · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) · [Interpreting immune tests during therapy](ATLAS.md#screening-context) · [Conversion and reversion during biologic therapy](ATLAS.md#tb-retesting) · [Which records count as mycobacterial disease?](ATLAS.md#mycobacterial-records)
 
-Evidence · [tb-incident](EVIDENCE.md#tb-incident) · [tb-era](EVIDENCE.md#tb-era) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [blantyre-imaging](EVIDENCE.md#blantyre-imaging) · [bcg-first-disease](EVIDENCE.md#bcg-first-disease) · [bcg-confirm-disease](EVIDENCE.md#bcg-confirm-disease) · [athens-disease](EVIDENCE.md#athens-disease) · [ibd-tb](EVIDENCE.md#ibd-tb) · [lee-course](EVIDENCE.md#lee-course) · [kim-disease](EVIDENCE.md#kim-disease) · [nhis-index-tb](EVIDENCE.md#nhis-index-tb) · [kp-tb-validation](EVIDENCE.md#kp-tb-validation) · [kp-rate-tb](EVIDENCE.md#kp-rate-tb) · [yoo-tb](EVIDENCE.md#yoo-tb) · [matlosana-tb](EVIDENCE.md#matlosana-tb) · [cortis-prevalent](EVIDENCE.md#cortis-prevalent) · [cortis-incident](EVIDENCE.md#cortis-incident) · [cortis-symptoms](EVIDENCE.md#cortis-symptoms) · [predict-full](EVIDENCE.md#predict-full) · [predict-qft](EVIDENCE.md#predict-qft) · [predict-spot](EVIDENCE.md#predict-spot) · [predict-five](EVIDENCE.md#predict-five) · [predict-ten](EVIDENCE.md#predict-ten) · [predict-bcg](EVIDENCE.md#predict-bcg) · [household-prevalent](EVIDENCE.md#household-prevalent) · [household-asymptomatic](EVIDENCE.md#household-asymptomatic) · [household-radiograph](EVIDENCE.md#household-radiograph) · [xphactor-symptoms](EVIDENCE.md#xphactor-symptoms) · [stamp-diagnosis](EVIDENCE.md#stamp-diagnosis) · [stamp-confirmed](EVIDENCE.md#stamp-confirmed) · [stamp-clinical](EVIDENCE.md#stamp-clinical)
+Evidence · [tb-incident](EVIDENCE.md#tb-incident) · [tb-era](EVIDENCE.md#tb-era) · [blantyre-symptoms](EVIDENCE.md#blantyre-symptoms) · [blantyre-imaging](EVIDENCE.md#blantyre-imaging) · [themba-condition](EVIDENCE.md#themba-condition) · [bcg-first-disease](EVIDENCE.md#bcg-first-disease) · [bcg-confirm-disease](EVIDENCE.md#bcg-confirm-disease) · [athens-disease](EVIDENCE.md#athens-disease) · [ibd-tb](EVIDENCE.md#ibd-tb) · [lee-course](EVIDENCE.md#lee-course) · [kim-disease](EVIDENCE.md#kim-disease) · [nhis-index-tb](EVIDENCE.md#nhis-index-tb) · [kp-tb-validation](EVIDENCE.md#kp-tb-validation) · [kp-rate-tb](EVIDENCE.md#kp-rate-tb) · [yoo-tb](EVIDENCE.md#yoo-tb) · [matlosana-tb](EVIDENCE.md#matlosana-tb) · [cortis-prevalent](EVIDENCE.md#cortis-prevalent) · [cortis-incident](EVIDENCE.md#cortis-incident) · [cortis-symptoms](EVIDENCE.md#cortis-symptoms) · [predict-full](EVIDENCE.md#predict-full) · [predict-qft](EVIDENCE.md#predict-qft) · [predict-spot](EVIDENCE.md#predict-spot) · [predict-five](EVIDENCE.md#predict-five) · [predict-ten](EVIDENCE.md#predict-ten) · [predict-bcg](EVIDENCE.md#predict-bcg) · [household-prevalent](EVIDENCE.md#household-prevalent) · [household-asymptomatic](EVIDENCE.md#household-asymptomatic) · [household-radiograph](EVIDENCE.md#household-radiograph) · [xphactor-symptoms](EVIDENCE.md#xphactor-symptoms) · [stamp-diagnosis](EVIDENCE.md#stamp-diagnosis) · [stamp-confirmed](EVIDENCE.md#stamp-confirmed) · [stamp-clinical](EVIDENCE.md#stamp-clinical)
 
 Prior inventory · [C3-O1](INVENTORY.md#c3-o1), [C3-O2](INVENTORY.md#c3-o2), [C3-O4](INVENTORY.md#c3-o4)
 
@@ -17201,6 +17651,8 @@ Earlier review headings · Bacteriologically confirmed (WHO) · TB disease, conf
 Source wording · IDSA-2026-IMMUNOMODULATORS: confirmed: M.tb identified by culture or molecular testing (page 9) \[C3-O1\] \| WHO-TB-SURVEILLANCE-2024: "A person from whom a biological specimen is positive by a WHO-recommended rapid diagnostic test, culture, or smear microscopy." \[Table 3.4, page 14; C3-O2\]
 
 Broader concept · [Tuberculosis disease](#ev.tb-disease)
+
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
 
 Clinical settings · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
 
@@ -17226,6 +17678,8 @@ Earlier review headings · Clinically diagnosed (WHO)
 Source wording · WHO-TB-SURVEILLANCE-2024: criteria for bacteriological confirmation not met; a practitioner has diagnosed TB disease and decided to give a full course of treatment \[C3-O2\]
 
 Broader concept · [Tuberculosis disease](#ev.tb-disease)
+
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
 
 Clinical settings · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
 
@@ -17268,6 +17722,8 @@ Also indexed under · latent TB infection · LTBI · M. tuberculosis infection
 Earlier review headings · Asymptomatic (two senses) · M.tb infection; latent TB infection (IDSA) · TB infection (WHO)
 
 Source wording · IDSA-2026-IMMUNOMODULATORS: asymptomatic, no radiologic or clinical findings of TB disease, positive tuberculin skin test or interferon gamma release assay (page 9) \[C3-O1\] \| WHO-TB-SURVEILLANCE-2024: "A state of persistent immune response to stimulation by M. tuberculosis antigens with no evidence of the clinical manifestations of TB disease." \[C3-O2\]
+
+Clinical outcomes · [Tuberculosis](EVENTS.md#tb)
 
 Questions · [Interpreting immune tests during therapy](ATLAS.md#screening-context)
 
@@ -17414,6 +17870,8 @@ Source wording · WHO malaria terminology: "Symptomatic malaria parasitaemia wit
 
 Broader concept · [Malaria](#ev.malaria)
 
+Clinical outcomes · [Malaria and parasite detection](EVENTS.md#malaria)
+
 Clinical settings · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
@@ -17430,6 +17888,8 @@ An illness that brings someone to clinical attention, counted as a visit under a
 **Distinguish** — One person can attend several times and receive multiple diagnoses. Care seeking can differ even for similar illness.
 
 Also indexed under · Sick-child visit · Illness visit
+
+Clinical outcomes · [Hospital and intensive care use](EVENTS.md#admissions)
 
 Questions · [Iron incorporation and later illness](ATLAS.md#iron-uptake)
 
@@ -17497,6 +17957,8 @@ Infection of the nose, throat or sinuses, counted as a clinical syndrome or a co
 
 Also indexed under · URTI · URI
 
+Clinical outcomes · [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat)
+
 Clinical settings · [Immune measurements at birth or in infancy](SETTINGS.md#newborn-response)
 
 Evidence · [gout-infection](EVIDENCE.md#gout-infection) · [siga-history-other](EVIDENCE.md#siga-history-other) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [lilac-registry](EVIDENCE.md#lilac-registry) · [subclass-clinical](EVIDENCE.md#subclass-clinical) · [hae-respiratory](EVIDENCE.md#hae-respiratory) · [ureca-colds](EVIDENCE.md#ureca-colds) · [peli-events](EVIDENCE.md#peli-events) · [leap-uri](EVIDENCE.md#leap-uri) · [palisade-uri](EVIDENCE.md#palisade-uri) · [gap-uri](EVIDENCE.md#gap-uri) · [tralo-urti](EVIDENCE.md#tralo-urti) · [nav-illness](EVIDENCE.md#nav-illness) · [cat-respiratory](EVIDENCE.md#cat-respiratory) · [waypoint-respiratory](EVIDENCE.md#waypoint-respiratory) · [neo-respiratory](EVIDENCE.md#neo-respiratory) · [pegasus-airway](EVIDENCE.md#pegasus-airway) · [apply-airway](EVIDENCE.md#apply-airway) · [appoint-airway](EVIDENCE.md#appoint-airway) · [gen501-airway](EVIDENCE.md#gen501-airway) · [sirius-airway](EVIDENCE.md#sirius-airway) · [elo-upper](EVIDENCE.md#elo-upper) · [higm4-history](EVIDENCE.md#higm4-history) · [cap-resolve](EVIDENCE.md#cap-resolve) · [whim-cross-sites](EVIDENCE.md#whim-cross-sites) · [xphactor-other](EVIDENCE.md#xphactor-other)
@@ -17540,6 +18002,8 @@ Infection of the bladder or kidneys, counted as a clinical syndrome or a coded a
 
 Also indexed under · UTI
 
+Clinical outcomes · [Urinary tract infection](EVENTS.md#urinary)
+
 Evidence · [ipi-urinary](EVIDENCE.md#ipi-urinary) · [sip-infections](EVIDENCE.md#sip-infections) · [alpha-uti](EVIDENCE.md#alpha-uti) · [alpha-extension](EVIDENCE.md#alpha-extension) · [reach2-urinary](EVIDENCE.md#reach2-urinary)
 
 Prior inventory · [P01-P3](INVENTORY.md#p01-p3)
@@ -17554,6 +18018,8 @@ Receipt of treatment for infection or a study-defined signal for early intervent
 **Distinguish** — A decision to treat depends on surveillance and treatment criteria. It can precede clinically apparent disease.
 
 Also indexed under · Antiviral treatment decision
+
+Clinical outcomes · [Treatment use, changes and response](EVENTS.md#treatment)
 
 Evidence · [cmv-treatment-use](EVIDENCE.md#cmv-treatment-use)
 
@@ -17640,6 +18106,8 @@ The primary clinical illness caused by varicella-zoster virus. Research reports 
 
 Also indexed under · Chickenpox · Chicken pox · Breakthrough varicella
 
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
+
 Clinical settings · [Childhood vaccination against varicella](SETTINGS.md#varicella)
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
@@ -17657,9 +18125,11 @@ The herpesvirus that causes varicella on first infection, stays latent in nerve 
 
 Also indexed under · VZV · Varicella zoster virus
 
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
+
 Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing of reactivation](ATLAS.md#zoster-order) · [Recall in older adults](ATLAS.md#zoster-age)
 
-Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [vz-diversity](EVIDENCE.md#vz-diversity) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-phase-b](EVIDENCE.md#varicella-phase-b) · [varicella-marker](EVIDENCE.md#varicella-marker) · [varicella-country](EVIDENCE.md#varicella-country) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [varicella-clinical](EVIDENCE.md#varicella-clinical) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-course](EVIDENCE.md#zoe-course) · [zoe-donor](EVIDENCE.md#zoe-donor) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy) · [zoe-clones](EVIDENCE.md#zoe-clones) · [oral-surveillance-zoster](EVIDENCE.md#oral-surveillance-zoster) · [rzv-cll-antibody](EVIDENCE.md#rzv-cll-antibody) · [rzv-cll-cell](EVIDENCE.md#rzv-cll-cell) · [rzv-cll-both](EVIDENCE.md#rzv-cll-both) · [rzv-cll-history](EVIDENCE.md#rzv-cll-history)
+Evidence · [P04-H1](EVIDENCE.md#p04-h1) · [P04-P1](EVIDENCE.md#p04-p1) · [P04-H6](EVIDENCE.md#p04-h6) · [P04-H7](EVIDENCE.md#p04-h7) · [P04-P10](EVIDENCE.md#p04-p10) · [vz-diversity](EVIDENCE.md#vz-diversity) · [marrow-varicella](EVIDENCE.md#marrow-varicella) · [sps-recall](EVIDENCE.md#sps-recall) · [sps-zoster](EVIDENCE.md#sps-zoster) · [sps-neuralgia](EVIDENCE.md#sps-neuralgia) · [sps-course](EVIDENCE.md#sps-course) · [lilac-infections](EVIDENCE.md#lilac-infections) · [varicella-gmc](EVIDENCE.md#varicella-gmc) · [varicella-positive](EVIDENCE.md#varicella-positive) · [varicella-phase-b](EVIDENCE.md#varicella-phase-b) · [varicella-marker](EVIDENCE.md#varicella-marker) · [varicella-country](EVIDENCE.md#varicella-country) · [varicella-earlier](EVIDENCE.md#varicella-earlier) · [varicella-clinical](EVIDENCE.md#varicella-clinical) · [ad-pool-composite](EVIDENCE.md#ad-pool-composite) · [zoe-sets](EVIDENCE.md#zoe-sets) · [zoe-cells](EVIDENCE.md#zoe-cells) · [zoe-cell-response](EVIDENCE.md#zoe-cell-response) · [zoe-antibody-age](EVIDENCE.md#zoe-antibody-age) · [zoe-antibody-diagnosis](EVIDENCE.md#zoe-antibody-diagnosis) · [zoe-cell-diagnosis](EVIDENCE.md#zoe-cell-diagnosis) · [zoe-diagnosis](EVIDENCE.md#zoe-diagnosis) · [zoe-all](EVIDENCE.md#zoe-all) · [zoe-review](EVIDENCE.md#zoe-review) · [zoe-neuralgia](EVIDENCE.md#zoe-neuralgia) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-background](EVIDENCE.md#zoe-background) · [zoe-serious](EVIDENCE.md#zoe-serious) · [zoe-course](EVIDENCE.md#zoe-course) · [zoe-donor](EVIDENCE.md#zoe-donor) · [transplant-early](EVIDENCE.md#transplant-early) · [transplant-early-igg](EVIDENCE.md#transplant-early-igg) · [v212-titre](EVIDENCE.md#v212-titre) · [v212-spots](EVIDENCE.md#v212-spots) · [v212-zoster](EVIDENCE.md#v212-zoster) · [v212-cancer-marker](EVIDENCE.md#v212-cancer-marker) · [v212-cancer-illness](EVIDENCE.md#v212-cancer-illness) · [bmt-proliferation](EVIDENCE.md#bmt-proliferation) · [bmt-reactivation](EVIDENCE.md#bmt-reactivation) · [zoe-older-antibody](EVIDENCE.md#zoe-older-antibody) · [zoe-older-cells](EVIDENCE.md#zoe-older-cells) · [zoe-fifty](EVIDENCE.md#zoe-fifty) · [zoe-seventy](EVIDENCE.md#zoe-seventy) · [zoe-clones](EVIDENCE.md#zoe-clones) · [oral-surveillance-zoster](EVIDENCE.md#oral-surveillance-zoster) · [rzv-cll-antibody](EVIDENCE.md#rzv-cll-antibody) · [rzv-cll-cell](EVIDENCE.md#rzv-cll-cell) · [rzv-cll-both](EVIDENCE.md#rzv-cll-both) · [rzv-cll-history](EVIDENCE.md#rzv-cll-history)
 
 Prior inventory · [P04-P1](INVENTORY.md#p04-p1), [P04-P2](INVENTORY.md#p04-p2), [P04-P3](INVENTORY.md#p04-p3), [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5), [P04-P6](INVENTORY.md#p04-p6), [P04-P7](INVENTORY.md#p04-p7), [P04-P8](INVENTORY.md#p04-p8), [P04-P9](INVENTORY.md#p04-p9), [P04-P10](INVENTORY.md#p04-p10), [P04-P11](INVENTORY.md#p04-p11), [P04-C1](INVENTORY.md#p04-c1), [P04-C2](INVENTORY.md#p04-c2), [P04-C3](INVENTORY.md#p04-c3), [P04-H1](INVENTORY.md#p04-h1), [P04-H2](INVENTORY.md#p04-h2), [P04-H3](INVENTORY.md#p04-h3), [P04-H4](INVENTORY.md#p04-h4), [P04-H5](INVENTORY.md#p04-h5), [P04-H6](INVENTORY.md#p04-h6), [P04-H7](INVENTORY.md#p04-h7), [P04-H8](INVENTORY.md#p04-h8), [P04-H9](INVENTORY.md#p04-h9), [P04-H10](INVENTORY.md#p04-h10), [P04-H11](INVENTORY.md#p04-h11)
 
@@ -17756,6 +18226,8 @@ Evidence of a virus in a sampled lymph node. The result pertains to that specime
 
 Also indexed under · Lymph node viral detection
 
+Clinical outcomes · [Adenovirus, molluscum, parvovirus and tissue findings](EVENTS.md#other-viruses)
+
 Evidence · [node-cvid-detection](EVIDENCE.md#node-cvid-detection)
 
 <a id="event.hiv-suppression"></a>
@@ -17768,6 +18240,8 @@ Plasma HIV RNA below a study threshold at a particular assessment or through a p
 **Distinguish** — A single visit does not establish durable suppression, recovery of immune function or elimination of infection.
 
 Also indexed under · HIV RNA suppression
+
+Clinical outcomes · [HIV suppression and AIDS-defining conditions](EVENTS.md#hiv)
 
 Evidence · [promote-rna](EVIDENCE.md#promote-rna)
 
@@ -18077,6 +18551,8 @@ Pain during an episode of herpes zoster, scored for intensity or duration by the
 **Distinguish** — Postherpetic neuralgia
 
 Source wording · ZOE-HSCT: duration of severe "worst" pain: Zoster Brief Pain Inventory score 3 or greater \[P04-P4\]
+
+Clinical outcomes · [Varicella and herpes zoster](EVENTS.md#vzv)
 
 Evidence · [sps-course](EVIDENCE.md#sps-course) · [zoe-course](EVIDENCE.md#zoe-course)
 

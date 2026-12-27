@@ -2,7 +2,7 @@
 
 **Research draft · 2026-12-27 · v0.2.0**
 
-[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
+[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · [Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · [Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · [Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · [Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · [Six-question pilot](PILOT.md) · [Offline edition](index.html)
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
@@ -316,8 +316,8 @@ The primary way the event was identified. Read the case definition for additiona
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Adjudicated outcome | 0 | 26 | 0 |
-| Clinical and laboratory criteria | 0 | 122 | 0 |
-| Clinical assessment | 0 | 60 | 0 |
+| Clinical and laboratory criteria | 0 | 124 | 0 |
+| Clinical assessment | 0 | 58 | 0 |
 | Defined study endpoint | 0 | 105 | 0 |
 | Laboratory detection | 0 | 66 | 0 |
 | Pooled or reviewed reports | 0 | 23 | 0 |
@@ -501,13 +501,13 @@ A definition may serve as a reference without a corresponding record. Counts of 
 | Term type | All terms | On a question or observation |
 |---|---:|---:|
 | Cell or cell state | 54 | 54 |
-| Clinical event | 153 | 150 |
+| Clinical event | 159 | 156 |
 | Design or analysis term | 110 | 100 |
 | Function | 75 | 75 |
-| Host measurement | 263 | 263 |
+| Host measurement | 262 | 262 |
 | Immune state | 105 | 103 |
 | Molecule or complex | 85 | 85 |
-| Organism or syndrome | 49 | 47 |
+| Organism or syndrome | 50 | 48 |
 | Perturbation | 153 | 153 |
 | Study distinction | 11 | 11 |
 | Tissue or compartment | 42 | 42 |

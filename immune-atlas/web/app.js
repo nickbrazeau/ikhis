@@ -6,6 +6,11 @@ const byId = rows => new Map(rows.map(row => [row.id, row]));
 const F = byId(families), Q = byId(entries), T = byId(terms), O = byId(observations);
 const S = byId(studies), H = byId(inventory);
 const {chapters,clinical,registrations,pilot,followup}=data;
+const eventTopics=data.topics, Topics=byId(eventTopics);
+const topicRows=t=>Object.values(t.uses).flat();
+const topicTerm=new Map(eventTopics.flatMap(t=>t.terms.map(k=>[k,t])));
+const topicReasons=grouped(eventTopics.flatMap(t=>Object.entries(t.uses).flatMap(
+  ([use,ids])=>ids.map(id=>({id,t,use})))),r=>[r.id]);
 const profiles=data.settings, Profiles=byId(profiles);
 const disorders=data.disorders, Disorders=byId(disorders);
 const interventions=data.interventions, Interventions=byId(interventions);
@@ -176,6 +181,7 @@ function observation(o, standalone=false) {
     ${o.prior ? `<a href="#archive/${o.prior}">Prior record · ${o.prior}</a>` : ""}
     ${priorPilot ? `<a href="#pilot/${priorPilot.id}">Pilot comparison · ${priorPilot.id}</a>` : ""}
     ${profile ? `<a href="#settings/${profile.id}">Clinical setting · ${esc(profile.name)}</a>` : ""}
+    ${join(topicReasons.get(o.id)||[],({t,use})=>`<a href="#events/${t.id}">${esc(t.name)} · ${esc(use)}</a>`)}
     ${join(followupByObs.get(o.id)||[],r=>`<a href="#followup/${r.id}">Follow-up · ${esc(r.name)}</a>`)}
     <span>Study · ${esc(o.study)}</span>${pick(o)}</div>
     ${chips(o.terms)}
@@ -184,12 +190,13 @@ function observation(o, standalone=false) {
   </div>`;
 }
 
-function evidence(rows) {
+function evidence(rows,topic=null) {
   return `<div class="evidence">${join(rows, o => {
     const s = S.get(o.source);
+    const match=topic?topic.terms.filter(k=>o.terms.includes(k)).map(k=>T.get(k).label).join(" · "):"";
     return `<details id="ev-${o.id}"><summary>
         ${role(o.arm)}
-        <span class="summary-title">${esc(o.outcome)}<small>${esc(o.population)}</small></span>
+        <span class="summary-title">${esc(o.outcome)}<small>${esc(o.population)}</small>${match?`<small>${esc(match)} · ${esc(o.context.ascertainment)}</small>`:""}</span>
         <span class="cite">${esc(sourceLabel(s))}<small>${esc(o.access)}</small></span>
         ${icon("plus")}</summary>${observation(o)}</details>`;
   })}</div>`;
@@ -264,6 +271,7 @@ function termPage(t) {
     ${interventionGuide(Interventions.get(t.id))}
     ${mappingList(t)}
     ${disorderByTerm.has(t.id)?`<h2>Immune disorders · IUIS 2026</h2>${disorderLink(disorderByTerm.get(t.id))}`:""}
+    ${topicTerm.has(t.id)?`<h2>Infections and outcomes</h2>${topicLink(topicTerm.get(t.id))}`:""}
     ${profilesByTerm.has(t.id)?`<h2>Clinical settings</h2>${join(profilesByTerm.get(t.id),profileLink)}`:""}
     ${tissues.length ? `<h2>Tissue guide</h2>${join(tissues,tissueLink)}`:""}
     ${qs.length ? `<h2>Questions</h2>${join(qs,questionLink)}`:""}
@@ -309,6 +317,29 @@ function disorderPage(group) {
       </section>`;
     })}
     ${rowLink("settings","All clinical settings","Compare who entered each study and what investigators counted.")}
+  </div>`;
+}
+
+const topicLink = t => rowLink("events/"+t.id,t.name,t.group+" · "+total(topicRows(t).length,"observation"));
+const topicOverview = () => rowLink("events","Infections and outcomes · "+eventTopics.length+" topics",
+  "Choose a diagnosis or a clinical outcome. See what role it played in each study.");
+
+function eventPage(t) {
+  const rows=topicRows(t).map(k=>O.get(k));
+  const reports=unique(rows.map(o=>o.source)).length;
+  return `<div class="page narrow">
+    <a class="return" href="#events">${icon("left")} Infections and outcomes</a>
+    ${sectionHead(t.group,t.name,t.reading)}
+    ${chips(t.terms)}
+    <div class="section-bar"><h2>${total(rows.length,"observation")} · ${total(reports,"source")}</h2>
+      <a href="#pathogen?topic=${t.id}">Filter or export ${icon("arrow")}</a></div>
+    <p class="fine">The headings describe the role of this topic. A result can belong to several topics.
+      Studies can share participants. A combined estimate cannot be assigned to one component.</p>
+    ${join(Object.entries(t.uses),([use,ids])=>`<section>
+      <div class="section-bar"><h2>${esc(use)} · ${ids.length}</h2>
+        <a href="#pathogen?topic=${t.id}&amp;topicRole=${encodeURIComponent(use)}">View group ${icon("arrow")}</a></div>
+      ${evidence(ids.map(k=>O.get(k)),t)}</section>`)}
+    <h2>Related clinical topics</h2>${join(t.related.map(k=>Topics.get(k)),topicLink)}
   </div>`;
 }
 
@@ -467,6 +498,7 @@ function coverage() {
     <h2>What links the observations?</h2>
     <p>A shared drug, disease or paper does not by itself establish a mechanism. The labels describe the main comparison in a question. Additional studies can have other designs.</p>
     ${rowLink("interventions","Treatments and probes · "+interventions.length+" interventions","Check which exposure changed and which participants shared it.")}
+    ${topicOverview()}
     ${rowLink("settings","Clinical settings · "+profiles.length+" profiles","Start with a diagnosis or a treatment and check who was included.")}
     ${rowLink("disorders","Immune disorders · "+disorderByTerm.size+" topics","Explore the 11 tables of the 2026 IUIS classification through selected studies.")}
     ${rowLink("followup","From measurement to follow-up · "+followup.length+" comparisons","Check which results came first and which participants contributed to the comparison.")}

@@ -324,6 +324,49 @@ def validate_followup(data, entries, obs):
             require(k in supported, f"{k} needs an earlier host measurement and individual follow-up")
 
 
+TOPIC_ROLES = (
+    "Reported finding", "Part of a broader result", "Course during or after illness",
+    "Defines comparison groups", "Case or testing criterion", "Starting clinical context",
+)
+
+
+def topic_index(data):
+    by_record, by_term = defaultdict(dict), {}
+    for topic in data["topics"]:
+        for role, rows in topic["uses"].items():
+            for k in rows:
+                by_record[k][topic["id"]] = role
+        for term in topic["terms"]:
+            by_term[term] = topic["id"]
+    return by_record, by_term
+
+
+def validate_topics(data, obs, terms):
+    clinical = {k: r for k, r in obs.items() if r["arm"] == "PATHOGEN"}
+    topics = index(data["topics"])
+    expected = {t for r in clinical.values() for t in r["terms"]
+                if terms[t]["type"] in {"organism or syndrome", "clinical event"}}
+    placed = set()
+    for key, topic in topics.items():
+        nonempty(topic, ("name", "group", "reading"))
+        references(topic, "terms", expected)
+        references(topic, "related", topics)
+        require(key not in topic["related"], f"{key} cannot be related to itself")
+        tags = set(topic["terms"])
+        require(not placed & tags, f"{key} duplicates a clinical term")
+        placed.update(tags)
+        matching = {k for k, r in clinical.items() if tags.intersection(r["terms"])}
+        tagged = set()
+        for role, rows in topic["uses"].items():
+            require(role in TOPIC_ROLES, f"{key} invalid clinical role {role}")
+            references(dict(id=key, rows=rows), "rows", matching)
+            require(not tagged.intersection(rows), f"{key} multiple roles for one result")
+            tagged.update(rows)
+        require(matching == tagged, f"{key} missing clinical roles {sorted(matching - tagged)}")
+    require(placed == expected, f"Missing clinical term placements {sorted(expected - placed)}")
+    require(set(topic_index(data)[0]) == set(clinical), "Some clinical observations have no topic")
+
+
 def setting_index(data):
     """One location per clinical record, with any number of dictionary paths."""
     by_record, by_term = {}, defaultdict(list)
@@ -576,7 +619,7 @@ def collection():
     return dict(vocabularies=vocabulary_credit(), synthesis=curated("synthesis"),
                 chapters=chapters, clinical=curated("clinical"), context_fields=fields,
                 registrations=regs, review=curated("review"), followup=curated("followup"),
-                settings=curated("settings"), disorders=curated("disorders"),
+                topics=curated("events"), settings=curated("settings"), disorders=curated("disorders"),
                 interventions=curated("interventions"),
                 edition=dict(curated("edition"), earlier=list(FOLLOWUP)),
                 families=families(), entries=entries,
@@ -720,6 +763,7 @@ def validate(data):
     validate_followup(data, entries, obs)
     validate_synthesis(data, entries, obs, fam)
     validate_settings(data, obs, terms)
+    validate_topics(data, obs, terms)
     validate_disorders(data, obs, terms)
     validate_interventions(data, obs, terms)
     for route in index(data["clinical"]).values():
@@ -791,7 +835,7 @@ def start(data, title):
             f"**{info['status']} · {info['date']} · v{info['version']}**", "",
             "[Overview](README.md) · [Worked comparisons](SYNTHESIS.md) · [Questions](ATLAS.md) · [Evidence](EVIDENCE.md) · "
             "[Measurements](MEASURES.md) · [Tissues](TISSUES.md) · [Clinical index](CLINICAL.md) · "
-            "[Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
+            "[Clinical outcomes](EVENTS.md) · [Clinical settings](SETTINGS.md) · [Immune disorders](CONDITIONS.md) · [Interventions](INTERVENTIONS.md) · "
             "[Follow-up](FOLLOWUP.md) · [Dictionary](DICTIONARY.md) · "
             "[Sources](SOURCES.md) · [Coverage](COVERAGE.md) · [Earlier records](INVENTORY.md) · "
             "[Six-question pilot](PILOT.md) · [Offline edition](index.html)", "",
@@ -932,6 +976,7 @@ def clinical_md(data, questions, obs, terms, obs_entries, term_obs):
     out = start(data, "IKHIS · Clinical index")
     out += ["[Examples](#cases) · [Organisms and syndromes](#organisms) · [Event definitions](#events) · "
             "[Immune states](#states) · [Interventions](#interventions) · [All clinical observations](#clinical)", "",
+            "Browse [infections and clinical outcomes](EVENTS.md) to see the role each topic plays in a study. "
             "Begin with the event, its definition and the people under observation. "
             "Ask when the immune state was documented. Follow the link to the host measurement "
             "only after checking who contributed to each comparison.", ""]
@@ -1339,6 +1384,39 @@ def disorders_md(data, obs, terms, term_obs):
     return out
 
 
+def topics_md(data, questions, obs, terms, obs_entries):
+    topics = index(data["topics"])
+    groups = defaultdict(list)
+    for t in topics.values():
+        groups[t["group"]].append(t)
+    out = start(data, "IKHIS · Infections and clinical outcomes")
+    out += ["Start with an organism, a presentation or a clinical outcome. Read the role of the topic "
+            "alongside what the study counted. A diagnosis may identify who entered a study, define a "
+            "comparison or contribute to a larger result. A combined effect does not apply separately "
+            "to each component.", "",
+            "Each clinical observation can appear in several topics. Counts describe records, not "
+            "people, independent studies or comparative risks. Follow the result for its denominator, "
+            "time window, uncertainty and source. Follow the question to read the HOST measurements.", ""]
+    for group, items in groups.items():
+        out += ["### " + md(group), "", " · ".join(link("", item["id"], item["name"])
+                                                  for item in items), ""]
+    for k, t in topics.items():
+        out += [anchor(k), "## " + md(t["name"]), "", md(t["reading"]), "",
+                "Definitions · " + joinlinks("DICTIONARY.md", t["terms"], terms, "label"), "",
+                "Related · " + joinlinks("", t["related"], topics, "name"), ""]
+        for role, ids in t["uses"].items():
+            out += [f"### {role} · {len(ids)}", ""]
+            for i in ids:
+                o = obs[i]
+                tags = [u for u in t["terms"] if u in o["terms"]]
+                out += [f"- **{md(o['study'])}** · " + link("EVIDENCE.md", i, o["outcome"]) +
+                        " · " + md(o["context"]["ascertainment"]),
+                        "  - Matched · " + joinlinks("DICTIONARY.md", tags, terms, "label"),
+                        "  - Both arms · " + joinlinks("ATLAS.md", obs_entries[i], questions, "name")]
+            out.append("")
+    return out
+
+
 def settings_md(data, questions, obs, terms, obs_entries):
     out = start(data, "IKHIS · Clinical settings")
     groups = setting_groups(data)
@@ -1512,6 +1590,8 @@ def markdown(data):
     access = Counter(r["access"] for r in studies.values())
     profiles = index(data["settings"])
     by_record, by_term = setting_index(data)
+    topics = index(data["topics"])
+    topic_obs, topic_terms = topic_index(data)
     interventions = index(data["interventions"])
     disorders_by_term = disorder_terms(data)
     followups = index(data["followup"])
@@ -1605,6 +1685,8 @@ def markdown(data):
             if k in by_record:
                 key = by_record[k]
                 ledger += ["Clinical setting · " + link("SETTINGS.md", key, profiles[key]["name"]), ""]
+            for tag, role in topic_obs[k].items():
+                ledger += [link("EVENTS.md", tag, topics[tag]["name"]) + " · " + role, ""]
             if k in trace_evidence:
                 ledger += ["Follow-up · " + joinlinks("FOLLOWUP.md", trace_evidence[k], followups, "name"), ""]
             if k in pilot:
@@ -1659,6 +1741,9 @@ def markdown(data):
             book.append("")
         if k in interventions:
             book += ["Study comparisons · " + link("INTERVENTIONS.md", "tx-" + k, interventions[k]["group"]), ""]
+        if k in topic_terms:
+            dest = topic_terms[k]
+            book += ["Clinical outcomes · " + link("EVENTS.md", dest, topics[dest]["name"]), ""]
         if k in disorders_by_term:
             group = disorders_by_term[k]
             book += ["IUIS 2026 · " + link("CONDITIONS.md", "dx-" + k, group["name"]), ""]
@@ -1681,6 +1766,7 @@ def markdown(data):
         "SYNTHESIS.md": synthesis_md(data, questions, obs, studies),
         "CONDITIONS.md": disorders_md(data, obs, terms, term_obs),
         "INTERVENTIONS.md": interventions_md(data, obs, terms, term_obs),
+        "EVENTS.md": topics_md(data, questions, obs, terms, obs_entries),
         "SETTINGS.md": settings_md(data, questions, obs, terms, obs_entries),
         "CLINICAL.md": clinical_md(data, questions, obs, terms, obs_entries, term_obs),
         "COVERAGE.md": coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries),

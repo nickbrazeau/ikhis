@@ -73,6 +73,7 @@ function home() {
     <section class="begin"><div><h2>Start with a clinical observation</h2>
       ${join([clinical[0],clinical[1],clinical.at(-2)],caseLink)}
       <a class="anchor" href="#clinical">All ${clinical.length} clinical examples ${icon("arrow")}</a>
+      <p><a href="#events">Browse ${eventTopics.length} clinical topics ${icon("arrow")}</a></p>
       <p><a href="#settings">Browse ${profiles.length} clinical settings ${icon("arrow")}</a></p>
       <p><a href="#interventions">Start with a treatment or vaccine ${icon("arrow")}</a></p>
       <p><a href="#disorders">Find immune disorders by IUIS group ${icon("arrow")}</a></p></div>
@@ -134,6 +135,7 @@ function clinicalPage() {
   return `<div class="page">
     ${sectionHead("Arm 02 · PATHOGEN","Start with a clinical event",
       "Who could experience the event? What counted as a case? Follow each example from the clinical denominator back to a host measurement.")}
+    ${topicOverview()}
     <p><a href="#settings">Browse study populations ${icon("arrow")}</a> ·
       <a href="#disorders">Immune disorders by IUIS group ${icon("arrow")}</a></p>
     <a class="call" href="#pathogen">Explore all ${observations.filter(o=>o.arm==="PATHOGEN").length} clinical observations ${icon("arrow")}</a>

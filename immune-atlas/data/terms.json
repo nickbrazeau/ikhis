@@ -535,8 +535,7 @@
     "definition": "A respiratory virus studied through antibody measurements, laboratory-confirmed episodes and records of illness attributed to RSV. The method of identification differs by study.",
     "apart": "An antibody result, a positive respiratory sample and admission for RSV-associated illness are distinct.",
     "aliases": [
-      "RSV",
-      "RSV-associated admission"
+      "RSV"
     ]
   },
   {
@@ -546,8 +545,7 @@
     "definition": "A positive result for an organism or its material in a defined specimen, with or without clinical illness.",
     "apart": "Repeated positive samples may come from the same episode. A positive specimen does not establish causation.",
     "aliases": [
-      "PCR positivity",
-      "Positive swab"
+      "Positive specimen test"
     ]
   },
   {
@@ -1065,12 +1063,11 @@
   {
     "id": "event.secondary",
     "label": "Secondary infection during acute care",
-    "definition": "An infection recorded after an initial illness or admission according to the study’s timing and diagnostic criteria.",
-    "apart": "A treatment-based definition also reflects clinical practice. Survival and time at risk can differ.",
+    "definition": "An infection recorded after an initial illness or admission during acute care. Each study specifies its own timing and diagnostic criteria.",
+    "apart": "A later diagnosis in the community and an illness present on admission differ from a new infection documented in acute care.",
     "type": "clinical event",
     "aliases": [
-      "nosocomial infection",
-      "hospital-acquired infection"
+      "Secondary infection"
     ]
   },
   {
@@ -3349,7 +3346,7 @@
     "label": "Hospital readmission",
     "definition": "A return to inpatient care after discharge. Studies may count people with a return or count each admission over follow-up.",
     "apart": "Death can prevent subsequent observation. A composite of death or readmission differs from a count of infections.",
-    "type": "host measurement",
+    "type": "clinical event",
     "aliases": [
       "rehospitalization",
       "readmittance"
@@ -4330,8 +4327,7 @@
     "apart": "Healing the index wound can coexist with a different wound on the same foot. A later recurrence requires prior healing.",
     "type": "clinical event",
     "aliases": [
-      "Wound closure",
-      "Ulcer recurrence"
+      "Wound closure"
     ]
   },
   {
@@ -5854,7 +5850,7 @@
     "type": "clinical event",
     "aliases": [
       "AIDS event",
-      "New AIDS diagnosis"
+      "New AIDS-defining condition"
     ]
   },
   {
@@ -8199,6 +8195,67 @@
     "aliases": [
       "ILI",
       "Influenza-like syndrome"
+    ]
+  },
+  {
+    "id": "event.later-infection",
+    "label": "Infection recorded after an earlier illness",
+    "definition": "A later infection diagnosis or consultation during follow-up after an index illness. The study specifies the starting time, excluded diagnoses and observation period.",
+    "apart": "A later record need not reflect acquisition during a hospital stay. A follow-up visit can document illness that began earlier.",
+    "type": "clinical event",
+    "aliases": [
+      "Subsequent infection after illness"
+    ]
+  },
+  {
+    "id": "event.amputation",
+    "label": "Amputation during foot ulcer follow-up",
+    "definition": "Removal of part or all of the affected foot or limb, recorded during clinical follow-up of a foot ulcer. The level and counting rule depend on the study.",
+    "apart": "A person can have a recorded amputation and subsequent healing. These outcomes need not be mutually exclusive.",
+    "type": "clinical event",
+    "aliases": [
+      "Limb amputation"
+    ]
+  },
+  {
+    "id": "event.ulcer-recurrence",
+    "label": "Recurrence of an index ulcer",
+    "definition": "The study records a return of ulceration at the site of the original wound after it was classified as healed.",
+    "apart": "Only those who first heal can contribute to this recurrence comparison. A new lesion at another site may have a separate definition.",
+    "type": "clinical event",
+    "aliases": [
+      "Ulcer recurrence"
+    ]
+  },
+  {
+    "id": "event.persistent-symptoms",
+    "label": "Symptoms reported at follow-up",
+    "definition": "Symptoms that are still present, or reported again, at a later assessment after an illness. The onset and definition vary by study.",
+    "apart": "Recording a symptom at two visits does not establish continuous symptoms between them or impaired daily functioning.",
+    "type": "clinical event",
+    "aliases": [
+      "Ongoing symptoms",
+      "Persistent symptoms"
+    ]
+  },
+  {
+    "id": "event.self-recovery",
+    "label": "Self-assessed recovery from illness",
+    "definition": "A participant’s global judgment of whether recovery from an illness is complete at the time of an assessment.",
+    "apart": "A person can report recovery despite a residual symptom or a test abnormality. A functional score and a self-rating answer different questions.",
+    "type": "clinical event",
+    "aliases": [
+      "Patient-reported recovery"
+    ]
+  },
+  {
+    "id": "og.parvovirus",
+    "label": "Human parvovirus in clinical reports",
+    "definition": "A viral finding identified as a human parvovirus in a clinical report, at the level of identification available in that report.",
+    "apart": "A laboratory finding around the onset of illness does not establish attribution of the syndrome.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "Human parvovirus"
     ]
   }
 ]
