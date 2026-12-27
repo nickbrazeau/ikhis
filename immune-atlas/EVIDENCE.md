@@ -22110,11 +22110,11 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 **21 had negative sputum, 41 were classified as colonized and 20 as having acute infection.** No contrast interval reported in the abstract.
 
 - Multicenter longitudinal cohort · Children and young adults with primary ciliary dyskinesia at seven Italian centers, mean age 16.1 years · Respiratory samples
-- Index · Inborn disorder · Airway · Composite or mixed endpoints · Clinical assessment · Syndrome without specified cause · Established immune alteration · Descriptive follow-up
+- Index · Inborn disorder · Airway · Composite or mixed endpoints · Clinical and laboratory criteria · Mixed or unspecified microbiology · Established immune alteration · Descriptive follow-up
 - Comparison — Classification among participants at enrollment
 - Denominator — 82 participants
 - Window — Entry assessment
-- Limits — The categories reflect study definitions at entry. The sample included people already in specialty care.
+- Limits — Participants were already in specialty care. The study used clinical assessments and sputum cultures. A positive culture alone does not separate colonization from acute infection.
 
 [Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/)
 
@@ -22132,11 +22132,11 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 **75% of those colonized remained in that category and 52% of those negative stayed negative. Among those classified with acute infection, 40% entered the colonized group and 40% had negative sputum.** No contrast interval reported in the abstract.
 
 - Multicenter longitudinal cohort · Children and young adults with primary ciliary dyskinesia at seven Italian centers, mean age 16.1 years · Respiratory samples
-- Index · Inborn disorder · Airway · Persistence or clearance · Clinical assessment · Syndrome without specified cause · Established immune alteration · Descriptive follow-up
+- Index · Inborn disorder · Airway · Persistence or clearance · Clinical and laboratory criteria · Mixed or unspecified microbiology · Established immune alteration · Descriptive follow-up
 - Comparison — Month 12 status by entry category
 - Denominator — Initial groups of 41 colonized, 21 negative and 20 with acute infection. Group-specific follow-up denominators unclear.
 - Window — Quarterly assessments through month 12
-- Limits — The organism could change within the same category. Percentages are as reported. Final counts in each initial group are unavailable in the abstract.
+- Limits — The same category at a later visit could involve a different organism. These are reported percentages, with no final counts by initial group in the abstract.
 
 [Ferraro 2026](SOURCES.md#42910897) · PMID-42910897 · [PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/)
 
@@ -26261,8 +26261,8 @@ Questions · [Regulation during critical illness](ATLAS.md#regulation-in-icu)
 
 **There were 18 versus 21 infections, or 2.11 versus 2.19 per 100 person-years. The incidence rate ratio was 0.97.** 95% CI 0.51–1.84. The interval includes substantial changes in either direction.
 
-- Chart review of a registry cohort before and after treatment initiation · People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · Hospital records
-- Index · Inflammatory bowel disease · Clinical follow-up · Health care use · Clinical assessment · Broad infection grouping · Therapy or care strategy · Within-person change
+- Retrospective chart review of patients identified through SWIBREG. Treating physicians diagnosed infections during routine care. · People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · Hospital records
+- Index · Inflammatory bowel disease · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Within-person change
 - Comparison — First year on treatment versus the preceding year
 - Denominator — 980 patients. The pretreatment year contributed 958 person-years and the first treatment year 854.
 - Window — A year either side of anti-TNF initiation
@@ -26283,8 +26283,8 @@ Questions · [When the observation period begins](ATLAS.md#inflammation-interval
 
 **Rates were 1.22 versus 2.19 per 100 person-years. The incidence rate ratio was 0.56.** 95% CI 0.33–0.95. There were 59 events in the entire post-initiation analysis, including 18 in year one.
 
-- Chart review of a registry cohort before and after treatment initiation · People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · Hospital records
-- Index · Inflammatory bowel disease · Clinical follow-up · Health care use · Clinical assessment · Broad infection grouping · Therapy or care strategy · Observational groups
+- Retrospective chart review of patients identified through SWIBREG. Treating physicians diagnosed infections during routine care. · People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016 · Hospital records
+- Index · Inflammatory bowel disease · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
 - Comparison — Time after year one versus the year before treatment
 - Denominator — 41 first events over 3,359 person-years beyond year one. The reference period had 21 over 958 person-years.
 - Window — Follow-up beyond the first year of therapy

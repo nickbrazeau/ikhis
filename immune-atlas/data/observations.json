@@ -16222,7 +16222,9 @@
       "state.pcd",
       "site.airway",
       "ev.colonization-or-carriage",
-      "read.detection"
+      "read.detection",
+      "ev.respiratory-illness",
+      "ev.organism-detection"
     ],
     "id": "pcd-baseline",
     "arm": "PATHOGEN",
@@ -16230,7 +16232,7 @@
     "outcome": "Initial categories based on respiratory microbiology and illness",
     "estimate": "21 had negative sputum, 41 were classified as colonized and 20 as having acute infection.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The categories reflect study definitions at entry. The sample included people already in specialty care.",
+    "qualification": "Participants were already in specialty care. The study used clinical assessments and sputum cultures. A positive culture alone does not separate colonization from acute infection.",
     "locator": "Abstract, results"
   },
   {
@@ -16247,7 +16249,9 @@
       "state.pcd",
       "site.airway",
       "ev.colonization-or-carriage",
-      "read.detection"
+      "read.detection",
+      "ev.respiratory-illness",
+      "ev.organism-detection"
     ],
     "id": "pcd-state",
     "arm": "PATHOGEN",
@@ -16255,7 +16259,7 @@
     "outcome": "Persistence or change of category",
     "estimate": "75% of those colonized remained in that category and 52% of those negative stayed negative. Among those classified with acute infection, 40% entered the colonized group and 40% had negative sputum.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The organism could change within the same category. Percentages are as reported. Final counts in each initial group are unavailable in the abstract.",
+    "qualification": "The same category at a later visit could involve a different organism. These are reported percentages, with no final counts by initial group in the abstract.",
     "locator": "Abstract, results"
   },
   {
@@ -26475,7 +26479,7 @@
     "study": "SWIBREG-FIVE",
     "setting": "Inflammatory bowel disease",
     "population": "People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016",
-    "design": "Chart review of a registry cohort before and after treatment initiation",
+    "design": "Retrospective chart review of patients identified through SWIBREG. Treating physicians diagnosed infections during routine care.",
     "compartment": "Hospital records",
     "denominator": "980 patients. The pretreatment year contributed 958 person-years and the first treatment year 854.",
     "contrast": "First year on treatment versus the preceding year",
@@ -26501,7 +26505,7 @@
     "study": "SWIBREG-FIVE",
     "setting": "Inflammatory bowel disease",
     "population": "People aged 6–87 with inflammatory bowel disease starting anti-TNF treatment at five Swedish hospitals in 1999–2016",
-    "design": "Chart review of a registry cohort before and after treatment initiation",
+    "design": "Retrospective chart review of patients identified through SWIBREG. Treating physicians diagnosed infections during routine care.",
     "compartment": "Hospital records",
     "denominator": "41 first events over 3,359 person-years beyond year one. The reference period had 21 over 958 person-years.",
     "contrast": "Time after year one versus the year before treatment",

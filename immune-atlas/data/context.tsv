@@ -471,11 +471,11 @@ palisade-challenge	Noninfectious challenge	Functional challenge outcome	Whole pe
 palisade-events	Assigned treatment or comparison	Clinical course	Whole person	-	-	-	-	-
 pandemic-cells	Cell or tissue assay	Cell state or expression	Blood or serum	-	-	-	-	-
 pandemic-illness	-	-	Clinical follow-up	Course after diagnosis	Defined study endpoint	Viral	Earlier immune marker	Marker-defined groups
-pcd-baseline	-	-	Airway	Composite or mixed endpoints	Clinical assessment	Syndrome without specified cause	Established immune alteration	Descriptive follow-up
+pcd-baseline	-	-	Airway	Composite or mixed endpoints	Clinical and laboratory criteria	Mixed or unspecified microbiology	Established immune alteration	Descriptive follow-up
 pcd-care	-	Symptoms or reactivity	Airway	-	-	-	-	-
 pcd-detections	-	-	Airway	Detection or carriage	Symptoms or diary	Bacterial	Established immune alteration	Observational groups
 pcd-ever	-	-	Airway	Persistence or clearance	Laboratory detection	Bacterial	Established immune alteration	Descriptive follow-up
-pcd-state	-	-	Airway	Persistence or clearance	Clinical assessment	Syndrome without specified cause	Established immune alteration	Descriptive follow-up
+pcd-state	-	-	Airway	Persistence or clearance	Clinical and laboratory criteria	Mixed or unspecified microbiology	Established immune alteration	Descriptive follow-up
 pdmc-events	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	No organism assigned	Assigned prevention or vaccine	Randomized groups
 pdmc-hgb	Assigned treatment or comparison	Blood count or hemoglobin index	Blood or serum	-	-	-	-	-
 pdmc-malawi	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Infectious and noninfectious conditions	Assigned prevention or vaccine	Randomized groups
@@ -1008,8 +1008,8 @@ infect-treg	-	-	Blood with paired assessment	New event	Adjudicated outcome	Broad
 infect-early	-	-	Blood with paired assessment	New event	Adjudicated outcome	Broad infection grouping	Earlier immune marker	Marker-defined groups
 infect-later	-	-	Blood with paired assessment	New event	Adjudicated outcome	Broad infection grouping	Earlier immune marker	Marker-defined groups
 swibreg-crp	Treatment in clinical care	Soluble marker	Blood or serum	-	-	-	-	-
-swibreg-first	-	-	Clinical follow-up	Health care use	Clinical assessment	Broad infection grouping	Therapy or care strategy	Within-person change
-swibreg-late	-	-	Clinical follow-up	Health care use	Clinical assessment	Broad infection grouping	Therapy or care strategy	Observational groups
+swibreg-first	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Within-person change
+swibreg-late	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 espresso-periods	-	Tissue structure	Intestine	-	-	-	-	-
 espresso-codes	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Earlier immune marker	Marker-defined groups
 renal-care-binding	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-

@@ -270,14 +270,14 @@ The primary way the event was identified. Read the case definition for additiona
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Adjudicated outcome | 0 | 25 | 0 |
-| Clinical and laboratory criteria | 0 | 97 | 0 |
-| Clinical assessment | 0 | 59 | 0 |
+| Clinical and laboratory criteria | 0 | 99 | 0 |
+| Clinical assessment | 0 | 55 | 0 |
 | Defined study endpoint | 0 | 100 | 0 |
 | Laboratory detection | 0 | 60 | 0 |
 | Pooled or reviewed reports | 0 | 23 | 0 |
 | Post-discharge assessment | 0 | 7 | 0 |
 | Recorded clinical history | 0 | 44 | 0 |
-| Records, registry or codes | 0 | 106 | 0 |
+| Records, registry or codes | 0 | 108 | 0 |
 | Spontaneous or safety reports | 0 | 4 | 0 |
 | Surveillance | 0 | 18 | 0 |
 | Symptoms or diary | 0 | 18 | 0 |
@@ -293,11 +293,12 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 | Broad infection grouping | 0 | 229 | 0 |
 | Fungal | 0 | 12 | 0 |
 | Infectious and noninfectious conditions | 0 | 9 | 0 |
+| Mixed or unspecified microbiology | 0 | 2 | 0 |
 | Mycobacterial | 0 | 12 | 0 |
 | No organism assigned | 0 | 22 | 0 |
 | Parasitic | 0 | 53 | 0 |
 | Several specified classes | 0 | 11 | 0 |
-| Syndrome without specified cause | 0 | 92 | 0 |
+| Syndrome without specified cause | 0 | 90 | 0 |
 | Viral | 0 | 191 | 0 |
 
 ### Clinical setting in time
