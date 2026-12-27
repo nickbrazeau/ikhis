@@ -1299,7 +1299,7 @@
     "timing": "Group results only",
     "sequence": "One historical trial described antibody in a vaccine arm and infection surveillance of randomized patients over 435 days.",
     "finding": "The authors reported 88% serological response and 78% efficacy against all recorded infections.",
-    "limit": "The abstract says patients with events lacked evidence of vaccine-induced antibody. It gives no dated, complete breakdown by response status. Staff were studied separately."
+    "limit": "The cases lacked evidence of vaccine-induced antibody. Five of seven infections in vaccine recipients preceded completion of vaccination. No dated comparison by earlier antibody response is available. Staff were studied separately."
   },
   {
     "id": "essen-detection",
@@ -1409,9 +1409,9 @@
     "clinical": "desmyter-cases",
     "association": "desmyter-cases",
     "timing": "Uncertain order",
-    "sequence": "The report gives a trial-wide antibody comparison and describes the patients in whom infection occurred. The abstract does not place each assay relative to the infection.",
-    "finding": "The authors reported no evidence of a vaccine-induced antibody response in the patient cases.",
-    "limit": "The incidence comparison was by assignment. No table of cases and people at risk by measured response is available in the abstract."
+    "sequence": "The trial recorded seven infections among vaccine recipients. The thesis places five before completion of vaccination. The date of the antibody measurement relative to each illness is unavailable.",
+    "finding": "The trial abstract and the thesis report no evidence of a vaccine-induced antibody response among patients who developed infection.",
+    "limit": "The study compared incidence by assignment. Neither report gives a complete table of cases and people at risk by their earlier measured antibody status."
   },
   {
     "id": "hillel-retest",
@@ -1760,8 +1760,8 @@
     "clinical": "subclass-clinical",
     "association": "subclass-early",
     "timing": "Uncertain order",
-    "sequence": "The authors assessed both responses around months one, three and six. A clinical review specifies improvement at three months.",
-    "finding": "Of 72 participants, 69 improved clinically. Twelve of those had inadequate serologic responses according to the original abstract.",
+    "sequence": "The authors assessed responses around months one, three and six. The Spanish review describes six months of observation. The intersociety review specifies a three-month assessment.",
+    "finding": "Of 72 participants, 69 improved clinically. The Spanish review and the article abstract both identify 12 of these 69 as having an inadequate antibody response.",
     "limit": "The source does not align the date of each infection with the antibody test or present every combination by prior vaccination. Improvement over the observation period cannot be read as prediction of later episodes."
   },
   {

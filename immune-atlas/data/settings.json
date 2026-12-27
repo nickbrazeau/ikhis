@@ -1918,7 +1918,8 @@
       "freiburg-immune",
       "freiburg-health",
       "paris-invasive",
-      "paris-age"
+      "paris-age",
+      "asplenia-admitted"
     ],
     "terms": [
       "state.asplenia",

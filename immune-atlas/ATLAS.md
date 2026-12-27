@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1848 observations · 864 source records · 1138 terms
+286 questions across 12 families · 1849 observations · 864 source records · 1138 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 864 source records, 54 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 864 source records, 40 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -4566,7 +4566,7 @@ Evidence · [Splenic retention of red cells with altered deformability](EVIDENCE
 
 **PATHOGEN** — In Freiburg, 100 of 426 people had 164 infection-related admissions. Nineteen had severe sepsis or shock. The association with other illnesses was substantial and imprecise. In a French pediatric series, five children had six invasive infections after surgery.
 
-Evidence · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis) · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children) · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions) · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine) · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune) · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health) · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive) · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
+Evidence · [Standardized incidence of hospitalization for sepsis](EVIDENCE.md#asplenia-sepsis) · [Death within 30 days of an admission for sepsis](EVIDENCE.md#asplenia-admitted) · [Hospital admission with sepsis after childhood splenectomy](EVIDENCE.md#asplenia-children) · [People and hospital admissions for infection](EVIDENCE.md#freiburg-admissions) · [First and recurrent severe sepsis or septic shock](EVIDENCE.md#freiburg-sepsis) · [Pneumococcal attribution among documented severe sepsis episodes](EVIDENCE.md#freiburg-history) · [Previous pneumococcal vaccination and first severe sepsis or shock](EVIDENCE.md#freiburg-vaccine) · [Immunosuppression at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-immune) · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health) · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive) · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
 
 **Two results in detail** · Different study labels
 
@@ -6198,7 +6198,7 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 Evidence · [Pneumococcal response across symptoms and subsequent treatment](EVIDENCE.md#nz-response)
 
-**PATHOGEN** — Pneumonia was part of the recorded history. The study also reported acceptance for treatment. US registries of X-linked disease counted people who had ever experienced an infection.
+**PATHOGEN** — The New Zealand cohort recorded pneumonia histories and acceptance for treatment. The US reports on X-linked disease distinguish the presenting problem from any infection in the recorded history.
 
 Evidence · [Recorded pneumonia in groups defined by symptoms and subsequent care](EVIDENCE.md#nz-pneumonia) · [Initial presentation and lifetime infection history](EVIDENCE.md#xla-earlier) · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid)
 
@@ -6217,7 +6217,7 @@ Shared study labels · NZHS
 
 **Shared cohort** — A lifetime history, a new episode and a decision to offer therapy are three different endpoints. The time at risk for a registry history varies from one participant to the next.
 
-**Limits** — The clinical decision incorporated the measurements under study. It cannot independently validate them. The US registries covered a different disorder and may share participants.
+**Limits** — The treatment decision incorporated the tests under study. It cannot independently validate them. The later US analysis excluded the earlier datasets, but repeat enrollment of individual people is unresolved.
 
 Dictionary · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Hypogammaglobulinaemia](DICTIONARY.md#is.hypogammaglobulinaemia) · [Own antibody production](DICTIONARY.md#hm.own-antibody-production) · [Offer of antibody replacement](DICTIONARY.md#event.replacement-offer)
 
@@ -7270,20 +7270,20 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 **HOST** — Seven of 19 children who met an age-specific response criterion at day 45 fell below it by one year. The eighth child below it at one year was already below it at day 45. In a separate series, clinical improvement and the serologic criterion did not always coincide.
 
-Evidence · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Children meeting age-specific definitions at two time points](EVIDENCE.md#subclass-late) · [Mean trough IgG while receiving replacement](EVIDENCE.md#subclass-igg) · [Serologic response in the full series](EVIDENCE.md#subclass-margins)
+Evidence · [Inadequate serologic response among people classified as clinically improved](EVIDENCE.md#subclass-early) · [Children meeting age-specific definitions at two time points](EVIDENCE.md#subclass-late) · [Mean trough IgG while receiving replacement](EVIDENCE.md#subclass-igg) · [Serologic response in the full series](EVIDENCE.md#subclass-margins)
 
-**PATHOGEN** — The review defines clinical response as a halving or resolution of episodes at three months. The series lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.
+**PATHOGEN** — The Spanish review describes parent-reported improvement over six months. Another review specifies a three-month assessment. The series lacked an untreated group. A crossover trial in a broader population found no clear difference in overall or severe infections between the treatment periods.
 
 Evidence · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Infections per participant-year](EVIDENCE.md#subclass-crossover) · [Severe infections per participant-year](EVIDENCE.md#subclass-severe)
 
 **Two results in detail** · [Uncertain order](FOLLOWUP.md#estrada-response)
 
-- **HOST** · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Estrada 2016](SOURCES.md#26517331) · Abstract
+- **HOST** · [Inadequate serologic response among people classified as clinically improved](EVIDENCE.md#subclass-early) · [Estrada 2016](SOURCES.md#26517331) · Abstract and secondary review
 - **PATHOGEN** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Estrada 2016](SOURCES.md#26517331) · Abstract and secondary assessment tables
 
-The two totals allow 9 to 12 people to have improved clinically despite an inadequate antibody response, assuming complete classification. The exact count of 12 comes from the original abstract.
+The two totals alone allow 9 to 12 people to have improved despite an inadequate antibody response, assuming complete classification. The Spanish review and the abstract both report 12.
 
-**What would change this reading?** The full table of measured responses and clinical outcomes by prior vaccine history would establish how often the two classifications disagreed.
+**What would change this reading?** A table by assessment date, age and prior vaccination could show whether the disagreement varied across visits and subgroups.
 
 Shared study labels · PMID-26517331 · SMITS-CROSSOVER
 

@@ -8,7 +8,14 @@
     "pmc": "",
     "id": "10214789",
     "url": "https://pubmed.ncbi.nlm.nih.gov/10214789/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Uğraş and Kutluhan confirm the direction of the germinal center comparison with control tissue. Their own series compares different groups. Its sample sizes cannot be assigned to Gorfien et al.",
+    "checks": [
+      {
+        "label": "Uğraş and Kutluhan, discussion, pp. 100–101, reference 8",
+        "url": "https://www.ejgm.co.uk/download/chronic-tonsillitis-can-be-diagnosed-with-histopathologic-findings-6649.pdf"
+      }
+    ]
   },
   {
     "title": "Rapid generation of broad T-cell immunity in humans after a single injection of mature dendritic cells.",
@@ -516,7 +523,14 @@
     "pmc": "",
     "id": "15356552",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15356552/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "The AllergyWatch summary and commentary distinguish the early blood finding from the later biopsy results. One sentence calls the later signal basophil staining. The journal abstract and the commentary assign the slower change to skin mast cells.",
+    "checks": [
+      {
+        "label": "ACAAI AllergyWatch, November–December 2004, anti-IgE and skin mast cells",
+        "url": "https://college.acaai.org/sites/default/files/vol6no6_0.pdf#page=3"
+      }
+    ]
   },
   {
     "title": "Prevention of cold-associated acute inflammation in familial cold autoinflammatory syndrome by interleukin-1 receptor antagonist.",
@@ -893,7 +907,18 @@
     "pmc": "",
     "id": "16862044",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16862044/",
-    "access": "Abstract"
+    "access": "Abstract and secondary assessment tables",
+    "catalog_note": "The US row of the later comparative table gives 86% for infection as the presenting problem. The original abstract gives 85%. The percentages for ear infection, pneumonia and sinusitis agree. The 2023 report explicitly excludes the earlier datasets from its analysis.",
+    "checks": [
+      {
+        "label": "World Allergy Organization Journal review, Table 7, USA, reference 14",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6439403/"
+      },
+      {
+        "label": "Later USIDNET report, introduction and methods, reference 6",
+        "url": "https://link.springer.com/article/10.1007/s10875-023-01502-x"
+      }
+    ]
   },
   {
     "title": "A unique dendritic cell subset accumulates in the celiac lesion and efficiently activates gluten-reactive T cells.",
@@ -1232,7 +1257,15 @@
     "pmc": "",
     "id": "19242513",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19242513/",
-    "access": "Abstract"
+    "access": "Article result excerpt",
+    "catalog_note": "The accessible legend and results identify Figure 3 and give the number of assays and donors for the illustrated comparison. They refer to Table 3, which was unavailable. The study as a whole may have involved more donors.",
+    "reading": "https://www.researchgate.net/figure/nduction-of-melanocyte-apoptosis-by-perilesional-T-cells-infiltrating-autologous-skin_fig5_24039806",
+    "checks": [
+      {
+        "label": "Review of vitiligo, comparison with lesional tissue, reference 50",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6373225/"
+      }
+    ]
   },
   {
     "title": "Comparison of tocilizumab monotherapy versus methotrexate monotherapy in patients with moderate to severe rheumatoid arthritis: the AMBITION study.",
@@ -1279,7 +1312,18 @@
     "pmc": "",
     "id": "19319128",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19319128/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Two reviews identify 99 healthy controls for the baseline comparison. The six-month clinical outcome is taken from the article abstract. The reports do not establish complete follow-up in each group.",
+    "checks": [
+      {
+        "label": "Review of testing for C. difficile, Clayton et al., reference 73",
+        "url": "https://www.academia.edu/164506485/Molecular_methods_in_the_diagnosis_ofClostridium_difficileinfections_an_update"
+      },
+      {
+        "label": "Clinical review of C. difficile and inflammatory bowel disease, reference 24",
+        "url": "https://practicalgastro.com/2017/06/01/clostridium-difficile-infection-in-inflammatory-bowel-disease-an-updated-review/"
+      }
+    ]
   },
   {
     "title": "Immunoglobulin prophylaxis in chronic lymphocytic leukemia and multiple myeloma: systematic review and meta-analysis.",
@@ -2322,7 +2366,18 @@
     "pmc": "",
     "id": "22286307",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22286307/",
-    "access": "Abstract"
+    "access": "Abstract and secondary assessment tables",
+    "catalog_note": "A later review lists 41 participants and three visits. A second report describes the symptom association and the contrast between CD4 and CD8 responses. The number with paired data in each symptom analysis remains unverified.",
+    "checks": [
+      {
+        "label": "Clinical study table, Wilkinson row, reference 44",
+        "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2018.01479/full"
+      },
+      {
+        "label": "Later study of immune memory, discussion of Wilkinson et al., reference 27",
+        "url": "https://www.jci.org/articles/view/74565"
+      }
+    ]
   },
   {
     "title": "Dendritic and T cell response to influenza is normal in the patients with X-linked agammaglobulinemia.",
@@ -2614,7 +2669,14 @@
     "pmc": "",
     "id": "23249922",
     "url": "https://pubmed.ncbi.nlm.nih.gov/23249922/",
-    "access": "Abstract"
+    "access": "Abstract and secondary assessment tables",
+    "catalog_note": "The review reproduces the estimate by feeding status, including the interval and the weekly exposure definition. The separate test for interaction with vaccination is from the article abstract.",
+    "checks": [
+      {
+        "label": "Review of exclusive breastfeeding and childhood morbidity, Henkle row, reference 21",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9691199/"
+      }
+    ]
   },
   {
     "title": "An analysis of leukapheresis and central venous catheter use in the randomized, placebo controlled, phase 3 IMPACT trial of Sipuleucel-T for metastatic castrate resistant prostate cancer.",
@@ -2937,7 +2999,14 @@
     "pmc": "",
     "id": "24374533",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24374533/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "The Swedish analysis excluded people who died or left observation in the first 180 days after discharge. The later review gives admission counts, indication-specific ratios and mortality among those admitted. The clinical course after admission uses a different denominator from the population comparison.",
+    "checks": [
+      {
+        "label": "Review of splenectomy, complications, Swedish registry data at reference 8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4621170/"
+      }
+    ]
   },
   {
     "title": "A treat-to-target strategy with methotrexate and intra-articular triamcinolone with or without adalimumab effectively reduces MRI synovitis, osteitis and tenosynovitis and halts structural damage progression in early rheumatoid arthritis: results from the OPERA randomised controlled trial.",
@@ -2970,7 +3039,14 @@
     "pmc": "",
     "id": "24415790",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24415790/",
-    "access": "Abstract"
+    "access": "Abstract and secondary assessment tables",
+    "catalog_note": "A review lists 12 volunteers and confirms the day 7 cell response. Its summary table places the reported median above the upper quartile. The atlas omits this internally inconsistent magnitude. The serum and day 28 observations remain from the primary abstract.",
+    "checks": [
+      {
+        "label": "Review of antibody-secreting cells, influenza tables and discussion of Huang, reference 35",
+        "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2017.00630/full"
+      }
+    ]
   },
   {
     "title": "Human CD19 and CD40L deficiencies impair antibody selection and differentially affect somatic hypermutation.",
@@ -2993,7 +3069,14 @@
     "pmc": "",
     "id": "24420929",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24420929/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "A later Tunisian study describes the European cohort in its discussion. Its 58 and eight refer to Maglione et al., reference 24. The Tunisian participants are a separate group.",
+    "checks": [
+      {
+        "label": "Hamouda et al., discussion on p. 960, reference 24",
+        "url": "https://doi.org/10.4314/ahs.v16i4.11"
+      }
+    ]
   },
   {
     "title": "Humoral immune response to vaccines in patients with rheumatoid arthritis treated with tocilizumab: results of a randomised controlled trial (VISARA).",
@@ -3742,7 +3825,14 @@
     "pmc": "",
     "id": "26387577",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26387577/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "Younis et al. confirm the two rounded event percentages in a review of economic studies. The economic comparison allows support after an episode. Its secondary prevention group is distinct from the antibiotic group in the chart review.",
+    "checks": [
+      {
+        "label": "Younis et al., author manuscript, p. 6, G-CSF benefit assumptions, reference 27",
+        "url": "https://ueaeprints.uea.ac.uk/id/eprint/60075/1/G_CSF_Manuscript_20160326_1891430940_CS.pdf"
+      }
+    ]
   },
   {
     "title": "Effect of Granulocyte-Macrophage Colony-Stimulating Factor on Prevention and Treatment of Invasive Fungal Disease in Recipients of Allogeneic Stem-Cell Transplantation: A Prospective Multicenter Randomized Phase IV Trial.",
@@ -3803,7 +3893,7 @@
     "id": "26517331",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26517331/",
     "access": "Abstract and secondary assessment tables",
-    "catalog_note": "The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.",
+    "catalog_note": "The Spanish Association of Vaccinology reports the 12 overlapping classifications and the 42/45 clinical responses after earlier conjugate vaccination. It describes parent reports over six months. The intersociety review describes an assessment at three months. Pimentel et al. report 60 serologic and 69 clinical responses among 72, separately from their own Brazilian series of 390. These accounts cover the same Texas study. Their descriptions of timing differ.",
     "checks": [
       {
         "label": "Intersociety review, pneumococcal vaccination, reference 83",
@@ -3816,6 +3906,10 @@
       {
         "label": "Pimentel et al., Discussion, reference 24, on the 72-person series",
         "url": "https://www.mdpi.com/2313-5786/5/2/21"
+      },
+      {
+        "label": "Spanish Association of Vaccinology, review of Estrada et al., eligibility, parent report and overlapping outcomes",
+        "url": "https://vacunas.org/clinical-and-serologic-response-to-the-23-valent-polysaccharide-pneumococcal-vaccine-in-children-and-teens-with-recurrent-upper-respiratory-tract-infections-and-selective-antibody-deficiency/"
       }
     ]
   },
@@ -7431,7 +7525,14 @@
     "pmc": "",
     "id": "35089814",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35089814/",
-    "access": "Abstract"
+    "access": "Abstract and secondary review",
+    "catalog_note": "A review attributes the 23% estimate specifically to de Almeida et al. Other studies in the same paragraph use different assays and times. The percentage describes people with persistent chimerism, not the fraction of cells of recipient origin.",
+    "checks": [
+      {
+        "label": "Review of tissue T cells, tissue chimerism section, reference 50",
+        "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1199422/full"
+      }
+    ]
   },
   {
     "title": "Treat to target versus standard of care for patients with Crohn's disease treated with ustekinumab (STARDUST): an open-label, multicentre, randomised phase 3b trial.",
@@ -8390,7 +8491,8 @@
     "pmc": "PMC10354121",
     "id": "37219739",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37219739/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "The authors explicitly excluded the original datasets from the 2006 registry report. Whether any person enrolled again is unclear."
   },
   {
     "title": "Early splenectomy in a large cohort of children with sickle cell anemia: risks and consequences.",
@@ -10378,8 +10480,14 @@
     "pmc": "",
     "id": "43152433",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43152433/",
-    "access": "Abstract",
-    "catalog_note": "PubMed lists a future PubMed Central release for PMC13845958 on 8 December 2027. The archive identifier provides no additional results for this edition."
+    "access": "Abstract and Cochrane plain language summary",
+    "catalog_note": "The authors’ public summary gives the study totals, timing and paired illustrative figures for the same five outcomes. Their ratios reproduce the abstract estimates to two decimals. The summary does not specify the scale and some figures exceed the number enrolled. They must not be used as event counts. Confidence intervals and heterogeneity are from the scientific abstract. PubMed lists the full text in PMC13845958 for 8 December 2027.",
+    "checks": [
+      {
+        "label": "Cochrane, Main findings by transplant status, 8 December 2026",
+        "url": "https://www.cochrane.org/evidence/CD015719_do-concentrated-antibodies-immunoglobulin-extend-life-and-help-prevent-infections-people-blood"
+      }
+    ]
   },
   {
     "title": "Infections During Daratumumab-Based Therapy in Multiple Myeloma: Incidence, Severity and Competing Risk Mortality.",
@@ -10402,12 +10510,20 @@
     "pmc": "",
     "id": "6139668",
     "url": "https://pubmed.ncbi.nlm.nih.gov/6139668/",
-    "access": "Abstract",
-    "catalog_note": "The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members. The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.",
+    "access": "Abstract and dissertation evidence",
+    "catalog_note": "The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.",
     "checks": [
       {
         "label": "Cochrane, Desmyter 1983 study table and analyses 1.1–1.3",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/"
+      },
+      {
+        "label": "Taal, University of Cape Town, p. 28, Desmyter study, reference 38",
+        "url": "https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29"
+      },
+      {
+        "label": "CDC dialysis review, hepatitis B immunization, references 85–86",
+        "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm"
       }
     ]
   },
@@ -11594,7 +11710,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/38632993/",
     "access": "Article results and figures",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11022049/",
-    "catalog_note": "The investigators describe a Finnish blood study with four participants per group and a Norwegian series for the expanded cells. The paper gives separate denominators for each result. Its methods refer to participant numbers 1–15 for responder cells despite assigning numbers 5–22 to the Norwegian group. The exact donor overlap across assays is uncertain."
+    "catalog_note": "The investigators describe a Finnish blood study with four participants per group and a Norwegian series for the expanded cells. The paper gives separate denominators for each result. Its methods refer to participant numbers 1–15 for responder cells despite assigning numbers 5–22 to the Norwegian group. The exact donor overlap across assays is uncertain. The text and Figure 6 report 15 per group. The two ranges of participant labels in the Results span 16 in total. Only a subset contributed to every comparison."
   },
   {
     "id": "42359980",

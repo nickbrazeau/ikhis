@@ -343,7 +343,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Goblet cell](DICTIONARY.md#cell.goblet) | 0 | 0 | 1 |
 | [Hematopoietic stem and progenitor cells](DICTIONARY.md#cell.hspc) | 0 | 0 | 1 |
 | [Innate lymphoid cell](DICTIONARY.md#cell.ilc) | 0 | 0 | 1 |
-| [Keratinocyte](DICTIONARY.md#cell.keratinocyte) | 2 | 0 | 1 |
+| [Keratinocyte](DICTIONARY.md#cell.keratinocyte) | 3 | 0 | 1 |
 | [Kupffer cell](DICTIONARY.md#cell.kupffer) | 0 | 0 | 2 |
 | [Langerhans cell](DICTIONARY.md#cell.langerhans) | 3 | 0 | 2 |
 | [Long-lived plasma cell](DICTIONARY.md#cell.llpc) | 1 | 0 | 0 |

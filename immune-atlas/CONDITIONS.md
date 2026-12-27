@@ -180,7 +180,7 @@ A blood concentration, binding strength, response to a vaccine and illness recor
 
 *Overlapping population* · The table describes a specific diagnostic phenotype. A study of children with recurrent illness classified serologic and clinical response separately. An inadequate vaccine response alone does not establish the full diagnosis.
 
-- HOST · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · PMID-26517331
+- HOST · [Inadequate serologic response among people classified as clinically improved](EVIDENCE.md#subclass-early) · PMID-26517331
 - PATHOGEN · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · PMID-26517331
 - Population · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 

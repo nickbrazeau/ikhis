@@ -3845,6 +3845,7 @@
       "spleen-filter",
       "complex-spleen",
       "asplenia-sepsis",
+      "asplenia-admitted",
       "asplenia-children",
       "freiburg-admissions",
       "freiburg-sepsis",
@@ -5279,9 +5280,9 @@
       "event.replacement-offer"
     ],
     "host": "In a New Zealand cohort, antibody responses were available for different numbers of people depending on the antigen. The tests helped guide decisions about replacement.",
-    "clinical": "Pneumonia was part of the recorded history. The study also reported acceptance for treatment. US registries of X-linked disease counted people who had ever experienced an infection.",
+    "clinical": "The New Zealand cohort recorded pneumonia histories and acceptance for treatment. The US reports on X-linked disease distinguish the presenting problem from any infection in the recorded history.",
     "reading": "A lifetime history, a new episode and a decision to offer therapy are three different endpoints. The time at risk for a registry history varies from one participant to the next.",
-    "boundary": "The clinical decision incorporated the measurements under study. It cannot independently validate them. The US registries covered a different disorder and may share participants.",
+    "boundary": "The treatment decision incorporated the tests under study. It cannot independently validate them. The later US analysis excluded the earlier datasets, but repeat enrollment of individual people is unresolved.",
     "related": [
       "antibody-function",
       "replacement",
@@ -6364,7 +6365,7 @@
       "mol.igg"
     ],
     "host": "Seven of 19 children who met an age-specific response criterion at day 45 fell below it by one year. The eighth child below it at one year was already below it at day 45. In a separate series, clinical improvement and the serologic criterion did not always coincide.",
-    "clinical": "The review defines clinical response as a halving or resolution of episodes at three months. The series lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.",
+    "clinical": "The Spanish review describes parent-reported improvement over six months. Another review specifies a three-month assessment. The series lacked an untreated group. A crossover trial in a broader population found no clear difference in overall or severe infections between the treatment periods.",
     "reading": "The retrospective series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.",
     "boundary": "Antibody panels, age, prior conjugate vaccination and clinical definitions differ. A level maintained during replacement cannot be interpreted as an endogenous vaccine response.",
     "related": [

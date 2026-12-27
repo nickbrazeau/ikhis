@@ -1517,7 +1517,7 @@ Questions · [Cell mixture and activity across visits](ATLAS.md#cll-time-windows
 
 **Finding** — The authors reported 88% serological response and 78% efficacy against all recorded infections.
 
-**Limits** — The abstract says patients with events lacked evidence of vaccine-induced antibody. It gives no dated, complete breakdown by response status. Staff were studied separately.
+**Limits** — The cases lacked evidence of vaccine-induced antibody. Five of seven infections in vaccine recipients preceded completion of vaccination. No dated comparison by earlier antibody response is available. Staff were studied separately.
 
 - HOST · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody)
 - PATHOGEN · [All recorded hepatitis B infections](EVIDENCE.md#dialysis-desmyter)
@@ -1641,11 +1641,11 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 
 **Uncertain order** · DIALYSIS-DESMYTER
 
-**Who and when** — The report gives a trial-wide antibody comparison and describes the patients in whom infection occurred. The abstract does not place each assay relative to the infection.
+**Who and when** — The trial recorded seven infections among vaccine recipients. The thesis places five before completion of vaccination. The date of the antibody measurement relative to each illness is unavailable.
 
-**Finding** — The authors reported no evidence of a vaccine-induced antibody response in the patient cases.
+**Finding** — The trial abstract and the thesis report no evidence of a vaccine-induced antibody response among patients who developed infection.
 
-**Limits** — The incidence comparison was by assignment. No table of cases and people at risk by measured response is available in the abstract.
+**Limits** — The study compared incidence by assignment. Neither report gives a complete table of cases and people at risk by their earlier measured antibody status.
 
 - HOST · [Patients developing hepatitis B surface antibody](EVIDENCE.md#dialysis-antibody)
 - PATHOGEN · [History of antibody response among patients with infection](EVIDENCE.md#desmyter-cases) · Association reported here
@@ -2041,13 +2041,13 @@ Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 **Uncertain order** · PMID-26517331
 
-**Who and when** — The authors assessed both responses around months one, three and six. A clinical review specifies improvement at three months.
+**Who and when** — The authors assessed responses around months one, three and six. The Spanish review describes six months of observation. The intersociety review specifies a three-month assessment.
 
-**Finding** — Of 72 participants, 69 improved clinically. Twelve of those had inadequate serologic responses according to the original abstract.
+**Finding** — Of 72 participants, 69 improved clinically. The Spanish review and the article abstract both identify 12 of these 69 as having an inadequate antibody response.
 
 **Limits** — The source does not align the date of each infection with the antibody test or present every combination by prior vaccination. Improvement over the observation period cannot be read as prediction of later episodes.
 
-- HOST · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · Association reported here
+- HOST · [Inadequate serologic response among people classified as clinically improved](EVIDENCE.md#subclass-early) · Association reported here
 - PATHOGEN · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical)
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)

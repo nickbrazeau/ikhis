@@ -608,7 +608,7 @@ step-mortality	-	-	Clinical follow-up	Death or survival	Post-discharge assessmen
 step-proteins	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 step-relapse	-	-	Clinical follow-up	Recurrence or reinfection	Post-discharge assessment	Syndrome without specified cause	New event after illness	Randomized groups
 step-stable	-	-	Clinical follow-up	Course after diagnosis	Defined study endpoint	Syndrome without specified cause	Course in diagnosed cases	Randomized groups
-subclass-clinical	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Syndrome without specified cause	Disease cohort under follow-up	One series or uncontrolled exposure
+subclass-clinical	-	-	Clinical follow-up	Recovery or persistent effects	Symptoms or diary	Syndrome without specified cause	Disease cohort under follow-up	One series or uncontrolled exposure
 subclass-crossover	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Therapy or care strategy	Crossover periods
 subclass-early	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 subclass-igg	Passive antibody	Antibody amount or binding	Blood or serum	-	-	-	-	-
@@ -1847,3 +1847,4 @@ aire-blood-suppression	Cell or tissue assay	Cellular activity	Blood or serum	-	-
 aire-expanded-suppression	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 aire-recent-share	-	Cell abundance	Blood or serum	-	-	-	-	-
 aire-activated-marker	-	Cell state or expression	Blood or serum	-	-	-	-	-
+asplenia-admitted	-	-	Clinical follow-up	Death or survival	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Observational groups

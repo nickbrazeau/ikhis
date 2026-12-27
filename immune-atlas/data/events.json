@@ -1592,6 +1592,7 @@
       "Reported finding": [
         "P01-P6",
         "am-survival",
+        "asplenia-admitted",
         "ch-sot-deaths",
         "cibmtr-tisa-death",
         "dub-deaths",
@@ -1930,6 +1931,7 @@
       "Course during or after illness": [
         "am-survival",
         "am-ventilation",
+        "asplenia-admitted",
         "aster-support",
         "gm-devices",
         "gm-episodes",
@@ -2202,6 +2204,7 @@
         "zoe-course"
       ],
       "Case or testing criterion": [
+        "asplenia-admitted",
         "cgd-serious",
         "dub-people",
         "iron-severity",

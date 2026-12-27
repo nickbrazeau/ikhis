@@ -2562,7 +2562,7 @@ Related · [Respiratory illness and exacerbations](#airway) · [Oral infections 
 
 ### Course during or after illness · 2
 
-- **PMID-26517331** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · Clinical assessment
+- **PMID-26517331** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · Symptoms or diary
   - Matched · [Upper respiratory tract infection](DICTIONARY.md#og.upper-respiratory-tract-infection)
   - Both arms · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 - **GEIER2022-WHIM** · [Recorded lung or hearing injury associated with past infections](EVIDENCE.md#whim-organ) · Recorded clinical history
@@ -2629,7 +2629,7 @@ Definitions · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Deat
 
 Related · [Organ support, discharge and clinical stability](#support) · [Sepsis and shock](#sepsis) · [Serious and severe infection](#severe)
 
-### Reported finding · 47
+### Reported finding · 48
 
 - **SCNIR** · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6) · Records, registry or codes
   - Matched · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
@@ -2637,6 +2637,9 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
 - **AM-ARDS** · [All-cause survival](EVIDENCE.md#am-survival) · Defined study endpoint
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+- **PMID-24374533** · [Death within 30 days of an admission for sepsis](EVIDENCE.md#asplenia-admitted) · Records, registry or codes
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **CH-SOT** · [Death within 30 days of a respiratory viral infection](EVIDENCE.md#ch-sot-deaths) · Clinical and laboratory criteria
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
@@ -3123,7 +3126,7 @@ Related · [All-cause and attributed death](#mortality) · [Tuberculosis](#tb) �
 - **DRKS00010050** · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms) · Post-discharge assessment
   - Matched · [Impairment after critical illness](DICTIONARY.md#event.lasting-impairment)
   - Both arms · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
-- **PMID-26517331** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · Clinical assessment
+- **PMID-26517331** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · Symptoms or diary
   - Matched · [Improvement in recurrent illness](DICTIONARY.md#event.symptom-improvement)
   - Both arms · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -3226,7 +3229,7 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-### Course during or after illness · 22
+### Course during or after illness · 23
 
 - **AM-ARDS** · [All-cause survival](EVIDENCE.md#am-survival) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -3234,6 +3237,9 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **AM-ARDS** · [Freedom from mechanical ventilation](EVIDENCE.md#am-ventilation) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Dying cells in the alveolar space](ATLAS.md#alveolar-uptake)
+- **PMID-24374533** · [Death within 30 days of an admission for sepsis](EVIDENCE.md#asplenia-admitted) · Records, registry or codes
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **NCT04291508** · [Days alive without mechanical ventilation, vasopressors or kidney replacement](EVIDENCE.md#aster-support) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Organ injury during acute illness](ATLAS.md#kidney-injury)
@@ -3874,8 +3880,11 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Who counts as a case?](ATLAS.md#zoster-populations)
 
-### Case or testing criterion · 6
+### Case or testing criterion · 7
 
+- **PMID-24374533** · [Death within 30 days of an admission for sepsis](EVIDENCE.md#asplenia-admitted) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Splenic filtration](ATLAS.md#splenic-filter)
 - **CGD-IFNG** · [People with infection requiring hospitalization and parenteral antibiotics](EVIDENCE.md#cgd-serious) · Defined study endpoint
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Activity after ingestion](ATLAS.md#after-engulfment)

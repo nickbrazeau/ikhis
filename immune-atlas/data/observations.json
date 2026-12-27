@@ -3738,10 +3738,11 @@
     "arm": "HOST",
     "role": "Cell origin",
     "outcome": "Persistence of T cells of recipient origin",
-    "estimate": "A subset of recipients retained host T cells in skin despite complete donor T-cell chimerism in blood. Persistence varied substantially among recipients.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The abstract supplies no fraction with persistence. Some cells showed potential to exit tissue. Origin is a different criterion from a marker profile.",
-    "locator": "Abstract, chimerism and persistence"
+    "estimate": "A review reports long-term coexistence of donor and recipient T cells in skin in 23% of patients. The abstract describes recipient cells in skin despite complete donor T-cell chimerism in blood.",
+    "uncertainty": "The review gives a rounded percentage without a numerator, visit-specific denominator or interval.",
+    "qualification": "The 23% refers to patients. Within an individual, the fraction of skin cells of recipient origin varied. Cell origin and a marker profile are separate criteria.",
+    "locator": "Review of tissue chimerism, reference 50, for the percentage. Primary abstract for the 26 recipients, variation and comparison with blood.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "32926095",
@@ -5603,9 +5604,9 @@
     "population": "Patients undergoing splenectomy in the Swedish inpatient register",
     "design": "Population-based linkage of inpatient and cause-of-death registers",
     "compartment": "Hospital admissions",
-    "denominator": "20,132 people after splenectomy",
+    "denominator": "20,132 people after splenectomy with 2,243 hospitalizations for sepsis. The review excludes death or loss to follow-up within 180 days of first discharge.",
     "contrast": "Observed admissions relative to expected numbers in the general population",
-    "window": "Splenectomies in 1970–2009 with subsequent follow-up",
+    "window": "Splenectomies in 1970–2009. Comparison among those still under observation after the first 180 days.",
     "terms": [
       "state.asplenia",
       "site.spleen",
@@ -5619,8 +5620,9 @@
     "outcome": "Standardized incidence of hospitalization for sepsis",
     "estimate": "Standardized incidence ratio 5.7 overall, 3.4 following trauma and 18 following a hematologic malignancy.",
     "uncertainty": "Respective 95% CIs 5.6–6.0, 3.0–3.8 and 16–19.",
-    "qualification": "Indication affects prognosis, co-treatment and comparison with the population. The between-indication difference cannot be assigned solely to splenectomy.",
-    "locator": "Abstract, indication-specific estimates"
+    "qualification": "This comparison excludes the early postoperative period. Indication affects prognosis, treatment and comparisons with the general population. Variation between indications cannot be attributed to splenectomy alone.",
+    "locator": "Review, Complications of Splenectomy, Swedish experience, reference 8. Edgren et al. abstract for years of surgery and registry design.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "30029846",
@@ -6482,7 +6484,7 @@
     "population": "People with vitiligo providing skin and immune cells",
     "design": "Patient tissue comparison",
     "compartment": "Pigmented and depigmented skin",
-    "denominator": "Number of participants unavailable in abstract",
+    "denominator": "The figure describes four assays in three people. The number contributing to the separate comparison in depigmented tissue is unclear.",
     "contrast": "Tissue containing melanocytes compared with lesional tissue lacking them",
     "window": "During the tissue assessment",
     "terms": [
@@ -6492,16 +6494,18 @@
       "cell.ctl",
       "fn.recognize-cell",
       "fn.kill-cell",
-      "read.target-damage"
+      "read.target-damage",
+      "cell.keratinocyte"
     ],
     "id": "vitiligo-target",
     "arm": "HOST",
     "role": "Tissue cell loss",
     "outcome": "Melanocyte loss and associated keratinocyte injury",
-    "estimate": "Patient-derived T cells were associated with melanocyte death and adjacent keratinocyte apoptosis in pigmented skin samples. The comparison in already depigmented tissue differed.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "estimate": "In pigmented tissue, investigators observed melanocyte death and damage to neighboring cells they considered likely to be keratinocytes. A later review reports no comparable finding in tissue already lacking melanocytes.",
+    "uncertainty": "Illustrated observations. Repeated assays do not increase the number of independent donors. The quantitative comparison in Table 3 was unavailable.",
     "qualification": "The assay supports a local capacity for injury. The two tissue states can differ in several ways. It does not identify the mechanism of repigmentation during therapy.",
-    "locator": "Abstract, autologous tissue results"
+    "locator": "Article results and Figure 3 legend for the pigmented samples. Review, reference 50, and the original abstract for depigmented tissue.",
+    "access": "Article result excerpt"
   },
   {
     "source": "36260792",
@@ -7442,9 +7446,9 @@
     "population": "Infants in the Bangladesh maternal vaccination cohort",
     "design": "Secondary observational analysis within randomized trial",
     "compartment": "Infant respiratory follow-up",
-    "denominator": "331 infants. Median 15 weeks of exclusive breastfeeding.",
-    "contrast": "Exclusive versus non-exclusive breastfeeding",
-    "window": "Birth through 24 weeks",
+    "denominator": "331 infants with repeated weekly assessments. The article abstract gives a median of 15 weeks of exclusive breastfeeding.",
+    "contrast": "Only breast milk during the previous week versus other feeding during that week",
+    "window": "Weekly reports from birth through 24 weeks",
     "terms": [
       "site.milk",
       "site.airway",
@@ -7457,10 +7461,11 @@
     "arm": "PATHOGEN",
     "role": "Respiratory illness",
     "outcome": "Respiratory illness with fever",
-    "estimate": "Adjusted odds ratio 0.59. The analysis did not detect an interaction with maternal vaccine assignment.",
-    "uncertainty": "95% CI 0.45–0.77.",
-    "qualification": "Feeding was observed and can vary with health and circumstances. This syndrome includes non-influenza illness. The association cannot be attributed to a single component of milk.",
-    "locator": "Abstract, results"
+    "estimate": "Adjusted odds ratio 0.59 for a febrile respiratory episode. The abstract reports no detectable interaction with maternal vaccination.",
+    "uncertainty": "95% CI 0.45–0.77 for the feeding comparison. No interaction interval was available.",
+    "qualification": "The trial assigned maternal vaccination. Feeding could change with infant health and circumstances. The syndrome includes illness unrelated to influenza. The estimate cannot identify the contribution of a specific milk component.",
+    "locator": "Review table on childhood illness, Henkle et al., reference 21. Article abstract for median duration, repeat assessments and interaction.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "38743692",
@@ -9390,9 +9395,9 @@
     "population": "Healthy adult volunteers without detectable serum antibody to the study influenza strains",
     "design": "Controlled human challenge with longitudinal immune observations",
     "compartment": "Blood and clinical surveillance",
-    "denominator": "Selected volunteers, analysis size unavailable in abstract",
+    "denominator": "A review lists 41 volunteers aged 19–35. It does not give the number in each paired symptom analysis.",
     "contrast": "Baseline response versus change after challenge and variation in subsequent symptoms",
-    "window": "Before exposure and through the first week",
+    "window": "The review lists assessments on days 0, 7 and 28.",
     "terms": [
       "event.influenza",
       "cell.cd4",
@@ -9408,9 +9413,10 @@
     "role": "Cellular recall",
     "outcome": "Influenza-responsive T cells in relation to symptoms after controlled exposure",
     "estimate": "T-cell responses increased by day 7. Higher pre-existing CD4 responses were associated with milder illness. The same association was not observed for CD8 in this analysis.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "uncertainty": "No interval for the association with symptom severity was available in these accounts.",
     "qualification": "Exposure was controlled but baseline immunity was not assigned. Participants were selected on their serum antibody status. This is an experimental illness outcome.",
-    "locator": "Abstract, controlled exposure findings"
+    "locator": "Clinical study table, reference 44, for ages, total and visits. Later study, reference 27, for symptom associations. The increase by day 7 comes from the original abstract.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "25844934",
@@ -13764,10 +13770,11 @@
     "arm": "HOST",
     "role": "Receptor and cell abundance",
     "outcome": "High-affinity IgE receptor staining, tryptase-positive cells and wheal response",
-    "estimate": "Receptor staining and the immediate skin response fell in treated participants. The investigators did not see a fall in the number of tryptase-positive cells.",
-    "uncertainty": "No contrast interval reported in the abstract.",
+    "estimate": "At days 70 and 196, skin receptor staining fell in treated participants along with the immediate skin response. The number of tryptase-positive cells did not fall.",
+    "uncertainty": "No interval for a group difference was available in either summary.",
     "qualification": "The small comparison distinguishes expression per tissue sample from a change in the number of recognizable mast cells. It cannot quantify an average clinical benefit.",
-    "locator": "Abstract, results"
+    "locator": "AllergyWatch, Anti-IgE Reduces FcεRI in Mast Cells, summary and commentary. Article abstract for the identity of the later cell population.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "18269927",
@@ -14487,7 +14494,7 @@
     "population": "Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years.",
     "design": "Retrospective follow-up after polysaccharide vaccination without an untreated group",
     "compartment": "Serum and clinical follow-up",
-    "denominator": "72 participants. 45 previously received a conjugate vaccine.",
+    "denominator": "72 participants aged 2–25. Of these, 69 improved clinically and 45 had previously received a conjugate vaccine.",
     "contrast": "Antibody response in relation to the clinical course",
     "window": "Approximately one, three and six months after immunization",
     "terms": [
@@ -14500,12 +14507,12 @@
     "id": "subclass-early",
     "arm": "HOST",
     "role": "Specific antibody",
-    "outcome": "Serologic response in children classified as clinically improved",
-    "estimate": "The original abstract identifies 12 clinical responders whose serologic response was inadequate.",
-    "uncertainty": "No interval for this overlap was reported in the abstract.",
-    "qualification": "A later paper gives separate totals for each response. The exact overlap, assay cutoffs and breakdown by prior vaccination need the original cross-tabulation.",
-    "locator": "Estrada abstract, discordant outcomes and prior conjugate vaccination.",
-    "access": "Abstract"
+    "outcome": "Inadequate serologic response among people classified as clinically improved",
+    "estimate": "Twelve of 69 clinical responders had an inadequate antibody response. This is 17.4% of clinical responders and 16.7% of all 72 participants, calculated from the reported counts.",
+    "uncertainty": "The Spanish review confirms the reported overlap. No confidence interval or table by age and prior vaccination was available.",
+    "qualification": "Both percentages round to the printed 17%. The source does not specify which denominator it used. The two response totals alone cannot identify the overlap. Visit-level classifications and assay cutoffs remain unverified.",
+    "locator": "Estrada abstract and Spanish Association of Vaccinology review, paragraph reporting the 42 of 45 and the 12 discordant responses. Pimentel et al., Discussion, reference 24, for totals.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "26517331",
@@ -14516,7 +14523,7 @@
     "compartment": "Serum and clinical follow-up",
     "denominator": "72 participants. 45 previously received a conjugate vaccine.",
     "contrast": "Antibody response in relation to the clinical course",
-    "window": "Visits at about one, three and six months. The review places its clinical assessment at three months.",
+    "window": "Assessments around months one, three and six. The Spanish review describes six months of follow-up. The intersociety review specifies a three-month clinical assessment.",
     "terms": [
       "pt.pneumococcal-polysaccharide-vaccine",
       "state.sad",
@@ -14530,8 +14537,8 @@
     "outcome": "Improvement in a group with recurrent respiratory illness",
     "estimate": "69/72 had a favorable clinical response by the authors’ assessment, including 42/45 previously given a conjugate vaccine.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The later discussion confirms 69/72 but describes longer follow-up. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. Without an untreated group, changes with age or time remain possible.",
-    "locator": "Estrada abstract. Pimentel et al., Discussion, reference 24, for 69/72. Intersociety review, reference 83 and Italian evidence assessment, p. 173, for the clinical definition.",
+    "qualification": "The Spanish review describes parent-reported resolution or a reduction in episodes greater than 50%. The intersociety review describes a halving or resolution. The handling of exactly 50% is unclear. Episodes had no specified cause. Changes over time could occur without vaccination.",
+    "locator": "Estrada abstract and Spanish Association of Vaccinology, definition and prior vaccine subgroup. Pimentel et al., reference 24, for 69/72. Intersociety review, reference 83, and Italian assessment, p. 173, for the three-month definition.",
     "access": "Abstract and secondary assessment tables"
   },
   {
@@ -15960,9 +15967,9 @@
     "population": "Healthy adult volunteers with initially negative serology in a controlled influenza study",
     "design": "Published human respiratory challenge with blood cell and serum follow-up",
     "compartment": "Peripheral blood and serum",
-    "denominator": "Previously seronegative adult participants. The indexed abstract gives no count for the cell comparison.",
+    "denominator": "The review lists 12 healthy adult volunteers. The exact number of evaluable samples at each visit was unavailable.",
     "contrast": "Antibody-secreting cells compared with serum antibody activity over time",
-    "window": "First month of follow-up",
+    "window": "One early sample, then days 3, 7 and 28. The review table gives day −2 for the first sample and its narrative gives day 2.",
     "terms": [
       "da.human-exposure",
       "site.blood",
@@ -15976,10 +15983,11 @@
     "arm": "HOST",
     "role": "Antibody-secreting cells",
     "outcome": "Appearance of antibody-secreting cells and serum activity",
-    "estimate": "Circulating antigen-specific antibody-secreting cells were evident on day 7 while serum hemagglutination inhibition was still undetectable. Class-switched antigen-specific B cells were identified by day 28.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "These are different measurements with different limits of detection. Finding a circulating cell population cannot establish its eventual marrow residence.",
-    "locator": "Abstract, results"
+    "estimate": "The review reports circulating influenza-specific IgG-secreting cells on day 7 and none detected at the other three visits. The abstract reports undetectable serum inhibition on day 7 and antigen-specific, class-switched B cells on day 28.",
+    "uncertainty": "The review table gives a median of 166 per million cells with an interquartile range of 111–121. This interval excludes the median. The magnitude is unresolved.",
+    "qualification": "Different assays identify different populations. Antibody secretion and the presence of a class-switched cell are separate observations. No conclusion about eventual marrow residence follows.",
+    "locator": "Review, tables of cell responses and paragraph on 12 adults, reference 35. Original abstract for the serum measurement and class-switched cells.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "22226319",
@@ -16354,7 +16362,7 @@
     "population": "Children and adolescents with primary ciliary dyskinesia in London, Naples and Copenhagen, aged 4.2 to 17.4 years at first spirometry",
     "design": "Prospective multicenter follow-up",
     "compartment": "Sputum and lung function",
-    "denominator": "158 participants across three centers",
+    "denominator": "158 participants at first assessment, including 75 in London, 23 in Naples and 60 in Copenhagen. The number with six years of follow-up was not specified in the abstract.",
     "contrast": "Any reported detection versus chronic classification in the same population",
     "window": "Follow-up analyzed in blocks of two, four and six years",
     "terms": [
@@ -16371,8 +16379,9 @@
     "outcome": "Pseudomonas aeruginosa detection and chronic infection during follow-up",
     "estimate": "58 of 158 (37%) had at least one detection. Eight of 158 (5%) were classified as chronically infected. The investigators found no clear association with change in spirometry.",
     "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The chronic group is a subset of those ever positive. Observation time and sampling frequency matter. The abstract gives no estimate for the spirometry association.",
-    "locator": "Abstract, results"
+    "qualification": "The eight are a subset of the 58. The reported 5% uses the full denominator of 158. Follow-up and sampling frequency affect both classifications. A lack of detectable association does not establish similar trajectories.",
+    "locator": "Hamouda et al., p. 960, reference 24, for the counts and spirometry result. Maglione abstract for center sizes, assessment ages and follow-up blocks.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "41561100",
@@ -20092,7 +20101,7 @@
     "population": "Outpatients with clinically quiescent inflammatory bowel disease and healthy volunteers",
     "design": "Cross-sectional stool comparison with clinical follow-up",
     "compartment": "Stool and clinical observation",
-    "denominator": "64 with ulcerative colitis and 58 with Crohn disease. Control count absent from the abstract.",
+    "denominator": "122 outpatients in remission (64 with ulcerative colitis and 58 with Crohn disease) and 99 healthy volunteers.",
     "contrast": "Outpatients in remission vs healthy volunteers",
     "window": "Sampling followed by six months of clinical observation",
     "terms": [
@@ -20110,11 +20119,12 @@
     "arm": "PATHOGEN",
     "role": "Asymptomatic detection",
     "outcome": "Carriage of toxigenic C. difficile in remission",
-    "estimate": "Carriage was found in 8.2% vs 1.0%. No participant had a clinical episode over follow-up.",
-    "uncertainty": "Fisher exact P = .02 for carriage. No interval for subsequent events.",
+    "estimate": "Carriage was found in 8.2% of outpatients and 1.0% of controls. The authors report no clinical episodes in six months.",
+    "uncertainty": "Fisher exact P = 0.02 for carriage. No interval or visit-completeness table was available for the subsequent clinical outcome.",
     "qualification": "The two diagnoses were combined. Recent hospital care and several medication exposures were excluded. No observed clinical events cannot establish zero risk.",
-    "locator": "Abstract, outpatient comparison and follow-up",
-    "prior": "P02-C1"
+    "locator": "Clinical reviews, Clayton et al., references 73 and 24, for denominators and percentages. Original abstract for the test, disease subgroups and six months of observation.",
+    "prior": "P02-C1",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "42999039",
@@ -22261,11 +22271,12 @@
     "arm": "PATHOGEN",
     "role": "Clinical history",
     "outcome": "Initial presentation and lifetime infection history",
-    "estimate": "Infection was the presenting problem in 85%. Reported histories included otitis in 70%, pneumonia in 62% and sinusitis in 60%.",
-    "uncertainty": "No intervals in the abstract. Site categories can overlap.",
-    "qualification": "The prospective subset is smaller than the historical cohort. Possible overlap with later US registries and different ascertainment prevent a trend estimate.",
-    "locator": "Abstract, registry description and infection history",
-    "prior": "P05-P16"
+    "estimate": "Infection was the presenting feature in 85% according to the abstract and 86% in a review table. At least one episode of otitis was recorded for 70%, pneumonia for 62% and sinusitis for 60%.",
+    "uncertainty": "The reports do not explain the one-point difference. Categories overlap and intervals were unavailable.",
+    "qualification": "The prospective subset was smaller. A later US registry study excluded the 2006 datasets. Neither report establishes whether any people enrolled again. A presenting feature and a lifetime history have different meanings.",
+    "locator": "Winkelstein et al., abstract and comparative review Table 7, USA row at reference 14. The 2023 registry methods describe exclusion of earlier records.",
+    "prior": "P05-P16",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "20541246",
@@ -22796,10 +22807,11 @@
     "role": "Trial synthesis",
     "outcome": "People with at least one clinically documented infection without an allogeneic transplant",
     "estimate": "Risk ratio 0.91.",
-    "uncertainty": "95% CI 0.78–1.06. The review rated the evidence as low certainty.",
+    "uncertainty": "95% CI 0.78–1.06. The review rated the evidence as low certainty. Reported I² = 0%.",
     "qualification": "People with any event and all recurrent episodes are different quantities. The earlier review and the trials cited here may include some of the same participants.",
-    "locator": "Abstract, synthesis for participants without allogeneic transplantation",
-    "prior": "P05-P14"
+    "locator": "Cochrane, Main findings, treated infection without a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.",
+    "prior": "P05-P14",
+    "access": "Abstract and Cochrane plain language summary"
   },
   {
     "source": "43152433",
@@ -22822,10 +22834,11 @@
     "role": "Trial synthesis",
     "outcome": "People with at least one serious infection without an allogeneic transplant",
     "estimate": "Risk ratio 0.38.",
-    "uncertainty": "95% CI 0.16–0.91. The review rated the evidence as low certainty.",
-    "qualification": "Only one trial contributed. Its estimate cannot stand for all the studies of documented infection and does not describe recurrent episodes.",
-    "locator": "Abstract, synthesis for participants without allogeneic transplantation",
-    "prior": "P05-P14"
+    "uncertainty": "95% CI 0.16–0.91. The review rated the evidence as low certainty. Heterogeneity cannot be estimated from one study.",
+    "qualification": "The authors describe hospital admission for infection in their public summary. One trial contributed. This comparison does not cover all documented infections or count recurrent episodes.",
+    "locator": "Cochrane, Main findings, admission for infection without a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.",
+    "prior": "P05-P14",
+    "access": "Abstract and Cochrane plain language summary"
   },
   {
     "source": "43152433",
@@ -22847,10 +22860,11 @@
     "role": "Trial synthesis",
     "outcome": "All-cause mortality without an allogeneic transplant",
     "estimate": "Risk ratio 1.47.",
-    "uncertainty": "95% CI 0.65–3.33. The review rated the evidence as very low certainty.",
+    "uncertainty": "95% CI 0.65–3.33. The review rated the evidence as very low certainty. Reported I² = 23%.",
     "qualification": "The studies contributing mortality data need not be the same four as for documented infection. The interval is wide.",
-    "locator": "Abstract, synthesis for participants without allogeneic transplantation",
-    "prior": "P05-P14"
+    "locator": "Cochrane, Main findings, deaths without a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.",
+    "prior": "P05-P14",
+    "access": "Abstract and Cochrane plain language summary"
   },
   {
     "source": "43152433",
@@ -22874,9 +22888,10 @@
     "role": "Trial synthesis",
     "outcome": "People with clinically documented infection after allogeneic transplantation",
     "estimate": "Risk ratio 1.00.",
-    "uncertainty": "95% CI 0.92–1.09. The review rated the evidence as low certainty.",
+    "uncertainty": "95% CI 0.92–1.09. The review rated the evidence as low certainty. Reported I² = 0%.",
     "qualification": "The review analysed this setting separately. No trial in this comparison assessed serious infection, leaving that outcome unknown.",
-    "locator": "Abstract, synthesis following allogeneic transplantation"
+    "locator": "Cochrane, Main findings, treated infection after a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.",
+    "access": "Abstract and Cochrane plain language summary"
   },
   {
     "source": "43152433",
@@ -22899,9 +22914,10 @@
     "role": "Trial synthesis",
     "outcome": "All-cause mortality after allogeneic transplantation",
     "estimate": "Risk ratio 1.13.",
-    "uncertainty": "95% CI 0.96–1.34. The review rated the evidence as very low certainty.",
+    "uncertainty": "95% CI 0.96–1.34. The review rated the evidence as very low certainty. Reported I² = 0%.",
     "qualification": "The endpoint includes causes other than infection. Five trials supplied deaths and only two supplied clinically documented infection.",
-    "locator": "Abstract, synthesis following allogeneic transplantation"
+    "locator": "Cochrane, Main findings, deaths after a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.",
+    "access": "Abstract and Cochrane plain language summary"
   },
   {
     "source": "42387215",
@@ -25436,7 +25452,7 @@
     "population": "Children with enlarged tonsils or recurrent illness and children with no history of ear, nose or throat infection",
     "design": "Cross-sectional image analysis of tonsil specimens",
     "compartment": "Tonsil sections",
-    "denominator": "Sample numbers are absent from the abstract.",
+    "denominator": "Neither account gives the original number of children, specimens or follicles in each group.",
     "contrast": "Children with tonsillar enlargement versus biopsied controls without that infection history",
     "window": "At tissue collection",
     "terms": [
@@ -25450,9 +25466,10 @@
     "role": "Anatomic comparator",
     "outcome": "Germinal center area in enlarged tonsils",
     "estimate": "The reported area was larger in tonsils with hypertrophy than in control tissue.",
-    "uncertainty": "P < 0.002. An effect size is not given in the abstract.",
+    "uncertainty": "P < 0.002 in the abstract. The magnitude of the difference remains unclear.",
     "qualification": "The reported contrast concerns enlargement. It does not isolate the effect of recurrent tonsillitis or make a surgical comparator equivalent to a healthy reference.",
-    "locator": "Abstract, image analysis and comparison with controls"
+    "locator": "Uğraş and Kutluhan, discussion across pp. 100–101, reference 8, for the direction of the comparison. Original abstract for eligibility and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "24594114",
@@ -27210,7 +27227,7 @@
     "population": "Breast cancer patients receiving adjuvant docetaxel and cyclophosphamide at two cancer centers",
     "design": "Retrospective chart review of preventive care and febrile neutropenia",
     "compartment": "Medical records",
-    "denominator": "340 charts. Three groups of 192, 73 and 53 are described. They account for 318 patients.",
+    "denominator": "340 charts. The three primary prevention groups described account for 318 patients (192 + 73 + 53).",
     "contrast": "Primary growth-factor support alone versus no primary prophylaxis, with antibiotic prophylaxis reported separately",
     "window": "Patients treated from January 2008 to December 2012",
     "terms": [
@@ -27224,8 +27241,9 @@
     "outcome": "Patients with a recorded episode by preventive care group",
     "estimate": "Febrile neutropenia occurred in 2 of 192 (1%) with growth-factor support and 23 of 73 (32%) without prophylaxis. Six of 53 (11%) receiving antibiotics alone had the syndrome.",
     "uncertainty": "P < 0.0001 for the first comparison. The abstract gives no adjusted interval.",
-    "qualification": "The disposition of 22 people is unclear. Care was not assigned and the summary does not specify a count threshold or a microbiological case definition.",
-    "locator": "Abstract, chart review population and three prophylaxis groups"
+    "qualification": "The disposition of 22 patients is unclear. Care was not assigned. Support after a first event was possible. The rates do not distinguish microbiologically documented infections from other febrile episodes.",
+    "locator": "Younis et al., manuscript p. 6, reference 27 for the 1% and 32% rates. Yu et al. abstract for the counts, antibiotic group and P value.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "35772416",
@@ -45282,7 +45300,8 @@
     "estimate": "88% of patients given the vaccine developed antibody.",
     "uncertainty": "No interval in the abstract.",
     "qualification": "The abstract distinguishes participants from staff. It does not provide the denominators needed to compare later cases in responders and nonresponders.",
-    "locator": "Abstract, patient antibody responses."
+    "locator": "Abstract, patient antibody responses.",
+    "access": "Abstract"
   },
   {
     "source": "6139668",
@@ -45304,10 +45323,11 @@
     "arm": "PATHOGEN",
     "role": "Clinical endpoint",
     "outcome": "All recorded hepatitis B infections",
-    "estimate": "Control attack rate 18%. Estimated efficacy 78%.",
-    "uncertainty": "P = .00016. Confidence interval unavailable in the abstract.",
-    "qualification": "The broader endpoint covers a longer time window. The two results cannot be used as estimates of prevention of progression among infected patients.",
-    "locator": "Abstract, patient trial. Staff excluded."
+    "estimate": "The abstract reports 78% efficacy against all recorded infections. Taal reports 4% with vaccination and 18% with placebo at 435 days.",
+    "uncertainty": "P = 0.00016 in the abstract. The rounded percentages imply about 78% relative reduction. The review instead reports a risk ratio of 0.23 (95% CI 0.10–0.52) using assigned groups.",
+    "qualification": "The thesis percentages and trial abstract are consistent for this comparison despite a conflict about enrollment. The two percentages differ from crude proportions using all assigned patients. The more narrowly defined hepatitis outcome starts later.",
+    "locator": "Taal, p. 28, reference 38, for the two percentages. Trial abstract for efficacy and P value. Cochrane study table and analysis of infections for assigned groups.",
+    "access": "Abstract and dissertation evidence"
   },
   {
     "source": "6139668",
@@ -45332,7 +45352,8 @@
     "estimate": "Estimated efficacy 94% for this narrower endpoint.",
     "uncertainty": "No interval or group-specific event counts in the abstract.",
     "qualification": "The broader endpoint covers a longer time window. The two results cannot be used as estimates of prevention of progression among infected patients.",
-    "locator": "Abstract, patient trial. Staff excluded."
+    "locator": "Abstract, patient trial. Staff excluded.",
+    "access": "Abstract"
   },
   {
     "source": "33504093",
@@ -46874,7 +46895,7 @@
     "population": "Patients receiving hemodialysis at 18 centers",
     "design": "Randomized double-blind vaccine trial",
     "compartment": "Laboratory and clinical follow-up",
-    "denominator": "401 patients randomized. The review lists 201 vaccine and 200 placebo recipients, with 13 dropouts.",
+    "denominator": "Seven infections in the vaccine arm in the thesis and the Cochrane review. The original trial assigned 401 dialysis patients, including 201 to vaccine.",
     "contrast": "Reported antibody history among patients who developed hepatitis B",
     "window": "During a study with 435 days of reported observation. Exact antibody sampling relative to infection unclear.",
     "terms": [
@@ -46888,10 +46909,11 @@
     "arm": "PATHOGEN",
     "role": "Cases in a prevention trial",
     "outcome": "History of antibody response among patients with infection",
-    "estimate": "The authors found no evidence of vaccine-induced surface antibody in the patients who developed infection.",
-    "uncertainty": "No interval or response-stratified risk estimate in the abstract.",
-    "qualification": "A case-only statement does not establish the event probability within either antibody stratum. The staff in a parallel comparison are excluded here.",
-    "locator": "Abstract, antibody status of patients who developed hepatitis B."
+    "estimate": "The authors found no evidence of vaccine-induced surface antibody among cases. Taal reports that five of seven infections in the vaccinated group occurred before completion of the series.",
+    "uncertainty": "No interval or risk by response status. The timing of individual tests relative to infection is unavailable.",
+    "qualification": "A patient becoming ill before series completion may have had less time to mount a response. Case histories cannot provide event probabilities within antibody strata. The separate staff comparison is excluded.",
+    "locator": "Taal, p. 28, Desmyter trial at reference 38. Cochrane review for seven infections in the vaccine arm. Original abstract for absence of a vaccine-induced response.",
+    "access": "Abstract and dissertation evidence"
   },
   {
     "source": "42074753",
@@ -49166,7 +49188,7 @@
     "compartment": "Clinical examination and history",
     "denominator": "20 participants with APECED. Controls were enrolled for the cell comparison.",
     "contrast": "History in the patient group, without a parallel frequency in controls",
-    "window": "Clinical features recorded by study entry",
+    "window": "Clinical history at entry. The authors report no acute infection at blood sampling.",
     "terms": [
       "state.apeced",
       "mol.aire",
@@ -49218,7 +49240,7 @@
     "population": "Adults with APECED and healthy controls",
     "design": "Comparative test of regulatory activity after cell expansion",
     "compartment": "Blood-derived T cells",
-    "denominator": "15 participants per group in Figure 6. Figure 4 reports a different analysis with 17 participants with APECED and 14 controls.",
+    "denominator": "15 participants per group as reported in Figure 6. The label ranges span 16 participants and only a subset contributed to all comparisons. The separate phenotype analysis had 17 and 14.",
     "contrast": "Suppression of CD4 cell proliferation by expanded regulatory cells in APECED versus controls",
     "window": "Ex vivo assessment after cell expansion",
     "terms": [
@@ -49235,7 +49257,7 @@
     "role": "Function after expansion",
     "outcome": "Suppression of CD4 cell proliferation",
     "estimate": "In the equal-cell comparison, mean suppression was 84.7% with APECED and 83.1% in controls.",
-    "uncertainty": "Individual ranges were 65.5–94.4% and 60.1–99.6%. The authors reported P > 0.05 across the tested comparisons. They did not establish equivalence.",
+    "uncertainty": "Individual ranges were 65.5–94.4% and 60.1–99.6%. The authors reported P > 0.05 across comparisons. Equivalence and the exact membership of the tested groups remain unresolved.",
     "qualification": "Cell expansion and selection distinguish this analysis from direct testing of blood cells. The authors did not compare the two preparations within each person. A similar mean after expansion cannot establish preserved regulation in tissue.",
     "locator": "Sjøgren et al., results on suppression of responder cells and Figure 6. Figure 4 gives the separate phenotype sample."
   },
@@ -49292,5 +49314,32 @@
     "uncertainty": "Descriptive cell-level summaries. Table 1 gives no interval across participants. Fluorescence values are specific to the study.",
     "qualification": "Laakso et al. reported lower FOXP3 in activated cells. The activated groups were defined differently. A group can have a higher median signal while contributing a smaller share of the CD4 population. Neither measurement directly tests suppression.",
     "locator": "Mattila et al., Table 1 population 14, FOXP3 column and percentage of parent. Discussion compares the direction with prior work."
+  },
+  {
+    "source": "24374533",
+    "study": "PMID-24374533",
+    "setting": "Acquired dysfunction",
+    "population": "Patients undergoing splenectomy in the Swedish inpatient register",
+    "design": "Population-based linkage of inpatient and cause-of-death registers",
+    "compartment": "Hospital admissions",
+    "denominator": "2,243 hospitalizations for sepsis in the registry analysis of 20,132 people",
+    "contrast": "Mortality after hospitalization overall and by the original indication for splenectomy",
+    "window": "30 days from hospitalization for sepsis during registry follow-up",
+    "terms": [
+      "state.asplenia",
+      "og.sepsis",
+      "ev.infection-requiring-hospitalization",
+      "ev.death-any-cause",
+      "is.haematological-malignancy"
+    ],
+    "id": "asplenia-admitted",
+    "arm": "PATHOGEN",
+    "role": "Course after admission",
+    "outcome": "Death within 30 days of an admission for sepsis",
+    "estimate": "The review records 372 deaths after 2,243 admissions (17% rounded). It reports 13% for trauma and 22% for hematologic malignancy.",
+    "uncertainty": "No subgroup counts or confidence intervals in the review. Admission counts may include repeat admissions.",
+    "qualification": "The clock starts at admission. Death within 30 days does not specify the cause of death. The comparison is conditional on hospitalization and cannot estimate mortality for everyone undergoing splenectomy.",
+    "locator": "Complications of Splenectomy, discussion of Swedish registry mortality after hospital admission, reference 8.",
+    "access": "Abstract and secondary review"
   }
 ]

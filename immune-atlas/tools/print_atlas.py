@@ -1549,11 +1549,11 @@ class Book:
             p.gap(14)
         p.rule(pad=8)
         p.para("Each family counts an observation once. One result can inform several families. "
-               "Additional material can include excerpts, individual tables, registry results, "
-               "author theses, meeting reports and secondary assessments. Some estimates and intervals "
-               "in this group appear only in the abstract. A group size alone cannot "
-               "confirm an effect. These columns describe access to evidence. Use the individual "
-               "observations to judge precision and relevance.", SANS, 9.9, SUB, after=13)
+               "Additional material includes excerpts, tables, registry results, theses, meeting reports, "
+               "reviews and plain language summaries. A summary of the same study can check internal "
+               "consistency. It supplies no independent replication. Some estimates appear only in "
+               "the abstract. Group size alone cannot confirm an effect. These columns describe "
+               "access to evidence.", SANS, 9.9, SUB, after=13)
         p.para("Reports under correction review", SERIF, 14.8, after=5)
         status = Counter(r["status"] for r in review["notices"])
         p.para(f"Among the earlier reports carrying a warning, the scope of the correction was checked "

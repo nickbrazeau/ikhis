@@ -772,7 +772,7 @@ class AtlasTests(unittest.TestCase):
         self.assertNotEqual(self.obs["swiss-any-hearing"]["study"],
                             self.obs["us-any-hearing"]["study"])
         self.assertIn("37,366", self.sources["42573985"]["notice"])
-        self.assertEqual(self.obs["subclass-early"]["access"], "Abstract")
+        self.assertEqual(self.obs["subclass-early"]["access"], "Abstract and secondary review")
         self.assertNotEqual(self.obs["subclass-clinical"]["access"], "Abstract")
 
     def test_responses_have_distinct_denominators_and_levels_of_support(self):
@@ -780,7 +780,13 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(grades["switch-test"], "abstract")
         self.assertIn("17 people across six diagnoses", self.obs["switch-test"]["denominator"])
         self.assertIn("number immunized", self.obs["switch-test"]["denominator"])
-        self.assertEqual(grades["subclass-early"], "abstract")
+        self.assertEqual(grades["subclass-early"], "additional")
+        self.assertIn("12 of the 69", build.index(self.data["verification"]["pairs"])["subclass-response"]["note"])
+        for n in (69, 72):
+            self.assertEqual(round(1200 / n), 17)
+            self.assertIn(f"{1200 / n:.1f}%", self.obs["subclass-early"]["estimate"])
+        self.assertIn("Both percentages round", self.obs["subclass-early"]["qualification"])
+        self.assertIn("42/45", self.obs["subclass-clinical"]["estimate"])
         margins = self.obs["subclass-margins"]
         self.assertEqual(margins["study"], self.obs["subclass-early"]["study"])
         self.assertIn("60 had a serologic response", margins["estimate"])
@@ -929,6 +935,52 @@ class AtlasTests(unittest.TestCase):
             self.assertIn("Overlap", self.obs[k]["qualification"])
             self.assertEqual(self.obs[k]["arm"], "PATHOGEN")
 
+    def test_public_summary_checks_ratios_without_turning_examples_into_counts(self):
+        # Cochrane CD015719, Main findings. Pairs of rounded figures, not events.
+        illustrations = {"current": (543, 597), "current-serious": (211, 556),
+                         "current-mortality": (88, 60), "transplant": (789, 789),
+                         "transplant-mortality": (486, 430)}
+        for name, (treated, comparator) in illustrations.items():
+            oid = "ig-meta-" + name
+            result = self.obs[oid]
+            self.assertEqual(result["source"], "43152433")
+            self.assertEqual(result["estimate"], f"Risk ratio {treated / comparator:.2f}.")
+            self.assertNotIn(f"{treated}/{comparator}", result["denominator"])
+            self.assertEqual(self.data["verification"]["records"][oid], "additional")
+        self.assertIn("must not be used as event counts", self.sources["43152433"]["catalog_note"])
+
+    def test_distinct_followup_denominators_and_source_conflicts(self):
+        sepsis = self.obs["asplenia-sepsis"]
+        admission = self.obs["asplenia-admitted"]
+        self.assertIn("180 days", sepsis["window"])
+        self.assertIn("20,132", sepsis["denominator"])
+        self.assertIn("372 deaths after 2,243 admissions", admission["estimate"])
+        self.assertEqual(admission["context"]["frame"], "Course in diagnosed cases")
+        self.assertIn("30 days from hospitalization", admission["window"])
+        self.assertEqual(sepsis["study"], admission["study"])
+        self.assertIn("four assays in three people", self.obs["vitiligo-target"]["denominator"])
+        self.assertIn("41 volunteers", self.obs["flu-challenge-memory"]["denominator"])
+        self.assertIn("Eight of 158", self.obs["pcd-ever"]["estimate"])
+        self.assertIn("111–121", self.obs["influenza-secretion"]["uncertainty"])
+        self.assertIn("day −2", self.obs["influenza-secretion"]["window"])
+        self.assertIn("day 2", self.obs["influenza-secretion"]["window"])
+        for percentage in ("85%", "86%"):
+            self.assertIn(percentage, self.obs["xla-earlier"]["estimate"])
+        self.assertIn("excluded", self.sources["37219739"]["catalog_note"])
+
+    def test_historical_dialysis_trial_reading_depth_and_timing(self):
+        grades = self.data["verification"]["records"]
+        for key in ("dialysis-desmyter", "desmyter-cases"):
+            self.assertEqual(grades[key], "additional")
+        for key in ("dialysis-antibody", "dialysis-hepatitis"):
+            self.assertEqual(grades[key], "abstract")
+        self.assertIn("435 patients", self.sources["6139668"]["catalog_note"])
+        self.assertIn("401 patients", self.obs["dialysis-desmyter"]["denominator"])
+        self.assertIn("7/201", self.obs["desmyter-review-infection"]["estimate"])
+        self.assertIn("five of seven", self.obs["desmyter-cases"]["estimate"])
+        self.assertEqual(build.index(self.data["followup"])["desmyter-cases"]["timing"],
+                         "Uncertain order")
+
     def test_recheck_retains_reported_and_inferred_counts(self):
         reading = self.data["verification"]["records"]
         for oid in ("siga-response", "siga-history"):
@@ -947,11 +999,11 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1848, 864, 1138))
+                         (286, 1849, 864, 1138))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 859, "PATHOGEN": 869, "CONTEXT": 120})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 54)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 79)
+                         {"HOST": 859, "PATHOGEN": 870, "CONTEXT": 120})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 40)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 59)
         self.assertEqual(len(self.data["registrations"]), 260)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 330)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)

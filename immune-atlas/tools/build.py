@@ -1317,7 +1317,9 @@ def verification_md(data, questions, obs, studies):
             f"{counts['additional']} have additional material. "
             f"Abstracts alone support the other {counts['abstract']}.", "",
             "Additional material includes individual tables, excerpts, registry results, author theses, "
-            "meeting reports and regulatory or secondary assessments. The linked record identifies what "
+            "meeting reports, regulatory assessments, reviews and plain language summaries. "
+            "An author’s summary can check internal consistency. It supplies no independent replication. "
+            "The linked record identifies what "
             "each source supports. Some exact estimates or intervals in this group appear only in the "
             "abstract. A denominator or baseline table alone cannot confirm an effect. "
             "These categories describe access. Study design, precision, potential bias and clinical "

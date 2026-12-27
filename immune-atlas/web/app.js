@@ -480,7 +480,8 @@ function evidenceReview() {
     <p>We revisited the same ${records.length} observations that previously relied on abstracts alone.
     We checked ${v.counts.article} observations in articles or author manuscripts. Another ${v.counts.additional}
     have additional supporting material. Abstracts alone support the other ${v.counts.abstract}.</p>
-    <p>Additional material includes excerpts, tables, registry results, theses, meeting reports and assessments.
+    <p>Additional material includes excerpts, tables, registry results, theses, meeting reports, reviews and plain language summaries.
+    A summary of the same study can check internal consistency. It supplies no independent replication.
     Some exact estimates or intervals in this group appear only in the abstract.
     A group size alone cannot confirm an effect. These counts describe access to evidence.
     Open a count to inspect the individual results.</p>

@@ -14,17 +14,17 @@ The last column counts individual results supported only by an abstract. See the
 
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract-only observations |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](ATLAS.md#f01) | 25 | 25 | 71 | 92 | 11 | 84 | 11 |
-| [Interfaces](ATLAS.md#f02) | 18 | 18 | 47 | 51 | 10 | 56 | 5 |
-| [Sensing](ATLAS.md#f03) | 14 | 14 | 47 | 35 | 6 | 42 | 4 |
-| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 9 |
+| [Renewal](ATLAS.md#f01) | 25 | 25 | 71 | 92 | 11 | 84 | 10 |
+| [Interfaces](ATLAS.md#f02) | 18 | 18 | 47 | 51 | 10 | 56 | 4 |
+| [Sensing](ATLAS.md#f03) | 14 | 14 | 47 | 35 | 6 | 42 | 3 |
+| [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 7 |
 | [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 30 | 9 | 44 | 5 |
-| [Selection](ATLAS.md#f06) | 18 | 18 | 67 | 46 | 22 | 72 | 5 |
-| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 68 | 60 | 7 | 67 | 7 |
-| [Cellular control](ATLAS.md#f08) | 20 | 20 | 52 | 64 | 5 | 60 | 6 |
-| [Antibody function](ATLAS.md#f09) | 40 | 40 | 115 | 147 | 8 | 124 | 15 |
-| [Memory](ATLAS.md#f10) | 37 | 37 | 121 | 119 | 17 | 104 | 9 |
-| [Regulation](ATLAS.md#f11) | 36 | 36 | 120 | 136 | 14 | 132 | 4 |
+| [Selection](ATLAS.md#f06) | 18 | 18 | 67 | 46 | 22 | 72 | 4 |
+| [Extracellular clearance](ATLAS.md#f07) | 22 | 22 | 68 | 61 | 7 | 67 | 6 |
+| [Cellular control](ATLAS.md#f08) | 20 | 20 | 52 | 64 | 5 | 60 | 5 |
+| [Antibody function](ATLAS.md#f09) | 40 | 40 | 115 | 147 | 8 | 124 | 6 |
+| [Memory](ATLAS.md#f10) | 37 | 37 | 121 | 119 | 17 | 104 | 6 |
+| [Regulation](ATLAS.md#f11) | 36 | 36 | 120 | 136 | 14 | 132 | 3 |
 | [Recovery](ATLAS.md#f12) | 25 | 25 | 79 | 104 | 13 | 89 | 4 |
 
 <a id="clinical-scope"></a>
@@ -113,13 +113,12 @@ The 286 readings use 283 distinct pairs. A pair can illustrate more than one que
 | Updated measurement | 4 |
 | Illness before testing | 2 |
 
-4 selections use at least one abstract-only result. 2 include a report with an unresolved correction. The table lists selections with either limitation.
+3 selections use at least one abstract-only result. 2 include a report with an unresolved correction. The table lists selections with either limitation.
 
 | Question | Abstract only | Correction scope unresolved |
 |---|---|---|
 | [From marrow to blood and skin](ATLAS.md#marrow-egress) | PATHOGEN | — |
 | [Class switching and selection](ATLAS.md#switch-selection) | HOST | — |
-| [Specific antibody response and recurrent illness](ATLAS.md#subclass-response) | HOST | — |
 | [Timing of reactivation](ATLAS.md#zoster-order) | HOST · PATHOGEN | — |
 | [Memory after malaria immunization](ATLAS.md#malaria-memory-trial) | — | [PMID 25913272](SOURCES.md#25913272) |
 | [Desensitization after treatment](ATLAS.md#allergy-withdrawal) | — | [PMID 31522849](SOURCES.md#31522849) |
@@ -127,7 +126,7 @@ The 286 readings use 283 distinct pairs. A pair can illustrate more than one que
 <a id="abstract-arms"></a>
 ## How much depends on abstracts?
 
-60 of 286 questions include at least one observation read only in an abstract. The other 226 have a source beyond the abstract for every observation.
+47 of 286 questions include at least one observation read only in an abstract. The other 239 have a source beyond the abstract for every observation.
 
 Every question has evidence beyond the abstract in each arm. The two highlighted results can still include an abstract-only observation. A table, figure, results excerpt or registry record can support a finding even when the full article was unavailable.
 
@@ -159,11 +158,11 @@ Count each source once per family. A report can describe several participant gro
 | [Selection](TISSUES.md#f06) | 72 | 1 | 0 | 14 | 21 | 52 | 16 | 5 | 22 |
 | [Extracellular clearance](TISSUES.md#f07) | 67 | 0 | 4 | 20 | 24 | 40 | 18 | 9 | 18 |
 | [Cellular control](TISSUES.md#f08) | 60 | 0 | 2 | 3 | 17 | 41 | 26 | 10 | 13 |
-| [Antibody function](TISSUES.md#f09) | 124 | 0 | 9 | 24 | 24 | 89 | 27 | 12 | 17 |
+| [Antibody function](TISSUES.md#f09) | 124 | 0 | 9 | 24 | 24 | 89 | 27 | 12 | 16 |
 | [Memory](TISSUES.md#f10) | 104 | 0 | 0 | 23 | 30 | 65 | 28 | 10 | 20 |
 | [Regulation](TISSUES.md#f11) | 132 | 1 | 0 | 13 | 43 | 90 | 30 | 23 | 27 |
 | [Recovery](TISSUES.md#f12) | 89 | 0 | 2 | 24 | 30 | 56 | 15 | 8 | 16 |
-| All distinct reports | 864 | 2 | 17 | 151 | 254 | 566 | 196 | 126 | 214 |
+| All distinct reports | 864 | 2 | 17 | 151 | 254 | 566 | 196 | 126 | 213 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -237,7 +236,7 @@ The main clinical or experimental setting.
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Acquired antibody deficiency | 1 | 12 | 1 |
-| Acquired dysfunction | 114 | 163 | 24 |
+| Acquired dysfunction | 114 | 164 | 24 |
 | Acquired immune change | 3 | 12 | 0 |
 | Adolescent vaccination | 8 | 2 | 0 |
 | Atopic dermatitis | 2 | 0 | 0 |
@@ -333,7 +332,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Blood with paired assessment | 56 | 25 | 9 |
 | Bone marrow | 13 | 0 | 1 |
 | Cerebrospinal fluid | 4 | 0 | 0 |
-| Clinical follow-up | 1 | 673 | 8 |
+| Clinical follow-up | 1 | 674 | 8 |
 | Decidua | 1 | 0 | 2 |
 | Fecal sample | 1 | 3 | 0 |
 | Human cells or tissue | 14 | 0 | 0 |
@@ -365,7 +364,7 @@ What counted as an event. A detected organism, a new illness and recovery after 
 | Clinical history | 0 | 62 | 0 |
 | Composite or mixed endpoints | 0 | 45 | 0 |
 | Course after diagnosis | 0 | 11 | 0 |
-| Death or survival | 0 | 46 | 0 |
+| Death or survival | 0 | 47 | 0 |
 | Detection or carriage | 0 | 84 | 0 |
 | Health care use | 0 | 55 | 0 |
 | Indirect indicator | 0 | 10 | 0 |
@@ -387,17 +386,17 @@ The primary way the event was identified. Read the case definition for additiona
 |---|---:|---:|---:|
 | Adjudicated outcome | 0 | 31 | 0 |
 | Clinical and laboratory criteria | 0 | 149 | 0 |
-| Clinical assessment | 0 | 70 | 0 |
+| Clinical assessment | 0 | 69 | 0 |
 | Defined study endpoint | 0 | 118 | 0 |
 | Laboratory detection | 0 | 77 | 0 |
 | Participant report of test | 0 | 6 | 0 |
 | Pooled or reviewed reports | 0 | 24 | 0 |
 | Post-discharge assessment | 0 | 7 | 0 |
 | Recorded clinical history | 0 | 51 | 0 |
-| Records, registry or codes | 0 | 153 | 0 |
+| Records, registry or codes | 0 | 154 | 0 |
 | Spontaneous or safety reports | 0 | 7 | 0 |
 | Surveillance | 0 | 27 | 0 |
-| Symptoms or diary | 0 | 19 | 0 |
+| Symptoms or diary | 0 | 20 | 0 |
 | Trial adverse event | 0 | 130 | 0 |
 
 ### Reported cause or grouping
@@ -415,7 +414,7 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 | No organism assigned | 0 | 23 | 0 |
 | Parasitic | 0 | 56 | 0 |
 | Several specified classes | 0 | 14 | 0 |
-| Syndrome without specified cause | 0 | 105 | 0 |
+| Syndrome without specified cause | 0 | 106 | 0 |
 | Viral | 0 | 244 | 0 |
 
 ### Clinical setting in time
@@ -428,7 +427,7 @@ How the immune state, intervention or preceding illness relates to clinical obse
 | Care around transplantation or immune recovery | 0 | 49 | 0 |
 | Clinical history or selected cases | 0 | 61 | 0 |
 | Community or other follow-up | 0 | 44 | 0 |
-| Course in diagnosed cases | 0 | 89 | 0 |
+| Course in diagnosed cases | 0 | 90 | 0 |
 | Cross-sectional assessment | 0 | 3 | 0 |
 | Disease cohort under follow-up | 0 | 28 | 0 |
 | Earlier immune marker | 0 | 66 | 0 |
@@ -448,7 +447,7 @@ The basis of comparison for this outcome. Randomization can assign a preventive 
 | Descriptive follow-up | 0 | 152 | 0 |
 | Marker association | 0 | 25 | 0 |
 | Marker-defined groups | 0 | 72 | 0 |
-| Observational groups | 0 | 163 | 0 |
+| Observational groups | 0 | 164 | 0 |
 | One series or uncontrolled exposure | 0 | 43 | 0 |
 | Pooled or mixed designs | 0 | 38 | 0 |
 | Randomized groups | 0 | 227 | 0 |
@@ -547,11 +546,11 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Turkey | 1 |
 | Türkiye | 3 |
 | Uganda | 18 |
-| United Kingdom | 57 |
+| United Kingdom | 58 |
 | United Kingdom and the Netherlands | 2 |
 | United States | 130 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 214 |
+| Unspecified in this extraction | 213 |
 
 ## Reading depth
 
@@ -559,17 +558,18 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 54 | 79 |
+| Abstract | 40 | 59 |
+| Abstract and Cochrane plain language summary | 1 | 5 |
 | Abstract and article excerpts | 6 | 7 |
 | Abstract and author synthesis | 1 | 2 |
 | Abstract and author thesis | 1 | 2 |
 | Abstract and conference results | 1 | 2 |
-| Abstract and dissertation evidence | 2 | 5 |
+| Abstract and dissertation evidence | 3 | 7 |
 | Abstract and registry results | 9 | 13 |
 | Abstract and regulatory review | 4 | 8 |
 | Abstract and regulatory table | 2 | 3 |
-| Abstract and secondary assessment tables | 12 | 21 |
-| Abstract and secondary review | 18 | 28 |
+| Abstract and secondary assessment tables | 16 | 25 |
+| Abstract and secondary review | 25 | 37 |
 | Abstract and trial results | 1 | 2 |
 | Article abstract and dissertation tables | 5 | 8 |
 | Article abstract and preprint tables | 1 | 2 |
@@ -578,7 +578,7 @@ A report can contain results read at different levels. The observation record sp
 | Article and tables | 496 | 1145 |
 | Article excerpt and conference table | 1 | 3 |
 | Article excerpts and secondary report | 2 | 2 |
-| Article result excerpt | 27 | 56 |
+| Article result excerpt | 28 | 57 |
 | Article results | 7 | 11 |
 | Article results and abstract | 4 | 5 |
 | Article results and figure legend | 5 | 6 |

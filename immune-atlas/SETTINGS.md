@@ -1852,6 +1852,7 @@ Questions · [Splenic filtration](ATLAS.md#splenic-filter) · [Size and function
 - FREIBURG-ASPLENIA · [Comorbidity burden at entry and first severe sepsis or shock](EVIDENCE.md#freiburg-health)
 - PARIS-SCA-SPLENECTOMY · [Invasive bacterial infections after surgery](EVIDENCE.md#paris-invasive)
 - PARIS-SCA-SPLENECTOMY · [Age at surgery and later invasive bacterial infection](EVIDENCE.md#paris-age)
+- PMID-24374533 · [Death within 30 days of an admission for sepsis](EVIDENCE.md#asplenia-admitted)
 
 <a id="cirrhosis"></a>
 ### Acute deterioration of cirrhosis

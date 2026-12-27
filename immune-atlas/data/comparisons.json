@@ -1305,8 +1305,8 @@
     "id": "subclass-response",
     "host": "subclass-early",
     "clinical": "subclass-clinical",
-    "reading": "The two totals allow 9 to 12 people to have improved clinically despite an inadequate antibody response, assuming complete classification. The exact count of 12 comes from the original abstract.",
-    "change": "The full table of measured responses and clinical outcomes by prior vaccine history would establish how often the two classifications disagreed."
+    "reading": "The two totals alone allow 9 to 12 people to have improved despite an inadequate antibody response, assuming complete classification. The Spanish review and the abstract both report 12.",
+    "change": "A table by assessment date, age and prior vaccination could show whether the disagreement varied across visits and subgroups."
   },
   {
     "id": "respiratory-secretion",

@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-859 HOST · 869 PATHOGEN · 120 CONTEXT
+859 HOST · 870 PATHOGEN · 120 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1899,18 +1899,22 @@ Questions · [Persistence in skin](ATLAS.md#resident-cells)
 <a id="skin-origin"></a>
 ### skin-origin · Persistence of T cells of recipient origin
 
-**A subset of recipients retained host T cells in skin despite complete donor T-cell chimerism in blood. Persistence varied substantially among recipients.** No contrast interval reported in the abstract.
+**A review reports long-term coexistence of donor and recipient T cells in skin in 23% of patients. The abstract describes recipient cells in skin despite complete donor T-cell chimerism in blood.** The review gives a rounded percentage without a numerator, visit-specific denominator or interval.
 
 - Comparison of donor and host cell origin following transplantation · Recipients of allogeneic hematopoietic stem cell transplantation after intensive conditioning · Skin, blood and bone marrow
 - Index · Acquired dysfunction · Reconstitution or replacement · Clonal composition · Multiple sites
 - Comparison — Recipient and donor origin in skin relative to blood
 - Denominator — 26 transplant recipients in the patient analysis
 - Window — Long-term follow-up after transplantation
-- Limits — The abstract supplies no fraction with persistence. Some cells showed potential to exit tissue. Origin is a different criterion from a marker profile.
+- Limits — The 23% refers to patients. Within an individual, the fraction of skin cells of recipient origin varied. Cell origin and a marker profile are separate criteria.
 
 [de Almeida 2022](SOURCES.md#35089814) · PMID-35089814 · [PMID 35089814](https://pubmed.ncbi.nlm.nih.gov/35089814/)
 
-Abstract · Abstract, chimerism and persistence
+Abstract and secondary review · Review of tissue chimerism, reference 50, for the percentage. Primary abstract for the 26 recipients, variation and comparison with blood.
+
+> Catalog note · A review attributes the 23% estimate specifically to de Almeida et al. Other studies in the same paragraph use different assays and times. The percentage describes people with persistent chimerism, not the fraction of cells of recipient origin.
+
+> Checked against · [Review of tissue T cells, tissue chimerism section, reference 50](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2023.1199422/full)
 
 Questions · [Persistence in skin](ATLAS.md#resident-cells)
 
@@ -3155,18 +3159,22 @@ Questions · [Antibodies and effector cells](ATLAS.md#antibody-effector)
 <a id="vitiligo-target"></a>
 ### vitiligo-target · Melanocyte loss and associated keratinocyte injury
 
-**Patient-derived T cells were associated with melanocyte death and adjacent keratinocyte apoptosis in pigmented skin samples. The comparison in already depigmented tissue differed.** No contrast interval reported in the abstract.
+**In pigmented tissue, investigators observed melanocyte death and damage to neighboring cells they considered likely to be keratinocytes. A later review reports no comparable finding in tissue already lacking melanocytes.** Illustrated observations. Repeated assays do not increase the number of independent donors. The quantitative comparison in Table 3 was unavailable.
 
 - Patient tissue comparison · People with vitiligo providing skin and immune cells · Pigmented and depigmented skin
 - Index · Disease cohort · Cell or tissue assay · Cellular activity · Skin
 - Comparison — Tissue containing melanocytes compared with lesional tissue lacking them
-- Denominator — Number of participants unavailable in abstract
+- Denominator — The figure describes four assays in three people. The number contributing to the separate comparison in depigmented tissue is unclear.
 - Window — During the tissue assessment
 - Limits — The assay supports a local capacity for injury. The two tissue states can differ in several ways. It does not identify the mechanism of repigmentation during therapy.
 
 [van den Boorn 2009](SOURCES.md#19242513) · PMID-19242513 · [PMID 19242513](https://pubmed.ncbi.nlm.nih.gov/19242513/)
 
-Abstract · Abstract, autologous tissue results
+Article result excerpt · Article results and Figure 3 legend for the pigmented samples. Review, reference 50, and the original abstract for depigmented tissue.
+
+> Catalog note · The accessible legend and results identify Figure 3 and give the number of assays and donors for the illustrated comparison. They refer to Table 3, which was unavailable. The study as a whole may have involved more donors.
+
+> Checked against · [Review of vitiligo, comparison with lesional tissue, reference 50](https://pmc.ncbi.nlm.nih.gov/articles/PMC6373225/)
 
 Questions · [Cell loss and visible recovery](ATLAS.md#skin-targets)
 
@@ -4189,18 +4197,22 @@ Questions · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 <a id="flu-challenge-memory"></a>
 ### flu-challenge-memory · Influenza-responsive T cells in relation to symptoms after controlled exposure
 
-**T-cell responses increased by day 7. Higher pre-existing CD4 responses were associated with milder illness. The same association was not observed for CD8 in this analysis.** No contrast interval reported in the abstract.
+**T-cell responses increased by day 7. Higher pre-existing CD4 responses were associated with milder illness. The same association was not observed for CD8 in this analysis.** No interval for the association with symptom severity was available in these accounts.
 
 - Controlled human challenge with longitudinal immune observations · Healthy adult volunteers without detectable serum antibody to the study influenza strains · Blood and clinical surveillance
 - Index · Healthy volunteers · Controlled human infection · Clinical association · Blood with paired assessment
 - Comparison — Baseline response versus change after challenge and variation in subsequent symptoms
-- Denominator — Selected volunteers, analysis size unavailable in abstract
-- Window — Before exposure and through the first week
+- Denominator — A review lists 41 volunteers aged 19–35. It does not give the number in each paired symptom analysis.
+- Window — The review lists assessments on days 0, 7 and 28.
 - Limits — Exposure was controlled but baseline immunity was not assigned. Participants were selected on their serum antibody status. This is an experimental illness outcome.
 
 [Wilkinson 2012](SOURCES.md#22286307) · PMID-22286307 · [PMID 22286307](https://pubmed.ncbi.nlm.nih.gov/22286307/)
 
-Abstract · Abstract, controlled exposure findings
+Abstract and secondary assessment tables · Clinical study table, reference 44, for ages, total and visits. Later study, reference 27, for symptom associations. The increase by day 7 comes from the original abstract.
+
+> Catalog note · A later review lists 41 participants and three visits. A second report describes the symptom association and the contrast between CD4 and CD8 responses. The number with paired data in each symptom analysis remains unverified.
+
+> Checked against · [Clinical study table, Wilkinson row, reference 44](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2018.01479/full) · [Later study of immune memory, discussion of Wilkinson et al., reference 27](https://www.jci.org/articles/view/74565)
 
 Questions · [Cellular memory and symptoms](ATLAS.md#influenza-recall)
 
@@ -6033,7 +6045,7 @@ Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 <a id="mast-receptor"></a>
 ### mast-receptor · High-affinity IgE receptor staining, tryptase-positive cells and wheal response
 
-**Receptor staining and the immediate skin response fell in treated participants. The investigators did not see a fall in the number of tryptase-positive cells.** No contrast interval reported in the abstract.
+**At days 70 and 196, skin receptor staining fell in treated participants along with the immediate skin response. The number of tryptase-positive cells did not fall.** No interval for a group difference was available in either summary.
 
 - Small longitudinal treatment study with untreated controls · People with allergic rhinitis in a serial skin study · Skin biopsy and immediate skin response
 - Index · Disease cohort · Treatment in clinical care · Cell state or expression · Skin
@@ -6044,7 +6056,11 @@ Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
 [Beck 2004](SOURCES.md#15356552) · PMID-15356552 · [PMID 15356552](https://pubmed.ncbi.nlm.nih.gov/15356552/)
 
-Abstract · Abstract, results
+Abstract and secondary review · AllergyWatch, Anti-IgE Reduces FcεRI in Mast Cells, summary and commentary. Article abstract for the identity of the later cell population.
+
+> Catalog note · The AllergyWatch summary and commentary distinguish the early blood finding from the later biopsy results. One sentence calls the later signal basophil staining. The journal abstract and the commentary assign the slower change to skin mast cells.
+
+> Checked against · [ACAAI AllergyWatch, November–December 2004, anti-IgE and skin mast cells](https://college.acaai.org/sites/default/files/vol6no6_0.pdf#page=3)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
@@ -6327,24 +6343,24 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 [Measurement index and dictionary terms](MEASURES.md#subclass-late)
 
 <a id="subclass-early"></a>
-### subclass-early · Serologic response in children classified as clinically improved
+### subclass-early · Inadequate serologic response among people classified as clinically improved
 
-**The original abstract identifies 12 clinical responders whose serologic response was inadequate.** No interval for this overlap was reported in the abstract.
+**Twelve of 69 clinical responders had an inadequate antibody response. This is 17.4% of clinical responders and 16.7% of all 72 participants, calculated from the reported counts.** The Spanish review confirms the reported overlap. No confidence interval or table by age and prior vaccination was available.
 
 - Retrospective follow-up after polysaccharide vaccination without an untreated group · Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years. · Serum and clinical follow-up
 - Index · Disease cohort · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Antibody response in relation to the clinical course
-- Denominator — 72 participants. 45 previously received a conjugate vaccine.
+- Denominator — 72 participants aged 2–25. Of these, 69 improved clinically and 45 had previously received a conjugate vaccine.
 - Window — Approximately one, three and six months after immunization
-- Limits — A later paper gives separate totals for each response. The exact overlap, assay cutoffs and breakdown by prior vaccination need the original cross-tabulation.
+- Limits — Both percentages round to the printed 17%. The source does not specify which denominator it used. The two response totals alone cannot identify the overlap. Visit-level classifications and assay cutoffs remain unverified.
 
 [Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
-Abstract · Estrada abstract, discordant outcomes and prior conjugate vaccination.
+Abstract and secondary review · Estrada abstract and Spanish Association of Vaccinology review, paragraph reporting the 42 of 45 and the 12 discordant responses. Pimentel et al., Discussion, reference 24, for totals.
 
-> Catalog note · The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.
+> Catalog note · The Spanish Association of Vaccinology reports the 12 overlapping classifications and the 42/45 clinical responses after earlier conjugate vaccination. It describes parent reports over six months. The intersociety review describes an assessment at three months. Pimentel et al. report 60 serologic and 69 clinical responses among 72, separately from their own Brazilian series of 390. These accounts cover the same Texas study. Their descriptions of timing differ.
 
-> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21)
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21) · [Spanish Association of Vaccinology, review of Estrada et al., eligibility, parent report and overlapping outcomes](https://vacunas.org/clinical-and-serologic-response-to-the-23-valent-polysaccharide-pneumococcal-vaccine-in-children-and-teens-with-recurrent-upper-respiratory-tract-infections-and-selective-antibody-deficiency/)
 
 Follow-up · [Antibody classification and simultaneous clinical follow-up](FOLLOWUP.md#estrada-response)
 
@@ -6909,18 +6925,22 @@ Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 <a id="influenza-secretion"></a>
 ### influenza-secretion · Appearance of antibody-secreting cells and serum activity
 
-**Circulating antigen-specific antibody-secreting cells were evident on day 7 while serum hemagglutination inhibition was still undetectable. Class-switched antigen-specific B cells were identified by day 28.** No contrast interval reported in the abstract.
+**The review reports circulating influenza-specific IgG-secreting cells on day 7 and none detected at the other three visits. The abstract reports undetectable serum inhibition on day 7 and antigen-specific, class-switched B cells on day 28.** The review table gives a median of 166 per million cells with an interquartile range of 111–121. This interval excludes the median. The magnitude is unresolved.
 
 - Published human respiratory challenge with blood cell and serum follow-up · Healthy adult volunteers with initially negative serology in a controlled influenza study · Peripheral blood and serum
 - Index · Healthy volunteers · Controlled human infection · Cell abundance · Blood or serum
 - Comparison — Antibody-secreting cells compared with serum antibody activity over time
-- Denominator — Previously seronegative adult participants. The indexed abstract gives no count for the cell comparison.
-- Window — First month of follow-up
-- Limits — These are different measurements with different limits of detection. Finding a circulating cell population cannot establish its eventual marrow residence.
+- Denominator — The review lists 12 healthy adult volunteers. The exact number of evaluable samples at each visit was unavailable.
+- Window — One early sample, then days 3, 7 and 28. The review table gives day −2 for the first sample and its narrative gives day 2.
+- Limits — Different assays identify different populations. Antibody secretion and the presence of a class-switched cell are separate observations. No conclusion about eventual marrow residence follows.
 
 [Huang 2014](SOURCES.md#24415790) · PMID-24415790 · [PMID 24415790](https://pubmed.ncbi.nlm.nih.gov/24415790/)
 
-Abstract · Abstract, results
+Abstract and secondary assessment tables · Review, tables of cell responses and paragraph on 12 adults, reference 35. Original abstract for the serum measurement and class-switched cells.
+
+> Catalog note · A review lists 12 volunteers and confirms the day 7 cell response. Its summary table places the reported median above the upper quartile. The atlas omits this internally inconsistent magnitude. The serum and day 28 observations remain from the primary abstract.
+
+> Checked against · [Review of antibody-secreting cells, influenza tables and discussion of Huang, reference 35](https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2017.00630/full)
 
 Questions · [Antibody timing during influenza](ATLAS.md#respiratory-secretion)
 
@@ -17500,9 +17520,9 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 
 Abstract · Abstract, patient antibody responses.
 
-> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members. The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Follow-up · [Serological response and clinical outcomes in dialysis](FOLLOWUP.md#dialysis-desmyter) · [Which antibody was absent among cases?](FOLLOWUP.md#desmyter-cases)
 
@@ -18560,9 +18580,9 @@ Questions · [Comparing eczema treatments](ATLAS.md#skin-comparators)
 
 Abstract and secondary review · Pimentel et al., Discussion of the Estrada series, reference 24. The bounds are calculated here from the reported totals.
 
-> Catalog note · The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.
+> Catalog note · The Spanish Association of Vaccinology reports the 12 overlapping classifications and the 42/45 clinical responses after earlier conjugate vaccination. It describes parent reports over six months. The intersociety review describes an assessment at three months. Pimentel et al. report 60 serologic and 69 clinical responses among 72, separately from their own Brazilian series of 390. These accounts cover the same Texas study. Their descriptions of timing differ.
 
-> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21)
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21) · [Spanish Association of Vaccinology, review of Estrada et al., eligibility, parent report and overlapping outcomes](https://vacunas.org/clinical-and-serologic-response-to-the-23-valent-polysaccharide-pneumococcal-vaccine-in-children-and-teens-with-recurrent-upper-respiratory-tract-infections-and-selective-antibody-deficiency/)
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -18809,12 +18829,12 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 <a id="aire-expanded-suppression"></a>
 ### aire-expanded-suppression · Suppression of CD4 cell proliferation
 
-**In the equal-cell comparison, mean suppression was 84.7% with APECED and 83.1% in controls.** Individual ranges were 65.5–94.4% and 60.1–99.6%. The authors reported P > 0.05 across the tested comparisons. They did not establish equivalence.
+**In the equal-cell comparison, mean suppression was 84.7% with APECED and 83.1% in controls.** Individual ranges were 65.5–94.4% and 60.1–99.6%. The authors reported P > 0.05 across comparisons. Equivalence and the exact membership of the tested groups remain unresolved.
 
 - Comparative test of regulatory activity after cell expansion · Adults with APECED and healthy controls · Blood-derived T cells
 - Index · Inborn disorder · Cell or tissue assay · Cellular activity · Blood or serum
 - Comparison — Suppression of CD4 cell proliferation by expanded regulatory cells in APECED versus controls
-- Denominator — 15 participants per group in Figure 6. Figure 4 reports a different analysis with 17 participants with APECED and 14 controls.
+- Denominator — 15 participants per group as reported in Figure 6. The label ranges span 16 participants and only a subset contributed to all comparisons. The separate phenotype analysis had 17 and 14.
 - Window — Ex vivo assessment after cell expansion
 - Limits — Cell expansion and selection distinguish this analysis from direct testing of blood cells. The authors did not compare the two preparations within each person. A similar mean after expansion cannot establish preserved regulation in tissue.
 
@@ -18822,7 +18842,7 @@ Questions · [Counting regulatory cells and testing function](ATLAS.md#regulator
 
 Article results and figures · Sjøgren et al., results on suppression of responder cells and Figure 6. Figure 4 gives the separate phenotype sample.
 
-> Catalog note · The investigators describe a Finnish blood study with four participants per group and a Norwegian series for the expanded cells. The paper gives separate denominators for each result. Its methods refer to participant numbers 1–15 for responder cells despite assigning numbers 5–22 to the Norwegian group. The exact donor overlap across assays is uncertain.
+> Catalog note · The investigators describe a Finnish blood study with four participants per group and a Norwegian series for the expanded cells. The paper gives separate denominators for each result. Its methods refer to participant numbers 1–15 for responder cells despite assigning numbers 5–22 to the Norwegian group. The exact donor overlap across assays is uncertain. The text and Figure 6 report 15 per group. The two ranges of participant labels in the Results span 16 in total. Only a subset contributed to every comparison.
 
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function) · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
@@ -21082,13 +21102,17 @@ Questions · [Complement during dialysis](ATLAS.md#complement-circulation)
 - Population-based linkage of inpatient and cause-of-death registers · Patients undergoing splenectomy in the Swedish inpatient register · Hospital admissions
 - Index · Acquired dysfunction · Clinical follow-up · Health care use · Records, registry or codes · Syndrome without specified cause · Established immune alteration · Observational groups
 - Comparison — Observed admissions relative to expected numbers in the general population
-- Denominator — 20,132 people after splenectomy
-- Window — Splenectomies in 1970–2009 with subsequent follow-up
-- Limits — Indication affects prognosis, co-treatment and comparison with the population. The between-indication difference cannot be assigned solely to splenectomy.
+- Denominator — 20,132 people after splenectomy with 2,243 hospitalizations for sepsis. The review excludes death or loss to follow-up within 180 days of first discharge.
+- Window — Splenectomies in 1970–2009. Comparison among those still under observation after the first 180 days.
+- Limits — This comparison excludes the early postoperative period. Indication affects prognosis, treatment and comparisons with the general population. Variation between indications cannot be attributed to splenectomy alone.
 
 [Edgren 2014](SOURCES.md#24374533) · PMID-24374533 · [PMID 24374533](https://pubmed.ncbi.nlm.nih.gov/24374533/)
 
-Abstract · Abstract, indication-specific estimates
+Abstract and secondary review · Review, Complications of Splenectomy, Swedish experience, reference 8. Edgren et al. abstract for years of surgery and registry design.
+
+> Catalog note · The Swedish analysis excluded people who died or left observation in the first 180 days after discharge. The later review gives admission counts, indication-specific ratios and mortality among those admitted. The clinical course after admission uses a different denominator from the population comparison.
+
+> Checked against · [Review of splenectomy, complications, Swedish registry data at reference 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC4621170/)
 
 Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
 
@@ -22157,18 +22181,22 @@ Questions · [Antibody in human milk](ATLAS.md#milk-antibodies)
 <a id="dhaka-feeding"></a>
 ### dhaka-feeding · Respiratory illness with fever
 
-**Adjusted odds ratio 0.59. The analysis did not detect an interaction with maternal vaccine assignment.** 95% CI 0.45–0.77.
+**Adjusted odds ratio 0.59 for a febrile respiratory episode. The abstract reports no detectable interaction with maternal vaccination.** 95% CI 0.45–0.77 for the feeding comparison. No interaction interval was available.
 
 - Secondary observational analysis within randomized trial · Infants in the Bangladesh maternal vaccination cohort · Infant respiratory follow-up
 - Index · Passive immunization · Airway · Symptomatic illness · Symptoms or diary · Syndrome without specified cause · Community or other follow-up · Observational groups
-- Comparison — Exclusive versus non-exclusive breastfeeding
-- Denominator — 331 infants. Median 15 weeks of exclusive breastfeeding.
-- Window — Birth through 24 weeks
-- Limits — Feeding was observed and can vary with health and circumstances. This syndrome includes non-influenza illness. The association cannot be attributed to a single component of milk.
+- Comparison — Only breast milk during the previous week versus other feeding during that week
+- Denominator — 331 infants with repeated weekly assessments. The article abstract gives a median of 15 weeks of exclusive breastfeeding.
+- Window — Weekly reports from birth through 24 weeks
+- Limits — The trial assigned maternal vaccination. Feeding could change with infant health and circumstances. The syndrome includes illness unrelated to influenza. The estimate cannot identify the contribution of a specific milk component.
 
 [Henkle 2013](SOURCES.md#23249922) · NCT00142389 · [PMID 23249922](https://pubmed.ncbi.nlm.nih.gov/23249922/)
 
-Abstract · Abstract, results
+Abstract and secondary assessment tables · Review table on childhood illness, Henkle et al., reference 21. Article abstract for median duration, repeat assessments and interaction.
+
+> Catalog note · The review reproduces the estimate by feeding status, including the interval and the weekly exposure definition. The separate test for interaction with vaccination is from the article abstract.
+
+> Checked against · [Review of exclusive breastfeeding and childhood morbidity, Henkle row, reference 21](https://pmc.ncbi.nlm.nih.gov/articles/PMC9691199/)
 
 Clinical setting · [Vaccination in pregnancy and early life](SETTINGS.md#maternal)
 
@@ -24916,19 +24944,19 @@ Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver
 **69/72 had a favorable clinical response by the authors’ assessment, including 42/45 previously given a conjugate vaccine.** Descriptive result. No interval was extracted.
 
 - Retrospective follow-up after polysaccharide vaccination without an untreated group · Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years. · Serum and clinical follow-up
-- Index · Disease cohort · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Syndrome without specified cause · Disease cohort under follow-up · One series or uncontrolled exposure
+- Index · Disease cohort · Clinical follow-up · Recovery or persistent effects · Symptoms or diary · Syndrome without specified cause · Disease cohort under follow-up · One series or uncontrolled exposure
 - Comparison — Antibody response in relation to the clinical course
 - Denominator — 72 participants. 45 previously received a conjugate vaccine.
-- Window — Visits at about one, three and six months. The review places its clinical assessment at three months.
-- Limits — The later discussion confirms 69/72 but describes longer follow-up. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. Without an untreated group, changes with age or time remain possible.
+- Window — Assessments around months one, three and six. The Spanish review describes six months of follow-up. The intersociety review specifies a three-month clinical assessment.
+- Limits — The Spanish review describes parent-reported resolution or a reduction in episodes greater than 50%. The intersociety review describes a halving or resolution. The handling of exactly 50% is unclear. Episodes had no specified cause. Changes over time could occur without vaccination.
 
 [Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
-Abstract and secondary assessment tables · Estrada abstract. Pimentel et al., Discussion, reference 24, for 69/72. Intersociety review, reference 83 and Italian evidence assessment, p. 173, for the clinical definition.
+Abstract and secondary assessment tables · Estrada abstract and Spanish Association of Vaccinology, definition and prior vaccine subgroup. Pimentel et al., reference 24, for 69/72. Intersociety review, reference 83, and Italian assessment, p. 173, for the three-month definition.
 
-> Catalog note · The intersociety review gives ages 2–25 and a clinical definition at three months. Pimentel et al. discuss 60 serologic and 69 clinical responses among the 72 patients in reference 24. Their own 390 records describe a separate Brazilian cohort. Only Estrada’s abstract gives the 12 discordant classifications and prior conjugate subgroup. The longer follow-up in the later discussion differs from the abstract’s visits and is not used here.
+> Catalog note · The Spanish Association of Vaccinology reports the 12 overlapping classifications and the 42/45 clinical responses after earlier conjugate vaccination. It describes parent reports over six months. The intersociety review describes an assessment at three months. Pimentel et al. report 60 serologic and 69 clinical responses among 72, separately from their own Brazilian series of 390. These accounts cover the same Texas study. Their descriptions of timing differ.
 
-> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21)
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173) · [Pimentel et al., Discussion, reference 24, on the 72-person series](https://www.mdpi.com/2313-5786/5/2/21) · [Spanish Association of Vaccinology, review of Estrada et al., eligibility, parent report and overlapping outcomes](https://vacunas.org/clinical-and-serologic-response-to-the-23-valent-polysaccharide-pneumococcal-vaccine-in-children-and-teens-with-recurrent-upper-respiratory-tract-infections-and-selective-antibody-deficiency/)
 
 Clinical setting · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
@@ -25774,13 +25802,17 @@ Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 - Prospective multicenter follow-up · Children and adolescents with primary ciliary dyskinesia in London, Naples and Copenhagen, aged 4.2 to 17.4 years at first spirometry · Sputum and lung function
 - Index · Inborn disorder · Airway · Persistence or clearance · Laboratory detection · Bacterial · Established immune alteration · Descriptive follow-up
 - Comparison — Any reported detection versus chronic classification in the same population
-- Denominator — 158 participants across three centers
+- Denominator — 158 participants at first assessment, including 75 in London, 23 in Naples and 60 in Copenhagen. The number with six years of follow-up was not specified in the abstract.
 - Window — Follow-up analyzed in blocks of two, four and six years
-- Limits — The chronic group is a subset of those ever positive. Observation time and sampling frequency matter. The abstract gives no estimate for the spirometry association.
+- Limits — The eight are a subset of the 58. The reported 5% uses the full denominator of 158. Follow-up and sampling frequency affect both classifications. A lack of detectable association does not establish similar trajectories.
 
 [Maglione 2014](SOURCES.md#24420929) · PMID-24420929 · [PMID 24420929](https://pubmed.ncbi.nlm.nih.gov/24420929/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Hamouda et al., p. 960, reference 24, for the counts and spirometry result. Maglione abstract for center sizes, assessment ages and follow-up blocks.
+
+> Catalog note · A later Tunisian study describes the European cohort in its discussion. Its 58 and eight refer to Maglione et al., reference 24. The Tunisian participants are a separate group.
+
+> Checked against · [Hamouda et al., discussion on p. 960, reference 24](https://doi.org/10.4314/ahs.v16i4.11)
 
 Clinical setting · [Cystic fibrosis and primary ciliary dyskinesia](SETTINGS.md#airway-clearance)
 
@@ -27257,18 +27289,22 @@ Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [Hospital r
 <a id="bowel-quiescent"></a>
 ### bowel-quiescent · Carriage of toxigenic C. difficile in remission
 
-**Carriage was found in 8.2% vs 1.0%. No participant had a clinical episode over follow-up.** Fisher exact P = .02 for carriage. No interval for subsequent events.
+**Carriage was found in 8.2% of outpatients and 1.0% of controls. The authors report no clinical episodes in six months.** Fisher exact P = 0.02 for carriage. No interval or visit-completeness table was available for the subsequent clinical outcome.
 
 - Cross-sectional stool comparison with clinical follow-up · Outpatients with clinically quiescent inflammatory bowel disease and healthy volunteers · Stool and clinical observation
 - Index · Inflammatory bowel disease · Fecal sample · Detection or carriage · Laboratory detection · Bacterial · Disease cohort under follow-up · Observational groups
 - Comparison — Outpatients in remission vs healthy volunteers
-- Denominator — 64 with ulcerative colitis and 58 with Crohn disease. Control count absent from the abstract.
+- Denominator — 122 outpatients in remission (64 with ulcerative colitis and 58 with Crohn disease) and 99 healthy volunteers.
 - Window — Sampling followed by six months of clinical observation
 - Limits — The two diagnoses were combined. Recent hospital care and several medication exposures were excluded. No observed clinical events cannot establish zero risk.
 
 [Clayton 2009](SOURCES.md#19319128) · CLAYTON-REMISSION · [PMID 19319128](https://pubmed.ncbi.nlm.nih.gov/19319128/)
 
-Abstract · Abstract, outpatient comparison and follow-up
+Abstract and secondary review · Clinical reviews, Clayton et al., references 73 and 24, for denominators and percentages. Original abstract for the test, disease subgroups and six months of observation.
+
+> Catalog note · Two reviews identify 99 healthy controls for the baseline comparison. The six-month clinical outcome is taken from the article abstract. The reports do not establish complete follow-up in each group.
+
+> Checked against · [Review of testing for C. difficile, Clayton et al., reference 73](https://www.academia.edu/164506485/Molecular_methods_in_the_diagnosis_ofClostridium_difficileinfections_an_update) · [Clinical review of C. difficile and inflammatory bowel disease, reference 24](https://practicalgastro.com/2017/06/01/clostridium-difficile-infection-in-inflammatory-bowel-disease-an-updated-review/)
 
 Clinical setting · [Chronic intestinal disease and tissue findings](SETTINGS.md#mucosal-history)
 
@@ -28428,6 +28464,8 @@ Questions · [Immune recall across older age groups](ATLAS.md#zoster-older)
 
 Article and tables · Results, infections and Figure 1. Supplementary Table 2 is cited for the total.
 
+> Catalog note · The authors explicitly excluded the original datasets from the 2006 registry report. Whether any person enrolled again is unclear.
+
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
 [Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
@@ -28445,18 +28483,22 @@ Questions · [Clinical history and later care](ATLAS.md#antibody-histories)
 <a id="xla-earlier"></a>
 ### xla-earlier · Initial presentation and lifetime infection history
 
-**Infection was the presenting problem in 85%. Reported histories included otitis in 70%, pneumonia in 62% and sinusitis in 60%.** No intervals in the abstract. Site categories can overlap.
+**Infection was the presenting feature in 85% according to the abstract and 86% in a review table. At least one episode of otitis was recorded for 70%, pneumonia for 62% and sinusitis for 60%.** The reports do not explain the one-point difference. Categories overlap and intervals were unavailable.
 
 - Physician-reported histories in a national registry · US residents with X-linked agammaglobulinemia in an earlier national registry · Clinical records
 - Index · Inborn antibody deficiency · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Established immune alteration · Descriptive follow-up
 - Comparison — Presenting problem vs history by site
 - Denominator — 201 registered, including 80 living participants followed prospectively
 - Window — History available at registration
-- Limits — The prospective subset is smaller than the historical cohort. Possible overlap with later US registries and different ascertainment prevent a trend estimate.
+- Limits — The prospective subset was smaller. A later US registry study excluded the 2006 datasets. Neither report establishes whether any people enrolled again. A presenting feature and a lifetime history have different meanings.
 
 [Winkelstein 2006](SOURCES.md#16862044) · US-XLA-2006 · [PMID 16862044](https://pubmed.ncbi.nlm.nih.gov/16862044/)
 
-Abstract · Abstract, registry description and infection history
+Abstract and secondary assessment tables · Winkelstein et al., abstract and comparative review Table 7, USA row at reference 14. The 2023 registry methods describe exclusion of earlier records.
+
+> Catalog note · The US row of the later comparative table gives 86% for infection as the presenting problem. The original abstract gives 85%. The percentages for ear infection, pneumonia and sinusitis agree. The 2023 report explicitly excludes the earlier datasets from its analysis.
+
+> Checked against · [World Allergy Organization Journal review, Table 7, USA, reference 14](https://pmc.ncbi.nlm.nih.gov/articles/PMC6439403/) · [Later USIDNET report, introduction and methods, reference 6](https://link.springer.com/article/10.1007/s10875-023-01502-x)
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
@@ -28737,7 +28779,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-current"></a>
 ### ig-meta-current · People with at least one clinically documented infection without an allogeneic transplant
 
-**Risk ratio 0.91.** 95% CI 0.78–1.06. The review rated the evidence as low certainty.
+**Risk ratio 0.91.** 95% CI 0.78–1.06. The review rated the evidence as low certainty. Reported I² = 0%.
 
 - Systematic review and random-effects meta-analysis · Randomized trials in blood cancers without allogeneic stem cell transplantation · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
@@ -28748,9 +28790,11 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
-Abstract · Abstract, synthesis for participants without allogeneic transplantation
+Abstract and Cochrane plain language summary · Cochrane, Main findings, treated infection without a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13845958 on 8 December 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · The authors’ public summary gives the study totals, timing and paired illustrative figures for the same five outcomes. Their ratios reproduce the abstract estimates to two decimals. The summary does not specify the scale and some figures exceed the number enrolled. They must not be used as event counts. Confidence intervals and heterogeneity are from the scientific abstract. PubMed lists the full text in PMC13845958 for 8 December 2027.
+
+> Checked against · [Cochrane, Main findings by transplant status, 8 December 2026](https://www.cochrane.org/evidence/CD015719_do-concentrated-antibodies-immunoglobulin-extend-life-and-help-prevent-infections-people-blood)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -28765,20 +28809,22 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-current-serious"></a>
 ### ig-meta-current-serious · People with at least one serious infection without an allogeneic transplant
 
-**Risk ratio 0.38.** 95% CI 0.16–0.91. The review rated the evidence as low certainty.
+**Risk ratio 0.38.** 95% CI 0.16–0.91. The review rated the evidence as low certainty. Heterogeneity cannot be estimated from one study.
 
 - Systematic review and random-effects meta-analysis · Randomized trials in blood cancers without allogeneic stem cell transplantation · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Serious or severe illness · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Immunoglobulin vs placebo or standard care
 - Denominator — 42 participants in one study
 - Window — Twelve months
-- Limits — Only one trial contributed. Its estimate cannot stand for all the studies of documented infection and does not describe recurrent episodes.
+- Limits — The authors describe hospital admission for infection in their public summary. One trial contributed. This comparison does not cover all documented infections or count recurrent episodes.
 
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
-Abstract · Abstract, synthesis for participants without allogeneic transplantation
+Abstract and Cochrane plain language summary · Cochrane, Main findings, admission for infection without a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13845958 on 8 December 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · The authors’ public summary gives the study totals, timing and paired illustrative figures for the same five outcomes. Their ratios reproduce the abstract estimates to two decimals. The summary does not specify the scale and some figures exceed the number enrolled. They must not be used as event counts. Confidence intervals and heterogeneity are from the scientific abstract. PubMed lists the full text in PMC13845958 for 8 December 2027.
+
+> Checked against · [Cochrane, Main findings by transplant status, 8 December 2026](https://www.cochrane.org/evidence/CD015719_do-concentrated-antibodies-immunoglobulin-extend-life-and-help-prevent-infections-people-blood)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -28793,7 +28839,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-current-mortality"></a>
 ### ig-meta-current-mortality · All-cause mortality without an allogeneic transplant
 
-**Risk ratio 1.47.** 95% CI 0.65–3.33. The review rated the evidence as very low certainty.
+**Risk ratio 1.47.** 95% CI 0.65–3.33. The review rated the evidence as very low certainty. Reported I² = 23%.
 
 - Systematic review and random-effects meta-analysis · Randomized trials in blood cancers without allogeneic stem cell transplantation · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Death or survival · Pooled or reviewed reports · No organism assigned · Therapy or care strategy · Pooled or mixed designs
@@ -28804,9 +28850,11 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
-Abstract · Abstract, synthesis for participants without allogeneic transplantation
+Abstract and Cochrane plain language summary · Cochrane, Main findings, deaths without a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13845958 on 8 December 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · The authors’ public summary gives the study totals, timing and paired illustrative figures for the same five outcomes. Their ratios reproduce the abstract estimates to two decimals. The summary does not specify the scale and some figures exceed the number enrolled. They must not be used as event counts. Confidence intervals and heterogeneity are from the scientific abstract. PubMed lists the full text in PMC13845958 for 8 December 2027.
+
+> Checked against · [Cochrane, Main findings by transplant status, 8 December 2026](https://www.cochrane.org/evidence/CD015719_do-concentrated-antibodies-immunoglobulin-extend-life-and-help-prevent-infections-people-blood)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -28821,7 +28869,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-transplant"></a>
 ### ig-meta-transplant · People with clinically documented infection after allogeneic transplantation
 
-**Risk ratio 1.00.** 95% CI 0.92–1.09. The review rated the evidence as low certainty.
+**Risk ratio 1.00.** 95% CI 0.92–1.09. The review rated the evidence as low certainty. Reported I² = 0%.
 
 - Systematic review and random-effects meta-analysis · Randomized trials in blood cancers following allogeneic stem cell transplantation · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
@@ -28832,9 +28880,11 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
-Abstract · Abstract, synthesis following allogeneic transplantation
+Abstract and Cochrane plain language summary · Cochrane, Main findings, treated infection after a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13845958 on 8 December 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · The authors’ public summary gives the study totals, timing and paired illustrative figures for the same five outcomes. Their ratios reproduce the abstract estimates to two decimals. The summary does not specify the scale and some figures exceed the number enrolled. They must not be used as event counts. Confidence intervals and heterogeneity are from the scientific abstract. PubMed lists the full text in PMC13845958 for 8 December 2027.
+
+> Checked against · [Cochrane, Main findings by transplant status, 8 December 2026](https://www.cochrane.org/evidence/CD015719_do-concentrated-antibodies-immunoglobulin-extend-life-and-help-prevent-infections-people-blood)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -28847,7 +28897,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-transplant-mortality"></a>
 ### ig-meta-transplant-mortality · All-cause mortality after allogeneic transplantation
 
-**Risk ratio 1.13.** 95% CI 0.96–1.34. The review rated the evidence as very low certainty.
+**Risk ratio 1.13.** 95% CI 0.96–1.34. The review rated the evidence as very low certainty. Reported I² = 0%.
 
 - Systematic review and random-effects meta-analysis · Randomized trials in blood cancers following allogeneic stem cell transplantation · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Death or survival · Pooled or reviewed reports · No organism assigned · Therapy or care strategy · Pooled or mixed designs
@@ -28858,9 +28908,11 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 [Chai 2026](SOURCES.md#43152433) · COCHRANE-2026-HAEM · [PMID 43152433](https://pubmed.ncbi.nlm.nih.gov/43152433/)
 
-Abstract · Abstract, synthesis following allogeneic transplantation
+Abstract and Cochrane plain language summary · Cochrane, Main findings, deaths after a donor transplant. The ratio of the summary figures agrees with the abstract. The abstract supplies the interval and certainty rating.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13845958 on 8 December 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · The authors’ public summary gives the study totals, timing and paired illustrative figures for the same five outcomes. Their ratios reproduce the abstract estimates to two decimals. The summary does not specify the scale and some figures exceed the number enrolled. They must not be used as event counts. Confidence intervals and heterogeneity are from the scientific abstract. PubMed lists the full text in PMC13845958 for 8 December 2027.
+
+> Checked against · [Cochrane, Main findings by transplant status, 8 December 2026](https://www.cochrane.org/evidence/CD015719_do-concentrated-antibodies-immunoglobulin-extend-life-and-help-prevent-infections-people-blood)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -31056,13 +31108,17 @@ Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 - Retrospective chart review of preventive care and febrile neutropenia · Breast cancer patients receiving adjuvant docetaxel and cyclophosphamide at two cancer centers · Medical records
 - Index · Disease cohort · Clinical follow-up · Indirect indicator · Records, registry or codes · Syndrome without specified cause · Therapy or care strategy · Observational groups
 - Comparison — Primary growth-factor support alone versus no primary prophylaxis, with antibiotic prophylaxis reported separately
-- Denominator — 340 charts. Three groups of 192, 73 and 53 are described. They account for 318 patients.
+- Denominator — 340 charts. The three primary prevention groups described account for 318 patients (192 + 73 + 53).
 - Window — Patients treated from January 2008 to December 2012
-- Limits — The disposition of 22 people is unclear. Care was not assigned and the summary does not specify a count threshold or a microbiological case definition.
+- Limits — The disposition of 22 patients is unclear. Care was not assigned. Support after a first event was possible. The rates do not distinguish microbiologically documented infections from other febrile episodes.
 
 [Yu 2015](SOURCES.md#26387577) · PMID-26387577 · [PMID 26387577](https://pubmed.ncbi.nlm.nih.gov/26387577/)
 
-Abstract · Abstract, chart review population and three prophylaxis groups
+Abstract and secondary review · Younis et al., manuscript p. 6, reference 27 for the 1% and 32% rates. Yu et al. abstract for the counts, antibiotic group and P value.
+
+> Catalog note · Younis et al. confirm the two rounded event percentages in a review of economic studies. The economic comparison allows support after an episode. Its secondary prevention group is distinct from the antibiotic group in the chart review.
+
+> Checked against · [Younis et al., author manuscript, p. 6, G-CSF benefit assumptions, reference 27](https://ueaeprints.uea.ac.uk/id/eprint/60075/1/G_CSF_Manuscript_20160326_1891430940_CS.pdf)
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
@@ -40047,22 +40103,22 @@ Questions · [Vaccination in adults living with HIV](ATLAS.md#influenza-hiv)
 <a id="dialysis-desmyter"></a>
 ### dialysis-desmyter · All recorded hepatitis B infections
 
-**Control attack rate 18%. Estimated efficacy 78%.** P = .00016. Confidence interval unavailable in the abstract.
+**The abstract reports 78% efficacy against all recorded infections. Taal reports 4% with vaccination and 18% with placebo at 435 days.** P = 0.00016 in the abstract. The rounded percentages imply about 78% relative reduction. The review instead reports a risk ratio of 0.23 (95% CI 0.10–0.52) using assigned groups.
 
 - Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Defined study endpoint · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Historical hepatitis B vaccine vs placebo
 - Denominator — 401 patients randomized. The review lists 201 vaccine and 200 placebo recipients, with 13 dropouts.
 - Window — 435 days
-- Limits — The broader endpoint covers a longer time window. The two results cannot be used as estimates of prevention of progression among infected patients.
+- Limits — The thesis percentages and trial abstract are consistent for this comparison despite a conflict about enrollment. The two percentages differ from crude proportions using all assigned patients. The more narrowly defined hepatitis outcome starts later.
 
 [Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
 
-Abstract · Abstract, patient trial. Staff excluded.
+Abstract and dissertation evidence · Taal, p. 28, reference 38, for the two percentages. Trial abstract for efficacy and P value. Cochrane study table and analysis of infections for assigned groups.
 
-> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members. The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -40090,9 +40146,9 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 
 Abstract · Abstract, patient trial. Staff excluded.
 
-> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members. The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -41173,22 +41229,22 @@ Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistenc
 <a id="desmyter-cases"></a>
 ### desmyter-cases · History of antibody response among patients with infection
 
-**The authors found no evidence of vaccine-induced surface antibody in the patients who developed infection.** No interval or response-stratified risk estimate in the abstract.
+**The authors found no evidence of vaccine-induced surface antibody among cases. Taal reports that five of seven infections in the vaccinated group occurred before completion of the series.** No interval or risk by response status. The timing of individual tests relative to infection is unavailable.
 
 - Randomized double-blind vaccine trial · Patients receiving hemodialysis at 18 centers · Laboratory and clinical follow-up
 - Index · Acquired dysfunction · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Selected cases
 - Comparison — Reported antibody history among patients who developed hepatitis B
-- Denominator — 401 patients randomized. The review lists 201 vaccine and 200 placebo recipients, with 13 dropouts.
+- Denominator — Seven infections in the vaccine arm in the thesis and the Cochrane review. The original trial assigned 401 dialysis patients, including 201 to vaccine.
 - Window — During a study with 435 days of reported observation. Exact antibody sampling relative to infection unclear.
-- Limits — A case-only statement does not establish the event probability within either antibody stratum. The staff in a parallel comparison are excluded here.
+- Limits — A patient becoming ill before series completion may have had less time to mount a response. Case histories cannot provide event probabilities within antibody strata. The separate staff comparison is excluded.
 
 [Desmyter 1983](SOURCES.md#6139668) · DIALYSIS-DESMYTER · [PMID 6139668](https://pubmed.ncbi.nlm.nih.gov/6139668/)
 
-Abstract · Abstract, antibody status of patients who developed hepatitis B.
+Abstract and dissertation evidence · Taal, p. 28, Desmyter trial at reference 38. Cochrane review for seven infections in the vaccine arm. Original abstract for absence of a vaccine-induced response.
 
-> Catalog note · The same abstract describes a separate staff comparison. The patient counts here exclude all 152 staff members. The review (PMID 15266500) gives assignment counts and separate classifications. Its counts do not reproduce all percentages in the abstract. The two reports concern the same trial.
+> Catalog note · The trial abstract and Cochrane review agree on 401 dialysis patients, separate from the 152 staff. Taal’s thesis cites this trial but lists 435 patients and 435 days. We retain 401 as the assigned population. The thesis reports 75% reaching protective levels, while the abstract reports 88% developing antibody. Thresholds, timing and completeness may differ. The review’s assigned counts appear separately.
 
-> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/)
+> Checked against · [Cochrane, Desmyter 1983 study table and analyses 1.1–1.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406712/) · [Taal, University of Cape Town, p. 28, Desmyter study, reference 38](https://open.uct.ac.za/bitstream/11427/25675/6/Taal_Control_Hepatitis_BC_1997_1.pdf#page=29) · [CDC dialysis review, hepatitis B immunization, references 85–86](https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5005a1.htm)
 
 Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 
@@ -42573,7 +42629,7 @@ Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 - Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Fungal · Clinical history or selected cases · One series or uncontrolled exposure
 - Comparison — History in the patient group, without a parallel frequency in controls
 - Denominator — 20 participants with APECED. Controls were enrolled for the cell comparison.
-- Window — Clinical features recorded by study entry
+- Window — Clinical history at entry. The authors report no acute infection at blood sampling.
 - Limits — A history shared by all participants with APECED cannot distinguish the clinical course of those with different test results. Overlap with other case series is unresolved.
 
 [Mattila 2026](SOURCES.md#42359980) · Mattila APECED · [PMID 42359980](https://pubmed.ncbi.nlm.nih.gov/42359980/)
@@ -42591,6 +42647,38 @@ Clinical setting · [IPEX and APECED](SETTINGS.md#tolerance-disorders)
 Questions · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
 [Measurement index and dictionary terms](MEASURES.md#aire-later-history)
+
+<a id="asplenia-admitted"></a>
+### asplenia-admitted · Death within 30 days of an admission for sepsis
+
+**The review records 372 deaths after 2,243 admissions (17% rounded). It reports 13% for trauma and 22% for hematologic malignancy.** No subgroup counts or confidence intervals in the review. Admission counts may include repeat admissions.
+
+- Population-based linkage of inpatient and cause-of-death registers · Patients undergoing splenectomy in the Swedish inpatient register · Hospital admissions
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Observational groups
+- Comparison — Mortality after hospitalization overall and by the original indication for splenectomy
+- Denominator — 2,243 hospitalizations for sepsis in the registry analysis of 20,132 people
+- Window — 30 days from hospitalization for sepsis during registry follow-up
+- Limits — The clock starts at admission. Death within 30 days does not specify the cause of death. The comparison is conditional on hospitalization and cannot estimate mortality for everyone undergoing splenectomy.
+
+[Edgren 2014](SOURCES.md#24374533) · PMID-24374533 · [PMID 24374533](https://pubmed.ncbi.nlm.nih.gov/24374533/)
+
+Abstract and secondary review · Complications of Splenectomy, discussion of Swedish registry mortality after hospital admission, reference 8.
+
+> Catalog note · The Swedish analysis excluded people who died or left observation in the first 180 days after discharge. The later review gives admission counts, indication-specific ratios and mortality among those admitted. The clinical course after admission uses a different denominator from the population comparison.
+
+> Checked against · [Review of splenectomy, complications, Swedish registry data at reference 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC4621170/)
+
+Clinical setting · [Absent or impaired splenic function](SETTINGS.md#splenic)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Case or testing criterion
+
+Questions · [Splenic filtration](ATLAS.md#splenic-filter)
+
+[Measurement index and dictionary terms](MEASURES.md#asplenia-admitted)
 
 ## CONTEXT
 
@@ -44635,18 +44723,22 @@ Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 <a id="tonsil-hypertrophy"></a>
 ### tonsil-hypertrophy · Germinal center area in enlarged tonsils
 
-**The reported area was larger in tonsils with hypertrophy than in control tissue.** P &lt; 0.002. An effect size is not given in the abstract.
+**The reported area was larger in tonsils with hypertrophy than in control tissue.** P &lt; 0.002 in the abstract. The magnitude of the difference remains unclear.
 
 - Cross-sectional image analysis of tonsil specimens · Children with enlarged tonsils or recurrent illness and children with no history of ear, nose or throat infection · Tonsil sections
 - Index · Mixed populations · Tissue structure · Tonsil
 - Comparison — Children with tonsillar enlargement versus biopsied controls without that infection history
-- Denominator — Sample numbers are absent from the abstract.
+- Denominator — Neither account gives the original number of children, specimens or follicles in each group.
 - Window — At tissue collection
 - Limits — The reported contrast concerns enlargement. It does not isolate the effect of recurrent tonsillitis or make a surgical comparator equivalent to a healthy reference.
 
 [Gorfien 1999](SOURCES.md#10214789) · PMID-10214789 · [PMID 10214789](https://pubmed.ncbi.nlm.nih.gov/10214789/)
 
-Abstract · Abstract, image analysis and comparison with controls
+Abstract and secondary review · Uğraş and Kutluhan, discussion across pp. 100–101, reference 8, for the direction of the comparison. Original abstract for eligibility and P value.
+
+> Catalog note · Uğraş and Kutluhan confirm the direction of the germinal center comparison with control tissue. Their own series compares different groups. Its sample sizes cannot be assigned to Gorfien et al.
+
+> Checked against · [Uğraş and Kutluhan, discussion, pp. 100–101, reference 8](https://www.ejgm.co.uk/download/chronic-tonsillitis-can-be-diagnosed-with-histopathologic-findings-6649.pdf)
 
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 
