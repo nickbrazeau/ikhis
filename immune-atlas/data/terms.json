@@ -5846,5 +5846,81 @@
       "Lymph gland",
       "LN"
     ]
+  },
+  {
+    "id": "event.aids-condition",
+    "label": "New AIDS-defining condition",
+    "definition": "A clinical condition that meets the study’s AIDS definition during follow-up. The list can include opportunistic infections, cancers and other diagnoses.",
+    "apart": "A new condition can occur in someone with an earlier AIDS diagnosis. Count all-cause deaths separately unless specified.",
+    "type": "clinical event",
+    "aliases": [
+      "AIDS event",
+      "New AIDS diagnosis"
+    ]
+  },
+  {
+    "id": "design.landmark",
+    "label": "Landmark analysis",
+    "definition": "Follow-up for an outcome begins at a defined time when the earlier response can already be assessed. The analysis applies to people still eligible at that time.",
+    "apart": "People who died, left care or had no measurement before that point may be absent. Early events need a separate account.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Landmark time",
+      "Start of outcome follow-up"
+    ]
+  },
+  {
+    "id": "pt.graft-source",
+    "label": "Source of donor blood-forming cells",
+    "definition": "Donated blood-forming cells can come from bone marrow, circulating blood or cord blood. A trial may compare sources.",
+    "apart": "Differences in graft composition, subsequent care and cell recovery cannot be separated by the source comparison alone.",
+    "type": "perturbation",
+    "aliases": [
+      "Graft source",
+      "Donor stem cell source"
+    ]
+  },
+  {
+    "id": "read.gvhd-symptoms",
+    "label": "Symptoms of chronic graft-versus-host disease",
+    "definition": "The recipient’s report of symptoms associated with chronic graft-versus-host disease. On the Lee scale a lower score means less symptom burden.",
+    "apart": "The symptom score differs from the clinician’s diagnosis and from an overall assessment of quality of life.",
+    "type": "host measurement",
+    "aliases": [
+      "Lee chronic GVHD symptom scale",
+      "Chronic GVHD symptom burden"
+    ]
+  },
+  {
+    "id": "read.work-status",
+    "label": "Work status at follow-up",
+    "definition": "Whether a participant reports paid or other specified work at a study visit. Definitions can include part-time work.",
+    "apart": "A survey at one time does not establish continuous employment, the cause of job changes or recovery among people unable to respond.",
+    "type": "host measurement",
+    "aliases": [
+      "Return to work",
+      "Occupational functioning"
+    ]
+  },
+  {
+    "id": "state.gvhd",
+    "label": "Graft-versus-host disease",
+    "definition": "An illness after transplantation in which donor immune cells react against recipient tissues. Studies distinguish acute and chronic forms.",
+    "apart": "It is distinct from graft failure, relapse of the original condition and infection. These outcomes can occur in the same person.",
+    "type": "immune state",
+    "aliases": [
+      "GVHD",
+      "Chronic GVHD"
+    ]
+  },
+  {
+    "id": "design.infection-density",
+    "label": "Infection density",
+    "definition": "Number of qualifying episodes divided by the total time at risk, often expressed per 100 patient-days. Under some definitions a patient can contribute several episodes.",
+    "apart": "The chance of at least one infection counts each person once and can account for death as a competing event.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Infection incidence density"
+    ]
   }
 ]

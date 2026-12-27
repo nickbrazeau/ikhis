@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-175 questions across 12 families · 961 observations · 548 source records · 875 terms
+178 questions across 12 families · 981 observations · 556 source records · 882 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 548 source records, 176 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 556 source records, 178 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -25,7 +25,7 @@ Of the 548 source records, 176 rely on abstracts alone. Shared study populations
 | [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
-| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
+| [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
 
 ## How the observations connect
 
@@ -98,6 +98,18 @@ Read the comparisons · [Plasma concentration of the neutrophil granule protein 
 One cord blood trial reported earlier donor neutrophil recovery and fewer first qualifying infections. The combined endpoint included bacterial and fungal events. In a marrow trial, count recovery separated the groups more clearly than days with fever.
 
 Read the comparisons · [Time to neutrophil engraftment with donor cells](EVIDENCE.md#cord-expanded-anc) · [Cumulative incidence of the first qualifying infection](EVIDENCE.md#cord-expanded-risk) · [Time to reach the trial’s neutrophil count threshold](EVIDENCE.md#marrow-anc) · [Days with neutropenic fever](EVIDENCE.md#marrow-fever)
+
+**Start the clock at the measurement**
+
+Two cohorts studied people with viral suppression after six months of antiretroviral therapy. Subsequent illness varied with the count at that point and with the starting count. This leaves early outcomes outside the comparison. The separate interleukin-2 trials tested whether intervening to raise the count changed illness or death.
+
+Read the comparisons · [CD4 measurements at treatment start and viral suppression](EVIDENCE.md#themba-count) · [New AIDS-defining condition after initial viral suppression](EVIDENCE.md#themba-condition) · [Change in CD4 count by starting count](EVIDENCE.md#artcc-gain) · [Later AIDS events in relation to the six-month gain](EVIDENCE.md#artcc-aids) · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Opportunistic disease or death in SILCAAT](EVIDENCE.md#silcaat-events)
+
+**A change in graft source**
+
+An unrelated-donor trial measured early recovery, first infection, repeated episodes and survival. Blood graft recipients reached neutrophil engraftment sooner. The groups differed in the chance of a first qualifying infection but had similar rounded rates of bacterial episodes per day. Counts, risks and rates answer distinct questions.
+
+Read the comparisons · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Change in circulating cell populations after transplantation](EVIDENCE.md#bmt0201-lineages) · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density)
 
 **Open question** — Does a change in cell function explain the clinical effect among people whose circulating counts recover to similar levels?
 
@@ -226,7 +238,32 @@ Shared study labels · ESPRIT · SILCAAT
 
 Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Established HIV infection](DICTIONARY.md#state.hiv) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [Opportunistic disease](DICTIONARY.md#event.oi)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [New T cells in infancy](#infant-reconstitution) · [Vaccination in adults living with HIV](#influenza-hiv) · [When a higher count includes regulatory cells](#expansion-regulation)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [New T cells in infancy](#infant-reconstitution) · [Vaccination in adults living with HIV](#influenza-hiv) · [When a higher count includes regulatory cells](#expansion-regulation) · [Recovery by six months](#cd4-landmark)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="cd4-landmark"></a>
+### Recovery by six months
+
+**Does a higher CD4 count after six months of therapy mean that increasing the count will improve health?**
+
+**HOST** — People who remained in care and reached viral suppression had a wide range of CD4 gains. The starting count changed what a given gain meant. Separate randomized trials raised average counts with added interleukin-2.
+
+Evidence · [CD4 measurements at treatment start and viral suppression](EVIDENCE.md#themba-count) · [Change in CD4 count by starting count](EVIDENCE.md#artcc-gain) · [Average CD4 count difference in SILCAAT](EVIDENCE.md#silcaat-cd4) · [Average CD4 count difference in ESPRIT](EVIDENCE.md#esprit-cd4)
+
+**PATHOGEN** — The cohorts related each person’s six-month measurement to later AIDS-defining events. In the trials, the increase in counts came without a clear reduction in opportunistic disease or death.
+
+Evidence · [New AIDS-defining condition after initial viral suppression](EVIDENCE.md#themba-condition) · [Later AIDS events in relation to the six-month gain](EVIDENCE.md#artcc-aids) · [Later AIDS events in relation to the count reached](EVIDENCE.md#artcc-current) · [Opportunistic disease or death in SILCAAT](EVIDENCE.md#silcaat-events) · [Opportunistic disease or death in ESPRIT](EVIDENCE.md#esprit-events)
+
+Shared study labels · ART-CC-1998 · ESPRIT · SILCAAT · THEMBA-LETHU-2004
+
+**Individual follow-up** — A measurement can describe how someone is recovering without establishing that a particular intervention to change it improves the outcome.
+
+**Limits** — The cohorts omit people lost or deceased before the six-month visit. New AIDS conditions can include cancer. The trials used a different intervention and a composite that included death.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [HIV infection on antiretroviral therapy](DICTIONARY.md#is.treated-hiv-infection) · [New AIDS-defining condition](DICTIONARY.md#event.aids-condition) · [Landmark analysis](DICTIONARY.md#design.landmark)
+
+Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [When a higher count includes regulatory cells](#expansion-regulation) · [Rebuilding the adult T-cell pool](#adult-renewal)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -432,7 +469,34 @@ Shared study labels · NCT02730299
 
 Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Neutrophil engraftment](DICTIONARY.md#read.engraftment) · [Invasive fungal disease](DICTIONARY.md#ev.invasive-fungal-disease) · [Case definition version](DICTIONARY.md#da.case-definition-version) · [Antifungal prophylaxis](DICTIONARY.md#pt.antifungal-prophylaxis)
 
-Related questions · [Timing of neutrophil recovery](#engraftment-time) · [Recovery after cord blood transplantation](#cord-blood) · [Activity after ingestion](#after-engulfment)
+Related questions · [Timing of neutrophil recovery](#engraftment-time) · [Recovery after cord blood transplantation](#cord-blood) · [Activity after ingestion](#after-engulfment) · [Two sources of blood-forming cells](#graft-source)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="graft-source"></a>
+### Two sources of blood-forming cells
+
+**After transplant, do earlier cell recovery and fewer infections describe the same benefit?**
+
+**HOST** — A study of 115 participants found higher CD4 counts after a blood graft and similar proliferation results. In a larger unrelated-donor trial, neutrophils and several T-cell subsets recovered faster after a blood graft.
+
+Evidence · [Lymphocyte counts across the first year](EVIDENCE.md#graft-early-cells) · [T-cell proliferation and serum IgG after donor transplantation](EVIDENCE.md#graft-early-function) · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Change in circulating cell populations after transplantation](EVIDENCE.md#bmt0201-lineages) · [CD4 cells bearing T-cell receptor excision circles](EVIDENCE.md#bmt0201-circles)
+
+**PATHOGEN** — The first study reported fewer infections after engraftment in the blood graft group. In the later trial the two-year estimate for a first qualifying infection was lower in that group. The difference in overall survival was uncertain.
+
+Evidence · [Definite infections and those requiring inpatient treatment](EVIDENCE.md#graft-early-illness) · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [People and episodes with infections of at least moderate severity](EVIDENCE.md#bmt0201-episodes) · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density)
+
+Supporting context · [Cell subsets in donated grafts and later overall survival](EVIDENCE.md#bmt0201-graft) · [Survival among all participants as randomized](EVIDENCE.md#bmt0201-overall)
+
+Shared study labels · BMT-CTN-0201 · PMID-11369627
+
+**Shared trial** — The tissue source changed several features of the graft. A comparison of first events can differ from one of episodes per patient-day.
+
+**Limits** — The trials started counting infections at different points. The later trial had 499 audited recipients and 410 with immune measurements. These analyses do not link an individual cell count to a particular infection.
+
+Dictionary · [Rebuild a lymphocyte population](DICTIONARY.md#fn.rebuild-lymphocytes) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [Neutrophil engraftment](DICTIONARY.md#read.engraftment) · [Absolute CD4 T-cell count](DICTIONARY.md#read.cd4) · [Infection density](DICTIONARY.md#design.infection-density)
+
+Related questions · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Recovery years after transplantation](#graft-survivors)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -4598,7 +4662,7 @@ Shared study labels · ESPRIT · SILCAAT
 
 Dictionary · [Restrain other immune cells](DICTIONARY.md#fn.regulatory) · [Interleukin-2 as a treatment](DICTIONARY.md#drug.il2) · [Established HIV infection](DICTIONARY.md#state.hiv) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Regulatory T cell](DICTIONARY.md#cell.treg) · [Suppressive function](DICTIONARY.md#read.inhibit) · [FOXP3](DICTIONARY.md#mol.foxp3)
 
-Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Counting regulatory cells and testing function](#regulatory-function) · [Thymic output after early surgery](#thymic-selection)
+Related questions · [CD4 recovery and clinical benefit](#cd4-restoration) · [Counting regulatory cells and testing function](#regulatory-function) · [Thymic output after early surgery](#thymic-selection) · [Recovery by six months](#cd4-landmark)
 
 [Back to Regulation](#f11) · [All questions](ATLAS.md)
 
@@ -4663,6 +4727,12 @@ Read the comparisons · [Index ulcer recorded as healed](EVIDENCE.md#ulcer-heali
 Healthy skin approached visual closure in days, regained its water barrier over weeks and still showed mechanical changes at two months. During severe sepsis even a change in wound permeability and the blood flow measured at that wound could point in different directions.
 
 Read the comparisons · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow) · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course)
+
+**Changing the time horizon**
+
+In one transplant trial early cell recovery and time to a first infection favored the blood graft group. Among those reached five years later, chronic symptoms and well-being favored the marrow group. The survey involved 152 respondents among 195 eligible survivors of the original 551.
+
+Read the comparisons · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [Chronic graft-versus-host disease after transplantation](EVIDENCE.md#bmt0201-chronic) · [Chronic graft-versus-host disease symptom score](EVIDENCE.md#bmt0201-symptoms) · [Mental Health Inventory psychological well-being](EVIDENCE.md#bmt0201-wellbeing)
 
 **Open question** — How often does early improvement translate into sustained return to a person’s own function when early deaths, missed visits and recurrent illness are counted?
 
@@ -4791,7 +4861,34 @@ Shared study labels · PMID-34805494
 
 Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Solid organ transplantation](DICTIONARY.md#state.sot) · [Influenza](DICTIONARY.md#event.influenza) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
 
-Related questions · [Recovery after illness](#clinical-recovery) · [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Cell response and later disease](#transplant-response)
+Related questions · [Recovery after illness](#clinical-recovery) · [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Cell response and later disease](#transplant-response) · [Recovery years after transplantation](#graft-survivors)
+
+[Back to Recovery](#f12) · [All questions](ATLAS.md)
+
+<a id="graft-survivors"></a>
+### Recovery years after transplantation
+
+**Do faster blood count recovery and better long-term health occur in the same treatment group?**
+
+**HOST** — After an unrelated donor transplant, neutrophils recovered sooner in the peripheral blood group. Five years later, marrow recipients who answered the survey reported fewer chronic symptoms and higher psychological well-being.
+
+Evidence · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Chronic graft-versus-host disease symptom score](EVIDENCE.md#bmt0201-symptoms) · [Mental Health Inventory psychological well-being](EVIDENCE.md#bmt0201-wellbeing)
+
+**PATHOGEN** — The peripheral blood group had a lower estimated incidence of first infection but more chronic graft-versus-host disease. The two-year survival difference was uncertain.
+
+Evidence · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first)
+
+Supporting context · [Survival among all participants as randomized](EVIDENCE.md#bmt0201-overall) · [Chronic graft-versus-host disease after transplantation](EVIDENCE.md#bmt0201-chronic) · [Return to full-time or part-time work](EVIDENCE.md#bmt0201-work)
+
+Shared study labels · BMT-CTN-0201
+
+**Shared trial** — Choosing one measure of recovery can change which group looks better. Differences in average survey scores also depend on the treatment of missing responses.
+
+**Limits** — The trial enrolled 551 participants. Of 195 eligible five-year survivors, 152 responded. No analysis here attributes later symptoms or employment to earlier infection.
+
+Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Source of donor blood-forming cells](DICTIONARY.md#pt.graft-source) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Graft-versus-host disease](DICTIONARY.md#state.gvhd) · [Health-related quality of life](DICTIONARY.md#read.health) · [Symptoms of chronic graft-versus-host disease](DICTIONARY.md#read.gvhd-symptoms) · [Work status at follow-up](DICTIONARY.md#read.work-status)
+
+Related questions · [Two sources of blood-forming cells](#graft-source) · [Who returns for follow-up?](#post-illness-selection) · [Specific symptoms and global health](#sepsis-aftercare)
 
 [Back to Recovery](#f12) · [All questions](ATLAS.md)
 

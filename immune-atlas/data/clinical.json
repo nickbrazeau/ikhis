@@ -574,5 +574,34 @@
       "cvid-memory",
       "cvid-viral"
     ]
+  },
+  {
+    "id": "art-conditions",
+    "name": "Illness after initial viral suppression",
+    "entry": "cd4-landmark",
+    "start": "Who was still eligible when follow-up for a new clinical condition began?",
+    "reading": "In Johannesburg the study began counting new conditions among 4,129 people with viral suppression and both CD4 measurements. The multicohort comparison separated starting count from gain. Trials that increased counts by adding interleukin-2 answer a different question about clinical benefit.",
+    "observations": [
+      "themba-condition",
+      "themba-count",
+      "artcc-aids",
+      "artcc-gain",
+      "silcaat-cd4",
+      "silcaat-events"
+    ]
+  },
+  {
+    "id": "graft-first",
+    "name": "The first infection after a donor transplant",
+    "entry": "graft-source",
+    "start": "Did the trial count recipients once, or did it count every infection?",
+    "reading": "The audit found 1,347 qualifying infections among 384 of 499 assessed recipients. The first-event analysis accounted for competing death. A separate rate kept recurrent episodes. The blood count and the audited outcomes share the parent trial but have different denominators.",
+    "observations": [
+      "bmt0201-first",
+      "bmt0201-episodes",
+      "bmt0201-density",
+      "bmt0201-count",
+      "bmt0201-lineages"
+    ]
   }
 ]

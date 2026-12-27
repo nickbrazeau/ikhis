@@ -11,6 +11,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.",
+    "author": "Storek",
+    "year": "2001",
+    "journal": "Blood",
+    "doi": "10.1182/blood.v97.11.3380",
+    "pmc": "",
+    "id": "11369627",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11369627/",
+    "access": "Abstract"
+  },
+  {
     "title": "The effect of two different dosages of intravenous immunoglobulin on the incidence of recurrent infections in patients with primary hypogammaglobulinemia. A randomized, double-blind, multicenter crossover trial.",
     "author": "Eijkhout",
     "year": "2001",
@@ -787,6 +798,19 @@
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2710993/"
   },
   {
+    "title": "Effect of baseline CD4 cell counts on the clinical significance of short-term immunologic response to antiretroviral therapy in individuals with virologic suppression.",
+    "author": "Moore",
+    "year": "2009",
+    "journal": "J Acquir Immune Defic Syndr",
+    "doi": "10.1097/qai.0b013e3181b62933",
+    "pmc": "PMC3032437",
+    "id": "19668084",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19668084/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3032437/",
+    "notice": "The month-six analysis is conditional on having reached that visit. Results and Table 2 report 23,679 people for mortality and 23,649 for AIDS. The initial exclusions listed in the text do not fully reconcile with the intermediate count of 32,370."
+  },
+  {
     "title": "Varicella-zoster virus-specific immune responses to herpes zoster in elderly participants in a trial of a clinically effective zoster vaccine.",
     "author": "Weinberg",
     "year": "2009",
@@ -1387,6 +1411,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Peripheral-blood stem cells versus bone marrow from unrelated donors.",
+    "author": "Anasetti",
+    "year": "2012",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa1203517",
+    "pmc": "PMC3816375",
+    "id": "23075175",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23075175/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3816375/"
+  },
+  {
     "title": "In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.",
     "author": "Blijlevens",
     "year": "2013",
@@ -1644,6 +1680,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Poor CD4 recovery and risk of subsequent progression to AIDS or death despite viral suppression in a South African cohort.",
+    "author": "Takuva",
+    "year": "2014",
+    "journal": "J Int AIDS Soc",
+    "doi": "10.7448/ias.17.1.18651",
+    "pmc": "PMC3942566",
+    "id": "24594114",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24594114/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3942566/",
+    "notice": "The paper prints its CD4 unit as cells/ml. The categories and counts below follow the paper without converting units. Table 2 identifies the reference group for the split at 200."
+  },
+  {
     "title": "Characterisation of leukocytes in a human skin blister model of acute inflammation and resolution.",
     "author": "Jenner",
     "year": "2014",
@@ -1685,6 +1734,17 @@
     "pmc": "",
     "id": "24789743",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24789743/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Improved survival after transplantation of more donor plasmacytoid dendritic or naïve T cells from unrelated-donor marrow grafts: results from BMTCTN 0201.",
+    "author": "Waller",
+    "year": "2014",
+    "journal": "J Clin Oncol",
+    "doi": "10.1200/jco.2013.54.4577",
+    "pmc": "PMC4180368",
+    "id": "24982459",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24982459/",
     "access": "Abstract"
   },
   {
@@ -2076,6 +2136,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Infections after Transplantation of Bone Marrow or Peripheral Blood Stem Cells from Unrelated Donors.",
+    "author": "Young",
+    "year": "2016",
+    "journal": "Biol Blood Marrow Transplant",
+    "doi": "10.1016/j.bbmt.2015.09.013",
+    "pmc": "PMC4716871",
+    "id": "26409243",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26409243/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4716871/",
+    "notice": "This infection audit reports 526 transplant recipients. The later immune recovery paper refers to 529. Each analysis has its own smaller denominator. Use the specific report for its population."
+  },
+  {
     "title": "Infection-Related Hospitalizations in Home Hemodialysis Patients.",
     "author": "Bi",
     "year": "2015",
@@ -2341,6 +2414,18 @@
     "access": "Abstract",
     "notice": "Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.",
     "notice_url": "https://oulurepo.oulu.fi/handle/10024/35660"
+  },
+  {
+    "title": "Comparison of Patient-Reported Outcomes in 5-Year Survivors Who Received Bone Marrow vs Peripheral Blood Unrelated Donor Transplantation: Long-term Follow-up of a Randomized Clinical Trial.",
+    "author": "Lee",
+    "year": "2016",
+    "journal": "JAMA Oncol",
+    "doi": "10.1001/jamaoncol.2016.2520",
+    "pmc": "PMC5145732",
+    "id": "27532508",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27532508/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5145732/"
   },
   {
     "title": "Redefined clinical features and diagnostic criteria in autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy.",
@@ -3224,6 +3309,19 @@
     "id": "31324844",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31324844/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Kinetics of immune cell reconstitution predict survival in allogeneic bone marrow and G-CSF-mobilized stem cell transplantation.",
+    "author": "Waller",
+    "year": "2019",
+    "journal": "Blood Adv",
+    "doi": "10.1182/bloodadvances.2018029892",
+    "pmc": "PMC6693008",
+    "id": "31345792",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31345792/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6693008/",
+    "notice": "The trial description refers to 529 transplant recipients, whereas the infection audit reports 526. The authors identify 410 with post-transplant immune cell measurements. Counts at individual visits may be smaller."
   },
   {
     "title": "The Natural History of Untreated Primary Hypogammaglobulinemia in Adults: Implications for the Diagnosis and Treatment of Common Variable Immunodeficiency Disorders (CVID).",

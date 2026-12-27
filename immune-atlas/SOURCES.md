@@ -24,6 +24,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | APIPPRA | [38364839](#38364839) · [41576971](#41576971) |
 | BLANTYRE-MENINGITIS | [12133656](#12133656) · [14670782](#14670782) |
 | BLANTYRE-PTB | [32102951](#32102951) · [34937802](#34937802) |
+| BMT-CTN-0201 | [23075175](#23075175) · [26409243](#26409243) · [31345792](#31345792) · [24982459](#24982459) · [27532508](#27532508) |
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
@@ -184,6 +185,19 @@ Vaccine · [PMID 32868130](https://pubmed.ncbi.nlm.nih.gov/32868130/) · [DOI](h
 - Reported setting · South Africa and Mali
 - PubMed age headings · Infant · Pregnancy
 - Registered studies · [NCT01306669](#reg-nct01306669) · [NCT01430689](#reg-nct01430689)
+
+<a id="23075175"></a>
+### Anasetti 2012 · 23075175
+
+**Peripheral-blood stem cells versus bone marrow from unrelated donors.**
+
+N Engl J Med · [PMID 23075175](https://pubmed.ncbi.nlm.nih.gov/23075175/) · [DOI](https://doi.org/10.1056/nejmoa1203517) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3816375/) · Article and tables
+
+- Study · BMT-CTN-0201 · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Chronic graft-versus-host disease after transplantation](EVIDENCE.md#bmt0201-chronic) · [Survival among all participants as randomized](EVIDENCE.md#bmt0201-overall)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult
+- Registered studies · [NCT00075816](#reg-nct00075816)
 
 <a id="29519862"></a>
 ### Andersen 2018 · 29519862
@@ -3365,6 +3379,19 @@ Cell · [PMID 35202565](https://pubmed.ncbi.nlm.nih.gov/35202565/) · [DOI](http
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · United States
 
+<a id="27532508"></a>
+### Lee 2016 · 27532508
+
+**Comparison of Patient-Reported Outcomes in 5-Year Survivors Who Received Bone Marrow vs Peripheral Blood Unrelated Donor Transplantation: Long-term Follow-up of a Randomized Clinical Trial.**
+
+JAMA Oncol · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/) · [DOI](https://doi.org/10.1001/jamaoncol.2016.2520) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5145732/) · Article and tables
+
+- Study · BMT-CTN-0201 · [Chronic graft-versus-host disease symptom score](EVIDENCE.md#bmt0201-symptoms) · [Mental Health Inventory psychological well-being](EVIDENCE.md#bmt0201-wellbeing) · [Return to full-time or part-time work](EVIDENCE.md#bmt0201-work)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Aged · Middle Aged
+- Registered studies · [NCT00075816](#reg-nct00075816)
+
 <a id="23610374"></a>
 ### Leen 2013 · 23610374
 
@@ -4154,6 +4181,20 @@ J Clin Med · [PMID 35743415](https://pubmed.ncbi.nlm.nih.gov/35743415/) · [DOI
 - Study · GRANADA-AD · [Mean basal water loss over an eczematous lesion](EVIDENCE.md#barrier-granada)
 - Participant groups · Adults (study description)
 - Reported setting · Spain
+
+<a id="19668084"></a>
+### Moore 2009 · 19668084
+
+**Effect of baseline CD4 cell counts on the clinical significance of short-term immunologic response to antiretroviral therapy in individuals with virologic suppression.**
+
+J Acquir Immune Defic Syndr · [PMID 19668084](https://pubmed.ncbi.nlm.nih.gov/19668084/) · [DOI](https://doi.org/10.1097/qai.0b013e3181b62933) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3032437/) · Article and tables
+
+> Source note · The month-six analysis is conditional on having reached that visit. Results and Table 2 report 23,679 people for mortality and 23,649 for AIDS. The initial exclusions listed in the text do not fully reconcile with the intermediate count of 32,370.
+
+- Study · ART-CC-1998 · [Change in CD4 count by starting count](EVIDENCE.md#artcc-gain) · [Later AIDS events in relation to the six-month gain](EVIDENCE.md#artcc-aids) · [Later AIDS events in relation to the count reached](EVIDENCE.md#artcc-current)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
 
 <a id="35247264"></a>
 ### Moorlag 2022 · 35247264
@@ -5726,6 +5767,16 @@ N Engl J Med · [PMID 6235453](https://pubmed.ncbi.nlm.nih.gov/6235453/) · [DOI
 - Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 
+<a id="11369627"></a>
+### Storek 2001 · 11369627
+
+**Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.**
+
+Blood · [PMID 11369627](https://pubmed.ncbi.nlm.nih.gov/11369627/) · [DOI](https://doi.org/10.1182/blood.v97.11.3380) · Abstract
+
+- Study · PMID-11369627 · [Lymphocyte counts across the first year](EVIDENCE.md#graft-early-cells) · [T-cell proliferation and serum IgG after donor transplantation](EVIDENCE.md#graft-early-function) · [Definite infections and those requiring inpatient treatment](EVIDENCE.md#graft-early-illness)
+- PubMed age headings · Adult · Middle Aged
+
 <a id="16001163"></a>
 ### Straten 2006 · 16001163
 
@@ -5803,6 +5854,20 @@ Cancer Med · [PMID 34105315](https://pubmed.ncbi.nlm.nih.gov/34105315/) · [DOI
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Denmark
 - PubMed age headings · Aged · Middle Aged
+
+<a id="24594114"></a>
+### Takuva 2014 · 24594114
+
+**Poor CD4 recovery and risk of subsequent progression to AIDS or death despite viral suppression in a South African cohort.**
+
+J Int AIDS Soc · [PMID 24594114](https://pubmed.ncbi.nlm.nih.gov/24594114/) · [DOI](https://doi.org/10.7448/ias.17.1.18651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3942566/) · Article and tables
+
+> Source note · The paper prints its CD4 unit as cells/ml. The categories and counts below follow the paper without converting units. Table 2 identifies the reference group for the split at 200.
+
+- Study · THEMBA-LETHU-2004 · [CD4 measurements at treatment start and viral suppression](EVIDENCE.md#themba-count) · [New AIDS-defining condition after initial viral suppression](EVIDENCE.md#themba-condition)
+- Participant groups · Adults (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
 <a id="32245912"></a>
 ### Tang 2020 · 32245912
@@ -6192,6 +6257,31 @@ Pediatrics · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](
 - Reported setting · United States
 - PubMed age headings · Child · Child, Preschool · Infant
 
+<a id="24982459"></a>
+### Waller 2014 · 24982459
+
+**Improved survival after transplantation of more donor plasmacytoid dendritic or naïve T cells from unrelated-donor marrow grafts: results from BMTCTN 0201.**
+
+J Clin Oncol · [PMID 24982459](https://pubmed.ncbi.nlm.nih.gov/24982459/) · [DOI](https://doi.org/10.1200/jco.2013.54.4577) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4180368/) · Abstract
+
+- Study · BMT-CTN-0201 · [Cell subsets in donated grafts and later overall survival](EVIDENCE.md#bmt0201-graft)
+- Reported setting · Multi-country
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
+- Registered studies · [NCT00075816](#reg-nct00075816)
+
+<a id="31345792"></a>
+### Waller 2019 · 31345792
+
+**Kinetics of immune cell reconstitution predict survival in allogeneic bone marrow and G-CSF-mobilized stem cell transplantation.**
+
+Blood Adv · [PMID 31345792](https://pubmed.ncbi.nlm.nih.gov/31345792/) · [DOI](https://doi.org/10.1182/bloodadvances.2018029892) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6693008/) · Article results and figures
+
+> Source note · The trial description refers to 529 transplant recipients, whereas the infection audit reports 526. The authors identify 410 with post-transplant immune cell measurements. Counts at individual visits may be smaller.
+
+- Study · BMT-CTN-0201 · [Change in circulating cell populations after transplantation](EVIDENCE.md#bmt0201-lineages) · [CD4 cells bearing T-cell receptor excision circles](EVIDENCE.md#bmt0201-circles)
+- Reported setting · Multi-country
+- Registered studies · [NCT00075816](#reg-nct00075816)
+
 <a id="26392095"></a>
 ### Wan 2015 · 26392095
 
@@ -6438,6 +6528,21 @@ Sci Rep · [PMID 26119962](https://pubmed.ncbi.nlm.nih.gov/26119962/) · [DOI](h
 
 - Study · SWEDEN-SCN · [Plasma concentration of the neutrophil granule protein hCAP-18](EVIDENCE.md#scn-plasma)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
+
+<a id="26409243"></a>
+### Young 2016 · 26409243
+
+**Infections after Transplantation of Bone Marrow or Peripheral Blood Stem Cells from Unrelated Donors.**
+
+Biol Blood Marrow Transplant · [PMID 26409243](https://pubmed.ncbi.nlm.nih.gov/26409243/) · [DOI](https://doi.org/10.1016/j.bbmt.2015.09.013) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4716871/) · Article and tables
+
+> Source note · This infection audit reports 526 transplant recipients. The later immune recovery paper refers to 529. Each analysis has its own smaller denominator. Use the specific report for its population.
+
+- Study · BMT-CTN-0201 · [People and episodes with infections of at least moderate severity](EVIDENCE.md#bmt0201-episodes) · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT00075816](#reg-nct00075816)
 
 <a id="18799552"></a>
 ### Zaman 2008 · 18799552
@@ -6776,6 +6881,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · United States
 - Linked reports · [19828532](#19828532)
+
+<a id="reg-nct00075816"></a>
+### [NCT00075816](https://clinicaltrials.gov/study/NCT00075816) · Peripheral Blood Stem Cell Transplant vs Bone Marrow Transplant in Individuals With Hematologic Cancers (BMT CTN 0201)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 66 Years
+- Registry location summary · Multi-country
+- Linked reports · [23075175](#23075175) · [24982459](#24982459) · [26409243](#26409243) · [27532508](#27532508) · [31345792](#31345792)
 
 <a id="reg-nct00120523"></a>
 ### [NCT00120523](https://clinicaltrials.gov/study/NCT00120523) · 5-Year Safety Study of Pimecrolimus Cream 1% in Infants 3 - 12 Months of Age With Mild to Moderate Atopic Dermatitis

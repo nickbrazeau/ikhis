@@ -92,6 +92,28 @@
           "marrow-anc",
           "marrow-fever"
         ]
+      },
+      {
+        "heading": "Start the clock at the measurement",
+        "text": "Two cohorts studied people with viral suppression after six months of antiretroviral therapy. Subsequent illness varied with the count at that point and with the starting count. This leaves early outcomes outside the comparison. The separate interleukin-2 trials tested whether intervening to raise the count changed illness or death.",
+        "observations": [
+          "themba-count",
+          "themba-condition",
+          "artcc-gain",
+          "artcc-aids",
+          "silcaat-cd4",
+          "silcaat-events"
+        ]
+      },
+      {
+        "heading": "A change in graft source",
+        "text": "An unrelated-donor trial measured early recovery, first infection, repeated episodes and survival. Blood graft recipients reached neutrophil engraftment sooner. The groups differed in the chance of a first qualifying infection but had similar rounded rates of bacterial episodes per day. Counts, risks and rates answer distinct questions.",
+        "observations": [
+          "bmt0201-count",
+          "bmt0201-lineages",
+          "bmt0201-first",
+          "bmt0201-density"
+        ]
       }
     ]
   },
@@ -1081,6 +1103,17 @@
           "oulu-barrier",
           "oulu-flow",
           "oulu-course"
+        ]
+      },
+      {
+        "heading": "Changing the time horizon",
+        "text": "In one transplant trial early cell recovery and time to a first infection favored the blood graft group. Among those reached five years later, chronic symptoms and well-being favored the marrow group. The survey involved 152 respondents among 195 eligible survivors of the original 551.",
+        "observations": [
+          "bmt0201-count",
+          "bmt0201-first",
+          "bmt0201-chronic",
+          "bmt0201-symptoms",
+          "bmt0201-wellbeing"
         ]
       }
     ]

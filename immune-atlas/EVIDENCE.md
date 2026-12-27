@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-455 HOST · 409 PATHOGEN · 97 CONTEXT
+464 HOST · 416 PATHOGEN · 101 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1098,7 +1098,7 @@ Questions · [Cell-specific signal reception](ATLAS.md#interferon-response)
 
 Article and tables · Results, CD4 cell count and Figure 1, SILCAAT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#silcaat-cd4)
 
@@ -1118,7 +1118,7 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [W
 
 Article and tables · Results, CD4 cell count and Figure 1, ESPRIT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
 [Measurement index and dictionary terms](MEASURES.md#esprit-cd4)
 
@@ -9454,6 +9454,194 @@ Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 
 [Measurement index and dictionary terms](MEASURES.md#node-t-overlap)
 
+<a id="themba-count"></a>
+### themba-count · CD4 measurements at treatment start and viral suppression
+
+**The median count rose from 80 to 201 on the study scale. In Table 1, 2,111 participants (51.1%) were at or above 200 by month six.** Interquartile ranges 29–146 and 130–287.
+
+- Prospective cohort analysis beginning clinical follow-up after viral suppression at six months · Adults starting first-line antiretroviral therapy in Johannesburg in 2004–2007 · Peripheral blood
+- Index · Acquired dysfunction · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Before treatment and at six months among participants meeting both criteria
+- Denominator — 4,803 people remained in care for six months, 4,473 reached viral suppression and 4,129 had both cell counts.
+- Window — Treatment initiation to month six
+- Limits — These are medians at two visits. Their difference is not a median individual gain. The article prints cells/ml and the numbers are retained without unit conversion.
+
+[Takuva 2014](SOURCES.md#24594114) · THEMBA-LETHU-2004 · [PMID 24594114](https://pubmed.ncbi.nlm.nih.gov/24594114/)
+
+Article and tables · Cohort eligibility, initial results and Table 1 at viral suppression
+
+> Source note · The paper prints its CD4 unit as cells/ml. The categories and counts below follow the paper without converting units. Table 2 identifies the reference group for the split at 200.
+
+Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
+
+[Measurement index and dictionary terms](MEASURES.md#themba-count)
+
+<a id="artcc-gain"></a>
+### artcc-gain · Change in CD4 count by starting count
+
+**Median gains were 94, 110, 123 and 110 cells/µL across the four groups.** Group medians in the results text. No interval extracted for the gains.
+
+- Pooled cohort analysis among people with viral suppression at six months · People starting combination antiretroviral therapy in Canadian, European and US cohorts in 1998–2005 · Peripheral blood
+- Index · Acquired dysfunction · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Starting counts below 50, 50–199, 200–349 and at least 350 cells/µL, in that order
+- Denominator — 23,679 people in four starting groups of 3,969, 7,299, 7,110 and 5,301.
+- Window — First six months after starting treatment
+- Limits — A similar gain can leave participants at different final counts. Participants remained on the initial regimen and had evidence of viral suppression.
+
+[Moore 2009](SOURCES.md#19668084) · ART-CC-1998 · [PMID 19668084](https://pubmed.ncbi.nlm.nih.gov/19668084/)
+
+Article and tables · Analysis population, Table 1 and results on median changes
+
+> Source note · The month-six analysis is conditional on having reached that visit. Results and Table 2 report 23,679 people for mortality and 23,649 for AIDS. The initial exclusions listed in the text do not fully reconcile with the intermediate count of 32,370.
+
+Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
+
+[Measurement index and dictionary terms](MEASURES.md#artcc-gain)
+
+<a id="bmt0201-count"></a>
+### bmt0201-count · Recovery of circulating neutrophils after transplantation
+
+**The median time to neutrophil engraftment was five days shorter in the peripheral blood group.** P &lt; 0.001. The reported group difference concerns time to count recovery.
+
+- Randomized comparison of unrelated donor graft sources · People receiving a transplant for a hematologic malignancy in the United States or Canada · Blood
+- Index · Immune reconstitution · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 551 randomized, 278 to marrow and 273 to peripheral blood. The engraftment analysis was restricted to those transplanted.
+- Window — After transplantation
+- Limits — The analysis groups follow assignment. Twelve people assigned to marrow received peripheral blood, and one crossover occurred in the other direction.
+
+[Anasetti 2012](SOURCES.md#23075175) · BMT-CTN-0201 · [PMID 23075175](https://pubmed.ncbi.nlm.nih.gov/23075175/)
+
+Article and tables · Table 1, treatment compliance and Figure 2E
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-count)
+
+<a id="bmt0201-lineages"></a>
+### bmt0201-lineages · Change in circulating cell populations after transplantation
+
+**Total T cells, CD4, CD8 and regulatory T cells recovered faster in the peripheral blood group. B-cell, dendritic cell and natural killer cell trajectories were similar between groups.** Group comparisons in Figure 1. No common effect estimate across populations.
+
+- Repeated blood measurements in a subset of the randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Blood
+- Index · Immune reconstitution · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 410 recipients with immune cell measurements overall. Availability varies by visit.
+- Window — Months 1, 3, 6, 12 and 24
+- Limits — Recovery of one lineage does not describe all lineages. The people who supplied specimens differed in some characteristics from those missing the first visit.
+
+[Waller 2019](SOURCES.md#31345792) · BMT-CTN-0201 · [PMID 31345792](https://pubmed.ncbi.nlm.nih.gov/31345792/)
+
+Article results and figures · Study population, Figure 1A–J and results on T-cell reconstitution
+
+> Source note · The trial description refers to 529 transplant recipients, whereas the infection audit reports 526. The authors identify 410 with post-transplant immune cell measurements. Counts at individual visits may be smaller.
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-lineages)
+
+<a id="bmt0201-circles"></a>
+### bmt0201-circles · CD4 cells bearing T-cell receptor excision circles
+
+**At month three more CD4 cells per unit blood carried circles in peripheral blood graft recipients. About 6% of naive CD4 cells carried circles in both groups between months three and 24.** Approximate fraction from the text. The two comparisons have different parent populations.
+
+- Repeated blood measurements in a subset of the randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Blood
+- Index · Immune reconstitution · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — Subset of participants with post-transplant testing. The 410 with cell measurements are not a per-visit denominator.
+- Window — Month three, with follow-up of naive-cell percentages through month 24
+- Limits — A concentration among all CD4 cells and a fraction among naive cells need not move together. The count alone cannot distinguish production from persistence.
+
+[Waller 2019](SOURCES.md#31345792) · BMT-CTN-0201 · [PMID 31345792](https://pubmed.ncbi.nlm.nih.gov/31345792/)
+
+Article results and figures · Figure 2C–E and results on receptor excision circles
+
+> Source note · The trial description refers to 529 transplant recipients, whereas the infection audit reports 526. The authors identify 410 with post-transplant immune cell measurements. Counts at individual visits may be smaller.
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-circles)
+
+<a id="bmt0201-symptoms"></a>
+### bmt0201-symptoms · Chronic graft-versus-host disease symptom score
+
+**Weighted means were 13.1 with marrow and 19.3 with peripheral blood. Lower scores describe fewer symptoms. The reported adjusted difference was −6.3 points.** 95% CI −10.5 to −2.0. P = 0.004. The study used 7.1 points for a clinically important difference.
+
+- Patient-reported outcomes among eligible survivors of the randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Survivor interviews
+- Index · Immune reconstitution · Assigned treatment or comparison · Symptoms or reactivity · Whole person
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 195 eligible five-year survivors, 102 and 93 by assignment. Responses for this scale came from 80 and 72.
+- Window — Five years after transplantation
+- Limits — Survival and response determined inclusion. The weighted estimate was smaller in magnitude than the benchmark. Multiple imputation gave −8.4 points, showing sensitivity to assumptions about missing data.
+
+[Lee 2016](SOURCES.md#27532508) · BMT-CTN-0201 · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/)
+
+Article and tables · Tables 1 and 3, chronic symptom row and missing-data analyses
+
+Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-symptoms)
+
+<a id="bmt0201-wellbeing"></a>
+### bmt0201-wellbeing · Mental Health Inventory psychological well-being
+
+**Adjusted means were 78.9 and 72.2. Higher scores describe better well-being. The reported difference was 6.7 points.** 95% CI 1.6–11.8. P = 0.011. The study benchmark was 8.4 points.
+
+- Patient-reported outcomes among eligible survivors of the randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Survivor interviews
+- Index · Immune reconstitution · Assigned treatment or comparison · Daily function or performance · Whole person
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 195 eligible five-year survivors, 102 and 93 by assignment. Responses for this scale came from 80 and 72.
+- Window — Five years after transplantation
+- Limits — The interval includes differences below and above the benchmark. Younger age and higher disease risk were associated with missing data.
+
+[Lee 2016](SOURCES.md#27532508) · BMT-CTN-0201 · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/)
+
+Article and tables · Tables 1 and 3, adjusted psychological well-being scores
+
+Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-wellbeing)
+
+<a id="graft-early-cells"></a>
+### graft-early-cells · Lymphocyte counts across the first year
+
+**In blood graft recipients, CD4 counts were approximately fourfold higher in the CD45RA-high subset and twofold higher in the low or negative subset.** P &lt; 0.05 in the abstract. No intervals provided.
+
+- Randomized comparison of donor graft sources · Recipients randomized to marrow or mobilized blood stem cells in an earlier transplant study · Peripheral blood
+- Index · Immune reconstitution · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Marrow versus mobilized blood stem cells
+- Denominator — 115 randomized participants. Per-assay and per-group numbers are not given in the abstract.
+- Window — Days 30–365 after transplantation
+- Limits — The comparison is among sampled participants over time. It does not establish that a higher count translates into more activity per cell.
+
+[Storek 2001](SOURCES.md#11369627) · PMID-11369627 · [PMID 11369627](https://pubmed.ncbi.nlm.nih.gov/11369627/)
+
+Abstract · Abstract, serial lymphocyte subset counts
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#graft-early-cells)
+
+<a id="graft-early-function"></a>
+### graft-early-function · T-cell proliferation and serum IgG after donor transplantation
+
+**The investigators described similar T-cell proliferative responses and similar median serum IgG in the two groups.** The abstract does not give group estimates, confidence intervals or an equivalence margin.
+
+- Randomized comparison of donor graft sources · Recipients randomized to marrow or mobilized blood stem cells in an earlier transplant study · Blood and serum
+- Index · Immune reconstitution · Assigned treatment or comparison · Multiple readouts · Blood or serum
+- Comparison — Marrow versus mobilized blood stem cells
+- Denominator — 115 randomized participants. Per-assay and per-group numbers are not given in the abstract.
+- Window — During post-transplant follow-up
+- Limits — The functional comparison used specific responses. Similar results there cannot establish equivalent immunity.
+
+[Storek 2001](SOURCES.md#11369627) · PMID-11369627 · [PMID 11369627](https://pubmed.ncbi.nlm.nih.gov/11369627/)
+
+Abstract · Abstract, proliferation and serum comparisons
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#graft-early-function)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -10194,7 +10382,7 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Carriage and
 
 Article and tables · Table 2, primary endpoint, SILCAAT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark)
 
 [Measurement index and dictionary terms](MEASURES.md#silcaat-events)
 
@@ -10234,7 +10422,7 @@ Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [W
 
 Article and tables · Table 2, primary endpoint, ESPRIT
 
-Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration)
+Questions · [CD4 recovery and clinical benefit](ATLAS.md#cd4-restoration) · [Recovery by six months](ATLAS.md#cd4-landmark)
 
 [Measurement index and dictionary terms](MEASURES.md#esprit-events)
 
@@ -17988,6 +18176,158 @@ Questions · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 
 [Measurement index and dictionary terms](MEASURES.md#tonsil-history-two)
 
+<a id="themba-condition"></a>
+### themba-condition · New AIDS-defining condition after initial viral suppression
+
+**The adjusted hazard ratio for a new condition was 1.61. Among the 212 new diagnoses, 106 were pulmonary and 38 were extrapulmonary tuberculosis. The outcome also included cancers.** 95% CI 1.21–2.15. Median follow-up 23 months, interquartile range 21.5–23.5.
+
+- Prospective cohort analysis beginning clinical follow-up after viral suppression at six months · Adults starting first-line antiretroviral therapy in Johannesburg in 2004–2007 · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — CD4 count below 200 at six months versus 200 or above, using the article’s categories
+- Denominator — 4,129 participants with two counts and viral suppression. There were 212 new conditions, 154 deaths and 555 people lost to follow-up.
+- Window — From the six-month visit for up to 24 further months
+- Limits — The analysis omits early losses and people without viral suppression. Preventive treatment uptake was unavailable. The case mix limits comparison with other cohorts.
+
+[Takuva 2014](SOURCES.md#24594114) · THEMBA-LETHU-2004 · [PMID 24594114](https://pubmed.ncbi.nlm.nih.gov/24594114/)
+
+Article and tables · Methods on time zero, event breakdown and Table 2, first CD4 contrast
+
+> Source note · The paper prints its CD4 unit as cells/ml. The categories and counts below follow the paper without converting units. Table 2 identifies the reference group for the split at 200.
+
+Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
+
+[Measurement index and dictionary terms](MEASURES.md#themba-condition)
+
+<a id="artcc-aids"></a>
+### artcc-aids · Later AIDS events in relation to the six-month gain
+
+**Adjusted hazard ratios were 1.75, 1.42, 1.68 and 0.86 across the four starting groups. The lowest starting group had 70 events among 813 versus 87 among 1,838 in the two gain categories.** Respective 95% CIs 1.27–2.42, 1.04–1.95, 1.07–2.62 and 0.48–1.53.
+
+- Pooled cohort analysis among people with viral suppression at six months · People starting combination antiretroviral therapy in Canadian, European and US cohorts in 1998–2005 · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker-defined groups
+- Comparison — Gain of 0–50 versus over 100 cells/µL, within four starting groups below 50, 50–199, 200–349 and at least 350 cells/µL
+- Denominator — 23,649 participants in the AIDS analysis and 797 new events. The mortality analysis has 30 more participants.
+- Window — Outcome follow-up after the month-six measurement
+- Limits — These are associations within strata. The interval in the highest group spans both directions. A gain category cannot serve as a universal clinical threshold.
+
+[Moore 2009](SOURCES.md#19668084) · ART-CC-1998 · [PMID 19668084](https://pubmed.ncbi.nlm.nih.gov/19668084/)
+
+Article and tables · Table 2, AIDS rows 0–50 and over 100, with baseline strata defined in Methods
+
+> Source note · The month-six analysis is conditional on having reached that visit. Results and Table 2 report 23,679 people for mortality and 23,649 for AIDS. The initial exclusions listed in the text do not fully reconcile with the intermediate count of 32,370.
+
+Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
+
+[Measurement index and dictionary terms](MEASURES.md#artcc-aids)
+
+<a id="artcc-current"></a>
+### artcc-current · Later AIDS events in relation to the count reached
+
+**Hazard ratios for later AIDS were 0.85, 0.78, 0.75 and 1.02 across the four starting groups.** Respective 95% CIs 0.71–1.01, 0.70–0.88, 0.66–0.85 and 0.95–1.10.
+
+- Pooled cohort analysis among people with viral suppression at six months · People starting combination antiretroviral therapy in Canadian, European and US cohorts in 1998–2005 · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Broad infection grouping · Earlier immune marker · Marker association
+- Comparison — Per 100 cells/µL higher absolute count at six months. Starting counts below 50, 50–199, 200–349 and at least 350 cells/µL, in that order
+- Denominator — The collaboration included 23,679 participants. Table 2 lists 23,649 for the AIDS endpoint.
+- Window — Clinical events after month six
+- Limits — A count reached at one visit is a different comparison from a change over six months. The same cohorts contribute to both analyses.
+
+[Moore 2009](SOURCES.md#19668084) · ART-CC-1998 · [PMID 19668084](https://pubmed.ncbi.nlm.nih.gov/19668084/)
+
+Article and tables · Table 4, final row, with baseline categories from Methods
+
+> Source note · The month-six analysis is conditional on having reached that visit. Results and Table 2 report 23,679 people for mortality and 23,649 for AIDS. The initial exclusions listed in the text do not fully reconcile with the intermediate count of 32,370.
+
+Questions · [Recovery by six months](ATLAS.md#cd4-landmark)
+
+[Measurement index and dictionary terms](MEASURES.md#artcc-current)
+
+<a id="bmt0201-episodes"></a>
+### bmt0201-episodes · People and episodes with infections of at least moderate severity
+
+**384 people (201 and 183) experienced 1,347 infections (710 and 637). The most serious infection was severe for 84 and 68 participants, respectively.** The authors report 373 severe episodes and 123 life-threatening or fatal episodes across the groups.
+
+- Secondary analysis of audited infection records in a randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
+- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 499 audited recipients, 249 assigned to marrow and 250 to peripheral blood, from 526 transplanted according to the audit.
+- Window — Up to two years after transplant, with earlier censoring at relapse, second transplant or last contact
+- Limits — People can have multiple episodes. The worst event per person and the severity of each event have different denominators.
+
+[Young 2016](SOURCES.md#26409243) · BMT-CTN-0201 · [PMID 26409243](https://pubmed.ncbi.nlm.nih.gov/26409243/)
+
+Article and tables · Table 1, Figure 1A–B and opening results
+
+> Source note · This infection audit reports 526 transplant recipients. The later immune recovery paper refers to 529. Each analysis has its own smaller denominator. Use the specific report for its population.
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-episodes)
+
+<a id="bmt0201-first"></a>
+### bmt0201-first · At least one infection of moderate or greater severity
+
+**The estimated cumulative incidence was 84.7% with marrow and 79.7% with peripheral blood.** 95% CIs 79.6–89.8% and 73.9–85.5%. Gray’s test P = 0.013.
+
+- Secondary analysis of audited infection records in a randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
+- Index · Immune reconstitution · Clinical follow-up · Any infection · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 499 audited recipients, 249 assigned to marrow and 250 to peripheral blood, from 526 transplanted according to the audit.
+- Window — Up to two years after transplant, with earlier censoring at relapse, second transplant or last contact
+- Limits — Death was treated as a competing event. These estimates differ from crude proportions in the audit. An analysis of 465 people with engraftment excludes those with graft failure.
+
+[Young 2016](SOURCES.md#26409243) · BMT-CTN-0201 · [PMID 26409243](https://pubmed.ncbi.nlm.nih.gov/26409243/)
+
+Article and tables · Statistical analysis and Figure 2, all audited recipients
+
+> Source note · This infection audit reports 526 transplant recipients. The later immune recovery paper refers to 529. Each analysis has its own smaller denominator. Use the specific report for its population.
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-first)
+
+<a id="bmt0201-density"></a>
+### bmt0201-density · Repeat events divided by time at risk
+
+**All qualifying infections occurred at 0.67 versus 0.60 episodes per 100 patient-days at risk. Reported bacterial densities rounded to 0.4 in each group.** Descriptive rates from the text. The adjusted bacterial comparison did not show a clear difference.
+
+- Secondary analysis of audited infection records in a randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
+- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 499 audited recipients, 249 assigned to marrow and 250 to peripheral blood, from 526 transplanted according to the audit.
+- Window — Up to two years after transplant, with earlier censoring at relapse, second transplant or last contact
+- Limits — A similar event rate per day can coexist with different percentages of people affected. The statistical test for the first event does not apply to these rates.
+
+[Young 2016](SOURCES.md#26409243) · BMT-CTN-0201 · [PMID 26409243](https://pubmed.ncbi.nlm.nih.gov/26409243/)
+
+Article and tables · Figure 4A–B and multivariable results for Table 4
+
+> Source note · This infection audit reports 526 transplant recipients. The later immune recovery paper refers to 529. Each analysis has its own smaller denominator. Use the specific report for its population.
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-density)
+
+<a id="graft-early-illness"></a>
+### graft-early-illness · Definite infections and those requiring inpatient treatment
+
+**The rate of definite infections was 1.7 times as high after marrow. The rate of definite infections requiring inpatient treatment was 2.4 times as high.** P = 0.001 and P = 0.002. Absolute event counts and person-time are unavailable in the abstract.
+
+- Randomized comparison of donor graft sources · Recipients randomized to marrow or mobilized blood stem cells in an earlier transplant study · Clinical follow-up
+- Index · Immune reconstitution · Clinical follow-up · Burden or frequency · Defined study endpoint · Broad infection grouping · Care after immune reconstitution · Randomized groups
+- Comparison — Marrow versus mobilized blood stem cells
+- Denominator — 115 randomized participants. Per-assay and per-group numbers are not given in the abstract.
+- Window — After engraftment
+- Limits — The clock started after engraftment. Comparing these ratios directly with time from transplantation in a later trial would mix different periods at risk.
+
+[Storek 2001](SOURCES.md#11369627) · PMID-11369627 · [PMID 11369627](https://pubmed.ncbi.nlm.nih.gov/11369627/)
+
+Abstract · Abstract, rates after engraftment
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#graft-early-illness)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -19975,3 +20315,83 @@ Abstract · Abstract, image analysis and comparison with controls
 Questions · [Organization of a follicle](ATLAS.md#follicular-contact) · [Selection after recurrent tonsillitis](ATLAS.md#tonsil-recurrence)
 
 [Measurement index and dictionary terms](MEASURES.md#tonsil-hypertrophy)
+
+<a id="bmt0201-chronic"></a>
+### bmt0201-chronic · Chronic graft-versus-host disease after transplantation
+
+**Cumulative incidence was 41% after assignment to marrow and 53% after assignment to peripheral blood.** 95% CIs 34–48% and 45–61%. Difference for peripheral blood minus marrow 12 percentage points, 95% CI 2–22.
+
+- Randomized comparison of unrelated donor graft sources · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
+- Index · Immune reconstitution · Clinical course · Clinical follow-up
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — Participants who received a transplant, grouped by original assignment among 551 randomized
+- Window — Two years after transplantation
+- Limits — This is a complication of transplantation distinct from infection. The proportion on immunosuppressive treatment at two years refers only to survivors.
+
+[Anasetti 2012](SOURCES.md#23075175) · BMT-CTN-0201 · [PMID 23075175](https://pubmed.ncbi.nlm.nih.gov/23075175/)
+
+Article and tables · Figure 2H and results on graft-versus-host disease
+
+Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-chronic)
+
+<a id="bmt0201-overall"></a>
+### bmt0201-overall · Survival among all participants as randomized
+
+**Overall survival was 46% in the marrow group and 51% in the peripheral blood group.** Difference for peripheral blood minus marrow 5 percentage points, 95% CI −3 to 14. P = 0.29.
+
+- Randomized comparison of unrelated donor graft sources · People receiving a transplant for a hematologic malignancy in the United States or Canada · Clinical follow-up
+- Index · Immune reconstitution · Clinical course · Clinical follow-up
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — All 551 assigned participants including those who did not undergo transplant
+- Window — Two years from randomization
+- Limits — The interval allows an advantage in either direction. Survival includes deaths from any cause.
+
+[Anasetti 2012](SOURCES.md#23075175) · BMT-CTN-0201 · [PMID 23075175](https://pubmed.ncbi.nlm.nih.gov/23075175/)
+
+Article and tables · Figure 1 and primary intention-to-treat comparison
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source) · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-overall)
+
+<a id="bmt0201-graft"></a>
+### bmt0201-graft · Cell subsets in donated grafts and later overall survival
+
+**Survival in the marrow group was 56% versus 35% across plasmacytoid dendritic cell strata and 55% versus 37% across naive CD4 strata. The study did not find a similar clear association for peripheral blood graft subsets.** P = 0.025 and P = 0.009 for the two marrow comparisons, respectively. Multiple subsets were assessed.
+
+- Correlations between cell counts in donated grafts and later outcomes within each study group · People receiving a transplant for a hematologic malignancy in the United States or Canada · Donor marrow and blood grafts
+- Index · Immune reconstitution · Clinical association · Multiple sites
+- Comparison — Higher versus lower cell numbers split at the study median within marrow grafts
+- Denominator — 161 marrow grafts and 147 blood grafts from North American donors. Specific subgroup sizes are absent from the abstract.
+- Window — Donor graft at transplantation and three-year survival
+- Limits — Donors were not assigned to deliver specific cell counts. Associations with all-cause survival cannot isolate an effect of a particular cell type on infection.
+
+[Waller 2014](SOURCES.md#24982459) · BMT-CTN-0201 · [PMID 24982459](https://pubmed.ncbi.nlm.nih.gov/24982459/)
+
+Abstract · Abstract, graft sample counts and three-year survival comparisons
+
+Questions · [Two sources of blood-forming cells](ATLAS.md#graft-source)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-graft)
+
+<a id="bmt0201-work"></a>
+### bmt0201-work · Return to full-time or part-time work
+
+**The reported proportions working were 52% and 40%. The adjusted odds ratio for marrow versus peripheral blood was 1.5.** 95% CI 1.2–2.0. P = 0.002.
+
+- Patient-reported outcomes among eligible survivors of the randomized graft trial · People receiving a transplant for a hematologic malignancy in the United States or Canada · Survivor interviews
+- Index · Immune reconstitution · Daily function or performance · Whole person
+- Comparison — Marrow versus mobilized peripheral blood from unrelated donors
+- Denominator — 195 eligible survivors. The text gives percentages among responding survivors without a separate item denominator.
+- Window — Five years after transplantation
+- Limits — Adjustment included work status before transplantation and weighting for missing data. Death and nonresponse preclude extrapolation to everyone randomized.
+
+[Lee 2016](SOURCES.md#27532508) · BMT-CTN-0201 · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/)
+
+Article and tables · Five-year results on work status and methods on weighted logistic regression
+
+Questions · [Recovery years after transplantation](ATLAS.md#graft-survivors)
+
+[Measurement index and dictionary terms](MEASURES.md#bmt0201-work)

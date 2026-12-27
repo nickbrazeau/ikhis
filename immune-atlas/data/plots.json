@@ -691,5 +691,16 @@
       "68.9",
       "56.5"
     ]
+  },
+  "bmt0201-first": {
+    "label": "At least one qualifying infection by two years (%)",
+    "groups": [
+      "Marrow",
+      "Peripheral blood"
+    ],
+    "values": [
+      "84.7",
+      "79.7"
+    ]
   }
 }

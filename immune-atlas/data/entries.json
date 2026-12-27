@@ -155,7 +155,43 @@
       "neutrophil-supply",
       "infant-reconstitution",
       "influenza-hiv",
-      "expansion-regulation"
+      "expansion-regulation",
+      "cd4-landmark"
+    ]
+  },
+  {
+    "id": "cd4-landmark",
+    "family": "F01",
+    "name": "Recovery by six months",
+    "question": "Does a higher CD4 count after six months of therapy mean that increasing the count will improve health?",
+    "link": "Individual follow-up",
+    "observations": [
+      "themba-count",
+      "themba-condition",
+      "artcc-gain",
+      "artcc-aids",
+      "artcc-current",
+      "silcaat-cd4",
+      "silcaat-events",
+      "esprit-cd4",
+      "esprit-events"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "cell.cd4",
+      "read.cd4",
+      "is.treated-hiv-infection",
+      "event.aids-condition",
+      "design.landmark"
+    ],
+    "host": "People who remained in care and reached viral suppression had a wide range of CD4 gains. The starting count changed what a given gain meant. Separate randomized trials raised average counts with added interleukin-2.",
+    "clinical": "The cohorts related each person’s six-month measurement to later AIDS-defining events. In the trials, the increase in counts came without a clear reduction in opportunistic disease or death.",
+    "reading": "A measurement can describe how someone is recovering without establishing that a particular intervention to change it improves the outcome.",
+    "boundary": "The cohorts omit people lost or deceased before the six-month visit. New AIDS conditions can include cancer. The trials used a different intervention and a composite that included death.",
+    "related": [
+      "cd4-restoration",
+      "expansion-regulation",
+      "adult-renewal"
     ]
   },
   {
@@ -412,7 +448,45 @@
     "related": [
       "engraftment-time",
       "cord-blood",
-      "after-engulfment"
+      "after-engulfment",
+      "graft-source"
+    ]
+  },
+  {
+    "id": "graft-source",
+    "family": "F01",
+    "name": "Two sources of blood-forming cells",
+    "question": "After transplant, do earlier cell recovery and fewer infections describe the same benefit?",
+    "link": "Shared trial",
+    "observations": [
+      "graft-early-cells",
+      "graft-early-function",
+      "graft-early-illness",
+      "bmt0201-count",
+      "bmt0201-lineages",
+      "bmt0201-circles",
+      "bmt0201-graft",
+      "bmt0201-first",
+      "bmt0201-episodes",
+      "bmt0201-density",
+      "bmt0201-overall"
+    ],
+    "terms": [
+      "fn.rebuild-lymphocytes",
+      "state.hct",
+      "pt.graft-source",
+      "read.engraftment",
+      "read.cd4",
+      "design.infection-density"
+    ],
+    "host": "A study of 115 participants found higher CD4 counts after a blood graft and similar proliferation results. In a larger unrelated-donor trial, neutrophils and several T-cell subsets recovered faster after a blood graft.",
+    "clinical": "The first study reported fewer infections after engraftment in the blood graft group. In the later trial the two-year estimate for a first qualifying infection was lower in that group. The difference in overall survival was uncertain.",
+    "reading": "The tissue source changed several features of the graft. A comparison of first events can differ from one of episodes per patient-day.",
+    "boundary": "The trials started counting infections at different points. The later trial had 499 audited recipients and 410 with immune measurements. These analyses do not link an individual cell count to a particular infection.",
+    "related": [
+      "engraftment-time",
+      "post-graft-infection",
+      "graft-survivors"
     ]
   },
   {
@@ -5035,7 +5109,8 @@
     "related": [
       "cd4-restoration",
       "regulatory-function",
-      "thymic-selection"
+      "thymic-selection",
+      "cd4-landmark"
     ]
   },
   {
@@ -5217,7 +5292,42 @@
       "clinical-recovery",
       "early-signals",
       "airway-timing",
-      "transplant-response"
+      "transplant-response",
+      "graft-survivors"
+    ]
+  },
+  {
+    "id": "graft-survivors",
+    "family": "F12",
+    "name": "Recovery years after transplantation",
+    "question": "Do faster blood count recovery and better long-term health occur in the same treatment group?",
+    "link": "Shared trial",
+    "observations": [
+      "bmt0201-count",
+      "bmt0201-first",
+      "bmt0201-overall",
+      "bmt0201-chronic",
+      "bmt0201-symptoms",
+      "bmt0201-wellbeing",
+      "bmt0201-work"
+    ],
+    "terms": [
+      "fn.regain",
+      "pt.graft-source",
+      "state.hct",
+      "state.gvhd",
+      "read.health",
+      "read.gvhd-symptoms",
+      "read.work-status"
+    ],
+    "host": "After an unrelated donor transplant, neutrophils recovered sooner in the peripheral blood group. Five years later, marrow recipients who answered the survey reported fewer chronic symptoms and higher psychological well-being.",
+    "clinical": "The peripheral blood group had a lower estimated incidence of first infection but more chronic graft-versus-host disease. The two-year survival difference was uncertain.",
+    "reading": "Choosing one measure of recovery can change which group looks better. Differences in average survey scores also depend on the treatment of missing responses.",
+    "boundary": "The trial enrolled 551 participants. Of 195 eligible five-year survivors, 152 responded. No analysis here attributes later symptoms or employment to earlier infection.",
+    "related": [
+      "graft-source",
+      "post-illness-selection",
+      "sepsis-aftercare"
     ]
   },
   {

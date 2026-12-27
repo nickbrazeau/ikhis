@@ -292,7 +292,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 11 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 136 | 9 | 26 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 139 | 9 | 26 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 45 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
@@ -316,16 +316,16 @@ Each count includes observations directly tagged with the term. A record may hav
 | Dictionary term | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | [Alveolar macrophage](DICTIONARY.md#cell.alveolar) | 0 | 0 | 1 |
-| [B cell](DICTIONARY.md#cell.b) | 29 | 2 | 9 |
+| [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 9 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 40 | 4 | 7 |
-| [CD8 T cell](DICTIONARY.md#cell.cd8) | 13 | 1 | 4 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 46 | 7 | 8 |
+| [CD8 T cell](DICTIONARY.md#cell.cd8) | 14 | 1 | 4 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 1 | 0 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |
 | [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) | 2 | 1 | 0 |
 | [Decidual natural killer cell](DICTIONARY.md#cell.dnk) | 1 | 0 | 3 |
-| [Dendritic cell](DICTIONARY.md#cell.dc) | 6 | 0 | 3 |
+| [Dendritic cell](DICTIONARY.md#cell.dc) | 7 | 0 | 3 |
 | [Effector memory T cell](DICTIONARY.md#cell.tem) | 3 | 0 | 1 |
 | [Eosinophil](DICTIONARY.md#cell.eosinophil) | 5 | 0 | 0 |
 | [Epithelial cell](DICTIONARY.md#cell.epithelium) | 7 | 0 | 3 |
@@ -351,14 +351,14 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Myeloid progenitor](DICTIONARY.md#cell.myeloid-progenitor) | 0 | 0 | 2 |
 | [Naive T cell](DICTIONARY.md#cell.naive) | 11 | 0 | 2 |
 | [Natural killer cell](DICTIONARY.md#cell.nk) | 11 | 0 | 3 |
-| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 32 | 10 | 4 |
+| [Neutrophil](DICTIONARY.md#cell.neutrophil) | 33 | 10 | 4 |
 | [Paneth cell](DICTIONARY.md#cell.paneth) | 0 | 0 | 1 |
 | [Phagocyte](DICTIONARY.md#cell.phagocyte) | 3 | 0 | 0 |
 | [Plasma cell](DICTIONARY.md#cell.plasma) | 7 | 0 | 4 |
 | [Plasmablast](DICTIONARY.md#cell.plasmablast) | 10 | 0 | 1 |
-| [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 3 |
+| [Plasmacytoid dendritic cell](DICTIONARY.md#cell.pdc) | 4 | 0 | 4 |
 | [Red blood cell](DICTIONARY.md#cell.red) | 6 | 0 | 0 |
-| [Regulatory T cell](DICTIONARY.md#cell.treg) | 7 | 2 | 4 |
+| [Regulatory T cell](DICTIONARY.md#cell.treg) | 8 | 2 | 4 |
 | [Stromal cell](DICTIONARY.md#cell.stromal) | 0 | 0 | 2 |
 | [T cell](DICTIONARY.md#cell.t) | 12 | 2 | 7 |
 | [Thymic epithelial cell](DICTIONARY.md#cell.tec) | 0 | 0 | 1 |

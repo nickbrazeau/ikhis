@@ -960,3 +960,23 @@ tonsil-history-two	-	-	Tonsil	Clinical history	Recorded clinical history	Bacteri
 tonsil-helper-two	-	Cell abundance	Tonsil	-	-	-	-	-
 tonsil-b-two	-	Cell abundance	Tonsil	-	-	-	-	-
 tonsil-hypertrophy	-	Tissue structure	Tonsil	-	-	-	-	-
+themba-count	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+themba-condition	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Broad infection grouping	Earlier immune marker	Marker-defined groups
+artcc-gain	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+artcc-aids	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Broad infection grouping	Earlier immune marker	Marker-defined groups
+artcc-current	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Broad infection grouping	Earlier immune marker	Marker association
+bmt0201-count	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+bmt0201-chronic	-	Clinical course	Clinical follow-up	-	-	-	-	-
+bmt0201-overall	-	Clinical course	Clinical follow-up	-	-	-	-	-
+bmt0201-episodes	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
+bmt0201-first	-	-	Clinical follow-up	Any infection	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
+bmt0201-density	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
+bmt0201-lineages	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+bmt0201-circles	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+bmt0201-graft	-	Clinical association	Multiple sites	-	-	-	-	-
+bmt0201-symptoms	Assigned treatment or comparison	Symptoms or reactivity	Whole person	-	-	-	-	-
+bmt0201-wellbeing	Assigned treatment or comparison	Daily function or performance	Whole person	-	-	-	-	-
+bmt0201-work	-	Daily function or performance	Whole person	-	-	-	-	-
+graft-early-cells	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+graft-early-function	Assigned treatment or comparison	Multiple readouts	Blood or serum	-	-	-	-	-
+graft-early-illness	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
