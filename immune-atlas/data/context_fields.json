@@ -1,0 +1,167 @@
+{
+  "experiment": {
+    "name": "Host perturbation",
+    "meaning": "The main probe or comparison for this response. Assignment to a clinical treatment can still be observational.",
+    "values": [
+      "Assigned treatment or comparison",
+      "Cell or tissue assay",
+      "Controlled human infection",
+      "Functional test on a sample",
+      "Noninfectious challenge",
+      "Passive antibody",
+      "Physiology or tracer study",
+      "Reconstitution or replacement",
+      "Rehabilitation or supportive care",
+      "Response linked to later events",
+      "Treatment in clinical care",
+      "Vaccine probe"
+    ]
+  },
+  "readout": {
+    "name": "Type of readout",
+    "meaning": "The level of the result, from a count to a functional response or a model estimate. A category may summarize several measures.",
+    "values": [
+      "Antibody activity",
+      "Antibody amount or binding",
+      "Cell abundance",
+      "Cell state or expression",
+      "Cellular activity",
+      "Clinical association",
+      "Clinical course",
+      "Clinical decision or exposure",
+      "Clonal composition",
+      "Daily function or performance",
+      "Functional challenge outcome",
+      "Gene expression",
+      "Model or inferred quantity",
+      "Movement or uptake",
+      "Multiple readouts",
+      "Organ function",
+      "Organism or burden",
+      "Response classification",
+      "Soluble marker",
+      "Symptoms or reactivity",
+      "Tissue structure"
+    ]
+  },
+  "site": {
+    "name": "Compartment",
+    "meaning": "Where the measurement or clinical observation took place. The original compartment field gives the finer description.",
+    "values": [
+      "Airway",
+      "Blood or serum",
+      "Blood with paired assessment",
+      "Bone marrow",
+      "Cerebrospinal fluid",
+      "Clinical follow-up",
+      "Fecal sample",
+      "Human cells or tissue",
+      "Human milk",
+      "Intestine",
+      "Joint",
+      "Kidney",
+      "Liver",
+      "Lung",
+      "Lymph node",
+      "Maternal and infant blood",
+      "Multiple sites",
+      "Oral or salivary",
+      "Skin",
+      "Spleen",
+      "Thymus",
+      "Whole person"
+    ]
+  },
+  "endpoint": {
+    "name": "Clinical outcome",
+    "meaning": "What counted as an event. A detected organism, a new illness and recovery after diagnosis use different denominators.",
+    "values": [
+      "Any infection",
+      "Burden or frequency",
+      "Clinical history",
+      "Composite or mixed endpoints",
+      "Course after diagnosis",
+      "Death or survival",
+      "Detection or carriage",
+      "Health care use",
+      "Indirect indicator",
+      "New event",
+      "Organ complication",
+      "Persistence or clearance",
+      "Reactivation",
+      "Recovery or persistent effects",
+      "Recurrence or reinfection",
+      "Response to treatment",
+      "Serious or severe illness",
+      "Symptomatic illness"
+    ]
+  },
+  "ascertainment": {
+    "name": "Event ascertainment",
+    "meaning": "The primary way the event was identified. Read the case definition for additional criteria.",
+    "values": [
+      "Adjudicated outcome",
+      "Clinical and laboratory criteria",
+      "Clinical assessment",
+      "Defined study endpoint",
+      "Laboratory detection",
+      "Pooled or reviewed reports",
+      "Post-discharge assessment",
+      "Recorded clinical history",
+      "Records, registry or codes",
+      "Spontaneous or safety reports",
+      "Surveillance",
+      "Symptoms or diary",
+      "Trial adverse event"
+    ]
+  },
+  "etiology": {
+    "name": "Reported cause or grouping",
+    "meaning": "The scope of the recorded clinical event. A bacterial or viral detection need not explain the illness.",
+    "values": [
+      "Bacterial",
+      "Broad infection grouping",
+      "Fungal",
+      "Mycobacterial",
+      "No organism assigned",
+      "Parasitic",
+      "Several specified classes",
+      "Syndrome without specified cause",
+      "Viral"
+    ]
+  },
+  "frame": {
+    "name": "Clinical setting in time",
+    "meaning": "How the immune state, intervention or preceding illness relates to clinical observation. Follow-up of cases concerns the course among cases.",
+    "values": [
+      "Assigned prevention or vaccine",
+      "Care after immune reconstitution",
+      "Clinical history or selected cases",
+      "Community or other follow-up",
+      "Course in diagnosed cases",
+      "Disease cohort under follow-up",
+      "Earlier immune marker",
+      "Established immune alteration",
+      "New event after illness",
+      "Therapy or care strategy"
+    ]
+  },
+  "comparison": {
+    "name": "Clinical comparison",
+    "meaning": "The basis of comparison for this outcome. Randomization can assign a preventive intervention or treatment while exposure occurs naturally.",
+    "values": [
+      "Crossover periods",
+      "Descriptive follow-up",
+      "Marker-defined groups",
+      "Observational groups",
+      "One series or uncontrolled exposure",
+      "Pooled or mixed designs",
+      "Randomized groups",
+      "Randomized regimens or strategies",
+      "Randomized start with extension",
+      "Selected cases",
+      "Within a randomized group",
+      "Within-person change"
+    ]
+  }
+}

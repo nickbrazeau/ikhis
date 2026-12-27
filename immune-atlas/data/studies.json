@@ -1176,6 +1176,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Multicenter analysis of body mass index, lung function, and sputum microbiology in primary ciliary dyskinesia.",
+    "author": "Maglione",
+    "year": "2014",
+    "journal": "Pediatr Pulmonol",
+    "doi": "10.1002/ppul.22984",
+    "pmc": "",
+    "id": "24420929",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24420929/",
+    "access": "Abstract"
+  },
+  {
     "title": "Characterisation of leukocytes in a human skin blister model of acute inflammation and resolution.",
     "author": "Jenner",
     "year": "2014",
@@ -1998,7 +2009,7 @@
     "access": "Article and tables"
   },
   {
-    "title": "and predictors of infection among patients prior to treatment of chronic lymphocytic leukemia: a Danish nationwide cohort study.",
+    "title": "Incidence and predictors of infection among patients prior to treatment of chronic lymphocytic leukemia: a Danish nationwide cohort study.",
     "author": "Andersen",
     "year": "2018",
     "journal": "Haematologica",
@@ -2007,7 +2018,8 @@
     "id": "29519862",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29519862/",
     "reading": "https://haematologica.org/article/view/8535",
-    "access": "Prior full-text extraction"
+    "access": "Prior full-text extraction",
+    "catalog_note": "The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal."
   },
   {
     "title": "Acetaminophen as a Renoprotective Adjunctive Treatment in Patients With Severe and Moderately Severe Falciparum Malaria: A Randomized, Controlled, Open-Label Trial.",
@@ -2299,7 +2311,8 @@
     "pmc": "PMC6745722",
     "id": "31511330",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31511330/",
-    "access": "Article and tables"
+    "access": "Article and tables",
+    "catalog_note": "The registry title describes an extension. This report identifies the same registration for INFORMS and provides the randomized core comparison. Keep its core and extension results separate."
   },
   {
     "title": "Long-Term Courses of Sepsis Survivors: Effects of a Primary Care Management Intervention.",
@@ -3113,7 +3126,7 @@
     "pmc": "PMC8903481",
     "id": "35247264",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35247264/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Clinical, Functional, and Mental Health Outcomes in Kidney Transplant Recipients 3 Months After a Diagnosis of COVID-19.",
@@ -3172,7 +3185,7 @@
     "pmc": "PMC8903384",
     "id": "35498893",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35498893/",
-    "access": "Abstract"
+    "access": "Article and tables"
   },
   {
     "title": "Changes in Kidney Graft Function in COVID-19 Convalescents.",
@@ -3378,6 +3391,17 @@
     "access": "Article and figures"
   },
   {
+    "title": "Impact of elexacaftor/tezacaftor/ivacaftor on bacterial cultures from people with cystic fibrosis.",
+    "author": "Beck",
+    "year": "2023",
+    "journal": "Pediatr Pulmonol",
+    "doi": "10.1002/ppul.26362",
+    "pmc": "",
+    "id": "36807558",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36807558/",
+    "access": "Abstract"
+  },
+  {
     "title": "Abatacept for Delay of Type 1 Diabetes Progression in Stage 1 Relatives at Risk: A Randomized, Double-Masked, Controlled Trial.",
     "author": "Russell",
     "year": "2023",
@@ -3398,6 +3422,17 @@
     "pmc": "PMC10031702",
     "id": "36949041",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36949041/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Pharmacologic improvement of CFTR function rapidly decreases sputum pathogen density, but lung infections generally persist.",
+    "author": "Nichols",
+    "year": "2023",
+    "journal": "J Clin Invest",
+    "doi": "10.1172/jci167957",
+    "pmc": "PMC10178839",
+    "id": "36976651",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36976651/",
     "access": "Article and tables"
   },
   {
@@ -3500,7 +3535,8 @@
     "pmc": "PMC10948316",
     "id": "37845149",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37845149/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "notice": "The abstract reports 44 enrolled. Section 3.1 reports 46 consented and 45 starting treatment. The sputum counts refer only to those able to provide a sample at each visit."
   },
   {
     "title": "Bimekizumab safety in patients with moderate-to-severe plaque psoriasis: pooled data from up to 3 years of treatment in randomized phase III trials.",
@@ -3931,6 +3967,17 @@
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41770556/"
   },
   {
+    "title": "Incidence and predictors of self-reported pulmonary exacerbations in primary ciliary dyskinesia: an international prospective cohort study.",
+    "author": "Schreck",
+    "year": "2026",
+    "journal": "ERJ Open Res",
+    "doi": "10.1183/23120541.00686-2025",
+    "pmc": "PMC12813679",
+    "id": "41561100",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41561100/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Long-term outcomes of abatacept in individuals at risk of developing rheumatoid arthritis (ALTO): a randomised, double-blind, placebo-controlled trial.",
     "author": "Cope",
     "year": "2026",
@@ -4068,6 +4115,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/42897030/",
     "reading": "https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext",
     "access": "Prior indexed extraction"
+  },
+  {
+    "title": "Longitudinal Characterization of the Microbiological Status in Primary Ciliary Dyskinesia: An Italian Multicentre Study.",
+    "author": "Ferraro",
+    "year": "2026",
+    "journal": "Pediatr Pulmonol",
+    "doi": "10.1002/ppul.71875",
+    "pmc": "",
+    "id": "42910897",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42910897/",
+    "access": "Abstract"
   },
   {
     "title": "Thymectomy Extent, Immune Recovery, and Infectious Burden After Neonatal Cardiac Surgery.",

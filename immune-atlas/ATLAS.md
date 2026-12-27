@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-131 questions across 12 families · 633 observations · 385 source records · 695 terms
+131 questions across 12 families · 642 observations · 390 source records · 694 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 385 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 390 source records, 192 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -293,23 +293,25 @@ Related questions · [Intestinal inflammation](#gut-regulation) · [Supply durin
 <a id="ciliary-transport"></a>
 ### Ciliary transport
 
-**How do abnormal transport and recurrent respiratory symptoms relate?**
+**Do impaired transport, repeated detection and respiratory flares describe the same problem?**
 
 **HOST** — A tracer test classified transport in 239 people referred for suspected ciliary disease. A quarter had a result suggesting dysfunction, and about a tenth had an inconclusive result.
 
 Evidence · [Pulmonary clearance findings during a diagnostic tracer test](EVIDENCE.md#cilia-function)
 
-**PATHOGEN** — A separate trial in confirmed primary ciliary dyskinesia measured the frequency of respiratory exacerbations. The treatment groups had different rates over six months.
+**PATHOGEN** — Among 158 children and adolescents, 58 had at least one Pseudomonas detection and eight met a chronic definition. In another cohort, participants reported positive samples both during and outside flares. A trial counted exacerbations without requiring a particular organism.
 
-Evidence · [Respiratory exacerbations in confirmed ciliary disease](EVIDENCE.md#cilia-exacerbations)
+Evidence · [Initial categories based on respiratory microbiology and illness](EVIDENCE.md#pcd-baseline) · [Persistence or change of category](EVIDENCE.md#pcd-state) · [Pseudomonas aeruginosa detection and chronic infection during follow-up](EVIDENCE.md#pcd-ever) · [Samples reported positive for Pseudomonas aeruginosa](EVIDENCE.md#pcd-detections)
 
-**Separate studies** — The first study evaluates a physical function in a diagnostic population. The trial shows that illness frequency can change even when the underlying inherited disorder remains.
+Supporting context · [Respiratory exacerbations in confirmed ciliary disease](EVIDENCE.md#cilia-exacerbations) · [Exacerbation episodes, weeks with symptoms and contact with a clinician](EVIDENCE.md#pcd-care)
 
-**Limits** — A referral does not establish a diagnosis. The trial did not establish that transport improved or that the frequency of flares measured the number of new infections.
+**Separate studies** — These studies measure different parts of the clinical course. A test at referral describes transport. Repeated samples distinguish a single finding from persistence. A diary captures felt illness, including episodes that never prompted a visit.
+
+**Limits** — Referral does not establish a diagnosis. The studies do not link a person’s tracer result to later samples. Persistent colonization as a category can include a change in organism. Counts of flares cannot be treated as counts of newly acquired infections.
 
 Dictionary · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Mucus clearance](DICTIONARY.md#read.mucus) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation)
 
-Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response)
+Related questions · [Airway clearance](#airway-clearance) · [Responses in antibody deficiency](#antibody-response) · [Epithelial ion transport and breathing](#airway-hydration)
 
 <a id="skin-carriage"></a>
 ### Carriage and clinical disease
@@ -381,17 +383,19 @@ Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [
 
 **How far can a channel measurement in one tissue explain changes in another?**
 
-**HOST** — A randomized trial measured changes in sweat chloride and lung function. A separate study measured faster mucus transport and a lower proportion of solids. A third linked nasal cell responses to several physiological outcomes.
+**HOST** — A trial measured sweat chloride and airflow. In the PROMISE transport substudy, mean lung clearance rose, yet the size of a person’s change correlated weakly with their changes in sweat chloride and airflow.
 
-Evidence · [Mean difference in change in sweat chloride](EVIDENCE.md#cftr-sweat) · [Mean difference in change in percent predicted forced expiratory volume in one second](EVIDENCE.md#cftr-volume) · [Mean whole-lung mucociliary clearance over one hour and proportion of sputum solids](EVIDENCE.md#cftr-transport) · [Association with lung measurements, sweat chloride and respiratory quality of life](EVIDENCE.md#cftr-nasal)
+Evidence · [Mean difference in change in sweat chloride](EVIDENCE.md#cftr-sweat) · [Mean difference in change in percent predicted forced expiratory volume in one second](EVIDENCE.md#cftr-volume) · [Mean whole-lung mucociliary clearance over one hour and proportion of sputum solids](EVIDENCE.md#cftr-transport) · [Association with lung measurements, sweat chloride and respiratory quality of life](EVIDENCE.md#cftr-nasal) · [Correlation of the change in lung clearance with changes in airflow and sweat chloride](EVIDENCE.md#cftr-correlation)
 
-**PATHOGEN** — Pulmonary exacerbations were less frequent in the trial. Exacerbations can occur for several reasons and are distinct from a newly detected infection.
+**PATHOGEN** — In the PROMISE microbiology substudy, 14 of 50 initially positive participants with enough follow-up samples had repeatedly negative Pseudomonas cultures. Fewer participants could provide sputum later. A separate center reported a shift from sputum to throat samples. The randomized trial counted pulmonary exacerbations.
 
-Evidence · [Annualized pulmonary exacerbation rate](EVIDENCE.md#cftr-flares)
+Evidence · [Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline](EVIDENCE.md#promise-persistence) · [Respiratory cultures positive for two bacterial species](EVIDENCE.md#iowa-detection)
 
-**Shared trial** — The trial links several outcomes to assignment, while the smaller studies address tissue function more directly. Agreement depends on whether the outcome measures transport, airflow or symptoms.
+Supporting context · [Annualized pulmonary exacerbation rate](EVIDENCE.md#cftr-flares) · [Proportion providing sputum](EVIDENCE.md#promise-samples)
 
-**Limits** — The mucus measurements were not obtained in the randomized comparison summarized here. Mediation of the exacerbation result by the measured clearance change remains unresolved.
+**Shared cohort** — A physiological response can change which specimens people can provide. The resulting change in detection combines biological variation with a change in who and what was sampled.
+
+**Limits** — PROMISE links both substudies at cohort level. A paired individual analysis of transport and microbiology is unavailable here. The trial’s exacerbation result cannot be attributed to the clearance change in a different study.
 
 Dictionary · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Sweat chloride concentration](DICTIONARY.md#read.sweat) · [Mucus clearance](DICTIONARY.md#read.mucus)
 
@@ -1616,7 +1620,9 @@ Evidence · [Serum response to at least one influenza vaccine strain](EVIDENCE.m
 
 **PATHOGEN** — Of 170 symptom-defined exacerbations, 75 met the antibiotic-treatment definition. Another treated episode fell outside it. Symptom-triggered swabs and sputum cultures in the same program answer a different question from scheduled sampling in a separate household study.
 
-Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary) · [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs) · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria) · [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria)
+Evidence · [Viral detection on scheduled nasal sampling](EVIDENCE.md#pad-swabs) · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria) · [Scheduled samples positive for bacteria](EVIDENCE.md#pad-bacteria)
+
+Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary)
 
 **Separate studies** — The assays show that different components can respond differently in one group. Clinical surveillance shows how much the observed burden depends on the definition and frequency of testing.
 
@@ -1939,9 +1945,11 @@ Related questions · [Cell response and later disease](#transplant-response) · 
 
 Evidence · [Rise in circulating plasmablasts](EVIDENCE.md#cvid-blasts) · [Influenza-specific IgG-secreting cells in a blood memory B-cell assay](EVIDENCE.md#cvid-memory) · [Persistence of antigen-specific germinal center B cells](EVIDENCE.md#node-persistence)
 
-**PATHOGEN** — The CVID diary cohort counted symptomatic episodes. Its records do not link late memory-cell results to a later influenza diagnosis.
+**PATHOGEN** — The CVID clinic recorded symptomatic episodes in diaries. In the same program, 30 of 54 swabs contained a virus and 14 of 43 sputum samples yielded a bacterial isolate during illness. These counts use different samples. No later influenza diagnosis was linked to the memory test.
 
-Evidence · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary)
+Evidence · [Respiratory viral detection during illness](EVIDENCE.md#cvid-viral) · [Bacterial growth classified as pathogenic in expectorated sputum](EVIDENCE.md#cvid-bacteria)
+
+Supporting context · [Respiratory exacerbations recorded in diaries](EVIDENCE.md#cvid-diary)
 
 **Separate studies** — The studies distinguish an early wave of responding cells from persistence of a measurable response. A node sample and a circulating memory B-cell assay also interrogate different populations.
 
@@ -2174,15 +2182,15 @@ Related questions · [Vaccination in adults living with HIV](#influenza-hiv) · 
 
 **Do stronger responses to unrelated stimuli imply fewer infections after vaccination?**
 
-**HOST** — Two studies observed increased production of selected cytokines after stimulation unrelated to the vaccine. Only a subset of participants had immune testing.
+**HOST** — Two trials observed greater responses to selected stimuli unrelated to the vaccine. In one, the cellular analysis included 105 of 2,014 randomized participants. Blood was sampled at the end of the year of clinical follow-up.
 
-Evidence · [Change in cytokine production after unrelated stimulation](EVIDENCE.md#activate-immune) · [Cellular cytokine response to unrelated respiratory antigens](EVIDENCE.md#bcg-responses)
+Evidence · [Change in cytokine production after unrelated stimulation](EVIDENCE.md#activate-immune) · [IL-6 response of blood cells to influenza antigens](EVIDENCE.md#bcg-responses)
 
 **PATHOGEN** — A small interim report in recently hospitalized older people found fewer first infections. Larger trials in other older populations did not demonstrate a reduction in medically attended respiratory illness or COVID-19.
 
 Evidence · [At least one new infection after discharge](EVIDENCE.md#activate-first) · [Second infection during follow-up](EVIDENCE.md#activate-return) · [Cumulative incidence of a respiratory infection requiring medical intervention](EVIDENCE.md#bcg-respiratory) · [COVID-19 events](EVIDENCE.md#prime-covid) · [COVID-19-related admissions](EVIDENCE.md#prime-admit)
 
-**Shared trial** — Measuring an altered response gives direct evidence about function in a sample. Clinical comparisons test whether that change matters in the particular population and period.
+**Shared trial** — The timing matters. A response measured at the end of follow-up shows how cells responded then. It cannot tell us whether the same response preceded each participant’s earlier illness.
 
 **Limits** — Outcomes differed in their breadth, severity and ascertainment. Combining all infections after discharge with COVID-19 or medically treated illness would obscure these differences.
 

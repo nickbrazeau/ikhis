@@ -83,6 +83,88 @@ def dictionary():
     return sorted(terms, key=lambda row: (row["label"].casefold(), row["id"]))
 
 
+def annotations(name, fields, key):
+    """Read a keyed table. A dash explicitly marks an inapplicable or unavailable field."""
+    rows = table(str(ROOT / 'data' / (name + '.tsv')))
+    cols = [key, *fields]
+    for r in rows:
+        require(list(r) == cols and all(isinstance(r[c], str) and r[c].strip()
+                                       for c in cols), f"Malformed row in {name}: {r.get(key)}")
+        for c in fields:
+            if r[c] == "-":
+                r[c] = ""
+    return index(rows, key)
+
+
+def enrich(observations, studies, fields):
+    context = annotations("context", fields, "observation")
+    profiles = annotations("source_context", ("population_groups", "population_basis",
+                           "study_setting", "age_headings", "registrations"), "source")
+    regs = annotations("registrations", ("name", "eligibility", "sites"), "id")
+    require(set(context) == set(index(observations)), "Incomplete observation context")
+    require(set(profiles) == set(index(studies)), "Incomplete source context")
+    for row in observations:
+        row["context"] = {k: context[row["id"]][k] for k in fields if context[row["id"]][k]}
+    for row in studies:
+        profile = profiles[row["id"]]
+        for col in ("population_groups", "age_headings"):
+            row[col] = profile[col].split("|") if profile[col] else []
+        for col in ("population_basis", "study_setting"):
+            row[col] = profile[col]
+        row["registrations"] = profile["registrations"].split()
+    for key, r in regs.items():
+        r["url"] = f"https://clinicaltrials.gov/study/{key}"
+    return list(regs.values())
+
+
+def validate_context(data, entries, obs, sources, terms):
+    fields = data["context_fields"]
+    sides = {
+        "HOST": {"site", "experiment", "readout"},
+        "CONTEXT": {"site", "readout"},
+        "PATHOGEN": {"site", "endpoint", "ascertainment", "etiology", "frame", "comparison"},
+    }
+    require(set(fields) == set.union(*sides.values()), "Unknown context fields")
+    for k, rule in fields.items():
+        require(rule["name"] and rule["meaning"] and rule["values"] and
+                len(rule["values"]) == len(set(rule["values"])), f"Malformed context field {k}")
+    for i, row in obs.items():
+        ctx = row["context"]
+        require(set(ctx) == sides[row["arm"]], f"{i} context inconsistent with arm")
+        for k, v in ctx.items():
+            require(v in fields[k]["values"], f"{i} invalid context value {k}={v}")
+        if row["arm"] == "PATHOGEN":
+            require(any(terms[t]["type"] in ("clinical event", "organism or syndrome")
+                        for t in row["terms"]), f"{i} lacks an event or organism term")
+    regs = index(data["registrations"])
+    for k, r in regs.items():
+        require(re.fullmatch(r"NCT[0-9]{8}", k) and r["url"] == f"https://clinicaltrials.gov/study/{k}",
+                f"Invalid trial identifier {k}")
+        nonempty(r, ("name",))
+    groups = {"Pregnancy or postpartum", "Infants and toddlers", "Children and adolescents",
+              "Adults", "Older adults"}
+    studies = {o["study"] for o in obs.values()}
+    referenced = set()
+    for k, s in sources.items():
+        references(s, "registrations", regs, required=False)
+        referenced.update(s["registrations"])
+        require(k.isdigit() or k in s["registrations"], f"{k} missing registry link to itself")
+        references(s, "population_groups", groups, required=False)
+        valid = ("Study description", "Registry baseline") if s["population_groups"] else ("",)
+        require(s["population_basis"] in valid, f"{k} inconsistent age provenance")
+        if s.get("includes"):
+            references(s, "includes", studies)
+    require(referenced == set(regs), "Unreferenced registry")
+    for r in index(data["review"]).values():
+        nonempty(r, ("title", "reason", "resolve"))
+        require(r["status"] == "Withheld" and r["source"] not in sources and r["entry"] in entries,
+                f"{r['id']} invalid withheld source")
+        require(r["url"] == f"https://pubmed.ncbi.nlm.nih.gov/{r['source']}/", "Mismatched review link")
+        for k in ("url", "notice_url"):
+            if r.get(k):
+                safe_url(r[k])
+
+
 def collection():
     inventory = index(table("pilot-v2/results/inventory.csv"), "obs_id")
     evidence = index(table("pilot-v2/results/evidence.csv"), "obs_id")
@@ -114,7 +196,10 @@ def collection():
     sources = index(studies)
     for o in observations:
         o.setdefault("access", sources[o["source"]]["access"])
-    return dict(edition=curated("edition"), families=families(), entries=curated("entries"),
+    fields = curated("context_fields")
+    regs = enrich(observations, studies, fields)
+    return dict(context_fields=fields, registrations=regs, review=curated("review"),
+                edition=curated("edition"), families=families(), entries=curated("entries"),
                 observations=observations, studies=studies,
                 terms=dictionary(), history=history, plots=curated("plots"))
 
@@ -195,6 +280,8 @@ def validate(data):
         references(e, "observations", obs)
         references(e, "terms", terms)
         references(e, "related", entries, required=False)
+        require(any(terms[i]["type"] == "function" and terms[i].get("parent") == e["family"]
+                    for i in e["terms"]), f"{k} lacks a function from its family")
         require(k not in e["related"], f"{k} related to itself")
         used.update(e["observations"])
         studies = {arm: {obs[i]["study"] for i in e["observations"] if obs[i]["arm"] == arm}
@@ -216,7 +303,9 @@ def validate(data):
         if kind == "Separate studies":
             require(not overlap, f"{k} has overlapping studies")
     require(used == set(obs), f"Unmatched observations {sorted(set(obs) - used)}")
+    validate_context(data, entries, obs, sources, terms)
     return data
+
 
 def linked(data):
     """Reverse indexes use references, never copies of an observation."""

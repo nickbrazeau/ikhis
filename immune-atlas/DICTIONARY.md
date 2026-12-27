@@ -154,19 +154,6 @@ Questions · [Organ injury during acute illness](ATLAS.md#kidney-injury)
 
 Evidence · [graft-acute](EVIDENCE.md#graft-acute) · [falciparum-aki](EVIDENCE.md#falciparum-aki) · [knowlesi-aki](EVIDENCE.md#knowlesi-aki)
 
-<a id="event.airway-flare"></a>
-### Acute respiratory exacerbation
-
-*Clinical event · Atlas draft* · `event.airway-flare`
-
-Worsening from the usual respiratory state according to prespecified symptom or care criteria in a person with an underlying airway disorder.
-
-**Distinguish** — An exacerbation can have several causes. A positive test at the same visit does not identify a single cause.
-
-Also indexed under · Airway exacerbation
-
-Evidence · [copd-exacerbation](EVIDENCE.md#copd-exacerbation)
-
 <a id="event.adeno"></a>
 ### Adenovirus infection
 
@@ -1710,7 +1697,7 @@ Also indexed under · cystic fibrosis transmembrane conductance regulator
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal)
+Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [cftr-correlation](EVIDENCE.md#cftr-correlation)
 
 <a id="pt.cftr"></a>
 ### CFTR modulation
@@ -1725,7 +1712,7 @@ Also indexed under · CFTR modulators · ivacaftor · elexacaftor · tezacaftor 
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal)
+Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [cftr-correlation](EVIDENCE.md#cftr-correlation) · [promise-samples](EVIDENCE.md#promise-samples) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
 <a id="da.change-from-baseline"></a>
 ### Change from baseline (uncontrolled)
@@ -2178,7 +2165,7 @@ Broader concept · [Organism detection without clinical criteria](#ev.organism-d
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Evidence · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [saliva-carriage](EVIDENCE.md#saliva-carriage)
+Evidence · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [saliva-carriage](EVIDENCE.md#saliva-carriage) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state)
 
 Prior inventory · P02-P8, P02-C1, P02-P10, P02-C3
 
@@ -2530,7 +2517,7 @@ Also indexed under · CF
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal)
+Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [cftr-correlation](EVIDENCE.md#cftr-correlation) · [promise-samples](EVIDENCE.md#promise-samples) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
 <a id="hm.stimulated-cytokine-production"></a>
 ### Cytokine production by stimulated blood cells
@@ -4769,7 +4756,7 @@ Also indexed under · IL-6 · IL6
 
 Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response) · [Inflammation during preventive care](ATLAS.md#inflammation-followup)
 
-Evidence · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [icu-output](EVIDENCE.md#icu-output) · [resection-il6](EVIDENCE.md#resection-il6) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [activate-immune](EVIDENCE.md#activate-immune) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise)
+Evidence · [costop-inflammation](EVIDENCE.md#costop-inflammation) · [icu-output](EVIDENCE.md#icu-output) · [resection-il6](EVIDENCE.md#resection-il6) · [adjuvant-signal](EVIDENCE.md#adjuvant-signal) · [activate-immune](EVIDENCE.md#activate-immune) · [bcg-responses](EVIDENCE.md#bcg-responses) · [phosp-proteins](EVIDENCE.md#phosp-proteins) · [sepsis-exercise](EVIDENCE.md#sepsis-exercise)
 
 <a id="site.intestine"></a>
 ### Intestinal mucosa
@@ -4937,7 +4924,7 @@ Also indexed under · PCR positivity · Positive swab
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
-Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [uc-detection](EVIDENCE.md#uc-detection) · [community-followup](EVIDENCE.md#community-followup) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [checkpoint-cdi](EVIDENCE.md#checkpoint-cdi) · [pdmc-status](EVIDENCE.md#pdmc-status) · [maled-length](EVIDENCE.md#maled-length) · [mali-detection](EVIDENCE.md#mali-detection) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [asthma-households](EVIDENCE.md#asthma-households)
+Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [uc-detection](EVIDENCE.md#uc-detection) · [community-followup](EVIDENCE.md#community-followup) · [nkr-antibody](EVIDENCE.md#nkr-antibody) · [nkr-breakthrough](EVIDENCE.md#nkr-breakthrough) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [checkpoint-cdi](EVIDENCE.md#checkpoint-cdi) · [pdmc-status](EVIDENCE.md#pdmc-status) · [maled-length](EVIDENCE.md#maled-length) · [mali-detection](EVIDENCE.md#mali-detection) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [asthma-households](EVIDENCE.md#asthma-households) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-samples](EVIDENCE.md#promise-samples) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
 <a id="read.ldh"></a>
 ### Lactate dehydrogenase
@@ -5762,7 +5749,7 @@ Broader concept · [F02](ATLAS.md#f02)
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport](ATLAS.md#ciliary-transport) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [cftr-transport](EVIDENCE.md#cftr-transport)
+Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-correlation](EVIDENCE.md#cftr-correlation)
 
 <a id="hm.mucosal-healing-composite"></a>
 ### Mucosal healing, histologic plus endoscopic composite
@@ -5792,7 +5779,7 @@ Also indexed under · Mucociliary clearance
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport](ATLAS.md#ciliary-transport) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [cilia-function](EVIDENCE.md#cilia-function) · [cftr-transport](EVIDENCE.md#cftr-transport)
+Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [cilia-function](EVIDENCE.md#cilia-function) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-correlation](EVIDENCE.md#cftr-correlation)
 
 <a id="is.multiple-myeloma"></a>
 ### Multiple myeloma
@@ -6323,7 +6310,7 @@ A sample from a person that tests positive for an organism, counted without any 
 
 **Distinguish** — Organism-confirmed infection; Any infection
 
-Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [mali-detection](EVIDENCE.md#mali-detection)
+Evidence · [airway-swabs](EVIDENCE.md#airway-swabs) · [pad-swabs](EVIDENCE.md#pad-swabs) · [community-followup](EVIDENCE.md#community-followup) · [community-serum](EVIDENCE.md#community-serum) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [mali-detection](EVIDENCE.md#mali-detection) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
 Prior inventory · P04-H11, P05-P3, P05-P4
 
@@ -7105,7 +7092,7 @@ Also indexed under · PCD
 
 Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Evidence · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations)
+Evidence · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-care](EVIDENCE.md#pcd-care) · [pcd-detections](EVIDENCE.md#pcd-detections)
 
 <a id="is.prior-vzv-infection"></a>
 ### Prior varicella-zoster virus infection
@@ -7285,6 +7272,8 @@ Evidence · [xla-followup](EVIDENCE.md#xla-followup) · [subclass-igg](EVIDENCE.
 *Organism or syndrome · First dictionary* · `og.pseudomonas-aeruginosa`
 
 A Gram-negative environmental bacterium that causes infections mainly in people with lowered defences.
+
+Evidence · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
 Prior inventory · P01-P4
 
@@ -7674,7 +7663,7 @@ Broader concept · [F02](ATLAS.md#f02)
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal)
+Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-flares](EVIDENCE.md#cftr-flares) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [cftr-correlation](EVIDENCE.md#cftr-correlation)
 
 <a id="fn.regulate-intestinal-inflammation"></a>
 ### Regulate intestinal inflammation
@@ -7897,11 +7886,11 @@ A worsening of respiratory symptoms meeting a particular study definition. Some 
 
 **Distinguish** — A symptomatic flare may have no identified organism. An antibiotic-treated episode is a selected subset.
 
-Also indexed under · Pulmonary exacerbation · Respiratory flare
+Also indexed under · Pulmonary exacerbation · Respiratory flare · Airway exacerbation · Acute respiratory exacerbation
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Ciliary transport](ATLAS.md#ciliary-transport)
 
-Evidence · [airway-flare](EVIDENCE.md#airway-flare) · [cvid-diary](EVIDENCE.md#cvid-diary) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [cftr-flares](EVIDENCE.md#cftr-flares)
+Evidence · [airway-flare](EVIDENCE.md#airway-flare) · [cvid-diary](EVIDENCE.md#cvid-diary) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [cftr-flares](EVIDENCE.md#cftr-flares) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [pcd-care](EVIDENCE.md#pcd-care) · [pcd-detections](EVIDENCE.md#pcd-detections)
 
 <a id="ev.respiratory-illness"></a>
 ### Respiratory infection reported in clinical follow-up
@@ -7944,7 +7933,7 @@ Also indexed under · Airways · Nasal · Respiratory secretions
 
 Questions · [Airway clearance](ATLAS.md#airway-clearance) · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) · [Variation within IgA deficiency](ATLAS.md#selective-iga) · [Antibody timing during influenza](ATLAS.md#respiratory-secretion) · [Memory at respiratory surfaces](ATLAS.md#pertussis-recall)
 
-Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cvid-diary](EVIDENCE.md#cvid-diary) · [pad-swabs](EVIDENCE.md#pad-swabs) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [cd40-history](EVIDENCE.md#cd40-history) · [cgd-sites](EVIDENCE.md#cgd-sites) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [siga-registry](EVIDENCE.md#siga-registry) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [grass-nose](EVIDENCE.md#grass-nose) · [grass-other](EVIDENCE.md#grass-other) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [prose-illness](EVIDENCE.md#prose-illness) · [lilac-registry](EVIDENCE.md#lilac-registry) · [bronchial-epi](EVIDENCE.md#bronchial-epi) · [bronchial-sub](EVIDENCE.md#bronchial-sub) · [bronchial-symptoms](EVIDENCE.md#bronchial-symptoms) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [asthma-households](EVIDENCE.md#asthma-households) · [asthma-lower](EVIDENCE.md#asthma-lower) · [rhino-duration](EVIDENCE.md#rhino-duration) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness)
+Evidence · [airway-transport](EVIDENCE.md#airway-transport) · [airway-flare](EVIDENCE.md#airway-flare) · [airway-swabs](EVIDENCE.md#airway-swabs) · [cvid-diary](EVIDENCE.md#cvid-diary) · [pad-swabs](EVIDENCE.md#pad-swabs) · [recovery-symptoms](EVIDENCE.md#recovery-symptoms) · [cilia-function](EVIDENCE.md#cilia-function) · [cilia-exacerbations](EVIDENCE.md#cilia-exacerbations) · [community-iga](EVIDENCE.md#community-iga) · [community-followup](EVIDENCE.md#community-followup) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [informs-respiratory](EVIDENCE.md#informs-respiratory) · [cd40-history](EVIDENCE.md#cd40-history) · [cgd-sites](EVIDENCE.md#cgd-sites) · [adcc-household-symptoms](EVIDENCE.md#adcc-household-symptoms) · [matisse-severe-90](EVIDENCE.md#matisse-severe-90) · [matisse-severe-180](EVIDENCE.md#matisse-severe-180) · [matisse-primary](EVIDENCE.md#matisse-primary) · [matisse-primary-severe](EVIDENCE.md#matisse-primary-severe) · [mali-flu](EVIDENCE.md#mali-flu) · [mali-syndrome](EVIDENCE.md#mali-syndrome) · [nepal-flu](EVIDENCE.md#nepal-flu) · [sa-infant](EVIDENCE.md#sa-infant) · [sa-mothers-hiv](EVIDENCE.md#sa-mothers-hiv) · [cvid-viral](EVIDENCE.md#cvid-viral) · [cvid-bacteria](EVIDENCE.md#cvid-bacteria) · [pad-bacteria](EVIDENCE.md#pad-bacteria) · [dhaka-infant](EVIDENCE.md#dhaka-infant) · [dhaka-feeding](EVIDENCE.md#dhaka-feeding) · [siga-nasal](EVIDENCE.md#siga-nasal) · [siga-nasal-history](EVIDENCE.md#siga-nasal-history) · [siga-registry](EVIDENCE.md#siga-registry) · [pertussis-nasal](EVIDENCE.md#pertussis-nasal) · [pertussis-clinical](EVIDENCE.md#pertussis-clinical) · [flu-watch-illness](EVIDENCE.md#flu-watch-illness) · [bcg-respiratory](EVIDENCE.md#bcg-respiratory) · [prime-covid](EVIDENCE.md#prime-covid) · [prime-admit](EVIDENCE.md#prime-admit) · [grass-nose](EVIDENCE.md#grass-nose) · [grass-other](EVIDENCE.md#grass-other) · [cftr-transport](EVIDENCE.md#cftr-transport) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [prose-illness](EVIDENCE.md#prose-illness) · [lilac-registry](EVIDENCE.md#lilac-registry) · [bronchial-epi](EVIDENCE.md#bronchial-epi) · [bronchial-sub](EVIDENCE.md#bronchial-sub) · [bronchial-symptoms](EVIDENCE.md#bronchial-symptoms) · [copd-exacerbation](EVIDENCE.md#copd-exacerbation) · [asthma-households](EVIDENCE.md#asthma-households) · [asthma-lower](EVIDENCE.md#asthma-lower) · [rhino-duration](EVIDENCE.md#rhino-duration) · [influenza-surface](EVIDENCE.md#influenza-surface) · [rsv-challenge-illness](EVIDENCE.md#rsv-challenge-illness) · [cftr-correlation](EVIDENCE.md#cftr-correlation) · [pcd-baseline](EVIDENCE.md#pcd-baseline) · [pcd-state](EVIDENCE.md#pcd-state) · [pcd-ever](EVIDENCE.md#pcd-ever) · [pcd-care](EVIDENCE.md#pcd-care) · [pcd-detections](EVIDENCE.md#pcd-detections) · [promise-samples](EVIDENCE.md#promise-samples) · [promise-persistence](EVIDENCE.md#promise-persistence) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
 <a id="ev.respiratory-virus-detection"></a>
 ### Respiratory virus detection during symptoms
@@ -8864,7 +8853,7 @@ Also indexed under · FEV1 · FVC · forced expiratory volume
 
 Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb) · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
 
-Evidence · [blantyre-average](EVIDENCE.md#blantyre-average) · [blantyre-individual](EVIDENCE.md#blantyre-individual) · [metcovid-volume](EVIDENCE.md#metcovid-volume) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-nasal](EVIDENCE.md#cftr-nasal)
+Evidence · [blantyre-average](EVIDENCE.md#blantyre-average) · [blantyre-individual](EVIDENCE.md#blantyre-individual) · [metcovid-volume](EVIDENCE.md#metcovid-volume) · [cftr-volume](EVIDENCE.md#cftr-volume) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [cftr-correlation](EVIDENCE.md#cftr-correlation) · [pcd-ever](EVIDENCE.md#pcd-ever)
 
 <a id="site.spleen"></a>
 ### Spleen
@@ -8907,7 +8896,7 @@ A Gram-positive bacterium that colonizes the skin and nose and causes skin, soft
 
 Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
-Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage)
+Evidence · [dermatitis-burden](EVIDENCE.md#dermatitis-burden) · [dermatitis-carriage](EVIDENCE.md#dermatitis-carriage) · [iowa-detection](EVIDENCE.md#iowa-detection)
 
 Prior inventory · H2-O1, P01-H6, P01-P4, P03-H4, P03-H6
 
@@ -9134,7 +9123,7 @@ Chloride in sweat, used in cystic fibrosis research to assess a physiological ef
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
-Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-nasal](EVIDENCE.md#cftr-nasal)
+Evidence · [cftr-sweat](EVIDENCE.md#cftr-sweat) · [cftr-nasal](EVIDENCE.md#cftr-nasal) · [cftr-correlation](EVIDENCE.md#cftr-correlation)
 
 <a id="da.symptom-led-ascertainment"></a>
 ### Symptom-led (passive) case ascertainment

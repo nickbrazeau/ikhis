@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-328 HOST · 260 PATHOGEN · 45 CONTEXT
+329 HOST · 263 PATHOGEN · 50 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -3803,23 +3803,23 @@ Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Tumor necrosis factor](DICTIONARY.md#mol.tnf) · [Interleukin-1β](DICTIONARY.md#mol.il1b) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Interleukin-6](DICTIONARY.md#mol.il6)
 
 <a id="bcg-responses"></a>
-### bcg-responses · Cellular cytokine response to unrelated respiratory antigens
+### bcg-responses · IL-6 response of blood cells to influenza antigens
 
-**The trial reported heightened responses to influenza stimulation and to some measures after SARS-CoV-2 stimulation.** No contrast interval reported in the abstract.
+**Median IL-6 was 17,285 pg/mL after BCG versus 12,550 pg/mL after placebo.** IQR 10,626–30,667 versus 8,396–20,237 pg/mL. P = .04.
 
 - Multicenter randomized placebo-controlled respiratory infection trial · Volunteers aged 60 or older during the COVID-19 pandemic · Blood
 - Comparison — BCG vaccination versus placebo
-- Denominator — 2,014 randomized. Laboratory subgroup size unavailable in the abstract.
-- Window — Post-vaccine sampling during twelve months of follow-up
-- Limits — The response endpoints differ from those of ACTIVATE. The sample count for each stimulus is unavailable in this reading.
+- Denominator — 105 of 2,014 randomized participants contributed to the subgroup, 50 in the BCG group and 55 in the placebo group.
+- Window — Month 12, at the end of clinical follow-up
+- Limits — One of several responses in a subgroup. A measurement at the end of follow-up cannot serve as a prospective marker for the preceding year.
 
 Moorlag 2022 · *Efficacy of BCG Vaccination Against Respiratory Tract Infections in Older Adults During the Coronavirus Disease 2019 Pandemic.* · Clin Infect Dis
 
-[PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/) · Abstract · Abstract, immune measurements
+[PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/) · Article and tables · Figure 3A and results, cytokine responses at month 12
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
-Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output)
+Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate responsiveness](DICTIONARY.md#fn.innate-recall) · [Stimulated cytokine output](DICTIONARY.md#read.challenge-output) · [Interleukin-6](DICTIONARY.md#mol.il6)
 
 <a id="trialnet-existing"></a>
 ### trialnet-existing · Pre-existing antibody titers after B-cell treatment
@@ -5393,13 +5393,15 @@ Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.c
 
 - Prospective before-and-after study · People aged at least 12 with cystic fibrosis starting triple CFTR modulation · Lung clearance and sputum characteristics
 - Comparison — Before versus after initiation of triple modulation
-- Denominator — 44 enrolled, 52% previously receiving dual modulation. Endpoint-specific numbers are absent from the abstract.
+- Denominator — 46 consented and 45 started treatment. There were 43 sputum providers at baseline and 23 afterward. These counts do not give the paired clearance denominator.
 - Window — One month
-- Limits — The study had no concurrent comparison. Changes in other physical properties of sputum were less clear.
+- Limits — There was no concurrent control group. People unable to provide sputum afterward had better baseline lung function than continuing providers. Other physical properties changed less clearly.
 
 Donaldson 2024 · *Effect of elexacaftor/tezacaftor/ivacaftor on mucus and mucociliary clearance in cystic fibrosis.* · J Cyst Fibros
 
-[PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/) · [DOI](https://doi.org/10.1016/j.jcf.2023.10.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948316/) · Abstract · Abstract, results
+[PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/) · [DOI](https://doi.org/10.1016/j.jcf.2023.10.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948316/) · Article and tables · Abstract, sections 3.1 and 3.3–3.4, Figure 1 and Table 3
+
+> Correction · The abstract reports 44 enrolled. Section 3.1 reports 46 consented and 45 starting treatment. The sputum counts refer only to those able to provide a sample at each visit.
 
 Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
 
@@ -6308,6 +6310,27 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 
 Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Functional antibody activity](DICTIONARY.md#hm.functional-antibody-activity) · [Recall an antibody response](DICTIONARY.md#fn.recall-b) · [Repeat RSV infection](DICTIONARY.md#event.repeat-rsv)
 
+<a id="cftr-correlation"></a>
+### cftr-correlation · Correlation of the change in lung clearance with changes in airflow and sweat chloride
+
+**Spearman ρ = 0.05 with the change in percent predicted FEV1 and 0.20 with the change in sweat chloride.** P = .75 and .26, respectively. No correlation interval extracted.
+
+- Prospective before-and-after study · People aged at least 12 with cystic fibrosis starting triple CFTR modulation · Lung and sweat
+- Comparison — Within-person changes compared across participants
+- Denominator — Participants with corresponding measurements in the PROMISE transport substudy. Pair counts were not given in the correlation paragraph.
+- Window — One month
+- Limits — Increases in the average values of two measures need not occur in parallel in each person. Small correlations with imprecise estimates do not establish independence.
+
+Donaldson 2024 · *Effect of elexacaftor/tezacaftor/ivacaftor on mucus and mucociliary clearance in cystic fibrosis.* · J Cyst Fibros
+
+[PMID 37845149](https://pubmed.ncbi.nlm.nih.gov/37845149/) · [DOI](https://doi.org/10.1016/j.jcf.2023.10.010) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948316/) · Article and tables · Section 3.3, change in whole-lung clearance
+
+> Correction · The abstract reports 44 enrolled. Section 3.1 reports 46 consented and 45 starting treatment. The sputum counts refer only to those able to provide a sample at each visit.
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [CFTR](DICTIONARY.md#mol.cftr) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Move material along a surface](DICTIONARY.md#fn.clear-surfaces) · [Respiratory tract](DICTIONARY.md#site.airway) · [Mucus clearance](DICTIONARY.md#read.mucus) · [Spirometry](DICTIONARY.md#read.spirometry) · [Sweat chloride concentration](DICTIONARY.md#read.sweat)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -6532,7 +6555,7 @@ Terms · [Chronic lymphocytic leukaemia](DICTIONARY.md#is.chronic-lymphocytic-le
 - Window — Start at later of diagnosis and immunoglobulin measurement, through first event or censoring
 - Limits — A culture draw is a care-use proxy regardless of positivity. The complete cases differ from those with missing data. Same-day ordering is unknown.
 
-Andersen 2018 · *and predictors of infection among patients prior to treatment of chronic lymphocytic leukemia: a Danish nationwide cohort study.* · Haematologica
+Andersen 2018 · *Incidence and predictors of infection among patients prior to treatment of chronic lymphocytic leukemia: a Danish nationwide cohort study.* · Haematologica
 
 [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [DOI](https://doi.org/10.3324/haematol.2017.182006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029543/) · [Reviewed copy](https://haematologica.org/article/view/8535) · Prior full-text extraction · Methods, Tables 1 and 2A
 
@@ -6749,25 +6772,6 @@ Questions · [Cell response and later disease](ATLAS.md#transplant-response) · 
 
 Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV-specific interferon release assay](DICTIONARY.md#read.cmv) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [Antiviral prophylaxis](DICTIONARY.md#pt.antiviral-prophylaxis) · [QuantiFERON-CMV](DICTIONARY.md#read.cmv-qft)
 
-<a id="cvid-diary"></a>
-### cvid-diary · Respiratory exacerbations recorded in diaries
-
-**170 symptomatic exacerbations, including 75 treated with antibiotics. One further treated episode fell outside the symptom definition, giving 76 treated events.** Descriptive result. No interval was extracted.
-
-- Prospective symptom diaries · UK patients with CVID attending a primary immunodeficiency clinic · Respiratory symptoms
-- Comparison — Symptom-defined vs antibiotic-treated episodes within the cohort
-- Denominator — 69 of 134 invited participants returned diaries covering 6,210 days
-- Window — 90 winter days from December 2014 through February 2015
-- Limits — These are episode counts. Treatment decisions and symptoms define different endpoints. An exacerbation alone does not establish a particular infection. Previously indexed as P05-P3.
-
-Sperlich 2018 · *Respiratory Infections and Antibiotic Usage in Common Variable Immunodeficiency.* · J Allergy Clin Immunol Pract
-
-[PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Article and tables · Figure 1 and Results, symptomatic and treated exacerbations
-
-Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
-
-Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Respiratory tract](DICTIONARY.md#site.airway)
-
 <a id="pad-swabs"></a>
 ### pad-swabs · Viral detection on scheduled nasal sampling
 
@@ -6866,17 +6870,17 @@ Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19]
 <a id="recovery-symptoms"></a>
 ### recovery-symptoms · Ongoing respiratory symptoms
 
-**43/523 (8.2%) vs 4/421 (1.0%) had persistent respiratory symptoms.** P &lt; .001. No contrast interval in abstract.
+**43/523 (8.2%) vs 4/421 (1.0%) had persistent respiratory symptoms.** P &lt; .001. No interval extracted for this comparison.
 
 - Multicenter clinical comparison · Kidney transplant recipients recovering from COVID-19 and transplant controls in 29 centers · Respiratory symptoms
 - Comparison — Recipients recovering after COVID-19 vs transplant controls
-- Denominator — 523 vs 421 recipients
+- Denominator — 523 recipients after COVID-19 and 421 transplant controls. Of 1,006 initial records, 944 met inclusion criteria. Thirteen were excluded for missing third-month outcomes.
 - Window — Three-month assessment
-- Limits — This was a secondary endpoint among recovering patients. The primary mortality comparison was inconclusive. Neither persistent symptoms nor a physician rating establishes persistent infection.
+- Limits — The comparison concerns survivors of the acute period. The primary mortality result was inconclusive. Persistent symptoms alone cannot establish persistent infection.
 
 Oto 2022 · *Middle-term outcomes in renal transplant recipients with COVID-19: a national, multicenter, controlled study.* · Clin Kidney J
 
-[PMID 35498893](https://pubmed.ncbi.nlm.nih.gov/35498893/) · [DOI](https://doi.org/10.1093/ckj/sfac045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903384/) · Abstract · Abstract, results
+[PMID 35498893](https://pubmed.ncbi.nlm.nih.gov/35498893/) · [DOI](https://doi.org/10.1093/ckj/sfac045) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903384/) · Article and tables · Figure 1, results and Table 2, ongoing respiratory symptoms
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
@@ -7187,25 +7191,6 @@ de Mooij 2022 · *Grading bloodstream infection risk using citrulline as a bioma
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy)
-
-<a id="cilia-exacerbations"></a>
-### cilia-exacerbations · Respiratory exacerbations in confirmed ciliary disease
-
-**Mean 0.75 vs 1.62 exacerbations per participant. Rate ratio 0.45.** 95% CI 0.26–0.78. P = .004.
-
-- Randomized preventive therapy follow-up · People aged 7–50 with confirmed primary ciliary dyskinesia at six European centers · Respiratory symptoms
-- Comparison — Azithromycin vs placebo
-- Denominator — 49 vs 41 assigned
-- Window — Six months
-- Limits — Recruitment stopped short of the target. A change in exacerbation frequency does not demonstrate restoration of ciliary movement.
-
-Kobbernagel 2020 · *Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia (BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial.* · Lancet Respir Med
-
-[PMID 32380069](https://pubmed.ncbi.nlm.nih.gov/32380069/) · [DOI](https://doi.org/10.1016/s2213-2600(20)30058-8) · Abstract · Abstract, findings
-
-Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
-
-Terms · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Respiratory tract](DICTIONARY.md#site.airway)
 
 <a id="child-all-infections"></a>
 ### child-all-infections · Children with treatment-emergent infections of any type
@@ -8644,7 +8629,7 @@ Sperlich 2018 · *Respiratory Infections and Antibiotic Usage in Common Variable
 
 [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Article and tables · Figure 5 and virology results
 
-Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory virus detection during symptoms](DICTIONARY.md#ev.respiratory-virus-detection)
 
@@ -8663,7 +8648,7 @@ Sperlich 2018 · *Respiratory Infections and Antibiotic Usage in Common Variable
 
 [PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Article and tables · Figure 5 and bacteriology results
 
-Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response)
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
 
 Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory tract](DICTIONARY.md#site.airway) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
 
@@ -9404,7 +9389,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate r
 <a id="bcg-respiratory"></a>
 ### bcg-respiratory · Cumulative incidence of a respiratory infection requiring medical intervention
 
-**0.029 versus 0.024. Subdistribution hazard ratio 1.26.** 98.2% CI 0.65–2.44.
+**29 versus 24 cases. Cumulative incidence 0.029 versus 0.024. Subdistribution hazard ratio 1.26.** 98.2% CI 0.65–2.44.
 
 - Multicenter randomized placebo-controlled respiratory infection trial · Volunteers aged 60 or older during the COVID-19 pandemic · Clinical surveillance
 - Comparison — BCG vaccination versus placebo
@@ -9414,7 +9399,7 @@ Terms · [BCG vaccination](DICTIONARY.md#pt.bcg) · [Retain a change in innate r
 
 Moorlag 2022 · *Efficacy of BCG Vaccination Against Respiratory Tract Infections in Older Adults During the Coronavirus Disease 2019 Pandemic.* · Clin Infect Dis
 
-[PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/) · Abstract · Abstract, primary result
+[PMID 35247264](https://pubmed.ncbi.nlm.nih.gov/35247264/) · [DOI](https://doi.org/10.1093/cid/ciac182) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8903481/) · Article and tables · Figure 2A and results, clinically relevant respiratory tract infections
 
 Questions · [Changing innate responsiveness](ATLAS.md#trained-responses)
 
@@ -10553,25 +10538,6 @@ Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
 Terms · [Sjögren disease](DICTIONARY.md#state.sjogren) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Candida](DICTIONARY.md#og.candida) · [Oral candidiasis](DICTIONARY.md#event.thrush)
 
-<a id="cftr-flares"></a>
-### cftr-flares · Annualized pulmonary exacerbation rate
-
-**Rate ratio 0.37.** 95% CI 0.25 to 0.55.
-
-- Randomized placebo-controlled phase 3 trial · People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries · Respiratory follow-up
-- Comparison — Elexacaftor, tezacaftor and ivacaftor versus placebo
-- Denominator — 405 randomized, 403 treated in the analysis, 200 versus 203
-- Window — Through week 24
-- Limits — An annualized rate over 24 weeks does not imply a full year of observation. A pulmonary flare need not have an organism-confirmed cause.
-
-Middleton 2019 · *Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.* · N Engl J Med
-
-[PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/) · Article and tables · Table 2, pulmonary exacerbations
-
-Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
-
-Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Lung](DICTIONARY.md#site.lung)
-
 <a id="mast-events"></a>
 ### mast-events · Participants with events coded under infections and infestations
 
@@ -11144,7 +11110,7 @@ George 2014 · *Human rhinovirus infection during naturally occurring COPD exace
 
 Questions · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Terms · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Acute respiratory exacerbation](DICTIONARY.md#event.airway-flare) · [Laboratory detection](DICTIONARY.md#read.detection)
+Terms · [Chronic obstructive pulmonary disease](DICTIONARY.md#state.copd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Rhinovirus](DICTIONARY.md#og.rhinovirus) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Laboratory detection](DICTIONARY.md#read.detection)
 
 <a id="asthma-households"></a>
 ### asthma-households · Detection across nasal samples and adjusted infection odds
@@ -11298,6 +11264,120 @@ Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memor
 
 Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Respiratory infection reported in clinical follow-up](DICTIONARY.md#ev.respiratory-illness) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization) · [Death from infection](DICTIONARY.md#ev.death-from-infection)
 
+<a id="pcd-baseline"></a>
+### pcd-baseline · Initial categories based on respiratory microbiology and illness
+
+**21 had negative sputum, 41 were classified as colonized and 20 as having acute infection.** No contrast interval reported in the abstract.
+
+- Multicenter longitudinal cohort · Children and young adults with primary ciliary dyskinesia at seven Italian centers, mean age 16.1 years · Respiratory samples
+- Comparison — Classification among participants at enrollment
+- Denominator — 82 participants
+- Window — Entry assessment
+- Limits — The categories reflect study definitions at entry. The sample included people already in specialty care.
+
+Ferraro 2026 · *Longitudinal Characterization of the Microbiological Status in Primary Ciliary Dyskinesia: An Italian Multicentre Study.* · Pediatr Pulmonol
+
+[PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/) · [DOI](https://doi.org/10.1002/ppul.71875) · Abstract · Abstract, results
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="pcd-state"></a>
+### pcd-state · Persistence or change of category
+
+**75% of those colonized remained in that category and 52% of those negative stayed negative. Among those classified with acute infection, 40% entered the colonized group and 40% had negative sputum.** No contrast interval reported in the abstract.
+
+- Multicenter longitudinal cohort · Children and young adults with primary ciliary dyskinesia at seven Italian centers, mean age 16.1 years · Respiratory samples
+- Comparison — Month 12 status by entry category
+- Denominator — Initial groups of 41 colonized, 21 negative and 20 with acute infection. Group-specific follow-up denominators unclear.
+- Window — Quarterly assessments through month 12
+- Limits — The organism could change within the same category. Percentages are as reported. Final counts in each initial group are unavailable in the abstract.
+
+Ferraro 2026 · *Longitudinal Characterization of the Microbiological Status in Primary Ciliary Dyskinesia: An Italian Multicentre Study.* · Pediatr Pulmonol
+
+[PMID 42910897](https://pubmed.ncbi.nlm.nih.gov/42910897/) · [DOI](https://doi.org/10.1002/ppul.71875) · Abstract · Abstract, results
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Colonization or carriage](DICTIONARY.md#ev.colonization-or-carriage) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="pcd-ever"></a>
+### pcd-ever · Pseudomonas aeruginosa detection and chronic infection during follow-up
+
+**58 of 158 (37%) had at least one detection. Eight of 158 (5%) were classified as chronically infected. The investigators found no clear association with change in spirometry.** No contrast interval reported in the abstract.
+
+- Prospective multicenter follow-up · Children and adolescents with primary ciliary dyskinesia in London, Naples and Copenhagen, aged 4.2 to 17.4 years at first spirometry · Sputum and lung function
+- Comparison — Any reported detection versus chronic classification in the same population
+- Denominator — 158 participants across three centers
+- Window — Follow-up analyzed in blocks of two, four and six years
+- Limits — The chronic group is a subset of those ever positive. Observation time and sampling frequency matter. The abstract gives no estimate for the spirometry association.
+
+Maglione 2014 · *Multicenter analysis of body mass index, lung function, and sputum microbiology in primary ciliary dyskinesia.* · Pediatr Pulmonol
+
+[PMID 24420929](https://pubmed.ncbi.nlm.nih.gov/24420929/) · [DOI](https://doi.org/10.1002/ppul.22984) · Abstract · Abstract, results
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Spirometry](DICTIONARY.md#read.spirometry) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+
+<a id="pcd-detections"></a>
+### pcd-detections · Samples reported positive for Pseudomonas aeruginosa
+
+**Among adults and adolescents, 132/303 (44%) during flares and 153/517 (30%) outside them were positive. In children the counts were 18/118 (15%) and 28/401 (7%).** Descriptive result. No interval was extracted.
+
+- Prospective, participant-reported international cohort · 408 adults, 57 adolescents and 195 children from 49 countries. Most reported a physician-confirmed diagnosis of primary ciliary dyskinesia. · Respiratory samples
+- Comparison — Samples during versus outside symptom-defined flares
+- Denominator — 820 samples in adults and adolescents and 519 in children, including repeated samples
+- Window — June 2020 to May 2022
+- Limits — Results were self-reported. Who provided a sample and how frequently depended on care and symptoms. Detection does not establish the cause of a flare.
+
+Schreck 2026 · *Incidence and predictors of self-reported pulmonary exacerbations in primary ciliary dyskinesia: an international prospective cohort study.* · ERJ Open Res
+
+[PMID 41561100](https://pubmed.ncbi.nlm.nih.gov/41561100/) · [DOI](https://doi.org/10.1183/23120541.00686-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12813679/) · Article and tables · Table 5, samples by age group and exacerbation status
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="promise-persistence"></a>
+### promise-persistence · Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline
+
+**14 of 50 (28%) met the study definition of repeated negative cultures.** Descriptive result. No interval was extracted.
+
+- Prospective observational substudy · People with cystic fibrosis in the PROMISE microbiology substudy starting triple CFTR modulation, mean age 24.8 years · Airway samples
+- Comparison — All subsequent cultures negative for the organism versus at least one positive
+- Denominator — 50 participants positive initially with at least two later samples
+- Window — First six months after treatment started
+- Limits — The analysis requires follow-up samples. Negative cultures over this period cannot demonstrate lasting clearance. Participants in the transport and microbiology substudies may differ.
+
+Nichols 2023 · *Pharmacologic improvement of CFTR function rapidly decreases sputum pathogen density, but lung infections generally persist.* · J Clin Invest
+
+[PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/) · [DOI](https://doi.org/10.1172/jci167957) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10178839/) · Article and tables · Figure 3A–C and results, repeated negative cultures
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+
+<a id="iowa-detection"></a>
+### iowa-detection · Respiratory cultures positive for two bacterial species
+
+**Pseudomonas aeruginosa positivity was approximately 54% before and 30% after treatment, a reported decrease of 24.2 percentage points. Methicillin-susceptible Staphylococcus aureus positivity was about 33% and 32%.** Paired P &lt; .0001 and P = 1.00 respectively. No contrast intervals in the abstract.
+
+- Retrospective, single-center review of paired periods · People aged at least 12 with cystic fibrosis at the University of Iowa receiving triple CFTR modulation for at least one year · Sputum or throat
+- Comparison — Before versus after starting triple modulation
+- Denominator — 124 eligible people
+- Window — At least 12 months of treatment required for inclusion
+- Limits — The predominant source changed from sputum (70.2% before) to the throat (66.1% after). A shift in sample type can change detection. There was no concurrent comparison group.
+
+Beck 2023 · *Impact of elexacaftor/tezacaftor/ivacaftor on bacterial cultures from people with cystic fibrosis.* · Pediatr Pulmonol
+
+[PMID 36807558](https://pubmed.ncbi.nlm.nih.gov/36807558/) · [DOI](https://doi.org/10.1002/ppul.26362) · Abstract · Abstract, results
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection) · [Pseudomonas aeruginosa](DICTIONARY.md#og.pseudomonas-aeruginosa) · [Staphylococcus aureus](DICTIONARY.md#og.staphylococcus-aureus) · [Organism detection without clinical criteria](DICTIONARY.md#ev.organism-detection)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -11395,6 +11475,25 @@ Questions · [Antigen display and recognition](ATLAS.md#antigen-display) · [Rec
 
 Terms · [Celiac disease](DICTIONARY.md#state.celiac) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [MHC class II](DICTIONARY.md#mol.mhcii) · [Plasma cell](DICTIONARY.md#cell.plasma) · [B cell](DICTIONARY.md#cell.b) · [Functional antigen presentation](DICTIONARY.md#read.presentation)
 
+<a id="cvid-diary"></a>
+### cvid-diary · Respiratory exacerbations recorded in diaries
+
+**170 symptomatic exacerbations, including 75 treated with antibiotics. One further treated episode fell outside the symptom definition, giving 76 treated events.** Descriptive result. No interval was extracted.
+
+- Prospective symptom diaries · UK patients with CVID attending a primary immunodeficiency clinic · Respiratory symptoms
+- Comparison — Symptom-defined vs antibiotic-treated episodes within the cohort
+- Denominator — 69 of 134 invited participants returned diaries covering 6,210 days
+- Window — 90 winter days from December 2014 through February 2015
+- Limits — These are episode counts. Treatment decisions and symptoms define different endpoints. An exacerbation alone does not establish a particular infection. Previously indexed as P05-P3.
+
+Sperlich 2018 · *Respiratory Infections and Antibiotic Usage in Common Variable Immunodeficiency.* · J Allergy Clin Immunol Pract
+
+[PMID 28734862](https://pubmed.ncbi.nlm.nih.gov/28734862/) · [DOI](https://doi.org/10.1016/j.jaip.2017.05.024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7185402/) · Article and tables · Figure 1 and Results, symptomatic and treated exacerbations
+
+Questions · [Responses in antibody deficiency](ATLAS.md#antibody-response) · [Persistence in blood](ATLAS.md#b-cell-memory)
+
+Terms · [Common variable immunodeficiency](DICTIONARY.md#is.common-variable-immunodeficiency) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Respiratory tract](DICTIONARY.md#site.airway)
+
 <a id="trec-screen"></a>
 ### trec-screen · Identification of severe combined immunodeficiency at birth
 
@@ -11451,6 +11550,25 @@ de Mooij 2022 · *Grading bloodstream infection risk using citrulline as a bioma
 Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
 
 Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy) · [Neutrophil](DICTIONARY.md#cell.neutrophil)
+
+<a id="cilia-exacerbations"></a>
+### cilia-exacerbations · Respiratory exacerbations in confirmed ciliary disease
+
+**Mean 0.75 vs 1.62 exacerbations per participant. Rate ratio 0.45.** 95% CI 0.26–0.78. P = .004.
+
+- Randomized preventive therapy follow-up · People aged 7–50 with confirmed primary ciliary dyskinesia at six European centers · Respiratory symptoms
+- Comparison — Azithromycin vs placebo
+- Denominator — 49 vs 41 assigned
+- Window — Six months
+- Limits — Recruitment stopped short of the target. A change in exacerbation frequency does not demonstrate restoration of ciliary movement.
+
+Kobbernagel 2020 · *Efficacy and safety of azithromycin maintenance therapy in primary ciliary dyskinesia (BESTCILIA): a multicentre, double-blind, randomised, placebo-controlled phase 3 trial.* · Lancet Respir Med
+
+[PMID 32380069](https://pubmed.ncbi.nlm.nih.gov/32380069/) · [DOI](https://doi.org/10.1016/s2213-2600(20)30058-8) · Abstract · Abstract, findings
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Motile airway cilia](DICTIONARY.md#site.cilia) · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Respiratory tract](DICTIONARY.md#site.airway)
 
 <a id="dermatitis-carriage"></a>
 ### dermatitis-carriage · Presence of S. aureus on skin at enrollment
@@ -11988,6 +12106,25 @@ Questions · [New T cells and survival](ATLAS.md#thymus-replacement)
 
 Terms · [Congenital athymia](DICTIONARY.md#state.athymia) · [Thymus tissue implantation](DICTIONARY.md#pt.thymus-graft) · [Supply newly formed T cells](DICTIONARY.md#fn.thymic-output) · [Naive T cell](DICTIONARY.md#cell.naive) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Peripheral blood](DICTIONARY.md#site.blood)
 
+<a id="cftr-flares"></a>
+### cftr-flares · Annualized pulmonary exacerbation rate
+
+**Rate ratio 0.37.** 95% CI 0.25 to 0.55.
+
+- Randomized placebo-controlled phase 3 trial · People aged at least 12 with cystic fibrosis and one F508del allele plus a minimal-function allele across 13 countries · Respiratory follow-up
+- Comparison — Elexacaftor, tezacaftor and ivacaftor versus placebo
+- Denominator — 405 randomized, 403 treated in the analysis, 200 versus 203
+- Window — Through week 24
+- Limits — An annualized rate over 24 weeks does not imply a full year of observation. A pulmonary flare need not have an organism-confirmed cause.
+
+Middleton 2019 · *Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.* · N Engl J Med
+
+[PMID 31697873](https://pubmed.ncbi.nlm.nih.gov/31697873/) · [DOI](https://doi.org/10.1056/nejmoa1908639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7282384/) · Article and tables · Table 2, pulmonary exacerbations
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR](DICTIONARY.md#mol.cftr) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Regulate hydration of airway mucus](DICTIONARY.md#fn.hydrate) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation) · [Lung](DICTIONARY.md#site.lung)
+
 <a id="prose-flares"></a>
 ### prose-flares · Odds of an asthma exacerbation by change in surface receptor abundance
 
@@ -12158,3 +12295,41 @@ Falsey 2006 · *Serum antibody decay in adults following natural respiratory syn
 Questions · [Antibody recall and repeat respiratory illness](ATLAS.md#rsv-memory)
 
 Terms · [Respiratory syncytial virus](DICTIONARY.md#event.rsv)
+
+<a id="pcd-care"></a>
+### pcd-care · Exacerbation episodes, weeks with symptoms and contact with a clinician
+
+**1,026 flares occupied 1,404 weeks. Participants reported telephone contact in 758 of those weeks and an appointment in 185.** Descriptive result. No interval was extracted.
+
+- Prospective, participant-reported international cohort · 408 adults, 57 adolescents and 195 children from 49 countries. Most reported a physician-confirmed diagnosis of primary ciliary dyskinesia. · Respiratory symptoms and health care
+- Comparison — Weeks with increased symptoms and the care participants reported
+- Denominator — 660 participants returned 17,853 weekly questionnaires
+- Window — June 2020 to May 2022
+- Limits — Consecutive weeks can belong to the same episode. Contact types may overlap. These are symptom-defined events during the pandemic.
+
+Schreck 2026 · *Incidence and predictors of self-reported pulmonary exacerbations in primary ciliary dyskinesia: an international prospective cohort study.* · ERJ Open Res
+
+[PMID 41561100](https://pubmed.ncbi.nlm.nih.gov/41561100/) · [DOI](https://doi.org/10.1183/23120541.00686-2025) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12813679/) · Article and tables · Results, incidence and Table 4
+
+Questions · [Ciliary transport](ATLAS.md#ciliary-transport)
+
+Terms · [Primary ciliary dyskinesia](DICTIONARY.md#state.pcd) · [Respiratory tract](DICTIONARY.md#site.airway) · [Respiratory exacerbation](DICTIONARY.md#event.exacerbation)
+
+<a id="promise-samples"></a>
+### promise-samples · Proportion providing sputum
+
+**210/236 (89%) at baseline and 115/215 (53.5%) at month six. Thirty-two baseline providers produced no further samples.** Descriptive result. No interval was extracted.
+
+- Prospective observational substudy · People with cystic fibrosis in the PROMISE microbiology substudy starting triple CFTR modulation, mean age 24.8 years · Airway samples
+- Comparison — Baseline versus later sputum availability
+- Denominator — 236 participants in the microbiology study
+- Window — First six months after treatment started
+- Limits — Visit availability and the ability to provide sputum changed. Absence of a sample gives no test result.
+
+Nichols 2023 · *Pharmacologic improvement of CFTR function rapidly decreases sputum pathogen density, but lung infections generally persist.* · J Clin Invest
+
+[PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/) · [DOI](https://doi.org/10.1172/jci167957) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10178839/) · Article and tables · Results, sputum collection and reference to Supplemental Table 3
+
+Questions · [Epithelial ion transport and breathing](ATLAS.md#airway-hydration)
+
+Terms · [Cystic fibrosis](DICTIONARY.md#state.cf) · [CFTR modulation](DICTIONARY.md#pt.cftr) · [Respiratory tract](DICTIONARY.md#site.airway) · [Laboratory detection](DICTIONARY.md#read.detection)

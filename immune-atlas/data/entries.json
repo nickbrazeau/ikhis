@@ -330,11 +330,16 @@
     "id": "ciliary-transport",
     "family": "F02",
     "name": "Ciliary transport",
-    "question": "How do abnormal transport and recurrent respiratory symptoms relate?",
+    "question": "Do impaired transport, repeated detection and respiratory flares describe the same problem?",
     "link": "Separate studies",
     "observations": [
       "cilia-function",
-      "cilia-exacerbations"
+      "cilia-exacerbations",
+      "pcd-baseline",
+      "pcd-state",
+      "pcd-ever",
+      "pcd-care",
+      "pcd-detections"
     ],
     "terms": [
       "fn.clear-surfaces",
@@ -344,12 +349,13 @@
       "event.exacerbation"
     ],
     "host": "A tracer test classified transport in 239 people referred for suspected ciliary disease. A quarter had a result suggesting dysfunction, and about a tenth had an inconclusive result.",
-    "clinical": "A separate trial in confirmed primary ciliary dyskinesia measured the frequency of respiratory exacerbations. The treatment groups had different rates over six months.",
-    "reading": "The first study evaluates a physical function in a diagnostic population. The trial shows that illness frequency can change even when the underlying inherited disorder remains.",
-    "boundary": "A referral does not establish a diagnosis. The trial did not establish that transport improved or that the frequency of flares measured the number of new infections.",
+    "clinical": "Among 158 children and adolescents, 58 had at least one Pseudomonas detection and eight met a chronic definition. In another cohort, participants reported positive samples both during and outside flares. A trial counted exacerbations without requiring a particular organism.",
+    "reading": "These studies measure different parts of the clinical course. A test at referral describes transport. Repeated samples distinguish a single finding from persistence. A diary captures felt illness, including episodes that never prompted a visit.",
+    "boundary": "Referral does not establish a diagnosis. The studies do not link a person’s tracer result to later samples. Persistent colonization as a category can include a change in organism. Counts of flares cannot be treated as counts of newly acquired infections.",
     "related": [
       "airway-clearance",
-      "antibody-response"
+      "antibody-response",
+      "airway-hydration"
     ]
   },
   {
@@ -451,13 +457,17 @@
     "family": "F02",
     "name": "Epithelial ion transport and breathing",
     "question": "How far can a channel measurement in one tissue explain changes in another?",
-    "link": "Shared trial",
+    "link": "Shared cohort",
     "observations": [
       "cftr-sweat",
       "cftr-volume",
       "cftr-flares",
       "cftr-transport",
-      "cftr-nasal"
+      "cftr-nasal",
+      "cftr-correlation",
+      "promise-samples",
+      "promise-persistence",
+      "iowa-detection"
     ],
     "terms": [
       "fn.hydrate",
@@ -469,10 +479,10 @@
       "read.sweat",
       "read.mucus"
     ],
-    "host": "A randomized trial measured changes in sweat chloride and lung function. A separate study measured faster mucus transport and a lower proportion of solids. A third linked nasal cell responses to several physiological outcomes.",
-    "clinical": "Pulmonary exacerbations were less frequent in the trial. Exacerbations can occur for several reasons and are distinct from a newly detected infection.",
-    "reading": "The trial links several outcomes to assignment, while the smaller studies address tissue function more directly. Agreement depends on whether the outcome measures transport, airflow or symptoms.",
-    "boundary": "The mucus measurements were not obtained in the randomized comparison summarized here. Mediation of the exacerbation result by the measured clearance change remains unresolved.",
+    "host": "A trial measured sweat chloride and airflow. In the PROMISE transport substudy, mean lung clearance rose, yet the size of a person’s change correlated weakly with their changes in sweat chloride and airflow.",
+    "clinical": "In the PROMISE microbiology substudy, 14 of 50 initially positive participants with enough follow-up samples had repeatedly negative Pseudomonas cultures. Fewer participants could provide sputum later. A separate center reported a shift from sputum to throat samples. The randomized trial counted pulmonary exacerbations.",
+    "reading": "A physiological response can change which specimens people can provide. The resulting change in detection combines biological variation with a change in who and what was sampled.",
+    "boundary": "PROMISE links both substudies at cohort level. A paired individual analysis of transport and microbiology is unavailable here. The trial’s exacerbation result cannot be attributed to the clearance change in a different study.",
     "related": [
       "airway-clearance",
       "ciliary-transport",
@@ -2644,7 +2654,9 @@
       "cvid-blasts",
       "cvid-memory",
       "node-persistence",
-      "cvid-diary"
+      "cvid-diary",
+      "cvid-viral",
+      "cvid-bacteria"
     ],
     "terms": [
       "cell.memory-b",
@@ -2655,7 +2667,7 @@
       "fn.recall-b"
     ],
     "host": "One study of common variable immunodeficiency (CVID) measured a plasmablast rise at one week. Another followed antigen-specific memory B cells to 16 weeks. A separate node study in volunteers measured ongoing selection in tissue.",
-    "clinical": "The CVID diary cohort counted symptomatic episodes. Its records do not link late memory-cell results to a later influenza diagnosis.",
+    "clinical": "The CVID clinic recorded symptomatic episodes in diaries. In the same program, 30 of 54 swabs contained a virus and 14 of 43 sputum samples yielded a bacterial isolate during illness. These counts use different samples. No later influenza diagnosis was linked to the memory test.",
     "reading": "The studies distinguish an early wave of responding cells from persistence of a measurable response. A node sample and a circulating memory B-cell assay also interrogate different populations.",
     "boundary": "The three experiments involve different participants and cell types. A low blood signal cannot rule out tissue memory. The diary population provides no direct test of whether the later response predicts illness.",
     "related": [
@@ -2989,9 +3001,9 @@
       "mol.il1b",
       "event.covid"
     ],
-    "host": "Two studies observed increased production of selected cytokines after stimulation unrelated to the vaccine. Only a subset of participants had immune testing.",
+    "host": "Two trials observed greater responses to selected stimuli unrelated to the vaccine. In one, the cellular analysis included 105 of 2,014 randomized participants. Blood was sampled at the end of the year of clinical follow-up.",
     "clinical": "A small interim report in recently hospitalized older people found fewer first infections. Larger trials in other older populations did not demonstrate a reduction in medically attended respiratory illness or COVID-19.",
-    "reading": "Measuring an altered response gives direct evidence about function in a sample. Clinical comparisons test whether that change matters in the particular population and period.",
+    "reading": "The timing matters. A response measured at the end of follow-up shows how cells responded then. It cannot tell us whether the same response preceded each participant’s earlier illness.",
     "boundary": "Outcomes differed in their breadth, severity and ascertainment. Combining all infections after discharge with COVID-19 or medically treated illness would obscure these differences.",
     "related": [
       "blood-responsiveness",

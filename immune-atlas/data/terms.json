@@ -513,7 +513,9 @@
     "apart": "A symptomatic flare may have no identified organism. An antibiotic-treated episode is a selected subset.",
     "aliases": [
       "Pulmonary exacerbation",
-      "Respiratory flare"
+      "Respiratory flare",
+      "Airway exacerbation",
+      "Acute respiratory exacerbation"
     ]
   },
   {
@@ -4036,16 +4038,6 @@
     "type": "clinical event",
     "aliases": [
       "RSV reinfection"
-    ]
-  },
-  {
-    "id": "event.airway-flare",
-    "label": "Acute respiratory exacerbation",
-    "definition": "Worsening from the usual respiratory state according to prespecified symptom or care criteria in a person with an underlying airway disorder.",
-    "apart": "An exacerbation can have several causes. A positive test at the same visit does not identify a single cause.",
-    "type": "clinical event",
-    "aliases": [
-      "Airway exacerbation"
     ]
   },
   {

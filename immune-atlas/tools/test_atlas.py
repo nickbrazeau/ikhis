@@ -82,14 +82,46 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("Shingles", self.terms["ev.herpes-zoster"]["aliases"])
         self.assertIn("CVID", self.terms["is.common-variable-immunodeficiency"]["aliases"])
 
-    def test_research_draft_counts(self):
-        if self.data["edition"]["version"] != "0.1.0":
-            self.skipTest("Only the initial edition has these counts")
+    def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (27, 91, 67, 356))
+                         (131, 642, 390, 694))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 51, "PATHOGEN": 35, "CONTEXT": 5})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 42)
+                         {"HOST": 329, "PATHOGEN": 263, "CONTEXT": 50})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 192)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 272)
+        self.assertEqual(len(self.data["registrations"]), 97)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 114)
+        self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 13)
+
+    def test_clinical_ascertainment_and_registry_scope(self):
+        for key in ("cilia-exacerbations", "cftr-flares", "cvid-diary"):
+            self.assertEqual(self.obs[key]["arm"], "CONTEXT")
+            self.assertNotIn("endpoint", self.obs[key]["context"])
+        self.assertEqual(self.obs["cvid-viral"]["context"]["endpoint"], "Detection or carriage")
+        self.assertEqual(self.sources["36976651"]["population_groups"], [])
+        reg = build.index(self.data["registrations"])["NCT04038047"]
+        self.assertTrue(reg["eligibility"])
+        self.assertEqual(self.sources["36976651"]["registrations"], [reg["id"]])
+        self.assertEqual(self.sources["37845149"]["registrations"], [reg["id"]])
+        self.assertEqual(self.obs["cftr-transport"]["study"], self.obs["promise-persistence"]["study"])
+        self.assertEqual(self.entries["airway-hydration"]["link"], "Shared cohort")
+
+    def test_context_is_typed_and_missingness_is_explicit(self):
+        for name, key, field, value, message in [
+            ("observations", "cvid-diary", "context", self.obs["cvid-viral"]["context"],
+             "inconsistent with arm"),
+            ("observations", "cvid-diary", "context", {"site": "unknown", "readout": "Organ function"},
+             "invalid context"),
+            ("studies", "37845149", "registrations", ["NCT99999999"], "unknown registrations"),
+            ("studies", "36976651", "population_basis", "Study description", "age provenance"),
+            ("studies", "37845149", "includes", ["HYPOTHETICAL"], "unknown includes"),
+            ("review", "tractiss", "source", "37845149", "withheld source"),
+        ]:
+            with self.subTest(key=key, field=field):
+                data = copy.deepcopy(self.data)
+                build.index(data[name])[key][field] = value
+                with self.assertRaisesRegex(ValueError, message):
+                    build.validate(data)
 
     def test_invalid_records_fail_closed(self):
         for name, field, value, reason in [
