@@ -532,7 +532,7 @@
     "id": "event.rsv",
     "label": "Respiratory syncytial virus",
     "type": "organism or syndrome",
-    "definition": "A respiratory virus studied here through antibody measurements and clinical events with laboratory evidence of RSV.",
+    "definition": "A respiratory virus studied through antibody measurements, laboratory-confirmed episodes and records of illness attributed to RSV. The method of identification differs by study.",
     "apart": "An antibody result, a positive respiratory sample and admission for RSV-associated illness are distinct.",
     "aliases": [
       "RSV",
@@ -6052,6 +6052,16 @@
     "aliases": [
       "Recorded SARS-CoV-2 infection",
       "Documented breakthrough COVID-19"
+    ]
+  },
+  {
+    "id": "event.ent-admission",
+    "label": "Admission attributed to a bacterial ear, nose or throat infection",
+    "definition": "A hospitalization classified as involving an ear, nose or throat infection of bacterial origin in a clinical or administrative study.",
+    "apart": "A coded group can cover several illnesses. A difference in admission rates cannot by itself identify an organism or explain the cause.",
+    "type": "clinical event",
+    "aliases": [
+      "ENT infection admission"
     ]
   }
 ]

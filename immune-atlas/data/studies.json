@@ -2173,6 +2173,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Clinical Outcomes and Cost-effectiveness of Primary Prophylaxis of Febrile Neutropenia During Adjuvant Docetaxel and Cyclophosphamide Chemotherapy for Breast Cancer.",
+    "author": "Yu",
+    "year": "2015",
+    "journal": "Breast J",
+    "doi": "10.1111/tbj.12501",
+    "pmc": "",
+    "id": "26387577",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26387577/",
+    "access": "Abstract"
+  },
+  {
     "title": "Effect of Granulocyte-Macrophage Colony-Stimulating Factor on Prevention and Treatment of Invasive Fungal Disease in Recipients of Allogeneic Stem-Cell Transplantation: A Prospective Multicenter Randomized Phase IV Trial.",
     "author": "Wan",
     "year": "2015",
@@ -3552,6 +3563,17 @@
     "pmc": "",
     "id": "31772297",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31772297/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Febrile neutropenia and its associated hospitalization in breast cancer patients on docetaxel-containing regimen: A retrospective cohort study on duration of prophylactic GCSF administration.",
+    "author": "Lee",
+    "year": "2020",
+    "journal": "Support Care Cancer",
+    "doi": "10.1007/s00520-019-05111-6",
+    "pmc": "",
+    "id": "31832822",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31832822/",
     "access": "Abstract"
   },
   {
@@ -5664,6 +5686,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Nirsevimab Effectiveness at Preventing RSV-Related Hospitalization in Infants.",
+    "author": "Jabagi",
+    "year": "2025",
+    "journal": "NEJM Evid",
+    "doi": "10.1056/evidoa2400275",
+    "pmc": "",
+    "id": "39998305",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39998305/",
+    "access": "Abstract"
+  },
+  {
     "title": "Infection risk in atopic dermatitis patients treated with biologics and JAK inhibitors: BioDay results.",
     "author": "van der Gang",
     "year": "2025",
@@ -6012,6 +6045,19 @@
     "id": "42525896",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42525896/",
     "access": "Article and tables"
+  },
+  {
+    "title": "First- and Second-Year Outcomes After Nirsevimab Immunization.",
+    "author": "Gabet",
+    "year": "2026",
+    "journal": "JAMA Pediatr",
+    "doi": "10.1001/jamapediatrics.2026.3384",
+    "pmc": "",
+    "id": "42573985",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42573985/",
+    "access": "Abstract",
+    "notice": "The abstract and publisher summary give 74,672 infants and 37,366 matched pairs in the 2023 cohort. Twice the stated pair count is 74,732. The discrepancy is retained without assigning a corrected denominator.",
+    "reading": "https://jamanetwork.com/journals/jamapediatrics/article-abstract/2852670"
   },
   {
     "title": "Belatacept and the Risk of Cytomegalovirus, BK Polyomavirus, and Epstein-Barr Virus Post-transplant Lymphoproliferative Disease After Kidney Transplantation: A Meta-Analysis and Systematic Review.",

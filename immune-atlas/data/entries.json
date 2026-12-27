@@ -246,7 +246,39 @@
     "related": [
       "neutrophil-supply",
       "cd4-restoration",
-      "engraftment-time"
+      "engraftment-time",
+      "fever-comparators"
+    ]
+  },
+  {
+    "id": "fever-comparators",
+    "family": "F01",
+    "name": "Counting fever during neutropenia",
+    "question": "How does the denominator change from a low count to a fever and then to an admission?",
+    "link": "Shared trial",
+    "observations": [
+      "tc-grade4",
+      "tc-febrile",
+      "tc-admit",
+      "tc-charts",
+      "tc-hk-fever",
+      "tc-hk-admit"
+    ],
+    "terms": [
+      "fn.maintain-neutrophil-supply",
+      "pt.g-csf",
+      "event.fn",
+      "hm.absolute-neutrophil-count",
+      "is.solid-tumour-on-chemotherapy"
+    ],
+    "host": "One randomized trial measured the blood count and counted each participant once for severe neutropenia across cycles. That count also helped define the clinical syndrome.",
+    "clinical": "The trial and two chart studies reported less febrile neutropenia with growth-factor support. The trial counted hospitalizations per randomized participant. A separate five-regimen study reported hospital use among cases.",
+    "reading": "The two arms can agree partly because the outcome includes the measurement. Admission provides another endpoint, but differences in the case definition and the group at risk still matter.",
+    "boundary": "A fever during neutropenia need not be a confirmed infection. Neither chart review supplies all the regimen-specific denominators and definitions needed to pool its results with the trial.",
+    "related": [
+      "chemotherapy-recovery",
+      "neutropenia-course",
+      "neutrophil-supply"
     ]
   },
   {
@@ -3536,6 +3568,41 @@
     "related": [
       "replacement",
       "antibody-response",
+      "placental-rsv",
+      "rsv-memory",
+      "infant-seasons"
+    ]
+  },
+  {
+    "id": "infant-seasons",
+    "family": "F09",
+    "name": "Infancy and the next season",
+    "question": "Does a first-year admission result tell us what happens in year two?",
+    "link": "Separate studies",
+    "observations": [
+      "rsv-neutralization",
+      "rsv-admissions",
+      "rsv-surveillance",
+      "snds-rsv",
+      "snds-care",
+      "snds-one-year",
+      "snds-second",
+      "snds-next-birth",
+      "snds-other"
+    ],
+    "terms": [
+      "fn.neutralize",
+      "drug.nirsevimab",
+      "event.rsv",
+      "read.neutralization",
+      "ev.infection-requiring-hospitalization"
+    ],
+    "host": "Serum neutralizing activity rose after passive immunization and the measured rise was smaller by day 361. The assay includes the antibody that was given.",
+    "clinical": "A trial and surveillance studies found fewer RSV admissions during early follow-up. In French records two birth cohorts showed a first-year association. The second year of the earlier cohort was inconclusive.",
+    "reading": "A new season can involve new infants or the same children a year older. The evidence differs for these two comparisons. The other admission categories cannot be combined with RSV illness.",
+    "boundary": "The studies did not directly link an infant’s late blood measurement to admission. Confirmation rules differ. The two French reports may reuse many of the same infants and the later report has inconsistent 2023 totals.",
+    "related": [
+      "infant-antibody",
       "placental-rsv",
       "rsv-memory"
     ]

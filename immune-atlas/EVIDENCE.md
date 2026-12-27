@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-477 HOST · 436 PATHOGEN · 106 CONTEXT
+477 HOST · 445 PATHOGEN · 106 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1034,7 +1034,7 @@ Article and tables · Results, comparison of antibody profiles by RSV status, an
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/38649782/) · The correction addresses a phase 2b count in Figure 6a. The fold changes here come from the longitudinal serum results in the article.
 
-Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Measurement index and dictionary terms](MEASURES.md#rsv-neutralization)
 
@@ -1182,7 +1182,7 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 Article and tables · Efficacy results immediately before Table 2 and Figure 2
 
-Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
+Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#tc-grade4)
 
@@ -10592,7 +10592,7 @@ Article and tables · Efficacy, primary endpoint and Figure 2, all randomized in
 
 > Catalog note · The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication.
 
-Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Measurement index and dictionary terms](MEASURES.md#rsv-admissions)
 
@@ -10614,7 +10614,7 @@ Article and tables · Results, same-season nirsevimab effectiveness, Table 2 and
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/41770556/) · A correction addresses shading and an axis label in figure 2B. The estimate here comes from the abstract.
 
-Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody)
+Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Measurement index and dictionary terms](MEASURES.md#rsv-surveillance)
 
@@ -10780,7 +10780,7 @@ Questions · [Marrow release and circulating supply](ATLAS.md#marrow-release)
 
 Article and tables · Methods, case definition, and Table 2, full analysis set
 
-Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
+Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#tc-febrile)
 
@@ -10800,7 +10800,7 @@ Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
 
 Article and tables · Table 2, hospitalizations
 
-Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery)
+Questions · [Supply during chemotherapy](ATLAS.md#chemotherapy-recovery) · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#tc-admit)
 
@@ -19021,6 +19021,194 @@ Article and tables · Methods on first PCR positivity, binary comparison and Fig
 Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 [Measurement index and dictionary terms](MEASURES.md#imperial-levels)
+
+<a id="snds-rsv"></a>
+### snds-rsv · Hospitalization attributed to lower respiratory illness with RSV
+
+**342 of 41,237 versus 992 of 41,237 infants were admitted. The reported effectiveness estimate was 65%.** 95% CI 61–69% from the weighted analysis.
+
+- National matched cohort with weighted conditional comparison in health records · Infants born in France between February and September 2023 · National health records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
+- Comparison — Receipt of nirsevimab versus a matched infant without recorded receipt
+- Denominator — 82,474 infants in 41,237 matched pairs
+- Window — September 2023 through January 2024. Median follow-up 118 days, interquartile range 76–125.
+- Limits — The abstract does not verify laboratory confirmation for each admission. Matching on recorded factors does not eliminate differences in exposure, care seeking or access.
+
+[Jabagi 2025](SOURCES.md#39998305) · FR-SNDS-RSV-2023 · [PMID 39998305](https://pubmed.ncbi.nlm.nih.gov/39998305/)
+
+Abstract · Abstract, matched study methods and hospitalization results
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-rsv)
+
+<a id="snds-care"></a>
+### snds-care · RSV-related lower respiratory admission requiring additional support
+
+**Reported effectiveness estimates were 74% for pediatric intensive care admission and 64% for high-dependency care.** 95% CIs 56–85% and 55–71%, respectively.
+
+- National matched cohort with weighted conditional comparison in health records · Infants born in France between February and September 2023 · National health records
+- Index · Passive immunization · Clinical follow-up · Serious or severe illness · Records, registry or codes · Viral · Community or other follow-up · Observational groups
+- Comparison — Receipt versus no recorded receipt of the antibody
+- Denominator — 41,237 matched pairs. Counts for each care category are not supplied in the abstract.
+- Window — During the same first-season analysis
+- Limits — The denominator is the matched cohort. A lower incidence of an intensive care admission does not establish a difference in severity confined to infants already hospitalized.
+
+[Jabagi 2025](SOURCES.md#39998305) · FR-SNDS-RSV-2023 · [PMID 39998305](https://pubmed.ncbi.nlm.nih.gov/39998305/)
+
+Abstract · Abstract, secondary admission outcomes
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-care)
+
+<a id="snds-one-year"></a>
+### snds-one-year · Hospitalization for RSV-associated lower respiratory illness during a full year
+
+**There were 299 versus 899 hospitalizations among infants in the two groups. The weighted effectiveness estimate was 66%.** 95% CI 61–70%.
+
+- National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
+- Comparison — Nirsevimab recipients and matched infants without recorded receipt
+- Denominator — The report gives 74,672 infants and 37,366 pairs in 2023. These totals disagree.
+- Window — First year following 2023 immunization
+- Limits — The cohort uses a different length of follow-up and selection from the earlier French report. Both draw on 2023 national records. Individual overlap is unresolved.
+
+[Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
+
+Abstract · Abstract, first-year comparison in the 2023 cohort
+
+> Source note · The abstract and publisher summary give 74,672 infants and 37,366 matched pairs in the 2023 cohort. Twice the stated pair count is 74,732. The discrepancy is retained without assigning a corrected denominator.
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-one-year)
+
+<a id="snds-second"></a>
+### snds-second · RSV-related lower respiratory admission during year two
+
+**The weighted hazard ratio was 1.03.** 95% CI 0.73–1.43.
+
+- National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
+- Comparison — Infants who had received nirsevimab in 2023 versus matched comparators
+- Denominator — The 2023 birth cohort alone was followed into year two. The number still observed in that year is absent from the abstract.
+- Window — Second year of follow-up for the 2023 cohort
+- Limits — This estimate leaves both lower and higher rates compatible with the data. It does not measure antibody concentration, establish equivalence or compare a second administration.
+
+[Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
+
+Abstract · Abstract, second-year RSV hospitalization analysis
+
+> Source note · The abstract and publisher summary give 74,672 infants and 37,366 matched pairs in the 2023 cohort. Twice the stated pair count is 74,732. The discrepancy is retained without assigning a corrected denominator.
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-second)
+
+<a id="snds-next-birth"></a>
+### snds-next-birth · First-year hospitalization for RSV lower respiratory illness in a new annual cohort
+
+**Hospitalization occurred in 456 versus 1,711 infants. Estimated effectiveness was 72%.** 95% CI 69–75%.
+
+- Separate annual matched cohort in the same national health data system · Infants born in metropolitan France before the 2024 campaign · National health records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
+- Comparison — Infants with versus without recorded nirsevimab receipt
+- Denominator — 175,526 infants in 87,763 pairs
+- Window — First year following the 2024 campaign
+- Limits — A new first year after immunization differs from the second year in the previous cohort. Both annual analyses use the same health data system.
+
+[Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2024 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
+
+Abstract · Abstract, first-year results for the 2024 cohort
+
+> Source note · The abstract and publisher summary give 74,672 infants and 37,366 matched pairs in the 2023 cohort. Twice the stated pair count is 74,732. The discrepancy is retained without assigning a corrected denominator.
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-next-birth)
+
+<a id="snds-other"></a>
+### snds-other · Admissions attributed to bacterial ear, nose or throat infection
+
+**For this additional outcome the weighted hazard ratio was 1.43.** 95% CI 1.15–1.78.
+
+- Separate annual matched cohort in the same national health data system · Infants born in metropolitan France before the 2024 campaign · National health records
+- Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Bacterial · Community or other follow-up · Observational groups
+- Comparison — Children with versus without recorded nirsevimab receipt
+- Denominator — 87,763 matched pairs in 2024. Counts for this outcome are absent from the abstract.
+- Window — First year in the 2024 cohort
+- Limits — Several additional outcomes were considered. Care-seeking behavior, coding and selection can differ. The association cannot establish an adverse effect or a mechanism.
+
+[Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2024 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
+
+Abstract · Abstract, first-year bacterial ear, nose and throat comparison in 2024
+
+> Source note · The abstract and publisher summary give 74,672 infants and 37,366 matched pairs in the 2023 cohort. Twice the stated pair count is 74,732. The discrepancy is retained without assigning a corrected denominator.
+
+Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
+
+[Measurement index and dictionary terms](MEASURES.md#snds-other)
+
+<a id="tc-hk-fever"></a>
+### tc-hk-fever · Fever during neutropenia in a regimen subgroup
+
+**Febrile neutropenia occurred in 7.95% and 5.33% of the two support groups versus 21.69% without support. The reported odds ratios were 0.31 and 0.20.** P &lt; 0.001 for each comparison with no support. Confidence intervals are absent from the abstract.
+
+- Retrospective study based on hospital dispensing records · Patients with breast cancer receiving docetaxel-containing chemotherapy in Hong Kong · Clinical records
+- Index · Disease cohort · Clinical follow-up · Indirect indicator · Records, registry or codes · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Comparison — Two recorded durations of primary growth-factor support, each compared with no primary support in this regimen
+- Denominator — 3,916 people across five regimens. The abstract does not give group sizes for docetaxel with cyclophosphamide.
+- Window — Chemotherapy courses recorded during 2014–2016
+- Limits — The groups received four or five days and seven days, respectively. This is not a randomized comparison of schedules and the abstract does not specify the fever and count thresholds.
+
+[Lee 2020](SOURCES.md#31832822) · PMID-31832822 · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/)
+
+Abstract · Abstract, methods and docetaxel with cyclophosphamide results
+
+Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#tc-hk-fever)
+
+<a id="tc-hk-admit"></a>
+### tc-hk-admit · Hospital use among patients who developed febrile neutropenia
+
+**The report states that 3.27% of cases were not hospitalized. Mean time to first hospitalization was 8.21 days.** SD 2.44 days. The exact reference date is unclear from the abstract.
+
+- Retrospective study based on hospital dispensing records · Patients with breast cancer receiving docetaxel-containing chemotherapy in Hong Kong · Hospital records
+- Index · Disease cohort · Clinical follow-up · Health care use · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Descriptive follow-up
+- Comparison — Cases managed in hospital versus outside hospital
+- Denominator — Cases across five chemotherapy regimens. The abstract reports 3,916 patients overall but no total number of cases.
+- Window — During the study, 2014–2016
+- Limits — The denominator includes only people with the syndrome and spans several regimens. A percentage of cases cannot be compared directly with admissions per randomized patient.
+
+[Lee 2020](SOURCES.md#31832822) · PMID-31832822 · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/)
+
+Abstract · Abstract, hospitalization results
+
+Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#tc-hk-admit)
+
+<a id="tc-charts"></a>
+### tc-charts · Patients with a recorded episode by preventive care group
+
+**Febrile neutropenia occurred in 2 of 192 (1%) with growth-factor support and 23 of 73 (32%) without prophylaxis. Six of 53 (11%) receiving antibiotics alone had the syndrome.** P &lt; 0.0001 for the first comparison. The abstract gives no adjusted interval.
+
+- Retrospective chart review of preventive care and febrile neutropenia · Breast cancer patients receiving adjuvant docetaxel and cyclophosphamide at two cancer centers · Medical records
+- Index · Disease cohort · Clinical follow-up · Indirect indicator · Records, registry or codes · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Comparison — Primary growth-factor support alone versus no primary prophylaxis, with antibiotic prophylaxis reported separately
+- Denominator — 340 charts. Three groups of 192, 73 and 53 are described. They account for 318 patients.
+- Window — Patients treated from January 2008 to December 2012
+- Limits — The disposition of 22 people is unclear. Care was not assigned and the summary does not specify a count threshold or a microbiological case definition.
+
+[Yu 2015](SOURCES.md#26387577) · PMID-26387577 · [PMID 26387577](https://pubmed.ncbi.nlm.nih.gov/26387577/)
+
+Abstract · Abstract, chart review population and three prophylaxis groups
+
+Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#tc-charts)
 
 ## CONTEXT
 

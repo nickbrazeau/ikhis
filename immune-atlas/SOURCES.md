@@ -28,6 +28,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
 | COSTOP | [31714954](#31714954) · [26558729](#26558729) · [30596666](#30596666) |
 | DUKE-ATHYMIA | [34362576](#34362576) · [42205539](#42205539) |
+| FR-SNDS-RSV-2023 | [39998305](#39998305) · [42573985](#42573985) |
 | FRENCH-SCN-REGISTRY | [34340247](#34340247) · [15642668](#15642668) · [26261239](#26261239) |
 | ISRCTN10980107 | [35472304](#35472304) · [39351379](#39351379) |
 | ISRCTN61744782 | [27367877](#27367877) · [31521666](#31521666) |
@@ -2078,6 +2079,21 @@ Arthritis Rheumatol · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT02847598](#reg-nct02847598)
 
+<a id="42573985"></a>
+### Gabet 2026 · 42573985
+
+**First- and Second-Year Outcomes After Nirsevimab Immunization.**
+
+JAMA Pediatr · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/) · [DOI](https://doi.org/10.1001/jamapediatrics.2026.3384) · [Reviewed copy](https://jamanetwork.com/journals/jamapediatrics/article-abstract/2852670) · Abstract
+
+> Source note · The abstract and publisher summary give 74,672 infants and 37,366 matched pairs in the 2023 cohort. Twice the stated pair count is 74,732. The discrepancy is retained without assigning a corrected denominator.
+
+- Study · FR-SNDS-RSV-2023 · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second)
+- Study · FR-SNDS-RSV-2024 · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · France
+- PubMed age headings · Infant
+
 <a id="30413497"></a>
 ### Gadroen 2018 · 30413497
 
@@ -2836,6 +2852,18 @@ JAMA · [PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/) · [DOI](http
 - Reported setting · United States
 - PubMed age headings · Aged · Aged, 80 and over
 
+<a id="39998305"></a>
+### Jabagi 2025 · 39998305
+
+**Nirsevimab Effectiveness at Preventing RSV-Related Hospitalization in Infants.**
+
+NEJM Evid · [PMID 39998305](https://pubmed.ncbi.nlm.nih.gov/39998305/) · [DOI](https://doi.org/10.1056/evidoa2400275) · Abstract
+
+- Study · FR-SNDS-RSV-2023 · [Hospitalization attributed to lower respiratory illness with RSV](EVIDENCE.md#snds-rsv) · [RSV-related lower respiratory admission requiring additional support](EVIDENCE.md#snds-care)
+- Participant groups · Infants and toddlers (study description)
+- Reported setting · France
+- PubMed age headings · Infant · Infant, Newborn
+
 <a id="36158229"></a>
 ### Jackson 2022 · 36158229
 
@@ -3487,6 +3515,17 @@ JAMA Oncol · [PMID 27532508](https://pubmed.ncbi.nlm.nih.gov/27532508/) · [DOI
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged
 - Registered studies · [NCT00075816](#reg-nct00075816)
+
+<a id="31832822"></a>
+### Lee 2020 · 31832822
+
+**Febrile neutropenia and its associated hospitalization in breast cancer patients on docetaxel-containing regimen: A retrospective cohort study on duration of prophylactic GCSF administration.**
+
+Support Care Cancer · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/) · [DOI](https://doi.org/10.1007/s00520-019-05111-6) · Abstract
+
+- Study · PMID-31832822 · [Fever during neutropenia in a regimen subgroup](EVIDENCE.md#tc-hk-fever) · [Hospital use among patients who developed febrile neutropenia](EVIDENCE.md#tc-hk-admit)
+- Reported setting · Hong Kong
+- PubMed age headings · Middle Aged
 
 <a id="23610374"></a>
 ### Leen 2013 · 23610374
@@ -6724,6 +6763,16 @@ Biol Blood Marrow Transplant · [PMID 26409243](https://pubmed.ncbi.nlm.nih.gov/
 - Reported setting · Multi-country
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT00075816](#reg-nct00075816)
+
+<a id="26387577"></a>
+### Yu 2015 · 26387577
+
+**Clinical Outcomes and Cost-effectiveness of Primary Prophylaxis of Febrile Neutropenia During Adjuvant Docetaxel and Cyclophosphamide Chemotherapy for Breast Cancer.**
+
+Breast J · [PMID 26387577](https://pubmed.ncbi.nlm.nih.gov/26387577/) · [DOI](https://doi.org/10.1111/tbj.12501) · Abstract
+
+- Study · PMID-26387577 · [Patients with a recorded episode by preventive care group](EVIDENCE.md#tc-charts)
+- PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="18799552"></a>
 ### Zaman 2008 · 18799552

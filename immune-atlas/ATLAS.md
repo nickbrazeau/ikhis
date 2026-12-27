@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-184 questions across 12 families · 1019 observations · 571 source records · 894 terms
+186 questions across 12 families · 1028 observations · 575 source records · 895 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 571 source records, 183 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 575 source records, 187 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
-| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) |
+| [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
 | [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
@@ -22,7 +22,7 @@ Of the 571 source records, 183 rely on abstracts alone. Shared study populations
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
 | [F08 · Cellular control](#f08) | [Natural killer cell recovery](#nk-recovery) · [Cell response and later disease](#transplant-response) · [Delivery and target loss](#granule-release) · [Antibodies and effector cells](#antibody-effector) · [Cell loss and visible recovery](#skin-targets) · [Early remission and later follow-up](#target-remission) · [Cell transfer and clinical response](#adoptive-recovery) · [A cellular test in a clinical decision](#cmv-strategy) · [Timing of cellular recovery after liver transplant](#liver-cmv) · [From enzyme activity to later illness](#cellular-readouts) |
-| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
+| [F09 · Antibody function](#f09) | [Replacement antibodies](#replacement) · [Starting and continuing replacement](#cll-cycles) · [Episodes, people and observation time](#replacement-endpoints) · [Responses in antibody deficiency](#antibody-response) · [Antibody concentration and function](#antibody-function) · [Clinical history and later care](#antibody-histories) · [Antibody responses during therapy](#treatment-antibodies) · [Antibody results before a diagnosis](#dialysis-followup) · [Weekly screening in dialysis](#dialysis-surveillance) · [Passive antibody in infancy](#infant-antibody) · [Infancy and the next season](#infant-seasons) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) · [Specific antibody response and recurrent illness](#subclass-response) · [Antibody timing during influenza](#respiratory-secretion) |
 | [F10 · Memory](#f10) | [Recall after transplantation](#zoster-recall) · [Counting vaccine responders](#zoster-responders) · [Who counts as a case?](#zoster-populations) · [Vaccine effect and immune markers](#zoster-comparisons) · [Timing of reactivation](#zoster-order) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Immune recall across older age groups](#zoster-older) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) · [Antibody persistence during dialysis](#dialysis-persistence) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Antibody before and after illness](#measles-paired) |
 | [F11 · Regulation](#f11) | [Intestinal inflammation](#gut-regulation) · [Definitions of remission](#bowel-remission) · [Carriage and symptomatic illness](#bowel-detection) · [Hospital records and infection](#bowel-hospital) · [When the observation period begins](#inflammation-intervals) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Allergy, airflow and recorded illness](#rhinitis-outcomes) · [Counting regulatory cells and testing function](#regulatory-function) · [Regulation during critical illness](#regulation-in-icu) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) · [Plasma regulation and tissue swelling](#plasma-regulation) · [When a higher count includes regulatory cells](#expansion-regulation) |
 | [F12 · Recovery](#f12) | [Wound repair](#wound-repair) · [Barrier recovery during sepsis](#epidermal-restoration) · [Skin circulation and clinical course](#sepsis-perfusion) · [Recovery after illness](#clinical-recovery) · [Who returns for follow-up?](#post-illness-selection) · [Recovery years after transplantation](#graft-survivors) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) · [Organ injury during acute illness](#kidney-injury) · [Illness at a given infection burden](#disease-tolerance) · [A wound, a limb and a person](#infected-wound) |
@@ -110,6 +110,12 @@ Read the comparisons · [CD4 measurements at treatment start and viral suppressi
 An unrelated-donor trial measured early recovery, first infection, repeated episodes and survival. Blood graft recipients reached neutrophil engraftment sooner. The groups differed in the chance of a first qualifying infection but had similar rounded rates of bacterial episodes per day. Counts, risks and rates answer distinct questions.
 
 Read the comparisons · [Recovery of circulating neutrophils after transplantation](EVIDENCE.md#bmt0201-count) · [Change in circulating cell populations after transplantation](EVIDENCE.md#bmt0201-lineages) · [At least one infection of moderate or greater severity](EVIDENCE.md#bmt0201-first) · [Repeat events divided by time at risk](EVIDENCE.md#bmt0201-density)
+
+**A fever is a different denominator**
+
+In a randomized chemotherapy study the denominator for hospital admission was the full comparison group. A chart study instead counted the fraction admitted among people who developed fever with neutropenia. Even similar wording can conceal this difference.
+
+Read the comparisons · [At least one grade 4 neutropenia episode](EVIDENCE.md#tc-grade4) · [At least one episode of fever with neutropenia](EVIDENCE.md#tc-febrile) · [Admission associated with febrile neutropenia](EVIDENCE.md#tc-admit) · [Hospital use among patients who developed febrile neutropenia](EVIDENCE.md#tc-hk-admit)
 
 **Open question** — Does a change in cell function explain the clinical effect among people whose circulating counts recover to similar levels?
 
@@ -315,7 +321,32 @@ Shared study labels · KOSAKA-TC
 
 Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Pegfilgrastim](DICTIONARY.md#drug.pegfilgrastim)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Timing of neutrophil recovery](#engraftment-time)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Timing of neutrophil recovery](#engraftment-time) · [Counting fever during neutropenia](#fever-comparators)
+
+[Back to Renewal](#f01) · [All questions](ATLAS.md)
+
+<a id="fever-comparators"></a>
+### Counting fever during neutropenia
+
+**How does the denominator change from a low count to a fever and then to an admission?**
+
+**HOST** — One randomized trial measured the blood count and counted each participant once for severe neutropenia across cycles. That count also helped define the clinical syndrome.
+
+Evidence · [At least one grade 4 neutropenia episode](EVIDENCE.md#tc-grade4)
+
+**PATHOGEN** — The trial and two chart studies reported less febrile neutropenia with growth-factor support. The trial counted hospitalizations per randomized participant. A separate five-regimen study reported hospital use among cases.
+
+Evidence · [At least one episode of fever with neutropenia](EVIDENCE.md#tc-febrile) · [Admission associated with febrile neutropenia](EVIDENCE.md#tc-admit) · [Patients with a recorded episode by preventive care group](EVIDENCE.md#tc-charts) · [Fever during neutropenia in a regimen subgroup](EVIDENCE.md#tc-hk-fever) · [Hospital use among patients who developed febrile neutropenia](EVIDENCE.md#tc-hk-admit)
+
+Shared study labels · KOSAKA-TC
+
+**Shared trial** — The two arms can agree partly because the outcome includes the measurement. Admission provides another endpoint, but differences in the case definition and the group at risk still matter.
+
+**Limits** — A fever during neutropenia need not be a confirmed infection. Neither chart review supplies all the regimen-specific denominators and definitions needed to pool its results with the trial.
+
+Dictionary · [Maintain the supply of circulating neutrophils](DICTIONARY.md#fn.maintain-neutrophil-supply) · [Granulocyte colony-stimulating factor (G-CSF)](DICTIONARY.md#pt.g-csf) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy)
+
+Related questions · [Supply during chemotherapy](#chemotherapy-recovery) · [Neutropenia over time](#neutropenia-course) · [Circulating neutrophils](#neutrophil-supply)
 
 [Back to Renewal](#f01) · [All questions](ATLAS.md)
 
@@ -3319,7 +3350,30 @@ Evidence · [Hospital admission for RSV-associated lower respiratory tract infec
 
 Dictionary · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize)
 
-Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody transfer before birth](#placental-rsv) · [Antibody recall and repeat respiratory illness](#rsv-memory)
+Related questions · [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody transfer before birth](#placental-rsv) · [Antibody recall and repeat respiratory illness](#rsv-memory) · [Infancy and the next season](#infant-seasons)
+
+[Back to Antibody function](#f09) · [All questions](ATLAS.md)
+
+<a id="infant-seasons"></a>
+### Infancy and the next season
+
+**Does a first-year admission result tell us what happens in year two?**
+
+**HOST** — Serum neutralizing activity rose after passive immunization and the measured rise was smaller by day 361. The assay includes the antibody that was given.
+
+Evidence · [Serum RSV neutralizing antibody relative to baseline](EVIDENCE.md#rsv-neutralization)
+
+**PATHOGEN** — A trial and surveillance studies found fewer RSV admissions during early follow-up. In French records two birth cohorts showed a first-year association. The second year of the earlier cohort was inconclusive.
+
+Evidence · [Hospital admission for RSV-associated lower respiratory tract infection](EVIDENCE.md#rsv-admissions) · [RSV-associated hospital admission in surveillance data](EVIDENCE.md#rsv-surveillance) · [Hospitalization attributed to lower respiratory illness with RSV](EVIDENCE.md#snds-rsv) · [RSV-related lower respiratory admission requiring additional support](EVIDENCE.md#snds-care) · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
+
+**Separate studies** — A new season can involve new infants or the same children a year older. The evidence differs for these two comparisons. The other admission categories cannot be combined with RSV illness.
+
+**Limits** — The studies did not directly link an infant’s late blood measurement to admission. Confirmation rules differ. The two French reports may reuse many of the same infants and the later report has inconsistent 2023 totals.
+
+Dictionary · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+
+Related questions · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Antibody recall and repeat respiratory illness](#rsv-memory)
 
 [Back to Antibody function](#f09) · [All questions](ATLAS.md)
 

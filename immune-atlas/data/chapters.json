@@ -114,6 +114,16 @@
           "bmt0201-first",
           "bmt0201-density"
         ]
+      },
+      {
+        "heading": "A fever is a different denominator",
+        "text": "In a randomized chemotherapy study the denominator for hospital admission was the full comparison group. A chart study instead counted the fraction admitted among people who developed fever with neutropenia. Even similar wording can conceal this difference.",
+        "observations": [
+          "tc-grade4",
+          "tc-febrile",
+          "tc-admit",
+          "tc-hk-admit"
+        ]
       }
     ]
   },

@@ -1018,3 +1018,12 @@ imperial-response	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	
 imperial-repeats	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 imperial-illness	-	-	Clinical follow-up	Detection or carriage	Surveillance	Viral	Community or other follow-up	Observational groups
 imperial-levels	-	-	Clinical follow-up	Detection or carriage	Surveillance	Viral	Community or other follow-up	Marker-defined groups
+snds-rsv	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Community or other follow-up	Observational groups
+snds-care	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Viral	Community or other follow-up	Observational groups
+snds-one-year	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Community or other follow-up	Observational groups
+snds-second	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Community or other follow-up	Observational groups
+snds-next-birth	-	-	Clinical follow-up	Health care use	Records, registry or codes	Viral	Community or other follow-up	Observational groups
+snds-other	-	-	Clinical follow-up	Health care use	Records, registry or codes	Bacterial	Community or other follow-up	Observational groups
+tc-hk-fever	-	-	Clinical follow-up	Indirect indicator	Records, registry or codes	Syndrome without specified cause	Therapy or care strategy	Observational groups
+tc-hk-admit	-	-	Clinical follow-up	Health care use	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
+tc-charts	-	-	Clinical follow-up	Indirect indicator	Records, registry or codes	Syndrome without specified cause	Therapy or care strategy	Observational groups
