@@ -200,6 +200,11 @@ def validate_context(data, entries, obs, sources, terms):
         "CONTEXT": {"site", "readout"},
         "PATHOGEN": {"site", "endpoint", "ascertainment", "etiology", "frame", "comparison"},
     }
+    endpoints = {
+        "HOST": {"host measurement"},
+        "PATHOGEN": {"clinical event"},
+        "CONTEXT": {"host measurement", "clinical event", "design or analysis term"},
+    }
     require(set(fields) == set.union(*sides.values()), "Unknown context fields")
     for k, rule in fields.items():
         require(rule["name"] and rule["meaning"] and rule["values"] and
@@ -209,9 +214,8 @@ def validate_context(data, entries, obs, sources, terms):
         require(set(ctx) == sides[row["arm"]], f"{i} context inconsistent with arm")
         for k, v in ctx.items():
             require(v in fields[k]["values"], f"{i} invalid context value {k}={v}")
-        if row["arm"] == "PATHOGEN":
-            require(any(terms[t]["type"] in ("clinical event", "organism or syndrome")
-                        for t in row["terms"]), f"{i} lacks an event or organism term")
+        kinds = {terms[t]["type"] for t in row["terms"]}
+        require(kinds & endpoints[row["arm"]], f"{i} missing direct outcome or design definition")
     regs = index(data["registrations"])
     for k, r in regs.items():
         require(re.fullmatch(r"NCT[0-9]{8}", k) and r["url"] == f"https://clinicaltrials.gov/study/{k}",

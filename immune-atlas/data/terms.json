@@ -1068,7 +1068,7 @@
     "label": "Secondary infection during acute care",
     "definition": "An infection recorded after an initial illness or admission according to the study’s timing and diagnostic criteria.",
     "apart": "A treatment-based definition also reflects clinical practice. Survival and time at risk can differ.",
-    "type": "organism or syndrome",
+    "type": "clinical event",
     "aliases": [
       "nosocomial infection",
       "hospital-acquired infection"
@@ -4870,6 +4870,516 @@
     "type": "design or analysis term",
     "aliases": [
       "Donor overlap"
+    ]
+  },
+  {
+    "id": "event.safety-record",
+    "label": "Infectious event in safety reporting",
+    "type": "clinical event",
+    "definition": "A report in a trial, registry or surveillance system that collects suspected adverse events related to infection.",
+    "apart": "Some systems collect selected serious events. A report cannot by itself establish causation or supply an exposed denominator.",
+    "aliases": [
+      "Infectious adverse event"
+    ]
+  },
+  {
+    "id": "event.invasive-disease",
+    "label": "Invasive pneumococcal disease",
+    "type": "clinical event",
+    "definition": "An episode in which the study documents pneumococcal involvement of a normally sterile site.",
+    "apart": "A pneumonia may be invasive or confined to the respiratory tract. One patient can have more than one episode.",
+    "aliases": [
+      "IPD"
+    ]
+  },
+  {
+    "id": "event.concurrent",
+    "label": "Evidence of concurrent infection",
+    "type": "clinical event",
+    "definition": "Clinical or laboratory evidence of infection around the time another condition is evaluated.",
+    "apart": "Timing alone cannot identify which condition came first. A positive test can have several interpretations.",
+    "aliases": []
+  },
+  {
+    "id": "event.infection-response",
+    "label": "Response during treatment of established infection",
+    "type": "clinical event",
+    "definition": "Clinical or laboratory improvement according to a study rule, which may include partial and complete responses.",
+    "apart": "The denominator can include everyone treated or only those assessed. A response in one group cannot isolate a treatment effect.",
+    "aliases": []
+  },
+  {
+    "id": "event.antiviral-use",
+    "label": "Use of infection-directed therapy",
+    "type": "clinical event",
+    "definition": "Receipt of treatment for infection or a study-defined signal for early intervention.",
+    "apart": "A decision to treat depends on surveillance and treatment criteria. It can precede clinically apparent disease.",
+    "aliases": [
+      "Antiviral treatment decision"
+    ]
+  },
+  {
+    "id": "event.symptom-improvement",
+    "label": "Improvement in recurrent illness",
+    "type": "clinical event",
+    "definition": "A decrease in the frequency or burden of illness as assessed by the study.",
+    "apart": "Improvement during follow-up can accompany aging, co-treatment or changes in surveillance.",
+    "aliases": []
+  },
+  {
+    "id": "event.hbv-new",
+    "label": "New evidence of hepatitis B infection",
+    "type": "clinical event",
+    "definition": "An interval change in hepatitis B markers that the study counts as evidence of infection.",
+    "apart": "The definition can require repeat testing. An isolated antibody result and acute hepatitis have different meanings.",
+    "aliases": []
+  },
+  {
+    "id": "event.hbv-persistence",
+    "label": "Persistent hepatitis B surface antigen",
+    "type": "clinical event",
+    "definition": "Detection of surface antigen on successive visits separated here by at least six months.",
+    "apart": "This marker differs from antibody to the surface antigen after immunization.",
+    "aliases": [
+      "Persistent HBsAg"
+    ]
+  },
+  {
+    "id": "event.hbv-illness",
+    "label": "Clinical hepatitis B or chronic infection",
+    "type": "clinical event",
+    "definition": "Follow-up for symptomatic hepatitis or persistent infection in people with an earlier serologic finding.",
+    "apart": "First detection of a core antibody is a different endpoint.",
+    "aliases": []
+  },
+  {
+    "id": "event.vaccine-failure",
+    "label": "Disease after vaccination",
+    "type": "clinical event",
+    "definition": "A case meeting a study definition of illness after recorded vaccination and any required interval.",
+    "apart": "A series selected for illness cannot provide the probability of illness among everyone vaccinated.",
+    "aliases": [
+      "Breakthrough disease"
+    ]
+  },
+  {
+    "id": "event.admission-any",
+    "label": "Admission for any reason",
+    "type": "clinical event",
+    "definition": "Hospital admission regardless of the recorded diagnosis or underlying cause.",
+    "apart": "This count includes care unrelated to infection.",
+    "aliases": [
+      "All-cause hospitalization"
+    ]
+  },
+  {
+    "id": "event.mucosal-candida",
+    "label": "Mucosal Candida disease",
+    "type": "clinical event",
+    "definition": "Candida disease affecting a mucosal surface such as the mouth or throat. The record specifies whether disease was persistent or recurrent.",
+    "apart": "Clinical examination, coding and history capture different events. An oral diagnosis does not establish systemic disease.",
+    "aliases": [
+      "Oropharyngeal candidiasis"
+    ]
+  },
+  {
+    "id": "event.overlap-care",
+    "label": "Additional treatment for concurrent bowel inflammation",
+    "type": "clinical event",
+    "definition": "A decision to treat suspected or confirmed immune-mediated inflammation during an illness also evaluated for infection.",
+    "apart": "Severity and prior treatment can influence this decision. It cannot establish what caused the initial illness.",
+    "aliases": []
+  },
+  {
+    "id": "event.lung-function",
+    "label": "Lung function after illness",
+    "type": "clinical event",
+    "definition": "Respiratory performance at follow-up, reported as a group level or as change within a person.",
+    "apart": "A stable group mean can coexist with loss of function in some participants. Only repeat measurements reveal those trajectories.",
+    "aliases": []
+  },
+  {
+    "id": "event.clinical-stability",
+    "label": "Sustained clinical stability",
+    "type": "clinical event",
+    "definition": "The first period during which a patient meets the study’s clinical criteria continuously for the required interval.",
+    "apart": "A trial can measure time to this event. Stable vital signs and recovery of daily activities can occur at different times.",
+    "aliases": []
+  },
+  {
+    "id": "event.lasting-impairment",
+    "label": "Impairment after critical illness",
+    "type": "clinical event",
+    "definition": "A limitation in cognition, physical ability or daily activities documented during follow-up after critical illness.",
+    "apart": "Distinguish new limitations from earlier impairment. The population available for follow-up depends on survival.",
+    "aliases": []
+  },
+  {
+    "id": "event.neurologic-sequelae",
+    "label": "Neurological or hearing impairment after illness",
+    "type": "clinical event",
+    "definition": "A neurological or auditory deficit assessed after acute illness by examination, testing or clinical review.",
+    "apart": "Hearing is one component of a broader outcome. Severity, timing and the fraction tested can change the reported frequency.",
+    "aliases": []
+  },
+  {
+    "id": "event.diarrhea-report",
+    "label": "Diarrhea during a defined observation period",
+    "type": "clinical event",
+    "definition": "Loose stools meeting the study’s definition over a recall period or during repeated follow-up.",
+    "apart": "The proportion reporting diarrhea during the last week differs from the number of subsequent episodes. Symptoms can have multiple causes.",
+    "aliases": []
+  },
+  {
+    "id": "event.cmv-reported",
+    "label": "CMV infection as reported by a study",
+    "type": "clinical event",
+    "definition": "An episode identified as cytomegalovirus infection using the reporting study’s own criteria.",
+    "apart": "A pooled report can combine several definitions. Read detection, a treatment decision and organ disease separately when possible.",
+    "aliases": []
+  },
+  {
+    "id": "event.measles-syndrome",
+    "label": "Clinical case of measles",
+    "type": "clinical event",
+    "definition": "An illness meeting the clinical case definition in the report.",
+    "apart": "Case ascertainment from symptoms during an outbreak can differ from laboratory confirmation.",
+    "aliases": []
+  },
+  {
+    "id": "read.trigger-time",
+    "label": "Time to an elicited symptom",
+    "type": "host measurement",
+    "definition": "Elapsed time from a defined challenge to the onset of a specified symptom.",
+    "apart": "Time to the first symptom, time to maximal severity and duration are different observations.",
+    "aliases": []
+  },
+  {
+    "id": "read.flare-course",
+    "label": "Disease activity during treatment",
+    "type": "host measurement",
+    "definition": "Occurrence, return or resolution of an inflammatory flare according to the study’s activity and follow-up criteria.",
+    "apart": "Remaining free of flares differs from having a lower average flare count. A relapse need not involve an infection.",
+    "aliases": [
+      "Flare frequency",
+      "Flare resolution"
+    ]
+  },
+  {
+    "id": "read.cell-signal",
+    "label": "Cell surface marker level",
+    "type": "host measurement",
+    "definition": "Abundance of a surface marker within a defined cell population or the proportion of cells classified as positive.",
+    "apart": "A change in the signal on each cell can occur without a change in the number of cells in the sample.",
+    "aliases": []
+  },
+  {
+    "id": "read.vaccine-antibody",
+    "label": "Antibody response to a vaccine probe",
+    "type": "host measurement",
+    "definition": "The change in a specified antibody measurement after immunization, interpreted against the baseline or a study criterion.",
+    "apart": "Check the antigen, sample timing and rule. A minimum fold rise and a fixed antibody concentration can classify the same participant differently.",
+    "aliases": [
+      "Specific vaccine antibody response"
+    ]
+  },
+  {
+    "id": "read.mucosal-antibody",
+    "label": "Antibody in a surface secretion",
+    "type": "host measurement",
+    "definition": "An antibody level in a sample such as saliva, nasal fluid or milk. Measurements can be absolute or expressed relative to another component of the sample.",
+    "apart": "The sampled fluid, collection method and dilution affect comparison with another site or a serum measurement.",
+    "aliases": []
+  },
+  {
+    "id": "read.tissue-cell-density",
+    "label": "Abundance of cells at a tissue site",
+    "type": "host measurement",
+    "definition": "A local count, density or proportion of a named cell population in the material examined.",
+    "apart": "Cells per tissue area and a fraction of recovered cells use different denominators. The result can reflect migration, survival or proliferation.",
+    "aliases": []
+  },
+  {
+    "id": "read.receptor-test",
+    "label": "Cell response to a receptor ligand",
+    "type": "host measurement",
+    "definition": "A change in cell behavior following a defined signal in a functional test.",
+    "apart": "Detectable surface receptor and a measurable cellular response address different questions.",
+    "aliases": []
+  },
+  {
+    "id": "read.division",
+    "label": "Division of a sampled cell population",
+    "type": "host measurement",
+    "definition": "Proliferation observed in an identified cell population under a defined comparison.",
+    "apart": "The fraction of cells that divided may change independently of survival, recovery and the final number of cells.",
+    "aliases": [
+      "Cell division readout"
+    ]
+  },
+  {
+    "id": "read.recognition",
+    "label": "Antigen recognition by T cells",
+    "type": "host measurement",
+    "definition": "A response of T cells to a defined antigen, peptide or presenting cell under the conditions of the study.",
+    "apart": "The response depends on the stimulus and presenting cells. It does not identify where or when the T cells first acquired their specificity.",
+    "aliases": []
+  },
+  {
+    "id": "read.ventilation-time",
+    "label": "Duration of assisted ventilation",
+    "type": "host measurement",
+    "definition": "Time during which a participant receives breathing support of the kind specified in the report.",
+    "apart": "An early death can shorten treatment duration. Check how the study handled survival, discharge and repeated use of support.",
+    "aliases": []
+  },
+  {
+    "id": "read.node-yield",
+    "label": "Cell yield from a lymph node sample",
+    "type": "host measurement",
+    "definition": "Number of cells of a particular type recovered in a sample from a lymph node.",
+    "apart": "The number recovered depends on the sample. It does not provide the total cell count for the intact node.",
+    "aliases": []
+  },
+  {
+    "id": "read.node-frequency",
+    "label": "Cell frequency in a lymph node",
+    "type": "host measurement",
+    "definition": "The share of a defined parent population in a lymph node sample with the measured features.",
+    "apart": "A lower frequency can reflect expansion of other cells. Estimating the absolute number in the node requires additional information.",
+    "aliases": []
+  },
+  {
+    "id": "read.secretion-igg",
+    "label": "Antibody secretion in a cell assay",
+    "type": "host measurement",
+    "definition": "Amount of immunoglobulin released by a cell preparation during observation.",
+    "apart": "A change in total secreted antibody can reflect cell number, survival or secretion per cell. It is distinct from antigen binding.",
+    "aliases": []
+  },
+  {
+    "id": "read.germinal-response",
+    "label": "Antigen-specific germinal center response",
+    "type": "host measurement",
+    "definition": "Recovery, abundance or frequency of responding cells in a sampled lymphoid germinal center or its corresponding cell population.",
+    "apart": "Detection in one sampled node does not imply involvement of every node. A later blood measurement uses another population.",
+    "aliases": []
+  },
+  {
+    "id": "read.complement-deposition",
+    "label": "Complement deposition",
+    "type": "host measurement",
+    "definition": "Detection of a complement component or fragment associated with a surface after a defined comparison.",
+    "apart": "A surface signal is distinct from a soluble product, uptake by a cell or completion of the entire pathway.",
+    "aliases": []
+  },
+  {
+    "id": "read.terminal-complex",
+    "label": "Circulating terminal complement complex",
+    "type": "host measurement",
+    "definition": "A measured signal from assembled terminal complement components in a fluid sample.",
+    "apart": "The fluid signal can reflect prior activation. It cannot by itself quantify the remaining functional capacity of each pathway.",
+    "aliases": [
+      "Soluble C5b–9"
+    ]
+  },
+  {
+    "id": "read.complement-capacity",
+    "label": "Functional complement pathway activity",
+    "type": "host measurement",
+    "definition": "A response in a test of the sample’s ability to support a named complement pathway.",
+    "apart": "A functional result depends on several components. It is distinct from a concentration of one protein or a product of recent activation.",
+    "aliases": []
+  },
+  {
+    "id": "read.splenic-retention",
+    "label": "Splenic retention",
+    "type": "host measurement",
+    "definition": "The fraction of cells or tracer held in the spleen over an observation interval.",
+    "apart": "Check whether the reference is all material initially available or only what the spleen had already taken up.",
+    "aliases": []
+  },
+  {
+    "id": "read.target-damage",
+    "label": "Target and adjacent cell injury",
+    "type": "host measurement",
+    "definition": "Damage to the cells under study and to nearby cells in the tissue preparation.",
+    "apart": "Loss of nearby cells alone does not establish that the same target was recognized on both populations.",
+    "aliases": []
+  },
+  {
+    "id": "read.allergic-diagnosis",
+    "label": "Allergic disease on follow-up",
+    "type": "host measurement",
+    "definition": "A diagnosis or combined measure of allergic disease assessed after assignment to a study intervention.",
+    "apart": "An outcome for one food, a positive allergy test and development of asthma need separate definitions.",
+    "aliases": []
+  },
+  {
+    "id": "read.ige-inhibition",
+    "label": "Allergen binding inhibition",
+    "type": "host measurement",
+    "definition": "Extent to which a sample inhibits an interaction involving allergen and IgE under a study test.",
+    "apart": "Inhibitory activity can change independently of the measured amount of a particular antibody class. Clinical symptoms are assessed separately.",
+    "aliases": []
+  },
+  {
+    "id": "read.diabetes-progression",
+    "label": "Progression of glycemic disease",
+    "type": "host measurement",
+    "definition": "Time to an abnormal glucose assessment or to a diabetes diagnosis under a prespecified study rule.",
+    "apart": "A composite can include people who have yet to develop clinical diabetes. Insulin secretion and glycemic stage describe different aspects of disease.",
+    "aliases": []
+  },
+  {
+    "id": "read.joint-image",
+    "label": "Joint inflammation on imaging",
+    "type": "host measurement",
+    "definition": "Change in a study-defined inflammatory feature on joint imaging.",
+    "apart": "Imaging findings can precede symptoms or a clinical arthritis diagnosis.",
+    "aliases": []
+  },
+  {
+    "id": "read.arthritis-onset",
+    "label": "Progression to clinical arthritis",
+    "type": "host measurement",
+    "definition": "The first time clinical joint findings or a diagnostic assessment meet the study definition.",
+    "apart": "The threshold may differ across reports. A time free of disease can also depend on whether starting treatment counts as an event.",
+    "aliases": []
+  },
+  {
+    "id": "read.joint-count",
+    "label": "Active joint count",
+    "type": "host measurement",
+    "definition": "Number of joints meeting the study’s clinical criteria for active inflammation.",
+    "apart": "Joint count is a repeated measure within a person. It differs from a count of people meeting a response criterion.",
+    "aliases": []
+  },
+  {
+    "id": "read.circulating-protein",
+    "label": "Circulating protein concentration",
+    "type": "host measurement",
+    "definition": "The level of a specified protein in serum, plasma or another blood fraction at a study visit.",
+    "apart": "A blood measurement combines contributions from different tissues, distribution and clearance. It cannot reliably identify the producing cell on its own.",
+    "aliases": []
+  },
+  {
+    "id": "read.physical-performance",
+    "label": "Physical performance in acute care",
+    "type": "host measurement",
+    "definition": "A structured assessment of what a person can do during admission or early recovery.",
+    "apart": "Performance in the assessment setting may differ from usual activities after discharge. Ability to complete the test affects who contributes.",
+    "aliases": []
+  },
+  {
+    "id": "read.iron-status",
+    "label": "Blood markers of iron regulation",
+    "type": "host measurement",
+    "definition": "Ferritin and hepcidin are used here to characterize stored iron and its regulation alongside measures of inflammation.",
+    "apart": "Acute illness can alter both. A change in either need not accompany a similar change in hemoglobin.",
+    "aliases": []
+  },
+  {
+    "id": "read.thymus-image",
+    "label": "Thymic tissue on imaging",
+    "type": "host measurement",
+    "definition": "Apparent size or composition of thymic tissue in a scan.",
+    "apart": "An increase in visible tissue and laboratory evidence of new T-cell production require different measurements.",
+    "aliases": []
+  },
+  {
+    "id": "read.plasmablast-differentiation",
+    "label": "Plasmablast formation in a cell assay",
+    "type": "host measurement",
+    "definition": "The appearance of cells with a plasmablast phenotype under a specified comparison.",
+    "apart": "The assay measures differentiation in the preparation. It cannot directly count plasmablasts that formed in a living person.",
+    "aliases": []
+  },
+  {
+    "id": "read.memory-b-fraction",
+    "label": "Memory B-cell fraction",
+    "type": "host measurement",
+    "definition": "Proportion of a specified B-cell population meeting a study’s memory phenotype or antigen-binding criterion.",
+    "apart": "Total, class-switched and antigen-specific memory fractions describe different subsets. Check the reference population for each percentage.",
+    "aliases": []
+  },
+  {
+    "id": "read.inhibitor-activity",
+    "label": "Functional C1 inhibitor activity",
+    "type": "host measurement",
+    "definition": "Measured ability of a sample to inhibit the reaction used by the study to assess C1 inhibitor function.",
+    "apart": "Functional activity, protein level, circulating C4 and swelling frequency require separate observations.",
+    "aliases": []
+  },
+  {
+    "id": "read.challenge-illness",
+    "label": "Symptoms after controlled exposure",
+    "type": "host measurement",
+    "definition": "A symptom-defined response following assigned exposure, with detection assessed by the study’s own criteria.",
+    "apart": "A fraction among all exposed people differs from the fraction among those with a positive test. Neither is an estimate from routine community exposure.",
+    "aliases": []
+  },
+  {
+    "id": "read.response-classifier",
+    "label": "Discrimination of clinical groups",
+    "type": "host measurement",
+    "definition": "How well a measured score orders observations from two study-defined groups, for example as an area under a receiver operating characteristic curve.",
+    "apart": "Discrimination does not establish that individual probabilities are accurate or that a marker caused the difference between groups.",
+    "aliases": [
+      "ROC area",
+      "Area under the ROC curve",
+      "AUROC"
+    ]
+  },
+  {
+    "id": "read.intracellular-profile",
+    "label": "Cellular protein profile",
+    "type": "host measurement",
+    "definition": "The pattern of proteins detected within or on a specified cell population in blood or tissue.",
+    "apart": "Expression or storage of a protein alone cannot establish secretion or activity against another cell.",
+    "aliases": []
+  },
+  {
+    "id": "read.lineage-estimate",
+    "label": "Marker-based estimate of a cell population",
+    "type": "host measurement",
+    "definition": "An estimate of the cells belonging to a lineage based on one or more molecular features.",
+    "apart": "A DNA-based estimate and the fraction staining for a protein can disagree when expression changes or cell definitions differ.",
+    "aliases": []
+  },
+  {
+    "id": "read.serum-trajectory",
+    "label": "Serum antibody trajectory",
+    "type": "host measurement",
+    "definition": "The pattern of a defined serum antibody measurement over successive visits.",
+    "apart": "Use the same assay and reference visit to compare trajectories. The change in a titer does not identify how many cells have survived.",
+    "aliases": []
+  },
+  {
+    "id": "event.bowel-activity",
+    "label": "Persistence of intestinal symptoms",
+    "type": "clinical event",
+    "definition": "Continuing bowel symptoms or inflammation during the study’s observation window.",
+    "apart": "Diarrhea, persistent histological inflammation and an infection with an identified organism are distinct observations.",
+    "aliases": []
+  },
+  {
+    "id": "design.sample-provision",
+    "label": "Availability of follow-up specimens",
+    "type": "design or analysis term",
+    "definition": "The fraction of people or visits contributing a specimen suitable for the reported comparison.",
+    "apart": "A person who no longer provides a specimen cannot be counted as having a negative test. Illness and recovery may both affect availability.",
+    "aliases": []
+  },
+  {
+    "id": "design.concurrent-treatment",
+    "label": "Concurrent treatment exposure",
+    "type": "design or analysis term",
+    "definition": "Amount or duration of another treatment received during observation of the main intervention.",
+    "apart": "Subsequent care can differ between randomized groups. Its effect cannot be separated by interpreting the assignment as a comparison of single agents.",
+    "aliases": [
+      "Co-treatment",
+      "Concomitant therapy"
     ]
   }
 ]

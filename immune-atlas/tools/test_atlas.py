@@ -119,7 +119,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (141, 750, 448, 772))
+                         (141, 750, 448, 832))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 369, "PATHOGEN": 304, "CONTEXT": 77})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 159)
@@ -291,6 +291,25 @@ class AtlasTests(unittest.TestCase):
                                              self.obs, self.sources), (["NCT00120523"], []))
         self.assertNotEqual(self.obs["epidermal-trial"]["study"],
                             self.obs["petite-eczema"]["study"])
+
+    def test_definition_matches_the_observation(self):
+        # Naming a disease or a probe alone leaves the measured outcome unspecified.
+        for key in ("ms-toxoid", "myeloma-cohort-stage", "promise-samples"):
+            data = copy.deepcopy(self.data)
+            row = build.index(data["observations"])[key]
+            row["terms"] = [t for t in row["terms"] if self.terms[t]["type"] not in
+                            ("clinical event", "host measurement", "design or analysis term")]
+            self.assertTrue(row["terms"])
+            with self.assertRaisesRegex(ValueError, "missing direct outcome or design definition"):
+                build.validate(data)
+        for key in ("ra-air", "melanoma-infection", "rheum-igg", "myeloma-cohort-stage"):
+            self.assertIn("ev.serious-or-severe-infection", self.obs[key]["terms"])
+            self.assertNotIn("ev.serious-infection-adverse-event", self.obs[key]["terms"])
+        self.assertIn("ev.serious-infection-adverse-event", self.obs["P02-P3"]["terms"])
+        self.assertIn("read.node-yield", self.obs["node-yield"]["terms"])
+        self.assertIn("read.node-frequency", self.obs["hiv-node-change"]["terms"])
+        self.assertIn("hm.antibody-threshold-attainment", self.obs["nkr-antibody"]["terms"])
+        self.assertIn("hm.humoral-vaccine-response", self.obs["ms-toxoid"]["terms"])
 
     def test_all_clinical_observations_have_a_reverse_path(self):
         index = self.markdown["CLINICAL.md"].split('<a id="clinical"></a>')[-1]

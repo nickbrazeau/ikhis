@@ -357,13 +357,13 @@ A definition may serve as a reference without a corresponding record. Counts of 
 | Term type | All terms | On a question or observation |
 |---|---:|---:|
 | Cell or cell state | 49 | 49 |
-| Clinical event | 94 | 59 |
-| Design or analysis term | 76 | 35 |
+| Clinical event | 116 | 83 |
+| Design or analysis term | 78 | 37 |
 | Function | 75 | 75 |
-| Host measurement | 141 | 116 |
+| Host measurement | 178 | 159 |
 | Immune state | 82 | 73 |
 | Molecule or complex | 59 | 59 |
-| Organism or syndrome | 48 | 36 |
+| Organism or syndrome | 47 | 35 |
 | Perturbation | 102 | 93 |
 | Study distinction | 10 | 8 |
 | Tissue or compartment | 36 | 36 |

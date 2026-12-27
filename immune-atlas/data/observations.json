@@ -160,7 +160,8 @@
     "terms": [
       "state.fcas",
       "state.caps",
-      "site.skin"
+      "site.skin",
+      "read.trigger-time"
     ],
     "study": "PMID-15541451",
     "id": "cold-symptoms",
@@ -186,7 +187,8 @@
       "state.caps",
       "site.skin",
       "site.blood",
-      "mol.il1"
+      "mol.il1",
+      "hm.skin-biopsy-gene-expression"
     ],
     "study": "PMID-15541451",
     "id": "cold-sites",
@@ -211,7 +213,8 @@
       "state.fcas",
       "state.caps",
       "cell.monocyte",
-      "mol.il1b"
+      "mol.il1b",
+      "hm.stimulated-cytokine-production"
     ],
     "study": "PMID-17320940",
     "id": "cold-secretion",
@@ -235,7 +238,8 @@
     "terms": [
       "state.caps",
       "drug.canakinumab",
-      "ev.infection-adverse-event"
+      "ev.infection-adverse-event",
+      "event.safety-record"
     ],
     "study": "PMID-21859692",
     "id": "caps-followup",
@@ -260,7 +264,8 @@
       "state.caps",
       "drug.canakinumab",
       "da.randomized-withdrawal",
-      "fn.limit-activation"
+      "fn.limit-activation",
+      "read.flare-course"
     ],
     "study": "PMID-19494217",
     "id": "caps-activity",
@@ -362,7 +367,8 @@
     "terms": [
       "state.lad",
       "cell.neutrophil",
-      "site.blood"
+      "site.blood",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "study": "PMID-38578558",
     "id": "lad-count",
@@ -493,7 +499,9 @@
     "terms": [
       "state.mhc-def",
       "mol.mhcii",
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.reported-history",
+      "ev.syndrome-defined-infection"
     ],
     "study": "PMID-38996837",
     "id": "mhc-pneumonia",
@@ -518,7 +526,8 @@
       "site.node",
       "cell.tfh",
       "site.gc",
-      "pt.influenza-vaccine"
+      "pt.influenza-vaccine",
+      "read.cell-signal"
     ],
     "study": "PMID-35028536",
     "id": "node-tfh",
@@ -756,7 +765,8 @@
       "read.complex",
       "mol.complement",
       "site.spleen",
-      "fn.complex-disposal"
+      "fn.complex-disposal",
+      "read.splenic-retention"
     ],
     "study": "PMID-1430231",
     "id": "complex-spleen",
@@ -1160,7 +1170,9 @@
       "state.ms",
       "mol.antibody",
       "cell.b",
-      "pt.toxoid"
+      "pt.toxoid",
+      "hm.humoral-vaccine-response",
+      "read.vaccine-antibody"
     ],
     "study": "NCT02545868",
     "id": "ms-toxoid",
@@ -1186,7 +1198,8 @@
       "state.ms",
       "mol.antibody",
       "cell.b",
-      "pt.pneumococcal-polysaccharide-vaccine"
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "read.vaccine-antibody"
     ],
     "study": "NCT02545868",
     "id": "ms-polysaccharide",
@@ -2403,7 +2416,9 @@
     "terms": [
       "site.saliva",
       "mol.iga",
-      "pt.sars-cov-2-mrna-vaccine"
+      "pt.sars-cov-2-mrna-vaccine",
+      "hm.binding-antibody-concentration",
+      "read.mucosal-antibody"
     ],
     "id": "saliva-iga",
     "arm": "HOST",
@@ -2427,7 +2442,9 @@
     "terms": [
       "mol.iga",
       "event.covid",
-      "site.airway"
+      "site.airway",
+      "hm.binding-antibody-concentration",
+      "read.mucosal-antibody"
     ],
     "id": "community-iga",
     "arm": "HOST",
@@ -2534,7 +2551,8 @@
       "site.blood",
       "mol.hladr",
       "cell.monocyte",
-      "fn.display"
+      "fn.display",
+      "read.cell-signal"
     ],
     "id": "sepsis-dr",
     "arm": "CONTEXT",
@@ -2562,7 +2580,8 @@
       "site.blood",
       "mol.hladr",
       "cell.monocyte",
-      "fn.display"
+      "fn.display",
+      "read.cell-signal"
     ],
     "id": "sepsis-dr-change",
     "arm": "CONTEXT",
@@ -2587,7 +2606,8 @@
       "state.icu",
       "og.sepsis",
       "event.secondary",
-      "site.blood"
+      "site.blood",
+      "ev.clinically-documented-infection"
     ],
     "id": "sepsis-secondary",
     "arm": "PATHOGEN",
@@ -2640,7 +2660,8 @@
     "terms": [
       "state.icu",
       "site.blood",
-      "event.secondary"
+      "event.secondary",
+      "ev.clinically-documented-infection"
     ],
     "id": "icu-secondary",
     "arm": "PATHOGEN",
@@ -2739,7 +2760,8 @@
     "contrast": "Cases within the surgical cohort",
     "window": "Chest imaging at 72 hours",
     "terms": [
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.syndrome-defined-infection"
     ],
     "id": "resection-pneumonia",
     "arm": "PATHOGEN",
@@ -2793,7 +2815,8 @@
       "site.blood",
       "mol.il1b",
       "fn.sense-injury",
-      "fn.distinguish-repeated"
+      "fn.distinguish-repeated",
+      "hm.stimulated-cytokine-production"
     ],
     "id": "urate-history",
     "arm": "HOST",
@@ -2820,7 +2843,8 @@
       "mol.inflammasome",
       "cell.monocyte",
       "mol.il1b",
-      "fn.sense-injury"
+      "fn.sense-injury",
+      "hm.stimulated-cytokine-production"
     ],
     "id": "urate-monocytes",
     "arm": "HOST",
@@ -2844,7 +2868,8 @@
     "terms": [
       "state.gout",
       "drug.canakinumab",
-      "mol.il1b"
+      "mol.il1b",
+      "read.flare-course"
     ],
     "id": "gout-recurrence",
     "arm": "HOST",
@@ -2869,7 +2894,8 @@
       "state.gout",
       "drug.canakinumab",
       "mol.il1b",
-      "og.upper-respiratory-tract-infection"
+      "og.upper-respiratory-tract-infection",
+      "event.safety-record"
     ],
     "id": "gout-infection",
     "arm": "PATHOGEN",
@@ -2895,7 +2921,8 @@
       "mol.il1b",
       "state.fmf",
       "mol.crp",
-      "ev.fever"
+      "ev.fever",
+      "read.flare-course"
     ],
     "id": "fmf-control",
     "arm": "HOST",
@@ -2921,7 +2948,8 @@
       "mol.il1b",
       "state.fmf",
       "ev.serious-or-severe-infection",
-      "ev.infection-any"
+      "ev.infection-any",
+      "event.safety-record"
     ],
     "id": "fmf-infections",
     "arm": "PATHOGEN",
@@ -2947,7 +2975,8 @@
       "mol.il1b",
       "state.mkd",
       "mol.crp",
-      "ev.fever"
+      "ev.fever",
+      "read.flare-course"
     ],
     "id": "mkd-control",
     "arm": "HOST",
@@ -2973,7 +3002,8 @@
       "mol.il1b",
       "state.mkd",
       "ev.serious-or-severe-infection",
-      "ev.infection-any"
+      "ev.infection-any",
+      "event.safety-record"
     ],
     "id": "mkd-infections",
     "arm": "PATHOGEN",
@@ -2999,7 +3029,8 @@
       "mol.il1b",
       "state.traps",
       "mol.crp",
-      "ev.fever"
+      "ev.fever",
+      "read.flare-course"
     ],
     "id": "traps-control",
     "arm": "HOST",
@@ -3025,7 +3056,8 @@
       "mol.il1b",
       "state.traps",
       "ev.serious-or-severe-infection",
-      "ev.infection-any"
+      "ev.infection-any",
+      "event.safety-record"
     ],
     "id": "traps-infections",
     "arm": "PATHOGEN",
@@ -3050,7 +3082,8 @@
       "drug.canakinumab",
       "state.fmf",
       "mol.il1b",
-      "ev.fever"
+      "ev.fever",
+      "read.flare-course"
     ],
     "id": "fmf-extension",
     "arm": "HOST",
@@ -3152,7 +3185,9 @@
     "window": "Clinical history among those assessed in 2009–2023",
     "terms": [
       "state.lad",
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.reported-history",
+      "ev.syndrome-defined-infection"
     ],
     "id": "lad-pneumonia",
     "arm": "PATHOGEN",
@@ -3227,7 +3262,8 @@
       "state.lad2",
       "cell.neutrophil",
       "site.skin",
-      "fn.recruit-cells-into-tissue"
+      "fn.recruit-cells-into-tissue",
+      "read.tissue-cell-density"
     ],
     "id": "lad2-skin",
     "arm": "HOST",
@@ -3301,7 +3337,8 @@
       "site.skin",
       "cell.eosinophil",
       "fn.respond-chemokine",
-      "cell.neutrophil"
+      "cell.neutrophil",
+      "read.tissue-cell-density"
     ],
     "id": "skin-eotaxin",
     "arm": "HOST",
@@ -3328,7 +3365,8 @@
       "cell.eosinophil",
       "fn.respond-chemokine",
       "cell.neutrophil",
-      "site.blood"
+      "site.blood",
+      "read.receptor-test"
     ],
     "id": "skin-eotaxin-receptor",
     "arm": "HOST",
@@ -3353,7 +3391,8 @@
       "site.skin",
       "mol.chemokine",
       "cell.eosinophil",
-      "fn.respond-chemokine"
+      "fn.respond-chemokine",
+      "read.tissue-cell-density"
     ],
     "id": "skin-ccl5",
     "arm": "HOST",
@@ -3378,7 +3417,8 @@
       "state.ms",
       "drug.fingolimod",
       "fn.circulate",
-      "site.blood"
+      "site.blood",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "informs-count",
     "arm": "HOST",
@@ -3479,7 +3519,8 @@
       "state.ms",
       "drug.fingolimod",
       "fn.circulate",
-      "site.blood"
+      "site.blood",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "fingolimod-return",
     "arm": "HOST",
@@ -3531,7 +3572,8 @@
       "cell.t",
       "cell.cd8",
       "cell.nk",
-      "pt.exercise"
+      "pt.exercise",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "exercise-lymphocytes",
     "arm": "HOST",
@@ -3556,7 +3598,8 @@
       "site.blood",
       "fn.circulate",
       "cell.monocyte",
-      "pt.exercise"
+      "pt.exercise",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "exercise-monocytes",
     "arm": "HOST",
@@ -3585,7 +3628,8 @@
       "cell.trm",
       "cell.cd4",
       "cell.cd8",
-      "fn.retain-and-organize-cells-at-a-site"
+      "fn.retain-and-organize-cells-at-a-site",
+      "read.tissue-cell-density"
     ],
     "id": "skin-remains",
     "arm": "HOST",
@@ -3668,7 +3712,9 @@
       "site.intestine",
       "mol.integrin",
       "cell.cd4",
-      "cell.cd8"
+      "cell.cd8",
+      "hm.intestinal-biopsy-immune-cells",
+      "read.cell-signal"
     ],
     "id": "gut-integrin-t",
     "arm": "HOST",
@@ -3695,7 +3741,9 @@
       "is.ulcerative-colitis",
       "site.intestine",
       "mol.integrin",
-      "cell.plasma"
+      "cell.plasma",
+      "hm.intestinal-biopsy-immune-cells",
+      "read.cell-signal"
     ],
     "id": "gut-integrin-plasma",
     "arm": "HOST",
@@ -3721,7 +3769,8 @@
       "is.inflammatory-bowel-disease",
       "site.intestine",
       "cell.dc",
-      "mol.integrin"
+      "mol.integrin",
+      "hm.intestinal-biopsy-immune-cells"
     ],
     "id": "gut-dendritic",
     "arm": "HOST",
@@ -3746,7 +3795,8 @@
       "state.celiac",
       "mol.hladq",
       "site.blood",
-      "mol.il2"
+      "mol.il2",
+      "read.plasma-cytokine"
     ],
     "id": "gluten-il2",
     "arm": "HOST",
@@ -3871,7 +3921,8 @@
       "cell.langerhans",
       "site.skin",
       "cell.t",
-      "fn.process"
+      "fn.process",
+      "read.division"
     ],
     "id": "langerhans-recall",
     "arm": "HOST",
@@ -3923,7 +3974,8 @@
     "terms": [
       "cell.cd8",
       "mol.mhci",
-      "fn.cross-present"
+      "fn.cross-present",
+      "read.recognition"
     ],
     "id": "melanoma-recall",
     "arm": "HOST",
@@ -3976,7 +4028,8 @@
       "site.skin",
       "cell.dc",
       "cell.langerhans",
-      "cell.b"
+      "cell.b",
+      "read.cell-signal"
     ],
     "id": "mhc-lineage",
     "arm": "CONTEXT",
@@ -4003,7 +4056,9 @@
       "site.skin",
       "cell.cd4",
       "mol.ifng",
-      "fn.display"
+      "fn.display",
+      "read.cell-signal",
+      "read.recognition"
     ],
     "id": "mhc-recognition",
     "arm": "HOST",
@@ -4026,7 +4081,9 @@
     "window": "Diagnosed from 2000–2019 with records through 2025",
     "terms": [
       "state.mhc-def",
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.reported-history",
+      "ev.syndrome-defined-infection"
     ],
     "id": "mhc-initial",
     "arm": "PATHOGEN",
@@ -4051,7 +4108,8 @@
       "state.mhc-def",
       "state.hct",
       "mol.hladr",
-      "site.blood"
+      "site.blood",
+      "read.cell-signal"
     ],
     "id": "mhc-transplant",
     "arm": "HOST",
@@ -4155,7 +4213,8 @@
       "mol.hladr",
       "cell.monocyte",
       "og.sepsis",
-      "state.icu"
+      "state.icu",
+      "read.cell-signal"
     ],
     "id": "gm-expression",
     "arm": "HOST",
@@ -4181,7 +4240,8 @@
       "mol.hladr",
       "cell.monocyte",
       "og.sepsis",
-      "state.icu"
+      "state.icu",
+      "read.ventilation-time"
     ],
     "id": "gm-ventilation",
     "arm": "HOST",
@@ -4336,7 +4396,8 @@
       "pt.influenza-vaccine",
       "fn.expand",
       "cell.tfh",
-      "cell.cd4"
+      "cell.cd4",
+      "read.node-yield"
     ],
     "id": "node-yield",
     "arm": "HOST",
@@ -4362,7 +4423,8 @@
       "site.gc",
       "pt.influenza-vaccine",
       "fn.expand",
-      "cell.b"
+      "cell.b",
+      "read.node-yield"
     ],
     "id": "node-b-yield",
     "arm": "HOST",
@@ -4417,7 +4479,8 @@
       "cell.tfh",
       "is.treated-hiv-infection",
       "cell.fdc",
-      "fn.organize-contact"
+      "fn.organize-contact",
+      "read.node-frequency"
     ],
     "id": "hiv-follicle",
     "arm": "CONTEXT",
@@ -4444,7 +4507,8 @@
       "cell.tfh",
       "is.treated-hiv-infection",
       "fn.organize-contact",
-      "site.blood"
+      "site.blood",
+      "read.node-frequency"
     ],
     "id": "hiv-node-change",
     "arm": "HOST",
@@ -4470,7 +4534,8 @@
       "site.gc",
       "cell.tfr",
       "cell.tfh",
-      "fn.organize-contact"
+      "fn.organize-contact",
+      "read.tissue-cell-density"
     ],
     "id": "tfr-location",
     "arm": "CONTEXT",
@@ -4498,7 +4563,8 @@
       "cell.tfh",
       "fn.organize-contact",
       "mol.igg",
-      "cell.b"
+      "cell.b",
+      "read.secretion-igg"
     ],
     "id": "tfr-igg",
     "arm": "HOST",
@@ -4630,7 +4696,9 @@
     "terms": [
       "fn.switch-class",
       "cell.memory-b",
-      "mol.igm"
+      "mol.igm",
+      "hm.blood-leukocyte-subset-counts",
+      "read.memory-b-fraction"
     ],
     "id": "switch-phenotype",
     "arm": "CONTEXT",
@@ -4657,7 +4725,8 @@
       "mol.igm",
       "pt.diagnostic-vaccine-challenge",
       "state.cd40l",
-      "mol.cd40l"
+      "mol.cd40l",
+      "read.vaccine-antibody"
     ],
     "id": "switch-test",
     "arm": "HOST",
@@ -4711,7 +4780,9 @@
       "state.cd40l",
       "mol.cd40l",
       "fn.switch-class",
-      "cell.memory-b"
+      "cell.memory-b",
+      "hm.blood-leukocyte-subset-counts",
+      "read.memory-b-fraction"
     ],
     "id": "cd40-memory",
     "arm": "CONTEXT",
@@ -4760,7 +4831,8 @@
     "window": "Diagnoses between 1964 and 2013",
     "terms": [
       "state.cd40l",
-      "event.pjp"
+      "event.pjp",
+      "ev.reported-history"
     ],
     "id": "xhigm-pneumocystis",
     "arm": "PATHOGEN",
@@ -4784,7 +4856,8 @@
     "terms": [
       "state.cd40l",
       "event.crypto-gut",
-      "site.liver"
+      "site.liver",
+      "ev.organism-detection"
     ],
     "id": "xhigm-parasite",
     "arm": "PATHOGEN",
@@ -4811,7 +4884,8 @@
       "cell.cd4",
       "cell.cd8",
       "cell.b",
-      "pt.thymectomy"
+      "pt.thymectomy",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "infant-thymus-count",
     "arm": "HOST",
@@ -4887,7 +4961,8 @@
       "site.thymus",
       "fn.select-thymus",
       "site.blood",
-      "pt.thymectomy"
+      "pt.thymectomy",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "neonate-thymus-count",
     "arm": "HOST",
@@ -5097,7 +5172,8 @@
       "site.gc",
       "cell.b",
       "pt.sars-cov-2-mrna-vaccine",
-      "fn.select-clones"
+      "fn.select-clones",
+      "read.germinal-response"
     ],
     "id": "mrna-node",
     "arm": "HOST",
@@ -5124,7 +5200,8 @@
       "site.gc",
       "cell.b",
       "pt.sars-cov-2-mrna-vaccine",
-      "fn.select-clones"
+      "fn.select-clones",
+      "read.germinal-response"
     ],
     "id": "graft-node",
     "arm": "HOST",
@@ -5152,7 +5229,8 @@
       "cell.b",
       "cell.tfh",
       "site.blood",
-      "mol.antibody"
+      "mol.antibody",
+      "read.germinal-response"
     ],
     "id": "hiv-node-vaccines",
     "arm": "HOST",
@@ -5178,7 +5256,8 @@
       "pt.sars-cov-2-mrna-vaccine",
       "event.covid",
       "mol.igg",
-      "read.detection"
+      "read.detection",
+      "hm.antibody-threshold-attainment"
     ],
     "id": "nkr-antibody",
     "arm": "HOST",
@@ -5254,7 +5333,8 @@
       "cell.neutrophil",
       "mol.complement",
       "fn.coat",
-      "mol.c3"
+      "mol.c3",
+      "read.complement-deposition"
     ],
     "id": "dying-coat",
     "arm": "HOST",
@@ -5360,7 +5440,8 @@
       "mol.complement",
       "fn.activate-complement",
       "mol.terminal",
-      "site.blood"
+      "site.blood",
+      "read.terminal-complex"
     ],
     "id": "dialysis-complex",
     "arm": "HOST",
@@ -5385,7 +5466,8 @@
       "state.dialysis",
       "mol.complement",
       "fn.activate-complement",
-      "site.blood"
+      "site.blood",
+      "read.complement-capacity"
     ],
     "id": "dialysis-capacity",
     "arm": "HOST",
@@ -5432,7 +5514,8 @@
     "terms": [
       "site.spleen",
       "cell.red",
-      "fn.filter"
+      "fn.filter",
+      "read.splenic-retention"
     ],
     "id": "spleen-filter",
     "arm": "HOST",
@@ -5633,7 +5716,8 @@
       "state.sca",
       "drug.penicillin",
       "event.pneumococcus",
-      "pt.pneumococcal-polysaccharide-vaccine"
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "ev.bacterial-infection"
     ],
     "id": "props-later",
     "arm": "PATHOGEN",
@@ -5658,7 +5742,9 @@
       "event.pneumococcus",
       "pt.pneumococcal-vaccine",
       "state.asplenia",
-      "mol.antibody"
+      "mol.antibody",
+      "hm.binding-antibody-concentration",
+      "read.vaccine-antibody"
     ],
     "id": "pneumo-binding",
     "arm": "HOST",
@@ -5683,7 +5769,8 @@
       "event.pneumococcus",
       "pt.pneumococcal-vaccine",
       "state.asplenia",
-      "fn.coat"
+      "fn.coat",
+      "read.opa"
     ],
     "id": "pneumo-functional",
     "arm": "HOST",
@@ -5733,7 +5820,9 @@
     "terms": [
       "pt.pneumococcal-conjugate-vaccine",
       "event.pneumococcus",
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.bacterial-infection",
+      "ev.respiratory-illness"
     ],
     "id": "capita-pneumonia",
     "arm": "PATHOGEN",
@@ -5756,7 +5845,9 @@
     "window": "Mean 3.97 years",
     "terms": [
       "pt.pneumococcal-conjugate-vaccine",
-      "event.pneumococcus"
+      "event.pneumococcus",
+      "ev.bacterial-infection",
+      "event.invasive-disease"
     ],
     "id": "capita-invasive",
     "arm": "PATHOGEN",
@@ -5779,7 +5870,8 @@
     "window": "Mean 3.97 years",
     "terms": [
       "pt.pneumococcal-conjugate-vaccine",
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.respiratory-illness"
     ],
     "id": "capita-all",
     "arm": "PATHOGEN",
@@ -5831,7 +5923,8 @@
       "state.pnh",
       "drug.eculizumab",
       "mol.c5",
-      "cell.red"
+      "cell.red",
+      "read.hgb"
     ],
     "id": "pnh-stable",
     "arm": "HOST",
@@ -5881,7 +5974,8 @@
     "terms": [
       "drug.eculizumab",
       "event.meningococcal",
-      "state.pnh"
+      "state.pnh",
+      "ev.bacterial-infection"
     ],
     "access": "Article and tables",
     "id": "c5-us-history",
@@ -5905,7 +5999,9 @@
     "window": "March 2007 to October 2024 for this product",
     "terms": [
       "drug.eculizumab",
-      "event.meningococcal"
+      "event.meningococcal",
+      "ev.bacterial-infection",
+      "event.safety-record"
     ],
     "id": "c5-global",
     "arm": "PATHOGEN",
@@ -6085,7 +6181,8 @@
       "mol.perforin",
       "mol.cd107",
       "fn.release-granule",
-      "read.lysis"
+      "read.lysis",
+      "read.response-classifier"
     ],
     "id": "hlh-assays",
     "arm": "HOST",
@@ -6110,7 +6207,8 @@
       "state.hlh",
       "is.haemophagocytic-lymphohistiocytosis",
       "event.ebv",
-      "og.cytomegalovirus"
+      "og.cytomegalovirus",
+      "event.concurrent"
     ],
     "id": "hlh-concurrent",
     "arm": "PATHOGEN",
@@ -6312,7 +6410,8 @@
       "site.skin",
       "cell.ctl",
       "fn.recognize-cell",
-      "fn.kill-cell"
+      "fn.kill-cell",
+      "read.target-damage"
     ],
     "id": "vitiligo-target",
     "arm": "HOST",
@@ -6386,7 +6485,9 @@
     "terms": [
       "state.vitiligo",
       "drug.rux-cream",
-      "event.nasopharyngitis"
+      "event.nasopharyngitis",
+      "ev.respiratory-illness",
+      "event.safety-record"
     ],
     "id": "vitiligo-nose",
     "arm": "PATHOGEN",
@@ -6563,7 +6664,8 @@
       "pt.transfer-tcells",
       "site.blood",
       "fn.recognize-cell",
-      "fn.monitor-cellular"
+      "fn.monitor-cellular",
+      "read.cmv-spot"
     ],
     "id": "transfer-frequency",
     "arm": "HOST",
@@ -6590,7 +6692,8 @@
       "pt.transfer-tcells",
       "event.ebv",
       "event.adeno",
-      "og.cytomegalovirus"
+      "og.cytomegalovirus",
+      "event.infection-response"
     ],
     "id": "transfer-response",
     "arm": "PATHOGEN",
@@ -6614,7 +6717,8 @@
     "terms": [
       "is.after-allogeneic-hsct",
       "pt.transfer-tcells",
-      "og.cytomegalovirus"
+      "og.cytomegalovirus",
+      "event.antiviral-use"
     ],
     "id": "cmv-treatment-use",
     "arm": "PATHOGEN",
@@ -6767,7 +6871,8 @@
     "terms": [
       "event.rsv",
       "pt.maternal-rsv",
-      "site.airway"
+      "site.airway",
+      "event.infant-lri"
     ],
     "id": "matisse-severe-90",
     "arm": "PATHOGEN",
@@ -6791,7 +6896,8 @@
     "terms": [
       "event.rsv",
       "pt.maternal-rsv",
-      "site.airway"
+      "site.airway",
+      "event.infant-lri"
     ],
     "id": "matisse-severe-180",
     "arm": "PATHOGEN",
@@ -6815,7 +6921,8 @@
     "terms": [
       "pt.maternal-rsv",
       "event.rsv",
-      "site.airway"
+      "site.airway",
+      "event.infant-lri"
     ],
     "id": "matisse-primary",
     "arm": "PATHOGEN",
@@ -6840,7 +6947,8 @@
     "terms": [
       "pt.maternal-rsv",
       "event.rsv",
-      "site.airway"
+      "site.airway",
+      "event.infant-lri"
     ],
     "id": "matisse-primary-severe",
     "arm": "PATHOGEN",
@@ -7172,7 +7280,9 @@
       "fn.transfer",
       "mol.iga",
       "fn.local-antibody",
-      "fn.bind"
+      "fn.bind",
+      "hm.binding-antibody-concentration",
+      "read.mucosal-antibody"
     ],
     "id": "dhaka-milk",
     "arm": "HOST",
@@ -7277,7 +7387,8 @@
       "mol.fc",
       "mol.complement",
       "fn.engulf",
-      "read.uptake"
+      "read.uptake",
+      "read.complement-deposition"
     ],
     "id": "sa-fc-activity",
     "arm": "HOST",
@@ -7387,7 +7498,8 @@
       "og.varicella-zoster-virus",
       "cell.plasma",
       "fn.secrete",
-      "cell.cd4"
+      "cell.cd4",
+      "read.secreting"
     ],
     "id": "marrow-varicella",
     "arm": "HOST",
@@ -7583,7 +7695,9 @@
       "mol.igg",
       "pt.immunoglobulin-replacement",
       "pt.pneumococcal-polysaccharide-vaccine",
-      "pt.diagnostic-vaccine-challenge"
+      "pt.diagnostic-vaccine-challenge",
+      "hm.humoral-vaccine-response",
+      "read.vaccine-antibody"
     ],
     "id": "myeloma-challenge",
     "arm": "HOST",
@@ -7608,7 +7722,7 @@
       "is.multiple-myeloma",
       "mol.igg",
       "pt.immunoglobulin-replacement",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-or-severe-infection"
     ],
     "id": "myeloma-serious",
     "arm": "PATHOGEN",
@@ -7634,7 +7748,8 @@
       "mol.igg",
       "pt.immunoglobulin-replacement",
       "og.pneumonia",
-      "og.sepsis"
+      "og.sepsis",
+      "ev.syndrome-defined-infection"
     ],
     "id": "myeloma-invasive",
     "arm": "PATHOGEN",
@@ -7661,7 +7776,9 @@
       "mol.igg",
       "cell.b",
       "fn.recall-antigen",
-      "pt.toxoid"
+      "pt.toxoid",
+      "hm.humoral-vaccine-response",
+      "read.vaccine-antibody"
     ],
     "id": "ra-tetanus",
     "arm": "HOST",
@@ -7687,7 +7804,9 @@
       "state.ra",
       "mol.igg",
       "cell.b",
-      "pt.pneumococcal-polysaccharide-vaccine"
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "hm.humoral-vaccine-response",
+      "read.vaccine-antibody"
     ],
     "id": "ra-capsule",
     "arm": "HOST",
@@ -7713,7 +7832,8 @@
       "state.ra",
       "mol.igg",
       "cell.b",
-      "pt.new-antigen-vaccination"
+      "pt.new-antigen-vaccination",
+      "read.vaccine-antibody"
     ],
     "id": "ra-new",
     "arm": "HOST",
@@ -7738,7 +7858,7 @@
       "drug.rituximab",
       "state.ra",
       "mol.igg",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-or-severe-infection"
     ],
     "id": "ra-air",
     "arm": "PATHOGEN",
@@ -7764,7 +7884,7 @@
       "state.ra",
       "mol.igg",
       "is.hypogammaglobulinaemia",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-or-severe-infection"
     ],
     "id": "rheum-igg",
     "arm": "PATHOGEN",
@@ -7790,7 +7910,8 @@
       "state.ra",
       "mol.igg",
       "is.hypogammaglobulinaemia",
-      "pt.diagnostic-vaccine-challenge"
+      "pt.diagnostic-vaccine-challenge",
+      "read.vaccine-antibody"
     ],
     "id": "rheum-challenge",
     "arm": "HOST",
@@ -7814,7 +7935,8 @@
     "terms": [
       "state.siga",
       "pt.pneumococcal-polysaccharide-vaccine",
-      "mol.igg"
+      "mol.igg",
+      "read.vaccine-antibody"
     ],
     "id": "siga-response",
     "arm": "HOST",
@@ -7839,7 +7961,8 @@
       "state.siga",
       "pt.pneumococcal-polysaccharide-vaccine",
       "mol.igg",
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.reported-history"
     ],
     "id": "siga-history",
     "arm": "PATHOGEN",
@@ -7863,7 +7986,8 @@
     "terms": [
       "state.siga",
       "pt.pneumococcal-vaccine",
-      "mol.igg"
+      "mol.igg",
+      "read.vaccine-antibody"
     ],
     "id": "siga-igg2",
     "arm": "HOST",
@@ -7888,7 +8012,8 @@
       "state.siga",
       "pt.pneumococcal-vaccine",
       "mol.igg",
-      "og.upper-respiratory-tract-infection"
+      "og.upper-respiratory-tract-infection",
+      "ev.reported-history"
     ],
     "id": "siga-history-other",
     "arm": "PATHOGEN",
@@ -7914,7 +8039,8 @@
       "site.airway",
       "mol.igg",
       "mol.igm",
-      "fn.local-antibody"
+      "fn.local-antibody",
+      "read.tissue-cell-density"
     ],
     "id": "siga-nasal",
     "arm": "CONTEXT",
@@ -7941,7 +8067,8 @@
       "mol.igg",
       "mol.igm",
       "fn.local-antibody",
-      "og.upper-respiratory-tract-infection"
+      "og.upper-respiratory-tract-infection",
+      "ev.reported-history"
     ],
     "id": "siga-nasal-history",
     "arm": "PATHOGEN",
@@ -7990,7 +8117,9 @@
       "is.x-linked-agammaglobulinaemia",
       "pt.influenza-vaccine",
       "cell.cd4",
-      "site.blood"
+      "site.blood",
+      "hm.antigen-specific-t-cell-response",
+      "read.recognition"
     ],
     "id": "xla-response",
     "arm": "HOST",
@@ -8043,7 +8172,8 @@
       "is.common-variable-immunodeficiency",
       "pt.immunoglobulin-replacement",
       "mol.igg",
-      "og.pneumonia"
+      "og.pneumonia",
+      "ev.syndrome-defined-infection"
     ],
     "id": "xla-pneumonia",
     "arm": "PATHOGEN",
@@ -8094,7 +8224,8 @@
       "is.multiple-myeloma",
       "mol.igg",
       "pt.pneumococcal-polysaccharide-vaccine",
-      "pt.toxoid"
+      "pt.toxoid",
+      "read.vaccine-antibody"
     ],
     "id": "myeloma-cohort-response",
     "arm": "HOST",
@@ -8118,7 +8249,7 @@
     "terms": [
       "is.multiple-myeloma",
       "mol.igg",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-or-severe-infection"
     ],
     "id": "myeloma-cohort-stage",
     "arm": "PATHOGEN",
@@ -8245,7 +8376,8 @@
       "read.hbs",
       "fn.persist",
       "event.hbv",
-      "read.hbc"
+      "read.hbc",
+      "event.hbv-new"
     ],
     "id": "alaska-core",
     "arm": "PATHOGEN",
@@ -8271,7 +8403,8 @@
       "read.hbs",
       "fn.persist",
       "event.hbv",
-      "read.hbc"
+      "read.hbc",
+      "event.hbv-illness"
     ],
     "id": "alaska-disease",
     "arm": "PATHOGEN",
@@ -8345,7 +8478,8 @@
     "window": "January 2000 through December 2003",
     "terms": [
       "pt.menc",
-      "event.meningococcal"
+      "event.meningococcal",
+      "event.vaccine-failure"
     ],
     "id": "menc-breakthrough",
     "arm": "PATHOGEN",
@@ -8495,7 +8629,8 @@
       "pt.hepatitis-b-vaccine",
       "read.hbs",
       "event.hbv",
-      "read.hbc"
+      "read.hbc",
+      "event.hbv-new"
     ],
     "id": "mil-hbv-events",
     "arm": "PATHOGEN",
@@ -8520,7 +8655,8 @@
       "state.hiv",
       "pt.hepatitis-b-vaccine",
       "read.hbs",
-      "event.hbv"
+      "event.hbv",
+      "event.hbv-persistence"
     ],
     "id": "mil-hbv-chronic",
     "arm": "PATHOGEN",
@@ -8545,7 +8681,8 @@
       "state.hiv",
       "pt.hepatitis-b-vaccine",
       "read.hbs",
-      "event.hbv"
+      "event.hbv",
+      "event.hbv-new"
     ],
     "id": "mil-hbv-overall",
     "arm": "PATHOGEN",
@@ -8693,7 +8830,7 @@
     "window": "Days 32–365 after the index date",
     "terms": [
       "event.measles",
-      "event.secondary"
+      "event.admission-any"
     ],
     "id": "measles-admission",
     "arm": "PATHOGEN",
@@ -8746,7 +8883,9 @@
       "site.blood",
       "fn.recall-t",
       "mol.il2",
-      "mol.tnf"
+      "mol.tnf",
+      "hm.antigen-specific-t-cell-response",
+      "read.recognition"
     ],
     "id": "rtss-tcells",
     "arm": "HOST",
@@ -9002,7 +9141,9 @@
       "ev.herpes-zoster",
       "cell.t",
       "mol.antibody",
-      "ev.zoster-associated-pain"
+      "ev.zoster-associated-pain",
+      "hm.binding-antibody-concentration",
+      "read.serum-trajectory"
     ],
     "id": "sps-course",
     "arm": "CONTEXT",
@@ -9031,7 +9172,8 @@
       "cell.cd4",
       "mol.ifng",
       "mol.il17",
-      "site.blood"
+      "site.blood",
+      "read.recognition"
     ],
     "id": "pertussis-tonsil",
     "arm": "HOST",
@@ -9060,7 +9202,8 @@
       "cell.cd4",
       "mol.ifng",
       "mol.il17",
-      "site.airway"
+      "site.airway",
+      "read.recognition"
     ],
     "id": "pertussis-nasal",
     "arm": "HOST",
@@ -9084,7 +9227,9 @@
     "terms": [
       "pt.pertussis",
       "event.pertussis",
-      "site.airway"
+      "site.airway",
+      "ev.respiratory-illness",
+      "ev.organism-confirmed-infection"
     ],
     "id": "pertussis-clinical",
     "arm": "PATHOGEN",
@@ -9111,7 +9256,9 @@
       "cell.cd8",
       "fn.recall-t",
       "site.blood",
-      "da.human-exposure"
+      "da.human-exposure",
+      "hm.antigen-specific-t-cell-response",
+      "read.recognition"
     ],
     "id": "flu-challenge-memory",
     "arm": "HOST",
@@ -9393,7 +9540,9 @@
       "drug.rituximab",
       "pt.toxoid",
       "cell.b",
-      "fn.persist"
+      "fn.persist",
+      "hm.binding-antibody-concentration",
+      "read.serum-trajectory"
     ],
     "id": "trialnet-existing",
     "arm": "HOST",
@@ -9447,7 +9596,8 @@
       "pt.toxoid",
       "cell.b",
       "fn.recall-b",
-      "site.blood"
+      "site.blood",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "trialnet-b-count",
     "arm": "HOST",
@@ -9501,7 +9651,9 @@
       "cell.plasmablast",
       "fn.recall-b",
       "pt.toxoid",
-      "mol.igg"
+      "mol.igg",
+      "read.boost",
+      "read.vaccine-antibody"
     ],
     "id": "hct-recall-serum",
     "arm": "HOST",
@@ -9528,7 +9680,9 @@
       "cell.plasmablast",
       "fn.recall-b",
       "pt.pneumococcal-conjugate-vaccine",
-      "mol.igg"
+      "mol.igg",
+      "hm.antibody-threshold-attainment",
+      "read.vaccine-antibody"
     ],
     "id": "hct-pneumococcus",
     "arm": "HOST",
@@ -9552,7 +9706,9 @@
     "terms": [
       "is.after-allogeneic-hsct",
       "event.pneumococcus",
-      "pt.pneumococcal-vaccine"
+      "pt.pneumococcal-vaccine",
+      "ev.bacterial-infection",
+      "event.invasive-disease"
     ],
     "id": "hct-ipd",
     "arm": "PATHOGEN",
@@ -9605,7 +9761,8 @@
       "state.food-allergy",
       "fn.allergen",
       "mol.igg4",
-      "mol.ige"
+      "mol.ige",
+      "hm.binding-antibody-concentration"
     ],
     "id": "leap-serum",
     "arm": "HOST",
@@ -9758,7 +9915,8 @@
     "terms": [
       "pt.peanut-early",
       "is.atopic-dermatitis",
-      "fn.allergen"
+      "fn.allergen",
+      "read.allergic-diagnosis"
     ],
     "id": "leap-other",
     "arm": "HOST",
@@ -9964,7 +10122,8 @@
       "pt.grass",
       "fn.allergen",
       "mol.igg4",
-      "mol.ige"
+      "mol.ige",
+      "read.ige-inhibition"
     ],
     "id": "grass-inhibition",
     "arm": "HOST",
@@ -10016,7 +10175,8 @@
       "cell.treg",
       "mol.foxp3",
       "fn.regulatory",
-      "site.blood"
+      "site.blood",
+      "read.lineage-estimate"
     ],
     "id": "ipex-like-marker",
     "arm": "CONTEXT",
@@ -10068,7 +10228,8 @@
       "state.ipex",
       "cell.treg",
       "fn.regulatory",
-      "site.intestine"
+      "site.intestine",
+      "event.bowel-activity"
     ],
     "id": "ipex-enteropathy",
     "arm": "CONTEXT",
@@ -10146,7 +10307,9 @@
       "cell.treg",
       "mol.foxp3",
       "site.thymus",
-      "fn.select-thymus"
+      "fn.select-thymus",
+      "hm.blood-leukocyte-subset-counts",
+      "read.lineage-estimate"
     ],
     "id": "aire-regulators",
     "arm": "CONTEXT",
@@ -10199,7 +10362,9 @@
       "mol.il22",
       "fn.self-tolerance",
       "event.cmc",
-      "og.candida"
+      "og.candida",
+      "ev.reported-history",
+      "event.mucosal-candida"
     ],
     "id": "apeced-exceptions",
     "arm": "PATHOGEN",
@@ -10226,7 +10391,9 @@
       "event.cmc",
       "og.candida",
       "event.thrush",
-      "site.mouth"
+      "site.mouth",
+      "ev.reported-history",
+      "event.mucosal-candida"
     ],
     "id": "apeced-cmc",
     "arm": "PATHOGEN",
@@ -10251,7 +10418,8 @@
       "state.psoriasis",
       "drug.bimekizumab",
       "site.skin",
-      "fn.limit-injury"
+      "fn.limit-injury",
+      "hm.skin-biopsy-gene-expression"
     ],
     "id": "psoriasis-skin",
     "arm": "HOST",
@@ -10306,7 +10474,9 @@
       "mol.il17",
       "event.thrush",
       "og.candida",
-      "site.mouth"
+      "site.mouth",
+      "event.safety-record",
+      "event.mucosal-candida"
     ],
     "id": "psoriasis-oral",
     "arm": "PATHOGEN",
@@ -10332,7 +10502,9 @@
       "drug.bimekizumab",
       "event.thrush",
       "og.candida",
-      "site.mouth"
+      "site.mouth",
+      "event.safety-record",
+      "event.mucosal-candida"
     ],
     "id": "psoriasis-long",
     "arm": "PATHOGEN",
@@ -10383,7 +10555,8 @@
       "event.thrush",
       "site.mouth",
       "mol.il17",
-      "pt.anti-tnf-therapy"
+      "pt.anti-tnf-therapy",
+      "event.mucosal-candida"
     ],
     "id": "psoriasis-cohort",
     "arm": "PATHOGEN",
@@ -10412,7 +10585,8 @@
       "cell.treg",
       "cell.tfh",
       "cell.naive",
-      "mol.icos"
+      "mol.icos",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "stage1-regulators",
     "arm": "HOST",
@@ -10437,7 +10611,8 @@
       "state.t1d",
       "drug.abatacept",
       "fn.costimulate",
-      "fn.self-tolerance"
+      "fn.self-tolerance",
+      "read.diabetes-progression"
     ],
     "id": "stage1-progression",
     "arm": "HOST",
@@ -10538,7 +10713,9 @@
       "state.t1d",
       "drug.abatacept",
       "fn.recall-b",
-      "pt.toxoid"
+      "pt.toxoid",
+      "read.boost",
+      "read.vaccine-antibody"
     ],
     "id": "newdiabetes-tetanus",
     "arm": "HOST",
@@ -10563,7 +10740,8 @@
       "drug.abatacept",
       "state.ra",
       "mol.autoantibody",
-      "fn.self-tolerance"
+      "fn.self-tolerance",
+      "read.joint-image"
     ],
     "id": "ariaa-mri",
     "arm": "HOST",
@@ -10588,7 +10766,8 @@
       "drug.abatacept",
       "state.ra",
       "mol.autoantibody",
-      "fn.self-tolerance"
+      "fn.self-tolerance",
+      "read.arthritis-onset"
     ],
     "id": "apippra-primary",
     "arm": "HOST",
@@ -10614,7 +10793,8 @@
       "drug.abatacept",
       "state.ra",
       "mol.autoantibody",
-      "fn.self-tolerance"
+      "fn.self-tolerance",
+      "read.arthritis-onset"
     ],
     "id": "apippra-alto",
     "arm": "HOST",
@@ -10770,7 +10950,9 @@
       "mol.ctla4",
       "cell.cd4",
       "mol.icos",
-      "fn.checkpoint"
+      "fn.checkpoint",
+      "hm.t-cell-activation-marker",
+      "read.cell-signal"
     ],
     "id": "ipi-icos",
     "arm": "HOST",
@@ -10799,7 +10981,9 @@
       "cell.t",
       "fn.checkpoint",
       "cell.trm",
-      "cell.cd8"
+      "cell.cd8",
+      "hm.intestinal-biopsy-immune-cells",
+      "read.tissue-cell-density"
     ],
     "id": "checkpoint-sites",
     "arm": "CONTEXT",
@@ -10826,7 +11010,8 @@
       "is.ulcerative-colitis",
       "site.intestine",
       "cell.cd8",
-      "cell.trm"
+      "cell.trm",
+      "hm.intestinal-biopsy-immune-cells"
     ],
     "id": "checkpoint-cd8",
     "arm": "CONTEXT",
@@ -10853,7 +11038,8 @@
       "mol.pd1",
       "state.ircolitis",
       "pt.systemic-steroid",
-      "site.intestine"
+      "site.intestine",
+      "event.bowel-activity"
     ],
     "id": "colitis-care",
     "arm": "CONTEXT",
@@ -10903,7 +11089,10 @@
       "pt.checkpoint",
       "site.intestine",
       "og.clostridioides-difficile",
-      "state.ircolitis"
+      "state.ircolitis",
+      "event.concurrent",
+      "event.overlap-care",
+      "design.concurrent-treatment"
     ],
     "id": "checkpoint-overlap",
     "arm": "PATHOGEN",
@@ -10927,7 +11116,8 @@
     "terms": [
       "pt.checkpoint",
       "site.intestine",
-      "og.clostridioides-difficile"
+      "og.clostridioides-difficile",
+      "ev.recurrence"
     ],
     "id": "checkpoint-recurrence",
     "arm": "PATHOGEN",
@@ -10952,7 +11142,8 @@
       "pt.checkpoint",
       "pt.systemic-steroid",
       "pt.anti-tnf-therapy",
-      "ev.serious-infection-adverse-event"
+      "ev.serious-or-severe-infection",
+      "design.concurrent-treatment"
     ],
     "id": "melanoma-infection",
     "arm": "PATHOGEN",
@@ -11300,7 +11491,7 @@
       "is.multiple-myeloma",
       "is.after-autologous-hsct",
       "event.fn",
-      "ev.infection-adverse-event"
+      "ev.infection-any"
     ],
     "id": "pal-fever",
     "arm": "PATHOGEN",
@@ -11432,7 +11623,8 @@
       "event.post-tb",
       "site.lung",
       "fn.restore-organ",
-      "read.spirometry"
+      "read.spirometry",
+      "event.lung-function"
     ],
     "id": "blantyre-average",
     "arm": "PATHOGEN",
@@ -11458,7 +11650,8 @@
       "event.post-tb",
       "site.lung",
       "fn.restore-organ",
-      "read.spirometry"
+      "read.spirometry",
+      "event.lung-function"
     ],
     "id": "blantyre-individual",
     "arm": "PATHOGEN",
@@ -11803,7 +11996,8 @@
       "drug.methylprednisolone",
       "site.blood",
       "fn.limit-damage",
-      "mol.chemokine"
+      "mol.chemokine",
+      "read.circulating-protein"
     ],
     "id": "metcovid-signals",
     "arm": "HOST",
@@ -11830,7 +12024,8 @@
       "drug.methylprednisolone",
       "site.blood",
       "fn.limit-damage",
-      "mol.hmgb1"
+      "mol.hmgb1",
+      "read.circulating-protein"
     ],
     "id": "metcovid-injury",
     "arm": "HOST",
@@ -11910,7 +12105,9 @@
       "og.pneumonia",
       "fn.limit-damage",
       "mol.crp",
-      "mol.pct"
+      "mol.pct",
+      "hm.systemic-inflammation-marker",
+      "read.circulating-protein"
     ],
     "id": "step-proteins",
     "arm": "HOST",
@@ -11964,7 +12161,8 @@
       "drug.prednisone",
       "pt.systemic-steroid",
       "fn.limit-damage",
-      "read.stability"
+      "read.stability",
+      "event.clinical-stability"
     ],
     "id": "step-stable",
     "arm": "PATHOGEN",
@@ -12069,7 +12267,9 @@
       "fn.regain",
       "site.blood",
       "mol.il10",
-      "mol.il6"
+      "mol.il6",
+      "hm.systemic-inflammation-marker",
+      "read.circulating-protein"
     ],
     "id": "sepsis-exercise",
     "arm": "HOST",
@@ -12093,7 +12293,8 @@
     "terms": [
       "og.sepsis",
       "pt.rehab",
-      "fn.regain"
+      "fn.regain",
+      "read.physical-performance"
     ],
     "id": "sepsis-physical",
     "arm": "HOST",
@@ -12142,7 +12343,8 @@
     "terms": [
       "og.sepsis",
       "fn.regain",
-      "read.cognition"
+      "read.cognition",
+      "event.lasting-impairment"
     ],
     "id": "sepsis-cognitive",
     "arm": "PATHOGEN",
@@ -12166,7 +12368,8 @@
     "terms": [
       "og.sepsis",
       "fn.regain",
-      "read.adl"
+      "read.adl",
+      "event.lasting-impairment"
     ],
     "id": "sepsis-adl",
     "arm": "PATHOGEN",
@@ -12215,7 +12418,8 @@
     "terms": [
       "og.sepsis",
       "fn.regain",
-      "read.adl"
+      "read.adl",
+      "event.lasting-impairment"
     ],
     "id": "sepsis-symptoms",
     "arm": "PATHOGEN",
@@ -12316,7 +12520,8 @@
       "event.meningitis",
       "drug.dexamethasone",
       "fn.limit-damage",
-      "read.hearing"
+      "read.hearing",
+      "event.neurologic-sequelae"
     ],
     "id": "meningitis-late",
     "arm": "PATHOGEN",
@@ -12341,7 +12546,8 @@
       "event.meningitis",
       "drug.dexamethasone",
       "read.hearing",
-      "fn.restore-organ"
+      "fn.restore-organ",
+      "event.neurologic-sequelae"
     ],
     "id": "meningitis-audio",
     "arm": "PATHOGEN",
@@ -12393,7 +12599,8 @@
       "event.meningitis",
       "read.hearing",
       "fn.restore-organ",
-      "ev.death-any-cause"
+      "ev.death-any-cause",
+      "event.neurologic-sequelae"
     ],
     "id": "meningitis-survivors",
     "arm": "PATHOGEN",
@@ -12422,7 +12629,9 @@
       "cell.red",
       "ev.severe-malaria",
       "mol.hepcidin",
-      "mol.ferritin"
+      "mol.ferritin",
+      "read.circulating-protein",
+      "read.iron-status"
     ],
     "id": "iron-markers",
     "arm": "HOST",
@@ -12665,7 +12874,8 @@
       "pt.nutrition",
       "pt.wash",
       "fn.maintain-intestinal-barrier",
-      "event.diarrhea"
+      "event.diarrhea",
+      "event.diarrhea-report"
     ],
     "id": "wash-symptoms",
     "arm": "PATHOGEN",
@@ -12772,7 +12982,8 @@
       "site.thymus",
       "fn.thymic-output",
       "cell.naive",
-      "site.blood"
+      "site.blood",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "thymus-new",
     "arm": "HOST",
@@ -12877,7 +13088,8 @@
       "fn.thymic-output",
       "cell.naive",
       "cell.cd4",
-      "site.blood"
+      "site.blood",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "thymus-age",
     "arm": "CONTEXT",
@@ -13014,7 +13226,8 @@
       "fn.thymic-output",
       "cell.naive",
       "cell.cd4",
-      "is.malignancy"
+      "is.malignancy",
+      "read.thymus-image"
     ],
     "id": "adult-thymus",
     "arm": "HOST",
@@ -13180,7 +13393,9 @@
       "state.sjogren",
       "site.mouth",
       "og.candida",
-      "event.thrush"
+      "event.thrush",
+      "ev.clinically-documented-infection",
+      "event.mucosal-candida"
     ],
     "id": "saliva-disease",
     "arm": "PATHOGEN",
@@ -13433,7 +13648,8 @@
       "cell.mast",
       "mol.tryptase",
       "site.skin",
-      "fn.trigger-inflammation"
+      "fn.trigger-inflammation",
+      "read.tissue-cell-density"
     ],
     "id": "mast-inducible",
     "arm": "HOST",
@@ -13539,7 +13755,8 @@
       "mol.fcer1",
       "mol.ige",
       "cell.pdc",
-      "site.blood"
+      "site.blood",
+      "read.cell-signal"
     ],
     "id": "prose-surface",
     "arm": "HOST",
@@ -13566,7 +13783,8 @@
       "mol.fcer1",
       "mol.ige",
       "cell.pdc",
-      "site.blood"
+      "site.blood",
+      "event.exacerbation"
     ],
     "id": "prose-flares",
     "arm": "CONTEXT",
@@ -13591,7 +13809,9 @@
       "drug.omalizumab",
       "state.asthma",
       "og.rhinovirus",
-      "site.airway"
+      "site.airway",
+      "ev.respiratory-illness",
+      "ev.respiratory-virus-detection"
     ],
     "id": "prose-illness",
     "arm": "PATHOGEN",
@@ -13702,7 +13922,8 @@
     "terms": [
       "drug.litifilimab",
       "is.systemic-lupus-erythematosus",
-      "mol.bdca2"
+      "mol.bdca2",
+      "read.joint-count"
     ],
     "id": "lilac-joints",
     "arm": "HOST",
@@ -14048,7 +14269,8 @@
       "state.sad",
       "mol.igg",
       "fn.bind",
-      "fn.persist"
+      "fn.persist",
+      "read.vaccine-antibody"
     ],
     "id": "subclass-late",
     "arm": "HOST",
@@ -14073,7 +14295,8 @@
       "pt.pneumococcal-polysaccharide-vaccine",
       "state.sad",
       "fn.bind",
-      "event.pneumococcus"
+      "event.pneumococcus",
+      "read.vaccine-antibody"
     ],
     "id": "subclass-early",
     "arm": "HOST",
@@ -14099,7 +14322,8 @@
       "state.sad",
       "fn.bind",
       "event.pneumococcus",
-      "og.upper-respiratory-tract-infection"
+      "og.upper-respiratory-tract-infection",
+      "event.symptom-improvement"
     ],
     "id": "subclass-clinical",
     "arm": "PATHOGEN",
@@ -14232,7 +14456,8 @@
       "state.dialysis",
       "pt.hepatitis-b-vaccine",
       "read.hbs",
-      "event.hbv"
+      "event.hbv",
+      "event.hbv-new"
     ],
     "id": "dialysis-hbv",
     "arm": "PATHOGEN",
@@ -14339,7 +14564,8 @@
       "read.hbs",
       "read.adjuvant",
       "fn.persist",
-      "event.hbv"
+      "event.hbv",
+      "event.hbv-new"
     ],
     "id": "dialysis-incident",
     "arm": "PATHOGEN",
@@ -14368,7 +14594,8 @@
       "mol.ctla4",
       "cell.tfh",
       "cell.plasmablast",
-      "site.blood"
+      "site.blood",
+      "read.plasmablast-differentiation"
     ],
     "id": "bela-donor",
     "arm": "HOST",
@@ -14396,7 +14623,8 @@
       "pt.influenza-vaccine",
       "fn.costimulate",
       "site.blood",
-      "cell.plasmablast"
+      "cell.plasmablast",
+      "hm.circulating-plasmablasts"
     ],
     "id": "bela-blasts",
     "arm": "HOST",
@@ -14425,7 +14653,8 @@
       "fn.costimulate",
       "site.blood",
       "cell.memory-b",
-      "fn.select-clones"
+      "fn.select-clones",
+      "read.memory-b-fraction"
     ],
     "id": "bela-memory",
     "arm": "HOST",
@@ -14504,7 +14733,8 @@
     "terms": [
       "drug.belatacept",
       "state.kidney",
-      "og.cytomegalovirus"
+      "og.cytomegalovirus",
+      "event.cmv-reported"
     ],
     "id": "bela-pooled",
     "arm": "PATHOGEN",
@@ -14530,7 +14760,9 @@
       "site.blood",
       "cell.ctfh",
       "mol.icos",
-      "fn.differentiate"
+      "fn.differentiate",
+      "hm.t-cell-activation-marker",
+      "read.cell-signal"
     ],
     "id": "flu-age-activated",
     "arm": "HOST",
@@ -14557,7 +14789,9 @@
       "fn.differentiate",
       "cell.plasmablast",
       "cell.memory-b",
-      "mol.igg"
+      "mol.igg",
+      "hm.circulating-plasmablasts",
+      "read.memory-b-fraction"
     ],
     "id": "flu-age-plasma",
     "arm": "HOST",
@@ -14709,7 +14943,8 @@
       "mol.c1inh",
       "mol.c4",
       "pt.c1inh",
-      "fn.protease-control"
+      "fn.protease-control",
+      "read.inhibitor-activity"
     ],
     "id": "hae-protein",
     "arm": "HOST",
@@ -14734,7 +14969,8 @@
       "state.hae",
       "pt.c1inh",
       "mol.c1inh",
-      "fn.protease-control"
+      "fn.protease-control",
+      "read.flare-course"
     ],
     "id": "hae-attacks",
     "arm": "HOST",
@@ -14786,7 +15022,8 @@
       "state.hae",
       "pt.c1inh",
       "mol.c1inh",
-      "fn.protease-control"
+      "fn.protease-control",
+      "read.flare-course"
     ],
     "id": "hae-recombinant",
     "arm": "HOST",
@@ -15327,7 +15564,8 @@
       "state.copd",
       "site.airway",
       "cell.neutrophil",
-      "cell.epithelium"
+      "cell.epithelium",
+      "read.tissue-cell-density"
     ],
     "id": "bronchial-epi",
     "arm": "HOST",
@@ -15353,7 +15591,8 @@
       "og.rhinovirus",
       "state.copd",
       "site.airway",
-      "cell.eosinophil"
+      "cell.eosinophil",
+      "read.tissue-cell-density"
     ],
     "id": "bronchial-sub",
     "arm": "HOST",
@@ -15379,7 +15618,8 @@
       "og.rhinovirus",
       "state.copd",
       "site.airway",
-      "cell.eosinophil"
+      "cell.eosinophil",
+      "read.tissue-cell-density"
     ],
     "id": "bronchial-symptoms",
     "arm": "HOST",
@@ -15535,7 +15775,8 @@
       "site.airway",
       "mol.iga",
       "mol.igg",
-      "fn.local-antibody"
+      "fn.local-antibody",
+      "read.mucosal-antibody"
     ],
     "id": "influenza-surface",
     "arm": "CONTEXT",
@@ -15584,7 +15825,8 @@
       "da.human-exposure",
       "event.rsv",
       "ev.respiratory-illness",
-      "site.airway"
+      "site.airway",
+      "read.challenge-illness"
     ],
     "id": "rsv-challenge-illness",
     "arm": "HOST",
@@ -15613,7 +15855,8 @@
       "cell.plasmablast",
       "cell.memory-b",
       "mol.igg",
-      "mol.iga"
+      "mol.iga",
+      "read.secreting"
     ],
     "id": "rsv-challenge-b",
     "arm": "HOST",
@@ -15733,7 +15976,8 @@
     "contrast": "Antibody change in infected and uninfected participants",
     "window": "16–25 months of observation",
     "terms": [
-      "event.rsv"
+      "event.rsv",
+      "read.serum-trajectory"
     ],
     "id": "rsv-serum-decay",
     "arm": "CONTEXT",
@@ -15967,7 +16211,8 @@
       "state.cf",
       "pt.cftr",
       "site.airway",
-      "read.detection"
+      "read.detection",
+      "design.sample-provision"
     ],
     "id": "promise-samples",
     "arm": "CONTEXT",
@@ -16158,7 +16403,8 @@
       "cell.t",
       "cell.b",
       "cell.nk",
-      "fn.rebuild-lymphocytes"
+      "fn.rebuild-lymphocytes",
+      "hm.blood-leukocyte-subset-counts"
     ],
     "id": "cord-lymphocytes",
     "arm": "HOST",
@@ -16232,7 +16478,9 @@
     "window": "Twelve weeks of follow-up after treatment",
     "terms": [
       "pt.zinc",
-      "event.diarrhea"
+      "event.diarrhea",
+      "ev.recurrence",
+      "event.diarrhea-report"
     ],
     "id": "zinc-recurrence",
     "arm": "PATHOGEN",
@@ -16688,7 +16936,8 @@
       "fn.differentiate",
       "event.influenza",
       "mol.ifng",
-      "mol.il2"
+      "mol.il2",
+      "read.recognition"
     ],
     "id": "pandemic-cells",
     "arm": "HOST",
@@ -17268,7 +17517,8 @@
     "terms": [
       "event.measles",
       "read.neutralization",
-      "da.correlate-of-protection-analysis"
+      "da.correlate-of-protection-analysis",
+      "event.measles-syndrome"
     ],
     "id": "measles-donors",
     "arm": "PATHOGEN",
@@ -17316,7 +17566,9 @@
     "window": "Weeks 12–20 of 2014",
     "terms": [
       "event.measles",
-      "da.vaccine-efficacy"
+      "da.vaccine-efficacy",
+      "ev.organism-confirmed-infection",
+      "event.vaccine-failure"
     ],
     "id": "measles-workplace",
     "arm": "PATHOGEN",
@@ -17421,7 +17673,8 @@
       "drug.il2",
       "state.hiv",
       "cell.cd4",
-      "cell.treg"
+      "cell.treg",
+      "hm.t-cell-activation-marker"
     ],
     "id": "il2-marker",
     "arm": "HOST",
@@ -17869,7 +18122,8 @@
       "mol.tlr",
       "site.cord",
       "site.blood",
-      "design.age-series"
+      "design.age-series",
+      "read.cell-signal"
     ],
     "id": "neonatal-display",
     "arm": "HOST",
@@ -18170,7 +18424,8 @@
       "cell.cd4",
       "cell.trm",
       "cell.treg",
-      "fn.expand"
+      "fn.expand",
+      "read.division"
     ],
     "id": "epidermal-division",
     "arm": "HOST",
@@ -18197,7 +18452,8 @@
       "site.epidermis",
       "cell.langerhans",
       "cell.t",
-      "is.atopic-dermatitis"
+      "is.atopic-dermatitis",
+      "read.tissue-cell-density"
     ],
     "id": "epidermal-trial",
     "arm": "HOST",
@@ -18223,7 +18479,8 @@
       "site.skin",
       "site.epidermis",
       "cell.dc",
-      "is.atopic-dermatitis"
+      "is.atopic-dermatitis",
+      "read.tissue-cell-density"
     ],
     "id": "epidermal-stain",
     "arm": "HOST",
@@ -18247,7 +18504,8 @@
     "terms": [
       "pt.pimecrolimus",
       "pt.topical-corticosteroid",
-      "is.atopic-dermatitis"
+      "is.atopic-dermatitis",
+      "design.concurrent-treatment"
     ],
     "id": "petite-coexposure",
     "arm": "CONTEXT",
@@ -18412,7 +18670,9 @@
       "cell.memory-b",
       "fn.switch-class",
       "design.age-series",
-      "design.composition"
+      "design.composition",
+      "read.tissue-cell-density",
+      "read.memory-b-fraction"
     ],
     "id": "spleen-switch",
     "arm": "CONTEXT",
@@ -18443,7 +18703,8 @@
       "design.age-series",
       "design.composition",
       "site.blood",
-      "fn.expand"
+      "fn.expand",
+      "read.division"
     ],
     "id": "spleen-division",
     "arm": "HOST",
@@ -18475,7 +18736,9 @@
       "site.liver",
       "mol.fcg",
       "mol.cd16",
-      "mol.igg"
+      "mol.igg",
+      "read.cell-signal",
+      "read.intracellular-profile"
     ],
     "id": "macrophage-sites",
     "arm": "CONTEXT",
@@ -18529,7 +18792,8 @@
       "site.decidua",
       "site.blood",
       "mol.cd16",
-      "design.composition"
+      "design.composition",
+      "read.intracellular-profile"
     ],
     "id": "decidua-pairs",
     "arm": "CONTEXT",
@@ -18555,7 +18819,8 @@
       "cell.nk",
       "cell.dnk",
       "site.blood",
-      "design.composition"
+      "design.composition",
+      "read.tissue-cell-density"
     ],
     "id": "decidua-share",
     "arm": "CONTEXT",
@@ -18582,7 +18847,8 @@
       "cell.dnk",
       "site.blood",
       "design.composition",
-      "mol.perforin"
+      "mol.perforin",
+      "read.intracellular-profile"
     ],
     "id": "decidua-granules",
     "arm": "CONTEXT",
@@ -18726,7 +18992,8 @@
       "site.spleen",
       "site.node",
       "site.blood",
-      "design.panel-overlap"
+      "design.panel-overlap",
+      "read.tissue-cell-density"
     ],
     "id": "infant-memory-sites",
     "arm": "CONTEXT",
@@ -18754,7 +19021,8 @@
       "site.mln",
       "site.blood",
       "site.spleen",
-      "design.composition"
+      "design.composition",
+      "read.tissue-cell-density"
     ],
     "id": "infant-treg-sites",
     "arm": "CONTEXT",
@@ -18781,7 +19049,8 @@
       "site.spleen",
       "fn.regulatory",
       "mol.ifng",
-      "mol.il2"
+      "mol.il2",
+      "hm.stimulated-cytokine-production"
     ],
     "id": "infant-treg-activity",
     "arm": "HOST",
@@ -18809,7 +19078,8 @@
       "site.lung",
       "site.blood",
       "design.panel-overlap",
-      "fn.tissue-memory"
+      "fn.tissue-memory",
+      "read.tissue-cell-density"
     ],
     "id": "childhood-memory",
     "arm": "CONTEXT",
@@ -18839,7 +19109,8 @@
       "site.blood",
       "site.spleen",
       "design.panel-overlap",
-      "design.composition"
+      "design.composition",
+      "read.tissue-cell-density"
     ],
     "id": "childhood-lineage",
     "arm": "CONTEXT",
