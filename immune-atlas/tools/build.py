@@ -12,6 +12,8 @@ from urllib.parse import quote, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 RESEARCH = ROOT.parent / "research"
 ARMS = ("HOST", "PATHOGEN", "CONTEXT")
+POPULATIONS = ("Prenatal tissue", "Pregnancy or postpartum", "Infants and toddlers",
+               "Children and adolescents", "Adults", "Older adults")
 DETAILS = ("locator", "outcome", "contrast", "denominator", "window",
            "estimate", "uncertainty", "qualification", "study")
 
@@ -235,15 +237,13 @@ def validate_context(data, entries, obs, sources, terms):
         require((r["register"], r["url"]) == trial_register(k),
                 f"Invalid trial identifier {k}")
         nonempty(r, ("name",))
-    groups = {"Prenatal tissue", "Pregnancy or postpartum", "Infants and toddlers", "Children and adolescents",
-              "Adults", "Older adults"}
     studies = {o["study"] for o in obs.values()}
     referenced = set()
     for k, s in sources.items():
         references(s, "registrations", regs, required=False)
         referenced.update(s["registrations"])
         require(k.isdigit() or k in s["registrations"], f"{k} missing registry link to itself")
-        references(s, "population_groups", groups, required=False)
+        references(s, "population_groups", POPULATIONS, required=False)
         valid = ("Study description", "Registry baseline") if s["population_groups"] else ("",)
         require(s["population_basis"] in valid, f"{k} inconsistent age provenance")
         if s.get("includes"):
@@ -703,6 +703,39 @@ def measurements_md(data, obs, studies, terms):
     return out
 
 
+def family_sources(family, questions, obs, studies):
+    """One report per family even if several outcomes or questions cite it."""
+    keys = {obs[i]["source"] for q in questions.values() if q["family"] == family
+            for i in q["observations"]}
+    return [s for k, s in studies.items() if k in keys]
+
+
+def population_counts(reports):
+    """Groups overlap. A missing age or location is counted separately."""
+    return [len(reports), *(sum(g in s["population_groups"] for s in reports) for g in POPULATIONS),
+            sum(not s["population_groups"] for s in reports), sum(not s["study_setting"] for s in reports)]
+
+
+def population_table(data, questions, obs, studies):
+    out = [anchor("family-populations"), "## Who contributed to each family", "",
+           "Count each source once per family. A report can describe several participant groups. "
+           "A trial age limit or a PubMed heading does not establish who took part. The two "
+           "missing columns count reports for which this edition lacks that description. "
+           "They do not establish that a paper omitted it.", "",
+           "| Family | Reports | " + " | ".join(POPULATIONS) + " | Group missing | Location missing |",
+           "|---|" + "---:|" * (len(POPULATIONS) + 3)]
+    for f in data["families"]:
+        reports = family_sources(f["id"], questions, obs, studies)
+        out += ["| " + link("TISSUES.md", f["id"], f["name"]) + " | "
+                + " | ".join(map(str, population_counts(reports))) + " |"]
+    out += ["| All distinct reports | " + " | ".join(map(str, population_counts(list(studies.values())))) + " |",
+            "", "Use [Sources](SOURCES.md) to check the population and location of a report. "
+            "The [offline reader](index.html) can filter sources by family, participant group "
+            "and location. Counts describe the scope of a report. An individual analysis may "
+            "cover a smaller subset.", ""]
+    return out
+
+
 def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, term_entries):
     out = start(data, "IKHIS · Coverage and open questions")
     out += ["## Reading these counts", "",
@@ -722,7 +755,8 @@ def coverage_md(data, questions, obs, studies, terms, obs_entries, term_obs, ter
         out += ["| " + link("ATLAS.md", f["id"], f["name"]) + " | " +
                 " | ".join(map(str, (len(qs), both, *(counts[a] for a in ARMS), len(srcs),
                                      sum(studies[s]["access"] == "Abstract" for s in srcs)))) + " |"]
-    out += ["", "## What connects the two arms", "",
+    out += [""] + population_table(data, questions, obs, studies)
+    out += ["## What connects the two arms", "",
             "Each question has one main relationship. A question may also contain contextual "
             "or contrasting reports with different participants. See [shared study labels]"
             "(SOURCES.md#shared) and the measurement-specific records for details.", "",

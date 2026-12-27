@@ -1015,6 +1015,44 @@ class Book:
         self.pack("Part VII   /   Trial registrations", items, heading,
                   lambda a, b: a + "   –   " + b)
 
+    def populations(self):
+        p = Page("Scope and credits", "Population coverage")
+        p.mark("populations", "Who contributed to each family", 1)
+        p.heading("Population coverage", "Who contributed to each family",
+                  "Counts refer to reports. Each report appears once in a family even when it supplies "
+                  "several observations. A report can cover several participant groups and families.")
+        p.gap(12)
+        xs = (169, 205, 243, 284, 331, 373, 414, 461, WIDTH)
+        p.at(0, p.h, "Family", BOLD, 8.45, SUB)
+        for pos, label in zip(xs, ("All", "Pre", "Preg", "Infant", "Child", "Adult", "Older", "No age", "No site")):
+            p.at(pos - width(label, BOLD, 8.45), p.h, label, BOLD, 8.45, SUB)
+        p.gap(15)
+        for k in [*self.F, None]:
+            reports = build.family_sources(k, self.Q, self.O, self.S) if k else list(self.S.values())
+            p.rule(pad=4.3)
+            p.at(0, p.h, self.F[k]["name"] if k else "All distinct reports", BOLD, 9.25,
+                 GREEN if k else INK, "f." + k if k else None)
+            for pos, count in zip(xs, build.population_counts(reports)):
+                font = SANS if k else BOLD
+                val = str(count)
+                p.at(pos - width(val, font, 9.3), p.h, val, font, 9.3)
+            p.gap(14.4)
+        p.rule(pad=9)
+        for label, text in [
+                ("Participant groups", "Pre covers prenatal tissue. Preg covers pregnancy or postpartum. "
+                 "Infant includes toddlers and Child includes adolescents. The adult and older adult "
+                 "columns can overlap. These descriptions refer to the reported population or registry "
+                 "baseline. A particular measurement may have a narrower sample."),
+                ("Missing details", "No age counts reports with no participant group recorded in this edition. "
+                 "No site counts reports without a study location. These columns describe gaps in the "
+                 "extraction. Enrollment criteria and PubMed age headings remain separate."),
+                ("Reading across families", "A count of zero means that no included source has that group recorded "
+                 "for this family. Use the offline coverage table to open the underlying list of reports. "
+                 "The source register gives the group descriptions and reading level.")]:
+            p.para(label, SERIF, 13.2, after=4)
+            p.para(text, SANS, 9.85, SUB, after=10)
+        self.store(p)
+
     def notes(self):
         p = Page("Scope and credits", "Review decisions")
         p.mark("notes", "Scope and credits", 0)
@@ -1048,6 +1086,7 @@ class Book:
                "identify other corrections, ambiguities and overlapping analyses. Consult the source "
                "and any subsequent notice before reuse.", SANS, 9.65, SUB)
         self.store(p)
+        self.populations()
         p = Page("Scope and credits", "Edition " + self.info["version"])
         p.mark("credits", "References and citation", 1)
         p.heading("Source roles", "References and citation",

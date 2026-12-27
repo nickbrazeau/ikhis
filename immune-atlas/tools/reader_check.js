@@ -54,12 +54,20 @@ function checkPages() {
   }
   { // features
     for(const p of ["functions","clinical","coverage","host","pathogen","context","sources","registries","vocabulary","dictionary","inventory","questions","search"])jump(p);
+    jump("coverage");
+    const populationLinks = all(".population tbody a").map(link=>[link.getAttribute("href").slice(1),link.textContent]);
+    check(all(".population tbody tr").length===families.length+1,"population rows");
+    for(const [href,expected] of populationLinks){
+      jump(href,false);
+      check($("#result-list [role=status]").innerText.split(" ")[0]===expected,"wrong family filter "+href);
+    }
     const searches=[
       "pathogen?q=CVID","pathogen?q=shingles","pathogen?event=og.clostridioides-difficile","pathogen?event=og.cytomegalovirus",
       "pathogen?state=drug.canakinumab","host?site=cell.nk","host?q=ANC","host?q=IL-1%CE%B2","questions?link=HOST+only","sources?access=Abstract",
       "dictionary?q=plasmablast","search?q=vedolizumab","search?q=8490166","search?q=neutrophil",
       "pathogen?endpointFilter=Reactivation","pathogen?frameFilter=Course+in+diagnosed+cases","dictionary?vocabulary=UBERON","search?q=HGNC%3A6018",
-      "sources?mesh=Infant","host?age=Older+adults","pathogen?age=Children+and+adolescents&family=F02","host?registered=yes","pathogen?location=Italy"
+      "sources?mesh=Infant","host?age=Older+adults","pathogen?age=Children+and+adolescents&family=F02","host?registered=yes","pathogen?location=Italy","sources?family=F02&age=Older+adults",
+      "registries?register=ISRCTN","sources?q=ISRCTN65360827"
     ];
     for(const s of searches){
       jump(s);

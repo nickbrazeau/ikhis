@@ -227,6 +227,27 @@ function archivePage(h) {
   </div>`;
 }
 
+function populationTable() {
+  const columns = [["Reports"],...populationGroups.map(label=>[label,"age",label]),
+    ["Group missing","age","none"],["Location missing","location","none"]];
+  const row = f=>{
+    const family = f ? f.id : "";
+    const reports = f ? studies.filter(s=>reportFamilies.get(s.id).has(family)) : studies;
+    const name = f ? f.name : "All distinct reports";
+    return `<tr><th scope="row">${esc(name)}</th>${join(columns,([label,key,val])=>{
+      const n = key ? reports.filter(s=>matches(s,key,val)).length : reports.length;
+      const params = new URLSearchParams();
+      if(family) params.set("family",family);
+      if(key) params.set(key,val);
+      const path = "#sources"+(params.size?"?"+params:"");
+      return `<td>${n?`<a href="${esc(path)}" aria-label="${esc(name+" · "+label+" · "+n)}">${n}</a>`:"0"}</td>`;
+    })}</tr>`;
+  };
+  return `<div class="table-wrap population" tabindex="0" role="region" aria-label="Participant groups by family">
+    <table><thead><tr><th scope="col">Family</th>${join(columns,([name])=>`<th scope="col">${esc(name)}</th>`)}</tr></thead>
+    <tbody>${join([...families,null],row)}</tbody></table></div>`;
+}
+
 function coverage() {
   const counts = setFor(studies,"access").map(a=>[a, studies.filter(s=>s.access===a).length]);
   const mapped = new Set(observations.map(o=>o.prior).filter(Boolean));
@@ -251,6 +272,11 @@ function coverage() {
           <td><div class="mix" aria-hidden="true">${join(a,n=>`<i style="flex:${n}"></i>`)}</div></td></tr>`;
       })}</tbody></table></div>
     <div class="legend">${join(["HOST","PATHOGEN","CONTEXT"],role)}</div>
+    <h2>Who contributed to each family?</h2>
+    <p>Select a count to see the reports. A report counts once per family and may include several groups.
+      A subgroup analysis may include fewer people. Missing means this edition has no description for that field.
+      Registry age limits and PubMed age headings are excluded.</p>
+    ${populationTable()}
     <h2>What links the observations?</h2>
     <p>A shared drug, disease or paper does not by itself establish a mechanism. The labels describe the main comparison in a question. Additional studies can have other designs.</p>
     ${join(Object.entries(edition.links),([kind,note])=>rowLink("questions?link="+encodeURIComponent(kind),

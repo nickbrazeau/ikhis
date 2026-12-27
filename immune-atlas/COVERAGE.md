@@ -25,6 +25,29 @@ The denominator is this dated edition, a purposive selection of public human stu
 | [Regulation](ATLAS.md#f11) | 15 | 12 | 47 | 29 | 8 | 57 | 13 |
 | [Recovery](ATLAS.md#f12) | 17 | 16 | 44 | 53 | 5 | 61 | 15 |
 
+<a id="family-populations"></a>
+## Who contributed to each family
+
+Count each source once per family. A report can describe several participant groups. A trial age limit or a PubMed heading does not establish who took part. The two missing columns count reports for which this edition lacks that description. They do not establish that a paper omitted it.
+
+| Family | Reports | Prenatal tissue | Pregnancy or postpartum | Infants and toddlers | Children and adolescents | Adults | Older adults | Group missing | Location missing |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| [Renewal](TISSUES.md#f01) | 26 | 2 | 0 | 5 | 7 | 10 | 3 | 9 | 18 |
+| [Interfaces](TISSUES.md#f02) | 31 | 0 | 0 | 4 | 11 | 19 | 3 | 7 | 12 |
+| [Sensing](TISSUES.md#f03) | 28 | 0 | 0 | 6 | 8 | 16 | 5 | 5 | 16 |
+| [Coordination](TISSUES.md#f04) | 41 | 0 | 0 | 2 | 5 | 21 | 5 | 18 | 26 |
+| [Presentation](TISSUES.md#f05) | 33 | 0 | 0 | 4 | 3 | 12 | 3 | 17 | 17 |
+| [Selection](TISSUES.md#f06) | 35 | 1 | 0 | 9 | 9 | 21 | 9 | 5 | 19 |
+| [Extracellular clearance](TISSUES.md#f07) | 34 | 0 | 4 | 9 | 10 | 10 | 7 | 11 | 18 |
+| [Cellular control](TISSUES.md#f08) | 32 | 0 | 2 | 2 | 13 | 17 | 10 | 6 | 13 |
+| [Antibody function](TISSUES.md#f09) | 51 | 0 | 9 | 16 | 15 | 24 | 6 | 8 | 18 |
+| [Memory](TISSUES.md#f10) | 56 | 0 | 0 | 12 | 17 | 25 | 13 | 12 | 24 |
+| [Regulation](TISSUES.md#f11) | 57 | 1 | 0 | 7 | 22 | 31 | 7 | 17 | 27 |
+| [Recovery](TISSUES.md#f12) | 61 | 0 | 2 | 12 | 18 | 40 | 9 | 5 | 15 |
+| All distinct reports | 449 | 2 | 17 | 78 | 128 | 226 | 73 | 110 | 201 |
+
+Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
+
 ## What connects the two arms
 
 Each question has one main relationship. A question may also contain contextual or contrasting reports with different participants. See [shared study labels](SOURCES.md#shared) and the measurement-specific records for details.
@@ -259,13 +282,13 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 218 |
-| Children and adolescents | 123 |
-| Infants and toddlers | 75 |
-| Older adults | 68 |
+| Adults | 226 |
+| Children and adolescents | 128 |
+| Infants and toddlers | 78 |
+| Older adults | 73 |
 | Pregnancy or postpartum | 17 |
 | Prenatal tissue | 2 |
-| Unspecified in this extraction | 121 |
+| Unspecified in this extraction | 110 |
 
 ### Study locations
 
@@ -309,6 +332,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Multi-country | 33 |
 | Nepal | 1 |
 | Netherlands | 9 |
+| Netherlands (outpatient cohort) | 1 |
 | Nicaragua | 1 |
 | Nine countries | 2 |
 | North America | 1 |
@@ -327,9 +351,9 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Uganda | 5 |
 | United Kingdom | 25 |
 | United Kingdom and the Netherlands | 2 |
-| United States | 47 |
+| United States | 53 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 208 |
+| Unspecified in this extraction | 201 |
 
 ## Reading depth
 

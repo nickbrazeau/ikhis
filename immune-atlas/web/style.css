@@ -166,6 +166,12 @@ dd { font-size:15px; }
 .metrics { display:grid; grid-template-columns:repeat(4,1fr); gap:15px; padding:24px 0; border-block:1px solid var(--line); color:var(--sub); font-size:14px; }
 .metrics b { display:block; color:var(--teal); font:36px var(--serif); }
 .table-wrap { overflow-x:auto; }
+.population table { min-width:790px; }
+.population th { vertical-align:bottom; line-height:1.35; }
+.population th:first-child { position:sticky; left:0; width:135px; background:var(--paper); box-shadow:1px 0 var(--line); }
+.population a { display:inline-block; padding:5px; min-width:28px; text-decoration:underline; text-underline-offset:3px; }
+.population td { padding-block:3px; }
+.population tbody tr:last-child { font-weight:700; }
 table { border-collapse:collapse; width:100%; font-size:14px; font-variant-numeric:tabular-nums; }
 th,td { text-align:right; padding:10px 6px; border-bottom:1px solid var(--line); }
 th:first-child { text-align:left; }

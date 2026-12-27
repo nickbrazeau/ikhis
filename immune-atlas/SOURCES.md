@@ -132,6 +132,7 @@ Haematologica · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [
 > Catalog note · The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal.
 
 - Study · DANISH-CLL-REGISTRY · [First pretreatment blood culture](EVIDENCE.md#p05-p6)
+- Participant groups · Older adults (study description)
 - Reported setting · Denmark
 
 <a id="17109348"></a>
@@ -242,6 +243,7 @@ Front Med (Lausanne) · [PMID 34917633](https://pubmed.ncbi.nlm.nih.gov/34917633
 J Autoimmun · [PMID 22264504](https://pubmed.ncbi.nlm.nih.gov/22264504/) · [DOI](https://doi.org/10.1016/j.jaut.2011.12.009) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3314976/) · Article and tables
 
 - Study · PMID-22264504 · [Estimate of the regulatory cell compartment](EVIDENCE.md#ipex-like-marker)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Young Adult
 
 <a id="29241729"></a>
@@ -530,6 +532,7 @@ Hepatology · [PMID 35320592](https://pubmed.ncbi.nlm.nih.gov/35320592/) · [DOI
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/39436230/) · A 2024 erratum is indexed at Hepatology 80, E90. Its text was unavailable for this reading. The year 35 subgroup values are from the posted article, pending a check against the correction.
 
 - Study · ALASKA-HEPB · [Surface antibody still at least 10 mIU/mL](EVIDENCE.md#alaska-35) · [Return to the surface antibody criterion following a booster](EVIDENCE.md#alaska-35-boost)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Child · Infant
 
@@ -742,6 +745,7 @@ J Invest Dermatol · [PMID 1512470](https://pubmed.ncbi.nlm.nih.gov/1512470/) ·
 Gut · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/) · [DOI](https://doi.org/10.1136/gutjnl-2015-311079) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5531223/) · Prior full-text extraction
 
 - Study · GEMINI programme · [Serious infection of any type](EVIDENCE.md#p02-p12)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged · Young Adult
 - Registered studies · [NCT00619489](#reg-nct00619489) · [NCT00783692](#reg-nct00783692) · [NCT00783718](#reg-nct00783718) · [NCT00790933](#reg-nct00790933) · [NCT01177228](#reg-nct01177228) · [NCT01224171](#reg-nct01224171)
 
@@ -917,6 +921,7 @@ Blood · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https
 Lancet Reg Health Eur · [PMID 34950923](https://pubmed.ncbi.nlm.nih.gov/34950923/) · [DOI](https://doi.org/10.1016/j.lanepe.2021.100266) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8671639/) · Article and tables
 
 - Study · PSORIASIS-CLINIC · [Oropharyngeal candidiasis by treatment episode](EVIDENCE.md#psoriasis-cohort)
+- Reported setting · Netherlands (outpatient cohort)
 
 <a id="1430231"></a>
 ### Davies 1992 · 1430231
@@ -1097,6 +1102,7 @@ J Virol · [PMID 25653453](https://pubmed.ncbi.nlm.nih.gov/25653453/) · [DOI](h
 > Source note · The abstract gives a 5–6% summary. Table 3 and the results paragraph assign the same three percentages to different memory subsets. The entry therefore uses only the unambiguous count in neither subset. It makes no allocation to the separate subsets.
 
 - Study · PMID-25653453 · [Detection of early responding clonotypes in later memory samples](EVIDENCE.md#tcell-memory-share)
+- Participant groups · Adults (study description)
 
 <a id="32801317"></a>
 ### Deyà-Martínez 2021 · 32801317
@@ -1147,6 +1153,7 @@ Diabetes · [PMID 22688339](https://pubmed.ncbi.nlm.nih.gov/22688339/) · [DOI](
 
 - Study · ULCER-PROSPECTIVE · [Baseline serum markers in people subsequently experiencing delayed healing](EVIDENCE.md#ulcer-before)
 - Participant groups · Adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="35549406"></a>
@@ -1822,6 +1829,7 @@ Immunity · [PMID 26187412](https://pubmed.ncbi.nlm.nih.gov/26187412/) · [DOI](
 
 - Study · PMID-26187412 · [Specific antibody-secreting cells in marrow](EVIDENCE.md#marrow-antigen) · [Repeated measles-specific secretion in one returning participant](EVIDENCE.md#marrow-repeat)
 - Participant groups · Adults, Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
 
 <a id="22795876"></a>
@@ -1957,6 +1965,7 @@ Blood · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](htt
 Am J Transplant · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/) · [DOI](https://doi.org/10.1111/ajt.16421) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.16421) · Prior full-text extraction
 
 - Study · FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Finland
 
 <a id="23249922"></a>
@@ -2001,6 +2010,7 @@ Bone Marrow Transplant · [PMID 18587437](https://pubmed.ncbi.nlm.nih.gov/185874
 Nature · [PMID 37468586](https://pubmed.ncbi.nlm.nih.gov/37468586/) · [DOI](https://doi.org/10.1038/s41586-023-05915-x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10356619/) · Article results and figures
 
 - Study · PMID-37468586 · [Secretory and absorptive cells across intestinal regions](EVIDENCE.md#bowel-epithelium) · [CD8 T-cell and dendritic-cell fractions by region](EVIDENCE.md#bowel-immune)
+- Participant groups · Adults, Older adults (study description)
 
 <a id="42411720"></a>
 ### Hijano 2026 · 42411720
@@ -2241,6 +2251,7 @@ Crit Care Med · [PMID 25474535](https://pubmed.ncbi.nlm.nih.gov/25474535/) · [
 
 - Study · NCT01739361 · [Plasma F2-isoprostanes at the primary time point](EVIDENCE.md#sepsis-oxidation) · [Serum creatinine as a secondary outcome](EVIDENCE.md#sepsis-creatinine)
 - Participant groups · Adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [NCT01739361](#reg-nct01739361)
 
@@ -2308,6 +2319,7 @@ BMJ Open Respir Res · [PMID 25478189](https://pubmed.ncbi.nlm.nih.gov/25478189/
 Front Immunol · [PMID 33391282](https://pubmed.ncbi.nlm.nih.gov/33391282/) · [DOI](https://doi.org/10.3389/fimmu.2020.612703) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7772426/) · Article and tables
 
 - Study · PMID-33391282 · [Patients recorded with skin infections](EVIDENCE.md#lad-india-skin) · [Lower respiratory tract infection](EVIDENCE.md#lad-india-chest)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · India
 - PubMed age headings · Adolescent · Child · Child, Preschool · Infant · Infant, Newborn
 
@@ -2447,6 +2459,7 @@ Vaccine · [PMID 27473306](https://pubmed.ncbi.nlm.nih.gov/27473306/) · [DOI](h
 J Exp Med · [PMID 20123959](https://pubmed.ncbi.nlm.nih.gov/20123959/) · [DOI](https://doi.org/10.1084/jem.20091669) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2822605/) · Article and tables
 
 - Study · APECED-MULTICENTER · [Serum with detectable IL-22 neutralizing activity](EVIDENCE.md#apeced-activity) · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions)
+- Participant groups · Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 
 <a id="23690518"></a>
@@ -3538,6 +3551,7 @@ PLoS One · [PMID 20442853](https://pubmed.ncbi.nlm.nih.gov/20442853/) · [DOI](
 J Clin Invest · [PMID 36976651](https://pubmed.ncbi.nlm.nih.gov/36976651/) · [DOI](https://doi.org/10.1172/jci167957) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10178839/) · Article and tables
 
 - Study · NCT04038047 · [Proportion providing sputum](EVIDENCE.md#promise-samples) · [Repeatedly negative Pseudomonas aeruginosa cultures after a positive baseline](EVIDENCE.md#promise-persistence)
+- Reported setting · United States
 - Registered studies · [NCT04038047](#reg-nct04038047)
 
 <a id="34937802"></a>
@@ -3730,6 +3744,7 @@ Nat Med · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](h
 J Allergy Clin Immunol · [PMID 31874182](https://pubmed.ncbi.nlm.nih.gov/31874182/) · [DOI](https://doi.org/10.1016/j.jaci.2019.11.043) · [Reviewed copy](https://iris.uniupo.it/retrieve/dcd208cb-2d2a-4176-8dc5-b325fd111478/Rabbone-IPEX.pdf) · Article results and figures
 
 - Study · PMID-31874182 · [Change in suppressive function during therapy](EVIDENCE.md#ipex-treatment)
+- Participant groups · Children and adolescents (study description)
 - PubMed age headings · Child
 
 <a id="28606987"></a>
@@ -4581,6 +4596,7 @@ J Allergy Clin Immunol · [PMID 37315812](https://pubmed.ncbi.nlm.nih.gov/373158
 
 - Study · ADRN-09 · [Presence of S. aureus on skin at enrollment](EVIDENCE.md#dermatitis-carriage)
 - Participant groups · Adults (registry baseline)
+- Reported setting · United States
 - Registered studies · [NCT03389893](#reg-nct03389893)
 
 <a id="39746212"></a>
@@ -4796,6 +4812,7 @@ Hum Vaccin · [PMID 21892006](https://pubmed.ncbi.nlm.nih.gov/21892006/) · [DOI
 Cancer Med · [PMID 34105315](https://pubmed.ncbi.nlm.nih.gov/34105315/) · [DOI](https://doi.org/10.1002/cam4.4040) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8290247/) · Article and tables
 
 - Study · DENMARK-ICI · [Hospitalizations for infection](EVIDENCE.md#checkpoint-admissions)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Denmark
 - PubMed age headings · Aged · Middle Aged
 
@@ -4857,6 +4874,7 @@ Nat Med · [PMID 26657141](https://pubmed.ncbi.nlm.nih.gov/26657141/) · [DOI](h
 
 - Study · PMID-26657141 · [Memory T-cell fractions across early-life tissues](EVIDENCE.md#infant-memory-sites) · [Marker-defined regulatory cells as a fraction of CD4 cells](EVIDENCE.md#infant-treg-sites) · [Cytokine response in cell mixtures from lymphoid tissue](EVIDENCE.md#infant-treg-activity)
 - Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Middle Aged · Infant · Young Adult
 
 <a id="16221232"></a>

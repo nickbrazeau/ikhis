@@ -336,6 +336,20 @@ class AtlasTests(unittest.TestCase):
         self.assertCountEqual(reports["28296257"], self.entries["gland-response"]["observations"])
         self.assertEqual(groups["TRACTISS"], ["28296257"])
 
+    def test_population_counts_use_reports_and_reported_participants(self):
+        reports = build.family_sources("F02", self.entries, self.obs, self.sources)
+        self.assertEqual(sum(r["id"] == "28296257" for r in reports), 1)
+        self.assertEqual(len({s["id"] for s in reports}), len(reports))
+        partial = [{"population_groups": ["Adults", "Older adults"], "study_setting": "Spain"},
+                   {"population_groups": [], "study_setting": "", "age_headings": ["Child"]}]
+        self.assertEqual(build.population_counts(partial), [2, 0, 0, 0, 0, 1, 1, 1, 1])
+        text = self.markdown["COVERAGE.md"].split('id="family-populations"')[1].split("## What connects")[0]
+        for k, f in build.index(self.data["families"]).items():
+            distinct = {self.obs[i]["source"] for q in self.entries.values() if q["family"] == k
+                        for i in q["observations"]}
+            self.assertIn(f"[{f['name']}](TISSUES.md#{k.lower()}) | {len(distinct)} |", text)
+        self.assertIn(f"| All distinct reports | {len(self.sources)} |", text)
+
     def test_corrected_results_and_paired_study_registers(self):
         self.assertIn("33460295", self.sources["28296257"]["notice"])
         corrected = self.obs["tractiss-systemic"]

@@ -36,7 +36,11 @@ const familyOptions = families.map(f=>[f.id,f.name]);
 const options = items => items.map(s=>[s,s]);
 const forArm = path => ["host","pathogen","context"].includes(path);
 const missing = ["none","Unspecified in this extraction"];
-const groupFilter = ["age","Participant groups",[...options(unique(studies.flatMap(s=>s.population_groups))),missing]];
+const populationGroups = ["Prenatal tissue","Pregnancy or postpartum","Infants and toddlers",
+  "Children and adolescents","Adults","Older adults"];
+const groupFilter = ["age","Participant groups",[...options(populationGroups),missing]];
+const reportFamilies = new Map(studies.map(s=>[s.id,new Set(
+  observationsBySource.get(s.id).flatMap(o=>relatedTo(o).map(q=>q.family)))]));
 const areaFilter = ["location","Reported study location",[...options(setFor(studies,"study_setting").filter(Boolean)),missing]];
 const sourceFilters = [groupFilter,areaFilter,
   ["registered","Registration link",[["yes","With a trial link"],["no","Without a trial link"]]]];
@@ -53,11 +57,12 @@ function browse(path) {
         ["vocabulary","External references",data.vocabularies.map(v=>[v.id,v.name])]]],
     sources: ["Publications and registry results","Sources","Find a primary report or follow its observations back into the atlas. One study can have several reports.",
       [...studies].sort((a,b)=>sourceLabel(a).localeCompare(sourceLabel(b),"en")),
-      [["access","All reading levels",options(setFor(studies,"access"))],
+      [["family","All families",familyOptions],["access","All reading levels",options(setFor(studies,"access"))],
        ["notice","Source notes",[["yes","With a note"],["no","Without a note"]]],...sourceFilters,
        ["mesh","PubMed age headings",options(unique(studies.flatMap(s=>s.age_headings)).sort())]]],
     registries: ["Study metadata","Trial registrations","Search by register, study number, title or listed sites. A registration contributes evidence only if a specific observation cites a registry result.",
-      registrations,[["sites","All site summaries",options(setFor(registrations,"sites").filter(Boolean))]]],
+      registrations,[["register","All registers",options(setFor(registrations,"register"))],
+        ["sites","All site summaries",options(setFor(registrations,"sites").filter(Boolean))]]],
     inventory: ["Earlier work","Prior inventory","Look up earlier measurement labels, source locations and definition exercises. These records are separate from the evidence totals.",
       inventory,[["use","All prior uses",options(setFor(inventory,"use"))],
         ["mapped","All records",[["yes","With a direct crosswalk"],["no","Without a direct crosswalk"]]]]],
@@ -89,6 +94,7 @@ function matches(row,field,val) {
   if (["site","event","state"].includes(field)) return row.terms.includes(val);
   if (field.endsWith("Filter")) return row.context[field.slice(0,-6)]===val;
   if (field==="family" && row.arm) return relatedTo(row).some(q=>q.family===val);
+  if (field==="family" && S.get(row.id)===row) return reportFamilies.get(row.id).has(val);
   if (field==="mapped") return hasPrior.has(row.id)===(val==="yes");
   if (field==="current") return hasEvidence.has(row.id)===(val==="yes");
   if (field==="notice") return hasNotice(row)===(val==="yes");
@@ -122,7 +128,7 @@ function renderListing(path,params) {
     return `<label><span>${esc(name)}</span><select name="${key}" aria-label="${esc(name)}" title="${esc(info||name)}">
       ${choice("",name,"")}${join(items,([id,value])=>choice(id,value,active))}</select></label>`;
   }
-  const caption = path==="sources" ? "Locations, registrations and indexing" : "More filters";
+  const caption = path==="sources" ? "Participants, locations, registrations and indexing" : "More filters";
   const toolbar = `<div class="tools">
     <div class="searchbar"><input id="filter" type="search" name="q" autocomplete="off" maxlength="150" value="${esc(text)}" aria-label="${label}" placeholder="${label}…">
       <button class="clear" data-reset>Clear</button></div>
