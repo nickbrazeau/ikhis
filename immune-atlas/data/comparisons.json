@@ -1228,8 +1228,8 @@
     "id": "infant-seasons",
     "host": "rsv-neutralization",
     "clinical": "snds-second",
-    "reading": "Residual serum activity in sampled infants cannot supply year-two follow-up for the separate 2023 birth cohort. The year-two estimate allows both fewer and more admissions, and the abstract omits the remaining denominator.",
-    "change": "A complete second-season risk set with late serum results in those children would connect persistence with admission."
+    "reading": "The second year included 37,320 matched pairs from the 2023 cohort. The weighted interval allows both fewer and more admissions. The antibody measurements came from different infants.",
+    "change": "Late serum results linked to subsequent admissions in those same children would test the connection with persistence."
   },
   {
     "id": "placental-rsv",
@@ -1291,8 +1291,8 @@
     "id": "selective-iga",
     "host": "siga-response",
     "clinical": "siga-history",
-    "reading": "Among 43 people with selective IgA deficiency, those with inadequate responses more often had recurrent infection or pneumonia histories. Illness could itself have prompted referral.",
-    "change": "New illness after testing among both response groups in a less selected population would address the influence of referral and timing."
+    "reading": "In the IgA group, prior pneumonia was more frequent among nonresponders. The clinical table implies histories for 33 of the 35 responders. Prior illness may have prompted referral.",
+    "change": "Accounting for the two responder records and following both groups for new illness would clarify how much selection and timing matter."
   },
   {
     "id": "xla-followup",
@@ -1305,7 +1305,7 @@
     "id": "subclass-response",
     "host": "subclass-early",
     "clinical": "subclass-clinical",
-    "reading": "Twelve children with an inadequate laboratory response were among those judged clinically improved. Improvement may also follow age, prior vaccination or regression from a period of frequent illness.",
+    "reading": "Twelve participants met the reported clinical improvement criterion despite an inadequate laboratory response. Improvement may also follow age, prior vaccination or regression from a period of frequent illness.",
     "change": "The full table of measured responses and clinical outcomes by prior vaccine history would establish how often the two classifications disagreed."
   },
   {

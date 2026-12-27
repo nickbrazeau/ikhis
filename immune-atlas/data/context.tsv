@@ -1797,3 +1797,19 @@ desmyter-review-response	Vaccine probe	Response classification	Blood or serum	-	
 desmyter-review-infection	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Randomized groups
 ra-breadth	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
 wan-engraftment	Reconstitution or replacement	Cell abundance	Blood or serum	-	-	-	-	-
+varicella-six-week	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+varicella-community	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Randomized groups
+varicella-home	-	-	Clinical follow-up	New event	Surveillance	Viral	Assigned prevention or vaccine	Randomized groups
+swiss-any-hearing	-	-	Clinical follow-up	Organ complication	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups
+swiss-severe-hearing	-	-	Clinical follow-up	Organ complication	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups
+swiss-other-sequelae	-	-	Clinical follow-up	Organ complication	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups
+us-any-hearing	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups
+us-other-sequelae	-	-	Clinical follow-up	Recovery or persistent effects	Clinical assessment	Bacterial	Course in diagnosed cases	Randomized groups
+cmv-transfer-peak	Reconstitution or replacement	Cellular activity	Blood or serum	-	-	-	-	-
+oulu-laminin-followup	-	-	Clinical follow-up	Death or survival	Clinical assessment	Broad infection grouping	Course in diagnosed cases	Marker-defined groups
+ig-meta-culture	-	-	Clinical follow-up	Any infection	Pooled or reviewed reports	Bacterial	Therapy or care strategy	Pooled or mixed designs
+oulu-collagen-followup	-	-	Clinical follow-up	Death or survival	Clinical assessment	Broad infection grouping	Course in diagnosed cases	Marker-defined groups
+pdmc-malawi-admissions	-	-	Clinical follow-up	Health care use	Defined study endpoint	Infectious and noninfectious conditions	Assigned prevention or vaccine	Randomized groups
+pdmc-malawi-mortality	-	-	Clinical follow-up	Death or survival	Defined study endpoint	Infectious and noninfectious conditions	Assigned prevention or vaccine	Randomized groups
+ataxia-history	-	-	Clinical follow-up	Clinical history	Records, registry or codes	Broad infection grouping	Clinical history or selected cases	Marker-defined groups
+pawar-abatacept	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Several specified classes	Therapy or care strategy	Observational groups

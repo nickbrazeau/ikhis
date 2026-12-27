@@ -162,7 +162,7 @@ Related · [Reactivation and subclinical events](#reactivation) · [Repeat clini
 - **BLYTH-CMV** · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing) · Surveillance
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
   - Both arms · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
-- **BLYTH-CMV** · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · Clinical assessment
+- **BLYTH-CMV** · [Receipt of intravenous CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · Clinical assessment
   - Matched · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus)
   - Both arms · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 - **ESSEN-LIVER-CMV** · [First detection of CMV DNA in blood](EVIDENCE.md#essen-dna) · Laboratory detection
@@ -916,7 +916,7 @@ Definitions · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus)
 
 Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and subclinical events](#reactivation)
 
-### Reported finding · 23
+### Reported finding · 25
 
 - **ZOE-HSCT** · [First confirmed zoster](EVIDENCE.md#p04-p1) · Adjudicated outcome
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Confirmed herpes zoster](DICTIONARY.md#ev.herpes-zoster-confirmed)
@@ -951,7 +951,13 @@ Related · [Grouped herpesvirus reports](#herpes-group) · [Reactivation and sub
 - **VARICELLA-1991** · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical) · Surveillance
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Varicella](DICTIONARY.md#event.varicella)
   - Both arms · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+- **VARICELLA-1991** · [Varicella after community exposure](EVIDENCE.md#varicella-community) · Surveillance
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Varicella](DICTIONARY.md#event.varicella)
+  - Both arms · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 - **NCT00226499** · [Confirmed varicella in the trial’s Russian subgroup](EVIDENCE.md#varicella-country) · Adjudicated outcome
+  - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Varicella](DICTIONARY.md#event.varicella)
+  - Both arms · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+- **VARICELLA-1991** · [Varicella after household exposure](EVIDENCE.md#varicella-home) · Surveillance
   - Matched · [Varicella-zoster virus](DICTIONARY.md#og.varicella-zoster-virus) · [Varicella](DICTIONARY.md#event.varicella)
   - Both arms · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 - **NCT00226499** · [Whether antibody concentration captured the clinical vaccine effect](EVIDENCE.md#varicella-marker) · Adjudicated outcome
@@ -1858,12 +1864,27 @@ Definitions · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [
 
 Related · [Meningococcal disease](#meningococcus) · [Pneumococcal disease](#pneumococcus) · [Recovery and persistent effects](#recovery)
 
-### Reported finding · 2
+### Reported finding · 7
 
 - **US-MENINGITIS** · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · Clinical assessment
   - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
   - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - **SWISS-MENINGITIS** · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **SWISS-MENINGITIS** · [Any hearing loss](EVIDENCE.md#swiss-any-hearing) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **SWISS-MENINGITIS** · [Neurological consequences other than hearing loss](EVIDENCE.md#swiss-other-sequelae) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **SWISS-MENINGITIS** · [Severe hearing loss](EVIDENCE.md#swiss-severe-hearing) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **US-MENINGITIS** · [Any hearing loss](EVIDENCE.md#us-any-hearing) · Clinical assessment
+  - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
+  - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+- **US-MENINGITIS** · [Neurological consequences other than hearing loss](EVIDENCE.md#us-other-sequelae) · Clinical assessment
   - Matched · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Neurological or hearing impairment after illness](DICTIONARY.md#event.neurologic-sequelae)
   - Both arms · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
@@ -1990,8 +2011,11 @@ Related · [Lower respiratory illness in adults and infants](#lower-airway) · [
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [T cells and supplied antibodies](ATLAS.md#xla-followup)
 
-### Part of a broader result · 12
+### Part of a broader result · 13
 
+- **PMID-35135457** · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history) · Records, registry or codes
+  - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - **BARCELONA-CART19** · [Participants with subsequent infection during ongoing response](EVIDENCE.md#cart-infections-late) · Clinical assessment
   - Matched · [Pneumonia](DICTIONARY.md#og.pneumonia)
   - Both arms · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
@@ -2560,7 +2584,7 @@ Definitions · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Deat
 
 Related · [Organ support, discharge and clinical stability](#support) · [Sepsis and shock](#sepsis) · [Serious and severe infection](#severe)
 
-### Reported finding · 44
+### Reported finding · 47
 
 - **SCNIR** · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6) · Records, registry or codes
   - Matched · [Death from sepsis](DICTIONARY.md#ev.sepsis-death)
@@ -2628,12 +2652,21 @@ Related · [Organ support, discharge and clinical stability](#support) · [Sepsi
 - **OULU-SKIN** · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · Clinical assessment
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+- **OULU-SKIN** · [Death by day 30 according to initial type IV collagen staining](EVIDENCE.md#oulu-collagen-followup) · Clinical assessment
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 - **OULU-SKIN** · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course) · Clinical assessment
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+- **OULU-SKIN** · [Death by day 30 according to initial laminin-332 staining](EVIDENCE.md#oulu-laminin-followup) · Clinical assessment
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 - **PARK2016** · [Deaths in the first 100 days](EVIDENCE.md#park-survival) · Defined study endpoint
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+- **ISRCTN89727873** · [Death from any cause after discharge](EVIDENCE.md#pdmc-malawi-mortality) · Defined study endpoint
+  - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+  - Both arms · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 - **PMID-28641580** · [Deaths by day 14 after admission](EVIDENCE.md#perfused-course) · Clinical assessment
   - Matched · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
   - Both arms · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion)
@@ -3148,7 +3181,7 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-### Course during or after illness · 20
+### Course during or after illness · 22
 
 - **AM-ARDS** · [All-cause survival](EVIDENCE.md#am-survival) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -3180,9 +3213,15 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **OULU-SKIN** · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+- **OULU-SKIN** · [Death by day 30 according to initial type IV collagen staining](EVIDENCE.md#oulu-collagen-followup) · Clinical assessment
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 - **OULU-SKIN** · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) · [Skin circulation and clinical course](ATLAS.md#sepsis-perfusion) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+- **OULU-SKIN** · [Death by day 30 according to initial laminin-332 staining](EVIDENCE.md#oulu-laminin-followup) · Clinical assessment
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 - **OULU-SKIN** · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course) · Clinical assessment
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
@@ -3226,7 +3265,7 @@ Definitions · [Any infection](DICTIONARY.md#ev.infection-any) · [Infection-rel
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Severity scales and lower-grade events](#clinical-score) · [Coded encounters and hospital records](#coding)
 
-### Reported finding · 91
+### Reported finding · 92
 
 - **DALE1993-SCN-RCT** · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · Defined study endpoint
   - Matched · [Infection-related event](DICTIONARY.md#ev.infection-related-event)
@@ -3378,6 +3417,9 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Se
 - **NIH-IBR** · [Infections per observed time during therapy](EVIDENCE.md#ibr-rate) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Normal B cells during leukemia treatment](ATLAS.md#cll-recovery) · [Antibody recovery and overlapping illness](ATLAS.md#cll-iga)
+- **RAANANI-2009-META** · [Microbiologically documented bacterial infection in the earlier review](EVIDENCE.md#ig-meta-culture) · Pooled or reviewed reports
+  - Matched · [Bacterial infection](DICTIONARY.md#ev.bacterial-infection)
+  - Both arms · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
 - **NCT00731692** · [All reported infection events](EVIDENCE.md#informs-all) · Trial adverse event
   - Matched · [Any infection](DICTIONARY.md#ev.infection-any)
   - Both arms · [Lymphocytes in circulation](ATLAS.md#circulating-lymphocytes)
@@ -3601,7 +3643,7 @@ Definitions · [Infection requiring hospital admission](DICTIONARY.md#ev.infecti
 
 Related · [Serious and severe infection](#severe) · [Coded encounters and hospital records](#coding) · [Organ support, discharge and clinical stability](#support)
 
-### Reported finding · 43
+### Reported finding · 45
 
 - **CHEN-MARKETSCAN** · [First infection-related hospitalization during treatment](EVIDENCE.md#abatacept-admissions) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
@@ -3687,9 +3729,15 @@ Related · [Serious and severe infection](#severe) · [Coded encounters and hosp
 - **UK-THIN-MEASLES** · [Rate of hospitalization for any cause over the same period](EVIDENCE.md#measles-admission) · Records, registry or codes
   - Matched · [Admission for any reason](DICTIONARY.md#event.admission-any)
   - Both arms · [Breadth of memory after measles](ATLAS.md#post-measles)
+- **PAWAR-US-RA** · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-abatacept) · Records, registry or codes
+  - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
+  - Both arms · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
 - **PAWAR-US-RA** · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious) · Records, registry or codes
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+- **ISRCTN89727873** · [Hospital readmission for any cause](EVIDENCE.md#pdmc-malawi-admissions) · Defined study endpoint
+  - Matched · [Admission for any reason](DICTIONARY.md#event.admission-any) · [Hospital readmission](DICTIONARY.md#read.admission)
+  - Both arms · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 - **NCT04537663** · [COVID-19-related admissions](EVIDENCE.md#prime-admit) · Clinical and laboratory criteria
   - Matched · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
   - Both arms · [Changing innate responsiveness](ATLAS.md#trained-responses)
@@ -4168,17 +4216,23 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 38
+### Reported finding · 39
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
+- **PMID-20805020** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 - **APECED-AMERICAS** · [History of chronic mucocutaneous candidiasis](EVIDENCE.md#apeced-cmc) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 - **APECED-MULTICENTER** · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
+- **PMID-35135457** · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history) · Records, registry or codes
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 - **PMID-26119135** · [Reported history of mild or severe infections](EVIDENCE.md#c1q-ever) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
@@ -4281,9 +4335,6 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
 - **USIDNET-XLA** · [Ever having a recorded infection and reported sites](EVIDENCE.md#xla-usid) · Records, registry or codes
   - Matched · [Infection ever reported to a registry](DICTIONARY.md#ev.registry-reported-infection-history)
   - Both arms · [Clinical history and later care](ATLAS.md#antibody-histories)
-- **PMID-20805020** · [Chronic mucocutaneous candidiasis recorded in the blood-study cohort](EVIDENCE.md#aire-clinical) · Recorded clinical history
-  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
-  - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
 
 ### Course during or after illness · 1
 
@@ -4983,7 +5034,7 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Cy
 - **CIBMTR-TISA** · [Cumulative incidence of a first treated infection with competing events](EVIDENCE.md#cibmtr-tisa-time) · Records, registry or codes
   - Matched · [Documented infection requiring treatment](DICTIONARY.md#event.treated-infection)
   - Both arms · [Early remission and later follow-up](ATLAS.md#target-remission)
-- **BLYTH-CMV** · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · Clinical assessment
+- **BLYTH-CMV** · [Receipt of intravenous CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · Clinical assessment
   - Matched · [Use of infection-directed therapy](DICTIONARY.md#event.antiviral-use)
   - Both arms · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 - **PMID-19639030** · [Days on intravenous antibiotics outside prophylaxis](EVIDENCE.md#marrow-antibiotics) · Defined study endpoint

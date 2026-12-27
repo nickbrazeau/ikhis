@@ -32,6 +32,21 @@
     "limit": "Surgery, age, treatment and observation time changed together."
   },
   {
+    "id": "ataxia-telangiectasia",
+    "name": "Ataxia-telangiectasia in a referral series",
+    "group": "Primary immune disorders and related conditions",
+    "observations": [
+      "ataxia-history"
+    ],
+    "terms": [
+      "state.ataxia-telangiectasia",
+      "ev.reported-history"
+    ],
+    "who": "The Tehran series included 32 people with ataxia-telangiectasia. The clinical histories were obtained at baseline.",
+    "comparison": "Compare the 26 people with an inadequate vaccine response with the six responders within this diagnosis. The selective IgA deficiency group has a separate history table.",
+    "limit": "The six responders provide little precision. The infection history preceded the response test, and the broad infection definition differs from the recurrent infections reported for the other diagnosis."
+  },
+  {
     "id": "cd19",
     "name": "CD19 deficiency in two families",
     "group": "Primary immune disorders and related conditions",
@@ -782,7 +797,8 @@
       "ig-meta-earlier-serious",
       "ig-meta-current-mortality",
       "ig-meta-current-serious",
-      "ig-meta-transplant-mortality"
+      "ig-meta-transplant-mortality",
+      "ig-meta-culture"
     ],
     "terms": [
       "is.multiple-myeloma",
@@ -1833,7 +1849,8 @@
       "oral-surveillance-zoster",
       "claims-zoster",
       "bsrbr-serious",
-      "opera-serious"
+      "opera-serious",
+      "pawar-abatacept"
     ],
     "terms": [
       "state.ra",
@@ -2145,7 +2162,9 @@
       "varicella-phase-b",
       "varicella-marker",
       "varicella-country",
-      "varicella-clinical"
+      "varicella-clinical",
+      "varicella-community",
+      "varicella-home"
     ],
     "terms": [
       "pt.varicella",
@@ -2646,7 +2665,9 @@
       "pdmc-status",
       "pdmc-events",
       "pdmc-periods",
-      "pdmc-malawi"
+      "pdmc-malawi",
+      "pdmc-malawi-admissions",
+      "pdmc-malawi-mortality"
     ],
     "terms": [
       "pt.zinc",
@@ -2688,7 +2709,12 @@
       "luanda-day7",
       "luanda-discharge",
       "luanda-deaths",
-      "canada-hearing"
+      "canada-hearing",
+      "swiss-any-hearing",
+      "swiss-severe-hearing",
+      "swiss-other-sequelae",
+      "us-any-hearing",
+      "us-other-sequelae"
     ],
     "terms": [
       "event.meningitis",
@@ -2768,7 +2794,9 @@
       "am-ventilation",
       "am-survival",
       "sepsis-icu-death",
-      "sepsis-rehab-death"
+      "sepsis-rehab-death",
+      "oulu-laminin-followup",
+      "oulu-collagen-followup"
     ],
     "terms": [
       "og.sepsis",

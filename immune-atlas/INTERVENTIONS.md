@@ -286,7 +286,7 @@ The vaccine visit preceded a change in treatment. Over full follow-up both group
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 33 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 8 HOST · 7 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.tocilizumab) · 8 HOST · 8 PATHOGEN · 0 context
 
 <a id="tx-pt.tralokinumab"></a>
 ### Tralokinumab (anti-IL-13)
@@ -331,7 +331,7 @@ In recent-onset type 1 diabetes, the trial measured residual insulin secretion a
 - Population · [Targeted treatment in distinct inflammatory conditions](SETTINGS.md#inflammatory-trials)
 - IDSA · Supplementary Table 2, row 135 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.abatacept) · 10 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.abatacept) · 10 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-drug.alemtuzumab"></a>
 ### Alemtuzumab
@@ -839,7 +839,7 @@ In children treated for bacterial meningitis, the study measured an early fluid 
   - Infants and children with acute bacterial meningitis in Switzerland · Adjunctive dexamethasone versus placebo with antibiotics in both arms
 - Population · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
-[All indexed observations](DICTIONARY.md#drug.dexamethasone) · 7 HOST · 13 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.dexamethasone) · 7 HOST · 18 PATHOGEN · 0 context
 
 <a id="tx-drug.methylprednisolone"></a>
 ### Methylprednisolone
@@ -1014,7 +1014,7 @@ The same participants crossed between two replacement amounts. A measured trough
   - Primary hypogammaglobulinemia on immunoglobulin replacement · Standard vs higher replacement period, difference standard minus higher
 - Population · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
-[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 29 PATHOGEN · 1 context
+[All indexed observations](DICTIONARY.md#pt.immunoglobulin-replacement) · 9 HOST · 30 PATHOGEN · 1 context
 
 <a id="tx-drug.iptacopan"></a>
 ### Iptacopan
@@ -1295,7 +1295,7 @@ The cellular result describes a subset of clinical responders. That selection pr
   - Stem cell recipients with severe infections persisting despite prior care · Change after cellular therapy in a single treated group
 - Population · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
-[All indexed observations](DICTIONARY.md#pt.transfer-tcells) · 1 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.transfer-tcells) · 2 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.cord-graft"></a>
 ### Umbilical cord blood transplantation
@@ -1336,7 +1336,7 @@ The pediatric trial measured hemoglobin and malaria status after discharge. A fi
   - Children under five recently hospitalized for severe anemia in Kenya or Uganda, including both malarial and other causes · Post-discharge malaria chemoprevention versus placebo
 - Population · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
-[All indexed observations](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · 2 HOST · 6 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · 2 HOST · 8 PATHOGEN · 0 context
 
 <a id="tx-pt.art"></a>
 ### Antiretroviral therapy for HIV
@@ -1632,10 +1632,10 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
 - **HOST** · Measurement probe · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · PMID-35135457
   - Patients with selective IgA deficiency or ataxia-telangiectasia · Response after pneumococcal polysaccharide vaccination in the two referral groups
 - **PATHOGEN** · Response groups · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · PMID-35135457
-  - Patients with selective IgA deficiency or ataxia-telangiectasia · Inadequate versus adequate antibody response
+  - Patients with selective IgA deficiency referred for evaluation in Tehran · Inadequate versus adequate antibody response
 - Population · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 25 HOST · 5 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 25 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine
@@ -1686,7 +1686,7 @@ Long-term detection of serum antibody coexisted with differences in illness betw
   - Children aged 12 months to 12 years without a history of chickenpox at enrollment · Two varicella vaccine doses versus one
 - Population · [Childhood vaccination against varicella](SETTINGS.md#varicella)
 
-[All indexed observations](DICTIONARY.md#pt.varicella) · 4 HOST · 4 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.varicella) · 5 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.hepatitis-b-vaccine"></a>
 ### Hepatitis B vaccine

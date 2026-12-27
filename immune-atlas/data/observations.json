@@ -3308,10 +3308,11 @@
     "arm": "HOST",
     "role": "Tissue recruitment",
     "outcome": "Neutrophil recruitment into a skin test site",
-    "estimate": "Less than 6% of the reference response",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "This single-patient demonstration concerns type II. It cannot quantify migration in the type I clinical series.",
-    "locator": "Abstract, skin measurements"
+    "estimate": "The Results give approximately 1.5% and 6% of the respective reference responses in two skin assessments.",
+    "uncertainty": "One person. The two results come from different tests in this individual, with no interval for a between-group effect.",
+    "qualification": "The abstract summarizes recruitment as below 6%. These measurements do not count clinical episodes. They describe type II and cannot quantify migration in the type I series.",
+    "locator": "Results on skin responses and Table 1, p. 1636.",
+    "access": "Article and tables"
   },
   {
     "source": "8068953",
@@ -3333,10 +3334,11 @@
     "arm": "HOST",
     "role": "Model estimate",
     "outcome": "Disappearance and estimated replacement of circulating neutrophils",
-    "estimate": "Estimated half-life 3.2 hours against a 7-hour reference. Estimated turnover was about eight times the reference.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Disappearance of labeled cells is a kinetic observation. Compensation, distribution and survival may each contribute to the result.",
-    "locator": "Abstract, kinetic study"
+    "estimate": "Estimated blood half-life 3.2 hours versus a reference mean of 7.8 hours. Estimated turnover was about eight times the reference.",
+    "uncertainty": "Reference SD 2.4 hours. The authors gave no interval for the individual half-life estimate.",
+    "qualification": "The table reports the reference to one decimal place. Disappearance of labeled cells can reflect changes in distribution or survival. The turnover estimate is model dependent.",
+    "locator": "Results, blood kinetics, Table 2 and Figure 1, pp. 1636–1637.",
+    "access": "Article and tables"
   },
   {
     "source": "34526357",
@@ -3424,7 +3426,7 @@
     "population": "Allergic and nonallergic participants",
     "design": "Local challenge with biopsies at three times",
     "compartment": "Skin",
-    "denominator": "Group sizes unavailable in abstract",
+    "denominator": "Ten nonallergic and ten allergic participants enrolled, ages 23–50. The Results describe six allergic participants in the early comparison.",
     "contrast": "Nonallergic versus allergic participants after a local CCL5 signal",
     "window": "30 minutes, 6 hours and 24 hours",
     "terms": [
@@ -3438,10 +3440,11 @@
     "arm": "HOST",
     "role": "Tissue cell count",
     "outcome": "Time course of eosinophil accumulation",
-    "estimate": "At 24 hours, 110 versus 113 eosinophils per mm². Recruitment was evident by 30 minutes in the allergic group and absent at the first two visits in the nonallergic group.",
-    "uncertainty": "Reported spreads ±24 versus ±38. The abstract does not specify the spread statistic.",
-    "qualification": "Similar late measurements obscure differences in onset. The response to one chemokine cannot be assigned to all such signals.",
-    "locator": "Abstract, timing and peak counts"
+    "estimate": "Among those six, three showed an increase at 30 minutes and all six by six hours. Early tissue counts remained near zero in the nonallergic group. At 24 hours the means were 110 and 113 eosinophils per mm², respectively for nonallergic and allergic participants.",
+    "uncertainty": "Standard errors at 24 hours were 24 and 38 per mm², respectively. The six-hour comparison gave P < 0.01.",
+    "qualification": "The enrollment totals cannot be assumed for every time point. Similar means at the final measurement obscured an earlier difference. The study did not assess a clinical infection outcome.",
+    "locator": "Table I, statistics, Results on leukocyte recruitment and Figure 1. Abstract for the exact 24-hour means.",
+    "access": "Article results and figures"
   },
   {
     "source": "31511330",
@@ -5748,7 +5751,7 @@
     "population": "Children under three years with sickle cell anemia",
     "design": "Double-blind randomized prevention trial",
     "compartment": "Bloodstream",
-    "denominator": "105 children assigned prevention and 110 placebo",
+    "denominator": "105 children in the penicillin group and 110 in the placebo group. The review distinguishes 215 analyzed from 219 recruited.",
     "contrast": "Penicillin versus placebo",
     "window": "Mean 15 months, stopped eight months early",
     "terms": [
@@ -5763,9 +5766,10 @@
     "role": "Bloodstream infection",
     "outcome": "Children with documented pneumococcal septicemia",
     "estimate": "2/105 versus 13/110. The trial reported an 84% reduction in incidence.",
-    "uncertainty": "P = 0.0025.",
+    "uncertainty": "Trial P = 0.0025. The review reports an odds ratio of 0.14 (95% CI 0.03–0.66) for this comparison.",
     "qualification": "Early termination, age and historical background care matter. The study did not link individual spleen scans to benefit.",
-    "locator": "Abstract, documented septicemia and early stopping"
+    "locator": "Trial abstract and Cochrane, PROPS 1986 study details and confirmed pneumococcal infection, analysis 1.1.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "7472817",
@@ -6789,9 +6793,9 @@
     "population": "Recipients of allogeneic stem cell transplants at participating centers",
     "design": "Phase II cellular therapy cohort with a contemporaneous comparison group",
     "compartment": "Blood and treatment history",
-    "denominator": "50 received cells. Size of the comparison population unavailable in the abstract.",
+    "denominator": "Day-28 comparison of 54 participants in the cellular therapy cohort, including nine who did not receive cells, with 128 contemporaneous controls.",
     "contrast": "Cell therapy cohort versus contemporaneous controls",
-    "window": "After transplantation, with cell transfer starting later in follow-up",
+    "window": "Comparison from the day-28 assessment after transplant. Median follow-up was 26 versus 25 months.",
     "terms": [
       "is.after-allogeneic-hsct",
       "pt.transfer-tcells",
@@ -6801,11 +6805,12 @@
     "id": "cmv-treatment-use",
     "arm": "PATHOGEN",
     "role": "Treatment requirement",
-    "outcome": "Need for CMV-directed medication",
-    "estimate": "17% versus 36% required medication. The authors reported no reduction in reactivation rates.",
-    "uncertainty": "P = 0.01 for medication use.",
-    "qualification": "Comparison groups were not randomized. Treatment use includes clinical decisions, and the clock for reactivation begins before the cellular intervention.",
-    "locator": "Abstract, comparison with contemporaneous controls"
+    "outcome": "Receipt of intravenous CMV-directed medication",
+    "estimate": "9/54 (17%) versus 46/128 (36%) received medication. The corresponding reactivation counts were 25/54 and 77/128.",
+    "uncertainty": "P = 0.01 for medication use, with no interval for the difference in Table 3. For reactivation the hazard ratio was 0.73 (95% CI 0.46–1.14, P = 0.17).",
+    "qualification": "The nonrandomized comparison excluded people with reactivation or specified complications before day 28. Medication use includes clinician decisions. It differs from both reactivation and disease.",
+    "locator": "Figure 1, landmark analysis. Tables 2–3, comparison cohort and controls. Figure 7A and adjacent Results for reactivation.",
+    "access": "Article and tables"
   },
   {
     "source": "23435462",
@@ -6814,9 +6819,9 @@
     "population": "Recipients of allogeneic stem cell transplants at participating centers",
     "design": "Phase II cellular therapy cohort with a contemporaneous comparison group",
     "compartment": "Blood and treatment history",
-    "denominator": "50 recipients of transferred cells",
+    "denominator": "All 50 recipients of transferred cells. Their follow-up began at transplantation.",
     "contrast": "After transplant with the subset occurring after cell transfer",
-    "window": "After transplantation, with cell transfer starting later in follow-up",
+    "window": "From transplantation. The median transfer day was 45, range 29–115.",
     "terms": [
       "is.after-allogeneic-hsct",
       "pt.transfer-tcells",
@@ -6827,10 +6832,11 @@
     "arm": "PATHOGEN",
     "role": "Reactivation",
     "outcome": "Timing of CMV reactivation in the cellular treatment group",
-    "estimate": "26 of 50 had reactivation after transplant. Only five reactivated after cell transfer.",
+    "estimate": "Of 26 recipients with reactivation, 14 had it before the transfer, seven on the day of transfer and five afterwards.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "Counting all events after transplantation as post-treatment failures would put some events before treatment. Comparing these periods ignores selection and unequal time at risk.",
-    "locator": "Abstract, phase II cohort"
+    "qualification": "These 50 recipients and the 54 in the comparative cohort overlap. The intervals before and after transfer differ in duration. Events on the transfer day have uncertain order.",
+    "locator": "Table 3, all infused patients column, total and three timing rows.",
+    "access": "Article and tables"
   },
   {
     "source": "38036487",
@@ -7974,7 +7980,8 @@
     "estimate": "82 infections in 78 people, or 5.0 episodes per 100 patient-years. The adjusted odds ratio for lower baseline IgG was 4.9.",
     "uncertainty": "95% CI 1.6–15.2 for the odds ratio.",
     "qualification": "The rate and the odds ratio have different denominators. Chronic illness and disease manifestations were also associated with the outcome. The registry lacks a randomized unexposed group.",
-    "locator": "Abstract, results"
+    "locator": "AIR abstract for the adjusted estimate and event counts. Xanthouli, Introduction and Table 4, row ii, for the registry size, direction of the IgG association and overall event rate.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "31131994",
@@ -8038,34 +8045,36 @@
     "population": "Patients with selective IgA deficiency or ataxia-telangiectasia",
     "design": "Cross-sectional clinical comparison including a vaccine response test",
     "compartment": "Serum",
-    "denominator": "43 with selective IgA deficiency and 32 with ataxia-telangiectasia",
+    "denominator": "43 with selective IgA deficiency and 32 with ataxia-telangiectasia, evaluated in one referral center.",
     "contrast": "Response after pneumococcal polysaccharide vaccination in the two referral groups",
     "window": "Before and three weeks after vaccination",
     "terms": [
       "state.siga",
       "pt.pneumococcal-polysaccharide-vaccine",
       "mol.igg",
-      "read.vaccine-antibody"
+      "read.vaccine-antibody",
+      "state.ataxia-telangiectasia"
     ],
     "id": "siga-response",
     "arm": "HOST",
     "role": "Specific antibody",
     "outcome": "Proportion meeting the study definition of inadequate antibody response",
-    "estimate": "18.6% with selective IgA deficiency and 81.3% with ataxia-telangiectasia.",
+    "estimate": "8/43 (18.6%) with selective IgA deficiency and 26/32 (81.3%) with ataxia-telangiectasia met the study definition of inadequate response.",
     "uncertainty": "P < 0.001 across groups.",
-    "qualification": "Both groups had clinical diagnoses. The percentages apply to referral samples and to this response definition.",
-    "locator": "Abstract, results"
+    "qualification": "The groups differed in age and diagnosis. Table 1 contains inconsistent age summaries for the IgA group. These proportions are specific to the study’s response definition and referral population.",
+    "locator": "Sections 2.1–2.2 and Results, Table 1 and Figure 1.",
+    "access": "Author manuscript"
   },
   {
     "source": "35135457",
     "study": "PMID-35135457",
     "setting": "Inborn disorder",
-    "population": "Patients with selective IgA deficiency or ataxia-telangiectasia",
+    "population": "Patients with selective IgA deficiency referred for evaluation in Tehran",
     "design": "Cross-sectional clinical comparison including a vaccine response test",
     "compartment": "Clinical records",
-    "denominator": "43 patients with selective IgA deficiency",
+    "denominator": "43 enrolled, eight nonresponders and 35 responders. Table 2 percentages imply eight and 33 for these histories. Two responder records are unaccounted for.",
     "contrast": "Inadequate versus adequate antibody response",
-    "window": "Clinical history reviewed in a cross-sectional study",
+    "window": "Past clinical manifestations recorded at baseline. Response measured three weeks after vaccination.",
     "terms": [
       "state.siga",
       "pt.pneumococcal-polysaccharide-vaccine",
@@ -8077,10 +8086,11 @@
     "arm": "PATHOGEN",
     "role": "Clinical history",
     "outcome": "Recurrent infection and pneumonia in the selective IgA deficiency group",
-    "estimate": "Both histories were more frequent in those classified as nonresponders.",
-    "uncertainty": "P = 0.034 for recurrent infection and P = 0.003 for pneumonia. No counts by response stratum in abstract.",
-    "qualification": "The infections may have prompted testing. Cross-sectional association does not establish prospective discrimination.",
-    "locator": "Abstract, clinical histories"
+    "estimate": "Recurrent infection was recorded in five nonresponders (62.5%) and seven responders (21.2%). Pneumonia was recorded in six (75%) and seven (21.2%), respectively.",
+    "uncertainty": "Reported P = 0.034 for recurrent infection and 0.003 for pneumonia. No intervals. The denominator of 33 is inferred from the printed counts and percentages.",
+    "qualification": "The clinical percentages cannot be reproduced using all 35 responders. Overlap between the two histories is unknown. Referral after illness and missing histories limit interpretation. These data do not measure future infection risk.",
+    "locator": "Section 2.2, past clinical manifestations at baseline. Tables 1–2, selective IgA deficiency rows and Discussion.",
+    "access": "Author manuscript"
   },
   {
     "source": "15093556",
@@ -8089,9 +8099,9 @@
     "population": "Children and adults with low IgA referred to an immunology clinic",
     "design": "Clinical history and immunization survey",
     "compartment": "Serum",
-    "denominator": "52 immunized among 127 clinic patients aged 2–67 years",
+    "denominator": "52 of 127 referred patients were immunized. The Results describe six with low IgG2 and 46 with normal IgG2, ages 6–67 overall.",
     "contrast": "Variation in vaccine response by IgG2 concentration",
-    "window": "After immunization, interval unspecified in abstract",
+    "window": "About four weeks after vaccination. Figure 2 specifies four to six weeks.",
     "terms": [
       "state.siga",
       "pt.pneumococcal-vaccine",
@@ -8102,10 +8112,11 @@
     "arm": "HOST",
     "role": "Specific antibody",
     "outcome": "Antibody response across twelve pneumococcal serotypes",
-    "estimate": "Responses varied with IgG2. Ten patients with normal IgG2 also had a subnormal vaccine response.",
-    "uncertainty": "P = 0.004 for the reported relation with IgG2.",
-    "qualification": "A subclass concentration does not describe the entire response to individual antigens.",
-    "locator": "Abstract, results"
+    "estimate": "Despite normal IgG2, 20/46 had a response below the reference level. The authors classified 11 as abnormal and nine as blunted. The abstract reports ten subnormal responses.",
+    "uncertainty": "P = 0.004 for the association with IgG2 among the 46. The report does not reconcile the counts.",
+    "qualification": "The analysis uses the Results groups, which sum to 52. The figure legend lists 53. The study classifications describe the antibody measurement. They do not establish a threshold for clinical protection.",
+    "locator": "pp. 94–96, response definitions and Results on vaccination. Compare Figure 2 and the abstract.",
+    "access": "Article and tables"
   },
   {
     "source": "15093556",
@@ -8114,7 +8125,7 @@
     "population": "Children and adults with low IgA referred to an immunology clinic",
     "design": "Clinical history and immunization survey",
     "compartment": "Clinic records",
-    "denominator": "52 immunized among 127 clinic patients aged 2–67 years",
+    "denominator": "127 patients aged 2–67 at referral. The Results describe 35 with recurrent infections among 52 immunized, including all six with low IgG2.",
     "contrast": "Clinical history in relation to antibody response",
     "window": "Prior clinical history at referral",
     "terms": [
@@ -8128,10 +8139,11 @@
     "arm": "PATHOGEN",
     "role": "Clinical history",
     "outcome": "Recurrent infection history and vaccine response",
-    "estimate": "Recurrent respiratory infections were reported in 50% of the full clinic series. The authors found no relationship between recurrent infections and vaccine responses in those tested.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Selection for testing, the historical outcome definition and the size of the tested subset matter for comparison with the other survey.",
-    "locator": "Abstract, clinical correlates"
+    "estimate": "63/127 had recurrent infections, including 30 with recurrent upper respiratory infections. In those with normal IgG2 the authors found no clear relation between antibody response and infection history.",
+    "uncertainty": "P = 0.1 for the comparison of histories by response. No interval reported.",
+    "qualification": "Table 1 counts several types of infections. The abstract calls the entire 50% respiratory. Referral and selection for vaccination limit generalization. Prior illness cannot establish risk after vaccination.",
+    "locator": "Tables 1–2, pp. 94–95. Results on immunization and Discussion, pp. 95–96.",
+    "access": "Article and tables"
   },
   {
     "source": "3570518",
@@ -8541,7 +8553,7 @@
     "population": "Children primed against meningococcal group C in infancy in a UK vaccine study",
     "design": "Follow-up with a test immunization in childhood",
     "compartment": "Serum",
-    "denominator": "Children followed to age four. Analysis size unavailable in the abstract.",
+    "denominator": "At age four, 25 children per formulation contributed a baseline activity result. At one month, 22 per group did. Only nine and seven had measurable avidity before boosting.",
     "contrast": "Prior primary response versus late antibody, avidity and booster response",
     "window": "After infant immunization, at 13–16 months and age four",
     "terms": [
@@ -8555,10 +8567,11 @@
     "arm": "HOST",
     "role": "Antibody quality",
     "outcome": "Antibody activity, avidity and recall at age four",
-    "estimate": "Average antibody concentration and bactericidal titer had returned to pre-vaccine levels. Avidity remained elevated and both antibody and activity increased again one month after boosting.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The abstract discusses two formulations and separate booster ages. The age-four comparison cannot determine what happened between visits.",
-    "locator": "Abstract, childhood persistence and boosting"
+    "estimate": "At age four, 2/25 and 3/25 met the study’s activity threshold. Geometric mean titers were 2.6 and 3.2 before boosting, then 2,181.2 and 931.6 at one month. Binding avidity persisted in the measurable subset.",
+    "uncertainty": "95% CIs for post-booster geometric means were 975.9–4,875.1 and 338.0–2,568.0. Between-group P = 0.18.",
+    "qualification": "The two formulation groups are shown in Table 2 order. Avidity could be assessed only with enough antibody. Results in 16 children cannot establish persistence in all 50 or predict clinical protection.",
+    "locator": "Results, age-four comparison and Table 2, serum bactericidal titers and avidity, pp. 1354–1356.",
+    "access": "Article and tables"
   },
   {
     "source": "17083009",
@@ -12690,8 +12703,8 @@
     "outcome": "At least one neurological or hearing consequence",
     "estimate": "3/60 (5%) with dexamethasone and 9/55 (16%) with placebo. The reported relative risk of 3.27 compares placebo with dexamethasone.",
     "uncertainty": "95% CI 0.93 to 11.47, P=0.066.",
-    "qualification": "Only 12 children met this combined outcome. The interval is wide and includes no difference. The published ratio reverses the order of the displayed groups.",
-    "locator": "Abstract, results"
+    "qualification": "Only 12 children met the combined outcome. The interval includes no difference. The published risk ratio uses placebo first. Hearing and neurological counts in the review can overlap within a child.",
+    "locator": "Abstract, combined endpoint at three follow-up visits. The Cochrane Schaad 1993 rows concern separate outcomes."
   },
   {
     "source": "7770303",
@@ -12700,7 +12713,7 @@
     "population": "Children 8 weeks to 12 years old recruited at six US hospitals for suspected bacterial meningitis",
     "design": "Multicenter randomized placebo-controlled study",
     "compartment": "Auditory brainstem responses and subsequent hearing",
-    "denominator": "173 enrolled, 143 evaluable, 69 versus 74. Follow-up at one year was 67%.",
+    "denominator": "173 enrolled, 143 evaluable (69 versus 74), and 139 in the review’s hearing analysis (67 versus 72). One-year follow-up was 67%.",
     "contrast": "Adjunctive dexamethasone versus placebo",
     "window": "Within 24 hours of admission and through one year",
     "terms": [
@@ -12714,10 +12727,11 @@
     "arm": "PATHOGEN",
     "role": "Hearing trajectory",
     "outcome": "Bilateral hearing impairment and persistence at follow-up",
-    "estimate": "22 children had moderate or worse bilateral loss on the first test. Nine of ten with persistent deafness already had loss on the initial assessment. The study found no clear treatment-group difference in hearing.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Early impairment was measured after illness began. The finding among ten children cannot estimate an individual probability of recovery.",
-    "locator": "Abstract, results"
+    "estimate": "22 children had moderate or worse bilateral loss at the first test. Nine of the ten with persistent deafness already had loss then. The review reports severe hearing loss in 3/67 and 7/72.",
+    "uncertainty": "For severe hearing loss, the review gives a risk ratio of 0.46 (95% CI 0.12–1.71). The initial status of the ten children comes from the trial abstract.",
+    "qualification": "The first test took place after illness began. The review’s severe hearing category cannot identify which individual children already had impairment. It excludes some evaluable children.",
+    "locator": "Article abstract for the initial test and persistence. Cochrane, Wald 1995, study details and analyses 2.2–2.3, for follow-up hearing outcomes.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "12133656",
@@ -12947,7 +12961,7 @@
     "population": "Children discharged after treatment for severe malarial anemia and transfusion in Malawi",
     "design": "Multicenter randomized placebo-controlled trial",
     "compartment": "Hospital readmission and mortality surveillance",
-    "denominator": "1,414 randomized, 706 versus 708. The Results report that 1,310 completed six-month follow-up and 34 died during that time.",
+    "denominator": "1,414 randomized, 706 to intervention and 708 to placebo. Table 2 lists 685 and 687 at the start of the month 1–3 interval.",
     "contrast": "Post-discharge malaria chemoprevention versus placebo",
     "window": "Months 1–6 following enrollment",
     "terms": [
@@ -12962,10 +12976,11 @@
     "arm": "PATHOGEN",
     "role": "Recurrent outcomes",
     "outcome": "Death from any cause or readmission for severe malaria or severe anemia",
-    "estimate": "86 events in 74 children versus 109 events in 85. Adjusted protective efficacy 31%.",
-    "uncertainty": "95% CI 5% to 50%.",
-    "qualification": "Fifteen deaths occurred within the first month after discharge, before the months 1–6 comparison. The restricted reasons for readmission differ from the all-cause comparison in Kenya and Uganda.",
-    "locator": "Abstract, restricted admission or death composite. Publisher Results excerpt on early attrition."
+    "estimate": "86 events among 74 children versus 109 among 85, or 30.0 versus 38.1 events per 100 person-years. Protective efficacy was 21% before and 31% after adjustment.",
+    "uncertainty": "95% CI −10% to 43% unadjusted and 5% to 50% adjusted. Adjusted absolute reduction 11.7 per 100 person-years (95% CI 1.8–18.9).",
+    "qualification": "The endpoint counts recurrent events. An admission satisfying both diagnostic criteria counts once. Analyses used the follow-up window beginning one month after enrollment. The Kenya and Uganda trial counted a broader range of admissions.",
+    "locator": "Figures 2–3 and Table 2, primary endpoint, months 1–6. Results, p. 196.",
+    "access": "Article and tables"
   },
   {
     "source": "30963177",
@@ -13498,7 +13513,7 @@
     "population": "People with Sjögren syndrome",
     "design": "Randomized comparison with an active symptom treatment",
     "compartment": "Salivary and lacrimal secretion",
-    "denominator": "72 participants",
+    "denominator": "72 participants aged 24–74, 36 per group. The registry lists 76 enrolled.",
     "contrast": "Pilocarpine versus artificial saliva",
     "window": "Twelve weeks",
     "terms": [
@@ -13512,10 +13527,11 @@
     "arm": "HOST",
     "role": "Gland function",
     "outcome": "Changes in flow of saliva and tears",
-    "estimate": "Both measurements improved more in the pilocarpine group. Self-reported improvement also favored that group.",
-    "uncertainty": "P<0.001 for each comparison. No size of the flow difference in the abstract.",
-    "qualification": "Artificial saliva is a symptomatic comparator. The trial does not establish changes in oral infection rates.",
-    "locator": "Abstract, results"
+    "estimate": "At week 12, mean saliva strip wetting was 0.924 versus 0.297 cm/min. Tear strip wetting was 0.260 versus 0.060 cm/min in the right eye and 0.281 versus 0.080 cm/min in the left. Symptom scores also favored pilocarpine.",
+    "uncertainty": "Saliva SDs 0.289 and 0.275 cm/min. Table 2 gives P < 0.0001 for each week-12 wetting comparison.",
+    "qualification": "These tests report a distance per time. The two eyes come from the same people. Symptom severity and the proportion with primary disease differed at baseline. Earlier assessments were carried forward after withdrawal. Oral infections were not an endpoint.",
+    "locator": "Accepted manuscript, Results and Tables 1–2, baseline and week 12. Registry for total enrollment.",
+    "access": "Author manuscript"
   },
   {
     "source": "12973284",
@@ -13777,7 +13793,7 @@
     "population": "Patients with atopic dermatitis",
     "design": "Placebo-controlled intervention study",
     "compartment": "Serum, skin and clinical dermatitis assessment",
-    "denominator": "20 participants",
+    "denominator": "20 participants. The review describes 2:1 randomization to omalizumab or placebo.",
     "contrast": "Omalizumab versus placebo",
     "window": "16 weeks",
     "terms": [
@@ -13793,10 +13809,11 @@
     "arm": "HOST",
     "role": "Sensitivity and symptoms",
     "outcome": "Immediate skin response and clinical disease activity",
-    "estimate": "Free IgE fell and a larger stimulus was needed for an immediate skin response. The authors reported no clear change in clinical disease measures.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "A small study has limited precision. Eczema activity and a short-lived local reaction reflect different processes.",
-    "locator": "Abstract, results"
+    "estimate": "Free IgE fell. The authors describe an increased threshold for an immediate skin response. The review reports no clear improvement on either the investigator’s global assessment or the eczema area and severity index.",
+    "uncertainty": "The review describes lower skin test reactivity without a statistically clear change. A confidence interval for the contrast was unavailable.",
+    "qualification": "This small 16-week study included predominantly mild to moderate disease. Changes in free IgE and an immediate skin response cannot establish an improvement in ongoing eczema.",
+    "locator": "Abstract, Results. ADAPT report, background discussion of Heil et al., reference 51.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "36385701",
@@ -14457,8 +14474,8 @@
     "source": "26517331",
     "study": "PMID-26517331",
     "setting": "Disease cohort",
-    "population": "Children and adolescents with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity",
-    "design": "Uncontrolled follow-up after polysaccharide vaccination",
+    "population": "Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years.",
+    "design": "Retrospective follow-up after polysaccharide vaccination without an untreated group",
     "compartment": "Serum and clinical follow-up",
     "denominator": "72 participants. 45 previously received a conjugate vaccine.",
     "contrast": "Antibody response in relation to the clinical course",
@@ -14477,18 +14494,19 @@
     "estimate": "The clinical response group included 12 participants classified as having inadequate antibody responses.",
     "uncertainty": "Descriptive result. No interval was extracted.",
     "qualification": "The abstract does not give the complete cross-tabulation or the assay criteria. This overlap cannot yield a test-performance estimate.",
-    "locator": "Abstract, results"
+    "locator": "Abstract, results",
+    "access": "Abstract"
   },
   {
     "source": "26517331",
     "study": "PMID-26517331",
     "setting": "Disease cohort",
-    "population": "Children and adolescents with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity",
-    "design": "Uncontrolled follow-up after polysaccharide vaccination",
+    "population": "Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years.",
+    "design": "Retrospective follow-up after polysaccharide vaccination without an untreated group",
     "compartment": "Serum and clinical follow-up",
     "denominator": "72 participants. 45 previously received a conjugate vaccine.",
     "contrast": "Antibody response in relation to the clinical course",
-    "window": "Approximately one, three and six months after immunization",
+    "window": "Visits at about one, three and six months. The review places its clinical assessment at three months.",
     "terms": [
       "pt.pneumococcal-polysaccharide-vaccine",
       "state.sad",
@@ -14502,8 +14520,9 @@
     "outcome": "Improvement in a group with recurrent respiratory illness",
     "estimate": "69/72 had a favorable clinical response by the authors’ assessment, including 42/45 previously given a conjugate vaccine.",
     "uncertainty": "Descriptive result. No interval was extracted.",
-    "qualification": "The vaccine targets pneumococcus. The reported improvement concerns upper respiratory illness of uncertain cause. There is no untreated comparison or reported episode threshold for improvement.",
-    "locator": "Abstract, results"
+    "qualification": "The review defines improvement as half as many episodes or resolution and reports 96% at three months. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. A before-and-after comparison cannot separate vaccination from changes over time.",
+    "locator": "Abstract, results. Intersociety consensus, pneumococcal vaccination, reference 83. Italian evidence assessment, p. 173.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "33206257",
@@ -17640,7 +17659,7 @@
     "population": "Children aged 12 months to 12 years without a history of chickenpox at enrollment",
     "design": "Randomized vaccine study with annual clinical surveillance",
     "compartment": "Serum",
-    "denominator": "Approximately 2,000 randomized children. Exact counts at each annual visit are not in the abstract.",
+    "denominator": "1,102 children assigned two doses and 1,114 one dose. The CDC review mentions 277 children for year-nine persistence after one dose. Annual paired denominators are unclear.",
     "contrast": "Two varicella vaccine doses versus one",
     "window": "Annual antibody sampling over nine years",
     "terms": [
@@ -17653,10 +17672,11 @@
     "arm": "HOST",
     "role": "Antibody persistence",
     "outcome": "Detectable serum antibody on long-term follow-up",
-    "estimate": "The authors reported measurable antibody through nine years in all participants they assessed.",
-    "uncertainty": "No interval for this comparison in the abstract.",
-    "qualification": "The report does not show that every randomized child contributed a serum sample at every visit. Detectability gives no information about the source or rate of antibody production.",
-    "locator": "Abstract, persistence finding"
+    "estimate": "The article abstract describes detectable antibody through nine years in all those assessed. Product information reports year-nine persistence of 98.8% after two doses and 99.0% after one.",
+    "uncertainty": "The sources give different summaries without enough detail to reconcile their analysis sets.",
+    "qualification": "The nine-year antibody subset is smaller than the randomized population. Detectable antibody and exceeding a specified concentration are distinct outcomes. Later exposure could also affect persistence.",
+    "locator": "Article abstract for the original description. CDC review, one-dose antibody persistence, reference 85. VARIVAX sections 14.1 and 14.3 for the allocation and year-nine percentages.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "14872179",
@@ -17665,7 +17685,7 @@
     "population": "Children aged 12 months to 12 years without a history of chickenpox at enrollment",
     "design": "Randomized vaccine study with annual clinical surveillance",
     "compartment": "Annual clinical follow-up",
-    "denominator": "Approximately 2,000 randomized children. Exact counts at each annual visit are not in the abstract.",
+    "denominator": "1,102 assigned two doses and 1,114 one dose. The CDC tables use separate study populations for community and household exposure.",
     "contrast": "Two varicella vaccine doses versus one",
     "window": "From more than 42 days after vaccination through ten years",
     "terms": [
@@ -17677,10 +17697,11 @@
     "arm": "PATHOGEN",
     "role": "Surveillance across visits",
     "outcome": "Varicella more than 42 days after vaccination",
-    "estimate": "The reported ten-year proportions were 2.2% versus 7.3%.",
-    "uncertainty": "P < .001. No contrast interval in the abstract.",
-    "qualification": "The illness and antibody summaries use different follow-up windows. A case could precede a later positive antibody test. These groups cannot be combined with those of the European trial.",
-    "locator": "Abstract, ten-year results"
+    "estimate": "The article and CDC report ten-year cumulative rates of 2.2% versus 7.3%. The product information gives 2.2% versus 7.5%.",
+    "uncertainty": "P < 0.001 in the publication. The difference between the one-dose percentages remains unresolved.",
+    "qualification": "These cumulative rates differ from a simple division of cases by assigned participants. The clinical and antibody windows differ. A later positive antibody test could follow a case.",
+    "locator": "Article abstract. CDC review, Rates of breakthrough disease, reference 85. VARIVAX section 14.1, two-dose regimen in children.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "2230231",
@@ -18720,10 +18741,11 @@
     "arm": "CONTEXT",
     "role": "Co-treatment",
     "outcome": "Days with topical corticosteroid use",
-    "estimate": "Reported corticosteroid use was seven days in the pimecrolimus group versus 178 days in the corticosteroid group.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Rescue treatment was allowed. Attribution to a single active ingredient is limited, especially in analyses of recurrent flares.",
-    "locator": "Abstract, Methods and Results"
+    "estimate": "Median corticosteroid use was seven days with the pimecrolimus strategy versus 178 days with the corticosteroid strategy.",
+    "uncertainty": "Interquartile ranges were 0–49 and 77–396 days. These describe the spread within each group.",
+    "qualification": "The first strategy allowed rescue corticosteroids. The comparison describes treatment strategies. A recurrent event cannot be attributed to one ingredient from these summaries.",
+    "locator": "Table 1, Results on corticosteroid use and Figure 5. Trial registry, Participant Flow for completion.",
+    "access": "Article and tables"
   },
   {
     "source": "NCT00120523",
@@ -19735,7 +19757,7 @@
     "population": "French registry covering four underlying disorders",
     "design": "Registry cohort with observation from birth",
     "compartment": "Clinical follow-up",
-    "denominator": "231 people, including 101 with severe congenital and 60 with cyclic neutropenia",
+    "denominator": "231 people. The registry included 101 with severe congenital neutropenia, 60 with cyclic neutropenia, 55 with Shwachman-Diamond syndrome and 15 with glycogen storage disease Ib.",
     "contrast": "Recorded cause of death by diagnosis and treatment at the event",
     "window": "Median follow-up 11.1 years",
     "terms": [
@@ -19750,11 +19772,12 @@
     "arm": "PATHOGEN",
     "role": "Mortality",
     "outcome": "Deaths attributed to sepsis",
-    "estimate": "There were 8 sepsis deaths, 6 in congenital and 2 in cyclic neutropenia. All 8 were off G-CSF at death.",
-    "uncertainty": "The abstract has no interval for the difference by exposure.",
-    "qualification": "Availability and clinical selection changed over time. No deaths on treatment does not establish protection. French registry reports may overlap.",
-    "locator": "Abstract, results on septic deaths",
-    "prior": "P01-P8"
+    "estimate": "Eight deaths were attributed to sepsis, six in severe congenital and two in cyclic neutropenia. Two occurred before G-CSF became available. In the other six the family or physician had chosen against its use.",
+    "uncertainty": "Eight events. The cause-of-death table gives no exposure-specific rate comparison.",
+    "qualification": "Access differed by era and treatment was selected clinically. A denominator of people who died cannot be used to estimate mortality on and off therapy. French registry reports may overlap.",
+    "locator": "Results, Sepsis and other causes of death, p. 48 and Table 3.",
+    "prior": "P01-P8",
+    "access": "Article and tables"
   },
   {
     "source": "26261239",
@@ -19864,11 +19887,12 @@
     "arm": "PATHOGEN",
     "role": "Oral disease",
     "outcome": "Periodontal disease with a normal reported blood count",
-    "estimate": "Three had periodontal disease despite a normal reported neutrophil count and professional dental care. The transplant recipient had no recorded periodontal disease.",
-    "uncertainty": "Four observations. No interval or individual count values in the abstract.",
-    "qualification": "One family cannot establish the frequency of disease, the effect of transplant or the mechanism of tooth loss. Participants may overlap with later reports.",
-    "locator": "Abstract, methods and periodontal outcomes",
-    "prior": "P01-P11"
+    "estimate": "Three of four relatives had chronic gingivitis at assessment. Their current neutrophil counts ranged from 2.4 to 5.8 × 10⁹/L. The transplant recipient had a count of 3.4 × 10⁹/L and no current periodontal disease.",
+    "uncertainty": "Four related patients. There is no independent comparison group.",
+    "qualification": "The transplant recipient had earlier episodic gingivitis. Current gingivitis and prior bone loss are distinct findings. One family cannot establish a transplant effect. Participants may overlap with later reports.",
+    "locator": "Table 1, current counts and dental status, p. 746. Results, dental history and Figures 1–2.",
+    "prior": "P01-P11",
+    "access": "Article and tables"
   },
   {
     "source": "34144047",
@@ -22630,7 +22654,7 @@
     "population": "People with primary immunodeficiency and low IgG receiving intravenous replacement",
     "design": "Meta-analysis of clinical studies",
     "compartment": "Blood and clinical follow-up",
-    "denominator": "17 studies, 676 people and 2,127 patient-years",
+    "denominator": "17 studies, 676 people and 2,127 patient-years. The authors describe 25 observation periods after starting replacement.",
     "contrast": "Modelled incidence per 100 mg/dL greater trough IgG",
     "window": "Follow-up across included studies",
     "terms": [
@@ -22649,10 +22673,11 @@
     "role": "Marker association",
     "outcome": "Pneumonia incidence in relation to the trough IgG concentration",
     "estimate": "The reported pneumonia incidence rate ratio was 0.726 per 100 mg/dL difference in trough IgG.",
-    "uncertainty": "95% CI 0.658–0.801. Heterogeneity absent from the abstract.",
-    "qualification": "The abstract does not resolve within-person and between-study effects or list case definitions. A study-level association cannot determine an individual treatment target.",
-    "locator": "Abstract, pooled incidence model",
-    "prior": "P05-P10"
+    "uncertainty": "95% CI 0.658–0.801. In 11 prospective studies the corresponding rate ratio was 0.662 (95% CI 0.544–0.806).",
+    "qualification": "The points represent observation periods in groups, and some studies contributed more than one period. Seven studies reported prior pneumonia or lung disease. These data cannot set an individual treatment target.",
+    "locator": "Tables 1–3 and Results on trough IgG and pneumonia. Figure 3 uses the observation periods defined in Figure 2.",
+    "prior": "P05-P10",
+    "access": "Article and tables"
   },
   {
     "source": "19330654",
@@ -22661,9 +22686,9 @@
     "population": "Trial participants with chronic lymphocytic leukemia or multiple myeloma",
     "design": "Meta-analysis of randomized trials",
     "compartment": "Clinical follow-up",
-    "denominator": "Three of nine trials. Participant count unavailable in the abstract.",
+    "denominator": "Three of seven control comparisons in a nine-trial review. Table III lists 42 participants for Boughton, 83 for Chapel and 81 for the Cooperative Group. Individual endpoint denominators may differ.",
     "contrast": "Immunoglobulin vs control",
-    "window": "Follow-up of the included trials, durations absent from the abstract",
+    "window": "One-year trials. The review lists the study periods in Table I.",
     "terms": [
       "is.chronic-lymphocytic-leukaemia",
       "is.multiple-myeloma",
@@ -22675,10 +22700,11 @@
     "role": "Trial synthesis",
     "outcome": "Clinically documented infection in the earlier review",
     "estimate": "Risk ratio 0.49.",
-    "uncertainty": "95% CI 0.39–0.61.",
-    "qualification": "The abstract does not name the trials behind this endpoint. Participants may recur in other outcomes and in the later review.",
-    "locator": "Abstract, meta-analysis of nine trials",
-    "prior": "P05-P15"
+    "uncertainty": "95% CI 0.39–0.61. I² = 0% across three trials.",
+    "qualification": "Clinically documented illness extends beyond infections requiring hospital care. The same three trials contributed the major infection comparison.",
+    "locator": "Tables I–III, Secondary outcomes and Figure 4, pp. 767–771.",
+    "prior": "P05-P15",
+    "access": "Article and tables"
   },
   {
     "source": "19330654",
@@ -22687,9 +22713,9 @@
     "population": "Trial participants with chronic lymphocytic leukemia or multiple myeloma",
     "design": "Meta-analysis of randomized trials",
     "compartment": "Clinical follow-up",
-    "denominator": "Three of nine trials. Participant count unavailable in the abstract.",
+    "denominator": "Three of seven control comparisons in a nine-trial review. Table III lists 42 participants for Boughton, 83 for Chapel and 81 for the Cooperative Group. Individual endpoint denominators may differ.",
     "contrast": "Immunoglobulin vs control",
-    "window": "Follow-up of the included trials, durations absent from the abstract",
+    "window": "One-year trials. The review lists the study periods in Table I.",
     "terms": [
       "is.chronic-lymphocytic-leukaemia",
       "is.multiple-myeloma",
@@ -22701,10 +22727,11 @@
     "role": "Trial synthesis",
     "outcome": "Major infection in the earlier review",
     "estimate": "Risk ratio 0.45.",
-    "uncertainty": "95% CI 0.27–0.75.",
-    "qualification": "The abstract does not give a common definition of major infection. The later review applies separate eligibility criteria.",
-    "locator": "Abstract, meta-analysis of nine trials",
-    "prior": "P05-P15"
+    "uncertainty": "95% CI 0.27–0.75. I² = 31.1% across three trials.",
+    "qualification": "The review used admission or intravenous antibiotics to identify major illness. Table II shows how trial definitions varied. What one trial called serious could include moderate illness in another classification.",
+    "locator": "Outcome definitions, Tables I–III, Primary outcomes and Figure 3, pp. 765–771.",
+    "prior": "P05-P15",
+    "access": "Article and tables"
   },
   {
     "source": "19330654",
@@ -22713,9 +22740,9 @@
     "population": "Trial participants with chronic lymphocytic leukemia or multiple myeloma",
     "design": "Meta-analysis of randomized trials",
     "compartment": "Clinical follow-up",
-    "denominator": "Two of nine trials. Participant count unavailable in the abstract.",
+    "denominator": "Two of seven control comparisons in a nine-trial review. Table III lists 83 in the Chapel myeloma trial and 81 in the Cooperative Group leukemia trial. Boughton did not report survival.",
     "contrast": "Immunoglobulin vs control",
-    "window": "Follow-up of the included trials, durations absent from the abstract",
+    "window": "One year in both trials",
     "terms": [
       "is.chronic-lymphocytic-leukaemia",
       "is.multiple-myeloma",
@@ -22727,10 +22754,11 @@
     "role": "Trial synthesis",
     "outcome": "Death from any cause in the earlier review",
     "estimate": "Risk ratio 1.36.",
-    "uncertainty": "95% CI 0.58–3.19.",
-    "qualification": "Death includes causes other than infection. The interval spans a substantial difference in either direction.",
-    "locator": "Abstract, meta-analysis of nine trials",
-    "prior": "P05-P15"
+    "uncertainty": "95% CI 0.58–3.19. I² = 0% across two trials.",
+    "qualification": "The interval includes substantial differences in either direction. The set of trials with survival data is smaller than the set reporting infection.",
+    "locator": "Primary outcomes, Figure 2 and Table III, pp. 766–771.",
+    "prior": "P05-P15",
+    "access": "Article and tables"
   },
   {
     "source": "43152433",
@@ -24295,10 +24323,11 @@
     "arm": "PATHOGEN",
     "role": "Reported illness",
     "outcome": "Respiratory infection episodes during allergen immunotherapy",
-    "estimate": "The report gives 3.6 vs 5.4 respiratory episodes.",
+    "estimate": "3.6 versus 5.4 respiratory episodes in the abstract. The review also reports fewer episodes with immunotherapy.",
     "uncertainty": "P = .01. No effect interval in the abstract.",
-    "qualification": "The 20 controls, overall mean age and number of boys resemble those in PMID 26240793. Overlap is unclear. Treatment choice, recall and case definitions can affect the result. Keep the two study periods separate.",
-    "locator": "Abstract, Methods and Results"
+    "qualification": "The review lists two series separately. The 20 controls, mean age and number of boys resemble those in PMID 26240793. Overlap is unclear. Treatment choice, recall and case definitions could influence both comparisons.",
+    "locator": "Abstract, Methods and Results. Systematic review, Table 2, retrospective series of 33 (reference 24).",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "19552820",
@@ -24421,10 +24450,11 @@
     "arm": "CONTEXT",
     "role": "Tissue appearance",
     "outcome": "Weak or absent staining at the dermal–epidermal junction",
-    "estimate": "Laminin-332 staining was weak or absent in 7 of 17 and type IV collagen in 11 of 15 patients initially, vs zero of four controls for each. At three months the counts were one and four among seven assessed.",
+    "estimate": "Weak or absent staining was reported for laminin-332 in 7/17 and type IV collagen in 11/15 patients on day one, versus 0/4 controls for each. On day eight the counts were 5/11 and 10/11. At three months they were 1/7 and 4/7.",
     "uncertainty": "Descriptive fractions without intervals.",
-    "qualification": "The denominator contracted across visits. Changes in these fractions cannot establish improvement within the same individuals. The abstract also differs internally on the laminin name.",
-    "locator": "Abstract, Results on tissue staining"
+    "qualification": "The tested group shrank over time. These fractions cannot establish recovery within individuals. The thesis table identifies laminin-332. The abstract is inconsistent about the laminin name.",
+    "locator": "Journal abstract for the initial findings. Koskela dissertation, section 5.2 and Table 11, Study II.",
+    "access": "Article abstract and dissertation tables"
   },
   {
     "source": "26032240",
@@ -24449,7 +24479,8 @@
     "estimate": "Four of 20 died in intensive care and five of 20 by day 30.",
     "uncertainty": "Counts without confidence intervals in the abstract.",
     "qualification": "The biopsy and physiological study samples overlap. These deaths cannot be added to those in the wound analysis. Death alone does not account for every missing follow-up biopsy.",
-    "locator": "Abstract, opening of Results"
+    "locator": "Abstract for deaths during intensive care. Koskela dissertation, Table 6, Study II, for 30-day mortality and the full substudy denominator.",
+    "access": "Article abstract and dissertation tables"
   },
   {
     "source": "27514616",
@@ -24458,7 +24489,7 @@
     "population": "Participants with severe sepsis in the Oulu skin-fluid study, with healthy controls",
     "design": "Prospective study of tissue and blood markers during illness",
     "compartment": "Skin fluid and serum",
-    "denominator": "44 patients and 15 controls in the journal abstract. Denominators by marker unavailable.",
+    "denominator": "44 patients and 15 controls in the article abstract and thesis Table 4. The thesis recruitment text lists ten controls. Paired counts for each mediator are unclear.",
     "contrast": "Severe sepsis vs healthy comparison group",
     "window": "Within 48 hours of first organ failure",
     "terms": [
@@ -24477,8 +24508,8 @@
     "estimate": "IL-10 values were 65.9 vs 4.3 pg/mL in local fluid and 25.7 vs 4.5 in serum. IL-6 values were 41.9 vs 0.03 locally and 45.5 vs 2.1 in serum.",
     "uncertainty": "IL-10 P < .001 locally and P = .004 in serum. IL-6 P < .001 at both sites.",
     "qualification": "The comparison is between groups at each site. It does not measure transport between sites or identify a source cell. Concentrations need not have the same interpretation in both fluids.",
-    "locator": "Abstract, Methods and Results, comparisons with controls",
-    "access": "Abstract"
+    "locator": "Journal abstract for sampling time. Koskela dissertation, sections 5.3.1–2 and Table 12, fluid and serum medians.",
+    "access": "Article abstract and dissertation tables"
   },
   {
     "source": "27514616",
@@ -24504,7 +24535,8 @@
     "estimate": "Median local IL-10 was 43.3 pg/mL in survivors vs 181.9 in nonsurvivors.",
     "uncertainty": "P = .024. No effect interval provided. Several mediators were compared.",
     "qualification": "The thesis prose and table differ slightly for nonsurvivors. Severity could affect both IL-10 and survival. This comparison among patients does not identify the source of the cytokine or establish a cutoff.",
-    "locator": "Article abstract and thesis section 5.3.4, Table 15."
+    "locator": "Article abstract and thesis section 5.3.4, Table 15.",
+    "access": "Article abstract and dissertation tables"
   },
   {
     "source": "20484539",
@@ -27009,7 +27041,7 @@
     "population": "Infants born in metropolitan France before the 2023 campaign",
     "design": "National matched analysis extending observation through a second year",
     "compartment": "National health records",
-    "denominator": "The report gives 74,672 infants and 37,366 pairs in 2023. These totals disagree.",
+    "denominator": "74,672 infants in 37,336 matched pairs per Figure 1. The abstract gives 37,366 pairs, inconsistent with its overall and sex-specific counts.",
     "contrast": "Nirsevimab recipients and matched infants without recorded receipt",
     "window": "First year following 2023 immunization",
     "terms": [
@@ -27021,10 +27053,10 @@
     "arm": "PATHOGEN",
     "role": "First-year admission",
     "outcome": "Hospitalization for RSV-associated lower respiratory illness during a full year",
-    "estimate": "There were 299 versus 899 hospitalizations among infants in the two groups. The weighted effectiveness estimate was 66%.",
+    "estimate": "299 immunized and 899 unimmunized infants had a hospitalization. The weighted effectiveness estimate was 66%.",
     "uncertainty": "95% CI 61–70%.",
     "qualification": "The cohort uses a different length of follow-up and selection from the earlier French report. Both draw on 2023 national records. Individual overlap is unresolved.",
-    "locator": "Abstract, first-year comparison in the 2023 cohort"
+    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for matched pairs and weighting."
   },
   {
     "source": "42573985",
@@ -27033,9 +27065,9 @@
     "population": "Infants born in metropolitan France before the 2023 campaign",
     "design": "National matched analysis extending observation through a second year",
     "compartment": "National health records",
-    "denominator": "The 2023 birth cohort alone was followed into year two. The number still observed in that year is absent from the abstract.",
+    "denominator": "37,320 matched pairs from the 2023 birth cohort in the second year, per Figure 2. They came from 37,336 pairs in year one.",
     "contrast": "Infants who had received nirsevimab in 2023 versus matched comparators",
-    "window": "Second year of follow-up for the 2023 cohort",
+    "window": "September 1, 2024 to August 31, 2025, the second follow-up year for the 2023 cohort",
     "terms": [
       "drug.nirsevimab",
       "event.rsv",
@@ -27049,7 +27081,7 @@
     "estimate": "The weighted hazard ratio was 1.03.",
     "uncertainty": "95% CI 0.73–1.43.",
     "qualification": "This estimate leaves both lower and higher rates compatible with the data. It does not measure antibody concentration, establish equivalence or compare a second administration.",
-    "locator": "Abstract, second-year RSV hospitalization analysis"
+    "locator": "Abstract, second-year estimate and interval. Figure 2 caption for pairs, dates and inverse probability weighting."
   },
   {
     "source": "42573985",
@@ -27073,7 +27105,7 @@
     "estimate": "Hospitalization occurred in 456 versus 1,711 infants. Estimated effectiveness was 72%.",
     "uncertainty": "95% CI 69–75%.",
     "qualification": "A new first year after immunization differs from the second year in the previous cohort. Both annual analyses use the same health data system.",
-    "locator": "Abstract, first-year results for the 2024 cohort"
+    "locator": "Abstract for infants with admissions and effectiveness. Figure 1 caption for the separate 2024 matched cohort."
   },
   {
     "source": "42573985",
@@ -27097,7 +27129,7 @@
     "estimate": "For this additional outcome the weighted hazard ratio was 1.43.",
     "uncertainty": "95% CI 1.15–1.78.",
     "qualification": "Several additional outcomes were considered. Care-seeking behavior, coding and selection can differ. The association cannot establish an adverse effect or a mechanism.",
-    "locator": "Abstract, first-year bacterial ear, nose and throat comparison in 2024"
+    "locator": "Abstract, first-year ear, nose and throat result in 2024. Figure 1 caption for matching and weighting."
   },
   {
     "source": "31832822",
@@ -27106,7 +27138,7 @@
     "population": "Patients with breast cancer receiving docetaxel-containing chemotherapy in Hong Kong",
     "design": "Retrospective study based on hospital dispensing records",
     "compartment": "Clinical records",
-    "denominator": "3,916 people across five regimens. The abstract does not give group sizes for docetaxel with cyclophosphamide.",
+    "denominator": "855 received docetaxel and cyclophosphamide among 2,518 eligible patients. The database search identified 3,916 before exclusions. Counts by support group are missing.",
     "contrast": "Two recorded durations of primary growth-factor support, each compared with no primary support in this regimen",
     "window": "Chemotherapy courses recorded during 2014–2016",
     "terms": [
@@ -27120,9 +27152,10 @@
     "role": "Febrile neutropenia",
     "outcome": "Fever during neutropenia in a regimen subgroup",
     "estimate": "Febrile neutropenia occurred in 7.95% and 5.33% of the two support groups versus 21.69% without support. The reported odds ratios were 0.31 and 0.20.",
-    "uncertainty": "P < 0.001 for each comparison with no support. Confidence intervals are absent from the abstract.",
-    "qualification": "The groups received four or five days and seven days, respectively. This is not a randomized comparison of schedules and the abstract does not specify the fever and count thresholds.",
-    "locator": "Abstract, methods and docetaxel with cyclophosphamide results"
+    "uncertainty": "95% CIs 0.17–0.57 and 0.09–0.44 on the slide. The abstract gives P < 0.001 for each comparison with no support.",
+    "qualification": "Groups received four or five days and seven days of support, respectively. A direct comparison of the durations was imprecise (odds ratio 0.65, 95% CI 0.34–1.24). Assignment was observational and the comparison cannot establish equivalence.",
+    "locator": "Abstract, regimen-specific results. Lee presentation, slide 3, flow diagram, TC column and chart.",
+    "access": "Abstract and conference results"
   },
   {
     "source": "31832822",
@@ -27131,7 +27164,7 @@
     "population": "Patients with breast cancer receiving docetaxel-containing chemotherapy in Hong Kong",
     "design": "Retrospective study based on hospital dispensing records",
     "compartment": "Hospital records",
-    "denominator": "Cases across five chemotherapy regimens. The abstract reports 3,916 patients overall but no total number of cases.",
+    "denominator": "Febrile neutropenia cases among 2,518 included patients across five regimens. Neither source supplies the full case denominator.",
     "contrast": "Cases managed in hospital versus outside hospital",
     "window": "During the study, 2014–2016",
     "terms": [
@@ -27143,10 +27176,11 @@
     "arm": "PATHOGEN",
     "role": "Care after the event",
     "outcome": "Hospital use among patients who developed febrile neutropenia",
-    "estimate": "The report states that 3.27% of cases were not hospitalized. Mean time to first hospitalization was 8.21 days.",
-    "uncertainty": "SD 2.44 days. The exact reference date is unclear from the abstract.",
-    "qualification": "The denominator includes only people with the syndrome and spans several regimens. A percentage of cases cannot be compared directly with admissions per randomized patient.",
-    "locator": "Abstract, hospitalization results"
+    "estimate": "The abstract reports that 3.27% of cases avoided hospitalization. Slide 4 rounds the proportion hospitalized to 97%. Mean time to first admission in the abstract was 8.21 days.",
+    "uncertainty": "SD 2.44 days in the abstract. The presentation gives times by support group. The reference date is unclear.",
+    "qualification": "Only those who developed the syndrome contribute. The admission proportion cannot be compared directly with admissions per randomized patient.",
+    "locator": "Abstract, hospitalization results. Lee presentation, slides 3–4, study flow and hospital outcomes.",
+    "access": "Abstract and conference results"
   },
   {
     "source": "26387577",
@@ -32443,10 +32477,11 @@
     "arm": "PATHOGEN",
     "role": "Safety population",
     "outcome": "Serious infection during the blinded safety comparison",
-    "estimate": "2.1% versus 0.4% had a serious infectious episode. The authors attributed no deaths to infection.",
-    "uncertainty": "The abstract gives percentages without a comparative interval. The smaller control arm had few events.",
+    "estimate": "23/1,116 (2.1%) versus 1/283 (0.4%) had a serious infectious episode. The authors attributed no deaths to infection.",
+    "uncertainty": "The sponsor reports a 95% CI of 1.3%–3.1% for the anakinra group. It is a single-group interval. One event occurred in the smaller placebo arm.",
     "qualification": "The report concerns treated patients. Its eligibility, drug combinations and allocation ratio differ from the methotrexate add-on study.",
-    "locator": "Abstract, treated safety population and serious infectious episodes"
+    "locator": "Article abstract, treated population and deaths. Sponsor briefing for study 990757, Table 11 and Table 19, p. 37, all serious infections.",
+    "access": "Abstract and regulatory table"
   },
   {
     "source": "16396977",
@@ -32693,7 +32728,7 @@
     "population": "Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib",
     "design": "Observational new-user comparison with propensity matching within each database and pooled hazard ratios",
     "compartment": "Hospital claims",
-    "denominator": "16,074 matched tocilizumab initiators and 33,109 TNF inhibitor initiators",
+    "denominator": "16,074 tocilizumab initiators and 33,109 TNF inhibitor initiators in the matched comparison, contributing 13,198 versus 28,950 person-years.",
     "contrast": "Starting tocilizumab versus a TNF inhibitor after earlier therapy",
     "window": "US insurance data spanning 2010 to 2015 or 2011 to 2015 by database",
     "terms": [
@@ -32707,10 +32742,11 @@
     "arm": "PATHOGEN",
     "role": "Claims comparison",
     "outcome": "Hospitalization for serious infection during later-line arthritis therapy",
-    "estimate": "Combined hazard ratio 1.05 for the composite of serious bacterial, viral and opportunistic infections.",
-    "uncertainty": "95% CI 0.95 to 1.16.",
-    "qualification": "The interval includes no difference. The study used an active comparator, but indication, disease activity and earlier therapy can still influence the choice.",
-    "locator": "Abstract, pooled primary comparison"
+    "estimate": "618 versus 1,155 serious infections, or 4.68 versus 3.99 per 100 person-years. Pooled hazard ratio 1.05.",
+    "uncertainty": "95% CI 0.95–1.16. With follow-up capped at 180 days under the alternative exposure definition, the hazard ratio was 1.04 (95% CI 0.91–1.20).",
+    "qualification": "The primary comparison used time on treatment. Summing events across databases and comparing crude rates ignores the matching and analysis within each database. Residual confounding remains possible.",
+    "locator": "Table 2, pooled rows for both exposure definitions.",
+    "access": "Article and tables"
   },
   {
     "source": "30679153",
@@ -32719,7 +32755,7 @@
     "population": "Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib",
     "design": "Observational new-user comparison with propensity matching within each database and pooled hazard ratios",
     "compartment": "Hospital claims",
-    "denominator": "16,074 matched tocilizumab initiators and 33,109 TNF inhibitor initiators",
+    "denominator": "16,074 tocilizumab initiators and 33,109 TNF inhibitor initiators, contributing 13,221 versus 29,114 person-years for this outcome.",
     "contrast": "Starting tocilizumab versus a TNF inhibitor after earlier therapy",
     "window": "US insurance data spanning 2010 to 2015 or 2011 to 2015 by database",
     "terms": [
@@ -32734,10 +32770,11 @@
     "arm": "PATHOGEN",
     "role": "Component outcome",
     "outcome": "Serious bacterial infection during later-line arthritis therapy",
-    "estimate": "The reported hazard ratio for serious bacterial infection was 1.19.",
+    "estimate": "522 versus 865 serious bacterial infections, or 3.95 versus 2.97 per 100 person-years. Pooled hazard ratio 1.19.",
     "uncertainty": "95% CI 1.07 to 1.33.",
-    "qualification": "The bacterial subset is part of the broader infection question, with additional outcomes also examined. Claims alone cannot resolve the clinical cause of every event.",
-    "locator": "Abstract, serious bacterial component"
+    "qualification": "The bacterial comparison uses the same matched people but different outcome-specific follow-up. It overlaps the broader composite. Claims cannot resolve the clinical cause of every event.",
+    "locator": "Table 4, secondary outcomes, serious bacterial infection.",
+    "access": "Article and tables"
   },
   {
     "source": "24448345",
@@ -37943,8 +37980,9 @@
     "outcome": "Serious infection episodes and people affected",
     "estimate": "The registry recorded 118 serious infections in 76 people. Rituximab accounted for 92 episodes in 58 people, belimumab for 8 in 5 and standard therapy for 18 in 13.",
     "uncertainty": "Overall 117.7 episodes per 1,000 person-years, 95% CI 98.3–141.0.",
-    "qualification": "Events required intravenous antibiotics, admission, resulting morbidity or death. Group sizes differ and some patients had repeated events.",
-    "locator": "Abstract, registry definition and event counts"
+    "qualification": "Of 1,383 recruits, 335 were excluded, including 137 with incomplete information and 176 with previous rituximab. A serious event involved intravenous antibiotics, admission, morbidity or death. Some people had repeated events.",
+    "locator": "Results, recruitment and serious events, Tables 1–2. Article abstract for incidence interval.",
+    "access": "Article and table excerpts"
   },
   {
     "source": "38251591",
@@ -37969,8 +38007,9 @@
     "outcome": "Relative hazards of serious infection in clinical care",
     "estimate": "Adjusted hazard ratios were 1.68 with rituximab and 1.01 with belimumab. In the overall model, hypogammaglobulinemia below 6 g/L was associated with a hazard ratio of 2.16.",
     "uncertainty": "95% CIs were 0.60–4.68, 0.21–4.80 and 1.38–3.37, respectively.",
-    "qualification": "Wide treatment intervals and differences in patient selection limit comparisons. The immunoglobulin association does not establish mediation of either drug effect.",
-    "locator": "Abstract, adjusted multiple-failure analysis"
+    "qualification": "The median baseline activity score was 6 with standard therapy, 8 with rituximab and 12 with belimumab. Differences in who received treatment and wide intervals limit the comparison. The IgG association does not establish mediation.",
+    "locator": "Statistical analysis and Results around Table 2 for treatment comparisons. Article abstract for the overall IgG model.",
+    "access": "Article and table excerpts"
   },
   {
     "source": "26337493",
@@ -39279,10 +39318,11 @@
     "arm": "HOST",
     "role": "Cell supply",
     "outcome": "Release, disappearance and marrow reserve",
-    "estimate": "The authors described faster marrow release and disappearance from blood, with little expansion of the dividing pool. Only two patients had increased marrow neutrophils and precursors.",
-    "uncertainty": "Qualitative kinetic comparison. No interval given in the abstract.",
-    "qualification": "Production, release and blood disappearance were assessed separately. Low blood counts did not identify a failure to release cells.",
-    "locator": "Abstract, marrow findings in 19 patients"
+    "estimate": "Marrow production appeared inadequate and abnormal margination was not detected. The original abstract describes faster release and blood disappearance, little expansion of the dividing pool and increased marrow neutrophils and precursors in only two patients.",
+    "uncertainty": "Qualitative kinetic comparison. The review describes differing findings in other series. No interval in the original abstract.",
+    "qualification": "The review supports the interpretation of inadequate production in this series. The individual kinetic findings and count of two come from the abstract. A low blood count alone cannot identify a release defect.",
+    "locator": "Abstract, marrow findings. Review of Felty syndrome, pp. 132–133, discussion of reference 59.",
+    "access": "Abstract and secondary review"
   },
   {
     "source": "7435511",
@@ -39306,7 +39346,8 @@
     "estimate": "Skin exudates tended to contain more cells in those described as asymptomatic. The report gives no numerical separation in the abstract.",
     "uncertainty": "Descriptive tendency without a reported test or interval.",
     "qualification": "The infection history came first. This comparison cannot show how well a skin measurement would predict future illness.",
-    "locator": "Abstract, infection history and skin exudate cellularity"
+    "locator": "Abstract, infection history and skin exudate cellularity",
+    "access": "Abstract"
   },
   {
     "source": "21890643",
@@ -40817,8 +40858,8 @@
     "population": "Patients with uncomplicated malaria at seven sites in Uganda",
     "design": "HIV status compared within trials assigning antimalarial treatment",
     "compartment": "Clinical treatment follow-up",
-    "denominator": "163 adults, of whom 31% had HIV. The full study also included 1,802 people under 18.",
-    "contrast": "Adults with HIV vs without HIV during malaria treatment",
+    "denominator": "163 adults, 50 with HIV and 113 without. A separate analysis included 1,802 participants under 18, 45 with HIV and 1,757 without.",
+    "contrast": "HIV present vs absent within each age stratum, adjusting for age and randomized treatment group",
     "window": "28 days after treatment",
     "terms": [
       "state.hiv",
@@ -40830,10 +40871,11 @@
     "arm": "PATHOGEN",
     "role": "Earlier clinical cohort",
     "outcome": "Clinical treatment failure in adults",
-    "estimate": "The reported hazard ratio was 3.28. The authors did not find the same pattern in children.",
-    "uncertainty": "95% CI 1.25–8.59 for the adult estimate.",
-    "qualification": "The trial randomized malaria therapy. HIV status was an observational comparison, and the abstract does not give subgroup event counts.",
-    "locator": "Publisher abstract, Methods and Results by age and cause of failure"
+    "estimate": "Adult cumulative risk of clinical failure reached 20% vs 7% by day 28. The adjusted hazard ratio was 3.28 in adults and 1.21 in younger participants.",
+    "uncertainty": "95% CI 1.25–8.59 in adults and 0.75–1.96 below age 18.",
+    "qualification": "The trial randomized malaria therapy. HIV status was observational. Different levels of statistical significance in the age groups do not establish a difference between groups.",
+    "locator": "Tables 1–2, pp. 12–13. Results and Figure 3 for cumulative risk.",
+    "access": "Article and tables"
   },
   {
     "source": "16323126",
@@ -40842,8 +40884,8 @@
     "population": "Patients with uncomplicated malaria at seven sites in Uganda",
     "design": "HIV status compared within trials assigning antimalarial treatment",
     "compartment": "Clinical treatment follow-up",
-    "denominator": "163 adults, of whom 31% had HIV. The full study also included 1,802 people under 18.",
-    "contrast": "Adults with HIV vs without HIV during malaria treatment",
+    "denominator": "163 adults, 50 with HIV and 113 without. A separate analysis included 1,802 participants under 18, 45 with HIV and 1,757 without.",
+    "contrast": "HIV present vs absent within each age stratum, adjusting for age and randomized treatment group",
     "window": "28 days after treatment",
     "terms": [
       "state.hiv",
@@ -40857,10 +40899,11 @@
     "arm": "PATHOGEN",
     "role": "Earlier clinical cohort",
     "outcome": "Classification of treatment failure in adults",
-    "estimate": "The hazard ratio for clinical failure attributed to a new infection was 6.35. For recrudescence it was 1.51.",
-    "uncertainty": "95% CIs 1.64–24.5 and 0.27–8.58.",
-    "qualification": "These intervals are wide. The two estimates cannot establish an interaction without a direct comparison. The summary does not give antiretroviral or prophylaxis strata.",
-    "locator": "Publisher abstract, Methods and Results by age and cause of failure"
+    "estimate": "Adjusted hazard ratios for a new infection and for recrudescence were 6.35 and 1.51 in adults. In younger participants they were 0.94 and 1.67.",
+    "uncertainty": "95% CIs for new infection and recrudescence were 1.64–24.5 and 0.27–8.58 in adults, 0.47–1.89 and 0.86–3.26 below age 18.",
+    "qualification": "The wide intervals and possible misclassification of the cause of recurrence limit inference. Comparing point estimates alone cannot establish an interaction.",
+    "locator": "Tables 1–2, pp. 12–13. Results and Figure 3 for cumulative risk.",
+    "access": "Article and tables"
   },
   {
     "source": "17594285",
@@ -42304,7 +42347,7 @@
     "population": "Northern California patients treated for inflammatory conditions. 60% had rheumatoid arthritis.",
     "design": "Health system cohort with electronic case finding and contextual background rates",
     "compartment": "Clinical and pharmacy records",
-    "denominator": "8,418 treated people. The abstract does not give person-time by group.",
+    "denominator": "8,418 treated people. The available table gives rates without group person-time.",
     "contrast": "Treated inflammatory disease cohort vs background rates in arthritis without TNF inhibition and the general population",
     "window": "Exposure during 2000–2008",
     "terms": [
@@ -42319,10 +42362,11 @@
     "arm": "PATHOGEN",
     "role": "Rates during treatment",
     "outcome": "Nontuberculous mycobacterial disease after starting a TNF inhibitor",
-    "estimate": "18 treated people developed disease. Reported rates per 100,000 person-years were 74 during exposure, 19.2 with unexposed rheumatoid arthritis and 4.1 in the general population.",
-    "uncertainty": "95% CI 37–111 for the exposed rate.",
-    "qualification": "The treated cohort includes conditions other than arthritis. The two background rates answer different questions. Neither supplies an exchangeable untreated group for the whole treated population.",
-    "locator": "Abstract, exposed and background incidence rates for nontuberculous mycobacterial disease"
+    "estimate": "18 treated people developed disease after starting treatment. Reported rates per 100,000 person-years were 74 during exposure, 19.2 with unexposed rheumatoid arthritis and 4.1 in the general population.",
+    "uncertainty": "95% CIs per 100,000 person-years were 37–111, 14.2–25.0 and 3.9–4.4, respectively.",
+    "qualification": "The incidence comparison concerns exposed time. The number of cases after starting treatment cannot supply its denominator. Neither background group accounts for the full mix of indications.",
+    "locator": "Abstract, Results. Andréjak lecture, Winthrop crude incidence table, all users, unexposed rheumatoid arthritis and general population.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "22523429",
@@ -42331,7 +42375,7 @@
     "population": "Northern California patients treated for inflammatory conditions. 60% had rheumatoid arthritis.",
     "design": "Health system cohort with electronic case finding and contextual background rates",
     "compartment": "Clinical and pharmacy records",
-    "denominator": "8,418 treated people. The abstract does not give person-time by group.",
+    "denominator": "8,418 treated people. The available table gives rates without group person-time.",
     "contrast": "Treated inflammatory disease cohort vs background rates in arthritis without TNF inhibition and the general population",
     "window": "Exposure during 2000–2008",
     "terms": [
@@ -42346,10 +42390,11 @@
     "arm": "PATHOGEN",
     "role": "Rates during treatment",
     "outcome": "Tuberculosis after starting a TNF inhibitor",
-    "estimate": "16 treated people developed disease. Reported rates per 100,000 person-years were 49 during exposure, 8.7 with unexposed rheumatoid arthritis and 2.8 in the general population.",
-    "uncertainty": "95% CI 18–79 for the exposed rate.",
-    "qualification": "The treated cohort includes conditions other than arthritis. The two background rates answer different questions. Neither supplies an exchangeable untreated group for the whole treated population.",
-    "locator": "Abstract, exposed and background incidence rates for tuberculosis"
+    "estimate": "16 treated people developed disease after starting treatment. Reported rates per 100,000 person-years were 49 during exposure, 8.7 with unexposed rheumatoid arthritis and 2.8 in the general population.",
+    "uncertainty": "95% CIs per 100,000 person-years were 18–79, 5.3–13.2 and 2.6–3.0, respectively.",
+    "qualification": "The incidence comparison concerns exposed time. The number of cases after starting treatment cannot supply its denominator. Neither background group accounts for the full mix of indications.",
+    "locator": "Abstract, Results. Andréjak lecture, Winthrop crude incidence table, all users, unexposed rheumatoid arthritis and general population.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "25102962",
@@ -43417,7 +43462,7 @@
     "population": "Children under three years with sickle cell anemia",
     "design": "Double-blind randomized prevention trial",
     "compartment": "Clinical follow-up",
-    "denominator": "105 children assigned prevention and 110 placebo",
+    "denominator": "105 children in the penicillin group and 110 in the placebo group. The review distinguishes 215 analyzed from 219 recruited.",
     "contrast": "Penicillin versus placebo",
     "window": "Mean 15 months, stopped eight months early",
     "terms": [
@@ -43433,9 +43478,10 @@
     "role": "Death from infection",
     "outcome": "Deaths attributed to pneumococcal septicemia",
     "estimate": "No deaths from pneumococcal septicemia were reported among 105 children in the penicillin group and three occurred among 110 on placebo.",
-    "uncertainty": "Three attributed deaths in total. No effect interval reported in the abstract.",
-    "qualification": "The deaths occurred within the same trial that assessed septicemia. An observed zero in one group does not establish absence of risk. This result does not represent all-cause death.",
-    "locator": "Abstract, deaths by random assignment"
+    "uncertainty": "The review reports a pneumococcal death odds ratio of 0.15 (95% CI 0.01–2.85).",
+    "qualification": "The three deaths occurred in the same cohort as the infection endpoint. A further placebo death from another infection is outside the cause-specific comparison. The interval is wide.",
+    "locator": "Trial abstract and Cochrane, Deaths, initiation versus placebo, PROPS 1986 paragraph. The cause-specific analysis is described separately from the graph.",
+    "access": "Abstract and secondary assessment tables"
   },
   {
     "source": "20471071",
@@ -47879,5 +47925,424 @@
     "qualification": "Recovery at this threshold does not measure the later stability of the count. A group median provides no event order for a particular participant.",
     "locator": "NCT01232504, outcome 1, neutrophil recovery row. The platelet row uses a different threshold.",
     "access": "Registry results"
+  },
+  {
+    "source": "14872179",
+    "study": "VARICELLA-1991",
+    "setting": "Vaccinated cohort",
+    "population": "Children aged 12 months to 12 years without a history of chickenpox at enrollment",
+    "design": "Randomized vaccine study with annual clinical surveillance",
+    "compartment": "Serum",
+    "denominator": "The CDC describes the threshold comparison in children given two doses. Counts of children tested at both visits are missing.",
+    "contrast": "After the second dose versus the first among children on the two-dose schedule in the CDC narrative",
+    "window": "Six weeks after the second or first dose",
+    "terms": [
+      "pt.varicella",
+      "og.varicella-zoster-virus",
+      "hm.binding-antibody-concentration"
+    ],
+    "id": "varicella-six-week",
+    "arm": "HOST",
+    "role": "Early antibody response",
+    "outcome": "Antibody above the study threshold after the first or second measurement",
+    "estimate": "At six weeks, 99.6% after dose two versus 85.7% after dose one exceeded the study threshold. Table 2 gives geometric mean titers of 142.6 and 12.5 gpELISA units per mL, respectively.",
+    "uncertainty": "The table gives no intervals for these two comparisons.",
+    "qualification": "The CDC also gives 97% and 95% above the threshold at year nine by schedule. Threshold attainment and simple antibody detection are different outcomes. These summaries do not pair an early measurement with a later illness.",
+    "locator": "CDC review, Two-Dose Regimen and Table 2, single-antigen columns, Kuter footnote.",
+    "access": "Secondary assessment tables"
+  },
+  {
+    "source": "14872179",
+    "study": "VARICELLA-1991",
+    "setting": "Vaccinated cohort",
+    "population": "Children aged 12 months to 12 years without a history of chickenpox at enrollment",
+    "design": "Randomized vaccine study with annual clinical surveillance",
+    "compartment": "Annual clinical follow-up",
+    "denominator": "1,017 after two doses and 1,104 after one in the community analysis",
+    "contrast": "Two varicella vaccine doses versus one",
+    "window": "Ten years of surveillance, 1993–2003",
+    "terms": [
+      "pt.varicella",
+      "og.varicella-zoster-virus",
+      "event.varicella"
+    ],
+    "id": "varicella-community",
+    "arm": "PATHOGEN",
+    "role": "Surveillance across visits",
+    "outcome": "Varicella after community exposure",
+    "estimate": "17 cases versus 60. The reported average annual rates were 0.2% versus 0.8%.",
+    "uncertainty": "The table provides no interval for a direct comparison of the two schedules.",
+    "qualification": "The exposure analysis uses a subset of the original study. The reported efficacy figures use historical rates in susceptible children. These cases cannot be added to the cumulative trial result.",
+    "locator": "CDC review, Table 3, Kuter 2004, observed study groups and cases.",
+    "access": "Secondary assessment tables"
+  },
+  {
+    "source": "14872179",
+    "study": "VARICELLA-1991",
+    "setting": "Vaccinated cohort",
+    "population": "Children aged 12 months to 12 years without a history of chickenpox at enrollment",
+    "design": "Randomized vaccine study with annual clinical surveillance",
+    "compartment": "Annual clinical follow-up",
+    "denominator": "96 children with household exposure after two doses and 94 after one",
+    "contrast": "Two varicella vaccine doses versus one",
+    "window": "Ten years of surveillance, 1993–2003",
+    "terms": [
+      "pt.varicella",
+      "og.varicella-zoster-virus",
+      "event.varicella"
+    ],
+    "id": "varicella-home",
+    "arm": "PATHOGEN",
+    "role": "Surveillance across visits",
+    "outcome": "Varicella after household exposure",
+    "estimate": "Three cases versus eight. The review reports rates of 3.1% and 8.5%, respectively.",
+    "uncertainty": "The table provides no interval for a direct comparison of the two schedules.",
+    "qualification": "The exposure analysis uses a subset of the original study. The reported efficacy figures use historical rates in susceptible children. These cases cannot be added to the cumulative trial result.",
+    "locator": "CDC review, Table 4, Kuter 2004, observed study groups and cases.",
+    "access": "Secondary assessment tables"
+  },
+  {
+    "source": "26362566",
+    "study": "SWISS-MENINGITIS",
+    "setting": "Disease cohort",
+    "population": "Infants and children with acute bacterial meningitis in Switzerland",
+    "design": "Randomized double-blind adjunctive treatment trial",
+    "compartment": "Neurologic and hearing follow-up",
+    "denominator": "60 with dexamethasone and 55 with placebo",
+    "contrast": "Adjunctive dexamethasone versus placebo with antibiotics in both arms",
+    "window": "Follow-up assessment as classified by the review. The study row does not specify a single test date.",
+    "terms": [
+      "event.meningitis",
+      "drug.dexamethasone",
+      "fn.limit-damage",
+      "read.hearing",
+      "event.neurologic-sequelae"
+    ],
+    "id": "swiss-any-hearing",
+    "arm": "PATHOGEN",
+    "role": "Hearing outcome",
+    "outcome": "Any hearing loss",
+    "estimate": "3/60 versus 8/55. Risk ratio 0.34.",
+    "uncertainty": "Study-specific 95% CI 0.10–1.23.",
+    "qualification": "Severe loss is a subset of any hearing loss. Hearing and other neurological outcomes can occur in the same child.",
+    "locator": "Cochrane CD004405, analysis 2.3, Schaad 1993 row, and outcome definitions."
+  },
+  {
+    "source": "26362566",
+    "study": "SWISS-MENINGITIS",
+    "setting": "Disease cohort",
+    "population": "Infants and children with acute bacterial meningitis in Switzerland",
+    "design": "Randomized double-blind adjunctive treatment trial",
+    "compartment": "Neurologic and hearing follow-up",
+    "denominator": "60 with dexamethasone and 55 with placebo",
+    "contrast": "Adjunctive dexamethasone versus placebo with antibiotics in both arms",
+    "window": "Follow-up assessment as classified by the review. The study row does not specify a single test date.",
+    "terms": [
+      "event.meningitis",
+      "drug.dexamethasone",
+      "fn.limit-damage",
+      "read.hearing",
+      "event.neurologic-sequelae"
+    ],
+    "id": "swiss-severe-hearing",
+    "arm": "PATHOGEN",
+    "role": "Hearing outcome",
+    "outcome": "Severe hearing loss",
+    "estimate": "2/60 versus 4/55. Risk ratio 0.46.",
+    "uncertainty": "Study-specific 95% CI 0.09–2.40.",
+    "qualification": "The review classifies bilateral loss greater than 60 dB or use of bilateral hearing aids as severe. These children also contribute to the any-loss outcome.",
+    "locator": "Cochrane CD004405, analysis 2.2, Schaad 1993 row, and outcome definitions."
+  },
+  {
+    "source": "26362566",
+    "study": "SWISS-MENINGITIS",
+    "setting": "Disease cohort",
+    "population": "Infants and children with acute bacterial meningitis in Switzerland",
+    "design": "Randomized double-blind adjunctive treatment trial",
+    "compartment": "Neurologic and hearing follow-up",
+    "denominator": "60 with dexamethasone and 55 with placebo",
+    "contrast": "Adjunctive dexamethasone versus placebo with antibiotics in both arms",
+    "window": "Review window from six weeks to 12 months after discharge",
+    "terms": [
+      "event.meningitis",
+      "drug.dexamethasone",
+      "fn.limit-damage",
+      "event.neurologic-sequelae"
+    ],
+    "id": "swiss-other-sequelae",
+    "arm": "PATHOGEN",
+    "role": "Neurologic recovery",
+    "outcome": "Neurological consequences other than hearing loss",
+    "estimate": "3/60 versus 5/55. Risk ratio 0.55.",
+    "uncertainty": "Study-specific 95% CI 0.14–2.19.",
+    "qualification": "Hearing loss is outside this definition. A child with both types of impairment can appear in both analyses.",
+    "locator": "Cochrane CD004405, analysis 1.5, Schaad 1993 row, and outcome definitions."
+  },
+  {
+    "source": "26362566",
+    "study": "US-MENINGITIS",
+    "setting": "Disease cohort",
+    "population": "Children 8 weeks to 12 years old recruited at six US hospitals for suspected bacterial meningitis",
+    "design": "Multicenter randomized placebo-controlled study",
+    "compartment": "Auditory brainstem responses and subsequent hearing",
+    "denominator": "67 with dexamethasone and 72 with placebo",
+    "contrast": "Adjunctive dexamethasone versus placebo",
+    "window": "Follow-up assessment as classified by the review. The study row does not specify a single test date.",
+    "terms": [
+      "event.meningitis",
+      "drug.dexamethasone",
+      "read.hearing",
+      "fn.restore-organ",
+      "event.neurologic-sequelae"
+    ],
+    "id": "us-any-hearing",
+    "arm": "PATHOGEN",
+    "role": "Hearing outcome",
+    "outcome": "Any hearing loss",
+    "estimate": "10/67 versus 17/72. Risk ratio 0.63.",
+    "uncertainty": "Study-specific 95% CI 0.31–1.28.",
+    "qualification": "Severe loss is a subset of any hearing loss. Hearing and other neurological outcomes can occur in the same child.",
+    "locator": "Cochrane CD004405, analysis 2.3, Wald 1995 row, and outcome definitions."
+  },
+  {
+    "source": "26362566",
+    "study": "US-MENINGITIS",
+    "setting": "Disease cohort",
+    "population": "Children 8 weeks to 12 years old recruited at six US hospitals for suspected bacterial meningitis",
+    "design": "Multicenter randomized placebo-controlled study",
+    "compartment": "Auditory brainstem responses and subsequent hearing",
+    "denominator": "68 with dexamethasone and 74 with placebo",
+    "contrast": "Adjunctive dexamethasone versus placebo",
+    "window": "Review window from six weeks to 12 months after discharge",
+    "terms": [
+      "event.meningitis",
+      "drug.dexamethasone",
+      "fn.restore-organ",
+      "event.neurologic-sequelae"
+    ],
+    "id": "us-other-sequelae",
+    "arm": "PATHOGEN",
+    "role": "Neurologic recovery",
+    "outcome": "Neurological consequences other than hearing loss",
+    "estimate": "4/68 versus 6/74. Risk ratio 0.73.",
+    "uncertainty": "Study-specific 95% CI 0.21–2.46.",
+    "qualification": "Hearing loss is outside this definition. A child with both types of impairment can appear in both analyses.",
+    "locator": "Cochrane CD004405, analysis 1.5, Wald 1995 row, and outcome definitions."
+  },
+  {
+    "source": "23435462",
+    "study": "BLYTH-CMV",
+    "setting": "Acquired dysfunction",
+    "population": "Stem cell transplant recipients with immune follow-up after cell transfer",
+    "design": "Observational subgroup analysis in a phase II cohort",
+    "compartment": "Peripheral blood",
+    "denominator": "37 of the 50 recipients contributed immune measurements. Group-specific counts were unavailable in the text.",
+    "contrast": "Recipients with recorded reactivation versus those without",
+    "window": "Highest value during immune monitoring after transfer. The outcome can precede or coincide with that peak.",
+    "terms": [
+      "state.hct",
+      "cell.ctl",
+      "pt.transfer-tcells",
+      "site.blood",
+      "fn.recognize-cell",
+      "fn.monitor-cellular",
+      "read.cmv-spot"
+    ],
+    "id": "cmv-transfer-peak",
+    "arm": "HOST",
+    "role": "Cellular response",
+    "outcome": "Peak CMV-specific interferon gamma spot response",
+    "estimate": "Median peak responses were 556 versus 94 spot-forming units per 100,000 cells. The overall median was 219.",
+    "uncertainty": "Ranges were 0–1,515 and 5–2,387 respectively. The authors report P = 0.03.",
+    "qualification": "Selecting a maximum over follow-up uses information after some events. A stronger later response may reflect the earlier clinical course. These results cannot define a protective baseline value.",
+    "locator": "Results, correlative studies, and Figure 5A–B.",
+    "access": "Article results and figures"
+  },
+  {
+    "source": "26032240",
+    "study": "OULU-SKIN",
+    "setting": "Acquired dysfunction",
+    "population": "Participants in an Oulu substudy of biopsy findings in severe sepsis",
+    "design": "Observational tissue substudy",
+    "compartment": "Clinical records",
+    "denominator": "17 with evaluable staining among 20 in the substudy. Seven had weak or absent staining and ten had moderate or strong staining.",
+    "contrast": "Weak or absent versus moderate or strong staining",
+    "window": "Admission tissue assessment and subsequent 30-day mortality",
+    "terms": [
+      "og.sepsis",
+      "state.icu",
+      "site.skin",
+      "read.matrix",
+      "ev.death-any-cause",
+      "design.analysis-set"
+    ],
+    "id": "oulu-laminin-followup",
+    "arm": "PATHOGEN",
+    "role": "Mortality by tissue measurement",
+    "outcome": "Death by day 30 according to initial laminin-332 staining",
+    "estimate": "3/7 versus 1/10 died by day 30.",
+    "uncertainty": "P = 0.250. Four deaths in this comparison. No interval was supplied.",
+    "qualification": "One of the five deaths in the full substudy falls outside these 17. A small unadjusted comparison cannot show that the marker explains survival.",
+    "locator": "Koskela dissertation, section 5.2.1, p. 52, with Tables 6 and 11 for the two populations.",
+    "access": "Doctoral dissertation"
+  },
+  {
+    "source": "19330654",
+    "study": "RAANANI-2009-META",
+    "setting": "Acquired antibody deficiency",
+    "population": "Trial participants with chronic lymphocytic leukemia or multiple myeloma",
+    "design": "Meta-analysis of randomized trials",
+    "compartment": "Clinical follow-up",
+    "denominator": "Three trials. The review gives a pooled comparison, without an outcome-specific participant total in the Results text.",
+    "contrast": "Immunoglobulin vs control",
+    "window": "Follow-up during the trials",
+    "terms": [
+      "is.chronic-lymphocytic-leukaemia",
+      "is.multiple-myeloma",
+      "pt.immunoglobulin-replacement",
+      "ev.bacterial-infection"
+    ],
+    "id": "ig-meta-culture",
+    "arm": "PATHOGEN",
+    "role": "Trial synthesis",
+    "outcome": "Microbiologically documented bacterial infection in the earlier review",
+    "estimate": "Risk ratio 0.75 for microbiologically documented bacterial infection.",
+    "uncertainty": "95% CI 0.46–1.23. I² = 58.2% across three trials. Random-effects analysis.",
+    "qualification": "This narrower outcome required clinical findings and microbiological evidence. The interval includes equal risks. Differences in statistical significance across endpoints do not establish that treatment effects differ.",
+    "locator": "Outcome definitions, pp. 765–766 and Secondary outcomes, p. 769.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "26032240",
+    "study": "OULU-SKIN",
+    "setting": "Acquired dysfunction",
+    "population": "Participants in an Oulu substudy of biopsy findings in severe sepsis",
+    "design": "Observational tissue substudy",
+    "compartment": "Clinical records",
+    "denominator": "13 in the survival comparison, nine with weak or absent staining and four with moderate or strong staining. Table 11 lists 15 assessed at admission.",
+    "contrast": "Weak or absent versus moderate or strong staining",
+    "window": "Admission tissue assessment and subsequent 30-day mortality",
+    "terms": [
+      "og.sepsis",
+      "state.icu",
+      "site.skin",
+      "read.matrix",
+      "ev.death-any-cause",
+      "design.analysis-set"
+    ],
+    "id": "oulu-collagen-followup",
+    "arm": "PATHOGEN",
+    "role": "Mortality by tissue measurement",
+    "outcome": "Death by day 30 according to initial type IV collagen staining",
+    "estimate": "3/9 versus 0/4 died by day 30.",
+    "uncertainty": "P = 0.510. The smaller group contains four people. No interval was supplied.",
+    "qualification": "Two fewer people with weak or absent staining appear in this analysis than in the initial staining table. The reasons are unclear. These participants overlap the laminin analysis and the full substudy. Their deaths cannot be added.",
+    "locator": "Koskela dissertation, section 5.2.1, pp. 52–53 and Table 11, admission type IV collagen. Compare Table 6.",
+    "access": "Doctoral dissertation"
+  },
+  {
+    "source": "22172305",
+    "study": "ISRCTN89727873",
+    "setting": "Disease cohort",
+    "population": "Children discharged after treatment for severe malarial anemia and transfusion in Malawi",
+    "design": "Multicenter randomized placebo-controlled trial",
+    "compartment": "Hospital readmission and mortality surveillance",
+    "denominator": "1,414 randomized, 706 to intervention and 708 to placebo. Table 2 lists 685 and 687 at the start of the month 1–3 interval.",
+    "contrast": "Post-discharge malaria chemoprevention versus placebo",
+    "window": "Months 1–6 following enrollment",
+    "terms": [
+      "state.anemia",
+      "pt.antimicrobial-chemoprophylaxis",
+      "read.admission",
+      "event.admission-any"
+    ],
+    "id": "pdmc-malawi-admissions",
+    "arm": "PATHOGEN",
+    "role": "Recurrent outcomes",
+    "outcome": "Hospital readmission for any cause",
+    "estimate": "119 admissions in 97 children versus 146 in 112, or 41.5 versus 51.0 per 100 person-years. Protective efficacy was 19% unadjusted and 30% adjusted.",
+    "uncertainty": "95% CI −8% to 39% unadjusted and 6% to 47% adjusted.",
+    "qualification": "A child can return more than once. This broader admission outcome overlaps the primary composite. A readmission need not be infection related.",
+    "locator": "Table 2 and Figure 3, all-cause hospital admissions at months 1–6.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "22172305",
+    "study": "ISRCTN89727873",
+    "setting": "Disease cohort",
+    "population": "Children discharged after treatment for severe malarial anemia and transfusion in Malawi",
+    "design": "Multicenter randomized placebo-controlled trial",
+    "compartment": "Hospital readmission and mortality surveillance",
+    "denominator": "1,414 randomized, 706 to intervention and 708 to placebo. Table 2 lists 685 and 687 at the start of the month 1–3 interval.",
+    "contrast": "Post-discharge malaria chemoprevention versus placebo",
+    "window": "Months 1–6 and the full six months from randomization",
+    "terms": [
+      "state.anemia",
+      "pt.antimicrobial-chemoprophylaxis",
+      "ev.death-any-cause"
+    ],
+    "id": "pdmc-malawi-mortality",
+    "arm": "PATHOGEN",
+    "role": "Mortality",
+    "outcome": "Death from any cause after discharge",
+    "estimate": "9 deaths versus 10 during months 1–6. From randomization through month six, 18 versus 16 died and 1,310 children completed follow-up.",
+    "uncertainty": "For months 1–6, crude protective efficacy 10% (95% CI −122% to 63%) and adjusted 53% (95% CI −45% to 85%).",
+    "qualification": "Fifteen of the 34 deaths occurred during the first month, before the primary comparison window. Mortality is too imprecise to explain the group difference in the composite outcome.",
+    "locator": "Table 2, Mortality, both intervals. Figure 3, adjusted estimates. Results, p. 196.",
+    "access": "Article and tables"
+  },
+  {
+    "source": "35135457",
+    "study": "PMID-35135457",
+    "setting": "Inborn disorder",
+    "population": "People with ataxia-telangiectasia in the Tehran referral study",
+    "design": "Cross-sectional clinical comparison including a vaccine response test",
+    "compartment": "Clinical records",
+    "denominator": "32 people with ataxia-telangiectasia. Of these, 26 were nonresponders and six were responders.",
+    "contrast": "Inadequate versus adequate antibody response",
+    "window": "Past clinical manifestations recorded at baseline. Response measured three weeks after vaccination.",
+    "terms": [
+      "state.ataxia-telangiectasia",
+      "pt.pneumococcal-polysaccharide-vaccine",
+      "mol.igg",
+      "og.pneumonia",
+      "ev.reported-history"
+    ],
+    "id": "ataxia-history",
+    "arm": "PATHOGEN",
+    "role": "Clinical history",
+    "outcome": "Prior infection and pneumonia in the ataxia-telangiectasia group",
+    "estimate": "Infection was recorded in 17/26 nonresponders and 6/6 responders. Pneumonia was recorded in 4/26 and 2/6, respectively.",
+    "uncertainty": "Reported P = 0.13 for infection and 1.0 for pneumonia. Only six responders. No interval reported.",
+    "qualification": "Table 2 labels this outcome infection, while the IgA group has a row for recurrent infection. The absence of a clear difference in this small subgroup does not establish equivalence.",
+    "locator": "Section 2.2, Tables 1–2, ataxia-telangiectasia rows and Discussion.",
+    "access": "Author manuscript"
+  },
+  {
+    "source": "30679153",
+    "study": "PAWAR-US-RA",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib",
+    "design": "Observational new-user comparison with propensity matching within each database and pooled hazard ratios",
+    "compartment": "Hospital claims",
+    "denominator": "A separate 1:1 match of 10,414 initiators per group, contributing 8,599 and 9,094 person-years.",
+    "contrast": "Starting tocilizumab versus abatacept",
+    "window": "US insurance data spanning 2010 to 2015 or 2011 to 2015 by database",
+    "terms": [
+      "fn.limit-activation",
+      "state.ra",
+      "drug.tocilizumab",
+      "drug.abatacept",
+      "ev.infection-requiring-hospitalization"
+    ],
+    "id": "pawar-abatacept",
+    "arm": "PATHOGEN",
+    "role": "Claims comparison",
+    "outcome": "Hospitalization for serious infection during later-line arthritis therapy",
+    "estimate": "388 versus 295 serious infections, or 4.51 versus 3.24 per 100 person-years. Pooled hazard ratio 1.40.",
+    "uncertainty": "95% CI 1.20–1.63. At up to 180 days under the alternative exposure definition, hazard ratio 1.34 (95% CI 1.11–1.63).",
+    "qualification": "Changing the comparator also changed the matched cohort. These data do not provide a direct randomized comparison of the three treatment groups. Some tocilizumab initiators may contribute to both analyses.",
+    "locator": "Table 3, combined rows. Compare Table 2 for the other matched cohort.",
+    "access": "Article and tables"
   }
 ]

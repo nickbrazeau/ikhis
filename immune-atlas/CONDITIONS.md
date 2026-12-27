@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 34 selected topics follow the 11 tables of the [2026 IUIS classification](https://doi.org/10.70962/jhi.20260225). Each pair gives two starting points. A shared condition does not imply that the same participants contributed both records. Open the dictionary term for every directly indexed result.
+These 35 selected topics follow the 11 tables of the [2026 IUIS classification](https://doi.org/10.70962/jhi.20260225). Each pair gives two starting points. A shared condition does not imply that the same participants contributed both records. Open the dictionary term for every directly indexed result.
 
 Table 10 now covers chromosomal anomalies. Phenocopies moved from table 10 in the 2024 classification to table 11. The atlas indexes 22q11.2 deletion once, under table 10. This is a reading guide, with no diagnostic criteria or risk scores.
 
@@ -17,7 +17,7 @@ Table 10 now covers chromosomal anomalies. Phenocopies moved from table 10 in th
 | IUIS table | Selected topics in this edition |
 |---|---|
 | 1 · [Combined immune deficiencies](#iuis-01) | [Severe combined immunodeficiency](#dx-state.scid) · [CD40 ligand deficiency](#dx-state.cd40l) · [MHC class II deficiency](#dx-state.mhc-def) · [ICOS deficiency](#dx-state.icos) |
-| 2 · [Combined deficiencies with other features](#iuis-02) | [Wiskott–Aldrich syndrome](#dx-state.was) · [Congenital athymia](#dx-state.athymia) |
+| 2 · [Combined deficiencies with other features](#iuis-02) | [Wiskott–Aldrich syndrome](#dx-state.was) · [Congenital athymia](#dx-state.athymia) · [Ataxia-telangiectasia](#dx-state.ataxia-telangiectasia) |
 | 3 · [Predominantly antibody deficiencies](#iuis-03) | [X-linked agammaglobulinaemia](#dx-is.x-linked-agammaglobulinaemia) · [Common variable immunodeficiency](#dx-is.common-variable-immunodeficiency) · [CD19 deficiency](#dx-state.cd19) · [IgG subclass deficiency](#dx-is.igg-subclass-deficiency) · [Selective IgA deficiency](#dx-state.siga) · [Specific antibody deficiency](#dx-state.sad) · [AID deficiency](#dx-state.aid) |
 | 4 · [Immune dysregulation](#iuis-04) | [Familial hemophagocytic lymphohistiocytosis](#dx-state.hlh) · [IPEX syndrome](#dx-state.ipex) · [APECED](#dx-state.apeced) |
 | 5 · [Phagocyte number and function](#iuis-05) | [Severe congenital neutropenia](#dx-is.severe-congenital-neutropenia) · [ELANE-related neutropenia](#dx-is.elane-related-neutropenia) · [Leukocyte adhesion deficiency type I](#dx-state.lad) · [Leukocyte adhesion deficiency type II](#dx-state.lad2) · [Chronic granulomatous disease](#dx-state.cgd) |
@@ -103,6 +103,17 @@ These studies start with a syndrome or an absent thymus. Separate the underlying
 - Population · [Severe combined immunodeficiency and congenital athymia](SETTINGS.md#tcell-development)
 
 [All indexed observations](DICTIONARY.md#state.athymia) · 2 HOST · 4 PATHOGEN · 1 context
+
+<a id="dx-state.ataxia-telangiectasia"></a>
+### Ataxia-telangiectasia
+
+*Named condition* · The response classification covered 32 people with ataxia-telangiectasia. Only six met the study’s response criterion. Earlier infections were recorded in both groups, and the selective IgA deficiency histories came from a separate group.
+
+- HOST · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · PMID-35135457
+- PATHOGEN · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history) · PMID-35135457
+- Population · [Ataxia-telangiectasia in a referral series](SETTINGS.md#ataxia-telangiectasia)
+
+[All indexed observations](DICTIONARY.md#state.ataxia-telangiectasia) · 1 HOST · 1 PATHOGEN · 0 context
 
 <a id="iuis-03"></a>
 ## 3 · Predominantly antibody deficiencies

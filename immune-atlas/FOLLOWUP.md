@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Of 109 comparisons, 43 use an earlier measurement, 7 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 28 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
+Of 119 comparisons, 46 use an earlier measurement, 7 focus on people who later became cases and 5 update measurements during follow-up. An updated measurement can fall on the day of the event. Another 30 report group results only. The rest involve illness before or during testing, or unclear timing. One study can contribute several comparisons.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 43
+## Earlier measurement · 46
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived donations before rash onset](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel) · [When the earlier measurement also helps define illness](#four-season-serology) · [Inhibitor concentration and discharge disability](#luanda-impairment) · [Restriction to children alive for repeat assessment](#luanda-survival)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived donations before rash onset](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin) · [Serum binding and later symptoms](#serum-screen) · [Mucosal IgA alongside serum IgG](#joint-screen) · [Uptake and subsequent infection in a plasma donor](#plasma-uptake) · [Before the booster and before the test report](#aiid-entry) · [Response at day 14 and later reported tests](#aiid-later) · [Estimated cell mixture and the next three months](#pmcc-count) · [Stimulated response at separate visits](#pmcc-panel) · [When the earlier measurement also helps define illness](#four-season-serology) · [Inhibitor concentration and discharge disability](#luanda-impairment) · [Restriction to children alive for repeat assessment](#luanda-survival) · [Skin staining at admission and subsequent survival](#oulu-staining-time) · [Early local measurement and 30-day survival](#oulu-local-time) · [Type IV collagen staining and the smaller follow-up sample](#oulu-type-iv-time)
 
 ## Updated measurement · 5
 
@@ -28,11 +28,11 @@ The measurement preceded the event. The analysis concerns a subset such as peopl
 
 [Pre-existing cellular response and symptom burden](#pandemic) · [Antibody response and the course after diagnosis](#norway-course) · [Illness in seasons with evidence of infection](#flu-watch) · [Infection among causes of death](#tac-fatal) · [Clinical malaria around a later positive smear](#prism-condition) · [Antibody results in children with later bacteremia](#props-five) · [Hepatitis after an apparent vaccine response](#stevens-cases)
 
-## Illness before testing · 2
+## Illness before testing · 5
 
 The reported clinical episode began before the linked immune assessment. The later test may reflect that episode.
 
-[Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after)
+[Immune tests after suspected shingles](#rzv-cll-time) · [Antibody measurement after meningococcal disease](#menc-after) · [Earlier illness and response classification in a referral series](#siga-survey-time) · [Recurrent illness before assessment of antibody response](#siga-clinic-time) · [A different referral group in the same study](#ataxia-survey-time)
 
 ## During illness · 2
 
@@ -40,17 +40,17 @@ Participants were selected because of a clinical episode. The comparison concern
 
 [Lysis before and during CMV in kidney recipients](#kidney-peaks) · [A hearing test on the second sampling day](#luanda-ear)
 
-## Uncertain order · 22
+## Uncertain order · 24
 
 The study related test results to outcomes in individuals, but the timing leaves open whether the measurement preceded the event.
 
-[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle)
+[Blood counts during the infection follow-up period](#graft-early) · [Illness among exposed household contacts](#household) · [Signals measured after surgery](#paired-pool) · [A post-transplant test and a mixed endpoint](#lung-visit) · [Two assays on different dates](#lung-both) · [Calendar of dialysis screening](#imperial) · [Cellular proliferation and earlier reactivation](#zoster-history) · [When illness precedes the booster](#naples-booster) · [Antibiotics may precede the vaccine result](#tac-use-window) · [Oxidative activity and earlier illness in carriers](#carrier-history) · [Blood cells at one month during myeloma treatment](#dara-virus) · [Day 30 central memory phenotype and repeated events](#cmv-central) · [IgA after a year on ibrutinib](#ibr-time) · [Infection within the lymphocyte sampling window](#care-count) · [Early antibody level in a two-site trial](#kilifi-early) · [Intermittent blood samples in the Kenyan extension](#kilifi-model) · [Conversion during biologic treatment and active disease](#kim-order) · [Citrulline around the onset of fever](#gut-fever) · [Antibody at day 14 and test reports during follow-up](#aiid-titer) · [Order of the cellular signal and blood DNA detection](#essen-detection) · [Which antibody was absent among cases?](#desmyter-cases) · [Two antibody draws during the same surveillance year](#kilifi-middle) · [Cellular response measured over the course of follow-up](#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](#transfer-cmv-responder-time)
 
-## Group results only · 28
+## Group results only · 30
 
 The report describes measurements and clinical outcomes in the same study. These results do not relate each person’s measurement to that person’s event.
 
-[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window) · [Booster follow-up and core antibody at year 35](#alaska-visit) · [Neutrophil recovery and illness after transplantation](#wan-groups)
+[Count and infection-related illness](#scn-groups) · [Paired assays in transplant recipients](#antigen-pairs) · [Laboratory activity and clinical benefit](#cgd-groups) · [Serology at two different visits](#mtx-groups) · [An antibody substudy and its parent trial](#hiv-groups) · [A changing cell population during admission](#myeloid-timing) · [Healing and later availability for testing](#oulu-groups) · [Treatment courses and patients](#vexas-uk) · [Influenza after the Cambridge vaccine assessment](#srl-window) · [Vaccination and a longer safety window in arthritis](#visara-start) · [Myeloid chimerism and infection density in CGD](#p47-burden) · [B-cell counts and early reports in a cellular therapy trial](#carnk-cells) · [Cell counts after the leukemia response assessment](#cap-assignment) · [Booster responses in established therapy](#improve) · [Antibody series and cumulative malaria in Kenya](#kilifi-selection) · [Immune recovery and recurrent malaria during pediatric HIV care](#promote-groups) · [Vaccine response and six confirmed cases](#bcg-testing) · [A six-month count inside the illness window](#postsurgical-thymus) · [A precise serum difference and few subtype cases](#older-h1) · [Serological response and clinical outcomes in dialysis](#dialysis-desmyter) · [Survival and ability to report recovery](#sepsis-rehab) · [Monocyte recovery and secondary infections](#gm-illness) · [Earlier infections and later periodontal assessments](#scn-oral) · [Surface antigen testing after low baseline antibody](#hillel-retest) · [End-of-treatment serum and events across the trial](#matic-window) · [Remission at one year and infections during the year](#opera-window) · [Booster follow-up and core antibody at year 35](#alaska-visit) · [Neutrophil recovery and illness after transplantation](#wan-groups) · [Early antibody, year-nine persistence and illness](#varicella-us-groups) · [Early fluid change and later impairment](#swiss-sequelae)
 
 <a id="themba"></a>
 ### CD4 count at viral suppression
@@ -1795,3 +1795,163 @@ Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 - PATHOGEN · [Cumulative incidence of proven or probable disease](EVIDENCE.md#wan-fungal)
 
 Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
+
+<a id="varicella-us-groups"></a>
+### Early antibody, year-nine persistence and illness
+
+**Group results only** · VARICELLA-1991
+
+**Who and when** — The US trial measured antibody after vaccination and monitored disease for ten years. The number with later serum samples was smaller than the number assigned.
+
+**Finding** — Among two-dose recipients, a larger proportion exceeded the antibody threshold after the second dose than after the first. Cumulative illness differed between randomized schedules. Antibody detection was high in both groups at year nine.
+
+**Limits** — The reports do not pair each child’s early result with later illness here. Annual antibody sampling can follow an illness. The separate European analysis addresses a different group of children.
+
+- HOST · [Antibody above the study threshold after the first or second measurement](EVIDENCE.md#varicella-six-week)
+- PATHOGEN · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical)
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+<a id="swiss-sequelae"></a>
+### Early fluid change and later impairment
+
+**Group results only** · SWISS-MENINGITIS
+
+**Who and when** — The Swiss trial measured fluid glucose at 24 hours and checked for neurological or hearing problems at three visits after discharge. The two randomized groups included 60 and 55 children.
+
+**Finding** — The groups differed in early glucose change. Three versus nine children met the combined follow-up endpoint. Its reported relative risk puts the placebo group first.
+
+**Limits** — The report does not relate each child’s glucose change to that child’s later assessment. The review’s hearing and neurological counts may overlap and cannot reconstruct the combined endpoint.
+
+- HOST · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid)
+- PATHOGEN · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late)
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+<a id="cmv-transfer-peak-time"></a>
+### Cellular response measured over the course of follow-up
+
+**Uncertain order** · BLYTH-CMV
+
+**Who and when** — Across all 50 recipients, 21 of the 26 reactivations occurred by the day of cell transfer. The peak response analysis included only the 37 recipients with immune monitoring.
+
+**Finding** — Within the tested group, the median peak was higher in people with recorded reactivation. In some people the measurement rose at the time of detection.
+
+**Limits** — The distribution of event times in the 37 cannot be recovered from the 50-person summary. The 54-person medication comparison uses a different selection rule again.
+
+- HOST · [Peak CMV-specific interferon gamma spot response](EVIDENCE.md#cmv-transfer-peak) · Association reported here
+- PATHOGEN · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing)
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+<a id="oulu-staining-time"></a>
+### Skin staining at admission and subsequent survival
+
+**Earlier measurement** · OULU-SKIN
+
+**Who and when** — The biopsy substudy included 20 people with severe sepsis. Initial laminin-332 staining was interpretable for 17. Survival was assessed at 30 days.
+
+**Finding** — Among those 17, three of seven people with weak or absent staining died, compared with one of ten with moderate or strong staining.
+
+**Limits** — Four deaths contribute to the comparison. Five occurred in the entire substudy. This analysis does not show that improving staining would improve survival.
+
+- CONTEXT · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain)
+- PATHOGEN · [Death by day 30 according to initial laminin-332 staining](EVIDENCE.md#oulu-laminin-followup) · Association reported here
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+<a id="oulu-local-time"></a>
+### Early local measurement and 30-day survival
+
+**Earlier measurement** · OULU-SKIN
+
+**Who and when** — The investigators collected local fluid during the first 48 hours of organ failure. Eleven of 44 patients died by day 30. The exact number with a usable result by survival group is unclear.
+
+**Finding** — Local IL-10 values were higher among people who later died than among survivors. The comparison with healthy volunteers asks a different question.
+
+**Limits** — This is a measurement during existing illness. Severity and missing samples could affect the comparison. The two Oulu analyses draw on overlapping participants. Counts cannot be pooled.
+
+- CONTEXT · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
+- PATHOGEN · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course) · Association reported here
+
+Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+<a id="oulu-type-iv-time"></a>
+### Type IV collagen staining and the smaller follow-up sample
+
+**Earlier measurement** · OULU-SKIN
+
+**Who and when** — Table 11 lists initial type IV collagen results for 15 people. The comparison with 30-day death includes only 13.
+
+**Finding** — Three deaths occurred among nine people with weak or absent staining and none among four with stronger staining.
+
+**Limits** — The admission table lists 11 weak or absent results. The thesis does not account for the other two in the survival comparison. The same 20-person substudy contributed the laminin results.
+
+- CONTEXT · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain)
+- PATHOGEN · [Death by day 30 according to initial type IV collagen staining](EVIDENCE.md#oulu-collagen-followup) · Association reported here
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+<a id="siga-survey-time"></a>
+### Earlier illness and response classification in a referral series
+
+**Illness before testing** · PMID-35135457
+
+**Who and when** — The investigators recorded past clinical manifestations at baseline. They classified antibody response three weeks after vaccination in 43 participants with selective IgA deficiency.
+
+**Finding** — Five nonresponders and seven responders had a history of recurrent infection. Six nonresponders and seven responders had a history of pneumonia.
+
+**Limits** — Eight nonresponders and 35 responders were classified, but the history percentages imply 33 responders. The reason is unclear. The comparison cannot predict the next infection.
+
+- HOST · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response)
+- PATHOGEN · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · Association reported here
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+<a id="siga-clinic-time"></a>
+### Recurrent illness before assessment of antibody response
+
+**Illness before testing** · PMID-15093556
+
+**Who and when** — The clinic series recorded prior infections in 127 referrals. The Results describe 52 vaccinees. The analysis of clinical history by antibody response involved the 46 with normal IgG2.
+
+**Finding** — The authors found no clear association between response class and a history of recurrent infections in the tested group with normal IgG2.
+
+**Limits** — Testing and the IgG2 restriction selected a subset. The abstract and Results give different response counts. The other survey used its own classifications in separate patients.
+
+- HOST · [Antibody response across twelve pneumococcal serotypes](EVIDENCE.md#siga-igg2)
+- PATHOGEN · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · Association reported here
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+<a id="transfer-cmv-responder-time"></a>
+### Cellular and clinical responses during the same six weeks
+
+**Uncertain order** · NCT00711035
+
+**Who and when** — Among 23 people treated for CMV, the investigators could evaluate 19 for response. Both cellular and clinical outcomes were assessed during the first six weeks.
+
+**Finding** — Ten of 17 clinical responders also had an increase in measured cells.
+
+**Limits** — The ordering of individual changes and a complete nonresponder comparison are missing. This fraction cannot measure the probability of clinical response after a cell increase.
+
+- HOST · [CMV-specific cellular responses after transfer](EVIDENCE.md#transfer-frequency) · Association reported here
+- PATHOGEN · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response)
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+<a id="ataxia-survey-time"></a>
+### A different referral group in the same study
+
+**Illness before testing** · PMID-35135457
+
+**Who and when** — The same investigators recorded baseline clinical histories in 32 people with ataxia-telangiectasia and classified their subsequent antibody response.
+
+**Finding** — Four of 26 nonresponders and two of six responders had a history of pneumonia.
+
+**Limits** — The six responders are a small comparison group. Broad infection and recurrent infection are different endpoints. No post-test disease comparison was reported.
+
+- HOST · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response)
+- PATHOGEN · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history) · Association reported here
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)

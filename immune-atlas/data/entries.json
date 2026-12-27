@@ -4820,7 +4820,8 @@
       "cmv-transfer-timing",
       "cmv-treatment-use",
       "cmv-clearance-first",
-      "cmv-maintained"
+      "cmv-maintained",
+      "cmv-transfer-peak"
     ],
     "terms": [
       "pt.transfer-tcells",
@@ -4832,10 +4833,10 @@
       "fn.recognize-cell",
       "fn.monitor-cellular"
     ],
-    "host": "After cellular therapy for refractory infection, 10 of the 17 clinical responders in the CMV cohort also showed a rise in circulating CMV-specific T cells.",
-    "clinical": "A separate transplant cohort reported less need for concurrent medication with little change in reactivation. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.",
+    "host": "In the refractory illness cohort, 10 of 17 clinical responders also showed a rise in circulating CMV-specific T cells. In a second study, 37 of 50 recipients had immune monitoring. The median peak was higher among those with recorded reactivation.",
+    "clinical": "In the second study, the day-28 comparison included 54 people in the therapy cohort and 128 controls. Medication use differed, while the difference in reactivation was uncertain. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.",
     "reading": "Timing matters. Events before cell transfer and those after it describe different exposure states. Control in blood and absence of tissue disease are separate tests.",
-    "boundary": "These settings range from first asymptomatic infection to refractory illness. Only the first study supplies both a cellular measurement and clinical response. None compares the three strategies directly.",
+    "boundary": "An immune response measured after reactivation can reflect that event. The 37 monitored recipients, 50 treated recipients and 54 participants in the comparison are overlapping groups. None of these studies compares all three strategies directly.",
     "related": [
       "transplant-response",
       "class-ii-recovery",
@@ -5133,7 +5134,8 @@
       "ig-meta-current-serious",
       "ig-meta-current-mortality",
       "ig-meta-transplant",
-      "ig-meta-transplant-mortality"
+      "ig-meta-transplant-mortality",
+      "ig-meta-culture"
     ],
     "terms": [
       "fn.supplement",
@@ -5142,9 +5144,9 @@
       "hm.trough-igg"
     ],
     "host": "A crossover trial compared trough IgG and illnesses under two replacement regimens. Another used the number of infusions as its denominator. A synthesis related trough concentrations to pneumonia incidence.",
-    "clinical": "In a recent review of blood cancers without donor transplants, four trials contributed documented infections, but just one with 42 participants contributed serious infections at twelve months.",
+    "clinical": "In the earlier blood cancer review, major and clinically documented infections were less frequent with immunoglobulin. The narrower bacterial outcome was imprecise. In the later review without donor transplants, four trials supplied documented infections and just one with 42 people supplied serious infections at twelve months.",
     "reading": "Repeated illness can change the number of episodes without changing how many people ever had one. Pooling people, episodes and infusions would lose that distinction.",
-    "boundary": "The reviews use different populations, endpoints and inclusion rules and may share trials. The concentration analysis concerned primary antibody deficiency. It cannot define a treatment target for blood cancer.",
+    "boundary": "The earlier review includes the individual myeloma and leukemia trials described here. Counting them again would duplicate evidence. The reviews differ in eligibility and outcome definitions. The concentration analysis concerned primary antibody deficiency and cannot define a treatment target for blood cancer.",
     "related": [
       "cll-cycles",
       "replacement",
@@ -5970,7 +5972,7 @@
     "host": "Serum neutralizing activity rose after passive immunization and the measured rise was smaller by day 361. The assay includes the antibody that was given.",
     "clinical": "A trial and surveillance studies found fewer RSV admissions during early follow-up. In French records two birth cohorts showed a first-year association. The second year of the earlier cohort was inconclusive.",
     "reading": "A new season can involve new infants or the same children a year older. The evidence differs for these two comparisons. The other admission categories cannot be combined with RSV illness.",
-    "boundary": "The studies did not directly link an infant’s late blood measurement to admission. Confirmation rules differ. The two French reports may reuse many of the same infants and the later report has inconsistent 2023 totals.",
+    "boundary": "The studies did not link an infant’s late serum measurement to admission. Confirmation rules differ. The French reports may share infants. The 2023 pair count in Figure 1 agrees with the overall and sex-specific totals, unlike the abstract’s pair count.",
     "related": [
       "infant-antibody",
       "placental-rsv",
@@ -6096,7 +6098,10 @@
       "varicella-clinical",
       "plasma-geography",
       "marrow-antigen",
-      "marrow-repeat"
+      "marrow-repeat",
+      "varicella-six-week",
+      "varicella-community",
+      "varicella-home"
     ],
     "terms": [
       "fn.secrete",
@@ -6269,7 +6274,8 @@
       "siga-broad",
       "siga-defined",
       "siga-registry",
-      "siga-respiratory"
+      "siga-respiratory",
+      "ataxia-history"
     ],
     "terms": [
       "state.siga",
@@ -6278,12 +6284,13 @@
       "mol.igg",
       "mol.igm",
       "site.airway",
-      "fn.produce-and-deploy-antibodies"
+      "fn.produce-and-deploy-antibodies",
+      "state.ataxia-telangiectasia"
     ],
     "host": "Low serum IgA did not preclude a rise in every IgG subclass at group level for one pneumococcal type. Responses to another type differed. Upper airway biopsies also revealed three local patterns.",
-    "clinical": "One study linked vaccine nonresponse to past illness and a second did not. In 15 people grouped by biopsy, including frequent colds changed one group’s count from four to five. A registry captured illness requiring hospital care.",
+    "clinical": "The Tehran study found more prior pneumonia among nonresponders with selective IgA deficiency. The comparison was imprecise in ataxia-telangiectasia. A different clinic found no clear relation to recurrent illness among those with normal IgG2. A registry measured illness requiring hospital care.",
     "reading": "Antibody change in serum, cell composition in tissue and a history of illness answer different questions. A retrospective association may reflect changes in tissue after illness, differences in referral or who met a response definition.",
-    "boundary": "The two 1987 biopsy reports likely overlap. The small response study included one person with measurable IgA. A low serum value in the registry alone cannot establish a selective deficiency. Its reported ratios differ from simple ratios of the displayed percentages.",
+    "boundary": "The Edwards abstract and Results disagree on how many people with normal IgG2 responded poorly. The two biopsy reports likely overlap. Including frequent colds changes one group’s history count from four to five. A low serum value in the registry alone cannot establish a selective deficiency. The reported ratios differ from crude ratios of the displayed percentages.",
     "related": [
       "surface-antibodies",
       "antibody-response",
@@ -6346,8 +6353,8 @@
       "mol.igg"
     ],
     "host": "Seven of 19 children who met an age-specific response criterion at day 45 fell below it by one year. The eighth child below it at one year was already below it at day 45. In a separate series, clinical improvement and the serologic criterion did not always coincide.",
-    "clinical": "The pediatric comparison lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.",
-    "reading": "The pediatric series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.",
+    "clinical": "The review defines clinical response as a halving or resolution of episodes at three months. The series lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.",
+    "reading": "The retrospective series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.",
     "boundary": "Antibody panels, age, prior conjugate vaccination and clinical definitions differ. A level maintained during replacement cannot be interpreted as an endogenous vaccine response.",
     "related": [
       "antibody-response",
@@ -6945,7 +6952,7 @@
       "read.sba",
       "event.meningococcal"
     ],
-    "host": "Previously vaccinated children retained antibody binding quality after average activity fell. Adolescents had measurable activity at baseline and a subsequent rise over several days.",
+    "host": "In children assessed at age four, only 16 of 50 with an activity result had enough antibody for an avidity measurement before boosting. Binding quality persisted in that subset. Adolescents had measurable activity at baseline and a subsequent rise over several days.",
     "clinical": "A national case series found higher acute avidity and higher convalescent activity among vaccinated than unvaccinated cases.",
     "reading": "Pre-existing antibody activity and the capacity to recall a response reflect different points in time. Illness and evidence of priming can coexist.",
     "boundary": "The adolescent trial and surveillance series studied different people. Case-only measurements after onset cannot reconstruct circulating activity before illness.",
@@ -8537,7 +8544,8 @@
       "ambition-infection",
       "ambition-serious",
       "pawar-serious",
-      "pawar-bacterial"
+      "pawar-bacterial",
+      "pawar-abatacept"
     ],
     "terms": [
       "fn.limit-activation",
@@ -8552,7 +8560,7 @@
       "ev.serious-infection-adverse-event"
     ],
     "host": "In AMBITION, tocilizumab recipients more often met ACR20. The difference in swollen joints was clearer than that in reported pain. A separate analysis showed how a remission label can depend on the weight given to blood markers.",
-    "clinical": "Six serious infections occurred across the two active trial groups. A much larger US cohort compared different drugs in previously treated patients. The estimate for serious bacterial infection differed from the broader composite.",
+    "clinical": "The trial recorded six serious infections across both active groups. In US claims, the serious infection comparison changed with the comparator. The pooled hazard ratio was 1.05 versus TNF inhibitors and 1.40 versus abatacept. Each comparison used its own matched cohort.",
     "reading": "Changing the disease index, comparator or event definition changes the question. A blood marker can fall without a parallel improvement in every symptom.",
     "boundary": "The observational comparison is susceptible to differences in treatment selection. The analyses cannot establish which patients had infections after improvement in a specific trial score.",
     "related": [
@@ -8942,7 +8950,9 @@
       "oulu-biopsy-followup",
       "oulu-collagen",
       "oulu-signals",
-      "oulu-local-course"
+      "oulu-local-course",
+      "oulu-laminin-followup",
+      "oulu-collagen-followup"
     ],
     "terms": [
       "fn.close",
@@ -8953,7 +8963,7 @@
       "og.sepsis"
     ],
     "host": "In healthy volunteers, epithelial coverage preceded recovery of water retention. In Oulu, the decline in water loss during early healing was smaller with sepsis than in healthy controls. The comparison on intact skin was inconclusive.",
-    "clinical": "Of 35 people in the wound study, 27 remained alive and hospitalized for a later assessment. Serial biopsy results came from a smaller overlapping sample. The local fluid study also compared early inflammatory markers by subsequent survival.",
+    "clinical": "Of 35 in the wound study, 27 were alive and hospitalized for later assessment. Of 20 in the overlapping biopsy substudy, 17 contributed to the 30-day mortality comparison for laminin and 13 for type IV collagen. The local fluid study also compared early measurements by later survival.",
     "reading": "Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.",
     "boundary": "Only survivors could contribute to late biopsies. The data do not establish how much an individual’s barrier recovery affects survival, whether illness caused all group differences or how surgical incisions would heal.",
     "related": [
@@ -9398,7 +9408,12 @@
       "luanda-day7",
       "luanda-discharge",
       "luanda-deaths",
-      "canada-hearing"
+      "canada-hearing",
+      "swiss-any-hearing",
+      "swiss-severe-hearing",
+      "swiss-other-sequelae",
+      "us-any-hearing",
+      "us-other-sequelae"
     ],
     "terms": [
       "fn.limit-damage",
@@ -9409,7 +9424,7 @@
       "drug.dexamethasone"
     ],
     "host": "The Swiss trial reported an early difference in cerebrospinal fluid glucose. In Luanda, the median concentration of one enzyme fell sharply while its inhibitor rose in only 36 of 62 children with paired results.",
-    "clinical": "In Luanda 45/374 tested children had deafness. A much smaller subset had paired fluid measurements. Six had deafness in that analysis. Canadian investigators documented hearing loss in five tested children in each trial group.",
+    "clinical": "In Luanda 45/374 tested children had deafness. Six had deafness in the much smaller paired fluid analysis. Canadian investigators documented hearing loss in five children in each group. In the Swiss and US trials, the review reports separate counts for any hearing loss, severe loss and other neurological outcomes.",
     "reading": "Hearing on day seven did not clearly separate marker changes. Discharge disability and deaths after day seven showed different patterns. Each result depends on who survived and supplied samples.",
     "boundary": "The day-seven fluid result cannot predict a test on the same day. Only three later deaths and eight survivors with severe neurological sequelae were listed. No study here establishes that changing the marker improves hearing.",
     "related": [
@@ -9464,7 +9479,9 @@
       "pdmc-periods",
       "pdmc-malawi",
       "iron-markers",
-      "iron-hgb"
+      "iron-hgb",
+      "pdmc-malawi-admissions",
+      "pdmc-malawi-mortality"
     ],
     "terms": [
       "fn.replace-loss",
@@ -9475,7 +9492,7 @@
       "mol.hepcidin"
     ],
     "host": "In Kenya and Uganda the two groups had the same reported mean hemoglobin at week 26. A separate Ugandan trial found differing iron-related markers with no clear hemoglobin contrast at day 28.",
-    "clinical": "Readmissions or deaths differed during the intervention period in Kenya and Uganda. The difference was less clear afterward. A Malawian trial used a narrower composite outcome.",
+    "clinical": "In Kenya and Uganda, readmissions or deaths differed during the intervention period. The difference was less clear afterward. In Malawi, the primary composite included only selected readmissions. All-cause admissions also differed after adjustment, while the mortality estimate was imprecise.",
     "reading": "A last-visit concentration answers a different question from the cumulative burden of illness. The Kenya–Uganda trial illustrates both in one randomized population.",
     "boundary": "The iron trial included community children. Ferritin, hepcidin, hemoglobin and clinical events can respond on different time scales. No study here establishes that the clinical findings arose through a particular iron response.",
     "related": [

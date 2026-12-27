@@ -6,13 +6,13 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 128 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 129 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
 ## Primary immune disorders and related conditions
 
-[22q11.2 deletion and earlier illness](#deletion-22q) · [AID deficiency](#aid) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Class-switch defect reported as HIGM4](#higm4) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [ICOS deficiency](#icos) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited CD4 deficiency](#cd4-inherited) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency and low serum measurements](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [WHIM syndrome and active treatment periods](#whim-treatment) · [WHIM syndrome over time](#whim-course) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
+[22q11.2 deletion and earlier illness](#deletion-22q) · [AID deficiency](#aid) · [Ataxia-telangiectasia in a referral series](#ataxia-telangiectasia) · [CD19 deficiency in two families](#cd19) · [CD40 ligand deficiency and clinical histories](#cd40) · [Chronic granulomatous disease](#phagocytes) · [Class-switch defect reported as HIGM4](#higm4) · [Congenital absence of the spleen](#congenital-asplenia) · [Congenital, cyclic and other chronic neutropenias](#neutropenia) · [Deficient expression of MHC class II](#presentation) · [Familial and primary hemophagocytic syndromes](#cytotoxic-disorders) · [Fanconi anemia and marrow failure](#fanconi) · [Hereditary angioedema with C1 inhibitor deficiency](#angioedema) · [ICOS deficiency](#icos) · [IPEX and APECED](#tolerance-disorders) · [IgG subclass and specific antibody deficiencies](#subclasses) · [Inherited C1q deficiency](#c1q) · [Inherited CD4 deficiency](#cd4-inherited) · [Inherited autoinflammatory syndromes](#periodic-fever) · [Leukocyte adhesion disorders](#adhesion) · [Primary antibody deficiencies and replacement](#pad) · [Selective IgA deficiency and low serum measurements](#iga) · [Severe combined immunodeficiency and congenital athymia](#tcell-development) · [Type II leukocyte adhesion deficiency](#adhesion-type-ii) · [WHIM syndrome](#whim) · [WHIM syndrome and active treatment periods](#whim-treatment) · [WHIM syndrome over time](#whim-course) · [Wiskott–Aldrich syndrome before and after transplant](#wiskott) · [X-linked CGD carrier status and clinical history](#cgd-carrier)
 
 ## Acquired immune changes
 
@@ -70,6 +70,21 @@ Dictionary · [AID deficiency](DICTIONARY.md#state.aid) · [Immunoglobulin (IgG)
 Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 
 - AID-SIBLINGS · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis)
+
+<a id="ataxia-telangiectasia"></a>
+### Ataxia-telangiectasia in a referral series
+
+The Tehran series included 32 people with ataxia-telangiectasia. The clinical histories were obtained at baseline.
+
+**Comparison** — Compare the 26 people with an inadequate vaccine response with the six responders within this diagnosis. The selective IgA deficiency group has a separate history table.
+
+**Limits** — The six responders provide little precision. The infection history preceded the response test, and the broad infection definition differs from the recurrent infections reported for the other diagnosis.
+
+Dictionary · [Ataxia-telangiectasia](DICTIONARY.md#state.ataxia-telangiectasia) · [Infection history](DICTIONARY.md#ev.reported-history)
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+- PMID-35135457 · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history)
 
 <a id="cd19"></a>
 ### CD19 deficiency in two families
@@ -811,6 +826,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 - COCHRANE-2026-HAEM · [All-cause mortality without an allogeneic transplant](EVIDENCE.md#ig-meta-current-mortality)
 - COCHRANE-2026-HAEM · [People with at least one serious infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current-serious)
 - COCHRANE-2026-HAEM · [All-cause mortality after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant-mortality)
+- RAANANI-2009-META · [Microbiologically documented bacterial infection in the earlier review](EVIDENCE.md#ig-meta-culture)
 
 <a id="thymus-surgery"></a>
 ### Thymus removal during cardiac surgery
@@ -961,7 +977,7 @@ Questions · [From protein to T-cell recognition](ATLAS.md#protein-processing) �
 - PMID-39047210 · [CMV reactivation defining groups in a repertoire analysis](EVIDENCE.md#graft-cmv-events)
 - NCT00711035 · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response)
 - BLYTH-CMV · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing)
-- BLYTH-CMV · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use)
+- BLYTH-CMV · [Receipt of intravenous CMV-directed medication](EVIDENCE.md#cmv-treatment-use)
 - NCT02927067 · [Confirmed clearance of CMV from blood](EVIDENCE.md#cmv-clearance-first)
 - NCT02927067 · [Confirmed clearance maintained through follow-up without tissue-invasive disease](EVIDENCE.md#cmv-maintained)
 - UTRECHT-RECOVERY · [Positive viral DNA surveillance result](EVIDENCE.md#utrecht-event)
@@ -1777,6 +1793,7 @@ Questions · [Costimulation and downstream response](ATLAS.md#costimulation) · 
 - US-RA-CLAIMS · [Time to a first coded herpes zoster event](EVIDENCE.md#claims-zoster)
 - BSRBR-RA-BIOLOGICS · [Serious infection on new treatment courses](EVIDENCE.md#bsrbr-serious)
 - NCT00660647 · [Serious infections reported during treatment for early rheumatoid arthritis](EVIDENCE.md#opera-serious)
+- PAWAR-US-RA · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-abatacept)
 
 <a id="topical"></a>
 ### Topical care in eczema and vitiligo
@@ -2077,6 +2094,8 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 - NCT00226499 · [Whether antibody concentration captured the clinical vaccine effect](EVIDENCE.md#varicella-marker)
 - NCT00226499 · [Confirmed varicella in the trial’s Russian subgroup](EVIDENCE.md#varicella-country)
 - VARICELLA-1991 · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical)
+- VARICELLA-1991 · [Varicella after community exposure](EVIDENCE.md#varicella-community)
+- VARICELLA-1991 · [Varicella after household exposure](EVIDENCE.md#varicella-home)
 
 <a id="prevention-older"></a>
 ### Clinical endpoints in prevention trials among older adults
@@ -2568,6 +2587,8 @@ Questions · [Intestinal permeability and later symptoms](ATLAS.md#intestinal-pr
 - NCT02671175 · [Readmission for any reason or death](EVIDENCE.md#pdmc-events)
 - NCT02671175 · [Readmission or death in two successive periods](EVIDENCE.md#pdmc-periods)
 - ISRCTN89727873 · [Death from any cause or readmission for severe malaria or severe anemia](EVIDENCE.md#pdmc-malawi)
+- ISRCTN89727873 · [Hospital readmission for any cause](EVIDENCE.md#pdmc-malawi-admissions)
+- ISRCTN89727873 · [Death from any cause after discharge](EVIDENCE.md#pdmc-malawi-mortality)
 
 <a id="malaria-renal"></a>
 ### Kidney outcomes during malaria illness
@@ -2608,6 +2629,11 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 - ISRCTN62824827 · [Neurological sequelae at discharge and TIMP-1 change](EVIDENCE.md#luanda-discharge)
 - ISRCTN62824827 · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths)
 - CANADA-MENINGITIS · [Any documented hearing loss after meningitis](EVIDENCE.md#canada-hearing)
+- SWISS-MENINGITIS · [Any hearing loss](EVIDENCE.md#swiss-any-hearing)
+- SWISS-MENINGITIS · [Severe hearing loss](EVIDENCE.md#swiss-severe-hearing)
+- SWISS-MENINGITIS · [Neurological consequences other than hearing loss](EVIDENCE.md#swiss-other-sequelae)
+- US-MENINGITIS · [Any hearing loss](EVIDENCE.md#us-any-hearing)
+- US-MENINGITIS · [Neurological consequences other than hearing loss](EVIDENCE.md#us-other-sequelae)
 
 <a id="secondary"></a>
 ### New infections during intensive care
@@ -2684,3 +2710,5 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrie
 - AM-ARDS · [All-cause survival](EVIDENCE.md#am-survival)
 - PMID-25851383 · [All-cause mortality during intensive care](EVIDENCE.md#sepsis-icu-death)
 - PMID-25851383 · [All-cause mortality at 90 days](EVIDENCE.md#sepsis-rehab-death)
+- OULU-SKIN · [Death by day 30 according to initial laminin-332 staining](EVIDENCE.md#oulu-laminin-followup)
+- OULU-SKIN · [Death by day 30 according to initial type IV collagen staining](EVIDENCE.md#oulu-collagen-followup)

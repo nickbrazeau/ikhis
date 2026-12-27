@@ -186,10 +186,10 @@ class AtlasTests(unittest.TestCase):
 
     def test_disorder_guide_spans_the_2026_tables(self):
         groups = build.disorder_terms(self.data)
-        self.assertEqual(len(groups), 34)
+        self.assertEqual(len(groups), 35)
         for key, number in [("state.22q", 10), ("state.good", 11), ("state.vexas", 11),
                             ("state.athymia", 2), ("state.congenital-asplenia", 6),
-                            ("state.icos", 1), ("state.aid", 3)]:
+                            ("state.icos", 1), ("state.aid", 3), ("state.ataxia-telangiectasia", 2)]:
             self.assertEqual(groups[key]["table"], number)
         for term in groups:
             self.assertIn("(CONDITIONS.md#dx-" + term + ")", self.markdown["DICTIONARY.md"])
@@ -412,7 +412,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 109)
+        self.assertEqual(len(pairs), 119)
         self.assertEqual(build.index(pairs)["graft-early"]["timing"], "Uncertain order")
         self.assertIn("14,131 and 15,537", self.obs["graft-early-illness"]["denominator"])
         self.assertIn("2/76 vs 2/56", self.obs["lilac-infections"]["estimate"])
@@ -420,12 +420,12 @@ class AtlasTests(unittest.TestCase):
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
         self.assertEqual(Counter(r["timing"] for r in eligible), {
-            "Earlier measurement": 43, "Among later cases": 7, "Updated measurement": 5})
+            "Earlier measurement": 46, "Among later cases": 7, "Updated measurement": 5})
         icu = build.index(pairs)["icu-changing-fraction"]
         self.assertEqual(icu["timing"], "Updated measurement")
         self.assertIn("two days before infection", icu["sequence"])
         self.assertEqual(self.obs[icu["measurement"]]["arm"], "CONTEXT")
-        self.assertIn("28 report group results only", self.data["edition"]["timing_summary"])
+        self.assertIn("30 report group results only", self.data["edition"]["timing_summary"])
         self.assertIn(self.data["edition"]["timing_summary"], self.markdown["FOLLOWUP.md"])
         self.assertEqual(build.index(pairs)["kidney-peaks"]["timing"], "During illness")
         self.assertEqual(build.index(pairs)["essen-detection"]["timing"], "Uncertain order")
@@ -680,15 +680,82 @@ class AtlasTests(unittest.TestCase):
         self.assertIn("17 of 41,237", self.obs["snds-care"]["estimate"])
         self.assertIn("Table 85", self.obs["myeloma-serious"]["locator"])
 
+    def test_followup_uses_the_analysed_population(self):
+        pairs = build.index(self.data["followup"])
+        for key, expected in [
+            ("siga-clinic-time", "Illness before testing"),
+            ("siga-survey-time", "Illness before testing"),
+            ("ataxia-survey-time", "Illness before testing"),
+            ("transfer-cmv-responder-time", "Uncertain order"),
+            ("varicella-us-groups", "Group results only"),
+        ]:
+            self.assertEqual(pairs[key]["timing"], expected)
+        self.assertIn("two-dose", self.obs["varicella-six-week"]["contrast"])
+        for text in ("7.3%", "7.5%"):
+            self.assertIn(text, self.obs["varicella-clinical"]["estimate"])
+        self.assertIn("50 recipients", self.obs["cmv-transfer-timing"]["denominator"])
+        self.assertIn("37 of the 50", self.obs["cmv-transfer-peak"]["denominator"])
+        self.assertIn("9/54", self.obs["cmv-treatment-use"]["estimate"])
+        self.assertIn("0.46–1.14", self.obs["cmv-treatment-use"]["uncertainty"])
+        for key, n in [("oulu-staining-time", "17"), ("oulu-type-iv-time", "13")]:
+            pair = pairs[key]
+            self.assertEqual(pair["timing"], "Earlier measurement")
+            self.assertEqual(self.obs[pair["measurement"]]["arm"], "CONTEXT")
+            self.assertTrue(self.obs[pair["clinical"]]["denominator"].startswith(n + " "))
+            self.assertEqual(pair["association"], pair["clinical"])
+
+    def test_endpoint_specific_denominators_and_uncertainty(self):
+        for key, field, fragment in [
+            ("siga-history-other", "estimate", "63/127"),
+            ("siga-igg2", "estimate", "20/46"),
+            ("tc-hk-fever", "denominator", "855"),
+            ("tc-hk-fever", "denominator", "2,518"),
+            ("snds-one-year", "denominator", "37,336"),
+            ("snds-second", "denominator", "37,320"),
+            ("swiss-any-hearing", "estimate", "3/60"),
+            ("swiss-severe-hearing", "estimate", "2/60"),
+            ("us-any-hearing", "estimate", "10/67"),
+            ("meningitis-audio", "denominator", "143 evaluable"),
+            ("pdmc-malawi", "estimate", "86 events among 74"),
+            ("pdmc-malawi-admissions", "estimate", "119 admissions in 97"),
+            ("pdmc-malawi-mortality", "estimate", "9 deaths versus 10"),
+            ("ig-meta-culture", "uncertainty", "0.46–1.23")
+        ]:
+            with self.subTest(key=key, field=field):
+                self.assertIn(fragment, self.obs[key][field])
+        self.assertEqual(self.obs["swiss-any-hearing"]["study"],
+                         self.obs["swiss-severe-hearing"]["study"])
+        self.assertNotEqual(self.obs["swiss-any-hearing"]["study"],
+                            self.obs["us-any-hearing"]["study"])
+        self.assertIn("37,366", self.sources["42573985"]["notice"])
+        self.assertEqual(self.obs["subclass-early"]["access"], "Abstract")
+        self.assertNotEqual(self.obs["subclass-clinical"]["access"], "Abstract")
+
+    def test_recheck_retains_reported_and_inferred_counts(self):
+        reading = self.data["verification"]["records"]
+        for oid in ("siga-response", "siga-history"):
+            self.assertEqual(reading[oid], "article")
+        self.assertIn("35 responders", self.obs["siga-history"]["denominator"])
+        self.assertIn("33 is inferred", self.obs["siga-history"]["uncertainty"])
+        self.assertIn("26/32", self.obs["siga-response"]["estimate"])
+        self.assertIn("4/26", self.obs["ataxia-history"]["estimate"])
+        self.assertEqual(self.sources["29432648"]["registrations"], ["NCT00438048"])
+        self.assertIn("72 participants", self.obs["saliva-tears"]["denominator"])
+        self.assertIn("76 enrolled", self.obs["saliva-tears"]["denominator"])
+        for oid, text in [("pawar-serious", "13,198"), ("pawar-bacterial", "13,221"),
+                          ("pawar-abatacept", "10,414"), ("menc-child", "25 children")]:
+            self.assertIn(text, self.obs[oid]["denominator"])
+        self.assertIn("16 of 50", self.entries["meningococcal-recall"]["host"])
+
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (286, 1798, 856, 1136))
+                         (286, 1814, 857, 1137))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 842, "PATHOGEN": 841, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 107)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 160)
-        self.assertEqual(len(self.data["registrations"]), 258)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 329)
+                         {"HOST": 844, "PATHOGEN": 855, "CONTEXT": 115})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 79)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 117)
+        self.assertEqual(len(self.data["registrations"]), 259)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 330)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

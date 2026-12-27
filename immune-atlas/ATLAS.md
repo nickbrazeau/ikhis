@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-286 questions across 12 families · 1798 observations · 856 source records · 1136 terms
+286 questions across 12 families · 1814 observations · 857 source records · 1137 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 856 source records, 107 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 857 source records, 79 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 Each question highlights two results. The relationship beside them refers to that pair alone. A shared study does not establish individual follow-up. [Check the selected pairs](COVERAGE.md#pairs).
 
@@ -470,7 +470,7 @@ Evidence · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty
 
 **Two results in detail** · Same study
 
-- **HOST** · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Joyce 1980](SOURCES.md#7435511) · Abstract
+- **HOST** · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Joyce 1980](SOURCES.md#7435511) · Abstract and secondary review
 - **PATHOGEN** · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history) · [Joyce 1980](SOURCES.md#7435511) · Abstract
 
 Rapid release from marrow can coexist with rapid loss from blood. A skin measurement made after a history of illness may reflect preceding inflammation.
@@ -2683,13 +2683,15 @@ Supporting context · [Position of dendritic cells and T cells by depth](EVIDENC
 **Two results in detail** · Different study labels
 
 - **HOST** · [Time course of soluble mediators in skin fluid](EVIDENCE.md#skin-late-proteins) · [Evans 2013](SOURCES.md#23738227) · Article and tables
-- **PATHOGEN** · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course) · [Koskela 2017](SOURCES.md#27514616) · Article and table excerpts
+- **PATHOGEN** · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course) · [Koskela 2017](SOURCES.md#27514616) · Article abstract and dissertation tables
 
 The local proteins changed over time in volunteers. The clinical comparison concerns a different protein in people already ill with sepsis. Sampling time and severity could explain a concentration difference.
 
 **What would change this reading?** A result identifying which cells responded in tissue at the relevant time would support a claim about direct sensing.
 
 > Clinical follow-up here starts with diagnosed cases. It cannot estimate who developed the initial illness.
+
+Follow-up · [Early local measurement and 30-day survival](FOLLOWUP.md#oulu-local-time)
 
 **Related observations** — The intact tissue and the isolated response give different information about direct and indirect recruitment. Sampling time also changes the apparent contrast.
 
@@ -5658,15 +5660,15 @@ Related questions · [One cell therapy trial, three reports](#carnk-followup) ·
 
 **Do an increase in reactive cells, a lower need for medication and durable recovery coincide?**
 
-**HOST** — After cellular therapy for refractory infection, 10 of the 17 clinical responders in the CMV cohort also showed a rise in circulating CMV-specific T cells.
+**HOST** — In the refractory illness cohort, 10 of 17 clinical responders also showed a rise in circulating CMV-specific T cells. In a second study, 37 of 50 recipients had immune monitoring. The median peak was higher among those with recorded reactivation.
 
-Evidence · [CMV-specific cellular responses after transfer](EVIDENCE.md#transfer-frequency)
+Evidence · [CMV-specific cellular responses after transfer](EVIDENCE.md#transfer-frequency) · [Peak CMV-specific interferon gamma spot response](EVIDENCE.md#cmv-transfer-peak)
 
-**PATHOGEN** — A separate transplant cohort reported less need for concurrent medication with little change in reactivation. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.
+**PATHOGEN** — In the second study, the day-28 comparison included 54 people in the therapy cohort and 128 controls. Medication use differed, while the difference in reactivation was uncertain. A randomized antiviral trial distinguished initial blood clearance from a later composite outcome.
 
-Evidence · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response) · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing) · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · [Confirmed clearance of CMV from blood](EVIDENCE.md#cmv-clearance-first) · [Confirmed clearance maintained through follow-up without tissue-invasive disease](EVIDENCE.md#cmv-maintained)
+Evidence · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response) · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing) · [Receipt of intravenous CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · [Confirmed clearance of CMV from blood](EVIDENCE.md#cmv-clearance-first) · [Confirmed clearance maintained through follow-up without tissue-invasive disease](EVIDENCE.md#cmv-maintained)
 
-**Two results in detail** · Same study
+**Two results in detail** · [Uncertain order](FOLLOWUP.md#transfer-cmv-responder-time)
 
 - **HOST** · [CMV-specific cellular responses after transfer](EVIDENCE.md#transfer-frequency) · [Leen 2013](SOURCES.md#23610374) · Article and tables
 - **PATHOGEN** · [Cumulative complete or partial clinical study response](EVIDENCE.md#transfer-response) · [Leen 2013](SOURCES.md#23610374) · Article and tables
@@ -5675,11 +5677,13 @@ Ten of 17 responders showed a cellular rise. The assay means lack a separate den
 
 **What would change this reading?** Changes among nonresponders and those lacking a six-week assessment would show how much of the apparent concordance depends on selection.
 
-Shared study labels · NCT00711035
+Shared study labels · BLYTH-CMV · NCT00711035
+
+Follow-up · [Cellular response measured over the course of follow-up](FOLLOWUP.md#cmv-transfer-peak-time) · [Cellular and clinical responses during the same six weeks](FOLLOWUP.md#transfer-cmv-responder-time)
 
 **Shared trial** — Timing matters. Events before cell transfer and those after it describe different exposure states. Control in blood and absence of tissue disease are separate tests.
 
-**Limits** — These settings range from first asymptomatic infection to refractory illness. Only the first study supplies both a cellular measurement and clinical response. None compares the three strategies directly.
+**Limits** — An immune response measured after reactivation can reflect that event. The 37 monitored recipients, 50 treated recipients and 54 participants in the comparison are overlapping groups. None of these studies compares all three strategies directly.
 
 Dictionary · [Transfer of antigen-specific T cells](DICTIONARY.md#pt.transfer-tcells) · [Cytotoxic T lymphocyte](DICTIONARY.md#cell.ctl) · [Cytomegalovirus disease](DICTIONARY.md#event.cmv) · [After hematopoietic cell transplantation](DICTIONARY.md#state.hct) · [Cytomegalovirus](DICTIONARY.md#og.cytomegalovirus) · [CMV detected in blood](DICTIONARY.md#ev.cmv-blood) · [Recognize an altered cell](DICTIONARY.md#fn.recognize-cell) · [Respond to cells bearing a recognized antigen](DICTIONARY.md#fn.monitor-cellular)
 
@@ -6060,9 +6064,9 @@ Related questions · [Normal B cells during leukemia treatment](#cll-recovery) �
 
 Evidence · [Mean trough IgG](EVIDENCE.md#p05-h1)
 
-**PATHOGEN** — In a recent review of blood cancers without donor transplants, four trials contributed documented infections, but just one with 42 participants contributed serious infections at twelve months.
+**PATHOGEN** — In the earlier blood cancer review, major and clinically documented infections were less frequent with immunoglobulin. The narrower bacterial outcome was imprecise. In the later review without donor transplants, four trials supplied documented infections and just one with 42 people supplied serious infections at twelve months.
 
-Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion) · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough) · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Clinically documented infection in the earlier review](EVIDENCE.md#ig-meta-earlier) · [Major infection in the earlier review](EVIDENCE.md#ig-meta-earlier-serious) · [Death from any cause in the earlier review](EVIDENCE.md#ig-meta-earlier-mortality) · [People with at least one clinically documented infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current) · [People with at least one serious infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current-serious) · [All-cause mortality without an allogeneic transplant](EVIDENCE.md#ig-meta-current-mortality) · [People with clinically documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant) · [All-cause mortality after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant-mortality)
+Evidence · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9) · [Recorded infections per infusion of replacement immunoglobulin](EVIDENCE.md#cvid-per-infusion) · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough) · [Serious infection episodes](EVIDENCE.md#myeloma-serious) · [Clinically documented infection in the earlier review](EVIDENCE.md#ig-meta-earlier) · [Major infection in the earlier review](EVIDENCE.md#ig-meta-earlier-serious) · [Death from any cause in the earlier review](EVIDENCE.md#ig-meta-earlier-mortality) · [People with at least one clinically documented infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current) · [People with at least one serious infection without an allogeneic transplant](EVIDENCE.md#ig-meta-current-serious) · [All-cause mortality without an allogeneic transplant](EVIDENCE.md#ig-meta-current-mortality) · [People with clinically documented infection after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant) · [All-cause mortality after allogeneic transplantation](EVIDENCE.md#ig-meta-transplant-mortality) · [Microbiologically documented bacterial infection in the earlier review](EVIDENCE.md#ig-meta-culture)
 
 **Two results in detail** · Same study
 
@@ -6077,7 +6081,7 @@ Shared study labels · DUTCH-IVIG-DOSE
 
 **Shared trial** — Repeated illness can change the number of episodes without changing how many people ever had one. Pooling people, episodes and infusions would lose that distinction.
 
-**Limits** — The reviews use different populations, endpoints and inclusion rules and may share trials. The concentration analysis concerned primary antibody deficiency. It cannot define a treatment target for blood cancer.
+**Limits** — The earlier review includes the individual myeloma and leukemia trials described here. Counting them again would duplicate evidence. The reviews differ in eligibility and outcome definitions. The concentration analysis concerned primary antibody deficiency and cannot define a treatment target for blood cancer.
 
 Dictionary · [Provide antibody from an external source](DICTIONARY.md#fn.supplement) · [Infections per infusion (morbidity score)](DICTIONARY.md#da.infections-per-infusion) · [Person with at least one event](DICTIONARY.md#da.person-with-event) · [Trough IgG](DICTIONARY.md#hm.trough-igg)
 
@@ -6895,13 +6899,13 @@ Evidence · [Hospital admission for RSV-associated lower respiratory tract infec
 - **HOST** · [Serum RSV neutralizing antibody relative to baseline](EVIDENCE.md#rsv-neutralization) · [Wilkins 2023](SOURCES.md#37095249) · Article and tables
 - **PATHOGEN** · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second) · [Gabet 2026](SOURCES.md#42573985) · Abstract
 
-Residual serum activity in sampled infants cannot supply year-two follow-up for the separate 2023 birth cohort. The year-two estimate allows both fewer and more admissions, and the abstract omits the remaining denominator.
+The second year included 37,320 matched pairs from the 2023 cohort. The weighted interval allows both fewer and more admissions. The antibody measurements came from different infants.
 
-**What would change this reading?** A complete second-season risk set with late serum results in those children would connect persistence with admission.
+**What would change this reading?** Late serum results linked to subsequent admissions in those same children would test the connection with persistence.
 
 **Separate studies** — A new season can involve new infants or the same children a year older. The evidence differs for these two comparisons. The other admission categories cannot be combined with RSV illness.
 
-**Limits** — The studies did not directly link an infant’s late blood measurement to admission. Confirmation rules differ. The two French reports may reuse many of the same infants and the later report has inconsistent 2023 totals.
+**Limits** — The studies did not link an infant’s late serum measurement to admission. Confirmation rules differ. The French reports may share infants. The 2023 pair count in Figure 1 agrees with the overall and sex-specific totals, unlike the abstract’s pair count.
 
 Dictionary · [Inhibit activity through antibody binding](DICTIONARY.md#fn.neutralize) · [Nirsevimab](DICTIONARY.md#drug.nirsevimab) · [Respiratory syncytial virus](DICTIONARY.md#event.rsv) · [Serum neutralizing activity](DICTIONARY.md#read.neutralization) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
 
@@ -7020,11 +7024,11 @@ Related questions · [Influenza antibody in early life](#placental-influenza) ·
 
 **HOST** — Influenza-specific plasma cells increased in marrow, then the group increase faded. Other investigators detected varicella-specific cells years after vaccination. Randomized trials in children also measured serum antibody over time.
 
-Evidence · [Influenza-specific fraction of marrow IgG-secreting plasma cells](EVIDENCE.md#marrow-influenza) · [Fate of clonotypes expanded in the blood antibody-secreting population](EVIDENCE.md#marrow-clones) · [Varicella-zoster-specific plasma cells in marrow](EVIDENCE.md#marrow-varicella) · [Geometric mean varicella antibody concentration at two follow-up visits](EVIDENCE.md#varicella-gmc) · [Measurable antibody above the trial criterion at ten years](EVIDENCE.md#varicella-positive) · [Detectable serum antibody on long-term follow-up](EVIDENCE.md#varicella-earlier) · [Specific antibody-secreting cells in marrow](EVIDENCE.md#marrow-antigen) · [Repeated measles-specific secretion in one returning participant](EVIDENCE.md#marrow-repeat)
+Evidence · [Influenza-specific fraction of marrow IgG-secreting plasma cells](EVIDENCE.md#marrow-influenza) · [Fate of clonotypes expanded in the blood antibody-secreting population](EVIDENCE.md#marrow-clones) · [Varicella-zoster-specific plasma cells in marrow](EVIDENCE.md#marrow-varicella) · [Geometric mean varicella antibody concentration at two follow-up visits](EVIDENCE.md#varicella-gmc) · [Measurable antibody above the trial criterion at ten years](EVIDENCE.md#varicella-positive) · [Detectable serum antibody on long-term follow-up](EVIDENCE.md#varicella-earlier) · [Specific antibody-secreting cells in marrow](EVIDENCE.md#marrow-antigen) · [Repeated measles-specific secretion in one returning participant](EVIDENCE.md#marrow-repeat) · [Antibody above the study threshold after the first or second measurement](EVIDENCE.md#varicella-six-week)
 
 **PATHOGEN** — The European study and an earlier trial recorded varicella despite long-term antibody detection in the groups. In the European study, early antibody levels were associated with later disease, but they did not satisfy all criteria for a surrogate endpoint.
 
-Evidence · [Participants with confirmed varicella in the second follow-up phase](EVIDENCE.md#varicella-phase-b) · [Whether antibody concentration captured the clinical vaccine effect](EVIDENCE.md#varicella-marker) · [Confirmed varicella in the trial’s Russian subgroup](EVIDENCE.md#varicella-country) · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical)
+Evidence · [Participants with confirmed varicella in the second follow-up phase](EVIDENCE.md#varicella-phase-b) · [Whether antibody concentration captured the clinical vaccine effect](EVIDENCE.md#varicella-marker) · [Confirmed varicella in the trial’s Russian subgroup](EVIDENCE.md#varicella-country) · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical) · [Varicella after community exposure](EVIDENCE.md#varicella-community) · [Varicella after household exposure](EVIDENCE.md#varicella-home)
 
 Supporting context · [Distribution of antibody-secreting cell populations](EVIDENCE.md#plasma-geography)
 
@@ -7038,6 +7042,8 @@ The clinical model uses day 84 antibody. The year-four and year-ten concentratio
 **What would change this reading?** Later illness assessed after the corresponding late blood draw would test the relevance of persistence among those still followed.
 
 Shared study labels · NCT00226499 · VARICELLA-1991
+
+Follow-up · [Early antibody, year-nine persistence and illness](FOLLOWUP.md#varicella-us-groups)
 
 **Shared trial** — The marrow samples identify antibody-secreting cells at one moment. Serum concentrations reflect production and loss over time. A clinical history can include events before a late blood draw.
 
@@ -7194,28 +7200,30 @@ Related questions · [Antibody responses during therapy](#treatment-antibodies) 
 
 Evidence · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Antibody response across twelve pneumococcal serotypes](EVIDENCE.md#siga-igg2) · [IgG subclasses binding pneumococcal type 14 polysaccharide](EVIDENCE.md#siga-type14) · [IgG subclasses binding pneumococcal type 1 polysaccharide](EVIDENCE.md#siga-type1)
 
-**PATHOGEN** — One study linked vaccine nonresponse to past illness and a second did not. In 15 people grouped by biopsy, including frequent colds changed one group’s count from four to five. A registry captured illness requiring hospital care.
+**PATHOGEN** — The Tehran study found more prior pneumonia among nonresponders with selective IgA deficiency. The comparison was imprecise in ataxia-telangiectasia. A different clinic found no clear relation to recurrent illness among those with normal IgG2. A registry measured illness requiring hospital care.
 
-Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · [At least one of the three specified recurrent upper airway syndromes](EVIDENCE.md#siga-defined) · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · [Respiratory infection codes](EVIDENCE.md#siga-respiratory)
+Evidence · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other) · [Upper respiratory infection history by tissue pattern](EVIDENCE.md#siga-nasal-history) · [Broad history of repeated upper respiratory illness](EVIDENCE.md#siga-broad) · [At least one of the three specified recurrent upper airway syndromes](EVIDENCE.md#siga-defined) · [At least one coded infection in hospital care](EVIDENCE.md#siga-registry) · [Respiratory infection codes](EVIDENCE.md#siga-respiratory) · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history)
 
 Supporting context · [Local immunoglobulin-producing cell patterns](EVIDENCE.md#siga-nasal) · [Local antibody-producing cell patterns](EVIDENCE.md#siga-count)
 
-**Two results in detail** · Same study
+**Two results in detail** · [Illness before testing](FOLLOWUP.md#siga-survey-time)
 
-- **HOST** · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Khanmohammadi 2022](SOURCES.md#35135457) · Abstract
-- **PATHOGEN** · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Khanmohammadi 2022](SOURCES.md#35135457) · Abstract
+- **HOST** · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Khanmohammadi 2022](SOURCES.md#35135457) · Author manuscript
+- **PATHOGEN** · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Khanmohammadi 2022](SOURCES.md#35135457) · Author manuscript
 
-Among 43 people with selective IgA deficiency, those with inadequate responses more often had recurrent infection or pneumonia histories. Illness could itself have prompted referral.
+In the IgA group, prior pneumonia was more frequent among nonresponders. The clinical table implies histories for 33 of the 35 responders. Prior illness may have prompted referral.
 
-**What would change this reading?** New illness after testing among both response groups in a less selected population would address the influence of referral and timing.
+**What would change this reading?** Accounting for the two responder records and following both groups for new illness would clarify how much selection and timing matter.
 
 Shared study labels · PMID-15093556 · PMID-35135457
 
+Follow-up · [Earlier illness and response classification in a referral series](FOLLOWUP.md#siga-survey-time) · [Recurrent illness before assessment of antibody response](FOLLOWUP.md#siga-clinic-time) · [A different referral group in the same study](FOLLOWUP.md#ataxia-survey-time)
+
 **Shared cohort** — Antibody change in serum, cell composition in tissue and a history of illness answer different questions. A retrospective association may reflect changes in tissue after illness, differences in referral or who met a response definition.
 
-**Limits** — The two 1987 biopsy reports likely overlap. The small response study included one person with measurable IgA. A low serum value in the registry alone cannot establish a selective deficiency. Its reported ratios differ from simple ratios of the displayed percentages.
+**Limits** — The Edwards abstract and Results disagree on how many people with normal IgG2 responded poorly. The two biopsy reports likely overlap. Including frequent colds changes one group’s history count from four to five. A low serum value in the registry alone cannot establish a selective deficiency. The reported ratios differ from crude ratios of the displayed percentages.
 
-Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Respiratory tract](DICTIONARY.md#site.airway) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies)
+Dictionary · [Selective IgA deficiency](DICTIONARY.md#state.siga) · [Provide antibody at a mucosal surface](DICTIONARY.md#fn.local-antibody) · [Immunoglobulin A](DICTIONARY.md#mol.iga) · [Immunoglobulin G](DICTIONARY.md#mol.igg) · [Immunoglobulin M](DICTIONARY.md#mol.igm) · [Respiratory tract](DICTIONARY.md#site.airway) · [Produce and deploy antibodies](DICTIONARY.md#fn.produce-and-deploy-antibodies) · [Ataxia-telangiectasia](DICTIONARY.md#state.ataxia-telangiectasia)
 
 Related questions · [Antibodies at a mucosal surface](#surface-antibodies) · [Responses in antibody deficiency](#antibody-response) · [Replacement antibodies](#replacement)
 
@@ -7262,22 +7270,22 @@ Related questions · [Responses in antibody deficiency](#antibody-response) · [
 
 Evidence · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Children meeting age-specific definitions at two time points](EVIDENCE.md#subclass-late) · [Mean trough IgG while receiving replacement](EVIDENCE.md#subclass-igg)
 
-**PATHOGEN** — The pediatric comparison lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.
+**PATHOGEN** — The review defines clinical response as a halving or resolution of episodes at three months. The series lacked an untreated group. A randomized crossover study in a broader population found no clear difference in overall or severe infections between the two treatment periods.
 
 Evidence · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Infections per participant-year](EVIDENCE.md#subclass-crossover) · [Severe infections per participant-year](EVIDENCE.md#subclass-severe)
 
 **Two results in detail** · Same study
 
 - **HOST** · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Estrada 2016](SOURCES.md#26517331) · Abstract
-- **PATHOGEN** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Estrada 2016](SOURCES.md#26517331) · Abstract
+- **PATHOGEN** · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical) · [Estrada 2016](SOURCES.md#26517331) · Abstract and secondary assessment tables
 
-Twelve children with an inadequate laboratory response were among those judged clinically improved. Improvement may also follow age, prior vaccination or regression from a period of frequent illness.
+Twelve participants met the reported clinical improvement criterion despite an inadequate laboratory response. Improvement may also follow age, prior vaccination or regression from a period of frequent illness.
 
 **What would change this reading?** The full table of measured responses and clinical outcomes by prior vaccine history would establish how often the two classifications disagreed.
 
 Shared study labels · PMID-26517331 · SMITS-CROSSOVER
 
-**Shared cohort** — The pediatric series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.
+**Shared cohort** — The retrospective series documents disagreement within patients. The crossover study addresses clinical strategies and a different range of antibody disorders. The two results address distinct clinical questions.
 
 **Limits** — Antibody panels, age, prior conjugate vaccination and clinical definitions differ. A level maintained during replacement cannot be interpreted as an endogenous vaccine response.
 
@@ -7960,7 +7968,7 @@ Related questions · [Sustaining antibody production](#secretion-persistence) ·
 
 **Can evidence of recall be found even after a vaccine-preventable illness has occurred?**
 
-**HOST** — Previously vaccinated children retained antibody binding quality after average activity fell. Adolescents had measurable activity at baseline and a subsequent rise over several days.
+**HOST** — In children assessed at age four, only 16 of 50 with an activity result had enough antibody for an avidity measurement before boosting. Binding quality persisted in that subset. Adolescents had measurable activity at baseline and a subsequent rise over several days.
 
 Evidence · [Antibody activity, avidity and recall at age four](EVIDENCE.md#menc-child) · [Serum bactericidal antibody before and after immunization](EVIDENCE.md#menc-adolescent)
 
@@ -9722,9 +9730,9 @@ Related questions · [Inflammation before clinical arthritis](#synovial-regulati
 
 Evidence · [ACR20 at the end of the monotherapy comparison](EVIDENCE.md#ambition-response) · [Change in swollen joint count under monotherapy](EVIDENCE.md#ambition-swollen) · [Pain reported during the monotherapy comparison](EVIDENCE.md#ambition-pain) · [Change in C-reactive protein during monotherapy](EVIDENCE.md#ambition-crp) · [Clinical remission among those meeting a DAS28 remission criterion](EVIDENCE.md#arthritis-indices)
 
-**PATHOGEN** — Six serious infections occurred across the two active trial groups. A much larger US cohort compared different drugs in previously treated patients. The estimate for serious bacterial infection differed from the broader composite.
+**PATHOGEN** — The trial recorded six serious infections across both active groups. In US claims, the serious infection comparison changed with the comparator. The pooled hazard ratio was 1.05 versus TNF inhibitors and 1.40 versus abatacept. Each comparison used its own matched cohort.
 
-Evidence · [Reported infections in the monotherapy comparison](EVIDENCE.md#ambition-infection) · [Serious infections during arthritis monotherapy](EVIDENCE.md#ambition-serious) · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious) · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial)
+Evidence · [Reported infections in the monotherapy comparison](EVIDENCE.md#ambition-infection) · [Serious infections during arthritis monotherapy](EVIDENCE.md#ambition-serious) · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious) · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial) · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-abatacept)
 
 **Two results in detail** · Same study
 
@@ -10188,9 +10196,9 @@ Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin perme
 
 Evidence · [Time course of epithelial cover, water loss and tissue mechanics](EVIDENCE.md#epidermal-recovery) · [Change in water loss across a healing skin site](EVIDENCE.md#oulu-barrier) · [Blood flow at a healing site](EVIDENCE.md#oulu-flow)
 
-**PATHOGEN** — Of 35 people in the wound study, 27 remained alive and hospitalized for a later assessment. Serial biopsy results came from a smaller overlapping sample. The local fluid study also compared early inflammatory markers by subsequent survival.
+**PATHOGEN** — Of 35 in the wound study, 27 were alive and hospitalized for later assessment. Of 20 in the overlapping biopsy substudy, 17 contributed to the 30-day mortality comparison for laminin and 13 for type IV collagen. The local fluid study also compared early measurements by later survival.
 
-Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course) · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
+Evidence · [Survival and availability for repeat measurements](EVIDENCE.md#oulu-course) · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course) · [Death by day 30 according to initial laminin-332 staining](EVIDENCE.md#oulu-laminin-followup) · [Death by day 30 according to initial type IV collagen staining](EVIDENCE.md#oulu-collagen-followup)
 
 Supporting context · [Water loss at an intact site](EVIDENCE.md#oulu-intact) · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Type I and III procollagen fragments in skin fluid](EVIDENCE.md#oulu-collagen) · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals)
 
@@ -10207,7 +10215,7 @@ Water loss declined more slowly during sepsis. Of 35 patients, 27 remained alive
 
 Shared study labels · OULU-SKIN
 
-Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups)
+Follow-up · [Healing and later availability for testing](FOLLOWUP.md#oulu-groups) · [Skin staining at admission and subsequent survival](FOLLOWUP.md#oulu-staining-time) · [Early local measurement and 30-day survival](FOLLOWUP.md#oulu-local-time) · [Type IV collagen staining and the smaller follow-up sample](FOLLOWUP.md#oulu-type-iv-time)
 
 **Shared cohort** — Visual closure, permeability, tissue proteins and local blood flow describe different features of repair. Several Oulu papers report on the same underlying cohort. Their findings cannot be counted as independent replications.
 
@@ -10660,9 +10668,9 @@ Related questions · [Independence after sepsis](#sepsis-recovery) · [Life afte
 
 Evidence · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid) · [Concentration of MMP-9 in cerebrospinal fluid](EVIDENCE.md#luanda-enzyme) · [Concentration of TIMP-1 in cerebrospinal fluid](EVIDENCE.md#luanda-inhibitor) · [Molar ratio of MMP-9 to TIMP-1 in cerebrospinal fluid](EVIDENCE.md#luanda-ratio)
 
-**PATHOGEN** — In Luanda 45/374 tested children had deafness. A much smaller subset had paired fluid measurements. Six had deafness in that analysis. Canadian investigators documented hearing loss in five tested children in each trial group.
+**PATHOGEN** — In Luanda 45/374 tested children had deafness. Six had deafness in the much smaller paired fluid analysis. Canadian investigators documented hearing loss in five children in each group. In the Swiss and US trials, the review reports separate counts for any hearing loss, severe loss and other neurological outcomes.
 
-Evidence · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors) · [Deafness among tested children](EVIDENCE.md#luanda-tested) · [Death or severe neurological sequelae](EVIDENCE.md#luanda-death-or-impairment) · [Hearing and change in cerebrospinal fluid markers](EVIDENCE.md#luanda-day7) · [Neurological sequelae at discharge and TIMP-1 change](EVIDENCE.md#luanda-discharge) · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths) · [Any documented hearing loss after meningitis](EVIDENCE.md#canada-hearing)
+Evidence · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors) · [Deafness among tested children](EVIDENCE.md#luanda-tested) · [Death or severe neurological sequelae](EVIDENCE.md#luanda-death-or-impairment) · [Hearing and change in cerebrospinal fluid markers](EVIDENCE.md#luanda-day7) · [Neurological sequelae at discharge and TIMP-1 change](EVIDENCE.md#luanda-discharge) · [Later deaths among children with paired samples](EVIDENCE.md#luanda-deaths) · [Any documented hearing loss after meningitis](EVIDENCE.md#canada-hearing) · [Any hearing loss](EVIDENCE.md#swiss-any-hearing) · [Severe hearing loss](EVIDENCE.md#swiss-severe-hearing) · [Neurological consequences other than hearing loss](EVIDENCE.md#swiss-other-sequelae) · [Any hearing loss](EVIDENCE.md#us-any-hearing) · [Neurological consequences other than hearing loss](EVIDENCE.md#us-other-sequelae)
 
 **Two results in detail** · [Earlier measurement](FOLLOWUP.md#luanda-impairment)
 
@@ -10677,7 +10685,7 @@ The inhibitor increased overall in 62 paired samples but fell at the median amon
 
 Shared study labels · ISRCTN62824827 · SWISS-MENINGITIS
 
-Follow-up · [A hearing test on the second sampling day](FOLLOWUP.md#luanda-ear) · [Inhibitor concentration and discharge disability](FOLLOWUP.md#luanda-impairment) · [Restriction to children alive for repeat assessment](FOLLOWUP.md#luanda-survival)
+Follow-up · [A hearing test on the second sampling day](FOLLOWUP.md#luanda-ear) · [Inhibitor concentration and discharge disability](FOLLOWUP.md#luanda-impairment) · [Restriction to children alive for repeat assessment](FOLLOWUP.md#luanda-survival) · [Early fluid change and later impairment](FOLLOWUP.md#swiss-sequelae)
 
 **Individual follow-up** — Hearing on day seven did not clearly separate marker changes. Discharge disability and deaths after day seven showed different patterns. Each result depends on who survived and supplied samples.
 
@@ -10734,9 +10742,9 @@ Related questions · [Airway signals, asthma attacks and respiratory illness](#a
 
 Evidence · [Mean hemoglobin concentration at follow-up](EVIDENCE.md#pdmc-hgb) · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb)
 
-**PATHOGEN** — Readmissions or deaths differed during the intervention period in Kenya and Uganda. The difference was less clear afterward. A Malawian trial used a narrower composite outcome.
+**PATHOGEN** — In Kenya and Uganda, readmissions or deaths differed during the intervention period. The difference was less clear afterward. In Malawi, the primary composite included only selected readmissions. All-cause admissions also differed after adjustment, while the mortality estimate was imprecise.
 
-Evidence · [Malaria infection at the final visit](EVIDENCE.md#pdmc-status) · [Readmission for any reason or death](EVIDENCE.md#pdmc-events) · [Readmission or death in two successive periods](EVIDENCE.md#pdmc-periods) · [Death from any cause or readmission for severe malaria or severe anemia](EVIDENCE.md#pdmc-malawi)
+Evidence · [Malaria infection at the final visit](EVIDENCE.md#pdmc-status) · [Readmission for any reason or death](EVIDENCE.md#pdmc-events) · [Readmission or death in two successive periods](EVIDENCE.md#pdmc-periods) · [Death from any cause or readmission for severe malaria or severe anemia](EVIDENCE.md#pdmc-malawi) · [Hospital readmission for any cause](EVIDENCE.md#pdmc-malawi-admissions) · [Death from any cause after discharge](EVIDENCE.md#pdmc-malawi-mortality)
 
 **Two results in detail** · Same study
 

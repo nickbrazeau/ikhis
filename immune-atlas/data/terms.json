@@ -8573,5 +8573,16 @@
     "aliases": [
       "Anti-HBc positivity at a visit"
     ]
+  },
+  {
+    "id": "state.ataxia-telangiectasia",
+    "label": "Ataxia-telangiectasia",
+    "definition": "An inherited disorder affecting coordination and other functions, with variable impairment of immunity. The clinical label alone does not identify an individual’s antibody response.",
+    "apart": "A cohort with this diagnosis and a cohort selected for low IgA can have different ages, histories and reasons for referral.",
+    "type": "immune state",
+    "aliases": [
+      "Ataxia telangiectasia",
+      "A-T"
+    ]
   }
 ]

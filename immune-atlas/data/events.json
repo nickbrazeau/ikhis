@@ -550,7 +550,9 @@
         "v212-cancer-illness",
         "v212-zoster",
         "varicella-clinical",
+        "varicella-community",
         "varicella-country",
+        "varicella-home",
         "varicella-marker",
         "varicella-phase-b",
         "zoe-admissions",
@@ -1174,7 +1176,12 @@
     "uses": {
       "Reported finding": [
         "meningitis-audio",
-        "meningitis-late"
+        "meningitis-late",
+        "swiss-any-hearing",
+        "swiss-other-sequelae",
+        "swiss-severe-hearing",
+        "us-any-hearing",
+        "us-other-sequelae"
       ],
       "Part of a broader result": [
         "c5-us-history",
@@ -1250,6 +1257,7 @@
         "xla-pneumonia"
       ],
       "Part of a broader result": [
+        "ataxia-history",
         "cart-infections-late",
         "dara-vax-course",
         "french-episodes",
@@ -1588,8 +1596,11 @@
         "metcovid-survival",
         "nkr-mortality",
         "oulu-biopsy-followup",
+        "oulu-collagen-followup",
         "oulu-course",
+        "oulu-laminin-followup",
         "park-survival",
+        "pdmc-malawi-mortality",
         "perfused-course",
         "props-deaths",
         "recovery-mortality",
@@ -1911,7 +1922,9 @@
         "icu-combined-course",
         "icu-myeloid-illness",
         "oulu-biopsy-followup",
+        "oulu-collagen-followup",
         "oulu-course",
+        "oulu-laminin-followup",
         "oulu-local-course",
         "perfused-course",
         "sepsis-adl",
@@ -1998,6 +2011,7 @@
         "ibr-history",
         "ibr-iga-events",
         "ibr-rate",
+        "ig-meta-culture",
         "informs-all",
         "informs-steroids",
         "injury-late",
@@ -2136,7 +2150,9 @@
         "lupus-admission",
         "lupus-recurrence",
         "measles-admission",
+        "pawar-abatacept",
         "pawar-serious",
+        "pdmc-malawi-admissions",
         "prime-admit",
         "rsv-admissions",
         "rsv-surveillance",
@@ -2358,8 +2374,10 @@
     "uses": {
       "Reported finding": [
         "aid-otitis",
+        "aire-clinical",
         "apeced-cmc",
         "apeced-exceptions",
+        "ataxia-history",
         "c1q-ever",
         "c1q-history",
         "c1q-prehistory",
@@ -2393,8 +2411,7 @@
         "whim-course",
         "xhigm-pneumocystis",
         "xla-earlier",
-        "xla-usid",
-        "aire-clinical"
+        "xla-usid"
       ],
       "Course during or after illness": [
         "whim-organ"

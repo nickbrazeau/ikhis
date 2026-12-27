@@ -54,6 +54,13 @@
         "host": "thymus-new",
         "clinical": "thymus-illness",
         "note": "Athymia can occur with several congenital syndromes. The appearance of naive T cells and changes in infection counts occur during follow-up of survivors, with differing time at risk."
+      },
+      {
+        "term": "state.ataxia-telangiectasia",
+        "relation": "Named condition",
+        "host": "siga-response",
+        "clinical": "ataxia-history",
+        "note": "The response classification covered 32 people with ataxia-telangiectasia. Only six met the study’s response criterion. Earlier infections were recorded in both groups, and the selective IgA deficiency histories came from a separate group."
       }
     ]
   },

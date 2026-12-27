@@ -117,9 +117,11 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | SCNIR | [20456363](#20456363) · [35476051](#35476051) · [27841775](#27841775) · [29211670](#29211670) |
 | SHINGLES-PREVENTION | [18419349](#18419349) · [15930418](#15930418) · [19712037](#19712037) |
 | SWEDEN-SCN | [26119962](#26119962) · [21796505](#21796505) · [16584360](#16584360) |
+| SWISS-MENINGITIS | [8102428](#8102428) · [26362566](#26362566) |
 | TRANSFORM | [31152476](#31152476) · [30801548](#30801548) · [NCT01950819](#nct01950819) |
 | TRANSGRIPE-1-2 | [28362949](#28362949) · [EUDRACT-2011-003243-21](#eudract-2011-003243-21) |
 | TRAUMA-UTRECHT | [23603769](#23603769) · [28665985](#28665985) |
+| US-MENINGITIS | [7770303](#7770303) · [26362566](#26362566) |
 | US-RENAL-CARE | [34904856](#34904856) · [35973733](#35973733) |
 | V212-001 | [32665955](#32665955) · [29856344](#29856344) |
 | V212-011 | [32665955](#32665955) · [NCT01254630](#nct01254630) |
@@ -669,9 +671,11 @@ Asia Pac Allergy · [PMID 26240793](https://pubmed.ncbi.nlm.nih.gov/26240793/) �
 
 **Allergen immunotherapy and respiratory infections in children: an encouraging experience.**
 
-Minerva Pediatr · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/) · [DOI](https://doi.org/10.23736/s0026-4946.16.04394-2) · Abstract
+Minerva Pediatr · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/) · [DOI](https://doi.org/10.23736/s0026-4946.16.04394-2) · Abstract and secondary assessment tables
 
-> Catalog note · Compare the shorter series in PMID 26240793. The reports share several participant characteristics. It is unclear whether either comparison group overlaps. No pooled participant count or episode rate is warranted.
+> Catalog note · Compare the shorter series in PMID 26240793. The reports share several participant characteristics. It is unclear whether either comparison group overlaps. No pooled participant count or episode rate is warranted. The systematic review lists the 2018 retrospective series with 33 children separately from the earlier 40-person prospective comparison. It confirms the direction of the reported association for 33 children. Exact estimates and P values for that series come from the abstract.
+
+> Checked against · [Systematic review, Table 2, separate Barberi studies, references 24 and 25](https://pmc.ncbi.nlm.nih.gov/articles/PMC7474513/#Tab2)
 
 - Study · PMID-26605703 · [Respiratory infection episodes during allergen immunotherapy](EVIDENCE.md#mite-illness)
 - Participant groups · Children and adolescents (study description)
@@ -785,9 +789,15 @@ Bone Marrow Transplant · [PMID 35177828](https://pubmed.ncbi.nlm.nih.gov/351778
 
 **Cutaneous injection of RANTES causes eosinophil recruitment: comparison of nonallergic and allergic human subjects.**
 
-J Immunol · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/) · [DOI](https://doi.org/10.4049/jimmunol.159.6.2962) · Abstract
+J Immunol · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/) · [DOI](https://doi.org/10.4049/jimmunol.159.6.2962) · [Reviewed copy](https://doi.org/10.4049/jimmunol.159.6.2962) · Article results and figures
+
+> Catalog note · Table I describes the 20 participants. The skin time course includes a subset, with six allergic participants described in the Results. The article reports means and standard errors. The exact 24-hour values are given in the abstract.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/128803131/Cutaneous_injection_of_RANTES_causes_eosinophil_recruitment_comparison_of_nonallergic_and_allergic_human_subjects)
 
 - Study · PMID-9300720 · [Time course of eosinophil accumulation](EVIDENCE.md#skin-ccl5)
+- Participant groups · Adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adult · Middle Aged
 
 <a id="15356552"></a>
@@ -1013,9 +1023,12 @@ BMC Pulm Med · [PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/) · [D
 
 **Donor-derived CMV-specific T cells reduce the requirement for CMV-directed pharmacotherapy after allogeneic stem cell transplantation.**
 
-Blood · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/) · [DOI](https://doi.org/10.1182/blood-2012-08-448977) · Abstract
+Blood · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/) · [DOI](https://doi.org/10.1182/blood-2012-08-448977) · [Reviewed copy](https://ashpublications.org/blood/article/121/18/3745/31308/Donor-derived-CMV-specific-T-cells-reduce-the) · Article and tables
 
-- Study · BLYTH-CMV · [Need for CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing)
+> Catalog note · Figure 1 and Tables 2–3 separate all 50 recipients from the 54-person comparison cohort. The latter included 45 of those recipients and nine people who did not receive cells. Figure 5 covers a further subset of 37 of 50.
+
+- Study · BLYTH-CMV · [Receipt of intravenous CMV-directed medication](EVIDENCE.md#cmv-treatment-use) · [Timing of CMV reactivation in the cellular treatment group](EVIDENCE.md#cmv-transfer-timing) · [Peak CMV-specific interferon gamma spot response](EVIDENCE.md#cmv-transfer-peak)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
 - Reported setting · Australia
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Middle Aged · Young Adult
 
@@ -1113,10 +1126,14 @@ Blood · [PMID 16822903](https://pubmed.ncbi.nlm.nih.gov/16822903/) · [DOI](htt
 
 **Antibody persistence and immunological memory at age 4 years after meningococcal group C conjugate vaccination in children in the United kingdom.**
 
-J Infect Dis · [PMID 12402208](https://pubmed.ncbi.nlm.nih.gov/12402208/) · [DOI](https://doi.org/10.1086/344324) · Abstract
+J Infect Dis · [PMID 12402208](https://pubmed.ncbi.nlm.nih.gov/12402208/) · [DOI](https://doi.org/10.1086/344324) · [Reviewed copy](https://doi.org/10.1086/344324) · Article and tables
+
+> Catalog note · Table 2 separates the age-four assessments from the toddler assessments. Availability differed across antibody measurements. In particular, only 16 children had measurable avidity before the age-four booster.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/8669080_Antibody_Persistence_and_Immunological_Memory_at_Age_4_Years_after_Meningococcal_Group_C_Conjugate_Vaccination_in_Children_in_the_United_Kingdom)
 
 - Study · PMID-12402208 · [Antibody activity, avidity and recall at age four](EVIDENCE.md#menc-child)
-- Participant groups · Children and adolescents (study description)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · United Kingdom
 - PubMed age headings · Child · Child, Preschool
 
@@ -1220,6 +1237,18 @@ Ann Hematol · [PMID 7516191](https://pubmed.ncbi.nlm.nih.gov/7516191/) · [DOI]
 
 - Study · BRONS1994-ANEMIA · [Labeled granulocytes appearing in blood](EVIDENCE.md#marrow-anemia)
 - PubMed age headings · Middle Aged
+
+<a id="26362566"></a>
+### Brouwer 2015 · 26362566
+
+**Corticosteroids for acute bacterial meningitis.**
+
+Cochrane Database Syst Rev · [PMID 26362566](https://pubmed.ncbi.nlm.nih.gov/26362566/) · [DOI](https://doi.org/10.1002/14651858.CD004405.pub5) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/) · Systematic review and study-level tables
+
+> Catalog note · The entries here use the Wald 1995 and Schaad 1993 rows in the systematic review, with each trial’s original identifier. The review separated hearing from other neurological outcomes and used endpoint-specific denominators. Study rows and the original reports concern the same children.
+
+- Study · SWISS-MENINGITIS · [Any hearing loss](EVIDENCE.md#swiss-any-hearing) · [Severe hearing loss](EVIDENCE.md#swiss-severe-hearing) · [Neurological consequences other than hearing loss](EVIDENCE.md#swiss-other-sequelae)
+- Study · US-MENINGITIS · [Any hearing loss](EVIDENCE.md#us-any-hearing) · [Neurological consequences other than hearing loss](EVIDENCE.md#us-other-sequelae)
 
 <a id="31324844"></a>
 ### Brovold 2019 · 31324844
@@ -1455,9 +1484,14 @@ ClinicalTrials.gov · [NCT03056339](https://clinicaltrials.gov/study/NCT03056339
 
 **Periodontal disease in patients from the original Kostmann family with severe congenital neutropenia.**
 
-J Periodontol · [PMID 16584360](https://pubmed.ncbi.nlm.nih.gov/16584360/) · [DOI](https://doi.org/10.1902/jop.2006.050191) · Abstract
+J Periodontol · [PMID 16584360](https://pubmed.ncbi.nlm.nih.gov/16584360/) · [DOI](https://doi.org/10.1902/jop.2006.050191) · [Reviewed copy](https://doi.org/10.1902/jop.2006.050191) · Article and tables
+
+> Catalog note · Table 1 separates current blood counts and dental status. The dental histories describe earlier inflammation, including episodes that had resolved by the reported examination.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/14721347/Periodontal_Disease_in_Patients_From_the_Original_Kostmann_Family_With_Severe_Congenital_Neutropenia)
 
 - Study · SWEDEN-SCN · [Periodontal disease with a normal reported blood count](EVIDENCE.md#scn-dental)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Sweden
 - PubMed age headings · Adolescent · Child · Infant
 
@@ -1625,7 +1659,7 @@ J Am Acad Dermatol · [PMID 40246083](https://pubmed.ncbi.nlm.nih.gov/40246083/)
 
 Lancet · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](https://doi.org/10.1016/s0140-6736%2894%2990180-5) · Abstract and secondary assessment tables
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
 
@@ -1707,10 +1741,17 @@ Lancet · [PMID 31522849](https://pubmed.ncbi.nlm.nih.gov/31522849/) · [DOI](ht
 
 **Pilocarpine and artificial saliva for the treatment of xerostomia and xerophthalmia in Sjögren syndrome: a double-blind randomized controlled trial.**
 
-Br J Dermatol · [PMID 29432648](https://pubmed.ncbi.nlm.nih.gov/29432648/) · [DOI](https://doi.org/10.1111/bjd.16442) · Abstract
+Br J Dermatol · [PMID 29432648](https://pubmed.ncbi.nlm.nih.gov/29432648/) · [DOI](https://doi.org/10.1111/bjd.16442) · [Reviewed copy](https://doi.org/10.1111/bjd.16442) · Author manuscript
+
+> Catalog note · The accepted manuscript identifies NCT00438048. The registry lists 76 enrolled and no posted results. The report analyzes 72 participants. The difference of four participants remains unexplained. Measurements are strip wetting per minute.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/323135900_Pilocarpine_and_artificial_saliva_for_the_treatment_of_xerostomia_and_xerophthalmia_in_Sjogren_syndrome_a_double-blind_randomized_controlled_trial)
 
 - Study · PMID-29432648 · [Changes in flow of saliva and tears](EVIDENCE.md#saliva-tears)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Chile
 - PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT00438048](#reg-nct00438048)
 
 <a id="22261031"></a>
 ### Clark 2012 · 22261031
@@ -1950,7 +1991,7 @@ Clin Infect Dis · [PMID 35180298](https://pubmed.ncbi.nlm.nih.gov/35180298/) ·
 
 N Engl J Med · [PMID 2901668](https://pubmed.ncbi.nlm.nih.gov/2901668/) · [DOI](https://doi.org/10.1056/nejm198810063191403) · Abstract and regulatory table
 
-> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided.
+> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [DailyMed, Gammagard S/D, February 2025, Table 7 and reference 4](https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=bf8df9fd-bfdd-47c2-84d2-d91e50947bf6&type=pdf) · [Cochrane study characteristics, Cooperative CLL 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/)
 
@@ -2709,9 +2750,14 @@ Science · [PMID 35549406](https://pubmed.ncbi.nlm.nih.gov/35549406/) · [DOI](h
 
 **Analysis of risk factors for myelodysplasias, leukemias and death from infection among patients with congenital neutropenia. Experience of the French Severe Chronic Neutropenia Study Group.**
 
-Haematologica · [PMID 15642668](https://pubmed.ncbi.nlm.nih.gov/15642668/) · Abstract
+Haematologica · [PMID 15642668](https://pubmed.ncbi.nlm.nih.gov/15642668/) · [Reviewed copy](https://haematologica.org/article/download/3339/12018) · Article and tables
+
+> Catalog note · Table 3 and the accompanying text separate deaths from sepsis from fatal leukemia, treatment complications and other causes. Exposure is reported at death. The registry cannot identify the causal effect of receiving treatment from those eight cases.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/13391059/Analysis_of_risk_factors_for_myelodysplasias_leukemias_and_death_from_infection_among_patients_with_congenital_neutropenia_Experience_of_the_French_Severe_Chronic_Neutropenia_Study_Group)
 
 - Study · FRENCH-SCN-REGISTRY · [Deaths attributed to sepsis](EVIDENCE.md#french-sepsis)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · France
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Infant, Newborn
 
@@ -2934,10 +2980,15 @@ Ann Surg · [PMID 24374533](https://pubmed.ncbi.nlm.nih.gov/24374533/) · [DOI](
 
 **IgA deficiency: clinical correlates and responses to pneumococcal vaccine.**
 
-Clin Immunol · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [DOI](https://doi.org/10.1016/j.clim.2003.12.005) · Abstract
+Clin Immunol · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [DOI](https://doi.org/10.1016/j.clim.2003.12.005) · [Reviewed copy](https://doi.org/10.1016/j.clim.2003.12.005) · Article and tables
+
+> Catalog note · The Results divide 52 vaccinees into six with low IgG2 and 46 with normal IgG2. Figure 2 says 53. The abstract reports ten subnormal responses despite normal IgG2. The Results give 11 abnormal and nine blunted responses. The clinical table counts recurrent infections of several kinds, while the abstract calls the whole category respiratory.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/13357914/IgA_deficiency_clinical_correlates_and_responses_to_pneumococcal_vaccine)
 
 - Study · PMID-15093556 · [Antibody response across twelve pneumococcal serotypes](EVIDENCE.md#siga-igg2) · [Recurrent infection history and vaccine response](EVIDENCE.md#siga-history-other)
-- Participant groups · Children and adolescents, Adults (study description)
+- Participant groups · Children and adolescents, Adults, Older adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Child · Child, Preschool · Middle Aged
 
 <a id="31066001"></a>
@@ -3069,10 +3120,15 @@ Am J Respir Crit Care Med · [PMID 28608756](https://pubmed.ncbi.nlm.nih.gov/286
 
 **Clinical and Serologic Response to the 23-valent Polysaccharide Pneumococcal Vaccine in Children and Teens with Recurrent Upper Respiratory Tract Infections and Selective Antibody Deficiency.**
 
-Pediatr Infect Dis J · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/) · [DOI](https://doi.org/10.1097/inf.0000000000000964) · Abstract
+Pediatr Infect Dis J · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/) · [DOI](https://doi.org/10.1097/inf.0000000000000964) · Abstract and secondary assessment tables
+
+> Catalog note · The intersociety review describes ages 2–25 and defines clinical improvement at three months. Its table reports 96%. The exact counts, prior conjugate subgroup and 12 discordant classifications come from the study abstract. We retain the original report’s identification of the 23-valent vaccine as polysaccharide.
+
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173)
 
 - Study · PMID-26517331 · [Serologic response in children classified as clinically improved](EVIDENCE.md#subclass-early) · [Improvement in a group with recurrent respiratory illness](EVIDENCE.md#subclass-clinical)
-- Participant groups · Children and adolescents (study description)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Young Adult
 
 <a id="23738227"></a>
@@ -3254,9 +3310,15 @@ J Urol · [PMID 23253957](https://pubmed.ncbi.nlm.nih.gov/23253957/) · [DOI](ht
 
 **Anakinra, a recombinant human interleukin-1 receptor antagonist (r-metHuIL-1ra), in patients with rheumatoid arthritis: A large, international, multicenter, placebo-controlled trial.**
 
-Arthritis Rheum · [PMID 12687534](https://pubmed.ncbi.nlm.nih.gov/12687534/) · [DOI](https://doi.org/10.1002/art.10870) · Abstract
+Arthritis Rheum · [PMID 12687534](https://pubmed.ncbi.nlm.nih.gov/12687534/) · [DOI](https://doi.org/10.1002/art.10870) · Abstract and regulatory table
+
+> Catalog note · Sponsor briefing hosted by FDA, study 990757. Tables 11 and 19 cover the safety population. The published abstract accounts for 15 randomized patients who never received study drug.
+
+> Checked against · [FDA archive, sponsor briefing, Tables 11 and 19](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2001/103950-0_Kineret_Medr.PDF#page=38)
 
 - Study · ANAKINRA-RA-SAFETY · [Serious infection during the blinded safety comparison](EVIDENCE.md#ana-safety)
+- Participant groups · Adults, Older adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Middle Aged
 
 <a id="16396977"></a>
@@ -3481,9 +3543,11 @@ Arthritis Rheumatol · [PMID 40488251](https://pubmed.ncbi.nlm.nih.gov/40488251/
 
 JAMA Pediatr · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/) · [DOI](https://doi.org/10.1001/jamapediatrics.2026.3384) · [Reviewed copy](https://jamanetwork.com/journals/jamapediatrics/article-abstract/2852670) · Abstract
 
-> Source note · The 2023 abstract gives 74,672 infants and 37,366 pairs. Twice that pair count is 74,732. The reported 19,633 male and 17,703 female immunized infants sum to 37,336, consistent with half the total under 1:1 matching. The source does not resolve the discrepancy. The 2024 counts agree.
+> Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
 
 - Study · FR-SNDS-RSV-2023 · [Hospitalization for RSV-associated lower respiratory illness during a full year](EVIDENCE.md#snds-one-year) · [RSV-related lower respiratory admission during year two](EVIDENCE.md#snds-second)
 - Study · FR-SNDS-RSV-2024 · [First-year hospitalization for RSV lower respiratory illness in a new annual cohort](EVIDENCE.md#snds-next-birth) · [Admissions attributed to bacterial ear, nose or throat infection](EVIDENCE.md#snds-other)
@@ -3557,14 +3621,16 @@ J Allergy Clin Immunol · [PMID 19733298](https://pubmed.ncbi.nlm.nih.gov/197332
 
 **Prophylaxis with oral penicillin in children with sickle cell anemia. A randomized trial.**
 
-N Engl J Med · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI](https://doi.org/10.1056/nejm198606193142501) · Abstract
+N Engl J Med · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/) · [DOI](https://doi.org/10.1056/nejm198606193142501) · Abstract and secondary assessment tables
 
 > Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Catalog note · PROPS 1986 and the later withdrawal study are different trials. The Cochrane study table lists 219 recruited, four withdrawals after diagnostic revision and 215 in the comparison. The review narrative is inconsistent about withdrawals. The article groups total 215.
 
 > Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
 
 - Study · PROPS · [Children with documented pneumococcal septicemia](EVIDENCE.md#props-early) · [Deaths attributed to pneumococcal septicemia](EVIDENCE.md#props-deaths)
-- Participant groups · Children and adolescents (study description)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · United States
 - PubMed age headings · Child, Preschool · Infant
 
@@ -3782,7 +3848,11 @@ Ann Otol Rhinol Laryngol · [PMID 10214789](https://pubmed.ncbi.nlm.nih.gov/1021
 
 **Risk factors for severe infections in patients with rheumatoid arthritis treated with rituximab in the autoimmunity and rituximab registry.**
 
-Arthritis Rheum · [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/) · [DOI](https://doi.org/10.1002/art.27555) · Abstract
+Arthritis Rheum · [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/) · [DOI](https://doi.org/10.1002/art.27555) · Abstract and secondary assessment tables
+
+> Catalog note · The later report compares its own single-center cohort with the AIR registry in Table 4. Only the AIR row belongs to this observation. The adjusted association and interval are taken from the AIR article abstract.
+
+> Checked against · [Xanthouli and colleagues, Introduction and Table 4, AIR registry row](https://pmc.ncbi.nlm.nih.gov/articles/PMC3447167/)
 
 - Study · AIR-RA · [Severe infections and their relation to pretreatment IgG](EVIDENCE.md#ra-air)
 - Reported setting · France
@@ -4172,9 +4242,14 @@ J Clin Med · [PMID 42074753](https://pubmed.ncbi.nlm.nih.gov/42074753/) · [DOI
 
 **Omalizumab therapy in atopic dermatitis: depletion of IgE does not improve the clinical course - a randomized, placebo-controlled and double blind pilot study.**
 
-J Dtsch Dermatol Ges · [PMID 20678148](https://pubmed.ncbi.nlm.nih.gov/20678148/) · [DOI](https://doi.org/10.1111/j.1610-0387.2010.07497.x) · Abstract
+J Dtsch Dermatol Ges · [PMID 20678148](https://pubmed.ncbi.nlm.nih.gov/20678148/) · [DOI](https://doi.org/10.1111/j.1610-0387.2010.07497.x) · Abstract and secondary review
+
+> Catalog note · The NIHR review describes a 2:1 allocation and predominantly mild to moderate disease. It confirms lower free IgE and inconclusive clinical scores. The original abstract reports a higher immediate skin test threshold. The review describes the overall change in skin tests as statistically inconclusive.
+
+> Checked against · [NIHR ADAPT report, discussion of the Heil pilot, reference 51](https://njl-admin.nihr.ac.uk/document/download/2039779#page=33)
 
 - Study · PMID-20678148 · [Immediate skin response and clinical disease activity](EVIDENCE.md#mast-dermatitis)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
 <a id="29021228"></a>
@@ -4823,7 +4898,11 @@ J Clin Med · [PMID 43175153](https://pubmed.ncbi.nlm.nih.gov/43175153/) · [DOI
 
 **Neutrophil kinetics in Felty's syndrome.**
 
-Am J Med · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/) · [DOI](https://doi.org/10.1016/0002-9343%2880%2990420-9) · Abstract
+Am J Med · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/) · [DOI](https://doi.org/10.1016/0002-9343%2880%2990420-9) · Abstract and secondary review
+
+> Catalog note · A later review attributes impaired production and no detected abnormal margination to the same 19 patients. It also describes disagreement across other series. The marrow precursor count, rates of release and disappearance, and comparison by prior infection history still rely on the original abstract.
+
+> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
 
 - Study · JOYCE1980-FELTY · [Release, disappearance and marrow reserve](EVIDENCE.md#felty-marrow) · [Earlier infection history and skin exudate cells](EVIDENCE.md#felty-history)
 - PubMed age headings · Aged · Middle Aged
@@ -4898,10 +4977,14 @@ N Engl J Med · [PMID 37018474](https://pubmed.ncbi.nlm.nih.gov/37018474/) · [D
 
 **Effect of HIV-1 infection on antimalarial treatment outcomes in Uganda: a population-based study.**
 
-J Infect Dis · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/) · [DOI](https://doi.org/10.1086/498577) · [Reviewed copy](https://doi.org/10.1086/498577) · Abstract
+J Infect Dis · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/) · [DOI](https://doi.org/10.1086/498577) · [Reviewed copy](https://doi.org/10.1086/498577) · Article and tables
+
+> Catalog note · Table 2 gives age-stratified estimates adjusted for age and treatment group. The day-28 percentages come from the cumulative risk analysis. The comparison by HIV status is observational.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/60996088/Effect_of_HIV_1_infection_on_antimalarial_treatment_outcomes_in_Uganda_a_population_based_study)
 
 - Study · KAMYA2006-UGANDA · [Clinical treatment failure in adults](EVIDENCE.md#kamya-total) · [Classification of treatment failure in adults](EVIDENCE.md#kamya-cause)
-- Participant groups · Children and adolescents, Adults (study description)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
 - Reported setting · Uganda
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant
 
@@ -5012,9 +5095,15 @@ Intensive Care Med · [PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/)
 
 **Evaluation of Specific Antibody Responses in Patients with Selective IgA Deficiency and Ataxia Telangiectasia.**
 
-Endocr Metab Immune Disord Drug Targets · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837) · Abstract
+Endocr Metab Immune Disord Drug Targets · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/) · [DOI](https://doi.org/10.2174/1871530322666220208111837) · [Reviewed copy](https://doi.org/10.2174/1871530322666220208111837) · Author manuscript
 
-- Study · PMID-35135457 · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history)
+> Catalog note · Table 1 lists 43 people with selective IgA deficiency, eight nonresponders and 35 responders. In Table 2, seven responders represent 21.2%, consistent with 33 rather than 35. The totals of 12 (29.3%) and 13 (31.7%) are consistent with 41 clinical records. The manuscript does not explain the difference. Table 1 also places median current age below median age at diagnosis in this group. The printed ages warrant caution.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/358502325_Evaluation_of_Specific_Antibody_Responses_in_Patients_with_Selective_IgA_Deficiency_and_Ataxia_Telangiectasia)
+
+- Study · PMID-35135457 · [Proportion meeting the study definition of inadequate antibody response](EVIDENCE.md#siga-response) · [Recurrent infection and pneumonia in the selective IgA deficiency group](EVIDENCE.md#siga-history) · [Prior infection and pneumonia in the ataxia-telangiectasia group](EVIDENCE.md#ataxia-history)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Iran
 
 <a id="36354032"></a>
 ### Kho 2023 · 36354032
@@ -5262,11 +5351,16 @@ Crit Care · [PMID 19552820](https://pubmed.ncbi.nlm.nih.gov/19552820/) · [DOI]
 
 **Dermal expression of laminin-332 and type IV collagen in humans with severe sepsis.**
 
-Acta Anaesthesiol Scand · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/) · [DOI](https://doi.org/10.1111/aas.12539) · Abstract
+Acta Anaesthesiol Scand · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/) · [DOI](https://doi.org/10.1111/aas.12539) · Article abstract and dissertation tables
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
 
-- Study · OULU-SKIN · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup)
+> Catalog note · Study II in Koskela’s thesis. Table 6 counts the whole biopsy substudy. Tables 6 and 11 and section 5.2.1 have different denominators. Only the thesis reports the admission staining comparisons by subsequent survival used here. The admission type IV collagen counts differ between Table 11 (11 weak or absent of 15 assessed) and the 30-day survival analysis in section 5.2.1 (9 of 13). The text does not account for the two missing results.
+
+> Checked against · [Koskela dissertation, Study II, Tables 6 and 11 and section 5.2.1](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=52)
+
+- Study · OULU-SKIN · [Weak or absent staining at the dermal–epidermal junction](EVIDENCE.md#oulu-stain) · [Deaths in the biopsy substudy](EVIDENCE.md#oulu-biopsy-followup) · [Death by day 30 according to initial laminin-332 staining](EVIDENCE.md#oulu-laminin-followup) · [Death by day 30 according to initial type IV collagen staining](EVIDENCE.md#oulu-collagen-followup)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Finland
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
 
@@ -5275,15 +5369,16 @@ Acta Anaesthesiol Scand · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032
 
 **Blister fluid and serum cytokine levels in severe sepsis in humans reflect skin dysfunction.**
 
-Acta Anaesthesiol Scand · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/) · [DOI](https://doi.org/10.1111/aas.12771) · Article and table excerpts
+Acta Anaesthesiol Scand · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/) · [DOI](https://doi.org/10.1111/aas.12771) · Article abstract and dissertation tables
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
 
 > Catalog note · The journal abstract and Study IV in the author’s thesis describe the same comparison. For nonsurvivors the thesis text gives 181.91 pg/mL and Table 15 prints 181.49. The rounded journal value agrees with the text.
 
-> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57)
+> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57) · [Koskela dissertation, Study IV, Tables 4, 6 and 12–13](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=53)
 
 - Study · OULU-SKIN · [IL-10 and IL-6 in skin fluid and serum](EVIDENCE.md#oulu-signals) · [Skin fluid IL-10 in people who survived and those who died](EVIDENCE.md#oulu-local-course)
+- Participant groups · Adults, Older adults (study description)
 - Reported setting · Finland
 - PubMed age headings · Aged · Middle Aged
 
@@ -5377,12 +5472,15 @@ J Thorac Cardiovasc Surg · [PMID 23312343](https://pubmed.ncbi.nlm.nih.gov/2331
 
 **Ten year follow-up of healthy children who received one or two injections of varicella vaccine.**
 
-Pediatr Infect Dis J · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/) · [DOI](https://doi.org/10.1097/01.inf.0000109287.97518.67) · Abstract
+Pediatr Infect Dis J · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/) · [DOI](https://doi.org/10.1097/01.inf.0000109287.97518.67) · Abstract and secondary assessment tables
 
-> Catalog note · This earlier randomized study used a different population from the European trial. The abstract describes enrollment approximately and omits the exact evaluable counts at each annual visit.
+> Catalog note · This earlier US study is distinct from the European trial. The report and CDC review give 7.3% after one dose, while the product information gives 7.5%. The year-nine antibody summaries differ as well. The published counts by exposure and randomized totals do not resolve the discrepancy. The CDC describes the six-week threshold percentages within two-dose recipients. It compares schedules for disease and reports a separate year-nine threshold analysis.
 
-- Study · VARICELLA-1991 · [Detectable serum antibody on long-term follow-up](EVIDENCE.md#varicella-earlier) · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical)
+> Checked against · [CDC review, reference 85, Tables 2–4 and antibody persistence](https://www.cdc.gov/mmwr/PDF/rr/rr5604.pdf) · [VARIVAX product information, sections 14.1 and 14.3, reference 13](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=524cf052-e90e-4595-af0a-608edbe9bd31&type=display)
+
+- Study · VARICELLA-1991 · [Detectable serum antibody on long-term follow-up](EVIDENCE.md#varicella-earlier) · [Varicella more than 42 days after vaccination](EVIDENCE.md#varicella-clinical) · [Antibody above the study threshold after the first or second measurement](EVIDENCE.md#varicella-six-week) · [Varicella after community exposure](EVIDENCE.md#varicella-community) · [Varicella after household exposure](EVIDENCE.md#varicella-home)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · United States
 - PubMed age headings · Child · Child, Preschool · Infant
 
 <a id="33264546"></a>
@@ -5600,9 +5698,14 @@ J Crohns Colitis · [PMID 29757355](https://pubmed.ncbi.nlm.nih.gov/29757355/) �
 
 **Febrile neutropenia and its associated hospitalization in breast cancer patients on docetaxel-containing regimen: A retrospective cohort study on duration of prophylactic GCSF administration.**
 
-Support Care Cancer · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/) · [DOI](https://doi.org/10.1007/s00520-019-05111-6) · Abstract
+Support Care Cancer · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/) · [DOI](https://doi.org/10.1007/s00520-019-05111-6) · Abstract and conference results
+
+> Catalog note · The presenter’s flow diagram starts with 3,916 dispensing records and ends with 2,518 included across five regimens. It identifies 855 in the docetaxel and cyclophosphamide group. The slide gives the same percentages and odds ratios for that group as the paper. Hospitalization is reported across regimens.
+
+> Checked against · [Lee, Hong Kong Hospital Authority Convention 2019, slides 2–4](https://d1j0dbg7fhovrj.cloudfront.net/assets/haconvention2019/editorimages/1561342390F_P6.19.pdf#page=3)
 
 - Study · PMID-31832822 · [Fever during neutropenia in a regimen subgroup](EVIDENCE.md#tc-hk-fever) · [Hospital use among patients who developed febrile neutropenia](EVIDENCE.md#tc-hk-admit)
+- Participant groups · Adults (study description)
 - Reported setting · Hong Kong
 - PubMed age headings · Middle Aged
 
@@ -7425,9 +7528,15 @@ N Engl J Med · [PMID 27355532](https://pubmed.ncbi.nlm.nih.gov/27355532/) · [D
 
 **Impact of trough IgG on pneumonia incidence in primary immunodeficiency: A meta-analysis of clinical studies.**
 
-Clin Immunol · [PMID 20675197](https://pubmed.ncbi.nlm.nih.gov/20675197/) · [DOI](https://doi.org/10.1016/j.clim.2010.06.012) · Abstract
+Clin Immunol · [PMID 20675197](https://pubmed.ncbi.nlm.nih.gov/20675197/) · [DOI](https://doi.org/10.1016/j.clim.2010.06.012) · [Reviewed copy](https://doi.org/10.1016/j.clim.2010.06.012) · Article and tables
+
+> Catalog note · The multilevel analysis uses study-group observation periods. Table 1 includes both prospective and retrospective studies across several countries. Table 2 separates types of antibody deficiency.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/18519232/Impact_of_trough_IgG_on_pneumonia_incidence_in_primary_immunodeficiency_A_meta_analysis_of_clinical_studies)
 
 - Study · ORANGE-2010-META · [Pneumonia incidence in relation to the trough IgG concentration](EVIDENCE.md#cvid-trough)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant · Young Adult
 
 <a id="21719096"></a>
@@ -7648,9 +7757,13 @@ J Exp Med · [PMID 28606987](https://pubmed.ncbi.nlm.nih.gov/28606987/) · [DOI]
 
 **Risk of serious infections in tocilizumab versus other biologic drugs in patients with rheumatoid arthritis: a multidatabase cohort study.**
 
-Ann Rheum Dis · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/) · [DOI](https://doi.org/10.1136/annrheumdis-2018-214367) · Abstract
+Ann Rheum Dis · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/) · [DOI](https://doi.org/10.1136/annrheumdis-2018-214367) · [Reviewed copy](https://doi.org/10.1136/annrheumdis-2018-214367) · Article and tables
 
-- Study · PAWAR-US-RA · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious) · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial)
+> Catalog note · Tables 2 and 4 compare tocilizumab with TNF inhibitors. Table 3 uses a new match to abatacept. The same databases contributed to both comparisons. Overall events divided by person-time do not reproduce a pooled database-specific hazard ratio.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/330644124_Risk_of_serious_infections_in_tocilizumab_versus_other_biologic_drugs_in_patients_with_rheumatoid_arthritis_A_multidatabase_cohort_study)
+
+- Study · PAWAR-US-RA · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-serious) · [Serious bacterial infection during later-line arthritis therapy](EVIDENCE.md#pawar-bacterial) · [Hospitalization for serious infection during later-line arthritis therapy](EVIDENCE.md#pawar-abatacept)
 - Participant groups · Adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged
@@ -7806,11 +7919,13 @@ Gastroenterology · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/) �
 
 **Intermittent preventive therapy for malaria with monthly artemether-lumefantrine for the post-discharge management of severe anaemia in children aged 4-59 months in southern Malawi: a multicentre, randomised, placebo-controlled trial.**
 
-Lancet Infect Dis · [PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/) · [DOI](https://doi.org/10.1016/s1473-3099%2811%2970320-6) · Abstract
+Lancet Infect Dis · [PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/) · [DOI](https://doi.org/10.1016/s1473-3099%2811%2970320-6) · [Reviewed copy](https://doi.org/10.1016/s1473-3099(11)70320-6) · Article and tables
 
-> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S1473309911703206)
+> Catalog note · Table 2 gives crude estimates and the number of children entering each interval. Figure 3 gives adjusted estimates. The primary outcome combines any death with selected readmissions. The separate all-cause admission outcome counts a broader range of diagnoses. All estimates refer to the same trial.
 
-- Study · ISRCTN89727873 · [Death from any cause or readmission for severe malaria or severe anemia](EVIDENCE.md#pdmc-malawi)
+> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S1473309911703206) · [Journal article with results and tables](https://www.academia.edu/57144165/Intermittent_preventive_therapy_for_malaria_with_monthly_artemether_lumefantrine_for_the_post_discharge_management_of_severe_anaemia_in_children_aged_4_59_months_in_southern_Malawi_a_multicentre_randomised_placebo_controlled_trial)
+
+- Study · ISRCTN89727873 · [Death from any cause or readmission for severe malaria or severe anemia](EVIDENCE.md#pdmc-malawi) · [Hospital readmission for any cause](EVIDENCE.md#pdmc-malawi-admissions) · [Death from any cause after discharge](EVIDENCE.md#pdmc-malawi-mortality)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Malawi
 - PubMed age headings · Child, Preschool · Infant
@@ -7945,7 +8060,11 @@ J Allergy Clin Immunol Pract · [PMID 32841749](https://pubmed.ncbi.nlm.nih.gov/
 
 **In vivo neutrophil and lymphocyte function studies in a patient with leukocyte adhesion deficiency type II.**
 
-Blood · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/) · [DOI](https://doi.org/10.1182/blood.v84.5.1635.1635) · Abstract
+Blood · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/) · [DOI](https://doi.org/10.1182/blood.v84.5.1635.1635) · [Reviewed copy](https://doi.org/10.1182/blood.v84.5.1635.1635) · Article and tables
+
+> Catalog note · Two local measurements are reported separately. Table 2 gives the reference half-life as a mean of 7.8 hours with SD 2.4 hours. The abstract rounds the comparator to seven hours and summarizes the two local tests together.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/15130201_In_vivo_neutrophil_and_lymphocyte_function_studies_in_a_patient_with_leukocyte_adhesion_deficiency_type_II)
 
 - Study · PMID-8068953 · [Neutrophil recruitment into a skin test site](EVIDENCE.md#lad2-skin) · [Disappearance and estimated replacement of circulating neutrophils](EVIDENCE.md#lad2-kinetics)
 - PubMed age headings · Child, Preschool
@@ -8062,9 +8181,14 @@ J Clin Immunol · [PMID 21365217](https://pubmed.ncbi.nlm.nih.gov/21365217/) · 
 
 **Immunoglobulin prophylaxis in chronic lymphocytic leukemia and multiple myeloma: systematic review and meta-analysis.**
 
-Leuk Lymphoma · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/) · [DOI](https://doi.org/10.1080/10428190902856824) · Abstract
+Leuk Lymphoma · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/) · [DOI](https://doi.org/10.1080/10428190902856824) · [Reviewed copy](https://doi.org/10.1080/10428190902856824) · Article and tables
 
-- Study · RAANANI-2009-META · [Clinically documented infection in the earlier review](EVIDENCE.md#ig-meta-earlier) · [Major infection in the earlier review](EVIDENCE.md#ig-meta-earlier-serious) · [Death from any cause in the earlier review](EVIDENCE.md#ig-meta-earlier-mortality)
+> Catalog note · Tables I–III identify the three trials contributing the infection comparisons. The Cooperative Group trial (PMID 2901668) and the Chapel myeloma trial (PMID 7909099) also appear individually in this atlas. Trial sizes in the review and the denominators for an individual endpoint can differ. Two trials compared doses. Among seven with a placebo or no-intervention control, the authors excluded two crossover trials from pooling. Eligible trials contributed different outcomes.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/17674354/Immunoglobulin_prophylaxis_in_chronic_lymphocytic_leukemia_and_multiple_myeloma_systematic_review_and_meta_analysis)
+
+- Study · RAANANI-2009-META · [Clinically documented infection in the earlier review](EVIDENCE.md#ig-meta-earlier) · [Major infection in the earlier review](EVIDENCE.md#ig-meta-earlier-serious) · [Death from any cause in the earlier review](EVIDENCE.md#ig-meta-earlier-mortality) · [Microbiologically documented bacterial infection in the earlier review](EVIDENCE.md#ig-meta-culture)
+- Participant groups · Adults, Older adults (study description)
 
 <a id="12973284"></a>
 ### Radfar 2003 · 12973284
@@ -8346,7 +8470,11 @@ Elife · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](htt
 
 **Early infection risk in patients with systemic lupus erythematosus treated with rituximab or belimumab from the British Isles Lupus Assessment Group Biologics Register (BILAG-BR): a prospective longitudinal study.**
 
-Lancet Rheumatol · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/) · [DOI](https://doi.org/10.1016/s2665-9913%2823%2900091-7) · Abstract
+Lancet Rheumatol · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/) · [DOI](https://doi.org/10.1016/s2665-9913%2823%2900091-7) · Article and table excerpts
+
+> Catalog note · The article Results and Tables 1–2 were checked against a publicly displayed copy. Its table formatting truncates some digits. The reported ratios and intervals were read in the surrounding article text and abstract.
+
+> Checked against · [Article text and Tables 1–2, public excerpt](https://www.studocu.com/pe/document/universidad-continental/clinica-medica-1/lupus-2-ingles-2-lupus/68524798)
 
 - Study · BILAG-BR · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection) · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted)
 - Participant groups · Adults (study description)
@@ -8804,6 +8932,10 @@ JAMA · [PMID 28196255](https://pubmed.ncbi.nlm.nih.gov/28196255/) · [DOI](http
 
 Lancet · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](https://doi.org/10.1016/0140-6736%2893%2991592-a) · Abstract
 
+> Catalog note · Cochrane confirms the group sizes. It reports hearing and other neurological outcomes separately. Neither the complete combined endpoint nor the early fluid comparison was verified in those separate tables.
+
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
+
 - Study · SWISS-MENINGITIS · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid) · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Switzerland
@@ -9135,9 +9267,11 @@ Blood · [PMID 26261239](https://pubmed.ncbi.nlm.nih.gov/26261239/) · [DOI](htt
 
 **Safety and efficacy of pimecrolimus in atopic dermatitis: a 5-year randomized trial.**
 
-Pediatrics · [PMID 25802354](https://pubmed.ncbi.nlm.nih.gov/25802354/) · [DOI](https://doi.org/10.1542/peds.2014-1990) · Abstract
+Pediatrics · [PMID 25802354](https://pubmed.ncbi.nlm.nih.gov/25802354/) · [DOI](https://doi.org/10.1542/peds.2014-1990) · [Reviewed copy](https://doi.org/10.1542/peds.2014-1990) · Article and tables
 
-> Catalog note · Primary report for the same trial as the posted registry results. Its overall safety summary covers more events than the individual registry rows.
+> Catalog note · Primary report for the same trial as the posted registry results. Its overall safety summary covers more events than the individual registry rows. Table 1 identifies the randomized groups. Figure 5 and the Results describe days with topical corticosteroids, including rescue use. Completion counts and event records come from the posted results for NCT00120523.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/27724539/Safety_and_efficacy_of_pimecrolimus_in_atopic_dermatitis_a_5_year_randomized_trial) · [PETITE study flow and adverse events](https://clinicaltrials.gov/study/NCT00120523?tab=results)
 
 - Study · NCT00120523 · [Days with topical corticosteroid use](EVIDENCE.md#petite-coexposure)
 - Participant groups · Infants and toddlers (study description)
@@ -10366,7 +10500,11 @@ Diagnostics (Basel) · [PMID 33671952](https://pubmed.ncbi.nlm.nih.gov/33671952/
 
 **Dexamethasone therapy for children with bacterial meningitis. Meningitis Study Group.**
 
-Pediatrics · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](https://doi.org/10.1542/peds.95.1.21) · Abstract
+Pediatrics · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](https://doi.org/10.1542/peds.95.1.21) · Abstract and secondary assessment tables
+
+> Catalog note · The trial abstract reports the timing of initial impairment. The Cochrane hearing analyses supply the denominators for 139 children and the numbers with any and severe hearing loss. The first test and follow-up are different assessments.
+
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
 
 - Study · US-MENINGITIS · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio)
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
@@ -10720,9 +10858,11 @@ Pharmacoepidemiol Drug Saf · [PMID 21351303](https://pubmed.ncbi.nlm.nih.gov/21
 
 **Mycobacterial diseases and antitumour necrosis factor therapy in USA.**
 
-Ann Rheum Dis · [PMID 22523429](https://pubmed.ncbi.nlm.nih.gov/22523429/) · [DOI](https://doi.org/10.1136/annrheumdis-2011-200690) · Abstract
+Ann Rheum Dis · [PMID 22523429](https://pubmed.ncbi.nlm.nih.gov/22523429/) · [DOI](https://doi.org/10.1136/annrheumdis-2011-200690) · Abstract and secondary assessment tables
 
-> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants.
+> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants. The reproduced Winthrop table confirms all three crude rates and their intervals for each disease. Event counts come from the abstract. Cases identified after starting treatment may extend beyond the exposure period used for incidence. The table cannot establish which events entered the rates.
+
+> Checked against · [Andréjak, 2024 lecture, Winthrop crude incidence table](https://www.infectiologie.com/UserFiles/File/formation/desc/2024/seminaire-octobre-2024/t30-vend-04.10/conf-3-mycobacteries-c-andrejak.pdf#page=38)
 
 - Study · WINTHROP2013-INCIDENCE · [Nontuberculous mycobacterial disease after starting a TNF inhibitor](EVIDENCE.md#kp-rate-ntm) · [Tuberculosis after starting a TNF inhibitor](EVIDENCE.md#kp-rate-tb)
 - Participant groups · Adults, Older adults (study description)
@@ -11547,6 +11687,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [21296403](#21296403) · [22275291](#22275291)
+
+<a id="reg-nct00438048"></a>
+### [NCT00438048](https://clinicaltrials.gov/study/NCT00438048) · Pilocarpine and artificial saliva in dry mouth
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Chile
+- Linked reports · [29432648](#29432648)
 
 <a id="reg-nct00465985"></a>
 ### [NCT00465985](https://clinicaltrials.gov/study/NCT00465985) · Efficacy, Safety, and Tolerability of ACZ885 in Patients With Muckle-Wells Syndrome

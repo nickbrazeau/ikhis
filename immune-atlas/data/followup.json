@@ -1538,5 +1538,146 @@
     "sequence": "The three groups had 68, 69 and 69 participants. Recovery time and disease were both recorded in the first 100 days. The registry supplies group results for the same period.",
     "finding": "The two groups with median recovery at 11 days differed numerically in the proportion with disease. The trial did not detect a three-group difference in disease incidence.",
     "limit": "Neither the order of events in a person nor an association between their own recovery time and illness can be read from these summaries. The mortality endpoint covers longer follow-up."
+  },
+  {
+    "id": "varicella-us-groups",
+    "name": "Early antibody, year-nine persistence and illness",
+    "questions": [
+      "secretion-persistence"
+    ],
+    "measurement": "varicella-six-week",
+    "clinical": "varicella-clinical",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The US trial measured antibody after vaccination and monitored disease for ten years. The number with later serum samples was smaller than the number assigned.",
+    "finding": "Among two-dose recipients, a larger proportion exceeded the antibody threshold after the second dose than after the first. Cumulative illness differed between randomized schedules. Antibody detection was high in both groups at year nine.",
+    "limit": "The reports do not pair each child’s early result with later illness here. Annual antibody sampling can follow an illness. The separate European analysis addresses a different group of children."
+  },
+  {
+    "id": "swiss-sequelae",
+    "name": "Early fluid change and later impairment",
+    "questions": [
+      "meningitis-hearing"
+    ],
+    "measurement": "meningitis-fluid",
+    "clinical": "meningitis-late",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The Swiss trial measured fluid glucose at 24 hours and checked for neurological or hearing problems at three visits after discharge. The two randomized groups included 60 and 55 children.",
+    "finding": "The groups differed in early glucose change. Three versus nine children met the combined follow-up endpoint. Its reported relative risk puts the placebo group first.",
+    "limit": "The report does not relate each child’s glucose change to that child’s later assessment. The review’s hearing and neurological counts may overlap and cannot reconstruct the combined endpoint."
+  },
+  {
+    "id": "cmv-transfer-peak-time",
+    "name": "Cellular response measured over the course of follow-up",
+    "questions": [
+      "adoptive-recovery"
+    ],
+    "measurement": "cmv-transfer-peak",
+    "clinical": "cmv-transfer-timing",
+    "association": "cmv-transfer-peak",
+    "timing": "Uncertain order",
+    "sequence": "Across all 50 recipients, 21 of the 26 reactivations occurred by the day of cell transfer. The peak response analysis included only the 37 recipients with immune monitoring.",
+    "finding": "Within the tested group, the median peak was higher in people with recorded reactivation. In some people the measurement rose at the time of detection.",
+    "limit": "The distribution of event times in the 37 cannot be recovered from the 50-person summary. The 54-person medication comparison uses a different selection rule again."
+  },
+  {
+    "id": "oulu-staining-time",
+    "name": "Skin staining at admission and subsequent survival",
+    "questions": [
+      "epidermal-restoration"
+    ],
+    "measurement": "oulu-stain",
+    "clinical": "oulu-laminin-followup",
+    "association": "oulu-laminin-followup",
+    "timing": "Earlier measurement",
+    "sequence": "The biopsy substudy included 20 people with severe sepsis. Initial laminin-332 staining was interpretable for 17. Survival was assessed at 30 days.",
+    "finding": "Among those 17, three of seven people with weak or absent staining died, compared with one of ten with moderate or strong staining.",
+    "limit": "Four deaths contribute to the comparison. Five occurred in the entire substudy. This analysis does not show that improving staining would improve survival."
+  },
+  {
+    "id": "oulu-local-time",
+    "name": "Early local measurement and 30-day survival",
+    "questions": [
+      "local-signals",
+      "epidermal-restoration"
+    ],
+    "measurement": "oulu-signals",
+    "clinical": "oulu-local-course",
+    "association": "oulu-local-course",
+    "timing": "Earlier measurement",
+    "sequence": "The investigators collected local fluid during the first 48 hours of organ failure. Eleven of 44 patients died by day 30. The exact number with a usable result by survival group is unclear.",
+    "finding": "Local IL-10 values were higher among people who later died than among survivors. The comparison with healthy volunteers asks a different question.",
+    "limit": "This is a measurement during existing illness. Severity and missing samples could affect the comparison. The two Oulu analyses draw on overlapping participants. Counts cannot be pooled."
+  },
+  {
+    "id": "oulu-type-iv-time",
+    "name": "Type IV collagen staining and the smaller follow-up sample",
+    "questions": [
+      "epidermal-restoration"
+    ],
+    "measurement": "oulu-stain",
+    "clinical": "oulu-collagen-followup",
+    "association": "oulu-collagen-followup",
+    "timing": "Earlier measurement",
+    "sequence": "Table 11 lists initial type IV collagen results for 15 people. The comparison with 30-day death includes only 13.",
+    "finding": "Three deaths occurred among nine people with weak or absent staining and none among four with stronger staining.",
+    "limit": "The admission table lists 11 weak or absent results. The thesis does not account for the other two in the survival comparison. The same 20-person substudy contributed the laminin results."
+  },
+  {
+    "id": "siga-survey-time",
+    "name": "Earlier illness and response classification in a referral series",
+    "questions": [
+      "selective-iga"
+    ],
+    "measurement": "siga-response",
+    "clinical": "siga-history",
+    "association": "siga-history",
+    "timing": "Illness before testing",
+    "sequence": "The investigators recorded past clinical manifestations at baseline. They classified antibody response three weeks after vaccination in 43 participants with selective IgA deficiency.",
+    "finding": "Five nonresponders and seven responders had a history of recurrent infection. Six nonresponders and seven responders had a history of pneumonia.",
+    "limit": "Eight nonresponders and 35 responders were classified, but the history percentages imply 33 responders. The reason is unclear. The comparison cannot predict the next infection."
+  },
+  {
+    "id": "siga-clinic-time",
+    "name": "Recurrent illness before assessment of antibody response",
+    "questions": [
+      "selective-iga"
+    ],
+    "measurement": "siga-igg2",
+    "clinical": "siga-history-other",
+    "association": "siga-history-other",
+    "timing": "Illness before testing",
+    "sequence": "The clinic series recorded prior infections in 127 referrals. The Results describe 52 vaccinees. The analysis of clinical history by antibody response involved the 46 with normal IgG2.",
+    "finding": "The authors found no clear association between response class and a history of recurrent infections in the tested group with normal IgG2.",
+    "limit": "Testing and the IgG2 restriction selected a subset. The abstract and Results give different response counts. The other survey used its own classifications in separate patients."
+  },
+  {
+    "id": "transfer-cmv-responder-time",
+    "name": "Cellular and clinical responses during the same six weeks",
+    "questions": [
+      "adoptive-recovery"
+    ],
+    "measurement": "transfer-frequency",
+    "clinical": "transfer-response",
+    "association": "transfer-frequency",
+    "timing": "Uncertain order",
+    "sequence": "Among 23 people treated for CMV, the investigators could evaluate 19 for response. Both cellular and clinical outcomes were assessed during the first six weeks.",
+    "finding": "Ten of 17 clinical responders also had an increase in measured cells.",
+    "limit": "The ordering of individual changes and a complete nonresponder comparison are missing. This fraction cannot measure the probability of clinical response after a cell increase."
+  },
+  {
+    "id": "ataxia-survey-time",
+    "name": "A different referral group in the same study",
+    "questions": [
+      "selective-iga"
+    ],
+    "measurement": "siga-response",
+    "clinical": "ataxia-history",
+    "association": "ataxia-history",
+    "timing": "Illness before testing",
+    "sequence": "The same investigators recorded baseline clinical histories in 32 people with ataxia-telangiectasia and classified their subsequent antibody response.",
+    "finding": "Four of 26 nonresponders and two of six responders had a history of pneumonia.",
+    "limit": "The six responders are a small comparison group. Broad infection and recurrent infection are different endpoints. No post-test disease comparison was reported."
   }
 ]

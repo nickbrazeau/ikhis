@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-842 HOST · 841 PATHOGEN · 115 CONTEXT
+844 HOST · 855 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1683,18 +1683,22 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 <a id="lad2-skin"></a>
 ### lad2-skin · Neutrophil recruitment into a skin test site
 
-**Less than 6% of the reference response** No contrast interval reported in the abstract.
+**The Results give approximately 1.5% and 6% of the respective reference responses in two skin assessments.** One person. The two results come from different tests in this individual, with no interval for a between-group effect.
 
 - Single-patient functional and kinetic study · One person with type II leukocyte adhesion deficiency · Skin
 - Index · Inborn disorder · Noninfectious challenge · Movement or uptake · Skin
 - Comparison — Patient relative to study reference values
 - Denominator — One patient and published comparison values
 - Window — Skin recruitment assessment
-- Limits — This single-patient demonstration concerns type II. It cannot quantify migration in the type I clinical series.
+- Limits — The abstract summarizes recruitment as below 6%. These measurements do not count clinical episodes. They describe type II and cannot quantify migration in the type I series.
 
 [Price 1994](SOURCES.md#8068953) · PMID-8068953 · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/)
 
-Abstract · Abstract, skin measurements
+Article and tables · Results on skin responses and Table 1, p. 1636.
+
+> Catalog note · Two local measurements are reported separately. Table 2 gives the reference half-life as a mean of 7.8 hours with SD 2.4 hours. The abstract rounds the comparator to seven hours and summarizes the two local tests together.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/15130201_In_vivo_neutrophil_and_lymphocyte_function_studies_in_a_patient_with_leukocyte_adhesion_deficiency_type_II)
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
 
@@ -1703,18 +1707,22 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue
 <a id="lad2-kinetics"></a>
 ### lad2-kinetics · Disappearance and estimated replacement of circulating neutrophils
 
-**Estimated half-life 3.2 hours against a 7-hour reference. Estimated turnover was about eight times the reference.** No contrast interval reported in the abstract.
+**Estimated blood half-life 3.2 hours versus a reference mean of 7.8 hours. Estimated turnover was about eight times the reference.** Reference SD 2.4 hours. The authors gave no interval for the individual half-life estimate.
 
 - Single-patient functional and kinetic study · One person with type II leukocyte adhesion deficiency · Circulating labeled neutrophils
 - Index · Inborn disorder · Physiology or tracer study · Model or inferred quantity · Blood or serum
 - Comparison — Patient relative to study reference values
 - Denominator — One patient and published comparison values
 - Window — Blood kinetic follow-up
-- Limits — Disappearance of labeled cells is a kinetic observation. Compensation, distribution and survival may each contribute to the result.
+- Limits — The table reports the reference to one decimal place. Disappearance of labeled cells can reflect changes in distribution or survival. The turnover estimate is model dependent.
 
 [Price 1994](SOURCES.md#8068953) · PMID-8068953 · [PMID 8068953](https://pubmed.ncbi.nlm.nih.gov/8068953/)
 
-Abstract · Abstract, kinetic study
+Article and tables · Results, blood kinetics, Table 2 and Figure 1, pp. 1636–1637.
+
+> Catalog note · Two local measurements are reported separately. Table 2 gives the reference half-life as a mean of 7.8 hours with SD 2.4 hours. The abstract rounds the comparator to seven hours and summarizes the two local tests together.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/15130201_In_vivo_neutrophil_and_lymphocyte_function_studies_in_a_patient_with_leukocyte_adhesion_deficiency_type_II)
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history)
 
@@ -1763,18 +1771,22 @@ Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 <a id="skin-ccl5"></a>
 ### skin-ccl5 · Time course of eosinophil accumulation
 
-**At 24 hours, 110 versus 113 eosinophils per mm². Recruitment was evident by 30 minutes in the allergic group and absent at the first two visits in the nonallergic group.** Reported spreads ±24 versus ±38. The abstract does not specify the spread statistic.
+**Among those six, three showed an increase at 30 minutes and all six by six hours. Early tissue counts remained near zero in the nonallergic group. At 24 hours the means were 110 and 113 eosinophils per mm², respectively for nonallergic and allergic participants.** Standard errors at 24 hours were 24 and 38 per mm², respectively. The six-hour comparison gave P &lt; 0.01.
 
 - Local challenge with biopsies at three times · Allergic and nonallergic participants · Skin
 - Index · Mixed populations · Noninfectious challenge · Cell abundance · Skin
 - Comparison — Nonallergic versus allergic participants after a local CCL5 signal
-- Denominator — Group sizes unavailable in abstract
+- Denominator — Ten nonallergic and ten allergic participants enrolled, ages 23–50. The Results describe six allergic participants in the early comparison.
 - Window — 30 minutes, 6 hours and 24 hours
-- Limits — Similar late measurements obscure differences in onset. The response to one chemokine cannot be assigned to all such signals.
+- Limits — The enrollment totals cannot be assumed for every time point. Similar means at the final measurement obscured an earlier difference. The study did not assess a clinical infection outcome.
 
 [Beck 1997](SOURCES.md#9300720) · PMID-9300720 · [PMID 9300720](https://pubmed.ncbi.nlm.nih.gov/9300720/)
 
-Abstract · Abstract, timing and peak counts
+Article results and figures · Table I, statistics, Results on leukocyte recruitment and Figure 1. Abstract for the exact 24-hour means.
+
+> Catalog note · Table I describes the 20 participants. The skin time course includes a subset, with six allergic participants described in the Results. The article reports means and standard errors. The exact 24-hour values are given in the abstract.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/128803131/Cutaneous_injection_of_RANTES_causes_eosinophil_recruitment_comparison_of_nonallergic_and_allergic_human_subjects)
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals)
 
@@ -3274,6 +3286,8 @@ Article and tables · Results, CMV cohort, Table 2 and discussion of supplementa
 
 > Catalog note · The results list the US centers that treated the 50 participants. Table 1 gives a mean age at infusion of 29.5 years (SD 23.0) overall and 36.6 years (SD 25.6) among the 23 in the CMV cohort. These summaries do not provide age bands.
 
+Follow-up · [Cellular and clinical responses during the same six weeks](FOLLOWUP.md#transfer-cmv-responder-time)
+
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#transfer-frequency)
@@ -3620,7 +3634,7 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 Abstract · Abstract, results of immunization before treatment.
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
 
@@ -3727,18 +3741,24 @@ Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituxima
 <a id="siga-response"></a>
 ### siga-response · Proportion meeting the study definition of inadequate antibody response
 
-**18.6% with selective IgA deficiency and 81.3% with ataxia-telangiectasia.** P &lt; 0.001 across groups.
+**8/43 (18.6%) with selective IgA deficiency and 26/32 (81.3%) with ataxia-telangiectasia met the study definition of inadequate response.** P &lt; 0.001 across groups.
 
 - Cross-sectional clinical comparison including a vaccine response test · Patients with selective IgA deficiency or ataxia-telangiectasia · Serum
 - Index · Inborn disorder · Vaccine probe · Response classification · Blood or serum
 - Comparison — Response after pneumococcal polysaccharide vaccination in the two referral groups
-- Denominator — 43 with selective IgA deficiency and 32 with ataxia-telangiectasia
+- Denominator — 43 with selective IgA deficiency and 32 with ataxia-telangiectasia, evaluated in one referral center.
 - Window — Before and three weeks after vaccination
-- Limits — Both groups had clinical diagnoses. The percentages apply to referral samples and to this response definition.
+- Limits — The groups differed in age and diagnosis. Table 1 contains inconsistent age summaries for the IgA group. These proportions are specific to the study’s response definition and referral population.
 
 [Khanmohammadi 2022](SOURCES.md#35135457) · PMID-35135457 · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/)
 
-Abstract · Abstract, results
+Author manuscript · Sections 2.1–2.2 and Results, Table 1 and Figure 1.
+
+> Catalog note · Table 1 lists 43 people with selective IgA deficiency, eight nonresponders and 35 responders. In Table 2, seven responders represent 21.2%, consistent with 33 rather than 35. The totals of 12 (29.3%) and 13 (31.7%) are consistent with 41 clinical records. The manuscript does not explain the difference. Table 1 also places median current age below median age at diagnosis in this group. The printed ages warrant caution.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/358502325_Evaluation_of_Specific_Antibody_Responses_in_Patients_with_Selective_IgA_Deficiency_and_Ataxia_Telangiectasia)
+
+Follow-up · [Earlier illness and response classification in a referral series](FOLLOWUP.md#siga-survey-time) · [A different referral group in the same study](FOLLOWUP.md#ataxia-survey-time)
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -3747,18 +3767,24 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 <a id="siga-igg2"></a>
 ### siga-igg2 · Antibody response across twelve pneumococcal serotypes
 
-**Responses varied with IgG2. Ten patients with normal IgG2 also had a subnormal vaccine response.** P = 0.004 for the reported relation with IgG2.
+**Despite normal IgG2, 20/46 had a response below the reference level. The authors classified 11 as abnormal and nine as blunted. The abstract reports ten subnormal responses.** P = 0.004 for the association with IgG2 among the 46. The report does not reconcile the counts.
 
 - Clinical history and immunization survey · Children and adults with low IgA referred to an immunology clinic · Serum
 - Index · Inborn disorder · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Variation in vaccine response by IgG2 concentration
-- Denominator — 52 immunized among 127 clinic patients aged 2–67 years
-- Window — After immunization, interval unspecified in abstract
-- Limits — A subclass concentration does not describe the entire response to individual antigens.
+- Denominator — 52 of 127 referred patients were immunized. The Results describe six with low IgG2 and 46 with normal IgG2, ages 6–67 overall.
+- Window — About four weeks after vaccination. Figure 2 specifies four to six weeks.
+- Limits — The analysis uses the Results groups, which sum to 52. The figure legend lists 53. The study classifications describe the antibody measurement. They do not establish a threshold for clinical protection.
 
 [Edwards 2004](SOURCES.md#15093556) · PMID-15093556 · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/)
 
-Abstract · Abstract, results
+Article and tables · pp. 94–96, response definitions and Results on vaccination. Compare Figure 2 and the abstract.
+
+> Catalog note · The Results divide 52 vaccinees into six with low IgG2 and 46 with normal IgG2. Figure 2 says 53. The abstract reports ten subnormal responses despite normal IgG2. The Results give 11 abnormal and nine blunted responses. The clinical table counts recurrent infections of several kinds, while the abstract calls the whole category respiratory.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/13357914/IgA_deficiency_clinical_correlates_and_responses_to_pneumococcal_vaccine)
+
+Follow-up · [Recurrent illness before assessment of antibody response](FOLLOWUP.md#siga-clinic-time)
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -3901,18 +3927,22 @@ Questions · [Hepatitis B memory across decades](ATLAS.md#hepb-decades)
 <a id="menc-child"></a>
 ### menc-child · Antibody activity, avidity and recall at age four
 
-**Average antibody concentration and bactericidal titer had returned to pre-vaccine levels. Avidity remained elevated and both antibody and activity increased again one month after boosting.** No contrast interval reported in the abstract.
+**At age four, 2/25 and 3/25 met the study’s activity threshold. Geometric mean titers were 2.6 and 3.2 before boosting, then 2,181.2 and 931.6 at one month. Binding avidity persisted in the measurable subset.** 95% CIs for post-booster geometric means were 975.9–4,875.1 and 338.0–2,568.0. Between-group P = 0.18.
 
 - Follow-up with a test immunization in childhood · Children primed against meningococcal group C in infancy in a UK vaccine study · Serum
 - Index · Healthy volunteers · Vaccine probe · Antibody activity · Blood or serum
 - Comparison — Prior primary response versus late antibody, avidity and booster response
-- Denominator — Children followed to age four. Analysis size unavailable in the abstract.
+- Denominator — At age four, 25 children per formulation contributed a baseline activity result. At one month, 22 per group did. Only nine and seven had measurable avidity before boosting.
 - Window — After infant immunization, at 13–16 months and age four
-- Limits — The abstract discusses two formulations and separate booster ages. The age-four comparison cannot determine what happened between visits.
+- Limits — The two formulation groups are shown in Table 2 order. Avidity could be assessed only with enough antibody. Results in 16 children cannot establish persistence in all 50 or predict clinical protection.
 
 [Borrow 2002](SOURCES.md#12402208) · PMID-12402208 · [PMID 12402208](https://pubmed.ncbi.nlm.nih.gov/12402208/)
 
-Abstract · Abstract, childhood persistence and boosting
+Article and tables · Results, age-four comparison and Table 2, serum bactericidal titers and avidity, pp. 1354–1356.
+
+> Catalog note · Table 2 separates the age-four assessments from the toddler assessments. Availability differed across antibody measurements. In particular, only 16 children had measurable avidity before the age-four booster.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/8669080_Antibody_Persistence_and_Immunological_Memory_at_Age_4_Years_after_Meningococcal_Group_C_Conjugate_Vaccination_in_Children_in_the_United_Kingdom)
 
 Questions · [Recall and breakthrough illness](ATLAS.md#meningococcal-recall)
 
@@ -5604,6 +5634,12 @@ Questions · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
 
 Abstract · Abstract, results
 
+> Catalog note · Cochrane confirms the group sizes. It reports hearing and other neurological outcomes separately. Neither the complete combined endpoint nor the early fluid comparison was verified in those separate tables.
+
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
+
+Follow-up · [Early fluid change and later impairment](FOLLOWUP.md#swiss-sequelae)
+
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
 [Measurement index and dictionary terms](MEASURES.md#meningitis-fluid)
@@ -5877,18 +5913,22 @@ Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 <a id="saliva-tears"></a>
 ### saliva-tears · Changes in flow of saliva and tears
 
-**Both measurements improved more in the pilocarpine group. Self-reported improvement also favored that group.** P&lt;0.001 for each comparison. No size of the flow difference in the abstract.
+**At week 12, mean saliva strip wetting was 0.924 versus 0.297 cm/min. Tear strip wetting was 0.260 versus 0.060 cm/min in the right eye and 0.281 versus 0.080 cm/min in the left. Symptom scores also favored pilocarpine.** Saliva SDs 0.289 and 0.275 cm/min. Table 2 gives P &lt; 0.0001 for each week-12 wetting comparison.
 
 - Randomized comparison with an active symptom treatment · People with Sjögren syndrome · Salivary and lacrimal secretion
 - Index · Disease cohort · Assigned treatment or comparison · Organ function · Multiple sites
 - Comparison — Pilocarpine versus artificial saliva
-- Denominator — 72 participants
+- Denominator — 72 participants aged 24–74, 36 per group. The registry lists 76 enrolled.
 - Window — Twelve weeks
-- Limits — Artificial saliva is a symptomatic comparator. The trial does not establish changes in oral infection rates.
+- Limits — These tests report a distance per time. The two eyes come from the same people. Symptom severity and the proportion with primary disease differed at baseline. Earlier assessments were carried forward after withdrawal. Oral infections were not an endpoint.
 
 [Cifuentes 2018](SOURCES.md#29432648) · PMID-29432648 · [PMID 29432648](https://pubmed.ncbi.nlm.nih.gov/29432648/)
 
-Abstract · Abstract, results
+Author manuscript · Accepted manuscript, Results and Tables 1–2, baseline and week 12. Registry for total enrollment.
+
+> Catalog note · The accepted manuscript identifies NCT00438048. The registry lists 76 enrolled and no posted results. The report analyzes 72 participants. The difference of four participants remains unexplained. Measurements are strip wetting per minute.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/323135900_Pilocarpine_and_artificial_saliva_for_the_treatment_of_xerostomia_and_xerophthalmia_in_Sjogren_syndrome_a_double-blind_randomized_controlled_trial)
 
 Questions · [Saliva and oral health](ATLAS.md#salivary-flow)
 
@@ -6023,18 +6063,22 @@ Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 <a id="mast-dermatitis"></a>
 ### mast-dermatitis · Immediate skin response and clinical disease activity
 
-**Free IgE fell and a larger stimulus was needed for an immediate skin response. The authors reported no clear change in clinical disease measures.** No contrast interval reported in the abstract.
+**Free IgE fell. The authors describe an increased threshold for an immediate skin response. The review reports no clear improvement on either the investigator’s global assessment or the eczema area and severity index.** The review describes lower skin test reactivity without a statistically clear change. A confidence interval for the contrast was unavailable.
 
 - Placebo-controlled intervention study · Patients with atopic dermatitis · Serum, skin and clinical dermatitis assessment
 - Index · Disease cohort · Assigned treatment or comparison · Multiple readouts · Blood with paired assessment
 - Comparison — Omalizumab versus placebo
-- Denominator — 20 participants
+- Denominator — 20 participants. The review describes 2:1 randomization to omalizumab or placebo.
 - Window — 16 weeks
-- Limits — A small study has limited precision. Eczema activity and a short-lived local reaction reflect different processes.
+- Limits — This small 16-week study included predominantly mild to moderate disease. Changes in free IgE and an immediate skin response cannot establish an improvement in ongoing eczema.
 
 [Heil 2010](SOURCES.md#20678148) · PMID-20678148 · [PMID 20678148](https://pubmed.ncbi.nlm.nih.gov/20678148/)
 
-Abstract · Abstract, results
+Abstract and secondary review · Abstract, Results. ADAPT report, background discussion of Heil et al., reference 51.
+
+> Catalog note · The NIHR review describes a 2:1 allocation and predominantly mild to moderate disease. It confirms lower free IgE and inconclusive clinical scores. The original abstract reports a higher immediate skin test threshold. The review describes the overall change in skin tests as statistically inconclusive.
+
+> Checked against · [NIHR ADAPT report, discussion of the Heil pilot, reference 51](https://njl-admin.nihr.ac.uk/document/download/2039779#page=33)
 
 Questions · [IgE and tissue sensitivity](ATLAS.md#allergen-sensing)
 
@@ -6275,7 +6319,7 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 
 **The clinical response group included 12 participants classified as having inadequate antibody responses.** Descriptive result. No interval was extracted.
 
-- Uncontrolled follow-up after polysaccharide vaccination · Children and adolescents with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity · Serum and clinical follow-up
+- Retrospective follow-up after polysaccharide vaccination without an untreated group · Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years. · Serum and clinical follow-up
 - Index · Disease cohort · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Antibody response in relation to the clinical course
 - Denominator — 72 participants. 45 previously received a conjugate vaccine.
@@ -6285,6 +6329,10 @@ Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclas
 [Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
 Abstract · Abstract, results
+
+> Catalog note · The intersociety review describes ages 2–25 and defines clinical improvement at three months. Its table reports 96%. The exact counts, prior conjugate subgroup and 12 discordant classifications come from the study abstract. We retain the original report’s identification of the 23-valent vaccine as polysaccharide.
+
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173)
 
 Questions · [Specific antibody response and recurrent illness](ATLAS.md#subclass-response)
 
@@ -7407,20 +7455,22 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 <a id="varicella-earlier"></a>
 ### varicella-earlier · Detectable serum antibody on long-term follow-up
 
-**The authors reported measurable antibody through nine years in all participants they assessed.** No interval for this comparison in the abstract.
+**The article abstract describes detectable antibody through nine years in all those assessed. Product information reports year-nine persistence of 98.8% after two doses and 99.0% after one.** The sources give different summaries without enough detail to reconcile their analysis sets.
 
 - Randomized vaccine study with annual clinical surveillance · Children aged 12 months to 12 years without a history of chickenpox at enrollment · Serum
 - Index · Vaccinated cohort · Vaccine probe · Response classification · Blood or serum
 - Comparison — Two varicella vaccine doses versus one
-- Denominator — Approximately 2,000 randomized children. Exact counts at each annual visit are not in the abstract.
+- Denominator — 1,102 children assigned two doses and 1,114 one dose. The CDC review mentions 277 children for year-nine persistence after one dose. Annual paired denominators are unclear.
 - Window — Annual antibody sampling over nine years
-- Limits — The report does not show that every randomized child contributed a serum sample at every visit. Detectability gives no information about the source or rate of antibody production.
+- Limits — The nine-year antibody subset is smaller than the randomized population. Detectable antibody and exceeding a specified concentration are distinct outcomes. Later exposure could also affect persistence.
 
 [Kuter 2004](SOURCES.md#14872179) · VARICELLA-1991 · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/)
 
-Abstract · Abstract, persistence finding
+Abstract and secondary assessment tables · Article abstract for the original description. CDC review, one-dose antibody persistence, reference 85. VARIVAX sections 14.1 and 14.3 for the allocation and year-nine percentages.
 
-> Catalog note · This earlier randomized study used a different population from the European trial. The abstract describes enrollment approximately and omits the exact evaluable counts at each annual visit.
+> Catalog note · This earlier US study is distinct from the European trial. The report and CDC review give 7.3% after one dose, while the product information gives 7.5%. The year-nine antibody summaries differ as well. The published counts by exposure and randomized totals do not resolve the discrepancy. The CDC describes the six-week threshold percentages within two-dose recipients. It compares schedules for disease and reports a separate year-nine threshold analysis.
+
+> Checked against · [CDC review, reference 85, Tables 2–4 and antibody persistence](https://www.cdc.gov/mmwr/PDF/rr/rr5604.pdf) · [VARIVAX product information, sections 14.1 and 14.3, reference 13](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=524cf052-e90e-4595-af0a-608edbe9bd31&type=display)
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
@@ -15821,18 +15871,22 @@ Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 <a id="felty-marrow"></a>
 ### felty-marrow · Release, disappearance and marrow reserve
 
-**The authors described faster marrow release and disappearance from blood, with little expansion of the dividing pool. Only two patients had increased marrow neutrophils and precursors.** Qualitative kinetic comparison. No interval given in the abstract.
+**Marrow production appeared inadequate and abnormal margination was not detected. The original abstract describes faster release and blood disappearance, little expansion of the dividing pool and increased marrow neutrophils and precursors in only two patients.** Qualitative kinetic comparison. The review describes differing findings in other series. No interval in the original abstract.
 
 - Clinical series with marrow and peripheral kinetics · People with Felty syndrome · Marrow and blood
 - Index · Acquired immune change · Physiology or tracer study · Model or inferred quantity · Bone marrow
 - Comparison — Marrow production and blood loss evaluated against usual kinetics
 - Denominator — 19 patients in the series
 - Window — During the clinical investigation
-- Limits — Production, release and blood disappearance were assessed separately. Low blood counts did not identify a failure to release cells.
+- Limits — The review supports the interpretation of inadequate production in this series. The individual kinetic findings and count of two come from the abstract. A low blood count alone cannot identify a release defect.
 
 [Joyce 1980](SOURCES.md#7435511) · JOYCE1980-FELTY · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/)
 
-Abstract · Abstract, marrow findings in 19 patients
+Abstract and secondary review · Abstract, marrow findings. Review of Felty syndrome, pp. 132–133, discussion of reference 59.
+
+> Catalog note · A later review attributes impaired production and no detected abnormal margination to the same 19 patients. It also describes disagreement across other series. The marrow precursor count, rates of release and disappearance, and comparison by prior infection history still rely on the original abstract.
+
+> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
 
 Questions · [From marrow to blood and skin](ATLAS.md#marrow-egress)
 
@@ -18310,6 +18364,56 @@ Questions · [Infection during marrow recovery](ATLAS.md#post-graft-infection)
 
 [Measurement index and dictionary terms](MEASURES.md#wan-engraftment)
 
+<a id="varicella-six-week"></a>
+### varicella-six-week · Antibody above the study threshold after the first or second measurement
+
+**At six weeks, 99.6% after dose two versus 85.7% after dose one exceeded the study threshold. Table 2 gives geometric mean titers of 142.6 and 12.5 gpELISA units per mL, respectively.** The table gives no intervals for these two comparisons.
+
+- Randomized vaccine study with annual clinical surveillance · Children aged 12 months to 12 years without a history of chickenpox at enrollment · Serum
+- Index · Vaccinated cohort · Vaccine probe · Response classification · Blood or serum
+- Comparison — After the second dose versus the first among children on the two-dose schedule in the CDC narrative
+- Denominator — The CDC describes the threshold comparison in children given two doses. Counts of children tested at both visits are missing.
+- Window — Six weeks after the second or first dose
+- Limits — The CDC also gives 97% and 95% above the threshold at year nine by schedule. Threshold attainment and simple antibody detection are different outcomes. These summaries do not pair an early measurement with a later illness.
+
+[Kuter 2004](SOURCES.md#14872179) · VARICELLA-1991 · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/)
+
+Secondary assessment tables · CDC review, Two-Dose Regimen and Table 2, single-antigen columns, Kuter footnote.
+
+> Catalog note · This earlier US study is distinct from the European trial. The report and CDC review give 7.3% after one dose, while the product information gives 7.5%. The year-nine antibody summaries differ as well. The published counts by exposure and randomized totals do not resolve the discrepancy. The CDC describes the six-week threshold percentages within two-dose recipients. It compares schedules for disease and reports a separate year-nine threshold analysis.
+
+> Checked against · [CDC review, reference 85, Tables 2–4 and antibody persistence](https://www.cdc.gov/mmwr/PDF/rr/rr5604.pdf) · [VARIVAX product information, sections 14.1 and 14.3, reference 13](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=524cf052-e90e-4595-af0a-608edbe9bd31&type=display)
+
+Follow-up · [Early antibody, year-nine persistence and illness](FOLLOWUP.md#varicella-us-groups)
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-six-week)
+
+<a id="cmv-transfer-peak"></a>
+### cmv-transfer-peak · Peak CMV-specific interferon gamma spot response
+
+**Median peak responses were 556 versus 94 spot-forming units per 100,000 cells. The overall median was 219.** Ranges were 0–1,515 and 5–2,387 respectively. The authors report P = 0.03.
+
+- Observational subgroup analysis in a phase II cohort · Stem cell transplant recipients with immune follow-up after cell transfer · Peripheral blood
+- Index · Acquired dysfunction · Reconstitution or replacement · Cellular activity · Blood or serum
+- Comparison — Recipients with recorded reactivation versus those without
+- Denominator — 37 of the 50 recipients contributed immune measurements. Group-specific counts were unavailable in the text.
+- Window — Highest value during immune monitoring after transfer. The outcome can precede or coincide with that peak.
+- Limits — Selecting a maximum over follow-up uses information after some events. A stronger later response may reflect the earlier clinical course. These results cannot define a protective baseline value.
+
+[Blyth 2013](SOURCES.md#23435462) · BLYTH-CMV · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/)
+
+Article results and figures · Results, correlative studies, and Figure 5A–B.
+
+> Catalog note · Figure 1 and Tables 2–3 separate all 50 recipients from the 54-person comparison cohort. The latter included 45 of those recipients and nine people who did not receive cells. Figure 5 covers a further subset of 37 of 50.
+
+Follow-up · [Cellular response measured over the course of follow-up](FOLLOWUP.md#cmv-transfer-peak-time)
+
+Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#cmv-transfer-peak)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -18610,7 +18714,7 @@ Abstract and regulatory table · Abstract, full study period
 
 **Subsequent check** · DailyMed, Gammagard S/D, Table 7 and reference 4, confirms the 23 and 42 episodes and P = 0.01 in 41 versus 40 participants. The Cochrane table for Cooperative CLL 1988 records three exclusions among 84 randomized. The pilot wording above is preserved.
 
-> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided.
+> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [DailyMed, Gammagard S/D, February 2025, Table 7 and reference 4](https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=bf8df9fd-bfdd-47c2-84d2-d91e50947bf6&type=pdf) · [Cochrane study characteristics, Cooperative CLL 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/)
 
@@ -20631,20 +20735,22 @@ Questions · [Size and function of the spleen](ATLAS.md#infant-spleen)
 <a id="props-early"></a>
 ### props-early · Children with documented pneumococcal septicemia
 
-**2/105 versus 13/110. The trial reported an 84% reduction in incidence.** P = 0.0025.
+**2/105 versus 13/110. The trial reported an 84% reduction in incidence.** Trial P = 0.0025. The review reports an odds ratio of 0.14 (95% CI 0.03–0.66) for this comparison.
 
 - Double-blind randomized prevention trial · Children under three years with sickle cell anemia · Bloodstream
 - Index · Inborn disorder · Blood or serum · Serious or severe illness · Clinical and laboratory criteria · Bacterial · Assigned prevention or vaccine · Randomized groups
 - Comparison — Penicillin versus placebo
-- Denominator — 105 children assigned prevention and 110 placebo
+- Denominator — 105 children in the penicillin group and 110 in the placebo group. The review distinguishes 215 analyzed from 219 recruited.
 - Window — Mean 15 months, stopped eight months early
 - Limits — Early termination, age and historical background care matter. The study did not link individual spleen scans to benefit.
 
 [Gaston 1986](SOURCES.md#3086721) · PROPS · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/)
 
-Abstract · Abstract, documented septicemia and early stopping
+Abstract and secondary assessment tables · Trial abstract and Cochrane, PROPS 1986 study details and confirmed pneumococcal infection, analysis 1.1.
 
 > Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Catalog note · PROPS 1986 and the later withdrawal study are different trials. The Cochrane study table lists 219 recruited, four withdrawals after diagnostic revision and 215 in the comparison. The review narrative is inconsistent about withdrawals. The article groups total 215.
 
 > Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
 
@@ -21180,25 +21286,29 @@ Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md
 
 [Treatment use, changes and response](EVENTS.md#treatment) · Reported finding
 
+Follow-up · [Cellular and clinical responses during the same six weeks](FOLLOWUP.md#transfer-cmv-responder-time)
+
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#transfer-response)
 
 <a id="cmv-treatment-use"></a>
-### cmv-treatment-use · Need for CMV-directed medication
+### cmv-treatment-use · Receipt of intravenous CMV-directed medication
 
-**17% versus 36% required medication. The authors reported no reduction in reactivation rates.** P = 0.01 for medication use.
+**9/54 (17%) versus 46/128 (36%) received medication. The corresponding reactivation counts were 25/54 and 77/128.** P = 0.01 for medication use, with no interval for the difference in Table 3. For reactivation the hazard ratio was 0.73 (95% CI 0.46–1.14, P = 0.17).
 
 - Phase II cellular therapy cohort with a contemporaneous comparison group · Recipients of allogeneic stem cell transplants at participating centers · Blood and treatment history
 - Index · Acquired dysfunction · Clinical follow-up · Indirect indicator · Clinical assessment · Viral · Therapy or care strategy · Observational groups
 - Comparison — Cell therapy cohort versus contemporaneous controls
-- Denominator — 50 received cells. Size of the comparison population unavailable in the abstract.
-- Window — After transplantation, with cell transfer starting later in follow-up
-- Limits — Comparison groups were not randomized. Treatment use includes clinical decisions, and the clock for reactivation begins before the cellular intervention.
+- Denominator — Day-28 comparison of 54 participants in the cellular therapy cohort, including nine who did not receive cells, with 128 contemporaneous controls.
+- Window — Comparison from the day-28 assessment after transplant. Median follow-up was 26 versus 25 months.
+- Limits — The nonrandomized comparison excluded people with reactivation or specified complications before day 28. Medication use includes clinician decisions. It differs from both reactivation and disease.
 
 [Blyth 2013](SOURCES.md#23435462) · BLYTH-CMV · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/)
 
-Abstract · Abstract, comparison with contemporaneous controls
+Article and tables · Figure 1, landmark analysis. Tables 2–3, comparison cohort and controls. Figure 7A and adjacent Results for reactivation.
+
+> Catalog note · Figure 1 and Tables 2–3 separate all 50 recipients from the 54-person comparison cohort. The latter included 45 of those recipients and nine people who did not receive cells. Figure 5 covers a further subset of 37 of 50.
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
@@ -21213,24 +21323,28 @@ Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 <a id="cmv-transfer-timing"></a>
 ### cmv-transfer-timing · Timing of CMV reactivation in the cellular treatment group
 
-**26 of 50 had reactivation after transplant. Only five reactivated after cell transfer.** Descriptive result. No interval was extracted.
+**Of 26 recipients with reactivation, 14 had it before the transfer, seven on the day of transfer and five afterwards.** Descriptive result. No interval was extracted.
 
 - Phase II cellular therapy cohort with a contemporaneous comparison group · Recipients of allogeneic stem cell transplants at participating centers · Blood and treatment history
 - Index · Acquired dysfunction · Blood or serum · Reactivation · Surveillance · Viral · Therapy or care strategy · Descriptive follow-up
 - Comparison — After transplant with the subset occurring after cell transfer
-- Denominator — 50 recipients of transferred cells
-- Window — After transplantation, with cell transfer starting later in follow-up
-- Limits — Counting all events after transplantation as post-treatment failures would put some events before treatment. Comparing these periods ignores selection and unequal time at risk.
+- Denominator — All 50 recipients of transferred cells. Their follow-up began at transplantation.
+- Window — From transplantation. The median transfer day was 45, range 29–115.
+- Limits — These 50 recipients and the 54 in the comparative cohort overlap. The intervals before and after transfer differ in duration. Events on the transfer day have uncertain order.
 
 [Blyth 2013](SOURCES.md#23435462) · BLYTH-CMV · [PMID 23435462](https://pubmed.ncbi.nlm.nih.gov/23435462/)
 
-Abstract · Abstract, phase II cohort
+Article and tables · Table 3, all infused patients column, total and three timing rows.
+
+> Catalog note · Figure 1 and Tables 2–3 separate all 50 recipients from the 54-person comparison cohort. The latter included 45 of those recipients and nine people who did not receive cells. Figure 5 covers a further subset of 37 of 50.
 
 Clinical setting · [CMV follow-up after donor cell transplantation](SETTINGS.md#hct-cmv)
 
 [Cytomegalovirus](EVENTS.md#cmv) · Reported finding
 
 [Reactivation and subclinical events](EVENTS.md#reactivation) · Reported finding
+
+Follow-up · [Cellular response measured over the course of follow-up](FOLLOWUP.md#cmv-transfer-peak-time)
 
 Questions · [Cell transfer and clinical response](ATLAS.md#adoptive-recovery)
 
@@ -21742,7 +21856,7 @@ Questions · [Antibody after cellular therapy](ATLAS.md#antibody-after-cart)
 
 Abstract and secondary assessment tables · Article abstract, serious episode totals and patient-months. MSAC 1565, Table 85, p. 171 and Figures 3–4, Chapel 1994. Cochrane study table.
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
 
@@ -21772,7 +21886,7 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 
 Abstract and secondary assessment tables · MSAC 1565, Table 85, p. 171 and Figure 3, Chapel 1994. Article abstract for the combined endpoint.
 
-> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset.
+> Catalog note · The Cochrane study table records 83 participants and one exclusion. The abstract describes 82 receiving treatment or placebo and 60 completing the year. The Australian assessment independently tabulates major and moderate episodes from this same trial. It does not resolve the treatment interaction in the vaccine subset. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [Cochrane study characteristics, Chapel 1994](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/) · [Australian MSAC assessment 1565, Table 85, p. 171, and Figures 3–4](https://www.msac.gov.au/sites/default/files/2024-12/1565_public_consultation_assessment_report.pdf#page=171)
 
@@ -21804,7 +21918,11 @@ Questions · [Replacement in myeloma](ATLAS.md#myeloma-replacement)
 
 [Gottenberg 2010](SOURCES.md#20506353) · AIR-RA · [PMID 20506353](https://pubmed.ncbi.nlm.nih.gov/20506353/)
 
-Abstract · Abstract, results
+Abstract and secondary assessment tables · AIR abstract for the adjusted estimate and event counts. Xanthouli, Introduction and Table 4, row ii, for the registry size, direction of the IgG association and overall event rate.
+
+> Catalog note · The later report compares its own single-center cohort with the AIR registry in Table 4. Only the AIR row belongs to this observation. The adjusted association and interval are taken from the AIR article abstract.
+
+> Checked against · [Xanthouli and colleagues, Introduction and Table 4, AIR registry row](https://pmc.ncbi.nlm.nih.gov/articles/PMC3447167/)
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
@@ -21843,24 +21961,30 @@ Questions · [New and familiar antigens during B-cell therapy](ATLAS.md#rituxima
 <a id="siga-history"></a>
 ### siga-history · Recurrent infection and pneumonia in the selective IgA deficiency group
 
-**Both histories were more frequent in those classified as nonresponders.** P = 0.034 for recurrent infection and P = 0.003 for pneumonia. No counts by response stratum in abstract.
+**Recurrent infection was recorded in five nonresponders (62.5%) and seven responders (21.2%). Pneumonia was recorded in six (75%) and seven (21.2%), respectively.** Reported P = 0.034 for recurrent infection and 0.003 for pneumonia. No intervals. The denominator of 33 is inferred from the printed counts and percentages.
 
-- Cross-sectional clinical comparison including a vaccine response test · Patients with selective IgA deficiency or ataxia-telangiectasia · Clinical records
+- Cross-sectional clinical comparison including a vaccine response test · Patients with selective IgA deficiency referred for evaluation in Tehran · Clinical records
 - Index · Inborn disorder · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Clinical history or selected cases · Marker-defined groups
 - Comparison — Inadequate versus adequate antibody response
-- Denominator — 43 patients with selective IgA deficiency
-- Window — Clinical history reviewed in a cross-sectional study
-- Limits — The infections may have prompted testing. Cross-sectional association does not establish prospective discrimination.
+- Denominator — 43 enrolled, eight nonresponders and 35 responders. Table 2 percentages imply eight and 33 for these histories. Two responder records are unaccounted for.
+- Window — Past clinical manifestations recorded at baseline. Response measured three weeks after vaccination.
+- Limits — The clinical percentages cannot be reproduced using all 35 responders. Overlap between the two histories is unknown. Referral after illness and missing histories limit interpretation. These data do not measure future infection risk.
 
 [Khanmohammadi 2022](SOURCES.md#35135457) · PMID-35135457 · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/)
 
-Abstract · Abstract, clinical histories
+Author manuscript · Section 2.2, past clinical manifestations at baseline. Tables 1–2, selective IgA deficiency rows and Discussion.
+
+> Catalog note · Table 1 lists 43 people with selective IgA deficiency, eight nonresponders and 35 responders. In Table 2, seven responders represent 21.2%, consistent with 33 rather than 35. The totals of 12 (29.3%) and 13 (31.7%) are consistent with 41 clinical records. The manuscript does not explain the difference. Table 1 also places median current age below median age at diagnosis in this group. The printed ages warrant caution.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/358502325_Evaluation_of_Specific_Antibody_Responses_in_Patients_with_Selective_IgA_Deficiency_and_Ataxia_Telangiectasia)
 
 Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
 
 [Reported infection histories](EVENTS.md#history) · Reported finding
+
+Follow-up · [Earlier illness and response classification in a referral series](FOLLOWUP.md#siga-survey-time)
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -21869,24 +21993,30 @@ Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 <a id="siga-history-other"></a>
 ### siga-history-other · Recurrent infection history and vaccine response
 
-**Recurrent respiratory infections were reported in 50% of the full clinic series. The authors found no relationship between recurrent infections and vaccine responses in those tested.** No contrast interval reported in the abstract.
+**63/127 had recurrent infections, including 30 with recurrent upper respiratory infections. In those with normal IgG2 the authors found no clear relation between antibody response and infection history.** P = 0.1 for the comparison of histories by response. No interval reported.
 
 - Clinical history and immunization survey · Children and adults with low IgA referred to an immunology clinic · Clinic records
 - Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Marker-defined groups
 - Comparison — Clinical history in relation to antibody response
-- Denominator — 52 immunized among 127 clinic patients aged 2–67 years
+- Denominator — 127 patients aged 2–67 at referral. The Results describe 35 with recurrent infections among 52 immunized, including all six with low IgG2.
 - Window — Prior clinical history at referral
-- Limits — Selection for testing, the historical outcome definition and the size of the tested subset matter for comparison with the other survey.
+- Limits — Table 1 counts several types of infections. The abstract calls the entire 50% respiratory. Referral and selection for vaccination limit generalization. Prior illness cannot establish risk after vaccination.
 
 [Edwards 2004](SOURCES.md#15093556) · PMID-15093556 · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/)
 
-Abstract · Abstract, clinical correlates
+Article and tables · Tables 1–2, pp. 94–95. Results on immunization and Discussion, pp. 95–96.
+
+> Catalog note · The Results divide 52 vaccinees into six with low IgG2 and 46 with normal IgG2. Figure 2 says 53. The abstract reports ten subnormal responses despite normal IgG2. The Results give 11 abnormal and nine blunted responses. The clinical table counts recurrent infections of several kinds, while the abstract calls the whole category respiratory.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/13357914/IgA_deficiency_clinical_correlates_and_responses_to_pneumococcal_vaccine)
 
 Clinical setting · [Selective IgA deficiency and low serum measurements](SETTINGS.md#iga)
 
 [Upper respiratory, ear and sinus illness](EVENTS.md#ear-nose-throat) · Part of a broader result
 
 [Reported infection histories](EVENTS.md#history) · Reported finding
+
+Follow-up · [Recurrent illness before assessment of antibody response](FOLLOWUP.md#siga-clinic-time)
 
 Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
 
@@ -23706,15 +23836,21 @@ Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific 
 - Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
 - Denominator — 115 children, 60 versus 55
 - Window — Visits at 3, 9 and 15 months after discharge
-- Limits — Only 12 children met this combined outcome. The interval is wide and includes no difference. The published ratio reverses the order of the displayed groups.
+- Limits — Only 12 children met the combined outcome. The interval includes no difference. The published risk ratio uses placebo first. Hearing and neurological counts in the review can overlap within a child.
 
 [Schaad 1993](SOURCES.md#8102428) · SWISS-MENINGITIS · [PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/)
 
-Abstract · Abstract, results
+Abstract · Abstract, combined endpoint at three follow-up visits. The Cochrane Schaad 1993 rows concern separate outcomes.
+
+> Catalog note · Cochrane confirms the group sizes. It reports hearing and other neurological outcomes separately. Neither the complete combined endpoint nor the early fluid comparison was verified in those separate tables.
+
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
 
 Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
 [Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
+
+Follow-up · [Early fluid change and later impairment](FOLLOWUP.md#swiss-sequelae)
 
 Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 
@@ -23723,18 +23859,22 @@ Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
 <a id="meningitis-audio"></a>
 ### meningitis-audio · Bilateral hearing impairment and persistence at follow-up
 
-**22 children had moderate or worse bilateral loss on the first test. Nine of ten with persistent deafness already had loss on the initial assessment. The study found no clear treatment-group difference in hearing.** No contrast interval reported in the abstract.
+**22 children had moderate or worse bilateral loss at the first test. Nine of the ten with persistent deafness already had loss then. The review reports severe hearing loss in 3/67 and 7/72.** For severe hearing loss, the review gives a risk ratio of 0.46 (95% CI 0.12–1.71). The initial status of the ten children comes from the trial abstract.
 
 - Multicenter randomized placebo-controlled study · Children 8 weeks to 12 years old recruited at six US hospitals for suspected bacterial meningitis · Auditory brainstem responses and subsequent hearing
 - Index · Disease cohort · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Bacterial · Course in diagnosed cases · Randomized groups
 - Comparison — Adjunctive dexamethasone versus placebo
-- Denominator — 173 enrolled, 143 evaluable, 69 versus 74. Follow-up at one year was 67%.
+- Denominator — 173 enrolled, 143 evaluable (69 versus 74), and 139 in the review’s hearing analysis (67 versus 72). One-year follow-up was 67%.
 - Window — Within 24 hours of admission and through one year
-- Limits — Early impairment was measured after illness began. The finding among ten children cannot estimate an individual probability of recovery.
+- Limits — The first test took place after illness began. The review’s severe hearing category cannot identify which individual children already had impairment. It excludes some evaluable children.
 
 [Wald 1995](SOURCES.md#7770303) · US-MENINGITIS · [PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/)
 
-Abstract · Abstract, results
+Abstract and secondary assessment tables · Article abstract for the initial test and persistence. Cochrane, Wald 1995, study details and analyses 2.2–2.3, for follow-up hearing outcomes.
+
+> Catalog note · The trial abstract reports the timing of initial impairment. The Cochrane hearing analyses supply the denominators for 139 children and the numbers with any and severe hearing loss. The first test and follow-up are different assessments.
+
+> Checked against · [Cochrane, trial characteristics and analyses 1.5, 2.2 and 2.3](https://pmc.ncbi.nlm.nih.gov/articles/PMC6491272/)
 
 Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
 
@@ -23885,20 +24025,22 @@ Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
 <a id="pdmc-malawi"></a>
 ### pdmc-malawi · Death from any cause or readmission for severe malaria or severe anemia
 
-**86 events in 74 children versus 109 events in 85. Adjusted protective efficacy 31%.** 95% CI 5% to 50%.
+**86 events among 74 children versus 109 among 85, or 30.0 versus 38.1 events per 100 person-years. Protective efficacy was 21% before and 31% after adjustment.** 95% CI −10% to 43% unadjusted and 5% to 50% adjusted. Adjusted absolute reduction 11.7 per 100 person-years (95% CI 1.8–18.9).
 
 - Multicenter randomized placebo-controlled trial · Children discharged after treatment for severe malarial anemia and transfusion in Malawi · Hospital readmission and mortality surveillance
 - Index · Disease cohort · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Infectious and noninfectious conditions · Assigned prevention or vaccine · Randomized groups
 - Comparison — Post-discharge malaria chemoprevention versus placebo
-- Denominator — 1,414 randomized, 706 versus 708. The Results report that 1,310 completed six-month follow-up and 34 died during that time.
+- Denominator — 1,414 randomized, 706 to intervention and 708 to placebo. Table 2 lists 685 and 687 at the start of the month 1–3 interval.
 - Window — Months 1–6 following enrollment
-- Limits — Fifteen deaths occurred within the first month after discharge, before the months 1–6 comparison. The restricted reasons for readmission differ from the all-cause comparison in Kenya and Uganda.
+- Limits — The endpoint counts recurrent events. An admission satisfying both diagnostic criteria counts once. Analyses used the follow-up window beginning one month after enrollment. The Kenya and Uganda trial counted a broader range of admissions.
 
 [Phiri 2012](SOURCES.md#22172305) · ISRCTN89727873 · [PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/)
 
-Abstract · Abstract, restricted admission or death composite. Publisher Results excerpt on early attrition.
+Article and tables · Figures 2–3 and Table 2, primary endpoint, months 1–6. Results, p. 196.
 
-> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S1473309911703206)
+> Catalog note · Table 2 gives crude estimates and the number of children entering each interval. Figure 3 gives adjusted estimates. The primary outcome combines any death with selected readmissions. The separate all-cause admission outcome counts a broader range of diagnoses. All estimates refer to the same trial.
+
+> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S1473309911703206) · [Journal article with results and tables](https://www.academia.edu/57144165/Intermittent_preventive_therapy_for_malaria_with_monthly_artemether_lumefantrine_for_the_post_discharge_management_of_severe_anaemia_in_children_aged_4_59_months_in_southern_Malawi_a_multicentre_randomised_placebo_controlled_trial)
 
 Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
 
@@ -24345,16 +24487,20 @@ Questions · [Timing of cellular recovery after liver transplant](ATLAS.md#liver
 
 **69/72 had a favorable clinical response by the authors’ assessment, including 42/45 previously given a conjugate vaccine.** Descriptive result. No interval was extracted.
 
-- Uncontrolled follow-up after polysaccharide vaccination · Children and adolescents with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity · Serum and clinical follow-up
+- Retrospective follow-up after polysaccharide vaccination without an untreated group · Young people with recurrent upper respiratory illness and low pre-existing antipneumococcal immunity. The review gives an age range of 2–25 years. · Serum and clinical follow-up
 - Index · Disease cohort · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Syndrome without specified cause · Disease cohort under follow-up · One series or uncontrolled exposure
 - Comparison — Antibody response in relation to the clinical course
 - Denominator — 72 participants. 45 previously received a conjugate vaccine.
-- Window — Approximately one, three and six months after immunization
-- Limits — The vaccine targets pneumococcus. The reported improvement concerns upper respiratory illness of uncertain cause. There is no untreated comparison or reported episode threshold for improvement.
+- Window — Visits at about one, three and six months. The review places its clinical assessment at three months.
+- Limits — The review defines improvement as half as many episodes or resolution and reports 96% at three months. Only the abstract gives the prior-vaccine subgroup. Episodes had no specified cause. A before-and-after comparison cannot separate vaccination from changes over time.
 
 [Estrada 2016](SOURCES.md#26517331) · PMID-26517331 · [PMID 26517331](https://pubmed.ncbi.nlm.nih.gov/26517331/)
 
-Abstract · Abstract, results
+Abstract and secondary assessment tables · Abstract, results. Intersociety consensus, pneumococcal vaccination, reference 83. Italian evidence assessment, p. 173.
+
+> Catalog note · The intersociety review describes ages 2–25 and defines clinical improvement at three months. Its table reports 96%. The exact counts, prior conjugate subgroup and 12 discordant classifications come from the study abstract. We retain the original report’s identification of the 23-valent vaccine as polysaccharide.
+
+> Checked against · [Intersociety review, pneumococcal vaccination, reference 83](https://pmc.ncbi.nlm.nih.gov/articles/PMC8543868/) · [Italian consensus, clinical endpoint on pages 166, 170 and 173](https://www.societasim.it/wp-content/uploads/2020/12/CONSENSUS-IRR-2020-4-3.pdf#page=173)
 
 Clinical setting · [IgG subclass and specific antibody deficiencies](SETTINGS.md#subclasses)
 
@@ -25997,24 +26143,28 @@ Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 <a id="varicella-clinical"></a>
 ### varicella-clinical · Varicella more than 42 days after vaccination
 
-**The reported ten-year proportions were 2.2% versus 7.3%.** P &lt; .001. No contrast interval in the abstract.
+**The article and CDC report ten-year cumulative rates of 2.2% versus 7.3%. The product information gives 2.2% versus 7.5%.** P &lt; 0.001 in the publication. The difference between the one-dose percentages remains unresolved.
 
 - Randomized vaccine study with annual clinical surveillance · Children aged 12 months to 12 years without a history of chickenpox at enrollment · Annual clinical follow-up
 - Index · Vaccinated cohort · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Randomized groups
 - Comparison — Two varicella vaccine doses versus one
-- Denominator — Approximately 2,000 randomized children. Exact counts at each annual visit are not in the abstract.
+- Denominator — 1,102 assigned two doses and 1,114 one dose. The CDC tables use separate study populations for community and household exposure.
 - Window — From more than 42 days after vaccination through ten years
-- Limits — The illness and antibody summaries use different follow-up windows. A case could precede a later positive antibody test. These groups cannot be combined with those of the European trial.
+- Limits — These cumulative rates differ from a simple division of cases by assigned participants. The clinical and antibody windows differ. A later positive antibody test could follow a case.
 
 [Kuter 2004](SOURCES.md#14872179) · VARICELLA-1991 · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/)
 
-Abstract · Abstract, ten-year results
+Abstract and secondary assessment tables · Article abstract. CDC review, Rates of breakthrough disease, reference 85. VARIVAX section 14.1, two-dose regimen in children.
 
-> Catalog note · This earlier randomized study used a different population from the European trial. The abstract describes enrollment approximately and omits the exact evaluable counts at each annual visit.
+> Catalog note · This earlier US study is distinct from the European trial. The report and CDC review give 7.3% after one dose, while the product information gives 7.5%. The year-nine antibody summaries differ as well. The published counts by exposure and randomized totals do not resolve the discrepancy. The CDC describes the six-week threshold percentages within two-dose recipients. It compares schedules for disease and reports a separate year-nine threshold analysis.
+
+> Checked against · [CDC review, reference 85, Tables 2–4 and antibody persistence](https://www.cdc.gov/mmwr/PDF/rr/rr5604.pdf) · [VARIVAX product information, sections 14.1 and 14.3, reference 13](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=524cf052-e90e-4595-af0a-608edbe9bd31&type=display)
 
 Clinical setting · [Childhood vaccination against varicella](SETTINGS.md#varicella)
 
 [Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+Follow-up · [Early antibody, year-nine persistence and illness](FOLLOWUP.md#varicella-us-groups)
 
 Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
 
@@ -26531,18 +26681,22 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 <a id="french-sepsis"></a>
 ### french-sepsis · Deaths attributed to sepsis
 
-**There were 8 sepsis deaths, 6 in congenital and 2 in cyclic neutropenia. All 8 were off G-CSF at death.** The abstract has no interval for the difference by exposure.
+**Eight deaths were attributed to sepsis, six in severe congenital and two in cyclic neutropenia. Two occurred before G-CSF became available. In the other six the family or physician had chosen against its use.** Eight events. The cause-of-death table gives no exposure-specific rate comparison.
 
 - Registry cohort with observation from birth · French registry covering four underlying disorders · Clinical follow-up
 - Index · Chronic neutropenia · Clinical follow-up · Death or survival · Records, registry or codes · Syndrome without specified cause · Disease cohort under follow-up · Descriptive follow-up
 - Comparison — Recorded cause of death by diagnosis and treatment at the event
-- Denominator — 231 people, including 101 with severe congenital and 60 with cyclic neutropenia
+- Denominator — 231 people. The registry included 101 with severe congenital neutropenia, 60 with cyclic neutropenia, 55 with Shwachman-Diamond syndrome and 15 with glycogen storage disease Ib.
 - Window — Median follow-up 11.1 years
-- Limits — Availability and clinical selection changed over time. No deaths on treatment does not establish protection. French registry reports may overlap.
+- Limits — Access differed by era and treatment was selected clinically. A denominator of people who died cannot be used to estimate mortality on and off therapy. French registry reports may overlap.
 
 [Donadieu 2005](SOURCES.md#15642668) · FRENCH-SCN-REGISTRY · [PMID 15642668](https://pubmed.ncbi.nlm.nih.gov/15642668/)
 
-Abstract · Abstract, results on septic deaths
+Article and tables · Results, Sepsis and other causes of death, p. 48 and Table 3.
+
+> Catalog note · Table 3 and the accompanying text separate deaths from sepsis from fatal leukemia, treatment complications and other causes. Exposure is reported at death. The registry cannot identify the causal effect of receiving treatment from those eight cases.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/13391059/Analysis_of_risk_factors_for_myelodysplasias_leukemias_and_death_from_infection_among_patients_with_congenital_neutropenia_Experience_of_the_French_Severe_Chronic_Neutropenia_Study_Group)
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
@@ -26615,18 +26769,22 @@ Questions · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral)
 <a id="scn-dental"></a>
 ### scn-dental · Periodontal disease with a normal reported blood count
 
-**Three had periodontal disease despite a normal reported neutrophil count and professional dental care. The transplant recipient had no recorded periodontal disease.** Four observations. No interval or individual count values in the abstract.
+**Three of four relatives had chronic gingivitis at assessment. Their current neutrophil counts ranged from 2.4 to 5.8 × 10⁹/L. The transplant recipient had a count of 3.4 × 10⁹/L and no current periodontal disease.** Four related patients. There is no independent comparison group.
 
 - Review of dental and clinical records in one family · Four surviving relatives from the originally described Kostmann family · Mouth and peripheral blood
 - Index · Inborn disorder · Oral or salivary · Clinical history · Recorded clinical history · Syndrome without specified cause · Clinical history or selected cases · Selected cases
 - Comparison — Periodontal history in relatives with different treatment histories
 - Denominator — 4 surviving members of one family
 - Window — Historical records without a common follow-up window
-- Limits — One family cannot establish the frequency of disease, the effect of transplant or the mechanism of tooth loss. Participants may overlap with later reports.
+- Limits — The transplant recipient had earlier episodic gingivitis. Current gingivitis and prior bone loss are distinct findings. One family cannot establish a transplant effect. Participants may overlap with later reports.
 
 [Carlsson 2006](SOURCES.md#16584360) · SWEDEN-SCN · [PMID 16584360](https://pubmed.ncbi.nlm.nih.gov/16584360/)
 
-Abstract · Abstract, methods and periodontal outcomes
+Article and tables · Table 1, current counts and dental status, p. 746. Results, dental history and Figures 1–2.
+
+> Catalog note · Table 1 separates current blood counts and dental status. The dental histories describe earlier inflammation, including episodes that had resolved by the reported examination.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/14721347/Periodontal_Disease_in_Patients_From_the_Original_Kostmann_Family_With_Severe_Congenital_Neutropenia)
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
@@ -28019,18 +28177,22 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="cvid-trough"></a>
 ### cvid-trough · Pneumonia incidence in relation to the trough IgG concentration
 
-**The reported pneumonia incidence rate ratio was 0.726 per 100 mg/dL difference in trough IgG.** 95% CI 0.658–0.801. Heterogeneity absent from the abstract.
+**The reported pneumonia incidence rate ratio was 0.726 per 100 mg/dL difference in trough IgG.** 95% CI 0.658–0.801. In 11 prospective studies the corresponding rate ratio was 0.662 (95% CI 0.544–0.806).
 
 - Meta-analysis of clinical studies · People with primary immunodeficiency and low IgG receiving intravenous replacement · Blood and clinical follow-up
 - Index · Inborn antibody deficiency · Clinical follow-up · Burden or frequency · Pooled or reviewed reports · Syndrome without specified cause · Established immune alteration · Marker association
 - Comparison — Modelled incidence per 100 mg/dL greater trough IgG
-- Denominator — 17 studies, 676 people and 2,127 patient-years
+- Denominator — 17 studies, 676 people and 2,127 patient-years. The authors describe 25 observation periods after starting replacement.
 - Window — Follow-up across included studies
-- Limits — The abstract does not resolve within-person and between-study effects or list case definitions. A study-level association cannot determine an individual treatment target.
+- Limits — The points represent observation periods in groups, and some studies contributed more than one period. Seven studies reported prior pneumonia or lung disease. These data cannot set an individual treatment target.
 
 [Orange 2010](SOURCES.md#20675197) · ORANGE-2010-META · [PMID 20675197](https://pubmed.ncbi.nlm.nih.gov/20675197/)
 
-Abstract · Abstract, pooled incidence model
+Article and tables · Tables 1–3 and Results on trough IgG and pneumonia. Figure 3 uses the observation periods defined in Figure 2.
+
+> Catalog note · The multilevel analysis uses study-group observation periods. Table 1 includes both prospective and retrospective studies across several countries. Table 2 separates types of antibody deficiency.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/18519232/Impact_of_trough_IgG_on_pneumonia_incidence_in_primary_immunodeficiency_A_meta_analysis_of_clinical_studies)
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
@@ -28047,18 +28209,22 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-earlier"></a>
 ### ig-meta-earlier · Clinically documented infection in the earlier review
 
-**Risk ratio 0.49.** 95% CI 0.39–0.61.
+**Risk ratio 0.49.** 95% CI 0.39–0.61. I² = 0% across three trials.
 
 - Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Immunoglobulin vs control
-- Denominator — Three of nine trials. Participant count unavailable in the abstract.
-- Window — Follow-up of the included trials, durations absent from the abstract
-- Limits — The abstract does not name the trials behind this endpoint. Participants may recur in other outcomes and in the later review.
+- Denominator — Three of seven control comparisons in a nine-trial review. Table III lists 42 participants for Boughton, 83 for Chapel and 81 for the Cooperative Group. Individual endpoint denominators may differ.
+- Window — One-year trials. The review lists the study periods in Table I.
+- Limits — Clinically documented illness extends beyond infections requiring hospital care. The same three trials contributed the major infection comparison.
 
 [Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
 
-Abstract · Abstract, meta-analysis of nine trials
+Article and tables · Tables I–III, Secondary outcomes and Figure 4, pp. 767–771.
+
+> Catalog note · Tables I–III identify the three trials contributing the infection comparisons. The Cooperative Group trial (PMID 2901668) and the Chapel myeloma trial (PMID 7909099) also appear individually in this atlas. Trial sizes in the review and the denominators for an individual endpoint can differ. Two trials compared doses. Among seven with a placebo or no-intervention control, the authors excluded two crossover trials from pooling. Eligible trials contributed different outcomes.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/17674354/Immunoglobulin_prophylaxis_in_chronic_lymphocytic_leukemia_and_multiple_myeloma_systematic_review_and_meta_analysis)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -28073,18 +28239,22 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-earlier-serious"></a>
 ### ig-meta-earlier-serious · Major infection in the earlier review
 
-**Risk ratio 0.45.** 95% CI 0.27–0.75.
+**Risk ratio 0.45.** 95% CI 0.27–0.75. I² = 31.1% across three trials.
 
 - Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Serious or severe illness · Pooled or reviewed reports · Broad infection grouping · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Immunoglobulin vs control
-- Denominator — Three of nine trials. Participant count unavailable in the abstract.
-- Window — Follow-up of the included trials, durations absent from the abstract
-- Limits — The abstract does not give a common definition of major infection. The later review applies separate eligibility criteria.
+- Denominator — Three of seven control comparisons in a nine-trial review. Table III lists 42 participants for Boughton, 83 for Chapel and 81 for the Cooperative Group. Individual endpoint denominators may differ.
+- Window — One-year trials. The review lists the study periods in Table I.
+- Limits — The review used admission or intravenous antibiotics to identify major illness. Table II shows how trial definitions varied. What one trial called serious could include moderate illness in another classification.
 
 [Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
 
-Abstract · Abstract, meta-analysis of nine trials
+Article and tables · Outcome definitions, Tables I–III, Primary outcomes and Figure 3, pp. 765–771.
+
+> Catalog note · Tables I–III identify the three trials contributing the infection comparisons. The Cooperative Group trial (PMID 2901668) and the Chapel myeloma trial (PMID 7909099) also appear individually in this atlas. Trial sizes in the review and the denominators for an individual endpoint can differ. Two trials compared doses. Among seven with a placebo or no-intervention control, the authors excluded two crossover trials from pooling. Eligible trials contributed different outcomes.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/17674354/Immunoglobulin_prophylaxis_in_chronic_lymphocytic_leukemia_and_multiple_myeloma_systematic_review_and_meta_analysis)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -28099,18 +28269,22 @@ Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoi
 <a id="ig-meta-earlier-mortality"></a>
 ### ig-meta-earlier-mortality · Death from any cause in the earlier review
 
-**Risk ratio 1.36.** 95% CI 0.58–3.19.
+**Risk ratio 1.36.** 95% CI 0.58–3.19. I² = 0% across two trials.
 
 - Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
 - Index · Acquired antibody deficiency · Clinical follow-up · Death or survival · Pooled or reviewed reports · No organism assigned · Therapy or care strategy · Pooled or mixed designs
 - Comparison — Immunoglobulin vs control
-- Denominator — Two of nine trials. Participant count unavailable in the abstract.
-- Window — Follow-up of the included trials, durations absent from the abstract
-- Limits — Death includes causes other than infection. The interval spans a substantial difference in either direction.
+- Denominator — Two of seven control comparisons in a nine-trial review. Table III lists 83 in the Chapel myeloma trial and 81 in the Cooperative Group leukemia trial. Boughton did not report survival.
+- Window — One year in both trials
+- Limits — The interval includes substantial differences in either direction. The set of trials with survival data is smaller than the set reporting infection.
 
 [Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
 
-Abstract · Abstract, meta-analysis of nine trials
+Article and tables · Primary outcomes, Figure 2 and Table III, pp. 766–771.
+
+> Catalog note · Tables I–III identify the three trials contributing the infection comparisons. The Cooperative Group trial (PMID 2901668) and the Chapel myeloma trial (PMID 7909099) also appear individually in this atlas. Trial sizes in the review and the denominators for an individual endpoint can differ. Two trials compared doses. Among seven with a placebo or no-intervention control, the authors excluded two crossover trials from pooling. Eligible trials contributed different outcomes.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/17674354/Immunoglobulin_prophylaxis_in_chronic_lymphocytic_leukemia_and_multiple_myeloma_systematic_review_and_meta_analysis)
 
 Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
 
@@ -28987,20 +29161,22 @@ Questions · [Allergic responses across tissues](ATLAS.md#grass-pollen) · [Alle
 <a id="mite-illness"></a>
 ### mite-illness · Respiratory infection episodes during allergen immunotherapy
 
-**The report gives 3.6 vs 5.4 respiratory episodes.** P = .01. No effect interval in the abstract.
+**3.6 versus 5.4 respiratory episodes in the abstract. The review also reports fewer episodes with immunotherapy.** P = .01. No effect interval in the abstract.
 
 - Retrospective treatment comparison · 33 children with house dust mite allergy and rhinitis, mean age 9.3 years · Clinical history
 - Index · Disease cohort · Clinical follow-up · Burden or frequency · Recorded clinical history · Syndrome without specified cause · Therapy or care strategy · Observational groups
 - Comparison — Mite allergen immunotherapy vs symptomatic medication alone
 - Denominator — 13 children receiving immunotherapy vs 20 receiving symptomatic care
 - Window — Three-year treatment comparison. The abstract does not specify the time unit of the episode summary.
-- Limits — The 20 controls, overall mean age and number of boys resemble those in PMID 26240793. Overlap is unclear. Treatment choice, recall and case definitions can affect the result. Keep the two study periods separate.
+- Limits — The review lists two series separately. The 20 controls, mean age and number of boys resemble those in PMID 26240793. Overlap is unclear. Treatment choice, recall and case definitions could influence both comparisons.
 
 [Barberi 2018](SOURCES.md#26605703) · PMID-26605703 · [PMID 26605703](https://pubmed.ncbi.nlm.nih.gov/26605703/)
 
-Abstract · Abstract, Methods and Results
+Abstract and secondary assessment tables · Abstract, Methods and Results. Systematic review, Table 2, retrospective series of 33 (reference 24).
 
-> Catalog note · Compare the shorter series in PMID 26240793. The reports share several participant characteristics. It is unclear whether either comparison group overlaps. No pooled participant count or episode rate is warranted.
+> Catalog note · Compare the shorter series in PMID 26240793. The reports share several participant characteristics. It is unclear whether either comparison group overlaps. No pooled participant count or episode rate is warranted. The systematic review lists the 2018 retrospective series with 33 children separately from the earlier 40-person prospective comparison. It confirms the direction of the reported association for 33 children. Exact estimates and P values for that series come from the abstract.
+
+> Checked against · [Systematic review, Table 2, separate Barberi studies, references 24 and 25](https://pmc.ncbi.nlm.nih.gov/articles/PMC7474513/#Tab2)
 
 Clinical setting · [Allergen exposure, avoidance and immunotherapy](SETTINGS.md#allergy)
 
@@ -29054,9 +29230,13 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration) ·
 
 [Koskela 2015](SOURCES.md#26032240) · OULU-SKIN · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/)
 
-Abstract · Abstract, opening of Results
+Article abstract and dissertation tables · Abstract for deaths during intensive care. Koskela dissertation, Table 6, Study II, for 30-day mortality and the full substudy denominator.
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
+
+> Catalog note · Study II in Koskela’s thesis. Table 6 counts the whole biopsy substudy. Tables 6 and 11 and section 5.2.1 have different denominators. Only the thesis reports the admission staining comparisons by subsequent survival used here. The admission type IV collagen counts differ between Table 11 (11 weak or absent of 15 assessed) and the 30-day survival analysis in section 5.2.1 (9 of 13). The text does not account for the two missing results.
+
+> Checked against · [Koskela dissertation, Study II, Tables 6 and 11 and section 5.2.1](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=52)
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
@@ -29082,19 +29262,21 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
 [Koskela 2017](SOURCES.md#27514616) · OULU-SKIN · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/)
 
-Article and table excerpts · Article abstract and thesis section 5.3.4, Table 15.
+Article abstract and dissertation tables · Article abstract and thesis section 5.3.4, Table 15.
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
 
 > Catalog note · The journal abstract and Study IV in the author’s thesis describe the same comparison. For nonsurvivors the thesis text gives 181.91 pg/mL and Table 15 prints 181.49. The rounded journal value agrees with the text.
 
-> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57)
+> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57) · [Koskela dissertation, Study IV, Tables 4, 6 and 12–13](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=53)
 
 Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
 
 [All-cause and attributed death](EVENTS.md#mortality) · Defines comparison groups
 
 [Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Follow-up · [Early local measurement and 30-day survival](FOLLOWUP.md#oulu-local-time)
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
@@ -30245,22 +30427,24 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 <a id="snds-one-year"></a>
 ### snds-one-year · Hospitalization for RSV-associated lower respiratory illness during a full year
 
-**There were 299 versus 899 hospitalizations among infants in the two groups. The weighted effectiveness estimate was 66%.** 95% CI 61–70%.
+**299 immunized and 899 unimmunized infants had a hospitalization. The weighted effectiveness estimate was 66%.** 95% CI 61–70%.
 
 - National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
 - Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
 - Comparison — Nirsevimab recipients and matched infants without recorded receipt
-- Denominator — The report gives 74,672 infants and 37,366 pairs in 2023. These totals disagree.
+- Denominator — 74,672 infants in 37,336 matched pairs per Figure 1. The abstract gives 37,366 pairs, inconsistent with its overall and sex-specific counts.
 - Window — First year following 2023 immunization
 - Limits — The cohort uses a different length of follow-up and selection from the earlier French report. Both draw on 2023 national records. Individual overlap is unresolved.
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract, first-year comparison in the 2023 cohort
+Abstract · Abstract for infants with admissions and effectiveness. Figure 1 caption for matched pairs and weighting.
 
-> Source note · The 2023 abstract gives 74,672 infants and 37,366 pairs. Twice that pair count is 74,732. The reported 19,633 male and 17,703 female immunized infants sum to 37,336, consistent with half the total under 1:1 matching. The source does not resolve the discrepancy. The 2024 counts agree.
+> Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30280,17 +30464,19 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 - National matched analysis extending observation through a second year · Infants born in metropolitan France before the 2023 campaign · National health records
 - Index · Passive immunization · Clinical follow-up · Health care use · Records, registry or codes · Viral · Community or other follow-up · Observational groups
 - Comparison — Infants who had received nirsevimab in 2023 versus matched comparators
-- Denominator — The 2023 birth cohort alone was followed into year two. The number still observed in that year is absent from the abstract.
-- Window — Second year of follow-up for the 2023 cohort
+- Denominator — 37,320 matched pairs from the 2023 birth cohort in the second year, per Figure 2. They came from 37,336 pairs in year one.
+- Window — September 1, 2024 to August 31, 2025, the second follow-up year for the 2023 cohort
 - Limits — This estimate leaves both lower and higher rates compatible with the data. It does not measure antibody concentration, establish equivalence or compare a second administration.
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2023 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract, second-year RSV hospitalization analysis
+Abstract · Abstract, second-year estimate and interval. Figure 2 caption for pairs, dates and inverse probability weighting.
 
-> Source note · The 2023 abstract gives 74,672 infants and 37,366 pairs. Twice that pair count is 74,732. The reported 19,633 male and 17,703 female immunized infants sum to 37,336, consistent with half the total under 1:1 matching. The source does not resolve the discrepancy. The 2024 counts agree.
+> Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30316,11 +30502,13 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2024 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract, first-year results for the 2024 cohort
+Abstract · Abstract for infants with admissions and effectiveness. Figure 1 caption for the separate 2024 matched cohort.
 
-> Source note · The 2023 abstract gives 74,672 infants and 37,366 pairs. Twice that pair count is 74,732. The reported 19,633 male and 17,703 female immunized infants sum to 37,336, consistent with half the total under 1:1 matching. The source does not resolve the discrepancy. The 2024 counts agree.
+> Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30346,11 +30534,13 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 
 [Gabet 2026](SOURCES.md#42573985) · FR-SNDS-RSV-2024 · [PMID 42573985](https://pubmed.ncbi.nlm.nih.gov/42573985/)
 
-Abstract · Abstract, first-year bacterial ear, nose and throat comparison in 2024
+Abstract · Abstract, first-year ear, nose and throat result in 2024. Figure 1 caption for matching and weighting.
 
-> Source note · The 2023 abstract gives 74,672 infants and 37,366 pairs. Twice that pair count is 74,732. The reported 19,633 male and 17,703 female immunized infants sum to 37,336, consistent with half the total under 1:1 matching. The source does not resolve the discrepancy. The 2024 counts agree.
+> Source note · The 2023 abstract lists 37,366 pairs. Figure 1 gives 37,336, consistent with 74,672 infants and with the 19,633 male and 17,703 female immunized infants. We use the figure count and retain the discrepancy. Figure 2 reports 37,320 pairs in year two.
 
-> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition.
+> Catalog note · PubMed lists a future PubMed Central release for PMC13458943 on 10 August 2027. The archive identifier provides no additional results for this edition. The figure captions confirm population sizes and distinguish matching from subsequent weighting. They do not provide the event counts, effect estimates or confidence intervals recorded from the abstract.
+
+> Checked against · [Figure 1, year-one matched cohorts and weighting](https://www.researchgate.net/figure/Forest-Plots-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig1_412093811) · [Figure 2, year-two matched cohort and dates](https://www.researchgate.net/figure/Forest-Plot-of-Hazard-Ratios-of-Hospitalization-for-Respiratory-Syncytial-Virus_fig2_412093811)
 
 Clinical setting · [Infant passive immunization](SETTINGS.md#infant-passive)
 
@@ -30363,18 +30553,22 @@ Questions · [Infancy and the next season](ATLAS.md#infant-seasons)
 <a id="tc-hk-fever"></a>
 ### tc-hk-fever · Fever during neutropenia in a regimen subgroup
 
-**Febrile neutropenia occurred in 7.95% and 5.33% of the two support groups versus 21.69% without support. The reported odds ratios were 0.31 and 0.20.** P &lt; 0.001 for each comparison with no support. Confidence intervals are absent from the abstract.
+**Febrile neutropenia occurred in 7.95% and 5.33% of the two support groups versus 21.69% without support. The reported odds ratios were 0.31 and 0.20.** 95% CIs 0.17–0.57 and 0.09–0.44 on the slide. The abstract gives P &lt; 0.001 for each comparison with no support.
 
 - Retrospective study based on hospital dispensing records · Patients with breast cancer receiving docetaxel-containing chemotherapy in Hong Kong · Clinical records
 - Index · Disease cohort · Clinical follow-up · Indirect indicator · Records, registry or codes · Syndrome without specified cause · Therapy or care strategy · Observational groups
 - Comparison — Two recorded durations of primary growth-factor support, each compared with no primary support in this regimen
-- Denominator — 3,916 people across five regimens. The abstract does not give group sizes for docetaxel with cyclophosphamide.
+- Denominator — 855 received docetaxel and cyclophosphamide among 2,518 eligible patients. The database search identified 3,916 before exclusions. Counts by support group are missing.
 - Window — Chemotherapy courses recorded during 2014–2016
-- Limits — The groups received four or five days and seven days, respectively. This is not a randomized comparison of schedules and the abstract does not specify the fever and count thresholds.
+- Limits — Groups received four or five days and seven days of support, respectively. A direct comparison of the durations was imprecise (odds ratio 0.65, 95% CI 0.34–1.24). Assignment was observational and the comparison cannot establish equivalence.
 
 [Lee 2020](SOURCES.md#31832822) · PMID-31832822 · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/)
 
-Abstract · Abstract, methods and docetaxel with cyclophosphamide results
+Abstract and conference results · Abstract, regimen-specific results. Lee presentation, slide 3, flow diagram, TC column and chart.
+
+> Catalog note · The presenter’s flow diagram starts with 3,916 dispensing records and ends with 2,518 included across five regimens. It identifies 855 in the docetaxel and cyclophosphamide group. The slide gives the same percentages and odds ratios for that group as the paper. Hospitalization is reported across regimens.
+
+> Checked against · [Lee, Hong Kong Hospital Authority Convention 2019, slides 2–4](https://d1j0dbg7fhovrj.cloudfront.net/assets/haconvention2019/editorimages/1561342390F_P6.19.pdf#page=3)
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
@@ -30389,18 +30583,22 @@ Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 <a id="tc-hk-admit"></a>
 ### tc-hk-admit · Hospital use among patients who developed febrile neutropenia
 
-**The report states that 3.27% of cases were not hospitalized. Mean time to first hospitalization was 8.21 days.** SD 2.44 days. The exact reference date is unclear from the abstract.
+**The abstract reports that 3.27% of cases avoided hospitalization. Slide 4 rounds the proportion hospitalized to 97%. Mean time to first admission in the abstract was 8.21 days.** SD 2.44 days in the abstract. The presentation gives times by support group. The reference date is unclear.
 
 - Retrospective study based on hospital dispensing records · Patients with breast cancer receiving docetaxel-containing chemotherapy in Hong Kong · Hospital records
 - Index · Disease cohort · Clinical follow-up · Health care use · Records, registry or codes · Syndrome without specified cause · Course in diagnosed cases · Descriptive follow-up
 - Comparison — Cases managed in hospital versus outside hospital
-- Denominator — Cases across five chemotherapy regimens. The abstract reports 3,916 patients overall but no total number of cases.
+- Denominator — Febrile neutropenia cases among 2,518 included patients across five regimens. Neither source supplies the full case denominator.
 - Window — During the study, 2014–2016
-- Limits — The denominator includes only people with the syndrome and spans several regimens. A percentage of cases cannot be compared directly with admissions per randomized patient.
+- Limits — Only those who developed the syndrome contribute. The admission proportion cannot be compared directly with admissions per randomized patient.
 
 [Lee 2020](SOURCES.md#31832822) · PMID-31832822 · [PMID 31832822](https://pubmed.ncbi.nlm.nih.gov/31832822/)
 
-Abstract · Abstract, hospitalization results
+Abstract and conference results · Abstract, hospitalization results. Lee presentation, slides 3–4, study flow and hospital outcomes.
+
+> Catalog note · The presenter’s flow diagram starts with 3,916 dispensing records and ends with 2,518 included across five regimens. It identifies 855 in the docetaxel and cyclophosphamide group. The slide gives the same percentages and odds ratios for that group as the paper. Hospitalization is reported across regimens.
+
+> Checked against · [Lee, Hong Kong Hospital Authority Convention 2019, slides 2–4](https://d1j0dbg7fhovrj.cloudfront.net/assets/haconvention2019/editorimages/1561342390F_P6.19.pdf#page=3)
 
 Clinical setting · [Supportive care during chemotherapy for breast cancer](SETTINGS.md#chemotherapy)
 
@@ -32821,7 +33019,7 @@ Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-art
 <a id="ana-safety"></a>
 ### ana-safety · Serious infection during the blinded safety comparison
 
-**2.1% versus 0.4% had a serious infectious episode. The authors attributed no deaths to infection.** The abstract gives percentages without a comparative interval. The smaller control arm had few events.
+**23/1,116 (2.1%) versus 1/283 (0.4%) had a serious infectious episode. The authors attributed no deaths to infection.** The sponsor reports a 95% CI of 1.3%–3.1% for the anakinra group. It is a single-group interval. One event occurred in the smaller placebo arm.
 
 - Randomized blinded safety trial with concomitant therapies permitted · Patients with rheumatoid arthritis, including substantial comorbidity and varied background treatment · Safety follow-up
 - Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
@@ -32832,7 +33030,11 @@ Questions · [Different signs of improvement in arthritis](ATLAS.md#anakinra-art
 
 [Fleischmann 2003](SOURCES.md#12687534) · ANAKINRA-RA-SAFETY · [PMID 12687534](https://pubmed.ncbi.nlm.nih.gov/12687534/)
 
-Abstract · Abstract, treated safety population and serious infectious episodes
+Abstract and regulatory table · Article abstract, treated population and deaths. Sponsor briefing for study 990757, Table 11 and Table 19, p. 37, all serious infections.
+
+> Catalog note · Sponsor briefing hosted by FDA, study 990757. Tables 11 and 19 cover the safety population. The published abstract accounts for 15 randomized patients who never received study drug.
+
+> Checked against · [FDA archive, sponsor briefing, Tables 11 and 19](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2001/103950-0_Kineret_Medr.PDF#page=38)
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
@@ -32945,18 +33147,22 @@ Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-ar
 <a id="pawar-serious"></a>
 ### pawar-serious · Hospitalization for serious infection during later-line arthritis therapy
 
-**Combined hazard ratio 1.05 for the composite of serious bacterial, viral and opportunistic infections.** 95% CI 0.95 to 1.16.
+**618 versus 1,155 serious infections, or 4.68 versus 3.99 per 100 person-years. Pooled hazard ratio 1.05.** 95% CI 0.95–1.16. With follow-up capped at 180 days under the alternative exposure definition, the hazard ratio was 1.04 (95% CI 0.91–1.20).
 
 - Observational new-user comparison with propensity matching within each database and pooled hazard ratios · Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib · Hospital claims
 - Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Several specified classes · Therapy or care strategy · Observational groups
 - Comparison — Starting tocilizumab versus a TNF inhibitor after earlier therapy
-- Denominator — 16,074 matched tocilizumab initiators and 33,109 TNF inhibitor initiators
+- Denominator — 16,074 tocilizumab initiators and 33,109 TNF inhibitor initiators in the matched comparison, contributing 13,198 versus 28,950 person-years.
 - Window — US insurance data spanning 2010 to 2015 or 2011 to 2015 by database
-- Limits — The interval includes no difference. The study used an active comparator, but indication, disease activity and earlier therapy can still influence the choice.
+- Limits — The primary comparison used time on treatment. Summing events across databases and comparing crude rates ignores the matching and analysis within each database. Residual confounding remains possible.
 
 [Pawar 2019](SOURCES.md#30679153) · PAWAR-US-RA · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/)
 
-Abstract · Abstract, pooled primary comparison
+Article and tables · Table 2, pooled rows for both exposure definitions.
+
+> Catalog note · Tables 2 and 4 compare tocilizumab with TNF inhibitors. Table 3 uses a new match to abatacept. The same databases contributed to both comparisons. Overall events divided by person-time do not reproduce a pooled database-specific hazard ratio.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/330644124_Risk_of_serious_infections_in_tocilizumab_versus_other_biologic_drugs_in_patients_with_rheumatoid_arthritis_A_multidatabase_cohort_study)
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
@@ -32969,18 +33175,22 @@ Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-ar
 <a id="pawar-bacterial"></a>
 ### pawar-bacterial · Serious bacterial infection during later-line arthritis therapy
 
-**The reported hazard ratio for serious bacterial infection was 1.19.** 95% CI 1.07 to 1.33.
+**522 versus 865 serious bacterial infections, or 3.95 versus 2.97 per 100 person-years. Pooled hazard ratio 1.19.** 95% CI 1.07 to 1.33.
 
 - Observational new-user comparison with propensity matching within each database and pooled hazard ratios · Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib · Hospital claims
 - Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Bacterial · Therapy or care strategy · Observational groups
 - Comparison — Starting tocilizumab versus a TNF inhibitor after earlier therapy
-- Denominator — 16,074 matched tocilizumab initiators and 33,109 TNF inhibitor initiators
+- Denominator — 16,074 tocilizumab initiators and 33,109 TNF inhibitor initiators, contributing 13,221 versus 29,114 person-years for this outcome.
 - Window — US insurance data spanning 2010 to 2015 or 2011 to 2015 by database
-- Limits — The bacterial subset is part of the broader infection question, with additional outcomes also examined. Claims alone cannot resolve the clinical cause of every event.
+- Limits — The bacterial comparison uses the same matched people but different outcome-specific follow-up. It overlaps the broader composite. Claims cannot resolve the clinical cause of every event.
 
 [Pawar 2019](SOURCES.md#30679153) · PAWAR-US-RA · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/)
 
-Abstract · Abstract, serious bacterial component
+Article and tables · Table 4, secondary outcomes, serious bacterial infection.
+
+> Catalog note · Tables 2 and 4 compare tocilizumab with TNF inhibitors. Table 3 uses a new match to abatacept. The same databases contributed to both comparisons. Overall events divided by person-time do not reproduce a pooled database-specific hazard ratio.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/330644124_Risk_of_serious_infections_in_tocilizumab_versus_other_biologic_drugs_in_patients_with_rheumatoid_arthritis_A_multidatabase_cohort_study)
 
 Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 
@@ -33038,7 +33248,7 @@ Questions · [Two vaccine probes during IL-6 receptor treatment](ATLAS.md#visara
 
 Abstract and regulatory table · Article abstract and DailyMed Table 7, viral and fungal totals, reference 4. Cochrane, Cooperative CLL 1988.
 
-> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided.
+> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [DailyMed, Gammagard S/D, February 2025, Table 7 and reference 4](https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=bf8df9fd-bfdd-47c2-84d2-d91e50947bf6&type=pdf) · [Cochrane study characteristics, Cooperative CLL 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/)
 
@@ -34718,11 +34928,15 @@ Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baf
 - Comparison — New treatments in clinical practice
 - Denominator — 1,048 people, including 746 on rituximab, 119 on belimumab and 183 on standard therapy, contributing 1,002.7 person-years
 - Window — First 12 months of therapy
-- Limits — Events required intravenous antibiotics, admission, resulting morbidity or death. Group sizes differ and some patients had repeated events.
+- Limits — Of 1,383 recruits, 335 were excluded, including 137 with incomplete information and 176 with previous rituximab. A serious event involved intravenous antibiotics, admission, morbidity or death. Some people had repeated events.
 
 [Rodziewicz 2023](SOURCES.md#38251591) · BILAG-BR · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/)
 
-Abstract · Abstract, registry definition and event counts
+Article and table excerpts · Results, recruitment and serious events, Tables 1–2. Article abstract for incidence interval.
+
+> Catalog note · The article Results and Tables 1–2 were checked against a publicly displayed copy. Its table formatting truncates some digits. The reported ratios and intervals were read in the surrounding article text and abstract.
+
+> Checked against · [Article text and Tables 1–2, public excerpt](https://www.studocu.com/pe/document/universidad-continental/clinica-medica-1/lupus-2-ingles-2-lupus/68524798)
 
 Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
 
@@ -34742,11 +34956,15 @@ Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subset
 - Comparison — Each biologic relative to standard therapy in a repeated-event model
 - Denominator — 1,048 included across three treatment groups. Five belimumab recipients had a serious infection.
 - Window — First 12 months of treatment
-- Limits — Wide treatment intervals and differences in patient selection limit comparisons. The immunoglobulin association does not establish mediation of either drug effect.
+- Limits — The median baseline activity score was 6 with standard therapy, 8 with rituximab and 12 with belimumab. Differences in who received treatment and wide intervals limit the comparison. The IgG association does not establish mediation.
 
 [Rodziewicz 2023](SOURCES.md#38251591) · BILAG-BR · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/)
 
-Abstract · Abstract, adjusted multiple-failure analysis
+Article and table excerpts · Statistical analysis and Results around Table 2 for treatment comparisons. Article abstract for the overall IgG model.
+
+> Catalog note · The article Results and Tables 1–2 were checked against a publicly displayed copy. Its table formatting truncates some digits. The reported ratios and intervals were read in the surrounding article text and abstract.
+
+> Checked against · [Article text and Tables 1–2, public excerpt](https://www.studocu.com/pe/document/universidad-continental/clinica-medica-1/lupus-2-ingles-2-lupus/68524798)
 
 Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
 
@@ -35243,6 +35461,10 @@ Questions · [Who contributes to late follow-up?](ATLAS.md#care-late)
 [Joyce 1980](SOURCES.md#7435511) · JOYCE1980-FELTY · [PMID 7435511](https://pubmed.ncbi.nlm.nih.gov/7435511/)
 
 Abstract · Abstract, infection history and skin exudate cellularity
+
+> Catalog note · A later review attributes impaired production and no detected abnormal margination to the same 19 patients. It also describes disagreement across other series. The marrow precursor count, rates of release and disappearance, and comparison by prior infection history still rely on the original abstract.
+
+> Checked against · [Review of Felty syndrome, pp. 132–133, reference 59](https://doi.org/10.1016/0049-0172(91)90002-H) · [Review text, neutropenia section and reference 59](https://www.academia.edu/19871553/Feltys_and_pseudo_Feltys_syndromes)
 
 Clinical setting · [Felty syndrome and symptomatic infection](SETTINGS.md#felty)
 
@@ -36135,18 +36357,22 @@ Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promo
 <a id="kamya-total"></a>
 ### kamya-total · Clinical treatment failure in adults
 
-**The reported hazard ratio was 3.28. The authors did not find the same pattern in children.** 95% CI 1.25–8.59 for the adult estimate.
+**Adult cumulative risk of clinical failure reached 20% vs 7% by day 28. The adjusted hazard ratio was 3.28 in adults and 1.21 in younger participants.** 95% CI 1.25–8.59 in adults and 0.75–1.96 below age 18.
 
 - HIV status compared within trials assigning antimalarial treatment · Patients with uncomplicated malaria at seven sites in Uganda · Clinical treatment follow-up
 - Index · Acquired immune change · Clinical follow-up · Response to treatment · Clinical and laboratory criteria · Parasitic · Established immune alteration · Observational groups
-- Comparison — Adults with HIV vs without HIV during malaria treatment
-- Denominator — 163 adults, of whom 31% had HIV. The full study also included 1,802 people under 18.
+- Comparison — HIV present vs absent within each age stratum, adjusting for age and randomized treatment group
+- Denominator — 163 adults, 50 with HIV and 113 without. A separate analysis included 1,802 participants under 18, 45 with HIV and 1,757 without.
 - Window — 28 days after treatment
-- Limits — The trial randomized malaria therapy. HIV status was an observational comparison, and the abstract does not give subgroup event counts.
+- Limits — The trial randomized malaria therapy. HIV status was observational. Different levels of statistical significance in the age groups do not establish a difference between groups.
 
 [Kamya 2006](SOURCES.md#16323126) · KAMYA2006-UGANDA · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/)
 
-Abstract · Publisher abstract, Methods and Results by age and cause of failure
+Article and tables · Tables 1–2, pp. 12–13. Results and Figure 3 for cumulative risk.
+
+> Catalog note · Table 2 gives age-stratified estimates adjusted for age and treatment group. The day-28 percentages come from the cumulative risk analysis. The comparison by HIV status is observational.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/60996088/Effect_of_HIV_1_infection_on_antimalarial_treatment_outcomes_in_Uganda_a_population_based_study)
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
@@ -36159,18 +36385,22 @@ Questions · [Interpreting a return of malaria](ATLAS.md#malaria-return)
 <a id="kamya-cause"></a>
 ### kamya-cause · Classification of treatment failure in adults
 
-**The hazard ratio for clinical failure attributed to a new infection was 6.35. For recrudescence it was 1.51.** 95% CIs 1.64–24.5 and 0.27–8.58.
+**Adjusted hazard ratios for a new infection and for recrudescence were 6.35 and 1.51 in adults. In younger participants they were 0.94 and 1.67.** 95% CIs for new infection and recrudescence were 1.64–24.5 and 0.27–8.58 in adults, 0.47–1.89 and 0.86–3.26 below age 18.
 
 - HIV status compared within trials assigning antimalarial treatment · Patients with uncomplicated malaria at seven sites in Uganda · Clinical treatment follow-up
 - Index · Acquired immune change · Clinical follow-up · Recurrence or reinfection · Clinical and laboratory criteria · Parasitic · Established immune alteration · Observational groups
-- Comparison — Adults with HIV vs without HIV during malaria treatment
-- Denominator — 163 adults, of whom 31% had HIV. The full study also included 1,802 people under 18.
+- Comparison — HIV present vs absent within each age stratum, adjusting for age and randomized treatment group
+- Denominator — 163 adults, 50 with HIV and 113 without. A separate analysis included 1,802 participants under 18, 45 with HIV and 1,757 without.
 - Window — 28 days after treatment
-- Limits — These intervals are wide. The two estimates cannot establish an interaction without a direct comparison. The summary does not give antiretroviral or prophylaxis strata.
+- Limits — The wide intervals and possible misclassification of the cause of recurrence limit inference. Comparing point estimates alone cannot establish an interaction.
 
 [Kamya 2006](SOURCES.md#16323126) · KAMYA2006-UGANDA · [PMID 16323126](https://pubmed.ncbi.nlm.nih.gov/16323126/)
 
-Abstract · Publisher abstract, Methods and Results by age and cause of failure
+Article and tables · Tables 1–2, pp. 12–13. Results and Figure 3 for cumulative risk.
+
+> Catalog note · Table 2 gives age-stratified estimates adjusted for age and treatment group. The day-28 percentages come from the cumulative risk analysis. The comparison by HIV status is observational.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/60996088/Effect_of_HIV_1_infection_on_antimalarial_treatment_outcomes_in_Uganda_a_population_based_study)
 
 Clinical setting · [HIV care and malaria follow-up in Uganda](SETTINGS.md#hiv-malaria)
 
@@ -36897,20 +37127,22 @@ Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacter
 <a id="kp-rate-ntm"></a>
 ### kp-rate-ntm · Nontuberculous mycobacterial disease after starting a TNF inhibitor
 
-**18 treated people developed disease. Reported rates per 100,000 person-years were 74 during exposure, 19.2 with unexposed rheumatoid arthritis and 4.1 in the general population.** 95% CI 37–111 for the exposed rate.
+**18 treated people developed disease after starting treatment. Reported rates per 100,000 person-years were 74 during exposure, 19.2 with unexposed rheumatoid arthritis and 4.1 in the general population.** 95% CIs per 100,000 person-years were 37–111, 14.2–25.0 and 3.9–4.4, respectively.
 
 - Health system cohort with electronic case finding and contextual background rates · Northern California patients treated for inflammatory conditions. 60% had rheumatoid arthritis. · Clinical and pharmacy records
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
 - Comparison — Treated inflammatory disease cohort vs background rates in arthritis without TNF inhibition and the general population
-- Denominator — 8,418 treated people. The abstract does not give person-time by group.
+- Denominator — 8,418 treated people. The available table gives rates without group person-time.
 - Window — Exposure during 2000–2008
-- Limits — The treated cohort includes conditions other than arthritis. The two background rates answer different questions. Neither supplies an exchangeable untreated group for the whole treated population.
+- Limits — The incidence comparison concerns exposed time. The number of cases after starting treatment cannot supply its denominator. Neither background group accounts for the full mix of indications.
 
 [Winthrop 2013](SOURCES.md#22523429) · WINTHROP2013-INCIDENCE · [PMID 22523429](https://pubmed.ncbi.nlm.nih.gov/22523429/)
 
-Abstract · Abstract, exposed and background incidence rates for nontuberculous mycobacterial disease
+Abstract and secondary assessment tables · Abstract, Results. Andréjak lecture, Winthrop crude incidence table, all users, unexposed rheumatoid arthritis and general population.
 
-> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants.
+> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants. The reproduced Winthrop table confirms all three crude rates and their intervals for each disease. Event counts come from the abstract. Cases identified after starting treatment may extend beyond the exposure period used for incidence. The table cannot establish which events entered the rates.
+
+> Checked against · [Andréjak, 2024 lecture, Winthrop crude incidence table](https://www.infectiologie.com/UserFiles/File/formation/desc/2024/seminaire-octobre-2024/t30-vend-04.10/conf-3-mycobacteries-c-andrejak.pdf#page=38)
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
@@ -36923,20 +37155,22 @@ Questions · [Which records count as mycobacterial disease?](ATLAS.md#mycobacter
 <a id="kp-rate-tb"></a>
 ### kp-rate-tb · Tuberculosis after starting a TNF inhibitor
 
-**16 treated people developed disease. Reported rates per 100,000 person-years were 49 during exposure, 8.7 with unexposed rheumatoid arthritis and 2.8 in the general population.** 95% CI 18–79 for the exposed rate.
+**16 treated people developed disease after starting treatment. Reported rates per 100,000 person-years were 49 during exposure, 8.7 with unexposed rheumatoid arthritis and 2.8 in the general population.** 95% CIs per 100,000 person-years were 18–79, 5.3–13.2 and 2.6–3.0, respectively.
 
 - Health system cohort with electronic case finding and contextual background rates · Northern California patients treated for inflammatory conditions. 60% had rheumatoid arthritis. · Clinical and pharmacy records
 - Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Mycobacterial · Therapy or care strategy · Observational groups
 - Comparison — Treated inflammatory disease cohort vs background rates in arthritis without TNF inhibition and the general population
-- Denominator — 8,418 treated people. The abstract does not give person-time by group.
+- Denominator — 8,418 treated people. The available table gives rates without group person-time.
 - Window — Exposure during 2000–2008
-- Limits — The treated cohort includes conditions other than arthritis. The two background rates answer different questions. Neither supplies an exchangeable untreated group for the whole treated population.
+- Limits — The incidence comparison concerns exposed time. The number of cases after starting treatment cannot supply its denominator. Neither background group accounts for the full mix of indications.
 
 [Winthrop 2013](SOURCES.md#22523429) · WINTHROP2013-INCIDENCE · [PMID 22523429](https://pubmed.ncbi.nlm.nih.gov/22523429/)
 
-Abstract · Abstract, exposed and background incidence rates for tuberculosis
+Abstract and secondary assessment tables · Abstract, Results. Andréjak lecture, Winthrop crude incidence table, all users, unexposed rheumatoid arthritis and general population.
 
-> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants.
+> Catalog note · The 2000–2008 Northern California setting overlaps the record-validation analysis in PMID 21351303. This analysis identified more treated participants. The reproduced Winthrop table confirms all three crude rates and their intervals for each disease. Event counts come from the abstract. Cases identified after starting treatment may extend beyond the exposure period used for incidence. The table cannot establish which events entered the rates.
+
+> Checked against · [Andréjak, 2024 lecture, Winthrop crude incidence table](https://www.infectiologie.com/UserFiles/File/formation/desc/2024/seminaire-octobre-2024/t30-vend-04.10/conf-3-mycobacteries-c-andrejak.pdf#page=38)
 
 Clinical setting · [Mycobacterial diagnoses during TNF inhibition](SETTINGS.md#mycobacterial-treatment)
 
@@ -37883,20 +38117,22 @@ Questions · [Control of inflammatory flares](ATLAS.md#fever-control)
 <a id="props-deaths"></a>
 ### props-deaths · Deaths attributed to pneumococcal septicemia
 
-**No deaths from pneumococcal septicemia were reported among 105 children in the penicillin group and three occurred among 110 on placebo.** Three attributed deaths in total. No effect interval reported in the abstract.
+**No deaths from pneumococcal septicemia were reported among 105 children in the penicillin group and three occurred among 110 on placebo.** The review reports a pneumococcal death odds ratio of 0.15 (95% CI 0.01–2.85).
 
 - Double-blind randomized prevention trial · Children under three years with sickle cell anemia · Clinical follow-up
 - Index · Inborn disorder · Clinical follow-up · Death or survival · Defined study endpoint · Bacterial · Assigned prevention or vaccine · Randomized groups
 - Comparison — Penicillin versus placebo
-- Denominator — 105 children assigned prevention and 110 placebo
+- Denominator — 105 children in the penicillin group and 110 in the placebo group. The review distinguishes 215 analyzed from 219 recruited.
 - Window — Mean 15 months, stopped eight months early
-- Limits — The deaths occurred within the same trial that assessed septicemia. An observed zero in one group does not establish absence of risk. This result does not represent all-cause death.
+- Limits — The three deaths occurred in the same cohort as the infection endpoint. A further placebo death from another infection is outside the cause-specific comparison. The interval is wide.
 
 [Gaston 1986](SOURCES.md#3086721) · PROPS · [PMID 3086721](https://pubmed.ncbi.nlm.nih.gov/3086721/)
 
-Abstract · Abstract, deaths by random assignment
+Abstract and secondary assessment tables · Trial abstract and Cochrane, Deaths, initiation versus placebo, PROPS 1986 paragraph. The cause-specific analysis is described separately from the graph.
 
 > Source note · The Cochrane review describes some participants in both PROPS and PROPS II. The trials address initiation and later continuation in different age groups. The overlap count is unresolved.
+
+> Catalog note · PROPS 1986 and the later withdrawal study are different trials. The Cochrane study table lists 219 recruited, four withdrawals after diagnostic revision and 215 in the comparison. The review narrative is inconsistent about withdrawals. The article groups total 215.
 
 > Checked against · [Cochrane review, Description of studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC6485662/)
 
@@ -40976,7 +41212,7 @@ Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
 
 Regulatory results table · DailyMed, Gammagard S/D, Table 7, final row. Reference 4 identifies the trial.
 
-> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided.
+> Catalog note · 84 people were randomized. The Cochrane study table records three exclusions. The regulatory results table covers 81 participants, 41 versus 40. It confirms 23 versus 42 bacterial episodes. The original pilot extraction describes what the abstract alone provided. This trial also contributes to the pooled results of PMID 19330654.
 
 > Checked against · [DailyMed, Gammagard S/D, February 2025, Table 7 and reference 4](https://dailymed.nlm.nih.gov/dailymed/getFile.cfm?setid=bf8df9fd-bfdd-47c2-84d2-d91e50947bf6&type=pdf) · [Cochrane study characteristics, Cooperative CLL 1988](https://pmc.ncbi.nlm.nih.gov/articles/PMC10936547/)
 
@@ -41097,6 +41333,404 @@ Clinical setting · [Kidney failure and dialysis](SETTINGS.md#renal-replacement)
 Questions · [Antibody persistence during dialysis](ATLAS.md#dialysis-persistence)
 
 [Measurement index and dictionary terms](MEASURES.md#desmyter-review-infection)
+
+<a id="varicella-community"></a>
+### varicella-community · Varicella after community exposure
+
+**17 cases versus 60. The reported average annual rates were 0.2% versus 0.8%.** The table provides no interval for a direct comparison of the two schedules.
+
+- Randomized vaccine study with annual clinical surveillance · Children aged 12 months to 12 years without a history of chickenpox at enrollment · Annual clinical follow-up
+- Index · Vaccinated cohort · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Two varicella vaccine doses versus one
+- Denominator — 1,017 after two doses and 1,104 after one in the community analysis
+- Window — Ten years of surveillance, 1993–2003
+- Limits — The exposure analysis uses a subset of the original study. The reported efficacy figures use historical rates in susceptible children. These cases cannot be added to the cumulative trial result.
+
+[Kuter 2004](SOURCES.md#14872179) · VARICELLA-1991 · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/)
+
+Secondary assessment tables · CDC review, Table 3, Kuter 2004, observed study groups and cases.
+
+> Catalog note · This earlier US study is distinct from the European trial. The report and CDC review give 7.3% after one dose, while the product information gives 7.5%. The year-nine antibody summaries differ as well. The published counts by exposure and randomized totals do not resolve the discrepancy. The CDC describes the six-week threshold percentages within two-dose recipients. It compares schedules for disease and reports a separate year-nine threshold analysis.
+
+> Checked against · [CDC review, reference 85, Tables 2–4 and antibody persistence](https://www.cdc.gov/mmwr/PDF/rr/rr5604.pdf) · [VARIVAX product information, sections 14.1 and 14.3, reference 13](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=524cf052-e90e-4595-af0a-608edbe9bd31&type=display)
+
+Clinical setting · [Childhood vaccination against varicella](SETTINGS.md#varicella)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-community)
+
+<a id="varicella-home"></a>
+### varicella-home · Varicella after household exposure
+
+**Three cases versus eight. The review reports rates of 3.1% and 8.5%, respectively.** The table provides no interval for a direct comparison of the two schedules.
+
+- Randomized vaccine study with annual clinical surveillance · Children aged 12 months to 12 years without a history of chickenpox at enrollment · Annual clinical follow-up
+- Index · Vaccinated cohort · Clinical follow-up · New event · Surveillance · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Two varicella vaccine doses versus one
+- Denominator — 96 children with household exposure after two doses and 94 after one
+- Window — Ten years of surveillance, 1993–2003
+- Limits — The exposure analysis uses a subset of the original study. The reported efficacy figures use historical rates in susceptible children. These cases cannot be added to the cumulative trial result.
+
+[Kuter 2004](SOURCES.md#14872179) · VARICELLA-1991 · [PMID 14872179](https://pubmed.ncbi.nlm.nih.gov/14872179/)
+
+Secondary assessment tables · CDC review, Table 4, Kuter 2004, observed study groups and cases.
+
+> Catalog note · This earlier US study is distinct from the European trial. The report and CDC review give 7.3% after one dose, while the product information gives 7.5%. The year-nine antibody summaries differ as well. The published counts by exposure and randomized totals do not resolve the discrepancy. The CDC describes the six-week threshold percentages within two-dose recipients. It compares schedules for disease and reports a separate year-nine threshold analysis.
+
+> Checked against · [CDC review, reference 85, Tables 2–4 and antibody persistence](https://www.cdc.gov/mmwr/PDF/rr/rr5604.pdf) · [VARIVAX product information, sections 14.1 and 14.3, reference 13](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=524cf052-e90e-4595-af0a-608edbe9bd31&type=display)
+
+Clinical setting · [Childhood vaccination against varicella](SETTINGS.md#varicella)
+
+[Varicella and herpes zoster](EVENTS.md#vzv) · Reported finding
+
+Questions · [Sustaining antibody production](ATLAS.md#secretion-persistence)
+
+[Measurement index and dictionary terms](MEASURES.md#varicella-home)
+
+<a id="swiss-any-hearing"></a>
+### swiss-any-hearing · Any hearing loss
+
+**3/60 versus 8/55. Risk ratio 0.34.** Study-specific 95% CI 0.10–1.23.
+
+- Randomized double-blind adjunctive treatment trial · Infants and children with acute bacterial meningitis in Switzerland · Neurologic and hearing follow-up
+- Index · Disease cohort · Clinical follow-up · Organ complication · Clinical assessment · Bacterial · Course in diagnosed cases · Randomized groups
+- Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
+- Denominator — 60 with dexamethasone and 55 with placebo
+- Window — Follow-up assessment as classified by the review. The study row does not specify a single test date.
+- Limits — Severe loss is a subset of any hearing loss. Hearing and other neurological outcomes can occur in the same child.
+
+[Brouwer 2015](SOURCES.md#26362566) · SWISS-MENINGITIS · [PMID 26362566](https://pubmed.ncbi.nlm.nih.gov/26362566/)
+
+Systematic review and study-level tables · Cochrane CD004405, analysis 2.3, Schaad 1993 row, and outcome definitions.
+
+> Catalog note · The entries here use the Wald 1995 and Schaad 1993 rows in the systematic review, with each trial’s original identifier. The review separated hearing from other neurological outcomes and used endpoint-specific denominators. Study rows and the original reports concern the same children.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#swiss-any-hearing)
+
+<a id="swiss-severe-hearing"></a>
+### swiss-severe-hearing · Severe hearing loss
+
+**2/60 versus 4/55. Risk ratio 0.46.** Study-specific 95% CI 0.09–2.40.
+
+- Randomized double-blind adjunctive treatment trial · Infants and children with acute bacterial meningitis in Switzerland · Neurologic and hearing follow-up
+- Index · Disease cohort · Clinical follow-up · Organ complication · Clinical assessment · Bacterial · Course in diagnosed cases · Randomized groups
+- Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
+- Denominator — 60 with dexamethasone and 55 with placebo
+- Window — Follow-up assessment as classified by the review. The study row does not specify a single test date.
+- Limits — The review classifies bilateral loss greater than 60 dB or use of bilateral hearing aids as severe. These children also contribute to the any-loss outcome.
+
+[Brouwer 2015](SOURCES.md#26362566) · SWISS-MENINGITIS · [PMID 26362566](https://pubmed.ncbi.nlm.nih.gov/26362566/)
+
+Systematic review and study-level tables · Cochrane CD004405, analysis 2.2, Schaad 1993 row, and outcome definitions.
+
+> Catalog note · The entries here use the Wald 1995 and Schaad 1993 rows in the systematic review, with each trial’s original identifier. The review separated hearing from other neurological outcomes and used endpoint-specific denominators. Study rows and the original reports concern the same children.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#swiss-severe-hearing)
+
+<a id="swiss-other-sequelae"></a>
+### swiss-other-sequelae · Neurological consequences other than hearing loss
+
+**3/60 versus 5/55. Risk ratio 0.55.** Study-specific 95% CI 0.14–2.19.
+
+- Randomized double-blind adjunctive treatment trial · Infants and children with acute bacterial meningitis in Switzerland · Neurologic and hearing follow-up
+- Index · Disease cohort · Clinical follow-up · Organ complication · Clinical assessment · Bacterial · Course in diagnosed cases · Randomized groups
+- Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
+- Denominator — 60 with dexamethasone and 55 with placebo
+- Window — Review window from six weeks to 12 months after discharge
+- Limits — Hearing loss is outside this definition. A child with both types of impairment can appear in both analyses.
+
+[Brouwer 2015](SOURCES.md#26362566) · SWISS-MENINGITIS · [PMID 26362566](https://pubmed.ncbi.nlm.nih.gov/26362566/)
+
+Systematic review and study-level tables · Cochrane CD004405, analysis 1.5, Schaad 1993 row, and outcome definitions.
+
+> Catalog note · The entries here use the Wald 1995 and Schaad 1993 rows in the systematic review, with each trial’s original identifier. The review separated hearing from other neurological outcomes and used endpoint-specific denominators. Study rows and the original reports concern the same children.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#swiss-other-sequelae)
+
+<a id="us-any-hearing"></a>
+### us-any-hearing · Any hearing loss
+
+**10/67 versus 17/72. Risk ratio 0.63.** Study-specific 95% CI 0.31–1.28.
+
+- Multicenter randomized placebo-controlled study · Children 8 weeks to 12 years old recruited at six US hospitals for suspected bacterial meningitis · Auditory brainstem responses and subsequent hearing
+- Index · Disease cohort · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Bacterial · Course in diagnosed cases · Randomized groups
+- Comparison — Adjunctive dexamethasone versus placebo
+- Denominator — 67 with dexamethasone and 72 with placebo
+- Window — Follow-up assessment as classified by the review. The study row does not specify a single test date.
+- Limits — Severe loss is a subset of any hearing loss. Hearing and other neurological outcomes can occur in the same child.
+
+[Brouwer 2015](SOURCES.md#26362566) · US-MENINGITIS · [PMID 26362566](https://pubmed.ncbi.nlm.nih.gov/26362566/)
+
+Systematic review and study-level tables · Cochrane CD004405, analysis 2.3, Wald 1995 row, and outcome definitions.
+
+> Catalog note · The entries here use the Wald 1995 and Schaad 1993 rows in the systematic review, with each trial’s original identifier. The review separated hearing from other neurological outcomes and used endpoint-specific denominators. Study rows and the original reports concern the same children.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#us-any-hearing)
+
+<a id="us-other-sequelae"></a>
+### us-other-sequelae · Neurological consequences other than hearing loss
+
+**4/68 versus 6/74. Risk ratio 0.73.** Study-specific 95% CI 0.21–2.46.
+
+- Multicenter randomized placebo-controlled study · Children 8 weeks to 12 years old recruited at six US hospitals for suspected bacterial meningitis · Auditory brainstem responses and subsequent hearing
+- Index · Disease cohort · Clinical follow-up · Recovery or persistent effects · Clinical assessment · Bacterial · Course in diagnosed cases · Randomized groups
+- Comparison — Adjunctive dexamethasone versus placebo
+- Denominator — 68 with dexamethasone and 74 with placebo
+- Window — Review window from six weeks to 12 months after discharge
+- Limits — Hearing loss is outside this definition. A child with both types of impairment can appear in both analyses.
+
+[Brouwer 2015](SOURCES.md#26362566) · US-MENINGITIS · [PMID 26362566](https://pubmed.ncbi.nlm.nih.gov/26362566/)
+
+Systematic review and study-level tables · Cochrane CD004405, analysis 1.5, Wald 1995 row, and outcome definitions.
+
+> Catalog note · The entries here use the Wald 1995 and Schaad 1993 rows in the systematic review, with each trial’s original identifier. The review separated hearing from other neurological outcomes and used endpoint-specific denominators. Study rows and the original reports concern the same children.
+
+Clinical setting · [Neurological outcomes after meningitis](SETTINGS.md#meningitis)
+
+[Meningitis and encephalitis](EVENTS.md#meningitis) · Reported finding
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+[Measurement index and dictionary terms](MEASURES.md#us-other-sequelae)
+
+<a id="oulu-laminin-followup"></a>
+### oulu-laminin-followup · Death by day 30 according to initial laminin-332 staining
+
+**3/7 versus 1/10 died by day 30.** P = 0.250. Four deaths in this comparison. No interval was supplied.
+
+- Observational tissue substudy · Participants in an Oulu substudy of biopsy findings in severe sepsis · Clinical records
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Course in diagnosed cases · Marker-defined groups
+- Comparison — Weak or absent versus moderate or strong staining
+- Denominator — 17 with evaluable staining among 20 in the substudy. Seven had weak or absent staining and ten had moderate or strong staining.
+- Window — Admission tissue assessment and subsequent 30-day mortality
+- Limits — One of the five deaths in the full substudy falls outside these 17. A small unadjusted comparison cannot show that the marker explains survival.
+
+[Koskela 2015](SOURCES.md#26032240) · OULU-SKIN · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/)
+
+Doctoral dissertation · Koskela dissertation, section 5.2.1, p. 52, with Tables 6 and 11 for the two populations.
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
+
+> Catalog note · Study II in Koskela’s thesis. Table 6 counts the whole biopsy substudy. Tables 6 and 11 and section 5.2.1 have different denominators. Only the thesis reports the admission staining comparisons by subsequent survival used here. The admission type IV collagen counts differ between Table 11 (11 weak or absent of 15 assessed) and the 30-day survival analysis in section 5.2.1 (9 of 13). The text does not account for the two missing results.
+
+> Checked against · [Koskela dissertation, Study II, Tables 6 and 11 and section 5.2.1](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=52)
+
+Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Follow-up · [Skin staining at admission and subsequent survival](FOLLOWUP.md#oulu-staining-time)
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-laminin-followup)
+
+<a id="ig-meta-culture"></a>
+### ig-meta-culture · Microbiologically documented bacterial infection in the earlier review
+
+**Risk ratio 0.75 for microbiologically documented bacterial infection.** 95% CI 0.46–1.23. I² = 58.2% across three trials. Random-effects analysis.
+
+- Meta-analysis of randomized trials · Trial participants with chronic lymphocytic leukemia or multiple myeloma · Clinical follow-up
+- Index · Acquired antibody deficiency · Clinical follow-up · Any infection · Pooled or reviewed reports · Bacterial · Therapy or care strategy · Pooled or mixed designs
+- Comparison — Immunoglobulin vs control
+- Denominator — Three trials. The review gives a pooled comparison, without an outcome-specific participant total in the Results text.
+- Window — Follow-up during the trials
+- Limits — This narrower outcome required clinical findings and microbiological evidence. The interval includes equal risks. Differences in statistical significance across endpoints do not establish that treatment effects differ.
+
+[Raanani 2009](SOURCES.md#19330654) · RAANANI-2009-META · [PMID 19330654](https://pubmed.ncbi.nlm.nih.gov/19330654/)
+
+Article and tables · Outcome definitions, pp. 765–766 and Secondary outcomes, p. 769.
+
+> Catalog note · Tables I–III identify the three trials contributing the infection comparisons. The Cooperative Group trial (PMID 2901668) and the Chapel myeloma trial (PMID 7909099) also appear individually in this atlas. Trial sizes in the review and the denominators for an individual endpoint can differ. Two trials compared doses. Among seven with a placebo or no-intervention control, the authors excluded two crossover trials from pooling. Eligible trials contributed different outcomes.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/17674354/Immunoglobulin_prophylaxis_in_chronic_lymphocytic_leukemia_and_multiple_myeloma_systematic_review_and_meta_analysis)
+
+Clinical setting · [Myeloma and broader blood cancer studies](SETTINGS.md#myeloma)
+
+[Broad groupings of infections](EVENTS.md#mixed) · Reported finding
+
+Questions · [Episodes, people and observation time](ATLAS.md#replacement-endpoints)
+
+[Measurement index and dictionary terms](MEASURES.md#ig-meta-culture)
+
+<a id="oulu-collagen-followup"></a>
+### oulu-collagen-followup · Death by day 30 according to initial type IV collagen staining
+
+**3/9 versus 0/4 died by day 30.** P = 0.510. The smaller group contains four people. No interval was supplied.
+
+- Observational tissue substudy · Participants in an Oulu substudy of biopsy findings in severe sepsis · Clinical records
+- Index · Acquired dysfunction · Clinical follow-up · Death or survival · Clinical assessment · Broad infection grouping · Course in diagnosed cases · Marker-defined groups
+- Comparison — Weak or absent versus moderate or strong staining
+- Denominator — 13 in the survival comparison, nine with weak or absent staining and four with moderate or strong staining. Table 11 lists 15 assessed at admission.
+- Window — Admission tissue assessment and subsequent 30-day mortality
+- Limits — Two fewer people with weak or absent staining appear in this analysis than in the initial staining table. The reasons are unclear. These participants overlap the laminin analysis and the full substudy. Their deaths cannot be added.
+
+[Koskela 2015](SOURCES.md#26032240) · OULU-SKIN · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/)
+
+Doctoral dissertation · Koskela dissertation, section 5.2.1, pp. 52–53 and Table 11, admission type IV collagen. Compare Table 6.
+
+> [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
+
+> Catalog note · Study II in Koskela’s thesis. Table 6 counts the whole biopsy substudy. Tables 6 and 11 and section 5.2.1 have different denominators. Only the thesis reports the admission staining comparisons by subsequent survival used here. The admission type IV collagen counts differ between Table 11 (11 weak or absent of 15 assessed) and the 30-day survival analysis in section 5.2.1 (9 of 13). The text does not account for the two missing results.
+
+> Checked against · [Koskela dissertation, Study II, Tables 6 and 11 and section 5.2.1](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=52)
+
+Clinical setting · [Survival, recovery and organ support after sepsis](SETTINGS.md#sepsis-course)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Follow-up · [Type IV collagen staining and the smaller follow-up sample](FOLLOWUP.md#oulu-type-iv-time)
+
+Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#oulu-collagen-followup)
+
+<a id="pdmc-malawi-admissions"></a>
+### pdmc-malawi-admissions · Hospital readmission for any cause
+
+**119 admissions in 97 children versus 146 in 112, or 41.5 versus 51.0 per 100 person-years. Protective efficacy was 19% unadjusted and 30% adjusted.** 95% CI −8% to 39% unadjusted and 6% to 47% adjusted.
+
+- Multicenter randomized placebo-controlled trial · Children discharged after treatment for severe malarial anemia and transfusion in Malawi · Hospital readmission and mortality surveillance
+- Index · Disease cohort · Clinical follow-up · Health care use · Defined study endpoint · Infectious and noninfectious conditions · Assigned prevention or vaccine · Randomized groups
+- Comparison — Post-discharge malaria chemoprevention versus placebo
+- Denominator — 1,414 randomized, 706 to intervention and 708 to placebo. Table 2 lists 685 and 687 at the start of the month 1–3 interval.
+- Window — Months 1–6 following enrollment
+- Limits — A child can return more than once. This broader admission outcome overlaps the primary composite. A readmission need not be infection related.
+
+[Phiri 2012](SOURCES.md#22172305) · ISRCTN89727873 · [PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/)
+
+Article and tables · Table 2 and Figure 3, all-cause hospital admissions at months 1–6.
+
+> Catalog note · Table 2 gives crude estimates and the number of children entering each interval. Figure 3 gives adjusted estimates. The primary outcome combines any death with selected readmissions. The separate all-cause admission outcome counts a broader range of diagnoses. All estimates refer to the same trial.
+
+> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S1473309911703206) · [Journal article with results and tables](https://www.academia.edu/57144165/Intermittent_preventive_therapy_for_malaria_with_monthly_artemether_lumefantrine_for_the_post_discharge_management_of_severe_anaemia_in_children_aged_4_59_months_in_southern_Malawi_a_multicentre_randomised_placebo_controlled_trial)
+
+Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#pdmc-malawi-admissions)
+
+<a id="pdmc-malawi-mortality"></a>
+### pdmc-malawi-mortality · Death from any cause after discharge
+
+**9 deaths versus 10 during months 1–6. From randomization through month six, 18 versus 16 died and 1,310 children completed follow-up.** For months 1–6, crude protective efficacy 10% (95% CI −122% to 63%) and adjusted 53% (95% CI −45% to 85%).
+
+- Multicenter randomized placebo-controlled trial · Children discharged after treatment for severe malarial anemia and transfusion in Malawi · Hospital readmission and mortality surveillance
+- Index · Disease cohort · Clinical follow-up · Death or survival · Defined study endpoint · Infectious and noninfectious conditions · Assigned prevention or vaccine · Randomized groups
+- Comparison — Post-discharge malaria chemoprevention versus placebo
+- Denominator — 1,414 randomized, 706 to intervention and 708 to placebo. Table 2 lists 685 and 687 at the start of the month 1–3 interval.
+- Window — Months 1–6 and the full six months from randomization
+- Limits — Fifteen of the 34 deaths occurred during the first month, before the primary comparison window. Mortality is too imprecise to explain the group difference in the composite outcome.
+
+[Phiri 2012](SOURCES.md#22172305) · ISRCTN89727873 · [PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/)
+
+Article and tables · Table 2, Mortality, both intervals. Figure 3, adjusted estimates. Results, p. 196.
+
+> Catalog note · Table 2 gives crude estimates and the number of children entering each interval. Figure 3 gives adjusted estimates. The primary outcome combines any death with selected readmissions. The separate all-cause admission outcome counts a broader range of diagnoses. All estimates refer to the same trial.
+
+> Checked against · [Publisher excerpt on participants and study setting](https://www.sciencedirect.com/science/article/pii/S1473309911703206) · [Journal article with results and tables](https://www.academia.edu/57144165/Intermittent_preventive_therapy_for_malaria_with_monthly_artemether_lumefantrine_for_the_post_discharge_management_of_severe_anaemia_in_children_aged_4_59_months_in_southern_Malawi_a_multicentre_randomised_placebo_controlled_trial)
+
+Clinical setting · [Children returning home after severe illness](SETTINGS.md#postdischarge)
+
+[All-cause and attributed death](EVENTS.md#mortality) · Reported finding
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+[Measurement index and dictionary terms](MEASURES.md#pdmc-malawi-mortality)
+
+<a id="ataxia-history"></a>
+### ataxia-history · Prior infection and pneumonia in the ataxia-telangiectasia group
+
+**Infection was recorded in 17/26 nonresponders and 6/6 responders. Pneumonia was recorded in 4/26 and 2/6, respectively.** Reported P = 0.13 for infection and 1.0 for pneumonia. Only six responders. No interval reported.
+
+- Cross-sectional clinical comparison including a vaccine response test · People with ataxia-telangiectasia in the Tehran referral study · Clinical records
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Records, registry or codes · Broad infection grouping · Clinical history or selected cases · Marker-defined groups
+- Comparison — Inadequate versus adequate antibody response
+- Denominator — 32 people with ataxia-telangiectasia. Of these, 26 were nonresponders and six were responders.
+- Window — Past clinical manifestations recorded at baseline. Response measured three weeks after vaccination.
+- Limits — Table 2 labels this outcome infection, while the IgA group has a row for recurrent infection. The absence of a clear difference in this small subgroup does not establish equivalence.
+
+[Khanmohammadi 2022](SOURCES.md#35135457) · PMID-35135457 · [PMID 35135457](https://pubmed.ncbi.nlm.nih.gov/35135457/)
+
+Author manuscript · Section 2.2, Tables 1–2, ataxia-telangiectasia rows and Discussion.
+
+> Catalog note · Table 1 lists 43 people with selective IgA deficiency, eight nonresponders and 35 responders. In Table 2, seven responders represent 21.2%, consistent with 33 rather than 35. The totals of 12 (29.3%) and 13 (31.7%) are consistent with 41 clinical records. The manuscript does not explain the difference. Table 1 also places median current age below median age at diagnosis in this group. The printed ages warrant caution.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/358502325_Evaluation_of_Specific_Antibody_Responses_in_Patients_with_Selective_IgA_Deficiency_and_Ataxia_Telangiectasia)
+
+Clinical setting · [Ataxia-telangiectasia in a referral series](SETTINGS.md#ataxia-telangiectasia)
+
+[Pneumonia](EVENTS.md#pneumonia) · Part of a broader result
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Follow-up · [A different referral group in the same study](FOLLOWUP.md#ataxia-survey-time)
+
+Questions · [Variation within IgA deficiency](ATLAS.md#selective-iga)
+
+[Measurement index and dictionary terms](MEASURES.md#ataxia-history)
+
+<a id="pawar-abatacept"></a>
+### pawar-abatacept · Hospitalization for serious infection during later-line arthritis therapy
+
+**388 versus 295 serious infections, or 4.51 versus 3.24 per 100 person-years. Pooled hazard ratio 1.40.** 95% CI 1.20–1.63. At up to 180 days under the alternative exposure definition, hazard ratio 1.34 (95% CI 1.11–1.63).
+
+- Observational new-user comparison with propensity matching within each database and pooled hazard ratios · Adults with rheumatoid arthritis in three US claims databases, previously treated with a biologic or tofacitinib · Hospital claims
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Several specified classes · Therapy or care strategy · Observational groups
+- Comparison — Starting tocilizumab versus abatacept
+- Denominator — A separate 1:1 match of 10,414 initiators per group, contributing 8,599 and 9,094 person-years.
+- Window — US insurance data spanning 2010 to 2015 or 2011 to 2015 by database
+- Limits — Changing the comparator also changed the matched cohort. These data do not provide a direct randomized comparison of the three treatment groups. Some tocilizumab initiators may contribute to both analyses.
+
+[Pawar 2019](SOURCES.md#30679153) · PAWAR-US-RA · [PMID 30679153](https://pubmed.ncbi.nlm.nih.gov/30679153/)
+
+Article and tables · Table 3, combined rows. Compare Table 2 for the other matched cohort.
+
+> Catalog note · Tables 2 and 4 compare tocilizumab with TNF inhibitors. Table 3 uses a new match to abatacept. The same databases contributed to both comparisons. Overall events divided by person-time do not reproduce a pooled database-specific hazard ratio.
+
+> Checked against · [Journal article with results and tables](https://www.researchgate.net/publication/330644124_Risk_of_serious_infections_in_tocilizumab_versus_other_biologic_drugs_in_patients_with_rheumatoid_arthritis_A_multidatabase_cohort_study)
+
+Clinical setting · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
+
+[Hospital and intensive care use](EVENTS.md#admissions) · Reported finding
+
+Questions · [Measuring a change during IL-6 receptor blockade](ATLAS.md#toci-arthritis)
+
+[Measurement index and dictionary terms](MEASURES.md#pawar-abatacept)
 
 ## CONTEXT
 
@@ -42427,20 +43061,22 @@ Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 <a id="petite-coexposure"></a>
 ### petite-coexposure · Days with topical corticosteroid use
 
-**Reported corticosteroid use was seven days in the pimecrolimus group versus 178 days in the corticosteroid group.** No contrast interval reported in the abstract.
+**Median corticosteroid use was seven days with the pimecrolimus strategy versus 178 days with the corticosteroid strategy.** Interquartile ranges were 0–49 and 77–396 days. These describe the spread within each group.
 
 - Open-label randomized treatment strategies · Infants with mild to moderate atopic dermatitis followed from enrollment in PETITE · Skin treatment histories
 - Index · Immunomodulatory therapy · Clinical decision or exposure · Skin
 - Comparison — Pimecrolimus strategy with rescue corticosteroids versus a topical corticosteroid strategy
 - Denominator — 1,205 assigned to pimecrolimus and 1,213 to topical corticosteroids. Five-year completion was 836 and 874, respectively.
 - Window — Five-year study
-- Limits — Rescue treatment was allowed. Attribution to a single active ingredient is limited, especially in analyses of recurrent flares.
+- Limits — The first strategy allowed rescue corticosteroids. The comparison describes treatment strategies. A recurrent event cannot be attributed to one ingredient from these summaries.
 
 [Sigurgeirsson 2015](SOURCES.md#25802354) · NCT00120523 · [PMID 25802354](https://pubmed.ncbi.nlm.nih.gov/25802354/)
 
-Abstract · Abstract, Methods and Results
+Article and tables · Table 1, Results on corticosteroid use and Figure 5. Trial registry, Participant Flow for completion.
 
-> Catalog note · Primary report for the same trial as the posted registry results. Its overall safety summary covers more events than the individual registry rows.
+> Catalog note · Primary report for the same trial as the posted registry results. Its overall safety summary covers more events than the individual registry rows. Table 1 identifies the randomized groups. Figure 5 and the Results describe days with topical corticosteroids, including rescue use. Completion counts and event records come from the posted results for NCT00120523.
+
+> Checked against · [Journal article with results and tables](https://www.academia.edu/27724539/Safety_and_efficacy_of_pimecrolimus_in_atopic_dermatitis_a_5_year_randomized_trial) · [PETITE study flow and adverse events](https://clinicaltrials.gov/study/NCT00120523?tab=results)
 
 Questions · [Cell contact in the epidermis](ATLAS.md#skin-presentation)
 
@@ -42835,20 +43471,26 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 <a id="oulu-stain"></a>
 ### oulu-stain · Weak or absent staining at the dermal–epidermal junction
 
-**Laminin-332 staining was weak or absent in 7 of 17 and type IV collagen in 11 of 15 patients initially, vs zero of four controls for each. At three months the counts were one and four among seven assessed.** Descriptive fractions without intervals.
+**Weak or absent staining was reported for laminin-332 in 7/17 and type IV collagen in 11/15 patients on day one, versus 0/4 controls for each. On day eight the counts were 5/11 and 10/11. At three months they were 1/7 and 4/7.** Descriptive fractions without intervals.
 
 - Observational tissue substudy · Participants in an Oulu substudy of biopsy findings in severe sepsis · Intact skin biopsies
 - Index · Acquired dysfunction · Tissue structure · Skin
 - Comparison — Patients with sepsis vs controls, with serial assessment in survivors
 - Denominator — 20 patients and four controls enrolled. Day-one denominators were 17 and 15 patients for the two markers.
 - Window — Day one, day eight and three months
-- Limits — The denominator contracted across visits. Changes in these fractions cannot establish improvement within the same individuals. The abstract also differs internally on the laminin name.
+- Limits — The tested group shrank over time. These fractions cannot establish recovery within individuals. The thesis table identifies laminin-332. The abstract is inconsistent about the laminin name.
 
 [Koskela 2015](SOURCES.md#26032240) · OULU-SKIN · [PMID 26032240](https://pubmed.ncbi.nlm.nih.gov/26032240/)
 
-Abstract · Abstract, Results on tissue staining
+Article abstract and dissertation tables · Journal abstract for the initial findings. Koskela dissertation, section 5.2 and Table 11, Study II.
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study II in Koskela’s thesis, Table 4. The abstract names laminin-223 in Methods and laminin-332 in its title and Results. The thesis identifies laminin-332. Only a subset had interpretable staining at each visit.
+
+> Catalog note · Study II in Koskela’s thesis. Table 6 counts the whole biopsy substudy. Tables 6 and 11 and section 5.2.1 have different denominators. Only the thesis reports the admission staining comparisons by subsequent survival used here. The admission type IV collagen counts differ between Table 11 (11 weak or absent of 15 assessed) and the 30-day survival analysis in section 5.2.1 (9 of 13). The text does not account for the two missing results.
+
+> Checked against · [Koskela dissertation, Study II, Tables 6 and 11 and section 5.2.1](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=52)
+
+Follow-up · [Skin staining at admission and subsequent survival](FOLLOWUP.md#oulu-staining-time) · [Type IV collagen staining and the smaller follow-up sample](FOLLOWUP.md#oulu-type-iv-time)
 
 Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
@@ -42862,19 +43504,21 @@ Questions · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 - Prospective study of tissue and blood markers during illness · Participants with severe sepsis in the Oulu skin-fluid study, with healthy controls · Skin fluid and serum
 - Index · Acquired dysfunction · Soluble marker · Blood with paired assessment
 - Comparison — Severe sepsis vs healthy comparison group
-- Denominator — 44 patients and 15 controls in the journal abstract. Denominators by marker unavailable.
+- Denominator — 44 patients and 15 controls in the article abstract and thesis Table 4. The thesis recruitment text lists ten controls. Paired counts for each mediator are unclear.
 - Window — Within 48 hours of first organ failure
 - Limits — The comparison is between groups at each site. It does not measure transport between sites or identify a source cell. Concentrations need not have the same interpretation in both fluids.
 
 [Koskela 2017](SOURCES.md#27514616) · OULU-SKIN · [PMID 27514616](https://pubmed.ncbi.nlm.nih.gov/27514616/)
 
-Abstract · Abstract, Methods and Results, comparisons with controls
+Article abstract and dissertation tables · Journal abstract for sampling time. Koskela dissertation, sections 5.3.1–2 and Table 12, fluid and serum medians.
 
 > [Source notice](https://oulurepo.oulu.fi/handle/10024/35660) · Study IV in Koskela’s thesis. The journal abstract and thesis Table 4 give 15 controls. The thesis recruitment narrative gives ten. Exact paired assay denominators remain unclear.
 
 > Catalog note · The journal abstract and Study IV in the author’s thesis describe the same comparison. For nonsurvivors the thesis text gives 181.91 pg/mL and Table 15 prints 181.49. The rounded journal value agrees with the text.
 
-> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57)
+> Checked against · [Thesis, Table 15 and section 5.3.4, pp. 57–58](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=57) · [Koskela dissertation, Study IV, Tables 4, 6 and 12–13](https://oulurepo.oulu.fi/bitstream/handle/10024/35660/isbn978-952-62-1426-9.pdf?sequence=1#page=53)
+
+Follow-up · [Early local measurement and 30-day survival](FOLLOWUP.md#oulu-local-time)
 
 Questions · [Local signals and cell arrival](ATLAS.md#local-signals) · [Barrier recovery during sepsis](ATLAS.md#epidermal-restoration)
 
