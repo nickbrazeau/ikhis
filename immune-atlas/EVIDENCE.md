@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-783 HOST · 697 PATHOGEN · 114 CONTEXT
+788 HOST · 717 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -16488,6 +16488,114 @@ Questions · [Which arthritis comparison is being made?](ATLAS.md#joint-targets)
 
 [Measurement index and dictionary terms](MEASURES.md#opera-synovitis)
 
+<a id="cape-child-skin"></a>
+### cape-child-skin · Tuberculin skin test in children
+
+**45/129 (35%) vs 39/118 (33%) were positive.** P = 0.86 for the reported baseline comparison. No interval in the table.
+
+- Observational comparison with responses to three baseline probes · Cape Town outpatients aged three months to 14.6 years, including children with and without a reported tuberculosis contact · Skin
+- Index · HIV and childhood · Noninfectious challenge · Response classification · Skin
+- Comparison — Children living with HIV vs children without HIV
+- Denominator — 129/130 with HIV and 118/120 without
+- Window — Initial assessment, 2007–2010
+- Limits — Reported exposure and prior treatment varied. The interpretation rules for a positive test must be read in the context of HIV status.
+
+[Mandalakas 2013](SOURCES.md#23190784) · MANDALAKAS2013-CAPE · [PMID 23190784](https://pubmed.ncbi.nlm.nih.gov/23190784/)
+
+Article and tables · Table 2, first assessment for Tuberculin skin test
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#cape-child-skin)
+
+<a id="cape-child-spots"></a>
+### cape-child-spots · T-SPOT.TB classification in children
+
+**16/114 (14%) vs 31/113 (27%) were positive.** P = 0.013 for the reported baseline comparison. No interval in the table.
+
+- Observational comparison with responses to three baseline probes · Cape Town outpatients aged three months to 14.6 years, including children with and without a reported tuberculosis contact · Blood or serum
+- Index · HIV and childhood · Functional test on a sample · Response classification · Blood or serum
+- Comparison — Children living with HIV vs children without HIV
+- Denominator — 114/130 with HIV and 113/120 without
+- Window — Initial assessment, 2007–2010
+- Limits — Children with missing or unusable samples do not count as negative. The same children supplied the other tests, with different exclusions.
+
+[Mandalakas 2013](SOURCES.md#23190784) · MANDALAKAS2013-CAPE · [PMID 23190784](https://pubmed.ncbi.nlm.nih.gov/23190784/)
+
+Article and tables · Table 2, first assessment for T-SPOT.TB classification
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#cape-child-spots)
+
+<a id="cape-child-release"></a>
+### cape-child-release · QuantiFERON-TB Gold In-Tube classification in children
+
+**22/116 (19%) vs 35/112 (31%) were positive.** P = 0.032 for the reported baseline comparison. No interval in the table.
+
+- Observational comparison with responses to three baseline probes · Cape Town outpatients aged three months to 14.6 years, including children with and without a reported tuberculosis contact · Blood or serum
+- Index · HIV and childhood · Functional test on a sample · Response classification · Blood or serum
+- Comparison — Children living with HIV vs children without HIV
+- Denominator — 116/130 with HIV and 112/120 without
+- Window — Initial assessment, 2007–2010
+- Limits — Differences in immune status, age, exposure and nutrition can affect this comparison. A lower positive fraction does not establish lower disease frequency.
+
+[Mandalakas 2013](SOURCES.md#23190784) · MANDALAKAS2013-CAPE · [PMID 23190784](https://pubmed.ncbi.nlm.nih.gov/23190784/)
+
+Article and tables · Table 2, first assessment for QuantiFERON-TB Gold In-Tube classification
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#cape-child-release)
+
+<a id="cortis-response"></a>
+### cortis-response · Interferon release assay positivity at entry
+
+**391/851 (45.9%) were positive.** 95% CI 42.6–49.3%.
+
+- Observational cohort with testing at enrollment and subsequent surveillance · Adults living with HIV at five South African sites, most already taking antiretroviral therapy · Peripheral blood
+- Index · HIV and community screening · Functional test on a sample · Response classification · Blood or serum
+- Comparison — All evaluable adults, including those later classified with disease present at entry
+- Denominator — 851 of 861 participants, excluding missing test, CD4 or body mass index data
+- Window — Enrollment in 2017–2018
+- Limits — A positive result identifies reactivity under a specified assay rule. It cannot distinguish active disease from sensitization in an individual.
+
+[Mendelsohn 2022](SOURCES.md#35274090) · CORTIS-HR · [PMID 35274090](https://pubmed.ncbi.nlm.nih.gov/35274090/)
+
+Article and tables · Results, cohort description before Table 1
+
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+
+Follow-up · [Disease present at testing and later diagnoses](FOLLOWUP.md#cortis-episodes)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup) · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#cortis-response)
+
+<a id="predict-split"></a>
+### predict-split · Positive classifications by two blood tests and skin testing
+
+**1,444 positive by QuantiFERON and 1,235 by T-SPOT.TB. The skin rules identified 2,957, 2,151 and 1,485 positives, respectively.** Descriptive counts in Table 3. Test classifications overlap.
+
+- Prospective comparison of immune test classifications in the same participants · Recent contacts and migrants in the UK PREDICT study who did not start preventive treatment on the basis of study testing · Whole blood, blood cells and skin
+- Index · Community screening · Functional test on a sample · Response classification · Blood with paired assessment
+- Comparison — Classification in the same population by two blood assays and three rules for the skin response
+- Denominator — 6,380 of 9,610 eligible participants completed all tests and follow-up
+- Window — Baseline before clinical surveillance
+- Limits — The skin categories use two fixed thresholds and a separate rule that takes BCG history into account. These are neither five independent populations nor direct counts of disease.
+
+[Abubakar 2018](SOURCES.md#30174209) · NCT01162265 · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/)
+
+Article and tables · Table 3, test-positive denominators for the five definitions
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+Follow-up · [Blood response and disease after screening](FOLLOWUP.md#predict-blood) · [Skin classification and later tuberculosis](FOLLOWUP.md#predict-skin)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#predict-split)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -32709,6 +32817,486 @@ Clinical setting · [Seasonal vaccination across age groups](SETTINGS.md#influen
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
 
 [Measurement index and dictionary terms](MEASURES.md#flu-age-protocol)
+
+<a id="matlosana-tb"></a>
+### matlosana-tb · New tuberculosis by HIV status at the first visit
+
+**26 cases overall. The reported rates were 5.4 vs 0.7 per 100 person-years by HIV status.** 95% CIs 2.9–9.0 and 0.3–1.4. These are separate rates.
+
+- Prospective follow-up with a second household visit and reported deaths · People sharing a household with a patient with tuberculosis in Matlosana, South Africa · Household follow-up
+- Index · Household exposure · Clinical follow-up · New event · Surveillance · Mycobacterial · Established immune alteration · Observational groups
+- Comparison — Baseline HIV-positive vs HIV-negative contacts
+- Denominator — 2,089 of 2,377 contacts in the incidence analysis, 1,960 person-years overall
+- Window — About one year between visits. Disease diagnosed within 60 days of entry was generally excluded.
+- Limits — A new diagnosis after earlier tuberculosis required a longer interval. Family reports of deaths could contribute. The overall counts include several ages, and HIV testing and prior care were incomplete.
+
+[van Schalkwyk 2014](SOURCES.md#24759741) · MATLOSANA-CONTACTS · [PMID 24759741](https://pubmed.ncbi.nlm.nih.gov/24759741/)
+
+Article and tables · Methods on incident disease. Results, TB incidence and Table 1.
+
+Clinical setting · [HIV status in a household contact study](SETTINGS.md#matlosana)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#matlosana-tb)
+
+<a id="cortis-prevalent"></a>
+### cortis-prevalent · Pulmonary tuberculosis classified as present at enrollment
+
+**12 of the 17 cases had a positive assay and 5 a negative one. The adjusted odds ratio for prevalent disease with a positive result was 1.63.** 95% CI 0.62–3.20.
+
+- Observational cohort with testing at enrollment and subsequent surveillance · Adults living with HIV at five South African sites, most already taking antiretroviral therapy · Clinical and respiratory assessment
+- Index · HIV and community screening · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Mycobacterial · Established immune alteration · Marker-defined groups
+- Comparison — Positive vs negative immune assay at entry
+- Denominator — 851 in the baseline analysis, including 17 with confirmed disease
+- Window — Within 30 days of enrollment
+- Limits — The assay and disease assessment were contemporaneous. In 15 of the 17 people with disease no symptoms were reported at diagnosis. The small case count limits adjustment.
+
+[Mendelsohn 2022](SOURCES.md#35274090) · CORTIS-HR · [PMID 35274090](https://pubmed.ncbi.nlm.nih.gov/35274090/)
+
+Article and tables · Methods on the endpoint, cohort description and Table 1, IGRA rows
+
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+
+Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#cortis-prevalent)
+
+<a id="cortis-incident"></a>
+### cortis-incident · Newly identified pulmonary tuberculosis after baseline assessment
+
+**14/376 vs 7/453 developed confirmed disease. The unadjusted hazard ratio was 2.43 and the adjusted hazard ratio was 1.48.** 95% CIs 0.98–6.01 unadjusted and 0.60–10.69 adjusted.
+
+- Observational cohort with testing at enrollment and subsequent surveillance · Adults living with HIV at five South African sites, most already taking antiretroviral therapy · Clinical and respiratory follow-up
+- Index · HIV and community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Earlier immune marker · Marker association
+- Comparison — Positive vs negative initial response
+- Denominator — 829 with no baseline disease and at least one subsequent visit, 376 positive and 453 negative on the initial immune assay
+- Window — After the first month through month 15
+- Limits — Only 21 events informed the model and 118 did not complete follow-up. The very wide adjusted interval permits differences in both directions. Events generally reflect recognition of disease rather than the date of acquisition.
+
+[Mendelsohn 2022](SOURCES.md#35274090) · CORTIS-HR · [PMID 35274090](https://pubmed.ncbi.nlm.nih.gov/35274090/)
+
+Article and tables · Cohort description and Table 2, IGRA status in 808 without and 21 with incident disease
+
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+
+Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
+
+Follow-up · [Disease present at testing and later diagnoses](FOLLOWUP.md#cortis-episodes)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup) · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#cortis-incident)
+
+<a id="cortis-symptoms"></a>
+### cortis-symptoms · Absence of reported symptoms at diagnosis
+
+**15/17 (88.2%) vs 9/21 (42.9%) were asymptomatic at diagnosis.** Descriptive fractions among cases. No between-period interval given.
+
+- Observational cohort with testing at enrollment and subsequent surveillance · Adults living with HIV at five South African sites, most already taking antiretroviral therapy · Clinical assessment
+- Index · HIV and community screening · Clinical follow-up · Clinical history · Clinical and laboratory criteria · Mycobacterial · Clinical history or selected cases · Selected cases
+- Comparison — Cases at entry vs cases identified after the first month
+- Denominator — 17 confirmed cases at entry and 21 detected in follow-up
+- Window — Enrollment through month 15
+- Limits — A prevalence sample and an incident series can differ in the duration of the underlying illness. These proportions do not follow symptoms in the same individuals.
+
+[Mendelsohn 2022](SOURCES.md#35274090) · CORTIS-HR · [PMID 35274090](https://pubmed.ncbi.nlm.nih.gov/35274090/)
+
+Article and tables · Results, enrollment and follow-up description before Table 1
+
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+
+Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#cortis-symptoms)
+
+<a id="predict-full"></a>
+### predict-full · Active tuberculosis in the eligible cohort
+
+**97/9,610 developed disease. Of these, 77 were in the 6,380-person primary analysis.** Descriptive totals with no independent comparison.
+
+- Prospective comparison of immune test classifications in the same participants · Recent contacts and migrants in the UK PREDICT study who did not start preventive treatment on the basis of study testing · Clinical follow-up
+- Index · Community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Community or other follow-up · Descriptive follow-up
+- Comparison — Eligible cohort and its complete-test subset
+- Denominator — 9,610 eligible of 10,045 recruited. The comparison of five test definitions retained 6,380.
+- Window — Entry in 2010–2015. The full cohort had a median 2.9 years of follow-up.
+- Limits — Cases present at entry or identified within 21 days were excluded. The case definition included culture confirmation or clinical diagnosis with supporting imaging or histology and treatment.
+
+[Abubakar 2018](SOURCES.md#30174209) · NCT01162265 · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/)
+
+Article and tables · Methods and Results before Table 2
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#predict-full)
+
+<a id="predict-qft"></a>
+### predict-qft · QuantiFERON-TB Gold In-Tube and subsequent active disease
+
+**47/1,444 vs 30/4,936 developed disease. Rates were 10.1 vs 1.9 per 1,000 person-years, incidence rate ratio 5.4.** 95% CI 3.4–8.5 for the incidence rate ratio.
+
+- Prospective comparison of immune test classifications in the same participants · Recent contacts and migrants in the UK PREDICT study who did not start preventive treatment on the basis of study testing · Clinical follow-up
+- Index · Community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Earlier immune marker · Marker association
+- Comparison — Positive vs negative at enrollment
+- Denominator — 6,380 people who completed the tests and follow-up, with 77 cases
+- Window — Entry in 2010–2015. The full cohort had a median 2.9 years of follow-up.
+- Limits — The same cases enter every test comparison. Starting preventive treatment because of a positive study test excluded a participant. These rates cannot establish a biological effect of the response itself.
+
+[Abubakar 2018](SOURCES.md#30174209) · NCT01162265 · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/)
+
+Article and tables · Table 3, QuantiFERON-TB Gold In-Tube
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Follow-up · [Blood response and disease after screening](FOLLOWUP.md#predict-blood)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#predict-qft)
+
+<a id="predict-spot"></a>
+### predict-spot · T-SPOT.TB and subsequent active disease
+
+**52/1,235 vs 25/5,145 developed disease. Rates were 13.2 vs 1.5 per 1,000 person-years, incidence rate ratio 8.8.** 95% CI 5.5–14.2 for the incidence rate ratio.
+
+- Prospective comparison of immune test classifications in the same participants · Recent contacts and migrants in the UK PREDICT study who did not start preventive treatment on the basis of study testing · Clinical follow-up
+- Index · Community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Earlier immune marker · Marker association
+- Comparison — Positive vs negative at enrollment
+- Denominator — 6,380 people who completed the tests and follow-up, with 77 cases
+- Window — Entry in 2010–2015. The full cohort had a median 2.9 years of follow-up.
+- Limits — The same cases enter every test comparison. Starting preventive treatment because of a positive study test excluded a participant. These rates cannot establish a biological effect of the response itself.
+
+[Abubakar 2018](SOURCES.md#30174209) · NCT01162265 · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/)
+
+Article and tables · Table 3, T-SPOT.TB
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#predict-spot)
+
+<a id="predict-five"></a>
+### predict-five · First fixed skin threshold (TST-5) and subsequent active disease
+
+**64/2,957 vs 13/3,423 developed disease. Rates were 6.8 vs 1.2 per 1,000 person-years, incidence rate ratio 5.8.** 95% CI 3.2–10.6 for the incidence rate ratio.
+
+- Prospective comparison of immune test classifications in the same participants · Recent contacts and migrants in the UK PREDICT study who did not start preventive treatment on the basis of study testing · Clinical follow-up
+- Index · Community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Earlier immune marker · Marker association
+- Comparison — Positive vs negative at enrollment
+- Denominator — 6,380 people who completed the tests and follow-up, with 77 cases
+- Window — Entry in 2010–2015. The full cohort had a median 2.9 years of follow-up.
+- Limits — The same cases enter every test comparison. Starting preventive treatment because of a positive study test excluded a participant. These rates cannot establish a biological effect of the response itself.
+
+[Abubakar 2018](SOURCES.md#30174209) · NCT01162265 · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/)
+
+Article and tables · Table 3, First fixed skin threshold (TST-5)
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Follow-up · [Skin classification and later tuberculosis](FOLLOWUP.md#predict-skin)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#predict-five)
+
+<a id="predict-ten"></a>
+### predict-ten · Second fixed skin threshold (TST-10) and subsequent active disease
+
+**58/2,151 vs 19/4,229 developed disease. Rates were 8.5 vs 1.4 per 1,000 person-years, incidence rate ratio 6.2.** 95% CI 3.7–10.3 for the incidence rate ratio.
+
+- Prospective comparison of immune test classifications in the same participants · Recent contacts and migrants in the UK PREDICT study who did not start preventive treatment on the basis of study testing · Clinical follow-up
+- Index · Community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Earlier immune marker · Marker association
+- Comparison — Positive vs negative at enrollment
+- Denominator — 6,380 people who completed the tests and follow-up, with 77 cases
+- Window — Entry in 2010–2015. The full cohort had a median 2.9 years of follow-up.
+- Limits — The same cases enter every test comparison. Starting preventive treatment because of a positive study test excluded a participant. These rates cannot establish a biological effect of the response itself.
+
+[Abubakar 2018](SOURCES.md#30174209) · NCT01162265 · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/)
+
+Article and tables · Table 3, Second fixed skin threshold (TST-10)
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#predict-ten)
+
+<a id="predict-bcg"></a>
+### predict-bcg · Skin threshold by BCG history (TST-15) and subsequent active disease
+
+**52/1,485 vs 25/4,895 developed disease. Rates were 11.1 vs 1.6 per 1,000 person-years, incidence rate ratio 7.1.** 95% CI 4.4–11.4 for the incidence rate ratio.
+
+- Prospective comparison of immune test classifications in the same participants · Recent contacts and migrants in the UK PREDICT study who did not start preventive treatment on the basis of study testing · Clinical follow-up
+- Index · Community screening · Clinical follow-up · New event · Clinical and laboratory criteria · Mycobacterial · Earlier immune marker · Marker association
+- Comparison — Positive vs negative at enrollment
+- Denominator — 6,380 people who completed the tests and follow-up, with 77 cases
+- Window — Entry in 2010–2015. The full cohort had a median 2.9 years of follow-up.
+- Limits — The same cases enter every test comparison. Starting preventive treatment because of a positive study test excluded a participant. These rates cannot establish a biological effect of the response itself.
+
+[Abubakar 2018](SOURCES.md#30174209) · NCT01162265 · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/)
+
+Article and tables · Table 3, Skin threshold by BCG history (TST-15)
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+[Measurement index and dictionary terms](MEASURES.md#predict-bcg)
+
+<a id="household-prevalent"></a>
+### household-prevalent · Microbiologically confirmed pulmonary tuberculosis at entry
+
+**51/979 (5.2%) had confirmed pulmonary disease.** Reported proportion. Some people without a specimen might have had disease.
+
+- Cross-sectional assessment at entry to prospective follow-up · Adult household contacts of people with pulmonary tuberculosis at three South African sites · Respiratory assessment
+- Index · Household exposure · Clinical follow-up · Detection or carriage · Laboratory detection · Mycobacterial · Community or other follow-up · Descriptive follow-up
+- Comparison — All household contacts at baseline
+- Denominator — 979 enrolled contacts, of whom 962 provided sputum. 185 were living with HIV.
+- Window — Screening in 2021–2022
+- Limits — The population was selected by household exposure. The observed proportion measures disease already present, without establishing when it began or who transmitted it.
+
+[Mendelsohn 2025](SOURCES.md#41109258) · REPORT-SA-HOUSEHOLDS · [PMID 41109258](https://pubmed.ncbi.nlm.nih.gov/41109258/)
+
+Article results and figures · Results on enrollment and microbiological classification after Table 1
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/41616801/) · The published correction updates the third recruitment site to Klerksdorp, North West Province. The site correction does not change the reported aggregate counts.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#household-prevalent)
+
+<a id="household-asymptomatic"></a>
+### household-asymptomatic · Confirmed pulmonary tuberculosis without reported symptoms
+
+**42/51 (82.4%) reported no symptoms of any duration.** 95% CI 69.7–90.4%.
+
+- Cross-sectional assessment at entry to prospective follow-up · Adult household contacts of people with pulmonary tuberculosis at three South African sites · Symptom history and respiratory assessment
+- Index · Household exposure · Clinical follow-up · Clinical history · Clinical and laboratory criteria · Mycobacterial · Clinical history or selected cases · Selected cases
+- Comparison — Symptom classification within confirmed cases
+- Denominator — 51 people with confirmed disease from the 979 contacts
+- Window — Enrollment visit
+- Limits — The denominator is confirmed cases. Among all 979 contacts, 834 reported no symptoms. Absence of symptoms is compatible with disease meeting the laboratory definition.
+
+[Mendelsohn 2025](SOURCES.md#41109258) · REPORT-SA-HOUSEHOLDS · [PMID 41109258](https://pubmed.ncbi.nlm.nih.gov/41109258/)
+
+Article results and figures · Results, symptom prevalence among microbiologically confirmed cases
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/41616801/) · The published correction updates the third recruitment site to Klerksdorp, North West Province. The site correction does not change the reported aggregate counts.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#household-asymptomatic)
+
+<a id="household-radiograph"></a>
+### household-radiograph · Chest radiograph considered indicative of tuberculosis
+
+**8/9 (88.9%) vs 23/41 (56.1%) had an abnormality considered indicative. The reported difference was 32.8 percentage points.** 95% CI −2.5 to 50.4 percentage points.
+
+- Cross-sectional assessment at entry to prospective follow-up · Adult household contacts of people with pulmonary tuberculosis at three South African sites · Chest imaging
+- Index · Household exposure · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Mycobacterial · Clinical history or selected cases · Selected cases
+- Comparison — Symptomatic vs asymptomatic cases
+- Denominator — 41/42 asymptomatic and 9/9 symptomatic people with confirmed disease had radiographs
+- Window — Enrollment assessment
+- Limits — Few symptomatic cases were available. Eighteen of 41 imaged asymptomatic cases had no radiographic abnormality. Prior disease can complicate interpretation.
+
+[Mendelsohn 2025](SOURCES.md#41109258) · REPORT-SA-HOUSEHOLDS · [PMID 41109258](https://pubmed.ncbi.nlm.nih.gov/41109258/)
+
+Article results and figures · Results on chest radiography in symptomatic and asymptomatic cases
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/41616801/) · The published correction updates the third recruitment site to Klerksdorp, North West Province. The site correction does not change the reported aggregate counts.
+
+Clinical setting · [Household contact and community screening](SETTINGS.md#tb-contact)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+[Measurement index and dictionary terms](MEASURES.md#household-radiograph)
+
+<a id="xphactor-symptoms"></a>
+### xphactor-symptoms · Final tuberculosis classifications after continuing symptoms
+
+**14/103 (13.6%) received a tuberculosis diagnosis. Seven had microbiological confirmation and seven started treatment without confirmation.** Descriptive fractions, 6.8% in each category.
+
+- Physician assessment of selected symptomatic participants from the XPHACTOR cohort · South African adults with HIV and persistent or recurrent symptoms at a three-month visit, without ongoing tuberculosis therapy · Clinical assessment
+- Index · HIV and community screening · Clinical follow-up · Composite or mixed endpoints · Clinical and laboratory criteria · Mycobacterial · Clinical history or selected cases · Selected cases
+- Comparison — Physician-assigned outcomes among symptomatic participants
+- Denominator — 103 assessed of 118 eligible among 1,101 considered after exclusions
+- Window — Median 100 days of follow-up. Tuberculosis definitions allowed six months from substudy enrollment.
+- Limits — A clinical diagnosis required a treatment decision. The selected group omits people already on treatment. Multiple diagnoses could be assigned, and 15 eligible participants did not undergo assessment.
+
+[Hanifa 2019](SOURCES.md#30678747) · XPHACTOR-SYMPTOMS · [PMID 30678747](https://pubmed.ncbi.nlm.nih.gov/30678747/)
+
+Article and tables · Case definitions, study flow and Table 2, tuberculosis rows
+
+Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#xphactor-symptoms)
+
+<a id="xphactor-other"></a>
+### xphactor-other · Other diagnoses in people evaluated for tuberculosis
+
+**20 had weight loss attributed to severe food insecurity, 12 an upper respiratory infection and 9 chronic lung disease after tuberculosis.** A total of 121 diagnoses among 94 participants. Categories can overlap.
+
+- Physician assessment of selected symptomatic participants from the XPHACTOR cohort · South African adults with HIV and persistent or recurrent symptoms at a three-month visit, without ongoing tuberculosis therapy · Clinical assessment
+- Index · HIV and community screening · Clinical follow-up · Clinical history · Clinical assessment · Infectious and noninfectious conditions · Clinical history or selected cases · Selected cases
+- Comparison — Other causes or sequelae recorded in the same clinical evaluation
+- Denominator — 103 people assessed, with one or more diagnoses assigned to 94
+- Window — Median 100 days of follow-up
+- Limits — Continuing symptoms had several explanations. A diagnostic label after evaluation need not identify a single cause, and nine people had no final explanation.
+
+[Hanifa 2019](SOURCES.md#30678747) · XPHACTOR-SYMPTOMS · [PMID 30678747](https://pubmed.ncbi.nlm.nih.gov/30678747/)
+
+Article and tables · Results on final diagnoses and Table 2
+
+Clinical setting · [Community assessment in adults with HIV](SETTINGS.md#cortis-hiv)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#xphactor-other)
+
+<a id="stamp-suspected"></a>
+### stamp-suspected · Tuberculosis considered in the admitting differential diagnosis
+
+**501/1,287 (39%) vs 495/1,287 (38%) were considered possible cases.** Baseline counts, without a treatment contrast.
+
+- Randomized inpatient diagnostic strategy trial · Adults living with HIV admitted to two hospitals in Malawi and South Africa in STAMP · Clinical assessment
+- Index · HIV and inpatient care · Clinical follow-up · Clinical history · Clinical assessment · Mycobacterial · Established immune alteration · Descriptive follow-up
+- Comparison — Additional urine-based testing plus standard care vs standard care alone
+- Denominator — 1,287 assigned to each strategy, 2,574 overall
+- Window — At entry, before the strategy could affect diagnostic yield
+- Limits — Clinical suspicion meant placement on the differential. It did not require negative microbiology, a treatment decision or subsequent confirmation. Authors used a separate symptom screen.
+
+[Gupta-Wright 2018](SOURCES.md#30032978) · ISRCTN71603869 · [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/)
+
+Article results and figures · Methods, definitions of outcomes. Table 1, clinically suspected TB, intervention column first.
+
+> Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
+
+Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#stamp-suspected)
+
+<a id="stamp-diagnosis"></a>
+### stamp-diagnosis · Patients diagnosed with tuberculosis during admission
+
+**282/1,287 (22%) vs 192/1,287 (15%) received a diagnosis. Adjusted difference 7.3 percentage points.** 95% CI 4.4–10.2 percentage points.
+
+- Randomized inpatient diagnostic strategy trial · Adults living with HIV admitted to two hospitals in Malawi and South Africa in STAMP · Inpatient assessment
+- Index · HIV and inpatient care · Clinical follow-up · Detection or carriage · Clinical and laboratory criteria · Mycobacterial · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Additional urine-based testing plus standard care vs standard care alone
+- Denominator — 1,287 assigned to each strategy, 2,574 overall
+- Window — During the index admission
+- Limits — The strategy changed ascertainment. Case counts during admission do not measure the incidence of newly acquired infection. The diagnosis categories in the report do not add to these totals.
+
+[Gupta-Wright 2018](SOURCES.md#30032978) · ISRCTN71603869 · [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/)
+
+Article results and figures · Results on diagnoses during admission and Figure 2, intervention group first
+
+> Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
+
+Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#stamp-diagnosis)
+
+<a id="stamp-confirmed"></a>
+### stamp-confirmed · Microbiologically confirmed tuberculosis under the study definition
+
+**210/1,287 (16%) vs 85/1,287 (7%) had confirmation. Adjusted difference 9.9 percentage points.** 95% CI 7.5–12.4 percentage points.
+
+- Randomized inpatient diagnostic strategy trial · Adults living with HIV admitted to two hospitals in Malawi and South Africa in STAMP · Inpatient assessment
+- Index · HIV and inpatient care · Clinical follow-up · Detection or carriage · Laboratory detection · Mycobacterial · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Additional urine-based testing plus standard care vs standard care alone
+- Denominator — 1,287 assigned to each strategy, 2,574 overall
+- Window — During the index admission
+- Limits — The intervention could itself supply a qualifying positive result. Not everyone could provide every sample type. Comparing diagnostic yield is different from independent adjudication of underlying disease.
+
+[Gupta-Wright 2018](SOURCES.md#30032978) · ISRCTN71603869 · [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/)
+
+Article results and figures · Results on diagnoses during admission and Figure 2, intervention group first
+
+> Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
+
+Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#stamp-confirmed)
+
+<a id="stamp-clinical"></a>
+### stamp-clinical · Clinical diagnosis in the absence of microbiological confirmation
+
+**77/1,287 (6%) vs 114/1,287 (9%) had a clinical diagnosis. Adjusted difference −3.1 percentage points.** 95% CI −4.9 to −1.4 percentage points.
+
+- Randomized inpatient diagnostic strategy trial · Adults living with HIV admitted to two hospitals in Malawi and South Africa in STAMP · Inpatient assessment
+- Index · HIV and inpatient care · Clinical follow-up · Detection or carriage · Clinical assessment · Mycobacterial · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Additional urine-based testing plus standard care vs standard care alone
+- Denominator — 1,287 assigned to each strategy, 2,574 overall
+- Window — During the index admission
+- Limits — The definition required a decision to treat. More confirmation can change how an illness is classified, and the aggregate counts cannot trace reclassification within individuals.
+
+[Gupta-Wright 2018](SOURCES.md#30032978) · ISRCTN71603869 · [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/)
+
+Article results and figures · Results on diagnoses during admission and Figure 2, intervention group first
+
+> Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
+
+Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#stamp-clinical)
+
+<a id="stamp-survival"></a>
+### stamp-survival · Death from any cause by day 56 among admitted adults
+
+**235/1,287 (18%) vs 272/1,287 (21%) died. Adjusted difference −2.8 percentage points.** 95% CI −5.8 to 0.3 percentage points. P = 0.074.
+
+- Randomized inpatient diagnostic strategy trial · Adults living with HIV admitted to two hospitals in Malawi and South Africa in STAMP · Vital status after admission
+- Index · HIV and inpatient care · Clinical follow-up · Death or survival · Defined study endpoint · No organism assigned · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Additional urine-based testing plus standard care vs standard care alone
+- Denominator — 1,287 assigned to each strategy, 2,574 overall
+- Window — 56 days from randomization
+- Limits — The interval allows a reduction and a small increase. This is an all-cause result in people admitted with HIV. Neither death attributed to tuberculosis nor mortality among diagnosed cases was the primary endpoint.
+
+[Gupta-Wright 2018](SOURCES.md#30032978) · ISRCTN71603869 · [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/)
+
+Article results and figures · Primary mortality analysis at 56 days and Figure 2, intervention group first
+
+> Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
+
+Clinical setting · [HIV and inpatient diagnostic assessment](SETTINGS.md#stamp-admission)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+[Measurement index and dictionary terms](MEASURES.md#stamp-survival)
 
 ## CONTEXT
 

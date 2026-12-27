@@ -8147,5 +8147,38 @@
     "aliases": [
       "Tendon sheath"
     ]
+  },
+  {
+    "id": "event.tb-differential",
+    "label": "Tuberculosis considered at admission",
+    "definition": "In the STAMP study the admitting clinician listed tuberculosis among possible explanations for the illness.",
+    "apart": "A symptom screen has separate criteria. Listing a diagnosis does not require a negative microbiology result, a decision to treat or later confirmation.",
+    "type": "clinical event",
+    "aliases": [
+      "Clinically suspected tuberculosis at admission",
+      "Admission differential diagnosis"
+    ]
+  },
+  {
+    "id": "design.prevalent",
+    "label": "Disease present at entry",
+    "definition": "Disease classified as existing at the start of observation, sometimes including diagnoses in a stated early window.",
+    "apart": "The same diagnosis can be prevalent in one study and incident in another if the time origin or exclusion period changes.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Prevalent case",
+      "Baseline prevalence"
+    ]
+  },
+  {
+    "id": "design.followup-case",
+    "label": "Newly identified disease during follow-up",
+    "definition": "Disease meeting a study definition after a specified start and any window used to exclude disease already present.",
+    "apart": "The date of first recognition can be much later than onset. Detecting disease does not identify when exposure or acquisition occurred.",
+    "type": "design or analysis term",
+    "aliases": [
+      "Incident case",
+      "Incident disease"
+    ]
   }
 ]

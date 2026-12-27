@@ -1202,5 +1202,32 @@
       "jun-ntm",
       "tb-pair"
     ]
+  },
+  {
+    "id": "tb-at-screening",
+    "name": "Disease without symptoms at screening",
+    "entry": "tb-diagnosis",
+    "start": "Start with confirmed disease and ask who reported symptoms. Then change the denominator to everybody with an initial immune measurement.",
+    "reading": "A symptom-free person could already meet a laboratory disease definition. For subsequent incidence, exclude existing disease and check who returned.",
+    "observations": [
+      "household-asymptomatic",
+      "cortis-prevalent",
+      "cortis-response",
+      "cortis-incident"
+    ]
+  },
+  {
+    "id": "tb-diagnoses",
+    "name": "Clinical decisions and evidence of disease",
+    "entry": "tb-ascertainment",
+    "start": "Start with a hospitalized population and compare the numbers with any diagnosis and with laboratory confirmation.",
+    "reading": "Review deaths across all admissions. The immune test in community volunteers answers a separate question and cannot explain the inpatient result.",
+    "observations": [
+      "stamp-confirmed",
+      "stamp-clinical",
+      "stamp-survival",
+      "xphactor-symptoms",
+      "cortis-response"
+    ]
   }
 ]

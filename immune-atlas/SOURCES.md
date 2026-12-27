@@ -174,6 +174,21 @@ NIHR Journals Library, Efficacy and Mechanism Evaluation · [PMID 40327760](http
 - Participant groups · Adults (study description)
 - Reported setting · United Kingdom
 
+<a id="30174209"></a>
+### Abubakar 2018 · 30174209
+
+**Prognostic value of interferon-γ release assays and tuberculin skin test in predicting the development of active tuberculosis (UK PREDICT TB): a prospective cohort study.**
+
+Lancet Infect Dis · [PMID 30174209](https://pubmed.ncbi.nlm.nih.gov/30174209/) · [DOI](https://doi.org/10.1016/s1473-3099%2818%2930355-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6192014/) · Article and tables
+
+> Catalog note · UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people.
+
+- Study · NCT01162265 · [Positive classifications by two blood tests and skin testing](EVIDENCE.md#predict-split) · [Active tuberculosis in the eligible cohort](EVIDENCE.md#predict-full) · [QuantiFERON-TB Gold In-Tube and subsequent active disease](EVIDENCE.md#predict-qft) · [T-SPOT.TB and subsequent active disease](EVIDENCE.md#predict-spot) · [First fixed skin threshold (TST-5) and subsequent active disease](EVIDENCE.md#predict-five) · [Second fixed skin threshold (TST-10) and subsequent active disease](EVIDENCE.md#predict-ten) · [Skin threshold by BCG history (TST-15) and subsequent active disease](EVIDENCE.md#predict-bcg)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adult
+- Registered studies · [NCT01162265](#reg-nct01162265)
+
 <a id="23190222"></a>
 ### Achan 2012 · 23190222
 
@@ -3407,6 +3422,21 @@ Clin Exp Immunol · [PMID 19302245](https://pubmed.ncbi.nlm.nih.gov/19302245/) �
 
 - Study · PMID-19302245 · [Phagocytosis of apoptotic material and contribution of classical pathway proteins](EVIDENCE.md#complement-uptake)
 
+<a id="30032978"></a>
+### Gupta-Wright 2018 · 30032978
+
+**Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP): a pragmatic, multicentre, parallel-group, double-blind, randomised controlled trial.**
+
+Lancet · [PMID 30032978](https://pubmed.ncbi.nlm.nih.gov/30032978/) · [DOI](https://doi.org/10.1016/s0140-6736%2818%2931267-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6078909/) · Article results and figures
+
+> Catalog note · The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times.
+
+- Study · ISRCTN71603869 · [Tuberculosis considered in the admitting differential diagnosis](EVIDENCE.md#stamp-suspected) · [Patients diagnosed with tuberculosis during admission](EVIDENCE.md#stamp-diagnosis) · [Microbiologically confirmed tuberculosis under the study definition](EVIDENCE.md#stamp-confirmed) · [Clinical diagnosis in the absence of microbiological confirmation](EVIDENCE.md#stamp-clinical) · [Death from any cause by day 56 among admitted adults](EVIDENCE.md#stamp-survival)
+- Participant groups · Adults (study description)
+- Reported setting · Malawi and South Africa
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [ISRCTN71603869](#reg-isrctn71603869)
+
 <a id="30194992"></a>
 ### Guttman-Yassky 2019 · 30194992
 
@@ -3541,6 +3571,18 @@ Immunity · [PMID 26187412](https://pubmed.ncbi.nlm.nih.gov/26187412/) · [DOI](
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
+
+<a id="30678747"></a>
+### Hanifa 2019 · 30678747
+
+**What causes symptoms suggestive of tuberculosis in HIV-positive people with negative initial investigations?**
+
+Int J Tuberc Lung Dis · [PMID 30678747](https://pubmed.ncbi.nlm.nih.gov/30678747/) · [DOI](https://doi.org/10.5588/ijtld.18.0251) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6394279/) · Article and tables
+
+- Study · XPHACTOR-SYMPTOMS · [Final tuberculosis classifications after continuing symptoms](EVIDENCE.md#xphactor-symptoms) · [Other diagnoses in people evaluated for tuberculosis](EVIDENCE.md#xphactor-other)
+- Participant groups · Adults (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adult · Middle Aged
 
 <a id="22795876"></a>
 ### Haniffa 2012 · 22795876
@@ -5510,6 +5552,18 @@ Transplant Proc · [PMID 35501173](https://pubmed.ncbi.nlm.nih.gov/35501173/) ·
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged
 
+<a id="23190784"></a>
+### Mandalakas 2013 · 23190784
+
+**Detecting tuberculosis infection in HIV-infected children: a study of diagnostic accuracy, confounding and interaction.**
+
+Pediatr Infect Dis J · [PMID 23190784](https://pubmed.ncbi.nlm.nih.gov/23190784/) · [DOI](https://doi.org/10.1097/inf.0b013e31827d77b7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11849719/) · Article and tables
+
+- Study · MANDALAKAS2013-CAPE · [Tuberculin skin test in children](EVIDENCE.md#cape-child-skin) · [T-SPOT.TB classification in children](EVIDENCE.md#cape-child-spots) · [QuantiFERON-TB Gold In-Tube classification in children](EVIDENCE.md#cape-child-release)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adolescent · Child · Child, Preschool · Infant
+
 <a id="34929455"></a>
 ### Maniscalco 2022 · 34929455
 
@@ -5931,6 +5985,33 @@ Am J Respir Crit Care Med · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/195
 - Participant groups · Adults (study description)
 - PubMed age headings · Middle Aged
 - Registered studies · [NCT00252915](#reg-nct00252915)
+
+<a id="35274090"></a>
+### Mendelsohn 2022 · 35274090
+
+**Clinical predictors of pulmonary tuberculosis among South African adults with HIV.**
+
+EClinicalMedicine · [PMID 35274090](https://pubmed.ncbi.nlm.nih.gov/35274090/) · [DOI](https://doi.org/10.1016/j.eclinm.2022.101328) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8902614/) · Article and tables
+
+> Catalog note · Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort.
+
+- Study · CORTIS-HR · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response) · [Pulmonary tuberculosis classified as present at enrollment](EVIDENCE.md#cortis-prevalent) · [Newly identified pulmonary tuberculosis after baseline assessment](EVIDENCE.md#cortis-incident) · [Absence of reported symptoms at diagnosis](EVIDENCE.md#cortis-symptoms)
+- Participant groups · Adults (study description)
+- Reported setting · South Africa
+
+<a id="41109258"></a>
+### Mendelsohn 2025 · 41109258
+
+**Screening for asymptomatic tuberculosis among adults with household exposure to pulmonary tuberculosis: a prospective observational cohort study.**
+
+Lancet Glob Health · [PMID 41109258](https://pubmed.ncbi.nlm.nih.gov/41109258/) · [DOI](https://doi.org/10.1016/s2214-109x%2825%2900276-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12643944/) · Article results and figures
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/41616801/) · The published correction updates the third recruitment site to Klerksdorp, North West Province. The site correction does not change the reported aggregate counts.
+
+- Study · REPORT-SA-HOUSEHOLDS · [Microbiologically confirmed pulmonary tuberculosis at entry](EVIDENCE.md#household-prevalent) · [Confirmed pulmonary tuberculosis without reported symptoms](EVIDENCE.md#household-asymptomatic) · [Chest radiograph considered indicative of tuberculosis](EVIDENCE.md#household-radiograph)
+- Participant groups · Adults (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
 
 <a id="12193745"></a>
 ### Menzies-Gow 2002 · 12193745
@@ -8952,6 +9033,18 @@ J Autoimmun · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/) · [DO
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
 
+<a id="24759741"></a>
+### van Schalkwyk 2014 · 24759741
+
+**Incidence of TB and HIV in prospectively followed household contacts of TB index patients in South Africa.**
+
+PLoS One · [PMID 24759741](https://pubmed.ncbi.nlm.nih.gov/24759741/) · [DOI](https://doi.org/10.1371/journal.pone.0095372) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3997400/) · Article and tables
+
+- Study · MATLOSANA-CONTACTS · [New tuberculosis by HIV status at the first visit](EVIDENCE.md#matlosana-tb)
+- Participant groups · Children and adolescents, Adults (study description)
+- Reported setting · South Africa
+- PubMed age headings · Adolescent · Adult · Middle Aged · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
+
 <a id="25895151"></a>
 ### van Vught 2015 · 25895151
 
@@ -10071,6 +10164,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [28296257](#28296257)
 
+<a id="reg-isrctn71603869"></a>
+### [ISRCTN71603869](https://www.isrctn.com/ISRCTN71603869) · STAMP · Tuberculosis screening and mortality in adults with HIV admitted to hospital
+
+- Register · ISRCTN
+- Age eligibility · From 18 Years
+- Registry location summary · Malawi and South Africa
+- Linked reports · [30032978](#30032978)
+
 <a id="reg-isrctn89727873"></a>
 ### [ISRCTN89727873](https://www.isrctn.com/ISRCTN89727873) · Malaria prevention in children after hospital discharge
 
@@ -10503,6 +10604,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Months – 5 Years
 - Registry location summary · Uganda
 - Linked reports · [26843153](#26843153) · [32005992](#32005992) · [32403115](#32403115)
+
+<a id="reg-nct01162265"></a>
+### [NCT01162265](https://clinicaltrials.gov/study/NCT01162265) · Prognostic Value of Interferon Gamma Release Assays in Predicting Active Tuberculosis Among Individuals With, or at Risk of, Latent Tuberculosis Infection
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 16 Years
+- Registry location summary · United Kingdom
+- Linked reports · [30174209](#30174209)
 
 <a id="reg-nct01163747"></a>
 ### [NCT01163747](https://clinicaltrials.gov/study/NCT01163747) · A Study of the Effects of RoActemra/Actemra on Vaccination in Patients With Rheumatoid Arthritis on Background Methotrexate (VISARA)

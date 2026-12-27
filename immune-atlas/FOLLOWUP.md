@@ -6,15 +6,15 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-These 76 comparisons trace who was measured and who contributed an event. In 41, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
+These 79 comparisons trace who was measured and who contributed an event. In 44, an earlier measurement is related to a later outcome in the same people. Others show earlier illness or limits of timing and linkage. One study can contribute several comparisons. This guide counts comparisons, not independent cohorts.
 
 The association link identifies the result that reports the relationship. The accompanying record can describe the larger study population. The date of detection may follow the start of illness. A temporal association alone cannot establish causation.
 
-## Earlier measurement · 30
+## Earlier measurement · 33
 
 People had a measurement before the recorded outcome or before follow-up for it began. Some analyses use only those with a sample or a previous episode.
 
-[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect)
+[CD4 count at viral suppression](#themba) · [CD4 gains and starting counts](#artcc) · [Mucosal antibody and scheduled tests](#airway) · [Early blood response and secondary infection](#sepsis-early) · [First morning in intensive care](#admission-blood) · [One day after lung surgery](#resection) · [Presentation after injury](#injury-early) · [Trauma care in Utrecht](#utrecht) · [Trauma care in Cape Town](#cape-town) · [Cord blood and the first year of life](#ureca) · [Blood at one month and later respiratory illness](#first-month) · [Blood sampled before bypass](#bypass) · [Response after a first treated episode](#allo-recurrence) · [Week-28 cellular response and disease](#kidney-cmv) · [A donor-cell assay and the plasma contributor](#plasma) · [Day 100 after liver transplantation](#liver-day100) · [Enzyme activity before the influenza season ended](#hartford) · [Blood samples before a recorded infection during dialysis care](#renal-care) · [A fixed December sampling window](#december) · [Tests in dialysis care and documented illness](#dci) · [Response after hepatitis B vaccination](#hepb-response) · [Breadth of memory B-cell recognition](#junju-cells) · [Circulating antibody in the same children](#junju-serum) · [Archived samples before a measles outbreak](#donors) · [Entry measurements and a combined outcome](#critical-course) · [Regional blood flow during septic shock](#perfusion) · [Mortality among recipients tested with two vaccines](#tac-later) · [Alveolar uptake and survival during sepsis](#am-ards) · [Several CD4 functions before liver transplantation](#liver-poly) · [A blood response before routine infection surveillance](#prism-detect) · [Disease present at testing and later diagnoses](#cortis-episodes) · [Blood response and disease after screening](#predict-blood) · [Skin classification and later tuberculosis](#predict-skin)
 
 ## Updated measurement · 4
 
@@ -1261,3 +1261,51 @@ Questions · [Thymic output after early surgery](ATLAS.md#thymic-selection)
 - PATHOGEN · [Confirmed A/H1N1 with protocol-defined illness](EVIDENCE.md#flu-age-h1)
 
 Questions · [Expansion and activation in later life](ATLAS.md#older-influenza)
+
+<a id="cortis-episodes"></a>
+### Disease present at testing and later diagnoses
+
+**Earlier measurement** · CORTIS-HR
+
+**Who and when** — The adult HIV cohort used entry reactivity and excluded disease identified within 30 days from the later analysis. Of 851 people analyzed at entry, 829 entered follow-up.
+
+**Finding** — There were 14 diagnoses among 376 positive and 7 among 453 negative participants. The adjusted hazard ratio was 1.48 with a 95% interval from 0.60 to 10.69.
+
+**Limits** — Few outcomes, incomplete follow-up and variation among sites restrict the comparison. Adjustment does not establish a causal contribution of the test response.
+
+- HOST · [Interferon release assay positivity at entry](EVIDENCE.md#cortis-response)
+- PATHOGEN · [Newly identified pulmonary tuberculosis after baseline assessment](EVIDENCE.md#cortis-incident) · Association reported here
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup) · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+<a id="predict-blood"></a>
+### Blood response and disease after screening
+
+**Earlier measurement** · NCT01162265
+
+**Who and when** — The UK study related the first blood test classification to subsequent clinical disease. It excluded early cases, people who started preventive treatment in response to testing and those without complete data.
+
+**Finding** — Incidence was 10.1 vs 1.9 per 1,000 person-years by QuantiFERON classification. The incidence rate ratio was 5.4 with a 95% interval from 3.4 to 8.5.
+
+**Limits** — Both blood tests and all three skin classifications reuse the same 77 cases. The observed rates need not hold among participants excluded from this comparison.
+
+- HOST · [Positive classifications by two blood tests and skin testing](EVIDENCE.md#predict-split)
+- PATHOGEN · [QuantiFERON-TB Gold In-Tube and subsequent active disease](EVIDENCE.md#predict-qft) · Association reported here
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+<a id="predict-skin"></a>
+### Skin classification and later tuberculosis
+
+**Earlier measurement** · NCT01162265
+
+**Who and when** — The UK study applied several definitions to the baseline skin response in the same participants, then counted disease occurring beyond the initial exclusion window.
+
+**Finding** — The first fixed rule classified 64 of the 77 later cases as positive. Only 64 of the 2,957 participants positive under this rule became cases.
+
+**Limits** — The first fraction starts with later disease. The second starts with the test result. Unobserved outcomes in excluded participants could change either fraction.
+
+- HOST · [Positive classifications by two blood tests and skin testing](EVIDENCE.md#predict-split)
+- PATHOGEN · [First fixed skin threshold (TST-5) and subsequent active disease](EVIDENCE.md#predict-five) · Association reported here
+
+Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)

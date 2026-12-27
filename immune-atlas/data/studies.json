@@ -2069,6 +2069,18 @@
     "catalog_note": "In this PROMOTE-pediatrics report 176 children were randomized and 170 began therapy. The cell-count paper in the same registration uses larger enrollment and analysis sets. The person-time in the Results narrative is 162 person-years. Table 2 allocates 82.3 and 78.2 years at risk to the two groups. Rates here follow Table 2."
   },
   {
+    "title": "Detecting tuberculosis infection in HIV-infected children: a study of diagnostic accuracy, confounding and interaction.",
+    "author": "Mandalakas",
+    "year": "2013",
+    "journal": "Pediatr Infect Dis J",
+    "doi": "10.1097/inf.0b013e31827d77b7",
+    "pmc": "PMC11849719",
+    "id": "23190784",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23190784/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11849719/"
+  },
+  {
     "title": "In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.",
     "author": "Blijlevens",
     "year": "2013",
@@ -2480,6 +2492,18 @@
     "id": "24627537",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24627537/",
     "access": "Abstract"
+  },
+  {
+    "title": "Incidence of TB and HIV in prospectively followed household contacts of TB index patients in South Africa.",
+    "author": "van Schalkwyk",
+    "year": "2014",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0095372",
+    "pmc": "PMC3997400",
+    "id": "24759741",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24759741/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3997400/"
   },
   {
     "title": "Vedolizumab affects antibody responses to immunisation selectively in the gastrointestinal tract: randomised controlled trial results.",
@@ -4236,6 +4260,19 @@
     "access": "Abstract"
   },
   {
+    "title": "Rapid urine-based screening for tuberculosis in HIV-positive patients admitted to hospital in Africa (STAMP): a pragmatic, multicentre, parallel-group, double-blind, randomised controlled trial.",
+    "author": "Gupta-Wright",
+    "year": "2018",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(18)31267-4",
+    "pmc": "PMC6078909",
+    "id": "30032978",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30032978/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6078909/",
+    "catalog_note": "The counts of microbiological and clinical diagnoses reported in Results sum to more than the reported number with any diagnosis in each group. Keep each as printed. The aggregate report does not identify which patients may have met both definitions at different times."
+  },
+  {
     "title": "Quantification of anti-parasite and anti-disease immunity to malaria as a function of age and exposure.",
     "author": "Rodriguez-Barraquer",
     "year": "2018",
@@ -4258,6 +4295,19 @@
     "access": "Article and tables",
     "notice": "The human comparison describes 30 volunteers in three groups. The registered study lists 53 participants overall. Assay and visit counts differ. Only the human tissue comparisons are used.",
     "notice_url": "https://clinicaltrials.gov/study/NCT01078467"
+  },
+  {
+    "title": "Prognostic value of interferon-γ release assays and tuberculin skin test in predicting the development of active tuberculosis (UK PREDICT TB): a prospective cohort study.",
+    "author": "Abubakar",
+    "year": "2018",
+    "journal": "Lancet Infect Dis",
+    "doi": "10.1016/s1473-3099(18)30355-4",
+    "pmc": "PMC6192014",
+    "id": "30174209",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30174209/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6192014/",
+    "catalog_note": "UK PREDICT, primary cohort with complete tests and follow-up. The 2018 Health Technology Assessment (PMID 30334521) describes the same programme. The five classifications in Table 3 reuse the same people."
   },
   {
     "title": "Dupilumab progressively improves systemic and cutaneous abnormalities in patients with atopic dermatitis.",
@@ -4418,6 +4468,18 @@
     "id": "30645203",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30645203/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "What causes symptoms suggestive of tuberculosis in HIV-positive people with negative initial investigations?",
+    "author": "Hanifa",
+    "year": "2019",
+    "journal": "Int J Tuberc Lung Dis",
+    "doi": "10.5588/ijtld.18.0251",
+    "pmc": "PMC6394279",
+    "id": "30678747",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30678747/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6394279/"
   },
   {
     "title": "Risk of serious infections in tocilizumab versus other biologic drugs in patients with rheumatoid arthritis: a multidatabase cohort study.",
@@ -6302,6 +6364,19 @@
     "access": "Article and tables",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8901670/",
     "catalog_note": "These analyses of Korean national insurance records cover overlapping years (PMIDs 35256729, 38002613 and 41314664). Their people may overlap. Disease codes, treatment contrasts and follow-up start dates differ."
+  },
+  {
+    "title": "Clinical predictors of pulmonary tuberculosis among South African adults with HIV.",
+    "author": "Mendelsohn",
+    "year": "2022",
+    "journal": "EClinicalMedicine",
+    "doi": "10.1016/j.eclinm.2022.101328",
+    "pmc": "PMC8902614",
+    "id": "35274090",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35274090/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8902614/",
+    "catalog_note": "Analysis of CORTIS-HR, the observational cohort of adults with HIV. Trial numbers in the competing-interest declaration are unrelated to enrollment in this cohort."
   },
   {
     "title": "Antibody decay, T cell immunity and breakthrough infections following two SARS-CoV-2 vaccine doses in inflammatory bowel disease patients treated with infliximab and vedolizumab.",
@@ -8235,6 +8310,20 @@
       "NCT03347279"
     ],
     "catalog_note": "The post hoc population contains the NAVIGATOR trial in this atlas and selected groups from PATHWAY. Counting it as a separate replication would reuse participants."
+  },
+  {
+    "title": "Screening for asymptomatic tuberculosis among adults with household exposure to pulmonary tuberculosis: a prospective observational cohort study.",
+    "author": "Mendelsohn",
+    "year": "2025",
+    "journal": "Lancet Glob Health",
+    "doi": "10.1016/s2214-109x(25)00276-1",
+    "pmc": "PMC12643944",
+    "id": "41109258",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41109258/",
+    "access": "Article results and figures",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12643944/",
+    "notice": "The published correction updates the third recruitment site to Klerksdorp, North West Province. The site correction does not change the reported aggregate counts.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/41616801/"
   },
   {
     "title": "Long-Term Integrated Safety Summary of Ruxolitinib Cream in Phase 3 Clinical Trials of Patients with Vitiligo.",

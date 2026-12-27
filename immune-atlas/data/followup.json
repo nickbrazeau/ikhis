@@ -1067,5 +1067,48 @@
     "sequence": "The trial counted illness beginning 14 days after vaccination and measured serum at day 28 in a subset. Adults could participate again in year two.",
     "finding": "The day-28 H1N1 titer ratio was 1.8. The same trial recorded eight versus nine H1N1 illnesses in the full analysis.",
     "limit": "No separate outcome analysis for people with a day-28 specimen is used here. The two group comparisons cannot establish a titer threshold or an individual time sequence."
+  },
+  {
+    "id": "cortis-episodes",
+    "name": "Disease present at testing and later diagnoses",
+    "questions": [
+      "tb-immune-followup",
+      "tb-diagnosis"
+    ],
+    "measurement": "cortis-response",
+    "clinical": "cortis-incident",
+    "association": "cortis-incident",
+    "timing": "Earlier measurement",
+    "sequence": "The adult HIV cohort used entry reactivity and excluded disease identified within 30 days from the later analysis. Of 851 people analyzed at entry, 829 entered follow-up.",
+    "finding": "There were 14 diagnoses among 376 positive and 7 among 453 negative participants. The adjusted hazard ratio was 1.48 with a 95% interval from 0.60 to 10.69.",
+    "limit": "Few outcomes, incomplete follow-up and variation among sites restrict the comparison. Adjustment does not establish a causal contribution of the test response."
+  },
+  {
+    "id": "predict-blood",
+    "name": "Blood response and disease after screening",
+    "questions": [
+      "tb-immune-followup"
+    ],
+    "measurement": "predict-split",
+    "clinical": "predict-qft",
+    "association": "predict-qft",
+    "timing": "Earlier measurement",
+    "sequence": "The UK study related the first blood test classification to subsequent clinical disease. It excluded early cases, people who started preventive treatment in response to testing and those without complete data.",
+    "finding": "Incidence was 10.1 vs 1.9 per 1,000 person-years by QuantiFERON classification. The incidence rate ratio was 5.4 with a 95% interval from 3.4 to 8.5.",
+    "limit": "Both blood tests and all three skin classifications reuse the same 77 cases. The observed rates need not hold among participants excluded from this comparison."
+  },
+  {
+    "id": "predict-skin",
+    "name": "Skin classification and later tuberculosis",
+    "questions": [
+      "tb-immune-followup"
+    ],
+    "measurement": "predict-split",
+    "clinical": "predict-five",
+    "association": "predict-five",
+    "timing": "Earlier measurement",
+    "sequence": "The UK study applied several definitions to the baseline skin response in the same participants, then counted disease occurring beyond the initial exclusion window.",
+    "finding": "The first fixed rule classified 64 of the 77 later cases as positive. Only 64 of the 2,957 participants positive under this rule became cases.",
+    "limit": "The first fraction starts with later disease. The second starts with the test result. Unobserved outcomes in excluded participants could change either fraction."
   }
 ]

@@ -542,6 +542,26 @@
     "limit": "Care seeking, vaccination history and the reason a child originally presented can differ. The records did not measure each child’s loss of antibody recognition."
   },
   {
+    "id": "cortis-hiv",
+    "name": "Community assessment in adults with HIV",
+    "group": "Acquired immune changes",
+    "observations": [
+      "cortis-prevalent",
+      "cortis-incident",
+      "cortis-symptoms",
+      "xphactor-symptoms",
+      "xphactor-other"
+    ],
+    "terms": [
+      "state.hiv",
+      "ev.asymptomatic-tb-disease",
+      "ev.tb-disease-clinically-diagnosed"
+    ],
+    "who": "South African adults with HIV enrolled without requiring respiratory symptoms. A separate cohort evaluated people with symptoms that persisted in care.",
+    "comparison": "Distinguish disease present at enrollment, newly identified disease and the proportion without symptoms among cases. Check the selected symptomatic series separately.",
+    "limit": "Neither the timing of a positive specimen nor the date of a treatment decision determines the time of acquisition. The clinical recruitment routes differ."
+  },
+  {
     "id": "hiv-prevention",
     "name": "Continuing prevention during antiretroviral therapy",
     "group": "Acquired immune changes",
@@ -596,6 +616,27 @@
     "limit": "The definition of the syndrome varies. Symptoms can trigger testing, and some clinical events preceded vaccination. The Naples reports have overlapping recruitment windows."
   },
   {
+    "id": "stamp-admission",
+    "name": "HIV and inpatient diagnostic assessment",
+    "group": "Acquired immune changes",
+    "observations": [
+      "stamp-suspected",
+      "stamp-diagnosis",
+      "stamp-confirmed",
+      "stamp-clinical",
+      "stamp-survival"
+    ],
+    "terms": [
+      "state.hiv",
+      "event.tb-differential",
+      "ev.tb-disease-confirmed",
+      "ev.death-any-cause"
+    ],
+    "who": "Adults admitted to medical wards in Malawi and South Africa. Tuberculosis was considered a possibility in some on admission.",
+    "comparison": "Compare diagnostic strategies on confirmation, clinical diagnosis and the prespecified mortality outcome separately.",
+    "limit": "Testing can change the number classified as having disease. The mortality denominator includes people with and without a tuberculosis diagnosis."
+  },
+  {
     "id": "hiv-malaria",
     "name": "HIV care and malaria follow-up in Uganda",
     "group": "Acquired immune changes",
@@ -620,6 +661,21 @@
     "who": "A pediatric trial assigned two approaches to antiretroviral therapy. Separate studies compared people with and without HIV during malaria treatment.",
     "comparison": "Start with the specific comparator. The pediatric trial changed the regimen. The observational studies compared HIV status, with one using an earlier control population.",
     "limit": "Only children who had malaria could enter the recurrence analysis. Reported group sizes for CD4 recovery differ from those in the malaria paper. The treatment strategies and background care are historical."
+  },
+  {
+    "id": "matlosana",
+    "name": "HIV status in a household contact study",
+    "group": "Acquired immune changes",
+    "observations": [
+      "matlosana-tb"
+    ],
+    "terms": [
+      "state.hiv",
+      "ev.tb-disease"
+    ],
+    "who": "Household contacts in South Africa, including children and adults with and without HIV.",
+    "comparison": "Compare rates by HIV status recorded at the first visit. Some illness was ascertained after death.",
+    "limit": "Differences in opportunities for exposure, prevention and medical care remain. The study does not link childhood immune tests to the recorded events."
   },
   {
     "id": "hiv-count",
@@ -2086,6 +2142,31 @@
     "who": "The studies enrolled household contacts, children or community participants. Some analyses include only participants subsequently classified as infected.",
     "comparison": "Distinguish a measurement at the start of the season from one obtained after a household case was recognized. Check which participants provided paired specimens and illness swabs.",
     "limit": "A laboratory result at enrollment could follow exposure. Infection ascertainment and a symptom score among confirmed cases answer different questions."
+  },
+  {
+    "id": "tb-contact",
+    "name": "Household contact and community screening",
+    "group": "Prevention and community follow-up",
+    "observations": [
+      "household-prevalent",
+      "household-asymptomatic",
+      "household-radiograph",
+      "predict-full",
+      "predict-qft",
+      "predict-spot",
+      "predict-five",
+      "predict-ten",
+      "predict-bcg"
+    ],
+    "terms": [
+      "ev.tb-disease",
+      "og.mycobacterium-tuberculosis",
+      "read.igra",
+      "read.tst"
+    ],
+    "who": "South African adults evaluated at a household visit and a separate UK cohort of contacts and migrants with subsequent clinical observation.",
+    "comparison": "Use a common origin for follow-up. The South African study counted cases at screening. The UK study excluded early cases and measured rates after testing.",
+    "limit": "Exposure history and testing are reasons for inclusion. The two cohorts cannot provide a comparison of national prevalence."
   },
   {
     "id": "newborn-response",

@@ -7176,6 +7176,81 @@
     "related": [
       "trained-responses",
       "tb-retesting",
+      "screening-context",
+      "tb-immune-followup"
+    ]
+  },
+  {
+    "id": "tb-immune-followup",
+    "family": "F10",
+    "name": "Initial reactivity and later disease",
+    "question": "What did two blood tests and three readings of a skin response tell us about later tuberculosis?",
+    "link": "Individual follow-up",
+    "observations": [
+      "predict-split",
+      "predict-full",
+      "predict-qft",
+      "predict-spot",
+      "predict-five",
+      "predict-ten",
+      "predict-bcg",
+      "cortis-response",
+      "cortis-incident"
+    ],
+    "terms": [
+      "fn.recall-t",
+      "read.igra",
+      "read.tst",
+      "ev.tb-disease",
+      "design.followup-case",
+      "design.analysis-set"
+    ],
+    "host": "The three skin-test rules identified different numbers of positive responses. The blood classifications also differed. All five comparisons in the UK primary analysis used the same 6,380 people.",
+    "clinical": "In the UK, incidence was higher after a positive result under each rule. The most inclusive skin definition identified more future cases but had a smaller proportion of cases among positives. A separate study in adults with HIV reported an imprecise adjusted association.",
+    "reading": "A result can divide a cohort into groups with different event rates while most people with a positive test remain free of diagnosed disease. Association with later illness does not show that the immune response caused it.",
+    "boundary": "Exclusion of participants starting preventive therapy and those with incomplete testing affects the UK analysis. Testing, study populations, disease definitions and follow-up differ between the cohorts.",
+    "related": [
+      "tb-retesting",
+      "tb-diagnosis",
+      "bcg-conversion"
+    ]
+  },
+  {
+    "id": "tb-diagnosis",
+    "family": "F10",
+    "name": "Immune recognition, symptoms and timing",
+    "question": "How does the clinical question change between initial screening and follow-up in people with HIV?",
+    "link": "Individual follow-up",
+    "observations": [
+      "cortis-response",
+      "cortis-prevalent",
+      "cortis-incident",
+      "cortis-symptoms",
+      "cape-child-skin",
+      "cape-child-spots",
+      "cape-child-release",
+      "matlosana-tb",
+      "household-prevalent",
+      "household-asymptomatic",
+      "household-radiograph"
+    ],
+    "terms": [
+      "fn.recall-antigen",
+      "state.hiv",
+      "read.igra",
+      "read.tst",
+      "ev.tb-disease",
+      "ev.asymptomatic-tb-disease",
+      "design.prevalent",
+      "design.followup-case"
+    ],
+    "host": "A South African study measured blood reactivity in adults with HIV. In separate pediatric data, children living with HIV had fewer positive blood tests than peers without HIV. The skin response gave similar proportions.",
+    "clinical": "The adult study separated disease already present from 21 later diagnoses. Most cases at entry were asymptomatic. Separate household studies documented disease without symptoms at enrollment and reported subsequent rates by HIV status.",
+    "reading": "A host response, symptoms and a diagnosis each identify a different group. A lower proportion with a detectable response cannot be read as evidence of less disease in a different population.",
+    "boundary": "The pediatric assays and the household follow-up were not paired. In the adult cohort, only those with at least one return visit contributed to the later comparison. Neither the response nor symptom onset establishes when infection was acquired.",
+    "related": [
+      "tb-immune-followup",
+      "tb-ascertainment",
       "screening-context"
     ]
   },
@@ -8289,7 +8364,8 @@
       "synovial-regulation",
       "gut-regulation",
       "tb-retesting",
-      "bcg-conversion"
+      "bcg-conversion",
+      "tb-diagnosis"
     ]
   },
   {
@@ -8365,7 +8441,45 @@
       "screening-context",
       "tb-retesting",
       "joint-targets",
-      "lung-after-tb"
+      "lung-after-tb",
+      "tb-ascertainment"
+    ]
+  },
+  {
+    "id": "tb-ascertainment",
+    "family": "F11",
+    "name": "Symptoms, diagnosis and survival in HIV care",
+    "question": "When more tuberculosis is diagnosed, which clinical outcomes change with it?",
+    "link": "Related observations",
+    "observations": [
+      "cortis-response",
+      "cortis-prevalent",
+      "xphactor-symptoms",
+      "xphactor-other",
+      "stamp-suspected",
+      "stamp-diagnosis",
+      "stamp-confirmed",
+      "stamp-clinical",
+      "stamp-survival"
+    ],
+    "terms": [
+      "fn.limit-injury",
+      "state.hiv",
+      "read.igra",
+      "ev.presumptive-tb",
+      "event.tb-differential",
+      "ev.tb-disease-confirmed",
+      "ev.tb-disease-clinically-diagnosed",
+      "ev.death-any-cause"
+    ],
+    "host": "Community blood testing measured a response to selected antigens. Some adults already had disease at that visit. In hospital, the trial compared diagnostic strategies without using that blood response to define benefit.",
+    "clinical": "Persistent symptoms had several explanations in an outpatient series. Among hospitalized adults, the added tests increased microbiological confirmation and reduced diagnoses without confirmation. The interval for 56-day mortality included no difference.",
+    "reading": "Finding more disease and improving survival require separate comparisons. The diagnostic strategy itself changed who entered the confirmed group, so comparing only diagnosed cases would discard the original randomized contrast.",
+    "boundary": "The trial concerned hospitalized adults and all-cause mortality. It cannot identify the contribution of immune regulation or describe the benefit of testing a community population without symptoms.",
+    "related": [
+      "tb-diagnosis",
+      "mycobacterial-records",
+      "sepsis-recovery"
     ]
   },
   {

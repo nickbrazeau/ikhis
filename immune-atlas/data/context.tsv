@@ -1593,3 +1593,28 @@ neonate-thymus-any	-	-	Clinical follow-up	Any infection	Clinical and laboratory 
 flu-age-h1	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies
 flu-age-h3	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies
 flu-age-protocol	-	-	Airway	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized regimens or strategies
+cape-child-skin	Noninfectious challenge	Response classification	Skin	-	-	-	-	-
+cape-child-spots	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
+cape-child-release	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
+matlosana-tb	-	-	Clinical follow-up	New event	Surveillance	Mycobacterial	Established immune alteration	Observational groups
+cortis-response	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
+cortis-prevalent	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Established immune alteration	Marker-defined groups
+cortis-incident	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Earlier immune marker	Marker association
+cortis-symptoms	-	-	Clinical follow-up	Clinical history	Clinical and laboratory criteria	Mycobacterial	Clinical history or selected cases	Selected cases
+predict-split	Functional test on a sample	Response classification	Blood with paired assessment	-	-	-	-	-
+predict-full	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Community or other follow-up	Descriptive follow-up
+predict-qft	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Earlier immune marker	Marker association
+predict-spot	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Earlier immune marker	Marker association
+predict-five	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Earlier immune marker	Marker association
+predict-ten	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Earlier immune marker	Marker association
+predict-bcg	-	-	Clinical follow-up	New event	Clinical and laboratory criteria	Mycobacterial	Earlier immune marker	Marker association
+household-prevalent	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Mycobacterial	Community or other follow-up	Descriptive follow-up
+household-asymptomatic	-	-	Clinical follow-up	Clinical history	Clinical and laboratory criteria	Mycobacterial	Clinical history or selected cases	Selected cases
+household-radiograph	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Clinical history or selected cases	Selected cases
+xphactor-symptoms	-	-	Clinical follow-up	Composite or mixed endpoints	Clinical and laboratory criteria	Mycobacterial	Clinical history or selected cases	Selected cases
+xphactor-other	-	-	Clinical follow-up	Clinical history	Clinical assessment	Infectious and noninfectious conditions	Clinical history or selected cases	Selected cases
+stamp-suspected	-	-	Clinical follow-up	Clinical history	Clinical assessment	Mycobacterial	Established immune alteration	Descriptive follow-up
+stamp-diagnosis	-	-	Clinical follow-up	Detection or carriage	Clinical and laboratory criteria	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
+stamp-confirmed	-	-	Clinical follow-up	Detection or carriage	Laboratory detection	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
+stamp-clinical	-	-	Clinical follow-up	Detection or carriage	Clinical assessment	Mycobacterial	Therapy or care strategy	Randomized regimens or strategies
+stamp-survival	-	-	Clinical follow-up	Death or survival	Defined study endpoint	No organism assigned	Therapy or care strategy	Randomized regimens or strategies

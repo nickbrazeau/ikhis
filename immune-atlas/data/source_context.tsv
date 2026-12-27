@@ -180,6 +180,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 23122650	Adults	Study description	-	Adolescent|Adult|Middle Aged|Young Adult	NCT00548405
 23122652	Adults	Study description	-	Adolescent|Adult|Middle Aged|Young Adult	NCT00530348
 23190222	Infants and toddlers|Children and adolescents	Study description	Uganda	Child, Preschool|Infant	NCT00978068
+23190784	Infants and toddlers|Children and adolescents	Study description	South Africa	Adolescent|Child|Child, Preschool|Infant	-
 23241739	Adults	Study description	Europe	Adolescent|Adult|Aged|Middle Aged	-
 23249922	Infants and toddlers	Study description	Bangladesh	Adult|Infant|Infant, Newborn	NCT00142389
 23253957	-	-	-	Aged	NCT00065442
@@ -216,6 +217,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 24594114	Adults	Study description	South Africa	Adolescent|Adult|Middle Aged|Young Adult	-
 24603711	Adults	Study description	-	Adolescent|Adult|Middle Aged|Young Adult	-
 24627537	-	-	-	Aged|Middle Aged	-
+24759741	Children and adolescents|Adults	Study description	South Africa	Adolescent|Adult|Middle Aged|Child|Child, Preschool|Infant|Infant, Newborn|Young Adult	-
 24763133	Adults	Study description	United Kingdom	Adult|Young Adult	NCT01981616
 24789743	-	-	-	Adolescent|Adult|Middle Aged|Young Adult	-
 2480603	-	-	-	Adult	-
@@ -365,8 +367,10 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 29933369	Adults|Older adults	Study description	United States	Adult|Middle Aged	NCT01654289
 29996082	Children and adolescents	Study description	South Africa	Adolescent|Child	NCT02075203
 30029846	Children and adolescents	Study description	United States	Adolescent|Child|Child, Preschool|Infant|Infant, Newborn	-
+30032978	Adults	Study description	Malawi and South Africa	Adult|Middle Aged	ISRCTN71603869
 30044224	Infants and toddlers|Children and adolescents	Study description	Uganda	Child, Preschool	-
 30045979	Adults	Study description	-	-	NCT01078467
+30174209	Adults	Study description	United Kingdom	Adult	NCT01162265
 30194992	Adults	Registry baseline	Multi-country	Adult|Middle Aged	NCT01979016
 30216434	Adults|Older adults	Study description	United Kingdom	Aged|Middle Aged	-
 30247316	-	-	Australia	Aged|Middle Aged	-
@@ -381,6 +385,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 30593798	-	-	-	-	-
 30596666	Adults	Study description	Uganda	Adult|Middle Aged	ISRCTN44723643
 30645203	-	-	-	Adolescent|Adult|Middle Aged	NCT02106897
+30678747	Adults	Study description	South Africa	Adult|Middle Aged	-
 30679153	Adults	Study description	United States	Adult|Aged|Middle Aged	-
 30683812	Infants and toddlers	Study description	United States	Infant, Newborn	-
 30728285	Children and adolescents	Study description	United States	Adolescent|Child	-
@@ -540,6 +545,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 35246784	Children and adolescents	Study description	-	-	-
 35247264	Older adults	Study description	Netherlands	Aged	NCT04417335
 35256729	Adults|Older adults	Study description	South Korea	-	-
+35274090	Adults	Study description	South Africa	-	-
 35296643	Adults|Older adults	Study description	United Kingdom	-	ISRCTN45176516
 35320154	Adults	Study description	Europe	Adult|Middle Aged	-
 35320592	Infants and toddlers|Children and adolescents|Adults|Older adults	Study description	United States	Adult|Child|Infant	-
@@ -702,6 +708,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 40742276	-	-	Australia	Aged|Aged, 80 and over|Middle Aged	-
 40938812	Children and adolescents|Adults|Older adults	Study description	Multi-country	Adolescent|Adult|Child|Middle Aged|Young Adult	-
 41072729	Adults	Study description	Multi-country	Adult|Aged|Middle Aged	NCT02054130 NCT03347279
+41109258	Adults	Study description	South Africa	Adolescent|Adult|Middle Aged|Young Adult	-
 41125994	Children and adolescents|Adults|Older adults	Study description	North America and Europe	-	NCT04052425 NCT04057573 NCT04530344
 41167523	Adults	Study description	Canada	Adult|Aged|Middle Aged	-
 41314664	Adults|Older adults	Study description	South Korea	Adult|Aged|Middle Aged	-

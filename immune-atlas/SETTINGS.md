@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 121 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 125 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -16,7 +16,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Acquired immune changes
 
-[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Felty syndrome and prior illness](#felty) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV care and malaria follow-up in Uganda](#hiv-malaria) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
+[Chronic lymphocytic leukemia](#cll) · [Clinical history after measles](#post-measles) · [Community assessment in adults with HIV](#cortis-hiv) · [Continuing prevention during antiretroviral therapy](#hiv-prevention) · [Felty syndrome and prior illness](#felty) · [Good syndrome and thymic epithelial tumors](#thymic-tumors) · [HIV and inpatient diagnostic assessment](#stamp-admission) · [HIV care and malaria follow-up in Uganda](#hiv-malaria) · [HIV status in a household contact study](#matlosana) · [HIV treatment and cell recovery](#hiv-count) · [Kidney failure and dialysis](#renal-replacement) · [Myeloma and broader blood cancer studies](#myeloma) · [Thymus removal during cardiac surgery](#thymus-surgery) · [VEXAS and concurrent marrow disease](#vexas) · [Vaccination in people living with HIV](#hiv-vaccine)
 
 ## Transplantation and cell therapy
 
@@ -32,7 +32,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Prevention and community follow-up
 
-[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Scheduled surveys and clinical illness in Uganda](#uganda-surveys) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Tuberculosis disease in adolescent vaccine trials](#bcg-revaccination) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
+[Booster vaccination during leukemia treatment](#improve) · [Childhood vaccination against varicella](#varicella) · [Clinical endpoints in prevention trials among older adults](#prevention-older) · [Early invasive disease and maternal antibody](#newborn-illness) · [Enteric illness and growth in early life](#growth) · [Exercise and reported respiratory illness](#physical-activity) · [Health care work and community screening](#work-outbreak) · [Household and community influenza surveillance](#influenza-exposure) · [Household contact and community screening](#tb-contact) · [Immune measurements at birth or in infancy](#newborn-response) · [Infant passive immunization](#infant-passive) · [Longer observation after vaccination](#vaccine-time) · [Malaria follow-up in community studies](#seasonal-malaria) · [Respiratory surveillance at different ages](#rsv-course) · [Scheduled surveys and clinical illness in Uganda](#uganda-surveys) · [Seasonal vaccination across age groups](#influenza-vaccine) · [Shingles vaccination in leukemia](#cll-zoster) · [Tuberculosis disease in adolescent vaccine trials](#bcg-revaccination) · [Two vaccine sites and one continuing cohort](#kilifi) · [Vaccination in pregnancy and early life](#maternal) · [Zoster prevention in later adulthood](#zoster-age)
 
 ## Course during or after illness
 
@@ -573,6 +573,25 @@ Questions · [Breadth of memory after measles](ATLAS.md#post-measles)
 - UK-THIN-MEASLES · [Rate of hospitalization for any cause over the same period](EVIDENCE.md#measles-admission)
 - BERLIN-MEASLES · [Probability of an infectious diagnosis at a repeat emergency visit](EVIDENCE.md#measles-berlin)
 
+<a id="cortis-hiv"></a>
+### Community assessment in adults with HIV
+
+South African adults with HIV enrolled without requiring respiratory symptoms. A separate cohort evaluated people with symptoms that persisted in care.
+
+**Comparison** — Distinguish disease present at enrollment, newly identified disease and the proportion without symptoms among cases. Check the selected symptomatic series separately.
+
+**Limits** — Neither the timing of a positive specimen nor the date of a treatment decision determines the time of acquisition. The clinical recruitment routes differ.
+
+Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Asymptomatic tuberculosis disease](DICTIONARY.md#ev.asymptomatic-tb-disease) · [Tuberculosis disease, clinically diagnosed](DICTIONARY.md#ev.tb-disease-clinically-diagnosed)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment) · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+- CORTIS-HR · [Pulmonary tuberculosis classified as present at enrollment](EVIDENCE.md#cortis-prevalent)
+- CORTIS-HR · [Newly identified pulmonary tuberculosis after baseline assessment](EVIDENCE.md#cortis-incident)
+- CORTIS-HR · [Absence of reported symptoms at diagnosis](EVIDENCE.md#cortis-symptoms)
+- XPHACTOR-SYMPTOMS · [Final tuberculosis classifications after continuing symptoms](EVIDENCE.md#xphactor-symptoms)
+- XPHACTOR-SYMPTOMS · [Other diagnoses in people evaluated for tuberculosis](EVIDENCE.md#xphactor-other)
+
 <a id="hiv-prevention"></a>
 ### Continuing prevention during antiretroviral therapy
 
@@ -625,6 +644,25 @@ Questions · [Antibody measurements in Good syndrome](ATLAS.md#thymic-antibody) 
 - NAPLES-TET-44 · [Hospitalization or oxygen support among participants with COVID-19](EVIDENCE.md#thymic-support)
 - NAPLES-TET-47 · [Moderate or greater clinical severity among documented cases](EVIDENCE.md#good-clinical)
 
+<a id="stamp-admission"></a>
+### HIV and inpatient diagnostic assessment
+
+Adults admitted to medical wards in Malawi and South Africa. Tuberculosis was considered a possibility in some on admission.
+
+**Comparison** — Compare diagnostic strategies on confirmation, clinical diagnosis and the prespecified mortality outcome separately.
+
+**Limits** — Testing can change the number classified as having disease. The mortality denominator includes people with and without a tuberculosis diagnosis.
+
+Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Tuberculosis considered at admission](DICTIONARY.md#event.tb-differential) · [Tuberculosis disease, bacteriologically confirmed](DICTIONARY.md#ev.tb-disease-confirmed) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+Questions · [Symptoms, diagnosis and survival in HIV care](ATLAS.md#tb-ascertainment)
+
+- ISRCTN71603869 · [Tuberculosis considered in the admitting differential diagnosis](EVIDENCE.md#stamp-suspected)
+- ISRCTN71603869 · [Patients diagnosed with tuberculosis during admission](EVIDENCE.md#stamp-diagnosis)
+- ISRCTN71603869 · [Microbiologically confirmed tuberculosis under the study definition](EVIDENCE.md#stamp-confirmed)
+- ISRCTN71603869 · [Clinical diagnosis in the absence of microbiological confirmation](EVIDENCE.md#stamp-clinical)
+- ISRCTN71603869 · [Death from any cause by day 56 among admitted adults](EVIDENCE.md#stamp-survival)
+
 <a id="hiv-malaria"></a>
 ### HIV care and malaria follow-up in Uganda
 
@@ -647,6 +685,21 @@ Questions · [CD4 recovery and recurrent illness during HIV care](ATLAS.md#promo
 - KAMYA2006-UGANDA · [Clinical treatment failure in adults](EVIDENCE.md#kamya-total)
 - KAMYA2006-UGANDA · [Classification of treatment failure in adults](EVIDENCE.md#kamya-cause)
 - BYAKIKA2007-UGANDA · [Treatment failure by HIV status above age five](EVIDENCE.md#historical-malaria)
+
+<a id="matlosana"></a>
+### HIV status in a household contact study
+
+Household contacts in South Africa, including children and adults with and without HIV.
+
+**Comparison** — Compare rates by HIV status recorded at the first visit. Some illness was ascertained after death.
+
+**Limits** — Differences in opportunities for exposure, prevention and medical care remain. The study does not link childhood immune tests to the recorded events.
+
+Dictionary · [Established HIV infection](DICTIONARY.md#state.hiv) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis)
+
+- MATLOSANA-CONTACTS · [New tuberculosis by HIV status at the first visit](EVIDENCE.md#matlosana-tb)
 
 <a id="hiv-count"></a>
 ### HIV treatment and cell recovery
@@ -2017,6 +2070,29 @@ Questions · [From effector to memory state](ATLAS.md#effector-memory) · [Antib
 - HITS-NICARAGUA · [Duration of influenza-like illness among confirmed infections](EVIDENCE.md#influenza-illness-time)
 - FLU-WATCH · [Fourfold or greater increase in influenza antibody titer across a season](EVIDENCE.md#flu-watch-serology)
 - FLU-WATCH · [Symptomatic PCR-positive influenza A among those with evidence of infection](EVIDENCE.md#flu-watch-illness)
+
+<a id="tb-contact"></a>
+### Household contact and community screening
+
+South African adults evaluated at a household visit and a separate UK cohort of contacts and migrants with subsequent clinical observation.
+
+**Comparison** — Use a common origin for follow-up. The South African study counted cases at screening. The UK study excluded early cases and measured rates after testing.
+
+**Limits** — Exposure history and testing are reasons for inclusion. The two cohorts cannot provide a comparison of national prevalence.
+
+Dictionary · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Interferon-gamma release assay](DICTIONARY.md#read.igra) · [Tuberculin skin test](DICTIONARY.md#read.tst)
+
+Questions · [Immune recognition, symptoms and timing](ATLAS.md#tb-diagnosis) · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
+
+- REPORT-SA-HOUSEHOLDS · [Microbiologically confirmed pulmonary tuberculosis at entry](EVIDENCE.md#household-prevalent)
+- REPORT-SA-HOUSEHOLDS · [Confirmed pulmonary tuberculosis without reported symptoms](EVIDENCE.md#household-asymptomatic)
+- REPORT-SA-HOUSEHOLDS · [Chest radiograph considered indicative of tuberculosis](EVIDENCE.md#household-radiograph)
+- NCT01162265 · [Active tuberculosis in the eligible cohort](EVIDENCE.md#predict-full)
+- NCT01162265 · [QuantiFERON-TB Gold In-Tube and subsequent active disease](EVIDENCE.md#predict-qft)
+- NCT01162265 · [T-SPOT.TB and subsequent active disease](EVIDENCE.md#predict-spot)
+- NCT01162265 · [First fixed skin threshold (TST-5) and subsequent active disease](EVIDENCE.md#predict-five)
+- NCT01162265 · [Second fixed skin threshold (TST-10) and subsequent active disease](EVIDENCE.md#predict-ten)
+- NCT01162265 · [Skin threshold by BCG history (TST-15) and subsequent active disease](EVIDENCE.md#predict-bcg)
 
 <a id="newborn-response"></a>
 ### Immune measurements at birth or in infancy
