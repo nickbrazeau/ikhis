@@ -258,14 +258,16 @@
       "lad-skin",
       "lad-pneumonia",
       "lad-india-skin",
-      "lad-india-chest"
+      "lad-india-chest",
+      "lad-admissions"
     ],
     "terms": [
-      "state.lad"
+      "state.lad",
+      "pt.marne-cel"
     ],
-    "who": "Clinical series identified people with leukocyte adhesion deficiency and documented presentations in skin and other tissues.",
-    "comparison": "Start with patients in each series and the way clinicians recorded infection. Compare these findings with the corresponding blood and tissue observations.",
-    "limit": "Referred patients are selected. The presence of circulating cells and their arrival at a tissue site need separate evidence. Do not generalize across molecular subtypes."
+    "who": "Referral series describe people with type I leukocyte adhesion deficiency. A separate trial followed nine children after cell therapy.",
+    "comparison": "Distinguish presentation at referral from a change in the annualized frequency of admissions. The marker analyses used different subsets.",
+    "limit": "The FDA review found that inconsistent definitions and missing records precluded interpreting the admission comparison. Receptor expression and recruitment into tissue also require distinct measurements."
   },
   {
     "id": "pad",

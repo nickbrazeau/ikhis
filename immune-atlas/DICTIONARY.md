@@ -4444,7 +4444,7 @@ Source wording · COSTOP: repeat episodes of clinical malaria counted after a no
 
 Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
-Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [zoe-donor](EVIDENCE.md#zoe-donor) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [costop-episodes](EVIDENCE.md#costop-episodes) · [allo-repeat](EVIDENCE.md#allo-repeat) · [vexas-japan-events](EVIDENCE.md#vexas-japan-events) · [caps-registry-serious](EVIDENCE.md#caps-registry-serious) · [spleen-ica-history](EVIDENCE.md#spleen-ica-history)
+Evidence · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-adults](EVIDENCE.md#french-adults) · [ad-flg-recurrence](EVIDENCE.md#ad-flg-recurrence) · [zoe-donor](EVIDENCE.md#zoe-donor) · [turku-respiratory](EVIDENCE.md#turku-respiratory) · [cvid-per-infusion](EVIDENCE.md#cvid-per-infusion) · [costop-episodes](EVIDENCE.md#costop-episodes) · [allo-repeat](EVIDENCE.md#allo-repeat) · [vexas-japan-events](EVIDENCE.md#vexas-japan-events) · [caps-registry-serious](EVIDENCE.md#caps-registry-serious) · [spleen-ica-history](EVIDENCE.md#spleen-ica-history) · [lad-admissions](EVIDENCE.md#lad-admissions)
 
 Prior inventory · [C2-O1](INVENTORY.md#c2-o1), [C2-O2](INVENTORY.md#c2-o2), [P01-P4](INVENTORY.md#p01-p4), [P01-P5](INVENTORY.md#p01-p5), [P03-P10](INVENTORY.md#p03-p10), [P04-P11](INVENTORY.md#p04-p11), [P05-P4](INVENTORY.md#p05-p4), [P05-P12](INVENTORY.md#p05-p12)
 
@@ -6487,7 +6487,7 @@ Broader concept · [Serious, severe or major infection](#ev.serious-or-severe-in
 
 Questions · [Infancy and the next season](ATLAS.md#infant-seasons) · [Hospital records and infection](ATLAS.md#bowel-hospital) · [Who returns for follow-up?](ATLAS.md#post-illness-selection)
 
-Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-course](EVIDENCE.md#zoe-course) · [cll-periods](EVIDENCE.md#cll-periods) · [fi-kt-admission](EVIDENCE.md#fi-kt-admission) · [ch-sot-burden](EVIDENCE.md#ch-sot-burden) · [graft-early-illness](EVIDENCE.md#graft-early-illness) · [swibreg-first](EVIDENCE.md#swibreg-first) · [swibreg-late](EVIDENCE.md#swibreg-late) · [snds-rsv](EVIDENCE.md#snds-rsv) · [snds-care](EVIDENCE.md#snds-care) · [snds-one-year](EVIDENCE.md#snds-one-year) · [snds-second](EVIDENCE.md#snds-second) · [snds-next-birth](EVIDENCE.md#snds-next-birth) · [thymic-support](EVIDENCE.md#thymic-support)
+Evidence · [lupus-admission](EVIDENCE.md#lupus-admission) · [lupus-recurrence](EVIDENCE.md#lupus-recurrence) · [rsv-admissions](EVIDENCE.md#rsv-admissions) · [rsv-surveillance](EVIDENCE.md#rsv-surveillance) · [lupus-adjustment](EVIDENCE.md#lupus-adjustment) · [abatacept-admissions](EVIDENCE.md#abatacept-admissions) · [abatacept-comparators](EVIDENCE.md#abatacept-comparators) · [infant-thymus-admission](EVIDENCE.md#infant-thymus-admission) · [home-dialysis](EVIDENCE.md#home-dialysis) · [asplenia-sepsis](EVIDENCE.md#asplenia-sepsis) · [asplenia-children](EVIDENCE.md#asplenia-children) · [cgd-serious](EVIDENCE.md#cgd-serious) · [cart-infections-late](EVIDENCE.md#cart-infections-late) · [prime-admit](EVIDENCE.md#prime-admit) · [checkpoint-admissions](EVIDENCE.md#checkpoint-admissions) · [rsv-older-hospital](EVIDENCE.md#rsv-older-hospital) · [rsv-very-severe](EVIDENCE.md#rsv-very-severe) · [clarity-admissions](EVIDENCE.md#clarity-admissions) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [bowel-coded](EVIDENCE.md#bowel-coded) · [bowel-sweden](EVIDENCE.md#bowel-sweden) · [zoe-admissions](EVIDENCE.md#zoe-admissions) · [zoe-course](EVIDENCE.md#zoe-course) · [cll-periods](EVIDENCE.md#cll-periods) · [fi-kt-admission](EVIDENCE.md#fi-kt-admission) · [ch-sot-burden](EVIDENCE.md#ch-sot-burden) · [graft-early-illness](EVIDENCE.md#graft-early-illness) · [swibreg-first](EVIDENCE.md#swibreg-first) · [swibreg-late](EVIDENCE.md#swibreg-late) · [snds-rsv](EVIDENCE.md#snds-rsv) · [snds-care](EVIDENCE.md#snds-care) · [snds-one-year](EVIDENCE.md#snds-one-year) · [snds-second](EVIDENCE.md#snds-second) · [snds-next-birth](EVIDENCE.md#snds-next-birth) · [thymic-support](EVIDENCE.md#thymic-support) · [lad-admissions](EVIDENCE.md#lad-admissions)
 
 Prior inventory · [P01-P5](INVENTORY.md#p01-p5), [P02-P5](INVENTORY.md#p02-p5), [P02-P6](INVENTORY.md#p02-p6), [P02-P9](INVENTORY.md#p02-p9), [P04-P4](INVENTORY.md#p04-p4), [P04-P5](INVENTORY.md#p04-p5), [P05-P4](INVENTORY.md#p05-p4), [P05-P8](INVENTORY.md#p05-p8)
 
@@ -6774,7 +6774,43 @@ Also indexed under · α4β7 · CD18 · ITGB2
 
 Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking)
 
-Evidence · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [gut-dendritic](EVIDENCE.md#gut-dendritic)
+Evidence · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [gut-integrin-t](EVIDENCE.md#gut-integrin-t) · [gut-integrin-plasma](EVIDENCE.md#gut-integrin-plasma) · [gut-dendritic](EVIDENCE.md#gut-dendritic) · [adhesion-directed](EVIDENCE.md#adhesion-directed) · [lad-cd18](EVIDENCE.md#lad-cd18) · [lad-cd11a](EVIDENCE.md#lad-cd11a)
+
+<a id="mol.cd11a"></a>
+### Integrin alpha-L
+
+*Molecule or complex · Atlas draft* · `mol.cd11a`
+
+The alpha subunit of the leukocyte adhesion receptor LFA-1. It pairs with CD18 on the cell surface.
+
+**Distinguish** — CD11a and CD18 measurements concern parts of the same receptor and can be correlated in the same people.
+
+Also indexed under · CD11a · ITGAL · LFA-1 alpha
+
+- Encoding gene · [HGNC:6148](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6148) · ITGAL (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P20701
+- Human protein · [UniProtKB:P20701](https://www.uniprot.org/uniprotkb/P20701/entry) · Integrin alpha-L (Reviewed human record, checked 2026-12-27) · paired with HGNC:6148
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+Evidence · [lad-cd11a](EVIDENCE.md#lad-cd11a)
+
+<a id="mol.cd18"></a>
+### Integrin beta-2
+
+*Molecule or complex · Atlas draft* · `mol.cd18`
+
+A subunit shared by adhesion receptors on leukocytes. It pairs with CD11a to form LFA-1.
+
+**Distinguish** — The amount detected on a circulating cell is distinct from functional binding or entry into tissue.
+
+Also indexed under · CD18 · ITGB2 · β2 integrin subunit
+
+- Encoding gene · [HGNC:6155](https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:6155) · ITGB2 (UniProtKB cross-reference, checked 2026-12-27) · paired with UniProtKB:P05107
+- Human protein · [UniProtKB:P05107](https://www.uniprot.org/uniprotkb/P05107/entry) · Integrin beta-2 (Reviewed human record, checked 2026-12-27) · paired with HGNC:6155
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+Evidence · [lad-cd18](EVIDENCE.md#lad-cd18)
 
 <a id="da.inter-individual-variability"></a>
 ### Inter-individual variability
@@ -7446,9 +7482,9 @@ Also indexed under · LAD-I · LAD1 · CD18 deficiency
 
 Clinical settings · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
 
-Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
-Evidence · [lad-count](EVIDENCE.md#lad-count) · [lad-skin](EVIDENCE.md#lad-skin) · [lad-pneumonia](EVIDENCE.md#lad-pneumonia) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad-india-chest](EVIDENCE.md#lad-india-chest)
+Evidence · [lad-count](EVIDENCE.md#lad-count) · [lad-skin](EVIDENCE.md#lad-skin) · [lad-pneumonia](EVIDENCE.md#lad-pneumonia) · [lad-india-skin](EVIDENCE.md#lad-india-skin) · [lad-india-chest](EVIDENCE.md#lad-india-chest) · [adhesion-directed](EVIDENCE.md#adhesion-directed) · [lad-cd18](EVIDENCE.md#lad-cd18) · [lad-cd11a](EVIDENCE.md#lad-cd11a) · [lad-admissions](EVIDENCE.md#lad-admissions)
 
 <a id="state.lad2"></a>
 ### Leukocyte adhesion deficiency type II
@@ -7985,6 +8021,25 @@ An estimate of the cells belonging to a lineage based on one or more molecular f
 **Distinguish** — A DNA-based estimate and the fraction staining for a protein can disagree when expression changes or cell definitions differ.
 
 Evidence · [ipex-like-marker](EVIDENCE.md#ipex-like-marker) · [aire-regulators](EVIDENCE.md#aire-regulators)
+
+<a id="pt.marne-cel"></a>
+### Marnetegragene autotemcel
+
+*Perturbation · Atlas draft* · `pt.marne-cel`
+
+A treatment using a patient’s own modified blood-forming cells for severe leukocyte adhesion deficiency type I.
+
+**Distinguish** — The treatment course includes conditioning and follow-up care. Before-and-after comparisons reflect changes in care and time as well as the cell product.
+
+Also indexed under · Marne-cel · Kresladi · RP-L201
+
+- Ingredient · [RxNorm:2740382](https://rxnav.nlm.nih.gov/REST/rxcui/2740382/properties.json) · marnetegragene autotemcel (07-Dec-2026, checked 2026-12-27) · Ingredient only. Formulation and treatment schedule are study-specific.
+
+Clinical settings · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+Evidence · [lad-cd18](EVIDENCE.md#lad-cd18) · [lad-cd11a](EVIDENCE.md#lad-cd11a) · [lad-admissions](EVIDENCE.md#lad-admissions)
 
 <a id="cell.mast"></a>
 ### Mast cell
@@ -8779,7 +8834,7 @@ Also indexed under · Polymorphonuclear neutrophil · PMN
 
 Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutrophils and the mouth](ATLAS.md#neutrophil-oral) · [Cell turnover](ATLAS.md#cell-turnover) · [Cell responses after injury](ATLAS.md#trauma-response) · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history) · [Local signals and cell arrival](ATLAS.md#local-signals) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation) · [Patient cells and donor cells](ATLAS.md#cirrhosis-uptake) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
-Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [lad-count](EVIDENCE.md#lad-count) · [whim-count](EVIDENCE.md#whim-count) · [tc-grade4](EVIDENCE.md#tc-grade4) · [bsi-duration](EVIDENCE.md#bsi-duration) · [resection-uptake](EVIDENCE.md#resection-uptake) · [lad2-skin](EVIDENCE.md#lad2-skin) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [dying-coat](EVIDENCE.md#dying-coat) · [dying-uptake](EVIDENCE.md#dying-uptake) · [cgd-residual](EVIDENCE.md#cgd-residual) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake) · [step-cells](EVIDENCE.md#step-cells) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [bronchial-epi](EVIDENCE.md#bronchial-epi) · [cord-neutrophils](EVIDENCE.md#cord-neutrophils) · [ulcer-neutrophils](EVIDENCE.md#ulcer-neutrophils) · [ulcer-elastase](EVIDENCE.md#ulcer-elastase) · [dale-response](EVIDENCE.md#dale-response) · [dale-marrow](EVIDENCE.md#dale-marrow) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-sepsis](EVIDENCE.md#french-sepsis) · [french-adults](EVIDENCE.md#french-adults) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental) · [cord-expanded-anc](EVIDENCE.md#cord-expanded-anc) · [skin-composition](EVIDENCE.md#skin-composition) · [injury-receptor](EVIDENCE.md#injury-receptor) · [trauma-response-a](EVIDENCE.md#trauma-response-a) · [trauma-response-b](EVIDENCE.md#trauma-response-b) · [injury-counts](EVIDENCE.md#injury-counts) · [bmt0201-count](EVIDENCE.md#bmt0201-count) · [liver-patient-uptake](EVIDENCE.md#liver-patient-uptake) · [liver-uptake-course](EVIDENCE.md#liver-uptake-course) · [liver-plasma-assay](EVIDENCE.md#liver-plasma-assay) · [liver-plasma-followup](EVIDENCE.md#liver-plasma-followup) · [lad2-blood](EVIDENCE.md#lad2-blood) · [c1q-early](EVIDENCE.md#c1q-early) · [elane-graft-count](EVIDENCE.md#elane-graft-count)
+Evidence · [P01-H2](EVIDENCE.md#p01-h2) · [P01-P1](EVIDENCE.md#p01-p1) · [P01-H6](EVIDENCE.md#p01-h6) · [P01-P6](EVIDENCE.md#p01-p6) · [turnover-mean](EVIDENCE.md#turnover-mean) · [turnover-half](EVIDENCE.md#turnover-half) · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [lad-count](EVIDENCE.md#lad-count) · [whim-count](EVIDENCE.md#whim-count) · [tc-grade4](EVIDENCE.md#tc-grade4) · [bsi-duration](EVIDENCE.md#bsi-duration) · [resection-uptake](EVIDENCE.md#resection-uptake) · [lad2-skin](EVIDENCE.md#lad2-skin) · [lad2-kinetics](EVIDENCE.md#lad2-kinetics) · [skin-eotaxin](EVIDENCE.md#skin-eotaxin) · [skin-eotaxin-receptor](EVIDENCE.md#skin-eotaxin-receptor) · [dying-coat](EVIDENCE.md#dying-coat) · [dying-uptake](EVIDENCE.md#dying-uptake) · [cgd-residual](EVIDENCE.md#cgd-residual) · [skin-age-clearance](EVIDENCE.md#skin-age-clearance) · [skin-age-uptake](EVIDENCE.md#skin-age-uptake) · [step-cells](EVIDENCE.md#step-cells) · [neutrophil-acute-turnover](EVIDENCE.md#neutrophil-acute-turnover) · [bronchial-epi](EVIDENCE.md#bronchial-epi) · [cord-neutrophils](EVIDENCE.md#cord-neutrophils) · [ulcer-neutrophils](EVIDENCE.md#ulcer-neutrophils) · [ulcer-elastase](EVIDENCE.md#ulcer-elastase) · [dale-response](EVIDENCE.md#dale-response) · [dale-marrow](EVIDENCE.md#dale-marrow) · [marrow-transit](EVIDENCE.md#marrow-transit) · [scnir-strata](EVIDENCE.md#scnir-strata) · [scnir-deaths](EVIDENCE.md#scnir-deaths) · [scnir-other-cells](EVIDENCE.md#scnir-other-cells) · [scnir-cyclic](EVIDENCE.md#scnir-cyclic) · [french-episodes](EVIDENCE.md#french-episodes) · [french-sepsis](EVIDENCE.md#french-sepsis) · [french-adults](EVIDENCE.md#french-adults) · [scn-plasma](EVIDENCE.md#scn-plasma) · [scn-exam](EVIDENCE.md#scn-exam) · [scn-dental](EVIDENCE.md#scn-dental) · [cord-expanded-anc](EVIDENCE.md#cord-expanded-anc) · [skin-composition](EVIDENCE.md#skin-composition) · [injury-receptor](EVIDENCE.md#injury-receptor) · [trauma-response-a](EVIDENCE.md#trauma-response-a) · [trauma-response-b](EVIDENCE.md#trauma-response-b) · [injury-counts](EVIDENCE.md#injury-counts) · [bmt0201-count](EVIDENCE.md#bmt0201-count) · [liver-patient-uptake](EVIDENCE.md#liver-patient-uptake) · [liver-uptake-course](EVIDENCE.md#liver-uptake-course) · [liver-plasma-assay](EVIDENCE.md#liver-plasma-assay) · [liver-plasma-followup](EVIDENCE.md#liver-plasma-followup) · [lad2-blood](EVIDENCE.md#lad2-blood) · [c1q-early](EVIDENCE.md#c1q-early) · [elane-graft-count](EVIDENCE.md#elane-graft-count) · [adhesion-directed](EVIDENCE.md#adhesion-directed) · [lad-cd18](EVIDENCE.md#lad-cd18) · [lad-cd11a](EVIDENCE.md#lad-cd11a)
 
 <a id="hm.pmn-clearance-difference"></a>
 ### Neutrophil clearance (difference between blisters)
@@ -8854,7 +8909,7 @@ What a person's neutrophils do in a laboratory assay, such as migrate, ingest, p
 
 **Distinguish** — Blood absolute neutrophil count
 
-Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [liver-patient-uptake](EVIDENCE.md#liver-patient-uptake)
+Evidence · [P01-H6](EVIDENCE.md#p01-h6) · [liver-patient-uptake](EVIDENCE.md#liver-patient-uptake) · [adhesion-directed](EVIDENCE.md#adhesion-directed)
 
 Prior inventory · [P01-H6](INVENTORY.md#p01-h6), [P01-C1](INVENTORY.md#p01-c1)
 
@@ -10907,9 +10962,9 @@ Broader concept · [F04](ATLAS.md#f04)
 
 - Broader category · [GO:0050900](https://www.ebi.ac.uk/QuickGO/term/GO:0050900) · leukocyte migration (2026-07-26, checked 2026-12-27) · The direction and destination of movement matter in the atlas.
 
-Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Movement, blood counts and a changing history](ATLAS.md#adhesion-history) · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration) · [Inflammation in the bronchial wall](ATLAS.md#airway-inflammation)
 
-Evidence · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [lad2-skin](EVIDENCE.md#lad2-skin) · [skin-composition](EVIDENCE.md#skin-composition)
+Evidence · [skin-neutrophils](EVIDENCE.md#skin-neutrophils) · [skin-monocytes](EVIDENCE.md#skin-monocytes) · [lad2-skin](EVIDENCE.md#lad2-skin) · [skin-composition](EVIDENCE.md#skin-composition) · [adhesion-directed](EVIDENCE.md#adhesion-directed)
 
 <a id="fn.antibody-cell"></a>
 ### Recruit cells through bound antibody
@@ -12883,6 +12938,21 @@ Also indexed under · suppression assay
 Questions · [Counting regulatory cells and testing function](ATLAS.md#regulatory-function) · [Regulation during critical illness](ATLAS.md#regulation-in-icu) · [When a higher count includes regulatory cells](ATLAS.md#expansion-regulation)
 
 Evidence · [ipex-suppression](EVIDENCE.md#ipex-suppression) · [ipex-treatment](EVIDENCE.md#ipex-treatment) · [il2-selected](EVIDENCE.md#il2-selected) · [il2-functional](EVIDENCE.md#il2-functional) · [icu-myeloid-assay](EVIDENCE.md#icu-myeloid-assay)
+
+<a id="read.surface-expression"></a>
+### Surface expression of a leukocyte protein
+
+*Host measurement · Atlas draft* · `read.surface-expression`
+
+A measure of protein detected on the outside of specified cells. The result may be a fraction of cells or an amount expressed relative to a reference.
+
+**Distinguish** — Check the unit and reference group. Neither percentage alone establishes how the cell moves through tissue.
+
+Also indexed under · Surface marker expression
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+Evidence · [lad-cd18](EVIDENCE.md#lad-cd18) · [lad-cd11a](EVIDENCE.md#lad-cd11a)
 
 <a id="design.surrogate"></a>
 ### Surrogate endpoint

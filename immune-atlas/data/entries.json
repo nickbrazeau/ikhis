@@ -1532,7 +1532,8 @@
       "local-signals",
       "resident-cells",
       "airway-inflammation",
-      "adhesion-history"
+      "adhesion-history",
+      "adhesion-restoration"
     ]
   },
   {
@@ -1562,7 +1563,39 @@
     "related": [
       "cell-recruitment",
       "cell-turnover",
-      "neutrophil-oral"
+      "neutrophil-oral",
+      "adhesion-restoration"
+    ]
+  },
+  {
+    "id": "adhesion-restoration",
+    "family": "F04",
+    "name": "Adhesion markers after treatment",
+    "question": "Can a change in a surface protein establish that fewer infections required admission?",
+    "link": "Shared trial",
+    "observations": [
+      "adhesion-directed",
+      "lad-count",
+      "lad-cd18",
+      "lad-cd11a",
+      "lad-admissions"
+    ],
+    "terms": [
+      "fn.recruit-cells-into-tissue",
+      "state.lad",
+      "mol.cd18",
+      "mol.cd11a",
+      "read.surface-expression",
+      "pt.marne-cel"
+    ],
+    "host": "An earlier study compared granulocyte movement across phenotypes. In a later trial, seven of nine children were evaluable for CD18 and all nine for CD11a. The markers rose from low baseline levels and remained measurable at two years.",
+    "clinical": "The trial report described fewer infection admissions after treatment. A regulatory review found that investigators changed event definitions and had incomplete and conflicting histories. It judged the comparison uninterpretable.",
+    "reading": "The measured proteins are parts of a shared receptor. Their recovery gives a more direct answer about the surface of a blood cell than about cell behavior in tissue or the clinical course.",
+    "boundary": "No concurrent group supplied an admission rate. Excluding early follow-up and using a different recording system for past illness can change the apparent difference. The earlier cell study involved other people.",
+    "related": [
+      "cell-recruitment",
+      "adhesion-history",
+      "neutrophil-supply"
     ]
   },
   {

@@ -5910,6 +5910,18 @@
     "access": "Abstract"
   },
   {
+    "title": "The severe and moderate phenotypes of heritable Mac-1, LFA-1 deficiency: their quantitative definition and relation to leukocyte dysfunction and clinical features.",
+    "author": "Anderson",
+    "year": "1985",
+    "journal": "J Infect Dis",
+    "doi": "10.1093/infdis/152.4.668",
+    "pmc": "",
+    "id": "3900232",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3900232/",
+    "access": "Abstract",
+    "notice": "This 1985 series uses a surface protein phenotype. The abstract describes eight people but gives severity groups for seven. It does not establish a molecular diagnosis for every participant."
+  },
+  {
     "title": "NK- and T-cell repertoire is established early after allogeneic HSCT and is imprinted by CMV reactivation.",
     "author": "Schäfer",
     "year": "2024",
@@ -6140,6 +6152,19 @@
     "id": "40246083",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40246083/",
     "access": "Abstract"
+  },
+  {
+    "title": "Lentiviral Gene Therapy for Severe Leukocyte Adhesion Deficiency Type 1.",
+    "author": "Booth",
+    "year": "2025",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2407376",
+    "pmc": "",
+    "id": "40305711",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40305711/",
+    "access": "Abstract and regulatory review",
+    "notice": "The FDA review of the same trial found the infection endpoints uninterpretable because event definitions changed and the clinical histories were incomplete and inconsistent. Section 6 distinguishes those endpoints from the measured cell markers. It also gives the age range.",
+    "notice_url": "https://www.fda.gov/media/191993/download#page=16"
   },
   {
     "id": "40327760",

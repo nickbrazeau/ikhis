@@ -288,20 +288,21 @@ Questions · [Sensing a change in temperature](ATLAS.md#cold-sensing) · [Contro
 <a id="adhesion"></a>
 ### Leukocyte adhesion disorders
 
-Clinical series identified people with leukocyte adhesion deficiency and documented presentations in skin and other tissues.
+Referral series describe people with type I leukocyte adhesion deficiency. A separate trial followed nine children after cell therapy.
 
-**Comparison** — Start with patients in each series and the way clinicians recorded infection. Compare these findings with the corresponding blood and tissue observations.
+**Comparison** — Distinguish presentation at referral from a change in the annualized frequency of admissions. The marker analyses used different subsets.
 
-**Limits** — Referred patients are selected. The presence of circulating cells and their arrival at a tissue site need separate evidence. Do not generalize across molecular subtypes.
+**Limits** — The FDA review found that inconsistent definitions and missing records precluded interpreting the admission comparison. Receptor expression and recruitment into tissue also require distinct measurements.
 
-Dictionary · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad)
+Dictionary · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Marnetegragene autotemcel](DICTIONARY.md#pt.marne-cel)
 
-Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair)
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair) · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
 - PMID-38578558 · [Reported skin infections within a broader category of skin and soft tissue disease](EVIDENCE.md#lad-skin)
 - PMID-38578558 · [Recurrent or unresolved pneumonia](EVIDENCE.md#lad-pneumonia)
 - PMID-33391282 · [Patients recorded with skin infections](EVIDENCE.md#lad-india-skin)
 - PMID-33391282 · [Lower respiratory tract infection](EVIDENCE.md#lad-india-chest)
+- RP-L201-0318 · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions)
 
 <a id="pad"></a>
 ### Primary antibody deficiencies and replacement

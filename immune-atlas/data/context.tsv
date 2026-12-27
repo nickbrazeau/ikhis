@@ -1112,3 +1112,7 @@ spleen-hib-birth	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-
 spleen-hib-surgery	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 spleen-hib-infant	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 spleen-ica-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Bacterial	Clinical history or selected cases	Selected cases
+adhesion-directed	Functional test on a sample	Movement or uptake	Human cells or tissue	-	-	-	-	-
+lad-cd18	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
+lad-cd11a	Reconstitution or replacement	Cell state or expression	Blood or serum	-	-	-	-	-
+lad-admissions	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Care after immune reconstitution	One series or uncontrolled exposure

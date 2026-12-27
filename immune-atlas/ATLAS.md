@@ -6,18 +6,18 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-200 questions across 12 families · 1113 observations · 613 source records · 925 terms
+201 questions across 12 families · 1117 observations · 615 source records · 929 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 613 source records, 197 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 615 source records, 198 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
 | [F01 · Renewal](#f01) | [Circulating neutrophils](#neutrophil-supply) · [Neutropenia over time](#neutropenia-course) · [Neutrophils and the mouth](#neutrophil-oral) · [Cell turnover](#cell-turnover) · [CD4 recovery and clinical benefit](#cd4-restoration) · [Recovery by six months](#cd4-landmark) · [Marrow release and circulating supply](#marrow-release) · [Supply during chemotherapy](#chemotherapy-recovery) · [Counting fever during neutropenia](#fever-comparators) · [New T cells in infancy](#infant-reconstitution) · [New T cells and survival](#thymus-replacement) · [Rebuilding the adult T-cell pool](#adult-renewal) · [Recovery after cord blood transplantation](#cord-blood) · [Timing of neutrophil recovery](#engraftment-time) · [Infection during marrow recovery](#post-graft-infection) · [Two sources of blood-forming cells](#graft-source) · [Cell origin and recovery in Wiskott–Aldrich syndrome](#was-donor) |
 | [F02 · Interfaces](#f02) | [Skin permeability](#skin-barrier) · [Eczema in children and adolescents](#child-eczema) · [Thickness and permeability](#child-skin-structure) · [Airway clearance](#airway-clearance) · [Intestinal injury during treatment](#gut-injury) · [Ciliary transport](#ciliary-transport) · [Carriage and clinical disease](#skin-carriage) · [Skin gene expression and clinical recovery](#skin-transcripts) · [Filaggrin and the skin barrier](#skin-inheritance) · [Comparing eczema treatments](#skin-comparators) · [Counting skin infection](#skin-outcomes) · [Viral events in eczema](#skin-viral) · [Antibodies at a mucosal surface](#surface-antibodies) · [Saliva and oral health](#salivary-flow) · [Symptoms and gland function](#gland-response) · [Epithelial ion transport and breathing](#airway-hydration) · [Intestinal permeability and later symptoms](#intestinal-probes) |
 | [F03 · Sensing](#f03) | [Sensing a change in temperature](#cold-sensing) · [Blood responses in critical illness](#blood-responsiveness) · [Responses after tissue injury](#surgery-response) · [Cell responses after injury](#trauma-response) · [Urate and sterile inflammation](#urate-form) · [Inherited inflammatory flares](#periodic-fevers) · [Early signals after vaccination](#adjuvant-response) · [Mast cells in chronic urticaria](#mast-cell-response) · [IgE and tissue sensitivity](#allergen-sensing) · [Signals in early infancy](#neonatal-response) |
-| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
+| [F04 · Coordination](#f04) | [Early inflammatory signals](#early-signals) · [Local and circulating responses](#airway-timing) · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration) · [Cell-specific signal reception](#interferon-response) · [Variation across people](#response-spread) · [Blood signals around surgery](#signals-surgery) · [Local signals and cell arrival](#local-signals) · [Lymphocytes in circulation](#circulating-lymphocytes) · [Exercise, blood cells and respiratory illness](#short-redistribution) · [Persistence in skin](#resident-cells) · [Immune cells in the colon](#gut-trafficking) · [Organization of a follicle](#follicular-contact) · [Sources of a tissue interferon response](#interferon-source) · [Inflammation in the bronchial wall](#airway-inflammation) |
 | [F05 · Presentation](#f05) | [Antigen display and recognition](#antigen-display) · [Responses to oral and injected antigens](#gut-vaccines) · [Recognizing a dietary antigen](#gluten-recognition) · [From protein to T-cell recognition](#protein-processing) · [Test agreement and later illness](#cmv-assay-pairs) · [Class II function after transplantation](#class-ii-recovery) · [Monocyte class II expression](#monocyte-expression) · [Costimulation and downstream response](#costimulation) · [Costimulation after kidney transplant](#transplant-costimulation) · [Recognition of supplied fragments](#peptide-readout) · [Cell contact in the epidermis](#skin-presentation) |
 | [F06 · Selection](#f06) | [Selection in a lymph node](#b-cell-selection) · [Selection after recurrent tonsillitis](#tonsil-recurrence) · [Structure and output in antibody deficiency](#node-output) · [Tracking T-cell clones](#tracking-clones) · [Class switching and selection](#switch-selection) · [Memory B cells and antibody maturation](#cd19-selection) · [Lymphocyte responses in Fanconi anemia](#marrow-proliferation) · [Thymic output after early surgery](#thymic-selection) · [From effector to memory state](#effector-memory) · [Vaccination in different immune states](#node-immunization) · [Expansion and activation in later life](#older-influenza) |
 | [F07 · Extracellular clearance](#f07) | [Removal of dying cells](#clearing-debris) · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Complement recovery after transplantation](#c1q-function) · [Complement during dialysis](#complement-circulation) · [Splenic filtration](#splenic-filter) · [Antibody responses with an absent spleen](#splenic-origins) · [Size and function of the spleen](#infant-spleen) · [Prevention at different ages](#spleen-prevention) · [Antibody-assisted clearance](#opsonic-vaccine) · [Terminal complement and red cell injury](#terminal-complement) · [Activity after ingestion](#after-engulfment) · [Patient cells and donor cells](#cirrhosis-uptake) · [Antibody function at birth](#cord-function) |
@@ -1514,7 +1514,7 @@ Supporting context · [Persistent neutrophilia](EVIDENCE.md#lad-count)
 
 Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad)
 
-Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation) · [Movement, blood counts and a changing history](#adhesion-history)
+Related questions · [Circulating neutrophils](#neutrophil-supply) · [Wound repair](#wound-repair) · [Cell turnover](#cell-turnover) · [Local signals and cell arrival](#local-signals) · [Persistence in skin](#resident-cells) · [Inflammation in the bronchial wall](#airway-inflammation) · [Movement, blood counts and a changing history](#adhesion-history) · [Adhesion markers after treatment](#adhesion-restoration)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 
@@ -1539,7 +1539,34 @@ Shared study labels · LAD2-CLINICAL-REPORT
 
 Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Leukocyte adhesion deficiency type II](DICTIONARY.md#state.lad2) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin) · [Fucose supplementation](DICTIONARY.md#pt.fucose)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turnover](#cell-turnover) · [Neutrophils and the mouth](#neutrophil-oral)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Cell turnover](#cell-turnover) · [Neutrophils and the mouth](#neutrophil-oral) · [Adhesion markers after treatment](#adhesion-restoration)
+
+[Back to Coordination](#f04) · [All questions](ATLAS.md)
+
+<a id="adhesion-restoration"></a>
+### Adhesion markers after treatment
+
+**Can a change in a surface protein establish that fewer infections required admission?**
+
+**HOST** — An earlier study compared granulocyte movement across phenotypes. In a later trial, seven of nine children were evaluable for CD18 and all nine for CD11a. The markers rose from low baseline levels and remained measurable at two years.
+
+Evidence · [Directed movement of granulocytes](EVIDENCE.md#adhesion-directed) · [CD18 surface expression on neutrophils](EVIDENCE.md#lad-cd18) · [CD11a surface expression on neutrophils](EVIDENCE.md#lad-cd11a)
+
+**PATHOGEN** — The trial report described fewer infection admissions after treatment. A regulatory review found that investigators changed event definitions and had incomplete and conflicting histories. It judged the comparison uninterpretable.
+
+Evidence · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions)
+
+Supporting context · [Persistent neutrophilia](EVIDENCE.md#lad-count)
+
+Shared study labels · RP-L201-0318
+
+**Shared trial** — The measured proteins are parts of a shared receptor. Their recovery gives a more direct answer about the surface of a blood cell than about cell behavior in tissue or the clinical course.
+
+**Limits** — No concurrent group supplied an admission rate. Excluding early follow-up and using a different recording system for past illness can change the apparent difference. The earlier cell study involved other people.
+
+Dictionary · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue) · [Leukocyte adhesion deficiency type I](DICTIONARY.md#state.lad) · [Integrin beta-2](DICTIONARY.md#mol.cd18) · [Integrin alpha-L](DICTIONARY.md#mol.cd11a) · [Surface expression of a leukocyte protein](DICTIONARY.md#read.surface-expression) · [Marnetegragene autotemcel](DICTIONARY.md#pt.marne-cel)
+
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Movement, blood counts and a changing history](#adhesion-history) · [Circulating neutrophils](#neutrophil-supply)
 
 [Back to Coordination](#f04) · [All questions](ATLAS.md)
 

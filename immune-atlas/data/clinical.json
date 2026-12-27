@@ -762,5 +762,17 @@
       "was-mortality",
       "was-platelets"
     ]
+  },
+  {
+    "id": "lad-treatment",
+    "name": "Adhesion deficiency after cell therapy",
+    "entry": "adhesion-restoration",
+    "start": "Was the reported change in hospital admissions interpretable?",
+    "reading": "Trace the publication and regulatory review for the same trial. A change in both cell markers cannot repair missing clinical records.",
+    "observations": [
+      "lad-admissions",
+      "lad-cd18",
+      "lad-cd11a"
+    ]
   }
 ]

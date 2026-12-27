@@ -172,10 +172,14 @@ mol.c5	Encoding gene	HGNC:1331	C5	UniProtKB cross-reference	2026-12-27	-	UniProt
 mol.c5	Human protein	UniProtKB:P01031	Complement C5	Reviewed human record	2026-12-27	-	HGNC:1331
 mol.cd107	Encoding gene	HGNC:6499	LAMP1	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P11279
 mol.cd107	Human protein	UniProtKB:P11279	Lysosome-associated membrane glycoprotein 1	Reviewed human record	2026-12-27	-	HGNC:6499
+mol.cd11a	Encoding gene	HGNC:6148	ITGAL	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P20701
+mol.cd11a	Human protein	UniProtKB:P20701	Integrin alpha-L	Reviewed human record	2026-12-27	-	HGNC:6148
 mol.cd16	Example gene	HGNC:3619	FCGR3A	UniProtKB cross-reference	2026-12-27	Encodes the linked example P08637.	UniProtKB:P08637
 mol.cd16	Example gene	HGNC:3620	FCGR3B	UniProtKB cross-reference	2026-12-27	Encodes the linked example O75015.	UniProtKB:O75015
 mol.cd16	Example protein	UniProtKB:O75015	Low affinity immunoglobulin gamma Fc region receptor III-B	Reviewed human record	2026-12-27	One form of CD16. General staining does not by itself identify a specific gene product.	HGNC:3620
 mol.cd16	Example protein	UniProtKB:P08637	Low affinity immunoglobulin gamma Fc region receptor III-A	Reviewed human record	2026-12-27	One form of CD16. General staining does not by itself identify a specific gene product.	HGNC:3619
+mol.cd18	Encoding gene	HGNC:6155	ITGB2	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P05107
+mol.cd18	Human protein	UniProtKB:P05107	Integrin beta-2	Reviewed human record	2026-12-27	-	HGNC:6155
 mol.cd28	Encoding gene	HGNC:1653	CD28	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P10747
 mol.cd28	Human protein	UniProtKB:P10747	T-cell-specific surface glycoprotein CD28	Reviewed human record	2026-12-27	-	HGNC:1653
 mol.cd40l	Encoding gene	HGNC:11935	CD40LG	UniProtKB cross-reference	2026-12-27	-	UniProtKB:P29965
@@ -264,6 +268,7 @@ mol.tryptase	Example protein	UniProtKB:P20231	Tryptase beta-2	Reviewed human rec
 mol.tryptase	Example protein	UniProtKB:Q15661	Tryptase alpha/beta-1	Reviewed human record	2026-12-27	Example of a human mast-cell tryptase. Interpretation of a total concentration does not require resolution to one form.	HGNC:12019
 pt.aspirin	Ingredient	RxNorm:1191	aspirin	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 pt.dupilumab	Ingredient	RxNorm:1876376	dupilumab	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
+pt.marne-cel	Ingredient	RxNorm:2740382	marnetegragene autotemcel	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 pt.mavorixafor	Ingredient	RxNorm:2684021	mavorixafor	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 pt.methotrexate	Ingredient	RxNorm:6851	methotrexate	07-Dec-2026	2026-12-27	Ingredient only. Formulation and treatment schedule are study-specific.	-
 pt.pimecrolimus	Ingredient	RxNorm:321952	pimecrolimus	07-Dec-2026	2026-12-27	The intervention specifies a topical product. The code identifies its active ingredient.	-

@@ -218,8 +218,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 303)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 358)
+        self.assertEqual(len(mapped), 306)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 363)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -268,14 +268,24 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (200, 1113, 613, 925))
+                         (201, 1117, 615, 929))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 523, "PATHOGEN": 479, "CONTEXT": 111})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 197)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 289)
-        self.assertEqual(len(self.data["registrations"]), 158)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 197)
+                         {"HOST": 526, "PATHOGEN": 480, "CONTEXT": 111})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 198)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 290)
+        self.assertEqual(len(self.data["registrations"]), 160)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 198)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
+
+    def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
+        trial = self.sources["40305711"]
+        self.assertEqual(trial["registrations"], ["NCT03812263", "NCT06282432"])
+        self.assertIn("fda.gov", trial["notice_url"])
+        for key, n in [("lad-cd18", "Seven"), ("lad-cd11a", "All nine")]:
+            self.assertTrue(self.obs[key]["denominator"].startswith(n))
+            self.assertEqual(self.obs[key]["access"], "Regulatory review")
+        self.assertIn("uninterpretable", self.obs["lad-admissions"]["estimate"])
+        self.assertNotIn("lad-admissions", self.data["plots"])
 
     def test_measurements_cover_each_observation_once(self):
         page = self.markdown["MEASURES.md"]
@@ -465,7 +475,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 56)
+        self.assertEqual(len(self.data["clinical"]), 57)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")

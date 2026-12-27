@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-523 HOST · 479 PATHOGEN · 111 CONTEXT
+526 HOST · 480 PATHOGEN · 111 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -10997,6 +10997,72 @@ Abstract · Abstract, additional infant following the surgical series
 Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins)
 
 [Measurement index and dictionary terms](MEASURES.md#spleen-hib-infant)
+
+<a id="adhesion-directed"></a>
+### adhesion-directed · Directed movement of granulocytes
+
+**The authors describe greater impairment of directed movement in the severe group. They also describe a difference in tissue mobilization.** No migration effect estimate or assay-specific sample count in the abstract.
+
+- Clinical series and patient-cell comparisons · Eight patients with a historical phenotype of inherited adhesion protein deficiency. The abstract describes severity groups for seven. · Patient granulocytes
+- Index · Inborn disorder · Functional test on a sample · Movement or uptake · Human cells or tissue
+- Comparison — Granulocyte responses in the two phenotypic groups
+- Denominator — Three with severe and four with moderate surface protein deficiency in the reported groups
+- Window — Functional assessment, timing in relation to illness unclear
+- Limits — Antigen expression defines these groups. The report predates routine molecular classification. The seven patients described by severity do not account for all eight enrolled.
+
+[Anderson 1985](SOURCES.md#3900232) · PMID-3900232 · [PMID 3900232](https://pubmed.ncbi.nlm.nih.gov/3900232/)
+
+Abstract · Abstract, severity groups and functional comparisons
+
+> Source note · This 1985 series uses a surface protein phenotype. The abstract describes eight people but gives severity groups for seven. It does not establish a molecular diagnosis for every participant.
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#adhesion-directed)
+
+<a id="lad-cd18"></a>
+### lad-cd18 · CD18 surface expression on neutrophils
+
+**Median CD18 surface expression was 54% at month 12 and 50% at month 24.** Ranges 20%–87% and 16%–82%, respectively.
+
+- Open-label phase 1–2 trial with longer follow-up · Nine children with severe type I leukocyte adhesion deficiency in a multinational single-group study. · Blood
+- Index · Inborn disorder · Reconstitution or replacement · Cell state or expression · Blood or serum
+- Comparison — Marker summaries at two visits after treatment
+- Denominator — Seven of nine children had baseline CD18 expression below 2% and were evaluable for this marker
+- Window — Months 12 and 24
+- Limits — The analysis set differs from the one for CD11a. These marker summaries do not measure entry into a particular tissue.
+
+[Booth 2025](SOURCES.md#40305711) · RP-L201-0318 · [PMID 40305711](https://pubmed.ncbi.nlm.nih.gov/40305711/)
+
+Regulatory review · FDA Summary Basis for Regulatory Action, section 6, page 16, CD18 analysis of Study 0318
+
+> [Source notice](https://www.fda.gov/media/191993/download#page=16) · The FDA review of the same trial found the infection endpoints uninterpretable because event definitions changed and the clinical histories were incomplete and inconsistent. Section 6 distinguishes those endpoints from the measured cell markers. It also gives the age range.
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cd18)
+
+<a id="lad-cd11a"></a>
+### lad-cd11a · CD11a surface expression on neutrophils
+
+**Median CD11a surface expression was 45% at month 12 and 39% at month 24.** Ranges 18%–75% and 17%–65%, respectively.
+
+- Open-label phase 1–2 trial with longer follow-up · Nine children with severe type I leukocyte adhesion deficiency in a multinational single-group study. · Blood
+- Index · Inborn disorder · Reconstitution or replacement · Cell state or expression · Blood or serum
+- Comparison — Marker summaries at two visits after treatment
+- Denominator — All nine children had baseline CD11a expression below 2%
+- Window — Months 12 and 24
+- Limits — This measure includes the seven children evaluated for CD18. The two measures are correlated and cannot be counted as replications.
+
+[Booth 2025](SOURCES.md#40305711) · RP-L201-0318 · [PMID 40305711](https://pubmed.ncbi.nlm.nih.gov/40305711/)
+
+Regulatory review · FDA Summary Basis for Regulatory Action, section 6, page 16, CD11a analysis of Study 0318
+
+> [Source notice](https://www.fda.gov/media/191993/download#page=16) · The FDA review of the same trial found the infection endpoints uninterpretable because event definitions changed and the clinical histories were incomplete and inconsistent. Section 6 distinguishes those endpoints from the measured cell markers. It also gives the age range.
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-cd11a)
 
 ## PATHOGEN
 
@@ -22104,6 +22170,30 @@ Questions · [Antibody responses with an absent spleen](ATLAS.md#splenic-origins
 
 [Measurement index and dictionary terms](MEASURES.md#spleen-ica-history)
 
+<a id="lad-admissions"></a>
+### lad-admissions · Infection-related hospital admissions before and after treatment
+
+**The paper reported a 74.45% lower annualized incidence of admissions. The FDA review found the infection comparison uninterpretable.** No interval for this comparison in the abstract. Missing records and inconsistent definitions prevent a reliable estimate.
+
+- Open-label phase 1–2 trial with longer follow-up · Nine children with severe type I leukocyte adhesion deficiency in a multinational single-group study. · Clinical follow-up
+- Index · Inborn disorder · Clinical follow-up · Health care use · Records, registry or codes · Broad infection grouping · Care after immune reconstitution · One series or uncontrolled exposure
+- Comparison — Historical records before treatment versus later follow-up without a concurrent group
+- Denominator — Nine children received treatment. The abstract does not provide complete event counts or comparable person-time by period.
+- Window — From more than 90 days after engraftment through month 24 after infusion, compared with the pre-infusion period
+- Limits — The comparison excludes early post-treatment illness. The review documents changes to the endpoints and discrepancies across records. Preserve the reported contrast without using it to infer benefit.
+
+[Booth 2025](SOURCES.md#40305711) · RP-L201-0318 · [PMID 40305711](https://pubmed.ncbi.nlm.nih.gov/40305711/)
+
+Abstract and regulatory review · Publication abstract, Results, annualized admissions. FDA review section 6, page 16, secondary endpoints
+
+> [Source notice](https://www.fda.gov/media/191993/download#page=16) · The FDA review of the same trial found the infection endpoints uninterpretable because event definitions changed and the clinical histories were incomplete and inconsistent. Section 6 distinguishes those endpoints from the measured cell markers. It also gives the age range.
+
+Clinical setting · [Leukocyte adhesion disorders](SETTINGS.md#adhesion)
+
+Questions · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
+
+[Measurement index and dictionary terms](MEASURES.md#lad-admissions)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -22164,7 +22254,7 @@ Questions · [Airway clearance](ATLAS.md#airway-clearance)
 
 Article and tables · Methods, patients, and Results, blood counts
 
-Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment)
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Adhesion markers after treatment](ATLAS.md#adhesion-restoration)
 
 [Measurement index and dictionary terms](MEASURES.md#lad-count)
 

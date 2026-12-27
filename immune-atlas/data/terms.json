@@ -6375,5 +6375,51 @@
       "Hib conjugate vaccine",
       "HibCV"
     ]
+  },
+  {
+    "id": "mol.cd18",
+    "label": "Integrin beta-2",
+    "definition": "A subunit shared by adhesion receptors on leukocytes. It pairs with CD11a to form LFA-1.",
+    "apart": "The amount detected on a circulating cell is distinct from functional binding or entry into tissue.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD18",
+      "ITGB2",
+      "β2 integrin subunit"
+    ]
+  },
+  {
+    "id": "mol.cd11a",
+    "label": "Integrin alpha-L",
+    "definition": "The alpha subunit of the leukocyte adhesion receptor LFA-1. It pairs with CD18 on the cell surface.",
+    "apart": "CD11a and CD18 measurements concern parts of the same receptor and can be correlated in the same people.",
+    "type": "molecule or complex",
+    "aliases": [
+      "CD11a",
+      "ITGAL",
+      "LFA-1 alpha"
+    ]
+  },
+  {
+    "id": "read.surface-expression",
+    "label": "Surface expression of a leukocyte protein",
+    "definition": "A measure of protein detected on the outside of specified cells. The result may be a fraction of cells or an amount expressed relative to a reference.",
+    "apart": "Check the unit and reference group. Neither percentage alone establishes how the cell moves through tissue.",
+    "type": "host measurement",
+    "aliases": [
+      "Surface marker expression"
+    ]
+  },
+  {
+    "id": "pt.marne-cel",
+    "label": "Marnetegragene autotemcel",
+    "definition": "A treatment using a patient’s own modified blood-forming cells for severe leukocyte adhesion deficiency type I.",
+    "apart": "The treatment course includes conditioning and follow-up care. Before-and-after comparisons reflect changes in care and time as well as the cell product.",
+    "type": "perturbation",
+    "aliases": [
+      "Marne-cel",
+      "Kresladi",
+      "RP-L201"
+    ]
   }
 ]

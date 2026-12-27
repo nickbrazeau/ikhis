@@ -315,6 +315,18 @@ Haematologica · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [
 - Participant groups · Older adults (study description)
 - Reported setting · Denmark
 
+<a id="3900232"></a>
+### Anderson 1985 · 3900232
+
+**The severe and moderate phenotypes of heritable Mac-1, LFA-1 deficiency: their quantitative definition and relation to leukocyte dysfunction and clinical features.**
+
+J Infect Dis · [PMID 3900232](https://pubmed.ncbi.nlm.nih.gov/3900232/) · [DOI](https://doi.org/10.1093/infdis/152.4.668) · Abstract
+
+> Source note · This 1985 series uses a surface protein phenotype. The abstract describes eight people but gives severity groups for seven. It does not establish a molecular diagnosis for every participant.
+
+- Study · PMID-3900232 · [Directed movement of granulocytes](EVIDENCE.md#adhesion-directed)
+- PubMed age headings · Adolescent · Adult · Child · Infant
+
 <a id="30596666"></a>
 ### Anywaine 2018 · 30596666
 
@@ -717,6 +729,21 @@ Crit Care · [PMID 22742734](https://pubmed.ncbi.nlm.nih.gov/22742734/) · [DOI]
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adult · Aged · Aged, 80 and over · Middle Aged
+
+<a id="40305711"></a>
+### Booth 2025 · 40305711
+
+**Lentiviral Gene Therapy for Severe Leukocyte Adhesion Deficiency Type 1.**
+
+N Engl J Med · [PMID 40305711](https://pubmed.ncbi.nlm.nih.gov/40305711/) · [DOI](https://doi.org/10.1056/nejmoa2407376) · Abstract and regulatory review
+
+> [Source notice](https://www.fda.gov/media/191993/download#page=16) · The FDA review of the same trial found the infection endpoints uninterpretable because event definitions changed and the clinical histories were incomplete and inconsistent. Section 6 distinguishes those endpoints from the measured cell markers. It also gives the age range.
+
+- Study · RP-L201-0318 · [CD18 surface expression on neutrophils](EVIDENCE.md#lad-cd18) · [CD11a surface expression on neutrophils](EVIDENCE.md#lad-cd11a) · [Infection-related hospital admissions before and after treatment](EVIDENCE.md#lad-admissions)
+- Participant groups · Infants and toddlers, Children and adolescents (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Child · Child, Preschool · Infant · Infant, Newborn
+- Registered studies · [NCT03812263](#reg-nct03812263) · [NCT06282432](#reg-nct06282432)
 
 <a id="16822903"></a>
 ### Borghans 2006 · 16822903
@@ -8431,6 +8458,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [37467497](#37467497)
 
+<a id="reg-nct03812263"></a>
+### [NCT03812263](https://clinicaltrials.gov/study/NCT03812263) · A Clinical Trial to Evaluate the Safety and Efficacy of RP-L201 in Subjects With Leukocyte Adhesion Deficiency-I
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 3 Months
+- Registry location summary · Multi-country
+- Linked reports · [40305711](#40305711)
+
 <a id="reg-nct03979313"></a>
 ### [NCT03979313](https://clinicaltrials.gov/study/NCT03979313) · A Study to Evaluate the Safety and Efficacy of MEDI8897 for the Prevention of Medically Attended Lower Respiratory Tract Infection Due to Respiratory Syncytial Virus in Healthy Late Preterm and Term Infants (MELODY)
 
@@ -8605,6 +8640,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 12 Years – 65 Years
 - Registry location summary · China
 - Linked reports · [42928785](#42928785)
+
+<a id="reg-nct06282432"></a>
+### [NCT06282432](https://clinicaltrials.gov/study/NCT06282432) · Long-Term Follow-Up (LTFU) for Gene Therapy of Leukocyte Adhesion Deficiency-I (LAD-I)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 3 Months
+- Registry location summary · Multi-country
+- Linked reports · [40305711](#40305711)
 
 <a id="withheld"></a>
 ## Withheld reports
