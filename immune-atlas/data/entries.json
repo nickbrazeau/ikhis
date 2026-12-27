@@ -249,7 +249,8 @@
     "boundary": "These studies cannot distinguish barrier injury from other consequences of treatment, prove the route of infection or establish a prospective threshold. Patients and investigators may overlap across reports.",
     "related": [
       "gut-regulation",
-      "chemotherapy-recovery"
+      "chemotherapy-recovery",
+      "oral-recovery"
     ]
   },
   {
@@ -1212,7 +1213,8 @@
     "boundary": "The studies used different target material, preparations and disease states. Hospital contact, medications and underlying disease can influence clinical outcomes. These observations do not identify a route from debris uptake to infection.",
     "related": [
       "complex-clearance",
-      "coat-and-ingest"
+      "coat-and-ingest",
+      "skin-resolution"
     ]
   },
   {
@@ -2935,33 +2937,41 @@
       "wound-program",
       "wound-time",
       "skin-neutrophils",
-      "lad-skin"
+      "lad-skin",
+      "wound-cover",
+      "wound-age-mouth",
+      "wound-age-skin"
     ],
     "terms": [
       "read.repair",
       "site.skin",
       "site.mouth"
     ],
-    "host": "In paired samples, oral mucosa already expressed some wound-associated genes before injury. A separate matched study found longer healing times in caregivers than in controls. Another measured changing cell counts after a sterile skin injury.",
+    "host": "In paired human wounds, oral epithelium covered the surface before deeper tissue had healed. Gene expression also changed on different schedules in mouth and skin. Separate studies examined age, caregiving stress and early cellular changes.",
     "clinical": "Children with leukocyte adhesion deficiency had reports of poorly healing ulcers with skin infection. This records a clinical presentation without standardized time to closure.",
-    "reading": "Baseline gene expression, inflammatory cell counts and the time until a wound meets a healing criterion describe different parts of repair.",
+    "reading": "The time of surface closure, loss of a detectable expression difference and restoration of deeper tissue are different milestones. An age contrast within one site helps interpret the limits of a comparison across sites.",
     "boundary": "The studies differ in tissue, age, wound type and selection. They cannot determine whether a molecular change or a cell count caused the observed difference in healing time.",
     "related": [
       "cell-recruitment",
       "skin-barrier",
-      "clinical-recovery"
+      "clinical-recovery",
+      "skin-resolution",
+      "oral-recovery"
     ]
   },
   {
     "id": "clinical-recovery",
     "family": "F12",
     "name": "Recovery after illness",
-    "question": "Who has regained previous function three months after COVID-19?",
+    "question": "After COVID-19 in kidney transplant recipients, what counts as recovery?",
     "link": "Clinical only",
     "observations": [
       "recovery-survival",
       "recovery-function",
-      "recovery-symptoms"
+      "recovery-symptoms",
+      "graft-mild",
+      "graft-acute",
+      "graft-course"
     ],
     "terms": [
       "read.recovery",
@@ -2969,13 +2979,391 @@
       "event.covid"
     ],
     "host": "No controlled host assay here measures tissue repair in the kidney transplant recipients whose recovery was recorded.",
-    "clinical": "In a European registry, 82.3% were alive at three months. Among survivors, physicians reported that 83.3% had regained prior function. A separate comparison counted ongoing respiratory symptoms in recovering recipients and transplant controls.",
-    "reading": "Survival determines who can contribute a later functional assessment. The respiratory symptom endpoint answers a narrower question than the overall physician rating.",
-    "boundary": "The two percentages use different denominators. The studies do not identify which immune processes explain recovery. These early-pandemic cohorts cannot describe all later settings.",
+    "clinical": "A registry distinguished survival at three months from return to prior function among survivors. Other studies measured persistent respiratory symptoms or kidney function. The hospitalized graft series excluded four deaths from its recovery analysis.",
+    "reading": "Survival determines who can report a later outcome. Stable group creatinine, absence of breathing symptoms and return to usual activities require separate assessments.",
+    "boundary": "Hospital admission, illness severity, baseline graft function and availability of laboratory data differ across cohorts. Group averages cannot recover missing individual outcomes. These early-pandemic observations do not establish a mechanism.",
     "related": [
       "wound-repair",
       "early-signals",
-      "transplant-response"
+      "transplant-response",
+      "lung-after-tb",
+      "covid-rehabilitation"
+    ]
+  },
+  {
+    "id": "skin-resolution",
+    "family": "F12",
+    "name": "Resolving sterile inflammation",
+    "question": "When neutrophil counts fall, how can we tell whether the tissue is clearing dying cells?",
+    "link": "HOST only",
+    "observations": [
+      "skin-neutrophils",
+      "skin-time-course",
+      "skin-volume",
+      "skin-age-clearance",
+      "skin-age-uptake"
+    ],
+    "terms": [
+      "fn.resolve-inflammation",
+      "fn.efferocytosis",
+      "read.clearance-time",
+      "cell.phagocyte",
+      "cell.neutrophil",
+      "site.skin"
+    ],
+    "host": "Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.",
+    "clinical": "These experiments examined sterile inflammation. They provide no adjudicated infection or post-infection recovery endpoint.",
+    "reading": "Fewer cells late in a response might reflect reduced recruitment or more rapid removal. Pairing counts with a functional assay helps distinguish possible explanations.",
+    "boundary": "Several observations come from small volunteer samples, with different assay denominators. The age comparison was observational. Results do not establish how long a person will take to heal.",
+    "related": [
+      "wound-repair",
+      "clearing-debris",
+      "cell-recruitment"
+    ]
+  },
+  {
+    "id": "oral-recovery",
+    "family": "F12",
+    "name": "Limiting mucosal injury during treatment",
+    "question": "When severe mouth injury lasts fewer days, how much reflects prevention versus healing?",
+    "link": "Shared trial",
+    "observations": [
+      "pal-severe",
+      "pal-days",
+      "pal-among",
+      "pal-myeloma",
+      "pal-fever",
+      "pal-sarcoma",
+      "pal-pain",
+      "bsi-class"
+    ],
+    "terms": [
+      "fn.close",
+      "drug.palifermin",
+      "event.mucositis",
+      "read.mucositis",
+      "site.mouth"
+    ],
+    "host": "In one transplant trial, the duration contrast was larger across all randomized participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.",
+    "clinical": "The myeloma trial included a descriptive infection and fever signal. A separate transplant cohort classified bloodstream infection episodes according to mucosal injury.",
+    "reading": "The day count for everyone incorporates injury that never occurred. Time among observed cases answers a different question and selects groups after treatment.",
+    "boundary": "Regimens and grading thresholds differ. The bloodstream classification is not specific to oral tissue. The trials did not establish that faster closure accounted for an infection difference.",
+    "related": [
+      "wound-repair",
+      "gut-injury",
+      "chemotherapy-recovery"
+    ]
+  },
+  {
+    "id": "lung-after-tb",
+    "family": "F12",
+    "name": "Lung function after tuberculosis",
+    "question": "When average lung function improves, who remains limited?",
+    "link": "Separate studies",
+    "observations": [
+      "uganda-walk",
+      "uganda-symptoms",
+      "blantyre-symptoms",
+      "blantyre-imaging",
+      "blantyre-average",
+      "blantyre-individual"
+    ],
+    "terms": [
+      "fn.restore-organ",
+      "fn.regain",
+      "event.post-tb",
+      "site.lung",
+      "read.spirometry",
+      "read.walk"
+    ],
+    "host": "A randomized rehabilitation study in Uganda found improved walking performance and patient-reported respiratory health after six weeks.",
+    "clinical": "In Malawi, average symptoms and lung function improved after tuberculosis treatment. Paired testing showed that some individuals had declining volumes. Some reported symptoms affecting work.",
+    "reading": "A clinical cohort makes persistent impairment visible. A trial in a different population tests whether a particular aspect of function can improve. Neither walking distance nor symptoms substitute for spirometry.",
+    "boundary": "The two Malawi reports follow the same cohort. Availability of paired high-quality measurements limits the group that can be assessed for individual change.",
+    "related": [
+      "clinical-recovery",
+      "screening-context",
+      "covid-rehabilitation"
+    ]
+  },
+  {
+    "id": "covid-rehabilitation",
+    "family": "F12",
+    "name": "Life after hospital discharge",
+    "question": "Do differences in perceived recovery, circulating inflammation and health-related quality of life describe the same change?",
+    "link": "Separate studies",
+    "observations": [
+      "regain-three",
+      "regain-later",
+      "phosp-recovery",
+      "phosp-proteins"
+    ],
+    "terms": [
+      "fn.regain",
+      "event.long-covid",
+      "read.health",
+      "read.recovery",
+      "pt.rehab"
+    ],
+    "host": "In REGAIN, adults with ongoing symptoms after hospitalization reported a small average quality-of-life gain with rehabilitation. The six-month estimate was imprecise.",
+    "clinical": "In PHOSP-COVID, 232 of 804 respondents felt fully recovered a year after discharge. Symptom and function profiles differed in several plasma protein measurements at five months.",
+    "reading": "A continuous health score can improve while a person still reports incomplete recovery. A contemporaneous blood marker adds another description of health at a visit.",
+    "boundary": "The trial did not assign participants by the cohort’s protein profiles or test whether changes in those markers explained benefit. The studies have different enrollment criteria and follow-up clocks.",
+    "related": [
+      "clinical-recovery",
+      "lung-after-tb",
+      "acute-survival"
+    ]
+  },
+  {
+    "id": "acute-survival",
+    "family": "F12",
+    "name": "Inflammation, survival and lung function",
+    "question": "What can a change in blood markers during hospitalization tell us about survival or longer-term function?",
+    "link": "Shared trial",
+    "observations": [
+      "metcovid-signals",
+      "metcovid-injury",
+      "metcovid-survival",
+      "metcovid-volume",
+      "recovery-mortality",
+      "recovery-support",
+      "phosp-steroids"
+    ],
+    "terms": [
+      "fn.limit-damage",
+      "fn.restore-organ",
+      "pt.systemic-steroid",
+      "event.covid",
+      "site.lung",
+      "read.spirometry"
+    ],
+    "host": "In a selected Metcovid subset, two circulating chemokines were lower with treatment at day seven while a marker associated with cell injury was higher.",
+    "clinical": "Metcovid found no clear overall mortality difference. Absolute lung volume was higher in a subset of treated survivors, with no clear difference in percent predicted. RECOVERY found a mortality benefit overall that varied by initial respiratory support. PHOSP assessed quality of life among survivors.",
+    "reading": "The Metcovid reports share a trial. Biomarker, survival and spirometry analyses use different subsets. The other studies help separate early survival from later function.",
+    "boundary": "A shared trial does not establish that the people with a particular marker change recovered better. The drug, illness stage, eligibility and outcome differ across studies. The survivor comparisons cannot recover outcomes for those who died.",
+    "related": [
+      "covid-rehabilitation",
+      "lung-after-tb",
+      "pneumonia-course",
+      "clinical-recovery"
+    ]
+  },
+  {
+    "id": "pneumonia-course",
+    "family": "F12",
+    "name": "Early stability and later illness",
+    "question": "Do a fall in C-reactive protein and earlier stable vital signs imply an easier six months after pneumonia?",
+    "link": "Shared trial",
+    "observations": [
+      "step-proteins",
+      "step-cells",
+      "step-stable",
+      "step-relapse",
+      "step-later",
+      "step-mortality"
+    ],
+    "terms": [
+      "fn.limit-damage",
+      "fn.regain",
+      "pt.systemic-steroid",
+      "og.pneumonia",
+      "read.stability",
+      "mol.crp"
+    ],
+    "host": "In STEP, prednisone lowered CRP and increased circulating neutrophil counts. The procalcitonin contrast was less consistent.",
+    "clinical": "Stable vital signs occurred earlier. Over 180 days the investigators documented more recurrent pneumonia and secondary infections in the prednisone group. The survival estimate was imprecise.",
+    "reading": "The same assignment can have different associations with an inflammatory marker, initial clinical recovery and later events. A laboratory or vital-sign milestone is a limited measure of durability.",
+    "boundary": "These are three reports of one trial with changing analysis sets. The later infections were secondary outcomes. The reports do not establish that early CRP change explains recurrence.",
+    "related": [
+      "acute-survival",
+      "sepsis-recovery",
+      "neutrophil-supply",
+      "inflammation-followup"
+    ]
+  },
+  {
+    "id": "sepsis-recovery",
+    "family": "F12",
+    "name": "Independence after sepsis",
+    "question": "How can better reported physical health coexist with new disability after sepsis?",
+    "link": "Separate studies",
+    "observations": [
+      "sepsis-exercise",
+      "sepsis-physical",
+      "sepsis-reported",
+      "sepsis-cognitive",
+      "sepsis-adl",
+      "sepsis-states",
+      "sepsis-symptoms"
+    ],
+    "terms": [
+      "fn.regain",
+      "pt.rehab",
+      "og.sepsis",
+      "read.adl",
+      "read.cognition",
+      "read.health"
+    ],
+    "host": "A small randomized rehabilitation study found differences in a circulating cytokine and self-reported functioning. Acute performance tests did not clearly separate groups.",
+    "clinical": "A US cohort with pre-admission assessments documented new limitations among survivors. A German cohort counted death as a distinct outcome alongside functional dependence and independence.",
+    "reading": "A benefit relative to a control group need not mean return to a person’s pre-illness level. Baseline, assessment method and survival determine which changes can be observed.",
+    "boundary": "The cohorts include different ages and care systems. The studies cannot identify one inflammatory marker as the reason for long-term disability.",
+    "related": [
+      "sepsis-aftercare",
+      "pneumonia-course",
+      "covid-rehabilitation"
+    ]
+  },
+  {
+    "id": "sepsis-aftercare",
+    "family": "F12",
+    "name": "Specific symptoms and global health",
+    "question": "Does a change in one symptom scale establish broader recovery after intensive care?",
+    "link": "Separate studies",
+    "observations": [
+      "smooth-primary",
+      "smooth-late",
+      "sepsis-states",
+      "sepsis-symptoms"
+    ],
+    "terms": [
+      "og.sepsis",
+      "fn.regain",
+      "read.health",
+      "pt.case-management"
+    ],
+    "host": "A coordinated care program did not clearly change the primary mental health score at six months. A later comparison favored the program for post-traumatic stress symptoms.",
+    "clinical": "In a separate German cohort, reported impairments overlapped among survivors. Death removed many patients from symptom follow-up.",
+    "reading": "A broad measure can conceal change in a narrower symptom domain. The later questionnaire and the primary comparison answer different questions.",
+    "boundary": "Long-term follow-up is incomplete, and the symptom contrast is secondary. Two publications on SMOOTH represent one randomized comparison.",
+    "related": [
+      "sepsis-recovery",
+      "covid-rehabilitation"
+    ]
+  },
+  {
+    "id": "meningitis-hearing",
+    "family": "F12",
+    "name": "Hearing after meningitis",
+    "question": "How closely does an early change in cerebrospinal fluid track later hearing and neurologic function?",
+    "link": "Shared trial",
+    "observations": [
+      "meningitis-fluid",
+      "meningitis-late",
+      "meningitis-audio",
+      "meningitis-malawi",
+      "meningitis-survivors"
+    ],
+    "terms": [
+      "fn.limit-damage",
+      "fn.restore-organ",
+      "event.meningitis",
+      "read.csf",
+      "read.hearing",
+      "drug.dexamethasone"
+    ],
+    "host": "In a Swiss trial, cerebrospinal fluid glucose rose more under adjunctive treatment. Several other inflammatory measures did not separate the groups.",
+    "clinical": "The Swiss estimate for combined later impairments was imprecise. A US trial measured hearing early and later. The Malawi trial and its serology analysis illustrate how loss through death changes the group available for testing.",
+    "reading": "The Swiss report connects a fluid response and a later outcome at the trial level. The other studies add timing and competing outcomes. The Malawi serology comparison reuses trial participants.",
+    "boundary": "The early marker was not tested as an individual mediator. Trial populations, timing, organisms, survival and outcome definitions differ. The serology comparison cannot imply that a higher death rate protects hearing.",
+    "related": [
+      "sepsis-recovery",
+      "acute-survival",
+      "spleen-prevention"
+    ]
+  },
+  {
+    "id": "anemia-recovery",
+    "family": "F12",
+    "name": "Recovery after severe anemia",
+    "question": "Can children have similar hemoglobin at follow-up yet experience a different burden of illness on the way there?",
+    "link": "Shared trial",
+    "observations": [
+      "pdmc-hgb",
+      "pdmc-status",
+      "pdmc-events",
+      "pdmc-periods",
+      "pdmc-malawi",
+      "iron-markers",
+      "iron-hgb"
+    ],
+    "terms": [
+      "fn.replace-loss",
+      "state.anemia",
+      "read.hgb",
+      "read.admission",
+      "ev.severe-malaria",
+      "mol.hepcidin"
+    ],
+    "host": "In Kenya and Uganda the two groups had the same reported mean hemoglobin at week 26. A separate Ugandan trial found differing iron-related markers with no clear hemoglobin contrast at day 28.",
+    "clinical": "Readmissions or deaths differed during the intervention period in Kenya and Uganda. The difference was less clear afterward. A Malawian trial used a narrower composite outcome.",
+    "reading": "A last-visit concentration answers a different question from the cumulative burden of illness. The Kenya–Uganda trial illustrates both in one randomized population.",
+    "boundary": "The iron trial included community children. Ferritin, hepcidin, hemoglobin and clinical events can respond on different time scales. No study here establishes that the clinical findings arose through a particular iron response.",
+    "related": [
+      "malaria-memory-cohort",
+      "sepsis-recovery",
+      "infant-spleen"
+    ]
+  },
+  {
+    "id": "enteric-growth",
+    "family": "F12",
+    "name": "Mucosal health and childhood growth",
+    "question": "Do fewer reported diarrheal illnesses and lower intestinal inflammatory markers translate into greater linear growth?",
+    "link": "Shared trial",
+    "observations": [
+      "wash-early",
+      "wash-late",
+      "wash-symptoms",
+      "wash-growth"
+    ],
+    "terms": [
+      "site.intestine",
+      "fn.maintain-intestinal-barrier",
+      "state.eed",
+      "read.enteric",
+      "read.length",
+      "event.diarrhea"
+    ],
+    "host": "A Bangladesh trial found lower early stool neopterin with nutrition support. At a later age, another marker was higher in two intervention groups. Length at the second annual visit differed by assignment.",
+    "clinical": "Caregivers in the nutrition and combined hygiene groups reported less recent diarrhea than those in the control group. The size of the length contrast differed between the two comparisons.",
+    "reading": "The trial separates a short symptom window, a biological measure at a particular age and cumulative growth. Similar symptom results can accompany different growth estimates.",
+    "boundary": "The stool sample, the survey population and the children measured for length overlap incompletely. Group effects cannot show whether a biomarker change mediated a child’s later growth.",
+    "related": [
+      "enteric-course",
+      "gut-injury",
+      "gut-vaccines"
+    ]
+  },
+  {
+    "id": "enteric-course",
+    "family": "F12",
+    "name": "Growth without recorded diarrhea",
+    "question": "What can a symptom diary miss when assessing longer-term intestinal health?",
+    "link": "Separate studies",
+    "observations": [
+      "wash-early",
+      "wash-growth",
+      "maled-length",
+      "maled-height"
+    ],
+    "terms": [
+      "read.lm",
+      "read.length",
+      "site.intestine",
+      "event.diarrhea",
+      "state.eed",
+      "fn.maintain-intestinal-barrier"
+    ],
+    "host": "WASH Benefits measured mucosal markers in infancy and length later. Intervention contrasts depended on which of these was measured.",
+    "clinical": "In MAL-ED, repeated detections outside diarrheal episodes were associated with shorter length at two years. An early permeability measure was associated with height at five years in a related analysis.",
+    "reading": "Symptom-free sampling, mucosal measurements and growth follow different timelines. The MAL-ED reports share a birth cohort and offer complementary information.",
+    "boundary": "The studies do not identify a sequence in which a particular detection altered the barrier and thereby affected growth. Site mix, follow-up and availability of measurements differ between analyses.",
+    "related": [
+      "enteric-growth",
+      "gut-injury",
+      "gut-regulation"
     ]
   }
 ]

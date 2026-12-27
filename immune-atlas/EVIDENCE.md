@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-237 HOST · 182 PATHOGEN · 33 CONTEXT
+270 HOST · 214 PATHOGEN · 35 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -352,7 +352,7 @@ Jenner 2014 · *Characterisation of leukocytes in a human skin blister model of 
 
 [PMID 24603711](https://pubmed.ncbi.nlm.nih.gov/24603711/) · [DOI](https://doi.org/10.1371/journal.pone.0089375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3945731/) · Article and tables · Results, resolution phase and figures 7–8. Earlier extraction H3-O2.
 
-Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair)
+Questions · [Recruitment into tissue](ATLAS.md#cell-recruitment) · [Wound repair](ATLAS.md#wound-repair) · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 Terms · [Skin](DICTIONARY.md#site.skin) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blister leukocyte number](DICTIONARY.md#hm.blister-leukocyte-number) · [Recruit cells into tissue](DICTIONARY.md#fn.recruit-cells-into-tissue)
 
@@ -802,21 +802,23 @@ Terms · [Ocrelizumab](DICTIONARY.md#drug.ocrelizumab) · [Multiple sclerosis](D
 <a id="wound-program"></a>
 ### wound-program · Expression of wound-related genes across tissues
 
-**Some gene expression patterns associated with wounding were already present in uninjured oral mucosa.** Descriptive finding. The abstract gives no interval.
+**Some wound-associated patterns were present in oral tissue before injury. Relative to each site’s own baseline, 410 genes in oral mucosa and 1,473 in skin met the study change criterion on day 3. On day 6, the counts were 0 and 1,836.** Descriptive result. No interval was extracted.
 
-- Paired human wound study · Participants contributing paired oral and cutaneous biopsies · Oral mucosa and skin
+- Paired human wound study · Healthy adults in a paired buccal mucosa and skin study · Oral mucosa and skin
 - Comparison — Oral mucosa compared with skin from the same individuals
-- Denominator — The abstract does not specify the sample size.
-- Window — Before injury and serially during repair. Exact visits absent from abstract.
-- Limits — The baseline differs by tissue. The paired human data alone cannot assign a causal role to an individual gene or measure closure.
+- Denominator — 30 volunteers in three study groups of ten. Sample availability differs by assay. Registry enrollment was 53 overall.
+- Window — Baseline on day 1 with day 3 and day 6 follow-up biopsies in different groups
+- Limits — Gene counts depend on the threshold for detectable change and on tissue composition. Zero genes meeting the cutoff does not mean that the tissue had finished healing.
 
 Iglesias-Bartolome 2018 · *Transcriptional signature primes human oral mucosa for rapid wound healing.* · Sci Transl Med
 
-[PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/) · [DOI](https://doi.org/10.1126/scitranslmed.aap8798) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598699/) · Abstract · Abstract, paired human biopsy analysis
+[PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/) · [DOI](https://doi.org/10.1126/scitranslmed.aap8798) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598699/) · Article and tables · Figures 1–2 and human paired biopsy study design
+
+> [Correction](https://clinicaltrials.gov/study/NCT01078467) · The human comparison describes 30 volunteers in three groups. The registered study lists 53 participants overall. Assay and visit counts differ. Only the human tissue comparisons are used.
 
 Questions · [Wound repair](ATLAS.md#wound-repair)
 
-Terms · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Wound repair](DICTIONARY.md#read.repair)
+Terms · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Wound repair](DICTIONARY.md#read.repair) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Keratinocyte](DICTIONARY.md#cell.keratinocyte) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
 
 <a id="wound-time"></a>
 ### wound-time · Time to the study-defined skin healing endpoint
@@ -4557,6 +4559,643 @@ Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint
 
 Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [CTLA-4](DICTIONARY.md#mol.ctla4) · [CD4 T cell](DICTIONARY.md#cell.cd4) · [Inducible T-cell costimulator](DICTIONARY.md#mol.icos) · [Modulate activation through inhibitory receptors](DICTIONARY.md#fn.checkpoint)
 
+<a id="wound-cover"></a>
+### wound-cover · Histological coverage of the oral wound surface
+
+**Oral epithelium already covered nearly all of the wound surface at day 3. The underlying stroma was still healing. Coverage appeared later in skin.** Descriptive result. No interval was extracted.
+
+- Within-person tissue comparison with staggered follow-up · Healthy adults with paired oral and cutaneous wounds · Buccal mucosa and skin
+- Comparison — Oral versus skin surface repair
+- Denominator — 30 volunteers in the human biopsy study, with separate follow-up sampling groups
+- Window — Day 3, about 48 hours after the initial biopsy
+- Limits — Surface contraction, epithelial coverage and repair of deeper tissue are distinct. The descriptive comparison does not establish a generalized rate for all mucosa.
+
+Iglesias-Bartolome 2018 · *Transcriptional signature primes human oral mucosa for rapid wound healing.* · Sci Transl Med
+
+[PMID 30045979](https://pubmed.ncbi.nlm.nih.gov/30045979/) · [DOI](https://doi.org/10.1126/scitranslmed.aap8798) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6598699/) · Article and tables · Figure 1C–E, paired human histology
+
+> [Correction](https://clinicaltrials.gov/study/NCT01078467) · The human comparison describes 30 volunteers in three groups. The registered study lists 53 participants overall. Assay and visit counts differ. Only the human tissue comparisons are used.
+
+Questions · [Wound repair](ATLAS.md#wound-repair)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Epithelial cell](DICTIONARY.md#cell.epithelium) · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Re-epithelialization](DICTIONARY.md#read.surface) · [Wound repair](DICTIONARY.md#read.repair)
+
+<a id="wound-age-mouth"></a>
+### wound-age-mouth · Change in oral wound area by age and sex
+
+**Healing was slower in the older group. Women also had slower mucosal closure than men in this sample.** P &lt; 0.001 for age and P = 0.008 for sex. Effect sizes unavailable in abstract.
+
+- Prospective experimental wound study with serial imaging · Community volunteers aged 18–35 or 50–88 years · Oral hard palate
+- Comparison — Older versus younger participants and comparison by sex
+- Denominator — 119 younger and 93 older adults
+- Window — Daily observations for seven days
+- Limits — Age and sex are observed characteristics. The study addressed a particular mucosal site, and the first week does not capture all late repair.
+
+Engeland 2006 · *Mucosal wound healing: the roles of age and sex.* · Arch Surg
+
+[PMID 17178961](https://pubmed.ncbi.nlm.nih.gov/17178961/) · [DOI](https://doi.org/10.1001/archsurg.141.12.1193) · Abstract · Abstract, results
+
+Questions · [Wound repair](ATLAS.md#wound-repair)
+
+Terms · [Oral mucosa](DICTIONARY.md#site.mouth) · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Wound repair](DICTIONARY.md#read.repair)
+
+<a id="wound-age-skin"></a>
+### wound-age-skin · Time to epithelialization and connective tissue markers
+
+**Epithelialization was delayed by 1.9 days in the older group. A separate measure of hydroxyproline accumulation showed no clear age difference.** No contrast interval reported in the abstract.
+
+- Experimental human skin repair study with epithelial and connective tissue assessments · Healthy volunteers aged 18–55 and over 65 · Skin and subcutaneous tissue
+- Comparison — Older compared with younger adults
+- Denominator — Study group sizes unavailable in the abstract
+- Window — Healing interval and separate tissue assessment at 14 days
+- Limits — The connective tissue and surface experiments involved similar groups. Neither result measures subsequent wound strength or infection incidence.
+
+Holt 1992 · *Effect of age on wound healing in healthy human beings.* · Surgery
+
+[PMID 1641768](https://pubmed.ncbi.nlm.nih.gov/1641768/) · Abstract · Abstract, results
+
+Questions · [Wound repair](ATLAS.md#wound-repair)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Re-epithelialization](DICTIONARY.md#read.surface) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
+
+<a id="skin-time-course"></a>
+### skin-time-course · Timing of inflammatory cell accumulation and mediator changes
+
+**The authors described an early rise followed by a decline in some volunteers and a slower rise with delayed resolution in others.** No contrast interval reported in the abstract.
+
+- Human time-course analysis with response groups identified from serial measurements · Healthy male volunteers in an experimental skin inflammation study · Skin blister fluid
+- Comparison — Profiles of earlier versus later resolution
+- Denominator — Group counts unavailable in abstract
+- Window — Serial visits after sterile local injury
+- Limits — Groups were defined from observed patterns. Different peak times can give different apparent effects at one visit and do not establish stable patient categories.
+
+Morris 2010 · *Dichotomy in duration and severity of acute inflammatory responses in humans arising from differentially expressed proresolution pathways.* · Proc Natl Acad Sci U S A
+
+[PMID 20421472](https://pubmed.ncbi.nlm.nih.gov/20421472/) · [DOI](https://doi.org/10.1073/pnas.1000373107) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2889345/) · Abstract · Abstract, volunteer response patterns
+
+Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+Terms · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Skin](DICTIONARY.md#site.skin) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Change in inflammatory cell burden](DICTIONARY.md#read.clearance-time) · [Blister leukocyte number](DICTIONARY.md#hm.blister-leukocyte-number)
+
+<a id="skin-volume"></a>
+### skin-volume · Local leukocyte accumulation and fluid volume
+
+**The investigators reported less accumulation of polymorphonuclear cells and macrophages without a detectable change in fluid volume.** No contrast interval reported in the abstract.
+
+- Human intervention study · Healthy male volunteers with experimental sterile skin inflammation · Skin blister fluid
+- Comparison — Aspirin exposure compared with the study control condition
+- Denominator — Number of volunteers unavailable in abstract
+- Window — During the acute local response
+- Limits — Reduced accumulation can reflect altered recruitment or faster clearance. Only the human response is described. Recruitment overlap with related skin studies is possible.
+
+Morris 2009 · *Effects of low-dose aspirin on acute inflammatory responses in humans.* · J Immunol
+
+[PMID 19597002](https://pubmed.ncbi.nlm.nih.gov/19597002/) · [DOI](https://doi.org/10.4049/jimmunol.0900477) · Abstract · Abstract, human skin observations
+
+Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+Terms · [Aspirin](DICTIONARY.md#pt.aspirin) · [Skin](DICTIONARY.md#site.skin) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Macrophage](DICTIONARY.md#cell.macrophage) · [Blister leukocyte number](DICTIONARY.md#hm.blister-leukocyte-number)
+
+<a id="skin-age-clearance"></a>
+### skin-age-clearance · Association of phagocyte abundance with the subsequent fall in neutrophils
+
+**Pearson r = 0.569 in younger adults and 0.342 in older adults.** P = 0.0071 and P = 0.1793 for separate within-group associations.
+
+- Age comparison in a human sterile skin inflammation study · Healthy volunteers aged 18–40 and over 65 years · Skin blister fluid
+- Comparison — Number of mononuclear phagocytes at 24 hours versus subsequent change in neutrophils
+- Denominator — 21 younger and 17 older participants contributed paired clearance data
+- Window — 24 to 72 hours
+- Limits — A difference in statistical significance is not a direct test of different correlations. A change in neutrophil number cannot specify the route of clearance.
+
+De Maeyer 2020 · *Blocking elevated p38 MAPK restores efferocytosis and inflammatory resolution in the elderly.* · Nat Immunol
+
+[PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/) · [DOI](https://doi.org/10.1038/s41590-020-0646-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7983074/) · Article and tables · Figure 3A–B and reported correlations
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/32303726/) · The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.
+
+Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Change in inflammatory cell burden](DICTIONARY.md#read.clearance-time)
+
+<a id="skin-age-uptake"></a>
+### skin-age-uptake · Phagocytes associated with dying neutrophils and the fraction completing uptake
+
+**About 60% of phagocytes from younger donors and 20% from older donors showed attachment or ingestion. Among associated cells, about 80% in each group showed internalization.** Descriptive result. No interval was extracted.
+
+- Age comparison in a human sterile skin inflammation study · Healthy volunteers aged 18–40 and over 65 years · Skin-derived cells
+- Comparison — Younger versus older donors, then internalization conditional on attachment
+- Denominator — Phagocytes from the 24-hour experimental skin sample. The participant count differs by panel.
+- Window — Ex vivo analysis of the 24-hour sample
+- Limits — The 80% refers to the cells that already interacted with a target. The assay separates attachment from ingestion and cannot quantify clearance in the intact tissue.
+
+De Maeyer 2020 · *Blocking elevated p38 MAPK restores efferocytosis and inflammatory resolution in the elderly.* · Nat Immunol
+
+[PMID 32251403](https://pubmed.ncbi.nlm.nih.gov/32251403/) · [DOI](https://doi.org/10.1038/s41590-020-0646-0) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7983074/) · Article and tables · Figure 3C–G and accompanying results
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/32303726/) · The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.
+
+Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
+
+Terms · [Skin](DICTIONARY.md#site.skin) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Non-infectious skin blister challenge (cantharidin)](DICTIONARY.md#pt.cantharidin-blister-challenge) · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake)
+
+<a id="pal-severe"></a>
+### pal-severe · WHO grade 3 or 4 oral mucositis
+
+**63% versus 98% developed severe mucositis.** P &lt; 0.001.
+
+- Double-blind randomized trial of epithelial growth factor therapy · Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Oral mucosa
+- Comparison — Palifermin versus placebo
+- Denominator — 106 versus 106 randomized participants
+- Window — Daily assessment for 28 days after transplantation
+- Limits — This trial included irradiation and chemotherapy. The result need not extend to conditioning with chemotherapy alone.
+
+Spielberger 2004 · *Palifermin for oral mucositis after intensive therapy for hematologic cancers.* · N Engl J Med
+
+[PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125) · Abstract · Abstract, occurrence of severe mucositis
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Epithelial cell](DICTIONARY.md#cell.epithelium)
+
+<a id="pal-days"></a>
+### pal-days · Days with severe mucositis across all randomized participants
+
+**Median 3 versus 9 days.** Ranges 0–22 and 0–27 days, P &lt; 0.001.
+
+- Double-blind randomized trial of epithelial growth factor therapy · Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Oral mucosa
+- Comparison — Palifermin versus placebo
+- Denominator — 106 versus 106 randomized participants
+- Window — Daily assessment for 28 days after transplantation
+- Limits — People without severe mucositis contribute zero days. A shorter overall duration can reflect fewer cases, shorter episodes or both.
+
+Spielberger 2004 · *Palifermin for oral mucositis after intensive therapy for hematologic cancers.* · N Engl J Med
+
+[PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125) · Abstract · Abstract, all-participant duration
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
+
+<a id="pal-among"></a>
+### pal-among · Days of severe illness among participants who developed severe mucositis
+
+**Median 6 versus 9 days.** Ranges 1–22 and 1–27 days.
+
+- Double-blind randomized trial of epithelial growth factor therapy · Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Oral mucosa
+- Comparison — Palifermin versus placebo
+- Denominator — Only those meeting severe mucositis criteria in the trial of 212 participants
+- Window — Daily assessment for 28 days after transplantation
+- Limits — Conditioning on a post-treatment event breaks the randomized comparison. These medians cannot establish how much faster the same patients would have healed.
+
+Spielberger 2004 · *Palifermin for oral mucositis after intensive therapy for hematologic cancers.* · N Engl J Med
+
+[PMID 15602019](https://pubmed.ncbi.nlm.nih.gov/15602019/) · [DOI](https://doi.org/10.1056/nejmoa040125) · Abstract · Abstract, duration among affected participants
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Restore epithelial coverage](DICTIONARY.md#fn.close)
+
+<a id="pal-myeloma"></a>
+### pal-myeloma · Maximum mucositis severity and proportion with severe disease
+
+**Severe disease in 38%, 24% and 37%, respectively. The study did not detect a clear difference in maximum severity.** No contrast interval reported in the abstract.
+
+- Three-arm randomized comparison · Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Oral mucosa
+- Comparison — Two palifermin groups versus a common placebo group
+- Denominator — 115 treated before and after conditioning, 109 treated before only and 57 assigned placebo
+- Window — Peritransplant follow-up with mucositis grading
+- Limits — Maximum severity and the proportion crossing a cutoff are different outcomes. The three groups are unequal in size and share one placebo comparison.
+
+Blijlevens 2013 · *In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.* · Bone Marrow Transplant
+
+[PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/) · [DOI](https://doi.org/10.1038/bmt.2012.257) · Abstract · Abstract, results
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct)
+
+<a id="pal-sarcoma"></a>
+### pal-sarcoma · Cumulative occurrence of moderate or worse oral mucositis
+
+**44% versus 88%, a difference of −44 percentage points.** 95% CI −71 to −16 percentage points.
+
+- Randomized double-blind trial with crossover allowed for severe mucositis · Patients receiving multicycle chemotherapy for sarcoma · Oral mucosa
+- Comparison — Palifermin versus placebo
+- Denominator — 32 versus 16 in the response analysis, reconciled with the registry
+- Window — Up to six blinded cycles
+- Limits — The median number of blinded cycles differed, six versus two. Later open treatment and recognizable effects may compromise masking. The threshold includes moderate disease.
+
+Vadhan-Raj 2010 · *Single-dose palifermin prevents severe oral mucositis during multicycle chemotherapy in patients with cancer: a randomized trial.* · Ann Intern Med
+
+[PMID 20855800](https://pubmed.ncbi.nlm.nih.gov/20855800/) · [DOI](https://doi.org/10.7326/0003-4819-153-6-201009210-00003) · Abstract · Abstract, primary efficacy results and registry outcome 1
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Oral mucosa](DICTIONARY.md#site.mouth)
+
+<a id="pal-pain"></a>
+### pal-pain · Median maximum mouth pain score on a scale from 0 to 10, higher worse
+
+**1 versus 5.** Full ranges 0–7 and 0–10.
+
+- Trial registry report of patient-reported outcomes · Participants in the randomized sarcoma treatment trial · Mouth pain
+- Comparison — Palifermin versus placebo
+- Denominator — 32 versus 16 analyzed, out of 49 in the enrollment field
+- Window — First two blinded chemotherapy cycles
+- Limits — The assessment covers the first two cycles and a different outcome from clinician grading. The registry enrollment field exceeds the number analyzed by one.
+
+MD Anderson  · *Palifermin in multicycle sarcoma chemotherapy, participant-reported outcomes* · ClinicalTrials.gov
+
+[NCT00267046](https://clinicaltrials.gov/study/NCT00267046?tab=results) · Registry results · Results, outcome 2, mouth pain row
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Solid tumour on chemotherapy](DICTIONARY.md#is.solid-tumour-on-chemotherapy) · [Oral mucosa](DICTIONARY.md#site.mouth)
+
+<a id="uganda-walk"></a>
+### uganda-walk · Change in incremental shuttle walk distance
+
+**Mean changes were +49.3 m and −1.4 m. Adjusted between-group difference 54.36 m.** 95% CI 17.22–91.51 m.
+
+- Randomized single-center trial with blinded outcome assessment · Adults in Uganda with post-tuberculosis lung disease · Exercise testing
+- Comparison — Pulmonary rehabilitation versus usual care
+- Denominator — 114 randomized, 57 per group in the intention-to-treat comparison
+- Window — At baseline and six weeks
+- Limits — The adjusted model differs from simple subtraction of the two changes. The test measures whole-person capacity and follow-up was short.
+
+Katagira 2026 · *Clinical Effectiveness and Cost-Effectiveness of Pulmonary Rehabilitation for People in Uganda With Post-TB Lung Disease: A Randomized Controlled Trial.* · Chest
+
+[PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/) · [DOI](https://doi.org/10.1016/j.chest.2025.12.057) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13494459/) · Article and tables · Figure 2 and primary outcome table
+
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+
+Terms · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Lung](DICTIONARY.md#site.lung) · [Walking performance](DICTIONARY.md#read.walk)
+
+<a id="uganda-symptoms"></a>
+### uganda-symptoms · Change in respiratory health score on the COPD Assessment Test
+
+**Adjusted between-group difference −3.6 points, favoring rehabilitation.** 95% CI −6.7 to −0.39.
+
+- Randomized single-center trial with blinded outcome assessment · Adults in Uganda with post-tuberculosis lung disease · Patient questionnaire
+- Comparison — Pulmonary rehabilitation versus usual care
+- Denominator — Modified intention-to-treat secondary analysis from the trial of 114
+- Window — At baseline and six weeks
+- Limits — Lower scores indicate less impact. This modified intention-to-treat secondary analysis differs from the primary walk test and includes a questionnaire originally developed for another respiratory disease.
+
+Katagira 2026 · *Clinical Effectiveness and Cost-Effectiveness of Pulmonary Rehabilitation for People in Uganda With Post-TB Lung Disease: A Randomized Controlled Trial.* · Chest
+
+[PMID 41796938](https://pubmed.ncbi.nlm.nih.gov/41796938/) · [DOI](https://doi.org/10.1016/j.chest.2025.12.057) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13494459/) · Article and tables · Secondary outcome table, CAT row
+
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+
+Terms · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Lung](DICTIONARY.md#site.lung) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="regain-three"></a>
+### regain-three · PROMIS preference-based utility score, higher values indicating better health
+
+**Adjusted mean difference 0.03 in favor of rehabilitation among 485 respondents.** 95% CI 0.01 to 0.05, P=0.02.
+
+- REGAIN randomized trial · UK adults with post-COVID condition at least three months after hospital discharge for COVID-19 · Patient-reported health-related quality of life
+- Comparison — Supervised online group physical and mental health rehabilitation versus usual care
+- Denominator — 585 randomized, 298 versus 287. At three months 237 versus 248 responded.
+- Window — Three months after randomization
+- Limits — The size of an important difference in this setting is uncertain. The intervention combined physical and mental health support.
+
+McGregor 2024 · *Clinical effectiveness of an online supervised group physical and mental health rehabilitation programme for adults with post-covid-19 condition (REGAIN study): multicentre randomised controlled trial.* · BMJ
+
+[PMID 38325873](https://pubmed.ncbi.nlm.nih.gov/38325873/) · [DOI](https://doi.org/10.1136/bmj-2023-076506) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11134408/) · Article and tables · Table 2, primary analysis at three months
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/38692662/) · The BMJ correction specifies adults with post-COVID condition at least three months after hospital discharge for COVID-19.
+
+Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
+
+Terms · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="regain-later"></a>
+### regain-later · PROMIS preference-based utility score at later visits
+
+**Adjusted mean difference 0.02 at six months and 0.03 at twelve months.** 95% CI −0.003 to 0.05 at six months and 0.01 to 0.06 at twelve months.
+
+- REGAIN randomized trial · UK adults with post-COVID condition at least three months after hospital discharge for COVID-19 · Patient-reported health-related quality of life
+- Comparison — Supervised online group physical and mental health rehabilitation versus usual care
+- Denominator — 462 respondents at six months and 444 at twelve months out of 585 randomized
+- Window — Six and twelve months after randomization
+- Limits — Different people could respond at each visit. The six-month interval includes zero.
+
+McGregor 2024 · *Clinical effectiveness of an online supervised group physical and mental health rehabilitation programme for adults with post-covid-19 condition (REGAIN study): multicentre randomised controlled trial.* · BMJ
+
+[PMID 38325873](https://pubmed.ncbi.nlm.nih.gov/38325873/) · [DOI](https://doi.org/10.1136/bmj-2023-076506) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11134408/) · Article and tables · Table 2, six and twelve months
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/38692662/) · The BMJ correction specifies adults with post-COVID condition at least three months after hospital discharge for COVID-19.
+
+Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
+
+Terms · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="metcovid-signals"></a>
+### metcovid-signals · Between-group differences in circulating chemokines
+
+**CXCL9 and CXCL10 were lower with methylprednisolone on day 7. The report found no clear group differences in the immune panel on day 14.** Descriptive result. No interval was extracted.
+
+- Metcovid randomized trial, selected biomarker subset · Adults hospitalized with suspected COVID-19 in Manaus who completed assigned treatment and had no prior steroid use · Serum
+- Comparison — Methylprednisolone versus placebo
+- Denominator — 101 in the analysis, 49 treated and 52 controls. Fewer samples at later visits.
+- Window — Day 7 with a day 14 comparison
+- Limits — Multiple signals were measured in selected participants. Loss of a detectable contrast at day 14 does not establish normalization.
+
+Mwangi 2023 · *Temporal patterns of cytokine and injury biomarkers in hospitalized COVID-19 patients treated with methylprednisolone.* · Front Immunol
+
+[PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/) · [DOI](https://doi.org/10.3389/fimmu.2023.1229611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468998/) · Article and tables · Section 3.3, between-group chemokine comparisons
+
+Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+
+Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Chemokine](DICTIONARY.md#mol.chemokine)
+
+<a id="metcovid-injury"></a>
+### metcovid-injury · Circulating HMGB1
+
+**Median 250.25 versus 117.31 ng/mL.** IQR 127.94–420.51 versus 74.29–250.25 ng/mL. Nominal P=0.0448 in Table 4.
+
+- Metcovid randomized trial, selected biomarker subset · Adults hospitalized with suspected COVID-19 in Manaus who completed assigned treatment and had no prior steroid use · Serum
+- Comparison — Methylprednisolone versus placebo
+- Denominator — 27 treated and 21 placebo recipients with samples
+- Window — Day 7
+- Limits — A small subset remained available. A circulating damage-associated protein does not localize tissue damage. Several markers were compared.
+
+Mwangi 2023 · *Temporal patterns of cytokine and injury biomarkers in hospitalized COVID-19 patients treated with methylprednisolone.* · Front Immunol
+
+[PMID 37662953](https://pubmed.ncbi.nlm.nih.gov/37662953/) · [DOI](https://doi.org/10.3389/fimmu.2023.1229611) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10468998/) · Article and tables · Table 4, HMGB1 on day 7
+
+Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+
+Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [High mobility group box 1](DICTIONARY.md#mol.hmgb1)
+
+<a id="step-proteins"></a>
+### step-proteins · C-reactive protein and procalcitonin during treatment
+
+**Mean CRP was 46% lower across days 3, 5 and 7. The difference was no longer clear at discharge after day 7. Procalcitonin did not show a consistent group difference.** P&lt;0.001 on each of days 3, 5 and 7 for CRP. P=0.548 at discharge.
+
+- STEP randomized double-blind trial, biomarker analysis · Adults hospitalized with community-acquired pneumonia at seven Swiss hospitals · Blood
+- Comparison — Prednisone versus placebo alongside usual pneumonia care
+- Denominator — 711 participants in the biomarker analysis, 356 versus 355. Visit counts varied.
+- Window — Days 3, 5 and 7 and at discharge
+- Limits — The day 7 procalcitonin comparison depended on the statistical test. The two proteins have different responses to treatment.
+
+Raess 2021 · *Influence of Prednisone on Inflammatory Biomarkers in Community-Acquired Pneumonia: Secondary Analysis of a Randomized Trial.* · J Clin Pharmacol
+
+[PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) · [DOI](https://doi.org/10.1002/jcph.1914) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8242868/) · Article and tables · Table 2 and Figure 2A,D
+
+Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [C-reactive protein](DICTIONARY.md#mol.crp) · [Procalcitonin](DICTIONARY.md#mol.pct)
+
+<a id="step-cells"></a>
+### step-cells · Absolute circulating neutrophil count
+
+**Counts were 33% higher on average across the post-baseline measurements.** P&lt;0.001 at each visit.
+
+- STEP randomized double-blind trial, biomarker analysis · Adults hospitalized with community-acquired pneumonia at seven Swiss hospitals · Blood
+- Comparison — Prednisone versus placebo alongside usual pneumonia care
+- Denominator — 711 participants in the biomarker analysis, 356 versus 355. Visit counts varied.
+- Window — Days 3, 5 and 7 and at discharge
+- Limits — An increase in circulating counts does not determine how many cells entered lung tissue or how well they functioned.
+
+Raess 2021 · *Influence of Prednisone on Inflammatory Biomarkers in Community-Acquired Pneumonia: Secondary Analysis of a Randomized Trial.* · J Clin Pharmacol
+
+[PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) · [DOI](https://doi.org/10.1002/jcph.1914) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8242868/) · Article and tables · Table 2 and Figure 2C
+
+Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Peripheral blood](DICTIONARY.md#site.blood) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Blood absolute neutrophil count](DICTIONARY.md#hm.absolute-neutrophil-count)
+
+<a id="sepsis-exercise"></a>
+### sepsis-exercise · Change in circulating IL-10
+
+**Mean change 1.8 versus 0.9 pg/mL. The authors did not identify clear contrasts for IL-6 or TNF-α.** Nominal P=0.04 for IL-10.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Blood and physical assessment
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.
+- Window — During acute care and at discharge
+- Limits — Several secondary outcomes were examined in a small trial. The abstract does not give the exact biomarker sampling interval.
+
+Kayambu 2015 · *Early physical rehabilitation in intensive care patients with sepsis syndromes: a pilot randomised controlled trial.* · Intensive Care Med
+
+[PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8) · Abstract · Abstract, secondary measures and main results
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Peripheral blood](DICTIONARY.md#site.blood) · [Interleukin-10](DICTIONARY.md#mol.il10) · [Interleukin-6](DICTIONARY.md#mol.il6)
+
+<a id="sepsis-physical"></a>
+### sepsis-physical · Physical function assessed in acute care
+
+**The performance score did not clearly separate groups. The authors also found no clear difference in strength.** No contrast interval reported in the abstract.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Acute care assessment
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.
+- Window — Intensive care discharge
+- Limits — Physical function and strength were distinct outcomes. Low precision is possible.
+
+Kayambu 2015 · *Early physical rehabilitation in intensive care patients with sepsis syndromes: a pilot randomised controlled trial.* · Intensive Care Med
+
+[PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8) · Abstract · Abstract, results
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain)
+
+<a id="sepsis-reported"></a>
+### sepsis-reported · SF-36 physical functioning score
+
+**Mean score 81.8 versus 60.0, with higher scores indicating better function.** SD 22.2 versus 29.4, P=0.04.
+
+- Pilot randomized rehabilitation study · Critically ill adults with sepsis syndromes admitted to a general intensive care unit · Patient report
+- Comparison — Early physical rehabilitation versus standard care
+- Denominator — 50 adults randomized. Endpoint-specific sample sizes are not stated in the abstract.
+- Window — Six months after hospital discharge
+- Limits — Later self-reports and earlier performance tests differ in both timing and construct. The trial did not establish cytokine mediation.
+
+Kayambu 2015 · *Early physical rehabilitation in intensive care patients with sepsis syndromes: a pilot randomised controlled trial.* · Intensive Care Med
+
+[PMID 25851383](https://pubmed.ncbi.nlm.nih.gov/25851383/) · [DOI](https://doi.org/10.1007/s00134-015-3763-8) · Abstract · Abstract, results
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="smooth-primary"></a>
+### smooth-primary · Change in the SF-36 mental component score
+
+**Between-group difference in change 2.15 points in favor of coordinated care.** 95% CI −1.79 to 6.09, P=0.28.
+
+- SMOOTH multicenter randomized trial · Adults surviving severe sepsis or septic shock in nine German intensive care units · Patient-reported mental health
+- Comparison — Coordinated care with case management and primary care support versus usual care
+- Denominator — 291 randomized, 148 versus 143. 200 provided paired scores, 104 versus 96.
+- Window — Baseline to six months after intensive care discharge
+- Limits — The interval includes zero and the prespecified clinically meaningful difference of five points. The authors describe narrowing the primary outcome from physical and mental to mental health.
+
+Schmidt 2016 · *Effect of a Primary Care Management Intervention on Mental Health-Related Quality of Life Among Survivors of Sepsis: A Randomized Clinical Trial.* · JAMA
+
+[PMID 27367877](https://pubmed.ncbi.nlm.nih.gov/27367877/) · [DOI](https://doi.org/10.1001/jama.2016.7207) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5122319/) · Article and tables · Methods on primary outcome and results on paired scores
+
+Questions · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Structured post-discharge care](DICTIONARY.md#pt.case-management) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="smooth-late"></a>
+### smooth-late · Change in post-traumatic stress symptom score and mental health-related quality of life
+
+**Mean symptom score change −0.7 versus 3.7 points. The study found no clear difference in mental health-related quality of life.** SD 12.1 versus 11.8. P=0.016 for the symptom comparison.
+
+- Long-term follow-up of a randomized care program · Survivors in the SMOOTH trial assessed at two years · Patient-reported symptoms
+- Comparison — Coordinated care versus usual care
+- Denominator — 186 of 291 completed follow-up, 98 versus 88
+- Window — 24 months after intensive care discharge
+- Limits — This was one of several outcomes in the surviving respondents from the same trial. A secondary symptom score cannot replace the original primary outcome.
+
+Schmidt 2020 · *Long-Term Courses of Sepsis Survivors: Effects of a Primary Care Management Intervention.* · Am J Med
+
+[PMID 31521666](https://pubmed.ncbi.nlm.nih.gov/31521666/) · [DOI](https://doi.org/10.1016/j.amjmed.2019.08.033) · Abstract · Abstract, results
+
+Questions · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Structured post-discharge care](DICTIONARY.md#pt.case-management) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="meningitis-fluid"></a>
+### meningitis-fluid · Change in cerebrospinal fluid glucose
+
+**Mean increase 63% versus 40%. Other measured inflammatory indices changed similarly between groups.** P=0.008 for glucose.
+
+- Randomized double-blind adjunctive treatment trial · Infants and children with acute bacterial meningitis in Switzerland · Cerebrospinal fluid
+- Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
+- Denominator — 115 children, 60 versus 55
+- Window — After 24 hours
+- Limits — One indirect indicator differed among several measures. No hearing outcome can be read from the fluid measurement alone.
+
+Schaad 1993 · *Dexamethasone therapy for bacterial meningitis in children. Swiss Meningitis Study Group.* · Lancet
+
+[PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](https://doi.org/10.1016/0140-6736(93)91592-a) · Abstract · Abstract, results
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Cerebrospinal fluid](DICTIONARY.md#site.csf) · [Cerebrospinal fluid glucose](DICTIONARY.md#read.csf)
+
+<a id="iron-markers"></a>
+### iron-markers · Ferritin and hepcidin in the randomized groups
+
+**Median ferritin 101.0 versus 152.9 μg/L. Median hepcidin 45.8 versus 83.1 ng/mL.** 95% CIs for ferritin 84.2–121.0 and 128.8–181.6 μg/L. For hepcidin 36.8–56.9 and 67.6–102.2 ng/mL.
+
+- Randomized iron comparison across three enrollment groups · Children in Kampala with cerebral malaria, severe malarial anemia or community enrollment who met the study’s zinc protoporphyrin criterion · Blood
+- Comparison — No concurrent iron versus concurrent iron
+- Denominator — 79 with cerebral malaria, 77 with severe malarial anemia and 35 of 83 community children entered the randomized comparison. Visit counts are not specified in the abstract.
+- Window — Day 28
+- Limits — Group estimates span malaria and community strata. Acute inflammation affects both measurements. Neither is a direct measure of red cell production.
+
+Cusick 2016 · *Comparison of iron status 28 d after provision of antimalarial treatment with iron therapy compared with antimalarial treatment alone in Ugandan children with severe malaria.* · Am J Clin Nutr
+
+[PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · [DOI](https://doi.org/10.3945/ajcn.115.117820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4763490/) · Abstract · Abstract, results
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+Terms · [Iron supplementation](DICTIONARY.md#pt.iron) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Peripheral blood](DICTIONARY.md#site.blood) · [Red blood cell](DICTIONARY.md#cell.red) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Hepcidin](DICTIONARY.md#mol.hepcidin) · [Ferritin](DICTIONARY.md#mol.ferritin)
+
+<a id="iron-hgb"></a>
+### iron-hgb · Hemoglobin concentration
+
+**Mean 115 versus 113 g/L.** P=0.73. No interval for the difference in the abstract.
+
+- Randomized iron comparison across three enrollment groups · Children in Kampala with cerebral malaria, severe malarial anemia or community enrollment who met the study’s zinc protoporphyrin criterion · Blood
+- Comparison — No concurrent iron versus concurrent iron
+- Denominator — 79 with cerebral malaria, 77 with severe malarial anemia and 35 of 83 community children entered the randomized comparison. Visit counts are not specified in the abstract.
+- Window — Day 28
+- Limits — No clear difference at this visit. The size of any difference within the severe anemia subgroup remains uncertain.
+
+Cusick 2016 · *Comparison of iron status 28 d after provision of antimalarial treatment with iron therapy compared with antimalarial treatment alone in Ugandan children with severe malaria.* · Am J Clin Nutr
+
+[PMID 26843153](https://pubmed.ncbi.nlm.nih.gov/26843153/) · [DOI](https://doi.org/10.3945/ajcn.115.117820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4763490/) · Abstract · Abstract, results
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+Terms · [Iron supplementation](DICTIONARY.md#pt.iron) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Peripheral blood](DICTIONARY.md#site.blood) · [Red blood cell](DICTIONARY.md#cell.red) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Hemoglobin concentration](DICTIONARY.md#read.hgb)
+
+<a id="pdmc-hgb"></a>
+### pdmc-hgb · Mean hemoglobin concentration at follow-up
+
+**Mean 11.0 g/dL in each group.** Descriptive result. No interval was extracted.
+
+- Multicenter randomized placebo-controlled post-discharge trial · Children under five recently hospitalized for severe anemia in Kenya or Uganda, including both malarial and other causes · Blood at follow-up
+- Comparison — Post-discharge malaria chemoprevention versus placebo
+- Denominator — 1,049 randomized, 524 versus 525. The main text does not give a visit-specific blood sample count.
+- Window — Week 26
+- Limits — Rounding can conceal small differences. A measurement at the end of follow-up cannot describe intervening anemia or people who died.
+
+Kwambai 2020 · *Malaria Chemoprevention in the Postdischarge Management of Severe Anemia.* · N Engl J Med
+
+[PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/) · Article and tables · Results on nonsevere outcomes, citing Table S5
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Peripheral blood](DICTIONARY.md#site.blood) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Red blood cell](DICTIONARY.md#cell.red)
+
+<a id="wash-early"></a>
+### wash-early · Fecal neopterin concentration on a logarithmic scale
+
+**At three months the differences versus control were −0.21 log nmol/L for nutrition and −0.20 for the combined program. The report describes similar reductions at 14 months.** 95% CIs −0.37 to −0.05 and −0.34 to −0.06 at three months.
+
+- Biomarker substudy of a cluster-randomized trial · Children born into the WASH Benefits Bangladesh cluster trial, four selected arms in the biomarker study · Stool and gut function indicators
+- Comparison — Child nutrition support, with or without water, sanitation and hygiene support, versus control
+- Denominator — 1,512 children assessed across four groups. Exact arm and visit counts are not given in the abstract.
+- Window — Median ages 3 and 14 months
+- Limits — This marker was one of several measured in a subset. Household assignment does not isolate a direct immune effect of a nutrient.
+
+Lin 2020 · *Effects of Water, Sanitation, Handwashing, and Nutritional Interventions on Environmental Enteric Dysfunction in Young Children: A Cluster-randomized, Controlled Trial in Rural Bangladesh.* · Clin Infect Dis
+
+[PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/) · [DOI](https://doi.org/10.1093/cid/ciz291) · Abstract · Abstract, results
+
+Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
+
+Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Stool markers of mucosal inflammation](DICTIONARY.md#read.enteric)
+
+<a id="wash-late"></a>
+### wash-late · Fecal myeloperoxidase and urinary lactulose measurements
+
+**Myeloperoxidase was higher in the hygiene package and nutrition groups by 0.23–0.27 log ng/mL. Lactulose was higher with the hygiene package by 0.30 log mmol/L.** Lactulose difference 95% CI 0.07 to 0.53.
+
+- Biomarker substudy of a cluster-randomized trial · Children born into the WASH Benefits Bangladesh cluster trial, four selected arms in the biomarker study · Stool and gut function indicators
+- Comparison — Water, sanitation and hygiene package or nutrition alone versus control
+- Denominator — 1,512 children assessed across four groups. Exact arm and visit counts are not given in the abstract.
+- Window — Median age 28 months
+- Limits — The hygiene package here includes water and sanitation. The earlier comparison concerned a different marker. A higher lactulose value alone does not determine the paired sugar ratio.
+
+Lin 2020 · *Effects of Water, Sanitation, Handwashing, and Nutritional Interventions on Environmental Enteric Dysfunction in Young Children: A Cluster-randomized, Controlled Trial in Rural Bangladesh.* · Clin Infect Dis
+
+[PMID 30963177](https://pubmed.ncbi.nlm.nih.gov/30963177/) · [DOI](https://doi.org/10.1093/cid/ciz291) · Abstract · Abstract, results
+
+Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth)
+
+Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Stool markers of mucosal inflammation](DICTIONARY.md#read.enteric)
+
+<a id="wash-growth"></a>
+### wash-growth · Average difference in length-for-age z score versus control
+
+**Nutrition 0.25, water, sanitation and hygiene 0.02, combined program 0.13.** Respective 95% CIs 0.15 to 0.36, −0.09 to 0.13 and 0.02 to 0.24.
+
+- WASH Benefits Bangladesh, seven-arm cluster-randomized trial · Rural Bangladeshi households enrolled during pregnancy, with index children and other eligible young children in their compounds · Length for age
+- Comparison — Nutrition, water with sanitation and hygiene, or their combination versus control
+- Denominator — 4,584 index children across all seven groups
+- Window — Year two, median age 22 months
+- Limits — Length was measured in the index children. The diarrhea surveys also included other eligible children. The comparison with control does not test differences between all active arms.
+
+Luby 2018 · *Effects of water quality, sanitation, handwashing, and nutritional interventions on diarrhoea and child growth in rural Bangladesh: a cluster randomised controlled trial.* · Lancet Glob Health
+
+[PMID 29396217](https://pubmed.ncbi.nlm.nih.gov/29396217/) · [DOI](https://doi.org/10.1016/s2214-109x(17)30490-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5809718/) · Article and tables · Figure 3 and results on length for age
+
+Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth) · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
+
+Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Length or height for age](DICTIONARY.md#read.length) · [Regain everyday function](DICTIONARY.md#fn.regain)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -5433,7 +6072,7 @@ de Mooij 2022 · *Grading bloodstream infection risk using citrulline as a bioma
 
 [PMID 35661156](https://pubmed.ncbi.nlm.nih.gov/35661156/) · [DOI](https://doi.org/10.1038/s41409-022-01719-1) · Abstract · Abstract, results
 
-Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury)
+Questions · [Intestinal injury during treatment](ATLAS.md#gut-injury) · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 Terms · [Bloodstream infection](DICTIONARY.md#event.bsi) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Haematological malignancy](DICTIONARY.md#is.haematological-malignancy)
 
@@ -8049,6 +8688,626 @@ Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint
 
 Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [PD-1](DICTIONARY.md#mol.pd1) · [Infection requiring hospital admission](DICTIONARY.md#ev.infection-requiring-hospitalization)
 
+<a id="pal-fever"></a>
+### pal-fever · Infections and fever during neutropenia
+
+**The authors reported more of these events with palifermin before and after conditioning than with placebo.** No contrast interval reported in the abstract.
+
+- Three-arm randomized comparison · Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Clinical follow-up during neutropenia
+- Comparison — Palifermin before and after conditioning versus placebo
+- Denominator — 115 versus 57 in the selected comparison
+- Window — Peritransplant follow-up with mucositis grading
+- Limits — The abstract does not clearly assign its example percentages to a specific event. Fever during neutropenia can occur without microbiological confirmation.
+
+Blijlevens 2013 · *In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.* · Bone Marrow Transplant
+
+[PMID 23241739](https://pubmed.ncbi.nlm.nih.gov/23241739/) · [DOI](https://doi.org/10.1038/bmt.2012.257) · Abstract · Abstract, safety findings
+
+Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
+
+Terms · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Multiple myeloma](DICTIONARY.md#is.multiple-myeloma) · [State after autologous stem cell transplantation](DICTIONARY.md#is.after-autologous-hsct) · [Febrile neutropenia](DICTIONARY.md#event.fn) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+
+<a id="blantyre-symptoms"></a>
+### blantyre-symptoms · Participants reporting one or more respiratory symptoms
+
+**246 of 405 (60.7%) at treatment completion and 113 of 368 (30.7%) at one year. At one year 45 of 368 reported symptoms interfering with work.** 95% CIs 55.8–65.5% at completion and 26.0–35.7% at one year.
+
+- Longitudinal cohort with respiratory testing, imaging and symptom review · Adults at completion of pulmonary tuberculosis treatment in Blantyre, Malawi · Respiratory follow-up
+- Comparison — One year after treatment versus treatment completion
+- Denominator — 405 recruited at treatment completion, 368 with one-year symptom data
+- Window — Baseline through one year
+- Limits — The denominators differ by visit. Symptoms can reflect prior lung disease or subsequent illness and do not by themselves establish recurrent tuberculosis.
+
+Meghji 2020 · *Patient outcomes associated with post-tuberculosis lung damage in Malawi: a prospective cohort study.* · Thorax
+
+[PMID 32102951](https://pubmed.ncbi.nlm.nih.gov/32102951/) · [DOI](https://doi.org/10.1136/thoraxjnl-2019-213808) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7063395/) · Article and tables · Table 2 and follow-up results
+
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+
+Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Functional recovery](DICTIONARY.md#read.recovery) · [Regain everyday function](DICTIONARY.md#fn.regain)
+
+<a id="blantyre-imaging"></a>
+### blantyre-imaging · Bronchiectasis in at least one lobe at treatment completion
+
+**170 of 385 people assessed (44.2%).** 95% CI 39.1–49.3%.
+
+- Longitudinal cohort with respiratory testing, imaging and symptom review · Adults at completion of pulmonary tuberculosis treatment in Blantyre, Malawi · Chest CT
+- Comparison — Prevalence at treatment completion
+- Denominator — 385 participants with evaluable CT
+- Window — Completion of treatment
+- Limits — No pre-tuberculosis scan is available for attribution in this comparison. Anatomical abnormalities need not correspond to symptoms.
+
+Meghji 2020 · *Patient outcomes associated with post-tuberculosis lung damage in Malawi: a prospective cohort study.* · Thorax
+
+[PMID 32102951](https://pubmed.ncbi.nlm.nih.gov/32102951/) · [DOI](https://doi.org/10.1136/thoraxjnl-2019-213808) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7063395/) · Article and tables · Chest imaging results
+
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+
+Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Tuberculosis disease](DICTIONARY.md#ev.tb-disease) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+
+<a id="blantyre-average"></a>
+### blantyre-average · Mean forced vital capacity z score
+
+**Improved from −0.91 at treatment completion to −0.64 at the three-year visit.** SDs 1.21 and 1.10, respectively. P &lt; 0.001.
+
+- Extended prospective follow-up of the original cohort · Returnees from the Blantyre cohort following first-episode pulmonary tuberculosis treatment · Lung function testing
+- Comparison — Three years after treatment versus treatment completion
+- Denominator — 319 enrolled in extended follow-up from the original 405. 301 attended the three-year visit and 272 contributed acceptable spirometry then.
+- Window — Baseline to three years
+- Limits — The mean was still below the reference mean. Test quality, return for visits and survival affect eligibility.
+
+Nightingale 2022 · *Respiratory symptoms and lung function in patients treated for pulmonary tuberculosis in Malawi: a prospective cohort study.* · Thorax
+
+[PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/) · [DOI](https://doi.org/10.1136/thoraxjnl-2021-217190) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9606518/) · Article and tables · Table 3 and spirometry results
+
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+
+Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Spirometry](DICTIONARY.md#read.spirometry)
+
+<a id="blantyre-individual"></a>
+### blantyre-individual · Paired decline in expiratory volume or vital capacity of more than 100 mL
+
+**73 of 246 (29.7%) had lower FEV1 by this criterion and 52 of 246 (21.1%) had lower FVC.** Descriptive result. No interval was extracted.
+
+- Extended prospective follow-up of the original cohort · Returnees from the Blantyre cohort following first-episode pulmonary tuberculosis treatment · Lung function testing
+- Comparison — Three years after treatment versus treatment completion
+- Denominator — 246 participants with paired measurements
+- Window — Baseline to three years
+- Limits — The two categories can overlap. Results use paired volumes in liters, unlike the average standardized score in the larger visit samples.
+
+Nightingale 2022 · *Respiratory symptoms and lung function in patients treated for pulmonary tuberculosis in Malawi: a prospective cohort study.* · Thorax
+
+[PMID 34937802](https://pubmed.ncbi.nlm.nih.gov/34937802/) · [DOI](https://doi.org/10.1136/thoraxjnl-2021-217190) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9606518/) · Article and tables · Table 4 and preceding paired analysis
+
+Questions · [Lung function after tuberculosis](ATLAS.md#lung-after-tb)
+
+Terms · [Mycobacterium tuberculosis](DICTIONARY.md#og.mycobacterium-tuberculosis) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Spirometry](DICTIONARY.md#read.spirometry)
+
+<a id="graft-mild"></a>
+### graft-mild · Median creatinine before and after infection
+
+**1.25 versus 1.26 mg/dL.** IQR 0.98–1.86 and 1.03–1.78 mg/dL. P = 0.17.
+
+- Longitudinal controlled study, paired analysis in convalescents · Kidney transplant recipients with largely mild COVID-19 who had laboratory follow-up · Serum
+- Comparison — Before versus after infection in surviving participants
+- Denominator — 77 convalescents with both creatinine measurements, among 1,058 screened transplant recipients
+- Window — Within three months before infection and at six-month follow-up
+- Limits — This comparison selects people with paired measurements. Little change in a group median does not establish equivalence or recovery in every person.
+
+Malinowska 2022 · *Changes in Kidney Graft Function in COVID-19 Convalescents.* · Transplant Proc
+
+[PMID 35501173](https://pubmed.ncbi.nlm.nih.gov/35501173/) · [DOI](https://doi.org/10.1016/j.transproceed.2022.03.003) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8923994/) · Article and tables · Figure 1 and Table 2, convalescent group
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+
+<a id="graft-acute"></a>
+### graft-acute · Acute kidney injury among hospitalized survivors
+
+**9 of 14 met the acute injury definition. One patient experienced graft loss in the setting of prior rejection.** Descriptive result. No interval was extracted.
+
+- Retrospective follow-up of a hospitalized subset · Kidney transplant recipients admitted with COVID-19 at a US center · Kidney function and clinical history
+- Comparison — Course during admission and after discharge
+- Denominator — 18 admitted among 48 with infection. Four died and 14 survivors entered the recovery series.
+- Window — During admission
+- Limits — Three of the four who died also had recorded acute kidney injury. Conditioning on survivors changes the population represented by the 9 of 14.
+
+Defelice 2022 · *Short and Long-Term Outcomes of Kidney Transplant Recipients Diagnosed With COVID-19 Infection: A Single-Center Observational Study.* · Cureus
+
+[PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/) · [DOI](https://doi.org/10.7759/cureus.31375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9744398/) · Article and tables · Inpatient results preceding Table 4
+
+> Correction · The final creatinine mean differs by 0.01 mg/dL between the results text and Table 4. The table value and its accompanying standard deviation are used.
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Acute kidney injury](DICTIONARY.md#event.aki)
+
+<a id="graft-course"></a>
+### graft-course · Serum creatinine over the hospital and follow-up period
+
+**Mean 2.0 mg/dL at baseline and 2.6 during admission. Follow-up means were 1.87 at 3–6 months and 1.89 at 9–12 months.** SDs 0.7, 1.3, 0.51 and 0.67 mg/dL, respectively.
+
+- Retrospective follow-up of a hospitalized subset · Kidney transplant recipients admitted with COVID-19 at a US center · Kidney function and clinical history
+- Comparison — Admission and two follow-up intervals compared with pre-infection function
+- Denominator — 14 survivors initially. The laboratory summary lists 11 with late follow-up.
+- Window — Admission through the first year of follow-up
+- Limits — Table 4 gives 1.89 for the final visit and the prose gives 1.88. The group changed with follow-up and one graft was lost. The mean cannot demonstrate recovery of each graft.
+
+Defelice 2022 · *Short and Long-Term Outcomes of Kidney Transplant Recipients Diagnosed With COVID-19 Infection: A Single-Center Observational Study.* · Cureus
+
+[PMID 36523681](https://pubmed.ncbi.nlm.nih.gov/36523681/) · [DOI](https://doi.org/10.7759/cureus.31375) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9744398/) · Article and tables · Table 4, serum creatinine row
+
+> Correction · The final creatinine mean differs by 0.01 mg/dL between the results text and Table 4. The table value and its accompanying standard deviation are used.
+
+Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
+
+Terms · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [Kidney](DICTIONARY.md#site.kidney) · [Serum creatinine](DICTIONARY.md#read.creatinine) · [COVID-19](DICTIONARY.md#event.covid) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+
+<a id="phosp-recovery"></a>
+### phosp-recovery · Participants reporting that they felt fully recovered
+
+**501/1,965 (25.5%) at five months and 232/804 (28.9%) at one year. Of the 804 at one year, 180 were unsure and 392 had not recovered.** Descriptive result. No interval was extracted.
+
+- PHOSP-COVID prospective multicenter cohort · UK adults discharged after admission for COVID-19 during 2020–21 · Self-reported recovery after hospital discharge
+- Comparison — Recovery as perceived by survivors at two visits
+- Denominator — 2,320 in the study population. 1,965 respondents at five months and 804 at one year.
+- Window — Five months and one year after discharge
+- Limits — The sets of respondents differ. Subtracting these proportions does not estimate within-person improvement.
+
+PHOSP-COVID 2022 · *Clinical characteristics with inflammation profiling of long COVID and association with 1-year recovery following hospitalisation in the UK: a prospective observational study.* · Lancet Respir Med
+
+[PMID 35472304](https://pubmed.ncbi.nlm.nih.gov/35472304/) · [DOI](https://doi.org/10.1016/s2213-2600(22)00127-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9034855/) · Article and tables · Figure 2A and results on patient-perceived recovery
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/35905746/) · A correction changed deprivation index odds ratios in Figure 2B. The selected results use Figures 2A and 3.
+
+Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
+
+Terms · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Functional recovery](DICTIONARY.md#read.recovery) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="recovery-mortality"></a>
+### recovery-mortality · All-cause mortality
+
+**482/2,104 (22.9%) versus 1,110/4,321 (25.7%). Age-adjusted rate ratio 0.83.** 95% CI 0.75 to 0.93.
+
+- RECOVERY randomized open-label comparison · Patients hospitalized with suspected or confirmed COVID-19 in the UK during the initial pandemic wave · Clinical status and vital records
+- Comparison — Dexamethasone versus usual care
+- Denominator — 6,425 randomized in this comparison, 2,104 versus 4,321
+- Window — 28 days after randomization
+- Limits — An average across hospitalized patients combines people with different levels of organ support. Survival does not measure residual disability.
+
+RECOVERY 2021 · *Dexamethasone in Hospitalized Patients with Covid-19.* · N Engl J Med
+
+[PMID 32678530](https://pubmed.ncbi.nlm.nih.gov/32678530/) · [DOI](https://doi.org/10.1056/nejmoa2021436) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7383595/) · Article and tables · Figure 2A and primary outcome
+
+Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+
+Terms · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [COVID-19](DICTIONARY.md#event.covid) · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Lung](DICTIONARY.md#site.lung)
+
+<a id="recovery-support"></a>
+### recovery-support · All-cause mortality by initial level of respiratory support
+
+**Age-adjusted rate ratios were 0.64 with invasive ventilation, 0.82 with oxygen but no invasive ventilation and 1.19 with neither.** Respective 95% CIs 0.51 to 0.81, 0.72 to 0.94 and 0.91 to 1.55.
+
+- RECOVERY randomized open-label comparison · Patients hospitalized with suspected or confirmed COVID-19 in the UK during the initial pandemic wave · Clinical status and vital records
+- Comparison — Dexamethasone versus usual care within each baseline respiratory support stratum
+- Denominator — 6,425 randomized in this comparison, 2,104 versus 4,321
+- Window — 28 days after randomization
+- Limits — A prespecified subgroup analysis of one trial. The last interval includes possible benefit and harm. Receipt of oxygen was not itself randomized.
+
+RECOVERY 2021 · *Dexamethasone in Hospitalized Patients with Covid-19.* · N Engl J Med
+
+[PMID 32678530](https://pubmed.ncbi.nlm.nih.gov/32678530/) · [DOI](https://doi.org/10.1056/nejmoa2021436) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7383595/) · Article and tables · Figures 2B–D and 3
+
+Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+
+Terms · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [COVID-19](DICTIONARY.md#event.covid) · [Death from any cause](DICTIONARY.md#ev.death-any-cause) · [Lung](DICTIONARY.md#site.lung)
+
+<a id="phosp-steroids"></a>
+### phosp-steroids · EQ-5D-5L utility index, higher values indicating better health
+
+**Weighted mean difference 0.004.** 95% CI −0.026 to 0.034, P=0.77.
+
+- PHOSP-COVID observational analysis using propensity weighting · UK survivors of COVID-19 hospitalization who needed at least supplemental oxygen, with known treatment and no prior immunosuppressant prescription · Patient-reported quality of life
+- Comparison — Systemic corticosteroid exposure during admission versus no exposure
+- Denominator — 1,888 eligible, 1,149 exposed versus 739 unexposed. 1,226 provided one-year scores.
+- Window — One year after discharge
+- Limits — This comparison conditions on hospital survival and participation. Differences in severity, calendar period and care can persist after adjustment. It shares a cohort with the recovery profiles.
+
+Leavy 2024 · *1-year health outcomes associated with systemic corticosteroids for COVID-19: a longitudinal cohort study.* · ERJ Open Res
+
+[PMID 39351379](https://pubmed.ncbi.nlm.nih.gov/39351379/) · [DOI](https://doi.org/10.1183/23120541.00474-2024) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11440406/) · Article and tables · Table 2 and results on health-related quality of life
+
+Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+
+Terms · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [COVID-19](DICTIONARY.md#event.covid) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+<a id="metcovid-survival"></a>
+### metcovid-survival · All-cause mortality
+
+**The primary analysis found no clear between-group difference in day 28 mortality.** No contrast interval reported in the abstract.
+
+- Metcovid randomized double-blind trial · Hospitalized patients in Brazil with suspected COVID-19. Infection confirmed by molecular testing in 81.3% of the analysis population. · Vital status
+- Comparison — Methylprednisolone versus placebo
+- Denominator — 416 randomized, 393 in the modified intention-to-treat analysis, 194 versus 199
+- Window — Day 28
+- Limits — The primary analysis excluded some randomized participants. A null test does not establish equivalence. The biomarker report sampled a subset.
+
+Jeronimo 2021 · *Methylprednisolone as Adjunctive Therapy for Patients Hospitalized With Coronavirus Disease 2019 (COVID-19; Metcovid): A Randomized, Double-blind, Phase IIb, Placebo-controlled Trial.* · Clin Infect Dis
+
+[PMID 32785710](https://pubmed.ncbi.nlm.nih.gov/32785710/) · [DOI](https://doi.org/10.1093/cid/ciaa1177) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7454320/) · Abstract · Abstract, results
+
+Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+
+Terms · [COVID-19](DICTIONARY.md#event.covid) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="metcovid-volume"></a>
+### metcovid-volume · Forced vital capacity in liters and as a percentage of predicted volume
+
+**Mean 3.2 versus 2.9 L. Mean percent predicted was 92.3% versus 96.9%.** SD 0.8 L in both groups. Adjusted P=0.01 for absolute volume and P=0.11 for percent predicted.
+
+- Randomized trial survivor follow-up · Survivors of the Brazilian Metcovid trial with satisfactory follow-up spirometry · Pulmonary function
+- Comparison — Methylprednisolone versus placebo among tested survivors
+- Denominator — 246 completed day 28 follow-up, 160 attended day 120 and 118 completed usable tests, 56 versus 62
+- Window — Day 120
+- Limits — The size-adjusted measure and the absolute volume give different impressions. The sample excludes deaths, non-attendees and unsuccessful tests. Lung volume alone cannot diagnose fibrosis.
+
+Barros 2021 · *Short-Course of Methylprednisolone Improves Respiratory Functional Parameters After 120 Days in Hospitalized COVID-19 Patients (Metcovid Trial): A Randomized Clinical Trial.* · Front Med (Lausanne)
+
+[PMID 34917633](https://pubmed.ncbi.nlm.nih.gov/34917633/) · [DOI](https://doi.org/10.3389/fmed.2021.758405) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669506/) · Article and tables · Figure 1 and Table 2, FVC rows
+
+Questions · [Inflammation, survival and lung function](ATLAS.md#acute-survival)
+
+Terms · [COVID-19](DICTIONARY.md#event.covid) · [Methylprednisolone](DICTIONARY.md#drug.methylprednisolone) · [Lung](DICTIONARY.md#site.lung) · [Spirometry](DICTIONARY.md#read.spirometry) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+
+<a id="step-stable"></a>
+### step-stable · Time until vital signs were stable for at least 24 hours
+
+**Median 3.0 versus 4.4 days. Hazard ratio for reaching stability 1.33.** 95% CI 1.15 to 1.50.
+
+- STEP multicenter randomized trial · Adults admitted to Swiss hospitals with community-acquired pneumonia · Hospital course
+- Comparison — Prednisone versus placebo in addition to usual care
+- Denominator — 785 randomized, 392 versus 393
+- Window — During hospitalization
+- Limits — The event is attainment of clinical stability. A higher hazard here means that a favorable event occurred earlier. It does not capture later illness.
+
+Blum 2015 · *Adjunct prednisone therapy for patients with community-acquired pneumonia: a multicentre, double-blind, randomised, placebo-controlled trial.* · Lancet
+
+[PMID 25608756](https://pubmed.ncbi.nlm.nih.gov/25608756/) · [DOI](https://doi.org/10.1016/s0140-6736(14)62447-8) · Abstract · Abstract, results
+
+> [Correction](https://clinicaltrials.gov/study/NCT00973154) · The registry lists enrollment of 800. The primary report describes 785 randomized participants. The count used here comes from the report.
+
+Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Time to clinical stability](DICTIONARY.md#read.stability)
+
+<a id="step-relapse"></a>
+### step-relapse · Recurrent pneumonia
+
+**29/361 (8.0%) versus 12/366 (3.3%). Adjusted odds ratio 2.57.** 95% CI 1.29 to 5.12.
+
+- Preplanned longer follow-up of a randomized comparison · Participants with follow-up in the Swiss STEP pneumonia trial · Telephone interviews with patients, relatives or primary care, supplemented by readmission records
+- Comparison — Prednisone versus placebo during the initial illness
+- Denominator — 727 of 785 randomized participants available, 361 versus 366
+- Window — Through day 180
+- Limits — A secondary outcome. A subsequent episode can have a different cause. Recurrence does not establish persistence of the initial infection.
+
+Blum 2023 · *Adjunct prednisone in community-acquired pneumonia: 180-day outcome of a multicentre, double-blind, randomized, placebo-controlled trial.* · BMC Pulm Med
+
+[PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/) · [DOI](https://doi.org/10.1186/s12890-023-02794-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10712075/) · Article and tables · Table 2, recurrent pneumonia across the follow-up population
+
+Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Recurrence after treatment](DICTIONARY.md#ev.recurrence)
+
+<a id="step-later"></a>
+### step-later · Secondary infections across sites
+
+**62/361 (17.2%) versus 35/366 (9.6%). Adjusted odds ratio 1.94.** 95% CI 1.25 to 3.03.
+
+- Preplanned longer follow-up of a randomized comparison · Participants with follow-up in the Swiss STEP pneumonia trial · Telephone interviews with patients, relatives or primary care, supplemented by readmission records
+- Comparison — Prednisone versus placebo during the initial illness
+- Denominator — 727 of 785 randomized participants available, 361 versus 366
+- Window — Through day 180
+- Limits — A secondary endpoint combining several sites, with potential recall error. Do not add the counts to recurrent pneumonia.
+
+Blum 2023 · *Adjunct prednisone in community-acquired pneumonia: 180-day outcome of a multicentre, double-blind, randomized, placebo-controlled trial.* · BMC Pulm Med
+
+[PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/) · [DOI](https://doi.org/10.1186/s12890-023-02794-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10712075/) · Article and tables · Table 2, secondary infections
+
+Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Infection reported as an adverse event](DICTIONARY.md#ev.infection-adverse-event)
+
+<a id="step-mortality"></a>
+### step-mortality · Time to death from any cause
+
+**35/361 (9.7%) versus 25/366 (6.8%). Adjusted hazard ratio 1.15.** 95% CI 0.68 to 1.95.
+
+- Preplanned longer follow-up of a randomized comparison · Participants with follow-up in the Swiss STEP pneumonia trial · Telephone interviews with patients, relatives or primary care, supplemented by readmission records
+- Comparison — Prednisone versus placebo during the initial illness
+- Denominator — 727 of 785 randomized participants available, 361 versus 366
+- Window — Through day 180
+- Limits — The interval spans appreciable differences in either direction. The adjusted time-to-event estimate is distinct from a ratio of raw proportions.
+
+Blum 2023 · *Adjunct prednisone in community-acquired pneumonia: 180-day outcome of a multicentre, double-blind, randomized, placebo-controlled trial.* · BMC Pulm Med
+
+[PMID 38082273](https://pubmed.ncbi.nlm.nih.gov/38082273/) · [DOI](https://doi.org/10.1186/s12890-023-02794-w) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10712075/) · Article and tables · Table 2, primary endpoint
+
+Questions · [Early stability and later illness](ATLAS.md#pneumonia-course)
+
+Terms · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Prednisone](DICTIONARY.md#drug.prednisone) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="sepsis-cognitive"></a>
+### sepsis-cognitive · Prevalence of moderate or severe cognitive impairment among survivors
+
+**6.1% at the preceding interview and 16.7% at the first interview after hospitalization.** 95% CIs 4.2–8.0% before and 13.8–19.7% after.
+
+- Longitudinal cohort linked to Medicare records · US Health and Retirement Study participants with a severe sepsis hospitalization who survived to a follow-up survey, mean admission age 76.9 years · Interviews before and after hospitalization
+- Comparison — Within-person change around a severe sepsis admission
+- Denominator — 516 survivors contributed 623 hospitalizations with follow-up, drawn from 1,520 episodes
+- Window — Survey before hospitalization to first surviving follow-up and later interviews
+- Limits — The admission may include multiple insults. Prevalence in survivors excludes patients who died before reassessment.
+
+Iwashyna 2010 · *Long-term cognitive impairment and functional disability among survivors of severe sepsis.* · JAMA
+
+[PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/) · [DOI](https://doi.org/10.1001/jama.2010.1553) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3345288/) · Article and tables · Figure 2 and results on cognition
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Cognitive function assessment](DICTIONARY.md#read.cognition)
+
+<a id="sepsis-adl"></a>
+### sepsis-adl · Estimated new limitations in daily activities beyond the earlier trajectory
+
+**Mean 1.57 new limitations with no baseline limitations and 1.50 with mild to moderate limitations.** Respective 95% CIs 0.99 to 2.15 and 0.87 to 2.12.
+
+- Longitudinal cohort linked to Medicare records · US Health and Retirement Study participants with a severe sepsis hospitalization who survived to a follow-up survey, mean admission age 76.9 years · Interviews before and after hospitalization
+- Comparison — Within-person change around a severe sepsis admission
+- Denominator — 516 survivors contributed 623 hospitalizations with follow-up, drawn from 1,520 episodes
+- Window — Survey before hospitalization to first surviving follow-up and later interviews
+- Limits — Strata refer to function before hospitalization. The estimated changes are counts of additional limitations, not percentages of people.
+
+Iwashyna 2010 · *Long-term cognitive impairment and functional disability among survivors of severe sepsis.* · JAMA
+
+[PMID 20978258](https://pubmed.ncbi.nlm.nih.gov/20978258/) · [DOI](https://doi.org/10.1001/jama.2010.1553) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3345288/) · Article and tables · Table 3 and results on functional limitations
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Activities of daily living](DICTIONARY.md#read.adl)
+
+<a id="sepsis-states"></a>
+### sepsis-states · Estimated probabilities of dependence, independence or death
+
+**In analysis set 1, the estimated probabilities were 20.5% dependent, 32.3% independent and 47.2% dead.** Descriptive result. No interval was extracted.
+
+- Multicenter prospective follow-up with a multistate model · Adults surviving intensive care for sepsis in the Mid-German Sepsis Cohort · Functional status, symptoms and vital status
+- Comparison — Functional dependence, independence and death as alternative states
+- Denominator — 753 followed after intensive care out of 1,968 ICU survivors
+- Window — Three years after discharge
+- Limits — These are model-based state probabilities. Other analysis sets in the report have different denominators and conditioning.
+
+Fleischmann-Struzek 2024 · *Functional dependence following intensive care unit-treated sepsis: three-year follow-up results from the prospective Mid-German Sepsis Cohort (MSC).* · Lancet Reg Health Eur
+
+[PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/39308983/) · [DOI](https://doi.org/10.1016/j.lanepe.2024.101066) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415812/) · Article and tables · Figure 2 and multistate analysis, set 1
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Activities of daily living](DICTIONARY.md#read.adl) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="sepsis-symptoms"></a>
+### sepsis-symptoms · New physical, cognitive and psychological impairments reported after sepsis
+
+**301/330 (91.2%) reported physical symptoms, 191/330 (57.9%) cognitive symptoms and 135/330 (40.9%) psychological symptoms.** Descriptive result. No interval was extracted.
+
+- Multicenter prospective follow-up with a multistate model · Adults surviving intensive care for sepsis in the Mid-German Sepsis Cohort · Functional status, symptoms and vital status
+- Comparison — Symptoms described as new since sepsis, by domain
+- Denominator — 330 three-year survivors in the symptom analysis
+- Window — Three years after discharge
+- Limits — A single person can report impairments in several domains. Reports among survivors cannot be interpreted as the proportion among the original admissions.
+
+Fleischmann-Struzek 2024 · *Functional dependence following intensive care unit-treated sepsis: three-year follow-up results from the prospective Mid-German Sepsis Cohort (MSC).* · Lancet Reg Health Eur
+
+[PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/39308983/) · [DOI](https://doi.org/10.1016/j.lanepe.2024.101066) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC11415812/) · Article and tables · Table 2 and results on prevalent and new symptoms
+
+Questions · [Independence after sepsis](ATLAS.md#sepsis-recovery) · [Specific symptoms and global health](ATLAS.md#sepsis-aftercare)
+
+Terms · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Activities of daily living](DICTIONARY.md#read.adl)
+
+<a id="meningitis-late"></a>
+### meningitis-late · At least one neurological or hearing consequence
+
+**3/60 (5%) with dexamethasone and 9/55 (16%) with placebo. The reported relative risk of 3.27 compares placebo with dexamethasone.** 95% CI 0.93 to 11.47, P=0.066.
+
+- Randomized double-blind adjunctive treatment trial · Infants and children with acute bacterial meningitis in Switzerland · Neurologic and hearing follow-up
+- Comparison — Adjunctive dexamethasone versus placebo with antibiotics in both arms
+- Denominator — 115 children, 60 versus 55
+- Window — Visits at 3, 9 and 15 months after discharge
+- Limits — Only 12 children met this combined outcome. The interval is wide and includes no difference. The published ratio reverses the order of the displayed groups.
+
+Schaad 1993 · *Dexamethasone therapy for bacterial meningitis in children. Swiss Meningitis Study Group.* · Lancet
+
+[PMID 8102428](https://pubmed.ncbi.nlm.nih.gov/8102428/) · [DOI](https://doi.org/10.1016/0140-6736(93)91592-a) · Abstract · Abstract, results
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Auditory function assessment](DICTIONARY.md#read.hearing)
+
+<a id="meningitis-audio"></a>
+### meningitis-audio · Bilateral hearing impairment and persistence at follow-up
+
+**22 children had moderate or worse bilateral loss on the first test. Nine of ten with persistent deafness already had loss on the initial assessment. The study found no clear treatment-group difference in hearing.** No contrast interval reported in the abstract.
+
+- Multicenter randomized placebo-controlled study · Children 8 weeks to 12 years old recruited at six US hospitals for suspected bacterial meningitis · Auditory brainstem responses and subsequent hearing
+- Comparison — Adjunctive dexamethasone versus placebo
+- Denominator — 173 enrolled, 143 evaluable, 69 versus 74. Follow-up at one year was 67%.
+- Window — Within 24 hours of admission and through one year
+- Limits — Early impairment was measured after illness began. The finding among ten children cannot estimate an individual probability of recovery.
+
+Wald 1995 · *Dexamethasone therapy for children with bacterial meningitis. Meningitis Study Group.* · Pediatrics
+
+[PMID 7770303](https://pubmed.ncbi.nlm.nih.gov/7770303/) · [DOI](https://doi.org/10.1542/peds.95.1.21) · Abstract · Abstract, results
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Regain organ function](DICTIONARY.md#fn.restore-organ)
+
+<a id="meningitis-malawi"></a>
+### meningitis-malawi · Overall mortality and neurologic or other sequelae at final assessment
+
+**Reported relative risk 1.00 for death and 0.99 for sequelae.** 95% CIs 0.80 to 1.25 for death and 0.78 to 1.27 for sequelae.
+
+- Randomized double-blind adjunctive treatment study · Children hospitalized with bacterial meningitis in Blantyre, Malawi · Vital status, developmental, hearing and neurologic assessment
+- Comparison — Adjunctive dexamethasone versus placebo
+- Denominator — 598 enrolled according to the report. The abstract’s two assignment counts do not sum to this total.
+- Window — During illness and assessments at one and six months after discharge
+- Limits — The report’s ratios are retained without reconstructing group denominators from the inconsistent abstract. The combined outcome differs from a hearing test alone.
+
+Molyneux 2002 · *Dexamethasone treatment in childhood bacterial meningitis in Malawi: a randomised controlled trial.* · Lancet
+
+[PMID 12133656](https://pubmed.ncbi.nlm.nih.gov/12133656/) · [DOI](https://doi.org/10.1016/s0140-6736(02)09458-8) · Abstract · Abstract, results
+
+> Correction · The indexed abstract gives 598 children and arm counts of 307 and 295. Use the reported contrasts with caution. No event proportions were reconstructed.
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+Terms · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="meningitis-survivors"></a>
+### meningitis-survivors · Mortality in tested groups and hearing loss among survivors
+
+**Mortality was 65% versus 36%. Among survivors the reported proportions with hearing loss were 47.2% versus 66.3%.** No contrast interval reported in the abstract.
+
+- Observational subgroup of a randomized trial · Children aged two months to 13 years with bacterial meningitis tested for HIV serostatus in the Malawi trial · Clinical follow-up after meningitis
+- Comparison — HIV seropositive versus seronegative children in the tested subgroup
+- Denominator — 459 of 598 tested, 157 seropositive versus 302 seronegative
+- Window — Acute illness and follow-up in the parent trial
+- Limits — HIV status was not assigned. Seropositivity, especially in young infants, differs from confirmed infection. Differential survival and testing make the hearing comparison difficult to interpret. The abstract lacks exact audiometry denominators.
+
+Molyneux 2003 · *The effect of HIV infection on paediatric bacterial meningitis in Blantyre, Malawi.* · Arch Dis Child
+
+[PMID 14670782](https://pubmed.ncbi.nlm.nih.gov/14670782/) · [DOI](https://doi.org/10.1136/adc.88.12.1112) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1719398/) · Abstract · Abstract, results
+
+> [Correction](https://adc.bmj.com/content/89/4/395.3) · The journal correction deletes the claim that the two groups had similar numbers of survivors. The comparison here keeps mortality and hearing among survivors separate.
+
+Questions · [Hearing after meningitis](ATLAS.md#meningitis-hearing)
+
+Terms · [Established HIV infection](DICTIONARY.md#state.hiv) · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="pdmc-status"></a>
+### pdmc-status · Malaria infection at the final visit
+
+**Relative risk 0.85.** 95% CI 0.69 to 1.05.
+
+- Multicenter randomized placebo-controlled post-discharge trial · Children under five recently hospitalized for severe anemia in Kenya or Uganda, including both malarial and other causes · Blood at follow-up
+- Comparison — Post-discharge malaria chemoprevention versus placebo
+- Denominator — 1,049 randomized, 524 versus 525. The main text does not give a visit-specific blood sample count.
+- Window — Week 26
+- Limits — This measurement at a visit can miss infections that resolved earlier. The interval includes no difference.
+
+Kwambai 2020 · *Malaria Chemoprevention in the Postdischarge Management of Severe Anemia.* · N Engl J Med
+
+[PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/) · Article and tables · Results on nonsevere outcomes, citing Table S5
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Laboratory detection](DICTIONARY.md#read.detection)
+
+<a id="pdmc-events"></a>
+### pdmc-events · Readmission for any reason or death
+
+**184 events among 138/524 children (26.3% with at least one) versus 316 events among 177/525 (33.7%). Recurrent-event hazard ratio 0.65.** 95% CI 0.54 to 0.78.
+
+- Multicenter randomized placebo-controlled post-discharge trial · Children under five recently hospitalized for severe anemia in Kenya or Uganda, including both malarial and other causes · Hospital readmission and mortality surveillance
+- Comparison — Post-discharge malaria chemoprevention versus placebo
+- Denominator — 1,049 randomized, 524 versus 525
+- Window — Weeks 3–26 after discharge
+- Limits — Death is a terminal event. The hazard ratio for repeated events cannot be calculated by dividing the two proportions of children affected.
+
+Kwambai 2020 · *Malaria Chemoprevention in the Postdischarge Management of Severe Anemia.* · N Engl J Med
+
+[PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/) · Article and tables · Results on the primary outcome and Figure 2
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Hospital readmission](DICTIONARY.md#read.admission) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="pdmc-periods"></a>
+### pdmc-periods · Readmission or death in two successive periods
+
+**Hazard ratio 0.30 during the intervention period and 1.13 afterward.** 95% CIs 0.22 to 0.42 and 0.87 to 1.47, respectively.
+
+- Multicenter randomized placebo-controlled post-discharge trial · Children under five recently hospitalized for severe anemia in Kenya or Uganda, including both malarial and other causes · Hospital readmission and mortality surveillance
+- Comparison — Post-discharge malaria chemoprevention versus placebo
+- Denominator — 1,049 randomized, with changing numbers under observation
+- Window — Weeks 3–14 and 15–26 after discharge
+- Limits — The second interval spans both sides of one. A waning difference is distinct from evidence of excess events later.
+
+Kwambai 2020 · *Malaria Chemoprevention in the Postdischarge Management of Severe Anemia.* · N Engl J Med
+
+[PMID 33264546](https://pubmed.ncbi.nlm.nih.gov/33264546/) · [DOI](https://doi.org/10.1056/nejmoa2002820) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9115866/) · Article and tables · Figure 2 and results by period
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+Terms · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Malaria](DICTIONARY.md#ev.malaria) · [Hospital readmission](DICTIONARY.md#read.admission) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="pdmc-malawi"></a>
+### pdmc-malawi · Death from any cause or readmission for severe malaria or severe anemia
+
+**86 events in 74 children versus 109 events in 85. Adjusted protective efficacy 31%.** 95% CI 5% to 50%.
+
+- Multicenter randomized placebo-controlled trial · Children discharged after treatment for severe malarial anemia and transfusion in Malawi · Hospital readmission and mortality surveillance
+- Comparison — Post-discharge malaria chemoprevention versus placebo
+- Denominator — 1,414 randomized, 706 versus 708
+- Window — Months 1–6 following enrollment
+- Limits — The endpoint restricts the reasons for readmission, unlike the all-cause comparison in Kenya and Uganda. The months 1–6 comparison excludes the first month.
+
+Phiri 2012 · *Intermittent preventive therapy for malaria with monthly artemether-lumefantrine for the post-discharge management of severe anaemia in children aged 4-59 months in southern Malawi: a multicentre, randomised, placebo-controlled trial.* · Lancet Infect Dis
+
+[PMID 22172305](https://pubmed.ncbi.nlm.nih.gov/22172305/) · [DOI](https://doi.org/10.1016/s1473-3099(11)70320-6) · Abstract · Abstract, results
+
+Questions · [Recovery after severe anemia](ATLAS.md#anemia-recovery)
+
+Terms · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Hospital readmission](DICTIONARY.md#read.admission) · [Antimicrobial chemoprophylaxis](DICTIONARY.md#pt.antimicrobial-chemoprophylaxis) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Death from any cause](DICTIONARY.md#ev.death-any-cause)
+
+<a id="wash-symptoms"></a>
+### wash-symptoms · Seven-day diarrhea prevalence in children
+
+**3.5% with nutrition, 3.9% with water, sanitation and hygiene, and 5.7% in control. Adjusted differences versus control were −2.1 and −1.8 percentage points.** Respective 95% CIs −3.5 to −0.8 and −3.1 to −0.4 percentage points.
+
+- WASH Benefits Bangladesh, seven-arm cluster-randomized trial · Rural Bangladeshi households enrolled during pregnancy, with index children and other eligible young children in their compounds · Caregiver-reported symptoms
+- Comparison — Nutrition or water, sanitation and hygiene versus control
+- Denominator — 720 clusters. Combined survey observations for the selected arms were 1,766 in nutrition, 1,902 in water, sanitation and hygiene, and 3,517 in control.
+- Window — Previous seven days at year one and year two surveys, combined
+- Limits — Caregivers knew their allocation. Repeated reports at two surveys are not unique children or a count of all episodes between visits.
+
+Luby 2018 · *Effects of water quality, sanitation, handwashing, and nutritional interventions on diarrhoea and child growth in rural Bangladesh: a cluster randomised controlled trial.* · Lancet Glob Health
+
+[PMID 29396217](https://pubmed.ncbi.nlm.nih.gov/29396217/) · [DOI](https://doi.org/10.1016/s2214-109x(17)30490-4) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5809718/) · Article and tables · Table 4, control versus intervention
+
+Questions · [Mucosal health and childhood growth](ATLAS.md#enteric-growth)
+
+Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Child nutrition support](DICTIONARY.md#pt.nutrition) · [Water, sanitation and hygiene intervention](DICTIONARY.md#pt.wash) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Diarrheal illness](DICTIONARY.md#event.diarrhea)
+
+<a id="maled-length"></a>
+### maled-length · Difference in length-for-age z score at two years
+
+**Higher detection burden outside diarrheal episodes was associated with a difference of −0.41 in attained length-for-age z score.** 95% CI −0.61 to −0.21.
+
+- Prospective birth cohort with repeated symptom and stool surveillance · Children followed from birth to two years at multiple MAL-ED study sites · Stool detection and child length
+- Comparison — 90th versus 10th percentile of overall detection burden in stools obtained outside diarrheal episodes
+- Denominator — 1,469 children completing two years with 35,622 valid stool samples, including samples taken during and outside illness
+- Window — Stool follow-up through age two and length at two years
+- Limits — The estimate compares modeled exposure percentiles. Nutrition, living conditions and baseline health can influence detection and growth. A positive sample is not an episode of illness.
+
+Rogawski 2018 · *Use of quantitative molecular diagnostic methods to investigate the effect of enteropathogen infections on linear growth in children in low-resource settings: longitudinal analysis of results from the MAL-ED cohort study.* · Lancet Glob Health
+
+[PMID 30287125](https://pubmed.ncbi.nlm.nih.gov/30287125/) · [DOI](https://doi.org/10.1016/s2214-109x(18)30351-6) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6227248/) · Article and tables · Figure 3, height attainment analysis for subclinical infections
+
+Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
+
+Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Laboratory detection](DICTIONARY.md#read.detection) · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Length or height for age](DICTIONARY.md#read.length) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
+
 ## CONTEXT
 
 <a id="p06-c2"></a>
@@ -8677,3 +9936,43 @@ Wang 2019 · *Clinical characterization of colitis arising from anti-PD-1 based 
 Questions · [Inflammation and infection during cancer care](ATLAS.md#checkpoint-colitis)
 
 Terms · [Immune checkpoint inhibitor therapy](DICTIONARY.md#pt.checkpoint) · [Ipilimumab](DICTIONARY.md#drug.ipilimumab) · [PD-1](DICTIONARY.md#mol.pd1) · [Immune-related enterocolitis](DICTIONARY.md#state.ircolitis) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Intestinal mucosa](DICTIONARY.md#site.intestine)
+
+<a id="phosp-proteins"></a>
+### phosp-proteins · Circulating proteins associated with recovery profiles
+
+**Thirteen protein measures, including IL-6, were higher in the very severe group than in the mild group after adjustment for age, body mass index and comorbidities.** Descriptive result. No interval was extracted.
+
+- PHOSP-COVID prospective multicenter cohort · UK adults discharged after admission for COVID-19 during 2020–21 · Plasma and clinical recovery profiles
+- Comparison — Very severe versus mild recovery profiles after hospitalization
+- Denominator — 626 with complete profiles and 296 protein features. 111 in the very severe group and 269 in the mild group.
+- Window — Five months after discharge
+- Limits — Inflammation and symptoms were assessed together. Neither their temporal order nor a cause of persistent illness follows from the comparison.
+
+PHOSP-COVID 2022 · *Clinical characteristics with inflammation profiling of long COVID and association with 1-year recovery following hospitalisation in the UK: a prospective observational study.* · Lancet Respir Med
+
+[PMID 35472304](https://pubmed.ncbi.nlm.nih.gov/35472304/) · [DOI](https://doi.org/10.1016/s2213-2600(22)00127-8) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9034855/) · Article and tables · Figure 3 and results on plasma proteomics
+
+> [Correction](https://pubmed.ncbi.nlm.nih.gov/35905746/) · A correction changed deprivation index odds ratios in Figure 2B. The selected results use Figures 2A and 3.
+
+Questions · [Life after hospital discharge](ATLAS.md#covid-rehabilitation)
+
+Terms · [COVID-19](DICTIONARY.md#event.covid) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Functional recovery](DICTIONARY.md#read.recovery) · [Health-related quality of life](DICTIONARY.md#read.health) · [Interleukin-6](DICTIONARY.md#mol.il6) · [Peripheral blood](DICTIONARY.md#site.blood)
+
+<a id="maled-height"></a>
+### maled-height · Adjusted difference in height-for-age z score
+
+**A one-unit higher average standardized permeability measure was associated with a 0.11 lower height-for-age z score.** Coefficient −0.11, 95% CI −0.19 to −0.03.
+
+- Longitudinal birth cohort analysis · Children with complete early exposures and later anthropometry at seven MAL-ED sites · Urinary sugar recovery and height at five years
+- Comparison — One-unit increase in a child’s mean standardized lactulose to mannitol measure
+- Denominator — 1,868 enrolled at these sites, 1,188 measured at five years, 1,017 in the complete analysis
+- Window — At least three early measurements between ages 3 and 15 months, then height at age five
+- Limits — Completeness of measurements selects a subset. The analysis does not test whether infection caused this change through altered absorption.
+
+Richard 2019 · *Enteric dysfunction and other factors associated with attained size at 5 years: MAL-ED birth cohort study findings.* · Am J Clin Nutr
+
+[PMID 31127812](https://pubmed.ncbi.nlm.nih.gov/31127812/) · [DOI](https://doi.org/10.1093/ajcn/nqz004) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6599740/) · Article and tables · Table 3, lactulose to mannitol z score, and abstract interval
+
+Questions · [Growth without recorded diarrhea](ATLAS.md#enteric-course)
+
+Terms · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Lactulose to mannitol ratio](DICTIONARY.md#read.lm) · [Length or height for age](DICTIONARY.md#read.length) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)

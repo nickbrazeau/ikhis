@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-100 questions across 12 families · 452 observations · 271 source records · 584 terms
+112 questions across 12 families · 519 observations · 311 source records · 630 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 271 source records, 141 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 311 source records, 158 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -25,7 +25,7 @@ Of the 271 source records, 141 rely on abstracts alone. Shared study populations
 | F09 · Antibody function | [Replacement antibodies](#replacement) · [Responses in antibody deficiency](#antibody-response) · [Antibody responses during therapy](#treatment-antibodies) · [Passive antibody in infancy](#infant-antibody) · [Antibody transfer before birth](#placental-rsv) · [Influenza antibody in early life](#placental-influenza) · [Antibody in human milk](#milk-antibodies) · [Sustaining antibody production](#secretion-persistence) · [Antibody after cellular therapy](#antibody-after-cart) · [Replacement in myeloma](#myeloma-replacement) · [New and familiar antigens during B-cell therapy](#rituximab-responses) · [Variation within IgA deficiency](#selective-iga) · [T cells and supplied antibodies](#xla-followup) |
 | F10 · Memory | [Recall after transplantation](#zoster-recall) · [Persistence in blood](#b-cell-memory) · [Vaccination in adults living with HIV](#influenza-hiv) · [Hepatitis B memory across decades](#hepb-decades) · [Recall and breakthrough illness](#meningococcal-recall) · [Revaccination and clinical follow-up in HIV](#hepb-hiv) · [Breadth of memory after measles](#post-measles) · [Memory after malaria immunization](#malaria-memory-trial) · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Recall in older adults](#zoster-age) · [Memory at respiratory surfaces](#pertussis-recall) · [Cellular memory and symptoms](#influenza-recall) · [Changing innate responsiveness](#trained-responses) · [Recall during B-cell recovery](#recovered-recall) · [Revaccination after transplantation](#post-transplant-recall) |
 | F11 · Regulation | [Intestinal inflammation](#gut-regulation) · [Control of inflammatory flares](#fever-control) · [Inflammation during preventive care](#inflammation-followup) · [Specificity of oral tolerance](#food-tolerance) · [Desensitization after treatment](#allergy-withdrawal) · [Allergic responses across tissues](#grass-pollen) · [Counting regulatory cells and testing function](#regulatory-function) · [Self-tolerance and mucosal disease](#central-tolerance) · [Skin improvement and mucosal outcomes](#psoriasis-balance) · [Self-tolerance and residual insulin production](#islet-regulation) · [Inflammation before clinical arthritis](#synovial-regulation) · [Interpreting immune tests during therapy](#screening-context) · [Inflammation and infection during cancer care](#checkpoint-colitis) |
-| F12 · Recovery | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) |
+| F12 · Recovery | [Wound repair](#wound-repair) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation) · [Inflammation, survival and lung function](#acute-survival) · [Early stability and later illness](#pneumonia-course) · [Independence after sepsis](#sepsis-recovery) · [Specific symptoms and global health](#sepsis-aftercare) · [Hearing after meningitis](#meningitis-hearing) · [Recovery after severe anemia](#anemia-recovery) · [Mucosal health and childhood growth](#enteric-growth) · [Growth without recorded diarrhea](#enteric-course) |
 
 ## How the observations connect
 
@@ -244,7 +244,7 @@ Supporting context · [Regimen-level correlation with bloodstream infection](EVI
 
 Dictionary · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Plasma citrulline](DICTIONARY.md#read.citrulline) · [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) · [Bloodstream infection](DICTIONARY.md#event.bsi)
 
-Related questions · [Intestinal inflammation](#gut-regulation) · [Supply during chemotherapy](#chemotherapy-recovery)
+Related questions · [Intestinal inflammation](#gut-regulation) · [Supply during chemotherapy](#chemotherapy-recovery) · [Limiting mucosal injury during treatment](#oral-recovery)
 
 <a id="ciliary-transport"></a>
 ### Ciliary transport
@@ -962,7 +962,7 @@ Evidence · [Hospitalization for infection during follow-up](EVIDENCE.md#lupus-a
 
 Dictionary · [Macrophage](DICTIONARY.md#cell.macrophage) · [Engulfment of apoptotic material](DICTIONARY.md#read.uptake) · [Complement](DICTIONARY.md#mol.complement) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
 
-Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest)
+Related questions · [Immune complex handling](#complex-clearance) · [Coating and engulfment](#coat-and-ingest) · [Resolving sterile inflammation](#skin-resolution)
 
 <a id="complex-clearance"></a>
 ### Immune complex handling
@@ -2218,37 +2218,291 @@ Keep distinct — falling inflammatory markers, reduced infection burden and fun
 
 **How do tissue state and time to wound closure relate?**
 
-**HOST** — In paired samples, oral mucosa already expressed some wound-associated genes before injury. A separate matched study found longer healing times in caregivers than in controls. Another measured changing cell counts after a sterile skin injury.
+**HOST** — In paired human wounds, oral epithelium covered the surface before deeper tissue had healed. Gene expression also changed on different schedules in mouth and skin. Separate studies examined age, caregiving stress and early cellular changes.
 
-Evidence · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Time to the study-defined skin healing endpoint](EVIDENCE.md#wound-time) · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils)
+Evidence · [Expression of wound-related genes across tissues](EVIDENCE.md#wound-program) · [Time to the study-defined skin healing endpoint](EVIDENCE.md#wound-time) · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Histological coverage of the oral wound surface](EVIDENCE.md#wound-cover) · [Change in oral wound area by age and sex](EVIDENCE.md#wound-age-mouth) · [Time to epithelialization and connective tissue markers](EVIDENCE.md#wound-age-skin)
 
 **PATHOGEN** — Children with leukocyte adhesion deficiency had reports of poorly healing ulcers with skin infection. This records a clinical presentation without standardized time to closure.
 
 Evidence · [Reported skin infections within a broader category of skin and soft tissue disease](EVIDENCE.md#lad-skin)
 
-**Related observations** — Baseline gene expression, inflammatory cell counts and the time until a wound meets a healing criterion describe different parts of repair.
+**Related observations** — The time of surface closure, loss of a detectable expression difference and restoration of deeper tissue are different milestones. An age contrast within one site helps interpret the limits of a comparison across sites.
 
 **Limits** — The studies differ in tissue, age, wound type and selection. They cannot determine whether a molecular change or a cell count caused the observed difference in healing time.
 
 Dictionary · [Wound repair](DICTIONARY.md#read.repair) · [Skin](DICTIONARY.md#site.skin) · [Oral mucosa](DICTIONARY.md#site.mouth)
 
-Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Recovery after illness](#clinical-recovery)
+Related questions · [Recruitment into tissue](#cell-recruitment) · [Skin permeability](#skin-barrier) · [Recovery after illness](#clinical-recovery) · [Resolving sterile inflammation](#skin-resolution) · [Limiting mucosal injury during treatment](#oral-recovery)
 
 <a id="clinical-recovery"></a>
 ### Recovery after illness
 
-**Who has regained previous function three months after COVID-19?**
+**After COVID-19 in kidney transplant recipients, what counts as recovery?**
 
 **HOST** — No controlled host assay here measures tissue repair in the kidney transplant recipients whose recovery was recorded.
 
-**PATHOGEN** — In a European registry, 82.3% were alive at three months. Among survivors, physicians reported that 83.3% had regained prior function. A separate comparison counted ongoing respiratory symptoms in recovering recipients and transplant controls.
+**PATHOGEN** — A registry distinguished survival at three months from return to prior function among survivors. Other studies measured persistent respiratory symptoms or kidney function. The hospitalized graft series excluded four deaths from its recovery analysis.
 
-Evidence · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival) · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function) · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms)
+Evidence · [Survival three months after COVID-19](EVIDENCE.md#recovery-survival) · [Return to previous functional status as assessed by physicians](EVIDENCE.md#recovery-function) · [Ongoing respiratory symptoms](EVIDENCE.md#recovery-symptoms) · [Median creatinine before and after infection](EVIDENCE.md#graft-mild) · [Acute kidney injury among hospitalized survivors](EVIDENCE.md#graft-acute) · [Serum creatinine over the hospital and follow-up period](EVIDENCE.md#graft-course)
 
-**Clinical only** — Survival determines who can contribute a later functional assessment. The respiratory symptom endpoint answers a narrower question than the overall physician rating.
+**Clinical only** — Survival determines who can report a later outcome. Stable group creatinine, absence of breathing symptoms and return to usual activities require separate assessments.
 
-**Limits** — The two percentages use different denominators. The studies do not identify which immune processes explain recovery. These early-pandemic cohorts cannot describe all later settings.
+**Limits** — Hospital admission, illness severity, baseline graft function and availability of laboratory data differ across cohorts. Group averages cannot recover missing individual outcomes. These early-pandemic observations do not establish a mechanism.
 
 Dictionary · [Functional recovery](DICTIONARY.md#read.recovery) · [Kidney transplant recipient](DICTIONARY.md#state.kidney) · [COVID-19](DICTIONARY.md#event.covid)
 
-Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response)
+Related questions · [Wound repair](#wound-repair) · [Early inflammatory signals](#early-signals) · [Cell response and later disease](#transplant-response) · [Lung function after tuberculosis](#lung-after-tb) · [Life after hospital discharge](#covid-rehabilitation)
+
+<a id="skin-resolution"></a>
+### Resolving sterile inflammation
+
+**When neutrophil counts fall, how can we tell whether the tissue is clearing dying cells?**
+
+**HOST** — Serial cell counts revealed variation in the timing of inflammation. The age comparison measured phagocyte contact with dying cells and ingestion conditional on contact, two steps that average cell counts cannot separate.
+
+Evidence · [Local neutrophil numbers over time](EVIDENCE.md#skin-neutrophils) · [Timing of inflammatory cell accumulation and mediator changes](EVIDENCE.md#skin-time-course) · [Local leukocyte accumulation and fluid volume](EVIDENCE.md#skin-volume) · [Association of phagocyte abundance with the subsequent fall in neutrophils](EVIDENCE.md#skin-age-clearance) · [Phagocytes associated with dying neutrophils and the fraction completing uptake](EVIDENCE.md#skin-age-uptake)
+
+**PATHOGEN** — These experiments examined sterile inflammation. They provide no adjudicated infection or post-infection recovery endpoint.
+
+**HOST only** — Fewer cells late in a response might reflect reduced recruitment or more rapid removal. Pairing counts with a functional assay helps distinguish possible explanations.
+
+**Limits** — Several observations come from small volunteer samples, with different assay denominators. The age comparison was observational. Results do not establish how long a person will take to heal.
+
+Dictionary · [Resolve inflammation](DICTIONARY.md#fn.resolve-inflammation) · [Remove dying cells](DICTIONARY.md#fn.efferocytosis) · [Change in inflammatory cell burden](DICTIONARY.md#read.clearance-time) · [Phagocyte](DICTIONARY.md#cell.phagocyte) · [Neutrophil](DICTIONARY.md#cell.neutrophil) · [Skin](DICTIONARY.md#site.skin)
+
+Related questions · [Wound repair](#wound-repair) · [Removal of dying cells](#clearing-debris) · [Recruitment into tissue](#cell-recruitment)
+
+<a id="oral-recovery"></a>
+### Limiting mucosal injury during treatment
+
+**When severe mouth injury lasts fewer days, how much reflects prevention versus healing?**
+
+**HOST** — In one transplant trial, the duration contrast was larger across all randomized participants than among severe cases. A myeloma trial with different conditioning found no clear difference in maximum severity. The sarcoma trial also measured pain.
+
+Evidence · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · [Days with severe mucositis across all randomized participants](EVIDENCE.md#pal-days) · [Days of severe illness among participants who developed severe mucositis](EVIDENCE.md#pal-among) · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · [Cumulative occurrence of moderate or worse oral mucositis](EVIDENCE.md#pal-sarcoma) · [Median maximum mouth pain score on a scale from 0 to 10, higher worse](EVIDENCE.md#pal-pain)
+
+**PATHOGEN** — The myeloma trial included a descriptive infection and fever signal. A separate transplant cohort classified bloodstream infection episodes according to mucosal injury.
+
+Evidence · [Infections and fever during neutropenia](EVIDENCE.md#pal-fever) · [Laboratory-confirmed bloodstream infection by episode](EVIDENCE.md#bsi-class)
+
+**Shared trial** — The day count for everyone incorporates injury that never occurred. Time among observed cases answers a different question and selects groups after treatment.
+
+**Limits** — Regimens and grading thresholds differ. The bloodstream classification is not specific to oral tissue. The trials did not establish that faster closure accounted for an infection difference.
+
+Dictionary · [Restore epithelial coverage](DICTIONARY.md#fn.close) · [Palifermin](DICTIONARY.md#drug.palifermin) · [Oral mucositis](DICTIONARY.md#event.mucositis) · [Oral mucositis grade](DICTIONARY.md#read.mucositis) · [Oral mucosa](DICTIONARY.md#site.mouth)
+
+Related questions · [Wound repair](#wound-repair) · [Intestinal injury during treatment](#gut-injury) · [Supply during chemotherapy](#chemotherapy-recovery)
+
+<a id="lung-after-tb"></a>
+### Lung function after tuberculosis
+
+**When average lung function improves, who remains limited?**
+
+**HOST** — A randomized rehabilitation study in Uganda found improved walking performance and patient-reported respiratory health after six weeks.
+
+Evidence · [Change in incremental shuttle walk distance](EVIDENCE.md#uganda-walk) · [Change in respiratory health score on the COPD Assessment Test](EVIDENCE.md#uganda-symptoms)
+
+**PATHOGEN** — In Malawi, average symptoms and lung function improved after tuberculosis treatment. Paired testing showed that some individuals had declining volumes. Some reported symptoms affecting work.
+
+Evidence · [Participants reporting one or more respiratory symptoms](EVIDENCE.md#blantyre-symptoms) · [Bronchiectasis in at least one lobe at treatment completion](EVIDENCE.md#blantyre-imaging) · [Mean forced vital capacity z score](EVIDENCE.md#blantyre-average) · [Paired decline in expiratory volume or vital capacity of more than 100 mL](EVIDENCE.md#blantyre-individual)
+
+**Separate studies** — A clinical cohort makes persistent impairment visible. A trial in a different population tests whether a particular aspect of function can improve. Neither walking distance nor symptoms substitute for spirometry.
+
+**Limits** — The two Malawi reports follow the same cohort. Availability of paired high-quality measurements limits the group that can be assessed for individual change.
+
+Dictionary · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Post-tuberculosis lung disease](DICTIONARY.md#event.post-tb) · [Lung](DICTIONARY.md#site.lung) · [Spirometry](DICTIONARY.md#read.spirometry) · [Walking performance](DICTIONARY.md#read.walk)
+
+Related questions · [Recovery after illness](#clinical-recovery) · [Interpreting immune tests during therapy](#screening-context) · [Life after hospital discharge](#covid-rehabilitation)
+
+<a id="covid-rehabilitation"></a>
+### Life after hospital discharge
+
+**Do differences in perceived recovery, circulating inflammation and health-related quality of life describe the same change?**
+
+**HOST** — In REGAIN, adults with ongoing symptoms after hospitalization reported a small average quality-of-life gain with rehabilitation. The six-month estimate was imprecise.
+
+Evidence · [PROMIS preference-based utility score, higher values indicating better health](EVIDENCE.md#regain-three) · [PROMIS preference-based utility score at later visits](EVIDENCE.md#regain-later)
+
+**PATHOGEN** — In PHOSP-COVID, 232 of 804 respondents felt fully recovered a year after discharge. Symptom and function profiles differed in several plasma protein measurements at five months.
+
+Evidence · [Participants reporting that they felt fully recovered](EVIDENCE.md#phosp-recovery)
+
+Supporting context · [Circulating proteins associated with recovery profiles](EVIDENCE.md#phosp-proteins)
+
+**Separate studies** — A continuous health score can improve while a person still reports incomplete recovery. A contemporaneous blood marker adds another description of health at a visit.
+
+**Limits** — The trial did not assign participants by the cohort’s protein profiles or test whether changes in those markers explained benefit. The studies have different enrollment criteria and follow-up clocks.
+
+Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Post-COVID-19 condition](DICTIONARY.md#event.long-covid) · [Health-related quality of life](DICTIONARY.md#read.health) · [Functional recovery](DICTIONARY.md#read.recovery) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab)
+
+Related questions · [Recovery after illness](#clinical-recovery) · [Lung function after tuberculosis](#lung-after-tb) · [Inflammation, survival and lung function](#acute-survival)
+
+<a id="acute-survival"></a>
+### Inflammation, survival and lung function
+
+**What can a change in blood markers during hospitalization tell us about survival or longer-term function?**
+
+**HOST** — In a selected Metcovid subset, two circulating chemokines were lower with treatment at day seven while a marker associated with cell injury was higher.
+
+Evidence · [Between-group differences in circulating chemokines](EVIDENCE.md#metcovid-signals) · [Circulating HMGB1](EVIDENCE.md#metcovid-injury)
+
+**PATHOGEN** — Metcovid found no clear overall mortality difference. Absolute lung volume was higher in a subset of treated survivors, with no clear difference in percent predicted. RECOVERY found a mortality benefit overall that varied by initial respiratory support. PHOSP assessed quality of life among survivors.
+
+Evidence · [All-cause mortality](EVIDENCE.md#metcovid-survival) · [Forced vital capacity in liters and as a percentage of predicted volume](EVIDENCE.md#metcovid-volume) · [All-cause mortality](EVIDENCE.md#recovery-mortality) · [All-cause mortality by initial level of respiratory support](EVIDENCE.md#recovery-support) · [EQ-5D-5L utility index, higher values indicating better health](EVIDENCE.md#phosp-steroids)
+
+**Shared trial** — The Metcovid reports share a trial. Biomarker, survival and spirometry analyses use different subsets. The other studies help separate early survival from later function.
+
+**Limits** — A shared trial does not establish that the people with a particular marker change recovered better. The drug, illness stage, eligibility and outcome differ across studies. The survivor comparisons cannot recover outcomes for those who died.
+
+Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [COVID-19](DICTIONARY.md#event.covid) · [Lung](DICTIONARY.md#site.lung) · [Spirometry](DICTIONARY.md#read.spirometry)
+
+Related questions · [Life after hospital discharge](#covid-rehabilitation) · [Lung function after tuberculosis](#lung-after-tb) · [Early stability and later illness](#pneumonia-course) · [Recovery after illness](#clinical-recovery)
+
+<a id="pneumonia-course"></a>
+### Early stability and later illness
+
+**Do a fall in C-reactive protein and earlier stable vital signs imply an easier six months after pneumonia?**
+
+**HOST** — In STEP, prednisone lowered CRP and increased circulating neutrophil counts. The procalcitonin contrast was less consistent.
+
+Evidence · [C-reactive protein and procalcitonin during treatment](EVIDENCE.md#step-proteins) · [Absolute circulating neutrophil count](EVIDENCE.md#step-cells)
+
+**PATHOGEN** — Stable vital signs occurred earlier. Over 180 days the investigators documented more recurrent pneumonia and secondary infections in the prednisone group. The survival estimate was imprecise.
+
+Evidence · [Time until vital signs were stable for at least 24 hours](EVIDENCE.md#step-stable) · [Recurrent pneumonia](EVIDENCE.md#step-relapse) · [Secondary infections across sites](EVIDENCE.md#step-later) · [Time to death from any cause](EVIDENCE.md#step-mortality)
+
+**Shared trial** — The same assignment can have different associations with an inflammatory marker, initial clinical recovery and later events. A laboratory or vital-sign milestone is a limited measure of durability.
+
+**Limits** — These are three reports of one trial with changing analysis sets. The later infections were secondary outcomes. The reports do not establish that early CRP change explains recurrence.
+
+Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Systemic glucocorticoid therapy](DICTIONARY.md#pt.systemic-steroid) · [Pneumonia](DICTIONARY.md#og.pneumonia) · [Time to clinical stability](DICTIONARY.md#read.stability) · [C-reactive protein](DICTIONARY.md#mol.crp)
+
+Related questions · [Inflammation, survival and lung function](#acute-survival) · [Independence after sepsis](#sepsis-recovery) · [Circulating neutrophils](#neutrophil-supply) · [Inflammation during preventive care](#inflammation-followup)
+
+<a id="sepsis-recovery"></a>
+### Independence after sepsis
+
+**How can better reported physical health coexist with new disability after sepsis?**
+
+**HOST** — A small randomized rehabilitation study found differences in a circulating cytokine and self-reported functioning. Acute performance tests did not clearly separate groups.
+
+Evidence · [Change in circulating IL-10](EVIDENCE.md#sepsis-exercise) · [Physical function assessed in acute care](EVIDENCE.md#sepsis-physical) · [SF-36 physical functioning score](EVIDENCE.md#sepsis-reported)
+
+**PATHOGEN** — A US cohort with pre-admission assessments documented new limitations among survivors. A German cohort counted death as a distinct outcome alongside functional dependence and independence.
+
+Evidence · [Prevalence of moderate or severe cognitive impairment among survivors](EVIDENCE.md#sepsis-cognitive) · [Estimated new limitations in daily activities beyond the earlier trajectory](EVIDENCE.md#sepsis-adl) · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
+
+**Separate studies** — A benefit relative to a control group need not mean return to a person’s pre-illness level. Baseline, assessment method and survival determine which changes can be observed.
+
+**Limits** — The cohorts include different ages and care systems. The studies cannot identify one inflammatory marker as the reason for long-term disability.
+
+Dictionary · [Regain everyday function](DICTIONARY.md#fn.regain) · [Rehabilitation after illness](DICTIONARY.md#pt.rehab) · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Activities of daily living](DICTIONARY.md#read.adl) · [Cognitive function assessment](DICTIONARY.md#read.cognition) · [Health-related quality of life](DICTIONARY.md#read.health)
+
+Related questions · [Specific symptoms and global health](#sepsis-aftercare) · [Early stability and later illness](#pneumonia-course) · [Life after hospital discharge](#covid-rehabilitation)
+
+<a id="sepsis-aftercare"></a>
+### Specific symptoms and global health
+
+**Does a change in one symptom scale establish broader recovery after intensive care?**
+
+**HOST** — A coordinated care program did not clearly change the primary mental health score at six months. A later comparison favored the program for post-traumatic stress symptoms.
+
+Evidence · [Change in the SF-36 mental component score](EVIDENCE.md#smooth-primary) · [Change in post-traumatic stress symptom score and mental health-related quality of life](EVIDENCE.md#smooth-late)
+
+**PATHOGEN** — In a separate German cohort, reported impairments overlapped among survivors. Death removed many patients from symptom follow-up.
+
+Evidence · [Estimated probabilities of dependence, independence or death](EVIDENCE.md#sepsis-states) · [New physical, cognitive and psychological impairments reported after sepsis](EVIDENCE.md#sepsis-symptoms)
+
+**Separate studies** — A broad measure can conceal change in a narrower symptom domain. The later questionnaire and the primary comparison answer different questions.
+
+**Limits** — Long-term follow-up is incomplete, and the symptom contrast is secondary. Two publications on SMOOTH represent one randomized comparison.
+
+Dictionary · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis) · [Regain everyday function](DICTIONARY.md#fn.regain) · [Health-related quality of life](DICTIONARY.md#read.health) · [Structured post-discharge care](DICTIONARY.md#pt.case-management)
+
+Related questions · [Independence after sepsis](#sepsis-recovery) · [Life after hospital discharge](#covid-rehabilitation)
+
+<a id="meningitis-hearing"></a>
+### Hearing after meningitis
+
+**How closely does an early change in cerebrospinal fluid track later hearing and neurologic function?**
+
+**HOST** — In a Swiss trial, cerebrospinal fluid glucose rose more under adjunctive treatment. Several other inflammatory measures did not separate the groups.
+
+Evidence · [Change in cerebrospinal fluid glucose](EVIDENCE.md#meningitis-fluid)
+
+**PATHOGEN** — The Swiss estimate for combined later impairments was imprecise. A US trial measured hearing early and later. The Malawi trial and its serology analysis illustrate how loss through death changes the group available for testing.
+
+Evidence · [At least one neurological or hearing consequence](EVIDENCE.md#meningitis-late) · [Bilateral hearing impairment and persistence at follow-up](EVIDENCE.md#meningitis-audio) · [Overall mortality and neurologic or other sequelae at final assessment](EVIDENCE.md#meningitis-malawi) · [Mortality in tested groups and hearing loss among survivors](EVIDENCE.md#meningitis-survivors)
+
+**Shared trial** — The Swiss report connects a fluid response and a later outcome at the trial level. The other studies add timing and competing outcomes. The Malawi serology comparison reuses trial participants.
+
+**Limits** — The early marker was not tested as an individual mediator. Trial populations, timing, organisms, survival and outcome definitions differ. The serology comparison cannot imply that a higher death rate protects hearing.
+
+Dictionary · [Preserve function during illness](DICTIONARY.md#fn.limit-damage) · [Regain organ function](DICTIONARY.md#fn.restore-organ) · [Acute bacterial meningitis](DICTIONARY.md#event.meningitis) · [Cerebrospinal fluid glucose](DICTIONARY.md#read.csf) · [Auditory function assessment](DICTIONARY.md#read.hearing) · [Dexamethasone](DICTIONARY.md#drug.dexamethasone)
+
+Related questions · [Independence after sepsis](#sepsis-recovery) · [Inflammation, survival and lung function](#acute-survival) · [Prevention at different ages](#spleen-prevention)
+
+<a id="anemia-recovery"></a>
+### Recovery after severe anemia
+
+**Can children have similar hemoglobin at follow-up yet experience a different burden of illness on the way there?**
+
+**HOST** — In Kenya and Uganda the two groups had the same reported mean hemoglobin at week 26. A separate Ugandan trial found differing iron-related markers with no clear hemoglobin contrast at day 28.
+
+Evidence · [Mean hemoglobin concentration at follow-up](EVIDENCE.md#pdmc-hgb) · [Ferritin and hepcidin in the randomized groups](EVIDENCE.md#iron-markers) · [Hemoglobin concentration](EVIDENCE.md#iron-hgb)
+
+**PATHOGEN** — Readmissions or deaths differed during the intervention period in Kenya and Uganda. The difference was less clear afterward. A Malawian trial used a narrower composite outcome.
+
+Evidence · [Malaria infection at the final visit](EVIDENCE.md#pdmc-status) · [Readmission for any reason or death](EVIDENCE.md#pdmc-events) · [Readmission or death in two successive periods](EVIDENCE.md#pdmc-periods) · [Death from any cause or readmission for severe malaria or severe anemia](EVIDENCE.md#pdmc-malawi)
+
+**Shared trial** — A last-visit concentration answers a different question from the cumulative burden of illness. The Kenya–Uganda trial illustrates both in one randomized population.
+
+**Limits** — The iron trial included community children. Ferritin, hepcidin, hemoglobin and clinical events can respond on different time scales. No study here establishes that the clinical findings arose through a particular iron response.
+
+Dictionary · [Replace tissue or blood lost during illness](DICTIONARY.md#fn.replace-loss) · [Severe anemia during illness](DICTIONARY.md#state.anemia) · [Hemoglobin concentration](DICTIONARY.md#read.hgb) · [Hospital readmission](DICTIONARY.md#read.admission) · [Severe malaria](DICTIONARY.md#ev.severe-malaria) · [Hepcidin](DICTIONARY.md#mol.hepcidin)
+
+Related questions · [Immune breadth before a malaria season](#malaria-memory-cohort) · [Independence after sepsis](#sepsis-recovery) · [Size and function of the spleen](#infant-spleen)
+
+<a id="enteric-growth"></a>
+### Mucosal health and childhood growth
+
+**Do fewer reported diarrheal illnesses and lower intestinal inflammatory markers translate into greater linear growth?**
+
+**HOST** — A Bangladesh trial found lower early stool neopterin with nutrition support. At a later age, another marker was higher in two intervention groups. Length at the second annual visit differed by assignment.
+
+Evidence · [Fecal neopterin concentration on a logarithmic scale](EVIDENCE.md#wash-early) · [Fecal myeloperoxidase and urinary lactulose measurements](EVIDENCE.md#wash-late) · [Average difference in length-for-age z score versus control](EVIDENCE.md#wash-growth)
+
+**PATHOGEN** — Caregivers in the nutrition and combined hygiene groups reported less recent diarrhea than those in the control group. The size of the length contrast differed between the two comparisons.
+
+Evidence · [Seven-day diarrhea prevalence in children](EVIDENCE.md#wash-symptoms)
+
+**Shared trial** — The trial separates a short symptom window, a biological measure at a particular age and cumulative growth. Similar symptom results can accompany different growth estimates.
+
+**Limits** — The stool sample, the survey population and the children measured for length overlap incompletely. Group effects cannot show whether a biomarker change mediated a child’s later growth.
+
+Dictionary · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Stool markers of mucosal inflammation](DICTIONARY.md#read.enteric) · [Length or height for age](DICTIONARY.md#read.length) · [Diarrheal illness](DICTIONARY.md#event.diarrhea)
+
+Related questions · [Growth without recorded diarrhea](#enteric-course) · [Intestinal injury during treatment](#gut-injury) · [Responses to oral and injected antigens](#gut-vaccines)
+
+<a id="enteric-course"></a>
+### Growth without recorded diarrhea
+
+**What can a symptom diary miss when assessing longer-term intestinal health?**
+
+**HOST** — WASH Benefits measured mucosal markers in infancy and length later. Intervention contrasts depended on which of these was measured.
+
+Evidence · [Fecal neopterin concentration on a logarithmic scale](EVIDENCE.md#wash-early) · [Average difference in length-for-age z score versus control](EVIDENCE.md#wash-growth)
+
+**PATHOGEN** — In MAL-ED, repeated detections outside diarrheal episodes were associated with shorter length at two years. An early permeability measure was associated with height at five years in a related analysis.
+
+Evidence · [Difference in length-for-age z score at two years](EVIDENCE.md#maled-length)
+
+Supporting context · [Adjusted difference in height-for-age z score](EVIDENCE.md#maled-height)
+
+**Separate studies** — Symptom-free sampling, mucosal measurements and growth follow different timelines. The MAL-ED reports share a birth cohort and offer complementary information.
+
+**Limits** — The studies do not identify a sequence in which a particular detection altered the barrier and thereby affected growth. Site mix, follow-up and availability of measurements differ between analyses.
+
+Dictionary · [Lactulose to mannitol ratio](DICTIONARY.md#read.lm) · [Length or height for age](DICTIONARY.md#read.length) · [Intestinal mucosa](DICTIONARY.md#site.intestine) · [Diarrheal illness](DICTIONARY.md#event.diarrhea) · [Environmental enteric dysfunction](DICTIONARY.md#state.eed) · [Maintain the intestinal barrier](DICTIONARY.md#fn.maintain-intestinal-barrier)
+
+Related questions · [Mucosal health and childhood growth](#enteric-growth) · [Intestinal injury during treatment](#gut-injury) · [Intestinal inflammation](#gut-regulation)

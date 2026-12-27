@@ -2998,5 +2998,452 @@
       "ICI colitis",
       "irEC"
     ]
+  },
+  {
+    "id": "fn.close",
+    "label": "Restore epithelial coverage",
+    "definition": "Re-establish a continuous surface after injury through coordinated changes in cell movement, proliferation and inflammation.",
+    "apart": "Closing a surface does not establish restoration of tissue architecture, strength, secretion or resistance to reinjury.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F12"
+  },
+  {
+    "id": "fn.restore-organ",
+    "label": "Regain organ function",
+    "definition": "Return toward a prior capacity for a defined organ function after illness, such as airflow or filtration.",
+    "apart": "A value in the population reference range need not be a return to that person’s prior function.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F12"
+  },
+  {
+    "id": "fn.limit-damage",
+    "label": "Preserve function during illness",
+    "definition": "Limit the effect of illness on tissues and organs while a person recovers.",
+    "apart": "Evidence of disease tolerance requires comparison at comparable burden of infection. Better survival alone cannot establish that mechanism.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F12"
+  },
+  {
+    "id": "fn.regain",
+    "label": "Regain everyday function",
+    "definition": "Recover activities, mobility, participation and independence after illness.",
+    "apart": "Survival, test performance and patient-reported recovery use different denominators and answer distinct questions.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F12"
+  },
+  {
+    "id": "fn.replace-loss",
+    "label": "Replace tissue or blood lost during illness",
+    "definition": "Restore cell mass and physiological reserves after injury, bleeding or destruction of blood cells.",
+    "apart": "A higher concentration can reflect redistribution, transfusion or fluid changes as well as new cell formation.",
+    "type": "function",
+    "aliases": [],
+    "parent": "F12"
+  },
+  {
+    "id": "read.surface",
+    "label": "Re-epithelialization",
+    "definition": "Restoration of a continuous epithelial layer, assessed clinically or by examining tissue.",
+    "apart": "Wound contraction and closure of the surface can precede repair of deeper connective tissue.",
+    "type": "host measurement",
+    "aliases": [
+      "epithelial coverage",
+      "epithelialization"
+    ]
+  },
+  {
+    "id": "read.mucositis",
+    "label": "Oral mucositis grade",
+    "definition": "A clinical grade summarizing mucosal injury and symptoms such as difficulty eating during cancer treatment.",
+    "apart": "Occurrence, duration among people affected, duration among all treated people and pain scores are distinct endpoints.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.clearance-time",
+    "label": "Change in inflammatory cell burden",
+    "definition": "A paired difference in the number of cells at two times after an inflammatory response.",
+    "apart": "A fall can result from reduced recruitment or increased loss. A two-time-point count does not measure either flux alone.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "cell.epithelium",
+    "label": "Epithelial cell",
+    "definition": "A cell forming a lining or surface. Epithelial cells provide a physical boundary and participate in sensing, secretion and repair.",
+    "apart": "The cell composition and architecture of different surfaces can change the interpretation of a bulk tissue measurement.",
+    "type": "cell or cell state",
+    "aliases": [
+      "epithelium"
+    ]
+  },
+  {
+    "id": "cell.keratinocyte",
+    "label": "Keratinocyte",
+    "definition": "An epithelial cell of stratified surfaces such as the skin and oral mucosa. Keratinocytes contribute to barrier formation and repair.",
+    "apart": "A bulk skin RNA measurement includes other cells and need not reflect a change in a keratinocyte alone.",
+    "type": "cell or cell state",
+    "aliases": []
+  },
+  {
+    "id": "event.post-tb",
+    "label": "Post-tuberculosis lung disease",
+    "definition": "Persistent respiratory abnormalities after treatment of pulmonary tuberculosis, described using symptoms, imaging and physiological testing.",
+    "apart": "Persistent cough or an abnormal lung function test does not establish recurrent active tuberculosis.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "PTLD",
+      "post-TB lung disease"
+    ]
+  },
+  {
+    "id": "event.long-covid",
+    "label": "Post-COVID-19 condition",
+    "definition": "Persistent or new symptoms after acute COVID-19. Entry criteria, hospital history and time from infection vary across studies.",
+    "apart": "One ongoing symptom, a formal syndrome definition and a response to a global recovery question can identify different groups.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "long COVID",
+      "PASC"
+    ]
+  },
+  {
+    "id": "event.aki",
+    "label": "Acute kidney injury",
+    "definition": "A rapid deterioration in kidney function recognized using changes in filtration markers or urine output under defined criteria.",
+    "apart": "An admission creatinine value, an acute change from baseline and permanent graft loss are different outcomes.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "AKI"
+    ]
+  },
+  {
+    "id": "site.lung",
+    "label": "Lung",
+    "definition": "An organ supporting gas exchange. Airway caliber, lung tissue, circulation and respiratory muscle function all influence clinical tests.",
+    "apart": "A nasal or blood response cannot be used as a direct measurement of lung tissue or exercise tolerance.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "site.kidney",
+    "label": "Kidney",
+    "definition": "An organ that filters blood and regulates fluid and solute balance. A transplanted kidney may be followed with blood and urine measurements.",
+    "apart": "Creatinine and estimated filtration reflect function. They do not identify a specific histologic cause of injury.",
+    "type": "tissue or compartment",
+    "aliases": []
+  },
+  {
+    "id": "read.spirometry",
+    "label": "Spirometry",
+    "definition": "Measurement of airflow and exhaled volume during respiratory maneuvers. FEV1 is the volume exhaled in the first second of a forced expiration. FVC is the forced vital capacity.",
+    "apart": "Airflow, vital capacity, airway anatomy and symptoms measure different aspects of respiratory health.",
+    "type": "host measurement",
+    "aliases": [
+      "FEV1",
+      "FVC",
+      "forced expiratory volume"
+    ]
+  },
+  {
+    "id": "read.walk",
+    "label": "Walking performance",
+    "definition": "Distance walked under standardized test conditions. The incremental shuttle walk and timed walk have different stopping rules.",
+    "apart": "Improvement can reflect training, motivation, muscle function and cardiopulmonary reserve. It does not locate a biological change in the lung.",
+    "type": "host measurement",
+    "aliases": [
+      "ISWT",
+      "incremental shuttle walk test"
+    ]
+  },
+  {
+    "id": "read.health",
+    "label": "Health-related quality of life",
+    "definition": "A structured summary of how a person experiences health across multiple domains. Utilities and symptom scales differ in range and direction.",
+    "apart": "A small average difference on one instrument cannot be transferred directly to another scale or to the fraction who feel fully recovered.",
+    "type": "host measurement",
+    "aliases": [
+      "HRQoL",
+      "EQ-5D",
+      "PROMIS"
+    ]
+  },
+  {
+    "id": "read.creatinine",
+    "label": "Serum creatinine",
+    "definition": "A blood measurement influenced by kidney filtration, muscle mass and other factors. Change from a personal baseline can be informative.",
+    "apart": "An unchanged group median can conceal individual deterioration, and a single value does not identify the cause of injury.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "pt.rehab",
+    "label": "Rehabilitation after illness",
+    "definition": "A structured intervention intended to improve physical function, symptoms or participation during recovery.",
+    "apart": "The intervention may have several components. Changes in walking or well-being do not isolate an immune mechanism.",
+    "type": "perturbation",
+    "aliases": [
+      "pulmonary rehabilitation",
+      "physical rehabilitation"
+    ]
+  },
+  {
+    "id": "drug.dexamethasone",
+    "label": "Dexamethasone",
+    "definition": "A glucocorticoid studied as an anti-inflammatory intervention in acute illness.",
+    "apart": "Initial illness severity, baseline respiratory support and the clinical time horizon define the comparison. The trial results here are historical evidence.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "mol.hmgb1",
+    "label": "High mobility group box 1",
+    "definition": "A nuclear protein that can appear outside cells during stress, injury or activation. Studies measure circulating HMGB1 as one indicator of tissue injury and inflammation.",
+    "apart": "A concentration in blood cannot identify the tissue of origin or quantify permanent injury.",
+    "type": "molecule or complex",
+    "aliases": [
+      "HMGB1"
+    ]
+  },
+  {
+    "id": "mol.pct",
+    "label": "Procalcitonin",
+    "definition": "A precursor of calcitonin that can rise in the blood during systemic inflammation.",
+    "apart": "Its behavior depends on the clinical setting and timing. A concentration alone cannot establish recovery or identify an organism.",
+    "type": "molecule or complex",
+    "aliases": [
+      "PCT"
+    ]
+  },
+  {
+    "id": "drug.methylprednisolone",
+    "label": "Methylprednisolone",
+    "definition": "A glucocorticoid studied for its effects on inflammation during illness.",
+    "apart": "Different steroids, clinical indications and enrolled populations limit comparisons across trials.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "drug.prednisone",
+    "label": "Prednisone",
+    "definition": "A systemic glucocorticoid studied in inflammatory conditions and acute respiratory illness.",
+    "apart": "Changes in blood proteins or leukocyte counts under treatment require separate interpretation from clinical events.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "read.stability",
+    "label": "Time to clinical stability",
+    "definition": "Time until vital signs meet a study’s stability criteria for a specified duration.",
+    "apart": "Discharge, resolution on imaging, symptom recovery and absence of a subsequent infection are different outcomes.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.adl",
+    "label": "Activities of daily living",
+    "definition": "Basic activities such as dressing and eating. Instrumental activities include tasks such as shopping and managing money.",
+    "apart": "New limitations require a baseline. A person may be able to manage independently yet experience persistent symptoms.",
+    "type": "host measurement",
+    "aliases": [
+      "ADL",
+      "IADL",
+      "functional independence"
+    ]
+  },
+  {
+    "id": "read.cognition",
+    "label": "Cognitive function assessment",
+    "definition": "A structured assessment of mental abilities, sometimes supplemented by a proxy report when direct testing is not possible.",
+    "apart": "Reported difficulty with memory or concentration is important in its own right and may differ from performance on a cognitive test.",
+    "type": "host measurement",
+    "aliases": []
+  },
+  {
+    "id": "read.hearing",
+    "label": "Auditory function assessment",
+    "definition": "A behavioral or physiological assessment of hearing, including measurement of auditory brainstem responses.",
+    "apart": "The unit can be an ear or a child. Impairment early in illness may change during follow-up.",
+    "type": "host measurement",
+    "aliases": [
+      "ABR",
+      "audiometry"
+    ]
+  },
+  {
+    "id": "read.csf",
+    "label": "Cerebrospinal fluid glucose",
+    "definition": "The concentration of glucose in fluid around the brain and spinal cord, which can change during meningeal inflammation.",
+    "apart": "Blood glucose, timing and other clinical features matter. A change in concentration does not directly measure hearing or neurologic recovery.",
+    "type": "host measurement",
+    "aliases": [
+      "CSF glucose"
+    ]
+  },
+  {
+    "id": "event.meningitis",
+    "label": "Acute bacterial meningitis",
+    "definition": "Acute illness involving inflammation of the membranes around the brain and spinal cord, attributed to bacterial infection.",
+    "apart": "Clinical and laboratory eligibility criteria vary. Study reports distinguish death, hearing impairment and other neurologic consequences.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "pyogenic meningitis"
+    ]
+  },
+  {
+    "id": "site.csf",
+    "label": "Cerebrospinal fluid",
+    "definition": "Fluid surrounding the brain and spinal cord and filling the ventricular system.",
+    "apart": "Fluid measurements sample a particular compartment. They do not directly measure neuronal or cochlear function.",
+    "type": "tissue or compartment",
+    "aliases": [
+      "CSF"
+    ]
+  },
+  {
+    "id": "pt.case-management",
+    "label": "Structured post-discharge care",
+    "definition": "Planned support after hospitalization, which can include primary care coordination and follow-up of symptoms.",
+    "apart": "Programs may combine several interventions. The effect of offering a program differs from the effect of each component.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "state.anemia",
+    "label": "Severe anemia during illness",
+    "definition": "A marked reduction in hemoglobin during illness, defined by a study threshold or clinical eligibility for transfusion.",
+    "apart": "Causes can coexist. A history of severe anemia does not specify iron deficiency, the mechanism of red cell loss or the presence of malaria.",
+    "type": "immune state",
+    "aliases": [
+      "severe anaemia"
+    ]
+  },
+  {
+    "id": "mol.ferritin",
+    "label": "Ferritin",
+    "definition": "An iron storage protein. Circulating concentrations can reflect both iron stores and an inflammatory response.",
+    "apart": "A high value during acute illness may have different implications from a high value after inflammation settles.",
+    "type": "molecule or complex",
+    "aliases": []
+  },
+  {
+    "id": "mol.hepcidin",
+    "label": "Hepcidin",
+    "definition": "A peptide hormone that regulates how much iron enters the circulation from intestinal cells and stores.",
+    "apart": "Iron status, erythropoietic demand and inflammation can all affect the measurement.",
+    "type": "molecule or complex",
+    "aliases": []
+  },
+  {
+    "id": "read.hgb",
+    "label": "Hemoglobin concentration",
+    "definition": "Amount of the oxygen-carrying protein hemoglobin per volume of blood.",
+    "apart": "Blood volume, transfusion, red cell production and loss can all affect concentration. This measurement alone does not establish iron stores.",
+    "type": "host measurement",
+    "aliases": [
+      "haemoglobin",
+      "hemoglobin",
+      "Hgb"
+    ]
+  },
+  {
+    "id": "read.admission",
+    "label": "Hospital readmission",
+    "definition": "A return to inpatient care after discharge. Studies may count people with a return or count each admission over follow-up.",
+    "apart": "Death can prevent subsequent observation. A composite of death or readmission differs from a count of infections.",
+    "type": "host measurement",
+    "aliases": [
+      "rehospitalization",
+      "readmittance"
+    ]
+  },
+  {
+    "id": "pt.iron",
+    "label": "Iron supplementation",
+    "definition": "An intervention that supplies additional iron, studied in relation to red cell recovery and iron regulation.",
+    "apart": "A change in an iron-related protein does not guarantee a change in hemoglobin or symptoms.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "event.diarrhea",
+    "label": "Diarrheal illness",
+    "definition": "An episode of increased loose stools or another prespecified clinical definition, sometimes reported by a caregiver.",
+    "apart": "A recent symptom history, an organism in stool and sustained mucosal dysfunction identify different phenomena.",
+    "type": "organism or syndrome",
+    "aliases": [
+      "diarrhoea",
+      "diarrhea"
+    ]
+  },
+  {
+    "id": "state.eed",
+    "label": "Environmental enteric dysfunction",
+    "definition": "A proposed pattern of intestinal inflammation and altered barrier or absorptive function studied in relation to childhood growth.",
+    "apart": "No single noninvasive marker in these studies defines the condition. Linear growth is influenced by nutrition and many other exposures.",
+    "type": "immune state",
+    "aliases": [
+      "EED",
+      "environmental enteropathy"
+    ]
+  },
+  {
+    "id": "read.length",
+    "label": "Length or height for age",
+    "definition": "Linear size relative to a reference distribution for a child’s age and sex, often expressed as a z score.",
+    "apart": "A difference in average attained length does not establish growth velocity, a specific infection or an individual diagnosis.",
+    "type": "host measurement",
+    "aliases": [
+      "LAZ",
+      "HAZ",
+      "length-for-age",
+      "height-for-age"
+    ]
+  },
+  {
+    "id": "read.lm",
+    "label": "Lactulose to mannitol ratio",
+    "definition": "A paired sugar recovery measure used to characterize intestinal permeability and absorption.",
+    "apart": "The numerator and denominator can both change. Timing, collection completeness and standardization matter.",
+    "type": "host measurement",
+    "aliases": [
+      "lactulose:mannitol",
+      "L:M ratio",
+      "LMZ"
+    ]
+  },
+  {
+    "id": "read.enteric",
+    "label": "Stool markers of mucosal inflammation",
+    "definition": "Concentrations of markers such as myeloperoxidase or neopterin in stool, used to characterize intestinal inflammatory activity.",
+    "apart": "The markers capture different biological processes. They do not measure the same thing as intestinal permeability or clinical illness.",
+    "type": "host measurement",
+    "aliases": [
+      "neopterin",
+      "fecal myeloperoxidase"
+    ]
+  },
+  {
+    "id": "pt.nutrition",
+    "label": "Child nutrition support",
+    "definition": "An intervention combining nutrition counseling and nutrient supplementation in a child growth study.",
+    "apart": "Diet, caregiver behavior and other exposures can all change. A combined intervention does not isolate one nutrient.",
+    "type": "perturbation",
+    "aliases": []
+  },
+  {
+    "id": "pt.wash",
+    "label": "Water, sanitation and hygiene intervention",
+    "definition": "A household or community program that changes water access or treatment, sanitation or hygiene practices.",
+    "apart": "Assignment to a program, adoption of practices and actual changes in exposure are distinct.",
+    "type": "perturbation",
+    "aliases": [
+      "WASH",
+      "WSH"
+    ]
   }
 ]

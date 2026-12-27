@@ -372,5 +372,49 @@
       "61.7",
       "48.9"
     ]
+  },
+  "pal-severe": {
+    "label": "Severe mucositis · %",
+    "groups": [
+      "Palifermin",
+      "Placebo"
+    ],
+    "values": [
+      "63",
+      "98"
+    ]
+  },
+  "recovery-mortality": {
+    "label": "Deaths by day 28 · %",
+    "groups": [
+      "Dexamethasone",
+      "Usual care"
+    ],
+    "values": [
+      "22.9",
+      "25.7"
+    ]
+  },
+  "step-relapse": {
+    "label": "Recurrent pneumonia · %",
+    "groups": [
+      "Prednisone",
+      "Placebo"
+    ],
+    "values": [
+      "8.0",
+      "3.3"
+    ]
+  },
+  "pdmc-events": {
+    "label": "At least one event · %",
+    "groups": [
+      "Chemoprevention",
+      "Placebo"
+    ],
+    "values": [
+      "26.3",
+      "33.7"
+    ]
   }
 }

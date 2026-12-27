@@ -57,6 +57,18 @@
     "access": "Prior indexed extraction"
   },
   {
+    "title": "Dexamethasone treatment in childhood bacterial meningitis in Malawi: a randomised controlled trial.",
+    "author": "Molyneux",
+    "year": "2002",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(02)09458-8",
+    "pmc": "",
+    "id": "12133656",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12133656/",
+    "access": "Abstract",
+    "notice": "The indexed abstract gives 598 children and arm counts of 307 and 295. Use the reported contrasts with caution. No event proportions were reconstructed."
+  },
+  {
     "title": "Eotaxin (CCL11) and eotaxin-2 (CCL24) induce recruitment of eosinophils, basophils, neutrophils, and macrophages as well as features of early- and late-phase allergic reactions following cutaneous injection in human atopic and nonatopic volunteers.",
     "author": "Menzies-Gow",
     "year": "2002",
@@ -90,6 +102,19 @@
     "access": "Abstract"
   },
   {
+    "title": "The effect of HIV infection on paediatric bacterial meningitis in Blantyre, Malawi.",
+    "author": "Molyneux",
+    "year": "2003",
+    "journal": "Arch Dis Child",
+    "doi": "10.1136/adc.88.12.1112",
+    "pmc": "PMC1719398",
+    "id": "14670782",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14670782/",
+    "access": "Abstract",
+    "notice": "The journal correction deletes the claim that the two groups had similar numbers of survivors. The comparison here keeps mortality and hearing among survivors separate.",
+    "notice_url": "https://adc.bmj.com/content/89/4/395.3"
+  },
+  {
     "title": "IgA deficiency: clinical correlates and responses to pneumococcal vaccine.",
     "author": "Edwards",
     "year": "2004",
@@ -120,6 +145,17 @@
     "pmc": "PMC4321997",
     "id": "15541451",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15541451/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Palifermin for oral mucositis after intensive therapy for hematologic cancers.",
+    "author": "Spielberger",
+    "year": "2004",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa040125",
+    "pmc": "",
+    "id": "15602019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15602019/",
     "access": "Abstract"
   },
   {
@@ -164,6 +200,17 @@
     "pmc": "PMC11030910",
     "id": "16001163",
     "url": "https://pubmed.ncbi.nlm.nih.gov/16001163/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Effect of age on wound healing in healthy human beings.",
+    "author": "Holt",
+    "year": "1992",
+    "journal": "Surgery",
+    "doi": "",
+    "pmc": "",
+    "id": "1641768",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1641768/",
     "access": "Abstract"
   },
   {
@@ -266,6 +313,17 @@
     "pmc": "",
     "id": "17109348",
     "url": "https://pubmed.ncbi.nlm.nih.gov/17109348/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Mucosal wound healing: the roles of age and sex.",
+    "author": "Engeland",
+    "year": "2006",
+    "journal": "Arch Surg",
+    "doi": "10.1001/archsurg.141.12.1193",
+    "pmc": "",
+    "id": "17178961",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17178961/",
     "access": "Abstract"
   },
   {
@@ -402,6 +460,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Effects of low-dose aspirin on acute inflammatory responses in humans.",
+    "author": "Morris",
+    "year": "2009",
+    "journal": "J Immunol",
+    "doi": "10.4049/jimmunol.0900477",
+    "pmc": "",
+    "id": "19597002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19597002/",
+    "access": "Abstract"
+  },
+  {
     "title": "Varicella-zoster virus-specific immune responses to herpes zoster in elderly participants in a trial of a clinically effective zoster vaccine.",
     "author": "Weinberg",
     "year": "2009",
@@ -454,6 +523,17 @@
     "pmc": "",
     "id": "20410504",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20410504/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Dichotomy in duration and severity of acute inflammatory responses in humans arising from differentially expressed proresolution pathways.",
+    "author": "Morris",
+    "year": "2010",
+    "journal": "Proc Natl Acad Sci U S A",
+    "doi": "10.1073/pnas.1000373107",
+    "pmc": "PMC2889345",
+    "id": "20421472",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20421472/",
     "access": "Abstract"
   },
   {
@@ -522,6 +602,28 @@
     "id": "20842051",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20842051/",
     "access": "Abstract"
+  },
+  {
+    "title": "Single-dose palifermin prevents severe oral mucositis during multicycle chemotherapy in patients with cancer: a randomized trial.",
+    "author": "Vadhan-Raj",
+    "year": "2010",
+    "journal": "Ann Intern Med",
+    "doi": "10.7326/0003-4819-153-6-201009210-00003",
+    "pmc": "",
+    "id": "20855800",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20855800/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Long-term cognitive impairment and functional disability among survivors of severe sepsis.",
+    "author": "Iwashyna",
+    "year": "2010",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2010.1553",
+    "pmc": "PMC3345288",
+    "id": "20978258",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20978258/",
+    "access": "Article and tables"
   },
   {
     "title": "Trivalent inactivated influenza vaccine in African adults infected with human immunodeficient virus: double blind, randomized clinical trial of efficacy, immunogenicity, and safety.",
@@ -678,6 +780,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Intermittent preventive therapy for malaria with monthly artemether-lumefantrine for the post-discharge management of severe anaemia in children aged 4-59 months in southern Malawi: a multicentre, randomised, placebo-controlled trial.",
+    "author": "Phiri",
+    "year": "2012",
+    "journal": "Lancet Infect Dis",
+    "doi": "10.1016/s1473-3099(11)70320-6",
+    "pmc": "",
+    "id": "22172305",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22172305/",
+    "access": "Abstract"
+  },
+  {
     "title": "Skin effector memory T cells do not recirculate and provide immune protection in alemtuzumab-treated CTCL patients.",
     "author": "Clark",
     "year": "2012",
@@ -753,6 +866,17 @@
     "id": "22795876",
     "url": "https://pubmed.ncbi.nlm.nih.gov/22795876/",
     "access": "Article and tables"
+  },
+  {
+    "title": "In a high-dose melphalan setting, palifermin compared with placebo had no effect on oral mucositis or related patient's burden.",
+    "author": "Blijlevens",
+    "year": "2013",
+    "journal": "Bone Marrow Transplant",
+    "doi": "10.1038/bmt.2012.257",
+    "pmc": "",
+    "id": "23241739",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23241739/",
+    "access": "Abstract"
   },
   {
     "title": "The effect of exclusive breast-feeding on respiratory illness in young infants in a maternal immunization trial in Bangladesh.",
@@ -964,6 +1088,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Adjunct prednisone therapy for patients with community-acquired pneumonia: a multicentre, double-blind, randomised, placebo-controlled trial.",
+    "author": "Blum",
+    "year": "2015",
+    "journal": "Lancet",
+    "doi": "10.1016/s0140-6736(14)62447-8",
+    "pmc": "",
+    "id": "25608756",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25608756/",
+    "access": "Abstract",
+    "notice": "The registry lists enrollment of 800. The primary report describes 785 randomized participants. The count used here comes from the report.",
+    "notice_url": "https://clinicaltrials.gov/study/NCT00973154"
+  },
+  {
     "title": "Soluble uric acid primes TLR-induced proinflammatory cytokine production by human primary cells via inhibition of IL-1Ra.",
     "author": "Crișan",
     "year": "2016",
@@ -1018,6 +1155,17 @@
     "pmc": "PMC4476562",
     "id": "25844934",
     "url": "https://pubmed.ncbi.nlm.nih.gov/25844934/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Early physical rehabilitation in intensive care patients with sepsis syndromes: a pilot randomised controlled trial.",
+    "author": "Kayambu",
+    "year": "2015",
+    "journal": "Intensive Care Med",
+    "doi": "10.1007/s00134-015-3763-8",
+    "pmc": "",
+    "id": "25851383",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25851383/",
     "access": "Abstract"
   },
   {
@@ -1122,6 +1270,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Comparison of iron status 28 d after provision of antimalarial treatment with iron therapy compared with antimalarial treatment alone in Ugandan children with severe malaria.",
+    "author": "Cusick",
+    "year": "2016",
+    "journal": "Am J Clin Nutr",
+    "doi": "10.3945/ajcn.115.117820",
+    "pmc": "PMC4763490",
+    "id": "26843153",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26843153/",
+    "access": "Abstract"
+  },
+  {
     "title": "The safety of vedolizumab for ulcerative colitis and Crohn's disease.",
     "author": "Colombel",
     "year": "2017",
@@ -1201,6 +1360,17 @@
     "pmc": "PMC4985566",
     "id": "27261067",
     "url": "https://pubmed.ncbi.nlm.nih.gov/27261067/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Effect of a Primary Care Management Intervention on Mental Health-Related Quality of Life Among Survivors of Sepsis: A Randomized Clinical Trial.",
+    "author": "Schmidt",
+    "year": "2016",
+    "journal": "JAMA",
+    "doi": "10.1001/jama.2016.7207",
+    "pmc": "PMC5122319",
+    "id": "27367877",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27367877/",
     "access": "Article and tables"
   },
   {
@@ -1430,6 +1600,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Effects of water quality, sanitation, handwashing, and nutritional interventions on diarrhoea and child growth in rural Bangladesh: a cluster randomised controlled trial.",
+    "author": "Luby",
+    "year": "2018",
+    "journal": "Lancet Glob Health",
+    "doi": "10.1016/s2214-109x(17)30490-4",
+    "pmc": "PMC5809718",
+    "id": "29396217",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29396217/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Mucosal healing and the risk of serious infections in patients with celiac disease.",
     "author": "Emilsson",
     "year": "2018",
@@ -1505,7 +1686,20 @@
     "pmc": "PMC6598699",
     "id": "30045979",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30045979/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "notice": "The human comparison describes 30 volunteers in three groups. The registered study lists 53 participants overall. Assay and visit counts differ. Only the human tissue comparisons are used.",
+    "notice_url": "https://clinicaltrials.gov/study/NCT01078467"
+  },
+  {
+    "title": "Use of quantitative molecular diagnostic methods to investigate the effect of enteropathogen infections on linear growth in children in low-resource settings: longitudinal analysis of results from the MAL-ED cohort study.",
+    "author": "Rogawski",
+    "year": "2018",
+    "journal": "Lancet Glob Health",
+    "doi": "10.1016/s2214-109x(18)30351-6",
+    "pmc": "PMC6227248",
+    "id": "30287125",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30287125/",
+    "access": "Article and tables"
   },
   {
     "title": "Impact and longevity of measles-associated immune suppression: a matched cohort study using data from the THIN general practice database in the UK.",
@@ -1607,6 +1801,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Effects of Water, Sanitation, Handwashing, and Nutritional Interventions on Environmental Enteric Dysfunction in Young Children: A Cluster-randomized, Controlled Trial in Rural Bangladesh.",
+    "author": "Lin",
+    "year": "2020",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciz291",
+    "pmc": "",
+    "id": "30963177",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30963177/",
+    "access": "Abstract"
+  },
+  {
     "title": "Infections in Dupilumab Clinical Trials in Atopic Dermatitis: A Comprehensive Pooled Analysis.",
     "author": "Eichenfield",
     "year": "2019",
@@ -1617,6 +1822,17 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/31066001/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/",
     "access": "Prior full-text extraction"
+  },
+  {
+    "title": "Enteric dysfunction and other factors associated with attained size at 5 years: MAL-ED birth cohort study findings.",
+    "author": "Richard",
+    "year": "2019",
+    "journal": "Am J Clin Nutr",
+    "doi": "10.1093/ajcn/nqz004",
+    "pmc": "PMC6599740",
+    "id": "31127812",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31127812/",
+    "access": "Article and tables"
   },
   {
     "title": "Predicting Severe Infection and Effects of Hypogammaglobulinemia During Therapy With Rituximab in Rheumatic and Musculoskeletal Diseases.",
@@ -1675,6 +1891,17 @@
     "id": "31511330",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31511330/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Long-Term Courses of Sepsis Survivors: Effects of a Primary Care Management Intervention.",
+    "author": "Schmidt",
+    "year": "2020",
+    "journal": "Am J Med",
+    "doi": "10.1016/j.amjmed.2019.08.033",
+    "pmc": "",
+    "id": "31521666",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31521666/",
+    "access": "Abstract"
   },
   {
     "title": "Sustained outcomes in oral immunotherapy for peanut allergy (POISED study): a large, randomised, double-blind, placebo-controlled, phase 2 study.",
@@ -1757,6 +1984,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Patient outcomes associated with post-tuberculosis lung damage in Malawi: a prospective cohort study.",
+    "author": "Meghji",
+    "year": "2020",
+    "journal": "Thorax",
+    "doi": "10.1136/thoraxjnl-2019-213808",
+    "pmc": "PMC7063395",
+    "id": "32102951",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32102951/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Comparison of single and dual latent tuberculosis screening strategies before biologic and targeted therapy in patients with rheumatic diseases: a retrospective cohort study.",
     "author": "Tang",
     "year": "2020",
@@ -1766,6 +2004,19 @@
     "id": "32245912",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32245912/",
     "access": "Abstract"
+  },
+  {
+    "title": "Blocking elevated p38 MAPK restores efferocytosis and inflammatory resolution in the elderly.",
+    "author": "De Maeyer",
+    "year": "2020",
+    "journal": "Nat Immunol",
+    "doi": "10.1038/s41590-020-0646-0",
+    "pmc": "PMC7983074",
+    "id": "32251403",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32251403/",
+    "access": "Article and tables",
+    "notice": "The publisher corrected the spacing in an author’s name. The cited biological results are unchanged.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/32303726/"
   },
   {
     "title": "Persistence of Varicella-Zoster Virus-Specific Plasma Cells in Adult Human Bone Marrow following Childhood Vaccination.",
@@ -1835,6 +2086,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Dexamethasone in Hospitalized Patients with Covid-19.",
+    "author": "RECOVERY",
+    "year": "2021",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2021436",
+    "pmc": "PMC7383595",
+    "id": "32678530",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32678530/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Effect of ocrelizumab on vaccine responses in patients with multiple sclerosis: The VELOCE study.",
     "author": "Bar-Or",
     "year": "2020",
@@ -1843,6 +2105,17 @@
     "pmc": "PMC7843152",
     "id": "32727835",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32727835/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Methylprednisolone as Adjunctive Therapy for Patients Hospitalized With Coronavirus Disease 2019 (COVID-19; Metcovid): A Randomized, Double-blind, Phase IIb, Placebo-controlled Trial.",
+    "author": "Jeronimo",
+    "year": "2021",
+    "journal": "Clin Infect Dis",
+    "doi": "10.1093/cid/ciaa1177",
+    "pmc": "PMC7454320",
+    "id": "32785710",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32785710/",
     "access": "Abstract"
   },
   {
@@ -1953,6 +2226,17 @@
     "access": "Prior full-text extraction"
   },
   {
+    "title": "Malaria Chemoprevention in the Postdischarge Management of Severe Anemia.",
+    "author": "Kwambai",
+    "year": "2020",
+    "journal": "N Engl J Med",
+    "doi": "10.1056/nejmoa2002820",
+    "pmc": "PMC9115866",
+    "id": "33264546",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33264546/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Class Switch Recombination Defects: impact on B cell maturation and antibody responses.",
     "author": "Renner",
     "year": "2021",
@@ -2022,6 +2306,17 @@
     "id": "33891380",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33891380/",
     "access": "Abstract"
+  },
+  {
+    "title": "Influence of Prednisone on Inflammatory Biomarkers in Community-Acquired Pneumonia: Secondary Analysis of a Randomized Trial.",
+    "author": "Raess",
+    "year": "2021",
+    "journal": "J Clin Pharmacol",
+    "doi": "10.1002/jcph.1914",
+    "pmc": "PMC8242868",
+    "id": "34031890",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34031890/",
+    "access": "Article and tables"
   },
   {
     "title": "Divergent clonal differentiation trajectories establish CD8 + memory T cell heterogeneity during acute viral infections in humans.",
@@ -2129,6 +2424,32 @@
     "kind": "Secondary analysis",
     "includes": [
       "QIV-2018-NODE"
+    ]
+  },
+  {
+    "title": "Short-Course of Methylprednisolone Improves Respiratory Functional Parameters After 120 Days in Hospitalized COVID-19 Patients (Metcovid Trial): A Randomized Clinical Trial.",
+    "author": "Barros",
+    "year": "2021",
+    "journal": "Front Med (Lausanne)",
+    "doi": "10.3389/fmed.2021.758405",
+    "pmc": "PMC8669506",
+    "id": "34917633",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34917633/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "Respiratory symptoms and lung function in patients treated for pulmonary tuberculosis in Malawi: a prospective cohort study.",
+    "author": "Nightingale",
+    "year": "2022",
+    "journal": "Thorax",
+    "doi": "10.1136/thoraxjnl-2021-217190",
+    "pmc": "PMC9606518",
+    "id": "34937802",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34937802/",
+    "access": "Article and tables",
+    "kind": "Follow-up",
+    "includes": [
+      "BLANTYRE-PTB"
     ]
   },
   {
@@ -2255,6 +2576,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Clinical characteristics with inflammation profiling of long COVID and association with 1-year recovery following hospitalisation in the UK: a prospective observational study.",
+    "author": "PHOSP-COVID",
+    "year": "2022",
+    "journal": "Lancet Respir Med",
+    "doi": "10.1016/s2213-2600(22)00127-8",
+    "pmc": "PMC9034855",
+    "id": "35472304",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35472304/",
+    "access": "Article and tables",
+    "notice": "A correction changed deprivation index odds ratios in Figure 2B. The selected results use Figures 2A and 3.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/35905746/"
+  },
+  {
     "title": "Middle-term outcomes in renal transplant recipients with COVID-19: a national, multicenter, controlled study.",
     "author": "Oto",
     "year": "2022",
@@ -2264,6 +2598,17 @@
     "id": "35498893",
     "url": "https://pubmed.ncbi.nlm.nih.gov/35498893/",
     "access": "Abstract"
+  },
+  {
+    "title": "Changes in Kidney Graft Function in COVID-19 Convalescents.",
+    "author": "Malinowska",
+    "year": "2022",
+    "journal": "Transplant Proc",
+    "doi": "10.1016/j.transproceed.2022.03.003",
+    "pmc": "PMC8923994",
+    "id": "35501173",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35501173/",
+    "access": "Article and tables"
   },
   {
     "title": "Grading bloodstream infection risk using citrulline as a biomarker of intestinal mucositis in patients receiving intensive therapy.",
@@ -2378,6 +2723,18 @@
     "access": "Article and tables"
   },
   {
+    "title": "Short and Long-Term Outcomes of Kidney Transplant Recipients Diagnosed With COVID-19 Infection: A Single-Center Observational Study.",
+    "author": "Defelice",
+    "year": "2022",
+    "journal": "Cureus",
+    "doi": "10.7759/cureus.31375",
+    "pmc": "PMC9744398",
+    "id": "36523681",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36523681/",
+    "access": "Article and tables",
+    "notice": "The final creatinine mean differs by 0.01 mg/dL between the results text and Table 4. The table value and its accompanying standard deviation are used."
+  },
+  {
     "title": "Bacillus Calmette-Guérin vaccine for prevention of COVID-19 and other respiratory tract infections in older adults with comorbidities: a randomized controlled trial.",
     "author": "Koekenbier",
     "year": "2023",
@@ -2481,6 +2838,17 @@
     "notice": "The main results give 1,094 infections and 12,702 serum samples. The abstract gives 1,090 and 12,701 respectively. Both report 1,005 breakthrough infections."
   },
   {
+    "title": "Temporal patterns of cytokine and injury biomarkers in hospitalized COVID-19 patients treated with methylprednisolone.",
+    "author": "Mwangi",
+    "year": "2023",
+    "journal": "Front Immunol",
+    "doi": "10.3389/fimmu.2023.1229611",
+    "pmc": "PMC10468998",
+    "id": "37662953",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37662953/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Vedolizumab Efficacy Is Associated With Decreased Intracolonic Dendritic Cells, Not Memory T Cells.",
     "author": "Boden",
     "year": "2024",
@@ -2527,6 +2895,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Adjunct prednisone in community-acquired pneumonia: 180-day outcome of a multicentre, double-blind, randomized, placebo-controlled trial.",
+    "author": "Blum",
+    "year": "2023",
+    "journal": "BMC Pulm Med",
+    "doi": "10.1186/s12890-023-02794-w",
+    "pmc": "PMC10712075",
+    "id": "38082273",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38082273/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Nirsevimab for Prevention of Hospitalizations Due to RSV in Infants.",
     "author": "Drysdale",
     "year": "2023",
@@ -2558,6 +2937,19 @@
     "id": "38290045",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38290045/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Clinical effectiveness of an online supervised group physical and mental health rehabilitation programme for adults with post-covid-19 condition (REGAIN study): multicentre randomised controlled trial.",
+    "author": "McGregor",
+    "year": "2024",
+    "journal": "BMJ",
+    "doi": "10.1136/bmj-2023-076506",
+    "pmc": "PMC11134408",
+    "id": "38325873",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38325873/",
+    "access": "Article and tables",
+    "notice": "The BMJ correction specifies adults with post-COVID condition at least three months after hospital discharge for COVID-19.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/38692662/"
   },
   {
     "title": "Hypogammaglobulinemia and Infection Risk in an Ocrelizumab-treated Multiple Sclerosis Cohort.",
@@ -2671,6 +3063,28 @@
     "id": "38996837",
     "url": "https://pubmed.ncbi.nlm.nih.gov/38996837/",
     "access": "Abstract"
+  },
+  {
+    "title": "Functional dependence following intensive care unit-treated sepsis: three-year follow-up results from the prospective Mid-German Sepsis Cohort (MSC).",
+    "author": "Fleischmann-Struzek",
+    "year": "2024",
+    "journal": "Lancet Reg Health Eur",
+    "doi": "10.1016/j.lanepe.2024.101066",
+    "pmc": "PMC11415812",
+    "id": "39308983",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39308983/",
+    "access": "Article and tables"
+  },
+  {
+    "title": "1-year health outcomes associated with systemic corticosteroids for COVID-19: a longitudinal cohort study.",
+    "author": "Leavy",
+    "year": "2024",
+    "journal": "ERJ Open Res",
+    "doi": "10.1183/23120541.00474-2024",
+    "pmc": "PMC11440406",
+    "id": "39351379",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39351379/",
+    "access": "Article and tables"
   },
   {
     "title": "Long-term analysis of infections and associated risk factors in patients with multiple sclerosis treated with ocrelizumab: pooled analysis of 13 interventional clinical trials.",
@@ -2823,6 +3237,17 @@
     ]
   },
   {
+    "title": "Clinical Effectiveness and Cost-Effectiveness of Pulmonary Rehabilitation for People in Uganda With Post-TB Lung Disease: A Randomized Controlled Trial.",
+    "author": "Katagira",
+    "year": "2026",
+    "journal": "Chest",
+    "doi": "10.1016/j.chest.2025.12.057",
+    "pmc": "PMC13494459",
+    "id": "41796938",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41796938/",
+    "access": "Article and tables"
+  },
+  {
     "title": "Clinical, immunological, treatment characteristics, and outcomes in 22 patients with major histocompatibility complex class II deficiency.",
     "author": "Haskologlu",
     "year": "2026",
@@ -2957,6 +3382,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Dexamethasone therapy for children with bacterial meningitis. Meningitis Study Group.",
+    "author": "Wald",
+    "year": "1995",
+    "journal": "Pediatrics",
+    "doi": "10.1542/peds.95.1.21",
+    "pmc": "",
+    "id": "7770303",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7770303/",
+    "access": "Abstract"
+  },
+  {
     "title": "Randomised trial of intravenous immunoglobulin as prophylaxis against infection in plateau-phase multiple myeloma. The UK Group for Immunoglobulin Replacement Therapy in Multiple Myeloma.",
     "author": "Chapel",
     "year": "1994",
@@ -2976,6 +3412,17 @@
     "pmc": "",
     "id": "8068953",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8068953/",
+    "access": "Abstract"
+  },
+  {
+    "title": "Dexamethasone therapy for bacterial meningitis in children. Swiss Meningitis Study Group.",
+    "author": "Schaad",
+    "year": "1993",
+    "journal": "Lancet",
+    "doi": "10.1016/0140-6736(93)91592-a",
+    "pmc": "",
+    "id": "8102428",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8102428/",
     "access": "Abstract"
   },
   {
@@ -3022,6 +3469,17 @@
     "id": "9858517",
     "url": "https://pubmed.ncbi.nlm.nih.gov/9858517/",
     "access": "Article and tables"
+  },
+  {
+    "id": "NCT00267046",
+    "title": "Palifermin in multicycle sarcoma chemotherapy, participant-reported outcomes",
+    "author": "MD Anderson",
+    "year": "",
+    "journal": "ClinicalTrials.gov",
+    "access": "Registry results",
+    "url": "https://clinicaltrials.gov/study/NCT00267046?tab=results",
+    "doi": "",
+    "pmc": ""
   },
   {
     "id": "NCT01610414",
