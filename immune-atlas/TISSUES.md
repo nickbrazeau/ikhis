@@ -294,10 +294,10 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Nasal cavity mucosa](DICTIONARY.md#site.nasal) | 7 | 0 | 2 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 14 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 247 | 19 | 32 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 248 | 22 | 32 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
 | [Prostate gland](DICTIONARY.md#site.prostate) | 4 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 58 | 8 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 19 | 60 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 71 | 25 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |

@@ -1620,3 +1620,8 @@ stamp-clinical	-	-	Clinical follow-up	Detection or carriage	Clinical assessment	
 stamp-survival	-	-	Clinical follow-up	Death or survival	Defined study endpoint	No organism assigned	Therapy or care strategy	Randomized regimens or strategies
 lenograstim-documented	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Care after immune reconstitution	Randomized groups
 lenograstim-febrile	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Syndrome without specified cause	Care after immune reconstitution	Randomized groups
+community-igg	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+community-continuous	-	-	Blood with paired assessment	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups
+community-symptoms	-	-	Blood with paired assessment	Symptomatic illness	Clinical and laboratory criteria	Viral	Earlier immune marker	Marker-defined groups
+community-joint	-	-	Blood with paired assessment	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups
+community-variant	-	-	Airway	Detection or carriage	Laboratory detection	Viral	Earlier immune marker	Marker-defined groups

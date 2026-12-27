@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-788 HOST · 719 PATHOGEN · 114 CONTEXT
+789 HOST · 723 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -1326,7 +1326,7 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
 Article and tables · Figure 1B and text on baseline detection
 
-Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway)
+Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway) · [Mucosal IgA alongside serum IgG](FOLLOWUP.md#joint-screen)
 
 Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
 
@@ -16638,6 +16638,28 @@ Questions · [Initial reactivity and later disease](ATLAS.md#tb-immune-followup)
 
 [Measurement index and dictionary terms](MEASURES.md#predict-split)
 
+<a id="community-igg"></a>
+### community-igg · Serum IgG at entry after three vaccine doses
+
+**Geometric mean concentrations were 2,432 vs 3,035 BAU/mL. The comparison by prior infection history involved 144 previously infected and 203 others.** P = .017 by later test result and P = .17 by prior infection.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the same Swedish screening program · Serum
+- Index · Vaccinated cohort · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Baseline spike-binding IgG in those who subsequently tested positive vs those who remained negative
+- Denominator — 347 participants negative at entry, 60 later positive and 287 negative throughout screening
+- Window — Before scheduled screening
+- Limits — The groups for the first comparison were defined by subsequent tests. These values describe their starting samples. There was no comparison of assigned antibody levels.
+
+[Marking 2023](SOURCES.md#36949041) · COMMUNITY-2022 · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/)
+
+Article and tables · Results on serum antibody and Figure 3A–B
+
+Follow-up · [Serum binding and later symptoms](FOLLOWUP.md#serum-screen)
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#community-igg)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -17755,8 +17777,8 @@ Questions · [Carriage and clinical disease](ATLAS.md#skin-carriage)
 
 - Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the Swedish COMMUNITY cohort · Mucosal samples
 - Index · Vaccinated cohort · Airway · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Marker-defined groups
-- Comparison — Upper quarter of baseline mucosal IgA vs the remainder
-- Denominator — 338 participants
+- Comparison — Upper quarter of baseline IgA binding to the original spike antigen vs the remainder
+- Denominator — 338 in the mucosal cohort, with 57 participants followed after infection
 - Window — Four weeks after the enrollment sample
 - Limits — The threshold was a cohort percentile. Prior infection, exposure and sampling can affect the association. This is a test outcome, distinct from symptomatic disease.
 
@@ -33411,6 +33433,98 @@ Clinical setting · [Blood-forming cell transplantation](SETTINGS.md#hematopoiet
 Questions · [Timing of neutrophil recovery](ATLAS.md#engraftment-time)
 
 [Measurement index and dictionary terms](MEASURES.md#lenograstim-febrile)
+
+<a id="community-continuous"></a>
+### community-continuous · Subsequent positive test per doubling of IgG
+
+**Adjusted relative risk of detection 0.71.** 95% CI 0.55–0.92.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the same Swedish screening program · Serum and respiratory testing
+- Index · Vaccinated cohort · Blood with paired assessment · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Twofold difference in baseline serum IgG, adjusted for age, sex and prior infection
+- Denominator — 347 participants negative at entry, 60 later positive and 287 negative throughout screening
+- Window — Four weeks of screening, January–February 2022
+- Limits — The estimate uses a continuous scale. It reuses the outcomes in the comparison of the top quarter with the remainder.
+
+[Marking 2023](SOURCES.md#36949041) · COMMUNITY-2022 · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/)
+
+Article and tables · Serum antibody results and Figure 3D
+
+Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#community-continuous)
+
+<a id="community-symptoms"></a>
+### community-symptoms · Symptomatic infection per doubling of serum IgG
+
+**Adjusted relative risk of symptomatic infection 0.72.** 95% CI 0.55–0.95.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the same Swedish screening program · Serum and respiratory testing
+- Index · Vaccinated cohort · Blood with paired assessment · Symptomatic illness · Clinical and laboratory criteria · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Twofold difference in serum spike-binding IgG at entry
+- Denominator — 347 in the screening cohort. Six of the 60 who tested positive remained asymptomatic throughout infection.
+- Window — Four weeks of screening, January–February 2022
+- Limits — The event required illness. This comparison starts with the screened cohort. It does not estimate the chance of symptoms among participants who were already positive.
+
+[Marking 2023](SOURCES.md#36949041) · COMMUNITY-2022 · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/)
+
+Article and tables · Results on symptoms, Figure 2 and text accompanying Figure 3D
+
+Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+Follow-up · [Serum binding and later symptoms](FOLLOWUP.md#serum-screen)
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#community-symptoms)
+
+<a id="community-joint"></a>
+### community-joint · Adding a mucosal measure to the serum analysis
+
+**Adding mucosal IgA lowered the Akaike information criterion from 425 to 420. The relative risk associated with previous infection moved from 0.52 to 0.71. The authors reported little change in the serum estimate and no improvement from mucosal IgG.** Likelihood ratio P = .0008 for IgA. Previous infection RR, 95% CI 0.29–0.90 without IgA and 0.38–1.26 with it.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the same Swedish screening program · Serum, mucosal samples and respiratory testing
+- Index · Vaccinated cohort · Blood with paired assessment · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Models for detection with and without mucosal IgA alongside serum IgG and previous infection
+- Denominator — 347 in the serum screening analysis. The nested model paragraph does not specify a separate complete-case count.
+- Window — Four weeks of screening, January–February 2022
+- Limits — The relative risks here compare prior infection histories. A change in that coefficient cannot establish mediation. The model comparison concerns the observed data, with no external test of prediction.
+
+[Marking 2023](SOURCES.md#36949041) · COMMUNITY-2022 · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/)
+
+Article and tables · Results on the role of mucosal antibodies, nested models following Figure 3
+
+Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+Follow-up · [Mucosal IgA alongside serum IgG](FOLLOWUP.md#joint-screen)
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#community-joint)
+
+<a id="community-variant"></a>
+### community-variant · Detection by binding to the BA.1 antigen
+
+**Relative risk of subsequent detection 0.63. An upper-quarter association was also not established for mucosal IgG against the original antigen.** 97.5% CI 0.22–1.49 for BA.1 IgA.
+
+- Prospective surveillance after vaccination · Healthcare workers after three vaccine doses in the same Swedish screening program · Mucosal samples and respiratory testing
+- Index · Vaccinated cohort · Airway · Detection or carriage · Laboratory detection · Viral · Earlier immune marker · Marker-defined groups
+- Comparison — Upper quarter vs lower three quarters for baseline BA.1 spike-binding IgA
+- Denominator — 338 in the mucosal cohort. The report follows 57 subsequent infections.
+- Window — Four weeks of screening, January–February 2022
+- Limits — This interval permits both a lower and a higher risk. The antigen comparison uses the same cohort and does not directly test a difference between the two IgA estimates.
+
+[Havervall 2022](SOURCES.md#36103621) · COMMUNITY-2022 · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/)
+
+Article and tables · Results following Figure 1C, additional mucosal antibody comparisons
+
+Clinical setting · [Health care work and community screening](SETTINGS.md#work-outbreak)
+
+Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies)
+
+[Measurement index and dictionary terms](MEASURES.md#community-variant)
 
 ## CONTEXT
 

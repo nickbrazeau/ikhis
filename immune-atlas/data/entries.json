@@ -1209,8 +1209,13 @@
     "observations": [
       "saliva-iga",
       "community-iga",
+      "community-igg",
       "community-followup",
-      "community-serum"
+      "community-serum",
+      "community-variant",
+      "community-continuous",
+      "community-symptoms",
+      "community-joint"
     ],
     "terms": [
       "fn.local-antibody",
@@ -1221,8 +1226,8 @@
       "read.detection"
     ],
     "host": "Salivary IgA changed after vaccination in Japan. A separate Swedish cohort measured mucosal antibodies at enrollment after three doses and before repeated screening.",
-    "clinical": "In Sweden, the upper quarter of mucosal IgA had a lower subsequent rate of PCR detection. A serum IgG analysis from the same program had the same point estimate but a different interval.",
-    "reading": "The Swedish measurements precede the outcome in the same individuals. The Japanese series helps interpret sampling time. A binding measurement can depend on both the chosen antigen and prior exposure.",
+    "clinical": "The two Swedish reports found fewer positive tests in the upper quarter of mucosal IgA against the original antigen or serum IgG. Uncertainty was greater for mucosal IgA against BA.1. Higher serum IgG also preceded fewer symptomatic infections.",
+    "reading": "In a joint analysis, adding mucosal IgA improved fit and weakened the association with previous infection. This supplies evidence about information in the sample. It leaves causal mediation and performance in another cohort open. The Japanese series helps interpret sampling time.",
     "boundary": "The analyses do not establish a protective cutoff, distinguish every source of mucosal antibody or show that raising the measured concentration prevents illness. Prior infection is an important alternative explanation.",
     "related": [
       "airway-clearance",

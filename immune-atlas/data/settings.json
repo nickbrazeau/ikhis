@@ -2116,7 +2116,11 @@
       "community-followup",
       "community-serum",
       "measles-donors",
-      "measles-workplace"
+      "measles-workplace",
+      "community-variant",
+      "community-continuous",
+      "community-symptoms",
+      "community-joint"
     ],
     "terms": [
       "event.covid",

@@ -13,7 +13,7 @@ The denominator is this dated edition, a purposive selection of public human stu
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract only |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | [Renewal](ATLAS.md#f01) | 24 | 24 | 63 | 78 | 11 | 76 | 26 |
-| [Interfaces](ATLAS.md#f02) | 18 | 18 | 39 | 40 | 10 | 53 | 20 |
+| [Interfaces](ATLAS.md#f02) | 18 | 18 | 40 | 44 | 10 | 53 | 20 |
 | [Sensing](ATLAS.md#f03) | 14 | 14 | 46 | 29 | 6 | 40 | 11 |
 | [Coordination](ATLAS.md#f04) | 17 | 17 | 64 | 37 | 16 | 62 | 22 |
 | [Presentation](ATLAS.md#f05) | 14 | 14 | 43 | 27 | 9 | 43 | 12 |
@@ -164,7 +164,7 @@ The main clinical or experimental setting.
 | Passive immunization | 9 | 19 | 0 |
 | Rheumatic disease | 13 | 7 | 0 |
 | Splenic dysfunction | 3 | 0 | 0 |
-| Vaccinated cohort | 14 | 18 | 0 |
+| Vaccinated cohort | 15 | 22 | 0 |
 | Vaccination | 19 | 17 | 2 |
 
 ### Host perturbation
@@ -184,7 +184,7 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 | Rehabilitation or supportive care | 9 | 0 | 0 |
 | Response linked to later events | 6 | 0 | 0 |
 | Treatment in clinical care | 74 | 0 | 0 |
-| Vaccine probe | 226 | 0 | 0 |
+| Vaccine probe | 227 | 0 | 0 |
 
 ### Type of readout
 
@@ -193,7 +193,7 @@ The level of the result, from a count to a functional response or a model estima
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Antibody activity | 44 | 0 | 3 |
-| Antibody amount or binding | 83 | 0 | 7 |
+| Antibody amount or binding | 84 | 0 | 7 |
 | Blood count or hemoglobin index | 17 | 0 | 0 |
 | Blood sedimentation | 1 | 0 | 0 |
 | Cell abundance | 93 | 0 | 26 |
@@ -222,9 +222,9 @@ Where the measurement or clinical observation took place. The original compartme
 
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
-| Airway | 20 | 46 | 7 |
-| Blood or serum | 476 | 27 | 39 |
-| Blood with paired assessment | 53 | 11 | 9 |
+| Airway | 20 | 47 | 7 |
+| Blood or serum | 477 | 27 | 39 |
+| Blood with paired assessment | 53 | 14 | 9 |
 | Bone marrow | 13 | 0 | 1 |
 | Cerebrospinal fluid | 1 | 0 | 0 |
 | Clinical follow-up | 1 | 555 | 8 |
@@ -259,7 +259,7 @@ What counted as an event. A detected organism, a new illness and recovery after 
 | Composite or mixed endpoints | 0 | 42 | 0 |
 | Course after diagnosis | 0 | 12 | 0 |
 | Death or survival | 0 | 36 | 0 |
-| Detection or carriage | 0 | 66 | 0 |
+| Detection or carriage | 0 | 69 | 0 |
 | Health care use | 0 | 44 | 0 |
 | Indirect indicator | 0 | 9 | 0 |
 | New event | 0 | 104 | 0 |
@@ -270,7 +270,7 @@ What counted as an event. A detected organism, a new illness and recovery after 
 | Recurrence or reinfection | 0 | 16 | 0 |
 | Response to treatment | 0 | 4 | 0 |
 | Serious or severe illness | 0 | 67 | 0 |
-| Symptomatic illness | 0 | 69 | 0 |
+| Symptomatic illness | 0 | 70 | 0 |
 
 ### Event ascertainment
 
@@ -279,10 +279,10 @@ The primary way the event was identified. Read the case definition for additiona
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Adjudicated outcome | 0 | 25 | 0 |
-| Clinical and laboratory criteria | 0 | 120 | 0 |
+| Clinical and laboratory criteria | 0 | 121 | 0 |
 | Clinical assessment | 0 | 59 | 0 |
 | Defined study endpoint | 0 | 103 | 0 |
-| Laboratory detection | 0 | 63 | 0 |
+| Laboratory detection | 0 | 66 | 0 |
 | Pooled or reviewed reports | 0 | 23 | 0 |
 | Post-discharge assessment | 0 | 7 | 0 |
 | Recorded clinical history | 0 | 44 | 0 |
@@ -308,7 +308,7 @@ The scope of the recorded clinical event. A bacterial or viral detection need no
 | Parasitic | 0 | 53 | 0 |
 | Several specified classes | 0 | 13 | 0 |
 | Syndrome without specified cause | 0 | 91 | 0 |
-| Viral | 0 | 194 | 0 |
+| Viral | 0 | 198 | 0 |
 
 ### Clinical setting in time
 
@@ -322,7 +322,7 @@ How the immune state, intervention or preceding illness relates to clinical obse
 | Community or other follow-up | 0 | 35 | 0 |
 | Course in diagnosed cases | 0 | 73 | 0 |
 | Disease cohort under follow-up | 0 | 25 | 0 |
-| Earlier immune marker | 0 | 54 | 0 |
+| Earlier immune marker | 0 | 58 | 0 |
 | Established immune alteration | 0 | 47 | 0 |
 | New event after illness | 0 | 15 | 0 |
 | Therapy or care strategy | 0 | 282 | 0 |
@@ -337,7 +337,7 @@ The basis of comparison for this outcome. Randomization can assign a preventive 
 | Crossover periods | 0 | 9 | 0 |
 | Descriptive follow-up | 0 | 111 | 0 |
 | Marker association | 0 | 19 | 0 |
-| Marker-defined groups | 0 | 54 | 0 |
+| Marker-defined groups | 0 | 58 | 0 |
 | Observational groups | 0 | 134 | 0 |
 | One series or uncontrolled exposure | 0 | 39 | 0 |
 | Pooled or mixed designs | 0 | 37 | 0 |
@@ -447,7 +447,7 @@ A report can contain results read at different levels. The observation record sp
 | Abstract and regulatory review | 3 | 6 |
 | Article and figures | 4 | 5 |
 | Article and table excerpts | 2 | 7 |
-| Article and tables | 387 | 898 |
+| Article and tables | 387 | 903 |
 | Article result excerpt | 23 | 45 |
 | Article results | 4 | 5 |
 | Article results and abstract | 3 | 3 |

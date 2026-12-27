@@ -2052,6 +2052,10 @@ Questions · [Antibodies at a mucosal surface](ATLAS.md#surface-antibodies) · [
 - COMMUNITY-2022 · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum)
 - MEASLES-DONORS · [Donors meeting the clinical case definition during follow-up](EVIDENCE.md#measles-donors)
 - NL-MEASLES-2014 · [Laboratory-confirmed measles in a workplace](EVIDENCE.md#measles-workplace)
+- COMMUNITY-2022 · [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant)
+- COMMUNITY-2022 · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous)
+- COMMUNITY-2022 · [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms)
+- COMMUNITY-2022 · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint)
 
 <a id="influenza-exposure"></a>
 ### Household and community influenza surveillance

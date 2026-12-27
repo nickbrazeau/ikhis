@@ -3683,7 +3683,7 @@ J Immunol Methods · [PMID 31958451](https://pubmed.ncbi.nlm.nih.gov/31958451/) 
 
 N Engl J Med · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [DOI](https://doi.org/10.1056/nejmc2209651) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9511632/) · Article and tables
 
-- Study · COMMUNITY-2022 · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga) · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup)
+- Study · COMMUNITY-2022 · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga) · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant)
 - Participant groups · Adults (study description)
 - Reported setting · Sweden
 
@@ -5675,7 +5675,7 @@ J Allergy Clin Immunol · [PMID 34362576](https://pubmed.ncbi.nlm.nih.gov/343625
 
 Nat Commun · [PMID 36949041](https://pubmed.ncbi.nlm.nih.gov/36949041/) · [DOI](https://doi.org/10.1038/s41467-023-36984-1) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10031702/) · Article and tables
 
-- Study · COMMUNITY-2022 · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum)
+- Study · COMMUNITY-2022 · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum) · [Serum IgG at entry after three vaccine doses](EVIDENCE.md#community-igg) · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous) · [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms) · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint)
 - Participant groups · Adults (study description)
 - Reported setting · Sweden
 

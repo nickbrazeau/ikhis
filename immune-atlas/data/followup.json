@@ -1110,5 +1110,33 @@
     "sequence": "The UK study applied several definitions to the baseline skin response in the same participants, then counted disease occurring beyond the initial exclusion window.",
     "finding": "The first fixed rule classified 64 of the 77 later cases as positive. Only 64 of the 2,957 participants positive under this rule became cases.",
     "limit": "The first fraction starts with later disease. The second starts with the test result. Unobserved outcomes in excluded participants could change either fraction."
+  },
+  {
+    "id": "serum-screen",
+    "name": "Serum binding and later symptoms",
+    "questions": [
+      "surface-antibodies"
+    ],
+    "measurement": "community-igg",
+    "clinical": "community-symptoms",
+    "association": "community-symptoms",
+    "timing": "Earlier measurement",
+    "sequence": "The Swedish serum analysis began with 347 negative participants. Respiratory testing and symptom follow-up distinguished participants who remained asymptomatic from those who became ill.",
+    "finding": "Per doubling of serum IgG, the adjusted relative risk was 0.72 for symptomatic infection. The parallel analysis of any detection gave 0.71.",
+    "limit": "Neither comparison estimates symptom progression restricted to infected people. Both use the same underlying screening program as the mucosal analysis."
+  },
+  {
+    "id": "joint-screen",
+    "name": "Mucosal IgA alongside serum IgG",
+    "questions": [
+      "surface-antibodies"
+    ],
+    "measurement": "community-iga",
+    "clinical": "community-joint",
+    "association": "community-joint",
+    "timing": "Earlier measurement",
+    "sequence": "An analysis from the same Swedish screening program added the entry mucosal measurements to a model for subsequent detection that already included serum IgG and infection history.",
+    "finding": "Including mucosal IgA improved fit. The estimate for previous infection moved closer to one and the serum IgG estimate changed little.",
+    "limit": "The two reports start with different denominators. The joint analysis does not give a separate count for the model comparison. Better fit can arise if IgA marks other consequences of prior exposure."
   }
 ]

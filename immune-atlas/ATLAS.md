@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-283 questions across 12 families · 1621 observations · 814 source records · 1099 terms
+283 questions across 12 families · 1626 observations · 814 source records · 1099 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
@@ -1131,17 +1131,17 @@ Related questions · [Counting skin infection](#skin-outcomes) · [Filaggrin and
 
 **HOST** — Salivary IgA changed after vaccination in Japan. A separate Swedish cohort measured mucosal antibodies at enrollment after three doses and before repeated screening.
 
-Evidence · [Salivary IgA binding the whole spike protein](EVIDENCE.md#saliva-iga) · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga)
+Evidence · [Salivary IgA binding the whole spike protein](EVIDENCE.md#saliva-iga) · [Mucosal antibody after vaccination](EVIDENCE.md#community-iga) · [Serum IgG at entry after three vaccine doses](EVIDENCE.md#community-igg)
 
-**PATHOGEN** — In Sweden, the upper quarter of mucosal IgA had a lower subsequent rate of PCR detection. A serum IgG analysis from the same program had the same point estimate but a different interval.
+**PATHOGEN** — The two Swedish reports found fewer positive tests in the upper quarter of mucosal IgA against the original antigen or serum IgG. Uncertainty was greater for mucosal IgA against BA.1. Higher serum IgG also preceded fewer symptomatic infections.
 
-Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum)
+Evidence · [Subsequent PCR detection by baseline mucosal IgA](EVIDENCE.md#community-followup) · [PCR detection by baseline serum IgG](EVIDENCE.md#community-serum) · [Detection by binding to the BA.1 antigen](EVIDENCE.md#community-variant) · [Subsequent positive test per doubling of IgG](EVIDENCE.md#community-continuous) · [Symptomatic infection per doubling of serum IgG](EVIDENCE.md#community-symptoms) · [Adding a mucosal measure to the serum analysis](EVIDENCE.md#community-joint)
 
 Shared study labels · COMMUNITY-2022
 
-Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway)
+Follow-up · [Mucosal antibody and scheduled tests](FOLLOWUP.md#airway) · [Serum binding and later symptoms](FOLLOWUP.md#serum-screen) · [Mucosal IgA alongside serum IgG](FOLLOWUP.md#joint-screen)
 
-**Individual follow-up** — The Swedish measurements precede the outcome in the same individuals. The Japanese series helps interpret sampling time. A binding measurement can depend on both the chosen antigen and prior exposure.
+**Individual follow-up** — In a joint analysis, adding mucosal IgA improved fit and weakened the association with previous infection. This supplies evidence about information in the sample. It leaves causal mediation and performance in another cohort open. The Japanese series helps interpret sampling time.
 
 **Limits** — The analyses do not establish a protective cutoff, distinguish every source of mucosal antibody or show that raising the measured concentration prevents illness. Prior infection is an important alternative explanation.
 
