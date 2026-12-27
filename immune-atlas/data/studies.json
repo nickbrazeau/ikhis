@@ -54,7 +54,7 @@
     "id": "11487483",
     "url": "https://pubmed.ncbi.nlm.nih.gov/11487483/",
     "reading": "https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=111",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables"
   },
   {
     "title": "The role of infections in primary hemophagocytic lymphohistiocytosis: a case series and review of the literature.",
@@ -123,7 +123,7 @@
     "id": "12097537",
     "url": "https://pubmed.ncbi.nlm.nih.gov/12097537/",
     "reading": "https://www.nejm.org/doi/full/10.1056/NEJMoa013441",
-    "access": "Prior indexed extraction"
+    "access": "Article and tables"
   },
   {
     "title": "Dexamethasone treatment in childhood bacterial meningitis in Malawi: a randomised controlled trial.",
@@ -1062,7 +1062,7 @@
     "id": "20456363",
     "url": "https://pubmed.ncbi.nlm.nih.gov/20456363/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2906693/",
-    "access": "Prior full-text extraction"
+    "access": "Article results and figures"
   },
   {
     "title": "Preoperative CTLA-4 blockade: tolerability and immune monitoring in the setting of a presurgical clinical trial.",
@@ -2023,7 +2023,9 @@
     "pmc": "",
     "id": "24763133",
     "url": "https://pubmed.ncbi.nlm.nih.gov/24763133/",
-    "access": "Abstract and prior registry extraction"
+    "access": "Article and tables",
+    "reading": "https://doi.org/10.1136/gutjnl-2014-307127",
+    "catalog_note": "Trial report and posted results agree on both response contrasts. The registry supplies the available sample counts for each concentration measurement."
   },
   {
     "title": "Ill-defined germinal centers and severely reduced plasma cells are histological hallmarks of lymphadenopathy in patients with common variable immunodeficiency.",
@@ -2514,7 +2516,8 @@
     "pmc": "PMC4732005",
     "id": "26558729",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26558729/",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4732005/"
   },
   {
     "title": "Allergen immunotherapy and respiratory infections in children: an encouraging experience.",
@@ -2595,7 +2598,7 @@
     "id": "26893500",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26893500/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5531223/",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables"
   },
   {
     "title": "Maternal Immunization With an Investigational Trivalent Group B Streptococcal Vaccine: A Randomized Controlled Trial.",
@@ -3354,7 +3357,7 @@
     "id": "29519862",
     "url": "https://pubmed.ncbi.nlm.nih.gov/29519862/",
     "reading": "https://haematologica.org/article/view/8535",
-    "access": "Prior full-text extraction",
+    "access": "Article and tables",
     "catalog_note": "The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal."
   },
   {
@@ -3710,7 +3713,7 @@
     "id": "31066001",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31066001/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables"
   },
   {
     "title": "Enteric dysfunction and other factors associated with attained size at 5 years: MAL-ED birth cohort study findings.",
@@ -3794,7 +3797,7 @@
     "id": "31287523",
     "url": "https://pubmed.ncbi.nlm.nih.gov/31287523/",
     "reading": "https://jamanetwork.com/journals/jama/fullarticle/2737683",
-    "access": "Prior full-text extraction",
+    "access": "Article and tables",
     "notice": "Correction to a figure axis. The figures here use the trial’s primary table and case counts.",
     "notice_url": "https://pubmed.ncbi.nlm.nih.gov/31454023/"
   },
@@ -4269,7 +4272,7 @@
     "id": "32665955",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32665955/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7336559/",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables"
   },
   {
     "title": "Dexamethasone in Hospitalized Patients with Covid-19.",
@@ -4456,7 +4459,7 @@
     "id": "33252189",
     "url": "https://pubmed.ncbi.nlm.nih.gov/33252189/",
     "reading": "https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.16421",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables"
   },
   {
     "title": "Functionally impaired plasmacytoid dendritic cells and non-haematopoietic sources of type I interferon characterize human autoimmunity.",
@@ -4732,7 +4735,7 @@
     "id": "34144047",
     "url": "https://pubmed.ncbi.nlm.nih.gov/34144047/",
     "reading": "https://www.gastrojournal.org/article/S0016508521031267/pdf#page=15",
-    "access": "Prior indexed extraction"
+    "access": "Article results and figures"
   },
   {
     "title": "Interferon-Gamma-Producing CD8<sup>+</sup> Tissue Resident Memory T Cells Are a Targetable Hallmark of Immune Checkpoint Inhibitor-Colitis.",
@@ -6682,7 +6685,7 @@
     "id": "40532705",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40532705/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/",
-    "access": "Prior full-text extraction"
+    "access": "Article results and figures"
   },
   {
     "title": "Long-term outcome in Wiskott-Aldrich syndrome and X-linked thrombocytopenia patients: an observational -prospective multi-center study of the Italian Primary Immune Deficiency Network (IPINET).",
@@ -6768,7 +6771,8 @@
     "pmc": "PMC13016965",
     "id": "41321121",
     "url": "https://pubmed.ncbi.nlm.nih.gov/41321121/",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13016965/"
   },
   {
     "title": "Patient Plasma-Induced Neutrophil Dysfunction Is Associated With Infection Risk and Mortality in Patients With Acute Decompensation of Cirrhosis.",
@@ -6958,7 +6962,7 @@
     "id": "42387215",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42387215/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/",
-    "access": "Prior full-text extraction"
+    "access": "Article results and figures"
   },
   {
     "title": "Invasive Pneumococcal Disease After Hematopoietic Cell Transplantation for Sickle Cell Disease.",
@@ -7040,7 +7044,8 @@
     "id": "42897030",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42897030/",
     "reading": "https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext",
-    "access": "Prior indexed extraction"
+    "access": "Abstract and prior indexed extraction",
+    "catalog_note": "The abstract gives both sets of event counts and adjusted comparisons. A publisher excerpt also confirms eligibility exclusions. The detailed symptom rule, end of follow-up and table and figure locations come from the earlier review. The full article could not be rechecked here."
   },
   {
     "title": "Longitudinal Characterization of the Microbiological Status in Primary Ciliary Dyskinesia: An Italian Multicentre Study.",
@@ -7240,7 +7245,7 @@
     "id": "8490166",
     "url": "https://pubmed.ncbi.nlm.nih.gov/8490166/",
     "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4120868/",
-    "access": "Prior full-text extraction"
+    "access": "Article and tables"
   },
   {
     "title": "Treatment of hereditary angioedema with a vapor-heated C1 inhibitor concentrate.",
@@ -7483,6 +7488,18 @@
     "doi": "",
     "pmc": "",
     "access": "Registry results"
+  },
+  {
+    "id": "NCT01981616",
+    "title": "Serum antibody responses after oral and injected vaccine probes",
+    "author": "Vedolizumab vaccine trial",
+    "journal": "ClinicalTrials.gov",
+    "url": "https://clinicaltrials.gov/study/NCT01981616?tab=results",
+    "year": "",
+    "doi": "",
+    "pmc": "",
+    "access": "Registry results",
+    "catalog_note": "Same randomized trial as Wyant 2015. The registry gives geometric means and the numbers assessed at each visit."
   },
   {
     "id": "NCT02059291",

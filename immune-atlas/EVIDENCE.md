@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-589 HOST · 541 PATHOGEN · 112 CONTEXT
+590 HOST · 541 PATHOGEN · 112 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -28,7 +28,7 @@ The clinical context, event definition and denominator belong to the result. An 
 
 [Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
-Prior full-text extraction · Table 2, A and B, Methods
+Article and tables · Table 2, A and B, Methods
 
 Follow-up · [Count and infection-related illness](FOLLOWUP.md#scn-groups)
 
@@ -74,7 +74,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply) · [Neutrophi
 
 [Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/)
 
-Prior indexed extraction · Statistical analysis, histologic remission and Figure 1B
+Article results and figures · Statistical analysis, histologic remission and Figure 1B
 
 [Earlier record · P02-H2](INVENTORY.md#p02-h2)
 
@@ -142,7 +142,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Counting
 
 [Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
 
-Prior full-text extraction · Statistical analyses and Table 5, auto-HSCT, notes b and d
+Article and tables · Statistical analyses and Table 5, auto-HSCT, notes b and d
 
 Follow-up · [Updated binding results and zoster](FOLLOWUP.md#v212)
 
@@ -166,7 +166,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Vaccine 
 
 [Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/)
 
-Prior indexed extraction · Statistical Analysis, p 27, proliferation and zoster results, pp 30–31
+Article and tables · Statistical Analysis, p 27, proliferation and zoster results, pp 30–31
 
 Follow-up · [Cellular response measured over time](FOLLOWUP.md#hata)
 
@@ -190,7 +190,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 
 [Eijkhout 2001](SOURCES.md#11487483) · DUTCH-IVIG-DOSE · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/)
 
-Prior full-text extraction · Eijkhout Table 4, p 170, month 9, total IgG
+Article and tables · Eijkhout Table 4, p 170, month 9, total IgG
 
 [Earlier record · P05-H1](INVENTORY.md#p05-h1)
 
@@ -212,7 +212,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Episodes, people
 
 [Papargyris 2026](SOURCES.md#42387215) · FLU27 · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/)
 
-Prior full-text extraction · Results and Figure 6a–b
+Article results and figures · Results and Figure 6a–b
 
 [Earlier record · P06-H2](INVENTORY.md#p06-h2)
 
@@ -733,7 +733,7 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 <a id="cmv-reactivity"></a>
 ### cmv-reactivity · Positive CMV-specific blood assay over time
 
-**1.2%, 2.6%, 7.7% and 28.9% of tests were positive at the respective visits.** Descriptive finding. The abstract gives no interval.
+**1.2%, 2.6%, 7.7% and 28.9% of tests were positive at the respective visits.** Descriptive percentages. The results paragraph gives no interval for the changes over time.
 
 - Serial immune assay in a trial · Adult kidney transplant recipients in the CMV prophylaxis trial NCT03443869 · Blood
 - Index · Acquired dysfunction · Functional test on a sample · Response classification · Blood or serum
@@ -744,7 +744,7 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 [Limaye 2026](SOURCES.md#41321121) · NCT03443869 · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/)
 
-Prior full-text extraction · Abstract, serial QFT-CMV results
+Article and tables · Abstract, four visits, and Figure 3
 
 Follow-up · [Week-28 cellular response and disease](FOLLOWUP.md#kidney-cmv)
 
@@ -917,20 +917,22 @@ Questions · [Wound repair](ATLAS.md#wound-repair)
 [Measurement index and dictionary terms](MEASURES.md#wound-time)
 
 <a id="gut-oral"></a>
-### gut-oral · More than fourfold increase in antibody to cholera toxin after oral vaccination
+### gut-oral · More than fourfold rise in serum IgG, IgM or IgA to cholera toxin after oral vaccination
 
-**52/63 (82.5%) vs 60/62 (96.8%) met the response definition.** No interval for the contrast in the abstract.
+**52/63 (82.5%) vs 60/62 (96.8%) met the response definition. Difference −14.2 percentage points.** 95% CI −24.6 to −3.9 points. The interval includes deficits greater than the 15-point margin, so the oral vaccine did not meet the noninferiority criterion.
 
 - Randomized vaccine probe · Healthy volunteers in a vedolizumab study · Serum
 - Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
 - Comparison — Vedolizumab vs placebo in healthy volunteers
-- Denominator — 63 vs 62 analyzed, 127 randomized
+- Denominator — 63 vs 62 with evaluable samples, 127 randomized
 - Window — Day 74
-- Limits — This secondary endpoint measures serum antibody after an oral probe. A response in the intestinal lumen was not the endpoint.
+- Limits — A rise in any one of three serum antibody classes counted. This endpoint gives no direct measurement of antibody in the intestinal lumen.
 
 [Wyant 2015](SOURCES.md#24763133) · NCT01981616 · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/)
 
-Abstract and prior registry extraction · Abstract, secondary outcome. Denominators from earlier P02-H4 review.
+Article and tables · Results, key secondary efficacy analysis and Figure 2. NCT01981616, posted outcome 2.
+
+> Catalog note · Trial report and posted results agree on both response contrasts. The registry supplies the available sample counts for each concentration measurement.
 
 [Earlier record · P02-H4](INVENTORY.md#p02-h4)
 
@@ -941,18 +943,20 @@ Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
 <a id="gut-injected"></a>
 ### gut-injected · Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination
 
-**54/61 (88.5%) vs 56/62 (90.3%) met the response definition.** Primary noninferiority endpoint. No contrast interval transcribed here.
+**54/61 (88.5%) vs 56/62 (90.3%) met the response definition. Difference −1.8 percentage points.** 95% CI −12.7 to 9.1 points. The lower bound cleared the prespecified −15 point margin for noninferiority.
 
 - Randomized vaccine probe · The same healthy volunteer study of vedolizumab · Serum
 - Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
 - Comparison — Vedolizumab vs placebo in healthy volunteers
 - Denominator — 61 vs 62 per protocol, 127 randomized
 - Window — Day 74
-- Limits — A prespecified concentration threshold differs from the fold-change definition for the oral probe in this trial.
+- Limits — This absolute concentration threshold differs from the relative rise used for the oral probe. Meeting the margin allows some difference between groups.
 
 [Wyant 2015](SOURCES.md#24763133) · NCT01981616 · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/)
 
-Abstract and prior registry extraction · Abstract, primary outcome. Denominators from earlier P02-H5 review.
+Article and tables · Results, primary efficacy analysis and Figure 2. NCT01981616, posted outcome 1.
+
+> Catalog note · Trial report and posted results agree on both response contrasts. The registry supplies the available sample counts for each concentration measurement.
 
 [Earlier record · P02-H5](INVENTORY.md#p02-h5)
 
@@ -7736,7 +7740,7 @@ Questions · [Symptoms and gland function](ATLAS.md#gland-response)
 
 [Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
-Prior full-text extraction · Results, response categories and participant flow
+Article and tables · Results, response categories and participant flow
 
 [Earlier record · P01-H1](INVENTORY.md#p01-h1)
 
@@ -7758,7 +7762,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 [Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
-Prior full-text extraction · Table 3 and preceding paragraph, paired marrow findings
+Article and tables · Table 3 and preceding paragraph, paired marrow findings
 
 [Earlier record · P01-H4](INVENTORY.md#p01-h4)
 
@@ -7846,7 +7850,7 @@ Questions · [Neutropenia over time](ATLAS.md#neutropenia-course)
 
 [Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/)
 
-Abstract · Abstract, week 14 histology by index
+Article results and figures · Figures 1A and 3A, week 14 remission by histology index
 
 [Earlier record · P02-H1](INVENTORY.md#p02-h1)
 
@@ -8452,7 +8456,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
 
-Prior full-text extraction · Table 1, autologous transplant columns
+Article and tables · Table 1, autologous transplant columns
 
 [Earlier record · P04-H5](INVENTORY.md#p04-h5)
 
@@ -8474,7 +8478,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Boeckh 2020](SOURCES.md#32665955) · V212-001 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
 
-Prior full-text extraction · Table 2, autologous transplant columns
+Article and tables · Table 2, autologous transplant columns
 
 [Earlier record · P04-H5](INVENTORY.md#p04-h5)
 
@@ -8496,7 +8500,7 @@ Questions · [Vaccine effect and immune markers](ATLAS.md#zoster-comparisons)
 
 [Boeckh 2020](SOURCES.md#32665955) · V212-011 · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/)
 
-Prior full-text extraction · Table 5, cellular measurement and zoster hazard, solid and hematologic columns
+Article and tables · Table 5, cellular measurement and zoster hazard, solid and hematologic columns
 
 [Earlier record · P04-H8](INVENTORY.md#p04-h8)
 
@@ -11215,7 +11219,7 @@ Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 <a id="varsity-both"></a>
 ### varsity-both · Mucosal healing requiring histologic and endoscopic improvement
 
-**With the Geboes index 25.6% versus 6.7% met the combined criterion. With the Robarts index 30.5% versus 14.5% did.** No intervals for these combined outcomes in the abstract.
+**With the Geboes index 25.6% versus 6.7% met the combined criterion. With the Robarts index 30.5% versus 14.5% did.** The text reports the proportions by index without a comparative interval in this paragraph.
 
 - Randomized active-comparator trial · Adults with ulcerative colitis in the VARSITY trial. · Colonic biopsy and endoscopy
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Multiple readouts · Intestine
@@ -11226,7 +11230,7 @@ Questions · [Two vaccine probes during treatment](ATLAS.md#tralo-vaccines)
 
 [Peyrin-Biroulet 2021](SOURCES.md#34144047) · VARSITY · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/)
 
-Abstract · Abstract, Results, week 52 composite outcomes
+Article results and figures · Combined endpoint results accompanying Figures 5 and 6
 
 Questions · [Definitions of remission](ATLAS.md#bowel-remission) · [What counts as mucosal healing?](ATLAS.md#crohn-monitoring)
 
@@ -12402,6 +12406,28 @@ Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 [Measurement index and dictionary terms](MEASURES.md#skin-difference)
 
+<a id="gut-trajectory"></a>
+### gut-trajectory · Concentration of antibody to hepatitis B surface antigen after injected vaccination
+
+**Geometric means were 16.3 vs 15.2 IU/L at day 60 and 129.6 vs 114.4 IU/L at day 74.** Geometric coefficients of variation were 501.3% vs 365.8% and 359.3% vs 539.6%, respectively. These describe dispersion within groups.
+
+- Randomized vaccine probe · Healthy adult volunteers in the vedolizumab trial · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Vedolizumab vs placebo in the same trial as the two response criteria
+- Denominator — Day 60, 58 vs 59 with results. Day 74, 59 vs 62. Per-protocol group of 61 vs 62.
+- Window — Days 60 and 74
+- Limits — Available samples vary by visit. The group means cannot recover individual fold changes or the fractions above the trial threshold.
+
+[Vedolizumab vaccine trial](SOURCES.md#nct01981616) · NCT01981616 · [NCT01981616](https://clinicaltrials.gov/study/NCT01981616?tab=results)
+
+Registry results · Posted outcome 3, days 60 and 74. Wyant 2015, Figure 4A also reports the day 74 means.
+
+> Catalog note · Same randomized trial as Wyant 2015. The registry gives geometric means and the numbers assessed at each visit.
+
+Questions · [Responses to oral and injected antigens](ATLAS.md#gut-vaccines)
+
+[Measurement index and dictionary terms](MEASURES.md#gut-trajectory)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -12418,7 +12444,7 @@ Questions · [Resolving sterile inflammation](ATLAS.md#skin-resolution)
 
 [Dale 1993](SOURCES.md#8490166) · DALE1993-SCN-RCT · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/)
 
-Prior full-text extraction · Clinical measurements and Table 4, A and B
+Article and tables · Clinical measurements and Table 4, A and B
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
@@ -12444,7 +12470,7 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 [Rosenberg 2010](SOURCES.md#20456363) · SCNIR · [PMID 20456363](https://pubmed.ncbi.nlm.nih.gov/20456363/)
 
-Prior full-text extraction · Statistical methods, Results and Figure 2
+Article results and figures · Statistical methods, Results and Figure 2
 
 Clinical setting · [Congenital, cyclic and other chronic neutropenias](SETTINGS.md#neutropenia)
 
@@ -12468,7 +12494,9 @@ Questions · [Circulating neutrophils](ATLAS.md#neutrophil-supply)
 
 [Huang 2026](SOURCES.md#42897030) · Huang J 2026 cohort · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/)
 
-Prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 and Fig 3A
+Abstract and prior indexed extraction · Methods §§2.1, 2.4 and 2.6, Table 2 and Fig 3A
+
+> Catalog note · The abstract gives both sets of event counts and adjusted comparisons. A publisher excerpt also confirms eligibility exclusions. The detailed symptom rule, end of follow-up and table and figure locations come from the earlier review. The full article could not be rechecked here.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -12516,7 +12544,7 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation) · [Definitions 
 
 [Colombel 2017](SOURCES.md#26893500) · GEMINI programme · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/)
 
-Prior full-text extraction · Statistical analysis, Tables 1 and 6, ulcerative colitis
+Article and tables · Statistical analysis, Tables 1 and 6, ulcerative colitis
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -12540,7 +12568,7 @@ Questions · [Intestinal inflammation](ATLAS.md#gut-regulation)
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 1, adjudicated row, note d
+Article and tables · Table 1, adjudicated row, note d
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -12588,7 +12616,7 @@ Questions · [Skin permeability](ATLAS.md#skin-barrier) · [Carriage and clinica
 
 [Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
 
-Prior full-text extraction · Primary endpoint and Table 2, modified vaccinated cohort
+Article and tables · Primary endpoint and Table 2, modified vaccinated cohort
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
@@ -12614,7 +12642,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Who coun
 
 [Hata 2002](SOURCES.md#12097537) · Hata 2002 · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/)
 
-Prior indexed extraction · Results, clinical zoster and exclusions
+Article and tables · Results, clinical zoster and exclusions
 
 Clinical setting · [Vaccination during recovery from transplantation](SETTINGS.md#hct-vaccination)
 
@@ -12640,7 +12668,7 @@ Questions · [Recall after transplantation](ATLAS.md#zoster-recall) · [Timing o
 
 [Eijkhout 2001](SOURCES.md#11487483) · DUTCH-IVIG-DOSE · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/)
 
-Prior full-text extraction · Eijkhout Table 1 including paired footnote, p 169
+Article and tables · Eijkhout Table 1 including paired footnote, p 169
 
 Clinical setting · [Primary antibody deficiencies and replacement](SETTINGS.md#pad)
 
@@ -12688,7 +12716,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 
 [Andersen 2018](SOURCES.md#29519862) · DANISH-CLL-REGISTRY · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/)
 
-Prior full-text extraction · Methods, Tables 1 and 2A
+Article and tables · Methods, Tables 1 and 2A
 
 > Catalog note · The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal.
 
@@ -12714,7 +12742,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 
 [Helanterä 2021](SOURCES.md#33252189) · FI-KT · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/)
 
-Prior full-text extraction · Results, Table 2 and Figure 2
+Article and tables · Results, Table 2 and Figure 2
 
 Clinical setting · [Solid organ transplantation and respiratory illness](SETTINGS.md#organ)
 
@@ -12938,7 +12966,7 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
 [Limaye 2026](SOURCES.md#41321121) · NCT03443869 · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/)
 
-Prior full-text extraction · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
+Article and tables · Table 2A, pooled arms. Calculation and exclusions in pilot-v3 results, F06a.
 
 Clinical setting · [CMV prevention after kidney, liver or lung transplantation](SETTINGS.md#organ-cmv)
 
@@ -13094,11 +13122,11 @@ Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 - Comparison — Placebo vs continued cotrimoxazole
 - Denominator — 2,180 randomized. 453 episodes in 362 participants.
 - Window — Median follow-up 2.5 years
-- Limits — Repeat episodes contribute to a rate. The case definition allowed recently reported fever. The trial evaluated prevention, and the intervention could alter episodes independently of measured host markers.
+- Limits — Repeat episodes contribute to a rate. The article rounds this ratio to 3.5. The case definition allowed recently reported fever. Prophylaxis could alter episodes independently of the measured host markers.
 
 [Kasirye 2016](SOURCES.md#26558729) · COSTOP · [PMID 26558729](https://pubmed.ncbi.nlm.nih.gov/26558729/)
 
-Prior full-text extraction · Methods, clinical malaria and recurrent events, and results. Earlier extraction C2-O1.
+Article and tables · Abstract, rate ratio and interval. Article, case definition and Table 2.
 
 Clinical setting · [Continuing prevention during antiretroviral therapy](SETTINGS.md#hiv-prevention)
 
@@ -13199,6 +13227,8 @@ Questions · [Passive antibody in infancy](ATLAS.md#infant-antibody) · [Infancy
 [Huang 2026](SOURCES.md#42897030) · Huang J 2026 cohort · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/)
 
 Abstract · Abstract, results for nucleic acid positivity, secondary endpoint
+
+> Catalog note · The abstract gives both sets of event counts and adjusted comparisons. A publisher excerpt also confirms eligibility exclusions. The detailed symptom rule, end of follow-up and table and figure locations come from the earlier review. The full article could not be rechecked here.
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -19712,7 +19742,7 @@ Questions · [Hospital records and infection](ATLAS.md#bowel-hospital)
 
 [Colombel 2017](SOURCES.md#26893500) · GEMINI programme · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/)
 
-Prior full-text extraction · Tables 2, 4 and 5, ulcerative colitis columns and clostridial rows
+Article and tables · Tables 2, 4 and 5, ulcerative colitis columns and clostridial rows
 
 Clinical setting · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
@@ -19924,7 +19954,7 @@ Questions · [Skin gene expression and clinical recovery](ATLAS.md#skin-transcri
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 1, overall infections
+Article and tables · Table 1, overall infections
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -19948,7 +19978,7 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 1, skin structures and soft tissue infections and footnote c
+Article and tables · Table 1, skin structures and soft tissue infections and footnote c
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -19972,7 +20002,7 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 1, serious or severe infections
+Article and tables · Table 1, serious or severe infections
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -19996,7 +20026,7 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 1, herpesviral total, and supplementary Table E3, events
+Article and tables · Table 1, herpesviral total, and supplementary Table E3, events
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -20020,7 +20050,7 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 1, clinically important herpesviral infections and the component rows
+Article and tables · Table 1, clinically important herpesviral infections and the component rows
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -20044,7 +20074,7 @@ Questions · [Viral events in eczema](ATLAS.md#skin-viral)
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 1, non-skin infections and footnote e
+Article and tables · Table 1, non-skin infections and footnote e
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -20068,7 +20098,7 @@ Questions · [Counting skin infection](ATLAS.md#skin-outcomes)
 
 [Eichenfield 2019](SOURCES.md#31066001) · Adult seven-trial pool · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
-Prior full-text extraction · Table 2, preferred terms for oral herpes, molluscum contagiosum, cellulitis and bacterial skin infection
+Article and tables · Table 2, preferred terms for oral herpes, molluscum contagiosum, cellulitis and bacterial skin infection
 
 Clinical setting · [Systemic treatment for atopic dermatitis](SETTINGS.md#eczema-systemic)
 
@@ -20260,7 +20290,7 @@ Questions · [Counting vaccine responders](ATLAS.md#zoster-responders)
 
 [Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
 
-Prior full-text extraction · Figure 1, participant flow. Table 2, total vaccinated cohort.
+Article and tables · Figure 1, participant flow. Table 2, total vaccinated cohort.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
@@ -20286,7 +20316,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
 
-Prior full-text extraction · Results, secondary clinical outcomes following the primary efficacy table
+Article and tables · Results, secondary clinical outcomes following the primary efficacy table
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
@@ -20312,7 +20342,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
 
-Prior full-text extraction · Results, hospitalization rate and hazard ratio
+Article and tables · Results, hospitalization rate and hazard ratio
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
@@ -20338,7 +20368,7 @@ Questions · [Who counts as a case?](ATLAS.md#zoster-populations)
 
 [Bastidas 2019](SOURCES.md#31287523) · ZOE-HSCT · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/)
 
-Prior full-text extraction · Table 1, antiviral duration. Results, participant characteristics and post hoc analyses.
+Article and tables · Table 1, antiviral duration. Results, participant characteristics and post hoc analyses.
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
@@ -25002,7 +25032,7 @@ Questions · [Replacement antibodies](ATLAS.md#replacement) · [Starting and con
 
 [Ganesan 2025](SOURCES.md#40532705) · SOM · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/)
 
-Prior full-text extraction · Results, Figure 1A–C
+Article results and figures · Results, Figure 1A–C
 
 [Earlier record · P06-C2](INVENTORY.md#p06-c2)
 

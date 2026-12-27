@@ -296,13 +296,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (222, 1242, 659, 966))
+                         (222, 1243, 660, 966))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 589, "PATHOGEN": 541, "CONTEXT": 112})
+                         {"HOST": 590, "PATHOGEN": 541, "CONTEXT": 112})
         self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 214)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 313)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 311)
         self.assertEqual(len(self.data["registrations"]), 190)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 231)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 232)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):

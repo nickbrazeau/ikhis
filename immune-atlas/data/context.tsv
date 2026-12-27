@@ -1241,3 +1241,4 @@ visara-sinus	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome w
 costop-fabp	Assigned treatment or comparison	Soluble marker	Blood or serum	-	-	-	-	-
 skin-difference	Noninfectious challenge	Cell abundance	Skin	-	-	-	-	-
 cll-nonbacterial	-	-	Clinical follow-up	Burden or frequency	Defined study endpoint	Broad infection grouping	Assigned prevention or vaccine	Randomized groups
+gut-trajectory	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-

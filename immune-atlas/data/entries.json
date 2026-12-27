@@ -2050,6 +2050,7 @@
     "observations": [
       "gut-oral",
       "gut-injected",
+      "gut-trajectory",
       "P02-P1"
     ],
     "terms": [
@@ -2059,9 +2060,9 @@
       "site.intestine",
       "fn.prime"
     ],
-    "host": "Healthy volunteers in one randomized trial received two different vaccine probes. The between-group difference in serum response was larger for the oral vaccine criterion than for the injected vaccine criterion.",
+    "host": "At day 74, the injected vaccine met the trial’s noninferiority criterion. The oral vaccine missed it. For the injected vaccine, the investigators also reported how widely antibody concentrations varied in each group.",
     "clinical": "A separate ulcerative colitis cohort compared symptomatic C. difficile infection during biologic treatment. That case definition required both a positive test and symptoms.",
-    "reading": "The vaccine trial distinguishes two downstream responses affected by how an antigen was encountered. It measured serum antibodies, leaving the actual presenting cells and site of recognition unresolved.",
+    "reading": "The trial separates the fraction crossing a response threshold from the amount of antibody in serum. Neither measurement identifies the presenting cell or where it first encountered antigen.",
     "boundary": "The probes differ in route, antigen and response definition. The clinical cohort had a different underlying condition, treatment history and endpoint. Its clinical results cannot validate either probe.",
     "related": [
       "antigen-display",

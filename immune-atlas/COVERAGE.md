@@ -16,7 +16,7 @@ The denominator is this dated edition, a purposive selection of public human stu
 | [Interfaces](ATLAS.md#f02) | 18 | 18 | 39 | 40 | 10 | 53 | 20 |
 | [Sensing](ATLAS.md#f03) | 10 | 10 | 34 | 24 | 6 | 33 | 11 |
 | [Coordination](ATLAS.md#f04) | 16 | 16 | 58 | 35 | 16 | 58 | 18 |
-| [Presentation](ATLAS.md#f05) | 11 | 11 | 31 | 23 | 9 | 36 | 10 |
+| [Presentation](ATLAS.md#f05) | 11 | 11 | 32 | 23 | 9 | 37 | 10 |
 | [Selection](ATLAS.md#f06) | 11 | 11 | 41 | 17 | 22 | 46 | 13 |
 | [Extracellular clearance](ATLAS.md#f07) | 14 | 14 | 36 | 24 | 6 | 42 | 21 |
 | [Cellular control](ATLAS.md#f08) | 11 | 11 | 24 | 30 | 4 | 35 | 9 |
@@ -32,19 +32,19 @@ Count each source once per family. A report can describe several participant gro
 
 | Family | Reports | Prenatal tissue | Pregnancy or postpartum | Infants and toddlers | Children and adolescents | Adults | Older adults | Group missing | Location missing |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](TISSUES.md#f01) | 55 | 2 | 0 | 8 | 15 | 26 | 4 | 22 | 26 |
+| [Renewal](TISSUES.md#f01) | 55 | 2 | 0 | 9 | 16 | 27 | 5 | 21 | 26 |
 | [Interfaces](TISSUES.md#f02) | 53 | 0 | 0 | 4 | 17 | 26 | 3 | 17 | 20 |
 | [Sensing](TISSUES.md#f03) | 33 | 0 | 0 | 6 | 9 | 19 | 6 | 7 | 18 |
 | [Coordination](TISSUES.md#f04) | 58 | 0 | 0 | 6 | 10 | 26 | 7 | 24 | 36 |
-| [Presentation](TISSUES.md#f05) | 36 | 0 | 0 | 4 | 3 | 15 | 5 | 17 | 18 |
+| [Presentation](TISSUES.md#f05) | 37 | 0 | 0 | 4 | 3 | 17 | 5 | 16 | 16 |
 | [Selection](TISSUES.md#f06) | 46 | 1 | 0 | 10 | 13 | 27 | 10 | 8 | 21 |
 | [Extracellular clearance](TISSUES.md#f07) | 42 | 0 | 4 | 12 | 14 | 14 | 7 | 14 | 23 |
-| [Cellular control](TISSUES.md#f08) | 35 | 0 | 2 | 2 | 13 | 18 | 10 | 8 | 14 |
+| [Cellular control](TISSUES.md#f08) | 35 | 0 | 2 | 2 | 13 | 18 | 10 | 8 | 13 |
 | [Antibody function](TISSUES.md#f09) | 93 | 0 | 9 | 20 | 19 | 58 | 15 | 14 | 24 |
-| [Memory](TISSUES.md#f10) | 85 | 0 | 0 | 15 | 20 | 50 | 23 | 15 | 32 |
+| [Memory](TISSUES.md#f10) | 85 | 0 | 0 | 15 | 20 | 51 | 23 | 14 | 32 |
 | [Regulation](TISSUES.md#f11) | 105 | 1 | 0 | 11 | 34 | 59 | 15 | 30 | 46 |
 | [Recovery](TISSUES.md#f12) | 75 | 0 | 2 | 12 | 18 | 49 | 12 | 10 | 20 |
-| All distinct reports | 659 | 2 | 17 | 100 | 173 | 354 | 106 | 170 | 269 |
+| All distinct reports | 660 | 2 | 17 | 101 | 174 | 358 | 107 | 167 | 267 |
 
 Use [Sources](SOURCES.md) to check the population and location of a report. The [offline reader](index.html) can filter sources by family, participant group and location. Counts describe the scope of a report. An individual analysis may cover a smaller subset.
 
@@ -112,7 +112,7 @@ The main clinical or experimental setting.
 | Human physiology | 1 | 0 | 0 |
 | Human tissue samples | 10 | 0 | 20 |
 | Immune reconstitution | 8 | 5 | 4 |
-| Immunomodulatory therapy | 169 | 155 | 8 |
+| Immunomodulatory therapy | 170 | 155 | 8 |
 | Inborn antibody deficiency | 8 | 8 | 4 |
 | Inborn disorder | 66 | 71 | 22 |
 | Inflammatory bowel disease | 1 | 5 | 1 |
@@ -140,7 +140,7 @@ The main probe or comparison for this response. Assignment to a clinical treatme
 | Rehabilitation or supportive care | 9 | 0 | 0 |
 | Response linked to later events | 6 | 0 | 0 |
 | Treatment in clinical care | 44 | 0 | 0 |
-| Vaccine probe | 189 | 0 | 0 |
+| Vaccine probe | 190 | 0 | 0 |
 
 ### Type of readout
 
@@ -149,7 +149,7 @@ The level of the result, from a count to a functional response or a model estima
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Antibody activity | 38 | 0 | 3 |
-| Antibody amount or binding | 64 | 0 | 7 |
+| Antibody amount or binding | 65 | 0 | 7 |
 | Blood count or hemoglobin index | 6 | 0 | 0 |
 | Blood sedimentation | 1 | 0 | 0 |
 | Cell abundance | 67 | 0 | 25 |
@@ -179,7 +179,7 @@ Where the measurement or clinical observation took place. The original compartme
 | Category | HOST | PATHOGEN | Context |
 |---|---:|---:|---:|
 | Airway | 9 | 40 | 7 |
-| Blood or serum | 353 | 18 | 38 |
+| Blood or serum | 354 | 18 | 38 |
 | Blood with paired assessment | 33 | 11 | 9 |
 | Bone marrow | 6 | 0 | 1 |
 | Cerebrospinal fluid | 1 | 0 | 0 |
@@ -309,13 +309,13 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 354 |
-| Children and adolescents | 173 |
-| Infants and toddlers | 100 |
-| Older adults | 106 |
+| Adults | 358 |
+| Children and adolescents | 174 |
+| Infants and toddlers | 101 |
+| Older adults | 107 |
 | Pregnancy or postpartum | 17 |
 | Prenatal tissue | 2 |
-| Unspecified in this extraction | 170 |
+| Unspecified in this extraction | 167 |
 
 ### Study locations
 
@@ -357,7 +357,7 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | Malaysia | 1 |
 | Mali | 2 |
 | Mozambique and Tanzania | 1 |
-| Multi-country | 76 |
+| Multi-country | 77 |
 | Nepal | 1 |
 | Netherlands | 15 |
 | Netherlands (outpatient cohort) | 1 |
@@ -381,11 +381,11 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 | The Gambia | 1 |
 | Türkiye | 3 |
 | Uganda | 6 |
-| United Kingdom | 35 |
+| United Kingdom | 37 |
 | United Kingdom and the Netherlands | 2 |
 | United States | 83 |
 | United States and Canada | 4 |
-| Unspecified in this extraction | 269 |
+| Unspecified in this extraction | 267 |
 
 ## Reading depth
 
@@ -393,21 +393,19 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 214 | 313 |
-| Abstract and prior registry extraction | 1 | 2 |
+| Abstract | 214 | 311 |
+| Abstract and prior indexed extraction | 1 | 1 |
 | Abstract and registry results | 0 | 3 |
 | Abstract and regulatory review | 1 | 1 |
 | Article and figures | 4 | 5 |
-| Article and tables | 307 | 681 |
+| Article and tables | 319 | 715 |
 | Article result excerpt | 14 | 20 |
 | Article results | 4 | 5 |
 | Article results and abstract | 3 | 3 |
 | Article results and figure legend | 1 | 1 |
-| Article results and figures | 61 | 97 |
+| Article results and figures | 65 | 103 |
 | Author manuscript | 3 | 7 |
-| Prior full-text extraction | 13 | 33 |
-| Prior indexed extraction | 3 | 4 |
-| Registry results | 30 | 64 |
+| Registry results | 31 | 65 |
 | Regulatory review | 0 | 3 |
 
 ## Dictionary coverage

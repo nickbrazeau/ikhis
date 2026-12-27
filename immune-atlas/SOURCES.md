@@ -60,6 +60,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT01912456 | [28328347](#28328347) · [NCT01912456](#nct01912456) |
 | NCT01964989 | [NCT01964989](#nct01964989) · [29631857](#29631857) |
 | NCT01979016 | [NCT01979016](#nct01979016) · [30194992](#30194992) · [31252032](#31252032) |
+| NCT01981616 | [24763133](#24763133) · [NCT01981616](#nct01981616) |
 | NCT02059291 | [NCT02059291](#nct02059291) · [29768139](#29768139) · [32571870](#32571870) |
 | NCT02156479 | [33671952](#33671952) · [31879324](#31879324) |
 | NCT02247739 | [28754491](#28754491) · [NCT02247739](#nct02247739) |
@@ -317,7 +318,7 @@ N Engl J Med · [PMID 23075175](https://pubmed.ncbi.nlm.nih.gov/23075175/) · [D
 
 **Incidence and predictors of infection among patients prior to treatment of chronic lymphocytic leukemia: a Danish nationwide cohort study.**
 
-Haematologica · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [DOI](https://doi.org/10.3324/haematol.2017.182006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029543/) · [Reviewed copy](https://haematologica.org/article/view/8535) · Prior full-text extraction
+Haematologica · [PMID 29519862](https://pubmed.ncbi.nlm.nih.gov/29519862/) · [DOI](https://doi.org/10.3324/haematol.2017.182006) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6029543/) · [Reviewed copy](https://haematologica.org/article/view/8535) · Article and tables
 
 > Catalog note · The journal title begins with “Incidence”. The PubMed and Europe PMC titles omit the first word. The title here follows the journal.
 
@@ -534,7 +535,7 @@ J Allergy Clin Immunol · [PMID 29241729](https://pubmed.ncbi.nlm.nih.gov/292417
 
 **Effect of Recombinant Zoster Vaccine on Incidence of Herpes Zoster After Autologous Stem Cell Transplantation: A Randomized Clinical Trial.**
 
-JAMA · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/) · [DOI](https://doi.org/10.1001/jama.2019.9053) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618796/) · [Reviewed copy](https://jamanetwork.com/journals/jama/fullarticle/2737683) · Prior full-text extraction
+JAMA · [PMID 31287523](https://pubmed.ncbi.nlm.nih.gov/31287523/) · [DOI](https://doi.org/10.1001/jama.2019.9053) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6618796/) · [Reviewed copy](https://jamanetwork.com/journals/jama/fullarticle/2737683) · Article and tables
 
 > [Source notice](https://pubmed.ncbi.nlm.nih.gov/31454023/) · Correction to a figure axis. The figures here use the trial’s primary table and case counts.
 
@@ -746,7 +747,7 @@ Inflamm Bowel Dis · [PMID 37837660](https://pubmed.ncbi.nlm.nih.gov/37837660/) 
 
 **Immunogenicity of Inactivated Varicella Zoster Vaccine in Autologous Hematopoietic Stem Cell Transplant Recipients and Patients With Solid or Hematologic Cancer.**
 
-Open Forum Infect Dis · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/) · [DOI](https://doi.org/10.1093/ofid/ofaa172) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336559/) · Prior full-text extraction
+Open Forum Infect Dis · [PMID 32665955](https://pubmed.ncbi.nlm.nih.gov/32665955/) · [DOI](https://doi.org/10.1093/ofid/ofaa172) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC7336559/) · Article and tables
 
 - Study · V212-001 · [Confirmed zoster by time-updated antibody titre](EVIDENCE.md#p04-h6) · [Geometric mean antibody response over time](EVIDENCE.md#v212-titre) · [Geometric mean cellular response over time](EVIDENCE.md#v212-spots)
 - Study · V212-011 · [Zoster hazard per log unit of the cellular response](EVIDENCE.md#v212-cancer-marker)
@@ -1231,7 +1232,7 @@ Ann Rheum Dis · [PMID 15082469](https://pubmed.ncbi.nlm.nih.gov/15082469/) · [
 
 **The safety of vedolizumab for ulcerative colitis and Crohn's disease.**
 
-Gut · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/) · [DOI](https://doi.org/10.1136/gutjnl-2015-311079) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5531223/) · Prior full-text extraction
+Gut · [PMID 26893500](https://pubmed.ncbi.nlm.nih.gov/26893500/) · [DOI](https://doi.org/10.1136/gutjnl-2015-311079) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5531223/) · Article and tables
 
 - Study · GEMINI programme · [Serious infection of any type](EVIDENCE.md#p02-p12) · [Patients with a clostridial infection term, including the serious subset](EVIDENCE.md#gemini-clostridial)
 - Participant groups · Adults (study description)
@@ -1528,9 +1529,10 @@ J Clin Gastroenterol · [PMID 36156528](https://pubmed.ncbi.nlm.nih.gov/36156528
 
 **A randomized controlled phase III trial of recombinant human granulocyte colony-stimulating factor (filgrastim) for treatment of severe chronic neutropenia.**
 
-Blood · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https://doi.org/10.1182/blood.v81.10.2496.2496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4120868/) · Prior full-text extraction
+Blood · [PMID 8490166](https://pubmed.ncbi.nlm.nih.gov/8490166/) · [DOI](https://doi.org/10.1182/blood.v81.10.2496.2496) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4120868/) · Article and tables
 
 - Study · DALE1993-SCN-RCT · [Median blood neutrophil count](EVIDENCE.md#p01-h2) · [Median monthly infection-related events](EVIDENCE.md#p01-p1) · [Median neutrophil count at least 1.5 ×10⁹/L](EVIDENCE.md#dale-response) · [Maturing neutrophils in marrow aspirates](EVIDENCE.md#dale-marrow)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults, Older adults (study description)
 - PubMed age headings · Adult · Child · Child, Preschool
 
 <a id="27841775"></a>
@@ -2084,7 +2086,7 @@ Clin Immunol · [PMID 15093556](https://pubmed.ncbi.nlm.nih.gov/15093556/) · [D
 
 **Infections in Dupilumab Clinical Trials in Atopic Dermatitis: A Comprehensive Pooled Analysis.**
 
-Am J Clin Dermatol · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/) · [DOI](https://doi.org/10.1007/s40257-019-00445-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/) · Prior full-text extraction
+Am J Clin Dermatol · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/) · [DOI](https://doi.org/10.1007/s40257-019-00445-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6533236/) · Article and tables
 
 - Study · Adult seven-trial pool · [At least one adjudicated non-herpetic skin infection](EVIDENCE.md#p03-p3) · [People with any infection reported during treatment](EVIDENCE.md#ad-pool-overall) · [Nonherpetic skin and soft-tissue infections by coding hierarchy](EVIDENCE.md#ad-pool-coded) · [Patients with a serious or severe infection at any site](EVIDENCE.md#ad-pool-severe) · [People and events in the broad herpesvirus category](EVIDENCE.md#ad-pool-herpes) · [Eczema herpeticum or herpes zoster](EVIDENCE.md#ad-pool-composite) · [Events outside the coded skin and soft-tissue category](EVIDENCE.md#ad-pool-other) · [Examples of separately coded adverse events](EVIDENCE.md#ad-pool-terms)
 - Participant groups · Adults (study description)
@@ -2097,7 +2099,7 @@ Am J Clin Dermatol · [PMID 31066001](https://pubmed.ncbi.nlm.nih.gov/31066001/)
 
 **The effect of two different dosages of intravenous immunoglobulin on the incidence of recurrent infections in patients with primary hypogammaglobulinemia. A randomized, double-blind, multicenter crossover trial.**
 
-Ann Intern Med · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/) · [DOI](https://doi.org/10.7326/0003-4819-135-3-200108070-00008) · [Reviewed copy](https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=111) · Prior full-text extraction
+Ann Intern Med · [PMID 11487483](https://pubmed.ncbi.nlm.nih.gov/11487483/) · [DOI](https://doi.org/10.7326/0003-4819-135-3-200108070-00008) · [Reviewed copy](https://upcommons.upc.edu/bitstreams/df1430dc-f65c-4636-a59e-b70b691aa428/download#page=111) · Article and tables
 
 - Study · DUTCH-IVIG-DOSE · [Mean trough IgG](EVIDENCE.md#p05-h1) · [Mean immunodeficiency-related infections per patient](EVIDENCE.md#p05-p9)
 - Participant groups · Children and adolescents, Adults (study description)
@@ -2517,7 +2519,7 @@ ClinicalTrials.gov · [NCT02730299](https://clinicaltrials.gov/study/NCT02730299
 
 **A conserved immune dysregulation signature is associated with infection severity, risk factors prior to infection, and treatment response.**
 
-Immunity · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/) · [DOI](https://doi.org/10.1016/j.immuni.2025.05.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/) · Prior full-text extraction
+Immunity · [PMID 40532705](https://pubmed.ncbi.nlm.nih.gov/40532705/) · [DOI](https://doi.org/10.1016/j.immuni.2025.05.020) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13109016/) · Article results and figures
 
 - Study · SOM · [Discrimination of bacterial illness severity at presentation](EVIDENCE.md#p06-c2) · [Pre-illness correlates of a blood expression score](EVIDENCE.md#som-source-collection)
 - PubMed age headings · Adult · Aged · Middle Aged
@@ -2921,9 +2923,10 @@ Front Immunol · [PMID 42099591](https://pubmed.ncbi.nlm.nih.gov/42099591/) · [
 
 **Use of an inactivated varicella vaccine in recipients of hematopoietic-cell transplants.**
 
-N Engl J Med · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/) · [DOI](https://doi.org/10.1056/nejmoa013441) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa013441) · Prior indexed extraction
+N Engl J Med · [PMID 12097537](https://pubmed.ncbi.nlm.nih.gov/12097537/) · [DOI](https://doi.org/10.1056/nejmoa013441) · [Reviewed copy](https://www.nejm.org/doi/full/10.1056/NEJMoa013441) · Article and tables
 
 - Study · Hata 2002 · [Zoster by pre-event CD4 proliferation index](EVIDENCE.md#p04-h7) · [Zoster by assignment in Hata trial](EVIDENCE.md#p04-p10)
+- Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged
 
 <a id="31958451"></a>
@@ -3005,7 +3008,7 @@ Blood · [PMID 29021228](https://pubmed.ncbi.nlm.nih.gov/29021228/) · [DOI](htt
 
 **Epidemiology of laboratory-confirmed influenza among kidney transplant recipients compared to the general population-A nationwide cohort study.**
 
-Am J Transplant · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/) · [DOI](https://doi.org/10.1111/ajt.16421) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.16421) · Prior full-text extraction
+Am J Transplant · [PMID 33252189](https://pubmed.ncbi.nlm.nih.gov/33252189/) · [DOI](https://doi.org/10.1111/ajt.16421) · [Reviewed copy](https://onlinelibrary.wiley.com/doi/full/10.1111/ajt.16421) · Article and tables
 
 - Study · FI-KT · [Laboratory-confirmed influenza in Finnish surveillance](EVIDENCE.md#p06-p1) · [Admissions with a main or secondary diagnosis of influenza](EVIDENCE.md#fi-kt-admission) · [All-cause mortality after an influenza-coded admission](EVIDENCE.md#fi-kt-mortality)
 - Participant groups · Adults, Older adults (study description)
@@ -3227,7 +3230,9 @@ Ther Adv Gastroenterol · [PMID 41710775](https://pubmed.ncbi.nlm.nih.gov/417107
 
 **Comparative risk of incident Clostridioides difficile infection with vedolizumab versus anti‑TNF in ulcerative colitis: A retrospective cohort study.**
 
-Dig Liver Dis · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/) · [DOI](https://doi.org/10.1016/j.dld.2026.10.007) · [Reviewed copy](https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext) · Prior indexed extraction
+Dig Liver Dis · [PMID 42897030](https://pubmed.ncbi.nlm.nih.gov/42897030/) · [DOI](https://doi.org/10.1016/j.dld.2026.10.007) · [Reviewed copy](https://www.dldjournalonline.com/article/S1590-8658%2826%2900988-6/fulltext) · Abstract and prior indexed extraction
+
+> Catalog note · The abstract gives both sets of event counts and adjusted comparisons. A publisher excerpt also confirms eligibility exclusions. The detailed symptom rule, end of follow-up and table and figure locations come from the earlier review. The full article could not be rechecked here.
 
 - Study · Huang J 2026 cohort · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1) · [Positive C. difficile nucleic acid test regardless of symptoms](EVIDENCE.md#uc-detection)
 
@@ -3572,7 +3577,7 @@ Am J Gastroenterol · [PMID 38994835](https://pubmed.ncbi.nlm.nih.gov/38994835/)
 
 **Incidence of malaria by cotrimoxazole use in HIV-infected Ugandan adults on antiretroviral therapy: a randomised, placebo-controlled study.**
 
-AIDS · [PMID 26558729](https://pubmed.ncbi.nlm.nih.gov/26558729/) · [DOI](https://doi.org/10.1097/qad.0000000000000956) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732005/) · Prior full-text extraction
+AIDS · [PMID 26558729](https://pubmed.ncbi.nlm.nih.gov/26558729/) · [DOI](https://doi.org/10.1097/qad.0000000000000956) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732005/) · Article and tables
 
 - Study · COSTOP · [Clinical malaria episodes with fever and microscopy evidence](EVIDENCE.md#costop-malaria) · [Rate of clinical malaria including repeat episodes](EVIDENCE.md#costop-episodes)
 - Participant groups · Adults (study description)
@@ -4230,10 +4235,11 @@ ClinicalTrials.gov · [NCT02847598](https://clinicaltrials.gov/study/NCT02847598
 
 **Cytomegalovirus (CMV)-Specific Cell-Mediated Immunity for Prediction of Postprophylaxis CMV Disease in a Phase 3 Trial of Letermovir Versus Valganciclovir Prophylaxis in Donor CMV-Seropositive/Recipient CMV-Seronegative Kidney Transplant Recipients.**
 
-Clin Infect Dis · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/) · [DOI](https://doi.org/10.1093/cid/ciaf632) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13016965/) · Prior full-text extraction
+Clin Infect Dis · [PMID 41321121](https://pubmed.ncbi.nlm.nih.gov/41321121/) · [DOI](https://doi.org/10.1093/cid/ciaf632) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13016965/) · Article and tables
 
 - Study · NCT03443869 · [Positive CMV-specific blood assay over time](EVIDENCE.md#cmv-reactivity) · [Investigator-reported CMV disease after the week 28 assay](EVIDENCE.md#cmv-disease)
 - Participant groups · Adults (study description)
+- Reported setting · Multi-country
 - PubMed age headings · Adult · Aged · Middle Aged
 - Registered studies · [NCT03443869](#reg-nct03443869)
 
@@ -5489,7 +5495,7 @@ Clin Infect Dis · [PMID 38036487](https://pubmed.ncbi.nlm.nih.gov/38036487/) ·
 
 **Innate immune responsiveness predicts enhanced cellular immunity and symptomatic disease after controlled human influenza infection.**
 
-Nat Med · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](https://doi.org/10.1038/s41591-026-04483-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/) · Prior full-text extraction
+Nat Med · [PMID 42387215](https://pubmed.ncbi.nlm.nih.gov/42387215/) · [DOI](https://doi.org/10.1038/s41591-026-04483-7) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13375583/) · Article results and figures
 
 - Study · FLU27 · [Pre-illness blood-cell IL-1β response by later symptom status](EVIDENCE.md#p06-h2) · [Detection and symptoms after influenza exposure](EVIDENCE.md#flu27-groups) · [Timing of inflammatory proteins in plasma and nasal secretions](EVIDENCE.md#flu27-fluid) · [Early myeloid cell markers and later lymphocyte activation](EVIDENCE.md#flu27-cell-markers) · [IL-1β secretion from blood cells at a later visit](EVIDENCE.md#flu27-later)
 - Participant groups · Adults (study description)
@@ -5625,7 +5631,7 @@ Sci Immunol · [PMID 31672862](https://pubmed.ncbi.nlm.nih.gov/31672862/) · [DO
 
 **Histologic Outcomes With Vedolizumab Versus Adalimumab in Ulcerative Colitis: Results From An Efficacy and Safety Study of Vedolizumab Intravenous Compared to Adalimumab Subcutaneous in Participants With Ulcerative Colitis (VARSITY).**
 
-Gastroenterology · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.015) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508521031267/pdf#page=15) · Prior indexed extraction
+Gastroenterology · [PMID 34144047](https://pubmed.ncbi.nlm.nih.gov/34144047/) · [DOI](https://doi.org/10.1053/j.gastro.2021.06.015) · [Reviewed copy](https://www.gastrojournal.org/article/S0016508521031267/pdf#page=15) · Article results and figures
 
 - Study · VARSITY · [Week 52 histologic remission, Geboes score below 2](EVIDENCE.md#p02-h2) · [Early histologic remission under two scoring rules](EVIDENCE.md#varsity-early) · [Mucosal healing requiring histologic and endoscopic improvement](EVIDENCE.md#varsity-both)
 - Participant groups · Adults (registry baseline)
@@ -6079,7 +6085,7 @@ Br J Haematol · [PMID 3513817](https://pubmed.ncbi.nlm.nih.gov/3513817/) · [DO
 
 **Stable long-term risk of leukaemia in patients with severe congenital neutropenia maintained on G-CSF therapy.**
 
-Br J Haematol · [PMID 20456363](https://pubmed.ncbi.nlm.nih.gov/20456363/) · [DOI](https://doi.org/10.1111/j.1365-2141.2010.08216.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2906693/) · Prior full-text extraction
+Br J Haematol · [PMID 20456363](https://pubmed.ncbi.nlm.nih.gov/20456363/) · [DOI](https://doi.org/10.1111/j.1365-2141.2010.08216.x) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2906693/) · Article results and figures
 
 - Study · SCNIR · [Sepsis death by response subgroup](EVIDENCE.md#p01-p6)
 
@@ -7354,6 +7360,20 @@ ClinicalTrials.gov · [NCT02497469](https://clinicaltrials.gov/study/NCT02497469
 - Participant groups · Adults (registry baseline)
 - Registered studies · [NCT02497469](#reg-nct02497469) · [EUDRACT-2015-000939-33](#reg-eudract-2015-000939-33)
 
+<a id="nct01981616"></a>
+### Vedolizumab vaccine trial · NCT01981616
+
+**Serum antibody responses after oral and injected vaccine probes**
+
+ClinicalTrials.gov · [NCT01981616](https://clinicaltrials.gov/study/NCT01981616?tab=results) · Registry results
+
+> Catalog note · Same randomized trial as Wyant 2015. The registry gives geometric means and the numbers assessed at each visit.
+
+- Study · NCT01981616 · [Concentration of antibody to hepatitis B surface antigen after injected vaccination](EVIDENCE.md#gut-trajectory)
+- Participant groups · Adults (registry baseline)
+- Reported setting · United Kingdom
+- Registered studies · [NCT01981616](#reg-nct01981616)
+
 <a id="32926095"></a>
 ### Veny 2021 · 32926095
 
@@ -7765,9 +7785,13 @@ Front Immunol · [PMID 25699049](https://pubmed.ncbi.nlm.nih.gov/25699049/) · [
 
 **Vedolizumab affects antibody responses to immunisation selectively in the gastrointestinal tract: randomised controlled trial results.**
 
-Gut · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/) · [DOI](https://doi.org/10.1136/gutjnl-2014-307127) · Abstract and prior registry extraction
+Gut · [PMID 24763133](https://pubmed.ncbi.nlm.nih.gov/24763133/) · [DOI](https://doi.org/10.1136/gutjnl-2014-307127) · [Reviewed copy](https://doi.org/10.1136/gutjnl-2014-307127) · Article and tables
 
-- Study · NCT01981616 · [More than fourfold increase in antibody to cholera toxin after oral vaccination](EVIDENCE.md#gut-oral) · [Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination](EVIDENCE.md#gut-injected)
+> Catalog note · Trial report and posted results agree on both response contrasts. The registry supplies the available sample counts for each concentration measurement.
+
+- Study · NCT01981616 · [More than fourfold rise in serum IgG, IgM or IgA to cholera toxin after oral vaccination](EVIDENCE.md#gut-oral) · [Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination](EVIDENCE.md#gut-injected)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
 - PubMed age headings · Adult · Young Adult
 - Registered studies · [NCT01981616](#reg-nct01981616)
 
@@ -8793,7 +8817,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Register · ClinicalTrials.gov
 - Age eligibility · 18 Years – 39 Years
 - Registry location summary · United Kingdom
-- Linked reports · [24763133](#24763133)
+- Linked reports · [24763133](#24763133) · [NCT01981616](#nct01981616)
 
 <a id="reg-nct02059291"></a>
 ### [NCT02059291](https://clinicaltrials.gov/study/NCT02059291) · Study of Efficacy and Safety of Canakinumab in Patients With Hereditary Periodic Fevers

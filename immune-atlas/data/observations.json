@@ -974,9 +974,9 @@
     "denominator": "601 received prophylaxis. Visit-specific denominators vary.",
     "window": "Transplant, weeks 12, 28 and 52",
     "estimate": "1.2%, 2.6%, 7.7% and 28.9% of tests were positive at the respective visits.",
-    "uncertainty": "Descriptive finding. The abstract gives no interval.",
+    "uncertainty": "Descriptive percentages. The results paragraph gives no interval for the changes over time.",
     "qualification": "These are visit-specific proportions. They cannot establish individual transitions. The week 28 population eligible for later disease analysis is smaller.",
-    "locator": "Abstract, serial QFT-CMV results"
+    "locator": "Abstract, four visits, and Figure 3"
   },
   {
     "source": "41321121",
@@ -1401,19 +1401,21 @@
       "pt.vedolizumab",
       "pt.oral-cholera-vaccine",
       "mol.igg",
-      "hm.humoral-vaccine-response"
+      "hm.humoral-vaccine-response",
+      "mol.igm",
+      "mol.iga"
     ],
     "study": "NCT01981616",
     "id": "gut-oral",
     "role": "Antibody response",
-    "outcome": "More than fourfold increase in antibody to cholera toxin after oral vaccination",
+    "outcome": "More than fourfold rise in serum IgG, IgM or IgA to cholera toxin after oral vaccination",
     "contrast": "Vedolizumab vs placebo in healthy volunteers",
-    "denominator": "63 vs 62 analyzed, 127 randomized",
+    "denominator": "63 vs 62 with evaluable samples, 127 randomized",
     "window": "Day 74",
-    "estimate": "52/63 (82.5%) vs 60/62 (96.8%) met the response definition.",
-    "uncertainty": "No interval for the contrast in the abstract.",
-    "qualification": "This secondary endpoint measures serum antibody after an oral probe. A response in the intestinal lumen was not the endpoint.",
-    "locator": "Abstract, secondary outcome. Denominators from earlier P02-H4 review.",
+    "estimate": "52/63 (82.5%) vs 60/62 (96.8%) met the response definition. Difference −14.2 percentage points.",
+    "uncertainty": "95% CI −24.6 to −3.9 points. The interval includes deficits greater than the 15-point margin, so the oral vaccine did not meet the noninferiority criterion.",
+    "qualification": "A rise in any one of three serum antibody classes counted. This endpoint gives no direct measurement of antibody in the intestinal lumen.",
+    "locator": "Results, key secondary efficacy analysis and Figure 2. NCT01981616, posted outcome 2.",
     "prior": "P02-H4"
   },
   {
@@ -1435,10 +1437,10 @@
     "contrast": "Vedolizumab vs placebo in healthy volunteers",
     "denominator": "61 vs 62 per protocol, 127 randomized",
     "window": "Day 74",
-    "estimate": "54/61 (88.5%) vs 56/62 (90.3%) met the response definition.",
-    "uncertainty": "Primary noninferiority endpoint. No contrast interval transcribed here.",
-    "qualification": "A prespecified concentration threshold differs from the fold-change definition for the oral probe in this trial.",
-    "locator": "Abstract, primary outcome. Denominators from earlier P02-H5 review.",
+    "estimate": "54/61 (88.5%) vs 56/62 (90.3%) met the response definition. Difference −1.8 percentage points.",
+    "uncertainty": "95% CI −12.7 to 9.1 points. The lower bound cleared the prespecified −15 point margin for noninferiority.",
+    "qualification": "This absolute concentration threshold differs from the relative rise used for the oral probe. Meeting the margin allows some difference between groups.",
+    "locator": "Results, primary efficacy analysis and Figure 2. NCT01981616, posted outcome 1.",
     "prior": "P02-H5"
   },
   {
@@ -1515,8 +1517,8 @@
     "window": "Median follow-up 2.5 years",
     "estimate": "The episode rate ratio was 3.47.",
     "uncertainty": "95% CI 2.74–4.39.",
-    "qualification": "Repeat episodes contribute to a rate. The case definition allowed recently reported fever. The trial evaluated prevention, and the intervention could alter episodes independently of measured host markers.",
-    "locator": "Methods, clinical malaria and recurrent events, and results. Earlier extraction C2-O1.",
+    "qualification": "Repeat episodes contribute to a rate. The article rounds this ratio to 3.5. The case definition allowed recently reported fever. Prophylaxis could alter episodes independently of the measured host markers.",
+    "locator": "Abstract, rate ratio and interval. Article, case definition and Table 2.",
     "prior": "C2-O1"
   },
   {
@@ -19767,9 +19769,9 @@
     "estimate": "Geboes score below 2 in 16.7% vs 7.3%. Robarts index at most 2 in 25.6% vs 16.1%.",
     "uncertainty": "Differences 9.4 points (95% CI 4.9–13.9) and 9.5 points (3.8–15.2), respectively.",
     "qualification": "Two exploratory definitions applied to the same trial participants. Different response percentages do not represent independent confirmation.",
-    "locator": "Abstract, week 14 histology by index",
+    "locator": "Figures 1A and 3A, week 14 remission by histology index",
     "prior": "P02-H1",
-    "access": "Abstract"
+    "access": "Article results and figures"
   },
   {
     "source": "NCT02497469",
@@ -29433,10 +29435,10 @@
     "role": "Tissue composite",
     "outcome": "Mucosal healing requiring histologic and endoscopic improvement",
     "estimate": "With the Geboes index 25.6% versus 6.7% met the combined criterion. With the Robarts index 30.5% versus 14.5% did.",
-    "uncertainty": "No intervals for these combined outcomes in the abstract.",
+    "uncertainty": "The text reports the proportions by index without a comparative interval in this paragraph.",
     "qualification": "The two scoring rules describe the same trial. Improvement assessed at endoscopy alone and absence of ulcers in another study are different endpoints.",
-    "locator": "Abstract, Results, week 52 composite outcomes",
-    "access": "Abstract"
+    "locator": "Combined endpoint results accompanying Figures 5 and 6",
+    "access": "Article results and figures"
   },
   {
     "source": "31279870",
@@ -32569,5 +32571,30 @@
     "uncertainty": "No magnitude, interval or exact P value is available for this comparison in the abstract.",
     "qualification": "The study reports the bacterial outcome separately. A result without numbers here cannot establish equivalent rates or distinguish specific causes.",
     "locator": "Abstract, results after time to first serious bacterial infection"
+  },
+  {
+    "source": "NCT01981616",
+    "study": "NCT01981616",
+    "setting": "Immunomodulatory therapy",
+    "population": "Healthy adult volunteers in the vedolizumab trial",
+    "design": "Randomized vaccine probe",
+    "compartment": "Serum",
+    "denominator": "Day 60, 58 vs 59 with results. Day 74, 59 vs 62. Per-protocol group of 61 vs 62.",
+    "contrast": "Vedolizumab vs placebo in the same trial as the two response criteria",
+    "window": "Days 60 and 74",
+    "terms": [
+      "pt.vedolizumab",
+      "pt.hepatitis-b-vaccine",
+      "mol.igg",
+      "hm.binding-antibody-concentration"
+    ],
+    "id": "gut-trajectory",
+    "arm": "HOST",
+    "role": "Antibody concentration",
+    "outcome": "Concentration of antibody to hepatitis B surface antigen after injected vaccination",
+    "estimate": "Geometric means were 16.3 vs 15.2 IU/L at day 60 and 129.6 vs 114.4 IU/L at day 74.",
+    "uncertainty": "Geometric coefficients of variation were 501.3% vs 365.8% and 359.3% vs 539.6%, respectively. These describe dispersion within groups.",
+    "qualification": "Available samples vary by visit. The group means cannot recover individual fold changes or the fractions above the trial threshold.",
+    "locator": "Posted outcome 3, days 60 and 74. Wyant 2015, Figure 4A also reports the day 74 means."
   }
 ]

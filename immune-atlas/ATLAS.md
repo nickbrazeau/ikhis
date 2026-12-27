@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-222 questions across 12 families · 1242 observations · 659 source records · 966 terms
+222 questions across 12 families · 1243 observations · 660 source records · 966 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 659 source records, 214 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 660 source records, 214 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -1904,7 +1904,7 @@ Read the comparisons · [MHC class II expression on intestinal plasma cells](EVI
 
 In one trial, a smaller share of vedolizumab recipients met the response criterion after an oral vaccine. The corresponding groups looked more similar after an injected vaccine. The probes also differed in antigen and in whether they required a fold increase or a fixed concentration. Route alone cannot explain the contrast.
 
-Read the comparisons · [More than fourfold increase in antibody to cholera toxin after oral vaccination](EVIDENCE.md#gut-oral) · [Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination](EVIDENCE.md#gut-injected)
+Read the comparisons · [More than fourfold rise in serum IgG, IgM or IgA to cholera toxin after oral vaccination](EVIDENCE.md#gut-oral) · [Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination](EVIDENCE.md#gut-injected)
 
 **Normalization leaves a clinical question**
 
@@ -1964,15 +1964,15 @@ Related questions · [Selection in a lymph node](#b-cell-selection) · [Intestin
 
 **Can two vaccine probes localize where an immune response changed?**
 
-**HOST** — Healthy volunteers in one randomized trial received two different vaccine probes. The between-group difference in serum response was larger for the oral vaccine criterion than for the injected vaccine criterion.
+**HOST** — At day 74, the injected vaccine met the trial’s noninferiority criterion. The oral vaccine missed it. For the injected vaccine, the investigators also reported how widely antibody concentrations varied in each group.
 
-Evidence · [More than fourfold increase in antibody to cholera toxin after oral vaccination](EVIDENCE.md#gut-oral) · [Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination](EVIDENCE.md#gut-injected)
+Evidence · [More than fourfold rise in serum IgG, IgM or IgA to cholera toxin after oral vaccination](EVIDENCE.md#gut-oral) · [Anti-HBs antibody at or above 10 IU/L after injected hepatitis B vaccination](EVIDENCE.md#gut-injected) · [Concentration of antibody to hepatitis B surface antigen after injected vaccination](EVIDENCE.md#gut-trajectory)
 
 **PATHOGEN** — A separate ulcerative colitis cohort compared symptomatic C. difficile infection during biologic treatment. That case definition required both a positive test and symptoms.
 
 Evidence · [Incident clinical C. difficile infection](EVIDENCE.md#p02-p1)
 
-**Related observations** — The vaccine trial distinguishes two downstream responses affected by how an antigen was encountered. It measured serum antibodies, leaving the actual presenting cells and site of recognition unresolved.
+**Related observations** — The trial separates the fraction crossing a response threshold from the amount of antibody in serum. Neither measurement identifies the presenting cell or where it first encountered antigen.
 
 **Limits** — The probes differ in route, antigen and response definition. The clinical cohort had a different underlying condition, treatment history and endpoint. Its clinical results cannot validate either probe.
 
