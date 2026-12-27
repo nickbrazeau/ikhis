@@ -18,7 +18,20 @@ function checkPages() {
   }
   { // record
     for (const [prefix,list] of [["o",observations],["source",studies],["term",terms],["archive",inventory],["pilot",pilot],["settings",profiles],["disorders",disorders],["followup",followup],["registry",registrations]]) {
-      for(const item of list)jump(prefix+"/"+item.id);
+      for(const item of list){
+        jump(prefix+"/"+item.id);
+        const chart=prefix==="o" && plots[item.id];
+        if(!chart) continue;
+        const bars=all(".mini .bar"), values=chart.values.map(v=>Number(v.replaceAll(",","")));
+        const scale=chart.label.includes("%") ? 100 : Math.max(...values);
+        check(bars.length===values.length,"missing chart group "+item.id);
+        bars.forEach((bar,i)=>{
+          check(bar.querySelector("span").textContent===chart.groups[i],"plot label "+item.id);
+          check(bar.querySelector("b").textContent===chart.values[i],"plot value "+item.id);
+          const width=parseFloat(bar.querySelector("i i").style.width);
+          check(Math.abs(width-100*values[i]/scale)<.001,"plot scale "+item.id);
+        });
+      }
     }
   }
   { // reader

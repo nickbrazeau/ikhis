@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-Start with one of 144 interventions. 121 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
+Start with one of 145 interventions. 122 have results from both arms. Each entry explains one selected observation per available arm. Follow the dictionary link for every indexed result. A missing arm describes the contents of this edition.
 
 ## What changed in the study?
 
@@ -21,13 +21,13 @@ These labels describe the highlighted results only. Two results can come from di
 
 ## Coverage against a clinical reference
 
-The atlas has named entries matching **38 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 196 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
+The atlas has named entries matching **39 of 234 agents** in [IDSA 2026, Part 1, Supplementary Table 2](https://www.idsociety.org/globalassets/idsa/practice-guidelines/immunomod/supplementary-table-2.xlsx) (XLSX, checked 2026-12-27). The other 195 names have no separate matched entry. A name match counts once across routes. A single ingredient cannot stand for a combination product or an entire drug class. Many probes, procedures and treatments here lie outside this list.
 
 [IDSA guidance](https://www.idsociety.org/practice-guideline/immunomodulators/immunomodulators-infection-risk-dashboard/) includes agent-specific assessments. The row links below identify names in the classification table. They carry no risk grade, recommendation or assertion about a particular route or indication.
 
 ## Find an intervention
 
-- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
+- **Signals between cells** — [Adalimumab](#tx-drug.adalimumab) · [Anakinra](#tx-drug.anakinra) · [Anti-TNF therapy](#tx-pt.anti-tnf-therapy) · [Belimumab](#tx-drug.belimumab) · [Bimekizumab](#tx-drug.bimekizumab) · [Canakinumab](#tx-drug.canakinumab) · [Dupilumab (anti-IL-4 receptor α)](#tx-pt.dupilumab) · [Emapalumab](#tx-drug.emapalumab) · [Etanercept](#tx-drug.etanercept) · [Infliximab](#tx-drug.infliximab) · [Interferon gamma blockade](#tx-pt.interferon-gamma-blockade) · [Interferon gamma therapy](#tx-drug.ifng) · [Interleukin-2 as a treatment](#tx-drug.il2) · [Secukinumab](#tx-drug.secukinumab) · [Tezepelumab](#tx-drug.tezepelumab) · [Tocilizumab](#tx-drug.tocilizumab) · [Tralokinumab (anti-IL-13)](#tx-pt.tralokinumab) · [Ustekinumab (anti-IL-12/23)](#tx-pt.ustekinumab)
 - **Cell activation, numbers and movement** — [Abatacept](#tx-drug.abatacept) · [Alemtuzumab](#tx-drug.alemtuzumab) · [Barzolvolimab](#tx-drug.barzolvolimab) · [Belatacept](#tx-drug.belatacept) · [Daratumumab](#tx-drug.daratumumab) · [Elotuzumab](#tx-drug.elotuzumab) · [Fingolimod](#tx-drug.fingolimod) · [Immune checkpoint inhibitor therapy](#tx-pt.checkpoint) · [Ipilimumab](#tx-drug.ipilimumab) · [Isatuximab](#tx-drug.isatuximab) · [Litifilimab](#tx-drug.litifilimab) · [Mavorixafor (CXCR4 antagonist)](#tx-pt.mavorixafor) · [Nivolumab](#tx-drug.nivolumab) · [Ocrelizumab](#tx-drug.ocrelizumab) · [Rituximab](#tx-drug.rituximab) · [Vedolizumab (anti-α4β7 integrin)](#tx-pt.vedolizumab)
 - **Drugs acting within cells** — [Abrocitinib](#tx-drug.abrocitinib) · [Azacitidine](#tx-drug.azacitidine) · [Baricitinib](#tx-drug.baricitinib) · [Ciclosporin](#tx-drug.ciclosporin) · [Conventional systemic immunosuppressant](#tx-pt.conventional-systemic-immunosuppressant) · [Everolimus](#tx-drug.everolimus) · [Hydroxyurea](#tx-drug.hydroxyurea) · [Janus kinase inhibitor](#tx-pt.jak-inhibitor) · [Lenalidomide](#tx-drug.lenalidomide) · [Methotrexate treatment](#tx-pt.methotrexate) · [Mycophenolate mofetil](#tx-drug.mmf) · [Mycophenolic acid](#tx-drug.mpa) · [Oral ruxolitinib](#tx-drug.ruxolitinib) · [Sirolimus](#tx-drug.sirolimus) · [Tacrolimus](#tx-drug.tacrolimus) · [Tofacitinib](#tx-drug.tofacitinib) · [Upadacitinib](#tx-drug.upadacitinib)
 - **Steroids and skin treatments** — [Dexamethasone](#tx-drug.dexamethasone) · [Methylprednisolone](#tx-drug.methylprednisolone) · [Prednisone](#tx-drug.prednisone) · [Systemic glucocorticoid therapy](#tx-pt.systemic-steroid) · [Topical corticosteroid](#tx-pt.topical-corticosteroid) · [Topical pimecrolimus](#tx-pt.pimecrolimus) · [Topical ruxolitinib](#tx-drug.rux-cream)
@@ -83,6 +83,20 @@ The registry compares periods around the first course. Disease activity and care
 - Population · [Biologic treatment and inflammatory bowel disease](SETTINGS.md#bowel-therapy)
 
 [All indexed observations](DICTIONARY.md#pt.anti-tnf-therapy) · 12 HOST · 24 PATHOGEN · 0 context
+
+<a id="tx-drug.belimumab"></a>
+### Belimumab
+
+BLISS-76 followed B-cell subsets and serious infection events in the same trial. Total B cells and the memory phenotype followed different courses. The infection table has no cell-by-event comparison.
+
+- **HOST** · Direct comparison · [Total, naive and memory B-cell changes](EVIDENCE.md#bliss-b-cells) · BLISS-76
+  - Adults with active, autoantibody-positive lupus in BLISS-76 · Two belimumab groups compared with placebo and with their own baseline
+- **PATHOGEN** · Direct comparison · [At least one infection classified as serious](EVIDENCE.md#bliss-serious) · BLISS-76
+  - Adults with active, autoantibody-positive lupus in BLISS-76 · Placebo, lower and higher belimumab groups, all receiving usual care
+- Population · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+- IDSA · Supplementary Table 2, row 90 (ingredient name)
+
+[All indexed observations](DICTIONARY.md#drug.belimumab) · 9 HOST · 7 PATHOGEN · 0 context
 
 <a id="tx-drug.bimekizumab"></a>
 ### Bimekizumab
@@ -483,7 +497,7 @@ The vaccine comparison added rituximab to methotrexate. The registry compared pa
 - Population · [Therapy for rheumatoid arthritis and related conditions](SETTINGS.md#rheumatoid)
 - IDSA · Supplementary Table 2, row 119 (ingredient name)
 
-[All indexed observations](DICTIONARY.md#drug.rituximab) · 12 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.rituximab) · 12 HOST · 5 PATHOGEN · 0 context
 
 <a id="tx-pt.vedolizumab"></a>
 ### Vedolizumab (anti-α4β7 integrin)
@@ -1513,7 +1527,7 @@ The probe classified responders in two diagnostic groups. The highlighted clinic
   - Patients with selective IgA deficiency or ataxia-telangiectasia · Inadequate versus adequate antibody response
 - Population · [Selective IgA deficiency](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 17 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-polysaccharide-vaccine) · 19 HOST · 3 PATHOGEN · 0 context
 
 <a id="tx-pt.pneumococcal-vaccine"></a>
 ### Pneumococcal vaccine
@@ -1526,7 +1540,7 @@ In patients referred for low IgA, the study related vaccine responses to IgG2 an
   - Children and adults with low IgA referred to an immunology clinic · Clinical history in relation to antibody response
 - Population · [Selective IgA deficiency](SETTINGS.md#iga)
 
-[All indexed observations](DICTIONARY.md#pt.pneumococcal-vaccine) · 5 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#pt.pneumococcal-vaccine) · 7 HOST · 2 PATHOGEN · 0 context
 
 <a id="tx-pt.tetanus"></a>
 ### Tetanus toxoid vaccination

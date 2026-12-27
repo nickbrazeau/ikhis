@@ -339,7 +339,7 @@ leap-teen	Noninfectious challenge	Functional challenge outcome	Whole person	-	-	
 lilac-correlation	-	Clinical association	Blood or serum	-	-	-	-	-
 lilac-infections	-	-	Clinical follow-up	Any infection	Trial adverse event	Viral	Therapy or care strategy	Within a randomized group
 lilac-joints	Assigned treatment or comparison	Clinical course	Joint	-	-	-	-	-
-lilac-registry	-	-	Airway	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Observational groups
+lilac-registry	-	-	Airway	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	As treated after randomization
 lilac-rna	Assigned treatment or comparison	Gene expression	Blood or serum	-	-	-	-	-
 lilac-skin	Assigned treatment or comparison	Multiple readouts	Blood with paired assessment	-	-	-	-	-
 lupus-adjustment	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Disease cohort under follow-up	Observational groups
@@ -1139,7 +1139,7 @@ cal-ust-vedo	-	-	Clinical follow-up	Health care use	Records, registry or codes	B
 cal-vedo-tnf	-	-	Clinical follow-up	Health care use	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 ipi-cd4	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
 ipi-multiple	Assigned treatment or comparison	Cellular activity	Blood or serum	-	-	-	-	-
-ipi-urinary	-	-	Clinical follow-up	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Observational groups
+ipi-urinary	-	-	Clinical follow-up	Symptomatic illness	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	As treated after randomization
 ipi-alone-records	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 ipi-combo-records	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
 vexas-tocilizumab	-	-	Clinical follow-up	Any infection	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Descriptive follow-up
@@ -1365,8 +1365,8 @@ isa-infection	-	-	Clinical follow-up	Serious or severe illness	Trial adverse eve
 elo-release	Cell or tissue assay	Cellular activity	Blood or serum	-	-	-	-	-
 elo-marrow	Reconstitution or replacement	Cell abundance	Bone marrow	-	-	-	-	-
 elo-upper	-	-	Clinical follow-up	Any infection	Trial adverse event	Syndrome without specified cause	Care after immune reconstitution	One series or uncontrolled exposure
-elo-infection	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized regimens or strategies
-elo-pneumonia	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	Randomized regimens or strategies
+elo-infection	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Broad infection grouping	Therapy or care strategy	As treated after randomization
+elo-pneumonia	-	-	Clinical follow-up	Burden or frequency	Trial adverse event	Syndrome without specified cause	Therapy or care strategy	As treated after randomization
 dara-hib	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
 carnk-initial	Treatment in clinical care	Response classification	Whole person	-	-	-	-	-
 carnk-signal	Treatment in clinical care	Multiple readouts	Blood or serum	-	-	-	-	-
@@ -1408,3 +1408,19 @@ aid-otitis	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syn
 higm4-switch	Functional test on a sample	Antibody amount or binding	Blood or serum	-	-	-	-	-
 higm4-sequences	Cell or tissue assay	Clonal composition	Blood or serum	-	-	-	-	-
 higm4-history	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Syndrome without specified cause	Clinical history or selected cases	Descriptive follow-up
+baff-long	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+baff-phase2-events	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+bliss-b-cells	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+bliss-old-titers	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+bliss-earlier	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+bliss-serious	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+bliss-severe	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+bliss52-infection	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	Randomized groups
+bliss-igg	Assigned treatment or comparison	Antibody amount or binding	Blood or serum	-	-	-	-	-
+baff-cytometry	Treatment in clinical care	Cell abundance	Blood or serum	-	-	-	-	-
+bliss-redistribution	Assigned treatment or comparison	Cell abundance	Blood or serum	-	-	-	-	-
+baff-pps	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+baff-breadth	Vaccine probe	Response classification	Blood or serum	-	-	-	-	-
+base-infections	-	-	Clinical follow-up	Serious or severe illness	Trial adverse event	Broad infection grouping	Therapy or care strategy	As treated after randomization
+bilag-infection	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups
+bilag-adjusted	-	-	Clinical follow-up	Serious or severe illness	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Observational groups

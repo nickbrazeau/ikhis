@@ -1122,6 +1122,25 @@
     "limit": "Airway symptoms can reflect the underlying condition. The trials used different reporting periods and case definitions. The pooled analysis reuses NAVIGATOR participants."
   },
   {
+    "id": "baff-trials",
+    "name": "Belimumab trials in lupus",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "baff-phase2-events",
+      "bliss52-infection",
+      "bliss-serious",
+      "bliss-severe",
+      "base-infections"
+    ],
+    "terms": [
+      "drug.belimumab",
+      "is.systemic-lupus-erythematosus"
+    ],
+    "who": "Adults with active lupus in four trials comparing added belimumab with added placebo.",
+    "comparison": "Each trial used its own follow-up interval. Use the two BLISS-76 rows together to distinguish serious events from high severity grades.",
+    "limit": "The two BLISS trials also contribute to one pooled blood analysis. BASE groups people by the treatment they received most often."
+  },
+  {
     "id": "bowel-therapy",
     "name": "Biologic treatment and inflammatory bowel disease",
     "group": "Immune-directed treatment",
@@ -1162,6 +1181,23 @@
     "who": "The populations include ulcerative colitis, Crohn disease and combined groups. Some entered at an initial treatment decision. Others were already receiving therapy or undergoing stool testing.",
     "comparison": "Separate a positive test, symptomatic illness and admission for infection. The randomized trial, treatment registries and claims studies differ in comparator, previous treatment and follow-up.",
     "limit": "Disease activity can influence drug selection, steroid exposure, testing and the admission decision. An analysis limited to tested patients cannot give incidence among all who started treatment."
+  },
+  {
+    "id": "bilag",
+    "name": "Biologic treatment in UK lupus care",
+    "group": "Immune-directed treatment",
+    "observations": [
+      "bilag-infection",
+      "bilag-adjusted"
+    ],
+    "terms": [
+      "drug.belimumab",
+      "drug.rituximab",
+      "is.systemic-lupus-erythematosus"
+    ],
+    "who": "People with lupus starting rituximab, belimumab or a new standard treatment.",
+    "comparison": "The registry describes people, recurring episodes and relative hazards during the first year.",
+    "limit": "Differences in case mix persist after adjustment. A person can contribute more than one event."
   },
   {
     "id": "checkpoint",

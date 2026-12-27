@@ -282,8 +282,8 @@ class AtlasTests(unittest.TestCase):
 
     def test_external_concepts_are_qualified(self):
         mapped = [t for t in self.terms.values() if t["mappings"]]
-        self.assertEqual(len(mapped), 363)
-        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 437)
+        self.assertEqual(len(mapped), 367)
+        self.assertEqual(sum(len(t["mappings"]) for t in mapped), 442)
         for term in self.terms.values():
             if term["type"] in ("cell or cell state", "tissue or compartment"):
                 self.assertTrue(term["mappings"])
@@ -332,13 +332,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (253, 1409, 732, 1048))
+                         (256, 1425, 743, 1054))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 698, "PATHOGEN": 597, "CONTEXT": 114})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 231)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 337)
-        self.assertEqual(len(self.data["registrations"]), 221)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 277)
+                         {"HOST": 707, "PATHOGEN": 604, "CONTEXT": 114})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 235)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 342)
+        self.assertEqual(len(self.data["registrations"]), 228)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 286)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
@@ -539,7 +539,7 @@ class AtlasTests(unittest.TestCase):
         found = re.findall(r"\]\(EVIDENCE.md#([a-z0-9.-]+)\)", index)
         expected = [k.lower() for k, v in self.obs.items() if v["arm"] == "PATHOGEN"]
         self.assertCountEqual(found, expected)
-        self.assertEqual(len(self.data["clinical"]), 80)
+        self.assertEqual(len(self.data["clinical"]), 82)
         for route in self.data["clinical"]:
             ids = route["observations"]
             self.assertEqual(self.obs[ids[0]]["arm"], "PATHOGEN")
@@ -612,6 +612,19 @@ class AtlasTests(unittest.TestCase):
                 data[name][0][field] = value
                 with self.assertRaisesRegex(ValueError, reason):
                     build.validate(data)
+
+    def test_plot_groups_and_percent_scale(self):
+        key = "bliss-serious"
+        self.assertEqual(len(self.data["plots"][key]["values"]), 3)
+        for groups in (["A", "B"], ["A", "B", "A"], ["A", "", "C"]):
+            data = copy.deepcopy(self.data)
+            data["plots"][key]["groups"] = groups
+            with self.assertRaisesRegex(ValueError, "distinct group"):
+                build.validate(data)
+        data = copy.deepcopy(self.data)
+        data["plots"][key]["values"] = ["275", "7.0", "7.3"]
+        with self.assertRaisesRegex(ValueError, "percentage scale"):
+            build.validate(data)
 
     def test_invalid_plot_values(self):
         for values in [["0.21", "6.10"], ["6.20", "0.21"]]:

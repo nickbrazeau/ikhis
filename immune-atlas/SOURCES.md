@@ -27,8 +27,10 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | APIPPRA | [38364839](#38364839) · [41576971](#41576971) |
 | APPLY-PNH | [38477987](#38477987) · [NCT04558918](#nct04558918) |
 | APPOINT-PNH | [38477987](#38477987) · [NCT04820530](#nct04820530) |
+| BEL-PHASE2 | [20039404](#20039404) · [19714604](#19714604) |
 | BLANTYRE-MENINGITIS | [12133656](#12133656) · [14670782](#14670782) |
 | BLANTYRE-PTB | [32102951](#32102951) · [34937802](#34937802) |
+| BLISS-76 | [22275291](#22275291) · [22707609](#22707609) · [22127708](#22127708) |
 | BMT-CTN-0201 | [23075175](#23075175) · [26409243](#26409243) · [31345792](#31345792) · [24982459](#24982459) · [27532508](#27532508) |
 | CADENZA | [35687757](#35687757) · [39091672](#39091672) |
 | COMMUNITY-2022 | [36103621](#36103621) · [36949041](#36949041) |
@@ -1274,6 +1276,30 @@ Lancet · [PMID 7909099](https://pubmed.ncbi.nlm.nih.gov/7909099/) · [DOI](http
 - Participant groups · Adults (study description)
 - Reported setting · United Kingdom
 - PubMed age headings · Aged · Middle Aged
+
+<a id="22707609"></a>
+### Chatham 2012 · 22707609
+
+**Effect of belimumab on vaccine antigen antibodies to influenza, pneumococcal, and tetanus vaccines in patients with systemic lupus erythematosus in the BLISS-76 trial.**
+
+J Rheumatol · [PMID 22707609](https://pubmed.ncbi.nlm.nih.gov/22707609/) · [DOI](https://doi.org/10.3899/jrheum.111587) · Abstract
+
+- Study · BLISS-76 · [Retention of earlier vaccine antibody responses](EVIDENCE.md#bliss-earlier)
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT00410384](#reg-nct00410384)
+
+<a id="28467293"></a>
+### Chatham 2017 · 28467293
+
+**A randomized, open-label study to investigate the effect of belimumab on pneumococcal vaccination in patients with active, autoantibody-positive systemic lupus erythematosus.**
+
+Lupus · [PMID 28467293](https://pubmed.ncbi.nlm.nih.gov/28467293/) · [DOI](https://doi.org/10.1177/0961203317703495) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5673008/) · Article and tables
+
+- Study · BEL-VACCINE · [Response to at least one of 23 pneumococcal serotypes](EVIDENCE.md#baff-pps) · [Response to at least 12 or at least 16 of 23 serotypes](EVIDENCE.md#baff-breadth)
+- Participant groups · Adults (study description)
+- Reported setting · United States
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT01597492](#reg-nct01597492)
 
 <a id="2230231"></a>
 ### Chen 1990 · 2230231
@@ -2752,6 +2778,19 @@ Influenza Other Respir Viruses · [PMID 22226319](https://pubmed.ncbi.nlm.nih.go
 - Participant groups · Adults (study description)
 - PubMed age headings · Adult · Middle Aged · Young Adult
 
+<a id="22127708"></a>
+### Furie 2011 · 22127708
+
+**A phase III, randomized, placebo-controlled study of belimumab, a monoclonal antibody that inhibits B lymphocyte stimulator, in patients with systemic lupus erythematosus.**
+
+Arthritis Rheum · [PMID 22127708](https://pubmed.ncbi.nlm.nih.gov/22127708/) · [DOI](https://doi.org/10.1002/art.30613) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5007058/) · Article and tables
+
+- Study · BLISS-76 · [At least one infection classified as serious](EVIDENCE.md#bliss-serious) · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT00410384](#reg-nct00410384)
+
 <a id="30645203"></a>
 ### Furie 2019 · 30645203
 
@@ -3750,6 +3789,18 @@ Int J Exerc Sci · [PMID 36158229](https://pubmed.ncbi.nlm.nih.gov/36158229/) ·
 
 - Study · PMID-36158229 · [Immediate changes in circulating cell counts](EVIDENCE.md#exercise-lymphocytes) · [Change in the CD16-positive CD14-dim monocyte subset during recovery](EVIDENCE.md#exercise-monocytes)
 - Participant groups · Adults (study description)
+
+<a id="20039404"></a>
+### Jacobi 2010 · 20039404
+
+**Effect of long-term belimumab treatment on B cells in systemic lupus erythematosus: extension of a phase II, double-blind, placebo-controlled, dose-ranging study.**
+
+Arthritis Rheum · [PMID 20039404](https://pubmed.ncbi.nlm.nih.gov/20039404/) · [DOI](https://doi.org/10.1002/art.27189) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2857977/) · Article and tables
+
+- Study · BEL-PHASE2 · [Counts of transitional, naive and memory B cells](EVIDENCE.md#baff-long)
+- Reported setting · United States
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT00071487](#reg-nct00071487)
 
 <a id="41718478"></a>
 ### Jacobs 2026 · 41718478
@@ -5819,6 +5870,19 @@ Clin Infect Dis · [PMID 29253089](https://pubmed.ncbi.nlm.nih.gov/29253089/) ·
 - PubMed age headings · Adolescent · Adult · Aged · Aged, 80 and over · Middle Aged · Young Adult
 - Registered studies · [NCT03139565](#reg-nct03139565)
 
+<a id="21296403"></a>
+### Navarra 2011 · 21296403
+
+**Efficacy and safety of belimumab in patients with active systemic lupus erythematosus: a randomised, placebo-controlled, phase 3 trial.**
+
+Lancet · [PMID 21296403](https://pubmed.ncbi.nlm.nih.gov/21296403/) · [DOI](https://doi.org/10.1016/s0140-6736%2810%2961354-2) · Abstract
+
+- Study · BLISS-52 · [Serious infections in a separate 52-week trial](EVIDENCE.md#bliss52-infection)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Aged · Middle Aged
+- Registered studies · [NCT00424476](#reg-nct00424476)
+
 <a id="nct03347279"></a>
 ### NAVIGATOR · NCT03347279
 
@@ -6126,6 +6190,18 @@ J Infect · [PMID 27394404](https://pubmed.ncbi.nlm.nih.gov/27394404/) · [DOI](
 - Participant groups · Adults (study description)
 - Reported setting · South Korea
 - PubMed age headings · Adult · Middle Aged · Young Adult
+
+<a id="35572992"></a>
+### Parodis 2022 · 35572992
+
+**Early Changes in B and Plasma Cell Subsets and Traditional Serological Markers as Predictors of SRI-4 Response to Therapy in Systemic Lupus Erythematosus.**
+
+Front Med (Lausanne) · [PMID 35572992](https://pubmed.ncbi.nlm.nih.gov/35572992/) · [DOI](https://doi.org/10.3389/fmed.2022.852162) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9096349/) · Article and tables
+
+- Study · BLISS-RESPONSE · [Time course of circulating memory B cells](EVIDENCE.md#bliss-redistribution)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT00410384](#reg-nct00410384) · [NCT01484496](#reg-nct01484496) · [NCT01345253](#reg-nct01345253)
 
 <a id="31874182"></a>
 ### Passerini 2020 · 31874182
@@ -6536,6 +6612,18 @@ J Clin Pharmacol · [PMID 34031890](https://pubmed.ncbi.nlm.nih.gov/34031890/) �
 - PubMed age headings · Aged, 80 and over
 - Registered studies · [NCT00973154](#reg-nct00973154)
 
+<a id="30593436"></a>
+### Ramsköld 2019 · 30593436
+
+**B cell alterations during BAFF inhibition with belimumab in SLE.**
+
+EBioMedicine · [PMID 30593436](https://pubmed.ncbi.nlm.nih.gov/30593436/) · [DOI](https://doi.org/10.1016/j.ebiom.2018.12.035) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6412067/) · Article and tables
+
+- Study · BAFF-SWEDEN · [Naive and switched memory cells during follow-up](EVIDENCE.md#baff-cytometry)
+- Participant groups · Adults (study description)
+- Reported setting · Sweden
+- PubMed age headings · Adult · Middle Aged
+
 <a id="40210411"></a>
 ### Ratjen 2025 · 40210411
 
@@ -6689,6 +6777,18 @@ Elife · [PMID 30044224](https://pubmed.ncbi.nlm.nih.gov/30044224/) · [DOI](htt
 - Participant groups · Infants and toddlers, Children and adolescents (study description)
 - Reported setting · Uganda
 - PubMed age headings · Child, Preschool
+
+<a id="38251591"></a>
+### Rodziewicz 2023 · 38251591
+
+**Early infection risk in patients with systemic lupus erythematosus treated with rituximab or belimumab from the British Isles Lupus Assessment Group Biologics Register (BILAG-BR): a prospective longitudinal study.**
+
+Lancet Rheumatol · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/) · [DOI](https://doi.org/10.1016/s2665-9913%2823%2900091-7) · Abstract
+
+- Study · BILAG-BR · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection) · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adult · Middle Aged · Child, Preschool
 
 <a id="1704852"></a>
 ### Roesler 1991 · 1704852
@@ -7309,6 +7409,18 @@ Cancer Res · [PMID 27216195](https://pubmed.ncbi.nlm.nih.gov/27216195/) · [DOI
 - PubMed age headings · Adult
 - Registered studies · [NCT00715104](#reg-nct00715104)
 
+<a id="38279368"></a>
+### Sheikh 2021 · 38279368
+
+**Mortality and adverse events of special interest with intravenous belimumab for adults with active, autoantibody-positive systemic lupus erythematosus (BASE): a multicentre, double-blind, randomised, placebo-controlled, phase 4 trial.**
+
+Lancet Rheumatol · [PMID 38279368](https://pubmed.ncbi.nlm.nih.gov/38279368/) · [DOI](https://doi.org/10.1016/s2665-9913%2820%2930355-6) · Abstract
+
+- Study · BASE-BEL · [Serious infections during treatment](EVIDENCE.md#base-infections)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- Registered studies · [NCT01705977](#reg-nct01705977)
+
 <a id="26261239"></a>
 ### Sicre de Fontbrune 2015 · 26261239
 
@@ -7686,6 +7798,20 @@ Ann Allergy Asthma Immunol · [PMID 42425271](https://pubmed.ncbi.nlm.nih.gov/42
 - Participant groups · Infants and toddlers, Adults, Older adults (study description)
 - Reported setting · United States
 - PubMed age headings · Adolescent · Adult · Aged · Middle Aged · Child · Child, Preschool · Infant · Young Adult
+
+<a id="22275291"></a>
+### Stohl 2012 · 22275291
+
+**Belimumab reduces autoantibodies, normalizes low complement levels, and reduces select B cell populations in patients with systemic lupus erythematosus.**
+
+Arthritis Rheum · [PMID 22275291](https://pubmed.ncbi.nlm.nih.gov/22275291/) · [DOI](https://doi.org/10.1002/art.34400) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3350827/) · Article and tables
+
+- Study · BLISS-76 · [Total, naive and memory B-cell changes](EVIDENCE.md#bliss-b-cells) · [Change in IgG against pneumococcal serotype 14](EVIDENCE.md#bliss-old-titers)
+- Study · BLISS-SEROLOGY · [Change in total IgG](EVIDENCE.md#bliss-igg)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT00410384](#reg-nct00410384) · [NCT00424476](#reg-nct00424476)
 
 <a id="11369627"></a>
 ### Storek 2001 · 11369627
@@ -8349,6 +8475,19 @@ RMD Open · [PMID 34001647](https://pubmed.ncbi.nlm.nih.gov/34001647/) · [DOI](
 - Reported setting · Multi-country
 - PubMed age headings · Adult
 - Registered studies · [NCT01213641](#reg-nct01213641)
+
+<a id="19714604"></a>
+### Wallace 2009 · 19714604
+
+**A phase II, randomized, double-blind, placebo-controlled, dose-ranging study of belimumab in patients with active systemic lupus erythematosus.**
+
+Arthritis Rheum · [PMID 19714604](https://pubmed.ncbi.nlm.nih.gov/19714604/) · [DOI](https://doi.org/10.1002/art.24699) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC2758229/) · Article and tables
+
+- Study · BEL-PHASE2 · [At least one serious infection](EVIDENCE.md#baff-phase2-events)
+- Participant groups · Adults (study description)
+- Reported setting · Multi-country
+- PubMed age headings · Adult · Middle Aged
+- Registered studies · [NCT00071487](#reg-nct00071487)
 
 <a id="24982459"></a>
 ### Waller 2014 · 24982459
@@ -9167,6 +9306,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Multi-country
 - Linked reports · [22865266](#22865266) · [23253957](#23253957) · [NCT00065442](#nct00065442)
 
+<a id="reg-nct00071487"></a>
+### [NCT00071487](https://clinicaltrials.gov/study/NCT00071487) · Safety and Efficacy Study of LymphoStat-B (Belimumab) in Subjects With Systemic Lupus Erythematosus (SLE)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 65 Years
+- Registry location summary · Multi-country
+- Linked reports · [19714604](#19714604) · [20039404](#20039404)
+
 <a id="reg-nct00075816"></a>
 ### [NCT00075816](https://clinicaltrials.gov/study/NCT00075816) · Peripheral Blood Stem Cell Transplant vs Bone Marrow Transplant in Individuals With Hematologic Cancers (BMT CTN 0201)
 
@@ -9237,6 +9384,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [25705822](#25705822) · [29097103](#29097103) · [33592205](#33592205) · [NCT00329784](#nct00329784)
 
+<a id="reg-nct00410384"></a>
+### [NCT00410384](https://clinicaltrials.gov/study/NCT00410384) · A Study of Belimumab in Subjects With Systemic Lupus Erythematosus
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [22127708](#22127708) · [22275291](#22275291) · [22707609](#22707609) · [35572992](#35572992)
+
 <a id="reg-nct00412360"></a>
 ### [NCT00412360](https://clinicaltrials.gov/study/NCT00412360) · Single vs Double Umbilical Cord Blood Transplants in Children With High Risk Leukemia and Myelodysplasia (BMT CTN 0501)
 
@@ -9252,6 +9407,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · From 18 Years
 - Registry location summary · Multi-country
 - Linked reports · [25795907](#25795907)
+
+<a id="reg-nct00424476"></a>
+### [NCT00424476](https://clinicaltrials.gov/study/NCT00424476) · A Study of Belimumab in Subjects With Systemic Lupus Erythematosus (SLE)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [21296403](#21296403) · [22275291](#22275291)
 
 <a id="reg-nct00465985"></a>
 ### [NCT00465985](https://clinicaltrials.gov/study/NCT00465985) · Efficacy, Safety, and Tolerability of ACZ885 in Patients With Muckle-Wells Syndrome
@@ -9548,6 +9711,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [28196255](#28196255)
 
+<a id="reg-nct01345253"></a>
+### [NCT01345253](https://clinicaltrials.gov/study/NCT01345253) · GSK1550188 A 52 Week Study of Belimumab Versus Placebo in the Treatment of Subjects With Systemic Lupus Erythematosus (SLE) Located in Northeast Asia
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [35572992](#35572992)
+
 <a id="reg-nct01359150"></a>
 ### [NCT01359150](https://clinicaltrials.gov/study/NCT01359150) · A Study To Assess the Immune Response Following Administration Of Influenza and Pneumococcal Vaccines To Subjects With Rheumatoid Arthritis Receiving CP-690,550 Or Placebo
 
@@ -9634,6 +9805,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · United Kingdom
 - Linked reports · [34935183](#34935183)
 
+<a id="reg-nct01484496"></a>
+### [NCT01484496](https://clinicaltrials.gov/study/NCT01484496) · A Study of Belimumab Administered Subcutaneously in Subjects With Systemic Lupus Erythematosus (SLE)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [35572992](#35572992)
+
 <a id="reg-nct01548404"></a>
 ### [NCT01548404](https://clinicaltrials.gov/study/NCT01548404) · Study of Dupilumab in Adult Patients With Extrinsic Moderate-to-Severe Atopic Dermatitis
 
@@ -9658,6 +9837,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Registry location summary · Bangladesh
 - Linked reports · [29396217](#29396217) · [30963177](#30963177)
 
+<a id="reg-nct01597492"></a>
+### [NCT01597492](https://clinicaltrials.gov/study/NCT01597492) · A Study to Evaluate the Effect of Belimumab on Vaccine Responses in Subjects With Systemic Lupus Erythematosus (SLE)
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · United States
+- Linked reports · [28467293](#28467293)
+
 <a id="reg-nct01610414"></a>
 ### [NCT01610414](https://clinicaltrials.gov/study/NCT01610414) · Study to Evaluate Efficacy, Safety, and Immunogenicity of GlaxoSmithKline (GSK) Biologicals' Herpes Zoster Vaccine GSK1437173A
 
@@ -9681,6 +9868,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 30 Years – 69 Years
 - Registry location summary · United States
 - Linked reports · [29933369](#29933369)
+
+<a id="reg-nct01705977"></a>
+### [NCT01705977](https://clinicaltrials.gov/study/NCT01705977) · Belimumab Assessment of Safety in SLE
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Multi-country
+- Linked reports · [38279368](#38279368)
 
 <a id="reg-nct01739361"></a>
 ### [NCT01739361](https://clinicaltrials.gov/study/NCT01739361) · Acetaminophen for the Reduction of Oxidative Injury in Severe Sepsis

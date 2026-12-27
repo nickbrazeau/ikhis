@@ -73,7 +73,7 @@ function plot(o) {
   const p = plots[o.id];
   if (!p) return "";
   const vals = p.values.map(x => Number(x.replaceAll(",", "")));
-  const max = p.label.endsWith("%") ? 100 : Math.max(...vals);
+  const max = p.label.includes("%") ? 100 : Math.max(...vals);
   return `<figure class="mini"><figcaption>${esc(p.label)}</figcaption>
     ${join(p.groups, (g,i) => `<div class="bar">
       <span>${esc(g)}</span><i aria-hidden="true"><i style="width:${100*vals[i]/max}%"></i></i><b>${esc(p.values[i])}</b>

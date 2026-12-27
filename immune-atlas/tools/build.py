@@ -603,12 +603,16 @@ def validate(data):
                         f"{k} previous extraction points to a different paper")
     for key, plot in data["plots"].items():
         require(key in obs and plot.get("label"), f"Invalid plot {key}")
-        require(len(plot["groups"]) == len(plot["values"]) == 2, f"{key} expects two groups")
+        groups = plot["groups"]
+        require(2 <= len(groups) == len(plot["values"]) and len(set(groups)) == len(groups)
+                and all(g.strip() for g in groups), f"{key} needs one value per distinct group")
         estimates = re.findall(r"\d+(?:,\d{3})*(?:\.\d+)?", obs[key]["estimate"])
         for value in plot["values"]:
             require(value in estimates, f"{key} plotted value or order disagrees with estimate")
             estimates = estimates[estimates.index(value) + 1:]
-        require(any(float(v.replace(",", "")) > 0 for v in plot["values"]), f"{key} empty plot")
+        top = max(float(v.replace(",", "")) for v in plot["values"])
+        require(top > 0, f"{key} empty plot")
+        require("%" not in plot["label"] or top <= 100, f"{key} outside percentage scale")
     require({o["source"] for o in obs.values()} == set(sources), "Unreferenced study")
     require({e["family"] for e in entries.values()} == set(fam), "Family coverage mismatch")
     used = set()

@@ -154,6 +154,7 @@
     "name": "Clinical comparison",
     "meaning": "The basis of comparison for this outcome. Randomization can assign a preventive intervention or treatment while exposure occurs naturally.",
     "values": [
+      "As treated after randomization",
       "Crossover periods",
       "Descriptive follow-up",
       "Marker association",

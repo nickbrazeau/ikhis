@@ -944,5 +944,42 @@
       "23.9",
       "43.6"
     ]
+  },
+  "bliss-serious": {
+    "label": "Serious infection (%)",
+    "groups": [
+      "Placebo",
+      "Lower dose",
+      "Higher dose"
+    ],
+    "values": [
+      "5.8",
+      "7.0",
+      "7.3"
+    ]
+  },
+  "bliss-severe": {
+    "label": "Grade 3 or 4 infection (%)",
+    "groups": [
+      "Placebo",
+      "Lower dose",
+      "Higher dose"
+    ],
+    "values": [
+      "4.0",
+      "3.0",
+      "2.6"
+    ]
+  },
+  "base-infections": {
+    "label": "Serious infection (%)",
+    "groups": [
+      "Belimumab",
+      "Placebo"
+    ],
+    "values": [
+      "3.75",
+      "4.10"
+    ]
   }
 }

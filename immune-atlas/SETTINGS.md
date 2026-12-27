@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-The 103 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
+The 105 profiles below describe how participants entered each study, which comparisons the study supports and what remains uncertain. Each clinical observation has one primary location here. Patients can have several conditions and a study can appear in multiple profiles. Totals count observations, not distinct people or independent studies.
 
 Use the [clinical examples](CLINICAL.md) to work back from an event or the [follow-up guide](FOLLOWUP.md) to check whether a measurement preceded it.
 
@@ -24,7 +24,7 @@ Use the [clinical examples](CLINICAL.md) to work back from an event or the [foll
 
 ## Immune-directed treatment
 
-[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
+[Allergen exposure, avoidance and immunotherapy](#allergy) · [Asthma, rhinitis and nasal polyps during TSLP treatment](#airway-tslp) · [Belimumab trials in lupus](#baff-trials) · [Biologic treatment and inflammatory bowel disease](#bowel-therapy) · [Biologic treatment in UK lupus care](#bilag) · [Cancer therapy and treatment of inflammatory complications](#checkpoint) · [Cold agglutinin disease during therapy](#cold-agglutinin) · [Elotuzumab combinations in myeloma](#myeloma-elotuzumab) · [Immune intervention during cancer care](#malignancy) · [Maintenance treatment for multiple sclerosis](#ms-treatment) · [Myeloma during CD38-directed therapy](#cd38) · [Persistent anemia during treatment for PNH](#pnh-anemia) · [Supportive care during chemotherapy for breast cancer](#chemotherapy) · [Systemic therapy for psoriasis](#psoriasis) · [Systemic treatment for atopic dermatitis](#eczema-systemic) · [Targeted treatment in distinct inflammatory conditions](#inflammatory-trials) · [Terminal complement inhibition in clinical care](#complement-treatment) · [Testing before immunomodulatory therapy](#screening) · [Therapy for rheumatoid arthritis and related conditions](#rheumatoid) · [Topical care in eczema and vitiligo](#topical)
 
 ## Chronic disease and surgery
 
@@ -1097,6 +1097,25 @@ Questions · [Bronchial inflammation and epithelial integrity](ATLAS.md#airway-c
 - NCT01405963 · [Participants with reported nasopharyngitis](EVIDENCE.md#amg-illness)
 - NCT04851964 · [Participants with reported nasopharyngitis and other upper respiratory diagnoses](EVIDENCE.md#waypoint-respiratory)
 
+<a id="baff-trials"></a>
+### Belimumab trials in lupus
+
+Adults with active lupus in four trials comparing added belimumab with added placebo.
+
+**Comparison** — Each trial used its own follow-up interval. Use the two BLISS-76 rows together to distinguish serious events from high severity grades.
+
+**Limits** — The two BLISS trials also contribute to one pooled blood analysis. BASE groups people by the treatment they received most often.
+
+Dictionary · [Belimumab](DICTIONARY.md#drug.belimumab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+- BEL-PHASE2 · [At least one serious infection](EVIDENCE.md#baff-phase2-events)
+- BLISS-52 · [Serious infections in a separate 52-week trial](EVIDENCE.md#bliss52-infection)
+- BLISS-76 · [At least one infection classified as serious](EVIDENCE.md#bliss-serious)
+- BLISS-76 · [At least one grade 3 or 4 infection](EVIDENCE.md#bliss-severe)
+- BASE-BEL · [Serious infections during treatment](EVIDENCE.md#base-infections)
+
 <a id="bowel-therapy"></a>
 ### Biologic treatment and inflammatory bowel disease
 
@@ -1132,6 +1151,22 @@ Questions · [Immune cells in the colon](ATLAS.md#gut-trafficking) · [Responses
 - CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-tnf)
 - CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-ust-vedo)
 - CA-IBD · [Infections requiring admission, excluding intra-abdominal and perianal abscesses](EVIDENCE.md#cal-vedo-tnf)
+
+<a id="bilag"></a>
+### Biologic treatment in UK lupus care
+
+People with lupus starting rituximab, belimumab or a new standard treatment.
+
+**Comparison** — The registry describes people, recurring episodes and relative hazards during the first year.
+
+**Limits** — Differences in case mix persist after adjustment. A person can contribute more than one event.
+
+Dictionary · [Belimumab](DICTIONARY.md#drug.belimumab) · [Rituximab](DICTIONARY.md#drug.rituximab) · [Systemic lupus erythematosus](DICTIONARY.md#is.systemic-lupus-erythematosus)
+
+Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+- BILAG-BR · [Serious infection episodes and people affected](EVIDENCE.md#bilag-infection)
+- BILAG-BR · [Relative hazards of serious infection in clinical care](EVIDENCE.md#bilag-adjusted)
 
 <a id="checkpoint"></a>
 ### Cancer therapy and treatment of inflammatory complications

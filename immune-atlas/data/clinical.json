@@ -1067,5 +1067,30 @@
       "aid-sequence",
       "aid-centers"
     ]
+  },
+  {
+    "id": "serious-intensity",
+    "name": "Serious events and severity grades in lupus",
+    "entry": "baff-subsets",
+    "start": "Why do counts of serious and severe infections differ in the same trial?",
+    "reading": "The trial reported both classifications. Read the two rows against a common safety population, then compare them with the blood subsets. The table does not say which participants appear in both rows.",
+    "observations": [
+      "bliss-serious",
+      "bliss-severe",
+      "bliss-b-cells"
+    ]
+  },
+  {
+    "id": "bilag",
+    "name": "Recurrent infection during lupus care",
+    "entry": "baff-safety",
+    "start": "How many people account for the episodes recorded in the registry?",
+    "reading": "Clinical follow-up can count several infections in one person. Compare the registry estimate with the as-treated trial difference and keep the pooled antibody result separate.",
+    "observations": [
+      "bilag-infection",
+      "bilag-adjusted",
+      "base-infections",
+      "bliss-igg"
+    ]
   }
 ]

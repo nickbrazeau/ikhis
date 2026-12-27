@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-698 HOST · 597 PATHOGEN · 114 CONTEXT
+707 HOST · 604 PATHOGEN · 114 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -14684,6 +14684,186 @@ Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 
 [Measurement index and dictionary terms](MEASURES.md#higm4-sequences)
 
+<a id="baff-long"></a>
+### baff-long · Counts of transitional, naive and memory B cells
+
+**Median counts fell 88% for naive cells, 75% for transitional cells and 52% for unswitched memory cells. Switched memory cells were relatively preserved.** Within-person comparisons with varying samples. No confidence interval for these medians.
+
+- Mechanistic substudy with treatment continuation and crossover · Two New York centers in the phase 2 lupus trial · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Change relative to the start of belimumab, including reset baselines for placebo recipients who switched
+- Denominator — 17 of 21 substudy participants retained. Cytometry was available in 15 at baseline and 12 on day 532.
+- Window — Day 532 of exposure
+- Limits — This is the extended treatment series. The first randomized year and the extension have different comparators.
+
+[Jacobi 2010](SOURCES.md#20039404) · BEL-PHASE2 · [PMID 20039404](https://pubmed.ncbi.nlm.nih.gov/20039404/)
+
+Article and tables · Methods on patients and statistical analyses, Figures 5–6 and B-cell subset results
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets)
+
+[Measurement index and dictionary terms](MEASURES.md#baff-long)
+
+<a id="bliss-b-cells"></a>
+### bliss-b-cells · Total, naive and memory B-cell changes
+
+**Median CD20-positive B-cell counts fell 55–58% with belimumab by week 76. Naive cells fell early. The memory population increased, peaked at week 8 and then moved back toward baseline.** P &lt; 0.001 for the reported total B-cell reductions. Changes in the memory subset varied with visit.
+
+- Double-blind randomized trial with standard therapy in all groups · Adults with active, autoantibody-positive lupus in BLISS-76 · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — Two belimumab groups compared with placebo and with their own baseline
+- Denominator — BLISS-76 enrolled 819 treated participants. The number with samples varies by visit.
+- Window — Weeks 8 through 76
+- Limits — Memory was defined by CD20 and CD27, without splitting switched from unswitched cells. A transient rise in blood does not distinguish movement from growth.
+
+[Stohl 2012](SOURCES.md#22275291) · BLISS-76 · [PMID 22275291](https://pubmed.ncbi.nlm.nih.gov/22275291/)
+
+Article and tables · Figures 2A and 3, cellular subset results for BLISS-76 alone
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss-b-cells)
+
+<a id="bliss-old-titers"></a>
+### bliss-old-titers · Change in IgG against pneumococcal serotype 14
+
+**Mean changes for serotype 14 were −8.70%, −1.20% and −10.10% in that order. Median changes were −10.37%, 0.00% and −10.26%.** Standard errors of the mean changes were 6.49, 4.04 and 5.10 percentage points.
+
+- Double-blind randomized trial with standard therapy in all groups · Adults with active, autoantibody-positive lupus in BLISS-76 · Serum after earlier immunization
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Previously immunized within five years without revaccination during follow-up
+- Denominator — Table 3 has 26, 27 and 22 available in placebo, lower and higher belimumab groups. The narrative lists 28 in the middle group.
+- Window — Baseline to week 52
+- Limits — Use the table denominator for this result. One serotype illustrates maintenance and cannot describe a new vaccine response or infection protection.
+
+[Stohl 2012](SOURCES.md#22275291) · BLISS-76 · [PMID 22275291](https://pubmed.ncbi.nlm.nih.gov/22275291/)
+
+Article and tables · Table 3, pneumococcus 14 row and footnotes, compared with vaccine substudy results
+
+Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss-old-titers)
+
+<a id="bliss-earlier"></a>
+### bliss-earlier · Retention of earlier vaccine antibody responses
+
+**The report found no reduction in the share retaining responses to the three vaccine antigen groups with belimumab. Responses to influenza vaccination during follow-up were often lower in a small separate subset.** Qualitative summary. The two groups of observations differ in timing and size.
+
+- Double-blind randomized trial with standard therapy in all groups · Adults with active, autoantibody-positive lupus in BLISS-76 · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Belimumab or placebo added to standard therapy
+- Denominator — Previously immunized BLISS-76 subset. The abstract omits antigen-specific denominators.
+- Window — Week 52 after baseline, with pneumococcal or tetanus vaccination in the previous five years or influenza vaccination within one year
+- Limits — This report revisits the BLISS-76 substudy. The pneumococcal results overlap with the table in the biomarker paper.
+
+[Chatham 2012](SOURCES.md#22707609) · BLISS-76 · [PMID 22707609](https://pubmed.ncbi.nlm.nih.gov/22707609/)
+
+Abstract · Abstract, vaccine histories, maintenance and vaccinations during treatment
+
+Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss-earlier)
+
+<a id="bliss-igg"></a>
+### bliss-igg · Change in total IgG
+
+**Median total IgG changed by −2.5%, −13.8% and −15.3%, respectively.** P &lt; 0.001 for each active group compared with placebo.
+
+- Pooled analysis of two randomized trials · BLISS-52 and BLISS-76 participants with paired samples · Serum
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Antibody amount or binding · Blood or serum
+- Comparison — Placebo, lower and higher belimumab groups, all receiving usual care
+- Denominator — 1,319 participants with IgG measurements in the pooled analysis of 1,684 treated adults
+- Window — Baseline to week 52
+- Limits — The pooled sample is larger than the previously vaccinated subgroup. A change in total IgG cannot establish a change for each antibody specificity.
+
+[Stohl 2012](SOURCES.md#22275291) · BLISS-SEROLOGY · [PMID 22275291](https://pubmed.ncbi.nlm.nih.gov/22275291/)
+
+Article and tables · Table 2, IgG row and footnote. See also Figure 1A
+
+Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss-igg)
+
+<a id="baff-cytometry"></a>
+### baff-cytometry · Naive and switched memory cells during follow-up
+
+**Naive B cells decreased by month three. The investigators detected no decline in switched memory B cells and no significant change in plasmablasts.** Reported P = 0.72 for plasmablasts. Multiple cell populations were tested.
+
+- Longitudinal mass cytometry study · Patients with lupus starting belimumab in clinical care at Karolinska University Hospital · Peripheral blood
+- Index · Immunomodulatory therapy · Treatment in clinical care · Cell abundance · Blood or serum
+- Comparison — Changes during treatment compared with pretreatment samples
+- Denominator — 23 patients enrolled. Sample availability varied over time.
+- Window — First follow-up at three months, with cellular profiles over as long as three years
+- Limits — Treatment was selected in care. The switched subset is narrower than the total memory population in BLISS-76.
+
+[Ramsköld 2019](SOURCES.md#30593436) · BAFF-SWEDEN · [PMID 30593436](https://pubmed.ncbi.nlm.nih.gov/30593436/)
+
+Article and tables · Table 1 and Figure 2C, E and G, cell subset results
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets)
+
+[Measurement index and dictionary terms](MEASURES.md#baff-cytometry)
+
+<a id="bliss-redistribution"></a>
+### bliss-redistribution · Time course of circulating memory B cells
+
+**Median changes in responders versus nonresponders were +92.0% versus +66.7% at week 8, +60.0% versus +49.5% at week 24 and +14.3% versus +16.7% at week 52.** P = 0.002, 0.033 and 0.988 at the three visits. Multiple populations and time points were examined.
+
+- Post hoc analysis pooling randomized groups by later lupus response · Participants from BLISS-76, BLISS-SC and BLISS Northeast Asia · Peripheral blood
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell abundance · Blood or serum
+- Comparison — People meeting or missing the response criterion, including treatment and placebo groups
+- Denominator — 1,712 included across three studies. 818 met the SRI-4 lupus response criterion at week 52.
+- Window — Change from baseline at weeks 8, 24 and 52
+- Limits — Patients were not assigned to response groups. The later classification concerns lupus activity, not infection. The dataset includes BLISS-76 again.
+
+[Parodis 2022](SOURCES.md#35572992) · BLISS-RESPONSE · [PMID 35572992](https://pubmed.ncbi.nlm.nih.gov/35572992/)
+
+Article and tables · Table 1 and Figure 1B, pooled responder analysis
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss-redistribution)
+
+<a id="baff-pps"></a>
+### baff-pps · Response to at least one of 23 pneumococcal serotypes
+
+**32/33 (97.0%) and 40/41 (97.6%) met the primary definition. A response required a twofold rise or at least 0.6 µg/mL when baseline was below quantification.** Observed as-treated proportions, with five randomized participants outside these denominators.
+
+- Open randomized comparison of pneumococcal vaccine timing · Adults with lupus at 13 US centers · Serum after polysaccharide vaccination
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Vaccination before belimumab or during week 24 of therapy
+- Denominator — 79 randomized, 34 and 45 per group. Observed response in 33 and 41, respectively.
+- Window — Four weeks after vaccination
+- Limits — One response was enough to meet the endpoint. Both groups received treatment and the interval from enrollment differed.
+
+[Chatham 2017](SOURCES.md#28467293) · BEL-VACCINE · [PMID 28467293](https://pubmed.ncbi.nlm.nih.gov/28467293/)
+
+Article and tables · Primary endpoint definition and Figure 2, observed as-treated population
+
+Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#baff-pps)
+
+<a id="baff-breadth"></a>
+### baff-breadth · Response to at least 12 or at least 16 of 23 serotypes
+
+**27/33 (81.8%) and 32/41 (78.0%) responded to at least 12 types. At least 16 responses occurred in 25/33 (75.8%) and 26/41 (63.4%).** Post hoc thresholds in small groups. No equivalence test.
+
+- Open randomized comparison of pneumococcal vaccine timing · Adults with lupus at 13 US centers · Serum after polysaccharide vaccination
+- Index · Immunomodulatory therapy · Vaccine probe · Response classification · Blood or serum
+- Comparison — Vaccination before belimumab or during week 24 of therapy
+- Denominator — 79 randomized, 34 and 45 per group. Observed response in 33 and 41, respectively.
+- Window — Four weeks after vaccination
+- Limits — Both cutoffs reuse the same responses. The serotype count is an antibody measure and does not count clinical infections.
+
+[Chatham 2017](SOURCES.md#28467293) · BEL-VACCINE · [PMID 28467293](https://pubmed.ncbi.nlm.nih.gov/28467293/)
+
+Article and tables · Results surrounding Figure 2, post hoc breadth cutoffs
+
+Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine)
+
+[Measurement index and dictionary terms](MEASURES.md#baff-breadth)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -19734,7 +19914,7 @@ Questions · [Sources of a tissue interferon response](ATLAS.md#interferon-sourc
 **Upper respiratory tract infection was listed in 2/64 versus 6/56 participants. Nasopharyngitis was listed in 3/64 versus 2/56.** Descriptive result. No interval was extracted.
 
 - Registry safety report for the randomized trial · Adults with systemic lupus in part A of LILAC · Reported nonserious adverse events
-- Index · Immunomodulatory therapy · Airway · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Index · Immunomodulatory therapy · Airway · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · As treated after randomization
 - Comparison — Principal litifilimab group versus placebo by treatment received
 - Denominator — 64 versus 56 in safety groups EG003 and EG000
 - Window — Through week 36 in part A
@@ -26018,7 +26198,7 @@ Questions · [Clinical and endoscopic remission in Crohn’s disease](ATLAS.md#c
 **One person in the monotherapy group and none in the combination group had a reported urinary infection. The single event was grade 3 or 4.** One of nine versus zero of ten. No precise comparison is possible.
 
 - Randomized open-label trial with a safety analysis by treatment received · Adults with advanced melanoma after progression on PD-1 blockade, studied at four US institutions. · Clinical follow-up
-- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Observational groups
+- Index · Immunomodulatory therapy · Clinical follow-up · Symptomatic illness · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · As treated after randomization
 - Comparison — Groups by treatment received among 20 randomized participants
 - Denominator — 19 receiving therapy, nine with ipilimumab alone and ten with ipilimumab plus nivolumab
 - Window — Trial safety observation during treatment and follow-up
@@ -28168,7 +28348,7 @@ Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.
 **267 of 318 (84%) versus 239 of 317 (75%). Event rates were 199 versus 185 per 100 person-years.** No event-rate contrast interval in the table.
 
 - Open-label randomized comparison with long-term safety follow-up · Patients with previously treated relapsed or refractory myeloma in ELOQUENT-2 · Trial safety records
-- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized regimens or strategies
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Broad infection grouping · Therapy or care strategy · As treated after randomization
 - Comparison — Lenalidomide and dexamethasone with versus without elotuzumab
 - Denominator — 646 randomized. The safety analysis concerns 318 and 317 treated, with 746.70 and 543.77 person-years respectively.
 - Window — Final October 2018 cutoff, minimum study follow-up 70.6 months
@@ -28190,7 +28370,7 @@ Questions · [Antibody engagement, marrow recovery and clinical exposure](ATLAS.
 **69 of 318 (22%) versus 51 of 317 (16%). Event rates were 13 versus 12 per 100 person-years.** No event-rate contrast interval in the table.
 
 - Open-label randomized comparison with long-term safety follow-up · Patients with previously treated relapsed or refractory myeloma in ELOQUENT-2 · Trial safety records
-- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · Randomized regimens or strategies
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Trial adverse event · Syndrome without specified cause · Therapy or care strategy · As treated after randomization
 - Comparison — Lenalidomide and dexamethasone with versus without elotuzumab
 - Denominator — 646 randomized. The safety analysis concerns 318 and 317 treated, with 746.70 and 543.77 person-years respectively.
 - Window — Final October 2018 cutoff, minimum study follow-up 70.6 months
@@ -28549,6 +28729,160 @@ Clinical setting · [Class-switch defect reported as HIGM4](SETTINGS.md#higm4)
 Questions · [Antibody class and sequence diversity](ATLAS.md#switch-diversity)
 
 [Measurement index and dictionary terms](MEASURES.md#higm4-history)
+
+<a id="baff-phase2-events"></a>
+### baff-phase2-events · At least one serious infection
+
+**Serious infections were reported for 5.1% with belimumab and 3.5% with placebo.** Descriptive percentages from the full safety table.
+
+- Mechanistic substudy with treatment continuation and crossover · Two New York centers in the phase 2 lupus trial · Clinical adverse-event reporting
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Pooled active groups versus placebo, each with standard therapy
+- Denominator — 336 belimumab recipients across three groups and 113 placebo recipients
+- Window — 52-week randomized period
+- Limits — The participants contributing late blood samples were a small subset of the parent trial. The clinical window ends before day 532.
+
+[Wallace 2009](SOURCES.md#19714604) · BEL-PHASE2 · [PMID 19714604](https://pubmed.ncbi.nlm.nih.gov/19714604/)
+
+Article and tables · Table 3, serious infection row and safety results
+
+Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets)
+
+[Measurement index and dictionary terms](MEASURES.md#baff-phase2-events)
+
+<a id="bliss-serious"></a>
+### bliss-serious · At least one infection classified as serious
+
+**16/275 (5.8%), 19/271 (7.0%) and 20/273 (7.3%) had at least one serious infection.** Safety counts without a reported interval for between-group differences.
+
+- Double-blind randomized trial with standard therapy in all groups · Adults with active, autoantibody-positive lupus in BLISS-76 · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Placebo, lower and higher belimumab groups, all receiving usual care
+- Denominator — 275, 271 and 273 participants in the three groups
+- Window — 76 weeks
+- Limits — Seriousness and severity were separate fields in the same table. Adding them could count a person twice.
+
+[Furie 2011](SOURCES.md#22127708) · BLISS-76 · [PMID 22127708](https://pubmed.ncbi.nlm.nih.gov/22127708/)
+
+Article and tables · Table 3, at least one serious infection adverse event
+
+Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss-serious)
+
+<a id="bliss-severe"></a>
+### bliss-severe · At least one grade 3 or 4 infection
+
+**11/275 (4.0%), 8/271 (3.0%) and 7/273 (2.6%) had an infection graded severe.** Small counts with no formal comparison in this table.
+
+- Double-blind randomized trial with standard therapy in all groups · Adults with active, autoantibody-positive lupus in BLISS-76 · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Placebo, lower and higher belimumab groups, all receiving usual care
+- Denominator — 275, 271 and 273 participants in the three groups
+- Window — 76 weeks
+- Limits — The numerical order differs from that for serious infection. The table does not give joint counts or establish a benefit on either endpoint.
+
+[Furie 2011](SOURCES.md#22127708) · BLISS-76 · [PMID 22127708](https://pubmed.ncbi.nlm.nih.gov/22127708/)
+
+Article and tables · Table 3, severe infection row and grade footnote
+
+Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+Questions · [Which B cells change during BAFF inhibition?](ATLAS.md#baff-subsets) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss-severe)
+
+<a id="bliss52-infection"></a>
+### bliss52-infection · Serious infections in a separate 52-week trial
+
+**The corresponding counts were 17/287 (6%), 22/288 (8%) and 13/290 (4%).** Reported rounded percentages, with no contrast interval in the abstract.
+
+- Double-blind randomized trial with standard treatment in each group · Adults with active lupus in BLISS-52 · Clinical safety reporting
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — Placebo, lower and higher belimumab groups, all receiving usual care
+- Denominator — 865 treated of 867 assigned. The abstract gives 287 placebo, 288 lower-dose and 290 higher-dose participants.
+- Window — 52 weeks
+- Limits — This trial contributed to the pooled immunoglobulin analysis. Its participants did not contribute to the BLISS-76 cytometry results.
+
+[Navarra 2011](SOURCES.md#21296403) · BLISS-52 · [PMID 21296403](https://pubmed.ncbi.nlm.nih.gov/21296403/)
+
+Abstract · Abstract, treated groups and serious infections
+
+Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+Questions · [Existing antibody and a new vaccine response](ATLAS.md#baff-vaccine) · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+[Measurement index and dictionary terms](MEASURES.md#bliss52-infection)
+
+<a id="base-infections"></a>
+### base-infections · Serious infections during treatment
+
+**75/2,002 (3.75%) versus 82/2,001 (4.10%) had a serious infection. The difference was −0.35 percentage points.** 95% CI for the difference −1.55 to +0.85 percentage points.
+
+- Randomized blinded safety trial analyzed by predominant treatment received · Adults with active lupus in 33 countries · Trial safety records
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Trial adverse event · Broad infection grouping · Therapy or care strategy · As treated after randomization
+- Comparison — Belimumab versus placebo with standard therapy, by treatment received more than half the time
+- Denominator — 4,018 randomized. Safety analysis of 2,002 belimumab and 2,001 placebo recipients.
+- Window — 48 weeks planned treatment, with events through 28 days after the last dose
+- Limits — The confidence interval includes a decrease and an increase. It concerns this broad endpoint and the as-treated population.
+
+[Sheikh 2021](SOURCES.md#38279368) · BASE-BEL · [PMID 38279368](https://pubmed.ncbi.nlm.nih.gov/38279368/)
+
+Abstract · Abstract, methods and findings for BASE
+
+Clinical setting · [Belimumab trials in lupus](SETTINGS.md#baff-trials)
+
+Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+[Measurement index and dictionary terms](MEASURES.md#base-infections)
+
+<a id="bilag-infection"></a>
+### bilag-infection · Serious infection episodes and people affected
+
+**The registry recorded 118 serious infections in 76 people. Rituximab accounted for 92 episodes in 58 people, belimumab for 8 in 5 and standard therapy for 18 in 13.** Overall 117.7 episodes per 1,000 person-years, 95% CI 98.3–141.0.
+
+- Prospective national registry across 64 centers · UK patients starting a new biologic or standard treatment for lupus · Clinical records and linked mortality data
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — New treatments in clinical practice
+- Denominator — 1,048 people, including 746 on rituximab, 119 on belimumab and 183 on standard therapy, contributing 1,002.7 person-years
+- Window — First 12 months of therapy
+- Limits — Events required intravenous antibiotics, admission, resulting morbidity or death. Group sizes differ and some patients had repeated events.
+
+[Rodziewicz 2023](SOURCES.md#38251591) · BILAG-BR · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/)
+
+Abstract · Abstract, registry definition and event counts
+
+Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
+
+Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+[Measurement index and dictionary terms](MEASURES.md#bilag-infection)
+
+<a id="bilag-adjusted"></a>
+### bilag-adjusted · Relative hazards of serious infection in clinical care
+
+**Adjusted hazard ratios were 1.68 with rituximab and 1.01 with belimumab. In the overall model, hypogammaglobulinemia below 6 g/L was associated with a hazard ratio of 2.16.** 95% CIs were 0.60–4.68, 0.21–4.80 and 1.38–3.37, respectively.
+
+- Prospective national registry across 64 centers · UK patients starting a new biologic or standard treatment for lupus · Registry follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Observational groups
+- Comparison — Each biologic relative to standard therapy in a repeated-event model
+- Denominator — 1,048 included across three treatment groups. Five belimumab recipients had a serious infection.
+- Window — First 12 months of treatment
+- Limits — Wide treatment intervals and differences in patient selection limit comparisons. The immunoglobulin association does not establish mediation of either drug effect.
+
+[Rodziewicz 2023](SOURCES.md#38251591) · BILAG-BR · [PMID 38251591](https://pubmed.ncbi.nlm.nih.gov/38251591/)
+
+Abstract · Abstract, adjusted multiple-failure analysis
+
+Clinical setting · [Biologic treatment in UK lupus care](SETTINGS.md#bilag)
+
+Questions · [Serious infections in lupus trials and clinical care](ATLAS.md#baff-safety)
+
+[Measurement index and dictionary terms](MEASURES.md#bilag-adjusted)
 
 ## CONTEXT
 

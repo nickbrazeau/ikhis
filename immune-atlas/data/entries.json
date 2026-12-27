@@ -2750,6 +2750,40 @@
     ]
   },
   {
+    "id": "baff-subsets",
+    "family": "F06",
+    "name": "Which B cells change during BAFF inhibition?",
+    "question": "Why can a lower total B-cell count coexist with an early rise in circulating memory cells?",
+    "link": "Shared trial",
+    "observations": [
+      "baff-long",
+      "baff-phase2-events",
+      "bliss-b-cells",
+      "baff-cytometry",
+      "bliss-redistribution",
+      "bliss-serious",
+      "bliss-severe"
+    ],
+    "terms": [
+      "fn.differentiate",
+      "mol.baff",
+      "drug.belimumab",
+      "cell.naive-b",
+      "cell.transitional-b",
+      "cell.memory-b",
+      "is.systemic-lupus-erythematosus"
+    ],
+    "host": "The small extension and a Swedish cohort found early reductions in naive cells with relative preservation of switched memory cells. In BLISS-76 the broader CD27-positive memory group rose early and moved back toward baseline.",
+    "clinical": "Two parent trials recorded serious infections. In BLISS-76, the group ordering for serious events was different from that for infections graded severe. Both rows come from the same patients.",
+    "reading": "A total count hides changes in composition. Separating switched from unswitched cells and fixing the visit can reconcile apparently different memory-cell results. Blood alone cannot distinguish migration from changes in survival or birth.",
+    "boundary": "The two extensions of the evidence have different limits. Late phase 2 sampling selected continuers, and the post hoc responder analysis reuses BLISS-76. No individual pretreatment cell trajectory was tested against a subsequent infection here.",
+    "related": [
+      "follicle-help",
+      "baff-vaccine",
+      "baff-safety"
+    ]
+  },
+  {
     "id": "tracking-clones",
     "family": "F06",
     "name": "Tracking T-cell clones",
@@ -3156,7 +3190,8 @@
     "reading": "A blood curve describes disappearance from one compartment. Organ imaging adds a second observation about where the tracer goes and how long it stays.",
     "boundary": "The tracer preparations differ. Early clearance estimates are not interchangeable, and retention cannot establish final degradation. The clinical records cannot attribute an event to this process.",
     "related": [
-      "clearing-debris"
+      "clearing-debris",
+      "baff-safety"
     ]
   },
   {
@@ -4716,7 +4751,77 @@
       "dialysis-followup",
       "methotrexate-response",
       "thymic-antibody",
-      "tralo-vaccines"
+      "tralo-vaccines",
+      "baff-vaccine"
+    ]
+  },
+  {
+    "id": "baff-vaccine",
+    "family": "F09",
+    "name": "Existing antibody and a new vaccine response",
+    "question": "How do total IgG, retained titers and response breadth compare during belimumab therapy?",
+    "link": "Shared trial",
+    "observations": [
+      "bliss-igg",
+      "bliss-old-titers",
+      "bliss-earlier",
+      "baff-pps",
+      "baff-breadth",
+      "bliss52-infection",
+      "bliss-serious"
+    ],
+    "terms": [
+      "fn.produce-and-deploy-antibodies",
+      "fn.persist",
+      "fn.memory-breadth",
+      "mol.baff",
+      "drug.belimumab",
+      "is.systemic-lupus-erythematosus",
+      "read.vaccine-antibody"
+    ],
+    "host": "Total IgG fell more with belimumab in two pooled trials. Earlier vaccine titers were often retained in a subset. In another trial almost everyone responded to at least one pneumococcal type, while far fewer responded to 16 or more.",
+    "clinical": "BLISS-52 and BLISS-76 counted serious infections across causes. The vaccine timing trial supplies the broader serotype response data.",
+    "reading": "Maintenance of existing antibodies, acquisition of a new response and breadth across a panel require separate denominators. A permissive response threshold obscures variation across serotypes.",
+    "boundary": "The vaccine-specific analyses cannot measure a reduction in pneumococcal disease. The two reports of earlier immunization overlap. The pooled IgG analysis also reuses the trial populations.",
+    "related": [
+      "baff-subsets",
+      "treatment-antibodies",
+      "baff-safety"
+    ]
+  },
+  {
+    "id": "baff-safety",
+    "family": "F09",
+    "name": "Serious infections in lupus trials and clinical care",
+    "question": "What does clinical follow-up add to an antibody measurement during treatment?",
+    "link": "Related observations",
+    "observations": [
+      "bliss-igg",
+      "bliss-serious",
+      "bliss-severe",
+      "bliss52-infection",
+      "base-infections",
+      "bilag-infection",
+      "bilag-adjusted"
+    ],
+    "terms": [
+      "fn.produce-and-deploy-antibodies",
+      "drug.belimumab",
+      "drug.rituximab",
+      "is.systemic-lupus-erythematosus",
+      "is.hypogammaglobulinaemia",
+      "event.serious-report",
+      "event.grade-infection"
+    ],
+    "host": "The pooled trials showed lower total IgG during belimumab therapy. The analysis assessed a change in concentration across groups, not a clinical threshold for an individual.",
+    "clinical": "BASE estimated a −0.35 percentage point difference in serious infection, with an interval spanning zero. The UK registry counted 118 episodes in 76 people. Its treatment estimates were much less precise.",
+    "reading": "The trial and registry address different comparisons. The registry shows how repeated illness and low immunoglobulin enter the clinical picture. The controlled trial narrows the plausible difference for its defined follow-up.",
+    "boundary": "Seriousness criteria, intensity grade and repeated events are different outcomes. Concomitant care and selection can influence the registry. Neither estimate identifies a B-cell mechanism.",
+    "related": [
+      "baff-subsets",
+      "baff-vaccine",
+      "complex-clearance",
+      "replacement"
     ]
   },
   {

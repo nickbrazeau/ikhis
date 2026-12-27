@@ -7643,5 +7643,69 @@
     "aliases": [
       "HIGM4"
     ]
+  },
+  {
+    "id": "drug.belimumab",
+    "label": "Belimumab",
+    "definition": "An antibody that binds soluble BAFF, a signal involved in B-cell survival. Studies in lupus often added it to other therapy.",
+    "apart": "A change in naive cells, a change in memory cells and a change in pre-existing antibodies can follow different time courses.",
+    "type": "perturbation",
+    "aliases": [
+      "Benlysta"
+    ]
+  },
+  {
+    "id": "mol.baff",
+    "label": "B-cell activating factor",
+    "definition": "A member of the tumor necrosis factor family involved in the survival and maturation of B cells.",
+    "apart": "A circulating concentration does not measure how dependent a particular B-cell population is on this signal.",
+    "type": "molecule or complex",
+    "aliases": [
+      "BAFF",
+      "BLyS",
+      "TNFSF13B",
+      "B lymphocyte stimulator"
+    ]
+  },
+  {
+    "id": "cell.naive-b",
+    "label": "Naive B cell",
+    "definition": "A mature B cell that has yet to participate in an antigen-driven response. Blood studies approximate that history with combinations of surface markers.",
+    "apart": "A gate that excludes a single memory marker can include other B-cell populations.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Naïve B cell"
+    ]
+  },
+  {
+    "id": "cell.transitional-b",
+    "label": "Transitional B cell",
+    "definition": "A B cell in a stage of maturation between immature cells and the mature naive pool.",
+    "apart": "The proportion in blood can reflect both new output and changes in the other cells being counted.",
+    "type": "cell or cell state",
+    "aliases": [
+      "Transitional stage B cell"
+    ]
+  },
+  {
+    "id": "event.grade-infection",
+    "label": "Infection graded by intensity",
+    "definition": "An infection classified by a specified severity scale. The grades counted belong to the study definition.",
+    "apart": "Regulatory seriousness is a different classification. A study can count the same episode under both definitions.",
+    "type": "clinical event",
+    "aliases": [
+      "Severe infection grade",
+      "High-grade infection"
+    ]
+  },
+  {
+    "id": "event.serious-report",
+    "label": "Infection meeting seriousness criteria",
+    "definition": "An infection that meets a study’s criteria for a serious adverse event, for example because it required hospital care.",
+    "apart": "A grade for symptom intensity is a separate assessment. Check the report for the criteria applied.",
+    "type": "clinical event",
+    "aliases": [
+      "Serious infection adverse event"
+    ]
   }
 ]

@@ -29,6 +29,16 @@
     "clinical_role": "Treated series"
   },
   {
+    "id": "drug.belimumab",
+    "group": "Signals between cells",
+    "note": "BLISS-76 followed B-cell subsets and serious infection events in the same trial. Total B cells and the memory phenotype followed different courses. The infection table has no cell-by-event comparison.",
+    "reference_row": 90,
+    "host": "bliss-b-cells",
+    "host_role": "Direct comparison",
+    "clinical": "bliss-serious",
+    "clinical_role": "Direct comparison"
+  },
+  {
     "id": "drug.bimekizumab",
     "group": "Signals between cells",
     "note": "In this active comparison, improvement in psoriasis and reports of oral candidiasis concern different tissues and follow-up windows.",
