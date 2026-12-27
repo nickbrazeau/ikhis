@@ -56,6 +56,7 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | NCT00120523 | [25802354](#25802354) · [NCT00120523](#nct00120523) |
 | NCT00142389 | [23967126](#23967126) · [18799552](#18799552) · [23249922](#23249922) |
 | NCT00226499 | [NCT00226499](#nct00226499) · [33736915](#33736915) · [34435933](#34435933) |
+| NCT00252915 | [19590022](#19590022) · [DNB-1202043739](#dnb-1202043739) |
 | NCT00267046 | [20855800](#20855800) · [NCT00267046](#nct00267046) |
 | NCT00329784 | [25705822](#25705822) · [33592205](#33592205) · [29097103](#29097103) · [NCT00329784](#nct00329784) |
 | NCT00505375 | [21719096](#21719096) · [23962535](#23962535) |
@@ -6238,10 +6239,15 @@ Vaccine · [PMID 29042204](https://pubmed.ncbi.nlm.nih.gov/29042204/) · [DOI](h
 
 **Granulocyte-macrophage colony-stimulating factor to reverse sepsis-associated immunosuppression: a double-blind, randomized, placebo-controlled multicenter trial.**
 
-Am J Respir Crit Care Med · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc) · Abstract
+Am J Respir Crit Care Med · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/) · [DOI](https://doi.org/10.1164/rccm.200903-0363oc) · Abstract and linked dissertations
+
+> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
+
+> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=42) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80)
 
 - Study · NCT00252915 · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Duration of mechanical ventilation](EVIDENCE.md#gm-ventilation)
 - Participant groups · Adults (study description)
+- Reported setting · Germany
 - PubMed age headings · Middle Aged
 - Registered studies · [NCT00252915](#reg-nct00252915)
 
@@ -9390,9 +9396,14 @@ Clin Infect Dis · [PMID 29017280](https://pubmed.ncbi.nlm.nih.gov/29017280/) ·
 
 **Marked variability in clinical presentation and outcome of patients with C1q immunodeficiency.**
 
-J Autoimmun · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/) · [DOI](https://doi.org/10.1016/j.jaut.2015.06.002) · Abstract
+J Autoimmun · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/) · [DOI](https://doi.org/10.1016/j.jaut.2015.06.002) · Article and tables
 
-- Study · PMID-26119135 · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+> Catalog note · The article reproduced in the author’s thesis reports 11 years of median follow-up in the abstract and six years to questionnaire completion in the results. For infection alone and no symptoms at presentation, the abstract gives five and four, Table 3 gives six and three. Both give the same lupus counts. The later history questions have a different time frame.
+
+> Checked against · [Patient cohort](https://www.sciencedirect.com/science/article/abs/pii/S0896841115000840) · [Author’s thesis, chapter 3, pp. 54–59](https://ebook.proefschriftmaken.nl/ebook/rosannevanschaarenburg) · [Table 3, p. 58](https://klxhviaxokocbitjdyfj.supabase.co/storage/v1/object/public/boekenmakers-pdfgen-publicaties/ac3ea7d7-f02c-4cfd-825a-3e8e5703be49/pages/page_060.jpg)
+
+- Study · PMID-26119135 · [Clinical presentation at diagnosis](EVIDENCE.md#c1q-history) · [Reported history of mild or severe infections](EVIDENCE.md#c1q-ever)
+- Participant groups · Infants and toddlers, Children and adolescents, Adults (study description)
 - Reported setting · Multi-country
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Infant · Infant, Newborn · Young Adult
 
@@ -10293,6 +10304,22 @@ J Allergy Clin Immunol · [PMID 32283204](https://pubmed.ncbi.nlm.nih.gov/322832
 - Study · PMID-32283204 · [Median neutrophil count in the bronchial epithelium](EVIDENCE.md#bronchial-epi) · [Median eosinophil count beneath the bronchial epithelium](EVIDENCE.md#bronchial-sub) · [Association of subepithelial eosinophil counts with peak breathlessness](EVIDENCE.md#bronchial-symptoms)
 - Participant groups · Adults (study description)
 
+<a id="dnb-1202043739"></a>
+### Zimmer 2019 · DNB-1202043739
+
+**Die Entwicklung sekundärer Infektionen bei Patienten mit sepsis-assoziierter Immunsuppression – eine post hoc-Analyse der GM-CSF-Studie**
+
+Charité – Universitätsmedizin Berlin · [DNB-1202043739](https://d-nb.info/1202043739/34) · Doctoral dissertation
+
+> Catalog note · Published doctoral dissertation in German. Retrospective infection review of the 38 participants from Meisel et al. (PMID 19590022). It reuses the randomized groups. It is a separate report, with no independent replication or journal peer review of the new analysis.
+
+> Checked against · [Outcome definitions, pp. 30–32](https://d-nb.info/1202043739/34#page=31) · [Event and patient counts, Tables 11–12](https://d-nb.info/1202043739/34#page=47)
+
+- Study · NCT00252915 · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes) · [Episodes classified as device associated](EVIDENCE.md#gm-devices)
+- Participant groups · Adults (study description)
+- Reported setting · Germany
+- Registered studies · [NCT00252915](#reg-nct00252915)
+
 <a id="nct01610414"></a>
 ### ZOE-HSCT · NCT01610414
 
@@ -10684,7 +10711,7 @@ A registration contributes evidence only when a specific result in the ledger ci
 
 - Register · ClinicalTrials.gov
 - Age eligibility · From 18 Years
-- Linked reports · [19590022](#19590022)
+- Linked reports · [19590022](#19590022) · [DNB-1202043739](#dnb-1202043739)
 
 <a id="reg-nct00267046"></a>
 ### [NCT00267046](https://clinicaltrials.gov/study/NCT00267046) · Evaluate PKs and Efficacy Assessment of Palifermin in Patients With Sarcoma

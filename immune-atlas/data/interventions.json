@@ -661,10 +661,10 @@
   {
     "id": "drug.gmcsf",
     "group": "Replacement, antibodies and tissue support",
-    "note": "One small sepsis trial measured recovery of monocyte HLA-DR. A separate trial counted new ICU infections. Each selected participants by an immune measurement.",
+    "note": "The trial measured monocyte HLA-DR. A later chart review of the same participants counted infections from enrollment, including time before marker recovery.",
     "host": "gm-expression",
     "host_role": "Direct comparison",
-    "clinical": "grid-acquisition",
+    "clinical": "gm-people",
     "clinical_role": "Direct comparison"
   },
   {
@@ -708,8 +708,8 @@
   {
     "id": "drug.palifermin",
     "group": "Replacement, antibodies and tissue support",
-    "note": "Mucosal injury and febrile events came from different cancer treatment settings. Their conditioning regimens and assessment windows differ.",
-    "host": "pal-severe",
+    "note": "These groups shared the conditioning setting. Mucositis, fever with neutropenia and the broader infection composite were separate endpoints in the same trial.",
+    "host": "pal-myeloma",
     "host_role": "Direct comparison",
     "clinical": "pal-fever",
     "clinical_role": "Direct comparison"

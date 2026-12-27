@@ -1176,7 +1176,22 @@
     "pmc": "",
     "id": "19590022",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19590022/",
-    "access": "Abstract"
+    "access": "Abstract and linked dissertations",
+    "catalog_note": "The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.",
+    "checks": [
+      {
+        "label": "Baumann 2015, pp. 55–56",
+        "url": "https://d-nb.info/1068208236/34#page=56"
+      },
+      {
+        "label": "Zimmer 2019, Table 10",
+        "url": "https://d-nb.info/1202043739/34#page=42"
+      },
+      {
+        "label": "Baumann, Table 11",
+        "url": "https://d-nb.info/1068208236/34#page=80"
+      }
+    ]
   },
   {
     "title": "Effects of low-dose aspirin on acute inflammatory responses in humans.",
@@ -3081,7 +3096,22 @@
     "pmc": "",
     "id": "26119135",
     "url": "https://pubmed.ncbi.nlm.nih.gov/26119135/",
-    "access": "Abstract"
+    "access": "Article and tables",
+    "checks": [
+      {
+        "label": "Patient cohort",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0896841115000840"
+      },
+      {
+        "label": "Author’s thesis, chapter 3, pp. 54–59",
+        "url": "https://ebook.proefschriftmaken.nl/ebook/rosannevanschaarenburg"
+      },
+      {
+        "label": "Table 3, p. 58",
+        "url": "https://klxhviaxokocbitjdyfj.supabase.co/storage/v1/object/public/boekenmakers-pdfgen-publicaties/ac3ea7d7-f02c-4cfd-825a-3e8e5703be49/pages/page_060.jpg"
+      }
+    ],
+    "catalog_note": "The article reproduced in the author’s thesis reports 11 years of median follow-up in the abstract and six years to questionnaire completion in the results. For infection alone and no symptoms at presentation, the abstract gives five and four, Table 3 gives six and three. Both give the same lupus counts. The later history questions have a different time frame."
   },
   {
     "title": "The antimicrobial propeptide hCAP-18 plasma levels in neutropenia of various aetiologies: a prospective study.",
@@ -9545,6 +9575,28 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/9927101/",
     "access": "Article results and figures",
     "reading": "https://cdn.jamanetwork.com/article-minimal/414409"
+  },
+  {
+    "id": "DNB-1202043739",
+    "author": "Zimmer",
+    "year": "2019",
+    "title": "Die Entwicklung sekundärer Infektionen bei Patienten mit sepsis-assoziierter Immunsuppression – eine post hoc-Analyse der GM-CSF-Studie",
+    "journal": "Charité – Universitätsmedizin Berlin",
+    "url": "https://d-nb.info/1202043739/34",
+    "access": "Doctoral dissertation",
+    "doi": "",
+    "pmc": "",
+    "catalog_note": "Published doctoral dissertation in German. Retrospective infection review of the 38 participants from Meisel et al. (PMID 19590022). It reuses the randomized groups. It is a separate report, with no independent replication or journal peer review of the new analysis.",
+    "checks": [
+      {
+        "label": "Outcome definitions, pp. 30–32",
+        "url": "https://d-nb.info/1202043739/34#page=31"
+      },
+      {
+        "label": "Event and patient counts, Tables 11–12",
+        "url": "https://d-nb.info/1202043739/34#page=47"
+      }
+    ]
   },
   {
     "id": "EUDRACT-2009-011235-12",

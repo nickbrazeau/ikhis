@@ -267,7 +267,12 @@ def validate_context(data, entries, obs, sources, terms):
     for k, s in sources.items():
         references(s, "registrations", regs, required=False)
         referenced.update(s["registrations"])
-        require(k.isdigit() or k in s["registrations"], f"{k} missing registry link to itself")
+        if re.fullmatch(r"DNB-[0-9]{9}[0-9X]", k):
+            require(s["access"] == "Doctoral dissertation" and s.get("catalog_note") and
+                    s["url"] == f"https://d-nb.info/{k[4:]}/34",
+                    f"{k} inconsistent German National Library record")
+        else:
+            require(k.isdigit() or k in s["registrations"], f"{k} missing registry link to itself")
         references(s, "population_groups", POPULATIONS, required=False)
         valid = ("Study description", "Registry baseline") if s["population_groups"] else ("",)
         require(s["population_basis"] in valid, f"{k} inconsistent age provenance")
@@ -710,6 +715,9 @@ def validate(data):
         if k.isdigit():
             require(s["url"] == f"https://pubmed.ncbi.nlm.nih.gov/{k}/", f"Wrong PMID for {k}")
             nonempty(s, ("year",))
+        elif k.startswith("DNB-"):
+            require(re.fullmatch(r"DNB-[0-9]{9}[0-9X]", k) and s.get("year"),
+                    f"Invalid dissertation identifier or missing date for {k}")
         else:
             require(s["url"] == registry_results(k) and s["access"] == "Registry results",
                     f"Wrong registry for {k}")

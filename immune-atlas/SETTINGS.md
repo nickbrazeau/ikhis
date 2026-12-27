@@ -307,8 +307,9 @@ Dictionary · [Inherited C1q deficiency](DICTIONARY.md#state.c1q)
 
 Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 
-- PMID-26119135 · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+- PMID-26119135 · [Clinical presentation at diagnosis](EVIDENCE.md#c1q-history)
 - C1Q-EBMT-18 · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory)
+- PMID-26119135 · [Reported history of mild or severe infections](EVIDENCE.md#c1q-ever)
 
 <a id="cd4-inherited"></a>
 ### Inherited CD4 deficiency
@@ -2572,6 +2573,9 @@ Questions · [Blood responses in critical illness](ATLAS.md#blood-responsiveness
 - NCT02186522 · [Regulatory T cells among CD4 cells before a secondary infection](EVIDENCE.md#infect-treg)
 - NCT02186522 · [Secondary infection by a combined classification at enrollment](EVIDENCE.md#infect-early)
 - NCT02186522 · [Secondary infection by the same combined classification later in admission](EVIDENCE.md#infect-later)
+- NCT00252915 · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people)
+- NCT00252915 · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes)
+- NCT00252915 · [Episodes classified as device associated](EVIDENCE.md#gm-devices)
 
 <a id="iron-kampala"></a>
 ### Recovery, iron status and later illness in Kampala

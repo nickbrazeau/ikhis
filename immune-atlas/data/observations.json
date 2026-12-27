@@ -4252,7 +4252,7 @@
     "compartment": "Blood monocytes",
     "denominator": "19 per group",
     "contrast": "GM-CSF versus placebo",
-    "window": "After an eight-day treatment period within 28 days of follow-up",
+    "window": "During the eight-day treatment interval",
     "terms": [
       "drug.gmcsf",
       "mol.hladr",
@@ -4267,8 +4267,8 @@
     "outcome": "Participants with normalization of monocyte HLA-DR",
     "estimate": "19/19 versus 3/19 had normalization.",
     "uncertainty": "P < 0.001.",
-    "qualification": "This was the marker selected for enrollment and follow-up. Normalization does not establish antigen-specific recognition or infection prevention.",
-    "locator": "Abstract, primary outcome"
+    "qualification": "Normalization during the intervention does not establish persistence at day 28. The selected marker does not directly measure antigen-specific recognition or protection.",
+    "locator": "Journal abstract and Baumann dissertation, pp. 55–56, response during treatment."
   },
   {
     "source": "19590022",
@@ -4279,7 +4279,7 @@
     "compartment": "Respiratory support",
     "denominator": "19 per group",
     "contrast": "GM-CSF versus placebo",
-    "window": "28-day clinical follow-up",
+    "window": "Visits 1–9 in Baumann. Exact elapsed interval unresolved.",
     "terms": [
       "drug.gmcsf",
       "mol.hladr",
@@ -4292,10 +4292,10 @@
     "arm": "HOST",
     "role": "Organ support",
     "outcome": "Duration of mechanical ventilation",
-    "estimate": "148 versus 207 hours",
-    "uncertainty": "Reported spreads ±103 and ±58 hours. P = 0.04.",
-    "qualification": "Small trial and a secondary outcome. Ventilator duration depends on many aspects of critical care and survival.",
-    "locator": "Abstract, clinical outcomes"
+    "estimate": "Mean time ventilated was 147.9 vs 207.2 hours.",
+    "uncertainty": "SD 102.8 vs 57.5 hours. P = .037 in Baumann, rounded to .04 in the abstract.",
+    "qualification": "The control mean exceeds eight full days. The visit labels do not establish a fixed interval or how hours were counted. This secondary comparison also depends on survival and care decisions.",
+    "locator": "Journal abstract, Baumann Table 11 (p. 80) and Zimmer Table 10."
   },
   {
     "source": "37267804",
@@ -5464,9 +5464,9 @@
     "population": "People with C1q deficiency reported by treating clinicians internationally",
     "design": "Clinician survey with longitudinal case histories",
     "compartment": "Clinical history",
-    "denominator": "45 people from 31 families, including 25 already published",
-    "contrast": "Co-occurrence of infection history and lupus",
-    "window": "Median 11 years of follow-up after diagnosis",
+    "denominator": "45 people from 31 families in 14 countries, including 25 described previously.",
+    "contrast": "Presentation with lupus, infection, both or neither",
+    "window": "Median 11 years after diagnosis in the abstract. Median six years to questionnaire completion in the article (range 0–34).",
     "terms": [
       "state.c1q",
       "mol.c1q",
@@ -5476,11 +5476,11 @@
     "id": "c1q-history",
     "arm": "PATHOGEN",
     "role": "Clinical history",
-    "outcome": "Infection histories with or without lupus",
-    "estimate": "16 had both lupus and infection, 5 had infections without lupus and 4 had neither reported. Overall 36 had lupus.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "This clinician survey includes relatives and previously published cases. Case selection and ascertainment preclude population estimates.",
-    "locator": "Abstract, case categories"
+    "outcome": "Clinical presentation at diagnosis",
+    "estimate": "36/45 presented with lupus, including 16 with both lupus and infections. The abstract gives five with infection alone and four without symptoms. Table 3 gives six and three.",
+    "uncertainty": "Descriptive counts. Presentation categories disagree across sections.",
+    "qualification": "Neither version counts everyone who ever had an infection. Family clustering, referral and prior case publication preclude a population estimate.",
+    "locator": "Author’s thesis, ch. 3, pp. 54, 57–58 and Table 3."
   },
   {
     "source": "26019815",
@@ -45719,5 +45719,105 @@
     "uncertainty": "First regimen vs placebo, difference 24.1 points (97.5% CI 7.0 to 41.2), P = .003. Before only vs placebo, 11.9 points (−5.4 to 29.2), P = .13.",
     "qualification": "The definition includes clinical diagnoses, microbiological diagnoses and unexplained fever. The same participants can contribute to the febrile neutropenia comparison. The totals cannot be added.",
     "locator": "Table 3, incidence of significant infections and notes a and b."
+  },
+  {
+    "source": "DNB-1202043739",
+    "study": "NCT00252915",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR",
+    "design": "Post hoc chart review of participants in a randomized trial",
+    "compartment": "Hospital follow-up",
+    "denominator": "19 participants per arm",
+    "contrast": "GM-CSF versus placebo",
+    "window": "Study entry to hospital discharge, transfer or death, including records after day 28",
+    "terms": [
+      "drug.gmcsf",
+      "state.icu",
+      "og.sepsis",
+      "event.secondary"
+    ],
+    "id": "gm-people",
+    "arm": "PATHOGEN",
+    "role": "Retrospective ascertainment",
+    "outcome": "Participants with a secondary infection after study entry",
+    "estimate": "13/19 (68.4%) vs 15/19 (78.9%) had at least one secondary infection.",
+    "uncertainty": "Fisher test P = .71. The comparison is too small to establish equivalence.",
+    "qualification": "The reviewers used modified hospital infection criteria. Duration of hospitalization changes the opportunity to observe infection. This table does not stratify participants by their own HLA-DR response.",
+    "locator": "Table 12, p. 47. Case definitions pp. 30–32."
+  },
+  {
+    "source": "DNB-1202043739",
+    "study": "NCT00252915",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR",
+    "design": "Post hoc chart review of participants in a randomized trial",
+    "compartment": "Hospital follow-up",
+    "denominator": "19 participants per arm",
+    "contrast": "GM-CSF versus placebo",
+    "window": "From enrollment to discharge, transfer or death",
+    "terms": [
+      "drug.gmcsf",
+      "state.icu",
+      "og.sepsis",
+      "event.secondary"
+    ],
+    "id": "gm-episodes",
+    "arm": "PATHOGEN",
+    "role": "Retrospective ascertainment",
+    "outcome": "Secondary infections counted as episodes",
+    "estimate": "28 vs 27 secondary infections. Of these, 16 vs 18 occurred through day 28 and 12 vs nine afterward.",
+    "uncertainty": "Descriptive episode counts. People could have more than one episode.",
+    "qualification": "The through-day-28 counts describe episodes among hospitalized participants. They do not identify the number of distinct people with an event by day 28.",
+    "locator": "Table 11, secondary infections by period."
+  },
+  {
+    "source": "DNB-1202043739",
+    "study": "NCT00252915",
+    "setting": "Immunomodulatory therapy",
+    "population": "Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR",
+    "design": "Post hoc chart review of participants in a randomized trial",
+    "compartment": "Hospital follow-up",
+    "denominator": "28 vs 27 infections in the trial cohort",
+    "contrast": "GM-CSF versus placebo",
+    "window": "From enrollment to discharge, transfer or death",
+    "terms": [
+      "drug.gmcsf",
+      "state.icu",
+      "og.sepsis",
+      "event.secondary"
+    ],
+    "id": "gm-devices",
+    "arm": "PATHOGEN",
+    "role": "Retrospective ascertainment",
+    "outcome": "Episodes classified as device associated",
+    "estimate": "16 of 28 vs 19 of 27 secondary infections were classified as device associated.",
+    "uncertainty": "Reported P = .31 for the comparison of proportions.",
+    "qualification": "The denominator is infection episodes. It does not measure incidence among everyone who had a device. Repeated episodes within individuals can be correlated.",
+    "locator": "Table 11, device-associated subset."
+  },
+  {
+    "source": "26119135",
+    "study": "PMID-26119135",
+    "setting": "Inborn disorder",
+    "population": "People with C1q deficiency reported by treating clinicians internationally",
+    "design": "Clinician survey with longitudinal case histories",
+    "compartment": "Clinical history",
+    "denominator": "45 people from 31 families in 14 countries, including 25 described previously.",
+    "contrast": "Severity categories in the questionnaire",
+    "window": "History obtained at questionnaire completion. Timing relative to diagnosis is unclear.",
+    "terms": [
+      "state.c1q",
+      "mol.c1q",
+      "is.systemic-lupus-erythematosus",
+      "ev.reported-history"
+    ],
+    "id": "c1q-ever",
+    "arm": "PATHOGEN",
+    "role": "Clinical history",
+    "outcome": "Reported history of mild or severe infections",
+    "estimate": "34/45 had infections in the broader history. Thirteen reported only mild infections, three only severe infections and 18 both.",
+    "uncertainty": "No common observation interval. Some events were reported as syndromes or unexplained fever.",
+    "qualification": "This is the same survey as the presentation counts. Subtracting the two totals cannot recover new infections after diagnosis.",
+    "locator": "Author’s thesis, chapter 3, pp. 58–59, Infectious diseases."
   }
 ]

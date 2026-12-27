@@ -1719,3 +1719,7 @@ zinc-persistent	Assigned treatment or comparison	Organ function	Intestine	-	-	-	
 zinc-ratio-acute	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
 zinc-ratio-persistent	Assigned treatment or comparison	Organ function	Intestine	-	-	-	-	-
 pal-composite	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Infectious and noninfectious conditions	Therapy or care strategy	Randomized groups
+gm-people	-	-	Clinical follow-up	New event	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Randomized groups
+gm-episodes	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Randomized groups
+gm-devices	-	-	Clinical follow-up	Burden or frequency	Records, registry or codes	Broad infection grouping	Therapy or care strategy	Randomized groups
+c1q-ever	-	-	Clinical follow-up	Clinical history	Recorded clinical history	Broad infection grouping	Clinical history or selected cases	Descriptive follow-up

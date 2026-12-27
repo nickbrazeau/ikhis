@@ -97,7 +97,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 19494217	Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Aged|Child|Middle Aged|Young Adult	NCT00465985
 19552820	Adults|Older adults	Study description	Finland	Adult|Aged|Aged, 80 and over|Middle Aged	-
 19576745	-	-	-	Adult|Middle Aged	-
-19590022	Adults	Study description	-	Middle Aged	NCT00252915
+19590022	Adults	Study description	Germany	Middle Aged	NCT00252915
 19597002	-	-	-	-	-
 19639030	-	-	Multi-country	-	-
 19668084	Adults	Study description	Multi-country	Adult|Middle Aged	-
@@ -256,7 +256,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 25977264	Adults	Study description	-	Adolescent|Adult|Middle Aged|Young Adult	-
 26019815	-	-	-	-	-
 26032240	-	-	Finland	Adult|Aged|Aged, 80 and over|Middle Aged	-
-26119135	-	-	Multi-country	Adolescent|Adult|Child|Child, Preschool|Infant|Infant, Newborn|Young Adult	-
+26119135	Infants and toddlers|Children and adolescents|Adults	Study description	Multi-country	Adolescent|Adult|Child|Child, Preschool|Infant|Infant, Newborn|Young Adult	-
 26119962	-	-	-	Adolescent|Adult|Child|Child, Preschool|Infant|Young Adult	-
 26179226	Children and adolescents|Adults|Older adults	Study description	Denmark	-	-
 26187412	Adults|Older adults	Study description	United States	Adult|Aged|Middle Aged|Young Adult	-
@@ -786,6 +786,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 956397	-	-	-	Adolescent|Adult|Middle Aged	-
 9858517	-	-	-	-	-
 9927101	Adults	Study description	-	Adult|Aged|Middle Aged	-
+DNB-1202043739	Adults	Study description	Germany	-	NCT00252915
 EUDRACT-2009-011235-12	Children and adolescents	Registry baseline	Multi-country	-	NCT01061203 EUDRACT-2009-011235-12
 EUDRACT-2011-003243-21	Adults	Registry baseline	Spain	-	NCT01761435 EUDRACT-2011-003243-21
 NCT00065442	Adults|Older adults	Registry baseline	Multi-country	-	NCT00065442

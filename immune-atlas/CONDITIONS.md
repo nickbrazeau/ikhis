@@ -385,7 +385,7 @@ Compare a pathway assay in C1q deficiency with restoration of inhibitor activity
 - PATHOGEN · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory) · C1Q-EBMT-18
 - Population · [Inherited C1q deficiency](SETTINGS.md#c1q)
 
-[All indexed observations](DICTIONARY.md#state.c1q) · 3 HOST · 2 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#state.c1q) · 3 HOST · 3 PATHOGEN · 0 context
 
 <a id="dx-state.hae"></a>
 ### Hereditary angioedema with C1 inhibitor deficiency

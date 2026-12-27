@@ -359,7 +359,7 @@ class AtlasTests(unittest.TestCase):
 
     def test_followup_timing_and_question_coverage(self):
         pairs = self.data["followup"]
-        self.assertEqual(len(pairs), 93)
+        self.assertEqual(len(pairs), 94)
         self.assertEqual(tuple(self.data["edition"]["earlier"]), build.FOLLOWUP)
         self.assertEqual(build.index(pairs)["rzv-cll-time"]["timing"], "Illness before testing")
         eligible = [x for x in pairs if x["timing"] in build.FOLLOWUP]
@@ -531,13 +531,13 @@ class AtlasTests(unittest.TestCase):
 
     def test_published_inventory(self):
         self.assertEqual((len(self.entries), len(self.obs), len(self.sources), len(self.terms)),
-                         (285, 1720, 833, 1122))
+                         (285, 1724, 834, 1122))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
-                         {"HOST": 813, "PATHOGEN": 792, "CONTEXT": 115})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 220)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 325)
+                         {"HOST": 813, "PATHOGEN": 796, "CONTEXT": 115})
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 218)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 322)
         self.assertEqual(len(self.data["registrations"]), 254)
-        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 322)
+        self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 323)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 0)
 
     def test_trial_marker_analysis_keeps_the_regulatory_qualification(self):
@@ -593,8 +593,24 @@ class AtlasTests(unittest.TestCase):
             self.assertNotEqual(self.obs[one]["context"]["endpoint"],
                                 self.obs[two]["context"]["endpoint"])
 
+    def test_dissertation_preserves_the_trial_and_the_counting_unit(self):
+        reference = "DNB-1202043739"
+        self.assertEqual(self.sources[reference]["access"], "Doctoral dissertation")
+        for oid in ("gm-people", "gm-episodes", "gm-devices"):
+            self.assertEqual(self.obs[oid]["study"], self.obs["gm-expression"]["study"])
+            self.assertEqual(self.obs[oid]["source"], reference)
+        self.assertIn("13/19", self.obs["gm-people"]["estimate"])
+        self.assertIn("28 vs 27", self.obs["gm-episodes"]["estimate"])
+        self.assertIn("unresolved", self.obs["gm-ventilation"]["window"])
+        self.assertIn("34/45", self.obs["c1q-ever"]["estimate"])
+        a = copy.deepcopy(self.data)
+        build.index(a["studies"])[reference]["url"] = "https://d-nb.info/1068208236/34"
+        with self.assertRaisesRegex(ValueError, "German National Library"):
+            build.validate(a)
+
     def test_source_conflicts_remain_visible(self):
         for source, issue, oid, evidence in (
+            ("26119135", "Table 3 gives six", "c1q-history", "16 with both"),
             ("14670782", "193", "meningitis-survivors", "71/107"),
             ("29435314", "579", "celiac-healing", "597"),
             ("26843153", "medians", "iron-markers", "geometric means"),

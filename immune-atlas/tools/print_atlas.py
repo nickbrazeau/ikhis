@@ -1387,7 +1387,8 @@ class Book:
         p.para(s["title"], SANS, 9.85, leading=12.7, link=s["url"], after=4)
         p.para("   /   ".join(filter(None, (s["journal"], s["access"], s.get("kind")))),
                BOLD, 8.3, SUB, after=3)
-        ids = [(("PMID " if k.isnumeric() else "Posted results  ") + k, s["url"], GREEN)]
+        prefix = "PMID " if k.isnumeric() else ("Posted results  " if s["access"] == "Registry results" else "")
+        ids = [(prefix + k, s["url"], GREEN)]
         if s["doi"]:
             ids.append(("DOI " + s["doi"], "https://doi.org/" + quote(s["doi"], safe="/:()"), GREEN))
         if s["pmc"]:

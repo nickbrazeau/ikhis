@@ -1308,5 +1308,19 @@
     "sequence": "The investigators compared week-4 titers with illness at 10 to 20 weeks. They also used week 4 as the denominator of the serologic rise used to count some illnesses.",
     "finding": "The odds ratio per standard deviation was 0.47 (95% CI 0.24 to 0.87). Requiring PCR confirmation gave 0.498 (0.19 to 1.15).",
     "limit": "Nine of 17 A/H3N2 cases were supported by serology alone. A low starting titer can make it easier to meet a fold-rise rule. The PCR restriction keeps only eight of the same cases."
+  },
+  {
+    "id": "gm-illness",
+    "name": "Monocyte recovery and secondary infections",
+    "questions": [
+      "monocyte-expression"
+    ],
+    "measurement": "gm-expression",
+    "clinical": "gm-people",
+    "association": "",
+    "timing": "Group results only",
+    "sequence": "The primary report describes marker recovery during treatment. A later dissertation reviewed infections in both randomized groups starting at study entry, including time before a response could be classified.",
+    "finding": "The intervention increased the proportion meeting the marker criterion. The chart review found a secondary infection in 13/19 vs 15/19.",
+    "limit": "The report does not give subsequent infections by each participant’s marker response. Length of stay, clinical documentation and retrospective adjudication affect detection."
   }
 ]

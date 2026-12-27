@@ -210,9 +210,11 @@
       },
       {
         "heading": "A ratio can hide movement in one component",
-        "text": "In children with diarrhea, the zinc comparison differed for urinary recovery of lactulose, while the ratio to a second probe did not clearly differ. A follow-up report counted children with recurrent diarrhea. The reports leave open whether a child with a larger change in the probe also had fewer symptoms.",
+        "text": "Among children with acute diarrhea who supplied serial samples, day 15 lactulose recovery averaged 0.28% with zinc and 0.36% with placebo on a geometric scale. The ratio to the second probe was 0.13 in both groups. In the persistent diarrhea subset the early fall did not last. The follow-up report does not relate each child’s changes to recurrent symptoms.",
         "observations": [
           "zinc-probes",
+          "zinc-ratio-acute",
+          "zinc-persistent",
           "zinc-recurrence"
         ]
       },
@@ -487,9 +489,11 @@
       },
       {
         "heading": "Normalization leaves a clinical question",
-        "text": "In a small randomized study of GM-CSF, the monocyte marker used to select patients returned to the target range more often with treatment. A separate trial reported intensive care infections in 11% of each group and ended early. Equal rounded percentages leave uncertainty about any clinical difference.",
+        "text": "Monocyte HLA-DR returned to the target range in 19 of 19 participants on GM-CSF and three of 19 controls during treatment. A later review of these same participants found secondary infection in 13 vs 15. It counted 28 vs 27 episodes. A separate trial recorded 11% in each group and ended early. Neither set of results establishes that normalization prevents infection.",
         "observations": [
           "gm-expression",
+          "gm-people",
+          "gm-episodes",
           "grid-acquisition"
         ]
       },

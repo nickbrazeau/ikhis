@@ -150,7 +150,7 @@ function reader(q) {
 }
 
 function sourceNote(s, access=s.access) {
-  const ref = s.access==="Registry results" ? s.id : "PMID "+s.id;
+  const ref = /^\d+$/.test(s.id) ? "PMID "+s.id : s.id;
   const links = [ext(s.url,ref)];
   if (s.doi) links.push(ext("https://doi.org/"+s.doi,"DOI"));
   if (s.pmc) links.push(ext("https://pmc.ncbi.nlm.nih.gov/articles/"+s.pmc+"/","PMC"));

@@ -2749,8 +2749,17 @@ Definitions · [Secondary infection during acute care](DICTIONARY.md#event.secon
 
 Related · [Sepsis and shock](#sepsis) · [Repeat clinical episodes](#repeat) · [Hospital and intensive care use](#admissions)
 
-### Reported finding · 13
+### Reported finding · 16
 
+- **NCT00252915** · [Episodes classified as device associated](EVIDENCE.md#gm-devices) · Records, registry or codes
+  - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+- **NCT00252915** · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes) · Records, registry or codes
+  - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+- **NCT00252915** · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · Records, registry or codes
+  - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 - **GRID** · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · Defined study endpoint
   - Matched · [Secondary infection during acute care](DICTIONARY.md#event.secondary)
   - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
@@ -3019,7 +3028,7 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Revaccination after transplantation](ATLAS.md#post-transplant-recall)
 
-### Course during or after illness · 17
+### Course during or after illness · 20
 
 - **AM-ARDS** · [All-cause survival](EVIDENCE.md#am-survival) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
@@ -3030,6 +3039,15 @@ Related · [Bloodstream infection and vascular access](#bloodstream) · [Infecti
 - **NCT04291508** · [Days alive without mechanical ventilation, vasopressors or kidney replacement](EVIDENCE.md#aster-support) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Organ injury during acute illness](ATLAS.md#kidney-injury)
+- **NCT00252915** · [Episodes classified as device associated](EVIDENCE.md#gm-devices) · Records, registry or codes
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+- **NCT00252915** · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes) · Records, registry or codes
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+- **NCT00252915** · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · Records, registry or codes
+  - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
+  - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 - **GRID** · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · Defined study endpoint
   - Matched · [Sepsis or septicaemia](DICTIONARY.md#og.sepsis)
   - Both arms · [Monocyte class II expression](ATLAS.md#monocyte-expression)
@@ -3979,7 +3997,7 @@ Definitions · [Infection history](DICTIONARY.md#ev.reported-history) · [Infect
 
 Related · [Suspected and clinically defined episodes](#case-definitions) · [Repeat clinical episodes](#repeat)
 
-### Reported finding · 35
+### Reported finding · 36
 
 - **AID-SIBLINGS** · [Recurrent ear disease before and after starting replacement](EVIDENCE.md#aid-otitis) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
@@ -3990,7 +4008,10 @@ Related · [Suspected and clinically defined episodes](#case-definitions) · [Re
 - **APECED-MULTICENTER** · [Mucocutaneous candidiasis among participants without detected IL-22 autoantibodies in the clinical comparison](EVIDENCE.md#apeced-exceptions) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Self-tolerance and mucosal disease](ATLAS.md#central-tolerance)
-- **PMID-26119135** · [Infection histories with or without lupus](EVIDENCE.md#c1q-history) · Recorded clinical history
+- **PMID-26119135** · [Reported history of mild or severe infections](EVIDENCE.md#c1q-ever) · Recorded clinical history
+  - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
+  - Both arms · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
+- **PMID-26119135** · [Clinical presentation at diagnosis](EVIDENCE.md#c1q-history) · Recorded clinical history
   - Matched · [Infection history](DICTIONARY.md#ev.reported-history)
   - Both arms · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
 - **C1Q-EBMT-18** · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory) · Recorded clinical history

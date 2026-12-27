@@ -993,15 +993,15 @@ The filgrastim trial compared early treatment with observation. The two group me
 <a id="tx-drug.gmcsf"></a>
 ### Granulocyte-macrophage colony-stimulating factor
 
-One small sepsis trial measured recovery of monocyte HLA-DR. A separate trial counted new ICU infections. Each selected participants by an immune measurement.
+The trial measured monocyte HLA-DR. A later chart review of the same participants counted infections from enrollment, including time before marker recovery.
 
 - **HOST** · Direct comparison · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · NCT00252915
   - Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · GM-CSF versus placebo
-- **PATHOGEN** · Direct comparison · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · GRID
-  - Adults with severe sepsis or septic shock and low monocyte HLA-DR on day three · GM-CSF versus placebo
+- **PATHOGEN** · Direct comparison · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · NCT00252915
+  - Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · GM-CSF versus placebo
 - Population · [New infections during intensive care](SETTINGS.md#secondary)
 
-[All indexed observations](DICTIONARY.md#drug.gmcsf) · 6 HOST · 3 PATHOGEN · 0 context
+[All indexed observations](DICTIONARY.md#drug.gmcsf) · 6 HOST · 6 PATHOGEN · 0 context
 
 <a id="tx-pt.immunoglobulin-replacement"></a>
 ### Immunoglobulin (IgG) replacement
@@ -1060,10 +1060,10 @@ The asthma trial sampled cells at two sites and followed respiratory illness mor
 <a id="tx-drug.palifermin"></a>
 ### Palifermin
 
-Mucosal injury and febrile events came from different cancer treatment settings. Their conditioning regimens and assessment windows differ.
+These groups shared the conditioning setting. Mucositis, fever with neutropenia and the broader infection composite were separate endpoints in the same trial.
 
-- **HOST** · Direct comparison · [WHO grade 3 or 4 oral mucositis](EVIDENCE.md#pal-severe) · PMID-15602019
-  - Patients with hematologic cancers receiving intensive chemotherapy, total-body irradiation and autologous transplantation · Palifermin versus placebo
+- **HOST** · Direct comparison · [Maximum mucositis severity and proportion with severe disease](EVIDENCE.md#pal-myeloma) · PMID-23241739
+  - Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Before and after conditioning, before only and placebo, in order
 - **PATHOGEN** · Direct comparison · [Febrile neutropenia](EVIDENCE.md#pal-fever) · PMID-23241739
   - Adults with multiple myeloma at 39 European centers receiving chemotherapy-only conditioning and autologous transplantation · Before and after conditioning, before only and placebo, in order
 - Population · [Mucosal injury during intensive treatment](SETTINGS.md#conditioning)

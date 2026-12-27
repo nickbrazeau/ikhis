@@ -263,7 +263,8 @@
     "group": "Primary immune disorders and related conditions",
     "observations": [
       "c1q-history",
-      "c1q-prehistory"
+      "c1q-prehistory",
+      "c1q-ever"
     ],
     "terms": [
       "state.c1q"
@@ -2651,7 +2652,10 @@
       "infect-outcomes",
       "infect-treg",
       "infect-early",
-      "infect-later"
+      "infect-later",
+      "gm-people",
+      "gm-episodes",
+      "gm-devices"
     ],
     "terms": [
       "state.icu",

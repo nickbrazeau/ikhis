@@ -2772,10 +2772,13 @@
     "family": "F05",
     "name": "Monocyte class II expression",
     "question": "Does recovery of a presentation marker establish that fewer patients develop a second infection?",
-    "link": "Separate studies",
+    "link": "Shared trial",
     "observations": [
       "gm-expression",
       "gm-ventilation",
+      "gm-people",
+      "gm-episodes",
+      "gm-devices",
       "grid-acquisition",
       "sepsis-dr",
       "sepsis-dr-change",
@@ -2790,9 +2793,9 @@
       "fn.display"
     ],
     "host": "A small trial found more frequent normalization of monocyte HLA-DR after GM-CSF. An observational cohort showed overlapping values in patients with different later outcomes.",
-    "clinical": "A separate trial selected people with low expression and monitored acquisition of infection in intensive care. Both arms reported 11%, and recruitment stopped early.",
-    "reading": "An intervention can change the chosen laboratory marker. The clinical effect needs its own estimate, even when enrollment uses a related marker.",
-    "boundary": "The trials selected patients at different times and treated them for different durations. Neither links the change in an individual to prevention of that person’s infection.",
+    "clinical": "A retrospective review of the 38 trial participants found secondary infections in 13/19 vs 15/19. A separate trial recorded 11% in each group and stopped early.",
+    "reading": "A treatment can change the marker used for entry. The same trial had 28 vs 27 infection episodes, illustrating how episode totals and the number of people affected can move differently.",
+    "boundary": "The retrospective review and the second trial used different definitions and time at risk. Neither establishes equivalence or whether an individual marker change explained that person’s clinical course.",
     "related": [
       "blood-responsiveness",
       "class-ii-recovery",
@@ -3661,7 +3664,8 @@
       "dying-uptake",
       "complement-uptake",
       "c1q-history",
-      "macrophage-sites"
+      "macrophage-sites",
+      "c1q-ever"
     ],
     "terms": [
       "fn.coat",
@@ -3759,7 +3763,8 @@
       "c1q-recovery",
       "c1q-early",
       "c1q-prehistory",
-      "c1q-history"
+      "c1q-history",
+      "c1q-ever"
     ],
     "terms": [
       "fn.activate-complement",
@@ -3769,7 +3774,7 @@
       "read.complement-capacity"
     ],
     "host": "A family study tested three pathways separately. In the transplant series, recovery was reported as normalization of either a functional measurement or C1q concentration. Neutrophil engraftment had its own time course.",
-    "clinical": "The transplant series described severe and recurrent infections before treatment. An international survey also recorded people with autoimmune illness without reported infection and people with infection without lupus.",
+    "clinical": "Severe and recurrent infections preceded transplantation in the treatment series. In a separate survey, 16/45 presented with both lupus and infections. A broader history identified infections of any severity in 34/45.",
     "reading": "A component concentration, integrated pathway function and cell engraftment are distinct. A combined laboratory endpoint can establish that at least one test normalized without specifying the other.",
     "boundary": "The subgroup with resolved autoimmune manifestations was selected after treatment. Earlier histories cannot establish whether restored complement changed later infection rates.",
     "related": [

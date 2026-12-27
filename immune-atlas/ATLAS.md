@@ -6,11 +6,11 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-285 questions across 12 families · 1720 observations · 833 source records · 1122 terms
+285 questions across 12 families · 1724 observations · 834 source records · 1122 terms
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 833 source records, 220 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 834 source records, 218 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|
@@ -834,9 +834,9 @@ Read the comparisons · [Mucosal antibody after vaccination](EVIDENCE.md#communi
 
 **A ratio can hide movement in one component**
 
-In children with diarrhea, the zinc comparison differed for urinary recovery of lactulose, while the ratio to a second probe did not clearly differ. A follow-up report counted children with recurrent diarrhea. The reports leave open whether a child with a larger change in the probe also had fewer symptoms.
+Among children with acute diarrhea who supplied serial samples, day 15 lactulose recovery averaged 0.28% with zinc and 0.36% with placebo on a geometric scale. The ratio to the second probe was 0.13 in both groups. In the persistent diarrhea subset the early fall did not last. The follow-up report does not relate each child’s changes to recurrent symptoms.
 
-Read the comparisons · [Urinary lactulose recovery during acute diarrhea](EVIDENCE.md#zinc-probes) · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence)
+Read the comparisons · [Urinary lactulose recovery during acute diarrhea](EVIDENCE.md#zinc-probes) · [Lactulose-to-mannitol ratio during acute diarrhea](EVIDENCE.md#zinc-ratio-acute) · [Urinary lactulose recovery during persistent diarrhea](EVIDENCE.md#zinc-persistent) · [At least one subsequent episode of diarrhea](EVIDENCE.md#zinc-recurrence)
 
 **Same trials, different case definitions**
 
@@ -2305,9 +2305,9 @@ Read the comparisons · [More than fourfold rise in serum IgG, IgM or IgA to cho
 
 **Normalization leaves a clinical question**
 
-In a small randomized study of GM-CSF, the monocyte marker used to select patients returned to the target range more often with treatment. A separate trial reported intensive care infections in 11% of each group and ended early. Equal rounded percentages leave uncertainty about any clinical difference.
+Monocyte HLA-DR returned to the target range in 19 of 19 participants on GM-CSF and three of 19 controls during treatment. A later review of these same participants found secondary infection in 13 vs 15. It counted 28 vs 27 episodes. A separate trial recorded 11% in each group and ended early. Neither set of results establishes that normalization prevents infection.
 
-Read the comparisons · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition)
+Read the comparisons · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes) · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition)
 
 **Choose the right comparison**
 
@@ -2581,17 +2581,19 @@ Related questions · [New T cells in infancy](#infant-reconstitution) · [Antige
 
 Evidence · [Participants with normalization of monocyte HLA-DR](EVIDENCE.md#gm-expression) · [Duration of mechanical ventilation](EVIDENCE.md#gm-ventilation)
 
-**PATHOGEN** — A separate trial selected people with low expression and monitored acquisition of infection in intensive care. Both arms reported 11%, and recruitment stopped early.
+**PATHOGEN** — A retrospective review of the 38 trial participants found secondary infections in 13/19 vs 15/19. A separate trial recorded 11% in each group and stopped early.
 
-Evidence · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
+Evidence · [Participants with a secondary infection after study entry](EVIDENCE.md#gm-people) · [Secondary infections counted as episodes](EVIDENCE.md#gm-episodes) · [Episodes classified as device associated](EVIDENCE.md#gm-devices) · [People with at least one ICU-acquired infection](EVIDENCE.md#grid-acquisition) · [Physician-diagnosed infection requiring a new antibiotic course lasting at least five days](EVIDENCE.md#sepsis-secondary)
 
 Supporting context · [Monocyte HLA-DR abundance at the first sample](EVIDENCE.md#sepsis-dr) · [Change in monocyte HLA-DR from the first to the second visit](EVIDENCE.md#sepsis-dr-change)
 
-> HOST relies on abstracts alone for this question.
+Shared study labels · NCT00252915
 
-**Separate studies** — An intervention can change the chosen laboratory marker. The clinical effect needs its own estimate, even when enrollment uses a related marker.
+Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness)
 
-**Limits** — The trials selected patients at different times and treated them for different durations. Neither links the change in an individual to prevention of that person’s infection.
+**Shared trial** — A treatment can change the marker used for entry. The same trial had 28 vs 27 infection episodes, illustrating how episode totals and the number of people affected can move differently.
+
+**Limits** — The retrospective review and the second trial used different definitions and time at risk. Neither establishes equivalence or whether an individual marker change explained that person’s clinical course.
 
 Dictionary · [HLA-DR](DICTIONARY.md#mol.hladr) · [Granulocyte-macrophage colony-stimulating factor](DICTIONARY.md#drug.gmcsf) · [Critical illness](DICTIONARY.md#state.icu) · [Monocyte](DICTIONARY.md#cell.monocyte) · [Secondary infection during acute care](DICTIONARY.md#event.secondary) · [Display peptide in a cell-surface complex](DICTIONARY.md#fn.display)
 
@@ -3398,11 +3400,9 @@ Evidence · [Deposition of a complement fragment on dying neutrophils](EVIDENCE.
 
 **PATHOGEN** — The international survey of C1q deficiency described both overlapping and separate histories of lupus and infection.
 
-Evidence · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+Evidence · [Clinical presentation at diagnosis](EVIDENCE.md#c1q-history) · [Reported history of mild or severe infections](EVIDENCE.md#c1q-ever)
 
 Supporting context · [Macrophage IgG receptor profile by organ](EVIDENCE.md#macrophage-sites)
-
-> PATHOGEN relies on abstracts alone for this question.
 
 **Separate studies** — A marker attached to a dying cell, its ingestion and the clinical presentation of a person with complement deficiency describe three distinct levels.
 
@@ -3481,9 +3481,9 @@ Related questions · [Dying cells in the alveolar space](#alveolar-uptake) · [I
 
 Evidence · [Function across three complement pathways](EVIDENCE.md#c1q-classical) · [Documented return of classical pathway function or C1q level](EVIDENCE.md#c1q-recovery) · [Time to neutrophil engraftment](EVIDENCE.md#c1q-early)
 
-**PATHOGEN** — The transplant series described severe and recurrent infections before treatment. An international survey also recorded people with autoimmune illness without reported infection and people with infection without lupus.
+**PATHOGEN** — Severe and recurrent infections preceded transplantation in the treatment series. In a separate survey, 16/45 presented with both lupus and infections. A broader history identified infections of any severity in 34/45.
 
-Evidence · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory) · [Infection histories with or without lupus](EVIDENCE.md#c1q-history)
+Evidence · [Severe or recurrent infection before transplant](EVIDENCE.md#c1q-prehistory) · [Clinical presentation at diagnosis](EVIDENCE.md#c1q-history) · [Reported history of mild or severe infections](EVIDENCE.md#c1q-ever)
 
 Shared study labels · C1Q-EBMT-18
 

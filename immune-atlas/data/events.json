@@ -1676,6 +1676,9 @@
     ],
     "uses": {
       "Reported finding": [
+        "gm-devices",
+        "gm-episodes",
+        "gm-people",
         "grid-acquisition",
         "icu-myeloid-illness",
         "icu-regulatory-first-cases",
@@ -1858,6 +1861,9 @@
         "am-survival",
         "am-ventilation",
         "aster-support",
+        "gm-devices",
+        "gm-episodes",
+        "gm-people",
         "grid-acquisition",
         "icu-combined-course",
         "icu-myeloid-illness",
@@ -2293,6 +2299,7 @@
         "aid-otitis",
         "apeced-cmc",
         "apeced-exceptions",
+        "c1q-ever",
         "c1q-history",
         "c1q-prehistory",
         "carrier-hct",

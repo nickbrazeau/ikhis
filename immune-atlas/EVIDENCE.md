@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-813 HOST · 792 PATHOGEN · 115 CONTEXT
+813 HOST · 796 PATHOGEN · 115 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -2125,12 +2125,18 @@ Questions · [Class II function after transplantation](ATLAS.md#class-ii-recover
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Cell state or expression · Blood or serum
 - Comparison — GM-CSF versus placebo
 - Denominator — 19 per group
-- Window — After an eight-day treatment period within 28 days of follow-up
-- Limits — This was the marker selected for enrollment and follow-up. Normalization does not establish antigen-specific recognition or infection prevention.
+- Window — During the eight-day treatment interval
+- Limits — Normalization during the intervention does not establish persistence at day 28. The selected marker does not directly measure antigen-specific recognition or protection.
 
 [Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
-Abstract · Abstract, primary outcome
+Abstract and linked dissertations · Journal abstract and Baumann dissertation, pp. 55–56, response during treatment.
+
+> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
+
+> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=42) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80)
+
+Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness)
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
@@ -2139,18 +2145,22 @@ Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 <a id="gm-ventilation"></a>
 ### gm-ventilation · Duration of mechanical ventilation
 
-**148 versus 207 hours** Reported spreads ±103 and ±58 hours. P = 0.04.
+**Mean time ventilated was 147.9 vs 207.2 hours.** SD 102.8 vs 57.5 hours. P = .037 in Baumann, rounded to .04 in the abstract.
 
 - Multicenter randomized double-blind trial · Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Respiratory support
 - Index · Immunomodulatory therapy · Assigned treatment or comparison · Clinical course · Whole person
 - Comparison — GM-CSF versus placebo
 - Denominator — 19 per group
-- Window — 28-day clinical follow-up
-- Limits — Small trial and a secondary outcome. Ventilator duration depends on many aspects of critical care and survival.
+- Window — Visits 1–9 in Baumann. Exact elapsed interval unresolved.
+- Limits — The control mean exceeds eight full days. The visit labels do not establish a fixed interval or how hours were counted. This secondary comparison also depends on survival and care decisions.
 
 [Meisel 2009](SOURCES.md#19590022) · NCT00252915 · [PMID 19590022](https://pubmed.ncbi.nlm.nih.gov/19590022/)
 
-Abstract · Abstract, clinical outcomes
+Abstract and linked dissertations · Journal abstract, Baumann Table 11 (p. 80) and Zimmer Table 10.
+
+> Catalog note · The two Charité dissertations reanalyze participants in this trial. Baumann confirms the timing of the marker comparison. Zimmer gives secondary outcome tables and a post hoc infection analysis. They add detail without adding randomized participants.
+
+> Checked against · [Baumann 2015, pp. 55–56](https://d-nb.info/1068208236/34#page=56) · [Zimmer 2019, Table 10](https://d-nb.info/1202043739/34#page=42) · [Baumann, Table 11](https://d-nb.info/1068208236/34#page=80)
 
 Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
 
@@ -19467,20 +19477,24 @@ Questions · [Serum follow-up and separate lymph node studies](ATLAS.md#node-imm
 [Measurement index and dictionary terms](MEASURES.md#nkr-mortality)
 
 <a id="c1q-history"></a>
-### c1q-history · Infection histories with or without lupus
+### c1q-history · Clinical presentation at diagnosis
 
-**16 had both lupus and infection, 5 had infections without lupus and 4 had neither reported. Overall 36 had lupus.** No contrast interval reported in the abstract.
+**36/45 presented with lupus, including 16 with both lupus and infections. The abstract gives five with infection alone and four without symptoms. Table 3 gives six and three.** Descriptive counts. Presentation categories disagree across sections.
 
 - Clinician survey with longitudinal case histories · People with C1q deficiency reported by treating clinicians internationally · Clinical history
 - Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Descriptive follow-up
-- Comparison — Co-occurrence of infection history and lupus
-- Denominator — 45 people from 31 families, including 25 already published
-- Window — Median 11 years of follow-up after diagnosis
-- Limits — This clinician survey includes relatives and previously published cases. Case selection and ascertainment preclude population estimates.
+- Comparison — Presentation with lupus, infection, both or neither
+- Denominator — 45 people from 31 families in 14 countries, including 25 described previously.
+- Window — Median 11 years after diagnosis in the abstract. Median six years to questionnaire completion in the article (range 0–34).
+- Limits — Neither version counts everyone who ever had an infection. Family clustering, referral and prior case publication preclude a population estimate.
 
 [van Schaarenburg 2015](SOURCES.md#26119135) · PMID-26119135 · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/)
 
-Abstract · Abstract, case categories
+Article and tables · Author’s thesis, ch. 3, pp. 54, 57–58 and Table 3.
+
+> Catalog note · The article reproduced in the author’s thesis reports 11 years of median follow-up in the abstract and six years to questionnaire completion in the results. For infection alone and no symptoms at presentation, the abstract gives five and four, Table 3 gives six and three. Both give the same lupus counts. The later history questions have a different time frame.
+
+> Checked against · [Patient cohort](https://www.sciencedirect.com/science/article/abs/pii/S0896841115000840) · [Author’s thesis, chapter 3, pp. 54–59](https://ebook.proefschriftmaken.nl/ebook/rosannevanschaarenburg) · [Table 3, p. 58](https://klxhviaxokocbitjdyfj.supabase.co/storage/v1/object/public/boekenmakers-pdfgen-publicaties/ac3ea7d7-f02c-4cfd-825a-3e8e5703be49/pages/page_060.jpg)
 
 Clinical setting · [Inherited C1q deficiency](SETTINGS.md#c1q)
 
@@ -38465,6 +38479,126 @@ Clinical setting · [Mucosal injury during intensive treatment](SETTINGS.md#cond
 Questions · [Limiting mucosal injury during treatment](ATLAS.md#oral-recovery)
 
 [Measurement index and dictionary terms](MEASURES.md#pal-composite)
+
+<a id="gm-people"></a>
+### gm-people · Participants with a secondary infection after study entry
+
+**13/19 (68.4%) vs 15/19 (78.9%) had at least one secondary infection.** Fisher test P = .71. The comparison is too small to establish equivalence.
+
+- Post hoc chart review of participants in a randomized trial · Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Hospital follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — GM-CSF versus placebo
+- Denominator — 19 participants per arm
+- Window — Study entry to hospital discharge, transfer or death, including records after day 28
+- Limits — The reviewers used modified hospital infection criteria. Duration of hospitalization changes the opportunity to observe infection. This table does not stratify participants by their own HLA-DR response.
+
+[Zimmer 2019](SOURCES.md#dnb-1202043739) · NCT00252915 · [DNB-1202043739](https://d-nb.info/1202043739/34)
+
+Doctoral dissertation · Table 12, p. 47. Case definitions pp. 30–32.
+
+> Catalog note · Published doctoral dissertation in German. Retrospective infection review of the 38 participants from Meisel et al. (PMID 19590022). It reuses the randomized groups. It is a separate report, with no independent replication or journal peer review of the new analysis.
+
+> Checked against · [Outcome definitions, pp. 30–32](https://d-nb.info/1202043739/34#page=31) · [Event and patient counts, Tables 11–12](https://d-nb.info/1202043739/34#page=47)
+
+Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Follow-up · [Monocyte recovery and secondary infections](FOLLOWUP.md#gm-illness)
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+[Measurement index and dictionary terms](MEASURES.md#gm-people)
+
+<a id="gm-episodes"></a>
+### gm-episodes · Secondary infections counted as episodes
+
+**28 vs 27 secondary infections. Of these, 16 vs 18 occurred through day 28 and 12 vs nine afterward.** Descriptive episode counts. People could have more than one episode.
+
+- Post hoc chart review of participants in a randomized trial · Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Hospital follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — GM-CSF versus placebo
+- Denominator — 19 participants per arm
+- Window — From enrollment to discharge, transfer or death
+- Limits — The through-day-28 counts describe episodes among hospitalized participants. They do not identify the number of distinct people with an event by day 28.
+
+[Zimmer 2019](SOURCES.md#dnb-1202043739) · NCT00252915 · [DNB-1202043739](https://d-nb.info/1202043739/34)
+
+Doctoral dissertation · Table 11, secondary infections by period.
+
+> Catalog note · Published doctoral dissertation in German. Retrospective infection review of the 38 participants from Meisel et al. (PMID 19590022). It reuses the randomized groups. It is a separate report, with no independent replication or journal peer review of the new analysis.
+
+> Checked against · [Outcome definitions, pp. 30–32](https://d-nb.info/1202043739/34#page=31) · [Event and patient counts, Tables 11–12](https://d-nb.info/1202043739/34#page=47)
+
+Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+[Measurement index and dictionary terms](MEASURES.md#gm-episodes)
+
+<a id="gm-devices"></a>
+### gm-devices · Episodes classified as device associated
+
+**16 of 28 vs 19 of 27 secondary infections were classified as device associated.** Reported P = .31 for the comparison of proportions.
+
+- Post hoc chart review of participants in a randomized trial · Adults with severe sepsis or septic shock and repeatedly low monocyte HLA-DR · Hospital follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Burden or frequency · Records, registry or codes · Broad infection grouping · Therapy or care strategy · Randomized groups
+- Comparison — GM-CSF versus placebo
+- Denominator — 28 vs 27 infections in the trial cohort
+- Window — From enrollment to discharge, transfer or death
+- Limits — The denominator is infection episodes. It does not measure incidence among everyone who had a device. Repeated episodes within individuals can be correlated.
+
+[Zimmer 2019](SOURCES.md#dnb-1202043739) · NCT00252915 · [DNB-1202043739](https://d-nb.info/1202043739/34)
+
+Doctoral dissertation · Table 11, device-associated subset.
+
+> Catalog note · Published doctoral dissertation in German. Retrospective infection review of the 38 participants from Meisel et al. (PMID 19590022). It reuses the randomized groups. It is a separate report, with no independent replication or journal peer review of the new analysis.
+
+> Checked against · [Outcome definitions, pp. 30–32](https://d-nb.info/1202043739/34#page=31) · [Event and patient counts, Tables 11–12](https://d-nb.info/1202043739/34#page=47)
+
+Clinical setting · [New infections during intensive care](SETTINGS.md#secondary)
+
+[Infection during or after an earlier illness or operation](EVENTS.md#secondary) · Reported finding
+
+[Sepsis and shock](EVENTS.md#sepsis) · Course during or after illness
+
+Questions · [Monocyte class II expression](ATLAS.md#monocyte-expression)
+
+[Measurement index and dictionary terms](MEASURES.md#gm-devices)
+
+<a id="c1q-ever"></a>
+### c1q-ever · Reported history of mild or severe infections
+
+**34/45 had infections in the broader history. Thirteen reported only mild infections, three only severe infections and 18 both.** No common observation interval. Some events were reported as syndromes or unexplained fever.
+
+- Clinician survey with longitudinal case histories · People with C1q deficiency reported by treating clinicians internationally · Clinical history
+- Index · Inborn disorder · Clinical follow-up · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Descriptive follow-up
+- Comparison — Severity categories in the questionnaire
+- Denominator — 45 people from 31 families in 14 countries, including 25 described previously.
+- Window — History obtained at questionnaire completion. Timing relative to diagnosis is unclear.
+- Limits — This is the same survey as the presentation counts. Subtracting the two totals cannot recover new infections after diagnosis.
+
+[van Schaarenburg 2015](SOURCES.md#26119135) · PMID-26119135 · [PMID 26119135](https://pubmed.ncbi.nlm.nih.gov/26119135/)
+
+Article and tables · Author’s thesis, chapter 3, pp. 58–59, Infectious diseases.
+
+> Catalog note · The article reproduced in the author’s thesis reports 11 years of median follow-up in the abstract and six years to questionnaire completion in the results. For infection alone and no symptoms at presentation, the abstract gives five and four, Table 3 gives six and three. Both give the same lupus counts. The later history questions have a different time frame.
+
+> Checked against · [Patient cohort](https://www.sciencedirect.com/science/article/abs/pii/S0896841115000840) · [Author’s thesis, chapter 3, pp. 54–59](https://ebook.proefschriftmaken.nl/ebook/rosannevanschaarenburg) · [Table 3, p. 58](https://klxhviaxokocbitjdyfj.supabase.co/storage/v1/object/public/boekenmakers-pdfgen-publicaties/ac3ea7d7-f02c-4cfd-825a-3e8e5703be49/pages/page_060.jpg)
+
+Clinical setting · [Inherited C1q deficiency](SETTINGS.md#c1q)
+
+[Reported infection histories](EVENTS.md#history) · Reported finding
+
+Questions · [Coating and engulfment](ATLAS.md#coat-and-ingest) · [Complement recovery after transplantation](ATLAS.md#c1q-function)
+
+[Measurement index and dictionary terms](MEASURES.md#c1q-ever)
 
 ## CONTEXT
 
