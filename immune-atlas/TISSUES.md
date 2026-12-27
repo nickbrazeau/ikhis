@@ -286,15 +286,15 @@ Each count includes observations directly tagged with the term. A record may hav
 | [Jejunum](DICTIONARY.md#site.jejunum) | 0 | 0 | 3 |
 | [Kidney](DICTIONARY.md#site.kidney) | 3 | 5 | 0 |
 | [Liver](DICTIONARY.md#site.liver) | 1 | 2 | 4 |
-| [Lung](DICTIONARY.md#site.lung) | 3 | 8 | 4 |
+| [Lung](DICTIONARY.md#site.lung) | 3 | 11 | 4 |
 | [Lymph node](DICTIONARY.md#site.lymph-node) | 0 | 1 | 3 |
 | [Lymphatic vessel](DICTIONARY.md#site.lymphatic) | 1 | 0 | 0 |
 | [Mesenteric lymph node](DICTIONARY.md#site.mln) | 1 | 0 | 1 |
 | [Motile airway cilia](DICTIONARY.md#site.cilia) | 1 | 0 | 1 |
 | [Oral mucosa](DICTIONARY.md#site.mouth) | 11 | 11 | 0 |
-| [Peripheral blood](DICTIONARY.md#site.blood) | 151 | 15 | 30 |
+| [Peripheral blood](DICTIONARY.md#site.blood) | 163 | 19 | 30 |
 | [Placenta](DICTIONARY.md#site.placenta) | 3 | 0 | 0 |
-| [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 45 | 8 |
+| [Respiratory tract](DICTIONARY.md#site.airway) | 16 | 47 | 8 |
 | [Saliva](DICTIONARY.md#site.saliva) | 5 | 1 | 0 |
 | [Skin](DICTIONARY.md#site.skin) | 63 | 22 | 10 |
 | [Small intestinal absorptive epithelium](DICTIONARY.md#site.enterocyte) | 1 | 1 | 1 |
@@ -319,7 +319,7 @@ Each count includes observations directly tagged with the term. A record may hav
 | [B cell](DICTIONARY.md#cell.b) | 30 | 2 | 9 |
 | [Basophil](DICTIONARY.md#cell.basophil) | 1 | 0 | 0 |
 | [CAR T cell](DICTIONARY.md#cell.cart) | 5 | 4 | 0 |
-| [CD4 T cell](DICTIONARY.md#cell.cd4) | 46 | 8 | 8 |
+| [CD4 T cell](DICTIONARY.md#cell.cd4) | 47 | 8 | 8 |
 | [CD8 T cell](DICTIONARY.md#cell.cd8) | 14 | 1 | 4 |
 | [Central memory T cell](DICTIONARY.md#cell.tcm) | 1 | 0 | 0 |
 | [Circulating follicular helper-like T cell](DICTIONARY.md#cell.ctfh) | 3 | 0 | 0 |

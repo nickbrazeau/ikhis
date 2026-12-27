@@ -702,5 +702,38 @@
       "84.7",
       "79.7"
     ]
+  },
+  "vroom-binding": {
+    "label": "Binding antibody geometric mean (U/mL)",
+    "groups": [
+      "Interruption",
+      "Continuation"
+    ],
+    "values": [
+      "25,413",
+      "12,326"
+    ]
+  },
+  "rheum-conversion": {
+    "label": "Met binding criterion (%)",
+    "groups": [
+      "Interruption",
+      "Continuation"
+    ],
+    "values": [
+      "78.4",
+      "54.5"
+    ]
+  },
+  "rheum-activity": {
+    "label": "Met activity criterion (%)",
+    "groups": [
+      "Interruption",
+      "Continuation"
+    ],
+    "values": [
+      "62.2",
+      "49.1"
+    ]
   }
 }

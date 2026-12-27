@@ -2031,7 +2031,8 @@
       "protein-processing",
       "peptide-readout",
       "transplant-response",
-      "cmv-strategy"
+      "cmv-strategy",
+      "lung-cmv"
     ]
   },
   {
@@ -3187,7 +3188,42 @@
     "related": [
       "transplant-response",
       "liver-cmv",
-      "adoptive-recovery"
+      "adoptive-recovery",
+      "lung-cmv"
+    ]
+  },
+  {
+    "id": "lung-cmv",
+    "family": "F08",
+    "name": "Blood testing after lung transplantation",
+    "question": "Does a blood response tell the same story as testing the transplanted lung?",
+    "link": "Shared trial",
+    "observations": [
+      "lung-strategy",
+      "lung-five-month",
+      "lung-assay-agreement",
+      "lung-paired-sites",
+      "lung-dual-test",
+      "lung-assay-visits",
+      "lung-mixed-cmv"
+    ],
+    "terms": [
+      "fn.monitor-cellular",
+      "state.lung-graft",
+      "read.cmv-qft",
+      "read.cmv-spot",
+      "event.cmv-lavage",
+      "event.cmv-mixed",
+      "ev.cmv-blood"
+    ],
+    "host": "In a 32-person substudy, two blood assays agreed in 23 people and differed in nine. The samples did not always come from the same visit.",
+    "clinical": "Among 14 with two positive immune tests, one had higher-level detection in blood and eight in lung lavage. The parent trial compared care strategies. A separate cohort accepted a blood antigen criterion in its disease definition.",
+    "reading": "The 118-person trial studied what happened when the test informed care. Restricting analysis to people who stopped treatment at one time changes the comparison.",
+    "boundary": "The substudy is part of the trial. Neither a positive cellular test nor detection in a respiratory sample gives a diagnosis of invasive organ disease. Event order in the separate cohort is uncertain.",
+    "related": [
+      "cmv-strategy",
+      "cmv-assay-pairs",
+      "liver-cmv"
     ]
   },
   {
@@ -3473,7 +3509,46 @@
       "replacement",
       "antibody-response",
       "rituximab-responses",
-      "dialysis-followup"
+      "dialysis-followup",
+      "methotrexate-response"
+    ]
+  },
+  {
+    "id": "methotrexate-response",
+    "family": "F09",
+    "name": "Antibody response and inflammatory disease",
+    "question": "Do stronger antibody results after a booster also establish fewer infections?",
+    "link": "Shared trial",
+    "observations": [
+      "vroom-binding",
+      "vroom-activity",
+      "vroom-later",
+      "vroom-flare",
+      "vroom-infections",
+      "vroom-hospital",
+      "vroom-interim",
+      "berlin-activity",
+      "rheum-conversion",
+      "rheum-activity"
+    ],
+    "terms": [
+      "fn.bind",
+      "fn.neutralize",
+      "pt.methotrexate",
+      "pt.covid-vaccine",
+      "hm.binding-antibody-concentration",
+      "read.neutralization",
+      "event.n-serology",
+      "read.flare-course"
+    ],
+    "host": "In VROOM, binding was higher after a randomized interruption of methotrexate. A smaller subset showed higher neutralizing activity at week four. More participants in the interruption group reported early inflammatory flares.",
+    "clinical": "VROOM used a separate antibody test to identify infections. In weeks 13–26 the investigators identified 30 infections in 137 samples and 24 in 151. Neither group reported a COVID-19 hospitalization or death.",
+    "reading": "The trial measured vaccine response, inflammatory disease and infection separately. The interim and final analyses overlap. A German cohort classified treatment from recall, and a Brazilian trial tested primary vaccination in selected participants.",
+    "boundary": "The clinical comparison was underpowered. Missing samples and the ability to make detectable antibody affect surveillance. No analysis here links a particular four-week titer to subsequent illness.",
+    "related": [
+      "treatment-antibodies",
+      "dialysis-surveillance",
+      "synovial-regulation"
     ]
   },
   {
@@ -4196,7 +4271,41 @@
       "early-signals",
       "antibody-response",
       "inflammation-followup",
-      "influenza-recall"
+      "influenza-recall",
+      "influenza-comparators"
+    ]
+  },
+  {
+    "id": "influenza-comparators",
+    "family": "F10",
+    "name": "Influenza schedules and illness",
+    "question": "Which influenza vaccine comparisons in people living with HIV include an unvaccinated group?",
+    "link": "Shared trial",
+    "observations": [
+      "canada-hai",
+      "canada-influenza",
+      "uptake-antibodies",
+      "uptake-illness",
+      "clinic-cd4",
+      "clinic-symptoms",
+      "clinic-influenza"
+    ],
+    "terms": [
+      "fn.recall-b",
+      "pt.influenza-vaccine",
+      "state.hiv",
+      "event.influenza",
+      "read.hai",
+      "read.hai-double"
+    ],
+    "host": "The Canadian trial compared active schedules and counted titer rises. A separate cohort described antibody responses by baseline antibody and CD4 count. The military clinic trial reported CD4 results but gave no titer result in its abstract.",
+    "clinical": "Canada reported six confirmed cases across schedules. In the cohort, illness was less frequent among vaccine recipients, with confirmation unclear. In the clinic trial, respiratory complaints occurred in both groups while the ten confirmed cases were in the saline arm.",
+    "reading": "The Canadian study compares schedules. The observational study compares choices. Random assignment to saline in the clinic trial gives a concurrent unvaccinated comparator.",
+    "boundary": "No comparison here identifies an individual titer that predicts protection. Sampling after illness and differences in prior immunity and HIV care complicate comparisons between studies.",
+    "related": [
+      "influenza-hiv",
+      "influenza-recall",
+      "hepb-hiv"
     ]
   },
   {
@@ -5253,7 +5362,8 @@
     "related": [
       "islet-regulation",
       "costimulation",
-      "rituximab-responses"
+      "rituximab-responses",
+      "methotrexate-response"
     ]
   },
   {

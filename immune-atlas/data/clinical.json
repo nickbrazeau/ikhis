@@ -673,5 +673,46 @@
       "snds-next-birth",
       "rsv-neutralization"
     ]
+  },
+  {
+    "id": "vroom",
+    "name": "Infection on scheduled blood tests",
+    "entry": "methotrexate-response",
+    "start": "Start with the 288 samples available at week 26, then return to the antibody and disease activity comparisons.",
+    "reading": "The infection count uses a different antibody target from the vaccine response. A sample was needed to observe it, and symptoms were not required.",
+    "observations": [
+      "vroom-infections",
+      "vroom-hospital",
+      "vroom-binding",
+      "vroom-activity",
+      "vroom-flare"
+    ]
+  },
+  {
+    "id": "flu-illness",
+    "name": "Respiratory symptoms and confirmed influenza",
+    "entry": "influenza-comparators",
+    "start": "Compare the illness interview and the test-confirmed endpoint among the same 102 clinic trial participants.",
+    "reading": "The clinical event changes with the definition. The clinic trial reports CD4 findings. The Canadian study supplies antibody results, with all schedules vaccinated.",
+    "observations": [
+      "clinic-symptoms",
+      "clinic-influenza",
+      "clinic-cd4",
+      "canada-hai",
+      "canada-influenza"
+    ]
+  },
+  {
+    "id": "lung-cmv-sites",
+    "name": "CMV in a lung sample",
+    "entry": "lung-cmv",
+    "start": "Begin with blood and lavage findings in the same 32 transplant recipients. Return to the cellular tests and then to the parent trial.",
+    "reading": "Different sampling schedules, treatment directed by the test and which recipients entered the substudy all affect interpretation.",
+    "observations": [
+      "lung-paired-sites",
+      "lung-dual-test",
+      "lung-assay-agreement",
+      "lung-strategy"
+    ]
   }
 ]

@@ -1027,3 +1027,27 @@ snds-other	-	-	Clinical follow-up	Health care use	Records, registry or codes	Bac
 tc-hk-fever	-	-	Clinical follow-up	Indirect indicator	Records, registry or codes	Syndrome without specified cause	Therapy or care strategy	Observational groups
 tc-hk-admit	-	-	Clinical follow-up	Health care use	Records, registry or codes	Syndrome without specified cause	Course in diagnosed cases	Descriptive follow-up
 tc-charts	-	-	Clinical follow-up	Indirect indicator	Records, registry or codes	Syndrome without specified cause	Therapy or care strategy	Observational groups
+vroom-interim	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+vroom-binding	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+vroom-later	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+vroom-activity	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+vroom-flare	Assigned treatment or comparison	Symptoms or reactivity	Clinical follow-up	-	-	-	-	-
+vroom-infections	-	-	Clinical follow-up	New event	Laboratory detection	Viral	Therapy or care strategy	Randomized groups
+vroom-hospital	-	-	Clinical follow-up	Serious or severe illness	Defined study endpoint	Viral	Therapy or care strategy	Randomized groups
+berlin-activity	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+rheum-conversion	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+rheum-activity	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+canada-hai	Vaccine probe	Antibody activity	Blood or serum	-	-	-	-	-
+canada-influenza	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Descriptive follow-up
+uptake-antibodies	Vaccine probe	Antibody amount or binding	Blood or serum	-	-	-	-	-
+uptake-illness	-	-	Clinical follow-up	Symptomatic illness	Defined study endpoint	Viral	Established immune alteration	Observational groups
+clinic-cd4	Vaccine probe	Cell abundance	Blood or serum	-	-	-	-	-
+clinic-symptoms	-	-	Clinical follow-up	Symptomatic illness	Symptoms or diary	Syndrome without specified cause	Assigned prevention or vaccine	Randomized groups
+clinic-influenza	-	-	Clinical follow-up	Symptomatic illness	Clinical and laboratory criteria	Viral	Assigned prevention or vaccine	Randomized groups
+lung-assay-visits	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
+lung-mixed-cmv	-	-	Clinical follow-up	Composite or mixed endpoints	Defined study endpoint	Viral	Disease cohort under follow-up	Marker association
+lung-strategy	-	-	Lung	Detection or carriage	Defined study endpoint	Viral	Therapy or care strategy	Randomized regimens or strategies
+lung-five-month	-	-	Blood or serum	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Marker-defined groups
+lung-assay-agreement	Functional test on a sample	Response classification	Blood or serum	-	-	-	-	-
+lung-paired-sites	-	-	Multiple sites	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Descriptive follow-up
+lung-dual-test	-	-	Multiple sites	Detection or carriage	Laboratory detection	Viral	Therapy or care strategy	Marker-defined groups

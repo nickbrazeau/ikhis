@@ -79,6 +79,8 @@ These identifiers connect reports in this edition. They do not guarantee identic
 | V212-001 | [32665955](#32665955) · [29856344](#29856344) |
 | V212-011 | [32665955](#32665955) · [NCT01254630](#nct01254630) |
 | VARSITY | [34144047](#34144047) · [NCT02497469](#nct02497469) · [31553834](#31553834) |
+| VROOM · ISRCTN11442263 | [35772416](#35772416) · [38267107](#38267107) · [40327760](#40327760) |
+| Westall lung trial | [30247316](#30247316) · [37313314](#37313314) |
 | ZOE-50 | [29529222](#29529222) · [25916341](#25916341) |
 | ZOE-HSCT | [NCT01610414](#nct01610414) · [31287523](#31287523) · [34406911](#34406911) · [36322332](#36322332) |
 
@@ -93,6 +95,47 @@ These identifiers connect reports in this edition. They do not guarantee identic
 J Transplant · [PMID 42732395](https://pubmed.ncbi.nlm.nih.gov/42732395/) · [DOI](https://doi.org/10.1155/joot/3256272) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13570610/) · Article and tables
 
 - Study · BELATACEPT-REVIEW · [Reported CMV infection across trial definitions](EVIDENCE.md#bela-pooled)
+
+<a id="35772416"></a>
+### Abhishek 2022 · 35772416
+
+**Effect of a 2-week interruption in methotrexate treatment versus continued treatment on COVID-19 booster vaccine immunity in adults with inflammatory conditions (VROOM study): a randomised, open label, superiority trial.**
+
+Lancet Respir Med · [PMID 35772416](https://pubmed.ncbi.nlm.nih.gov/35772416/) · [DOI](https://doi.org/10.1016/s2213-2600%2822%2900186-2) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9236568/) · Article and tables
+
+> Source note · Interim VROOM analysis. The participants also contribute to the final trial report, PMID 38267107.
+
+- Study · VROOM · ISRCTN11442263 · [Antibody binding to the spike receptor-binding domain](EVIDENCE.md#vroom-interim)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adult · Middle Aged
+
+<a id="38267107"></a>
+### Abhishek 2024 · 38267107
+
+**Effect of a 2-week interruption in methotrexate treatment on COVID-19 vaccine response in people with immune-mediated inflammatory diseases (VROOM study): a randomised, open label, superiority trial.**
+
+Lancet Rheumatol · [PMID 38267107](https://pubmed.ncbi.nlm.nih.gov/38267107/) · [DOI](https://doi.org/10.1016/s2665-9913%2823%2900298-9) · [Reviewed copy](https://eprints.whiterose.ac.uk/id/eprint/207194/7/PIIS2665991323002989.pdf) · Article and tables
+
+> [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
+
+- Study · VROOM · ISRCTN11442263 · [Antibody binding after a booster](EVIDENCE.md#vroom-binding) · [Binding at the final scheduled measurement](EVIDENCE.md#vroom-later) · [Serum neutralization in a trial subset](EVIDENCE.md#vroom-activity) · [At least one self-reported flare](EVIDENCE.md#vroom-flare) · [Hospitalization or death due to COVID-19](EVIDENCE.md#vroom-hospital)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
+- PubMed age headings · Adolescent · Adult · Middle Aged
+
+<a id="40327760"></a>
+### Abhishek 2025 · 40327760
+
+**Temporary 2-week suspension of methotrexate treatment to enhance COVID-19 vaccine response in people with immune-mediated inflammatory diseases: the VROOM RCT**
+
+NIHR Journals Library, Efficacy and Mechanism Evaluation · [PMID 40327760](https://pubmed.ncbi.nlm.nih.gov/40327760/) · [DOI](https://doi.org/10.3310/KYTK6537) · [Reviewed copy](https://www.ncbi.nlm.nih.gov/books/NBK614059/) · Article result excerpt
+
+> Source note · VROOM funding report. The infection counts are also in the Results of PMID 38267107. This report gives the corresponding sample denominators.
+
+- Study · VROOM · ISRCTN11442263 · [New infection by anti-nucleocapsid serology](EVIDENCE.md#vroom-infections)
+- Participant groups · Adults (study description)
+- Reported setting · United Kingdom
 
 <a id="nct03389893"></a>
 ### ADRN-09 · NCT03389893
@@ -239,6 +282,19 @@ PLoS One · [PMID 30596666](https://pubmed.ncbi.nlm.nih.gov/30596666/) · [DOI](
 - Reported setting · Uganda
 - PubMed age headings · Adult · Middle Aged
 - Registered studies · [ISRCTN44723643](#reg-isrctn44723643)
+
+<a id="35193873"></a>
+### Araujo 2022 · 35193873
+
+**Two-week methotrexate discontinuation in patients with rheumatoid arthritis vaccinated with inactivated SARS-CoV-2 vaccine: a randomised clinical trial.**
+
+Ann Rheum Dis · [PMID 35193873](https://pubmed.ncbi.nlm.nih.gov/35193873/) · [DOI](https://doi.org/10.1136/annrheumdis-2021-221916) · Abstract
+
+- Study · CoronavRheum · arthritis comparison · [Study-defined IgG seroconversion after primary vaccination](EVIDENCE.md#rheum-conversion) · [Neutralizing antibody positivity after primary vaccination](EVIDENCE.md#rheum-activity)
+- Participant groups · Adults (study description)
+- Reported setting · Brazil
+- PubMed age headings · Adult
+- Registered studies · [NCT04754698](#reg-nct04754698)
 
 <a id="17109348"></a>
 ### Auckland 2006 · 17109348
@@ -789,6 +845,16 @@ J Invest Dermatol · [PMID 31252032](https://pubmed.ncbi.nlm.nih.gov/31252032/) 
 - Reported setting · Multi-country
 - Registered studies · [NCT01979016](#reg-nct01979016)
 
+<a id="37988247"></a>
+### Campos 2024 · 37988247
+
+**Meet in the middle: Could cell mediated-immunity assays be the answer for ideal Cytomegalovirus prophylaxis after lung transplantation? Observational study from a single center with intermittent antiviral prophylaxis.**
+
+Transpl Infect Dis · [PMID 37988247](https://pubmed.ncbi.nlm.nih.gov/37988247/) · [DOI](https://doi.org/10.1111/tid.14198) · Abstract
+
+- Study · Campos lung cohort · [Proportion with a reactive cellular response](EVIDENCE.md#lung-assay-visits) · [Reported CMV disease under a biopsy or blood antigen criterion](EVIDENCE.md#lung-mixed-cmv)
+- PubMed age headings · Adult · Aged · Middle Aged
+
 <a id="38640252"></a>
 ### Canales-Herrerias 2024 · 38640252
 
@@ -1044,6 +1110,21 @@ Intensive Care Med · [PMID 29915941](https://pubmed.ncbi.nlm.nih.gov/29915941/)
 - Reported setting · United Kingdom
 - PubMed age headings · Aged · Middle Aged
 - Registered studies · [NCT02186522](#reg-nct02186522)
+
+<a id="21512577"></a>
+### Cooper 2011 · 21512577
+
+**Immunogenicity is not improved by increased antigen dose or booster dosing of seasonal influenza vaccine in a randomized trial of HIV infected adults.**
+
+PLoS One · [PMID 21512577](https://pubmed.ncbi.nlm.nih.gov/21512577/) · [DOI](https://doi.org/10.1371/journal.pone.0017758) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3064575/) · Article and tables
+
+> [Source notice](https://clinicaltrials.gov/study/NCT00764998) · Table 1 and the dosing section describe 298 assignments to three active schedules. NCT00764998 lists 285 participants and mentions placebo. The extraction follows the publication and retains the registration for comparison.
+
+- Study · NCT00764998 · [Doubling of hemagglutination inhibition titer from baseline](EVIDENCE.md#canada-hai) · [Influenza-like symptoms and laboratory confirmation](EVIDENCE.md#canada-influenza)
+- Participant groups · Adults (study description)
+- Reported setting · Canada
+- PubMed age headings · Adolescent · Adult · Middle Aged · Young Adult
+- Registered studies · [NCT00764998](#reg-nct00764998)
 
 <a id="35180298"></a>
 ### Cooper 2022 · 35180298
@@ -2330,6 +2411,17 @@ Anesth Analg · [PMID 20484539](https://pubmed.ncbi.nlm.nih.gov/20484539/) · [D
 - Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Aged · Middle Aged
 
+<a id="36216410"></a>
+### Habermann 2022 · 36216410
+
+**Pausing methotrexate prevents impairment of Omicron BA.1 and BA.2 neutralisation after COVID-19 booster vaccination.**
+
+RMD Open · [PMID 36216410](https://pubmed.ncbi.nlm.nih.gov/36216410/) · [DOI](https://doi.org/10.1136/rmdopen-2022-002639) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9556747/) · Article and tables
+
+- Study · Berlin rheumatology booster cohort · [Serum neutralization after a third vaccination](EVIDENCE.md#berlin-activity)
+- Participant groups · Adults (study description)
+- Reported setting · Germany
+
 <a id="33736915"></a>
 ### Habib 2021 · 33736915
 
@@ -3591,6 +3683,19 @@ Nat Med · [PMID 27376574](https://pubmed.ncbi.nlm.nih.gov/27376574/) · [DOI](h
 - Participant groups · Adults, Older adults (study description)
 - Reported setting · Netherlands
 - PubMed age headings · Adult · Aged · Middle Aged · Young Adult
+
+<a id="37313314"></a>
+### Li 2023 · 37313314
+
+**Cytomegalovirus Immunity Assays Predict Viremia but not Replication Within the Lung Allograft.**
+
+Transplant Direct · [PMID 37313314](https://pubmed.ncbi.nlm.nih.gov/37313314/) · [DOI](https://doi.org/10.1097/txd.0000000000001501) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10259634/) · Article and tables
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/30247316/) · Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).
+
+- Study · Westall lung trial · [Joint classification by two cellular tests](EVIDENCE.md#lung-assay-agreement) · [Detection in blood and in bronchoalveolar lavage](EVIDENCE.md#lung-paired-sites) · [Higher-level CMV detection by specimen in dual-positive recipients](EVIDENCE.md#lung-dual-test)
+- Participant groups · Adults (study description)
+- Reported setting · Australia
 
 <a id="39975482"></a>
 ### Li 2025 · 39975482
@@ -6102,6 +6207,15 @@ Lancet Infect Dis · [PMID 27261067](https://pubmed.ncbi.nlm.nih.gov/27261067/) 
 - PubMed age headings · Adult · Infant · Infant, Newborn
 - Registered studies · [NCT01430689](#reg-nct01430689)
 
+<a id="10498559"></a>
+### Tasker 1999 · 10498559
+
+**Efficacy of influenza vaccination in HIV-infected persons. A randomized, double-blind, placebo-controlled trial.**
+
+Ann Intern Med · [PMID 10498559](https://pubmed.ncbi.nlm.nih.gov/10498559/) · [DOI](https://doi.org/10.7326/0003-4819-131-6-199909210-00006) · Abstract
+
+- Study · Tasker military clinic influenza trial · [CD4 cell count around vaccination](EVIDENCE.md#clinic-cd4) · [Participants with respiratory symptoms](EVIDENCE.md#clinic-symptoms) · [Symptomatic influenza confirmed by the laboratory](EVIDENCE.md#clinic-influenza)
+
 <a id="17425783"></a>
 ### Tay 2007 · 17425783
 
@@ -6603,6 +6717,19 @@ Proc Natl Acad Sci U S A · [PMID 20498045](https://pubmed.ncbi.nlm.nih.gov/2049
 
 - Study · IL2-REGULATION · [Circulating CD4 cells expressing CD25](EVIDENCE.md#il2-marker) · [Effect of the expanded CD25-positive compartment on responder proliferation](EVIDENCE.md#il2-functional)
 
+<a id="30247316"></a>
+### Westall 2019 · 30247316
+
+**A Randomized Study of Quantiferon CMV-directed Versus Fixed-duration Valganciclovir Prophylaxis to Reduce Late CMV After Lung Transplantation.**
+
+Transplantation · [PMID 30247316](https://pubmed.ncbi.nlm.nih.gov/30247316/) · [DOI](https://doi.org/10.1097/tp.0000000000002454) · Abstract
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/37313314/) · The 32 recipients analyzed by Li and colleagues (37313314) came from this randomized trial. Their assay comparison is a selected substudy.
+
+- Study · Westall lung trial · [CMV infection in the transplanted lung](EVIDENCE.md#lung-strategy) · [Blood detection by cellular test result in recipients stopping prophylaxis at five months](EVIDENCE.md#lung-five-month)
+- Reported setting · Australia
+- PubMed age headings · Aged · Middle Aged
+
 <a id="37095249"></a>
 ### Wilkins 2023 · 37095249
 
@@ -6715,6 +6842,16 @@ Front Cell Infect Microbiol · [PMID 41969661](https://pubmed.ncbi.nlm.nih.gov/4
 - Study · XU-XIE-UC · [Positive tests and symptomatic C. difficile infection in tested patients](EVIDENCE.md#bowel-tested)
 - Reported setting · China
 - PubMed age headings · Adult · Middle Aged
+
+<a id="15905732"></a>
+### Yamanaka 2005 · 15905732
+
+**Efficacy and immunologic responses to influenza vaccine in HIV-1-infected patients.**
+
+J Acquir Immune Defic Syndr · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/) · Abstract
+
+- Study · Yamanaka influenza cohort · [Antibody response according to baseline antibody and CD4 count](EVIDENCE.md#uptake-antibodies) · [Influenza illness by receipt of vaccine](EVIDENCE.md#uptake-illness)
+- PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="39567784"></a>
 ### Yayon 2024 · 39567784
@@ -7243,6 +7380,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 18 Years – 55 Years
 - Registry location summary · South Africa
 - Linked reports · [21148531](#21148531)
+
+<a id="reg-nct00764998"></a>
+### [NCT00764998](https://clinicaltrials.gov/study/NCT00764998) · Influenza Vaccine in HIV
+
+- Register · ClinicalTrials.gov
+- Age eligibility · 18 Years – 60 Years
+- Registry location summary · Canada
+- Linked reports · [21512577](#21512577)
 
 <a id="reg-nct00783692"></a>
 ### [NCT00783692](https://clinicaltrials.gov/study/NCT00783692) · Study of Vedolizumab (MLN0002) in Patients With Moderate to Severe Crohn's Disease
@@ -8050,6 +8195,14 @@ A registration contributes evidence only when a specific result in the ledger ci
 - Age eligibility · 6 Years – 11 Years
 - Registry location summary · Multi-country
 - Linked reports · [41611123](#41611123) · [NCT04718870](#nct04718870)
+
+<a id="reg-nct04754698"></a>
+### [NCT04754698](https://clinicaltrials.gov/study/NCT04754698) · COVID-19 CoronaVac in Patients With Autoimmune Rheumatic Diseases and HIV/AIDS
+
+- Register · ClinicalTrials.gov
+- Age eligibility · From 18 Years
+- Registry location summary · Brazil
+- Linked reports · [35193873](#35193873)
 
 <a id="reg-nct05368285"></a>
 ### [NCT05368285](https://clinicaltrials.gov/study/NCT05368285) · A Phase 2 Study of CDX-0159 in Patients With Chronic Spontaneous Urticaria

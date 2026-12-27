@@ -6,7 +6,7 @@
 
 Selected human studies. Independent clinical review is pending. This edition is for research and education.
 
-477 HOST · 445 PATHOGEN · 106 CONTEXT
+490 HOST · 456 PATHOGEN · 106 CONTEXT
 
 The clinical context, event definition and denominator belong to the result. An abstract-only record may omit details available in the full paper. Estimates retain the order of the stated comparison.
 
@@ -9916,6 +9916,280 @@ Questions · [Weekly screening in dialysis](ATLAS.md#dialysis-surveillance)
 
 [Measurement index and dictionary terms](MEASURES.md#imperial-repeats)
 
+<a id="vroom-interim"></a>
+### vroom-interim · Antibody binding to the spike receptor-binding domain
+
+**Geometric means were 22,750 and 10,798 U/mL. Adjusted ratio 2.19.** 95% CI 1.57–3.04 for the ratio.
+
+- Open randomized comparison around a COVID-19 booster · Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Assigned temporary interruption versus continuation of methotrexate
+- Denominator — 127 per group in the interim report. Week-four measurements in 124 and 126.
+- Window — Four weeks after the booster
+- Limits — These people also contributed to the larger final analysis. The two estimates do not provide independent replication.
+
+[Abhishek 2022](SOURCES.md#35772416) · VROOM · ISRCTN11442263 · [PMID 35772416](https://pubmed.ncbi.nlm.nih.gov/35772416/)
+
+Article and tables · Table 2, anti-S1-RBD geometric titers at four weeks. Statistical analysis, interim rule.
+
+> Source note · Interim VROOM analysis. The participants also contribute to the final trial report, PMID 38267107.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#vroom-interim)
+
+<a id="vroom-binding"></a>
+### vroom-binding · Antibody binding after a booster
+
+**Geometric means were 25,413 and 12,326 U/mL. Adjusted ratio 2.08.** 95% CI 1.59–2.70 for the ratio.
+
+- Open randomized comparison around a COVID-19 booster · Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Assigned temporary interruption versus continuation of methotrexate
+- Denominator — 191 and 192 randomized. Four-week results in 180 and 187.
+- Window — Four weeks after the booster
+- Limits — The model accounts for baseline and trial factors. Group means cannot tell us who was subsequently infected.
+
+[Abhishek 2024](SOURCES.md#38267107) · VROOM · ISRCTN11442263 · [PMID 38267107](https://pubmed.ncbi.nlm.nih.gov/38267107/)
+
+Article and tables · Table 2, S1-RBD at four weeks, and model footnote. Figure 1, allocation.
+
+> [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#vroom-binding)
+
+<a id="vroom-later"></a>
+### vroom-later · Binding at the final scheduled measurement
+
+**Geometric means were 15,318 and 9,971 U/mL. Adjusted ratio 1.50.** 95% CI 1.12–2.01.
+
+- Open randomized comparison around a COVID-19 booster · Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Assigned temporary interruption versus continuation of methotrexate
+- Denominator — 137 and 151 with results from groups of 191 and 192.
+- Window — Week 26
+- Limits — Some participants had another vaccination before this visit. The sample changed over time, so a comparison of raw means does not track individual decay.
+
+[Abhishek 2024](SOURCES.md#38267107) · VROOM · ISRCTN11442263 · [PMID 38267107](https://pubmed.ncbi.nlm.nih.gov/38267107/)
+
+Article and tables · Table 2, week 26 S1-RBD. Results, additional boosters and sensitivity analysis.
+
+> [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#vroom-later)
+
+<a id="vroom-activity"></a>
+### vroom-activity · Serum neutralization in a trial subset
+
+**For the BA.1 readout the adjusted ratio of geometric means was 2.42 at week four and 1.11 at week twelve.** 95% CIs 1.45–4.05 and 0.67–1.86 respectively.
+
+- Open randomized comparison around a COVID-19 booster · Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Assigned temporary interruption versus continuation of methotrexate
+- Denominator — 50 per group at weeks 4 and 12.
+- Window — Four and twelve weeks after the booster
+- Limits — The second interval includes no difference. This smaller assay subset did not establish a clinical threshold or a change in the treatment effect over time.
+
+[Abhishek 2024](SOURCES.md#38267107) · VROOM · ISRCTN11442263 · [PMID 38267107](https://pubmed.ncbi.nlm.nih.gov/38267107/)
+
+Article and tables · Table 2, neutralization rows at four and twelve weeks, BA.1.
+
+> [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#vroom-activity)
+
+<a id="vroom-flare"></a>
+### vroom-flare · At least one self-reported flare
+
+**At four weeks 102 (53%) and 63 (33%) had reported a flare. By week 26 the counts were 132 (69%) and 117 (61%).** Reported adjusted odds ratios 2.28 (95% CI 1.72–3.66) and 1.37 (0.72–2.17).
+
+- Open randomized comparison around a COVID-19 booster · Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Patient report
+- Index · Immunomodulatory therapy · Assigned treatment or comparison · Symptoms or reactivity · Clinical follow-up
+- Comparison — Assigned temporary interruption versus continuation of methotrexate
+- Denominator — 191 and 192 assigned. Counts concern participants reporting at least one flare.
+- Window — First four weeks and cumulative through week 26
+- Limits — Participants knew their assignment. The longer interval contains the earlier events. Flares concern the underlying disease.
+
+[Abhishek 2024](SOURCES.md#38267107) · VROOM · ISRCTN11442263 · [PMID 38267107](https://pubmed.ncbi.nlm.nih.gov/38267107/)
+
+Article and tables · Table 3, participants reporting at least one flare and model footnote.
+
+> [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#vroom-flare)
+
+<a id="berlin-activity"></a>
+### berlin-activity · Serum neutralization after a third vaccination
+
+**Serum neutralization was higher in the group reporting a pause in all three comparisons.** Reported P values 0.008, &lt;0.001 and 0.002 for the comparisons in Figure 3A–C.
+
+- Longitudinal cohort with retrospectively reported treatment interruption · People with rheumatic conditions receiving methotrexate and a separate reference group. · Serum
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Reported interruption versus continued treatment
+- Denominator — 26 reporting a pause and 24 continuing treatment. Another 44 controls did not receive immunosuppressants.
+- Window — Four weeks after the booster
+- Limits — The treatment decision was observational. Recall and other treatment differences could affect the comparison. There was no clinical infection outcome in these panels.
+
+[Habermann 2022](SOURCES.md#36216410) · Berlin rheumatology booster cohort · [PMID 36216410](https://pubmed.ncbi.nlm.nih.gov/36216410/)
+
+Article and tables · Tables 1–2, treatment history. Results on discontinuation, Figure 3, week four.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#berlin-activity)
+
+<a id="rheum-conversion"></a>
+### rheum-conversion · Study-defined IgG seroconversion after primary vaccination
+
+**29/37 (78.4%) versus 30/55 (54.5%) met the binding criterion.** P = 0.019. No interval for the proportion difference in the abstract.
+
+- Randomized single-center comparison with post-assignment exclusions · Adults with stable rheumatoid arthritis taking methotrexate at one center. · Blood
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Assigned temporary interruption after each primary dose versus continued methotrexate
+- Denominator — 138 randomized, 60 and 69 in the safety groups, 37 and 55 in the antibody analysis.
+- Window — Study day 69
+- Limits — Baseline positivity excluded people in both groups. Ten more in the interruption arm were excluded after disease activity rose at day 28. This subset can differ from the groups assigned.
+
+[Araujo 2022](SOURCES.md#35193873) · CoronavRheum · arthritis comparison · [PMID 35193873](https://pubmed.ncbi.nlm.nih.gov/35193873/)
+
+Abstract · Abstract, Methods and Results, exclusions and S1/S2 IgG seroconversion.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#rheum-conversion)
+
+<a id="rheum-activity"></a>
+### rheum-activity · Neutralizing antibody positivity after primary vaccination
+
+**23/37 (62.2%) versus 27/55 (49.1%) met the neutralization criterion.** P = 0.217. The abstract gives no equivalence margin.
+
+- Randomized single-center comparison with post-assignment exclusions · Adults with stable rheumatoid arthritis taking methotrexate at one center. · Blood
+- Index · Immunomodulatory therapy · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Assigned temporary interruption after each primary dose versus continued methotrexate
+- Denominator — 138 randomized, 60 and 69 in the safety groups, 37 and 55 in the antibody analysis.
+- Window — Study day 69
+- Limits — This is a threshold on another assay in the same selected participants. The two marginal proportions do not reveal the overlap between responders.
+
+[Araujo 2022](SOURCES.md#35193873) · CoronavRheum · arthritis comparison · [PMID 35193873](https://pubmed.ncbi.nlm.nih.gov/35193873/)
+
+Abstract · Abstract, Methods and Results, neutralizing antibody positivity.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#rheum-activity)
+
+<a id="canada-hai"></a>
+### canada-hai · Doubling of hemagglutination inhibition titer from baseline
+
+**For two vaccine components the proportions were 61% versus 44% and 50% versus 35%. The third did not show improvement.** P = 0.02 and P = 0.03 for A/Brisbane and B/Florida. Several outcomes and time points were compared.
+
+- Randomized comparison of three active seasonal influenza vaccination schedules · Canadian adults living with HIV. Most were taking antiretroviral therapy. · Serum
+- Index · Acquired dysfunction · Vaccine probe · Antibody activity · Blood or serum
+- Comparison — Two higher doses versus one standard dose
+- Denominator — 104 and 94 assigned to these schedules, plus 100 assigned to two standard doses. Week-eight missing values were imputed.
+- Window — Week eight after the first vaccination
+- Limits — This contrasts two features of the schedules at once. Doubling differs from the fourfold response criterion. All three groups received vaccine.
+
+[Cooper 2011](SOURCES.md#21512577) · NCT00764998 · [PMID 21512577](https://pubmed.ncbi.nlm.nih.gov/21512577/)
+
+Article and tables · Methods, dosing and statistical analysis. Table 1. Results, Booster Dosing and Figure 1B.
+
+> [Source notice](https://clinicaltrials.gov/study/NCT00764998) · Table 1 and the dosing section describe 298 assignments to three active schedules. NCT00764998 lists 285 participants and mentions placebo. The extraction follows the publication and retains the registration for comparison.
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#canada-hai)
+
+<a id="uptake-antibodies"></a>
+### uptake-antibodies · Antibody response according to baseline antibody and CD4 count
+
+**Among those initially antibody negative, the study reports stronger responses to both A components with higher CD4 counts. Responses were observed across CD4 strata in people already antibody positive.** P &lt; 0.05 for the comparison in initially negative participants. No numerical interaction estimate reported.
+
+- Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Blood
+- Index · Acquired dysfunction · Vaccine probe · Antibody amount or binding · Blood or serum
+- Comparison — Higher and lower CD4 count among vaccinees, separately by baseline antibody status
+- Denominator — 262 vaccinated. Numbers in each antibody and CD4 subgroup unavailable in the abstract.
+- Window — After vaccination in November–December 2002. Sampling interval unspecified.
+- Limits — Prior recognition may contribute to the response. The report does not compare illness across the same antibody strata.
+
+[Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
+
+Abstract · Abstract, antibody response by baseline antibody and CD4 count.
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#uptake-antibodies)
+
+<a id="clinic-cd4"></a>
+### clinic-cd4 · CD4 cell count around vaccination
+
+**The investigators reported no detected effect on CD4 count or plasma HIV RNA.** No effect size or interval supplied.
+
+- Double-blind randomized trial of influenza vaccination versus saline · People living with HIV attending an outpatient military clinic. · Peripheral blood
+- Index · Acquired dysfunction · Vaccine probe · Cell abundance · Blood or serum
+- Comparison — Influenza vaccine versus saline
+- Denominator — 55 assigned vaccine and 47 saline. Numbers with repeat testing unavailable in the abstract.
+- Window — Baseline and months one and three
+- Limits — An antibody titer was a planned measurement, but its result is missing from this abstract. Stable CD4 counts would not establish a specific antibody response.
+
+[Tasker 1999](SOURCES.md#10498559) · Tasker military clinic influenza trial · [PMID 10498559](https://pubmed.ncbi.nlm.nih.gov/10498559/)
+
+Abstract · Abstract, Measurements and final sentence of Results.
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#clinic-cd4)
+
+<a id="lung-assay-visits"></a>
+### lung-assay-visits · Proportion with a reactive cellular response
+
+**Reported reactive proportions were 60%, 72% and 81%.** No visit-specific intervals or transition counts.
+
+- Prospective observational cohort · Lung recipients at a single center under antiviral prophylaxis and surveillance. · Peripheral blood
+- Index · Immunomodulatory therapy · Functional test on a sample · Response classification · Blood or serum
+- Comparison — Visits during the first year after lung transplantation
+- Denominator — 38 followed. The number tested at each time point is not provided in the abstract.
+- Window — Days 45, 90 and 365
+- Limits — These proportions do not identify who changed status between visits. Care varied with donor and recipient serology.
+
+[Campos 2024](SOURCES.md#37988247) · Campos lung cohort · [PMID 37988247](https://pubmed.ncbi.nlm.nih.gov/37988247/)
+
+Abstract · Abstract, Methods and Results, serial QuantiFERON-CMV measurements.
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#lung-assay-visits)
+
+<a id="lung-assay-agreement"></a>
+### lung-assay-agreement · Joint classification by two cellular tests
+
+**14 were positive on both tests, nine negative on both and nine discordant. The discordant counts were four positive only on release and five only on the spot assay.** Association χ² = 5.8, P = 0.02. This is not a measure of agreement beyond chance.
+
+- Nested assay analysis of participants with paired results · Consenting adults with bilateral lung transplants at The Alfred in Melbourne. · Peripheral blood
+- Index · Immunomodulatory therapy · Functional test on a sample · Response classification · Blood or serum
+- Comparison — Interferon release and spot-based testing in the same recipients
+- Denominator — 32 with both results from the earlier randomized trial. 22 received the shorter and 10 the extended prevention period.
+- Window — Mean sampling at 157 and 184 days after transplant, respectively
+- Limits — The study grouped indeterminate release results with negative ones. Matched people need not have been tested on the same day.
+
+[Li 2023](SOURCES.md#37313314) · Westall lung trial · [PMID 37313314](https://pubmed.ncbi.nlm.nih.gov/37313314/)
+
+Article and tables · Study Population. Tables 1–2 and Figure 2 caption.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/30247316/) · Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#lung-assay-agreement)
+
 ## PATHOGEN
 
 <a id="p01-p1"></a>
@@ -19209,6 +19483,240 @@ Abstract · Abstract, chart review population and three prophylaxis groups
 Questions · [Counting fever during neutropenia](ATLAS.md#fever-comparators)
 
 [Measurement index and dictionary terms](MEASURES.md#tc-charts)
+
+<a id="vroom-infections"></a>
+### vroom-infections · New infection by anti-nucleocapsid serology
+
+**New infection was identified in 30/137 (21.9%) and 24/151 (15.9%).** Descriptive proportions. The trial was designed around binding, with insufficient power to resolve clinical differences.
+
+- Open randomized comparison around a COVID-19 booster · Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Blood samples during follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · New event · Laboratory detection · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Assigned temporary interruption versus continuation of methotrexate
+- Denominator — 137 and 151 samples analyzed from 191 and 192 people assigned.
+- Window — Weeks 13–26 after the booster
+- Limits — These are interval results in people with samples. Serologic detection can depend on the immune response itself. They do not show whether antibody levels predicted illness.
+
+[Abhishek 2025](SOURCES.md#40327760) · VROOM · ISRCTN11442263 · [PMID 40327760](https://pubmed.ncbi.nlm.nih.gov/40327760/)
+
+Article result excerpt · NIHR results, infections in weeks 13–26, referring to Appendix 4, Table 17. PMID 38267107, Results, p. 7, confirms N-serology.
+
+> Source note · VROOM funding report. The infection counts are also in the Results of PMID 38267107. This report gives the corresponding sample denominators.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#vroom-infections)
+
+<a id="vroom-hospital"></a>
+### vroom-hospital · Hospitalization or death due to COVID-19
+
+**The investigators reported no hospitalizations or deaths due to COVID-19 in either group.** Without events a relative effect on this outcome cannot be estimated.
+
+- Open randomized comparison around a COVID-19 booster · Adults taking methotrexate for inflammatory diseases in UK rheumatology and dermatology clinics. · Clinical follow-up
+- Index · Immunomodulatory therapy · Clinical follow-up · Serious or severe illness · Defined study endpoint · Viral · Therapy or care strategy · Randomized groups
+- Comparison — Assigned temporary interruption versus continuation of methotrexate
+- Denominator — 383 randomized. Complete person-time under observation was not supplied with this statement.
+- Window — During the trial, scheduled through week 26
+- Limits — The authors did not collect symptom duration or severity from participants. These findings cannot exclude a difference in milder illness.
+
+[Abhishek 2024](SOURCES.md#38267107) · VROOM · ISRCTN11442263 · [PMID 38267107](https://pubmed.ncbi.nlm.nih.gov/38267107/)
+
+Article and tables · Discussion, comparison of infections, hospitalization, death and symptoms.
+
+> [Source notice](https://www.isrctn.com/ISRCTN11442263) · Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.
+
+Questions · [Antibody response and inflammatory disease](ATLAS.md#methotrexate-response)
+
+[Measurement index and dictionary terms](MEASURES.md#vroom-hospital)
+
+<a id="canada-influenza"></a>
+### canada-influenza · Influenza-like symptoms and laboratory confirmation
+
+**28 people reported influenza-like symptoms. Six cases were PCR-confirmed. All six recovered without complications.** Too few events for the intended comparison. Counts by vaccine schedule were not supplied.
+
+- Randomized comparison of three active seasonal influenza vaccination schedules · Canadian adults living with HIV. Most were taking antiretroviral therapy. · Symptom reports and nasopharyngeal testing
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Descriptive follow-up
+- Comparison — All schedules combined
+- Denominator — 298 assigned, 297 received the initial vaccine. The number who completed testing after symptoms was not given.
+- Window — 20 weeks from first vaccination
+- Limits — Reporting illness prompted testing. Do not use 28 as the number tested or infer an effect of vaccination versus no vaccination.
+
+[Cooper 2011](SOURCES.md#21512577) · NCT00764998 · [PMID 21512577](https://pubmed.ncbi.nlm.nih.gov/21512577/)
+
+Article and tables · Methods, Flu-like Illness and secondary outcomes. Results, Study Population and Influenza-Like Illness.
+
+> [Source notice](https://clinicaltrials.gov/study/NCT00764998) · Table 1 and the dosing section describe 298 assignments to three active schedules. NCT00764998 lists 285 participants and mentions placebo. The extraction follows the publication and retains the registration for comparison.
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#canada-influenza)
+
+<a id="uptake-illness"></a>
+### uptake-illness · Influenza illness by receipt of vaccine
+
+**16/262 (6.1%) and 14/66 (21.2%) developed reported influenza illness. Relative risk 0.29.** Reported 95% CI 0.14–0.55. Adjustment unspecified.
+
+- Prospective study of uptake of seasonal influenza vaccination · People living with HIV, including treated and untreated participants. · Clinical follow-up
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Defined study endpoint · Viral · Established immune alteration · Observational groups
+- Comparison — Vaccination versus no vaccination by observed uptake
+- Denominator — 262 vaccine recipients and 66 unvaccinated participants.
+- Window — Vaccination in November–December 2002. End of follow-up unspecified.
+- Limits — Differences in access to care, underlying health and ascertainment could contribute. Laboratory confirmation and clinical results by HIV treatment are unclear.
+
+[Yamanaka 2005](SOURCES.md#15905732) · Yamanaka influenza cohort · [PMID 15905732](https://pubmed.ncbi.nlm.nih.gov/15905732/)
+
+Abstract · Abstract, vaccination dates, influenza illness and relative risk.
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#uptake-illness)
+
+<a id="clinic-symptoms"></a>
+### clinic-symptoms · Participants with respiratory symptoms
+
+**16/55 (29%) versus 23/47 (49%) reported respiratory symptoms.** P = 0.04. No contrast interval in the abstract.
+
+- Double-blind randomized trial of influenza vaccination versus saline · People living with HIV attending an outpatient military clinic. · Clinical interview
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Symptoms or diary · Syndrome without specified cause · Assigned prevention or vaccine · Randomized groups
+- Comparison — Influenza vaccine versus saline
+- Denominator — 55 assigned vaccine and 47 saline.
+- Window — Follow-up after vaccination. End of symptom surveillance unspecified.
+- Limits — The interview was broader than symptomatic influenza confirmed by laboratory testing. It could capture unrelated causes.
+
+[Tasker 1999](SOURCES.md#10498559) · Tasker military clinic influenza trial · [PMID 10498559](https://pubmed.ncbi.nlm.nih.gov/10498559/)
+
+Abstract · Abstract, Measurements and respiratory symptoms in Results.
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#clinic-symptoms)
+
+<a id="clinic-influenza"></a>
+### clinic-influenza · Symptomatic influenza confirmed by the laboratory
+
+**No confirmed cases among 55 vaccine recipients versus 10 among 47 controls. Published efficacy 100%.** Reported 95% CI for efficacy 73%–100%.
+
+- Double-blind randomized trial of influenza vaccination versus saline · People living with HIV attending an outpatient military clinic. · Illness visits and respiratory specimens
+- Index · Acquired dysfunction · Clinical follow-up · Symptomatic illness · Clinical and laboratory criteria · Viral · Assigned prevention or vaccine · Randomized groups
+- Comparison — Influenza vaccine versus saline
+- Denominator — 55 assigned vaccine and 47 saline.
+- Window — Follow-up after vaccination. End of surveillance unspecified.
+- Limits — Testing depended on presentation with respiratory illness. A zero count in 55 recipients does not imply complete protection. The earlier pilot separately applied its prespecified correction for an empty cell.
+
+[Tasker 1999](SOURCES.md#10498559) · Tasker military clinic influenza trial · [PMID 10498559](https://pubmed.ncbi.nlm.nih.gov/10498559/)
+
+Abstract · Abstract, Intervention, viral cultures in Measurements and confirmed illness in Results.
+
+Questions · [Influenza schedules and illness](ATLAS.md#influenza-comparators)
+
+[Measurement index and dictionary terms](MEASURES.md#clinic-influenza)
+
+<a id="lung-mixed-cmv"></a>
+### lung-mixed-cmv · Reported CMV disease under a biopsy or blood antigen criterion
+
+**11/38 (28.9%) met the broader disease definition and 27 had blood DNA detection. The day-90 test was associated with the broader endpoint.** P = 0.027 for disease and P = 0.148 for detection. No direction or association size given.
+
+- Prospective observational cohort · Lung recipients at a single center under antiviral prophylaxis and surveillance. · Graft biopsy or blood testing
+- Index · Immunomodulatory therapy · Clinical follow-up · Composite or mixed endpoints · Defined study endpoint · Viral · Disease cohort under follow-up · Marker association
+- Comparison — Disease and blood detection in relation to the day-90 result
+- Denominator — 38 recipients. Number still event free at the day-90 test unclear.
+- Window — First post-transplant year. Order of the test and individual events unclear.
+- Limits — The adjusted odds ratio in the abstract concerns test reactivity. A laboratory criterion alone could qualify as disease. Cases diagnosed after testing are not separated.
+
+[Campos 2024](SOURCES.md#37988247) · Campos lung cohort · [PMID 37988247](https://pubmed.ncbi.nlm.nih.gov/37988247/)
+
+Abstract · Abstract, disease definition and Results, day-90 analysis.
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#lung-mixed-cmv)
+
+<a id="lung-strategy"></a>
+### lung-strategy · CMV infection in the transplanted lung
+
+**Graft infection was reported in 37% versus 58%.** P = 0.03. No interval in the abstract.
+
+- Randomized comparison of care strategies with a selected subgroup analysis · Lung transplant recipients enrolled in a trial of antiviral prophylaxis. · Lung allograft
+- Index · Immunomodulatory therapy · Lung · Detection or carriage · Defined study endpoint · Viral · Therapy or care strategy · Randomized regimens or strategies
+- Comparison — Test-directed versus fixed duration of preventive treatment
+- Denominator — 118 randomized in a 1:2 allocation to fixed or test-directed duration. Exact group counts missing in the abstract.
+- Window — Within 18 months after transplantation
+- Limits — Assignment changed duration of preventive treatment. The two groups were not defined by the test result. The report gives no corresponding contrast for symptomatic CMV disease.
+
+[Westall 2019](SOURCES.md#30247316) · Westall lung trial · [PMID 30247316](https://pubmed.ncbi.nlm.nih.gov/30247316/)
+
+Abstract · Abstract, Methods and Results, primary endpoint.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/37313314/) · The 32 recipients analyzed by Li and colleagues (37313314) came from this randomized trial. Their assay comparison is a selected substudy.
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#lung-strategy)
+
+<a id="lung-five-month"></a>
+### lung-five-month · Blood detection by cellular test result in recipients stopping prophylaxis at five months
+
+**The reported proportions with viremia were 13% versus 67% at the study threshold and 3% versus 50% at its higher threshold.** P = 0.0003 and P &lt; 0.001. No confidence intervals given.
+
+- Randomized comparison of care strategies with a selected subgroup analysis · Lung transplant recipients enrolled in a trial of antiviral prophylaxis. · Blood
+- Index · Immunomodulatory therapy · Blood or serum · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Marker-defined groups
+- Comparison — Positive cellular test versus the remaining patients in the selected group
+- Denominator — 80 of 118 recipients stopped at month five. Test-specific denominators absent from the abstract.
+- Window — Five-month treatment landmark, within trial follow-up
+- Limits — Stopping could depend on the test and the assigned care strategy. The marker groups are not randomized. Blood detection differs from disease.
+
+[Westall 2019](SOURCES.md#30247316) · Westall lung trial · [PMID 30247316](https://pubmed.ncbi.nlm.nih.gov/30247316/)
+
+Abstract · Abstract, Results, 80 recipients stopping at five months.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/37313314/) · The 32 recipients analyzed by Li and colleagues (37313314) came from this randomized trial. Their assay comparison is a selected substudy.
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#lung-five-month)
+
+<a id="lung-paired-sites"></a>
+### lung-paired-sites · Detection in blood and in bronchoalveolar lavage
+
+**22/32 had detectable CMV in blood and 20/32 in lavage. At the higher study threshold the counts were 8/32 and 14/32.** Descriptive counts. The totals do not show how often both sites were positive in the same person.
+
+- Nested assay analysis of participants with paired results · Consenting adults with bilateral lung transplants at The Alfred in Melbourne. · Serum and lung lavage
+- Index · Immunomodulatory therapy · Multiple sites · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Descriptive follow-up
+- Comparison — Specimen sites in the same clinical cohort
+- Denominator — 32 recipients with results on both immune assays.
+- Window — Through 18 months after transplant
+- Limits — The blood and lavage sampling schedules differed. These site totals cannot be added to count recipients or interpreted as invasive disease.
+
+[Li 2023](SOURCES.md#37313314) · Westall lung trial · [PMID 37313314](https://pubmed.ncbi.nlm.nih.gov/37313314/)
+
+Article and tables · Methods, CMV testing schedule. Table 1, infection outcomes. Results, Cytomegalovirus Outcomes.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/30247316/) · Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#lung-paired-sites)
+
+<a id="lung-dual-test"></a>
+### lung-dual-test · Higher-level CMV detection by specimen in dual-positive recipients
+
+**1/14 had higher-level detection in blood and 8/14 in lavage.** Small subgroup. No confidence interval provided for this comparison.
+
+- Nested assay analysis of participants with paired results · Consenting adults with bilateral lung transplants at The Alfred in Melbourne. · Serum and lung lavage
+- Index · Immunomodulatory therapy · Multiple sites · Detection or carriage · Laboratory detection · Viral · Therapy or care strategy · Marker-defined groups
+- Comparison — Blood and lung findings among those with two positive results
+- Denominator — 14 recipients with both cellular tests positive out of the 32 tested.
+- Window — Observed through month 18. Exact individual event order relative to both blood tests is unavailable.
+- Limits — The test could influence preventive care, which changes the chance of detection. A positive cellular response did not exclude later or concurrent lung detection.
+
+[Li 2023](SOURCES.md#37313314) · Westall lung trial · [PMID 37313314](https://pubmed.ncbi.nlm.nih.gov/37313314/)
+
+Article and tables · Results, combining tests and Figure 4B. Discussion, effect of extended prophylaxis.
+
+> [Source notice](https://pubmed.ncbi.nlm.nih.gov/30247316/) · Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).
+
+Questions · [Blood testing after lung transplantation](ATLAS.md#lung-cmv)
+
+[Measurement index and dictionary terms](MEASURES.md#lung-dual-test)
 
 ## CONTEXT
 

@@ -11,6 +11,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Efficacy of influenza vaccination in HIV-infected persons. A randomized, double-blind, placebo-controlled trial.",
+    "author": "Tasker",
+    "year": "1999",
+    "journal": "Ann Intern Med",
+    "doi": "10.7326/0003-4819-131-6-199909210-00006",
+    "pmc": "",
+    "id": "10498559",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10498559/",
+    "access": "Abstract"
+  },
+  {
     "title": "Immune reconstitution after allogeneic marrow transplantation compared with blood stem cell transplantation.",
     "author": "Storek",
     "year": "2001",
@@ -284,6 +295,17 @@
     "id": "15776111",
     "url": "https://pubmed.ncbi.nlm.nih.gov/15776111/",
     "access": "Article results and figures"
+  },
+  {
+    "title": "Efficacy and immunologic responses to influenza vaccine in HIV-1-infected patients.",
+    "author": "Yamanaka",
+    "year": "2005",
+    "journal": "J Acquir Immune Defic Syndr",
+    "doi": "",
+    "pmc": "",
+    "id": "15905732",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15905732/",
+    "access": "Abstract"
   },
   {
     "title": "Reduced uptake of apoptotic cells by macrophages in systemic lupus erythematosus: correlates with decreased serum levels of complement.",
@@ -1109,6 +1131,20 @@
     "id": "21365217",
     "url": "https://pubmed.ncbi.nlm.nih.gov/21365217/",
     "access": "Abstract"
+  },
+  {
+    "title": "Immunogenicity is not improved by increased antigen dose or booster dosing of seasonal influenza vaccine in a randomized trial of HIV infected adults.",
+    "author": "Cooper",
+    "year": "2011",
+    "journal": "PLoS One",
+    "doi": "10.1371/journal.pone.0017758",
+    "pmc": "PMC3064575",
+    "id": "21512577",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21512577/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3064575/",
+    "notice": "Table 1 and the dosing section describe 298 assignments to three active schedules. NCT00764998 lists 285 participants and mentions placebo. The extraction follows the publication and retains the registration for comparison.",
+    "notice_url": "https://clinicaltrials.gov/study/NCT00764998"
   },
   {
     "title": "Canakinumab reduces the risk of acute gouty arthritis flares during initiation of allopurinol treatment: results of a double-blind, randomised study.",
@@ -3155,6 +3191,19 @@
     "access": "Abstract"
   },
   {
+    "title": "A Randomized Study of Quantiferon CMV-directed Versus Fixed-duration Valganciclovir Prophylaxis to Reduce Late CMV After Lung Transplantation.",
+    "author": "Westall",
+    "year": "2019",
+    "journal": "Transplantation",
+    "doi": "10.1097/tp.0000000000002454",
+    "pmc": "",
+    "id": "30247316",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30247316/",
+    "access": "Abstract",
+    "notice": "The 32 recipients analyzed by Li and colleagues (37313314) came from this randomized trial. Their assay comparison is a selected substudy.",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/37313314/"
+  },
+  {
     "title": "Use of quantitative molecular diagnostic methods to investigate the effect of enteropathogen infections on linear growth in children in low-resource settings: longitudinal analysis of results from the MAL-ED cohort study.",
     "author": "Rogawski",
     "year": "2018",
@@ -4576,6 +4625,17 @@
     "access": "Article and tables"
   },
   {
+    "title": "Two-week methotrexate discontinuation in patients with rheumatoid arthritis vaccinated with inactivated SARS-CoV-2 vaccine: a randomised clinical trial.",
+    "author": "Araujo",
+    "year": "2022",
+    "journal": "Ann Rheum Dis",
+    "doi": "10.1136/annrheumdis-2021-221916",
+    "pmc": "",
+    "id": "35193873",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35193873/",
+    "access": "Abstract"
+  },
+  {
     "title": "Germinal center responses to SARS-CoV-2 mRNA vaccines in healthy and immunocompromised individuals.",
     "author": "Lederer",
     "year": "2022",
@@ -4760,6 +4820,19 @@
     "access": "Article and tables"
   },
   {
+    "title": "Effect of a 2-week interruption in methotrexate treatment versus continued treatment on COVID-19 booster vaccine immunity in adults with inflammatory conditions (VROOM study): a randomised, open label, superiority trial.",
+    "author": "Abhishek",
+    "year": "2022",
+    "journal": "Lancet Respir Med",
+    "doi": "10.1016/s2213-2600(22)00186-2",
+    "pmc": "PMC9236568",
+    "id": "35772416",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35772416/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9236568/",
+    "notice": "Interim VROOM analysis. The participants also contribute to the final trial report, PMID 38267107."
+  },
+  {
     "title": "The Risk of Serious Infections Before and After Anti-TNF Therapy in Inflammatory Bowel Disease: A Retrospective Cohort Study.",
     "author": "Holmgren",
     "year": "2023",
@@ -4899,6 +4972,18 @@
     "id": "36173679",
     "url": "https://pubmed.ncbi.nlm.nih.gov/36173679/",
     "access": "Article and tables"
+  },
+  {
+    "title": "Pausing methotrexate prevents impairment of Omicron BA.1 and BA.2 neutralisation after COVID-19 booster vaccination.",
+    "author": "Habermann",
+    "year": "2022",
+    "journal": "RMD Open",
+    "doi": "10.1136/rmdopen-2022-002639",
+    "pmc": "PMC9556747",
+    "id": "36216410",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36216410/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9556747/"
   },
   {
     "title": "Two Phase 3, Randomized, Controlled Trials of Ruxolitinib Cream for Vitiligo.",
@@ -5109,6 +5194,20 @@
     "reading": "https://www.sciencedirect.com/science/article/pii/S0883944123000795"
   },
   {
+    "title": "Cytomegalovirus Immunity Assays Predict Viremia but not Replication Within the Lung Allograft.",
+    "author": "Li",
+    "year": "2023",
+    "journal": "Transplant Direct",
+    "doi": "10.1097/txd.0000000000001501",
+    "pmc": "PMC10259634",
+    "id": "37313314",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37313314/",
+    "access": "Article and tables",
+    "reading": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259634/",
+    "notice": "Additional analyses of 32 consenting bilateral lung recipients in the trial reported by Westall and colleagues (30247316).",
+    "notice_url": "https://pubmed.ncbi.nlm.nih.gov/30247316/"
+  },
+  {
     "title": "Rapid reduction in Staphylococcus aureus in atopic dermatitis subjects following dupilumab treatment.",
     "author": "Simpson",
     "year": "2023",
@@ -5259,6 +5358,17 @@
     "access": "Abstract"
   },
   {
+    "title": "Meet in the middle: Could cell mediated-immunity assays be the answer for ideal Cytomegalovirus prophylaxis after lung transplantation? Observational study from a single center with intermittent antiviral prophylaxis.",
+    "author": "Campos",
+    "year": "2024",
+    "journal": "Transpl Infect Dis",
+    "doi": "10.1111/tid.14198",
+    "pmc": "",
+    "id": "37988247",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37988247/",
+    "access": "Abstract"
+  },
+  {
     "title": "Treatment for First Cytomegalovirus Infection Post-Hematopoietic Cell Transplant in the AURORA Trial: A Multicenter, Double-Blind, Randomized, Phase 3 Trial Comparing Maribavir With Valganciclovir.",
     "author": "Papanicolaou",
     "year": "2024",
@@ -5305,6 +5415,20 @@
     "access": "Article and tables",
     "reading": "https://openaccess.sgul.ac.uk/id/eprint/115949/1/nejmoa2309189.pdf",
     "catalog_note": "The article reports the 2022–23 season, with 8,058 randomized infants. The registry and publication have different totals and event counts. The registry is a second report of the trial, not a replication."
+  },
+  {
+    "title": "Effect of a 2-week interruption in methotrexate treatment on COVID-19 vaccine response in people with immune-mediated inflammatory diseases (VROOM study): a randomised, open label, superiority trial.",
+    "author": "Abhishek",
+    "year": "2024",
+    "journal": "Lancet Rheumatol",
+    "doi": "10.1016/s2665-9913(23)00298-9",
+    "pmc": "",
+    "id": "38267107",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38267107/",
+    "access": "Article and tables",
+    "reading": "https://eprints.whiterose.ac.uk/id/eprint/207194/7/PIIS2665991323002989.pdf",
+    "notice": "Final VROOM analysis. The earlier report (35772416) and subsequent funding report (40327760) concern the same trial.",
+    "notice_url": "https://www.isrctn.com/ISRCTN11442263"
   },
   {
     "title": "Infections in Children Aged 6 Months to 5 Years Treated with Dupilumab in a Placebo-Controlled Clinical Trial of Moderate-to-Severe Atopic Dermatitis.",
@@ -5730,6 +5854,19 @@
     "id": "40246083",
     "url": "https://pubmed.ncbi.nlm.nih.gov/40246083/",
     "access": "Abstract"
+  },
+  {
+    "id": "40327760",
+    "title": "Temporary 2-week suspension of methotrexate treatment to enhance COVID-19 vaccine response in people with immune-mediated inflammatory diseases: the VROOM RCT",
+    "author": "Abhishek",
+    "year": "2025",
+    "journal": "NIHR Journals Library, Efficacy and Mechanism Evaluation",
+    "doi": "10.3310/KYTK6537",
+    "pmc": "",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40327760/",
+    "reading": "https://www.ncbi.nlm.nih.gov/books/NBK614059/",
+    "notice": "VROOM funding report. The infection counts are also in the Results of PMID 38267107. This report gives the corresponding sample denominators.",
+    "access": "Article result excerpt"
   },
   {
     "title": "Management and Outcomes of Clostridioides difficile Infection in Patients on Immune Checkpoint Inhibitors.",

@@ -756,6 +756,15 @@
           "granzyme-later",
           "four-season-granzyme"
         ]
+      },
+      {
+        "heading": "When a blood test changes care",
+        "text": "A lung transplant trial used a cellular assay to help set the duration of prevention. Blood and lung samples from a subset yielded different results. The test can be associated with a clinical outcome both through the measured response and through decisions that follow testing.",
+        "observations": [
+          "lung-strategy",
+          "lung-assay-agreement",
+          "lung-dual-test"
+        ]
       }
     ]
   },
@@ -854,6 +863,16 @@
           "imperial-illness",
           "imperial-levels",
           "imperial-repeats"
+        ]
+      },
+      {
+        "heading": "Two blood tests in the same trial",
+        "text": "VROOM used antibody against the spike receptor-binding domain to evaluate a booster and antibody against nucleocapsid to identify infection. The second test relies on a detectable response to infection. Similar schedules do not make the two outcomes interchangeable.",
+        "observations": [
+          "vroom-binding",
+          "vroom-activity",
+          "vroom-infections",
+          "vroom-hospital"
         ]
       }
     ]

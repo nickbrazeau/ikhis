@@ -6063,5 +6063,78 @@
     "aliases": [
       "ENT infection admission"
     ]
+  },
+  {
+    "id": "pt.methotrexate",
+    "label": "Methotrexate treatment",
+    "definition": "Exposure to methotrexate for control of an inflammatory condition in these comparisons. Some studies assigned a temporary interruption around vaccination.",
+    "apart": "A planned pause differs from a self-reported interruption. The vaccine response and control of the underlying condition require separate observations.",
+    "type": "perturbation",
+    "aliases": [
+      "MTX"
+    ]
+  },
+  {
+    "id": "event.n-serology",
+    "label": "SARS-CoV-2 infection identified by serology",
+    "definition": "A study classifies an interval infection from antibody testing against the nucleocapsid protein in blood samples.",
+    "apart": "This method relies on producing and retaining detectable antibody. It can miss infection and does not by itself establish symptoms or their timing.",
+    "type": "clinical event",
+    "aliases": [
+      "N-serology",
+      "Anti-nucleocapsid surveillance"
+    ]
+  },
+  {
+    "id": "event.respiratory-symptoms",
+    "label": "Reported respiratory symptoms",
+    "definition": "A person reports respiratory symptoms during an interview or monitoring period. The study determines which complaints are counted.",
+    "apart": "A symptom report does not identify the cause. Only a subset of people may present for a clinical test.",
+    "type": "clinical event",
+    "aliases": [
+      "Respiratory complaints"
+    ]
+  },
+  {
+    "id": "read.hai-double",
+    "label": "Doubling of a hemagglutination inhibition titer",
+    "definition": "At least a twofold increase in the measured titer relative to a specified starting sample.",
+    "apart": "The Canadian study also used a fourfold rise and an absolute threshold. A participant can meet one definition while missing another.",
+    "type": "host measurement",
+    "aliases": [
+      "Doubling of HAI titer"
+    ]
+  },
+  {
+    "id": "event.cmv-lavage",
+    "label": "Cytomegalovirus detection in lung lavage",
+    "definition": "A lower respiratory sample contains a laboratory signal for cytomegalovirus under the study definition.",
+    "apart": "Detection in a lavage sample does not establish invasive pneumonia. Blood testing measures another compartment and can follow a different schedule.",
+    "type": "clinical event",
+    "aliases": [
+      "CMV in bronchoalveolar lavage",
+      "BAL CMV"
+    ]
+  },
+  {
+    "id": "event.cmv-mixed",
+    "label": "Study-defined CMV disease including antigenemia",
+    "definition": "An endpoint that permits either a biopsy finding or a blood antigen criterion to qualify as CMV disease.",
+    "apart": "An event can qualify on laboratory grounds alone. Clinical illness or tissue invasion cannot be inferred for each case.",
+    "type": "clinical event",
+    "aliases": [
+      "CMV disease including laboratory events"
+    ]
+  },
+  {
+    "id": "state.lung-graft",
+    "label": "Lung transplantation",
+    "definition": "Receipt of a donor lung or lungs. Immune history, treatment and follow-up can differ across transplant programs.",
+    "apart": "A finding in blood may differ from one in the lung. A graft observation also needs a distinction between detection, tissue injury and organ function.",
+    "type": "immune state",
+    "aliases": [
+      "Lung allograft recipient",
+      "LTx recipient"
+    ]
   }
 ]
