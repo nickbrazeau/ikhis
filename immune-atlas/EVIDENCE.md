@@ -217,18 +217,18 @@ Questions · [Cell turnover](ATLAS.md#cell-turnover)
 <a id="turnover-half"></a>
 ### turnover-half · Blood neutrophil half-life
 
-**Estimated half-life of 0.79 days, about 19 hours.** Reported as 0.79 ± 0.25 days. The abstract does not label the dispersion statistic.
+**Estimated mean blood half-life was 0.79 days (19 hours), with a median of 0.71 days. The estimated mean transit through marrow was 5.80 days.** Between-person SD for blood half-life 0.25 days (6 hours) and for marrow transit 0.42 days.
 
 - Tracer study and reanalysis · Healthy adults in a new tracer study · Circulating neutrophils
 - Index · Healthy volunteers · Physiology or tracer study · Model or inferred quantity · Blood or serum
 - Comparison — Glucose tracer data interpreted with a model accounting for marrow precursors
-- Denominator — 9 in the glucose series. A separate water series and earlier data also entered the paper.
-- Window — Steady state. Individual visit schedule absent from abstract.
-- Limits — Assumptions about the relative blood and marrow pools affect inference. Analysis of the earlier data is a reanalysis, so the estimates cannot be pooled as independent replications.
+- Denominator — 9 healthy adults aged 20–52 years, including the outlying estimate
+- Window — Steady-state turnover inferred from serial blood measurements in the glucose series
+- Limits — Half-life is a model parameter distinct from mean lifespan. Relative blood and marrow pool sizes affect the estimates. The separate water series and the reanalysis of older observations do not add participants to this estimate.
 
 [Lahoz-Beneytez 2016](SOURCES.md#27136946) · PMID-27136946 · [PMID 27136946](https://pubmed.ncbi.nlm.nih.gov/27136946/)
 
-Abstract · Abstract, glucose-labeling estimates
+Article and tables · Results, glucose series and Table 2
 
 Questions · [Cell turnover](ATLAS.md#cell-turnover)
 
@@ -523,18 +523,18 @@ Questions · [Selection in a lymph node](ATLAS.md#b-cell-selection)
 <a id="uptake-cells"></a>
 ### uptake-cells · Uptake of apoptotic cells by macrophage origin
 
-**The authors detected no difference by macrophage origin.** No interval for the contrast in the abstract.
+**The authors detected no difference in uptake by macrophage origin in pooled normal serum.** No contrast interval extracted.
 
-- Primary cell assay · People with systemic lupus erythematosus (SLE) and healthy controls · Blood-derived macrophages
+- Primary cell assay · People with inactive systemic lupus erythematosus (SLE) and matched healthy controls · Blood-derived macrophages
 - Index · Disease cohort · Cell or tissue assay · Movement or uptake · Blood or serum
-- Comparison — Patient-derived vs control-derived macrophages in the study assay
-- Denominator — The abstract does not specify the sample size.
+- Comparison — Patient-derived versus control-derived macrophages under the same serum conditions
+- Denominator — 16 patients with inactive lupus and 16 controls matched by age and sex
 - Window — Ex vivo readout. Clinical follow-up was outside the assay.
-- Limits — The absence of a detectable difference does not establish equivalence. Cell preparation and serum conditions matter.
+- Limits — Failure to detect a difference in this setting does not establish equivalence or describe cells in active disease.
 
 [Bijl 2006](SOURCES.md#15919679) · PMID-15919679 · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/)
 
-Abstract · Abstract, results
+Article and tables · Table 1 and Figure 1A
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
@@ -543,18 +543,18 @@ Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 <a id="uptake-serum"></a>
 ### uptake-serum · Uptake of apoptotic cells by serum source
 
-**Uptake fell in patient serum. The amount of reduction varied with disease activity and was associated with complement concentrations.** The authors report a significant reduction. No contrast interval in abstract.
+**Uptake was lower with active-disease serum than with normal serum. The uptake index correlated with C1q, C3 and C4 concentrations. No such correlation was detected for factor B.** P &lt; .05 for each of the three reported active-disease comparisons. No interval extracted.
 
 - Primary cell assay · People with systemic lupus erythematosus (SLE) and healthy controls · Blood-derived macrophages
 - Index · Disease cohort · Cell or tissue assay · Movement or uptake · Blood or serum
 - Comparison — Control macrophages in patient serum vs normal human serum
-- Denominator — The abstract does not specify the sample size.
+- Denominator — 20 other patients contributed paired active and inactive disease samples. There were 20 normal serum comparators.
 - Window — Ex vivo readout with serum from active or inactive disease
-- Limits — Serum contains many factors. An association with complement concentrations cannot establish which component accounts for the difference.
+- Limits — Several soluble factors vary with disease activity. Their correlations cannot identify one responsible component. The cell-origin comparison used other participants.
 
 [Bijl 2006](SOURCES.md#15919679) · PMID-15919679 · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/)
 
-Abstract · Abstract, serum comparison
+Article and tables · Table 2 and Figures 2–4, effect of serum
 
 Questions · [Removal of dying cells](ATLAS.md#clearing-debris)
 
@@ -663,18 +663,18 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 <a id="nk-release"></a>
 ### nk-release · Release of cytotoxic granules after transplantation
 
-**Degranulation was reduced in one graft setting and normal or increased in T-cell-replete graft recipients.** No interval for the contrast in the abstract.
+**Mean percentages expressing CD107a were 24% after T-cell-depleted grafts and 54% after cord blood grafts versus 40% in healthy donors. Results after T-cell-replete grafts were similar to donors.** SEM 3, 3 and 2 percentage points, respectively. P = .0009 and P = .004 for the two contrasts with donors.
 
 - Post-transplant cell assays · Allogeneic transplant recipients across adult donor and cord blood graft settings · Blood natural killer cells
 - Index · Acquired dysfunction · Cell or tissue assay · Cellular activity · Blood or serum
-- Comparison — Comparisons across graft and treatment settings
-- Denominator — The abstract does not specify the sample size.
-- Window — During immune reconstitution. No single time point given in abstract.
+- Comparison — Each transplant group compared with healthy donors
+- Denominator — 46 adult-donor pairs (32 T-cell-replete and 14 T-cell-depleted grafts) and 10 cord blood recipients. Numbers tested at this visit were not extracted.
+- Window — Three months after transplantation, within serial follow-up to six months
 - Limits — Graft characteristics and accompanying therapy varied together. Granule release is an intermediate measure of cell activity.
 
 [Foley 2011](SOURCES.md#21757615) · PMID-21757615 · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/)
 
-Abstract · Abstract, results
+Article results and figures · Methods and Figure 2, top panels
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
@@ -683,18 +683,18 @@ Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 <a id="nk-cytokine"></a>
 ### nk-cytokine · Target-induced interferon-γ production
 
-**The report describes diminished interferon-γ production across all transplant settings.** No interval for the contrast in the abstract.
+**Mean percentages producing interferon-γ were 5% after T-cell-replete grafts, 2% after T-cell-depleted grafts and 2% after cord blood grafts versus 9% in donors.** SEM 1, 0.8, 0.5 and 1 percentage points, respectively. P = .005, .0003 and .001 versus donors.
 
 - Post-transplant cell assays · Allogeneic transplant recipients across adult donor and cord blood graft settings · Blood natural killer cells
 - Index · Acquired dysfunction · Cell or tissue assay · Cellular activity · Blood or serum
-- Comparison — Reconstituting natural killer cells compared across graft settings
-- Denominator — The abstract does not specify the sample size.
-- Window — During immune reconstitution. No single time point given in abstract.
-- Limits — This second measurement used the same study population. It cannot substitute for a direct target lysis assay.
+- Comparison — Each transplant group compared with healthy donors
+- Denominator — 46 adult-donor pairs (32 T-cell-replete and 14 T-cell-depleted grafts) and 10 cord blood recipients. Numbers tested at this visit were not extracted.
+- Window — Three months after transplantation, within serial follow-up to six months
+- Limits — These observations share participants with the degranulation comparison. Different readouts recover at different rates. Neither result directly measures clinical outcomes.
 
 [Foley 2011](SOURCES.md#21757615) · PMID-21757615 · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/)
 
-Abstract · Abstract, results
+Article results and figures · Methods and Figure 2, middle panels
 
 Questions · [Natural killer cell recovery](ATLAS.md#nk-recovery)
 
@@ -3885,18 +3885,18 @@ Questions · [Immune breadth before a malaria season](ATLAS.md#malaria-memory-co
 <a id="sps-recall"></a>
 ### sps-recall · Cell-mediated immunity and antibody following immunization
 
-**Both increased at six weeks. The cellular increase persisted over three years with diminishing magnitude. The boost was greater at ages 60–69 than at older ages.** No contrast interval reported in the abstract.
+**At six weeks and one year, estimated increases over placebo were 85% and 42% for responder cell frequency, 120% and 60% for ELISpot and 78% and 20% for antibody. Cellular responses remained elevated at year three.** At six weeks both cellular responses were lower at age 70 or above than at 60–69 years (both P &lt; .001). Figure 3 shows 95% intervals.
 
 - Randomized double-blind vaccine trial with serial immune sampling · Adults aged 60 or older in the two-site immunology substudy of the Shingles Prevention Study · Blood
 - Index · Healthy volunteers · Vaccine probe · Multiple readouts · Blood or serum
 - Comparison — Live zoster vaccine versus placebo
-- Denominator — 1,395 enrollees in the immune substudy
+- Denominator — 1,395 at baseline in the immune substudy. Usable specimens varied by assay and visit.
 - Window — Baseline, six weeks and years 1, 2 and 3
-- Limits — The report describes parallel age patterns in trial efficacy and immune response. That does not assign individual protection to a particular marker.
+- Limits — These are adjusted increases over contemporaneous placebo, not percentages of people responding. Placebo ELISpot values drifted over time. Group patterns cannot assign protection to individual markers.
 
 [Levin 2008](SOURCES.md#18419349) · SHINGLES-PREVENTION · [PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/)
 
-Abstract · Abstract, immune substudy
+Article and tables · Table 2 and Figures 2–4, responses over time and by age
 
 Questions · [Recall in older adults](ATLAS.md#zoster-age)
 
@@ -5561,18 +5561,18 @@ Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 <a id="adult-thymus-markers"></a>
 ### adult-thymus-markers · Thymic enlargement and reconstitution of CD4 populations
 
-**Enlargement tracked recovery of naive and excision-circle-bearing CD4 cells and broader receptor representation.** No contrast interval reported in the abstract.
+**12 of 32 adults reached a thymic size index of at least 2 and seven reached at least 3. The maximum index tracked both naive CD4 counts and excision circle frequencies at two years.** Descriptive counts and correlations. No interval extracted.
 
 - Longitudinal cohort with paired imaging and blood tests · Adults followed after autologous transplantation · Thymus and peripheral blood
 - Index · Acquired dysfunction · Reconstitution or replacement · Multiple readouts · Blood with paired assessment
 - Comparison — Change in thymus size in relation to lymphocyte recovery
-- Denominator — Cohort size not specified in the abstract
-- Window — Serial post-transplant follow-up
-- Limits — Several measures of renewal moved together. The study does not determine protection against infection from any single measurement.
+- Denominator — 32 adults in the imaging series. Availability of paired blood tests varied.
+- Window — Maximum imaging index in the first two years after transplantation and blood measurements at two years
+- Limits — A later analysis of receptor representation used a smaller subset. Association among imaging, blood counts and molecular markers does not determine individual protection.
 
 [Hakim 2005](SOURCES.md#15776111) · PMID-15776111 · [PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/)
 
-Abstract · Abstract, results
+Article results and figures · Results, Figures 1–2 and 5–7
 
 Questions · [Rebuilding the adult T-cell pool](ATLAS.md#adult-renewal)
 
@@ -6807,18 +6807,18 @@ Questions · [Early signals after vaccination](ATLAS.md#adjuvant-response)
 <a id="mepari-vaccine"></a>
 ### mepari-vaccine · Serum influenza antibodies, nasal IgA and blood-cell cytokine responses
 
-**The investigators found no clear differences in the measured vaccine responses across training groups.** No interval for this comparison in the abstract.
+**For all three antigens, 11/47 exercise participants, 12/51 meditation participants and 13/51 controls had a fourfold antibody rise. The study titer criterion was met for all three by 29/47, 28/51 and 31/51, respectively. No clear difference emerged in nasal IgA or blood-cell cytokines.** Across groups P = .96 for the fourfold rise and P = .76 for the titer criterion. No interval extracted.
 
 - Influenza vaccine probe in a randomized exercise and meditation trial · Community volunteers aged 50 or older in the first MEPARI trial · Blood and nasal samples
 - Index · Community cohort · Vaccine probe · Multiple readouts · Blood with paired assessment
 - Comparison — Exercise or mindfulness training compared with waitlist control
-- Denominator — 47 in exercise, 51 in meditation and 51 controls. The abstract does not give each assay denominator.
+- Denominator — 149 completers among 154 randomized. The group sizes refer to the combined antibody comparisons and may differ from other assay denominators.
 - Window — Vaccination after six weeks, with samples before vaccination and 3 and 12 weeks later
-- Limits — The trial assessed a response to a planned vaccine. The range of response differences compatible with the data is unclear. The measurements do not cover every cause of respiratory symptoms.
+- Limits — These are laboratory criteria. Small differences remain possible. The measurements do not cover every cause of respiratory symptoms.
 
 [Hayney 2014](SOURCES.md#24096366) · NCT01057771 · [PMID 24096366](https://pubmed.ncbi.nlm.nih.gov/24096366/)
 
-Abstract · Abstract, Methods and Results
+Article and tables · Tables 1–2, all three vaccine antigens and mucosal response
 
 > Catalog note · The first MEPARI trial recruited 154 adults. This immune response report describes the same three group sizes as the 149 completers in the clinical report.
 
@@ -9173,18 +9173,18 @@ Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 <a id="cgd-sites"></a>
 ### cgd-sites · Reported clinical sites of infection
 
-**87% had a lung infection and 32% had a liver abscess.** No contrast interval reported in the abstract.
+**87% had a pulmonary infection, 48% had more than one and 32% had a liver abscess.** Descriptive result. No interval was extracted.
 
 - Retrospective series restricted to selected infection categories · People with confirmed chronic granulomatous disease followed at one center · Respiratory tract and liver
 - Index · Inborn disorder · Multiple sites · Clinical history · Recorded clinical history · Broad infection grouping · Clinical history or selected cases · Selected cases
 - Comparison — Recorded histories within the cohort
-- Denominator — 268 people
-- Window — Four decades of clinical records
-- Limits — Individuals may contribute to both categories. The series restricted detailed microbiologic review. Overlap with the residual-function cohort is possible.
+- Denominator — 268 people with 2,571 patient-years of direct observation. Site percentages count people.
+- Window — Clinical records from 1969 to 2012
+- Limits — Individuals can contribute to both sites. Direct observation and total survival time from birth differ. Detailed microbiologic review covered selected categories. Overlap with the residual-function cohort is possible.
 
 [Marciano 2015](SOURCES.md#25537876) · CGD-MARCIANO · [PMID 25537876](https://pubmed.ncbi.nlm.nih.gov/25537876/)
 
-Abstract · Abstract, clinical sites
+Article results · Results, cohort characteristics and sites of infection
 
 Questions · [Activity after ingestion](ATLAS.md#after-engulfment)
 

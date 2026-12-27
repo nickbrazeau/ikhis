@@ -10,7 +10,7 @@ Selected human studies. Independent clinical review is pending. This edition is 
 
 Read each question from either side. **HOST** covers defined perturbations in people, tissues and cells. **PATHOGEN** covers clinical events during altered immunity, including detection, progression and recovery. Supporting context stays separate. Follow the measurement links to study limits and primary sources.
 
-Of the 421 source records, 193 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
+Of the 421 source records, 186 rely on abstracts alone. Shared study populations and repeat observations cannot count as independent replications.
 
 | Function | Questions |
 |---|---|

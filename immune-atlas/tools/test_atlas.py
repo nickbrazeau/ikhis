@@ -108,8 +108,8 @@ class AtlasTests(unittest.TestCase):
                          (139, 707, 421, 721))
         self.assertEqual(Counter(o["arm"] for o in self.obs.values()),
                          {"HOST": 355, "PATHOGEN": 298, "CONTEXT": 54})
-        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 193)
-        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 273)
+        self.assertEqual(sum(s["access"] == "Abstract" for s in self.sources.values()), 186)
+        self.assertEqual(sum(o["access"] == "Abstract" for o in self.obs.values()), 264)
         self.assertEqual(len(self.data["registrations"]), 106)
         self.assertEqual(sum(bool(s["registrations"]) for s in self.sources.values()), 130)
         self.assertEqual(sum(q["link"] == "HOST only" for q in self.entries.values()), 9)

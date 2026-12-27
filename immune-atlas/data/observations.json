@@ -42,12 +42,13 @@
     "role": "Model estimate",
     "outcome": "Blood neutrophil half-life",
     "contrast": "Glucose tracer data interpreted with a model accounting for marrow precursors",
-    "denominator": "9 in the glucose series. A separate water series and earlier data also entered the paper.",
-    "window": "Steady state. Individual visit schedule absent from abstract.",
-    "estimate": "Estimated half-life of 0.79 days, about 19 hours.",
-    "uncertainty": "Reported as 0.79 ± 0.25 days. The abstract does not label the dispersion statistic.",
-    "qualification": "Assumptions about the relative blood and marrow pools affect inference. Analysis of the earlier data is a reanalysis, so the estimates cannot be pooled as independent replications.",
-    "locator": "Abstract, glucose-labeling estimates"
+    "denominator": "9 healthy adults aged 20–52 years, including the outlying estimate",
+    "window": "Steady-state turnover inferred from serial blood measurements in the glucose series",
+    "estimate": "Estimated mean blood half-life was 0.79 days (19 hours), with a median of 0.71 days. The estimated mean transit through marrow was 5.80 days.",
+    "uncertainty": "Between-person SD for blood half-life 0.25 days (6 hours) and for marrow transit 0.42 days.",
+    "qualification": "Half-life is a model parameter distinct from mean lifespan. Relative blood and marrow pool sizes affect the estimates. The separate water series and the reanalysis of older observations do not add participants to this estimate.",
+    "locator": "Results, glucose series and Table 2",
+    "access": "Article and tables"
   },
   {
     "source": "28606987",
@@ -646,7 +647,7 @@
     "arm": "HOST",
     "design": "Primary cell assay",
     "setting": "Disease cohort",
-    "population": "People with systemic lupus erythematosus (SLE) and healthy controls",
+    "population": "People with inactive systemic lupus erythematosus (SLE) and matched healthy controls",
     "compartment": "Blood-derived macrophages",
     "terms": [
       "is.systemic-lupus-erythematosus",
@@ -657,13 +658,14 @@
     "id": "uptake-cells",
     "role": "Cell activity",
     "outcome": "Uptake of apoptotic cells by macrophage origin",
-    "contrast": "Patient-derived vs control-derived macrophages in the study assay",
-    "denominator": "The abstract does not specify the sample size.",
+    "contrast": "Patient-derived versus control-derived macrophages under the same serum conditions",
+    "denominator": "16 patients with inactive lupus and 16 controls matched by age and sex",
     "window": "Ex vivo readout. Clinical follow-up was outside the assay.",
-    "estimate": "The authors detected no difference by macrophage origin.",
-    "uncertainty": "No interval for the contrast in the abstract.",
-    "qualification": "The absence of a detectable difference does not establish equivalence. Cell preparation and serum conditions matter.",
-    "locator": "Abstract, results"
+    "estimate": "The authors detected no difference in uptake by macrophage origin in pooled normal serum.",
+    "uncertainty": "No contrast interval extracted.",
+    "qualification": "Failure to detect a difference in this setting does not establish equivalence or describe cells in active disease.",
+    "locator": "Table 1 and Figure 1A",
+    "access": "Article and tables"
   },
   {
     "source": "15919679",
@@ -683,12 +685,13 @@
     "role": "Cell activity",
     "outcome": "Uptake of apoptotic cells by serum source",
     "contrast": "Control macrophages in patient serum vs normal human serum",
-    "denominator": "The abstract does not specify the sample size.",
+    "denominator": "20 other patients contributed paired active and inactive disease samples. There were 20 normal serum comparators.",
     "window": "Ex vivo readout with serum from active or inactive disease",
-    "estimate": "Uptake fell in patient serum. The amount of reduction varied with disease activity and was associated with complement concentrations.",
-    "uncertainty": "The authors report a significant reduction. No contrast interval in abstract.",
-    "qualification": "Serum contains many factors. An association with complement concentrations cannot establish which component accounts for the difference.",
-    "locator": "Abstract, serum comparison"
+    "estimate": "Uptake was lower with active-disease serum than with normal serum. The uptake index correlated with C1q, C3 and C4 concentrations. No such correlation was detected for factor B.",
+    "uncertainty": "P < .05 for each of the three reported active-disease comparisons. No interval extracted.",
+    "qualification": "Several soluble factors vary with disease activity. Their correlations cannot identify one responsible component. The cell-origin comparison used other participants.",
+    "locator": "Table 2 and Figures 2–4, effect of serum",
+    "access": "Article and tables"
   },
   {
     "source": "26692544",
@@ -879,13 +882,14 @@
     "id": "nk-release",
     "role": "Degranulation",
     "outcome": "Release of cytotoxic granules after transplantation",
-    "contrast": "Comparisons across graft and treatment settings",
-    "denominator": "The abstract does not specify the sample size.",
-    "window": "During immune reconstitution. No single time point given in abstract.",
-    "estimate": "Degranulation was reduced in one graft setting and normal or increased in T-cell-replete graft recipients.",
-    "uncertainty": "No interval for the contrast in the abstract.",
+    "contrast": "Each transplant group compared with healthy donors",
+    "denominator": "46 adult-donor pairs (32 T-cell-replete and 14 T-cell-depleted grafts) and 10 cord blood recipients. Numbers tested at this visit were not extracted.",
+    "window": "Three months after transplantation, within serial follow-up to six months",
+    "estimate": "Mean percentages expressing CD107a were 24% after T-cell-depleted grafts and 54% after cord blood grafts versus 40% in healthy donors. Results after T-cell-replete grafts were similar to donors.",
+    "uncertainty": "SEM 3, 3 and 2 percentage points, respectively. P = .0009 and P = .004 for the two contrasts with donors.",
     "qualification": "Graft characteristics and accompanying therapy varied together. Granule release is an intermediate measure of cell activity.",
-    "locator": "Abstract, results"
+    "locator": "Methods and Figure 2, top panels",
+    "access": "Article results and figures"
   },
   {
     "source": "21757615",
@@ -904,13 +908,14 @@
     "id": "nk-cytokine",
     "role": "Cytokine response",
     "outcome": "Target-induced interferon-γ production",
-    "contrast": "Reconstituting natural killer cells compared across graft settings",
-    "denominator": "The abstract does not specify the sample size.",
-    "window": "During immune reconstitution. No single time point given in abstract.",
-    "estimate": "The report describes diminished interferon-γ production across all transplant settings.",
-    "uncertainty": "No interval for the contrast in the abstract.",
-    "qualification": "This second measurement used the same study population. It cannot substitute for a direct target lysis assay.",
-    "locator": "Abstract, results"
+    "contrast": "Each transplant group compared with healthy donors",
+    "denominator": "46 adult-donor pairs (32 T-cell-replete and 14 T-cell-depleted grafts) and 10 cord blood recipients. Numbers tested at this visit were not extracted.",
+    "window": "Three months after transplantation, within serial follow-up to six months",
+    "estimate": "Mean percentages producing interferon-γ were 5% after T-cell-replete grafts, 2% after T-cell-depleted grafts and 2% after cord blood grafts versus 9% in donors.",
+    "uncertainty": "SEM 1, 0.8, 0.5 and 1 percentage points, respectively. P = .005, .0003 and .001 versus donors.",
+    "qualification": "These observations share participants with the degranulation comparison. Different readouts recover at different rates. Neither result directly measures clinical outcomes.",
+    "locator": "Methods and Figure 2, middle panels",
+    "access": "Article results and figures"
   },
   {
     "source": "28491889",
@@ -6017,9 +6022,9 @@
     "population": "People with confirmed chronic granulomatous disease followed at one center",
     "design": "Retrospective series restricted to selected infection categories",
     "compartment": "Respiratory tract and liver",
-    "denominator": "268 people",
+    "denominator": "268 people with 2,571 patient-years of direct observation. Site percentages count people.",
     "contrast": "Recorded histories within the cohort",
-    "window": "Four decades of clinical records",
+    "window": "Clinical records from 1969 to 2012",
     "terms": [
       "state.cgd",
       "site.liver",
@@ -6032,10 +6037,11 @@
     "arm": "PATHOGEN",
     "role": "Clinical history",
     "outcome": "Reported clinical sites of infection",
-    "estimate": "87% had a lung infection and 32% had a liver abscess.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Individuals may contribute to both categories. The series restricted detailed microbiologic review. Overlap with the residual-function cohort is possible.",
-    "locator": "Abstract, clinical sites"
+    "estimate": "87% had a pulmonary infection, 48% had more than one and 32% had a liver abscess.",
+    "uncertainty": "Descriptive result. No interval was extracted.",
+    "qualification": "Individuals can contribute to both sites. Direct observation and total survival time from birth differ. Detailed microbiologic review covered selected categories. Overlap with the residual-function cohort is possible.",
+    "locator": "Results, cohort characteristics and sites of infection",
+    "access": "Article results"
   },
   {
     "source": "22294731",
@@ -8912,7 +8918,7 @@
     "population": "Adults aged 60 or older in the two-site immunology substudy of the Shingles Prevention Study",
     "design": "Randomized double-blind vaccine trial with serial immune sampling",
     "compartment": "Blood",
-    "denominator": "1,395 enrollees in the immune substudy",
+    "denominator": "1,395 at baseline in the immune substudy. Usable specimens varied by assay and visit.",
     "contrast": "Live zoster vaccine versus placebo",
     "window": "Baseline, six weeks and years 1, 2 and 3",
     "terms": [
@@ -8920,16 +8926,18 @@
       "og.varicella-zoster-virus",
       "fn.recall-t",
       "hm.cell-mediated-vaccine-response",
-      "mol.antibody"
+      "mol.antibody",
+      "hm.ifn-gamma-elispot"
     ],
     "id": "sps-recall",
     "arm": "HOST",
     "role": "Recall response",
     "outcome": "Cell-mediated immunity and antibody following immunization",
-    "estimate": "Both increased at six weeks. The cellular increase persisted over three years with diminishing magnitude. The boost was greater at ages 60–69 than at older ages.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "The report describes parallel age patterns in trial efficacy and immune response. That does not assign individual protection to a particular marker.",
-    "locator": "Abstract, immune substudy"
+    "estimate": "At six weeks and one year, estimated increases over placebo were 85% and 42% for responder cell frequency, 120% and 60% for ELISpot and 78% and 20% for antibody. Cellular responses remained elevated at year three.",
+    "uncertainty": "At six weeks both cellular responses were lower at age 70 or above than at 60–69 years (both P < .001). Figure 3 shows 95% intervals.",
+    "qualification": "These are adjusted increases over contemporaneous placebo, not percentages of people responding. Placebo ELISpot values drifted over time. Group patterns cannot assign protection to individual markers.",
+    "locator": "Table 2 and Figures 2–4, responses over time and by age",
+    "access": "Article and tables"
   },
   {
     "source": "15930418",
@@ -13024,9 +13032,9 @@
     "population": "Adults followed after autologous transplantation",
     "design": "Longitudinal cohort with paired imaging and blood tests",
     "compartment": "Thymus and peripheral blood",
-    "denominator": "Cohort size not specified in the abstract",
+    "denominator": "32 adults in the imaging series. Availability of paired blood tests varied.",
     "contrast": "Change in thymus size in relation to lymphocyte recovery",
-    "window": "Serial post-transplant follow-up",
+    "window": "Maximum imaging index in the first two years after transplantation and blood measurements at two years",
     "terms": [
       "pt.autograft",
       "is.after-autologous-hsct",
@@ -13042,10 +13050,11 @@
     "arm": "HOST",
     "role": "Paired marker recovery",
     "outcome": "Thymic enlargement and reconstitution of CD4 populations",
-    "estimate": "Enlargement tracked recovery of naive and excision-circle-bearing CD4 cells and broader receptor representation.",
-    "uncertainty": "No contrast interval reported in the abstract.",
-    "qualification": "Several measures of renewal moved together. The study does not determine protection against infection from any single measurement.",
-    "locator": "Abstract, results"
+    "estimate": "12 of 32 adults reached a thymic size index of at least 2 and seven reached at least 3. The maximum index tracked both naive CD4 counts and excision circle frequencies at two years.",
+    "uncertainty": "Descriptive counts and correlations. No interval extracted.",
+    "qualification": "A later analysis of receptor representation used a smaller subset. Association among imaging, blood counts and molecular markers does not determine individual protection.",
+    "locator": "Results, Figures 1–2 and 5–7",
+    "access": "Article results and figures"
   },
   {
     "source": "36322629",
@@ -16415,7 +16424,7 @@
     "population": "Community volunteers aged 50 or older in the first MEPARI trial",
     "design": "Influenza vaccine probe in a randomized exercise and meditation trial",
     "compartment": "Blood and nasal samples",
-    "denominator": "47 in exercise, 51 in meditation and 51 controls. The abstract does not give each assay denominator.",
+    "denominator": "149 completers among 154 randomized. The group sizes refer to the combined antibody comparisons and may differ from other assay denominators.",
     "contrast": "Exercise or mindfulness training compared with waitlist control",
     "window": "Vaccination after six weeks, with samples before vaccination and 3 and 12 weeks later",
     "terms": [
@@ -16428,10 +16437,11 @@
     "arm": "HOST",
     "role": "Multiple immune responses",
     "outcome": "Serum influenza antibodies, nasal IgA and blood-cell cytokine responses",
-    "estimate": "The investigators found no clear differences in the measured vaccine responses across training groups.",
-    "uncertainty": "No interval for this comparison in the abstract.",
-    "qualification": "The trial assessed a response to a planned vaccine. The range of response differences compatible with the data is unclear. The measurements do not cover every cause of respiratory symptoms.",
-    "locator": "Abstract, Methods and Results"
+    "estimate": "For all three antigens, 11/47 exercise participants, 12/51 meditation participants and 13/51 controls had a fourfold antibody rise. The study titer criterion was met for all three by 29/47, 28/51 and 31/51, respectively. No clear difference emerged in nasal IgA or blood-cell cytokines.",
+    "uncertainty": "Across groups P = .96 for the fourfold rise and P = .76 for the titer criterion. No interval extracted.",
+    "qualification": "These are laboratory criteria. Small differences remain possible. The measurements do not cover every cause of respiratory symptoms.",
+    "locator": "Tables 1–2, all three vaccine antigens and mucosal response",
+    "access": "Article and tables"
   },
   {
     "source": "22778122",

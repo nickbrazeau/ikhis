@@ -4879,7 +4879,7 @@ Broader concept · [Antigen-specific T-cell response ex vivo](#hm.antigen-specif
 
 Questions · [Recovery after illness](ATLAS.md#clinical-recovery)
 
-Evidence · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [renal-recall](EVIDENCE.md#renal-recall)
+Evidence · [sps-recall](EVIDENCE.md#sps-recall) · [flu-watch-t](EVIDENCE.md#flu-watch-t) · [renal-recall](EVIDENCE.md#renal-recall)
 
 Prior inventory · P04-H5, P04-H6, P04-H8, P05-H2, P05-H7
 

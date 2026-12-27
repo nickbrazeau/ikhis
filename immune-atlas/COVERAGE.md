@@ -12,16 +12,16 @@ The denominator is this dated edition, a purposive selection of public human stu
 
 | Family | Questions | Both arms | HOST | PATHOGEN | Context | Reports | Abstract only |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| [Renewal](ATLAS.md#f01) | 9 | 8 | 24 | 17 | 3 | 23 | 11 |
+| [Renewal](ATLAS.md#f01) | 9 | 8 | 24 | 17 | 3 | 23 | 9 |
 | [Interfaces](ATLAS.md#f02) | 9 | 9 | 15 | 19 | 7 | 28 | 13 |
 | [Sensing](ATLAS.md#f03) | 8 | 8 | 28 | 14 | 3 | 24 | 14 |
-| [Coordination](ATLAS.md#f04) | 11 | 9 | 32 | 24 | 6 | 38 | 16 |
+| [Coordination](ATLAS.md#f04) | 11 | 9 | 32 | 24 | 6 | 38 | 15 |
 | [Presentation](ATLAS.md#f05) | 9 | 8 | 23 | 15 | 6 | 25 | 11 |
 | [Selection](ATLAS.md#f06) | 7 | 6 | 32 | 11 | 5 | 29 | 13 |
-| [Extracellular clearance](ATLAS.md#f07) | 11 | 11 | 25 | 20 | 2 | 32 | 21 |
-| [Cellular control](ATLAS.md#f08) | 10 | 10 | 21 | 25 | 1 | 30 | 12 |
+| [Extracellular clearance](ATLAS.md#f07) | 11 | 11 | 25 | 20 | 2 | 32 | 19 |
+| [Cellular control](ATLAS.md#f08) | 10 | 10 | 21 | 25 | 1 | 30 | 11 |
 | [Antibody function](ATLAS.md#f09) | 15 | 15 | 39 | 47 | 3 | 49 | 28 |
-| [Memory](ATLAS.md#f10) | 18 | 18 | 43 | 40 | 10 | 53 | 23 |
+| [Memory](ATLAS.md#f10) | 18 | 18 | 43 | 40 | 10 | 53 | 22 |
 | [Regulation](ATLAS.md#f11) | 15 | 12 | 45 | 29 | 6 | 54 | 17 |
 | [Recovery](ATLAS.md#f12) | 17 | 16 | 43 | 53 | 5 | 60 | 24 |
 
@@ -256,12 +256,12 @@ Counts below refer to reports. A report can cover several groups. Neither a PubM
 
 | Description | Reports |
 |---|---:|
-| Adults | 188 |
-| Children and adolescents | 109 |
+| Adults | 190 |
+| Children and adolescents | 110 |
 | Infants and toddlers | 61 |
-| Older adults | 50 |
+| Older adults | 51 |
 | Pregnancy or postpartum | 15 |
-| Unspecified in this extraction | 134 |
+| Unspecified in this extraction | 132 |
 
 ### Study locations
 
@@ -328,15 +328,15 @@ A report can contain results read at different levels. The observation record sp
 
 | Material used | Source records | Observations |
 |---|---:|---:|
-| Abstract | 193 | 273 |
+| Abstract | 186 | 264 |
 | Abstract and prior registry extraction | 1 | 2 |
 | Article and figures | 4 | 5 |
-| Article and tables | 175 | 354 |
+| Article and tables | 179 | 359 |
 | Article result excerpt | 5 | 8 |
-| Article results | 1 | 1 |
+| Article results | 2 | 2 |
 | Article results and abstract | 2 | 2 |
 | Article results and figure legend | 1 | 1 |
-| Article results and figures | 7 | 9 |
+| Article results and figures | 9 | 12 |
 | Author manuscript | 3 | 7 |
 | Prior full-text extraction | 15 | 20 |
 | Prior indexed extraction | 3 | 4 |

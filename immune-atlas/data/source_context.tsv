@@ -20,7 +20,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 15541451	-	-	-	Aged|Middle Aged	-
 15602019	Adults|Older adults	Study description	-	Adolescent|Adult|Aged|Middle Aged	-
 15776111	Adults	Study description	-	Adult|Aged|Middle Aged	-
-15919679	-	-	-	Adult|Aged|Middle Aged	-
+15919679	Adults|Older adults	Study description	-	Adult|Aged|Middle Aged	-
 15930418	Older adults	Study description	-	Aged|Middle Aged	-
 15934089	-	-	Spain	Adult|Aged|Middle Aged	-
 15937547	-	-	-	Adult|Middle Aged	-
@@ -129,7 +129,7 @@ source	population_groups	population_basis	study_setting	age_headings	registratio
 25477495	-	-	-	Adult|Aged|Middle Aged	-
 25478189	Adults	Study description	-	-	-
 25498324	Children and adolescents	Study description	-	Adolescent|Child|Child, Preschool	-
-25537876	-	-	-	Adolescent|Adult|Child|Child, Preschool|Middle Aged|Young Adult	-
+25537876	Children and adolescents|Adults	Study description	-	Adolescent|Adult|Child|Child, Preschool|Middle Aged|Young Adult	-
 25576433	Adults|Older adults	Study description	Japan	Adult|Aged|Middle Aged	-
 25608756	Adults	Study description	Switzerland	Aged|Aged, 80 and over|Middle Aged	NCT00973154
 25649144	-	-	-	Adult|Aged|Aged, 80 and over|Middle Aged	-

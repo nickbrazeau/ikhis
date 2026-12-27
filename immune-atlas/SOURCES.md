@@ -334,9 +334,10 @@ Blood Purif · [PMID 26445218](https://pubmed.ncbi.nlm.nih.gov/26445218/) · [DO
 
 **Reduced uptake of apoptotic cells by macrophages in systemic lupus erythematosus: correlates with decreased serum levels of complement.**
 
-Ann Rheum Dis · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/) · [DOI](https://doi.org/10.1136/ard.2005.035733) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1797975/) · Abstract
+Ann Rheum Dis · [PMID 15919679](https://pubmed.ncbi.nlm.nih.gov/15919679/) · [DOI](https://doi.org/10.1136/ard.2005.035733) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1797975/) · Article and tables
 
 - Study · PMID-15919679 · [Uptake of apoptotic cells by macrophage origin](EVIDENCE.md#uptake-cells) · [Uptake of apoptotic cells by serum source](EVIDENCE.md#uptake-serum)
+- Participant groups · Adults, Older adults (study description)
 - PubMed age headings · Adult · Aged · Middle Aged
 
 <a id="20039397"></a>
@@ -1410,7 +1411,7 @@ Lancet Reg Health Eur · [PMID 39308983](https://pubmed.ncbi.nlm.nih.gov/3930898
 
 **NK cell education after allogeneic transplantation: dissociation between recovery of cytokine-producing and cytotoxic functions.**
 
-Blood · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/) · [DOI](https://doi.org/10.1182/blood-2011-04-347070) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3172795/) · Abstract
+Blood · [PMID 21757615](https://pubmed.ncbi.nlm.nih.gov/21757615/) · [DOI](https://doi.org/10.1182/blood-2011-04-347070) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3172795/) · Article results and figures
 
 - Study · PMID-21757615 · [Release of cytotoxic granules after transplantation](EVIDENCE.md#nk-release) · [Target-induced interferon-γ production](EVIDENCE.md#nk-cytokine)
 - PubMed age headings · Adult
@@ -1678,7 +1679,7 @@ J Infect Dis · [PMID 27923955](https://pubmed.ncbi.nlm.nih.gov/27923955/) · [D
 
 **Age-dependent incidence, time course, and consequences of thymic renewal in adults.**
 
-J Clin Invest · [PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/) · [DOI](https://doi.org/10.1172/jci22492) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1064981/) · Abstract
+J Clin Invest · [PMID 15776111](https://pubmed.ncbi.nlm.nih.gov/15776111/) · [DOI](https://doi.org/10.1172/jci22492) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC1064981/) · Article results and figures
 
 - Study · PMID-15776111 · [Thymic enlargement and reconstitution of CD4 populations](EVIDENCE.md#adult-thymus-markers)
 - Participant groups · Adults (study description)
@@ -1761,7 +1762,7 @@ N Engl J Med · [PMID 36103621](https://pubmed.ncbi.nlm.nih.gov/36103621/) · [D
 
 **Age and psychological influences on immune responses to trivalent inactivated influenza vaccine in the meditation or exercise for preventing acute respiratory infection (MEPARI) trial.**
 
-Hum Vaccin Immunother · [PMID 24096366](https://pubmed.ncbi.nlm.nih.gov/24096366/) · [DOI](https://doi.org/10.4161/hv.26661) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4181033/) · Abstract
+Hum Vaccin Immunother · [PMID 24096366](https://pubmed.ncbi.nlm.nih.gov/24096366/) · [DOI](https://doi.org/10.4161/hv.26661) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4181033/) · Article and tables
 
 > Catalog note · The first MEPARI trial recruited 154 adults. This immune response report describes the same three group sizes as the 149 completers in the clinical report.
 
@@ -2442,7 +2443,7 @@ J Clin Oncol · [PMID 36399695](https://pubmed.ncbi.nlm.nih.gov/36399695/) · [D
 
 **Human neutrophil kinetics: modeling of stable isotope labeling data supports short blood neutrophil half-lives.**
 
-Blood · [PMID 27136946](https://pubmed.ncbi.nlm.nih.gov/27136946/) · [DOI](https://doi.org/10.1182/blood-2016-03-700336) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929930/) · Abstract
+Blood · [PMID 27136946](https://pubmed.ncbi.nlm.nih.gov/27136946/) · [DOI](https://doi.org/10.1182/blood-2016-03-700336) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4929930/) · Article and tables
 
 - Study · PMID-27136946 · [Blood neutrophil half-life](EVIDENCE.md#turnover-half)
 - Participant groups · Adults (study description)
@@ -2522,7 +2523,7 @@ Gastroenterology · [PMID 33130104](https://pubmed.ncbi.nlm.nih.gov/33130104/) �
 
 **Varicella-zoster virus-specific immune responses in elderly recipients of a herpes zoster vaccine.**
 
-J Infect Dis · [PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/) · [DOI](https://doi.org/10.1086/528696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014857/) · Abstract
+J Infect Dis · [PMID 18419349](https://pubmed.ncbi.nlm.nih.gov/18419349/) · [DOI](https://doi.org/10.1086/528696) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4014857/) · Article and tables
 
 - Study · SHINGLES-PREVENTION · [Cell-mediated immunity and antibody following immunization](EVIDENCE.md#sps-recall)
 - Participant groups · Older adults (study description)
@@ -2830,9 +2831,10 @@ Clin Infect Dis · [PMID 37738676](https://pubmed.ncbi.nlm.nih.gov/37738676/) ·
 
 **Common severe infections in chronic granulomatous disease.**
 
-Clin Infect Dis · [PMID 25537876](https://pubmed.ncbi.nlm.nih.gov/25537876/) · [DOI](https://doi.org/10.1093/cid/ciu1154) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4400412/) · Abstract
+Clin Infect Dis · [PMID 25537876](https://pubmed.ncbi.nlm.nih.gov/25537876/) · [DOI](https://doi.org/10.1093/cid/ciu1154) · [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4400412/) · Article results
 
 - Study · CGD-MARCIANO · [Reported clinical sites of infection](EVIDENCE.md#cgd-sites)
+- Participant groups · Children and adolescents, Adults (study description)
 - PubMed age headings · Adolescent · Adult · Child · Child, Preschool · Middle Aged · Young Adult
 
 <a id="34362576"></a>
